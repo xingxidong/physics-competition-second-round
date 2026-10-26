@@ -1,0 +1,196 @@
+\begingroup
+% 在调用者的局部分组内使用，保证每道训练题的题干与题图不拆页。
+\RenewDocumentEnvironment{practicebox}{m}{%
+  \refstepcounter{practice}%
+  \begin{tcolorbox}[enhanced,unbreakable,colback=white,colframe=RuleGray,
+    boxrule=0.5pt,arc=0mm,title={练~\thepractice\quad #1},fonttitle=\bfseries,
+    coltitle=Ink,colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]
+}{\end{tcolorbox}}
+\section{配套训练：静力学}
+
+\begin{practicebox}{两圆柱靠墙平衡}
+\FullThreeBindNextFigure{full:c03:q:pr:001}
+
+半径为 $R$ 的均匀圆柱 $A$ 静止在水平地面上并与竖直墙面接触。质量相同、半径为 $r$ 的较细圆柱 $B$ 放在 $A$ 上方并与墙面接触。$A$ 与墙面光滑接触。$A$ 与地面、两圆柱之间的静摩擦因数分别为 $0.2,0.3$。求 $B$ 与墙面之间的静摩擦因数以及 $r/R$ 应满足的条件。
+\label{r2ch03:pr:001}
+
+\figTwoCylindersWall
+\end{practicebox}
+
+\begin{practicebox}{桁架中杆 $3$—$4$ 的内力}
+\FullThreeBindNextFigure{full:c03:q:pr:002}
+
+图示平面桁架由无重杆铰接而成，铰点 $9$ 可无摩擦地水平移动，铰点 $8$ 与地面铰接。节点 $1$ 受竖直载荷 $P$，节点 $3$ 受竖直载荷 $P/2$。求杆 $3$—$4$ 的内力。
+\label{r2ch03:pr:002}
+
+\figTrussCut
+\end{practicebox}
+
+\begin{practicebox}{圆环与空间斜杆的最小摩擦}
+\FullThreeBindNextFigure{full:c03:q:pr:003}
+
+半径为 $R$ 的均匀圆环直立于地面 $P$ 点，$AP$ 垂直于环平面且 $AP=3R/2$。质量为 $m$ 的均匀细杆一端以不传递力矩的光滑球铰连接于 $A$，杆的中点搁在圆环的 $B$ 点；$OB$ 与向下竖直方向夹角为 $\pi/3$。忽略杆、环的横截面尺寸，接触处不传递力矩。
+
+(a) 圆环仅在 $P$ 点与地面接触，地面接触也不传递力矩。判断能否仅靠增大摩擦使该位形静止，并说明理由。
+
+(b) 用固定支架将圆环的位置和方向完全固定。杆—环接触的法向取同时垂直于杆轴和圆环在 $B$ 点切线的方向，切向静摩擦满足 $|\vect f|\le\mu N$。求维持杆静止的最小摩擦因数，并给出达到该值时的接触力。
+\label{r2ch03:pr:003}
+
+\figHoopRodSupport
+\end{practicebox}
+
+\begin{practicebox}{带内部小球的方箱倾覆}
+\FullThreeBindNextFigure{full:c03:q:pr:004}
+
+质量为 $m$ 的正方形箱边长 $2l$，质心在几何中心。箱内地板右端以劲度系数 $k$、原长 $l$ 的水平弹性轻绳牵住一质量为 $m$ 的小球；天花板中心以长 $l$ 的不可伸长轻绳悬挂另一质量为 $m$ 的小球。在左上角向右施力并缓慢增大 $F$。讨论箱底可在水平面上自由平移以及箱底被静摩擦锁住两种情形，求发生倾覆的临界力。
+\label{r2ch03:pr:004}
+\figBoxQuestion
+\end{practicebox}
+
+\begin{practicebox}{圆孔中的倒置圆锥}
+\FullThreeBindNextFigure{full:c03:q:pr:005}
+
+水平桌面开一半径为 $r$ 的圆孔，插入半顶角为 $\alpha$、高为 $h$ 的均匀实心圆锥，圆锥尖端向下，忽略摩擦。讨论平衡位置及稳定性。
+\label{r2ch03:pr:005}
+
+\FullThreeConeQ
+\end{practicebox}
+
+\begin{practicebox}{农用平板车的释放、碰撞与滑停}
+\FullThreeBindNextFigure{full:c03:q:pr:006}
+
+两车轮视为薄环，半径为 $r$、质量均为 $m$，且 $0<r\le l/4$；平板长 $l$、质量 $2m$，质心在车轴；两把手视为长 $2l$、质量均为 $m$ 的均匀细杆，且把手前端与平板前端对齐。平板、把手和车轴固连，车轮辐条和车轴质量忽略。\\
+(a) 车轮中心被卡住而车轮可自由转动，把手由水平静止释放，求把手触地前的角速度。\\
+(b) 触地前一瞬先保持车轴位置固定并锁死轮轴，再撤去平移卡具，随即触地。锁止由卡具承担支承冲量，忽略该瞬间的轮地冲量及两步间的时间；碰后立即解锁。把手末端竖直方向不反弹。把手—地面和车轮—地面的静、动摩擦因数均为 $\mu\ge0$。求此后车轴直到静止的位移，分别讨论碰撞后即停止、继续滑动以及 $\mu=0$；检查两个接触的法向冲量是否非负。
+\label{r2ch03:pr:006}
+
+\figFarmCart
+\end{practicebox}
+
+\section{配套训练：动力学综合}
+
+\begin{practicebox}{双螺旋线螺丝下落}
+\FullThreeBindNextFigure{full:c03:q:pr:007}
+
+质量 $M$、半径 $R$、单螺旋螺距 $H$、两条螺旋线总材料长度 $L$ 的匀质刚性双螺旋机构，沿固定的理想螺旋导轨运动。两条螺旋线关于轴对称，导轨覆盖其全长。法向接触力位于柱面切平面内且垂直于螺旋切线，按材料长度均匀分配；忽略额外径向接触压力，径向加速度由杆内应力维持。
+
+求：(a) 光滑时的竖直加速度、总轴向支持力及单位材料长度上的法向力；(b) 静、动摩擦因数均为 $\mu$、从静止释放时的运动条件与加速度；(c) 若给定初始向下速度 $v_0>0$ 而不能持续下滑，求停止时间与竖直位移。
+\label{r2ch03:pr:007}
+
+\figDoubleHelix
+\end{practicebox}
+
+\begin{practicebox}{薄壁筒放绳与对称小球}
+\FullThreeBindNextFigure{full:c03:q:pr:008}
+
+半径为 $R$、质量为 $M=\gamma m$ 的薄壁筒外绕两条对称的不可伸长轻绳，绳端各接质量 $m/2$ 的小球，另一端固定在筒上相对的 $Q,Q'$ 两点。系统初始以角速度大小 $\Omega_0$ 自转，释放小球后绳逐渐打开。求单支绳已打开长度为 $xR$ 时的长度变化率。绳完全打开后长 $XR$；当绳与直线 $QQ'$ 的夹角为 $\theta$ 时，$\theta$ 仍在减小，求 $\dot\theta$。若 $\theta=0$ 时筒的角速度恰降为零，用积分表示全过程时间，并对 $X=1$ 给出数值。
+\label{r2ch03:pr:008}
+
+\figCylinderBalls
+\end{practicebox}
+
+\begin{practicebox}{卷盘水龙带展开}
+\FullThreeBindNextFigure{full:c03:q:pr:009}
+
+长 $L$、质量 $M$ 的灭火水龙带卷成半径 $R$ 的卷盘（$L\gg R$），以初速度 $v_0$ 滚出，自由端固定在地面。采用均匀薄层连续模型，已展开部分静止且绷紧；忽略耗散和 $R/L$ 的高阶修正。
+(a) 计入卷盘重力势能下降，求卷半径变为 $r$ 时的速度与固定端拉力。
+(b) 由拉力不能为负，求这一模型从释放开始成立的初速度范围。
+(c) 在该范围内求完全展开时间的主导近似；讨论区间边界及高速极限，并说明不能将所得公式用于什么初态。
+\label{r2ch03:pr:009}
+
+\figHoseUnroll
+\end{practicebox}
+
+\begin{practicebox}{三体衰变的运动学允许区}
+\FullThreeBindNextFigure{full:c03:q:pr:010}
+
+(a) 静止的质量非零母粒子衰变成三个等质量子粒子。以等边三角形内一点到三边的距离表示三者动能 $T_1,T_2,T_3$，求经典运动学允许区。\\
+(b) 求静止电子偶素衰变为三个光子时的能量允许区。
+\label{r2ch03:pr:010}
+
+\FullThreeDecayQ
+\end{practicebox}
+
+\begin{practicebox}{小圆柱从大圆柱顶端滚下并开始滑动}
+\FullThreeBindNextFigure{full:c03:q:pr:011}
+
+质量为 $m$、半径为 $r$ 的均匀实心圆柱从半径为 $R$ 的固定圆柱顶端由静止滚下，在偏角 $\theta_1$ 处开始相对滑动。设静、动摩擦因数相同。求保持接触期间滑动前后小圆柱自转角速度与 $\theta$ 的关系，并说明如何确定脱离点。
+\label{r2ch03:pr:011}
+
+\figSmallCylinderOnLarge
+\end{practicebox}
+
+\begin{practicebox}{两铰杆连接三等质量小球}
+\FullThreeBindNextFigure{full:c03:q:pr:012}
+
+三个质量均为 $m$ 的小球 $A,B,C$ 用两根长均为 $l$ 的轻质刚杆 $AB,BC$ 铰接。无重力、无摩擦，初始三球共线，$A$ 球突然获得垂直于杆的速度 $v$。求随后 $A,C$ 的最短距离。
+\label{r2ch03:pr:012}
+
+\figThreeBallLink
+\end{practicebox}
+
+\section{配套训练：分析力学基础}
+
+\begin{practicebox}{三脚架的地面作用力}
+\FullThreeBindNextFigure{full:c03:q:pr:013}
+
+三根长均为 $L$ 的匀质杆组成三脚架，杆重为 $P_1,P_2,P_3$，顶点悬挂重物 $G$。顶点离地高 $h$，三杆水平投影方向角为 $\alpha_1,\alpha_2,\alpha_3$。求各杆受到的地面作用力。
+\label{r2ch03:pr:013}
+
+\figTripod
+\end{practicebox}
+
+\begin{practicebox}{小圆环在大圆环内纯滚}
+\FullThreeBindNextFigure{full:c03:q:pr:014}
+
+大薄壁圆环半径 $R$、质量 $m/3$，小薄壁圆环半径 $R/3$、质量 $m$。大环中心固定但可绕轴转动，两环始终纯滚。小环从两圆心等高处由静止释放。以两圆心连线偏离向下竖直的角为 $\theta$、大环转角为 $\phi$：\\
+(a) 写拉格朗日量与方程；(b) 写守恒量；(c) 求小环到最低点时两环角速度。
+\label{r2ch03:pr:014}
+
+\figRollingHoops
+\end{practicebox}
+
+\begin{practicebox}{缓慢移动陡壁势阱的绝热不变量}
+\FullThreeBindNextFigure{full:c03:q:pr:015}
+
+一维势阱由两个很陡的壁构成，
+$V=F(-x)+F(x-l-ut)$，其中 $F(\xi)$ 在 $\xi<0$ 时近于零、在 $\xi>0$ 时陡增，$l>0$，右壁以很小的速度 $u>0$ 外移。质量为 $m$ 的粒子在两壁间弹性反射，初速为 $v_0$。证明：\\
+(a) $\dd E/\dd t=\partial H/\partial t$；\\
+(b) 相空间封闭轨道面积 $S=\lambda ET$，求 $\lambda$；\\
+(c) 缓慢移动时 $S$ 为常量。
+\label{r2ch03:pr:015}
+\figWellQuestion
+\end{practicebox}
+
+\begin{practicebox}{小虫沿悬挂杆缓慢爬行}
+\FullThreeBindNextFigure{full:c03:q:pr:016}
+
+质量 $M$、长 $L$ 的均匀细杆上端可在竖直面内无摩擦摆动。质量 $m=M/3$ 的小虫以相对杆速率 $v$ 缓慢向下爬。初始杆偏离竖直小角 $\theta_0$，小虫在悬点。求小虫爬行距离 $s$ 时的角频率，以及到达杆端时的摆幅。
+\label{r2ch03:pr:016}
+
+\figInsectRod
+\end{practicebox}
+
+\begin{practicebox}{两个可极化原子的范德瓦尔斯作用}
+\FullThreeBindNextFigure{full:c03:q:pr:017}
+
+两个相同惰性气体原子的核相距 $R$。每个原子的核外负电中心质量为 $m$、相对原子核位移为 $x_i$，回复力为 $-kx_i$，原子核电荷为 $+q$，且 $|x_i|\ll R$。零温谐振子零点能为 $\hbar\omega/2$。求两原子体系相对两个孤立原子的能量差，并判断作用是吸引还是排斥。
+\label{r2ch03:pr:017}
+
+\figPolarizedAtoms
+\end{practicebox}
+
+\begin{practicebox}{二维材料中的准粒子}
+\FullThreeBindNextFigure{full:c03:q:pr:018}
+
+二维材料中准粒子电量为 $q$、有效质量为 $m$，色散关系
+\[
+ K(p)=\frac{p^2}{2m}+cp,\qquad c>0.
+\]
+(a) 由动能定理证明 $\vect v=\partial K/\partial\vect p$，求速度范围；(b) 证明它等于物质波群速度；(c) 垂直磁场 $B$ 中求定能圆周运动周期；(d) 改加沿 $x$ 的匀强电场，给出轨迹切线斜率。
+\label{r2ch03:pr:018}
+
+\FullThreeDispersionQ
+\end{practicebox}
+
+\endgroup

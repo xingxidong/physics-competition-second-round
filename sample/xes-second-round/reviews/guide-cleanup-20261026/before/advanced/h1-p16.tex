@@ -1,0 +1,31 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{B｜弹性棒的机械动量守恒}
+均匀细棒的拉格朗日量密度
+$\mathcal L=\rho u_t^2/2-Eu_x^2/2$。
+证明$u$的常量平移对称性产生机械动量守恒；
+再与材料坐标$x$的平移对称性产生的守恒流比较。
+\Hfig{p16q}{\draw[thick](0,0)rectangle(4,.5);
+\draw[->,DeepBlue](.5,.9)--(1.2,.9)node[right]{$u\to u+\varepsilon$};
+\node at(2,-.5){每个质元增加同一位移};}{弹性棒的机械动量守恒的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h1:fig:p16q}中$\mathcal L$不含$u$，诺特流直接为
+$j^t=\mathcal L_{,u_t}=\rho u_t$，
+$j^x=\mathcal L_{,u_x}=-Eu_x$。
+场方程使
+$\partial_t(\rho u_t)+\partial_x(-Eu_x)=0$。
+积分得到棒的机械动量
+$P=\int\rho u_t\,\dd x$，其变化为两端轴向应力之差。
+\Hfig{p16s}{\draw[thick](0,0)rectangle(4,.5);
+\draw[->](0,.25)--(-.8,.25)node[midway,above]{$-Eu_x|_a$};
+\draw[->](4,.25)--(4.8,.25)node[midway,above]{$Eu_x|_b$};
+\node at(2,1.3){$\dot P=Eu_x|_b-Eu_x|_a$};}{弹性棒的机械动量守恒的解图。}
+图\ref{h1:fig:p16s}的端力解释了“守恒流”仍可改变有限区间内的总量。
+材料坐标平移的伪动量为$g=-\rho u_tu_x$，
+由$\rho u_{tt}=Eu_{xx}$直接求导可得
+$\partial_tg+\partial_x[(\rho u_t^2+Eu_x^2)/2]=0$。
+它含位移梯度，区别于机械动量。
+若$\rho,E$显含$x$，材料平移对称性消失；只要仍不含$u$，无外力时的机械动量平移对称性仍可存在。
+\end{solution}
+\fi

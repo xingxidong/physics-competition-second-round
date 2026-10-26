@@ -1,0 +1,77 @@
+{
+  "status": "sample_reviewed",
+  "completed_on": "2026-10-04",
+  "revision": "source-restoration-and-expanded-prose",
+  "scope": "第1章原资料还原、扩写与重绘；非全书发布许可",
+  "artifacts": {
+    "chapter-01-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第01章_运动学_含详解.pdf",
+      "sha256": "7215e72545ecd8713fa4dfdc69e30f3bef2caa505d5fb43476c357a1b569ac60",
+      "pages": 65
+    },
+    "chapter-01-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第01章_运动学_无解答.pdf",
+      "sha256": "f55b2a9e1663ab322b2cae7c5a537bd3ce53c218d3324fce2d12c2f0f726a25f",
+      "pages": 9
+    }
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch01-background.tex": "f2c42dba18f9ab427802ffd41efb427a9b3732aaad1c5a37b692db85d58ab564",
+    "chapters/ch01-diagrams.tex": "22c93df454d0e4bb06608ae307ab7ae93b58c2bbf52c503ef7a925d6b7d1bdbc",
+    "chapters/ch01-introduction.tex": "0ca67a01de2e077edd133fbafd06470d15a8eb9828d7c94db0b49781ed4a4069",
+    "chapters/ch01-practice.tex": "deb07c9f9250123c4c3841fcb72c5b0190cd6e730b0b70ac8024d1d41aa45d40",
+    "chapters/ch01-restoration-figures.tex": "890f82a0c2ae4ef4aa46968c240e3151c555a564ef3661d399186991739e00f8",
+    "chapters/ch01-sample-examples.tex": "3ae76748333cb79b225caa9657214ee8227a96951257274e1f5d2b45b61cbec4",
+    "chapters/ch01-sample-figures.tex": "9019151cf0f589e205f7e02f6dc77022edefa6abf27bccd1d38a2c5763e19ec0",
+    "chapters/ch01-solutions.tex": "51bd176dde83719db0b2e2b698b73b391707c6348ff82ad4d0352b90d5c92d2a",
+    "chapters/ch01-theory.tex": "dc69fa4140165fcec4c857c96242b5c09f1b6aafe0839c97de4f1437efbaa534",
+    "chapters/ch01-training-layout.tex": "cd9829cd5fdb96d614b446dab6f12c80bdf55bed0fe413ef8bd6c3ece8ae511b",
+    "chapters/ch01.tex": "cef5ad80c565d811ea9071f35abeff3deb780278f63602baa29a2f6c81955cc4",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "evidence_sha256": {
+    "reviews/ch01-restoration-20261004/text_volume.json": "8f751c3d864ab7eeec4d4c3aebcc7ca64891890e3ab47b6d99442fe05b193526",
+    "reviews/ch01-restoration-20261004/check_physics.py": "57a8ae5b58be2610dfd58dd3e107c8d6f820f98cfe99791b4b77568c74151294",
+    "reviews/ch01-restoration-20261004/coverage_checks.json": "f9ce9b4c5c0c95299fd64e44d1a7b23e3c6aba26bf13d61f39202e3cf3fcc5c6",
+    "reviews/ch01-restoration-20261004/pdf_checks.json": "1851f7be0052aa7aed1914968cb9741c8c36d5cd4b09259d85373bd8557d8716",
+    "reviews/ch01-restoration-20261004/finalize.py": "8485ef936bbcd159a06d982b3525d369a5d4bc2d94e2c1f756305fad41e7579d",
+    "reviews/ch01-restoration-20261004/example_numbering.json": "e2e7f7ae65560f5f077fbe198faa57fea61571cd68413a6f7f508ead4b150783",
+    "reviews/ch01-restoration-20261004/edit_figures.py": "9ba4ee34ee8a42ab2095e5946a57d4c8b33e19783d9f53f1f9281519d925d38d",
+    "reviews/ch01-restoration-20261004/README.md": "935da351827ddac9861b11ef8763f61ee6d758217869989e5ac9364b17fcd473",
+    "reviews/ch01-restoration-20261004/check_coverage.py": "f8c556cedd5f83a7f5d2c979d68efb9d8746f36eb121acdf58b1495a1301d8f3",
+    "reviews/ch01-restoration-20261004/physics_checks.json": "344a04ce7114478e14553af2711c6a05bc86ccffdb30aac768fc18c3d5c78dde",
+    "reviews/ch01-restoration-20261004/check_additions.py": "a38e13a807f61393c0057a178828eaafbf8d893a0f3177240a75ea6e72c354d6",
+    "reviews/ch01-restoration-20261004/check_sample.py": "9456563380cc829dc3df8e4d80bdc73ec29db9df7e361e9d3dc516e376806fa3",
+    "reviews/ch01-restoration-20261004/addition_checks.json": "8b0e10a1f020c4831479c9b18445677ff55320beee9224b12f1ccb3f9a8b62c1",
+    "reviews/ch01-restoration-20261004/render/chapter-01-sample-contact-01.jpg": "e7e4949ff1e9214075515089735e59b6094b0709642f55939e89ad40c12f50dc",
+    "reviews/ch01-restoration-20261004/render/chapter-01-sample-contact-02.jpg": "25fa7e646b4a289bbb25977e3cefbc034f79158e0691f8c4272efab7d9432af6",
+    "reviews/ch01-restoration-20261004/render/chapter-01-sample-contact-03.jpg": "869b8fd755cc81c1bfacd007cf37bff2c27b87b9856a5e99ec621fc25c1434ba",
+    "reviews/ch01-restoration-20261004/render/chapter-01-sample-contact-04.jpg": "1fedfb8e6fbd15a1e7a9a92fceb74de067774b2d2b57ba048fe8a1bf39eebb98",
+    "reviews/ch01-restoration-20261004/render/chapter-01-sample-contact-05.jpg": "17b907c4cf8f78f4ccd52edff7eebc6861b08c4690c1817f4bc13c48ba95020a",
+    "reviews/ch01-restoration-20261004/render/chapter-01-sample-contact-06.jpg": "cc5c78cc666c15399e647b3e6719ba8558adff85071771c673e059e4680be6d6",
+    "reviews/ch01-restoration-20261004/render/chapter-01-sample-contact-07.jpg": "2a6895cb947cf49e179a39ffe93bf11569f90a512968cc80af1ec3ca104df42d",
+    "reviews/ch01-restoration-20261004/render/chapter-01-sample-contact-08.jpg": "9e6704ae25616ade54e5b8c03658a46666a61c455d6b47f1dfffdcf37db904a0",
+    "reviews/ch01-restoration-20261004/render/chapter-01-training-sample-contact-01.jpg": "8f67f20800a9e9c98d7917b867fec9f7e2bc0eee45bf5755e4ad052a69fe11f8",
+    "reviews/ch01-restoration-20261004/render/final-focus-24.png": "89d5451b08cbbda3dfc4f7fef001895a544e322cf2c25512af0cb1425c8f1911",
+    "reviews/ch01-restoration-20261004/render/final-focus-29.png": "a4928a8b2bc5bd5c9b2a4d978979794e5978bd9447d481c618459ca244001bd0",
+    "reviews/ch01-restoration-20261004/render/final-focus-36.png": "762562243a171b4f1427d6aab6fbd714b0f68bca1cfe28396350f700b33a64f7",
+    "reviews/ch01-restoration-20261004/render/final-focus-39.png": "9f5e443f1e6856ebed049e23d3ceede0ec6f039117ac51a62807e341dec12b3e",
+    "reviews/ch01-restoration-20261004/render/final-focus-9.png": "1b95f5969d953055ab3fcee6e2335b0b5209c61c17c62e3ba0fa6c7f6b483213"
+  },
+  "visual_review": {
+    "pages": "讲义65页及训练版9页联系表已检查；新增/调整图在整页放大复核。",
+    "figures": 44,
+    "zoomed_pdf_pages": [
+      9,
+      24,
+      29,
+      36,
+      39
+    ],
+    "notes": "复合偏振图按整页检查；空间标架的Q标签移开法向标注。无公式越界、缺失引用或图注拆离。最后一页承接上页题解结尾，未删减内容压缩页数。"
+  },
+  "source_review_scope": "原学生讲义物理7—25页；26页无教学正文。306项来源对象落点及10幅正文源图对照，按五模块保留并扩写讲解，文字量检查独立列明口径。",
+  "unresolved_findings": []
+}

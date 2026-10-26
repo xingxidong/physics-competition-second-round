@@ -1,0 +1,37 @@
+\Hspace{10\baselineskip}
+\begin{examplebox}{矩平移定理}
+设$\vect r=\vect d+\vect r'$，$M_{pqr}=\int x^py^qz^r\dd m$，
+新原点下的矩为$M'_{lmn}$。证明矩的平移公式，并由它导出惯量平行轴公式。
+\Hfig{e08q}{
+ \fill(0,0)circle(2pt)node[below]{$O$};\fill(2,.4)circle(2pt)node[below]{$O'$};
+ \fill(3,1.7)circle(2pt)node[above]{$P$};
+ \draw[->](0,0)--(2,.4)node[midway,below]{$\vect d$};
+ \draw[->](2,.4)--(3,1.7)node[midway,right]{$\vect r'$};
+ \draw[->](0,0)--(3,1.7)node[midway,above]{$\vect r$};
+}{题图：位矢与原点平移的符号约定。}
+\end{examplebox}
+\begin{solution}
+图\ref{h1:fig:e08q}要求$x=d_x+x'$，其余分量相同。
+将三个二项式展开后积分：
+\[
+ M_{pqr}=\sum_{l=0}^p\sum_{m=0}^q\sum_{n=0}^r
+ \binom pl\binom qm\binom rn
+ d_x^{p-l}d_y^{q-m}d_z^{r-n}M'_{lmn}.
+\]
+特别地$M_{100}=Md_x+M'_{100}$，
+$M_{200}=Md_x^2+2d_xM'_{100}+M'_{200}$。
+新原点取质心时，一阶矩全为零。
+\Hfig{e08s}{
+ \draw[->](0,0)--(0,2)node[above]{$\vect n$};
+ \draw[->](2,0)--(2,2)node[above]{$\vect n$};
+ \draw[<->](0,.7)--(2,.7)node[midway,above]{$d_\perp$};
+ \node[below]at(2,0){$G$};\node[below]at(0,0){$O$};
+ \node at(4,1){$I_O=I_G+Md_\perp^2$};
+}{解图：平行轴定理仅使用垂直于轴的位移分量。}
+由$I_{ij}=\int(r^2\delta_{ij}-x_ix_j)\dd m$，
+二阶矩的交叉项全部相消，得到
+$I_O=I_G+M(d^2\,1-\vect d\vect d^{\mathsf T})$。
+投影到图\ref{h1:fig:e08s}的$\vect n$方向即
+$I_{O,n}=I_{G,n}+M[d^2-(\vect d\cdot\vect n)^2]$。
+这也检验了平移公式中$\vect d$的幂应当是$p-l$而不是$l$。
+\end{solution}

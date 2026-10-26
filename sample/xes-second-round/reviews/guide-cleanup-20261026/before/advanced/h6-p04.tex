@@ -1,0 +1,38 @@
+\Qspace{14\baselineskip}
+\begin{practicebox}{B｜伴随、谱投影与平移}
+在$L^2(\mathbb R)$中，讨论$X=x$、$P=-i\hbar\partial_x$及区间位置、动量投影的伴随；
+对$T_\epsilon\psi(x)=\psi(x+\epsilon)$求伴随并判断是否自伴。
+说明单点$|x\rangle\langle x|$与区间投影的区别。
+\Qfig{p04q}{
+\draw[->](-.5,0)--(5.8,0)node[right]{$x$};
+\draw[DeepBlue]plot[domain=0:5,samples=60](\x,{exp(-(\x-3)^2)});
+\draw[TextGray,dashed]plot[domain=0:5,samples=60](\x,{exp(-(\x-1.8)^2)});
+\draw[->](3,1.3)--(1.8,1.3)node[midway,above]{$T_\epsilon,\ \epsilon>0$};
+}{函数自变量加$\epsilon$，峰的位置向左平移。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+图\ref{h6:fig:p04q}平移满足
+$\langle f|T_\epsilon g\rangle=\int f^*(x)g(x+\epsilon)\,\dd x
+=\int f^*(y-\epsilon)g(y)\,\dd y
+=\langle T_{-\epsilon}f|g\rangle$，故$T_\epsilon^\dagger=T_{-\epsilon}$，
+并有$T_\epsilon^\dagger T_\epsilon=I$。在全实线$\epsilon\ne0$时它不自伴。
+\Qfig{p04s}{
+\draw[->](0,0)--(5,0)node[right]{$x$};
+\fill[PaleBlue](1,0)rectangle(3,1);
+\draw[thick](0,0)--(1,0)--(1,1)--(3,1)--(3,0)--(4.5,0);
+\node[below]at(1,0){$a$};\node[below]at(3,0){$b$};\node at(2,1.4){$\mathbf1_{[a,b]}$};
+}{解图：真实投影是有界的示性函数乘法，且平方仍为自身。}
+$X$取最大域$D(X)=\{\psi:x\psi\in L^2\}$，$P$取Sobolev域$H^1(\mathbb R)$，
+二者均自伴。对$X$，伴随定义要求$x f\in L^2$，恰给同一最大域。
+对$P$，先以紧支撑光滑$g$检验
+$\langle f|Pg\rangle=\langle h|g\rangle$，分布意义下推出$h=-i\hbar f'$。
+要求$h\in L^2$正是$f\in H^1(\mathbb R)$。
+反过来两个$H^1$函数的弱分部积分没有无穷远边界项，
+所以这个条件也充分，$D(P^\dagger)=D(P)$。
+位置区间投影如图\ref{h6:fig:p04s}，
+$E_A^\dagger=E_A=E_A^2$；动量区间投影在Fourier表象同样是实示性函数乘法，
+经幺正Fourier变换回位置表象仍为正交投影。
+单点$|x\rangle\langle x|$仅为广义谱密度，不能称作$L^2$上的普通秩一投影。
+本题既要修正单点的形式说法，也不能因它不正规而否认真实区间测量。
+\end{solution}\fi
+

@@ -1,0 +1,109 @@
+\section{麦克斯韦分布与粒子通量}
+\subsection{速度矢量、分量和速率三种密度}
+稀薄、非相对论、经典理想气体处于无宏观流动的平衡态时，三维速度密度为
+\begin{equation}\label{r2ch13:eq:maxwell}
+ f_{\vect v}(\vect v)=\left(\frac{m}{2\pi kT}\right)^{3/2}
+ \exp\left[-\frac{m(v_x^2+v_y^2+v_z^2)}{2kT}\right].
+\end{equation}
+取速度元 $\dd^3v=\dd v_x\dd v_y\dd v_z$，其中粒子数平均为 $Nf_{\vect v}\dd^3v$。三个方向的平动能相加，指数可分解，密度成为三个独立高斯分量的乘积：
+\[
+ f_x(v_x)=\sqrt{\frac{m}{2\pi kT}}\e^{-mv_x^2/(2kT)},\quad
+ \langle v_x\rangle=0,\quad\langle v_x^2\rangle=\frac{kT}{m}.
+\]
+“平均速度为零”指矢量或有符号分量，不表示平均速率为零。若存在整体流速 $\vect u$，平衡局部热运动应对 $\vect v-\vect u$ 写分布，不能把宏观平动能全部当作热运动能量。
+
+各向同性使同一球壳上的速度密度相同。把半径为 $v$、厚度为 $\dd v$ 的速度球壳体积 $4\pi v^2\dd v$ 乘入，得到速率密度
+\begin{equation}\label{r2ch13:eq:speed}
+ F(v)=4\pi v^2\left(\frac{m}{2\pi kT}\right)^{3/2}\e^{-mv^2/(2kT)},\qquad v\geq0.
+\end{equation}
+$F(v)\dd v$ 才是速率区间中的概率。三维密度在原点最大，速率密度在零处却为零，因为速度球壳的体积同时趋零。升温使曲线右移、展宽且峰值降低，曲线下面积始终为1。
+\chThirteenVelocityShell
+\chThirteenMaxwellTemperatures
+
+\subsection{三种代表速率与区间概率}
+计算速率的矩时会用到高斯积分。先说明其中的数学记号：对 $s>0$，定义伽马函数
+\[
+ \Gamma(s)=\int_0^\infty t^{s-1}\e^{-t}\dd t.
+\]
+分部积分时，$t^s\e^{-t}$ 在零和无穷远两端均趋零，因此
+\[
+ \Gamma(s+1)=-[t^s\e^{-t}]_0^\infty
+ +s\int_0^\infty t^{s-1}\e^{-t}\dd t=s\Gamma(s).
+\]
+直接积分得 $\Gamma(1)=1$；令 $t=x^2$ 并使用高斯积分，得 $\Gamma(1/2)=2\int_0^\infty\e^{-x^2}\dd x=\sqrt\pi$。这两项与递推关系足以计算本节所需的整数、半整数值。
+
+令 $a=m/(2kT)>0$，在 $J_j=\int_0^\infty v^j\e^{-av^2}\dd v$ 中换元 $t=av^2$，有 $\dd v=t^{-1/2}\dd t/(2\sqrt a)$，从而
+\[
+ J_j=\frac1{2a^{(j+1)/2}}\int_0^\infty t^{(j-1)/2}\e^{-t}\dd t
+ =\frac12a^{-(j+1)/2}\Gamma\left(\frac{j+1}{2}\right),\qquad j>-1.
+\]
+条件 $j>-1$ 保证零附近可积。也可用 $J_0=\sqrt\pi/(2\sqrt a)$、$J_1=1/(2a)$，对 $j>1$ 分部积分得到 $J_j=(j-1)J_{j-2}/(2a)$，逐项算出相同的结果。
+
+速率密度写成 $F(v)=4a^{3/2}v^2\e^{-av^2}/\sqrt\pi$。对它求导，非零驻点满足 $2/v-2av=0$。计算两个矩时，$J_3=1/(2a^2)$、$J_4=3\sqrt\pi/(8a^{5/2})$，所以
+\[
+ \bar v=\frac{4a^{3/2}}{\sqrt\pi}J_3=\frac2{\sqrt{\pi a}},\qquad
+ \langle v^2\rangle=\frac{4a^{3/2}}{\sqrt\pi}J_4=\frac3{2a}.
+\]
+代回 $a=m/(2kT)$，三种代表速率为
+\[
+ v_{\rm mp}=\sqrt{\frac{2kT}{m}},\quad
+ \bar v=\sqrt{\frac{8kT}{\pi m}},\quad
+ v_{\rm rms}=\sqrt{\frac{3kT}{m}},\quad
+ v_{\rm mp}<\bar v<v_{\rm rms}.
+\]
+温度相同时，代表速率均按质量的平方根反比变化，而平均平动能 $\langle\varepsilon\rangle=3kT/2$ 与质量无关。对混合气体应分别对每种分子写其质量和数密度，不能把一个平均摩尔质量代入后解释成所有组分的分布。
+
+令 $x=v/v_{\rm mp}$，则概率密度变成 $G(x)=4x^2\e^{-x^2}/\sqrt\pi$。累积分布为
+\[
+ P(v<bv_{\rm mp})=\operatorname{erf}(b)-\frac{2b}{\sqrt\pi}\e^{-b^2},\quad
+ \operatorname{erf}(b)=\frac{2}{\sqrt\pi}\int_0^b\e^{-t^2}\dd t.
+\]
+对 $b\geq0$，互补误差函数定义为
+\[
+ \operatorname{erfc}(b)=1-\operatorname{erf}(b)
+ =\frac2{\sqrt\pi}\int_b^\infty\e^{-t^2}\dd t.
+\]
+它把高斯积分的尾部记为一个函数；速率尾部还含球壳因子 $v^2$，须按 $G(x)$ 积分。区间概率由两个累积分布相减。概率乘总粒子数给出平均数量，不保证每次瞬时计数完全相同。三维动能的分布同样要变换球壳测度：
+\[
+ f_\varepsilon(\varepsilon)=\frac{2\sqrt\varepsilon}{\sqrt\pi(kT)^{3/2}}\e^{-\varepsilon/(kT)}.
+\]
+它与单个速度分量动能的 $\varepsilon^{-1/2}$ 密度不同。
+
+\subsection{撞壁与穿过小孔有不同的速度权重}
+壁面法向取 $x$，$v_x>0$ 的粒子在 $\dd t$ 内能到达面积 $A$ 的壁面，需位于厚度 $v_x\dd t$ 的柱体内。故单向粒子数通量为
+\[
+ \Gamma=n\int_{v_x>0}v_xf_{\vect v}\dd^3v
+ =n\int_0^\infty v_xf_x(v_x)\dd v_x
+ =n\sqrt{\frac{kT}{2\pi m}}=\frac14n\bar v.
+\]
+也可从速率和方向积分：$\Gamma=n\langle v\rangle\int_{\rm hemisphere}\cos\theta\dd\Omega/(4\pi)$，角积分为 $1/4$。只取“朝向壁面的一半”仍不够，还需法向投影。平均 $|v_x|$、均方根速度和平均速率不能互相替代。
+\chThirteenImpact
+
+完全弹性反射每次传给壁面的法向动量为 $2mv_x$，故
+\[
+ p=2nm\int_0^\infty v_x^2f_x(v_x)\dd v_x
+ =nm\langle v_x^2\rangle=\frac13nm\langle v^2\rangle
+ =\frac23n\langle\varepsilon\rangle=nkT.
+\]
+在固定速率的窄带内，同样有 $\dd\Gamma=nvF(v)\dd v/4$、$\dd p=nmv^2F(v)\dd v/3$。对连续动能分布积分也会得到相同结果，前提是各向同性。
+
+小孔尺寸远小于平均自由程、孔内无碰撞且容器内部仍近似平衡时，形成逸流。逸出粒子的速率密度需按撞孔频率 $v$ 加权：
+\[
+ F_{\rm exit}(v)=\frac{vF(v)}{\bar v}=2a^2v^3\e^{-av^2}.
+\]
+从中得到 $\langle v^2\rangle_{\rm exit}=2/a=4kT/m$，平均携出平动能为 $2kT$，高于容器内随机选一个粒子的 $3kT/2$。孔流若已处于连续介质喷流状态，就不能再使用这条逸流公式。
+
+\subsection{光子气体的相似结构}
+对各向同性光子，速度均为 $c$，单位体积能量为 $u=n\langle\varepsilon\rangle$。单向数通量 $nc/4$，单向能流 $cu/4$。用单粒子动量大小 $\varepsilon/c$ 和反射动量变化计算壁压，有
+\[
+ p=\frac13u.
+\]
+非相对论粒子的 $p=2u/3$ 与光子的 $p=u/3$ 差别来自动量与能量的关系，不是角积分改变。这里的 $u$ 是辐射能量密度，不包括壁面能量；完全吸收一侧入射半球光场得到的力只有同场下镜面反射力的一半。
+
+压力中的余弦有两个来源。设入射方向与壁面法线夹角为 $\theta$，单位立体角能量密度为 $u/(4\pi)$。单位时间撞上单位面积的能量带一个投影 $c\cos\theta$；镜面反射的法向动量改变量与入射能量之比为 $2\cos\theta/c$。在入射半球积分得
+\[
+ p=\frac{u}{4\pi}\int_0^{2\pi}\!\dd\varphi
+       \int_0^{\pi/2}2\cos^2\theta\sin\theta\dd\theta
+   =\frac u3.
+\]
+能流只带第一个余弦，因此单向能流为 $cu/4$，它的角权重与压力不同。求向壁面照射的辐射力时，应先明确光场是各向同性半球分布还是定向窄束；对法向窄束，反射压强为 $2I/c$，不能把它误换成各向同性的 $u/3$。

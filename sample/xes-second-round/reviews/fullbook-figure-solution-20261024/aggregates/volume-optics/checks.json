@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "tag": "volume-optics",
+  "pages": 267,
+  "figure_count": 503,
+  "pdf_sha256": "95a5fecfee581f1d08c2bfda827489c00b363ef5e86f06f4459cb3d892a8f1ce",
+  "chapters": [
+    {
+      "chapter": "21",
+      "first_page": 4,
+      "body_pages": 41,
+      "identical_reviewed_body_pages": 41,
+      "changed_pages": []
+    },
+    {
+      "chapter": "22",
+      "first_page": 45,
+      "body_pages": 48,
+      "identical_reviewed_body_pages": 48,
+      "changed_pages": []
+    },
+    {
+      "chapter": "23",
+      "first_page": 93,
+      "body_pages": 44,
+      "identical_reviewed_body_pages": 44,
+      "changed_pages": []
+    },
+    {
+      "chapter": "24",
+      "first_page": 137,
+      "body_pages": 52,
+      "identical_reviewed_body_pages": 52,
+      "changed_pages": []
+    },
+    {
+      "chapter": "25",
+      "first_page": 189,
+      "body_pages": 43,
+      "identical_reviewed_body_pages": 43,
+      "changed_pages": []
+    },
+    {
+      "chapter": "26",
+      "first_page": 232,
+      "body_pages": 36,
+      "identical_reviewed_body_pages": 36,
+      "changed_pages": []
+    }
+  ],
+  "errors": [],
+  "changed_body_pages": [],
+  "blank_pages": []
+}

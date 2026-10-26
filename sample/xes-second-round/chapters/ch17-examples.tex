@@ -1,0 +1,229 @@
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<10\baselineskip\penalty-10000\fi
+\section{例题与详细解答}
+\begin{examplebox}{有限直线段与角度的定义}
+\FullSeventeenBindNextFigure{full:c17:q:ex:01}
+\label{r2ch17:ex:01}
+
+直导线沿$x$轴，从$x=-L$到$x=2L$通电流$I>0$。求点$P=(0,a,0)$的场；另求$L=a$时的数值系数，并检验$L\to\infty$。
+\ChSeventeenFiniteWire
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:ex:01}
+结合题设图~\ref{full:c17:q:ex:01}与解答图~\ref{full:c17:s:ex:01}，图中两角都从过$P$的垂线量起，积分中的$a$因此是同一个垂距；有向线元沿$+x$，其叉乘才给出统一的$+z$方向。
+
+
+取图~\ref{r2ch17:fig:finite-wire-solution} 的导线正向为 $+x$，$\dd\vect l=\dd x\,\uvec x$，从电流元指向场点的矢量为 $\vect R=-x\uvec x+a\uvec y$，叉乘 $\dd\vect l\times\vect R=a\dd x\,\uvec z$，故各元场都沿 $+z$。毕奥—萨伐尔积分为
+\[
+ \vect B=\frac{\mu_0Ia}{4\pi}\int_{-L}^{2L}
+ \frac{\dd x}{(x^2+a^2)^{3/2}}\uvec z
+ =\frac{\mu_0I}{4\pi a}\left[\frac{x}{\sqrt{x^2+a^2}}\right]_{-L}^{2L}\uvec z.
+\]
+代入两个端点，得到
+\[
+ \vect B=\frac{\mu_0I}{4\pi a}
+ \left(\frac{2L}{\sqrt{a^2+4L^2}}
+ +\frac L{\sqrt{a^2+L^2}}\right)\uvec z.
+\]
+\ChSeventeenSolutionDraw{r2ch17:fig:finite-wire-solution}{\ChSeventeenFiniteWire}{有限线段的解图：两端角均从过场点的垂线量起，积分上下限与实际导线端点一致。}
+若以图中两端连线与垂线的夹角为 $\theta_1,\theta_2$，括号就是 $\sin\theta_1+\sin\theta_2$；若改用与导线的夹角，则必须改成对应余弦，不能混用角度定义。$L=a$ 时括号为 $2/\sqrt5+1/\sqrt2$；$L\to\infty$ 时括号为2，得到 $\mu_0I/(2\pi a)$。这里计算的是该段贡献，实际供回导线的场应按几何另加。
+\end{solution}\end{examplebox}
+\begin{examplebox}{圆环轴线与近轴一致性}
+\FullSeventeenBindNextFigure{full:c17:q:ex:02}
+\label{r2ch17:ex:02}
+
+半径$R$的圆环通电流$I$，正法向为$+\uvec z$。求$z=R$处的轴线场，以及该截面中$r\ll R$的$B_r$；写出轴向场到$r^2$阶的修正。
+
+\FullSeventeenLoopQ
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:ex:02}
+结合题设图~\ref{full:c17:q:ex:02}与解答图~\ref{full:c17:s:ex:02}，题图给定$z=R$的近轴截面，解答图将$B_r$和$B_z$分别投影到径向与轴向。径向展开系数由散度约束确定，轴向二阶系数还要用无源区旋度约束。
+
+
+先求轴线上场。圆环各电流元的横向分量成对抵消，轴向分量叠加，毕奥—萨伐尔积分给出 $B_0(z)=\mu_0IR^2/[2(R^2+z^2)^{3/2}]$。记 $C=\mu_0IR^2/2$，则 $B_0=C(R^2+z^2)^{-3/2}$。
+
+图~\ref{r2ch17:fig:near-axis-solution} 中，考察点位于电流环之外的无源近轴区。轴对称性和轴线正则性要求径向场关于 $r$ 为奇函数、轴向场为偶函数，设
+\[
+ B_r=a_1(z)r+\order{r^3},\qquad
+ B_z=B_0(z)+b_2(z)r^2+\order{r^4}.
+\]
+将其代入柱坐标散度方程，$r^{-1}\partial_r(rB_r)+\partial_zB_z=0$ 的常数项给 $2a_1+B'_0=0$；再代入无电流区的旋度方程，$\partial_zB_r-\partial_rB_z=0$ 的 $r$ 项给 $a'_1-2b_2=0$。逐次得到 $a_1=-B'_0/2$、$b_2=-B''_0/4$，所以
+\[
+ B_r=-\frac r2B'_0,\qquad
+ B_z=B_0-\frac{r^2}{4}B''_0+\order{r^4},
+ \quad B''_0=\frac{3C(4z^2-R^2)}{(R^2+z^2)^{7/2}}.
+\]
+其中 $B'_0=-3Cz(R^2+z^2)^{-5/2}$，再求导即得上式的 $B''_0$。在图中截面 $z=R$ 代入，得到
+\[
+ B_z=\frac{\mu_0I}{4\sqrt2R}
+ \left(1-\frac{9r^2}{16R^2}\right)+\order{r^4},
+ \qquad B_r=\frac{3\mu_0Ir}{16\sqrt2R^2}+\order{r^3}.
+\]
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](-.4,0)--(6,0)node[right]{$z$};
+\draw[DeepBlue](0,0)ellipse(.45 and 1.6);\node[above]at(0,1.8){半径 $R$，电流 $I$};
+\draw[guide](3.5,-1)--(3.5,1.7);\node[below]at(3.5,-1){$z=R$};
+\fill(3.5,1)circle(1.7pt)node[above right]{$P(r,R)$};
+\draw[<->](3.15,0)--(3.15,1)node[midway,left]{$r\ll R$};
+\draw[vector](3.5,1)--(5.2,1)node[right]{$B_z$};
+\draw[vector](3.5,1)--(3.5,1.8)node[above]{$B_r$};
+\end{tikzpicture}
+\bookcaption{近轴展开的解图：轴向场随轴坐标变化，径向场提供无散条件所需的补偿。\label{r2ch17:fig:near-axis-solution}}\end{minipage}\end{center}
+径向场在轴线上必须为零；$z>0$时向外，$z<0$时向内。远场代入$m=I\pi R^2$，轴向领先项又回到磁偶极公式。
+\end{solution}\end{examplebox}
+\begin{examplebox}{两相交载流圆柱的公共区}
+\FullSeventeenBindNextFigure{full:c17:q:ex:03}
+\label{r2ch17:ex:03}
+
+两根无限长圆柱轴线平行$z$轴，轴心横向位矢分别为$\vect c_1,\vect c_2$。它们均匀体电流密度为$+j\uvec z$、$-j\uvec z$，截面存在公共区域。求公共区域磁场。
+\ChSeventeenOverlap
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:ex:03}
+结合题设图~\ref{full:c17:q:ex:03}与解答图~\ref{full:c17:s:ex:03}，公共区的同一点$P$具有两条不同的径向位移$\vect r_1,\vect r_2$；它们之差是两轴心的位移，反向电流使场点位置在叠加中消失。
+
+
+先对单个均匀载流柱内部取半径 $s$ 的同轴安培圆：$2\pi sB=\mu_0j\pi s^2$，故 $B=\mu_0js/2$，矢量形式为 $\vect B=\mu_0j\,\uvec z\times(\vect r_\perp-\vect c)/2$。图~\ref{r2ch17:fig:overlap-solution} 中公共区的场点同时在两柱内部，反向柱的电流密度取负，故
+\[
+ \vect B_1+\vect B_2=\frac{\mu_0j}{2}\uvec z\times
+ [(\vect r_\perp-\vect c_1)-(\vect r_\perp-\vect c_2)].
+\]
+场点位矢逐项消去，得到
+\[
+ \vect B_{\rm common}=\frac{\mu_0j}{2}
+ \uvec z\times(\vect c_2-\vect c_1).
+\]
+\ChSeventeenSolutionDraw{r2ch17:fig:overlap-solution}{\ChSeventeenOverlap}{公共区的解图：对同一个场点分别用到两条轴线的位移，再按带符号电流叠加。}
+所得场不依赖场点，是匀强场。若 $\vect c_2-\vect c_1=2a\uvec x$，则 $\vect B=\mu_0ja\uvec y$。公共区中两种电流密度相消，不意味着场也为零；外围未抵消的电流仍产生场。这个模型也可用“完整圆柱加反向小圆柱”求偏心空腔的磁场，但必须确保反向柱完全落在原柱内。
+\end{solution}\end{examplebox}
+\begin{examplebox}{同轴薄导体的场能与分布参数}
+\FullSeventeenBindNextFigure{full:c17:q:ex:04}
+\label{r2ch17:ex:04}
+
+真空同轴电缆的薄内、外导体半径为$a,b$。内导体沿$+z$通$I$、外导体返回，两者电压为$U$。求$a<r<b$中的场及单位长度$L',C'$。
+\FullSeventeenCoaxFieldQ
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:ex:04}
+结合题设图~\ref{full:c17:q:ex:04}与解答图~\ref{full:c17:s:ex:04}，题图的两个薄导体限定场区$a<r<b$，解答图中的径向$E_r$和环向$B_\varphi$分别进入高斯柱与安培圆。它们的平方再乘同一环带面积，得到每单位长度的储能。
+
+
+对图~\ref{r2ch17:fig:coax-solution} 中长度为单位长度的同轴高斯柱与半径 $r$ 的安培圆，分别有 $2\pi r\varepsilon_0E_r=\lambda$、$2\pi rB_\varphi=\mu_0I$。再把 $E_r$ 沿 $a\to b$ 积分得到 $U=\lambda\ln(b/a)/(2\pi\varepsilon_0)$。因此
+\[
+ \vect E=\frac U{r\ln(b/a)}\uvec r,\qquad
+ \vect B=\frac{\mu_0I}{2\pi r}\uvec\varphi,\qquad
+ \lambda=\frac{2\pi\varepsilon_0U}{\ln(b/a)}.
+\]
+\ChSeventeenSolutionDraw{r2ch17:fig:coax-solution}{\ChSeventeenCoaxFieldSlice}{同轴线的解图：电场沿径向，磁场沿环向；薄壳 $2\pi r\dd r$ 用于单位长度能量积分。}
+薄导体外侧的电、磁场在理想同轴返回条件下为零。单位长度磁能为
+$W'_B=\int_a^b[B^2/(2\mu_0)]2\pi r\dd r
+=\mu_0I^2\ln(b/a)/(4\pi)$；电能同理为
+$W'_E=\pi\varepsilon_0U^2/\ln(b/a)$。比较$W'_B=L'I^2/2$、$W'_E=C'U^2/2$，
+\[
+ L'=\frac{\mu_0}{2\pi}\ln\frac ba,\qquad
+ C'=\frac{2\pi\varepsilon_0}{\ln(b/a)},\qquad L'C'=c^{-2}.
+\]
+薄导体模型没有导体内部磁能；实心内导体若有均匀直流电流，内部还增加$\mu_0/(8\pi)$的单位长度自感。这个附加值不适用于电流完全集中在表面的高频极限。
+\end{solution}\end{examplebox}
+\begin{examplebox}{正则动量与磁屏障}
+\FullSeventeenBindNextFigure{full:c17:q:ex:05}
+\label{r2ch17:ex:05}
+
+非相对论粒子从$y=0$进入$y>0$区域，初速度为$v_0\uvec y$、电荷$q$。区域内$\vect A=By\uvec x$，$B>0$。求$v_x(y)$、最深到达位置与轨道。
+
+\FullSeventeenBarrierQ
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:ex:05}
+结合题设图~\ref{full:c17:q:ex:05}与解答图~\ref{full:c17:s:ex:05}，入口位于$y=0$，题图尚未指定偏转；解答轨道对应$q>0$，向纸内的磁场使初始向上的速度逐步向左转，最深点处$v_y=0$。
+
+
+先由 $B_z=\partial_xA_y-\partial_yA_x=-B$ 判断磁场向纸内。拉格朗日量为 $\mathcal L=m(\dot x^2+\dot y^2)/2+qBy\dot x$，不显含 $x$，所以正则动量 $P_x=m\dot x+qBy$ 守恒。在入口 $y=0,v_x=0$，其常量为零，故 $v_x=-qBy/m$。磁力不做功，再由动能守恒给出
+\[
+ v_y^2=v_0^2-\left(\frac{qBy}{m}\right)^2,\qquad
+ y_{\max}=\frac{mv_0}{|q|B}.
+\]
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\footnotesize]
+\fill[PaleBlue](-4.7,0)rectangle(1,2.6);\draw[axis](-4.7,0)--(1.3,0)node[right]{$x$};
+\draw[axis](0,-.5)--(0,2.8)node[above]{$y$};
+\draw[vector](0,0)arc(0:180:2);\fill(-2,0)circle(1.5pt)node[below]{圆心};
+\draw[vector](0,0)--(0,1)node[right]{$v_0$};
+\draw[<->](-2,0)--(-2,2)node[midway,left]{$y_{\max}$};
+\node at(-3.3,2.4){$\otimes\,B$};\node at(-3.8,-.45){$q>0$};
+\end{tikzpicture}
+\bookcaption{磁屏障的解图：正电荷向左弯，在四分之一周达到最大深度，半周后重新穿过边界。\label{r2ch17:fig:magnetic-barrier-solution}}\end{minipage}\end{center}
+对图~\ref{r2ch17:fig:magnetic-barrier-solution} 的 $q>0$ 情形，取 $\omega=qB/m$，由 $m\ddot x=-qB\dot y$、$m\ddot y=qB\dot x$ 和入口初值得
+$y=(v_0/\omega)\sin\omega t$，
+$x=(v_0/\omega)(\cos\omega t-1)$，直到$\omega t=\pi$回到边界。圆心在$(-v_0/\omega,0)$，半径$v_0/\omega$；负电荷轨道关于$y$轴反射。有效势$(P_x-qBy)^2/(2m)$的转向点与直接洛伦兹圆周运动一致，验证了矢势符号。
+\end{solution}\end{examplebox}
+\begin{examplebox}{均匀磁化长圆柱}
+\FullSeventeenBindNextFigure{full:c17:q:ex:06}
+\label{r2ch17:ex:06}
+
+半径$a$、无限长圆柱有给定均匀磁化$\vect M=M\uvec z$，无自由电流，无外加场，远处磁场趋零。求束缚电流、内外$\vect B$和$\vect H$。
+
+\FullSeventeenMagQ
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:ex:06}
+结合题设图~\ref{full:c17:q:ex:06}与解答图~\ref{full:c17:s:ex:06}，侧面的径向外法线与轴向磁化相叉乘，给出解答图中的环向束缚电流。求场时需用这个表面源和远处条件，内部体旋度为零并不能排除磁场。
+
+
+均匀磁化给出内部束缚体电流 $\vect j_b=\nabla\times\vect M=0$。图~\ref{r2ch17:fig:magnetized-cylinder-solution} 中，侧面材料外法线为 $\uvec r$，因此 $\vect K_b=\vect M\times\uvec r=M\uvec\varphi$，方向按右手定则环绕轴线。取跨越侧面的长方形安培回路，轴向两边贡献相减，得到 $B_{\rm in}-B_{\rm out}=\mu_0K_b$。无限长且无外加场时，外部常量轴向场由远处条件取零，故
+\[
+ \vect B_{\rm in}=\mu_0M\uvec z,\qquad \vect B_{\rm out}=0.
+\]
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\footnotesize]
+\filldraw[fill=PaleBlue](0,0)circle(1.5);\draw[vector](1.5,0)arc(0:75:1.5)node[above right]{$K_b=M$};
+\draw[vector](0,0)--(1.5,0)node[midway,below]{$a,\ \uvec r$};
+\node at(0,.6){$\odot\,M,\ B_{\rm in}$};
+\node[align=left]at(4.2,.3){截面法向为 $+z$\\$B_{\rm out}=0$\\$H_{\rm in}=B_{\rm in}/\mu_0-M=0$};
+\end{tikzpicture}
+\bookcaption{磁化长圆柱的解图：均匀磁化等效为侧面的环向束缚电流，图中没有自由电流。\label{r2ch17:fig:magnetized-cylinder-solution}}\end{minipage}\end{center}
+内部 $\vect H=\vect B/\mu_0-\vect M=0$，外部也为零。场是给定剩磁的结果；不能再用无剩磁的 $\vect M=\chi_m\vect H$，否则会错误地推出 $M=0$。有限柱端面会形成退磁场，这个无限长结果不适用于端部。
+\end{solution}\end{examplebox}
+\begin{examplebox}{小线圈的力与力矩}
+\FullSeventeenBindNextFigure{full:c17:q:ex:07}
+\label{r2ch17:ex:07}
+
+固定磁矩$\vect m=m\uvec z$的小线圈处于源外近轴场，轴线场$B_0(z)$沿$z$。求合力；若磁矩相对局部场转过角$\theta$，求力矩及稳定取向。
+
+\FullSeventeenDipoleQ
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:ex:07}
+结合题设图~\ref{full:c17:q:ex:07}与解答图~\ref{full:c17:s:ex:07}，题图分别给出平移几何与转动夹角，解答势能曲线把$\theta=0,\pi$的两个平衡点区分开。平移力来自轴向梯度，转动力矩来自角度导数，两者不能混用。
+
+
+线圈尺度小于场变化尺度，可用固定磁矩的偶极近似。机械势能为 $U=-\vect m\cdot\vect B$，轴上磁矩沿 $z$ 时 $U=-mB_0(z)$，所以 $F_z=-\partial U/\partial z=mB'_0(z)$。匀强场中平移不改变势能，合力为零；转动则改变势能，广义力矩为 $\mathcal N_\theta=-\partial U/\partial\theta=-mB\sin\theta$，使小偏角回到零，大小为 $mB\sin\theta$。
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\footnotesize]
+\begin{axis}[width=8.5cm,height=3.7cm,axis lines=middle,xmin=-.15,xmax=3.35,ymin=-1.3,ymax=1.3,xlabel={$\theta$},ylabel={$U/(mB)$},ylabel style={at={(axis description cs:.08,1.05)},anchor=south west},xtick={0,1.570796,3.141593},xticklabels={$0$,$\pi/2$,$\pi$}]
+\addplot[DeepBlue,thick,domain=0:3.141593,samples=80]{-cos(deg(x))};
+\node[above right]at(axis cs:0,-1){稳定};\node[below left]at(axis cs:3.141593,1){不稳定};
+\end{axis}\end{tikzpicture}
+\bookcaption{小线圈取向的解图：势能极小和极大分别对应平行、反平行的平衡方向。\label{r2ch17:fig:dipole-stability-solution}}\end{minipage}\end{center}
+图~\ref{r2ch17:fig:dipole-stability-solution} 中 $U''(0)=mB>0$、$U''(\pi)=-mB<0$，分别检验稳定与不稳定。若磁矩由线圈的通电维持，机械势能已包含电源维持电流所做功的影响，不能直接等同于只有磁场的总储能。轴线场沿 $z$ 变化时，近轴还必须有径向场，不能画成整个空间只有 $B_z(z)$ 而没有其他分量。
+\end{solution}\end{examplebox}
+\begin{examplebox}{恒流与恒磁通下的磁力}
+\FullSeventeenBindNextFigure{full:c17:q:ex:08}
+\label{r2ch17:ex:08}
+
+线性电感的自感为$L(x)>0$。忽略电阻，求恒定电流$I$与恒定磁链$\Psi$两种条件下的广义力$F_x$。
+
+\FullSeventeenInductanceQ
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:ex:08}
+结合题设图~\ref{full:c17:q:ex:08}与解答图~\ref{full:c17:s:ex:08}，题图中可动部件改变$L(x)$，解答过程图显示恒流时电源输入如何分为场能与机械功。恒磁链时改用无源过程，因而必须在各自约束下求导。
+
+
+取 $F_x\dd x$ 为电磁系统对机械部分做的功，能量方程为 $\delta W_s=\dd W_B+F_x\dd x$。恒流时 $\dd\Psi=I\dd L$，电源输入 $\delta W_s=I\dd\Psi=I^2\dd L$，场能增加 $\dd W_B=I^2\dd L/2$，两者相减才是机械功。因此
+$F_x=I^2L'(x)/2$。图~\ref{r2ch17:fig:inductance-work-solution} 将恒流情况下的能量分配逐项列出。恒磁链时无电源输入，
+$W_B=\Psi^2/(2L)$，
+$F_x=-\partial_xW_B=\Psi^2L'/(2L^2)=I(x)^2L'/2$。
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\footnotesize]
+\node[draw,align=center](s)at(0,0){恒流源输入\\$I^2\dd L$};
+\node[draw,align=center](b)at(5,1){磁场储能增加\\$I^2\dd L/2$};
+\node[draw,align=center](m)at(5,-1){对机械部分做功\\$F_x\dd x=I^2\dd L/2$};
+\draw[vector](s.east)--(b.west);\draw[vector](s.east)--(m.west);
+\end{tikzpicture}
+\bookcaption{电感力的恒流过程解图，图中取 $\dd L>0$ 展示正向能量传递；恒磁链时改用无源能量方程。\label{r2ch17:fig:inductance-work-solution}}\end{minipage}\end{center}
+同一瞬时电流下两式方向相同，但沿过程电流变化规律不同。若恒流时直接取场能的负梯度，将会得到相反方向，错误就在漏记电源功。
+\end{solution}\end{examplebox}

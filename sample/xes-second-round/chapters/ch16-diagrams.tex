@@ -1,0 +1,270 @@
+% Vector source; each called macro keeps its diagram and caption together.
+\newcommand{\ChSixteenFermiSea}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[scale=.9]
+\filldraw[fill=PaleBlue](0,0)circle(1.7);\draw[guide](0,0)ellipse(1.7 and .55);
+\draw[axis](0,0)--(2.4,0)node[right]{$p_y$};
+\draw[axis](0,0)--(0,2.3)node[above]{$p_z$};
+\draw[axis](0,0)--(-1.6,-1.7)node[below]{$p_x$};
+\foreach\x in {-1,-.5,0,.5,1}\foreach\y in {-.8,-.3,.2,.7}{
+\fill[white](\x,\y)circle(2.4pt);\draw[component](\x-.035,\y-.05)--(\x-.035,\y+.08);
+\draw[component](\x+.035,\y+.08)--(\x+.035,\y-.05);}
+\draw[<->](0,0)--(35:1.7);\node[above right]at(35:1.8){$p_F$};
+\node[align=left]at(6,.2){每格体积 $h^3/V$\\每格两个自旋态\\$N=2(4\pi p_F^3/3)V/h^3$};
+\end{tikzpicture}\bookcaption{动量空间中由低能态填满的费米海；格点和自旋箭头用于表示态计数。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenPeriodicBands}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\draw[axis](0,0)--(6.2,0)node[right]{$x$};\draw[axis](0,0)--(0,2.4)node[above]{$V$};
+\foreach\x in {.4,1.4,2.4,3.4,4.4,5.4}\draw[thick](\x,0)--(\x,1.5)--(\x+.35,1.5)--(\x+.35,0);
+\draw[<->](1.4,1.9)--(2.4,1.9)node[midway,above]{$a$};
+\draw[vector](.5,2.2)--(1.5,2.2)node[right]{电子};
+\begin{scope}[xshift=8cm]
+\draw[axis](-1.8,0)--(1.8,0)node[right]{$k$};
+\draw[axis](0,0)--(0,3.6)node[above]{$E$};
+\draw[curve,domain=-1.5:1.5]plot(\x,{.2+.4*\x*\x});
+\draw[curve,domain=-1.5:1.5]plot(\x,{2-.2*\x*\x});
+\draw[curve,domain=-1.5:1.5]plot(\x,{2.9+.12*cos(120*\x)});
+\draw[guide](1.5,1.1)--(1.65,1.1)(1.5,1.55)--(1.65,1.55);
+\draw[<->](1.65,1.1)--(1.65,1.55)node[midway,right]{带隙};
+\draw[guide](0,2)--(-1.65,2)(-1.5,2.78)--(-1.65,2.78);
+\draw[<->](-1.65,2)--(-1.65,2.78)node[midway,left]{另一带隙};
+\node[below]at(-1.5,0){$-\pi/a$};\node[below]at(1.5,0){$\pi/a$};
+\end{scope}
+\end{tikzpicture}\bookcaption{周期性势与电子能带色散的定性关系；曲线示意允许带和禁止能隙，不代表某种材料的定量色散。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenMaterialBands}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\foreach\x/\lab/\gap in {0/{金属}/-.35,4/{半导体}/.3,8/{绝缘体}/1}{
+\begin{scope}[xshift=\x cm]
+\filldraw[fill=RuleGray](0,0)rectangle(2,1);
+\filldraw[fill=PaleBlue](0,{1+\gap})rectangle(2,3);
+\ifdim\gap pt<0pt\fill[pattern=north east lines,pattern color=TextGray](0,{1+\gap})rectangle(2,1);\fi
+\node at(1,.5){价带};\node at(1,2.5){导带};
+\draw[guide](-.3,1.2)--(2.3,1.2);
+\node at(1,-.5){\lab};
+\ifdim\gap pt>0pt\draw[<->](2.5,1)--(2.5,{1+\gap})node[midway,right]{$E_g$};\fi
+\end{scope}}
+\node[left]at(-.5,1.2){$E_F$};\draw[axis](-.5,0)--(-.5,3.3)node[above]{$E$};
+\end{tikzpicture}\bookcaption{部分填充或带重叠可提供低能输运态；满价带与空导带间的带隙限制热激发。三组图为分类示意。}
+\end{minipage}\end{center}}
+\input{chapters/ch16-elements-diagram.tex}
+\newcommand{\ChSixteenNonElectrostatic}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\foreach\r in {1,1.4,1.8}\draw[guide](0,0)ellipse({2.2*\r} and {\r});
+\draw[vector](-2.2,0)arc(180:90:2.2 and 1)node[above]{$\gamma,\ \vect K$};
+\draw[vector](-2.2,0)arc(180:450:2.2 and 1);
+\node at(.5,-1.3){$\chi$};
+\fill(-2.2,0)circle(2pt)node[left]{$A$};\fill(0,1)circle(2pt)node[right]{$B$};
+\draw[vector](.5,.2)arc(0:-300:.5 and .35);\node at(0,0){$\Gamma$};
+\node[align=left]at(7,0){$\mathcal E_\gamma=\int_A^B\vect K\cdot\dd\vect l$\\
+$\mathcal E_\Gamma=\oint\vect K\cdot\dd\vect l$\\
+一般路径不同，积分不同};
+\end{tikzpicture}\bookcaption{维持耗散回路需要能量供应。非静电驱动的路径积分与静电端点势差应分别定义。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenSourceBranch}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\filldraw[fill=PaleBlue](0,0)rectangle(5,1.5);
+\draw[vector](.5,.5)--(2,.5)node[midway,below]{$\vect E$};
+\draw[vector](.5,1.1)--(2,1.1)node[midway,above]{$\vect K$};
+\draw[vector](5,.75)--(6.2,.75)node[right]{$I,\vect J$};
+\draw[<->](0,2)--(5,2)node[midway,above]{$l$};
+\node[left]at(0,.75){$S$};\node at(2.5,-.8){$U+\mathcal E=IR$};
+\end{tikzpicture}\bookcaption{均匀支路中将局部驱动积分为端口电压和电动势；电阻为$\rho_\Omega l/S$。}
+\end{minipage}\end{center}
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\draw(0,0)--(1,0)(1.2,0)--(2.2,0);
+\draw[thick](1,-.45)--(1,.45)(1.2,-.7)--(1.2,.7);
+\node[below]at(1,0){$-$};\node[below]at(1.3,0){$+$};
+\draw[vector](.1,.35)--(.6,.35)node[above]{$I$};
+\draw[vector](1,.95)--(2,.95)node[above]{$\mathcal E$};
+\draw[component](2,-.85)--(.7,-.85)node[midway,below]{$U$};
+\begin{scope}[xshift=6cm]
+\draw(0,0)--(1,0)(2,0)--(2.7,0)(3.5,0)--(4.5,0);
+\draw(1.5,0)circle(.5);\node at(1.3,0){$-$};\node at(1.7,0){$+$};
+\draw[fill=white](2.7,-.15)rectangle(3.5,.15);\node[above]at(3.1,.2){$r$};
+\node at(1.5,-.8){$\mathcal E$};\end{scope}
+\end{tikzpicture}\bookcaption{实际电池的端口可近似为理想电压源与内阻串联；正常放电时$U=\mathcal E-Ir$。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenHall}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\filldraw[fill=PaleBlue](0,0)rectangle(5,2);
+\draw[vector](-1,1)--(.5,1)node[midway,above]{$J_x$};
+\draw[axis](5.5,0)--(6.4,0)node[right]{$x$};\draw[axis](5.5,0)--(5.5,1)node[above]{$y$};
+\foreach\x in {1,2,3}\node at(\x,1){$\odot$};
+\node at(2.5,2.6){$\vect B=B\uvec z$，垂直纸面向外};
+\draw[vector](4.3,1.6)--(4.3,.4);\node at(4.3,-.5){$E_y<0$};
+\foreach\x in {1,2,3,4}{\node at(\x,.1){$-$};\node at(\x,1.9){$+$};}
+\end{tikzpicture}\bookcaption{单电子载流子、$J_x>0,B_z>0$且横向开路时，霍尔场向负$y$。两载流子体系需令总横向电流为零。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenComponents}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\draw(0,0)--(.6,0)(1.4,0)--(2,0);\draw(.6,-.15)rectangle(1.4,.15);\node at(1,.7){$R$};
+\begin{scope}[xshift=3.6cm]\draw(0,0)--(.6,0)(1.6,0)--(2.2,0);\draw(1.1,0)circle(.5);
+\node at(.9,0){$+$};\node at(1.3,0){$-$};\node at(1.1,.8){$\mathcal E$};\end{scope}
+\begin{scope}[xshift=7.6cm]\draw(0,0)--(.6,0)(1.6,0)--(2.2,0);\draw(1.1,0)circle(.5);
+\draw[component](.8,0)--(1.4,0);\node at(1.1,.8){$I_s$};\end{scope}
+\begin{scope}[xshift=11.6cm]\draw(0,.7)--(0,0)(-.4,0)--(.4,0)(-.25,-.15)--(.25,-.15)(-.1,-.3)--(.1,-.3);\node at(0,1){参考地};\end{scope}
+\end{tikzpicture}\bookcaption{电阻、理想电压源、理想电流源和参考地。源的另一端口变量由外部电路决定。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenChargingSigns}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\draw(0,0)rectangle(5,2.5);
+\node[fill=white,inner sep=4pt]at(0,1.2){$\mathcal E=3\,\mathrm V,\ r=1\,\Omega$};
+\node[fill=white,inner sep=4pt]at(5,1.2){$\mathcal E'=1\,\mathrm V,\ r'=9\,\Omega$};
+\draw[vector](3,2.5)--(4.2,2.5)node[midway,above]{$0.2\,\mathrm A$};
+\node[above]at(2,2.5){$2.8\,\mathrm V$};\node[below]at(2,0){$0\,\mathrm V$};
+\draw[component](5.6,2)--(5.6,.5)node[midway,right]{$+I$};
+\draw[component](-.6,2)--(-.6,.5)node[midway,left]{$-I$};
+\end{tikzpicture}\bookcaption{两支路都取向下为关联电流正方向，左支路输出功率，右支路吸收功率。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenOutputCharacteristics}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\draw[axis](-1.7,0)--(3,0)node[right]{$I$};\draw[axis](0,-1.5)--(0,1.4)node[above]{$U$};
+\draw[thick,TextGray](-1,-1.3)--(0,-.8);
+\draw[very thick,DeepBlue](0,-.8)--(1.6,0);
+\draw[very thick,Ink](1.6,0)--(2.6,.5);
+\node[below right]at(0,-.8){$-\mathcal E$};\node[below]at(1.6,0){$I_s$};
+\node[align=left]at(6,0){$U=-\mathcal E+rI$\\$=(I-I_s)r$\\
+$I<0$：反向充电\\$0<I<I_s$：正常输出\\$I>I_s$：端电压反向};
+\end{tikzpicture}\bookcaption{电压源串内阻与电流源并内阻具有相同线性端口特性，$\mathcal E=I_sr$。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenKirchhoff}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\fill(0,0)circle(2pt)node[above]{$i$};
+\foreach\a/\lab in {30/{I_1},150/{I_2},270/{I_3}}{\draw[component](\a:1.8)--(\a:.3)node[midway,above]{$\lab$};}
+\node at(0,-2.2){$\sum s_{ip}I_p=0$};
+\begin{scope}[xshift=6cm]
+\foreach\a in {0,72,144,216,288}\fill(\a:1.3)circle(2pt);
+\draw(0:1.3)--(72:1.3)--(144:1.3)--(216:1.3)--(288:1.3)--cycle;
+\draw[component](0:1.3)--(72:1.3)node[midway,right]{$U_1$};
+\draw[component](144:1.3)--(216:1.3)node[midway,left]{$U_2$};
+\node at(0,0){$\Gamma$};\node at(0,-2.2){$\sum c_{\Gamma p}U_p=0$};\end{scope}
+\end{tikzpicture}\bookcaption{节点守恒与闭合路径的电势降零和；求和中的符号由已选方向决定。}
+\end{minipage}\end{center}
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\draw(0,0)rectangle(5,2.3);
+\node[draw,fill=white,inner sep=3pt]at(0,1.1){$R$};
+\node[draw,fill=white,inner sep=3pt]at(5,1.1){$R$};
+\node[draw,circle,fill=white,inner sep=3pt]at(2.5,2.3){$\mathcal E,r$};
+\node[draw,circle,fill=white,inner sep=3pt]at(2.5,0){$I_s,r$};
+\draw[component](3,2.7)--(4.2,2.7)node[midway,above]{$I_1$};
+\draw[component](3,-.4)--(4.2,-.4)node[midway,below]{$I_2$};
+\draw[component](-.5,1.8)--(-.5,.5)node[midway,left]{$I_3$};
+\draw[component](5.5,1.8)--(5.5,.5)node[midway,right]{$I_4$};
+\node at(2.5,-1.2){$-\mathcal E+I_1r+I_4R-(I_2-I_s)r-I_3R=0$};
+\end{tikzpicture}\bookcaption{数电压法逐段累计有向电势降；带内阻电流源可先用等效端口关系表示。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenPathVoltage}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\draw(0,0)--(10,0);
+\foreach\x/\lab in {0/{i},2/{1},5/{p},8/{N},10/{j}}{\fill(\x,0)circle(2pt)node[above]{$\lab$};}
+\foreach\x/\lab in {1/{U_1},4/{U_p},9/{U_N}}\draw[component](\x-.5,-.4)--(\x+.5,-.4)node[midway,below]{$\lab$};
+\foreach\x in {2,5,8}\draw(\x,-.4)--(\x,.5);
+\node at(5,1.2){$V_i-V_j=\sum_{\rm path}U_p$};
+\end{tikzpicture}\bookcaption{开放路径中可存在其他分支，但沿路径的有向电压仍累计为端点电势差。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenStarNode}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\fill(0,0)circle(2pt)node[right]{$V_0$};
+\foreach\a/\lab in {90/{1},210/{2},330/{3}}{
+\draw(0,0)--(\a:2)node[midway,draw,fill=white,inner sep=3pt]{$R_\lab$};
+\fill(\a:2)circle(2pt)node[above]{$V_\lab$};}
+\node at(6,0){$\sum_{j=1}^3(V_j-V_0)/R_j=0$};
+\end{tikzpicture}\bookcaption{星型中心节点的KCL可直接写成外端电势的电导加权关系。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenTopologyEquivalence}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\draw(0,0)--(6,0);\foreach\x in {1,3,5}\node[draw,fill=white,inner sep=3pt]at(\x,0){$R$};
+\draw(0,0)--(0,.8)--(4,.8)--(4,0)(2,0)--(2,-.8)--(6,-.8)--(6,0);
+\foreach\x/\lab in {0/{A},2/{B},4/{A},6/{B}}\fill(\x,0)circle(2pt)node[above]{$\lab$};
+\begin{scope}[yshift=-2.5cm]
+\foreach\y in {-.5,0,.5}{\draw(0,\y)--(6,\y)node[midway,draw,fill=white,inner sep=3pt]{$R$};}
+\draw(0,-.5)--(0,.5)(6,-.5)--(6,.5);\node[left]at(0,0){$A$};\node[right]at(6,0){$B$};\end{scope}
+\begin{scope}[yshift=-4.5cm]
+\foreach\y/\x in {-.5/1.5,0/3,.5/4.5}{
+\draw(0,\y)--(6,\y);\node[draw,fill=white,inner sep=3pt]at(\x,\y){$R$};}
+\draw(0,-.5)--(0,.5)(6,-.5)--(6,.5);
+\node[left]at(0,0){$A$};\node[right]at(6,0){$B$};
+\end{scope}
+\begin{scope}[xshift=8cm]
+\foreach\y in {1,0,-1}{
+\draw(0,\y-.3)--(1.7,\y-.3)(0,\y+.3)--(1.7,\y+.3)(2.3,\y-.3)--(4,\y-.3)(2.3,\y+.3)--(4,\y+.3);
+\foreach\x/\z in {.8/-.3,.8/.3,3.2/-.3,3.2/.3}\node[draw,fill=white,inner sep=1.5pt]at(\x,\y+\z){$R$};
+\draw[very thick,DeepBlue](1.7,\y-.3)--(2.3,\y-.3)--(2.3,\y+.3)--(1.7,\y+.3);
+\fill(2,\y)circle(2pt);\draw(2,\y-.3)--(2,\y+.3);}
+\node at(2,-2.2){三种画法同一公共节点};\end{scope}
+\end{tikzpicture}\bookcaption{左上三条看似顺次排列的电阻因导线跨接实际并联；右侧公共节点可以画成不同形状。内部测量位置须另外指定。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenNonplanar}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\foreach\i/\lab in {0/{水厂},1/{气厂},2/{电厂}}{
+\fill(2*\i,2)circle(2pt)node[above]{\lab};\fill(2*\i,0)circle(2pt)node[below]{家庭$\i$};}
+\foreach\i in {0,1,2}\foreach\j in {0,1,2}\draw(2*\i,2)--(2*\j,0);
+\node at(2,-1){$K_{3,3}$};
+\begin{scope}[xshift=9cm]
+\foreach\i in {1,...,5}{\coordinate(P\i)at({90+72*\i}:1.5);\fill(P\i)circle(2pt);}
+\foreach\i in {1,...,5}{\foreach\j in {1,...,5}{\ifnum\i<\j\draw(P\i)--(P\j);\fi}}
+\node at(0,-2){$K_5$};\end{scope}
+\end{tikzpicture}\bookcaption{三对三网络与五阶完全图的平面画法必有非端点交叉；交叉处没有额外连接节点。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenCubePlanar}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[scale=.85]
+\draw(0,0)rectangle(2,2)(.7,.8)rectangle(2.7,2.8);
+\foreach\x/\y in {0/0,2/0,0/2,2/2}\draw(\x,\y)--(\x+.7,\y+.8);
+\node at(1,-.8){$V=8,\ E=12$};
+\draw[vector](3.2,1)--(4.3,1);
+\begin{scope}[xshift=6cm]
+\draw(-1.8,-1.8)rectangle(1.8,1.8)(-.8,-.8)rectangle(.8,.8);
+\foreach\x/\y in {-1/-1,1/-1,-1/1,1/1}\draw(1.8*\x,1.8*\y)--(.8*\x,.8*\y);
+\node at(0,0){$\Gamma_1$};\node at(0,1.3){$\Gamma_2$};
+\node at(1.3,0){$\Gamma_3$};\node at(0,-1.3){$\Gamma_4$};\node at(-1.3,0){$\Gamma_5$};
+\end{scope}
+\draw[vector](8.2,1)--(9.2,1);
+\begin{scope}[xshift=11cm]
+\draw(-1.8,-1.8)rectangle(1.8,1.8)(-.8,-.8)rectangle(.8,.8);
+\foreach\x/\y in {-1/-1,1/-1,-1/1,1/1}\draw(1.8*\x,1.8*\y)--(.8*\x,.8*\y);
+\draw[very thick,DeepBlue](-1.8,1.8)--(1.8,1.8)--(.8,.8)--(.8,-.8)--(-.8,-.8)--(-.8,.8)--cycle;
+\node at(0,-2.5){合并相邻网孔};\end{scope}
+\end{tikzpicture}\bookcaption{立方体可画成平面图，五个有界网孔构成回路基；较大回路由网孔有向合并得到。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenMeshCurrents}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\small]
+\foreach\shift in {0,7}{
+\begin{scope}[xshift=\shift cm]
+\draw(0,0)--(2,1.5)--(4,0)--(2,-1.5)--cycle;
+\draw(0,0)--(4,0)(2,1.5)--(2,-1.5);
+\foreach\x/\y in {0/0,2/1.5,4/0,2/-1.5,2/0}\fill(\x,\y)circle(2pt);
+\draw[component](-.2,.25)--(1.7,1.7)node[midway,above]{$I_p$};
+\draw[component](2.3,1.3)--(2.3,.15)node[midway,right]{$I_q$};
+\ifnum\shift=0
+\foreach\x/\y/\lab in {1.1/.45/1,2.9/.45/2,1.1/-.45/3,2.9/-.45/4}{
+\draw[component](\x+.35,\y)arc(0:-300:.35 and .25);\node at(\x,\y){$J_\lab$};}
+\node at(2,-2.2){$I_p=J_1,\quad I_q=J_1-J_2$};
+\else
+\draw[component](1.45,.45)arc(0:-300:.35 and .25);\node at(1.1,.45){$K_1$};
+\draw[component](3.2,.85)arc(0:-300:1.2 and .45);\node at(2,.95){$K_2$};
+\draw[component](1.55,-.1)arc(0:-300:.7 and .8);\node at(.9,-.4){$K_3$};
+\draw[component](3.25,-.5)arc(0:-300:.35 and .25);\node at(2.9,-.5){$K_4$};
+\node at(2,-2.2){$I_p=K_1+K_2+K_3,\quad I_q=K_1+K_3$};
+\fi\end{scope}}
+\end{tikzpicture}\bookcaption{左图用四个网孔，右图用左上网孔、上半合并回路、左半合并回路和右下网孔；共同边的电流按方向求和。}
+\end{minipage}\end{center}}
+\input{chapters/ch16-problem-diagrams.tex}

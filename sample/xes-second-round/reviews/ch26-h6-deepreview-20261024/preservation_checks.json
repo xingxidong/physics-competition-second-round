@@ -1,0 +1,858 @@
+{
+  "status": "passed",
+  "scope": [
+    "26",
+    "27",
+    "28",
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "H5",
+    "H6"
+  ],
+  "question_total": 282,
+  "source_files": 268,
+  "chapters": [
+    {
+      "chapter": "26",
+      "source_files": 9,
+      "questions_before": 26,
+      "questions_after": 26,
+      "question_text_and_subparts_identical": true,
+      "changed_files": [
+        {
+          "path": "sample/xes-second-round/chapters/ch26-oscillator.tex",
+          "before_chars": 8320,
+          "after_chars": 8554,
+          "before_sha256": "9b89fd3013974e4c5723689d58dbbe48e727fb6ed4325ef723a8b934b0505a92",
+          "sha256": "adc4d552a005e18be7df0277037933f971501ceb8dce30d435f2b773a5d08e7d"
+        },
+        {
+          "path": "sample/xes-second-round/chapters/ch26-radiation.tex",
+          "before_chars": 6248,
+          "after_chars": 6399,
+          "before_sha256": "a65eee67f71d523507f6fc423af531f0aa40c623368f6ad3919eb7a5db26d864",
+          "sha256": "e536f33d9c9efeadf1ecf100b5bab1290e4e19120ae53ee287f7bc5cb732b696"
+        },
+        {
+          "path": "sample/xes-second-round/chapters/ch26-solutions.tex",
+          "before_chars": 13179,
+          "after_chars": 13568,
+          "before_sha256": "212e93e25d13115619fc0797ddacf056382b28bd1ab8149176957e04b898698b",
+          "sha256": "6af0499e6cb85f4afe4602f4f5822381dd2930819e4a8403295b8dea606a1bf3"
+        }
+      ]
+    },
+    {
+      "chapter": "27",
+      "source_files": 9,
+      "questions_before": 34,
+      "questions_after": 34,
+      "question_text_and_subparts_identical": true,
+      "changed_files": [
+        {
+          "path": "sample/xes-second-round/chapters/ch27-collisions.tex",
+          "before_chars": 2259,
+          "after_chars": 2354,
+          "before_sha256": "765259b50525402e175356f299aaf1595075748a11ab48b6f6b75bac411b4a5a",
+          "sha256": "21ea0b9eb15f3dfe93831b1ced479544e5e117dbb9c360809614f605c09d5ad3"
+        },
+        {
+          "path": "sample/xes-second-round/chapters/ch27-kinematics.tex",
+          "before_chars": 4791,
+          "after_chars": 4817,
+          "before_sha256": "e180fb553637a1ee78558bbae8831f46dd9e0ce493eae7e9c8eaa08f264729a8",
+          "sha256": "f5e076e10365c0808d340c284958b75b1684fd6941aa6cd3e15aa0ec14e7a6ef"
+        },
+        {
+          "path": "sample/xes-second-round/chapters/ch27-solutions.tex",
+          "before_chars": 30676,
+          "after_chars": 31308,
+          "before_sha256": "4a2a1dad3dec2b8d589330d5c02e3798f32517f0a544ad53f81faed5bf44ffe7",
+          "sha256": "858b4845c78b490e93a0e723b772af82e5f8b3c6bbbde178f1d769c242106f9a"
+        }
+      ]
+    },
+    {
+      "chapter": "28",
+      "source_files": 17,
+      "questions_before": 55,
+      "questions_after": 55,
+      "question_text_and_subparts_identical": true,
+      "changed_files": [
+        {
+          "path": "sample/xes-second-round/chapters/ch28-compton-examples.tex",
+          "before_chars": 5089,
+          "after_chars": 5093,
+          "before_sha256": "6a09c51b15a68da338522f8b8cfd6e1dba19c492b836cecea37892ea1ae1feac",
+          "sha256": "1d0aae2cbe7f786b2a78cdb6dee3c3f17ca6c4a4d53878d9d6a419f046831d65"
+        },
+        {
+          "path": "sample/xes-second-round/chapters/ch28-compton.tex",
+          "before_chars": 3604,
+          "after_chars": 3702,
+          "before_sha256": "191607abfd83e0c826cc5ef69a1024134f0db9649aba792fa1e7e16ab8cfc1ca",
+          "sha256": "38ab71dea470fa0781be5b183a9496a02b91f6128168fdf9312e38783c24c847"
+        },
+        {
+          "path": "sample/xes-second-round/chapters/ch28-diagrams.tex",
+          "before_chars": 4857,
+          "after_chars": 4909,
+          "before_sha256": "49fa6a0e51dd56c3667ebba0d1b3f057a33600a809d22709e69c64c63b28a7fd",
+          "sha256": "82980a50ef31803968c9dd5c63b4b024712665fae07680d08c801ac17cee17e9"
+        },
+        {
+          "path": "sample/xes-second-round/chapters/ch28-examples.tex",
+          "before_chars": 12351,
+          "after_chars": 12749,
+          "before_sha256": "59816a46b18cc0c0f307e9778ae2b356bb4e42f447e325f55902ffc398eea6e0",
+          "sha256": "2f4e644979487b736e345ef85fa00f3e5db9602cdcbb2d6d74a5cdcb98a38c22"
+        },
+        {
+          "path": "sample/xes-second-round/chapters/ch28-nuclear.tex",
+          "before_chars": 6322,
+          "after_chars": 6516,
+          "before_sha256": "a2569363791ea38aa4066e69bddd101eacd1d806ec9edda8d2c6e4086fd49051",
+          "sha256": "8c2d10e432d287e8c5dd44328ffe7d9aeb62a0f09d821eb1dcce58fdb91c0289"
+        },
+        {
+          "path": "sample/xes-second-round/chapters/ch28-radiation.tex",
+          "before_chars": 3248,
+          "after_chars": 3326,
+          "before_sha256": "fcc94260c1af0d0fe8d1829a660fd2bcc9ca5e743296c6bd6cdb30bdb7783e91",
+          "sha256": "a346b38c44ac6b29a3a935870d3ab107035e7bc852c72e3dbf8105ef3e8ca380"
+        },
+        {
+          "path": "sample/xes-second-round/chapters/ch28-solutions.tex",
+          "before_chars": 24242,
+          "after_chars": 24682,
+          "before_sha256": "f6d32f58a1dd1402940f80f36cc93f3f86d738f2f11b2545357a816ce9090537",
+          "sha256": "b0db093dd98c870e59fdf170c0f727772161daf3e12b134d3e05ecebbdecf628"
+        },
+        {
+          "path": "sample/xes-second-round/chapters/ch28-waves.tex",
+          "before_chars": 2756,
+          "after_chars": 2930,
+          "before_sha256": "4a73911be0383f798596cb5050dc8e8da1ccfb81554160265bf9c87ed8911ed8",
+          "sha256": "335ed5824a172266f3e9b0b3a199d6f2aae286b6207857e132271a878480f9b0"
+        }
+      ]
+    },
+    {
+      "chapter": "H1",
+      "source_files": 50,
+      "questions_before": 42,
+      "questions_after": 42,
+      "question_text_and_subparts_identical": true,
+      "changed_files": [
+        {
+          "path": "sample/xes-second-round/advanced/h1-analytical.tex",
+          "before_chars": 5829,
+          "after_chars": 6198,
+          "before_sha256": "2c6e565529175604ff9d07f1e1555bd1026f6e25e69899299b385d594e90fcb4",
+          "sha256": "77b650996271b2b0626ea5da375f1905cd7e7882bf35f6af28f332be527b5533"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h1-e03.tex",
+          "before_chars": 1817,
+          "after_chars": 2060,
+          "before_sha256": "5e6c645069444b6fa35a39a9dc63da7647674b39fcae1197347e41e7844a35df",
+          "sha256": "fa0bbdf859b1648bef3b769489ba6c724b900ae9fed34efd83dbf4902eba5287"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h1-e05.tex",
+          "before_chars": 2245,
+          "after_chars": 2465,
+          "before_sha256": "aec933186a08e8ef5bf5f62f64e88d1b491a13a2ff1f1b38877e27a5fb254202",
+          "sha256": "0eece46882874990afc5296e798683364243de36298dad4d47d36c06e52c15eb"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h1-e06.tex",
+          "before_chars": 1401,
+          "after_chars": 1562,
+          "before_sha256": "55a0d0b011bbfff50bd2d4e7e078a5286012fcf55bcad699a329f8e43229fc0b",
+          "sha256": "c8035d7c4c755048c6b32b5238ffdb8b1036a90e19c7125bb4e4e9d1c82ceb9b"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h1-e10.tex",
+          "before_chars": 1351,
+          "after_chars": 1569,
+          "before_sha256": "1f3e2546b5f3371eb8c5cf1ce1cef2bd0362ab8cabf1bbf0bf7af32c342ccfc1",
+          "sha256": "abbe2a8b7f8fe9a0f76447286435cbd0ebb8d1642ddaec8f37300818807d6281"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h1-e11.tex",
+          "before_chars": 2115,
+          "after_chars": 2322,
+          "before_sha256": "e8dbd9074bea5fd66abe8bd2931a04cddf1b7a080814222b0dec71a9d4936e95",
+          "sha256": "e06b6079eec2fb6cb601c2dcb948833a041b70c84c7fb501e03fd0b386c2cee1"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h1-e12.tex",
+          "before_chars": 1300,
+          "after_chars": 1374,
+          "before_sha256": "53acf76c810660ba95a2ead7e1ef39f39ba6d314052230909a315f85263ec4b7",
+          "sha256": "6a7cdaeb5b61e73b0d41882a24a9b9b964716d04694c4b2d97e3ad97c769c130"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h1-elastic.tex",
+          "before_chars": 3413,
+          "after_chars": 3579,
+          "before_sha256": "a3501f18e3b961269400d6e4c754caf5bacb781d5ad79f6399c91f7ce79ba182",
+          "sha256": "41f3bf81395c81a9e99e564e63568b41f3339684afe68484d5aca1a113ff0e31"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h1-fluid.tex",
+          "before_chars": 3696,
+          "after_chars": 3794,
+          "before_sha256": "2b8cfac05f958baa7db87f22bbe7f7b089b0ceff0d5818998b8f173e2ed78b40",
+          "sha256": "9b7bd76e4f6482b1c00bc50c6af27d7443a43bd0bc882b88a41342277497cba1"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h1-p13.tex",
+          "before_chars": 1169,
+          "after_chars": 1309,
+          "before_sha256": "0c5eb336ec3b55833a70ac5419d1d7d275fda9438c6dfa67b1ef10c83f565a1c",
+          "sha256": "20fb47c498cce1142b8ef1e70e39920beb28e08115d5caa953d3d6f716f6b708"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h1-p14.tex",
+          "before_chars": 1193,
+          "after_chars": 1350,
+          "before_sha256": "4b7476eadac6caf64e7bf187de961960bcdb7283f1e71055e164f4bddc1e71e4",
+          "sha256": "2bb52b830897cc292e74e4e2e7278a9cea22601aa949640086ca9677ceec8cf8"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h1-p15.tex",
+          "before_chars": 1276,
+          "after_chars": 1488,
+          "before_sha256": "42c1b66f7f8a3f10a1b6d6fa9aa05fceeb1fb1627e4f829c0458397425ac7d2a",
+          "sha256": "8f557abdf65473691e6989623db4bb2820b98447bdcbbcfa5bc5091f1aba7847"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h1-p24.tex",
+          "before_chars": 1958,
+          "after_chars": 2127,
+          "before_sha256": "a7b0956a77861bfde65cc302cfd6bab8e25a31e2e101f1e3339d4cf211cdd3d9",
+          "sha256": "d405805bfb65c97a48334f515011c51e1ae95ea96440325ba2e75cd134a2621e"
+        }
+      ]
+    },
+    {
+      "chapter": "H2",
+      "source_files": 37,
+      "questions_before": 27,
+      "questions_after": 27,
+      "question_text_and_subparts_identical": true,
+      "changed_files": [
+        {
+          "path": "sample/xes-second-round/advanced/h2-e03.tex",
+          "before_chars": 4268,
+          "after_chars": 4371,
+          "before_sha256": "50cbfdca9f27e09076469f0d1bd733cc9fc3f8ca40d89e8c94c08b1c7480b96b",
+          "sha256": "2db0b011dab855ff7ade422ccabe89baa0db3791a2cb06d64513954459b0a3c6"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h2-e05.tex",
+          "before_chars": 1489,
+          "after_chars": 1611,
+          "before_sha256": "34211f3fbb0f220427a3ba3aef9210bffc78c7aac86be96f86a469eff4e46bef",
+          "sha256": "6bf583e4e5ea703692ee3474b3415a31d5eaa91896ad810ed6ce5a1e4f632de2"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h2-e06.tex",
+          "before_chars": 1496,
+          "after_chars": 1613,
+          "before_sha256": "e258b2a65333528fe6ab67d98f754618e304cd89b856cb388a50fc1b67640242",
+          "sha256": "3ec0d0b2af3a5a4da1d9122cb59559481b235fbde35d442078bf5997ad95cbe3"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h2-e11.tex",
+          "before_chars": 1876,
+          "after_chars": 2343,
+          "before_sha256": "d64dbde7cc4779dd1d34fd9838e9862e1aea30d0f38cd1068bd6cce0118bccf1",
+          "sha256": "0e070399a79326fca75eb3a2a43bc7d7fef6d41d6444e098d6e6710fa3ca6871"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h2-ensembles.tex",
+          "before_chars": 2043,
+          "after_chars": 2186,
+          "before_sha256": "3567cb8f17aa662f1f758ee17d35016eaf4a10e00d5970d2ade38452fe5f64e3",
+          "sha256": "3b46f3b344bd79c5c16996e31c858219f297ed99a3b52bd4d5e9853508211450"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h2-functions.tex",
+          "before_chars": 2456,
+          "after_chars": 2596,
+          "before_sha256": "9dc9c0f6749778f316ad507bc8546ce3254a93605d9cea68939a11942bb62675",
+          "sha256": "ee59b271e6072c1908181b69245bcbe9b6a03e8eb92e9c7529cd80a844bf3027"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h2-p13.tex",
+          "before_chars": 1400,
+          "after_chars": 1618,
+          "before_sha256": "dc8a82fa3abbd0292f0147c9f511f8885c43227c83242c9a7f5e281a19595d5d",
+          "sha256": "69f9888976abe3d0694e993a030abea7bcc147332d6c6afa385a2492bf56f8ae"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h2-p14.tex",
+          "before_chars": 1330,
+          "after_chars": 1302,
+          "before_sha256": "0bc669fc7541e16d32fb0f0b61ce08cb5da095e38aaf646f1b9919e1b842110d",
+          "sha256": "c093319d9d0ea4e425a07504e458b64631e1d9878e4222d455b386b2b2824741"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h2-p15.tex",
+          "before_chars": 1802,
+          "after_chars": 2004,
+          "before_sha256": "c6a33f61d894539d455fdc2bda7b7f387d87588111b79eb3762adfb1cb65c2c3",
+          "sha256": "dcc4a86640994a239d27e3c2d72ed33fd53c96cff64682a9c74282df9ac25402"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h2-phase.tex",
+          "before_chars": 2405,
+          "after_chars": 2724,
+          "before_sha256": "b58cc41cb3dae383bd524447e5da622a24a118a0ca5e08108b7f16c8d999ceaf",
+          "sha256": "240ab3cd1012f29070e819b62a9490f184e92ce58df9d7722bdffa71032f1c83"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h2-quantum.tex",
+          "before_chars": 1779,
+          "after_chars": 1994,
+          "before_sha256": "bac2b537574c59ed15bf25004ac65293f04e235032aebf246e13d055adc8a601",
+          "sha256": "13191799a58119bc7dd524a469029c552dd73e5c26c712bd950370496a0b3db2"
+        }
+      ]
+    },
+    {
+      "chapter": "H3",
+      "source_files": 34,
+      "questions_before": 23,
+      "questions_after": 23,
+      "question_text_and_subparts_identical": true,
+      "changed_files": [
+        {
+          "path": "sample/xes-second-round/advanced/h3-e01.tex",
+          "before_chars": 1819,
+          "after_chars": 2030,
+          "before_sha256": "cbc3240cc9cc8df9df3372053654c7d0d943e8a107248ea2bdce17fd56650b68",
+          "sha256": "c4f91531b42231bf5726494b92356f147dc02698a6d32019459cd2f3735d81f3"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h3-e03.tex",
+          "before_chars": 1334,
+          "after_chars": 1409,
+          "before_sha256": "95135f466b972e18514353a06b581f05c0327a7464cd0f63e83917ba81c6b543",
+          "sha256": "a7e75508c92b3dc7e1846e8f902e91e6fcd55eef9bd71a922777aa3bc9b5f7f6"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h3-e04.tex",
+          "before_chars": 2415,
+          "after_chars": 2587,
+          "before_sha256": "d6ea066b65b21c50ccc0baa0b8f4cc207991fc158b7f849b9e00a07ed1628e9c",
+          "sha256": "0f5bffa28280491d6476c224e9b87a19cb7a9a62f86fe5e09325b4208ccb54ad"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h3-e07.tex",
+          "before_chars": 1543,
+          "after_chars": 1731,
+          "before_sha256": "410641045c2264215e811569a37cccfb2d9a557786145c21f4f903656c1b461e",
+          "sha256": "9de5fa7976b7db133409ad3d29e0853ae9f142f27115673ebc59249318e29def"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h3-e08.tex",
+          "before_chars": 1245,
+          "after_chars": 1379,
+          "before_sha256": "b22fea647a4b6047d01f80b3995640346df2bf62daea109423c2dd2990514ba6",
+          "sha256": "581511f4998490a34ea847f5c2d13f3271e27248b61f8c80cbfaf350fade5924"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h3-e10.tex",
+          "before_chars": 1561,
+          "after_chars": 1760,
+          "before_sha256": "5e535f2bfe0f7848218993296bd1ef09197ca931d54a1bdfb684175a9e4de781",
+          "sha256": "dc55b7b1807a2941a8355b3210694c90397fad20f8e652455dca7604a04b1d61"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h3-e11.tex",
+          "before_chars": 1454,
+          "after_chars": 1576,
+          "before_sha256": "1f05b2822ef4bf4bc7ea5e475566cde1be7201c2251b8c9cf8d179596b68998f",
+          "sha256": "fe3eefa57dc6726bfa8625605357f4505c2fb02aabb3d1b96f9cdb4f894f164c"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h3-e12.tex",
+          "before_chars": 1626,
+          "after_chars": 1792,
+          "before_sha256": "a0a29e97013f2d650327e450672363456669405415b206e0dda22726fa24eda3",
+          "sha256": "86d897c7a41afc9f8e921af1eda72650acf70332a75649bf1ecf814ff83e13cb"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h3-fields.tex",
+          "before_chars": 3640,
+          "after_chars": 3971,
+          "before_sha256": "ea08e58b6a682641d80654a4a987a4b4892d1d897004ea0f93127cf96dbf8834",
+          "sha256": "74c030072d12e73016b940890cacabd60a37b5fe6ecc164dad0febdd6824f528"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h3-p04.tex",
+          "before_chars": 1048,
+          "after_chars": 1224,
+          "before_sha256": "878987e4bf2a611a1964da0acdaa76b364842cd724f8e642cdc3d7aa655a15ba",
+          "sha256": "cceb88901494cfdc752fec8c2937d9913ffaac5be01fc14da8ce294d7f61c770"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h3-p05.tex",
+          "before_chars": 1329,
+          "after_chars": 1406,
+          "before_sha256": "bc6415db03edc4a3c5189d22ae0da1a974b0409d77b6f390ea0b6ce14c428149",
+          "sha256": "c2d55cdbfabab88b597d28f41d04d275ab95f7e3e389389276813edda78ef8ac"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h3-p06.tex",
+          "before_chars": 857,
+          "after_chars": 943,
+          "before_sha256": "1643faeec03fbaf2d30bd357eb51465f3454b2ffd399dbdd0bd8e6b0e9a53c86",
+          "sha256": "5adff67aec4ec890d3fb846a7b586cee35ef702eeb80cb4d0a0c6b1b33cc2c4d"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h3-p07.tex",
+          "before_chars": 1078,
+          "after_chars": 1088,
+          "before_sha256": "1713a2d2ec8172cf683df49dec561cc5ea763166aed4dffbafbfb7855b36c17b",
+          "sha256": "c2da9a64843f67973bbe5c654b8cbfd6bc981fe76e404a01cc4b306ab6ffc4b8"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h3-p10.tex",
+          "before_chars": 1118,
+          "after_chars": 1299,
+          "before_sha256": "0ddb12d5370de9b635c37187058172a4cae0490b7bdbcf79525a11c3507eff0b",
+          "sha256": "1a0d9d77b66803da6fef023c1e07d44de00c2397c4b09d51627370535ae53197"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h3-pde.tex",
+          "before_chars": 3718,
+          "after_chars": 3902,
+          "before_sha256": "daf677170f54739618165595b2b362d55d425711bd35c8f1c490c28db48a2aaa",
+          "sha256": "8df82595a72756e1af0c64cc2381a55bfda9cef0a16a505f1d45d987c8d2bb1a"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h3-polynomials.tex",
+          "before_chars": 5976,
+          "after_chars": 6221,
+          "before_sha256": "6057689203738665e614f54b571cf0405125a1d7045e0fe28b7fa8df29bc94c6",
+          "sha256": "96bbb4b371a69eb9ac127a98c2025cf2232732cc68919b3c6ca0aed9426461f2"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h3-spectral.tex",
+          "before_chars": 2646,
+          "after_chars": 2776,
+          "before_sha256": "3eab7e47eeb2289fe54fc93009f2ec475cfe2a234d2d87a0da4ba8107c6f9833",
+          "sha256": "ac0ab91e8acc2220f54e1a69239afcc50fea985788df40edce9bf8511296cdb2"
+        }
+      ]
+    },
+    {
+      "chapter": "H4",
+      "source_files": 40,
+      "questions_before": 27,
+      "questions_after": 27,
+      "question_text_and_subparts_identical": true,
+      "changed_files": [
+        {
+          "path": "sample/xes-second-round/advanced/h4-dielectrics.tex",
+          "before_chars": 1593,
+          "after_chars": 1737,
+          "before_sha256": "09f991c591aaa887cccdda97c6cb5d9ea7241f8b6248e022be7f2853fb73650d",
+          "sha256": "f23f8e87c3b7762581fd98948bb45a8262a11292218273ee0b063301710fffff"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h4-e01.tex",
+          "before_chars": 1337,
+          "after_chars": 1543,
+          "before_sha256": "e855a730c62ef0ebfb3878273fc5e2207e6766ea2e812b3a7a614ae7a58b75e9",
+          "sha256": "0dbfba9bedfd006ed61b43b9e294b1d974e5634ec24ff1318255da1c59960119"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h4-e03.tex",
+          "before_chars": 3878,
+          "after_chars": 4175,
+          "before_sha256": "fefbebb6e95de4fa9b9412aa5e1fe7d32687543d7edf4d687d6d34c425cd066a",
+          "sha256": "645ccca499df3815ee5ff0e4b265ecd91b71a6cecf45321ce5ed34ab794cc86e"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h4-e04.tex",
+          "before_chars": 2145,
+          "after_chars": 2449,
+          "before_sha256": "f155fe332155f7e310439b88c9ec9f4476c5d82e89485d6725d26f3bf24d8d09",
+          "sha256": "3f6347974f448e0ef9ac9a01edb3336693d700285488a6a901cba93c6b6fa7ed"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h4-e05.tex",
+          "before_chars": 1392,
+          "after_chars": 1537,
+          "before_sha256": "a56fb4e001ae5d2cfec3818ed9d80a799a2723bf2c2620a40a446d3bb731258d",
+          "sha256": "2276c06c105068fd5171e8e7379c2a95a874857966b38a83d85c342b622bafea"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h4-e06.tex",
+          "before_chars": 1879,
+          "after_chars": 1967,
+          "before_sha256": "2895d695c2e172db704d5533e26716bdadb941c50eb6bb882a4767142a43ca19",
+          "sha256": "72e880e2ce142a0e96281549f472da858e02965709163ee974ea34409a644ff3"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h4-e08.tex",
+          "before_chars": 1529,
+          "after_chars": 1712,
+          "before_sha256": "9d214741047bbd3e9d33fe3bbb6b8bbd03fc4fed290c77d6e29e8b7449892bf9",
+          "sha256": "15152428f48fd57b05cbb5f2a16612cdfbc2c15a4748ec0207bd962b6892e0a8"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h4-e13.tex",
+          "before_chars": 3153,
+          "after_chars": 3302,
+          "before_sha256": "a083e8628146c9dd5d3e3261fde811598b44d1747da81f2d449ba8d299acf78c",
+          "sha256": "c1996fb08f0e6dfaa4e630e095f51e982f683e7071a6bd94f106a78e1410e595"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h4-e14.tex",
+          "before_chars": 2758,
+          "after_chars": 3533,
+          "before_sha256": "0b3628ccd4dd763a3e7549f1953153d4cf92b5ee36362c042834181065373af0",
+          "sha256": "f72ab72e2b476583043dc59b02fec7f62c2534098aae06485b05ea61dd2a86a1"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h4-e15.tex",
+          "before_chars": 2410,
+          "after_chars": 2687,
+          "before_sha256": "d528f97692e7fd215d219f6a6965a6c4c28bcac8df77e29afddff9f8a0779b88",
+          "sha256": "cedf0f39864fa83404cc0fdce650265a311f7b99c3e962feb7ef3e04fd152cea"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h4-electrostatics.tex",
+          "before_chars": 2602,
+          "after_chars": 2609,
+          "before_sha256": "08aa42904f1f10907393e56511c790b08794094e10c3d62402d39734f2b18f26",
+          "sha256": "ca3ffbe030f075dc448d4a4b276daa8976ac5f8ec7a1c09dc3597ae3b28b0e9e"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h4-gauge.tex",
+          "before_chars": 2917,
+          "after_chars": 3562,
+          "before_sha256": "264a87b0de3698f3c3b5599115aac1fb2436721c3fdbf5246f2c3644341e3753",
+          "sha256": "a00af4ce70f039165086ead2576c4705f87cd86f5cdb9c6ae89bccea66230800"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h4-guides.tex",
+          "before_chars": 1572,
+          "after_chars": 1902,
+          "before_sha256": "eaf4ad834a67d45403a9d40e8ad2f196da2d81971e9076064adc9b07e5d6fe25",
+          "sha256": "51b12d45c864fc43119bd35ca6807eaff22849d48d2354ecae50d87003af0caf"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h4-magneticmatter.tex",
+          "before_chars": 1265,
+          "after_chars": 1497,
+          "before_sha256": "fd2289505101f8ad5a9ed96551721868ef1e753c3c03fd9ed17c54668687e867",
+          "sha256": "d41aaa41f563263b1942701102d300b68fcc350b8767c6f57ae2ab60a5bc3653"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h4-p01.tex",
+          "before_chars": 1384,
+          "after_chars": 1391,
+          "before_sha256": "123ad44e4075da70b5be233f911a22491bc61b527fff3425cb1354355cbc7bd4",
+          "sha256": "29e2877935cfbcea1368c7f1a6e45e6a95363fc16a3c789aa23daacc8bca3e13"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h4-p03.tex",
+          "before_chars": 1156,
+          "after_chars": 1337,
+          "before_sha256": "39229ec09b74adfc528540862b644f5c583855890ed3691b3043dd0a400040e1",
+          "sha256": "794ce2954c0d26742930befae4bed91ee7e260fd7844a56c394e2bfced5b1a36"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h4-p06.tex",
+          "before_chars": 1233,
+          "after_chars": 1362,
+          "before_sha256": "8f8708124bf050ecfaac67716cb90d13f6bbf5eb73cb02a93bac7df60796c2ed",
+          "sha256": "8f20a7a0aa64ffb0dbd57d8d151ffe0e3adcd69c2bf041f5ef960e6f408f036e"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h4-p09.tex",
+          "before_chars": 1508,
+          "after_chars": 1627,
+          "before_sha256": "86fe968c5309f6c286495125112983a6bc49e356183af9ea906cda2170e9777b",
+          "sha256": "6b0a3d70f116dc74ac15e56b5493da7957b6d887dd4336ad25224044730f96b1"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h4-radiation.tex",
+          "before_chars": 1775,
+          "after_chars": 2071,
+          "before_sha256": "dcec9db95e288efe7f372f786b28a0845f6a7e8b7037222f981062585c90e571",
+          "sha256": "532b61470412365cb1e2bb818f8b8409c612478390526a19c27c12d84818c9fb"
+        }
+      ]
+    },
+    {
+      "chapter": "H5",
+      "source_files": 35,
+      "questions_before": 23,
+      "questions_after": 23,
+      "question_text_and_subparts_identical": true,
+      "changed_files": [
+        {
+          "path": "sample/xes-second-round/advanced/h5-crystals.tex",
+          "before_chars": 1534,
+          "after_chars": 1726,
+          "before_sha256": "8c1031ac481766cecb63fc0fc4025c77d29937a486f7566fd88046f8e938c9f3",
+          "sha256": "822b49ef777bd16451ea00c6cf7528bb86854cd7290d66fd92c5cdd55159a2ab"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-e02.tex",
+          "before_chars": 1416,
+          "after_chars": 1555,
+          "before_sha256": "ed506ca2e4b1a5668b255ec52272e4cd4e722d13b41e04f0e6b4b2a708f58912",
+          "sha256": "0d19e87870cd36daf07c32ec72d2f89b2d5c38aa00979678b1fe9f2bf67ea4cf"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-e03.tex",
+          "before_chars": 1393,
+          "after_chars": 1519,
+          "before_sha256": "8139829237fd852d5446762d7c9b2f90b14232b5842cdc7685e88504de272679",
+          "sha256": "1b115adb9f7abc76ee641459f36546514d7fe3992c916d09a78adb7013fa45ef"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-e04.tex",
+          "before_chars": 2084,
+          "after_chars": 2200,
+          "before_sha256": "61e74e3328c16d75f3bea50bcc4a80f6f3179d13acdd61cf290632623f05655a",
+          "sha256": "220d090144295c6406d08d68c46d0be4388fe61e3d99dbbafbafbe82176b83db"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-e05.tex",
+          "before_chars": 2220,
+          "after_chars": 2415,
+          "before_sha256": "99cc9c3b947148ff4af7f0b92e75faa187e08b9f5d9a1fc5bfae6b37e77db474",
+          "sha256": "71a35c1a601f886ecfa355fea09f9c199203022e195705ec47f92ddc0034d259"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-e06.tex",
+          "before_chars": 2442,
+          "after_chars": 2799,
+          "before_sha256": "8c6eb9c0ce18712833b4e41267b0217656f5a0080302ec5b0ff3326ef2496b92",
+          "sha256": "106162dae263bedc621a6fa1c1192a3ece6b240c1eece86c577f524e32c4234b"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-e07.tex",
+          "before_chars": 1633,
+          "after_chars": 1782,
+          "before_sha256": "5e75601348560f4b955fc7e512101b0e116e79d15448fbe884acb3322419ea26",
+          "sha256": "79e9081bd8e41bafe374d59cf268063ea9e15a547bc329dd97c5d5c750aaed31"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-e08.tex",
+          "before_chars": 1748,
+          "after_chars": 2031,
+          "before_sha256": "290bddda86bb11cbdb95b7f6889e0eb0a0b8b290fc9acbcab4e84de9262f9d1b",
+          "sha256": "7a57bebdd40ac1ddded93419a131f089a241ea42468fdd8ff8a61bd63408eabe"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-e11.tex",
+          "before_chars": 1978,
+          "after_chars": 2175,
+          "before_sha256": "bec890d4320a96e64d2d8b0583211ec4a38a5e19b1c9195c6d748b904e36d2dd",
+          "sha256": "56fe68be6ba45554779ef31afa8a7c218d662842d7ea71661c02a13ca9ba435a"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-imaging.tex",
+          "before_chars": 2593,
+          "after_chars": 3021,
+          "before_sha256": "819e89509ddf431ae720a5be078eb136c5b49b09886588a7db225a060fa1011d",
+          "sha256": "dcdbce01513e9d194c872b8173826d86947aa1c2b42e88d00b2443f09bedcec2"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-interference.tex",
+          "before_chars": 1662,
+          "after_chars": 2260,
+          "before_sha256": "07433622db7cb44286bcddee5a515218fb116374cb7aeb020e36966c3b1206c8",
+          "sha256": "35c270819d057434565a7f76404b5b9977562f512176cfcfca40e9e8753d91ad"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-p02.tex",
+          "before_chars": 1134,
+          "after_chars": 1228,
+          "before_sha256": "5a9123030411cdea98a2db2e4a0954be7a5d1172a8956e27da4b9ce5974a9fd5",
+          "sha256": "2c4b5cacfb45b4082d5d10afb4cfae7287079c652ff6203ba179442fd3c70ce8"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-p03.tex",
+          "before_chars": 1165,
+          "after_chars": 1333,
+          "before_sha256": "9e200df829c024c0e5ac1d891d772f1626736905a44bf8cc9aab8038ad8aaa7d",
+          "sha256": "472babaf39e1093341e23875733b833c63ba4df692a3616a4f0e11a690a9ef54"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-p06.tex",
+          "before_chars": 1249,
+          "after_chars": 1529,
+          "before_sha256": "f2be81a5a2b8da8e658be5857d66596f75c209d57e7334ba91942494e3cc6432",
+          "sha256": "8a6c2c54d51eac18faca170f9a941891c4442c8bdab9cf11d61f8f17a77640c4"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-p07.tex",
+          "before_chars": 1237,
+          "after_chars": 1387,
+          "before_sha256": "e1a72fd20c6dea9cd540d7a90d02e3eb92acbed5df7a6a8f2625d000bd5e8ae1",
+          "sha256": "7bd915397a5a1776c2c4d5692f00bfe554f13bffbced3a7108f1aa544bb42770"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-p09.tex",
+          "before_chars": 1255,
+          "after_chars": 1720,
+          "before_sha256": "353a8629130eb1d2b95456ddd2c233f9abc93a9716a127fa9190d60990b3803d",
+          "sha256": "e502afcdd46e6b1b7138a0a96a999b8ef32e98134f4f26a47e486b6fdd731a93"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-p10.tex",
+          "before_chars": 1299,
+          "after_chars": 1398,
+          "before_sha256": "99a3fe47632035eb9960a85fe7632fb5e8d4aa503353c970ff93da1bbee2e243",
+          "sha256": "572128031e5bef36e68d7408fcb8239c15ae975261f3a636d983726239f1891f"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-p12.tex",
+          "before_chars": 1259,
+          "after_chars": 1341,
+          "before_sha256": "8386534c0225948aa1c15a772be39037bd97d23e5d0218352cb95e4e014c976a",
+          "sha256": "4f0c02c7e00d70503c8c240b057dd2c9ddd5892b75602ef8db9d6838395fe46a"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-photometry.tex",
+          "before_chars": 1887,
+          "after_chars": 2216,
+          "before_sha256": "5d643ea4e8a39f7a586178ad385b1a2f4cd54d0db54f1443795ec2fc258828c3",
+          "sha256": "6a65064a190383bbb32995a929bfab244ea769f8e9bcd1d666c8e7de28188fac"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-polarization.tex",
+          "before_chars": 1481,
+          "after_chars": 1733,
+          "before_sha256": "a700039350ffba40485a05ff0063c909c7481e40e593d4e6186e35b7e7a8d3ba",
+          "sha256": "6b77b8a4d13ce9e6885ab76e27e363c870349714f8853d6c2feeb6ce198dfd29"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-systems.tex",
+          "before_chars": 2259,
+          "after_chars": 2312,
+          "before_sha256": "cd9f792a7acf5e771ef34c934906804daa317a548ceb5fb0878e54ba62990fed",
+          "sha256": "8b126b9f83f607c6fcda5120aa8b24fee03b7efa01ace1b08d6b211a674e4fb9"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h5-waves.tex",
+          "before_chars": 2023,
+          "after_chars": 2220,
+          "before_sha256": "632555ece6f582803d9131a7cd10e3ca8fb8575e5628ebcec7edf59f1807c6f0",
+          "sha256": "b01e24df777ba10db5d3a0f7842a41b887e001ac3926bce48c850a2106e86f12"
+        }
+      ]
+    },
+    {
+      "chapter": "H6",
+      "source_files": 37,
+      "questions_before": 25,
+      "questions_after": 25,
+      "question_text_and_subparts_identical": true,
+      "changed_files": [
+        {
+          "path": "sample/xes-second-round/advanced/h6-dynamics.tex",
+          "before_chars": 1271,
+          "after_chars": 1399,
+          "before_sha256": "e68165eadbae4036ea7cb6f2c4db759cf71cff697e58f04c6b535ddc03e2d299",
+          "sha256": "f650fea0ffbed9abcf9054885feaacf10c99fe623e067bc41f0ede8898974cea"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h6-e03.tex",
+          "before_chars": 2285,
+          "after_chars": 2514,
+          "before_sha256": "1559d5c343c6e4ee2d9c111606e430e347e653b5160ce03606587db4818410dc",
+          "sha256": "607e2aa81a8d2e5b5dc087eb72cd95fdf56667555d5cebb237b2da3db321c3b6"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h6-e07.tex",
+          "before_chars": 2186,
+          "after_chars": 2553,
+          "before_sha256": "fc61825884a084b4fcb556a00bec9b1302a62a725c369c1c2bde1ed0640732b7",
+          "sha256": "7bc3d62bb258dfc581ad876c22c5764307a77574681c61471ed956ded3163fd0"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h6-e08.tex",
+          "before_chars": 1304,
+          "after_chars": 1494,
+          "before_sha256": "5f9858d04f96341ee90fe108c48d85406fb51dec363093d1ba69e705a994bb59",
+          "sha256": "202b2c94dacee72c7f6e3f75c8268834d6fdb124433127db269538bd8126639f"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h6-e10.tex",
+          "before_chars": 1805,
+          "after_chars": 2026,
+          "before_sha256": "ebf6959d8edbc9224d3190114fd227147380620e9dfec96cd8198cf0dbfbe4e5",
+          "sha256": "2656d9a42ce594d9760df9d086e2d35129776215f16bdf9aae0d56586794b3ae"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h6-p03.tex",
+          "before_chars": 1289,
+          "after_chars": 1511,
+          "before_sha256": "357257d87efb0f0daf167f1969f0df4258c05d431e61e2db3a2eb2f3079e5772",
+          "sha256": "4c86345cc176f1ffbcc25343f6f9dfea44a38b1e1941fa386aa3a202ae770c89"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h6-p04.tex",
+          "before_chars": 1406,
+          "after_chars": 1573,
+          "before_sha256": "34c96eeca9d87d1b5ec2d9a2c1954f86282c045758f5eee8ba0fc129393ea000",
+          "sha256": "6a3ebc619ae10b22a6e657f670bfbe8dcc8e5683d4cfa2ce309d41fccd7d977d"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h6-p11.tex",
+          "before_chars": 1440,
+          "after_chars": 1618,
+          "before_sha256": "5246a25d82db316ec01651b2534d78d97ef8c814ff54fc56f6b327acdabdacd6",
+          "sha256": "582c67ace577a2da24d655b00daf2508fd50d3535b755cb305055a1de5703efe"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h6-p14.tex",
+          "before_chars": 1309,
+          "after_chars": 1400,
+          "before_sha256": "46bdfb88d6926e249d3096381c83e62b0cdcc9c4296ebae30bf81bd20d96a5e3",
+          "sha256": "33da96f67ba68a564c7665d4557fab08c96ea753d4474eb6dc6cf189d6615fa9"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h6-photons.tex",
+          "before_chars": 2580,
+          "after_chars": 2780,
+          "before_sha256": "813b2ca250313fba6e146984c0e325f7d91abe8c4dde9c20b28461b2c0b61714",
+          "sha256": "6cfde5200acd1367221845a57f6f654396b838401cfb15eb0304d256c2cd905d"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h6-response.tex",
+          "before_chars": 4042,
+          "after_chars": 4424,
+          "before_sha256": "8a267b88b9f32b5866b34d6e1564199bc6926e4e0ad34abfd555c50cae2ca65a",
+          "sha256": "69c2952ddd7edf2a0052e72347b73c6c9d5a27e4053c8c76c525d12c552f780b"
+        },
+        {
+          "path": "sample/xes-second-round/advanced/h6-schrodinger.tex",
+          "before_chars": 1147,
+          "after_chars": 1366,
+          "before_sha256": "384fb4bfe158315fd1772033560da4d9c5b0f350790f148f927032621fdeee54",
+          "sha256": "55abf29aa2ce4d4e37077625e680e5675a12e85e7d79b11e02b9fda978f5fe99"
+        }
+      ]
+    }
+  ],
+  "unrelated_source_changes": [],
+  "unrelated_output_changes": [],
+  "errors": []
+}

@@ -1,0 +1,518 @@
+{
+  "status": "passed",
+  "count": 128,
+  "checks": [
+    {
+      "name": "all 23 chapter-three questions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:pr:001 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:pr:002 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:pr:003 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:pr:004 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:pr:005 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:pr:006 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:pr:007 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:pr:008 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:pr:009 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:pr:010 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:pr:011 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:pr:012 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:pr:013 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:pr:014 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:pr:015 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:pr:016 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:pr:017 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:pr:018 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:ex:001 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:ex:002 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:ex:003 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:ex:004 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch03:ex:005 exact original wording and all subparts retained",
+      "passed": true
+    },
+    {
+      "name": "lecture actual diagram-label count",
+      "passed": true
+    },
+    {
+      "name": "lecture labels bind actual figures",
+      "passed": true
+    },
+    {
+      "name": "lecture labels have independent figure anchors",
+      "passed": true
+    },
+    {
+      "name": "lecture references resolved",
+      "passed": true
+    },
+    {
+      "name": "training actual diagram-label count",
+      "passed": true
+    },
+    {
+      "name": "training labels bind actual figures",
+      "passed": true
+    },
+    {
+      "name": "training labels have independent figure anchors",
+      "passed": true
+    },
+    {
+      "name": "training references resolved",
+      "passed": true
+    },
+    {
+      "name": "full cylinder friction feasibility q=0.25 mu=0.8",
+      "passed": true
+    },
+    {
+      "name": "full cylinder friction feasibility q=0.25 mu=1.0",
+      "passed": true
+    },
+    {
+      "name": "full cylinder friction feasibility q=0.25 mu=1.5",
+      "passed": true
+    },
+    {
+      "name": "full cylinder friction feasibility q=0.5 mu=0.8",
+      "passed": true
+    },
+    {
+      "name": "full cylinder friction feasibility q=0.5 mu=1.0",
+      "passed": true
+    },
+    {
+      "name": "full cylinder friction feasibility q=0.5 mu=1.5",
+      "passed": true
+    },
+    {
+      "name": "full cylinder friction feasibility q=0.5384615384615384 mu=0.8",
+      "passed": true
+    },
+    {
+      "name": "full cylinder friction feasibility q=0.5384615384615384 mu=1.0",
+      "passed": true
+    },
+    {
+      "name": "full cylinder friction feasibility q=0.5384615384615384 mu=1.5",
+      "passed": true
+    },
+    {
+      "name": "full cylinder friction feasibility q=0.6 mu=0.8",
+      "passed": true
+    },
+    {
+      "name": "full cylinder friction feasibility q=0.6 mu=1.0",
+      "passed": true
+    },
+    {
+      "name": "full cylinder friction feasibility q=0.6 mu=1.5",
+      "passed": true
+    },
+    {
+      "name": "full cylinder friction feasibility q=0.85 mu=0.8",
+      "passed": true
+    },
+    {
+      "name": "full cylinder friction feasibility q=0.85 mu=1.0",
+      "passed": true
+    },
+    {
+      "name": "full cylinder friction feasibility q=0.85 mu=1.5",
+      "passed": true
+    },
+    {
+      "name": "full cylinder friction feasibility q=0.99 mu=0.8",
+      "passed": true
+    },
+    {
+      "name": "full cylinder friction feasibility q=0.99 mu=1.0",
+      "passed": true
+    },
+    {
+      "name": "full cylinder friction feasibility q=0.99 mu=1.5",
+      "passed": true
+    },
+    {
+      "name": "cylinder contact normal, wall normal and tangential force signs",
+      "passed": true
+    },
+    {
+      "name": "cylinder drawing retains right wall orientation",
+      "passed": true
+    },
+    {
+      "name": "truss has 18 independent equilibrium equations",
+      "passed": true
+    },
+    {
+      "name": "truss 3-4 tension P from whole structure",
+      "passed": true
+    },
+    {
+      "name": "three-force diagrams use identical closing vectors",
+      "passed": true
+    },
+    {
+      "name": "translated upward force requires clockwise compensation",
+      "passed": true
+    },
+    {
+      "name": "cone section endpoint equations alpha=0.35",
+      "passed": true
+    },
+    {
+      "name": "cone aperture minor semiaxis alpha=0.35",
+      "passed": true
+    },
+    {
+      "name": "cone section endpoint equations alpha=0.6",
+      "passed": true
+    },
+    {
+      "name": "cone aperture minor semiaxis alpha=0.6",
+      "passed": true
+    },
+    {
+      "name": "cone section endpoint equations alpha=0.8",
+      "passed": true
+    },
+    {
+      "name": "cone aperture minor semiaxis alpha=0.8",
+      "passed": true
+    },
+    {
+      "name": "cart two-phase displacement r/l=0.04 fraction=0.1",
+      "passed": true
+    },
+    {
+      "name": "cart phase-two Newton and moment r/l=0.04 fraction=0.1",
+      "passed": true
+    },
+    {
+      "name": "cart two-phase displacement r/l=0.04 fraction=0.6",
+      "passed": true
+    },
+    {
+      "name": "cart phase-two Newton and moment r/l=0.04 fraction=0.6",
+      "passed": true
+    },
+    {
+      "name": "cart two-phase displacement r/l=0.04 fraction=0.99",
+      "passed": true
+    },
+    {
+      "name": "cart phase-two Newton and moment r/l=0.04 fraction=0.99",
+      "passed": true
+    },
+    {
+      "name": "cart two-phase displacement r/l=0.12 fraction=0.1",
+      "passed": true
+    },
+    {
+      "name": "cart phase-two Newton and moment r/l=0.12 fraction=0.1",
+      "passed": true
+    },
+    {
+      "name": "cart two-phase displacement r/l=0.12 fraction=0.6",
+      "passed": true
+    },
+    {
+      "name": "cart phase-two Newton and moment r/l=0.12 fraction=0.6",
+      "passed": true
+    },
+    {
+      "name": "cart two-phase displacement r/l=0.12 fraction=0.99",
+      "passed": true
+    },
+    {
+      "name": "cart phase-two Newton and moment r/l=0.12 fraction=0.99",
+      "passed": true
+    },
+    {
+      "name": "cart two-phase displacement r/l=0.25 fraction=0.1",
+      "passed": true
+    },
+    {
+      "name": "cart phase-two Newton and moment r/l=0.25 fraction=0.1",
+      "passed": true
+    },
+    {
+      "name": "cart two-phase displacement r/l=0.25 fraction=0.6",
+      "passed": true
+    },
+    {
+      "name": "cart phase-two Newton and moment r/l=0.25 fraction=0.6",
+      "passed": true
+    },
+    {
+      "name": "cart two-phase displacement r/l=0.25 fraction=0.99",
+      "passed": true
+    },
+    {
+      "name": "cart phase-two Newton and moment r/l=0.25 fraction=0.99",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage one energy and momentum X=0.2 x=0.06666666666666667",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage one energy and momentum X=0.2 x=0.2",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage two conservation X=0.2 theta=0.0000",
+      "passed": true
+    },
+    {
+      "name": "unwinding final cylinder stop X=0.2",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage two conservation X=0.2 theta=0.3142",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage two conservation X=0.2 theta=0.6283",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage two conservation X=0.2 theta=0.9425",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage two conservation X=0.2 theta=1.2566",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage two conservation X=0.2 theta=1.5708",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage one energy and momentum X=1.0 x=0.3333333333333333",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage one energy and momentum X=1.0 x=1.0",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage two conservation X=1.0 theta=0.0000",
+      "passed": true
+    },
+    {
+      "name": "unwinding final cylinder stop X=1.0",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage two conservation X=1.0 theta=0.3142",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage two conservation X=1.0 theta=0.6283",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage two conservation X=1.0 theta=0.9425",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage two conservation X=1.0 theta=1.2566",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage two conservation X=1.0 theta=1.5708",
+      "passed": true
+    },
+    {
+      "name": "unwinding total time numerical quadrature",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage one energy and momentum X=2.5 x=0.8333333333333334",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage one energy and momentum X=2.5 x=2.5",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage two conservation X=2.5 theta=0.0000",
+      "passed": true
+    },
+    {
+      "name": "unwinding final cylinder stop X=2.5",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage two conservation X=2.5 theta=0.3142",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage two conservation X=2.5 theta=0.6283",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage two conservation X=2.5 theta=0.9425",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage two conservation X=2.5 theta=1.2566",
+      "passed": true
+    },
+    {
+      "name": "unwinding stage two conservation X=2.5 theta=1.5708",
+      "passed": true
+    },
+    {
+      "name": "three-body circle equivalent to triangle inequalities 0",
+      "passed": true
+    },
+    {
+      "name": "three-body circle equivalent to triangle inequalities 1",
+      "passed": true
+    },
+    {
+      "name": "three-body circle equivalent to triangle inequalities 2",
+      "passed": true
+    },
+    {
+      "name": "three-body circle equivalent to triangle inequalities 3",
+      "passed": true
+    },
+    {
+      "name": "three-body circle equivalent to triangle inequalities 4",
+      "passed": true
+    },
+    {
+      "name": "three-body circle equivalent to triangle inequalities 5",
+      "passed": true
+    },
+    {
+      "name": "three-body circle equivalent to triangle inequalities 6",
+      "passed": true
+    },
+    {
+      "name": "three-body circle equivalent to triangle inequalities 7",
+      "passed": true
+    },
+    {
+      "name": "three-body circle equivalent to triangle inequalities 8",
+      "passed": true
+    },
+    {
+      "name": "three-body circle equivalent to triangle inequalities 9",
+      "passed": true
+    },
+    {
+      "name": "three-body circle equivalent to triangle inequalities 10",
+      "passed": true
+    },
+    {
+      "name": "three-body circle equivalent to triangle inequalities 11",
+      "passed": true
+    },
+    {
+      "name": "three-body circle equivalent to triangle inequalities 12",
+      "passed": true
+    },
+    {
+      "name": "three-body circle equivalent to triangle inequalities 13",
+      "passed": true
+    },
+    {
+      "name": "three-body circle equivalent to triangle inequalities 14",
+      "passed": true
+    },
+    {
+      "name": "quasiparticle circular period p=0.1",
+      "passed": true
+    },
+    {
+      "name": "quasiparticle circular period p=0.7",
+      "passed": true
+    },
+    {
+      "name": "quasiparticle circular period p=4.0",
+      "passed": true
+    },
+    {
+      "name": "quasiparticle ordinary turning boundary py=0.2",
+      "passed": true
+    },
+    {
+      "name": "quasiparticle ordinary turning boundary py=1.1",
+      "passed": true
+    }
+  ]
+}

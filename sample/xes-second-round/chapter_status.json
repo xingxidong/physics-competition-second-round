@@ -1,0 +1,2140 @@
+{
+  "review_cycle": "main-2026-09-04",
+  "release_status": "not_ready",
+  "formal_outputs_unchanged": true,
+  "chapters": {
+    "1": {
+      "status": "sample_reviewed",
+      "examples": 10,
+      "practices": 24,
+      "solutions": 34,
+      "figures": 48,
+      "pages": 69,
+      "verified_on": "2026-10-23",
+      "notes": "知识讲解与分页复核：分页优化，讲义69页、训练册9页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "language_revision": "humanizer-20261008",
+      "prior_content_review_on": "2026-10-04",
+      "training_pages": 9,
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": false,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "2": {
+      "status": "sample_reviewed",
+      "examples": 6,
+      "practices": 21,
+      "solutions": 27,
+      "figures": 24,
+      "pages": 54,
+      "verified_on": "2026-10-23",
+      "notes": "知识讲解与分页复核：分页优化，讲义54页、训练册7页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "language_revision": "humanizer-20261008",
+      "prior_content_review_on": "2026-10-04",
+      "training_pages": 7,
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": false,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "3": {
+      "status": "sample_reviewed",
+      "examples": 5,
+      "practices": 18,
+      "solutions": 23,
+      "figures": 42,
+      "pages": 54,
+      "verified_on": "2026-10-23",
+      "notes": "知识讲解与分页复核：讲解修订，讲义54页、训练册8页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "language_revision": "humanizer-20261008",
+      "prior_content_review_on": "2026-10-04",
+      "training_pages": 8,
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 1,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": true,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "4": {
+      "status": "sample_reviewed",
+      "examples": 5,
+      "practices": 14,
+      "solutions": 19,
+      "figures": 35,
+      "pages": 50,
+      "verified_on": "2026-10-23",
+      "notes": "知识讲解与分页复核：分页优化，讲义50页、训练册6页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "language_revision": "humanizer-20261008",
+      "prior_content_review_on": "2026-10-04",
+      "training_pages": 6,
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 1,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": false,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "5": {
+      "status": "sample_reviewed",
+      "examples": 5,
+      "practices": 6,
+      "solutions": 11,
+      "figures": 14,
+      "pages": 20,
+      "verified_on": "2026-10-23",
+      "notes": "知识讲解与分页复核：讲解修订，讲义20页、训练册3页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "language_revision": "humanizer-20261008",
+      "prior_content_review_on": "2026-10-04",
+      "training_pages": 3,
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": true,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "6": {
+      "status": "sample_reviewed",
+      "examples": 6,
+      "practices": 10,
+      "solutions": 16,
+      "figures": 18,
+      "pages": 25,
+      "verified_on": "2026-10-23",
+      "notes": "知识讲解与分页复核：分页优化，讲义25页、训练册4页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "language_revision": "humanizer-20261008",
+      "prior_content_review_on": "2026-10-04",
+      "training_pages": 4,
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": false,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "7": {
+      "status": "sample_reviewed",
+      "examples": 6,
+      "practices": 12,
+      "solutions": 18,
+      "figures": 26,
+      "pages": 32,
+      "verified_on": "2026-10-23",
+      "notes": "知识讲解与分页复核：讲解修订，讲义32页、训练册5页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "language_revision": "humanizer-20261008",
+      "prior_content_review_on": "2026-10-07",
+      "training_pages": 5,
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": true,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "8": {
+      "status": "sample_reviewed",
+      "examples": 6,
+      "practices": 12,
+      "solutions": 18,
+      "figures": 29,
+      "pages": 29,
+      "training_pages": 7,
+      "verified_on": "2026-10-08",
+      "language_style": "沿用humanizer及humanizer-zh的技术讲义语气",
+      "prior_draft": {
+        "pages": 11,
+        "artifact": "output/pdf/二轮/审阅样章/第08章_流体_文字修订底稿_待审阅.pdf",
+        "language_revision": "humanizer-20261008"
+      },
+      "notes": "逐页比对10个源教学页，三模块表述量不低于原资料，原8组图全部重绘；补6例6练，18份详解及45项物理检查。讲义29页、训练7页、29图；双遍编译、字体、引用与图页检查通过。详见reviews/ch08-expanded-20261008。"
+    },
+    "9": {
+      "status": "sample_reviewed",
+      "examples": 8,
+      "practices": 16,
+      "solutions": 24,
+      "figures": 30,
+      "pages": 37,
+      "training_pages": 6,
+      "verified_on": "2026-10-23",
+      "language_style": "沿用humanizer及humanizer-zh的技术讲义语气",
+      "notes": "知识讲解与分页复核：分页优化，讲义37页、训练册6页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 1,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": false,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "10": {
+      "status": "sample_reviewed",
+      "examples": 10,
+      "practices": 20,
+      "solutions": 30,
+      "figures": 38,
+      "pages": 51,
+      "training_pages": 6,
+      "verified_on": "2026-10-23",
+      "language_style": "规范、直接的物理术语；不用记账类比喻",
+      "notes": "知识讲解与分页复核：讲解修订，讲义51页、训练册6页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 1,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": true,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "11": {
+      "status": "sample_reviewed",
+      "examples": 8,
+      "practices": 18,
+      "solutions": 26,
+      "figures": 31,
+      "pages": 32,
+      "training_pages": 5,
+      "verified_on": "2026-10-23",
+      "language_style": "规范、直接的物理术语；不用记账类比喻",
+      "notes": "知识讲解与分页复核：分页优化，讲义32页、训练册5页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 2,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": false,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "12": {
+      "status": "sample_reviewed",
+      "examples": 8,
+      "practices": 18,
+      "solutions": 26,
+      "figures": 27,
+      "pages": 28,
+      "training_pages": 5,
+      "verified_on": "2026-10-23",
+      "language_style": "规范、直接的物理术语；不用记账类比喻",
+      "notes": "知识讲解与分页复核：分页优化，讲义28页、训练册5页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 1,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": false,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "13": {
+      "status": "sample_reviewed",
+      "examples": 10,
+      "practices": 20,
+      "solutions": 30,
+      "figures": 27,
+      "pages": 34,
+      "training_pages": 5,
+      "verified_on": "2026-10-23",
+      "language_style": "规范、直接的物理术语；不用记账类比喻",
+      "notes": "知识讲解与分页复核：讲解修订，讲义34页、训练册5页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 1,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": true,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "14": {
+      "status": "sample_reviewed",
+      "examples": 10,
+      "practices": 25,
+      "solutions": 35,
+      "figures": 42,
+      "pages": 51,
+      "training_pages": 7,
+      "verified_on": "2026-10-23",
+      "language_style": "规范、直接的物理术语；不用记账类比喻",
+      "notes": "知识讲解与分页复核：分页优化，讲义51页、训练册7页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 1,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": false,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "15": {
+      "status": "sample_reviewed",
+      "examples": 12,
+      "practices": 30,
+      "solutions": 42,
+      "figures": 30,
+      "pages": 48,
+      "training_pages": 7,
+      "verified_on": "2026-10-23",
+      "notes": "知识讲解与分页复核：分页优化，讲义48页、训练册7页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "language_style": "规范、直接的物理术语；不用记账类比喻",
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 2,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": false,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "16": {
+      "status": "sample_reviewed",
+      "examples": 9,
+      "practices": 20,
+      "solutions": 29,
+      "figures": 38,
+      "pages": 37,
+      "training_pages": 8,
+      "verified_on": "2026-10-23",
+      "notes": "知识讲解与分页复核：分页优化，讲义37页、训练册8页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "language_style": "规范、直接的物理术语；不用记账类比喻",
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 1,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": false,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "17": {
+      "status": "sample_reviewed",
+      "examples": 8,
+      "practices": 14,
+      "solutions": 22,
+      "figures": 30,
+      "pages": 30,
+      "training_pages": 6,
+      "verified_on": "2026-10-23",
+      "notes": "知识讲解与分页复核：讲解修订，讲义30页、训练册6页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "language_style": "规范、直接的物理术语；不用记账类比喻",
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 9,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": true,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "18": {
+      "status": "sample_reviewed",
+      "examples": 8,
+      "practices": 14,
+      "solutions": 22,
+      "figures": 20,
+      "pages": 24,
+      "training_pages": 7,
+      "verified_on": "2026-10-23",
+      "notes": "知识讲解与分页复核：讲解修订，讲义24页、训练册7页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "language_style": "规范、直接的物理术语；不用记账类比喻",
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 4,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": true,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "19": {
+      "status": "sample_reviewed",
+      "examples": 8,
+      "practices": 14,
+      "solutions": 22,
+      "figures": 24,
+      "pages": 31,
+      "training_pages": 6,
+      "verified_on": "2026-10-23",
+      "notes": "知识讲解与分页复核：分页优化，讲义31页、训练册6页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "language_style": "规范、直接的物理术语；不用记账类比喻",
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 9,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": false,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "20": {
+      "status": "sample_reviewed",
+      "examples": 10,
+      "practices": 24,
+      "solutions": 34,
+      "figures": 78,
+      "pages": 41,
+      "training_pages": 10,
+      "verified_on": "2026-10-23",
+      "notes": "知识讲解与分页复核：讲解修订，讲义41页、训练册10页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。",
+      "training_figures": 24,
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 7,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": true,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "21": {
+      "status": "sample_reviewed",
+      "examples": 10,
+      "practices": 24,
+      "solutions": 34,
+      "figures": 82,
+      "training_figures": 24,
+      "pages": 40,
+      "training_pages": 9,
+      "verified_on": "2026-10-23",
+      "notes": "知识讲解与分页复核：分页优化，讲义40页、训练册9页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。",
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 1,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": false,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "22": {
+      "status": "sample_reviewed",
+      "examples": 10,
+      "practices": 24,
+      "solutions": 34,
+      "figures": 82,
+      "training_figures": 24,
+      "pages": 46,
+      "training_pages": 11,
+      "verified_on": "2026-10-23",
+      "notes": "知识讲解与分页复核：分页优化，讲义46页、训练册11页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。",
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 6,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": false,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "23": {
+      "status": "sample_reviewed",
+      "examples": 8,
+      "practices": 18,
+      "solutions": 26,
+      "figures": 70,
+      "training_figures": 18,
+      "pages": 44,
+      "training_pages": 10,
+      "verified_on": "2026-10-23",
+      "notes": "知识讲解与分页复核：分页优化，讲义44页、训练册10页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。",
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 2,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": false,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "24": {
+      "status": "sample_reviewed",
+      "examples": 12,
+      "practices": 30,
+      "solutions": 42,
+      "figures": 106,
+      "training_figures": 30,
+      "pages": 48,
+      "training_pages": 12,
+      "verified_on": "2026-10-23",
+      "notes": "知识讲解与分页复核：讲解修订，讲义48页、训练册12页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。",
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 20,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": true,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "25": {
+      "status": "sample_reviewed",
+      "examples": 10,
+      "practices": 24,
+      "solutions": 34,
+      "figures": 91,
+      "pages": 41,
+      "training_pages": 10,
+      "verified_on": "2026-10-23",
+      "notes": "知识讲解与分页复核：讲解修订，讲义41页、训练册10页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+      "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。",
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 16,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": true,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      }
+    },
+    "26": {
+      "status": "sample_reviewed",
+      "examples": 8,
+      "practices": 18,
+      "solutions": 26,
+      "figures": 71,
+      "pages": 37,
+      "training_pages": 7,
+      "verified_on": "2026-10-24",
+      "notes": "本轮从第26章起复核至H6；本章全部题图、解图和解答重新审读，补足推导并复核分页。当前讲义37页、训练7页；题干分问保留，见reviews/ch26-h6-deepreview-20261024/26。",
+      "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。",
+      "solution_revision": {
+        "revision": "solution-completion-20261023",
+        "changed_solutions": 18,
+        "evidence": "reviews/solution-completion-20261023/README.md"
+      },
+      "knowledge_revision": {
+        "revision": "knowledge-pedagogy-20261023",
+        "knowledge_revised": true,
+        "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+      },
+      "training_figures": 18,
+      "deep_revision": {
+        "revision": "ch26-h6-deepreview-20261024",
+        "legacy_checks": 107,
+        "added_checks": 7,
+        "evidence": "reviews/ch26-h6-deepreview-20261024/README.md"
+      }
+    },
+    "27": {
+      "status": "sample_reviewed",
+      "examples": 10,
+      "practices": 24,
+      "solutions": 34,
+      "figures": 77,
+      "training_figures": 26,
+      "pages": 40,
+      "training_pages": 11,
+      "verified_on": "2026-10-24",
+      "language_style": "使用准确、直接的物理术语；知识讲解包含推导、条件和检验。",
+      "notes": "本轮从第26章起复核至H6；本章全部题图、解图和解答重新审读，补足推导并复核分页。当前讲义40页、训练11页；题干分问保留，见reviews/ch26-h6-deepreview-20261024/27。",
+      "evidence": "reviews/ch27-expanded-20261023/README.md",
+      "deep_revision": {
+        "revision": "ch26-h6-deepreview-20261024",
+        "legacy_checks": 171,
+        "added_checks": 4,
+        "evidence": "reviews/ch26-h6-deepreview-20261024/README.md"
+      }
+    },
+    "28": {
+      "status": "sample_reviewed",
+      "examples": 17,
+      "practices": 38,
+      "solutions": 55,
+      "figures": 122,
+      "training_figures": 38,
+      "levels": {
+        "A": 12,
+        "B": 15,
+        "C": 11
+      },
+      "pages": 54,
+      "training_pages": 13,
+      "verified_on": "2026-10-24",
+      "language_style": "准确直接的物理术语，推导、条件及检验完整。",
+      "notes": "本轮从第26章起复核至H6；本章全部题图、解图和解答重新审读，补足推导并复核分页。当前讲义54页、训练13页；题干分问保留，见reviews/ch26-h6-deepreview-20261024/28。",
+      "evidence": "reviews/ch28-complete-20261024/README.md",
+      "deep_revision": {
+        "revision": "ch26-h6-deepreview-20261024",
+        "legacy_checks": 351,
+        "added_checks": 6,
+        "evidence": "reviews/ch26-h6-deepreview-20261024/README.md"
+      }
+    }
+  },
+  "historical_chapters": {
+    "1": {
+      "status": "verified_locked",
+      "verified_on": "2026-08-30",
+      "source_scope": "学生版讲义物理页7--26（印刷页5--24）；配套习题物理页1--8前两讲",
+      "practice_count": 14,
+      "solution_count": 14,
+      "figure_count": 17,
+      "equation_count": 44,
+      "ledger_mapped_count": 95,
+      "artifact": "output/pdf/二轮/高中物理竞赛二轮讲义_第01章_运动学_含解答与解图.pdf"
+    },
+    "2": {
+      "status": "verified_locked",
+      "verified_on": "2026-08-30",
+      "source_scope": "学生版讲义物理页27--46（印刷页25--44）；配套习题物理页9--21第三至第五讲",
+      "practice_count": 21,
+      "solution_count": 21,
+      "figure_count": 11,
+      "equation_count": 28,
+      "ledger_mapped_count": 80,
+      "artifact": "output/pdf/二轮/高中物理竞赛二轮讲义_第02章_动力学_含解答与解图.pdf"
+    },
+    "3": {
+      "status": "verified_locked",
+      "verified_on": "2026-08-30",
+      "source_scope": "学生版讲义物理页47--72（印刷页45--70）；配套习题物理页22--35第六至第八讲，排除两页空白尾页",
+      "practice_count": 18,
+      "solution_count": 18,
+      "figure_count": 33,
+      "equation_count": 30,
+      "ledger_mapped_count": 108,
+      "artifact": "output/pdf/二轮/高中物理竞赛二轮讲义_第03章_静力学_含解答与解图.pdf"
+    },
+    "4": {
+      "status": "verified_locked",
+      "verified_on": "2026-08-30",
+      "source_scope": "学生版讲义物理页73--98（印刷页71--96）；配套习题物理页36--39简谐振动六题",
+      "practice_count": 6,
+      "solution_count": 6,
+      "figure_count": 21,
+      "equation_count": 52,
+      "ledger_mapped_count": 105,
+      "artifact": "output/pdf/二轮/高中物理竞赛二轮讲义_第04章_简谐振动_含解答与解图.pdf"
+    },
+    "5": {
+      "status": "verified_locked",
+      "verified_on": "2026-08-31",
+      "source_scope": "学生版讲义物理页99--104（印刷页97--102）；配套习题物理页40--43第十讲六题",
+      "practice_count": 6,
+      "solution_count": 6,
+      "figure_count": 8,
+      "equation_count": 23,
+      "ledger_mapped_count": 44,
+      "artifact": "output/pdf/二轮/高中物理竞赛二轮讲义_第05章_万有引力_含解答与解图.pdf"
+    },
+    "6": {
+      "status": "verified_locked",
+      "verified_on": "2026-08-31",
+      "source_scope": "学生版讲义物理页105--110（印刷页103--108）；配套习题物理页44--48第十一讲，排除一页空白尾页",
+      "practice_count": 6,
+      "solution_count": 6,
+      "figure_count": 8,
+      "equation_count": 43,
+      "ledger_mapped_count": 63,
+      "artifact": "output/pdf/二轮/高中物理竞赛二轮讲义_第06章_刚体_含解答与解图.pdf"
+    },
+    "7": {
+      "status": "verified_locked",
+      "verified_on": "2026-08-31",
+      "source_scope": "学生版讲义物理页111--122（印刷页109--120）；配套习题物理页49--52第十二讲",
+      "practice_count": 6,
+      "solution_count": 6,
+      "figure_count": 13,
+      "equation_count": 41,
+      "ledger_mapped_count": 72,
+      "artifact": "output/pdf/二轮/高中物理竞赛二轮讲义_第07章_弹性体_含解答与解图.pdf"
+    }
+  },
+  "sample_revision_history": [
+    {
+      "chapter": 1,
+      "superseded_on": "2026-10-04",
+      "previous_state": {
+        "status": "verified_locked",
+        "examples": 1,
+        "practices": 14,
+        "solutions": 15,
+        "figures": 17,
+        "pages": 41,
+        "verified_on": "2026-09-05",
+        "notes": "本轮独立核对学生物理7—26页、习题1—8页共28页347项；当前版本逐页和17幅图放大审阅、题解复算、双遍编译及PDF检查通过。以reviews/chapter-01.json绑定的哈希为准，后续源或样式改动即失效；仅内部锁定，未发布。"
+      }
+    },
+    {
+      "chapter": 1,
+      "superseded_on": "2026-10-04",
+      "reason": "按用户要求还原原资料并扩写",
+      "previous_state": {
+        "status": "sample_reviewed",
+        "examples": 10,
+        "practices": 24,
+        "solutions": 34,
+        "figures": 41,
+        "pages": 61,
+        "verified_on": "2026-10-04",
+        "notes": "第1章第二阶段审阅样章：A7/B13/C4，来自既有底稿、大题典、程书及编写补题；同源无解答版9页。50项数值检查、5项既有图形检查、双遍构建及PDF/版面检查通过。证据见reviews/chapter-01-sample.json。旧reviews/chapter-01.json仅为历史记录，不适用于现稿。全书尚未发布。"
+      }
+    },
+    {
+      "chapter": 1,
+      "superseded_on": "2026-10-04",
+      "reason": "按用户要求补全解答中的关键跳步",
+      "previous_state": {
+        "status": "sample_reviewed",
+        "examples": 10,
+        "practices": 24,
+        "solutions": 34,
+        "figures": 48,
+        "pages": 69,
+        "verified_on": "2026-10-04",
+        "notes": "第1章样章：在还原原资料并扩写的版本上复核34题解答，扩写8例及13练，新增4幅分析图。69页48图，10例24练；同源无解答版9页。35项新增与50项既有数值检查及5项编译图形检查通过。当前证据见reviews/chapter-01-sample.json及reviews/ch01-solutions-expanded-20261004/。全书尚未发布。"
+      }
+    },
+    {
+      "chapter": 2,
+      "superseded_on": "2026-10-04",
+      "reason": "按第一章标准扩写理论、补全解答并重绘插图",
+      "previous_state": {
+        "status": "verified_locked",
+        "examples": 0,
+        "practices": 21,
+        "solutions": 21,
+        "figures": 12,
+        "pages": 42,
+        "verified_on": "2026-09-05",
+        "notes": "学生物理27—46、习题9—21共33页344个独立对象逐项核对；完整修订21题、正文推导及12图。42页和12图已重新渲染审阅，双遍编译、字体、结构、页序、书签通过。以reviews/chapter-02.json哈希为准，仅内部锁定，未发布。"
+      }
+    },
+    {
+      "chapter": 3,
+      "superseded_on": "2026-10-04",
+      "reason": "理论扩写、原图重绘、详解纠错与模型审查",
+      "previous_state": {
+        "status": "verified_locked",
+        "examples": 0,
+        "practices": 18,
+        "solutions": 18,
+        "figures": 33,
+        "pages": 28,
+        "verified_on": "2026-09-05",
+        "notes": "学生物理47—72页、习题22—35页逐页独立核对，共40个源页和245项台账对象；完整修订18题、正文推导及33图。28页和33图均已300 dpi重新渲染审阅，双遍编译、字体与PDF结构通过。以reviews/chapter-03.json哈希为准，仅内部锁定，未发布。"
+      }
+    },
+    {
+      "chapter": 4,
+      "superseded_on": "2026-10-04",
+      "reason": "五模块扩写、精确图形及19份详解",
+      "previous_state": {
+        "status": "review_pending"
+      }
+    },
+    {
+      "chapter": 1,
+      "superseded_on": "2026-10-04",
+      "reason": "修复本轮质量检查问题",
+      "previous_state": {
+        "status": "sample_reviewed",
+        "examples": 10,
+        "practices": 24,
+        "solutions": 34,
+        "figures": 48,
+        "pages": 70,
+        "verified_on": "2026-10-04",
+        "notes": "本轮修订后讲义70页、48图；训练版9页。将重复的场模式类比改为平面波色散和固定端弦初值的具体推导，并用两质点方程讲清内力与质心运动，保留原知识内容。 当前证据见reviews/ch01-04-revision-20261004及对应chapter-0N-sample.json。全书尚未发布。"
+      }
+    },
+    {
+      "chapter": 2,
+      "superseded_on": "2026-10-04",
+      "reason": "修复本轮质量检查问题",
+      "previous_state": {
+        "status": "sample_reviewed",
+        "examples": 6,
+        "practices": 21,
+        "solutions": 27,
+        "figures": 24,
+        "pages": 54,
+        "verified_on": "2026-10-04",
+        "notes": "本轮修订后讲义54页、24图；训练版7页。滑轮题的光滑桌面、不可伸长轻绳和滑轮半径假设前置，并说明约束求导中的方向变化。 当前证据见reviews/ch01-04-revision-20261004及对应chapter-0N-sample.json。全书尚未发布。"
+      }
+    },
+    {
+      "chapter": 3,
+      "superseded_on": "2026-10-04",
+      "reason": "修复本轮质量检查问题",
+      "previous_state": {
+        "status": "sample_reviewed",
+        "examples": 5,
+        "practices": 18,
+        "solutions": 23,
+        "figures": 41,
+        "pages": 54,
+        "verified_on": "2026-10-04",
+        "notes": "本轮修订后讲义54页、41图；训练版8页。圆环斜杆改成两问并完整求解；平板车明确锁止过程与几何范围、证明接触冲量非负；双螺旋补齐起滑、自锁与停止；水带明确绷紧范围，小圆柱补静动摩擦关系。题图同步修改。 当前证据见reviews/ch01-04-revision-20261004及对应chapter-0N-sample.json。全书尚未发布。"
+      }
+    },
+    {
+      "chapter": 4,
+      "superseded_on": "2026-10-04",
+      "reason": "修复本轮质量检查问题",
+      "previous_state": {
+        "status": "sample_reviewed",
+        "examples": 5,
+        "practices": 14,
+        "solutions": 19,
+        "figures": 35,
+        "pages": 51,
+        "verified_on": "2026-10-04",
+        "notes": "本轮修订后讲义51页、35图；训练版6页。补周期与非周期外力叠加响应、方波例子及图；补两类二重操作、全部六个正交环模图及方程核验；统一绳题阶段符号，明确软链假设。 当前证据见reviews/ch01-04-revision-20261004及对应chapter-0N-sample.json。全书尚未发布。"
+      }
+    },
+    {
+      "chapter": 5,
+      "superseded_on": "2026-10-04",
+      "reason": "按原资料逐模块扩写、详解补全及图形重绘",
+      "previous_state": {
+        "status": "review_pending",
+        "notes": "仅去除一处编辑痕迹并重新编译；未完成本轮内容验收。"
+      }
+    },
+    {
+      "chapter": 6,
+      "superseded_on": "2026-10-04",
+      "reason": "按原资料扩写、详解补全与几何重绘",
+      "previous_state": {
+        "status": "review_pending",
+        "notes": "已解决一项跨章宏名称冲突并重新编译；未完成本轮内容验收。"
+      }
+    },
+    {
+      "chapter": 7,
+      "superseded_on": "2026-10-07",
+      "reason": "按原资料逐模块扩写、物理模型纠错、详解与图形核验",
+      "previous_state": {
+        "status": "review_pending"
+      }
+    },
+    {
+      "chapter": 1,
+      "superseded_on": "2026-10-08",
+      "reason": "调用humanizer技能润色已有章节，保持物理表达与图源并更新当前PDF",
+      "previous_state": {
+        "status": "sample_reviewed",
+        "examples": 10,
+        "practices": 24,
+        "solutions": 34,
+        "figures": 48,
+        "pages": 70,
+        "verified_on": "2026-10-04",
+        "notes": "本轮修订后讲义70页、48图；训练版9页。将重复的场模式类比改为平面波色散和固定端弦初值的具体推导，并用两质点方程讲清内力与质心运动，保留原知识内容。 当前证据见reviews/ch01-04-revision-20261004及对应chapter-0N-sample.json。全书尚未发布。"
+      }
+    },
+    {
+      "chapter": 2,
+      "superseded_on": "2026-10-08",
+      "reason": "调用humanizer技能润色已有章节，保持物理表达与图源并更新当前PDF",
+      "previous_state": {
+        "status": "sample_reviewed",
+        "examples": 6,
+        "practices": 21,
+        "solutions": 27,
+        "figures": 24,
+        "pages": 54,
+        "verified_on": "2026-10-04",
+        "notes": "本轮修订后讲义54页、24图；训练版7页。滑轮题的光滑桌面、不可伸长轻绳和滑轮半径假设前置，并说明约束求导中的方向变化。 当前证据见reviews/ch01-04-revision-20261004及对应chapter-0N-sample.json。全书尚未发布。"
+      }
+    },
+    {
+      "chapter": 3,
+      "superseded_on": "2026-10-08",
+      "reason": "调用humanizer技能润色已有章节，保持物理表达与图源并更新当前PDF",
+      "previous_state": {
+        "status": "sample_reviewed",
+        "examples": 5,
+        "practices": 18,
+        "solutions": 23,
+        "figures": 41,
+        "pages": 54,
+        "verified_on": "2026-10-04",
+        "notes": "本轮修订后讲义54页、41图；训练版8页。圆环斜杆改成两问并完整求解；平板车明确锁止过程与几何范围、证明接触冲量非负；双螺旋补齐起滑、自锁与停止；水带明确绷紧范围，小圆柱补静动摩擦关系。题图同步修改。 当前证据见reviews/ch01-04-revision-20261004及对应chapter-0N-sample.json。全书尚未发布。"
+      }
+    },
+    {
+      "chapter": 4,
+      "superseded_on": "2026-10-08",
+      "reason": "调用humanizer技能润色已有章节，保持物理表达与图源并更新当前PDF",
+      "previous_state": {
+        "status": "sample_reviewed",
+        "examples": 5,
+        "practices": 14,
+        "solutions": 19,
+        "figures": 35,
+        "pages": 51,
+        "verified_on": "2026-10-04",
+        "notes": "本轮修订后讲义51页、35图；训练版6页。补周期与非周期外力叠加响应、方波例子及图；补两类二重操作、全部六个正交环模图及方程核验；统一绳题阶段符号，明确软链假设。 当前证据见reviews/ch01-04-revision-20261004及对应chapter-0N-sample.json。全书尚未发布。"
+      }
+    },
+    {
+      "chapter": 5,
+      "superseded_on": "2026-10-08",
+      "reason": "调用humanizer技能润色已有章节，保持物理表达与图源并更新当前PDF",
+      "previous_state": {
+        "status": "sample_reviewed",
+        "examples": 5,
+        "practices": 6,
+        "solutions": 11,
+        "figures": 14,
+        "pages": 20,
+        "verified_on": "2026-10-04",
+        "notes": "讲义20页、训练版3页；四个理论模块逐源页对照，原6题保留并新增5例；14幅编号图。12组物理检查、双遍编译及PDF检查通过。当前证据见reviews/ch05-expanded-20261004及chapter-05-sample.json。全书尚未发布。"
+      }
+    },
+    {
+      "chapter": 6,
+      "superseded_on": "2026-10-08",
+      "reason": "调用humanizer技能润色已有章节，保持物理表达与图源并更新当前PDF",
+      "previous_state": {
+        "status": "sample_reviewed",
+        "examples": 6,
+        "practices": 10,
+        "solutions": 16,
+        "figures": 18,
+        "pages": 25,
+        "verified_on": "2026-10-04",
+        "notes": "25页讲义、5页训练版。三个原理论模块逐页对照，保留原6题，新增6例4练；18幅编号图。17组物理检查、双遍编译和PDF检查通过。证据见reviews/ch06-expanded-20261004及chapter-06-sample.json。全书尚未发布。"
+      }
+    },
+    {
+      "chapter": 7,
+      "superseded_on": "2026-10-08",
+      "reason": "调用humanizer技能润色已有章节，保持物理表达与图源并更新当前PDF",
+      "previous_state": {
+        "status": "sample_reviewed",
+        "examples": 6,
+        "practices": 12,
+        "solutions": 18,
+        "figures": 26,
+        "pages": 33,
+        "verified_on": "2026-10-07",
+        "notes": "33页讲义、5页训练版。16个源教学页逐页对照，原三个理论模块表述量未压缩，原6题与11幅原图保留并重绘，新增6例6练；26幅编号图。音叉边界、连续悬绳与粘滑重置等模型补全。17组物理检查、双遍编译与PDF检查通过。证据见reviews/ch07-expanded-20261007及chapter-07-sample.json。全书尚未发布。"
+      }
+    },
+    {
+      "revision": "solution-completion-20261023",
+      "completed_on": "2026-10-23",
+      "reason": "补齐题目解答的建模、推导、边界条件、图文对应与结果检验。",
+      "chapters": [
+        3,
+        4,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "changed_solutions": 104,
+      "previous_states": {
+        "3": {
+          "status": "sample_reviewed",
+          "examples": 5,
+          "practices": 18,
+          "solutions": 23,
+          "figures": 41,
+          "pages": 54,
+          "verified_on": "2026-10-08",
+          "notes": "文字修订27处，讲义54页、训练版8页；例、练、解答及图数不变。源公式与绘图源码比对、双遍编译和本版PDF检查通过。既有内容审查保留为历史证据，本轮未重做全量物理复算或逐源页验收。见reviews/humanizer-20261008及对应样章记录。",
+          "language_revision": "humanizer-20261008",
+          "prior_content_review_on": "2026-10-04"
+        },
+        "4": {
+          "status": "sample_reviewed",
+          "examples": 5,
+          "practices": 14,
+          "solutions": 19,
+          "figures": 35,
+          "pages": 51,
+          "verified_on": "2026-10-08",
+          "notes": "文字修订20处，讲义51页、训练版6页；例、练、解答及图数不变。源公式与绘图源码比对、双遍编译和本版PDF检查通过。既有内容审查保留为历史证据，本轮未重做全量物理复算或逐源页验收。见reviews/humanizer-20261008及对应样章记录。",
+          "language_revision": "humanizer-20261008",
+          "prior_content_review_on": "2026-10-04"
+        },
+        "9": {
+          "status": "sample_reviewed",
+          "examples": 8,
+          "practices": 16,
+          "solutions": 24,
+          "figures": 30,
+          "pages": 38,
+          "training_pages": 6,
+          "verified_on": "2026-10-08",
+          "language_style": "沿用humanizer及humanizer-zh的技术讲义语气",
+          "notes": "逐页核对17个原教学页、47个对象及12组原图；四个理论模块表述量未减少，补8例16练和24份详解，共30图。56项物理复算、双遍编译、字体/引用及全页图文检查通过。证据见reviews/ch09-expanded-20261008。"
+        },
+        "10": {
+          "status": "sample_reviewed",
+          "examples": 10,
+          "practices": 20,
+          "solutions": 30,
+          "figures": 37,
+          "pages": 51,
+          "training_pages": 6,
+          "verified_on": "2026-10-13",
+          "language_style": "规范、直接的物理术语；不用记账类比喻",
+          "notes": "修正总熵/摩尔量因子及范德瓦耳斯计算，补近似适用条件。 本轮125项复算与定点核验通过，两版页面及全部图示检查。见reviews/ch10-19-quality-review-20261013。"
+        },
+        "11": {
+          "status": "sample_reviewed",
+          "examples": 8,
+          "practices": 18,
+          "solutions": 26,
+          "figures": 29,
+          "pages": 32,
+          "training_pages": 5,
+          "verified_on": "2026-10-13",
+          "language_style": "规范、直接的物理术语；不用记账类比喻",
+          "notes": "补零频平移解、端板导向约束和热容计量对象。 本轮77项复算与定点核验通过，两版页面及全部图示检查。见reviews/ch10-19-quality-review-20261013。"
+        },
+        "12": {
+          "status": "sample_reviewed",
+          "examples": 8,
+          "practices": 18,
+          "solutions": 26,
+          "figures": 26,
+          "pages": 28,
+          "training_pages": 5,
+          "verified_on": "2026-10-13",
+          "language_style": "规范、直接的物理术语；不用记账类比喻",
+          "notes": "区分干球与露点符号，展开等面积法的稳定外根与迭代。 本轮108项复算与定点核验通过，两版页面及全部图示检查。见reviews/ch10-19-quality-review-20261013。"
+        },
+        "13": {
+          "status": "sample_reviewed",
+          "examples": 10,
+          "practices": 20,
+          "solutions": 30,
+          "figures": 26,
+          "pages": 33,
+          "training_pages": 5,
+          "verified_on": "2026-10-13",
+          "language_style": "规范、直接的物理术语；不用记账类比喻",
+          "notes": "按逸流条件修订压力并重算，补平均自由程验证。 本轮120项复算与定点核验通过，两版页面及全部图示检查。见reviews/ch10-19-quality-review-20261013。"
+        },
+        "14": {
+          "status": "sample_reviewed",
+          "examples": 10,
+          "practices": 25,
+          "solutions": 35,
+          "figures": 41,
+          "pages": 51,
+          "training_pages": 7,
+          "verified_on": "2026-10-13",
+          "language_style": "规范、直接的物理术语；不用记账类比喻",
+          "notes": "明确偶极转动约束，补远场余项的量纲因子。 本轮91项复算与定点核验通过，两版页面及全部图示检查。见reviews/ch10-19-quality-review-20261013。"
+        },
+        "15": {
+          "status": "sample_reviewed",
+          "examples": 12,
+          "practices": 30,
+          "solutions": 42,
+          "figures": 28,
+          "pages": 48,
+          "training_pages": 7,
+          "verified_on": "2026-10-13",
+          "notes": "统一电容记号，明确切向力和力矩方向并检验抵消。 本轮51项复算与定点核验通过，两版页面及全部图示检查。见reviews/ch10-19-quality-review-20261013。",
+          "language_style": "规范、直接的物理术语；不用记账类比喻"
+        },
+        "16": {
+          "status": "sample_reviewed",
+          "examples": 9,
+          "practices": 20,
+          "solutions": 29,
+          "figures": 37,
+          "pages": 37,
+          "training_pages": 8,
+          "verified_on": "2026-10-13",
+          "notes": "区分电源效率适用条件和霍尔边界，补低温积分推导。 本轮67项复算与定点核验通过，两版页面及全部图示检查。见reviews/ch10-19-quality-review-20261013。",
+          "language_style": "规范、直接的物理术语；不用记账类比喻"
+        },
+        "17": {
+          "status": "sample_reviewed",
+          "examples": 8,
+          "practices": 14,
+          "solutions": 22,
+          "figures": 21,
+          "pages": 28,
+          "training_pages": 6,
+          "verified_on": "2026-10-13",
+          "notes": "补磁化长柱外场与远处边界，复核相对论运动稳定性。 本轮42项复算与定点核验通过，两版页面及全部图示检查。见reviews/ch10-19-quality-review-20261013。",
+          "language_style": "规范、直接的物理术语；不用记账类比喻"
+        },
+        "18": {
+          "status": "sample_reviewed",
+          "examples": 8,
+          "practices": 14,
+          "solutions": 22,
+          "figures": 16,
+          "pages": 21,
+          "training_pages": 7,
+          "verified_on": "2026-10-13",
+          "notes": "补感应加速的实际电场边界，展开阻尼暂态实解。 本轮45项复算与定点核验通过，两版页面及全部图示检查。见reviews/ch10-19-quality-review-20261013。",
+          "language_style": "规范、直接的物理术语；不用记账类比喻"
+        },
+        "19": {
+          "status": "sample_reviewed",
+          "examples": 8,
+          "practices": 14,
+          "solutions": 22,
+          "figures": 15,
+          "pages": 28,
+          "training_pages": 6,
+          "verified_on": "2026-10-13",
+          "notes": "修复角坐标编码，补贝塞尔递推及积分核验。 本轮61项复算与定点核验通过，两版页面及全部图示检查。见reviews/ch10-19-quality-review-20261013。",
+          "language_style": "规范、直接的物理术语；不用记账类比喻"
+        },
+        "20": {
+          "status": "sample_reviewed",
+          "examples": 10,
+          "practices": 24,
+          "solutions": 34,
+          "figures": 78,
+          "pages": 39,
+          "training_pages": 10,
+          "verified_on": "2026-10-23",
+          "notes": "本轮图文与解答复查：补入练20.9节点电流解图，逐步消元说明两级RC负载效应。题设与小问完整保留，每题均有TikZ题图、解图及明确引用。讲义39页78图，训练10页24图。五章共869项公式、几何和内容核验及272页版面复查通过；源码包两个入口独立编译并核对正文一致。见reviews/ch20-24-figure-solution-review-20261023及reviews/chapter-20-sample.json。",
+          "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。",
+          "training_figures": 24
+        },
+        "21": {
+          "status": "sample_reviewed",
+          "examples": 10,
+          "practices": 24,
+          "solutions": 34,
+          "figures": 82,
+          "training_figures": 24,
+          "pages": 42,
+          "training_pages": 10,
+          "verified_on": "2026-10-23",
+          "notes": "本轮图文与解答复查：修正三层介质折射方向和角标位置，端点光路按Snell不变量绘制，精确聚焦采用共同坐标比较。题设与小问完整保留，每题均有TikZ题图、解图及明确引用。讲义42页82图，训练10页24图。五章共869项公式、几何和内容核验及272页版面复查通过；源码包两个入口独立编译并核对正文一致。见reviews/ch20-24-figure-solution-review-20261023及reviews/chapter-21-sample.json。",
+          "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。"
+        },
+        "22": {
+          "status": "sample_reviewed",
+          "examples": 10,
+          "practices": 24,
+          "solutions": 34,
+          "figures": 82,
+          "training_figures": 24,
+          "pages": 46,
+          "training_pages": 11,
+          "verified_on": "2026-10-23",
+          "notes": "本轮图文与解答复查：修正基点距离、厚透镜焦距参考点、无焦光束比例、虚物及平面折射光路、负透镜符号和笛卡尔卵形面的实际几何。题设与小问完整保留，每题均有TikZ题图、解图及明确引用。讲义46页82图，训练11页24图。五章共869项公式、几何和内容核验及272页版面复查通过；源码包两个入口独立编译并核对正文一致。见reviews/ch20-24-figure-solution-review-20261023及reviews/chapter-22-sample.json。",
+          "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。"
+        },
+        "23": {
+          "status": "sample_reviewed",
+          "examples": 8,
+          "practices": 18,
+          "solutions": 26,
+          "figures": 70,
+          "training_figures": 18,
+          "pages": 45,
+          "training_pages": 10,
+          "verified_on": "2026-10-23",
+          "notes": "本轮图文与解答复查：补入圆束截面解图，推导全照明、渐晕和圆束相切边界，分别检查孔板与焦面条件。题设与小问完整保留，每题均有TikZ题图、解图及明确引用。讲义45页70图，训练10页18图。五章共869项公式、几何和内容核验及272页版面复查通过；源码包两个入口独立编译并核对正文一致。见reviews/ch20-24-figure-solution-review-20261023及reviews/chapter-23-sample.json。",
+          "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。"
+        },
+        "24": {
+          "status": "sample_reviewed",
+          "examples": 12,
+          "practices": 30,
+          "solutions": 42,
+          "figures": 105,
+          "training_figures": 30,
+          "pages": 47,
+          "training_pages": 12,
+          "verified_on": "2026-10-23",
+          "notes": "本轮图文与解答复查：修正对切透镜像后光路、薄膜与腔光路、气隙与环形比例、弧度横轴、相位单元位置及多层双缝入口，完善对应推导。题设与小问完整保留，每题均有TikZ题图、解图及明确引用。讲义47页105图，训练12页30图。五章共869项公式、几何和内容核验及272页版面复查通过；源码包两个入口独立编译并核对正文一致。见reviews/ch20-24-figure-solution-review-20261023及reviews/chapter-24-sample.json。",
+          "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。"
+        },
+        "25": {
+          "status": "sample_reviewed",
+          "examples": 10,
+          "practices": 24,
+          "solutions": 34,
+          "figures": 91,
+          "pages": 40,
+          "training_pages": 10,
+          "verified_on": "2026-10-23",
+          "notes": "续编并核对原2页理论、3道配套题及4组11子图，全部小问保留；补充近远场条件、积分推导、光栅包络与缺级、波带片效率和色散、相位光栅对称充要条件及直边衍射。星系题明确补充观测模型，六屏F完整保留内圆和外侧遮挡。每题均有TikZ题图、解答图和明确引用。203项独立物理与几何核查、两版50页图文复核通过；21文件源码包两个入口已解压独立编译并核对正文和页数一致。见reviews/ch25-expanded-20261023与reviews/chapter-25-sample.json。",
+          "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。"
+        },
+        "26": {
+          "status": "sample_reviewed",
+          "examples": 8,
+          "practices": 18,
+          "solutions": 26,
+          "figures": 70,
+          "pages": 35,
+          "training_pages": 7,
+          "verified_on": "2026-10-23",
+          "notes": "逐页保留原10页理论、3道原题和6个图对象，修正复折射率、电子质量、线宽、慢变条件和频谱归一化及热谱；补足球面边界、散射偏振、群速度和圆偏振吸收力矩。黑球题分清质心直线与材料点螺旋；氢气参数按原数值作有效振子解释。每题均有TikZ题图、解答图及引用。107项独立物理与数据核验、两版42页图文复核通过；20文件源码包两个入口从实际ZIP独立编译并核对页数和正文一致。证据见reviews/ch26-expanded-20261023与reviews/chapter-26-sample.json。",
+          "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。"
+        }
+      },
+      "evidence": "reviews/solution-completion-20261023/README.md"
+    },
+    {
+      "revision": "knowledge-pedagogy-20261023",
+      "completed_on": "2026-10-23",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "knowledge_revised_chapters": [
+        3,
+        5,
+        7,
+        10,
+        13,
+        17,
+        18,
+        20,
+        24,
+        25,
+        26
+      ],
+      "reason": "补足知识讲解的推导和物理意义，调整基础与选读层次，删除不必要的强制分页。",
+      "previous_states": {
+        "1": {
+          "status": "sample_reviewed",
+          "examples": 10,
+          "practices": 24,
+          "solutions": 34,
+          "figures": 48,
+          "pages": 70,
+          "verified_on": "2026-10-08",
+          "notes": "文字修订25处，讲义70页、训练版9页；例、练、解答及图数不变。源公式与绘图源码比对、双遍编译和本版PDF检查通过。既有内容审查保留为历史证据，本轮未重做全量物理复算或逐源页验收。见reviews/humanizer-20261008及对应样章记录。",
+          "language_revision": "humanizer-20261008",
+          "prior_content_review_on": "2026-10-04"
+        },
+        "2": {
+          "status": "sample_reviewed",
+          "examples": 6,
+          "practices": 21,
+          "solutions": 27,
+          "figures": 24,
+          "pages": 55,
+          "verified_on": "2026-10-08",
+          "notes": "文字修订22处，讲义55页、训练版7页；例、练、解答及图数不变。源公式与绘图源码比对、双遍编译和本版PDF检查通过。既有内容审查保留为历史证据，本轮未重做全量物理复算或逐源页验收。见reviews/humanizer-20261008及对应样章记录。",
+          "language_revision": "humanizer-20261008",
+          "prior_content_review_on": "2026-10-04"
+        },
+        "3": {
+          "status": "sample_reviewed",
+          "examples": 5,
+          "practices": 18,
+          "solutions": 23,
+          "figures": 42,
+          "pages": 54,
+          "verified_on": "2026-10-23",
+          "notes": "本轮补写1份解答，讲义54页、训练册8页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "language_revision": "humanizer-20261008",
+          "prior_content_review_on": "2026-10-04",
+          "training_pages": 8,
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 1,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        },
+        "4": {
+          "status": "sample_reviewed",
+          "examples": 5,
+          "practices": 14,
+          "solutions": 19,
+          "figures": 35,
+          "pages": 51,
+          "verified_on": "2026-10-23",
+          "notes": "本轮补写1份解答，讲义51页、训练册6页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "language_revision": "humanizer-20261008",
+          "prior_content_review_on": "2026-10-04",
+          "training_pages": 6,
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 1,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        },
+        "5": {
+          "status": "sample_reviewed",
+          "examples": 5,
+          "practices": 6,
+          "solutions": 11,
+          "figures": 14,
+          "pages": 20,
+          "verified_on": "2026-10-08",
+          "notes": "文字修订8处，讲义20页、训练版3页；例、练、解答及图数不变。源公式与绘图源码比对、双遍编译和本版PDF检查通过。既有内容审查保留为历史证据，本轮未重做全量物理复算或逐源页验收。见reviews/humanizer-20261008及对应样章记录。",
+          "language_revision": "humanizer-20261008",
+          "prior_content_review_on": "2026-10-04"
+        },
+        "6": {
+          "status": "sample_reviewed",
+          "examples": 6,
+          "practices": 10,
+          "solutions": 16,
+          "figures": 18,
+          "pages": 26,
+          "verified_on": "2026-10-08",
+          "notes": "文字修订11处，讲义26页、训练版5页；例、练、解答及图数不变。源公式与绘图源码比对、双遍编译和本版PDF检查通过。既有内容审查保留为历史证据，本轮未重做全量物理复算或逐源页验收。见reviews/humanizer-20261008及对应样章记录。",
+          "language_revision": "humanizer-20261008",
+          "prior_content_review_on": "2026-10-04"
+        },
+        "7": {
+          "status": "sample_reviewed",
+          "examples": 6,
+          "practices": 12,
+          "solutions": 18,
+          "figures": 26,
+          "pages": 33,
+          "verified_on": "2026-10-08",
+          "notes": "文字修订16处，讲义33页、训练版5页；例、练、解答及图数不变。源公式与绘图源码比对、双遍编译和本版PDF检查通过。既有内容审查保留为历史证据，本轮未重做全量物理复算或逐源页验收。见reviews/humanizer-20261008及对应样章记录。",
+          "language_revision": "humanizer-20261008",
+          "prior_content_review_on": "2026-10-07"
+        },
+        "9": {
+          "status": "sample_reviewed",
+          "examples": 8,
+          "practices": 16,
+          "solutions": 24,
+          "figures": 30,
+          "pages": 38,
+          "training_pages": 6,
+          "verified_on": "2026-10-23",
+          "language_style": "沿用humanizer及humanizer-zh的技术讲义语气",
+          "notes": "本轮补写1份解答，讲义38页、训练册6页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 1,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        },
+        "10": {
+          "status": "sample_reviewed",
+          "examples": 10,
+          "practices": 20,
+          "solutions": 30,
+          "figures": 38,
+          "pages": 51,
+          "training_pages": 6,
+          "verified_on": "2026-10-23",
+          "language_style": "规范、直接的物理术语；不用记账类比喻",
+          "notes": "本轮补写1份解答，讲义51页、训练册6页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 1,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        },
+        "11": {
+          "status": "sample_reviewed",
+          "examples": 8,
+          "practices": 18,
+          "solutions": 26,
+          "figures": 31,
+          "pages": 33,
+          "training_pages": 5,
+          "verified_on": "2026-10-23",
+          "language_style": "规范、直接的物理术语；不用记账类比喻",
+          "notes": "本轮补写2份解答，讲义33页、训练册5页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 2,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        },
+        "12": {
+          "status": "sample_reviewed",
+          "examples": 8,
+          "practices": 18,
+          "solutions": 26,
+          "figures": 27,
+          "pages": 28,
+          "training_pages": 5,
+          "verified_on": "2026-10-23",
+          "language_style": "规范、直接的物理术语；不用记账类比喻",
+          "notes": "本轮补写1份解答，讲义28页、训练册5页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 1,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        },
+        "13": {
+          "status": "sample_reviewed",
+          "examples": 10,
+          "practices": 20,
+          "solutions": 30,
+          "figures": 27,
+          "pages": 34,
+          "training_pages": 5,
+          "verified_on": "2026-10-23",
+          "language_style": "规范、直接的物理术语；不用记账类比喻",
+          "notes": "本轮补写1份解答，讲义34页、训练册5页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 1,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        },
+        "14": {
+          "status": "sample_reviewed",
+          "examples": 10,
+          "practices": 25,
+          "solutions": 35,
+          "figures": 42,
+          "pages": 51,
+          "training_pages": 7,
+          "verified_on": "2026-10-23",
+          "language_style": "规范、直接的物理术语；不用记账类比喻",
+          "notes": "本轮补写1份解答，讲义51页、训练册7页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 1,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        },
+        "15": {
+          "status": "sample_reviewed",
+          "examples": 12,
+          "practices": 30,
+          "solutions": 42,
+          "figures": 30,
+          "pages": 49,
+          "training_pages": 7,
+          "verified_on": "2026-10-23",
+          "notes": "本轮补写2份解答，讲义49页、训练册7页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "language_style": "规范、直接的物理术语；不用记账类比喻",
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 2,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        },
+        "16": {
+          "status": "sample_reviewed",
+          "examples": 9,
+          "practices": 20,
+          "solutions": 29,
+          "figures": 38,
+          "pages": 38,
+          "training_pages": 8,
+          "verified_on": "2026-10-23",
+          "notes": "本轮补写1份解答，讲义38页、训练册8页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "language_style": "规范、直接的物理术语；不用记账类比喻",
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 1,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        },
+        "17": {
+          "status": "sample_reviewed",
+          "examples": 8,
+          "practices": 14,
+          "solutions": 22,
+          "figures": 30,
+          "pages": 31,
+          "training_pages": 6,
+          "verified_on": "2026-10-23",
+          "notes": "本轮补写9份解答，讲义31页、训练册6页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "language_style": "规范、直接的物理术语；不用记账类比喻",
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 9,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        },
+        "18": {
+          "status": "sample_reviewed",
+          "examples": 8,
+          "practices": 14,
+          "solutions": 22,
+          "figures": 20,
+          "pages": 24,
+          "training_pages": 7,
+          "verified_on": "2026-10-23",
+          "notes": "本轮补写4份解答，讲义24页、训练册7页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "language_style": "规范、直接的物理术语；不用记账类比喻",
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 4,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        },
+        "19": {
+          "status": "sample_reviewed",
+          "examples": 8,
+          "practices": 14,
+          "solutions": 22,
+          "figures": 24,
+          "pages": 31,
+          "training_pages": 6,
+          "verified_on": "2026-10-23",
+          "notes": "本轮补写9份解答，讲义31页、训练册6页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "language_style": "规范、直接的物理术语；不用记账类比喻",
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 9,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        },
+        "20": {
+          "status": "sample_reviewed",
+          "examples": 10,
+          "practices": 24,
+          "solutions": 34,
+          "figures": 78,
+          "pages": 40,
+          "training_pages": 10,
+          "verified_on": "2026-10-23",
+          "notes": "本轮补写7份解答，讲义40页、训练册10页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。",
+          "training_figures": 24,
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 7,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        },
+        "21": {
+          "status": "sample_reviewed",
+          "examples": 10,
+          "practices": 24,
+          "solutions": 34,
+          "figures": 82,
+          "training_figures": 24,
+          "pages": 42,
+          "training_pages": 10,
+          "verified_on": "2026-10-23",
+          "notes": "本轮补写1份解答，讲义42页、训练册10页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。",
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 1,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        },
+        "22": {
+          "status": "sample_reviewed",
+          "examples": 10,
+          "practices": 24,
+          "solutions": 34,
+          "figures": 82,
+          "training_figures": 24,
+          "pages": 47,
+          "training_pages": 11,
+          "verified_on": "2026-10-23",
+          "notes": "本轮补写6份解答，讲义47页、训练册11页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。",
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 6,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        },
+        "23": {
+          "status": "sample_reviewed",
+          "examples": 8,
+          "practices": 18,
+          "solutions": 26,
+          "figures": 70,
+          "training_figures": 18,
+          "pages": 45,
+          "training_pages": 10,
+          "verified_on": "2026-10-23",
+          "notes": "本轮补写2份解答，讲义45页、训练册10页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。",
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 2,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        },
+        "24": {
+          "status": "sample_reviewed",
+          "examples": 12,
+          "practices": 30,
+          "solutions": 42,
+          "figures": 106,
+          "training_figures": 30,
+          "pages": 49,
+          "training_pages": 12,
+          "verified_on": "2026-10-23",
+          "notes": "本轮补写20份解答，讲义49页、训练册12页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。",
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 20,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        },
+        "25": {
+          "status": "sample_reviewed",
+          "examples": 10,
+          "practices": 24,
+          "solutions": 34,
+          "figures": 91,
+          "pages": 41,
+          "training_pages": 10,
+          "verified_on": "2026-10-23",
+          "notes": "本轮补写16份解答，讲义41页、训练册10页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。",
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 16,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        },
+        "26": {
+          "status": "sample_reviewed",
+          "examples": 8,
+          "practices": 18,
+          "solutions": 26,
+          "figures": 70,
+          "pages": 36,
+          "training_pages": 7,
+          "verified_on": "2026-10-23",
+          "notes": "本轮补写18份解答，讲义36页、训练册7页。保留题干、小问及原图；修订解答包含TikZ解图与引用。本批70项物理核验及40份PDF检查通过。既有审阅细节见修订历史与旧版记录，全书仍未正式发布。",
+          "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。",
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 18,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          }
+        }
+      },
+      "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+    },
+    {
+      "revision": "ch27-expanded-20261023",
+      "completed_on": "2026-10-24",
+      "chapters": [
+        27
+      ],
+      "reason": "续编相对论，补全知识讲解和逐题图文详解。",
+      "previous_states": {
+        "27": {
+          "status": "not_started"
+        }
+      },
+      "evidence": "reviews/ch27-expanded-20261023/README.md"
+    },
+    {
+      "revision": "ch28-expanded-20261024",
+      "completed_on": "2026-10-24",
+      "chapters": [
+        28
+      ],
+      "reason": "续编量子论，完成连续知识讲解与逐题图文详解。",
+      "previous_states": {
+        "28": {
+          "status": "not_started"
+        }
+      },
+      "evidence": "reviews/ch28-expanded-20261024/README.md"
+    },
+    {
+      "revision": "ch28-nuclear-20261024",
+      "completed_on": "2026-10-24",
+      "chapters": [
+        28
+      ],
+      "reason": "按继续下一节的要求补写原规划中的核反应、衰变与计数。",
+      "previous_states": {
+        "28": {
+          "status": "sample_reviewed",
+          "examples": 10,
+          "practices": 24,
+          "solutions": 34,
+          "figures": 75,
+          "training_figures": 24,
+          "levels": {
+            "A": 7,
+            "B": 10,
+            "C": 7
+          },
+          "pages": 32,
+          "training_pages": 9,
+          "verified_on": "2026-10-24",
+          "language_style": "使用准确、直接的物理术语；知识讲解包含推导、条件和检验。",
+          "notes": "原2页理论、7道综合题全部小问及2组原图已映射。10例24练、34份详解均有TikZ题图、解图和明确引用。132项物理核验通过，两版41页、99次图形呈现完成复核；14文件源码包两入口由实际ZIP解压独立编译，与项目PDF页数和正文一致。",
+          "evidence": "reviews/ch28-expanded-20261024/README.md"
+        }
+      },
+      "evidence": "reviews/ch28-nuclear-20261024/README.md"
+    },
+    {
+      "revision": "ch28-complete-20261024",
+      "completed_on": "2026-10-24",
+      "chapters": [
+        28
+      ],
+      "reason": "按继续下一节的要求补写原规划中的核反应、衰变与计数。",
+      "previous_states": {
+        "28": {
+          "status": "sample_reviewed",
+          "examples": 14,
+          "practices": 32,
+          "solutions": 46,
+          "figures": 102,
+          "training_figures": 32,
+          "levels": {
+            "A": 10,
+            "B": 13,
+            "C": 9
+          },
+          "pages": 44,
+          "training_pages": 11,
+          "verified_on": "2026-10-24",
+          "language_style": "使用准确、直接的物理术语；知识讲解包含推导、条件和检验。",
+          "notes": "保留原2页理论、7题全部小问和2组原图的八份既有模块。续写28.9核反应、衰变与计数，新增4例8练12份图文详解、27幅图。现为14例32练46份详解、102幅讲义图和32幅训练图。231项物理核验通过；两版55页完成差异视觉复核，无整页空白或内部大面积留白候选。18文件源码包实际解压后两入口独立编译一致。样章齐备不等于151个规划专题均已验收；康普顿专题另待对照。",
+          "evidence": "reviews/ch28-nuclear-20261024/README.md"
+        }
+      },
+      "evidence": "reviews/ch28-complete-20261024/README.md"
+    },
+    {
+      "revision": "h1-expanded-20261024",
+      "completed_on": "2026-10-24",
+      "advanced_units": [
+        "H1"
+      ],
+      "reason": "按把这一章和下一章做完的要求，完成第28章后按原目录衔接H1。",
+      "previous_states": {
+        "H1": "not_started"
+      },
+      "evidence": "reviews/h1-expanded-20261024/README.md"
+    },
+    {
+      "revision": "ch26-h6-deepreview-20261024",
+      "completed_on": "2026-10-24",
+      "chapters": [
+        26,
+        27,
+        28
+      ],
+      "advanced_units": [
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6"
+      ],
+      "reason": "用户纠正范围：从上一次集中修改的第26章开始，检查全部后续章节的图、推导详解、知识讲解及空白页。",
+      "previous_states": {
+        "26": {
+          "status": "sample_reviewed",
+          "examples": 8,
+          "practices": 18,
+          "solutions": 26,
+          "figures": 71,
+          "pages": 37,
+          "training_pages": 7,
+          "verified_on": "2026-10-23",
+          "notes": "知识讲解与分页复核：讲解修订，讲义37页、训练册7页。原题、小问、答案正文和原TikZ保留。本批49项新增物理核验与52份当前PDF检查通过；历史来源审阅另存，当前仍为审阅样章。",
+          "language_style": "规范、直接的物理术语，避免拟人化和不必要的比喻。",
+          "solution_revision": {
+            "revision": "solution-completion-20261023",
+            "changed_solutions": 18,
+            "evidence": "reviews/solution-completion-20261023/README.md"
+          },
+          "knowledge_revision": {
+            "revision": "knowledge-pedagogy-20261023",
+            "knowledge_revised": true,
+            "evidence": "reviews/knowledge-pedagogy-20261023/README.md"
+          }
+        },
+        "27": {
+          "status": "sample_reviewed",
+          "examples": 10,
+          "practices": 24,
+          "solutions": 34,
+          "figures": 77,
+          "training_figures": 26,
+          "pages": 40,
+          "training_pages": 11,
+          "verified_on": "2026-10-24",
+          "language_style": "使用准确、直接的物理术语；知识讲解包含推导、条件和检验。",
+          "notes": "保留并核对原5页理论、14道综合题及9组原图。每题均有TikZ题图、解图及解答中的明确引用；171项公式、数值及极限核验通过。两版51页完成页面与图形复核；14文件源码包两入口独立编译并核对正文和页数一致。",
+          "evidence": "reviews/ch27-expanded-20261023/README.md"
+        },
+        "28": {
+          "status": "sample_reviewed",
+          "examples": 17,
+          "practices": 38,
+          "solutions": 55,
+          "figures": 122,
+          "training_figures": 38,
+          "levels": {
+            "A": 12,
+            "B": 15,
+            "C": 11
+          },
+          "pages": 54,
+          "training_pages": 13,
+          "verified_on": "2026-10-24",
+          "language_style": "准确直接的物理术语，推导、条件及检验完整。",
+          "notes": "六个规划主题完成对照，补齐康普顿散射。全章17例38练55份图文详解，122幅讲义图、38幅训练图；351项核验通过，67页复核无整页空白。22文件源包两入口实际独立编译通过。",
+          "evidence": "reviews/ch28-complete-20261024/README.md"
+        },
+        "H1": {
+          "status": "sample_reviewed",
+          "title": "力学",
+          "examples": 18,
+          "practices": 24,
+          "solutions": 42,
+          "figures": 92,
+          "training_figures": 24,
+          "levels": {
+            "A": 4,
+            "B": 12,
+            "C": 8
+          },
+          "pages": 40,
+          "training_pages": 9,
+          "verified_on": "2026-10-24",
+          "notes": "对照原62页、9个知识分题与42题。18例24练42份图文详解，92幅TikZ讲义图；每题题图解图齐备。132项核验通过，49页目视复查无整页空白。55文件源包实际解压，两入口独立编译一致。",
+          "evidence": "reviews/h1-expanded-20261024/README.md"
+        },
+        "H2": {
+          "status": "sample_reviewed",
+          "title": "热学",
+          "examples": 12,
+          "practices": 15,
+          "solutions": 27,
+          "figures": 62,
+          "training_figures": 15,
+          "levels": {
+            "A": 3,
+            "B": 10,
+            "C": 2
+          },
+          "pages": 31,
+          "training_pages": 6,
+          "verified_on": "2026-10-24",
+          "notes": "原讲义物理页67—86及全部27题、所有分问完成映射。12例15练27份详解、62幅讲义TikZ图；逐题题图、解图与引用齐备。87项物理核验通过，两版37页完成目视复查，无整页空白。42文件源码包实际解压，两入口编译正文一致。",
+          "evidence": "reviews/h2-expanded-20261024/README.md"
+        },
+        "H3": {
+          "status": "sample_reviewed",
+          "title": "数学工具",
+          "examples": 13,
+          "practices": 10,
+          "solutions": 23,
+          "figures": 62,
+          "training_figures": 10,
+          "levels": {
+            "A": 2,
+            "B": 6,
+            "C": 2
+          },
+          "pages": 31,
+          "training_pages": 4,
+          "verified_on": "2026-10-24",
+          "notes": "原讲义物理页87—130及全部23题、所有分问完成映射。13例10练23份详解、62幅讲义TikZ图；每题题图、解图与引用齐备。64组独立数学物理核验通过，两版35页完成目视复查，无整页空白。39文件源码包实际解压，两入口编译正文一致。",
+          "evidence": "reviews/h3-expanded-20261024/README.md"
+        },
+        "H4": {
+          "status": "sample_reviewed",
+          "title": "电磁学",
+          "examples": 15,
+          "practices": 12,
+          "solutions": 27,
+          "figures": 74,
+          "training_figures": 12,
+          "levels": {
+            "A": 2,
+            "B": 9,
+            "C": 1
+          },
+          "pages": 33,
+          "training_pages": 5,
+          "verified_on": "2026-10-24",
+          "notes": "原高阶讲义物理页131—160，共30页（29页内容、1页仅页眉页脚），全部27道编号题和分问完成映射。15例12练27份图文详解，74幅讲义TikZ图；每题题图、解图与引用齐备。85组独立数学物理核验通过，两版38页及全部图完成复查，无整页空白。45文件源码包实际解压，双入口编译正文与页数一致。",
+          "evidence": "reviews/h4-expanded-20261024/README.md"
+        },
+        "H5": {
+          "status": "sample_reviewed",
+          "title": "光学",
+          "examples": 11,
+          "practices": 12,
+          "solutions": 23,
+          "figures": 65,
+          "training_figures": 12,
+          "levels": {
+            "A": 2,
+            "B": 8,
+            "C": 2
+          },
+          "pages": 28,
+          "training_pages": 5,
+          "verified_on": "2026-10-24",
+          "notes": "原高阶讲义物理页161—190，全部11道原题及分问，另补12道分层训练。23份详解、65幅TikZ图，每题题图、解图与引用齐备。拟光栅原题30°与近轴四位精度冲突及级联方式未定已明示，另给明确周期和正弦坐标的条件设计。93组核验、两版33页目视与43文件源码包双入口独立编译通过。",
+          "evidence": "reviews/h5-expanded-20261024/README.md"
+        },
+        "H6": {
+          "status": "sample_reviewed",
+          "title": "近代物理",
+          "examples": 11,
+          "practices": 14,
+          "solutions": 25,
+          "figures": 65,
+          "training_figures": 14,
+          "levels": {
+            "A": 2,
+            "B": 9,
+            "C": 3
+          },
+          "pages": 28,
+          "training_pages": 5,
+          "verified_on": "2026-10-24",
+          "notes": "原高阶讲义物理页191—221的18道原题及分问全部完成，编为11例7练并另补7练。25份详解、65幅讲义TikZ图，每题题图、解图与引用齐备。修正26处公式、概念或模型条件；141组计算、两版33页目视及42文件源码包双入口独立编译通过。",
+          "evidence": "reviews/h6-expanded-20261024/README.md"
+        }
+      },
+      "evidence": "reviews/ch26-h6-deepreview-20261024/README.md"
+    }
+  ],
+  "advanced_units": {
+    "H1": {
+      "status": "sample_reviewed",
+      "title": "力学",
+      "examples": 18,
+      "practices": 24,
+      "solutions": 42,
+      "figures": 92,
+      "training_figures": 24,
+      "levels": {
+        "A": 4,
+        "B": 12,
+        "C": 8
+      },
+      "pages": 41,
+      "training_pages": 9,
+      "verified_on": "2026-10-24",
+      "notes": "本轮从第26章起复核至H6；本章全部题图、解图和解答重新审读，补足推导并复核分页。当前讲义41页、训练9页；题干分问保留，见reviews/ch26-h6-deepreview-20261024/H1。",
+      "evidence": "reviews/h1-expanded-20261024/README.md",
+      "deep_revision": {
+        "revision": "ch26-h6-deepreview-20261024",
+        "legacy_checks": 132,
+        "added_checks": 6,
+        "evidence": "reviews/ch26-h6-deepreview-20261024/README.md"
+      }
+    },
+    "H2": {
+      "status": "sample_reviewed",
+      "title": "热学",
+      "examples": 12,
+      "practices": 15,
+      "solutions": 27,
+      "figures": 62,
+      "training_figures": 15,
+      "levels": {
+        "A": 3,
+        "B": 10,
+        "C": 2
+      },
+      "pages": 31,
+      "training_pages": 6,
+      "verified_on": "2026-10-24",
+      "notes": "本轮从第26章起复核至H6；本章全部题图、解图和解答重新审读，补足推导并复核分页。当前讲义31页、训练6页；题干分问保留，见reviews/ch26-h6-deepreview-20261024/H2。",
+      "evidence": "reviews/h2-expanded-20261024/README.md",
+      "deep_revision": {
+        "revision": "ch26-h6-deepreview-20261024",
+        "legacy_checks": 87,
+        "added_checks": 6,
+        "evidence": "reviews/ch26-h6-deepreview-20261024/README.md"
+      }
+    },
+    "H3": {
+      "status": "sample_reviewed",
+      "title": "数学工具",
+      "examples": 13,
+      "practices": 10,
+      "solutions": 23,
+      "figures": 62,
+      "training_figures": 10,
+      "levels": {
+        "A": 2,
+        "B": 6,
+        "C": 2
+      },
+      "pages": 32,
+      "training_pages": 4,
+      "verified_on": "2026-10-24",
+      "notes": "本轮从第26章起复核至H6；本章全部题图、解图和解答重新审读，补足推导并复核分页。当前讲义32页、训练4页；题干分问保留，见reviews/ch26-h6-deepreview-20261024/H3。",
+      "evidence": "reviews/h3-expanded-20261024/README.md",
+      "deep_revision": {
+        "revision": "ch26-h6-deepreview-20261024",
+        "legacy_checks": 64,
+        "added_checks": 6,
+        "evidence": "reviews/ch26-h6-deepreview-20261024/README.md"
+      }
+    },
+    "H4": {
+      "status": "sample_reviewed",
+      "title": "电磁学",
+      "examples": 15,
+      "practices": 12,
+      "solutions": 27,
+      "figures": 74,
+      "training_figures": 12,
+      "levels": {
+        "A": 2,
+        "B": 9,
+        "C": 1
+      },
+      "pages": 35,
+      "training_pages": 5,
+      "verified_on": "2026-10-24",
+      "notes": "本轮从第26章起复核至H6；本章全部题图、解图和解答重新审读，补足推导并复核分页。当前讲义35页、训练5页；题干分问保留，见reviews/ch26-h6-deepreview-20261024/H4。",
+      "evidence": "reviews/h4-expanded-20261024/README.md",
+      "deep_revision": {
+        "revision": "ch26-h6-deepreview-20261024",
+        "legacy_checks": 85,
+        "added_checks": 30,
+        "evidence": "reviews/ch26-h6-deepreview-20261024/README.md"
+      }
+    },
+    "H5": {
+      "status": "sample_reviewed",
+      "title": "光学",
+      "examples": 11,
+      "practices": 12,
+      "solutions": 23,
+      "figures": 65,
+      "training_figures": 12,
+      "levels": {
+        "A": 2,
+        "B": 8,
+        "C": 2
+      },
+      "pages": 29,
+      "training_pages": 5,
+      "verified_on": "2026-10-24",
+      "notes": "本轮从第26章起复核至H6；本章全部题图、解图和解答重新审读，补足推导并复核分页。当前讲义29页、训练5页；题干分问保留，见reviews/ch26-h6-deepreview-20261024/H5。",
+      "evidence": "reviews/h5-expanded-20261024/README.md",
+      "deep_revision": {
+        "revision": "ch26-h6-deepreview-20261024",
+        "legacy_checks": 93,
+        "added_checks": 19,
+        "evidence": "reviews/ch26-h6-deepreview-20261024/README.md"
+      }
+    },
+    "H6": {
+      "status": "sample_reviewed",
+      "title": "近代物理",
+      "examples": 11,
+      "practices": 14,
+      "solutions": 25,
+      "figures": 65,
+      "training_figures": 14,
+      "levels": {
+        "A": 2,
+        "B": 9,
+        "C": 3
+      },
+      "pages": 28,
+      "training_pages": 5,
+      "verified_on": "2026-10-24",
+      "notes": "本轮从第26章起复核至H6；本章全部题图、解图和解答重新审读，补足推导并复核分页。当前讲义28页、训练5页；题干分问保留，见reviews/ch26-h6-deepreview-20261024/H6。",
+      "evidence": "reviews/h6-expanded-20261024/README.md",
+      "deep_revision": {
+        "revision": "ch26-h6-deepreview-20261024",
+        "legacy_checks": 141,
+        "added_checks": 22,
+        "evidence": "reviews/ch26-h6-deepreview-20261024/README.md"
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+\Espace{12\baselineskip}
+\begin{examplebox}{接地球内的均匀带电直径}
+半径$a$的球面接地，内部沿$z$轴的直径上给定均匀线电荷，
+总电量$Q$，$\lambda=Q/(2a)$。求球内离开线电荷处的电势。
+线电荷视为绝缘给定源，端点按极限理解。
+\Efig{e08q}{
+\draw[fill=PaleBlue](0,0)circle(1.3);
+\draw[DeepBlue,very thick](0,-1.3)--(0,1.3);
+\node[left]at(0,1.3){$a$};\node[left]at(0,-1.3){$-a$};
+\fill(.8,.5)circle(2pt)node[right]{$r,\theta$};
+\node[right,align=left]at(2,0){球面$\phi=0$\\直径上$\lambda=Q/(2a)$};
+}{源在整个直径分布，观察点须避开理想细线的奇性。}
+\end{examplebox}
+\begin{solution}
+图\ref{h4:fig:e08q}中的每个源元$\lambda\dd s$都可使用球内狄利克雷核。
+对源点$s\hat z$，反演像位于$(a^2/s)\hat z$，在球外；
+将系数与距离合并可避免$s=0$的表面发散形式：
+\[
+ \phi(r)=\frac{\lambda}{4\pi\epsilon_0}\int_{-a}^a
+ \left[\frac1{|r-s\hat z|}
+ -\frac a{\sqrt{a^4-2a^2sz+s^2r^2}}\right]\dd s.
+\]
+这已是确定所有场点的精确积分解，第二项在$s=0$取$1/a$。
+每个括号在$r=a$为零；内部拉普拉斯量只来自第一项的真实线源。
+
+\Efig{e08s}{
+\draw(0,0)circle(1.1);
+\fill(0,.65)circle(1.5pt)node[right]{$s$};
+\fill(0,1.86)circle(1.5pt)node[right]{$a^2/s$};
+\draw[dashed](0,0)--(0,2.1);
+\draw[->,DeepBlue](1.7,.9)--(.9,.45);
+\node[right,align=left]at(2,.3){真实线元逐个反演\\像元在球外\\两项在球面相消};
+}{解图：球内场由真实线电荷和连续的球外反演像共同确定。}
+还可把图\ref{h4:fig:e08s}的核逐阶展开。
+正负$s$对称，使奇数$l$相消。对$0<r<a$，
+将正半径积分在$s=r$处分开：
+\[
+ \int_0^a\frac{r_<^l}{r_>^{l+1}}\dd s
+ =\frac1{l+1}+\frac{1-(r/a)^l}{l}\quad(l>0),
+\]
+前一积分的两段分别是
+$r^{-l-1}\int_0^rs^l\,\dd s=1/(l+1)$与
+$r^l\int_r^as^{-l-1}\,\dd s=[1-(r/a)^l]/l$。
+像项则为$r^la^{-2l-1}\int_0^as^l\,\dd s=(r/a)^l/(l+1)$。
+相减的系数为$(2l+1)[1-(r/a)^l]/[l(l+1)]$。
+$l=0$要另算：真实项为$1+\ln(a/r)$，像项为1，差为$\ln(a/r)$。
+因此
+\[
+ \phi=\frac{Q}{4\pi\epsilon_0a}\left[
+ \log\frac ar+
+ \sum_{\substack{l\ge2\\l\ {\rm even}}}
+ \frac{2l+1}{l(l+1)}[1-(r/a)^l]P_l(\cos\theta)\right].
+\]
+此式在非轴内点表达同一解；边界每项为零。
+轴上及中心属于理想线源，势有对数奇性，不能要求那里有限。
+若给线电荷有限半径，必须另给其内部电荷模型，才能讨论线内电势。
+\end{solution}
+

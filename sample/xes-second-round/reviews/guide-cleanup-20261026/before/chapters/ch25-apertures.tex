@@ -1,0 +1,66 @@
+\section{单缝、矩孔与圆孔}
+\subsection{单缝：由积分确定零点和宽度}
+均匀照明的单缝为 $-a/2\le\xi\le a/2$，忽略长边方向变化。图~\ref{r2ch25:fig:slit} 中同一观察方向的面元相位为 $-q\xi$，$q=k\sin\theta$，所以
+\[
+ \mathcal A(q)=\int_{-a/2}^{a/2}\e^{-\ii q\xi}\dd\xi
+ =a\frac{\sin u}u,
+ \qquad u=\frac{qa}2=\frac{\pi a\sin\theta}\lambda .
+\]
+约定 $\operatorname{sinc}u=\sin u/u$，在 $u=0$ 取连续值 $1$。得到
+\begin{equation}\label{r2ch25:eq:slit}
+ I(\theta)=I(0)\operatorname{sinc}^2u,\qquad
+ a\sin\theta_m=m\lambda\quad(m=\pm1,\pm2,\ldots).
+\end{equation}
+\DFfig{slit}{\DFslit{$a$}{$q=k\sin\theta$\\端点相位差 $qa=2u$}}{单缝内的相位连续变化，不能只叠加两条边缘光线。}
+在第一暗纹方向，把缝分为上下两半；相距 $a/2$ 的面元相差 $\pi$，逐对抵消。这能解释暗纹，却不足以单独给出任意角度的强度。旁极大由 $\dd(\sin u/u)/\dd u=0$ 得 $\tan u=u$，第一根 $u=4.4934$，其强度约为中央峰的 $4.72\%$。
+\DFfig{slitcurve}{\DFslitplot{rect}}{单缝强度。第一暗纹为 $u=\pm\pi$，第一旁峰在 $u\simeq\pm4.493$。}
+中央峰的第一零点间全角宽约 $2\lambda/a$，焦面全宽约 $2\lambda f/a$。半高点 $u_{1/2}=1.39156$，故半高全宽为 $.885893\lambda f/a$。题目中的“宽度”必须明确采用哪一定义；普通平屏上精确位置为 $x=L\tan\theta$，近轴才可写 $L\sin\theta\simeq L\theta$。
+\subsection{矩孔：两个方向分别积分}
+宽 $a$、高 $b$ 的矩孔可分离变量，式~\eqref{r2ch25:eq:fourier} 给出
+\begin{equation}\label{r2ch25:eq:rect}
+ I_f(x,y)=I_{\rm in}\left(\frac{ab}{\lambda f}\right)^2
+ \operatorname{sinc}^2\!\left(\frac{\pi ax}{\lambda f}\right)
+ \operatorname{sinc}^2\!\left(\frac{\pi by}{\lambda f}\right).
+\end{equation}
+这里 $I_{\rm in}$ 为孔面入射强度，绝非中央衍射强度。图~\ref{r2ch25:fig:rect} 中孔在 $\xi$ 方向较宽，焦面在 $x$ 方向反而较窄；暗线 $x=m\lambda f/a$ 与 $y=n\lambda f/b$ 构成网格。把矩孔面积增大导致的峰值上升与峰宽缩小合起来，才与总功率按面积增加一致。
+
+分离变量的前提是照明振幅和矩形透射区域都能按两坐标分解。此时振幅积分为
+\[
+ \mathcal A(q_x,q_y)
+ =\left[\int_{-a/2}^{a/2}\e^{-\ii q_x\xi}\dd\xi\right]
+  \left[\int_{-b/2}^{b/2}\e^{-\ii q_y\eta}\dd\eta\right]
+ =ab\operatorname{sinc}(q_xa/2)\operatorname{sinc}(q_yb/2).
+\]
+因此两个一维因子相乘，任一因子为零就形成一整条暗线。均匀入射下中央强度与面积平方成正比，而利用 $\int_{-\infty}^{\infty}\operatorname{sinc}^2u\dd u=\pi$ 对焦面积分，有 $\iint I_f\dd x\dd y=I_{\rm in}ab$，恢复透过孔的功率。若孔面振幅不可分离，例如光斑只照亮斜置的局部区域，就应返回二维积分。
+\DFfig{rect}{\DFrect}{矩孔尺寸和焦面中央亮区的倒数关系；坐标方向保持对应。}
+\subsection{圆孔：径向对称与艾里图样}
+半径 $R_a=D/2$ 的圆孔在极坐标中积分。选横向波矢沿 $x$，先作角积分：
+\[
+ \int_0^{2\pi}\e^{-\ii q\rho\cos\varphi}\dd\varphi=2\pi J_0(q\rho).
+\]
+这也可作为零阶贝塞尔函数在此问题中的定义。利用
+$\dd[vJ_1(v)]/\dd v=vJ_0(v)$，径向积分成为
+\[
+ \mathcal A(q)=2\pi\int_0^{R_a}\rho J_0(q\rho)\dd\rho
+ =\pi R_a^2\frac{2J_1(v)}v,\qquad v=qR_a.
+\]
+因而
+\begin{equation}\label{r2ch25:eq:airy}
+ \frac{I(\theta)}{I(0)}=\left[\frac{2J_1(v)}v\right]^2,
+ \quad v=\frac{\pi D\sin\theta}{\lambda}.
+\end{equation}
+第一正零点 $v_1=3.831706$ 给出 $\sin\theta_1=1.219670\lambda/D$。小角时第一暗环的角半径为 $\theta_1\simeq1.22\lambda/D$，焦面半径为 $r_1=1.22\lambda f/D$；直径还要乘 $2$。
+
+轴上应以连续极限计算：$J_1(v)=v/2+\order{v^3}$，故 $2J_1(v)/v\to1$，振幅积分回到孔面积 $\pi R_a^2$。在相同入射强度和焦距下，中央强度为 $I_{\rm in}[\pi R_a^2/(\lambda f)]^2$。第一暗环由整个圆面上的复振幅抵消形成，不能只把圆孔直径当作一条单缝来求；两种孔径的积分测度不同，所以系数分别为 $1.219670$ 与 $1$。图~\ref{r2ch25:fig:airy} 的径向曲线也应按环面积 $2\pi r\dd r$ 积分求功率，曲线下一维面积不是总功率。
+\DFfig{airy}{\DFairy}{圆孔的径向截线。第一暗环位置来自 $J_1$ 的零点。}
+\subsection{分辨判据、像素和互补屏}
+两个等强、互不相干的点源，各自产生艾里图样，观察强度为两图样之和。瑞利判据取一像斑中心落在另一像斑的第一暗环上，即
+\[
+ \Delta\theta_R\simeq1.22\lambda/D.
+\]
+图~\ref{r2ch25:fig:rayleigh} 给出这个临界截线。该判据是理想圆孔对特定目标的约定，不等于单点位置测量误差，也不适用于任意相干点源；相干情况还要计交叉项。
+\DFfig{rayleigh}{\DFrayleigh}{虚线、点线分别为两个互不相干点源，实线为强度之和。横向两中心相隔 $3.831706$。}
+像素尺寸也会限制记录。理想非相干成像强度的空间频率截止为 $\nu_c=D/(\lambda f)$，理由是强度包含瞳函数中任意两点波矢之差，最大横向差对应整个瞳径。均匀采样要求 $p\le1/(2\nu_c)=\lambda f/(2D)$；实际像素的面积平均还会降低高频对比度。
+\DFfig{pixels}{\DFpixels}{像素间距 $p$ 与空间周期比较；采样条件不能替代光学分辨判据。}
+对同一入射场，两个互补屏透射率满足 $t_1+t_2=1$，线性积分直接给出巴比涅关系 $U_1+U_2=U_{\rm free}$。若在某个观察方向自由场可忽略，则 $U_1\simeq-U_2$，两屏强度近似相等。正前方的直达场一般不能忽略，因而不能宣称两互补屏在所有位置强度都相同。
+\DFfig{babinet}{\DFcomplement}{互补关系先作用于振幅；只有自由场可忽略的区域才能转成强度相等。}

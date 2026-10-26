@@ -1,0 +1,42 @@
+\Hspace{10\baselineskip}
+\begin{examplebox}{匀速进动与微小章动}
+对称重陀螺$I_1=I_2=I$，$I_3$，质心位于定点上方的体轴上，距离$d$。
+给定$j=p_\phi,s=p_\psi$。求$0<\theta_0<\pi$时无章动的条件和章动小振动频率，
+并讨论竖直直立的高速稳定条件。
+\Hfig{e10q}{\Htop\node at(3,1.8){$s=I_3\omega_3$};\node at(3,.8){$j=L_Z$};}{题图：倾角从竖直向上量起，势能为$mgd\cos\theta$。}
+\end{examplebox}
+\begin{solution}
+图\ref{h1:fig:e10q}的$j,s$保持。无章动要求初始$\dot\theta=0$且
+$U_{\rm eff}'(\theta_0)=0$。
+记匀速进动角速度$\Omega=(j-s\cos\theta_0)/(I\sin^2\theta_0)$，
+极值条件可整理为
+\[
+ I\Omega^2\cos\theta_0-s\Omega+mgd=0.
+\]
+若指定$\theta_0,s$，只有实根存在时才有相应进动；同时$j=I\Omega\sin^2\theta_0+s\cos\theta_0$必须匹配初态。
+把$\theta=\theta_0+\eta$代入约化方程，得
+\[
+ \omega_{\rm n}^2=\frac{U_{\rm eff}''(\theta_0)}I
+ =\Omega^2\sin^2\theta_0+
+   \left(\frac{s}{I}-2\Omega\cos\theta_0\right)^2 .
+\]
+具体地，在固定$j,s$下把$\Omega(\theta)=(j-s\cos\theta)/(I\sin^2\theta)$，
+则$\Omega'=(s/I-2\Omega\cos\theta)/\sin\theta$，
+而$U_{\rm eff}'=\sin\theta(s\Omega-I\Omega^2\cos\theta-mgd)$。
+对后一式求导时，第一项的括号在平衡点为零；
+剩下
+$U_{\rm eff}''=\sin\theta[(s-2I\Omega\cos\theta)\Omega'
++I\Omega^2\sin\theta]$，代入$\Omega'$即得到上式。
+\Hfig{e10s}{
+ \draw[->](0,0)--(4,0)node[right]{$\theta$};\draw[->](0,0)--(0,2)node[above]{$U_{\rm eff}$};
+ \draw[DeepBlue,domain=.6:3.4]plot(\x,{.6+(.8*(\x-2))^2});
+ \draw[dashed](2,0)--(2,.6)node[below right]{$\theta_0$};
+ \node at(3.1,2.2){$\omega_{\rm n}^2=U''/I$};
+}{解图：章动是在固定$j,s$的有效势极小值附近往复。}
+图\ref{h1:fig:e10s}的常规推导不直接适用于$\theta=0$的坐标奇点。
+直立时$j=s$，用
+$(j-s\cos\theta)^2/(2I\sin^2\theta)=s^2\tan^2(\theta/2)/(2I)$展开，
+二阶系数为$s^2/(8I)-mgd/2$。
+所以直立稳定要求$s^2>4Imgd$，临界值处二阶判据退化，须看更高阶项。
+此条件描述直立高速陀螺，不是说任意倾角的匀速进动都需要同一阈值。
+\end{solution}

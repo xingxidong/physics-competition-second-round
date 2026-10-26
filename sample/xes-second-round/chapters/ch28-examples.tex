@@ -1,0 +1,183 @@
+\section{例题与方法}
+\begin{examplebox}{黑体小孔的总功率和锥内功率}
+温度为 $1000\,\mathrm K$ 的大腔壁维持热平衡，开半径 $1.00\,\mathrm{mm}$ 的小圆孔，外界辐射忽略。取 $\sigma=5.67\times10^{-8}\,\mathrm{W/(m^2K^4)}$。求小孔总出射功率，以及相对孔法线半角 $30^\circ$ 的圆锥内功率。孔足够小，不影响腔温。
+\QUfig{e01q}{\begin{tikzpicture}[font=\footnotesize]\draw[ground](-2,0)--(-.3,0)(.3,0)--(2,0);\draw[axis](0,0)--(0,2.3)node[above]{法线};\draw[DeepBlue](0,0)--(-1.1,1.905)(0,0)--(1.1,1.905);\node[right]at(.7,1.2){$30^\circ$};\node[below]at(0,-.2){腔内 $T$};\end{tikzpicture}}{例28.1：小孔接近理想黑体发射面，所求圆锥按法线定义。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch28:fig:e01q} 的孔面积是实际开口面积 $A=\pi r^2$，故
+\[
+ P=A\sigma T^4=\pi(10^{-3})^2(5.67\times10^{-8})(10^3)^4
+ =0.1781\,\mathrm W.
+\]
+方向分布用朗伯定律，先积分方位角，再积分极角：
+\[
+ P_{\rm cone}=\frac P\pi\int_0^{2\pi}\dd\phi
+ \int_0^{\theta_0}\cos\theta\sin\theta\dd\theta
+ =P\sin^2\theta_0=0.04453\,\mathrm W.
+\]
+\QUfig{e01s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](0,0)--(4,0)node[right]{$\theta_0$};\draw[axis](0,0)--(0,2)node[above]{$P_{\rm cone}/P$};\draw[DeepBlue,thick,domain=0:90,samples=70]plot({\x/25},{1.7*sin(\x)^2});\fill(1.2,.425)circle(2pt);\node[right]at(1.25,.425){$30^\circ,\ 1/4$};\node[below]at(3.6,0){$90^\circ$};\end{tikzpicture}}{例28.1的解图：锥内功率占比随半角增加，到整个外半球时为1。}
+图~\ref{r2ch28:fig:e01s} 检验 $\theta_0=0$ 时为零、$\theta_0=90^\circ$ 时回到总功率。若只用圆锥立体角占半球的比例，将得到 $1-\cos\theta_0$，遗漏了面元投影，结果偏小。
+\end{solution}
+
+\begin{examplebox}{光电效应分别测能量和计数率}
+波长 $400\,\mathrm{nm}$、功率 $2.00\,\mathrm{mW}$ 的光照射功函数 $2.00\,\mathrm{eV}$ 的金属，收集效率与逸出量子效率之积为 $0.100$。取 $hc=1240\,\mathrm{eV\,nm}$、$e=1.602\times10^{-19}\,\mathrm C$。求截止电压和饱和电流，并说明功率加倍的影响。
+\QUfig{e02q}{\QUphoto{$\lambda=400\,\mathrm{nm}$\\$P=2.00\,\mathrm{mW}$\\$W=2.00\,\mathrm{eV}$}}{例28.2：同一装置可用反向电压测截止，用充分收集时的电流测粒子数。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch28:fig:e02q} 中单个光子能量 $E_\gamma=1240/400=3.10\,\mathrm{eV}$，大于功函数，故 $K_{\max}=1.10\,\mathrm{eV}$、$U_s=1.10\,\mathrm V$。每秒入射光子数是功率除以单光子能量：
+\[
+ \dot N=\frac{2.00\times10^{-3}}{3.10(1.602\times10^{-19})},
+ \qquad I_{\rm sat}=0.100e\dot N=6.452\times10^{-5}\,\mathrm A.
+\]
+\QUfig{e02s}{\begin{tikzpicture}[font=\footnotesize]\node[draw,align=center](a)at(0,0){$E_\gamma=3.10\,\mathrm{eV}$\\单次能量};\node[draw,align=center](b)at(5,0){$K_{\max}=1.10\,\mathrm{eV}$\\$U_s=1.10\,\mathrm V$};\draw[component](a.east)--(b.west)node[midway,above]{扣除 $W$};\node at(2.5,-1){$\dot N=P/E_\gamma,\qquad I_{\rm sat}=\eta e\dot N$};\end{tikzpicture}}{例28.2的解图：能量支路决定截止电压，计数支路决定电流。}
+在效率不随功率变化、无空间电荷限制和多光子效应时，功率加倍只使图~\ref{r2ch28:fig:e02s} 的计数支路加倍，$I_{\rm sat}=129.0\,\mu\mathrm A$，$U_s$ 保持不变。若改频率，则必须重新检查是否超过阈值及效率是否仍可视为常数。
+\end{solution}
+
+\begin{examplebox}{斜入射光对镜面的压力}
+强度为 $I$ 的真空平面光束照射面积为 $A$ 的平镜，入射方向与法线夹角为 $\theta$。$I$ 按垂直光束的面积定义。镜子固定、完全反射、无吸收，求法向力，并计算 $\theta=45^\circ$ 时的结果。
+\QUfig{e03q}{\begin{tikzpicture}[font=\footnotesize]\draw[ground](-2,0)--(2,0);\draw[guide](0,-.2)--(0,2);\draw[vector](-1.8,1.8)--(0,0);\draw[vector](0,0)--(1.8,1.8);\node[left]at(-.4,.8){$\theta$};\node[right]at(0,1.9){法线};\end{tikzpicture}}{例28.3：入射与出射光子的动量切向分量相同，法向分量反号。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch28:fig:e03q} 的实际截光面积为 $A\cos\theta$，所以光子入射率 $\dot N=IA\cos\theta/(h\nu)$。每次反射使光子法向动量改变 $2(h\nu/c)\cos\theta$，镜子得到反向的冲量，因而
+\[
+ F_n=\frac{2IA}{c}\cos^2\theta,\qquad F_{\parallel}=0.
+\]
+\QUfig{e03s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](-1.6,0)--(1.8,0)node[right]{切向};\draw[axis](0,-1.5)--(0,1.6)node[above]{法向};\draw[vector](0,0)--(1.1,-1.1)node[right]{$\vect p_{\rm in}$};\draw[vector](0,0)--(1.1,1.1)node[right]{$\vect p_{\rm out}$};\draw[component](1.5,-1.1)--(1.5,1.1)node[midway,above right=6pt]{$2p\cos\theta$};\end{tikzpicture}}{例28.3的解图：动量差沿法线；另一个余弦来自每秒截获的光子数。}
+图~\ref{r2ch28:fig:e03s} 只给出单次动量差，尚须乘入射率。$\theta=45^\circ$ 时 $F_n=IA/c$；$\theta\to90^\circ$ 时截光率与单次法向冲量都趋于零。若题给的是实际落在镜面上的总功率 $P$，则应写 $F_n=2P\cos\theta/c$，两种写法的功率定义不同。
+\end{solution}
+
+\begin{examplebox}{氢样离子的轨道尺度与谱线}
+忽略核反冲与核质量修正，求 $\mathrm{He}^+$ 在 $n=3$ 态的玻尔半径，以及 $3\to2$ 跃迁的光子能量与波长。取 $a_0=0.0529\,\mathrm{nm}$，氢电离能 $13.6\,\mathrm{eV}$，$hc=1240\,\mathrm{eV\,nm}$。
+\QUfig{e04q}{\QUlevels{$Z=2$\\$n=3\longrightarrow n=2$\\$r_n=n^2a_0/Z$}}{例28.4：能级以电离极限为零点，均处在零点以下。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch28:fig:e04q} 的 $Z=2$ 使吸引势增强，故 $r_3=9a_0/2=0.2381\,\mathrm{nm}$。半径按 $Z^{-1}$ 缩小，能量却按 $Z^2$ 放大：
+\[
+ E_3=-54.4/9\,\mathrm{eV},\quad E_2=-13.6\,\mathrm{eV},\quad
+ h\nu=54.4(1/4-1/9)=7.556\,\mathrm{eV},
+ \qquad\lambda=164.1\,\mathrm{nm}.
+\]
+\QUfig{e04s}{\begin{tikzpicture}[font=\footnotesize]\draw[DeepBlue,thick](0,0)--(3,0)node[right]{$E_2=-13.6\,\mathrm{eV}$};\draw[DeepBlue,thick](0,1.6)--(3,1.6)node[right]{$E_3=-6.044\,\mathrm{eV}$};\draw[vector](1.5,1.5)--(1.5,.1)node[midway,left]{$7.556\,\mathrm{eV}$};\end{tikzpicture}}{例28.4的解图：发射能量为上能级减下能级，结果为正。}
+图~\ref{r2ch28:fig:e04s} 不需要把两个负能量分别取绝对值再相加。电子落到更深的束缚态，原子内部能量降低，差额由光带走。题目只要求谱线能量；是否具有显著跃迁概率还取决于态的角量子数与选择定则。
+\end{solution}
+
+\begin{examplebox}{两个轻粒子的束缚不能固定其中一个}
+在理想非相对论正电子素模型中，电子与正电子的质量都为 $m_e$，势能 $-e^2/(4\pi\varepsilon_0r)$。忽略湮灭、自旋和相对论修正，求基态间距、每个粒子到质心的距离、基态束缚能及 $2\to1$ 光子的波长。沿用上一例常数。
+\QUfig{e05q}{\begin{tikzpicture}[font=\footnotesize]\draw[DeepBlue](0,0)circle(1.1);\fill(-1.1,0)circle(2pt)(1.1,0)circle(2pt)(0,0)circle(1.5pt);\node[left]at(-1.1,0){$e^-$};\node[right]at(1.1,0){$e^+$};\node[below]at(0,0){质心};\draw[<->](-1.1,-.5)--(1.1,-.5)node[midway,below]{$r$};\end{tikzpicture}}{例28.5：相对坐标的长度是两粒子的间距。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch28:fig:e05q} 中 $\mu=m_e/2$。式~\eqref{r2ch28:bohr} 给出的基态间距为 $r_1=2a_0=0.1058\,\mathrm{nm}$，每个粒子绕质心的半径为 $r_1/2=a_0$。内部能量按 $\mu$ 缩放，故
+\[
+ E_1=-6.80\,\mathrm{eV},\quad E_2=-1.70\,\mathrm{eV},\quad
+ \Delta E=5.10\,\mathrm{eV},\quad \lambda=243.1\,\mathrm{nm}.
+\]
+\QUfig{e05s}{\begin{tikzpicture}[font=\footnotesize]\draw[<->](0,0)--(2,0)node[midway,above]{$a_0$};\draw[<->](2,0)--(4,0)node[midway,above]{$a_0$};\foreach \x/\t in {0/$e^- $ ,2/质心,4/$e^+$}{\fill(\x,0)circle(2pt);\node[below]at(\x,0){\t};}\node at(2,-1){相对运动：$\mu=m_e/2,\quad r=2a_0$};\end{tikzpicture}}{例28.5的解图：约化质量对应整个间距，每个实物粒子只走相对轨道的一半。}
+图~\ref{r2ch28:fig:e05s} 中不能一边用 $\mu$ 算能级，一边再把两个粒子的束缚能重复相加。给定的模型忽略了正电子素有限寿命，所得波长是内部能级差近似，并非对实际全部跃迁结构的描述。
+\end{solution}
+
+\begin{examplebox}{同波长的电子和光子能量相差很大}
+电子从静止经过 $150\,\mathrm V$ 加速。求其德布罗意波长、群速度与非相对论相速度，并求同波长光子的能量。取 $m_e=9.109\times10^{-31}\,\mathrm{kg}$，$h=6.626\times10^{-34}\,\mathrm{J\,s}$，$e=1.602\times10^{-19}\,\mathrm C$，$c=2.998\times10^8\,\mathrm{m/s}$。
+\QUfig{e06q}{\begin{tikzpicture}[font=\footnotesize]\draw[ground](0,-.4)--(0,1.4)(3,-.4)--(3,1.4);\draw[vector](-1,.5)--(4.5,.5)node[right]{电子};\node[above]at(1.5,1.2){加速电压 $150\,\mathrm V$};\end{tikzpicture}}{例28.6：电子的加速能量是动能，须先由动能求动量。}
+\end{examplebox}
+\begin{solution}
+由图~\ref{r2ch28:fig:e06q}，$K=eU=150\,\mathrm{eV}$，远小于 $m_ec^2$，所以
+\[
+ p=\sqrt{2m_eeU},\quad
+ \lambda=h/p=1.001\times10^{-10}\,\mathrm m,\quad
+ v_g=p/m_e=7.264\times10^6\,\mathrm{m/s}.
+\]
+采用不含静能的薛定谔相位，$v_{\rm ph}=E/p=v_g/2=3.632\times10^6\,\mathrm{m/s}$。同波长光子的能量为 $E_\gamma=hc/\lambda=12.38\,\mathrm{keV}$。
+\QUfig{e06s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](0,0)--(4.5,0)node[right]{$p$};\draw[axis](0,0)--(0,2.6)node[above]{$E$};\draw[DeepBlue,thick](0,0)--(3.6,2.3)node[above]{光子 $E=pc$};\draw[TextGray,thick,domain=0:3.8]plot(\x,{.075*\x*\x})node[right]{电子 $K=p^2/(2m_e)$};\end{tikzpicture}}{例28.6的解图：同一波长固定相同的动量，能量由各自色散关系决定；曲线比例仅示意。}
+图~\ref{r2ch28:fig:e06s} 提醒，$\lambda=h/p$ 适用于两者，但 $E=pc$ 只适用于真空光子，不能把电子的 $150\,\mathrm{eV}$ 直接代入 $hc/E$ 求波长。
+\end{solution}
+
+\begin{examplebox}{归一化和动能期望值}
+一维无限深势阱 $0<x<L$ 中，某时刻波函数为 $\psi=A x(L-x)$，阱外为零，$A$ 取正实数。求 $A$、左半阱概率、$\langle x\rangle$ 和 $\langle K\rangle$，并与基态能量比较。
+\QUfig{e07q}{\QUwell{$\psi=Ax(L-x)$\\两个端点为零\\先归一化，再取期望}}{例28.7：所给形状满足硬墙边界，但不预先假设它是能量本征态。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch28:fig:e07q} 中积分区间是整个阱。由
+\[
+ 1=A^2\int_0^Lx^2(L-x)^2\dd x=A^2L^5/30
+\]
+其中$x^2(L-x)^2=L^2x^2-2Lx^3+x^4$，
+积分依次为$L^5/3-L^5/2+L^5/5=L^5/30$，
+故 $A=\sqrt{30}/L^{5/2}$。概率密度关于 $L/2$ 对称，所以 $P_{\rm left}=1/2$、$\langle x\rangle=L/2$。动能期望可积分分部，端点项因 $\psi=0$ 而消失：
+\[
+ \langle K\rangle=\frac{\hbar^2}{2m}\int_0^L|\psi'|^2\dd x
+ =\frac{\hbar^2 A^2}{2m}\int_0^L(L-2x)^2\dd x
+ =\frac{5\hbar^2}{mL^2}=\frac{10}{\pi^2}E_1.
+\]
+\QUfig{e07s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](0,0)--(4.4,0)node[right]{$x$};\draw[DeepBlue,thick,domain=0:4,samples=80]plot(\x,{.1*\x*\x*(4-\x)^2});\draw[guide](2,0)--(2,1.6);\node[below]at(2,0){$L/2$};\node[above]at(2,1.6){$|\psi|^2$};\node[below]at(4,0){$L$};\node at(1,.35){$1/2$};\node at(3,.35){$1/2$};\end{tikzpicture}}{例28.7的解图：左右概率相等，所给概率密度并非基态的正弦平方。}
+图~\ref{r2ch28:fig:e07s} 的形状不能只凭“有一个波峰”判断为基态。$10/\pi^2>1$，符合基态使能量最低的要求。直接代入定态方程也会发现 $-\psi''/\psi$ 不是常数，故本态不是单一能量本征态。
+\end{solution}
+
+\begin{examplebox}{叠加态的概率随相对相位变化}
+无限深势阱中，$t=0$ 时 $\psi=(\phi_1+\phi_2)/\sqrt2$，$\phi_n$ 取式~\eqref{r2ch28:well} 的实函数。求任意时刻左半阱概率、能量测量的结果与概率，以及该位置概率的变化周期。
+\QUfig{e08q}{\QUwell{$\psi(0)=(\phi_1+\phi_2)/\sqrt2$\\相干叠加\\测量区域：$0<x<L/2$}}{例28.8：空间划分固定，两个本征态各自的相位随时间变化。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch28:fig:e08q} 中，时间演化为
+\[
+ \psi(t)=\frac1{\sqrt2}\left(\phi_1\e^{-\ii E_1t/\hbar}
+ +\phi_2\e^{-\ii E_2t/\hbar}\right),\quad E_2=4E_1.
+\]
+平方后必须保留交叉项，得 $|\psi|^2=(\phi_1^2+\phi_2^2)/2+\phi_1\phi_2\cos(3E_1t/\hbar)$。两个单态在左半各有概率 $1/2$，而
+\[
+ \int_0^{L/2}\phi_1\phi_2\dd x
+ =2\int_0^{1/2}\sin(\pi y)\sin(2\pi y)\dd y
+ =\frac4{3\pi}.
+\]
+这一步把$2\sin(\pi y)\sin(2\pi y)$写为
+$\cos(\pi y)-\cos(3\pi y)$，
+原函数为$\sin(\pi y)/\pi-\sin(3\pi y)/(3\pi)$，
+在$y=1/2$分别给$1/\pi$和$+1/(3\pi)$。
+因此 $P_{\rm left}(t)=1/2+[4/(3\pi)]\cos(3E_1t/\hbar)$，周期 $T=2\pi\hbar/(3E_1)$。能量测得 $E_1,E_2$ 的概率始终各为 $1/2$，能量期望为 $5E_1/2$。
+\QUfig{e08s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](0,0)--(6.6,0)node[right]{$t$};\draw[axis](0,0)--(0,2.2)node[above]{$P_{\rm left}$};\draw[guide](0,1)--(6.2,1);\draw[DeepBlue,thick,domain=0:6.28,samples=100]plot(\x,{1+.848826*cos(\x*180/pi)});\node[left]at(0,1){$1/2$};\node[below]at(6.28,0){$T$};\end{tikzpicture}}{例28.8的解图：位置概率振荡，能量概率却保持不变。}
+图~\ref{r2ch28:fig:e08s} 的上下限约为 $0.9244,0.0756$，均合法。若把相干叠加当成各以一半概率取两个态的混合，将错误地丢掉交叉项，得到永远为 $1/2$ 的位置概率。
+\end{solution}
+
+\begin{examplebox}{势阱突然扩张后的投影}
+粒子初处于 $0<x<L$ 的无限深势阱基态。右壁瞬间移到 $2L$，在骤变近似下波函数来不及改变。求紧接着测到新阱 $n=1,2$ 能量的概率，以及新哈密顿量的能量期望。忽略移动壁与粒子的额外相互作用。
+\QUfig{e09q}{\begin{tikzpicture}[font=\footnotesize]\draw[ground](0,2)--(0,0)--(6,0)--(6,2);\draw[guide](3,0)--(3,2);\draw[vector](3,1.8)--(5.8,1.8)node[midway,above]{壁突然右移};\node[below]at(3,0){$L$};\node[below]at(6,0){$2L$};\draw[DeepBlue,domain=0:3,samples=60]plot(\x,{sin(60*\x)});\end{tikzpicture}}{例28.9：骤变瞬间右半新区域的波函数仍为零。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch28:fig:e09q} 中，旧波函数在 $L<x<2L$ 为零。新本征函数为 $\chi_n=L^{-1/2}\sin(n\pi x/(2L))$，故
+\[
+ c_n=\int_0^{2L}\chi_n^*\psi_{\rm old}\dd x
+ =\sqrt2\int_0^1\sin(n\pi y/2)\sin(\pi y)\dd y.
+\]
+$n=1$时，用积化和差，
+\[
+ \int_0^1\sin(\pi y/2)\sin(\pi y)\dd y
+ =\frac12\left[\frac{\sin(\pi y/2)}{\pi/2}
+ -\frac{\sin(3\pi y/2)}{3\pi/2}\right]_0^1
+ =\frac4{3\pi}.
+\]
+$n=2$时变为$\int_0^1\sin^2(\pi y)\dd y=1/2$。
+两个积分还要各乘前因子$\sqrt2$，再取模平方，所以
+\[
+ P_1=\frac{32}{9\pi^2}=0.3603,\qquad P_2=\frac12.
+\]
+其余概率分布在更高新能级，二者之和小于1。
+\QUfig{e09s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](0,0)--(6.4,0)node[right]{$x$};\draw[DeepBlue,very thick,domain=0:3,samples=60]plot(\x,{sin(60*\x)});\draw[DeepBlue,very thick](3,0)--(6,0);\draw[TextGray,dashed,domain=0:6,samples=90]plot(\x,{.7071*sin(30*\x)});\node[below]at(3,0){$L$};\node[below]at(6,0){$2L$};\node[align=left,anchor=west]at(7,.6){实线：骤变瞬间\\虚线：新基态};\end{tikzpicture}}{例28.9的解图：骤变保留原函数，不会自动把它变成新基态。}
+图~\ref{r2ch28:fig:e09s} 的实函数在 $x=L$ 连续但导数有拐折；仍可用动能二次型求均值，
+\[\langle H_{\rm new}\rangle=\frac{\hbar^2}{2m}\int_0^{2L}|\psi'|^2\dd x=E_{1,\rm old}.\]
+它的能量分布已改变，均值却没有瞬间变成新基态能量 $E_{1,\rm old}/4$。若壁缓慢移动并满足量子绝热条件，才会沿对应量子数连续跟随能级，那是另一种给定的演化过程。
+\end{solution}
+
+\begin{examplebox}{用不确定关系求谐振子基态尺度}
+质量 $m$ 的粒子在 $V(x)=m\omega_0^2x^2/2$ 中运动。对 $\langle x\rangle=\langle p\rangle=0$ 的归一化态，用不确定关系给出能量下界，求达到下界的空间宽度，并说明下界能否达到。
+\QUfig{e10q}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](-2.4,0)--(2.6,0)node[right]{$x$};\draw[axis](0,0)--(0,2.8)node[above]{$V$};\draw[DeepBlue,thick,domain=-2:2,samples=80]plot(\x,{.6*\x*\x});\node[anchor=west]at(3,1.7){$V=\tfrac12m\omega_0^2x^2$};\end{tikzpicture}}{例28.10：过窄的空间分布增加动能，过宽的分布增加势能。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch28:fig:e10q} 中，设 $\Delta x=s$，则 $\langle p^2\rangle\ge\hbar^2/(4s^2)$，所以
+\[
+ \langle E\rangle\ge f(s)=\frac{\hbar^2}{8ms^2}
+ +\frac12m\omega_0^2s^2 .
+\]
+对正 $s$ 求极小，得 $s^2=\hbar/(2m\omega_0)$，两项各为 $\hbar\omega_0/4$，因此 $\langle E\rangle\ge\hbar\omega_0/2$。
+\QUfig{e10s}{\QUpacket{$\psi_0\propto\e^{-m\omega_0x^2/(2\hbar)}$\\$\Delta x=\sqrt{\hbar/(2m\omega_0)}$\\$\Delta p=\sqrt{m\hbar\omega_0/2}$}}{例28.10的解图：高斯态同时达到不确定关系和能量的下界。}
+图~\ref{r2ch28:fig:e10s} 的归一化函数为
+$\psi_0=(m\omega_0/(\pi\hbar))^{1/4}\e^{-m\omega_0x^2/(2\hbar)}$。代入定态薛定谔方程得到 $H\psi_0=(\hbar\omega_0/2)\psi_0$，故下界确实可达。只做最小化而不验证存在这样的合法波函数，通常只能得到下界估计，不能自动宣布它就是精确基态。
+\end{solution}

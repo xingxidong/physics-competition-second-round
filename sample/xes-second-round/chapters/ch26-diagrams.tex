@@ -1,0 +1,103 @@
+% All illustrations are editable TikZ; plot coordinates are shipped as text.
+\NewDocumentCommand{\POfig}{m+m+m}{\par\smallskip\noindent\begin{minipage}{\linewidth}\centering\small\color{Ink}#2\par\bookcaption{#3\label{r2ch26:fig:#1}}\end{minipage}\par\smallskip}
+\newcommand{\POwave}{\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\foreach \x in {0,1.2,2.4,3.6,4.8}\draw[TextGray](\x,-1.2)--(\x,1.7);
+\draw[vector](.1,0)--(3.1,0)node[midway,below]{$\vect k_R$};
+\draw[vector](5.5,-.8)--(5.5,1.7)node[above]{$\vect k_I$};
+\node[align=left]at(2.1,2.2){等相位面};\node[align=left]at(8,.4){振幅沿 $\vect k_I$ 衰减\\相位沿 $\vect k_R$ 改变};
+\draw[axis](-.5,-1.7)--(5.3,-1.7)node[right]{$x$};\end{tikzpicture}}
+\newcommand{\POguide}[1]{\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\draw[thick,fill=PaleBlue](0,0)rectangle(3,1.6);\draw[thick](0,1.6)--(2,2.8)--(5,2.8)--(5,1.2)--(3,0);\draw[thick](3,1.6)--(5,2.8);
+\draw[<->](0,-.5)--(3,-.5)node[midway,below]{$a$};\draw[<->](-.5,0)--(-.5,1.6)node[midway,left]{$b$};
+\draw[axis](3.3,.5)--(6.3,2.3)node[right]{$z$};\draw[axis](0,0)--(3.5,0)node[right]{$x$};\draw[axis](0,0)--(0,2.1)node[left]{$y$};
+\node[align=left]at(8,1.3){#1};\end{tikzpicture}}
+\newcommand{\POslab}[2]{\begin{tikzpicture}[font=\footnotesize,scale=.82]
+\filldraw[fill=PaleBlue,draw=DeepBlue](0,-1.2)rectangle(5,1.5);
+\foreach \y in {-.6,0,.6}{\draw[vector](-1.5,\y)--(-.1,\y);\draw[component](5.1,\y)--(6.5,\y);}
+\draw[<->](0,-1.7)--(5,-1.7)node[midway,below]{#1};
+\draw[axis](-1.8,1.9)--(6.7,1.9)node[right]{$z$};\node at(-1.1,-1.1){$I_0$};\node at(5.9,-1.1){$I$};\node[align=center]at(2.5,.4){#2};\end{tikzpicture}}
+\NewDocumentCommand{\POdecay}{O{|E|/|E_0|}O{I/I_0}m}{\begin{tikzpicture}\begin{axis}[width=10cm,height=4cm,axis lines=left,xmin=0,xmax=3,ymin=0,ymax=1.08,xlabel={$s$},ylabel={相对值},font=\footnotesize,legend style={draw=none,font=\scriptsize,at={(.98,.98)},anchor=north east}]
+\addplot[DeepBlue,thick,domain=0:3,samples=80]{exp(-x)};\addlegendentry{$#1=\e^{-s}$}
+\addplot[TextGray,dashed,domain=0:3,samples=80]{exp(-2*x)};\addlegendentry{$#2=\e^{-2s}$}
+\node[anchor=west,font=\footnotesize]at(axis cs:1.6,.45){#3};\end{axis}\end{tikzpicture}}
+\newcommand{\POosc}[1]{\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\draw[ground](-1,-.8)--(-1,1);\draw[spring](-1,.2)--(1,.2);\draw[fill=PaleBlue](1,-.25)rectangle(2,.65);\node at(1.5,.2){$-e,m$};
+\draw[axis](-.7,-1.1)--(4.1,-1.1)node[right]{$x$};\draw[guide](1.5,-.6)--(1.5,1.2);\draw[vector](1.5,1)--(3.3,1)node[midway,above]{$\vect E$};
+\draw[component](1.5,-.4)--(.1,-.4)node[midway,below]{$-Kx$};\node[align=left]at(6.5,.25){#1};\end{tikzpicture}}
+\newcommand{\POhistory}{\begin{tikzpicture}[font=\footnotesize]
+\foreach \x/\name in {0/爱因斯坦,4/洛伦兹}{\draw[fill=PaleBlue](\x,0)circle(.3);\draw[thick](\x,-.3)--(\x,-1);\draw(\x-.55,-.65)--(\x,-.4)--(\x+.55,-.65);\node at(\x,-1.3){\name};}
+\node[align=left]at(8,-.4){麦克斯韦：电磁场\\汤姆孙：电子\\洛伦兹：经典电子响应};\end{tikzpicture}}
+\newcommand{\POlorentz}{\begin{tikzpicture}\begin{axis}[width=10.4cm,height=4.6cm,axis lines=left,xmin=0,xmax=2.4,ymin=.35,ymax=2.1,xlabel={$\omega/\omega_0$},ylabel={$\varepsilon_r'$},font=\footnotesize]
+\addplot[draw=none,fill=PaleBlue]coordinates{(.94,.35)(1.06,.35)(1.06,2.1)(.94,2.1)}\closedcycle;
+\addplot[DeepBlue,thick]table[x=w,y=er]{assets/ch26/lorentz.dat};\addplot[TextGray,dashed,domain=0:2.4]{1};\end{axis}\end{tikzpicture}\par
+\begin{tikzpicture}\begin{axis}[width=10.4cm,height=4.1cm,axis lines=left,xmin=0,xmax=2.4,ymin=0,ymax=1.1,xlabel={$\omega/\omega_0$},ylabel={$\varepsilon_r''$},font=\footnotesize]
+\addplot[DeepBlue,thick]table[x=w,y=ei]{assets/ch26/lorentz.dat};\end{axis}\end{tikzpicture}}
+\newcommand{\POline}[1]{\begin{tikzpicture}\begin{axis}[width=10cm,height=4.1cm,axis lines=left,xmin=-3,xmax=3,ymin=0,ymax=1.18,xlabel={$(\omega-\omega_0)/\Gamma$},ylabel={归一化响应},font=\footnotesize,xtick={-2,-.5,0,.5,2}]
+\addplot[DeepBlue,thick]table[x=d,y=L]{assets/ch26/line.dat};\draw[<->](axis cs:-.5,.5)--(axis cs:.5,.5)node[midway,above]{$\Delta\omega=\Gamma$};\node at(axis cs:1.7,.85){#1};\end{axis}\end{tikzpicture}}
+\newcommand{\POwater}{\begin{tikzpicture}[font=\footnotesize]
+\begin{axis}[width=11cm,height=5cm,xmode=log,xmin=.2,xmax=25,ymin=1,ymax=1.62,axis y line*=left,axis x line*=bottom,xlabel={$\lambda/\mu\mathrm m$},ylabel={$n$},xtick={.2,.4,.7,1,3,6,10,20},xticklabels={0.2,0.4,0.7,1,3,6,10,20},grid=major]
+\addplot[fill=PaleBlue,draw=none]coordinates{(.4,1)(.7,1)(.7,1.62)(.4,1.62)}\closedcycle;
+\addplot[DeepBlue,thick,smooth]coordinates{(.2,1.40)(.4,1.34)(.7,1.33)(1,1.32)(2,1.30)(2.6,1.24)(2.9,1.13)(3.15,1.47)(3.7,1.37)(5,1.34)(5.8,1.25)(6.2,1.37)(7,1.32)(9,1.26)(12,1.12)(15,1.10)(20,1.35)(25,1.48)};
+\node[anchor=north]at(axis cs:.53,1.6){可见光};\end{axis}
+\begin{axis}[width=11cm,height=5cm,xmode=log,xmin=.2,xmax=25,ymin=0,ymax=.45,axis y line*=right,axis x line=none,ylabel={$\kappa$},xtick=\empty]
+\addplot[TextGray,dashed,thick,smooth]coordinates{(.2,0)(.4,0)(.7,0)(1,0)(2,0)(2.7,.02)(3,.30)(3.3,.02)(4,0)(5.5,.02)(6.1,.13)(6.5,.03)(9,.03)(12,.08)(15,.3)(20,.43)(25,.39)};\end{axis}\end{tikzpicture}}
+\newcommand{\POfrequency}{\begin{tikzpicture}[font=\footnotesize,x=.72cm,y=.8cm]
+\draw[axis](0,0)--(13,0)node[right]{$\log_{10}(\nu/\mathrm{Hz})$};\draw[axis](0,0)--(0,3.4)node[above]{$\varepsilon_r',\varepsilon_r''$};
+\draw[DeepBlue,thick](.2,3) --(3.5,3)to[out=0,in=160](6,1.5)to[out=-20,in=170](8,1.3)to[out=0,in=180](10,.8)--(12.2,.8);
+\draw[TextGray,thick]plot[smooth]coordinates{(.2,1.2)(1,.5)(3,.15)(5,.1)(6,.9)(6.6,.15)(8,.65)(8.5,.1)(10,.5)(10.5,.07)(12,.05)};
+\foreach \x/\lab in {0/3,3/6,6/9,9/12,12/15}\node[below]at(\x,0){$\lab$};
+\node[align=center]at(3.5,3.8){取向极化\\偶极转动};\node[align=center]at(7.3,3.8){离子、分子\\相对振动};\node[align=center]at(11.1,3.8){电子响应};
+\node[align=center]at(4.5,-.9){微波};\node at(8.4,-.9){红外};\node at(11.3,-.9){可见、紫外};\end{tikzpicture}\par
+\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\draw(-.5,0)--(0,-.7)--(.5,0);\node at(-.5,.2){$+$};\node at(.5,.2){$+$};\node at(0,-.9){$-$};\draw[->](-.8,-.5)arc(200:300:.9);\node at(0,-1.6){永久偶极转向};
+\begin{scope}[xshift=4cm]\node at(0,.1){$+$};\node at(0,-1){$-$};\draw[spring](0,-.1)--(0,-.8);\draw[<->](.55,-.1)--(.55,-.8);\node at(0,-1.6){正负离子相对振动};\end{scope}
+\begin{scope}[xshift=8cm]\draw(0,-.5)circle(.65);\node at(0,-.5){$+$};\node at(.65,-.5){$-$};\draw[vector](.65,-.5)--(1.3,-.5);\node at(0,-1.6){电子云相对位移};\end{scope}\end{tikzpicture}}
+\NewDocumentCommand{\POcauchy}{O{A}m}{\begin{tikzpicture}\begin{axis}[width=10cm,height=4.1cm,axis lines=left,xmin=0,xmax=3,ymin=0,ymax=3,xlabel={$1/\lambda^2$},ylabel={$n-1$},xtick=\empty,ytick=\empty,font=\footnotesize]
+\addplot[DeepBlue,thick,domain=0:2.6]{.6+.7*x};\node[anchor=west,align=left]at(axis cs:1,.7){#2};\node[anchor=east]at(axis cs:0,.6){$#1$};\end{axis}\end{tikzpicture}}
+\newcommand{\POpacket}[1]{\begin{tikzpicture}[font=\footnotesize,x=.72cm,y=.8cm]
+\draw[axis](0,0)--(12,0)node[right]{$z$};\draw[DeepBlue,thick,domain=0:11.5,samples=250]plot(\x,{exp(-((\x-5)/2)^2)*cos(250*\x)});
+\draw[TextGray,dashed,domain=0:11.5,samples=90]plot(\x,{exp(-((\x-5)/2)^2)});
+\draw[vector](5,1.5)--(8,1.5)node[midway,above]{$v_g$};\draw[component](3,-1.4)--(5,-1.4)node[midway,below]{$v_p$};\node[align=left]at(9,-1.3){#1};\end{tikzpicture}}
+\newcommand{\POpulse}{\begin{tikzpicture}\begin{axis}[width=10.5cm,height=4.4cm,axis lines=left,xmin=-1.5,xmax=1.7,ymin=0,ymax=1.3,xlabel={$t/T$},ylabel={$ma/F_0$},font=\footnotesize]
+\addplot[TextGray,dashed]coordinates{(-1.5,0)(0,0)(0,1)(1,1)(1,0)(1.7,0)};
+\addplot[DeepBlue,thick]table[x=t,y=a]{assets/ch26/pulse.dat};\node at(axis cs:-.7,1.05){提前响应};\node at(axis cs:.7,1.16){$\tau/T=.2$};\end{axis}\end{tikzpicture}}
+\newcommand{\POdipole}[1]{\begin{tikzpicture}[font=\footnotesize,scale=.9]
+\draw[axis](-2.4,0)--(2.6,0);\draw[axis](0,-1.7)--(0,2.3)node[above]{$\vect a,\vect p$};
+\draw[DeepBlue,thick,domain=0:360,samples=181]plot({1.7*sin(\x)^3},{1.7*sin(\x)^2*cos(\x)});
+\draw[vector](0,0)--(1.8,1.3)node[right]{$\hat{\vect n}$};\draw[TextGray](0,.65)arc(90:35.84:.65)node[pos=.45,above right]{$\psi$};\fill(0,0)circle(1.5pt);\node[align=left]at(5,.3){#1};\end{tikzpicture}}
+\NewDocumentCommand{\POsphere}{O{30}m}{\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\draw[axis](-3,0)--(5.7,0)node[right]{$z$};\filldraw[fill=PaleBlue,draw=DeepBlue](0,0)circle(.85);
+\foreach \y in {-.55,0,.55}\draw[vector](-3,\y)--(-1,\y);
+\draw[vector](0,0)--({4.1*cos(#1)},{4.1*sin(#1)})node[right]{$P,\hat{\vect n}$};\draw[TextGray](1,0)arc(0:#1:1)node[pos=.65,right]{$\theta$};
+\draw[<->](0,0)--(-.6,.6)node[pos=.6,left]{$R$};\draw[vector](0,0)--(0,1.8)node[above]{$x$};\node[align=left]at(3.8,-1.1){#2};\node at(-2,1){$S,\lambda$};\end{tikzpicture}}
+\newcommand{\POangular}{\begin{tikzpicture}\begin{polaraxis}[width=6cm,height=6cm,xtick={0,90,180,270},ytick={.5,1},ymin=0,ymax=1.05,font=\footnotesize]
+\addplot[DeepBlue,thick]table[x=theta,y=natural]{assets/ch26/angular.dat};\end{polaraxis}\end{tikzpicture}\quad$\displaystyle\frac{1+\cos^2\theta}{2}$}
+\NewDocumentCommand{\POspectrum}{O{u_\omega}m}{\begin{tikzpicture}[font=\footnotesize,x=.85cm]
+\draw[axis](0,0)--(10,0)node[right]{$\omega$};\draw[axis](0,0)--(0,2.4)node[above]{$#1$};
+\draw[TextGray,thick]plot[smooth]coordinates{(0,.1)(1,.3)(2,.7)(3,1.2)(4,1.6)(5,1.8)(6,1.75)(7,1.6)(9,1.1)};
+\fill[PaleBlue](4,0)rectangle(4.35,1.67);\draw[DeepBlue,thick](4,0)--(4,1.6)(4.35,0)--(4.35,1.67);
+\draw[<->](4,-.4)--(4.35,-.4);\node[below]at(4.2,-.5){$\dd\omega$};\node[align=left]at(7,.55){#2};\end{tikzpicture}}
+\newcommand{\POblack}[1]{\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\foreach \y in {-1,-.5,0,.5,1}\draw[vector](-3,\y)--(-.6,\y);
+\shade[ball color=TextGray](.8,0)circle(1);\node at(.8,-1.3){$M,R$};
+\draw[axis](2,0)--(5.6,0)node[right]{$z$};\draw[vector](2.2,.65)--(4.8,.65)node[midway,above]{$F$};
+\draw[->,thick,DeepBlue](.3,1.3)arc(140:400:.6 and .2);\node at(1.9,1.35){$\mathcal N$};\node[align=left]at(3.7,-2){#1};\node at(-2,1.5){$I,\lambda,\sigma$};\end{tikzpicture}}
+\newcommand{\POhelix}{\begin{tikzpicture}[font=\footnotesize,x=.75cm,y=.85cm]
+\draw[axis](-.3,0)--(12,0)node[right]{$z$};\draw[DeepBlue,thick,domain=0:720,samples=240]plot({\x/65},{.85*sin(\x)});
+\draw[<->](0,-1.4)--({360/65},-1.4)node[midway,below]{$h$};\node at(6,1.4){质心沿轴直行；表面点绕轴转动};\end{tikzpicture}}
+\newcommand{\POplasma}{\begin{tikzpicture}\begin{axis}[width=10cm,height=4.1cm,axis lines=left,xmin=0,xmax=2.8,ymin=0,ymax=3,xlabel={$ck/\omega_p$},ylabel={$\omega/\omega_p$},font=\footnotesize]
+\addplot[DeepBlue,thick,domain=0:2.7]{sqrt(1+x*x)};\addplot[TextGray,dashed,domain=0:2.7]{x};\node[align=left]at(axis cs:1.7,.7){$\omega<\omega_p$\\无实数 $k$};\end{axis}\end{tikzpicture}}
+\newcommand{\PObroadening}{\begin{tikzpicture}\begin{axis}[width=10cm,height=4.2cm,axis lines=left,xmin=-3.5,xmax=3.5,ymin=0,ymax=1.15,xlabel={$(t-t_c)/T_0$},ylabel={归一化强度},font=\footnotesize,legend style={draw=none,font=\scriptsize}]
+\addplot[TextGray,dashed,domain=-3.5:3.5,samples=100]{exp(-x*x)};\addlegendentry{输入，平移到同一中心}
+\addplot[DeepBlue,thick,domain=-3.5:3.5,samples=100]{exp(-x*x/2)/sqrt(2)};\addlegendentry{$|k_2|L=T_0^2$ 时输出}
+\end{axis}\end{tikzpicture}}
+\newcommand{\POforce}{\begin{tikzpicture}\begin{axis}[width=10.5cm,height=3.8cm,axis lines=left,xmin=-1,xmax=2,ymin=0,ymax=1.3,xlabel={$t/T$},ylabel={$F/F_0$},font=\footnotesize]
+\addplot[DeepBlue,thick]coordinates{(-1,0)(0,0)(0,1)(1,1)(1,0)(2,0)};\end{axis}\end{tikzpicture}}
+\NewDocumentCommand{\POrj}{O{1}}{\begin{tikzpicture}\begin{axis}[width=10cm,height=4cm,axis lines=left,xmin=0,xmax={1.2*#1},ymin=0,ymax={1.2*#1*#1},xlabel={$\omega/\Omega$},ylabel={$u_\omega/u_\Omega$},font=\footnotesize]
+\addplot[draw=none,fill=PaleBlue,domain=0:#1,samples=60]{x*x}\closedcycle;
+\addplot[DeepBlue,thick,domain=0:#1,samples=60]{x*x};\draw[guide](axis cs:#1,0)--(axis cs:#1,{#1*#1});\end{axis}\end{tikzpicture}}
+\newcommand{\POsphereboundary}{\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\filldraw[fill=PaleBlue,draw=DeepBlue](0,0)circle(1.3);\draw[axis](0,-1.6)--(0,2)node[above]{$x$};
+\draw[vector](0,0)--(1.8,1.2)node[right]{$r,\hat{\vect r}$};\draw[TextGray](0,.7)arc(90:33.69:.7)node[pos=.5,above right]{$\vartheta$};
+\draw[<->](0,0)--(-.919,-.919)node[midway,below right]{$R$};\draw[vector](-.5,-.5)--(-.5,.6)node[left]{$E_i$};
+\node[align=left]at(4.7,.5){球面 $r=R$\\$E_t$ 连续，$D_n$ 连续\\$E_i=CE_0$};\end{tikzpicture}}

@@ -1,0 +1,41 @@
+\Kspace{10\baselineskip}
+\begin{examplebox}{能量壳内等概率为何使熵最大}
+孤立体系的允许能量壳内共有$W$个微观态。
+仅给定壳内可达性与归一化条件$\sum_iP_i=1$，证明$S=-k\sum_iP_i\ln P_i$
+在等概率分布处取全局最大。说明若继续要求某个不同的平均能量，结论为何需要改变。
+\Kfig{e07q}{
+\draw[->](0,0)--(4,0)node[right]{微观态$i$};
+\draw[->](0,0)--(0,2.1)node[above]{$P_i$};
+\foreach \x/\y in{.5/.4,1.2/1.7,1.9/.7,2.6/1.1,3.3/.6}{\draw[fill=PaleBlue](\x-.18,0)rectangle(\x+.18,\y);}
+\node[align=left]at(5.8,1.2){允许态都在同一能量壳\\只固定总概率};
+}{壳内态概率尚未确定，不把个别态的能量另作约束。}
+\end{examplebox}
+\begin{solution}
+图\ref{h2:fig:e07q}中的$P_i$是无量纲概率。
+先用乘子法令
+$\partial_{P_i}[-\sum_jP_j\ln P_j-\lambda(\sum_jP_j-1)]=0$，
+得$P_i=\e^{-1-\lambda}=1/W$。
+仅这一步只得到驻点，还应证明它是全局最大。
+令$q_i=1/W$，有
+\[
+ S=k\ln W-kD(P\|q),\qquad
+ D(P\|q)=\sum_iP_i\ln(P_i/q_i)\ge0.
+\]
+非负性可由$\ln x\le x-1$或凸性得到，等号仅当所有$P_i=q_i$。
+因此$S_{\max}=k\ln W$，包括某些$P_i=0$的边界分布在内都不能超过它。
+\Kfig{e07s}{
+\draw[->](0,0)--(4,0)node[right]{$i$};\draw[->](0,0)--(0,2.1)node[above]{$P_i$};
+\foreach \x in{.5,1.2,1.9,2.6,3.3}{\draw[fill=PaleBlue](\x-.18,0)rectangle(\x+.18,1.2);}
+\draw[dashed](0,1.2)--(3.7,1.2);\node[left]at(0,1.2){$1/W$};
+\node[align=left]at(6,1.1){$S_{\max}-S=kD$\\等概率唯一达到最大值};
+}{解图：等概率将允许壳内的所有态同等对待，并具有全局最大熵。}
+图\ref{h2:fig:e07s}在连续表述下对应壳内相元密度$\rho=1/W$，
+其中$W=\int_{\rm shell}\dd\Gamma$已使用统一计数尺度；
+相对熵的同一证明仍成立。
+若能量壳宽度不为零，又额外指定与均匀分布不一致的精确平均能量，
+乘子法多出$-\beta\sum_iP_iE_i$，概率会带$\e^{-\beta E_i}$权重，
+不能继续声称所有态等概率。
+微正则模型的等概率是给定允许壳这一约束下的结论，
+并不是刘维尔方程自动把任意初始概率演化为均匀概率。
+\end{solution}
+

@@ -1,0 +1,360 @@
+\section{训练提示与详细解答}\label{r2ch21:solutions}
+\subsection*{练\ref{r2ch21:pr:01}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:01}
+题设图~\ref{full:c21:q:pr:01}中，波面法向由相位梯度给出，图中的$\vect k$不代表电场振动方向。
+
+由$\vect k=k_0\nabla S$，得$\nabla S=(1.2,1.6)$，所以$n=|\nabla S|=2$、$\lambda=\lambda_0/n=300\,\mathrm{nm}$，单位传播方向为$(0.6,0.8)$。图\ref{r2ch21:fig:p01s}的两个分量正交合成，不能把1.2与1.6直接相加作为$n$。
+\OCfigure{r2ch21:fig:p01s}{\OCWavePlane{$|\nabla S|=\sqrt{1.2^2+1.6^2}=2$\\$\vect t=(0.6,0.8)$\\等相位线$1.2x+1.6y=C$}{1}}{相位梯度的分解图。法向为$(1.2,1.6)$，等相位线的切向可取$(4,-3)$，两者点积为零。}
+等相位线斜率为$-3/4$，光线斜率为$4/3$，互相垂直。这里只确定传播方向，并没有指定电场沿哪个横向方向振动；标量相位不包含完整偏振信息。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:02}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:02}
+题设图~\ref{full:c21:q:pr:02}中，正入射的两条传播方向共线反向，反射$p$基矢也随之反向。
+
+正入射时$r_s=(1.2-1.8)/(1.2+1.8)=-0.2$、$r_p=0.2$，$t_s=t_p=2(1.2)/3.0=0.8$。故$R=0.04$，$T=(1.8/1.2)0.8^2=0.96$，两者和为1。
+\OCfigure{r2ch21:fig:p02s}{\OCInterface{1.2}{1.8}{0}{0}{$R=0.04,T=0.96$\\反射$p$基矢相对入射反向\\固定横向坐标上两偏振均反相}{1}}{正入射的解图。沿同一法线反向传播时，$p$标量的正号须与基矢反向同时还原。}
+图\ref{r2ch21:fig:p02s}中$\vect e_{p,r}=-\vect e_{p,i}$，所以反射$p$场在入射固定横向方向的系数也为$-0.2$。振幅的平方为0.64却不是透射率；透射侧能流中多出的$n_2/n_1=1.5$不可省略。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:03}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:03}
+题设图~\ref{full:c21:q:pr:03}中，交换入射介质以后，临界比值也必须交换。
+
+由水入玻璃时$\sin t=(8/9)\sin i\le8/9<1$，任意非掠入射均有传播透射波。反向时入射侧$n=3/2$，临界角满足$\sin i_c=(4/3)/(3/2)=8/9$，所以$i_c=\arcsin(8/9)\simeq62.73^\circ$。
+\OCfigure{r2ch21:fig:p03s}{\OCInterface{3/2}{4/3}{62.734}{89.8}{$p\to4/3$\\玻璃侧$i\to i_c$\\水侧$t\to90^\circ$}{1}}{反向的临界解图。为显示箭头，透射束略离界面绘制；临界极限应沿界面。}
+图\ref{r2ch21:fig:p03s}在水侧的$k_\parallel$已等于整个波数，因此法向分量趋于零。再增大玻璃侧角度会使法向波数变为虚数。严格的临界极限不同于带有限法向功率的普通折射。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:04}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:04}
+题设图~\ref{full:c21:q:pr:04}中，同一反射光只旋转检偏方向，自然光的两个正交分量应分别投影功率。
+
+设入射总功率为$I_0$，自然光两正交分量各为$I_0/2$。检偏器对两不相干分量分别投影，得到
+\[
+ I(\alpha)=\frac{I_0}{2}(R_s\cos^2\alpha+R_p\sin^2\alpha).
+\]
+最大值$0.125I_0$在透$s$时取得，最小值$0.020I_0$在透$p$时取得，亮暗比为6.25；线偏振度为$(.25-.04)/(.25+.04)=21/29$。
+\OCfigure{r2ch21:fig:p04s}{\OCWindow{横向$s$：较亮，$I=0.125I_0$\\$p$方向：较暗，$I=0.020I_0$\\两分量功率分别投影后相加}{1}}{检偏解图。标注的$s,p$表示各自相对于入射面的透振方向，不代表所有建筑照片中固定的水平或竖直方向。}
+图\ref{r2ch21:fig:p04s}的亮暗变化不表示总反射功率因旋转检偏器而改变，只表示有不同功率被相机接收。未加检偏器时两反射分量总功率为$0.145I_0$。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:05}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:05}
+题设图~\ref{full:c21:q:pr:05}中，切向波数保持实数，法向波数的虚部符号由远处衰减决定。
+
+切向波数为$k_x=k_0\sqrt2\sin60^\circ=k_0\sqrt{3/2}$，而空气中$k_2=k_0$。所以$k_z^2=k_0^2-k_x^2=-k_0^2/2$，取衰减根$k_z=\ii k_0/\sqrt2$。
+\OCfigure{r2ch21:fig:p05s}{\OCInterface{\sqrt2}{1}{60}{0}{$k_z=\ii k_0/\sqrt2$\\$\ell_E=\lambda_0/(\sqrt2\pi)$\\$\ell_{|E|^2}=\ell_E/2$}{2}}{倏逝根的选择图。法向虚波数表示衰减，沿界面的实波数仍表示相位前进。}
+图\ref{r2ch21:fig:p05s}中$\kappa=k_0/\sqrt2$，所以振幅深度$\ell_E=1/\kappa=\lambda_0/(\sqrt2\pi)$。$|E|^2\propto\e^{-2\kappa z}$，相应深度减半。单一无损半空间中的倏逝波法向平均能流为零；结论不排除切向能流，也不适用于加入第二近邻界面后的受抑全反射。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:06}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:06}
+题设图~\ref{full:c21:q:pr:06}中，仰角从水平量起，水平切向分量$nt_x$不变。
+
+角从水平量，故$p=n(0)\cos30^\circ=0.6\sqrt3=1.039230$。向上时$n$减小，切向水平分量占比$p/n$增大，仰角逐渐减至零。由转向条件$n(y_v)=p$得到
+\[
+ y_v=\frac{1.2-0.6\sqrt3}{0.3}=4-2\sqrt3\simeq0.535898\,\mathrm m.
+\]
+\OCfigure{r2ch21:fig:p06s}{\OCGraded{(1-cos(30)*cosh(0.549306*(\x-1)))/(1-cos(30))}{2}{1.3}{$n(y_v)=p=1.039230$\\转向处$\beta=0$\\$n<p$的层没有该光线}{1}}{转向解图。两个分支在最高点相接，所取归一化使最高点的纵坐标为1。}
+图\ref{r2ch21:fig:p06s}的最高点仍在$n>0.9$处；若让光线进入$n=0.9$，会要求$\cos\beta=p/.9>1$。因此不可达，不能把折射公式平方后继续取不实的轨迹。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:07}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:07}
+题设图~\ref{full:c21:q:pr:07}中，镜面只占粗线段，反射点必须落在给定有限区间内。
+
+将$B$关于镜面反射为$B'=(2,-1)$。在图\ref{r2ch21:fig:p07s}中，$AP+PB=AP+PB'$，其最短值在$A,P,B'$共线时取得。直线$A+u(B'-A)=(-3+5u,2-3u)$在$y=0$给$u=2/3$，所以$P=(1/3,0)$。
+\OCfigure{r2ch21:fig:p07s}{\OCMirror{$B\mapsto B'$后展开光路\\$P=(1/3,0)$\\须另查$P$是否落在粗线镜面}{1}}{反射展开解图。虚线段是辅助路径，不是光穿过镜面的实际路径。}
+$1/3\in[-1,1]$，故原镜面允许这条反射光路；$1/3\notin[-1,0]$，截短后没有满足反射定律的一次反射光路。不能把有限区间上光程最小的端点当作另一个镜面反射解；镜缘衍射属于另一种模型。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:08}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:08}
+题设图~\ref{full:c21:q:pr:08}中，介质沿$y$不变，但上表面的切向为$x$，两个匹配方向不能混用。
+
+介质沿$y$平移不变，守恒量为$n\,\dd y/\dd s=n_0$。于是
+\[
+ \left(\frac{\dd x}{\dd y}\right)^2=\frac1{(1-x/R)^2}-1,
+ \quad y=R\sqrt{1-(1-x/R)^2}.
+\]
+这里须说明积分与分支。因 $x<R$，令 $u=1-x/R>0$；向右弯的分支有 $\dd x/\dd y=\sqrt{1-u^2}/u$，所以
+\[
+ \dd y=-\frac{Ru}{\sqrt{1-u^2}}\dd u,\qquad
+ y=\int_1^u-\frac{Rw}{\sqrt{1-w^2}}\dd w
+ =R\sqrt{1-u^2}.
+\]
+积分常数由起点 $x=y=0$、$u=1$ 确定。图\ref{r2ch21:fig:p08s} 所取圆弧满足 $(x-R)^2+y^2=R^2$，圆心为 $(R,0)$，且起点切线沿 $+y$。虽然初始 $\dd x/\dd y=0$，折射率沿 $+x$ 增大，光线方程给正的初始横向曲率，选定向右弯的圆弧；不能把反向圆弧或始终 $x=0$ 当成同一物理解。
+\OCfigure{r2ch21:fig:p08s}{\OCReciprocal{$d=5\,\mathrm{cm}$，$x_A=1\,\mathrm{cm}$\\在上界面切向为$x$方向\\$n(x_A)t_x=\sin\alpha$}{1}}{圆弧与出射匹配解图。内部守恒的是$y$分量，上表面匹配的却是$x$分量，两者不能直接相等。}
+由圆弧几何，$t_x=d/R$、$1-x_A/R=\sqrt{1-d^2/R^2}$，上界面Snell条件为
+\[
+ \sin\alpha=\frac{n_0 d}{\sqrt{R^2-d^2}},\qquad
+ d=\frac{R\sin\alpha}{\sqrt{n_0^2+\sin^2\alpha}}=5\,\mathrm{cm}.
+\]
+随后$x_A=R[1-n_0/\sqrt{n_0^2+\sin^2\alpha}]=1\,\mathrm{cm}$。此处$n=1.3$，内部正弦角$d/R=5/13$，乘积为0.5，确有$30^\circ$外射；轨道全程$x\le1\,\mathrm{cm}<R$，没有触及折射率奇点。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:09}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:09}
+题设图~\ref{full:c21:q:pr:09}中，两交点均可沿各自平界面移动，三段光路共享同一个$p$。
+
+由两个自由交点的光程变分，共同$p=n_j\sin\theta_j$，各段水平距离为竖直跨度乘$\tan\theta_j$。图\ref{r2ch21:fig:p09s}给出
+\[
+ F(p)=\frac p{\sqrt{1-p^2}}+
+ \frac p{\sqrt{2.25-p^2}}+
+ \frac{2p}{\sqrt{1.44-p^2}}=4,
+ \qquad0<p<1.
+\]
+每项导数为$h_jn_j^2/(n_j^2-p^2)^{3/2}>0$。$F(0)=0$，$p\to1^-$时$F\to\infty$，故根唯一。
+\OCfigure{r2ch21:fig:p09s}{\OCLayers{$p=0.82392369$\\$x_1=1.45389552$ m\\$x_2=2.11121757$ m}{1}}{两交点的解图。水平跨度由同一个$p$分配，每一层的法线与角度仍独立定义。}
+数值代回的三段水平跨度约为1.45390 m、0.65732 m、1.88878 m，总和4 m。两交点为$P_1=(1.45390,0)$、$P_2=(2.11122,-1)$，单位为m。
+
+$p<\min n_j$检查了每层的传播存在性；若仅分别解两个折射角而不满足总水平距离，仍没有解决端点问题。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:10}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:10}
+题设图~\ref{full:c21:q:pr:10}中，出射方向来自两次折射和一次内反射，需先将三个偏转角相加。
+
+按图\ref{r2ch21:fig:p10s}追踪方向，两次折射各偏转$i-r$，一次内反射偏转$\pi-2r$，故$D=\pi+2i-4r$，$\sin i=n\sin r$。对Snell关系求导得$\dd r/\dd i=\cos i/(n\cos r)$，于是$D'=2-4\cos i/(n\cos r)$。驻值要求$2\cos i=n\cos r$；平方后用$n^2\sin^2r=\sin^2i$消去$r$，得到$4(1-\sin^2i)=n^2-\sin^2i$，所以
+\[
+ \sin^2i=\frac{4-n^2}{3},\qquad 1<n<2.
+\]
+\OCfigure{r2ch21:fig:p10s}{\OCRainbow{两折射与一反射的偏角相加\\驻值：$\cos i=n\cos r/2$\\视角从反太阳方向量起}{1}}{主虹角度解图。$D$是相对入射方向的偏转，$\chi=\pi-D$才是相对反太阳方向的视角。}
+红光给$i_r=59.6431^\circ,r_r=40.4874^\circ,D_r=137.3366^\circ,\chi_r=42.6634^\circ$；紫光给$i_v=58.8303^\circ,r_v=39.5766^\circ,D_v=139.3541^\circ,\chi_v=40.6459^\circ$。因此红在外、紫在内，角宽$2.01749^\circ$。
+
+此处$D$取局部极小。相邻入射高度到出射角的映射在这里导数为零，几何光线密度增强，产生虹的焦散；它不是任意一条光线自身的能量被放大。Fresnel权重改变亮度，有限太阳角径、滴径分布和衍射平滑几何峰，故不能把驻值处的形式几何发散当作实际无限强度。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:11}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:11}
+题设图~\ref{full:c21:q:pr:11}中，第一表面后还有第二表面，各次出射保持共线而按时间区分。
+
+单界面$R=[(1-1.5)/(1+1.5)]^2=0.04$，两方向能量透射率均为$1-R$。图\ref{r2ch21:fig:p11s}展开回返次序，首次透射率为$(1-R)^2=0.9216$；每多一次完整内部往返，功率乘$R^2$。
+\OCfigure{r2ch21:fig:p11s}{\OCPowerSeries{后续各透射束依次为$(1-R)^2R^{2j}$。该图表示事件次序，正入射的实际各束共线。}}{多次透射的功率解图。用有序功率支路避免把正入射误画成空间分离的斜光线。}
+故$T_{\rm all}=(1-R)^2/(1-R^2)=(1-R)/(1+R)=12/13\simeq0.923077$，$R_{\rm all}=1-T_{\rm all}=1/13$。也可独立求反射：$R+(1-R)^2R/(1-R^2)=2R/(1+R)$，验证守恒。整板透射率低于单界面的0.96，却略高于首次透射的0.9216。若各束保持相干，必须相加带相位的振幅，本解的几何级数功率模型不再成立。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:12}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:12}
+题设图~\ref{full:c21:q:pr:12}中，每种波长都重新调到对称透射，入射角随最小值的位置改变。
+
+每个波长均重新最小化，故$\delta_{\min}=2\arcsin[n(\lambda)\sin(A/2)]-A$。保持顶角不变求导，
+\[
+ \frac{\dd\delta_{\min}}{\dd\lambda}
+ =\frac{2\sin(A/2)}{\sqrt{1-n^2\sin^2(A/2)}}\frac{\dd n}{\dd\lambda}
+ \simeq-0.0327\,\mathrm{rad}/\mu\mathrm m.
+\]
+\OCfigure{r2ch21:fig:p12s}{\OCPrism{40}{1.6}{$i_{\min}(\lambda)=\arcsin[n(\lambda)\sin(A/2)]$\\入射角随波长重新调整\\导数结果以弧度计}}{最小偏向色散的解图。对称性约束随波长保持，棱镜相对于入射光的姿态则改变。}
+图\ref{r2ch21:fig:p12s}中$i$不是常量。固定姿态时应先固定第一面的外入射角，再分别求$r_1(\lambda),r_2=A-r_1$与最终出射角；不能沿用“每色均为最小值”的全过程约束。恰在某一颜色的最小点处，一阶导数可因驻值条件发生数值一致，但这不表示两条有限波长范围的测量曲线相同。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:13}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:13}
+题设图~\ref{full:c21:q:pr:13}中，局部光路切向为圆周方向，折射率梯度沿径向，全部梯度参与弯曲。
+
+静力方程$\dd P/\dd y=-\rho g$和理想气体$P=\rho\mathcal R T/M$给密度标高$H=\mathcal R T/(Mg)=8776.70\,\mathrm m$，$\rho\propto\e^{-y/H}$。因此$-\dd n/\dd r=(n-1)/H$。
+\OCfigure{r2ch21:fig:p13s}{\OCCircularAtmosphere{$H=8776.70$ m\\$n/R=(n-1)/H$\\曲率方向指向地心}{1}}{圆光路的局部曲率解图。光线切向为圆周方向，折射率梯度沿径向，因此全部梯度参与弯曲。}
+图\ref{r2ch21:fig:p13s}的圆弧要求$1/R=|\nabla_\perp n|/n$，故$n-1=H/(R-H)=0.00137324$。密度比例为
+\[
+ \frac{\rho_{\rm need}}{\rho_{\rm now}}
+ =\frac{H}{(R-H)\,0.0003}=4.57748.
+\]
+若预先把$n=1$，会得近似$H/(R\,0.0003)$，相对差为$H/R$量级。结果是理想等温模型满足圆光路的要求，不说明真实大气会自发形成这样的均匀条件，也没有保证该圆光路对扰动稳定。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:14}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:14}
+题设图~\ref{full:c21:q:pr:14}中，两张照片只改变检偏器方向，背景与背面反射已由题设排除。
+
+先由Snell定律得$t=19.4712^\circ$，Fresnel式给$R_s=0.0577961,R_p=0.0252491$。因自然光的两分量不相干，检偏信号$I(\alpha)=I_0(R_s\cos^2\alpha+R_p\sin^2\alpha)/2$。
+\OCfigure{r2ch21:fig:p14s}{\OCWindow{较亮：透$s$，$R_s=0.0577961$\\较暗：透$p$，$R_p=0.0252491$\\亮暗比$R_s/R_p\simeq2.289$}{1}}{窗面检偏解图。透$s,p$须相对入射面判断，不能脱离光源、窗面和相机的几何位置指定相机上的绝对角度。}
+图\ref{r2ch21:fig:p14s}给最大与最小信号之比约2.289。要完全消除该前表面反射，调整$i=i_B=\arctan1.5=56.3099^\circ$，并让检偏器只透$p$。在原$30^\circ$时$R_p>0$，仅旋转理想检偏器不能使窗面反光严格为零。若有背后透来的景物、玻璃背面反射或散射，照片的总亮暗比还包含它们，题干排除这些因素才使计算闭合。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:15}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:15}
+题设图~\ref{full:c21:q:pr:15}中，两个非零分量分别比较模与相位，整体相位不决定椭圆分量幅值比。
+
+要求两个非零分量的模均不改变，必须$|r_s|=|r_p|=1$。有限角度、两种不同正实折射率的单界面只有全反射区满足这一点。设$r_j=\e^{\ii\phi_j}$，由$s$分量得$\chi=\phi_s$；再比较$p$分量，得
+\[
+ 2\delta=\phi_s-\phi_p\pmod{2\pi}.
+\]
+\OCfigure{r2ch21:fig:p15s}{\OCJones{30}{1.3}{.8}{$\phi_s=-\pi/3,\ \phi_p=-2\pi/3$\\$\delta=\pi/6\pmod\pi$\\$a/b$没有被相位条件确定}}{共轭偏振的解图。两条椭圆形状相同，时间箭头相反；整体反射相位已略去。}
+本例$m=1/\sqrt3$，$q=1/\sqrt6$，于是$\phi_s=-2\arctan(1/\sqrt3)=-\pi/3$，$\phi_p=-2\arctan\sqrt3=-2\pi/3$，可取$\delta=\pi/6$。图\ref{r2ch21:fig:p15s}取一组不相等幅值作示范；任何$a/b>0$都满足同一相位条件，因此不能从现有信息唯一算出分量比。若另给椭圆的轴比、取向或某分量功率，才能继续确定。单说“左旋椭圆光”没有提供这些连续参数。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:16}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:16}
+题设图~\ref{full:c21:q:pr:16}中，轨迹只访问$y\ge0$，但给定介质仅依赖$y$，可将沿轨迹的约束扩展至同高度各点。
+
+水平初值给$p=n_0$，由$n/\sqrt{1+y'^2}=n_0$，而$y'=2ax$，得$n^2=n_0^2(1+4a^2x^2)$。沿轨迹$x^2=y/a$，所以
+\[
+ n(y)=n_0\sqrt{1+4ay},\qquad y\ge0.
+\]
+\OCfigure{r2ch21:fig:p16s}{\OCGraded{\x*\x}{1.4}{2.1}{$p=n_0$，$y'=2ax$\\$n^2/p^2=1+y'^2$\\沿轨迹把$x^2$换成$y/a$}{1}}{逆求折射率的解图。已指定的轨迹斜率进入第一积分，不是直接把光线曲率当作$n$。}
+图\ref{r2ch21:fig:p16s}所访问的是$y\ge0$，而介质又假设只依赖$y$，所以这个区域的剖面被确定。$y<0$没有被这条光线访问，可作与边界光滑性相容的多种延拓。若撤去“仅随$y$变化”的条件，仅一条轨迹更不能确定二维介质全部分布。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:17}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:17}
+题设图~\ref{full:c21:q:pr:17}中，上升、转向、返回属于同一平滑光路，平方方程还需恢复切向的符号。
+
+取$p=n_0\cos\beta$，转向条件为$n=p$，故$y_v=(1-\cos\beta)/\alpha$。由$y''=-\alpha(1-\alpha y)/\cos^2\beta$，把最高点取为$x=x_v$，满足$y'(x_v)=0$的解是
+\[
+ y=\frac{1-\cos\beta\cosh[\alpha(x-x_v)/\cos\beta]}\alpha.
+\]
+再用$y(0)=0$、$y'(0)>0$，得到
+\[
+ x_v=\frac{\cos\beta}{\alpha}\operatorname{arcosh}(\sec\beta),
+ \qquad x_{\rm return}=2x_v.
+\]
+\OCfigure{r2ch21:fig:p17s}{\OCGraded{(1-cos(45)*cosh(0.881374*(\x-1)))/(1-cos(45))}{2}{1.3}{$X=1$为转向点，$X=2$返回\\上升取$y'>0$，下降取$y'<0$\\$n_{\min}=n_0\cos\beta>0$}{1}}{分支连接解图。归一化后两个端点的高度均为零，最高点处导数连续地变号。}
+图\ref{r2ch21:fig:p17s}在最高点已有$n=n_0\cos\beta>0$，所以光线在到达$n=0$以前返回。$\beta\to0$时$y_v\sim\beta^2/(2\alpha)$、$x_v\sim\beta/\alpha$，与近水平短弧的尺度一致；$\beta\to\pi/2$是$p\to0$的退化方向，不能直接把本题向右的图像参数延伸为一条竖直函数$y(x)$。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:18}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:18}
+题设图~\ref{full:c21:q:pr:18}中，端面法线沿轴，侧壁法线垂直轴，两处角度互余。
+
+令芯内与轴夹角为$r$。端面处$n_a\sin\theta_a=n_f\sin r$；侧壁入射角为$i=\pi/2-r$。全反射要求$\sin i=\cos r>n_c/n_f$，因此
+\[
+ n_a\sin\theta_a<\sqrt{n_f^2-n_c^2}.
+\]
+\OCfigure{r2ch21:fig:p18s}{\OCFiber{端面：$n_a\sin\theta_a=n_f\sin r$\\侧壁：$i+r=90^\circ$\\$\mathrm{NA}=\sqrt{n_f^2-n_c^2}$}{1}}{接收角解图。两处法线互相垂直，正是把两个角度联系为互余角的几何依据。}
+数值孔径$\mathrm{NA}=\sqrt{.0596}=0.244131$，最大接收半角的临界上界为$\arcsin(.244131)\simeq14.13^\circ$。严格全反射取小于该值；等号对应临界极限。图\ref{r2ch21:fig:p18s}只含子午光线，偏轴斜光线还受圆柱几何约束；实际光纤的允许模式也需波动边界条件，不能由射线接收锥直接计数。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:19}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:19}
+题设图~\ref{full:c21:q:pr:19}中，两表面平行而传播介质互换，所以第二面的内入射角应代入逆向布儒斯特条件。
+
+第一面的$i_B=\arctan n$，$r_B=\arctan(1/n)$，且$i_B+r_B=90^\circ$。因两表面平行，玻璃内到第二面的入射角仍为$r_B$，恰是玻璃向空气的布儒斯特角，所以$p$在两面均无反射。
+\OCfigure{r2ch21:fig:p19s}{\OCInterface{1}{1.5}{56.3099}{33.6901}{第一面$i_B=56.3099^\circ$\\第二面内入射$r_B=33.6901^\circ$\\两面$p$反射率均为零}{1}}{布儒斯特窗的角度解图。第二面的法线与第一面平行，互余关系保证逆向布儒斯特条件。}
+$s$的单界面反射率为$R_s=[(n^2-1)/(n^2+1)]^2=25/169$。按不相干往返求和，整板$T_s=(1-R_s)/(1+R_s)=72/97$，$T_p=1$。自然光两分量各占$I_0/2$，故$I_{s,o}=36I_0/97$、$I_{p,o}=I_0/2$，总透射$169I_0/194$。偏振度为$(I_{p,o}-I_{s,o})/(I_{p,o}+I_{s,o})=25/169$，主方向为$p$。图\ref{r2ch21:fig:p19s}的“$p$不反射”不表示$s$被完全去掉，故单块理想窗透射自然光还不是完全偏振光。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:20}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:20}
+题设图~\ref{full:c21:q:pr:20}中，径向与切向分量共同确定光线方向，转动不变量$J$保持不变。
+
+取图\ref{r2ch21:fig:p20s}的逆时针为极角正向。$J=nr\sin\psi=C\sin\psi$守恒，因此$\psi$沿光路不变。用$\dd r/\dd s=\cos\psi$、$r\dd\varphi/\dd s=\sin\psi$相除，得
+\[
+ \frac{\dd r}{\dd\varphi}=r\cot\psi,
+ \quad r=r_0\e^{(\varphi-\varphi_0)\cot\psi}.
+\]
+\OCfigure{r2ch21:fig:p20s}{\OCRadial{4}{$nr=C$，故$\sin\psi=J/C$恒定\\$\dd s=r\,\dd\varphi/\sin\psi$\\$\mathcal L=C\Delta\varphi/\sin\psi$}{1}}{等角螺线解图。角度从局部向外半径量起，沿曲线传播时半径和极角都增加。}
+于是$\mathcal L=\int(C/r)\dd s=C(\varphi-\varphi_0)/\sin\psi$。量纲为长度；虽然$r$指数增加，$n$同时反比减小。若取顺时针传播，应同时改变$J$和极角增量的符号，使光程为正。$\psi=0$是径向极限，需直接积分$C\dd r/r$，不能把含$1/\sin\psi$的式子机械代入。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:21}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:21}
+题设图~\ref{full:c21:q:pr:21}中，各光线在球面处$n=1$连续，球外直线段也属于从共同波面起算的光程。
+
+进入球面处$n=1$连续，初始方向不折转。记$x_0=-\sqrt{R^2-b^2}$、$\vect r_0=(x_0,b)$。辅助方程为$\ddot{\vect r}=-\vect r/R^2$，初始$\dot{\vect r}_0=(1,0)$，故以$u=\tau/R$记
+\[
+ \vect r(u)=\vect r_0\cos u+R\vect e_x\sin u.
+\]
+当$u=\pi/2$时$\vect r=(R,0)$，与$b$无关。并且对$0\le u\le\pi/2$，
+\[
+ r^2=R^2+2Rx_0\cos u\sin u\le R^2,
+\]
+证明图\ref{r2ch21:fig:p21s}中的全部光线在首次会合前始终留在球内。
+\OCfigure{r2ch21:fig:p21s}{\OCRadial{3}{$F=(R,0)$，$u=\pi/2$\\球内光程$\pi R/2-x_0$\\球外补上$R+x_0$}{1}}{球内谐振子轨道的解图。不同入射高度的弧段在同一个球面点$F$会合，球外部分的光程补偿球内差异。}
+由$\dd s/\dd\tau=n$，球内光程为$\int n^2\dd\tau$。代入$n^2=1-2(x_0/R)\cos u\sin u$，得到$\mathcal L_{\rm in}=\pi R/2-x_0$；从$x=-R$到入口的真空光程是$R+x_0$。所以总光程
+\[
+ \mathcal L_{\rm total}=R\left(1+\frac\pi2\right)
+\]
+与$b$无关。球内光程本身并不相等，等光程必须从题给同一入射波面算起。几何会合没有证明实际像点具有零尺寸；波动尺度下仍有衍射。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:22}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:22}
+题设图~\ref{full:c21:q:pr:22}中，发射点在边界球面，向内圆弧经立体投影对应辅助球面的大圆半周。
+
+中心对称性使每条非径向光线位于经过球心与初始方向的平面。在这个平面上，用题给立体投影背景，有
+\[
+ n\dd s=\frac{n_0}{1+r^2/R^2}\dd s=\frac{n_0}{2}\dd\sigma.
+\]
+所以平面内的光程驻值对应半径$R$球面上的最短或其他驻值测地线，即大圆。大圆投影为圆或直线，因而平面光路为圆弧，径向光线为过心直线的退化情形。
+\OCfigure{r2ch21:fig:p22s}{\OCRadial{2}{$P\leftrightarrow$投影球面赤道点\\$Q=-P$对应其对跖点\\球内弧对应一个大圆半周}{1}}{鱼眼共轭解图。不同圆心的内侧圆弧均通过$P$与$Q$；直径光线是同一族的直线极限。}
+取二维坐标$P=(R,0)$，大圆经过其投影对跖点$Q=(-R,0)$。非直线圆可写成$x^2+y^2-2c y=R^2$，圆心$(0,c)$；在三维中只须绕$OP$改变所在平面，仍经过同一个$Q=-P$。图\ref{r2ch21:fig:p22s}所选向内发射弧对应投影球面南半球中的大圆半周，第一次到达$Q$的球面弧长为$\pi R$，所以
+\[
+ \mathcal L_{P\to Q}=\frac{\pi n_0R}{2}.
+\]
+此结论以$P$在$r=R$上、只取向内首过光线为条件。若任取内部点再宣称其共轭仍位于球内，就超出了本题；一般全空间鱼眼共轭点在反演位置。这里也没有宣称超越衍射极限的波动成像。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:23}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:23}
+题设图~\ref{full:c21:q:pr:23}中，三层均须满足场边界条件，几何全反射尚未选择芯内的横向模式。
+
+两界面全反射须$n_1\sin\theta>n_0$和$n_1\sin\theta>n_2$，所以严格条件$\theta>\arcsin(n_0/n_1)$。但横向往返还须有相位自洽。设$N=\beta/k_0$、$a=\sqrt{n_1^2-N^2}$、$b_j=\sqrt{N^2-n_j^2}$，严格束缚要求$n_0<N<n_1$。
+\OCfigure{r2ch21:fig:p23s}{\OCWaveguide{束缚：$n_0<N<n_1$\\TE：$k_0da=\pi m+\arctan(b_0/a)+\arctan(b_2/a)$\\两次反射相位都不能省略}{1}}{模式相位的解图。横向波数为$h=k_0a$，沿膜传播常量为$\beta=k_0N$；各方向分量与几何入射角相配。}
+TE的每次反射相位是$\phi_j=-2\arctan(b_j/a)$，故往返条件给图\ref{r2ch21:fig:p23s}中的方程。最低模式取$m=0$；向长波截止时$N\downarrow n_0$，衬底衰减常量趋于零。记$A=\sqrt{n_1^2-n_0^2}$、$B=\sqrt{n_0^2-n_2^2}$，得到
+\[
+ \lambda_{0,c}^{\rm TE}=\frac{2\pi d A}{\arctan(B/A)},
+ \qquad \lambda_{1,c}^{\rm TE}=\frac{\lambda_{0,c}^{\rm TE}}{n_1}.
+\]
+严格束缚模式取$\lambda_0<\lambda_{0,c}$；等号处场在衬底中不再指数衰减，因此是截止上界，并非仍可取到的严格束缚“最长波长”。高阶$m$要在分母中另加$\pi m$，截止上界更小。
+这个极限也确实界定了模式存在范围。把模式式改写为
+\[
+ k_0d=F_m(N)\equiv
+ \frac{\pi m+\arctan(b_0/a)+\arctan(b_2/a)}{a}.
+\]
+当$N$从$n_0$增加到$n_1$时，$a$严格减小，两个$b_j$增加，所以两个比值$b_j/a$和分子均增加；$1/a$也增加，故$F_m$严格增加。其左端极限是$[\pi m+\arctan(B/A)]/A$，右端趋于无穷。因此只有$k_0d$严格大于左端值时存在唯一的内部根$N$，这与波长严格小于截止上界完全等价。代入边界极限给出的上界已配合了内部根的存在性，而非单由射线全反射条件猜出。
+
+TM的反射相位应把$\arctan(b_j/a)$换成$\arctan[n_1^2b_j/(n_j^2a)]$，所以
+\[
+ \lambda_{0,c}^{\rm TM}=\frac{2\pi d A}{\arctan[n_1^2B/(n_2^2A)]}.
+\]
+数值结果为TE真空上界$1.97772\,\mu\mathrm m$、芯中上界$1.31848\,\mu\mathrm m$；TM分别为$1.71186\,\mu\mathrm m$和$1.14124\,\mu\mathrm m$。如果不说明偏振、真空还是芯中波长，仅凭两次全反射就给唯一最长波长，信息与推导都不充分。
+\end{solution}
+
+\subsection*{练\ref{r2ch21:pr:24}}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:pr:24}
+题设图~\ref{full:c21:q:pr:24}中，两个圆偏振定义在不同横截面，必须先还原到同一空间坐标。
+
+先按图\ref{r2ch21:fig:p24s}把两束偏振写到共同坐标。$\vect e_{p,1}=(0,\cos\theta_1,-\sin\theta_1)$、$\vect e_{p,2}=(0,\cos\theta_2,\sin\theta_2)$，所以
+\[
+ \vect e_1\cdot\vect e_2^*=
+ \frac{1-\vect e_{p,1}\cdot\vect e_{p,2}}2
+ =\sin^2\frac{\theta_1+\theta_2}{2}\equiv M.
+\]
+第二束比第一束的初相超前$\delta$，在$z=0$处叠加电场后，按题设探测定义得到
+\[
+ I(y)=I_1+I_2+2\sqrt{I_1I_2}\,M
+ \cos\{k_0(\sin\theta_1+\sin\theta_2)y-\delta\}.
+\]
+\OCfigure{r2ch21:fig:p24s}{\OCTwoBeams{$\Delta k_y=k_0(\sin\theta_1+\sin\theta_2)$\\重叠因子$M=\sin^2[(\theta_1+\theta_2)/2]$\\先作矢量叠加，再求时间平均}{1}}{矢量干涉解图。$x$分量与各自$p$分量的交叉贡献部分抵消，剩余量取决于两传播方向的夹角。}
+若$\theta_1+\theta_2>0$，条纹平行于$x$轴，间距$\Delta y=\lambda_0/(\sin\theta_1+\sin\theta_2)$，衬比
+\[
+ \mathcal V=\frac{I_{\max}-I_{\min}}{I_{\max}+I_{\min}}
+ =\frac{2\sqrt{I_1I_2}}{I_1+I_2}\sin^2\frac{\theta_1+\theta_2}{2}.
+\]
+两束共线同向时$M=0$，相反圆偏振才在同一横截面中正交，衬比为零；非共线时图\ref{r2ch21:fig:p24s}中的两个横截面不同，不能套用这一结论。若相对相位随观测时间随机漂移，交叉项平均消失。这里$I_j$已按题设定义为单束电场型探测信号，若改问某一面的法向Poynting通量，必须重新带入相应的矢量与投影权重。
+\end{solution}

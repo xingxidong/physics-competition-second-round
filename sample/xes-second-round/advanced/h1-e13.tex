@@ -1,0 +1,46 @@
+\Hspace{12\baselineskip}
+\begin{examplebox}{均匀重力场中的最速降线}
+粒子从$A=(0,0)$静止出发，沿无摩擦轨道到$B=(l,h)$，$l,h>0$。
+$y$轴向下。轨道允许先下降至比$h$更深的位置再上升，但要求可写成连续单值$y(x)$。
+求最短时间轨道及运动时间。
+\Hfig{e13q}{
+ \draw[->](0,0)--(4,0)node[right]{$x$};\draw[->](0,0)--(0,-2)node[below]{$y$向下};
+ \fill(0,0)circle(2pt)node[above]{$A$};\fill(3,-1.2)circle(2pt)node[right]{$B(l,h)$};
+ \draw[TextGray,dashed](0,0)--(3,-1.2);
+ \draw[DeepBlue](0,0)..controls(.2,-2)and(2,-1.9)..(3,-1.2);
+}{题图：时间同时取决于路程与从起点下降获得的速度。}
+\end{examplebox}
+\begin{solution}
+图\ref{h1:fig:e13q}中能量给出$v=\sqrt{2gy}$，
+$T=\int_0^l\sqrt{(1+y'^2)/(2gy)}\,\dd x$。
+被积函数不显含$x$，欧拉方程可先积分为贝尔特拉米恒等式
+\[
+ F-y'F_{,y'}=\frac{1}{\sqrt{2gy}\sqrt{1+y'^2}}=\text{常数}.
+\]
+令$y(1+y'^2)=2a$，取
+\[
+ x=a(\tau-\sin\tau),\qquad y=a(1-\cos\tau),\qquad0\le\tau\le\tau_B<2\pi .
+\]
+末端条件
+$l/h=(\tau_B-\sin\tau_B)/(1-\cos\tau_B)$唯一决定$\tau_B$，
+再由$a=h/(1-\cos\tau_B)$确定尺度。
+\Hfig{e13s}{
+ \draw[->](0,0)--(4.7,0)node[right]{$x$};
+ \draw[DeepBlue,thick,domain=0:285,samples=100]plot({.65*(\x*pi/180-sin(\x))},{-.65*(1-cos(\x))});
+ \node at(2,-1.9){$\tau=\pi$为最低点};
+ \node at(2,1){$x=a(\tau-\sin\tau),\quad y=a(1-\cos\tau)$};
+}{解图：一拱摆线，超过最低点后仍可向右上升。}
+沿图\ref{h1:fig:e13s}，
+$\dd s=2a\sin(\tau/2)\dd\tau$，
+$v=2\sqrt{ga}\sin(\tau/2)$，相消后
+$T_{\min}=\sqrt{a/g}\,\tau_B$。
+起点速度为零却不导致时间发散，因这两个零因子同阶。
+
+为检验极小性，注意上述$l/h$随$\tau_B\in(0,2\pi)$严格增加，
+所以起点发出的一拱摆线族在$y>0,x>0$内无交叉并覆盖该区域。
+由其到达时间定义等时面，等时面的法向与轨道相切，
+由$|\nabla T|=1/\sqrt{2gy}$有任意可容许路径
+$\int\dd s/v\ge\int\nabla T\cdot\dd\vect r=T(B)-T(A)$，摆线取等号。
+端点前不跨越下一尖点的一拱构成该最短分支；额外尖点或回折不会改善时间。
+这也说明仅把直线改得更陡并不能无限缩短总时间。
+\end{solution}

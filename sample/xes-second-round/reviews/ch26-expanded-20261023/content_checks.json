@@ -1,0 +1,263 @@
+{
+  "status": "passed",
+  "examples": 8,
+  "practices": 18,
+  "solutions": 26,
+  "levels": {
+    "A": 5,
+    "B": 10,
+    "C": 3
+  },
+  "figures": 70,
+  "theory_figures": 18,
+  "training_figures": 18,
+  "coverage": [
+    {
+      "question": "e01",
+      "question_figure": "e01q",
+      "solution_figure": "e01s",
+      "status": "passed"
+    },
+    {
+      "question": "e02",
+      "question_figure": "e02q",
+      "solution_figure": "e02s",
+      "status": "passed"
+    },
+    {
+      "question": "e03",
+      "question_figure": "e03q",
+      "solution_figure": "e03s",
+      "status": "passed"
+    },
+    {
+      "question": "e04",
+      "question_figure": "e04q",
+      "solution_figure": "e04s",
+      "status": "passed"
+    },
+    {
+      "question": "e05",
+      "question_figure": "e05q",
+      "solution_figure": "e05s",
+      "status": "passed"
+    },
+    {
+      "question": "e06",
+      "question_figure": "e06q",
+      "solution_figure": "e06s",
+      "status": "passed"
+    },
+    {
+      "question": "e07",
+      "question_figure": "e07q",
+      "solution_figure": "e07s",
+      "status": "passed"
+    },
+    {
+      "question": "e08",
+      "question_figure": "e08q",
+      "solution_figure": "e08s",
+      "status": "passed"
+    },
+    {
+      "question": "p01",
+      "question_figure": "p01q",
+      "solution_figure": "p01s",
+      "status": "passed"
+    },
+    {
+      "question": "p02",
+      "question_figure": "p02q",
+      "solution_figure": "p02s",
+      "status": "passed"
+    },
+    {
+      "question": "p03",
+      "question_figure": "p03q",
+      "solution_figure": "p03s",
+      "status": "passed"
+    },
+    {
+      "question": "p04",
+      "question_figure": "p04q",
+      "solution_figure": "p04s",
+      "status": "passed"
+    },
+    {
+      "question": "p05",
+      "question_figure": "p05q",
+      "solution_figure": "p05s",
+      "status": "passed"
+    },
+    {
+      "question": "p06",
+      "question_figure": "p06q",
+      "solution_figure": "p06s",
+      "status": "passed"
+    },
+    {
+      "question": "p07",
+      "question_figure": "p07q",
+      "solution_figure": "p07s",
+      "status": "passed"
+    },
+    {
+      "question": "p08",
+      "question_figure": "p08q",
+      "solution_figure": "p08s",
+      "status": "passed"
+    },
+    {
+      "question": "p09",
+      "question_figure": "p09q",
+      "solution_figure": "p09s",
+      "status": "passed"
+    },
+    {
+      "question": "p10",
+      "question_figure": "p10q",
+      "solution_figure": "p10s",
+      "status": "passed"
+    },
+    {
+      "question": "p11",
+      "question_figure": "p11q",
+      "solution_figure": "p11s",
+      "status": "passed"
+    },
+    {
+      "question": "p12",
+      "question_figure": "p12q",
+      "solution_figure": "p12s",
+      "status": "passed"
+    },
+    {
+      "question": "p13",
+      "question_figure": "p13q",
+      "solution_figure": "p13s",
+      "status": "passed"
+    },
+    {
+      "question": "p14",
+      "question_figure": "p14q",
+      "solution_figure": "p14s",
+      "status": "passed"
+    },
+    {
+      "question": "p15",
+      "question_figure": "p15q",
+      "solution_figure": "p15s",
+      "status": "passed"
+    },
+    {
+      "question": "p16",
+      "question_figure": "p16q",
+      "solution_figure": "p16s",
+      "status": "passed"
+    },
+    {
+      "question": "p17",
+      "question_figure": "p17q",
+      "solution_figure": "p17s",
+      "status": "passed"
+    },
+    {
+      "question": "p18",
+      "question_figure": "p18q",
+      "solution_figure": "p18s",
+      "status": "passed"
+    }
+  ],
+  "figure_ids": [
+    "e01q",
+    "e01s",
+    "e02q",
+    "e02s",
+    "e03q",
+    "e03s",
+    "e04q",
+    "e04s",
+    "e05q",
+    "e05s",
+    "e06q",
+    "e06s",
+    "e07q",
+    "e07s",
+    "e08q",
+    "e08s",
+    "history",
+    "osc",
+    "dispersion",
+    "linewidth",
+    "water",
+    "mechanisms",
+    "cauchy",
+    "packet",
+    "p01q",
+    "p02q",
+    "p03q",
+    "p04q",
+    "p05q",
+    "p06q",
+    "p07q",
+    "p08q",
+    "p09q",
+    "p10q",
+    "p11q",
+    "p12q",
+    "p13q",
+    "p14q",
+    "p15q",
+    "p16q",
+    "p17q",
+    "p18q",
+    "dipole",
+    "preacc",
+    "sphere",
+    "natural",
+    "torque",
+    "p01s",
+    "p02s",
+    "p03s",
+    "p04s",
+    "p05s",
+    "p06s",
+    "p07s",
+    "p08s",
+    "p09s",
+    "p10s",
+    "p11s",
+    "p12s",
+    "p13s",
+    "p14s",
+    "p15s",
+    "p16s",
+    "p17s",
+    "p18s",
+    "spectral",
+    "complex",
+    "guide",
+    "cutoff",
+    "beer"
+  ],
+  "source_tex_sha256": {
+    "ch26-diagrams.tex": "7b1ffe9586b5bede1a7976003c8fb43cd0b8c0b5471bbf040f4ec1fb11b8a6f0",
+    "ch26-examples.tex": "bfccaaf2daeeba5d723b939d5671e890428b5bb4446cf4f29365413678579cb9",
+    "ch26-oscillator.tex": "f1fd87b4fc997cfeb3658abf0145340042a75e2e1722d7bf8e0376c612378efd",
+    "ch26-practice.tex": "7616c8b76fb020c74a93c3d462d5feec89ae70ce73da161836c11fd6d164e860",
+    "ch26-radiation.tex": "a65eee67f71d523507f6fc423af531f0aa40c623368f6ad3919eb7a5db26d864",
+    "ch26-solutions.tex": "17c36cfc0f20337ae03aae492c3bae6735374d9ba65095cc5513c1470125fd69",
+    "ch26-spectrum.tex": "95498dcc6f8702800430cf9b3e1ce32cedfa19702aaff030542faa6bdd42cce1",
+    "ch26-waves.tex": "82245e6933cda1e5af32475c9580dc940ab678faafaf49d2b072086b803bd03b",
+    "ch26.tex": "853e6c0f347eadeb0b4d175e59321f7c02cf2d96316fb8db8258926ecd3c2f72"
+  },
+  "assets_sha256": {
+    "assets/ch26/angular.dat": "066279f621e45b23375d0015ff16092f6de3d7ec3901688c473286138d0684d8",
+    "assets/ch26/generate_data.py": "007111f477c022d047a43d98f6fb8533ab76338ec43b094ce714d566e763c3fc",
+    "assets/ch26/line.dat": "93c72037975f0e57f912bd5c5cf947acd9f33e7114c5e1c3d6524bb540923c3e",
+    "assets/ch26/lorentz.dat": "5bbae8849475b08524978c27ab09f1a23e39a322fc50ada9e3a435d3a6ee3ca7",
+    "assets/ch26/pulse.dat": "561a01a229b8fd262ef34206b5b79d0751206d153743350f6bf20586db6f1e88"
+  },
+  "unresolved_findings": []
+}

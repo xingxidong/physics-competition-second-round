@@ -1,0 +1,49 @@
+\Mspace{12\baselineskip}
+\begin{examplebox}{分布外力与共振}
+求$u_{tt}-c^2u_{xx}=a(x,t)$在$0<x<L$、
+$u(0,t)=u(L,t)=0$及初值$f,g$下的模态解。
+再考察零初值且$a=a_0\sin(k_Nx)\cos(\omega_Nt)$的情形。
+\Mfig{e11q}{
+\Mstring
+\foreach \x in {.6,1.3,2,2.7,3.4}{\draw[->,TextGray](\x,1.35)--(\x,.85);}
+\node[above]at(2,1.4){给定单位质量外力$a(x,t)$};
+}{分布外力先在空间投影，再驱动各个弦模态。}
+\end{examplebox}
+\begin{solution}
+图\ref{h3:fig:e11q}两端均为零，可直接用$\sin(k_nx)$展开。
+定义$f_n,g_n,a_n(t)$为$f,g,a(\cdot,t)$的正弦系数，例如
+$a_n(t)=\frac2L\int_0^La(x,t)\sin(k_nx)\dd x$。
+空间正交性把偏微分方程化为
+$q_n''+\omega_n^2q_n=a_n(t)$，从而
+\[
+ u(x,t)=\sum_{n\ge1}\sin(k_nx)\left[
+ f_n\cos\omega_nt+\frac{g_n}{\omega_n}\sin\omega_nt+
+ \int_0^t\frac{\sin[\omega_n(t-s)]}{\omega_n}a_n(s)\dd s\right].
+\]
+这里$k_n=n\pi/L,\omega_n=ck_n$。核
+$\sin[\omega_n(t-s)]/\omega_n$在$t=s$为零、对$t$的导数为$1$，
+这解释了杜哈梅尔积分如何给出瞬时源而不改变初始状态。
+\Mfig{e11s}{
+\draw[->](0,0)--(5,0)node[right]{$t$};
+\draw[->](0,-1.2)--(0,1.3)node[above]{$q_N$};
+\draw[dashed,TextGray](0,0)--(4.5,1.05);
+\draw[dashed,TextGray](0,0)--(4.5,-1.05);
+\draw[DeepBlue,thick,domain=0:4.5,samples=100]plot({\x},{.23*\x*sin(180*\x)});
+\node[right]at(4.5,1.05){包络$\propto t$};
+}{解图：共振源持续同相输入能量，模态振幅随时间增长。}
+本题特定外力只给$a_N=a_0\cos\omega_Nt$，其他模态系数为零。
+使用积化和差：
+$\sin[\omega(t-s)]\cos\omega s
+=\{\sin\omega t+\sin(\omega t-2\omega s)\}/2$。
+第二项积分后两端余弦相等，贡献为零；
+第一项积分为$t\sin\omega t/2$，所以
+\[
+ u(x,t)=\frac{a_0t}{2\omega_N}\sin(\omega_Nt)\sin(k_Nx).
+\]
+图\ref{h3:fig:e11s}包络的斜率为$|a_0|/(2\omega_N)$。
+该解在$t=0$的位移、速度均为零，
+且$(\partial_t^2+\omega_N^2)[t\sin\omega_Nt]=2\omega_N\cos\omega_Nt$，
+因此无遗漏的自由振动项。增长来自持续做功；在线性无阻尼模型内，
+不能因振幅增长就排除这个共振解。
+\end{solution}
+

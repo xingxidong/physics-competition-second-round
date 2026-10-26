@@ -1,0 +1,26 @@
+\chapter{麦克斯韦方程与电磁波}\label{r2ch19:chapter}
+\input{chapters/ch19-diagrams.tex}
+\input{chapters/ch19-review-figures.tex}
+\begingroup
+\tcbset{lines before break=4}
+\RenewDocumentEnvironment{practicebox}{m}{\refstepcounter{practice}\begin{tcolorbox}[enhanced,breakable,colback=white,colframe=RuleGray,boxrule=.5pt,arc=0mm,title={练~\thepractice\quad #1},fonttitle=\bfseries,coltitle=Ink,colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]}{\end{tcolorbox}}
+\RenewDocumentEnvironment{solution}{+b}{\par\nobreak\smallskip\begingroup\small\noindent{\bfseries\color{DeepBlue}解答}\quad #1\par\endgroup\smallskip}{}
+\ifdefined\rTwoExercisesOnly
+\input{chapters/ch19-practice.tex}
+\else
+\input{chapters/ch19-guide.tex}
+\begin{definitionbox}{统一场、源与相位约定}
+采用SI单位，$c^{-2}=\mu_0\varepsilon_0$。$\rho_q,\vect j$为净电荷与总电流密度，介质中用$\rho_{\rm f},\vect j_{\rm f}$表示自由部分。复振幅采用$\e^{\ii(\vect k\cdot\vect r-\omega t)}$，可测量场取实部；$\partial_t\to-\ii\omega$。向$+z$传播的被动介质波选$\operatorname{Im}k\ge0$，这样振幅随$z$衰减。电荷符号、边界法向和电流参考方向均保留。
+\end{definitionbox}
+\input{chapters/ch19-equations.tex}
+\input{chapters/ch19-potentials.tex}
+\input{chapters/ch19-dynamics.tex}
+\input{chapters/ch19-waves.tex}
+\input{chapters/ch19-energy.tex}
+\input{chapters/ch19-radiation.tex}
+\input{chapters/ch19-examples.tex}
+\input{chapters/ch19-practice.tex}
+\input{chapters/ch19-solutions.tex}
+\fi
+\endgroup
+\let\bookcaption\FullNineteenOriginalCaption

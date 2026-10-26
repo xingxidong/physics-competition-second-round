@@ -1,0 +1,72 @@
+{
+  "status": "passed",
+  "tag": "14",
+  "filename": "第14章_可编辑TeX与TikZ源码.zip",
+  "sha256": "1227e69fb530f6dd3007c840722aa3ae43b9589bb897d3511dc360860daf141e",
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch14-charge.tex": "2b0cf6f4f89f6b0c402fb966cc4d148117156248ecf59d945a9a3c4b5b9d0b6e",
+    "chapters/ch14-diagrams.tex": "2858f59c7832fa358499829790f3efe88428c304e8528899fa35447ff40df0d0",
+    "chapters/ch14-dipoles.tex": "045bee28c41e533854dbb85548659a2368c9319dfe4a4f43626d5f9c08e98615",
+    "chapters/ch14-energy.tex": "628a2f9685e90edadddbbaebe8a368a3aac5e051422de5d6d748a1c12cc67af2",
+    "chapters/ch14-examples.tex": "3c778cd1b2311a5022f87a745cc1babc28f8f9943359679dc75384cd401c517e",
+    "chapters/ch14-fieldmath.tex": "d1ca1f47e95460a1479fc2013d1e9a9c1a7f468af693644b6016f52427c6ca43",
+    "chapters/ch14-gausspotential.tex": "9cf760386cbe02d5a4cedc673587fbc2c5e352f08b0ab31b55878b829fea0dbf",
+    "chapters/ch14-guide.tex": "d5e8c49ecc100f8da6aa37aa196257feee5edc7fecd2afbf72f241a00263a3e8",
+    "chapters/ch14-polarization.tex": "c0a11d36e656caa07a2bad45e3c37e8c029007685e9b9505cd4244b28b904a88",
+    "chapters/ch14-practice.tex": "396c8e1dd486e5bf9e81761b176da28daafd81c2b46f4c33ef93cf0de8f7661d",
+    "chapters/ch14-review-figures.tex": "ddfe8a775aabde2ad3b76c401b800598879687f2c558f2ba390e4007bc4a61f3",
+    "chapters/ch14-solutions.tex": "ec52247172c0e3cec94f7e6ef1fe57e5e4eeef861fed28984d89e495a8868bc1",
+    "chapters/ch14-symmetric.tex": "8defb46aa25674bcc6c7d672ff82e33041d4c047938cf837cb8a837c1afa15a2",
+    "chapters/ch14.tex": "04ef9227fb2aeedeb877438739dafe09c408c4ea2b86881c6ac46b7ca495fd31",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "source_manifest": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch14-charge.tex": "2b0cf6f4f89f6b0c402fb966cc4d148117156248ecf59d945a9a3c4b5b9d0b6e",
+    "chapters/ch14-diagrams.tex": "2858f59c7832fa358499829790f3efe88428c304e8528899fa35447ff40df0d0",
+    "chapters/ch14-dipoles.tex": "045bee28c41e533854dbb85548659a2368c9319dfe4a4f43626d5f9c08e98615",
+    "chapters/ch14-energy.tex": "628a2f9685e90edadddbbaebe8a368a3aac5e051422de5d6d748a1c12cc67af2",
+    "chapters/ch14-examples.tex": "3c778cd1b2311a5022f87a745cc1babc28f8f9943359679dc75384cd401c517e",
+    "chapters/ch14-fieldmath.tex": "d1ca1f47e95460a1479fc2013d1e9a9c1a7f468af693644b6016f52427c6ca43",
+    "chapters/ch14-gausspotential.tex": "9cf760386cbe02d5a4cedc673587fbc2c5e352f08b0ab31b55878b829fea0dbf",
+    "chapters/ch14-guide.tex": "d5e8c49ecc100f8da6aa37aa196257feee5edc7fecd2afbf72f241a00263a3e8",
+    "chapters/ch14-polarization.tex": "c0a11d36e656caa07a2bad45e3c37e8c029007685e9b9505cd4244b28b904a88",
+    "chapters/ch14-practice.tex": "396c8e1dd486e5bf9e81761b176da28daafd81c2b46f4c33ef93cf0de8f7661d",
+    "chapters/ch14-review-figures.tex": "ddfe8a775aabde2ad3b76c401b800598879687f2c558f2ba390e4007bc4a61f3",
+    "chapters/ch14-solutions.tex": "ec52247172c0e3cec94f7e6ef1fe57e5e4eeef861fed28984d89e495a8868bc1",
+    "chapters/ch14-symmetric.tex": "8defb46aa25674bcc6c7d672ff82e33041d4c047938cf837cb8a837c1afa15a2",
+    "chapters/ch14.tex": "04ef9227fb2aeedeb877438739dafe09c408c4ea2b86881c6ac46b7ca495fd31",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "main.tex": "e6f67c0b08844dfa27f0cf650915adc56eba4763b262bd7fb77cb50df7d75edd",
+    "training.tex": "249a2eca6bed2ca5d73b34f7c292b677ef0cf43556a8d3d0a3dd0593648d6e26",
+    "README.md": "4d57caaa5bc7c6de4ef31c12d87867ac67383bbe67df284b5ff52d8849c97eaf"
+  },
+  "entry_points": [
+    "main.tex",
+    "training.tex"
+  ],
+  "compile_checks": {
+    "main.tex": {
+      "status": "passed",
+      "pages": 62,
+      "pdf_sha256": "678f58b2110f8b0778ffa3d2897da14849fd0e53243c47e2f319dfd7d687bcaa",
+      "project_pdf_sha256": "a6e7bddc46ed7d8eaea9fa2e335c27b2c79822a9dac34808659e75817b272431",
+      "same_text": true,
+      "identical_rendered_pages": 62,
+      "compiler_receipt": "14-1227e69fb530-main-compiler.json",
+      "compiler_receipt_sha256": "ab6d03b16b0642b0b3da8ff224a1439bc5c9ef82654cd119179ae676f2ecedb6"
+    },
+    "training.tex": {
+      "status": "passed",
+      "pages": 10,
+      "pdf_sha256": "21c0329e93a0e7d31ed526933866786d6d327732a7dd0b5fae4c43a2642614c2",
+      "project_pdf_sha256": "511737b7e1495d4ec2bf5dc72d124517795a7a9675725294c61f51b0dc199227",
+      "same_text": true,
+      "identical_rendered_pages": 10,
+      "compiler_receipt": "14-1227e69fb530-training-compiler.json",
+      "compiler_receipt_sha256": "fa627b8d6ad55c68e07b206d88a882f69dc1065c8d6cdd76a4b5450da7b447ce"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+\section{弹性体：从位移场到应力与能流}
+\subsection{弹性棒的场方程及三种守恒流}
+细棒纵向位移$u(x,t)$，忽略横向惯性，取均匀密度$\rho$、杨氏模量$E$。
+每单位体积的拉格朗日量为
+$\mathcal L=\rho u_t^2/2-Eu_x^2/2$。
+场方程为$\rho u_{tt}=Eu_{xx}$，波速$c=\sqrt{E/\rho}$。
+实际边界条件可以是固定端$u=0$或自由端$Eu_x=0$，不是从波动方程本身自动产生。
+
+乘方程以$u_t$，整理得能量连续方程
+\[
+ w=\frac{\rho}{2}u_t^2+\frac E2u_x^2,\quad
+ \Pi=-Eu_tu_x,\quad \partial_tw+\partial_x\Pi=0.
+\]
+在图\ref{h1:fig:t06}的右行波$u=f(x-ct)$中，
+$u_t=-cf',u_x=f'$，因此$\Pi=Ec(f')^2\ge0$，能流方向与传播方向一致。
+\Hfig{t06}{
+ \draw[->](0,0)--(5,0)node[right]{$x$};
+ \draw[DeepBlue,thick,domain=.2:4.6,samples=80]plot(\x,{.55*sin(150*\x)});
+ \draw[->](3,1)--(4.4,1)node[right]{$\Pi,\ c$};
+ \draw[dashed](1,-.8)--(1,.8);\draw[dashed](4,-.8)--(4,.8);
+ \node at(2.5,-1.2){区域能量通过两端通量改变};
+}{棒的波动与边界能流；局部能量守恒须包含通量。}
+位移常量平移$u\to u+\varepsilon$给机械动量密度$p=\rho u_t$和流$j_p=-Eu_x$，
+$\partial_tp+\partial_xj_p=0$。
+另一方面，材料坐标平移$x\to x+\varepsilon$给
+$g=-\rho u_tu_x$与流$w$，$\partial_tg+\partial_xw=0$。
+后者是波在均匀介质中平移对称的伪动量，与前者量纲及物理含义不同，不能混叫质元机械动量。
+\subsection{有限形变与线性应变}
+用初始材料坐标$\vect x$标记质元，实际位置$\vect R(\vect x,t)=\vect x+\vect u$。
+约定$F_{ij}=\partial R_i/\partial x_j$，线元满足
+$\dd R^2=\dd\vect x^{\mathsf T}F^{\mathsf T}F\dd\vect x$。
+格林应变
+$\mathcal E=(F^{\mathsf T}F-1)/2$精确描述长度变化，
+纯刚性转动$F=A$使其严格为零。
+小位移梯度$H_{ij}=\partial_j u_i$下，
+\[
+ \mathcal E=\frac12(H+H^{\mathsf T}+H^{\mathsf T}H),\qquad
+ \varepsilon=\frac12(H+H^{\mathsf T}).
+\]
+最后一个等式是线性近似，不是有限转动时的精确等式。
+反对称部分$\tfrac12(H-H^{\mathsf T})$给局部无穷小转动；
+对单位方向$\vect n$，线性相对伸长为$n_i\varepsilon_{ij}n_j$，
+体积相对变化为$\operatorname{tr}\varepsilon=\nabla\cdot\vect u$。
+$\varepsilon_{xy}$是工程剪切角的一半，不能在能量式中混用这两种量。
+
+对任意二阶张量，先拆成对称与反对称，再把对称部分分成迹与无迹部分：
+\[
+ H=\left[\frac{H+H^{\mathsf T}}2-\frac{\operatorname{tr}H}{3}1\right]
+  +\frac{H-H^{\mathsf T}}2+\frac{\operatorname{tr}H}{3}1.
+\]
+这对应$9=5+3+1$个旋转分量。更高阶张量可以按旋转不可约部分分解，
+但物理本构仍须由材料对称性和实验限定，维数计数不能替代本构假设。
+
+\subsection{应力、本构与纳维—柯西方程}
+取外法向$\vect n$，作用于所选物体的面力密度约定为
+$t_i=\sigma_{ij}n_j$。小四面体力平衡给出其对$\vect n$的线性关系；
+无体偶力及偶应力时，局部角动量平衡使$\sigma_{ij}=\sigma_{ji}$。
+这条结论有物理前提，并非所有广义连续介质的应力都必须对称。
+
+一般线弹性势能$W=\tfrac12C_{ijkl}\varepsilon_{ij}\varepsilon_{kl}$，
+保守性与应变对称性使一般各向异性材料有21个独立弹性系数。
+若用六维矩阵，剪切坐标取工程剪切角$2\varepsilon_{ij}$时必须同步调整共轭应力。
+各向同性时只有迹平方与平方迹两种二次不变量：
+\[
+ W=\frac\lambda2(\operatorname{tr}\varepsilon)^2+\mu\,\varepsilon:\varepsilon,\quad
+ \sigma=\lambda(\operatorname{tr}\varepsilon)1+2\mu\varepsilon .
+\]
+稳定性要求$\mu>0,\ K=\lambda+2\mu/3>0$；$\lambda$本身未必为正。
+从$\rho\ddot u_i=\partial_j\sigma_{ij}+f_i$得到
+\[
+ \rho\ddot{\vect u}=(\lambda+\mu)\nabla(\nabla\cdot\vect u)+\mu\nabla^2\vect u+\vect f.
+\]
+边界$\sigma\vect n=\vect t$与位移边界分属不同条件，求静力或波动问题都要给足。
+注意应变相容条件来自$\varepsilon$确能写成对称位移梯度，
+它与这条动力学方程不是同一方程。
+
+平面波$\vect u=\vect a\e^{\ii(\vect k\cdot\vect x-\omega t)}$代入，
+按$\vect a$平行与垂直$\vect k$分解，得到
+$c_L=\sqrt{(\lambda+2\mu)/\rho}$与$c_T=\sqrt{\mu/\rho}$，
+后者有两个独立横偏振。稳定性给$c_L>c_T$，不需要额外假设$\lambda>0$。
+
+\subsection{工程模量与细梁模型}
+单向拉伸、侧面自由时$\varepsilon_x=\varepsilon_y=-\nu\varepsilon_z$。
+侧面自由要求$0=\sigma_x=\lambda(1-2\nu)\varepsilon_z-2\mu\nu\varepsilon_z$，
+非零拉伸下解得$\nu=\lambda/[2(\lambda+\mu)]$。
+轴向应力再给$E=\sigma_z/\varepsilon_z=\lambda(1-2\nu)+2\mu$，
+代回$\nu$并整理，得到
+\[
+ E=\frac{\mu(3\lambda+2\mu)}{\lambda+\mu},\quad
+ \nu=\frac{\lambda}{2(\lambda+\mu)},\quad
+ \mu=\frac{E}{2(1+\nu)},\quad
+ \lambda=\frac{E\nu}{(1+\nu)(1-2\nu)}.
+\]
+稳定各向同性材料有$-1<\nu<1/2$，故允许负泊松比。
+静水压$p>0$对应$\sigma=-p\,1$，
+$\Delta V/V=-p/K$；等温压缩率为$1/K_T$，须与绝热模量区分。
+纯剪切的剪切模量就是$\mu$。
+
+细梁的小挠度假设为：横截面近似保持平面且垂直中性线，跨度远大于厚度。
+弯曲时$\varepsilon_{xx}=-z\kappa$，截面积分给弯矩$M=EI_A\kappa$与每单位长度势能$EI_A\kappa^2/2$，
+其中$I_A=\int z^2\dd A$是截面几何二次矩，不能与质量转动惯量混同。
+梁方程为$\rho A\,y_{tt}+EI_Ay_{xxxx}=q(x,t)$；
+忽略的横向剪切与转动惯性在短厚梁中会失效。
+\input{advanced/h1-e16.tex}

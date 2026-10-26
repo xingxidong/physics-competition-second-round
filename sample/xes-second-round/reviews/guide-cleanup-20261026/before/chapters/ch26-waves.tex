@@ -1,0 +1,98 @@
+\section{复波矢、边界与强度衰减}
+天空的蓝色、落日的红色和白云的颜色，都涉及光与物质的相互作用。小分子的弹性散射使不同波长改变传播方向的概率不同；光沿长路径穿过大气时，蓝光更易离开原来的窄光束，剩余直射光因而偏红。云滴较大，不能普遍套用小粒子的四次方定律。吸收则把电磁能转移到物质的其他自由度。散射与吸收都能削弱某一方向的直射光，却有不同的能量去向。
+
+本章从波的空间形式进入介质响应，再由受迫电子运动推导色散、吸收和散射。涉及复数时统一使用时间因子 $\e^{-\ii\omega t}$，$\omega>0$；写出的场是复振幅，实际场取实部。阻尼率 $\Gamma$ 的单位为 $\mathrm{s^{-1}}$，黏滞力系数 $\gamma=m\Gamma$ 的单位为 $\mathrm{kg/s}$，两者不可混用。
+
+\subsection{相位方向与衰减方向}
+在均匀区域写一项平面波
+\begin{equation}
+ \vect E(\vect r,t)=\vect E_0\e^{\ii\vect k\cdot\vect r-\ii\omega t},\qquad
+ \vect k=\vect k_R+\ii\vect k_I.
+\end{equation}
+于是空间因子为 $\e^{-\vect k_I\cdot\vect r}\e^{\ii\vect k_R\cdot\vect r}$。等相位面垂直于 $\vect k_R$，等振幅面垂直于 $\vect k_I$。图~\ref{r2ch26:fig:complex} 的两方向不同，称为非均匀平面波；这里“非均匀”描述波，介质本身仍可均匀。
+\POfig{complex}{\POwave}{无耗区域中一种非均匀波：相位沿 $x$ 改变，振幅沿垂直方向衰减。}
+真空亥姆霍兹方程给出 $\vect k\cdot\vect k=\omega^2/c^2$。这是不带复共轭的双线性内积，不能换成 $\vect k^*\cdot\vect k$。分离实虚部得
+\begin{equation}\label{r2ch26:eq:vacuum}
+ k_R^2-k_I^2=\omega^2/c^2,\qquad \vect k_R\cdot\vect k_I=0.
+\end{equation}
+因此无耗介质中也可能有指数衰减。例如全反射的透射区，沿界面有相位传播，法向是倏逝衰减；这不等于存在体吸收。单一倏逝波在无耗半空间中不把平均能流输送到无限深处；有限间隙中的多个分量叠加则可能传能。
+
+\subsection{矩形波导：边界决定截止}
+取空心理想导体矩形波导，$0<x<a,\ 0<y<b$，轴为 $z$。导体壁要求切向电场为零，横向场因而满足驻波边界。图~\ref{r2ch26:fig:guide} 标出了宽度、高度和传播方向。
+\POfig{guide}{\POguide{$k_x=m\pi/a$\\$k_y=n\pi/b$\\$k_z^2=\omega^2/c^2-k_c^2$}}{矩形波导的横截面与轴向坐标；横向驻波不能当成沿壁面自由传播的波。}
+分离变量后
+\begin{equation}
+ k_c^2=\left(\frac{m\pi}a\right)^2+\left(\frac{n\pi}b\right)^2,\quad
+ k_z^2=\frac{\omega^2}{c^2}-k_c^2,\quad\omega_c=ck_c.
+\end{equation}
+横向正弦或余弦可以分解为 $\pm k_x,\pm k_y$ 的平面波叠加；也可以用波在壁间反射的图像理解横向驻波。反射图像帮助辨认几何，完整电磁场仍须满足各分量的边界条件。
+
+TM 模式的 $m,n$ 均为正整数；TE 模式允许其中一个为零，但不能同时为零。单连通空心金属波导不存在 TEM 模式。若 $a>b$，最低截止模式是 TE$_{10}$，$\omega_c=\pi c/a$，不是 TM$_{11}$。不能只用标量波动方程便断言所有 $m,n$ 都必须大于零。
+
+当 $\omega>\omega_c$，取 $k_z>0$ 表示沿 $+z$ 传播；当 $\omega<\omega_c$，取 $k_z=\ii q,\ q=\sqrt{k_c^2-\omega^2/c^2}>0$，沿 $+z$ 的振幅衰减为 $\e^{-qz}$。图~\ref{r2ch26:fig:cutoff} 中强度随振幅平方变化，但对纯倏逝模不能把这个量直接解释成非零的净轴向传播功率。截止来自边界和几何，即使金属理想无耗也存在。
+\POfig{cutoff}{\POdecay{$s=qz$}}{截止以下的场幅与场强平方的衰减尺度相差一倍。}
+
+\subsection{比尔定律与平均自由程}
+设窄直射光束穿过稀薄、独立分布的粒子，每类粒子数密度为 $N_j$，从该束中移去能量的有效截面为 $\sigma_j$。厚度 $\dd z$ 内光强改变量满足
+\[
+ \dd I=-\left(\sum_jN_j\sigma_j\right)I\dd z.
+\]
+定义消光系数 $\mu_{\rm ext}=\sum_jN_j\sigma_j$，则
+\begin{equation}\label{r2ch26:eq:beer}
+ I(z)=I(0)\e^{-\mu_{\rm ext}z},\qquad
+ \ell_{\rm ext}=\mu_{\rm ext}^{-1}.
+\end{equation}
+图~\ref{r2ch26:fig:beer} 的探测器只收集原方向窄光束，故截面可同时包含吸收与散射：$\sigma_{\rm ext}=\sigma_{\rm abs}+\sigma_{\rm sca}$。若探测器也收集侧向散射光，读数不再简单服从同一个直射光指数式。浓介质、多次散射和相干关联还会破坏独立粒子近似。
+\POfig{beer}{\POslab{$L$}{$N_j,\sigma_j$\\$\mu_{\rm ext}=\sum N_j\sigma_j$}}{窄束透射测量；$L$ 是样品厚度，端面反射应另行处理。}
+大气的水汽和气溶胶、含杂质的水都可改变透过率。清洁水在某些可见波段的衰减长度可以达到很大的数量级，但它依赖波长、纯度和散射条件，不能给所有水样指定同一个透光深度。微结构中的亚波长尺度也可能使特定模式成为倏逝模；不能由“尺寸小于波长”直接判定任意电磁场都被吸收。
+
+\subsection{从麦克斯韦方程到复折射率}
+在均匀、线性、各向同性介质中取 $\vect D=\varepsilon\vect E,\ \vect B=\mu\vect H,\ \vect J=\sigma\vect E$。无自由体电荷的均匀体内
+\[
+ \nabla\times\vect E=-\partial_t\vect B,\quad
+ \nabla\times\vect H=\sigma\vect E+\partial_t\vect D,\quad
+ \nabla\cdot\vect B=0,\quad \nabla\cdot\vect E=0.
+\]
+这里 $\vect H$ 与 $\vect B$ 是不同量，必须保留两者之间的 $\mu$。取旋度并使用 $\nabla\times(\nabla\times\vect E)=-\nabla^2\vect E$，有
+\[
+ \nabla^2\vect E=\mu\varepsilon\partial_t^2\vect E+\mu\sigma\partial_t\vect E.
+\]
+换成频域得到
+\begin{equation}
+ \widetilde\varepsilon=\varepsilon+\frac{\ii\sigma}{\omega},\qquad
+ \vect k\cdot\vect k=\omega^2\mu\widetilde\varepsilon.
+\end{equation}
+若 $\varepsilon,\mu,\sigma$ 为实数且 $\sigma\ge0$，则
+\[
+ k_R^2-k_I^2=\omega^2\mu\varepsilon,\qquad
+ 2\vect k_R\cdot\vect k_I=\omega\mu\sigma.
+\]
+正电导率对应两方向夹角小于直角。即使直流电导率很小，束缚电荷的相位滞后也能产生 $\widetilde\varepsilon$ 的虚部。若已把这些响应并入复介电常数，便不能再额外加入同一部分“等效电流”，否则重复计算。
+
+对非磁性介质定义
+\[
+ \widetilde n=n+\ii\kappa,\qquad
+ \widetilde n^2=\widetilde\varepsilon/\varepsilon_0=\varepsilon_r'+\ii\varepsilon_r''.
+\]
+被动介质中取向内传播并衰减的分支，$n\ge0,\kappa\ge0$，故
+\begin{equation}\label{r2ch26:eq:nk}
+ n=\sqrt{\frac{\sqrt{\varepsilon_r'^2+\varepsilon_r''^2}+\varepsilon_r'}2},\qquad
+ \kappa=\sqrt{\frac{\sqrt{\varepsilon_r'^2+\varepsilon_r''^2}-\varepsilon_r'}2}.
+\end{equation}
+它们满足 $n^2-\kappa^2=\varepsilon_r',\ 2n\kappa=\varepsilon_r''$，可用来检查量纲、正负号和二倍因子。纯电导损耗的 $\varepsilon_r''=\sigma/(\varepsilon_0\omega)$。
+
+只有对 $\vect k_R\parallel\vect k_I\parallel\uvec z$ 的均匀波，才可直接写 $k_R=n\omega/c,\ k_I=\kappa\omega/c$，以及
+\begin{equation}\label{r2ch26:eq:atten}
+ E(z)=E(0)\e^{-\kappa\omega z/c}\e^{\ii n\omega z/c},\qquad
+ I(z)=I(0)\e^{-2\kappa\omega z/c}.
+\end{equation}
+相应强度衰减系数 $\mu_{\rm att}=2\kappa\omega/c=4\pi\kappa/\lambda_0$。非均匀波只能从 $\vect k\cdot\vect k$ 得到两实向量的约束，不能分别把它们的模认作 $n\omega/c$ 和 $\kappa\omega/c$。若两实向量夹角为 $\theta_k$，则一般关系是
+\[
+ k_R^2-k_I^2=(n^2-\kappa^2)\omega^2/c^2,\qquad
+ k_Rk_I\cos\theta_k=n\kappa\omega^2/c^2.
+\]
+只有再给出传播几何，才能确定各自的模和方向。在良导体的均匀波中，$\sigma\gg\varepsilon\omega$，$k_R\simeq k_I\simeq\sqrt{\mu\sigma\omega/2}$，此处 $\mu$ 为磁导率。振幅趋肤深度 $\delta=\sqrt{2/(\mu\sigma\omega)}$，强度降至 $1/\e$ 所需深度为 $\delta/2$。
+
+以上强度指数式描述同一均匀介质内部的两个截面。若把外部入射强度直接代入，还要乘界面透射因子；平行薄片还可能有多次反射与相干干涉。厚度增加引起的体衰减和界面造成的固定损失，应在实验拟合时分开。对非均匀材料，若局部直射束近似仍成立，可以将指数中的消光系数与长度的乘积改为路径积分 $\int\mu_{\rm ext}(s)\dd s$。
+
+判断是否吸收还可检查坡印廷定理。在均匀欧姆介质内，周期平均单位体积焦耳功率为 $\sigma|\vect E_0|^2/2\ge0$，它等于平均能流散度的负值。无耗倏逝区没有这一正的体耗散项；场强沿法向变小，却不要求有同方向净能流逐层变成热。对一个复波矢还必须满足电磁横向条件 $\vect k\cdot\vect E_0=0$，所以复电场的实部、虚部也可能有几何约束。只写标量指数因子通常用于分析传播或衰减尺度，不能替代完整的场与边界条件。

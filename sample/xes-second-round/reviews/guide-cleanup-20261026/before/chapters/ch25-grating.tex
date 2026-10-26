@@ -1,0 +1,63 @@
+\section{多缝、光栅与晶体衍射}
+\subsection{单元形状与周期阵列分别进入振幅}
+设 $N$ 个完全相同的矩形缝宽 $a$，中心间距 $d$，每缝均匀、等振幅、同偏振受光。图~\ref{r2ch25:fig:grating} 中相邻缝到同一方向的相位差为 $-2\beta$，其中
+\[
+ \alpha=\frac{\pi a\sin\theta}{\lambda},\qquad
+ \beta=\frac{\pi d\sin\theta}{\lambda}.
+\]
+把每缝积分平移到同一局部坐标，振幅即单缝因子乘几何级数：
+\[
+ U(\theta)=U_1(0)\operatorname{sinc}\alpha
+ \sum_{j=0}^{N-1}\e^{-2\ii j\beta}.
+\]
+用等比级数求和，得到
+\begin{equation}\label{r2ch25:eq:grating}
+ I(\theta)=I_1(0)\operatorname{sinc}^2\alpha
+ \left(\frac{\sin N\beta}{\sin\beta}\right)^2.
+\end{equation}
+分母与分子同时为零时必须取极限。该乘积表达式对相同均匀矩形单元本身不要求 $a\ll d$；$a$ 较小时只是包络更宽，能容纳更多级次。若照明不均匀，各项前须保留不同复权重，标准阵列因子就不再适用。
+\DFfig{grating}{\DFgrating{$d$}{$a$ 为缝宽\\$N$ 为实际照亮的缝数}}{相邻缝的几何光程差为 $d\sin\theta$；有限缝宽决定单缝包络。}
+\subsection{主极大、缺级和有限宽度}
+阵列主极大的方向为 $\beta=m\pi$，即 $d\sin\theta_m=m\lambda$，必须同时满足 $|m\lambda/d|\le1$。在这个方向，
+\[
+ I(\theta_m)=N^2 I_1(0)\operatorname{sinc}^2\!\left(\frac{\pi ma}d\right).
+\]
+若 $ma/d$ 为非零整数，单缝零点与阵列主极大重合，发生缺级。$m=0$ 的连续极限不为零。图~\ref{r2ch25:fig:array} 显示 $a=d/3$ 时的包络与阵列乘积。
+\DFfig{array}{\DFarray}{$N=8,a=d/3$ 的示意图：$m=\pm3$ 缺级；包络内仍有次级结构。}
+在 $\theta_m$ 附近写 $\beta=m\pi+\varepsilon$，则阵列因子约为 $N^2\operatorname{sinc}^2(N\varepsilon)$。两侧第一零点为 $\varepsilon=\pm\pi/N$。若 $\cos\theta_m$ 不接近零，且包络在峰宽内变化很小，半宽和全宽分别为
+\begin{equation}\label{r2ch25:eq:width}
+ \delta\theta_{\rm null}=\frac{\lambda}{Nd\cos\theta_m},\qquad
+ \Delta\theta_{\rm null}=\frac{2\lambda}{Nd\cos\theta_m}.
+\end{equation}
+第一式是峰中心至一侧第一零点，第二式才是两零点之间的全宽。包络通常使总强度的实际峰位略偏离阵列主极大方向；大 $N$ 且远离包络零点时此偏移很小。慢变条件的尺度是 $a/(Nd)\ll1$，缺级附近仍应直接检查完整乘积。
+\DFfig{peak}{\DFpeak{$2\lambda/(Nd\cos\theta_m)$}{峰中心至一侧零点\\只有全宽的一半}}{主峰局部形状及第一零点间全宽。图中的横轴以主峰方向为中心。}
+相邻阵列主极大之间有 $N-1$ 个阵列零点、$N-2$ 个阵列次极大；这是对阵列因子的计数，遇到包络零点或倾斜包络时不应照搬为总强度峰数。
+\subsection{斜入射、色散与分辨本领}
+入射方向与出射方向均采用相对 $+z$ 轴的有向角，入射场沿缝列具有相位 $k\xi\sin i$。于是把前述 $\sin\theta$ 替换为 $\sin\theta-\sin i$：
+\[
+ d(\sin\theta_m-\sin i)=m\lambda,\qquad
+ \frac{\dd\theta_m}{\dd\lambda}=\frac{m}{d\cos\theta_m}.
+\]
+若采用另一种无向角约定，式子可能呈加号；须先从入射孔面相位推导。谱线能否分开还取决于峰宽。令同级两近邻波长的峰距等于峰中心至第一零点，消去 $d\cos\theta_m$ 得
+\begin{equation}\label{r2ch25:eq:resolution}
+ \frac{\lambda}{\Delta\lambda}\simeq |m|N .
+\end{equation}
+这里 $N$ 是实际被相干照亮的有效刻线数；需近邻波长、孤立未缺级的主峰，并忽略入射狭缝宽度、光源角宽、像差和探测器造成的额外展宽。提高色散不保证提高分辨本领，必须同时比较峰宽。
+不同级次会重叠：$m\lambda=(m+1)\lambda'$。以 $\lambda$ 为本级波长，下一阶重叠波长为 $\lambda'=m\lambda/(m+1)$，精确间隔是 $\lambda/(m+1)$；常用自由光谱范围的局部量级 $\lambda/|m|$ 需说明所选级次和波长参考位置。
+\subsection{阶梯相位光栅与连续相位斜坡}
+若每个宽 $a$ 的透明单元内部相位恒定，格间相位递增 $\delta$，共 $M$ 格，则令 $u=ka\sin\theta$，有
+\[
+ U\propto a\operatorname{sinc}(u/2)\e^{-\ii u/2}
+ \sum_{j=0}^{M-1}\e^{\ii j(\delta-u)}.
+\]
+图~\ref{r2ch25:fig:phasecells} 中单元中心的相位序列移动了阵列因子，单元内部却没有连续相位斜率，所以单格包络仍以 $u=0$ 为中心。只有整个孔径都乘连续 $\e^{\ii K\xi}$ 时，完整图样才作相应平移。
+
+推导时把第 $j$ 格内的坐标写成 $\xi=ja+s$，其中 $0\le s<a$。该格透射相位为 $j\delta$，传播相位为 $-q(ja+s)$；对 $s$ 积分得到 $a\operatorname{sinc}(u/2)\e^{-\ii u/2}$，对格号求和才得到 $\sum_j\e^{\ii j(\delta-u)}$。这样可以辨认两个独立条件：阵列同相要求 $u=\delta+2\pi m$，单格包络的零点却仍在 $u=2\pi l$（$l\ne0$）。相长级次若恰好落在单格零点上，仍会缺级；相位阶梯改变某处的峰位，并不保证整个强度图样保持原形平移。
+\DFfig{phasecells}{\DFphasecells}{阶梯相位结构的折射率示意；$\alpha$ 可正可负，图示取正。}
+\subsection{晶面间隔与布拉格角}
+晶体的相干散射同时受到三维周期和原子散射振幅限制。先对一族平行晶面讨论：图~\ref{r2ch25:fig:bragg} 中入射、出射与晶面均成掠射角 $\theta_B$，相邻晶面两路额外光程合为 $2d\sin\theta_B$，相长条件为
+\begin{equation}\label{r2ch25:eq:bragg}
+ 2d\sin\theta_B=m\lambda .
+\end{equation}
+探测器常记录散射角 $2\theta_B$，相对法线的角为 $90^\circ-\theta_B$。满足布拉格光程条件是出现相应反射的必要几何条件；晶体基元的结构因子还可能使某反射消失。它与光栅缺级都体现“周期相长仍可能被单元结构抵消”。
+\DFfig{bragg}{\DFbragg{$d$}}{布拉格角从晶面量起；两条光路在相同入射、出射波面之间比较。}

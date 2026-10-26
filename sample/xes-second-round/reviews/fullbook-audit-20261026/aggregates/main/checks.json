@@ -1,0 +1,208 @@
+{
+  "status": "passed",
+  "tag": "main",
+  "pages": 1270,
+  "figure_count": 1969,
+  "pdf_sha256": "918078966cd15ffa7d1624f3b7c38b30c589fd795d914dcb5390db803cdebfd9",
+  "chapters": [
+    {
+      "chapter": "01",
+      "first_page": 10,
+      "body_pages": 74,
+      "identical_reviewed_body_pages": 74,
+      "changed_pages": []
+    },
+    {
+      "chapter": "02",
+      "first_page": 84,
+      "body_pages": 61,
+      "identical_reviewed_body_pages": 61,
+      "changed_pages": []
+    },
+    {
+      "chapter": "03",
+      "first_page": 145,
+      "body_pages": 59,
+      "identical_reviewed_body_pages": 59,
+      "changed_pages": []
+    },
+    {
+      "chapter": "04",
+      "first_page": 204,
+      "body_pages": 53,
+      "identical_reviewed_body_pages": 53,
+      "changed_pages": []
+    },
+    {
+      "chapter": "05",
+      "first_page": 257,
+      "body_pages": 21,
+      "identical_reviewed_body_pages": 21,
+      "changed_pages": []
+    },
+    {
+      "chapter": "06",
+      "first_page": 278,
+      "body_pages": 28,
+      "identical_reviewed_body_pages": 28,
+      "changed_pages": []
+    },
+    {
+      "chapter": "07",
+      "first_page": 306,
+      "body_pages": 37,
+      "identical_reviewed_body_pages": 37,
+      "changed_pages": []
+    },
+    {
+      "chapter": "08",
+      "first_page": 343,
+      "body_pages": 31,
+      "identical_reviewed_body_pages": 31,
+      "changed_pages": []
+    },
+    {
+      "chapter": "09",
+      "first_page": 374,
+      "body_pages": 42,
+      "identical_reviewed_body_pages": 42,
+      "changed_pages": []
+    },
+    {
+      "chapter": "10",
+      "first_page": 416,
+      "body_pages": 64,
+      "identical_reviewed_body_pages": 64,
+      "changed_pages": []
+    },
+    {
+      "chapter": "11",
+      "first_page": 480,
+      "body_pages": 41,
+      "identical_reviewed_body_pages": 41,
+      "changed_pages": []
+    },
+    {
+      "chapter": "12",
+      "first_page": 521,
+      "body_pages": 38,
+      "identical_reviewed_body_pages": 38,
+      "changed_pages": []
+    },
+    {
+      "chapter": "13",
+      "first_page": 559,
+      "body_pages": 42,
+      "identical_reviewed_body_pages": 42,
+      "changed_pages": []
+    },
+    {
+      "chapter": "14",
+      "first_page": 601,
+      "body_pages": 60,
+      "identical_reviewed_body_pages": 60,
+      "changed_pages": []
+    },
+    {
+      "chapter": "15",
+      "first_page": 661,
+      "body_pages": 66,
+      "identical_reviewed_body_pages": 66,
+      "changed_pages": []
+    },
+    {
+      "chapter": "16",
+      "first_page": 727,
+      "body_pages": 47,
+      "identical_reviewed_body_pages": 47,
+      "changed_pages": []
+    },
+    {
+      "chapter": "17",
+      "first_page": 774,
+      "body_pages": 36,
+      "identical_reviewed_body_pages": 36,
+      "changed_pages": []
+    },
+    {
+      "chapter": "18",
+      "first_page": 810,
+      "body_pages": 31,
+      "identical_reviewed_body_pages": 31,
+      "changed_pages": []
+    },
+    {
+      "chapter": "19",
+      "first_page": 841,
+      "body_pages": 36,
+      "identical_reviewed_body_pages": 36,
+      "changed_pages": []
+    },
+    {
+      "chapter": "20",
+      "first_page": 877,
+      "body_pages": 42,
+      "identical_reviewed_body_pages": 42,
+      "changed_pages": []
+    },
+    {
+      "chapter": "21",
+      "first_page": 919,
+      "body_pages": 40,
+      "identical_reviewed_body_pages": 40,
+      "changed_pages": []
+    },
+    {
+      "chapter": "22",
+      "first_page": 959,
+      "body_pages": 47,
+      "identical_reviewed_body_pages": 47,
+      "changed_pages": []
+    },
+    {
+      "chapter": "23",
+      "first_page": 1006,
+      "body_pages": 44,
+      "identical_reviewed_body_pages": 44,
+      "changed_pages": []
+    },
+    {
+      "chapter": "24",
+      "first_page": 1050,
+      "body_pages": 52,
+      "identical_reviewed_body_pages": 52,
+      "changed_pages": []
+    },
+    {
+      "chapter": "25",
+      "first_page": 1102,
+      "body_pages": 43,
+      "identical_reviewed_body_pages": 43,
+      "changed_pages": []
+    },
+    {
+      "chapter": "26",
+      "first_page": 1145,
+      "body_pages": 36,
+      "identical_reviewed_body_pages": 36,
+      "changed_pages": []
+    },
+    {
+      "chapter": "27",
+      "first_page": 1181,
+      "body_pages": 38,
+      "identical_reviewed_body_pages": 38,
+      "changed_pages": []
+    },
+    {
+      "chapter": "28",
+      "first_page": 1219,
+      "body_pages": 52,
+      "identical_reviewed_body_pages": 52,
+      "changed_pages": []
+    }
+  ],
+  "errors": [],
+  "changed_body_pages": [],
+  "blank_pages": []
+}

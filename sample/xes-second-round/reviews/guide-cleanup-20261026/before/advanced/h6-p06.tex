@@ -1,0 +1,30 @@
+\Qspace{12\baselineskip}
+\begin{practicebox}{B｜矩阵伴随为何是共轭转置}
+在正交归一基$\{|i\rangle\}$中定义$A_{ij}=\langle i|A|j\rangle$。
+证明$(A^\dagger)_{ij}=A_{ji}^*$，并解释更换正交基后的形式。
+\Qfig{p06q}{
+\node[draw](j)at(0,0){$|j\rangle$};\node[draw](a)at(2,0){$A|j\rangle$};
+\node[draw](i)at(4.3,0){$\langle i|A|j\rangle$};
+\draw[->](j)--(a)node[midway,above]{$A$};\draw[->](a)--(i)node[midway,above]{$\langle i|$};
+}{矩阵第二指标选择输入基矢，第一指标读取输出分量。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+按图\ref{h6:fig:p06q}及伴随定义，
+$\langle i|A^\dagger|j\rangle=\langle Ai|j\rangle
+=\langle j|Ai\rangle^*=A_{ji}^*$。
+所以$A^\dagger=(A^*)^{\rm T}$，转置与共轭两步缺一不可。
+\Qfig{p06s}{
+\node[draw]at(0,0){$A$};
+\draw[->](.6,0)--(2,0)node[midway,above]{换基};
+\node[draw]at(3,0){$V^\dagger AV$};
+\node at(1.5,-.8){$V^\dagger V=I$};
+}{解图：正交归一基之间的变换是幺正变换，伴随规则保持一致。}
+图\ref{h6:fig:p06s}若$|i'\rangle=\sum_j|j\rangle V_{ji}$，
+则$A'=V^\dagger AV$，从而
+$(A')^\dagger=V^\dagger A^\dagger V$。
+例如$A=\begin{psmallmatrix}1&i\\0&2\end{psmallmatrix}$，
+$A^\dagger=\begin{psmallmatrix}1&0\\-i&2\end{psmallmatrix}$。
+非正交基的坐标内积含Gram矩阵$G$，伴随表示为$G^{-1}A^*{}^{\rm T}G$，
+因此题设的正交归一条件有实质作用。
+\end{solution}\fi
+

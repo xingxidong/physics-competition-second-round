@@ -1,0 +1,361 @@
+\section{训练题提示与详细解答}
+\subsection*{练~\ref{r2ch18:pr:rolling}}
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:pr:rolling}
+\FullEighteenRollingS
+结合题设图~\ref{full:c18:q:pr:rolling}与解答图~\ref{full:c18:s:pr:rolling}，题图的接触点由相切几何确定，解答图从该点画出摩擦和法向力。水平、竖直动量的惯性系数不同，必须分别投影后才能求纯滚动加速度及法向反力。
+
+
+设圆盘体积$V$、质量$M_d=\rho_mV$、机械转动惯量$J=M_da^2/2$。在盘面内取水平$x$、竖直$z$，盘轴沿$y$。材料局部速度$\vect u$对应的运动电场法向分量记$w=(\vect u\times\vect B)_y$。金属极板等势，故薄盘内$E_y$近似空间均匀；两极板各自净电荷为零，给$\langle D_y\rangle=0$。于是
+\[
+ P_y=\varepsilon_0(\kappa-1)(E_y+w),\qquad
+ E_y=-\frac{\kappa-1}{\kappa}\langle w\rangle.
+\]
+质心以$v$下滚时$\langle w\rangle=-Bv\sin\alpha$。旋转贡献为$w_{\rm rot}=-B\omega x$，圆盘对称性给$\langle x\rangle=0$、$\langle x^2\rangle=a^2/4$。
+
+运动极化不仅改变宏观电场，还改变机械动量。对线性诱导偶极子，消去内部极化后，拉格朗日量的响应项为$\alpha|\vect E+\vect u\times\vect B|^2/2$；它可由偶极耦合$P_y(E_y+w)$减去内部极化能$P_y^2/[2\varepsilon_0(\kappa-1)]$得到。加上电场项并按零自由电荷约束消去$E_y$，整个盘的附加项为
+\[
+ \Delta\mathcal L=
+ \frac{\varepsilon_0V}{2}
+ \left[\frac{\kappa-1}{\kappa}B^2v^2\sin^2\alpha
+ +(\kappa-1)\frac{B^2a^2\omega^2}{4}\right].
+\]
+消元的中间式可写得更清楚。记$\chi=\kappa-1$，在消去局部$P_y$后，电场与极化的响应拉格朗日量为$\varepsilon_0V[E_y^2+\chi\langle(E_y+w)^2\rangle]/2$。对均匀$E_y$求变分，$\kappa E_y+\chi\langle w\rangle=0$，正是零平均自由面电荷条件。代回后得到
+\[
+ \Delta\mathcal L=\frac{\varepsilon_0V}{2}
+ \left[\chi\langle w^2\rangle-\frac{\chi^2}{\kappa}\langle w\rangle^2\right],
+ \quad \langle w^2\rangle=B^2v^2\sin^2\alpha+B^2\omega^2a^2/4.
+\]
+均值平方项的系数化为$\chi-\chi^2/\kappa=\chi/\kappa$，即得上式的两种附加惯性。只把宏观场能$\varepsilon_0E^2V/2$当成全部响应能，会漏掉内部极化与运动耦合，不能得到正确惯性。上述模型保留了领先的低速运动极化效应，外磁场作为固定场源。
+
+定义$\beta=\varepsilon_0B^2/\rho_m$，竖直方向附加质量为
+$\delta M=M_d\beta(\kappa-1)/\kappa$，附加转动惯量为
+$\delta J=M_d a^2\beta(\kappa-1)/4$。用纯滚动$v=a\omega$消去转角，
+\[
+ a_s=\frac{g\sin\alpha}
+ {\frac32+\beta\left[\frac{\kappa-1}{\kappa}\sin^2\alpha
+ +\frac{\kappa-1}{4}\right]}.
+\]
+静摩擦沿斜面向上，力矩方程给
+$f=(J+\delta J)a_s/a^2
+=M_d[1/2+\beta(\kappa-1)/4]a_s$。
+竖直惯性增加具有方向性，法向反力也必须重新求，而不是直接取$M_dg\cos\alpha$：
+\[
+ N=M_dg\cos\alpha-\delta M\,a_s\sin\alpha\cos\alpha.
+\]
+具体地，水平动量为$M_d\dot x$，竖直动量为$(M_d+\delta M)\dot z$；沿斜面向下的加速度分量为$(a_s\cos\alpha,-a_s\sin\alpha)$。将动量方程投影到斜面切向与法向，分别得到
+\[
+ (M_d+\delta M\sin^2\alpha)a_s=M_dg\sin\alpha-f,
+ \qquad N-M_dg\cos\alpha=-\delta M a_s\sin\alpha\cos\alpha.
+\]
+与$f=(J+\delta J)a_s/a^2$联立便得到所列$a_s,N$。令$A=\beta(\kappa-1)/\kappa$、$D=3/2+A\sin^2\alpha+\beta(\kappa-1)/4$，则$f/(M_dg)=[1/2+\beta(\kappa-1)/4]\sin\alpha/D$，$N/(M_dg)=\cos\alpha(D-A\sin^2\alpha)/D$。比值中的方向性平动项消去，因此
+\[
+ \mu_{\min}=\frac fN
+ =\tan\alpha\,\frac{2+\beta(\kappa-1)}{6+\beta(\kappa-1)}.
+\]
+$B=0$或$\kappa=1$时$a_s=2g\sin\alpha/3$、$\mu_{\min}=\tan\alpha/3$，还原普通均匀圆盘。正的附加惯性使加速度下降。所有结论依赖题给的薄盘、各极板绝缘中性与线性静止系响应；把极板短接是另一个电路约束。
+\end{solution}
+\subsection*{练~\ref{r2ch18:pr:cube}}
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:pr:cube}
+结合题设图~\ref{full:c18:q:pr:cube}与解答图~\ref{full:c18:s:pr:cube}，题图的十二条实线杆保持原来的连接，解答三构形图按同一线性映射变形。最长时多个杆共线，压缩时$A,G$重合；这些几何重合均不增加电路接点。
+
+
+将原点移到初始立方体中心，设$\uvec n=(1,1,1)/\sqrt3$。顶点初位矢为$\vect r_i^0$，按体对角线分解成平行与垂直部分。保持题给对称性的形变可写成
+\[
+ \vect r_i=k_\perp[\vect r_i^0-(\vect r_i^0\cdot\uvec n)\uvec n]
+ +k_\parallel(\vect r_i^0\cdot\uvec n)\uvec n.
+\]
+两等边三角形的外接半径为$\rho$，端顶点到相邻三角形的轴向距离为$h$，每条杆要求$\rho^2+h^2=l^2$，$AG=3h$。初始$\rho=l\sqrt{2/3},h=l/\sqrt3$；最长时$\rho=0,h=l$，即$k_\perp=0,k_\parallel=\sqrt3$；重合时$\rho=l,h=0$，即$k_\perp=\sqrt{3/2},k_\parallel=0$。
+\ChEighteenCubeReduction
+对直杆$i\to j$，局部速度沿杆线性插值，动生电动势为
+\[
+ \mathcal E_{ij}=\frac12\vect B_0\cdot
+ [(\vect r_j-\vect r_i)\times(\dot{\vect r}_i+\dot{\vect r}_j)].
+\]
+展开叉乘并用乘积求导，令$g_i=\vect B_0\cdot(\vect r_i\times\dot{\vect r}_i)/2$，可逐项得到
+\[
+ \mathcal E_{ij}=-\frac12\vect B_0\cdot
+ \frac{\dd}{\dd t}(\vect r_i\times\vect r_j)+g_j-g_i.
+\]
+其中$g_j-g_i$只依赖两端节点。对时间积分后，将$\int g_i\dd t$从原积分节点电势中减去，便吸收了这一差项；剩下的有效支路驱动为
+$e_{ij}=-\vect B_0\cdot\Delta(\vect r_i\times\vect r_j)/2$。
+起止电流为零，自感磁链的积分变化也为零，积分欧姆关系为
+$RQ_{ij}=V_i^*-V_j^*+e_{ij}$，并满足每个节点的$\sum_jQ_{ij}=0$。
+
+立方体图的每个顶点有三个邻点，初始中心坐标满足
+$\sum_{j\sim i}\vect r_j^0=\vect r_i^0$。形变是同一个线性映射，所以全过程仍有$\sum_{j\sim i}\vect r_j=\vect r_i$。于是每节点$\sum_je_{ij}=0$，积分节点电势可全取相同，$Q_{ij}=e_{ij}/R$。只须计算起止叉乘。初始$AE$的$z$向叉乘为零，$EF,FG$均为$l^2/2$；最长时全部顶点共线，叉乘为零；压缩时$A,G$在原点，$FG$叉乘为零、$EF$仍为$l^2/2$。最终
+\[
+ \begin{array}{c|ccc}
+ &Q_{AE}&Q_{EF}&Q_{FG}\\\hline
+ \text{拉伸}&0&B_0l^2/(4R)&B_0l^2/(4R)\\
+ \text{压缩}&0&0&B_0l^2/(4R)
+ \end{array}
+\]
+正号沿题给方向。退化构形取几何连续极限，不能因为投影或端点重合就增添电路接点。直接建立八节点、十二支路网络也给出相同结果。
+\end{solution}
+\subsection*{练~\ref{r2ch18:pr:frozen}}
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:pr:frozen}
+结合题设图~\ref{full:c18:q:pr:frozen}与解答图~\ref{full:c18:s:pr:frozen}，题图区分冷却高度$a$与悬浮高度$b$，解答图把实际偶极子和两个镜像放在同一竖直轴上。随动反向镜像抵消当前法向场，固定同向镜像恢复初始冻结分布。
+
+
+网格各孔保持冷却时的磁通，粗粒化法向场保持最初高度$a$时的分布。当前偶极子位于$z$时，反应场可用两镜像表示：在$-z$处放与实际磁矩相反的镜像，抵消当前偶极子在平面的法向场；在$-a$处放同向固定镜像，恢复冷却时的法向场。不能只留一个排斥镜像，否则采用的会是不同的边界条件。
+\ChEighteenImages
+对竖直磁矩，轴线场为$\mu_0m/(2\pi d^3)$。计算当前点受力时，先固定每个镜像位置，对场点求梯度，再把镜像位置代回，得到向上的反应力
+\[
+ F(z)=\frac{3\mu_0m_d^2}{2\pi}
+ \left[\frac1{16z^4}-\frac1{(z+a)^4}\right].
+\]
+$F(a)=0$，要有向上的力必须$b<a$。为计算小振动，记$C=3\mu_0m_d^2/(2\pi)$，对已经包含镜像随动的总力求位置导数，得$F'(z)=C[-1/(4z^5)+4/(z+a)^5]$。若质量为$M_d$，平衡给$M_dg=F(b)$；令$z=b+\xi$，线性运动方程为$M_d\ddot\xi=F'(b)\xi$，所以$\Omega^2=-F'(b)/M_d=-gF'(b)/F(b)$。消去未知质量，
+\[
+ T=2\pi\sqrt{\frac{1/(16b^4)-1/(a+b)^4}
+ {g[1/(4b^5)-4/(a+b)^5]}}.
+\]
+当$b<a$时分子、分母都为正，竖直小振动稳定。冷却高度和后来悬浮高度分别承担冻结分布与当前位置，不能混成同一个量；冷却时尚非超导、之后孔磁通冻结的先后顺序决定固定镜像项。
+\end{solution}
+\subsection*{练~\ref{r2ch18:pr:accelerator}}
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:pr:accelerator}
+\FullEighteenAcceleratorS
+结合题设图~\ref{full:c18:q:pr:accelerator}与解答图~\ref{full:c18:s:pr:accelerator}，题图中内外筒限定径向场区，解答剖面采用指定的外筒轴向场边界。给定电流变化决定剖面之差，外边界还可整体平移它，进而改变小球的总冲量。
+
+
+先由实际场边界确定轴向电场，不能仅凭磁矢势非零判断小球受力。准静态下$a<r<b$有$B_\varphi=\mu_0I/(2\pi r)$。法拉第方程给$\partial_rE_z=\partial_tB_\varphi$，因而
+\[
+ E_z(r<a,t)=E_z(b,t)-\frac{\mu_0\dot I}{2\pi}\ln\frac ba.
+\]
+题给第一问的$E_z(b,t)=0$才使内区总场等于后一个感应项。可取外筒$A_z(b)=0$，导体间$A_z=-\mu_0I\ln(r/b)/(2\pi)$，内筒区域为常量
+$A_z=\mu_0I\ln(b/a)/(2\pi)$。对均匀轴向长直区，正则动量$p_z+qA_z$守恒；在这个规范和题给场边界下，标势不沿$z$变化，因此接通过程的感生电场积分给
+\[
+ p_{zf}=-\frac{q\mu_0 I_f}{2\pi}\ln\frac ba,\qquad
+ |I_f|=\frac{\mathcal E_0}{r_0}.
+\]
+要向$+z$发射需$qI_f<0$，即正电荷接位置2、负电荷接位置1。最终非相对论速度为$|p_{zf}|/m$；一般运动学为
+$v_f=c|p_{zf}|/\sqrt{m^2c^2+p_{zf}^2}$。
+结果只依赖电流的前后值，在题给小球始终留在均匀区、忽略反作用的条件下不依赖详细上升曲线。若开关期间小球已进入端部场，或其能量足以影响电路电流，就须另解耦合过程。
+
+第二问不能唯一确定。若外筒处还存在轴向场$E_b(t)$，同一推导给
+\[
+ p_{zf}=q\int E_b(t)\dd t-\frac{q\mu_0\Delta I}{2\pi}\ln\frac ba.
+\]
+总电阻与电流终值不足以确定第一项，它取决于供电、导体电阻分布和表面电荷。若另把内筒设成理想导体，切向总电场须为零，空腔内均匀轴向场也为零；这时标势项会抵消所算的矢势时间导数，不能仍用第一问的加速公式。场边界是物理条件，选择规范不能代替它。
+
+\end{solution}
+\subsection*{练~\ref{r2ch18:pr:shunt}}
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:pr:shunt}
+\FullEighteenShuntS
+结合题设图~\ref{full:c18:q:pr:shunt}与解答图~\ref{full:c18:s:pr:shunt}，题图的$R$支路在两次切换中都保持闭合，解答曲线各从自身的旧稳态出发。连续的是电感电流，新的等效电阻立即改变了端口电压。
+
+
+闭合后的支路电阻$r_p=Rr/(R+r)$，开关前$I_0=\mathcal E_0/R$。电感电流连续，
+$L\dot I+r_pI=\mathcal E_0$，所以
+\[
+ U_{AB}=r_pI=\mathcal E_0
+ -\frac{\mathcal E_0R}{R+r}\e^{-r_pt/L}.
+\]
+刚闭合时电压降为$r_p\mathcal E_0/R$，以后回到$\mathcal E_0$。从闭合稳态再断开，初始电流$\mathcal E_0/r_p$，新回路电阻$R$，故
+\[
+ U_{AB}=\mathcal E_0+\frac{\mathcal E_0R}{r}\e^{-Rt/L}.
+\]
+电压可从$\mathcal E_0$瞬间跳到$\mathcal E_0(1+R/r)$，然后下降；有限电感电流仍连续。断开的是旁路，电感有经过$R$的连续电流路径，因此这一题不同于把唯一电感回路直接截断。
+\end{solution}
+\subsection*{练~\ref{r2ch18:pr:parallel}}
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:pr:parallel}
+\FullEighteenParallelS
+结合题设图~\ref{full:c18:q:pr:parallel}与解答图~\ref{full:c18:s:pr:parallel}，题图的两线圈端电压相同，解答图将从零磁链建立的电流比例标在各支路上。主回路断开后的总电流约束与支路差磁链约束是两条不同关系。
+
+
+两支路端电压相同：
+$U=L_1\dot I_1+M\dot I_2=M\dot I_1+L_2\dot I_2$。积分得到
+\[
+ (L_1-M)I_1-(L_2-M)I_2=C_0,\qquad C_0=0
+\]
+由初始零电流决定。令$S_L=L_1+L_2-2M>0$、$D_L=L_1L_2-M^2>0$，则
+\[
+ I_1=\frac{L_2-M}{S_L}I,\quad
+ I_2=\frac{L_1-M}{S_L}I,\quad
+ L_{\rm eq}=\frac{D_L}{S_L},\quad
+ I=\frac{\mathcal E_0}{R}(1-\e^{-Rt/L_{\rm eq}}).
+\]
+稳态$I=\mathcal E_0/R$，各支路仍按上述比例分流。某个系数可能为负，是磁链记忆给出的反向电流；不能按零电阻支路任意分配电流。
+
+突然截断非零总电流，理想无寄生模型不能给出有限开关电压。实际电弧或寄生电容容许短暂能量交换；两支路组成的闭合环仍保持差磁链$C_0$。主端口最终无总电流时，$I_1=-I_2=I_{\rm circ}$，因此
+$I_{\rm circ}=C_0/S_L=0$。若原有不同初始磁链，可能留下非零环流。不能同时要求两个支路电流都瞬时连续，又要求非零总电流瞬时为零。
+
+\FullEighteenCoaxS
+同轴薄壁模型在题图~\ref{r2ch18:fig:coax-current-q}与解答图~\ref{r2ch18:fig:coax-current-s}中分成$a<r<b$、$b<r<c$两片环区，安培圆分别包围$I_1$和$I_1+I_2$。各片磁场平方积分后，单位长度磁能为
+\[
+ W'_B=\frac12L'_{\rm com}(I_1+I_2)^2
+ +\frac12L'_{\rm gap}I_1^2,\quad
+ L'_{\rm gap}=\frac{\mu_0}{2\pi}\ln\frac ba,\quad
+ L'_{\rm com}=\frac{\mu_0}{2\pi}\ln\frac cb.
+\]
+所以$L'_1=L'_{\rm com}+L'_{\rm gap}$、$L'_2=M'=L'_{\rm com}$。初始差磁链为零，给$L'_{\rm gap}I_1=0$，即$I_1=0,I_2=I$，同向总电流全部落在外筒。公共返回位置影响公共电感，却不改变这个从零电流建立的分流；若两筒有电阻或预存磁链，条件会改变。
+\end{solution}
+\subsection*{练~\ref{r2ch18:pr:transfer}}
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:pr:transfer}
+\FullEighteenTransferS
+结合题设图~\ref{full:c18:q:pr:transfer}与解答图~\ref{full:c18:s:pr:transfer}，题图给两个互感LC回路，解答曲线选用允许严格转移的一组参数。目标时刻不仅$q_1=0$，两个电荷曲线的斜率也都必须为零，才能使两电流同时消失。
+
+
+取电容正电荷坐标满足
+$L\ddot q_1+M\ddot q_2+q_1/C=0$、
+$M\ddot q_1+L\ddot q_2+q_2/C=0$。令
+$\omega_\pm=1/\sqrt{C(L\pm M)}$，初值给
+\[
+ q_1=\frac Q2(\cos\omega_+t+\cos\omega_-t),\qquad
+ q_2=\frac Q2(\cos\omega_+t-\cos\omega_-t).
+\]
+要$q_1=0,|q_2|=Q$，两个余弦必须分别为$+1,-1$，电流也自动为零。因此最短时刻需
+$\omega_+T=n\pi,\omega_-T=m\pi$，其中$m>n>0$为互质整数且奇偶相反。联解
+\[
+ \frac ML=\frac{m^2-n^2}{m^2+n^2},\qquad
+ T_{\min}=\pi n\sqrt{C(L+M)}
+ =\pi m\sqrt{C(L-M)}.
+\]
+$q_2=Q(-1)^n$。若要求正电荷$+Q$，$n$必须偶、$m$奇；只要求完整能量和电量大小时两种奇偶安排都允许。例如$m=2,n=1$给$M/L=3/5$、转移后$q_2=-Q$；$m=3,n=2$给$M/L=5/13$、$q_2=+Q$。频率比若为无理数，不存在严格有限时完全转移，拍振只可能接近。此时断开两回路电流为零，不需要切断非零电感电流的奇异脉冲。
+\end{solution}
+\subsection*{练~\ref{r2ch18:pr:rc}}
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:pr:rc}
+\FullEighteenRCS
+结合题设图~\ref{full:c18:q:pr:rc}与解答图~\ref{full:c18:s:pr:rc}，题图的节点$A$是四条有向支路的共同节点，解答曲线以相等电阻说明电容在初始瞬间向新增支路供电。曲线随时满足同一个KCL，而电容电压由初值连续过渡。
+
+
+开关前稳态电容开路，
+$U_0=\mathcal E_0R_2/(R_1+R_2)$，
+$I_1(0^-)=I_2(0^-)=\mathcal E_0/(R_1+R_2)$，
+$I_3(0^-)=I_C(0^-)=0$，$Q(0^-)=CU_0$。
+
+有限电阻网络中电容电压连续，所以$U(0^+)=U_0$、$Q(0^+)=CU_0$。$I_1,I_2$在该瞬间仍等于原值，$I_3(0^+)=U_0/R_3$，KCL给$I_C(0^+)=-U_0/R_3$。新增负载瞬间先由电容补充电流，而不是立刻把电容电压改为新的分压值。
+
+令$R_p=R_2\parallel R_3$，新终值
+$U_\infty=\mathcal E_0R_p/(R_1+R_p)$。独立电压源短接后电容端看到$R_{\rm th}=R_1\parallel R_2\parallel R_3$，$\tau=CR_{\rm th}$。因此
+\[
+ U(t)=U_\infty+(U_0-U_\infty)\e^{-t/\tau},\quad
+ Q(t)=CU(t),
+\]
+\[
+ I_1=\frac{\mathcal E_0-U}{R_1},\quad
+ I_2=\frac U{R_2},\quad I_3=\frac U{R_3},\quad
+ I_C=-\frac{C(U_0-U_\infty)}{\tau}\e^{-t/\tau}.
+\]
+代回$I_1=I_2+I_3+I_C$恒成立，$R_3\to\infty$时初终值相同，所有暂态项消失。
+\end{solution}
+\subsection*{练~\ref{r2ch18:pr:rod}}
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:pr:rod}
+\FullEighteenRodTransientS
+结合题设图~\ref{full:c18:q:pr:rod}与解答图~\ref{full:c18:s:pr:rod}，题图中的自感使电流成为独立储能变量，解答曲线同时展示速度与电流的衰减振荡。磁力项与电动势项使用同一$Bl$，相乘后机械功与电路功才能相互抵消。
+
+
+取电流正向使磁力阻碍正速度，记$k_B=Bl$，则
+$m\dot v=F-k_BI$、$L\dot I+RI=k_Bv$。消去$I$：
+\[
+ \ddot v+\frac RL\dot v+\frac{k_B^2}{mL}v
+ =\frac{RF}{mL},\quad v(0)=0,\quad\dot v(0)=F/m.
+\]
+终值$I_\infty=F/k_B$、$v_\infty=RF/k_B^2$。若两特征根
+$\lambda_\pm=-R/(2L)\pm\sqrt{R^2/(4L^2)-k_B^2/(mL)}$不同，
+\[
+ v=v_\infty+A\e^{\lambda_+t}+B\e^{\lambda_-t},\quad
+ A=\frac{F/m+\lambda_-v_\infty}{\lambda_+-\lambda_-},
+ \quad B=\frac{-F/m-\lambda_+v_\infty}{\lambda_+-\lambda_-},
+ \quad I=\frac{F-m\dot v}{k_B}.
+\]
+令$\gamma=R/(2L)$、$\omega_0^2=k_B^2/(mL)$。临界阻尼$\gamma=\omega_0$时，直接满足两个初值的实解为
+\[
+ v=v_\infty+[-v_\infty+(F/m-\gamma v_\infty)t]\e^{-\gamma t}.
+\]
+欠阻尼$\gamma<\omega_0$时，令$\Omega=\sqrt{\omega_0^2-\gamma^2}$，则
+\[
+ v=v_\infty+\e^{-\gamma t}
+ \left[-v_\infty\cos\Omega t+
+ \frac{F/m-\gamma v_\infty}{\Omega}\sin\Omega t\right].
+\]
+两种情况下电流仍由$I=(F-m\dot v)/k_B$求出，$t=0$均给$I=0$。电感磁能与导杆动能互相交换，电阻耗散提供阻尼。能量校验为
+$Fv=\dd(mv^2/2+LI^2/2)/\dd t+RI^2$。
+\end{solution}
+\subsection*{练~\ref{r2ch18:pr:disk}}
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:pr:disk}
+\FullEighteenDiskS
+结合题设图~\ref{full:c18:q:pr:disk}与解答图~\ref{full:c18:s:pr:disk}，题图中的电刷固定，圆盘材料仍在转动；解答局部图给出径向驱动力。接负载后，同一径向电流既进入欧姆关系，又对盘轴产生制动转矩。
+
+
+圆缘相对轴心开路电压为$B\omega a^2/2$。接负载电流大小
+$I=B\omega a^2/(2R)$，正向由实际$B,\omega$决定。盘内径向电流元的磁力造成转矩，积分
+$N_B=\int_0^a IBr\dd r=IBa^2/2$，方向反向于转动。外力功率
+$N_B\omega=I(B\omega a^2/2)=I^2R$。沿电刷接线形成的几何回路可以固定，但径向导体的材料在运动，所以仍有$\int(\vect u\times\vect B)\cdot\dd\vect l$。
+\end{solution}
+\subsection*{练~\ref{r2ch18:pr:dipole}}
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:pr:dipole}
+\FullEighteenDipoleS
+结合题设图~\ref{full:c18:q:pr:dipole}与解答图~\ref{full:c18:s:pr:dipole}，题图的正法向与磁矩均沿$+z$，解答曲线用零自感匀速示例区分偶函数磁通与换向电流。有限自感的一般积分电量仍由两个端态磁链之差确定。
+
+
+由矢势的边界积分，圆环外磁链
+$\Phi_{\rm ext}(z)=\mu_0m_da^2/[2(a^2+z^2)^{3/2}]$，正向按$+\uvec z$法向。方程$L\dot I+RI=-\dot\Phi_{\rm ext}$对全程积分，起止电流零，故
+\[
+ Q_{\rm tr}=\frac{\Phi_{\rm ext}(z_1)-\Phi_{\rm ext}(z_2)}R.
+\]
+从$-\infty$到$+\infty$，磁链先增加再减小，总积分电量为零。电流在两阶段反向，$I^2R$却都非负，运动过程非平凡时热量为正，由外力做功或粒子机械能补充。净电量为零不代表没有感应或没有耗散。
+\end{solution}
+\subsection*{练~\ref{r2ch18:pr:variable}}
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:pr:variable}
+\FullEighteenVariableS
+结合题设图~\ref{full:c18:q:pr:variable}与解答图~\ref{full:c18:s:pr:variable}，题图将同一自感变化放在两种约束下，解答图把恒流源的输入分成磁能和机械输出。改用恒磁链时，电流随自感变化，必须重新计算两个端态的场能。
+
+
+恒流时端电压$I\dot L$，源输入$I^2(L_2-L_1)$，磁能增加$I^2(L_2-L_1)/2$，另外一半转为磁力机械功。若外部装置缓慢逆着磁力限制几何，外部装置对体系做功为相反值。
+
+恒磁链时$I_1=\Psi/L_1$、$I_2=\Psi/L_2$，场能从$\Psi^2/(2L_1)$降至$\Psi^2/(2L_2)$，机械功为$\Psi^2(1/L_1-1/L_2)/2>0$。两种条件下同一瞬时的力方向相同，但整个过程的电流与能量收支不同。
+\end{solution}
+\subsection*{练~\ref{r2ch18:pr:series}}
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:pr:series}
+\FullEighteenSeriesS
+结合题设图~\ref{full:c18:q:pr:series}与解答图~\ref{full:c18:s:pr:series}，题图的同名端建立互感参考约定，解答图比较两种串联电流的相对符号。自能始终为正，互能项随相对绕向改变符号。
+
+
+同向串联磁链相加，$L_{\rm a}=L_1+L_2+2|M|$；反向为$L_{\rm o}=L_1+L_2-2|M|$。两个相同且完全耦合的理想线圈，$L_1=L_2=|M|$，反向串联得到零电感，磁通相消。实际线圈有漏磁、不同绕组位置以及连接线电感，磁通不完全抵消；它们决定残余电感，绕组电阻还决定电流与耗散。
+\end{solution}
+\subsection*{练~\ref{r2ch18:pr:pulse}}
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:pr:pulse}
+结合题设图~\ref{full:c18:q:pr:pulse}与解答图~\ref{full:c18:s:pr:pulse}，题图给有限持续时间的源，解答图在撤源时刻保持电流连续。前段建立磁能，后段将剩余磁能全部耗散，所以全程热等于有限的源输入功。
+
+
+取源驱动电流为正，记 $\tau=L/R$、$I_\infty=\mathcal E_0/R$。图~\ref{r2ch18:fig:voltage-pulse-solution} 中 $0<t<T$ 有 $L\dot I+RI=\mathcal E_0$；乘积分因子 $\e^{t/\tau}$ 后积分，并用 $I(0)=0$，得到 $I=I_\infty(1-\e^{-t/\tau})$。$t>T$ 时源置零但回路闭合，方程变成 $L\dot I+RI=0$，且电感电流不能在有限电压下跳变，所以
+\[
+ I(t)=\begin{cases}I_\infty(1-\e^{-t/\tau}),&0\le t\le T,\\
+ I_T\e^{-(t-T)/\tau},&t\ge T,\end{cases}\qquad
+ I_T=I_\infty(1-\e^{-T/\tau}).
+\]
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\footnotesize]
+\begin{axis}[width=9cm,height=4cm,axis lines=left,xmin=0,xmax=4,ymin=0,ymax=1.1,xlabel={$t/\tau$},ylabel={$I/I_\infty$},xtick={0,1,2,3,4},legend style={draw=none,font=\footnotesize}]
+\addplot[DeepBlue,thick,domain=0:1.5,samples=60]{1-exp(-x)};
+\addplot[DeepBlue,thick,domain=1.5:4,samples=70]{(1-exp(-1.5))*exp(-(x-1.5))};
+\draw[TextGray,dashed](axis cs:1.5,0)--(axis cs:1.5,1);\node[above]at(axis cs:1.5,.85){$T$};
+\end{axis}\end{tikzpicture}
+\bookcaption{矩形脉冲的解图（$T/\tau=1.5$）：电流在撤源时连续，斜率改变。\label{r2ch18:fig:voltage-pulse-solution}}\end{minipage}\end{center}
+前段单调增大、后段单调减小，故最大磁能为 $W_{B,\max}=LI_T^2/2$。源仅在脉冲期间输入，显式积分为
+\[
+ W_s=\int_0^T\mathcal E_0I(t)\dd t
+ =\frac{\mathcal E_0^2}{R}\left[T-\tau(1-\e^{-T/\tau})\right].
+\]
+脉冲期间的热为
+\[
+ Q_{<T}=R I_\infty^2\int_0^T(1-\e^{-t/\tau})^2\dd t
+ =\frac{\mathcal E_0^2}{R}
+ \left[T-2\tau(1-\e^{-T/\tau})+\frac\tau2(1-\e^{-2T/\tau})\right].
+\]
+撤源后的热为 $Q_{>T}=RI_T^2\int_0^\infty\e^{-2u/\tau}\dd u=LI_T^2/2$。相加得 $Q_{<T}+Q_{>T}=W_s$，符合初、末磁能都为零的全程能量守恒；电感只暂存能量，不消耗净能量。
+\end{solution}

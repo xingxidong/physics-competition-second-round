@@ -1,0 +1,328 @@
+% 第4章技术图：所有标签均为透明背景，标签位置避开曲线、弹簧和力线。
+\newcommand{\figDampingRegimes}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[x=.95cm,y=.95cm]
+\draw[axis] (0,0)--(10.7,0) node[right]{$\omega_0t$};
+\foreach \y/\name in {2.4/欠阻尼,0.8/临界阻尼,-.8/过阻尼}{\draw[guide] (0,\y)--(10.2,\y);\node[left] at (0,\y){\name};}
+\draw[curve,domain=0:10,samples=180] plot(\x,{2.4+exp(-.2*\x)*(cos(deg(sqrt(.96)*\x))+.2/sqrt(.96)*sin(deg(sqrt(.96)*\x)))});
+\draw[curve,domain=0:10,samples=140] plot(\x,{.8+(1+\x)*exp(-\x)});
+\draw[curve,domain=0:10,samples=140] plot(\x,{-.8+((1.8+sqrt(2.24))*exp((-1.8+sqrt(2.24))*\x)-(1.8-sqrt(2.24))*exp((-1.8-sqrt(2.24))*\x))/(2*sqrt(2.24))});
+\end{tikzpicture}
+\bookcaption{相同固有频率、相同初位移且静止释放；阻尼比分别为 $0.2,1,1.8$，三条平衡线为显示而错开}\label{r2ch04:fig:001}\end{minipage}\end{center}}
+
+\newcommand{\figDampedEnvelope}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[x=.95cm,y=1.25cm]
+ \draw[axis] (0,0)--(10.5,0) node[right]{$t$};\draw[axis] (0,-1.55)--(0,1.7) node[above]{$x$};
+ \draw[curve,samples=220,domain=0:10,smooth,variable=\t]
+   plot ({\t},{1.35*exp(-.16*\t)*cos(170*\t)});
+ \draw[guide,samples=100,domain=0:10,smooth,variable=\t] plot ({\t},{1.35*exp(-.16*\t)});
+ \draw[guide,samples=100,domain=0:10,smooth,variable=\t] plot ({\t},{-1.35*exp(-.16*\t)});
+ \node[labelclean,above right=3pt] at (4.2,.7){$A_0\e^{-\beta t}$};
+\end{tikzpicture}\bookcaption{小阻尼振动及指数衰减包络}\label{r2ch04:fig:002}\end{minipage}\end{center}}
+
+\newcommand{\figDampedPhase}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=1.05]
+ \draw[axis] (-3.0,0)--(3.2,0) node[right]{$x$};\draw[axis] (0,-2.2)--(0,2.35) node[above]{$\dot x/\omega_0$};
+ \draw[curve,
+   samples=260,domain=0:20,smooth,variable=\t]
+   plot ({2.5*exp(-.18*\t)*cos(deg(sqrt(.9676)*\t))},{-2.5*exp(-.18*\t)*(.18*cos(deg(sqrt(.9676)*\t))+sqrt(.9676)*sin(deg(sqrt(.9676)*\t)))});
+ \draw[vector,domain=1.4:1.7,samples=15,variable=\t] plot ({2.5*exp(-.18*\t)*cos(deg(sqrt(.9676)*\t))},{-2.5*exp(-.18*\t)*(.18*cos(deg(sqrt(.9676)*\t))+sqrt(.9676)*sin(deg(sqrt(.9676)*\t)))});\fill (0,0) circle(1.8pt);\node[labelclean] at (2,1.5){平衡点};\draw[guide] (1.4,1.3)--(.08,.08);
+\end{tikzpicture}\bookcaption{欠阻尼振动在相平面中螺旋趋向平衡点}\label{r2ch04:fig:003}\end{minipage}\end{center}}
+
+\newcommand{\figForcedResponse}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[x=2.0cm,y=.095cm]
+\draw[axis] (0,0)--(2.7,0) node[below]{$\omega/\omega_0$};\draw[axis] (0,0)--(0,34) node[above]{$Am\omega_0^2/F_0$};
+\foreach \q/\col in {5/TextGray,10/Blue,30/DeepBlue}{\draw[draw=\col,thick,domain=0:2.5,samples=401] plot(\x,{1/sqrt((1-\x*\x)^2+\x*\x/(\q*\q))});}
+\foreach \v in {10,20,30}{\node[left] at (0,\v){$\v$};}\node[below] at (1,0){$1$};
+\node[align=left] at (1.98,24){$Q=5,10,30$\\峰由低到高};
+\begin{scope}[xshift=7cm,y=2.9cm]
+\draw[axis] (0,0)--(2.7,0) node[above]{$\omega/\omega_0$};\draw[axis] (0,-1.13)--(0,.12) node[above]{$\phi$};
+\foreach \q/\col in {5/TextGray,10/Blue,30/DeepBlue}{\draw[draw=\col,thick,domain=.001:2.5,samples=401] plot(\x,{-atan2(\x/\q,1-\x*\x)/180});}
+\draw[guide] (1,0)--(1,-1.05);\node[above] at (1,0){$1$};\node[left] at (0,-.5){$-\pi/2$};\node[left] at (0,-1){$-\pi$};
+\end{scope}\end{tikzpicture}
+\bookcaption{三个品质因数下的位移幅频曲线和相频曲线；相位取位移相对驱动力的滞后}\label{r2ch04:fig:004}\end{minipage}\end{center}}
+
+\newcommand{\figLineShapes}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[x=1.0cm,y=3.0cm]
+ \draw[axis] (-4.2,0)--(4.4,0) node[right]{$x-x_0$};\draw[axis] (0,0)--(0,1.08) node[above]{$I/I_{\max}$};
+ \draw[curve,samples=160,domain=-4:4,smooth,variable=\x] plot ({\x},{1/(1+\x*\x)});
+ \draw[TextGray,thick,dash pattern=on 5pt off 3pt,samples=160,domain=-4:4,smooth,variable=\x] plot ({\x},{exp(-\x*\x/2)});
+ \draw[guide] (-1,.5)--(1,.5);\draw[<->,TextGray] (-1,.42)--(1,.42) node[midway,below=3pt]{FWHM};
+ \node[labelclean] at (3.0,.36){洛伦兹型};\node[labelclean] at (2.1,.8){高斯型};\draw[guide] (2.5,.34)--(1.8,.235);\draw[guide] (1.75,.77)--(1.1,.546);
+\end{tikzpicture}\bookcaption{洛伦兹型具有较慢的翼部，高斯型衰减更快}\label{r2ch04:fig:005}\end{minipage}\end{center}}
+
+\newcommand{\figCoupledPendula}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.83]
+ \draw[ground] (-3.4,2.6)--(3.4,2.6);
+ \coordinate (A) at (-2.0,2.6);\coordinate (B) at (2.0,2.6);
+ \coordinate (P) at ({-2+2.4*sin(12)},{2.6-2.4*cos(12)});\coordinate (Q) at ({2-2.4*sin(18)},{2.6-2.4*cos(18)});
+ \draw[thick] (A)--(P);\draw[thick] (B)--(Q);\fill (P) circle(.17);\fill (Q) circle(.17);
+ \draw[spring] (P)--(Q);
+ \draw[guide] (A)--++(0,-2.6);\draw[guide] (B)--++(0,-2.6);
+ \node[labelclean,left=5pt] at (P){$\theta_1$};\node[labelclean,right=5pt] at (Q){$\theta_2$};
+ \node[labelclean,above=7pt] at (0,.55){$k$};
+\end{tikzpicture}\bookcaption{相同单摆通过轻弹簧发生弱耦合}\label{r2ch04:fig:006}\end{minipage}\end{center}}
+
+\newcommand{\figDoublePendulum}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.9]
+ \draw[ground] (-2.3,2.8)--(2.3,2.8);\coordinate (O) at (0,2.8);\coordinate (P) at ({2.1*sin(18)},{2.8-2.1*cos(18)});\coordinate (Q) at ({2.1*sin(18)+2.1*sin(32)},{2.8-2.1*cos(18)-2.1*cos(32)});
+ \draw[guide] (O)--(0,-.2);\draw[thick] (O)--(P)--(Q);\fill (P) circle(.17);\fill (Q) circle(.17);
+ \draw[->,TextGray] (0,1.75) arc[start angle=-90,end angle=-72,radius=1.05];
+ \draw[guide] (P)--++(0,-2.1);\draw[->,TextGray] (.65,-.05) arc[start angle=-90,end angle=-58,radius=.8];
+ \node[labelclean] at (.28,1.45){$\theta_1$};\node[labelclean] at (1.05,-.22){$\theta_2$};
+ \node[labelclean,left=5pt] at (P){$m$};\node[labelclean,right=5pt] at (Q){$m$};
+\end{tikzpicture}\bookcaption{等长等质量双摆及两广义角坐标}\label{r2ch04:fig:007}\end{minipage}\end{center}}
+
+\newcommand{\figBenzeneModel}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.86]
+ \begin{scope}[xshift=-3.4cm]
+  \foreach \a in {0,60,...,300}{\coordinate (C\a) at (\a:1.65);}
+  \draw[very thick,DeepBlue] (C0)--(C60)--(C120)--(C180)--(C240)--(C300)--cycle;
+  \foreach \a in {0,60,...,300}{\fill[Blue!45] (C\a) circle(.22);\draw[thick] (C\a)--(\a:2.35);\fill (\a:2.35) circle(.11);}
+  \node[labelclean,below=10pt] at (0,-2.35){球棍结构};
+ \end{scope}
+ \begin{scope}[xshift=3.4cm]
+  \draw[guide] (0,0) circle(1.65);
+  \foreach \a/\n in {90/1,30/2,-30/3,-90/4,-150/5,150/6}{
+   \fill (\a:1.65) circle(.13);\node[labelclean] at (\a:2.05){$x_{\n}$};}
+  \foreach \a in {90,30,-30,-90,-150,150}{\draw[spring] (\a:1.65)--({\a-60}:1.65);}
+  \node[labelclean,below=10pt] at (0,-2.35){六质点环模型};
+ \end{scope}
+\end{tikzpicture}\bookcaption{苯分子的球棍结构与六质点环近似}\label{r2ch04:fig:008}\end{minipage}\end{center}}
+
+\newcommand{\figCyclicSymmetry}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[scale=.7]
+\foreach \shift/\name in {0/C_6,6/3C_2,12/3C'_2}{\begin{scope}[xshift=\shift cm]
+\draw[thick] (0:1.6)--(60:1.6)--(120:1.6)--(180:1.6)--(240:1.6)--(300:1.6)--cycle;
+\foreach \a in {0,60,...,300}{\fill (\a:1.6) circle(2pt);}\node at (0,-2.3){$\name$};\end{scope}}
+\draw[vector] (65:2.1) arc(65:5:2.1);\node at (0,0){$60^\circ$};
+\begin{scope}[xshift=6cm]\foreach \a in {0,60,120}{\draw[guide] (\a:2.1)--({\a+180}:2.1);}\end{scope}
+\begin{scope}[xshift=12cm]\foreach \a in {30,90,150}{\draw[guide] (\a:2.1)--({\a+180}:2.1);}\end{scope}
+\end{tikzpicture}
+\bookcaption{正六边形的六重轴垂直于纸面；三条过顶点和三条过边中点的二重轴位于纸面内}\label{r2ch04:fig:009}\end{minipage}\end{center}}
+
+\newcommand{\figDegenerateModes}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.72]
+ \foreach \shift/\vals/\title in {-3.4/{1,1,0,-1,-1,0}/模式 I,3.4/{0,1,1,0,-1,-1}/模式 II}{
+  \begin{scope}[xshift=\shift cm]
+   \draw[guide] (0,0) circle(1.55);
+   \foreach \a/\v [count=\i] in {90/1,30/1,-30/0,-90/-1,-150/-1,150/0}{\fill (\a:1.55) circle(.12);}
+   \ifdim\shift pt<0pt
+    \foreach \a/\v in {90/1,30/1,-30/0,-90/-1,-150/-1,150/0}{\ifnum\v=0\else\draw[vector] (\a:1.55)--($(\a:1.55)+({-.5*\v*sin(\a)},{.5*\v*cos(\a)})$);\fi}
+   \else
+    \foreach \a/\v in {90/0,30/1,-30/1,-90/0,-150/-1,150/-1}{\ifnum\v=0\else\draw[vector] (\a:1.55)--($(\a:1.55)+({-.5*\v*sin(\a)},{.5*\v*cos(\a)})$);\fi}
+   \fi
+   \node[labelclean,below=10pt] at (0,-1.65){\title};
+  \end{scope}}
+ \node[labelclean] at (0,0){$C_6$};\draw[vector] (-.7,0)--(.7,0);
+\end{tikzpicture}\bookcaption{循环变换联系的一对二重简并振动模式}\label{r2ch04:fig:010}\end{minipage}\end{center}}
+
+\newcommand{\figBenzeneModeTable}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\input{chapters/ch04-benzene-trace.tex}
+\bookcaption{苯分子的30个振动模式；简并模式逐个并列，位移方向与相对大小按各振型分别表示}\label{r2ch04:fig:011}\end{minipage}\end{center}}
+
+\newcommand{\figMonoatomicChain}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.82]
+ \foreach \x/\n in {0/{i-2},2/{i-1},4/i,6/{i+1},8/{i+2}}{\draw[fill=Blue!13] (\x-.28,-.28) rectangle (\x+.28,.28);\node[labelclean,below=6pt] at (\x,-.28){$x_{\n}$};}
+ \foreach \x in {.28,2.28,4.28,6.28}{\draw[spring] (\x,0)--({\x+1.44},0);}
+ \draw[<->,TextGray] (4,-.8)--(6,-.8) node[midway,below=3pt]{$a$};
+\end{tikzpicture}\bookcaption{最近邻弹簧耦合的单原子一维链}\label{r2ch04:fig:012}\end{minipage}\end{center}}
+
+\newcommand{\figMonoDispersion}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[x=2.0cm,y=1.7cm]
+ \draw[axis] (-3.5,0)--(3.65,0) node[right]{$Ka$};\draw[axis] (0,0)--(0,2.5) node[above]{$\omega/\omega_0$};
+ \draw[curve,samples=160,domain=-3.1416:3.1416,smooth,variable=\x] plot ({\x},{2*abs(sin(deg(\x/2)))});
+ \draw[guide] (-3.1416,0)--(-3.1416,2);\draw[guide] (3.1416,0)--(3.1416,2);
+ \node[labelclean,below=5pt] at (-3.1416,0){$-\pi$};\node[labelclean,below=5pt] at (3.1416,0){$\pi$};
+ \node[labelclean,left=4pt] at (0,2){$2$};\node[labelclean] at (1.6,2.38){$\omega=2\omega_0|\sin(Ka/2)|$};
+\end{tikzpicture}\bookcaption{单原子链第一布里渊区内的色散关系}\label{r2ch04:fig:013}\end{minipage}\end{center}}
+
+\newcommand{\figDiatomicChain}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.8]
+ \foreach \x in {0,4,8}{\draw[fill=Blue!12] (\x-.36,-.36) rectangle (\x+.36,.36);\node[labelclean,below=6pt] at (\x,-.36){$M$};}
+ \foreach \x in {2,6}{\draw[fill=TextGray!12] (\x-.25,-.25) rectangle (\x+.25,.25);\node[labelclean,below=6pt] at (\x,-.25){$m$};}
+ \foreach \x/\d in {.36/1.39,2.25/1.39,4.36/1.39,6.25/1.39}{\draw[spring] (\x,0)--({\x+\d},0);}
+ \draw[<->,TextGray] (0,-1)--(4,-1) node[midway,below=3pt]{晶格常数 $a$};
+\end{tikzpicture}\bookcaption{每个原胞含质量 $M,m$ 两个原子的双原子链}\label{r2ch04:fig:014}\end{minipage}\end{center}}
+
+\newcommand{\figAcousticOptical}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[x=1.25cm,y=2.4cm]
+\fill[Blue!7] (-3.1416,.7071) rectangle(3.1416,1.4142);
+\draw[axis] (-3.45,0)--(3.6,0) node[right]{$Ka$};\draw[axis] (0,0)--(0,1.9) node[above]{$\omega/\sqrt{k/m}$};
+\foreach \sgn in {-1,1}{\draw[curve,domain=-3.14159265:3.14159265,samples=180] plot(\x,{sqrt(max(0,1.25+\sgn*sqrt(1.5625-sin(deg(\x/2))^2)))});}
+\node at (2.3,.38){声学支};\node at (2.3,1.76){光学支};\node at (1.7,1.06){禁带};
+\foreach \x/\lab in {-3.1416/-\pi,3.1416/\pi}{\draw[guide] (\x,0)--(\x,1.65);\node[below] at (\x,0){$\lab$};}
+\begin{scope}[xshift=6.3cm]
+\fill[Blue!20] (-.35,0) rectangle(.35,.7071);\fill[Blue!20] (-.35,1.4142) rectangle(.35,1.5811);
+\draw[thick] (-.35,0) rectangle(.35,.7071);\draw[thick] (-.35,1.4142) rectangle(.35,1.5811);
+\node[right] at (.4,.7071){$\sqrt{1/2}$};\node[right] at (.4,1.4142){$\sqrt2$};\node[right] at (.4,1.68){$\sqrt{5/2}$};\node[below,align=center] at (0,-.05){允许频带};
+\end{scope}\end{tikzpicture}
+\bookcaption{质量比 $M/m=4$ 的精确色散曲线及允许频带，阴影间隙内没有传播模}\label{r2ch04:fig:015}\end{minipage}\end{center}}
+
+\newcommand{\figElasticRopeBlocks}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.83]
+ \draw[ground] (-4,-.55)--(4,-.55);
+ \draw[fill=Blue!12] (-3,-.55) rectangle (-1.8,.35);\node[labelclean] at (-2.4,-.1){$M$};
+ \draw[fill=Blue!12] (1.8,-.55) rectangle (3,.35);\node[labelclean] at (2.4,-.1){$m$};
+ \draw[spring] (-1.8,-.1)--(1.8,-.1);\node[labelclean,above=7pt] at (0,-.1){弹性绳 $k,l_0$};
+ \draw[vector] (-2.4,.7)--(-1.25,.7);\draw[vector] (2.4,.7)--(1.25,.7);
+\end{tikzpicture}\bookcaption{两物块由只能受拉的弹性绳连接}\label{r2ch04:fig:016}\end{minipage}\end{center}}
+
+\newcommand{\figFlyballGovernor}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.78]
+ \draw[axis] (0,-2.7)--(0,3.1) node[above]{转轴};
+ \coordinate (U) at (0,2.175);\coordinate (L) at (0,-1.475);\coordinate (A) at (-2,.35);\coordinate (B) at (2,.35);
+ \draw[thick] (U)--(A)--(L)--(B)--cycle;\fill (A) circle(.18);\fill (B) circle(.18);
+ \draw[fill=TextGray!12] (-.42,2.0) rectangle(.42,2.4);\draw[fill=Blue!12] (-.5,-1.7) rectangle(.5,-1.2);
+ \node[labelclean,right=5pt] at (.5,-1.45){$M$};\node[labelclean,left=5pt] at (A){$m$};\node[labelclean,right=5pt] at (B){$m$};
+ \draw[<->,TextGray] (3,-1.475)--(3,2.175) node[midway,right=4pt]{$h$};
+ \draw[->,DeepBlue] (1.15,2.72) arc[start angle=160,end angle=-135,x radius=1.15,y radius=.38];\node[labelclean,right=4pt] at (1.15,2.72){$\omega_0$};
+\end{tikzpicture}\bookcaption{瓦特飞球调速器的几何变量与转动方向}\label{r2ch04:fig:017}\end{minipage}\end{center}}
+
+\newcommand{\figHangingChain}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.82]
+ \draw[ground] (-2,3.2)--(2,3.2);\draw[spring] (0,3.2)--(0,2.15);\node[labelclean,right=5pt] at (0,2.7){$k$};
+ \draw[DeepBlue,very thick] (0,2.15)--(0,-.15) .. controls (0,-.55) and (.8,-.55) .. (1.35,-.55);
+ \draw[ground] (-2,-.58)--(2,-.58);\draw[<->,TextGray] (-1.15,-.55)--(-1.15,3.2) node[midway,left=4pt]{$H$};
+ \draw[<->,TextGray] (.42,-.55)--(.42,2.15) node[midway,right=4pt]{$y$};
+ \node[labelclean,below=7pt] at (1.0,-.55){地板上的链段静止};
+\end{tikzpicture}\bookcaption{零原长弹簧悬挂软链，$y$ 为离地悬垂长度}\label{r2ch04:fig:018}\end{minipage}\end{center}}
+
+\newcommand{\figSeparatingWedges}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.78]
+ \draw[ground] (-5,-1.25)--(5,-1.25);
+ \fill[Blue!9] (-3.65,-1.25)--(0,-1.25)--(-3.65,2.4)--cycle;
+ \draw[thick] (-3.65,-1.25)--(0,-1.25)--(-3.65,2.4)--cycle;
+ \fill[Blue!9] (0,-1.25)--(3.65,-1.25)--(3.65,2.4)--cycle;
+ \draw[thick] (0,-1.25)--(3.65,-1.25)--(3.65,2.4)--cycle;
+ \fill (-3.65,2.4) circle(.16);\fill (3.65,2.4) circle(.16);\draw[spring] (-3.49,2.4)--(3.49,2.4);
+ \node[labelclean,left=5pt] at (-3.65,2.4){$m$};\node[labelclean,right=5pt] at (3.65,2.4){$m$};
+ \node[labelclean] at (-2.5,-.72){$m$};\node[labelclean] at (2.8,.15){$m$};
+ \node[labelclean,above=8pt] at (0,2.4){$k,\ L$};\draw[TextGray] (.85,-1.25) arc(0:45:.85);\node[labelclean] at (1.35,-.93){$45^\circ$};
+ \draw[vector] (-.8,-1.65)--(-2,-1.65);\draw[vector] (.8,-1.65)--(2,-1.65);
+\end{tikzpicture}\bookcaption{两个可分离斜劈与水平轻弹性杆的对称运动}\label{r2ch04:fig:019}\end{minipage}\end{center}}
+
+\newcommand{\figChargesOnSphere}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.85]
+ \draw[thick] (0,0) circle(2.25);\draw[guide] (-2.25,0) arc[start angle=180,end angle=360,x radius=2.25,y radius=.65];
+ \draw[guide] (2.25,0) arc[start angle=0,end angle=180,x radius=2.25,y radius=.65];
+ \coordinate (A) at (90:2.25);\coordinate (B) at (210:2.25);\coordinate (C) at (330:2.25);
+ \draw[curve] (A)--(B)--(C)--cycle;\foreach \p/\n in {A/1,B/2,C/3}{\fill[DeepBlue] (\p) circle(.16);\node[labelclean,above right=4pt] at (\p){$Q_{\n}$};}
+ \draw[vector] (0,0)--(A) node[midway,left=4pt]{$R$};
+ \node[labelclean,right=10pt,align=left] at (2.45,.55){三点在过球心的大圆上\\弧距均为 $2\pi/3$};
+\end{tikzpicture}\bookcaption{三等电荷的稳定平衡构型与内部振动坐标}\label{r2ch04:fig:020}\end{minipage}\end{center}}
+
+\newcommand{\figSpringPendulumExpansion}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[scale=.9]
+\draw[ground] (-2,3)--(2,3);\draw[spring] (0,3)--(.9,-.6);\fill (.9,-.6) circle(.16) node[right=5pt]{$m$};
+\draw[guide] (0,3)--(0,0);\draw[axis] (0,0)--(2.3,0) node[right]{$x$};\draw[axis] (0,0)--(0,-1.7) node[below]{$y$};
+\draw[guide] (.9,0)--(.9,-.6)--(0,-.6);\draw[fill=white] (0,0) circle(.07);\node[above left] at (0,0){$O$};
+\draw[<->] (-.7,0)--(-.7,3) node[midway,left]{$r_e$};\node[right] at (1.5,1.7){$O$ 为平衡位置};
+\end{tikzpicture}
+\bookcaption{坐标原点固定在平衡位置；小球瞬时位置为 $(x,y)$，向下为 $y$ 正向}\label{r2ch04:fig:021}\end{minipage}\end{center}}
+
+
+
+\newcommand{\figSixRealModes}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[scale=.88]
+\begin{scope}[shift={(0.0,0.0)}]
+\draw[guide] (0.000000,1.000000)--(0.866025,0.500000)--(0.866025,-0.500000)--(0.000000,-1.000000)--(-0.866025,-0.500000)--(-0.866025,0.500000)--cycle;
+\fill(0.000000,1.000000)circle(1.8pt);\node[font=\scriptsize]at(0.000000,1.420000){1};
+\draw[vector](0.000000,1.000000)--(-0.450000,1.000000);
+\fill(0.866025,0.500000)circle(1.8pt);\node[font=\scriptsize]at(1.229756,0.710000){2};
+\draw[vector](0.866025,0.500000)--(0.641025,0.889712);
+\fill(0.866025,-0.500000)circle(1.8pt);\node[font=\scriptsize]at(1.229756,-0.710000){3};
+\draw[vector](0.866025,-0.500000)--(1.091025,-0.110288);
+\fill(0.000000,-1.000000)circle(1.8pt);\node[font=\scriptsize]at(0.000000,-1.420000){4};
+\draw[vector](0.000000,-1.000000)--(0.450000,-1.000000);
+\fill(-0.866025,-0.500000)circle(1.8pt);\node[font=\scriptsize]at(-1.229756,-0.710000){5};
+\draw[vector](-0.866025,-0.500000)--(-0.641025,-0.889712);
+\fill(-0.866025,0.500000)circle(1.8pt);\node[font=\scriptsize]at(-1.229756,0.710000){6};
+\draw[vector](-0.866025,0.500000)--(-1.091025,0.110288);
+\node at(0,-1.7){$(a)\quad m\omega^2/k=0$};
+\end{scope}
+\begin{scope}[shift={(4.2,0.0)}]
+\draw[guide] (0.000000,1.000000)--(0.866025,0.500000)--(0.866025,-0.500000)--(0.000000,-1.000000)--(-0.866025,-0.500000)--(-0.866025,0.500000)--cycle;
+\fill(0.000000,1.000000)circle(1.8pt);\node[font=\scriptsize]at(0.000000,1.420000){1};
+\draw[vector](0.000000,1.000000)--(-0.450000,1.000000);
+\fill(0.866025,0.500000)circle(1.8pt);\node[font=\scriptsize]at(1.229756,0.710000){2};
+\draw[vector](0.866025,0.500000)--(0.753525,0.694856);
+\fill(0.866025,-0.500000)circle(1.8pt);\node[font=\scriptsize]at(1.229756,-0.710000){3};
+\draw[vector](0.866025,-0.500000)--(0.753525,-0.694856);
+\fill(0.000000,-1.000000)circle(1.8pt);\node[font=\scriptsize]at(0.000000,-1.420000){4};
+\draw[vector](0.000000,-1.000000)--(-0.450000,-1.000000);
+\fill(-0.866025,-0.500000)circle(1.8pt);\node[font=\scriptsize]at(-1.229756,-0.710000){5};
+\draw[vector](-0.866025,-0.500000)--(-0.978525,-0.305144);
+\fill(-0.866025,0.500000)circle(1.8pt);\node[font=\scriptsize]at(-1.229756,0.710000){6};
+\draw[vector](-0.866025,0.500000)--(-0.978525,0.305144);
+\node at(0,-1.7){$(b)\quad m\omega^2/k=1$};
+\end{scope}
+\begin{scope}[shift={(8.4,0.0)}]
+\draw[guide] (0.000000,1.000000)--(0.866025,0.500000)--(0.866025,-0.500000)--(0.000000,-1.000000)--(-0.866025,-0.500000)--(-0.866025,0.500000)--cycle;
+\fill(0.000000,1.000000)circle(1.8pt);\node[font=\scriptsize]at(0.000000,1.420000){1};
+\fill(0.866025,0.500000)circle(1.8pt);\node[font=\scriptsize]at(1.229756,0.710000){2};
+\draw[vector](0.866025,0.500000)--(0.671170,0.837500);
+\fill(0.866025,-0.500000)circle(1.8pt);\node[font=\scriptsize]at(1.229756,-0.710000){3};
+\draw[vector](0.866025,-0.500000)--(1.060881,-0.162500);
+\fill(0.000000,-1.000000)circle(1.8pt);\node[font=\scriptsize]at(0.000000,-1.420000){4};
+\fill(-0.866025,-0.500000)circle(1.8pt);\node[font=\scriptsize]at(-1.229756,-0.710000){5};
+\draw[vector](-0.866025,-0.500000)--(-1.060881,-0.162500);
+\fill(-0.866025,0.500000)circle(1.8pt);\node[font=\scriptsize]at(-1.229756,0.710000){6};
+\draw[vector](-0.866025,0.500000)--(-0.671170,0.837500);
+\node at(0,-1.7){$(c)\quad m\omega^2/k=1$};
+\end{scope}
+\begin{scope}[shift={(0.0,-4.4)}]
+\draw[guide] (0.000000,1.000000)--(0.866025,0.500000)--(0.866025,-0.500000)--(0.000000,-1.000000)--(-0.866025,-0.500000)--(-0.866025,0.500000)--cycle;
+\fill(0.000000,1.000000)circle(1.8pt);\node[font=\scriptsize]at(0.000000,1.420000){1};
+\draw[vector](0.000000,1.000000)--(-0.450000,1.000000);
+\fill(0.866025,0.500000)circle(1.8pt);\node[font=\scriptsize]at(1.229756,0.710000){2};
+\draw[vector](0.866025,0.500000)--(0.978525,0.305144);
+\fill(0.866025,-0.500000)circle(1.8pt);\node[font=\scriptsize]at(1.229756,-0.710000){3};
+\draw[vector](0.866025,-0.500000)--(0.753525,-0.694856);
+\fill(0.000000,-1.000000)circle(1.8pt);\node[font=\scriptsize]at(0.000000,-1.420000){4};
+\draw[vector](0.000000,-1.000000)--(0.450000,-1.000000);
+\fill(-0.866025,-0.500000)circle(1.8pt);\node[font=\scriptsize]at(-1.229756,-0.710000){5};
+\draw[vector](-0.866025,-0.500000)--(-0.978525,-0.305144);
+\fill(-0.866025,0.500000)circle(1.8pt);\node[font=\scriptsize]at(-1.229756,0.710000){6};
+\draw[vector](-0.866025,0.500000)--(-0.753525,0.694856);
+\node at(0,-1.7){$(d)\quad m\omega^2/k=3$};
+\end{scope}
+\begin{scope}[shift={(4.2,-4.4)}]
+\draw[guide] (0.000000,1.000000)--(0.866025,0.500000)--(0.866025,-0.500000)--(0.000000,-1.000000)--(-0.866025,-0.500000)--(-0.866025,0.500000)--cycle;
+\fill(0.000000,1.000000)circle(1.8pt);\node[font=\scriptsize]at(0.000000,1.420000){1};
+\fill(0.866025,0.500000)circle(1.8pt);\node[font=\scriptsize]at(1.229756,0.710000){2};
+\draw[vector](0.866025,0.500000)--(0.671170,0.837500);
+\fill(0.866025,-0.500000)circle(1.8pt);\node[font=\scriptsize]at(1.229756,-0.710000){3};
+\draw[vector](0.866025,-0.500000)--(0.671170,-0.837500);
+\fill(0.000000,-1.000000)circle(1.8pt);\node[font=\scriptsize]at(0.000000,-1.420000){4};
+\fill(-0.866025,-0.500000)circle(1.8pt);\node[font=\scriptsize]at(-1.229756,-0.710000){5};
+\draw[vector](-0.866025,-0.500000)--(-0.671170,-0.837500);
+\fill(-0.866025,0.500000)circle(1.8pt);\node[font=\scriptsize]at(-1.229756,0.710000){6};
+\draw[vector](-0.866025,0.500000)--(-0.671170,0.837500);
+\node at(0,-1.7){$(e)\quad m\omega^2/k=3$};
+\end{scope}
+\begin{scope}[shift={(8.4,-4.4)}]
+\draw[guide] (0.000000,1.000000)--(0.866025,0.500000)--(0.866025,-0.500000)--(0.000000,-1.000000)--(-0.866025,-0.500000)--(-0.866025,0.500000)--cycle;
+\fill(0.000000,1.000000)circle(1.8pt);\node[font=\scriptsize]at(0.000000,1.420000){1};
+\draw[vector](0.000000,1.000000)--(-0.450000,1.000000);
+\fill(0.866025,0.500000)circle(1.8pt);\node[font=\scriptsize]at(1.229756,0.710000){2};
+\draw[vector](0.866025,0.500000)--(1.091025,0.110288);
+\fill(0.866025,-0.500000)circle(1.8pt);\node[font=\scriptsize]at(1.229756,-0.710000){3};
+\draw[vector](0.866025,-0.500000)--(1.091025,-0.110288);
+\fill(0.000000,-1.000000)circle(1.8pt);\node[font=\scriptsize]at(0.000000,-1.420000){4};
+\draw[vector](0.000000,-1.000000)--(-0.450000,-1.000000);
+\fill(-0.866025,-0.500000)circle(1.8pt);\node[font=\scriptsize]at(-1.229756,-0.710000){5};
+\draw[vector](-0.866025,-0.500000)--(-0.641025,-0.889712);
+\fill(-0.866025,0.500000)circle(1.8pt);\node[font=\scriptsize]at(-1.229756,0.710000){6};
+\draw[vector](-0.866025,0.500000)--(-0.641025,0.889712);
+\node at(0,-1.7){$(f)\quad m\omega^2/k=4$};
+\end{scope}
+\end{tikzpicture}
+\bookcaption{六质点标量环的六个正交实模式；上排为零模及第一组简并模，下排为第二组简并模及交替反相模}\label{r2ch04:fig:six-real-modes}
+\end{minipage}\end{center}}

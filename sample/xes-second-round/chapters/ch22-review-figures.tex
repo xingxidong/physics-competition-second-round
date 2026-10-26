@@ -1,0 +1,44 @@
+% 标签绑定在图注段落内；全部图保留可编辑坐标。
+\newcommand{\FullTwentyTwoSolutionHeading}[1]{\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<10\baselineskip\newpage\fi\subsection*{#1}}
+\newcommand{\FullTwentyTwoBindNextFigure}[1]{\gdef\FullTwentyTwoPendingLabel{#1}\xdef\FullTwentyTwoExpectedNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullTwentyTwoOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullTwentyTwoOriginalCaption{#1\ifdefined\FullTwentyTwoPendingLabel\ifnum\value{figure}=\FullTwentyTwoExpectedNumber\relax\label{\FullTwentyTwoPendingLabel}\fi\fi}}
+\renewcommand{\IMSurface}[3]{\begin{tikzpicture}[font=\small,scale=.83]
+\draw[axis](-3.7,0)--(5.1,0)node[right]{$x$};
+\draw[thick,domain=-1.4:1.4,samples=101]plot({2.7-sqrt(2.7^2-\x^2)},\x);
+\coordinate(V)at(0,0);\coordinate(C)at(2.7,0);\coordinate(Q)at({2.7-sqrt(2.7^2-.8^2)},.8);
+\coordinate(P)at(-3,1.1);\coordinate(I)at(4.1,-.55);
+\draw[TextGray,thick](P)--(Q)--(I);\draw[guide](Q)--(C);\draw[guide](0,-1.5)--(0,1.5);
+\fill(V)circle(1.2pt)node[below left]{$V$};\fill(C)circle(1.2pt)node[below]{$C$};\fill(Q)circle(1.2pt)node[above right]{$Q(h)$};
+\node[above]at(P){$P$};\node[below]at(I){$P'$};\node at(-1.3,1.5){$n$};\node at(3.4,1.5){$n'$};
+\draw[imdim](0,-1.5)--(2.7,-1.5)node[midway,below]{$R=x_C-x_V$};
+\node[align=left,anchor=north]at(.6,-2.2){#1\\#3\\灰折线为候选路径，$Q$在真实曲面上；驻光程条件决定其是否对应成像};
+\end{tikzpicture}}
+\renewcommand{\IMHemisphere}[2]{\ifnum#1=1
+\begin{tikzpicture}[font=\small,x=1.4cm,y=1cm]
+\draw[axis](-2.3,0)--(2.5,0)node[right]{$x/l$};\foreach\x in{-2,-1,0,1,2}\node[below]at(\x,0){$\x$};
+\draw[very thick](-2,0)--(-1,0);\node[above]at(-1.5,.1){原棒};
+\draw[very thick,TextGray](1,1)--(2,1);\node[above]at(1.5,1){平面反射像};
+\draw[very thick,DeepBlue]({2/3},-1)--(1,-1);\node[below]at(.8,-1){球面支路像};
+\draw[guide](1,-1.35)--(1,1.35);\fill(1,1)circle(1.2pt)(1,-1)circle(1.2pt);\node[right]at(1.1,-.45){共同端点$x=l$};
+\node[align=center,anchor=north]at(.1,-1.8){#2\\各行共用同一$x/l$刻度，纵向错开只为区分两种成像支路};
+\end{tikzpicture}
+\else
+\begin{tikzpicture}[font=\small]
+\draw[axis](-2,0)--(2.7,0)node[right]{$x$};\draw[thick,fill=PaleBlue](0,-2)arc(-90:90:2)--cycle;
+\draw[very thick](-.625,0)--(-.3125,0);\fill(-.625,0)circle(1.2pt)(-.3125,0)circle(1.2pt);
+\draw[guide](-.625,0)--(-1.4,1);\node[above]at(-1.4,1){$A_1$};\draw[guide](-.3125,0)--(-.5,.6);\node[above]at(-.5,.6){$A_2$};
+\node[below left]at(0,0){$O$};\node at(1,1){$n$};\node at(-1.7,-.6){$E$};\draw[imdim](0,-2.3)--(2,-2.3)node[midway,below]{$R$};
+\node[align=left,anchor=west]at(3.2,.3){直接反射发生在$x=0$\\另一支路在球面反射后穿回平面\\$A_1O=2l,\quad A_2O=l$\\图中$R/l=6.4$};
+\node[align=left,anchor=north]at(1.7,-2.9){#2};\end{tikzpicture}
+\fi}
+\renewcommand{\IMMoving}[2]{\begin{tikzpicture}[font=\small]
+\pgfmathsetmacro{\imN}{sqrt(1+(1.5^2-1)/(1-.2^2)*(1-.2*sin(45))^2)}
+\pgfmathsetmacro{\imT}{asin(sin(45)/\imN)}
+\fill[PaleBlue](-1,0)rectangle(7,-1.9);\draw[thick](-1,0)--(7,0);\draw[guide](2,-1.9)--(2,2);
+\draw[imray]({2-2*sin(45)},{2*cos(45)})--(2,0)--({2+2*sin(\imT)},{-2*cos(\imT)});
+\draw(2,.5)arc(90:135:.5);\node at(1.65,.8){$\theta_i$};\draw(2,-.5)arc(270:{270+\imT}:.5);\node at(2.45,-.75){$\theta_t$};
+\draw[vector](4,-.65)--(6,-.65)node[right]{$v$};\node at(5,-1.45){静止系折射率$n$};
+\node[align=center]at(3,2.5){代表几何取$n=1.5,\ \beta=.2,\ \theta_i=45^\circ$\\折射线由题给相位匹配关系计算};
+\ifnum#1=1\node[align=left]at(2.5,-2.6){$\omega'=\gamma\omega(1-\beta\sin\theta_i)$\\$\theta_t$表示波矢方向，能流方向由速度变换另求};\fi
+\node[anchor=north,align=left]at(2.5,-3.4){#2};\end{tikzpicture}}

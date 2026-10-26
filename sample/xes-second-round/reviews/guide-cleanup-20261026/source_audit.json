@@ -1,0 +1,169 @@
+{
+  "status": "passed",
+  "revision": "guide-cleanup-20261026",
+  "changed_sources": [
+    {
+      "path": "chapters/ch01-introduction.tex",
+      "before": "7c9d51706519fda556524a540b8bd30345c6aff15c4e0948381b8e7972690fd0",
+      "after": "76930361947e76fb4b8bfc4545d8891821ec495742a550035b9c885ead3b15e9"
+    },
+    {
+      "path": "chapters/ch01-practice.tex",
+      "before": "f044cf54e6dd997360baf5c01e24840e06defdd836cccc9454c1288226c7596b",
+      "after": "5b70714a2776a72c3a7c05db983b5a14fd456a72d1718fa5a0a16702a30a9dc6"
+    },
+    {
+      "path": "chapters/ch02.tex",
+      "before": "6e6f5edbbc189860573a2b9c27e5ab37dd260976711c46f05ccc1ac64d57c55a",
+      "after": "bca429513252a43a97152aeaa73aaec7c56b0b3404d29b661303322bdffa6989"
+    },
+    {
+      "path": "chapters/ch03.tex",
+      "before": "441fd157b175b66fe57db249b6a7390fadbda13fbc83ed29d84eb7052fece563",
+      "after": "2f0eac7cf2ac8c0a8a28ac1abbba82677183b4ec06950a6237410f6b6a5fc91f"
+    },
+    {
+      "path": "chapters/ch04.tex",
+      "before": "67097b9de065e4ad13aa3bb377e4009c70f3cdb160537525f4fe991ab5bd6f20",
+      "after": "13f5fb1255321e7d2cc61a2ed1203bf77bb863e73b6817a0c204d10b7bcb50d0"
+    },
+    {
+      "path": "chapters/ch05.tex",
+      "before": "adc71fc8182783e5a814d4536d0a38d9bf39be924e0402a75932b39aefe7732f",
+      "after": "0e7f0bb3028adad4f8fc9d072d58940df5dec1dc99ebe329dbab2fee17bf7084"
+    },
+    {
+      "path": "chapters/ch06.tex",
+      "before": "ea80efcba5ef8a7d8708d12a4203ab53122684ff266c3329eb2f6ff6c8ed3061",
+      "after": "1583fbc6cb7bfb2801fd5c8be86e5ec6fb6653952f6d98280b3e0c65d7a99799"
+    },
+    {
+      "path": "chapters/ch07.tex",
+      "before": "a49caaea6d79ff548ec4f69193bf92e0280d8c0f00385edd29a92549c0922c72",
+      "after": "4de0459855ed3f21fbde3acde6bca2a0516f4c77bb0c0940a60db5b6add2b5cc"
+    },
+    {
+      "path": "chapters/ch08.tex",
+      "before": "059fb5c760bb05c4063cf90572149744e7f8d5567f6d751ac5e811ee17f1eb6b",
+      "after": "6e70b0ca82dbee5a19a9235d1034d0a93dd95ed0193c398d79209fe5a37caff8"
+    },
+    {
+      "path": "chapters/ch17-guide.tex",
+      "before": "7db2b1a7dfd868f7ea8ec4f78de2c1e8e6746ae790a33077435470d7d0cd4cd0",
+      "after": "8d711f7f54abb96c9ffa785f021d52e83ccc6f77ad3c831188e277901f1171c0"
+    },
+    {
+      "path": "chapters/ch18-guide.tex",
+      "before": "018b53435186099a686961d12e37f150c107fded4c78e608604ef5e5c11212ad",
+      "after": "fe880ca51ddca1cce88e1b19d29a2e97b2c990a1b97042db817da14e6db42f8e"
+    },
+    {
+      "path": "chapters/ch19-guide.tex",
+      "before": "25cd2555b37c7efeb3ff586ca4ceb573101fdb453ff79f7cb2237e47cd2c3fb0",
+      "after": "691bef3ce2a4ddefa9afca4b1fd21cb007a953eebd34acd6f152e6f7846810d3"
+    },
+    {
+      "path": "chapters/ch20-guide.tex",
+      "before": "0282f0359a123aab8ff99ec06a5791085add7631acc6bef49867b1f753194eec",
+      "after": "04024ea8754b1952ee8b5004227a276ce8fa9d63262bcdd19c0b0c67c4b9f9e9"
+    },
+    {
+      "path": "chapters/ch20-practice.tex",
+      "before": "10dbbf1daf44a232f072d73738c8433a8bcd5e9d2ca437c28abc37ac4e3d6f21",
+      "after": "21fb737abea847499d8b3ff1060475da08d8b7c1d475a40f851550e88b58128a"
+    },
+    {
+      "path": "chapters/ch21-practice.tex",
+      "before": "bf1e6915a23ca3eedc35c5f3c68a9080fcbb35ecd62a61a5db5a0c0bb02e32a8",
+      "after": "ccf3f668b509d699df02bb91e7b36e9a9cfd65268b37af2d5b56a8c8fa4c87d2"
+    },
+    {
+      "path": "chapters/ch21-waves.tex",
+      "before": "d0de27d32b9022ce2d9da392117f530786c86f2d532a6bee746471a1f2e7b8cb",
+      "after": "f9b712f7ae3abdcad0f6803eaa4999cc909e111cd3dd268046877d42ac1a3826"
+    },
+    {
+      "path": "chapters/ch22-foundations.tex",
+      "before": "e54c1ae573678fa75679991359684cd0eb26505f87698e16745aee340cf83fd3",
+      "after": "860404175ee47de759fef45cdc71bb8ec9faa6c7bdb9c78d7584c055743d439a"
+    },
+    {
+      "path": "chapters/ch22-practice.tex",
+      "before": "50ff6dbd4f0299d7d3e78dc40ab812826a55261c7988896fbebe9bef9b2a694d",
+      "after": "986c4ae51bd44d8878f2809c1ec6f23afe8575823a6779ab05b2ed0fe478fb05"
+    },
+    {
+      "path": "chapters/ch22-solutions.tex",
+      "before": "99bc92273e6ae46785813ed96cd8ab44b714249a1591e50372fdaf905649e9de",
+      "after": "b4d449284e56ddba5ea270731f498eb9d2c2da829d51c3dd67877b83a7d53fde"
+    },
+    {
+      "path": "chapters/ch23-practice.tex",
+      "before": "2cc0606dcac40333bee33de94669a24502ab9d2daa18ddcbb873599507504ebb",
+      "after": "e623ea1a279bd5baa1db5dde6738aee912886b84942b4d135d16afe0e3b75fe7"
+    },
+    {
+      "path": "chapters/ch24-practice.tex",
+      "before": "03c782de1a0bd1a794a5602d88e9bbaacb01cfa0fcf74198c79b8ee030787756",
+      "after": "bd47f9ce3e4f6c80cdb44c17f39e7df74e8dedbf904caa59b5e106292062bb81"
+    },
+    {
+      "path": "chapters/ch25-practice.tex",
+      "before": "8468cdbbb3c63fd08a3a96282b76f7b2d211845ce5fa90f6fa1d711ad3f84333",
+      "after": "57814b0f858bc2f750d1f1f8bacffab15fe2afa054b6854223554f1b1f932541"
+    },
+    {
+      "path": "chapters/ch26-practice.tex",
+      "before": "7616c8b76fb020c74a93c3d462d5feec89ae70ce73da161836c11fd6d164e860",
+      "after": "74dc1f506fd7379cc93036820a0a2be87f266548620133268f47165fb159c5fe"
+    },
+    {
+      "path": "chapters/ch27-kinematics.tex",
+      "before": "f5e076e10365c0808d340c284958b75b1684fd6941aa6cd3e15aa0ec14e7a6ef",
+      "after": "87bdd21db859b7d0ae37c07b74625a098ccd5503562a05180d64df8a47073a72"
+    },
+    {
+      "path": "chapters/ch27-practice.tex",
+      "before": "bab189de5ade4c3b355c2cb85e7877d8e5a3e0ef6ddc683697c6f4bae9e76629",
+      "after": "abe7c9d53f8c3293cc43c58950d8c4f2d1a1844fcf994fb063c53e6454afcfcd"
+    },
+    {
+      "path": "chapters/ch28-compton-practice.tex",
+      "before": "63a033c0dbdf8d45fa7ffdc9d40bf40c121c9acbaf212a8ca2faed18afe1d9e9",
+      "after": "8be1375f7e1819706df7834bf8973d487d54eb12b85be3afa69182153ed3b409"
+    },
+    {
+      "path": "chapters/ch28-nuclear-practice.tex",
+      "before": "c9cf92517343eea215ab26782247d74d78ef601c3963824f56584834162c0335",
+      "after": "5fa58601d7c45ef4cb77641ee86f5e80ee82d50e77cec004643afd6a36badf17"
+    },
+    {
+      "path": "chapters/ch28-practice.tex",
+      "before": "4e6541cb5c82ba847da0eb052d8ed017da4b11a24f798a7309560c923900b33b",
+      "after": "27489a5cff54234e66bd2c2a9a423677deb9765389efab94229487f12e7af01e"
+    },
+    {
+      "path": "chapters/ch28-radiation.tex",
+      "before": "a346b38c44ac6b29a3a935870d3ab107035e7bc852c72e3dbf8105ef3e8ca380",
+      "after": "a97296ea5d9208ff1cf6076f84f265d2137a46370e72555938082a61abfd00ca"
+    },
+    {
+      "path": "advanced/h1-analytical.tex",
+      "before": "77b650996271b2b0626ea5da375f1905cd7e7882bf35f6af28f332be527b5533",
+      "after": "24e738c3f989a6e998c78525a53edaa9d177d16b6ff5a86147927ad68e1b268f"
+    },
+    {
+      "path": "advanced/h1-practice.tex",
+      "before": "f5ad5182b1b90b7e7a08e4f66e89db6294e29b4b9400c79ace6435c5d3e2e00b",
+      "after": "38c4ebb1948987faa78632bf12ac6a1717b9cb7e1b16aca76188b930f4e75bfc"
+    }
+  ],
+  "removed_boxes": 29,
+  "questions": 960,
+  "solutions": 960,
+  "question_and_solution_bodies_identical": true,
+  "question_and_solution_figures_preserved": true,
+  "forbidden_guide_columns_remaining": 0,
+  "prior_physics_review": "reviews/fullbook-figure-solution-20261024",
+  "unresolved_findings": []
+}

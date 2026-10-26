@@ -1,0 +1,341 @@
+{
+  "status": "passed",
+  "counts": {
+    "examples": 8,
+    "practices": 18,
+    "solutions": 26
+  },
+  "source_objects": [
+    {
+      "id": "winter:ch12:p066:o01",
+      "physical_page": 66,
+      "printed_page": 65,
+      "description": "热学、力学和化学三平衡",
+      "target": "chapters/ch12-equilibrium.tex",
+      "marker": "三种平衡条件",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p066:o02",
+      "physical_page": 66,
+      "printed_page": 65,
+      "description": "从高化学势向低化学势转移",
+      "target": "chapters/ch12-equilibrium.tex",
+      "marker": "降低 $G$",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p066:o03",
+      "physical_page": 66,
+      "printed_page": 65,
+      "description": "未饱和水汽的化学势",
+      "target": "chapters/ch12-equilibrium.tex",
+      "marker": "未饱和",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p066:o04",
+      "physical_page": 66,
+      "printed_page": 65,
+      "description": "两相的五种摩尔量可以不同",
+      "target": "chapters/ch12-equilibrium.tex",
+      "marker": "数密度",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p066:o05",
+      "physical_page": 66,
+      "printed_page": 65,
+      "description": "潜热、焓与内能及体积功",
+      "target": "chapters/ch12-energy.tex",
+      "marker": "u_2-u_1",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p066:o06",
+      "physical_page": 66,
+      "printed_page": 65,
+      "description": "冰水和蒸气的物性粗略值",
+      "target": "chapters/ch12-energy.tex",
+      "marker": "600",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p066:o07",
+      "physical_page": 66,
+      "printed_page": 65,
+      "description": "范德瓦尔斯总量式",
+      "target": "chapters/ch12-real.tex",
+      "marker": "a\\nu^2",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p066:o08",
+      "physical_page": 66,
+      "printed_page": 65,
+      "description": "临界温度与非单调等温线",
+      "target": "chapters/ch12-real.tex",
+      "marker": "27Rb",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p066:o09",
+      "physical_page": 66,
+      "printed_page": 65,
+      "description": "等面积选择共存端点",
+      "target": "chapters/ch12-real.tex",
+      "marker": "等面积法则",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p066:o10",
+      "physical_page": 66,
+      "printed_page": 65,
+      "description": "熵差决定潜热",
+      "target": "chapters/ch12-equilibrium.tex",
+      "marker": "T(s_2-s_1)",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p066:o11",
+      "physical_page": 66,
+      "printed_page": 65,
+      "description": "共存线克拉珀龙斜率",
+      "target": "chapters/ch12-clapeyron.tex",
+      "marker": "v_2-v_1",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p066:o12",
+      "physical_page": 66,
+      "printed_page": 65,
+      "description": "原图实际势能及二次近似",
+      "target": "chapters/ch12-real.tex",
+      "marker": "36D",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p067:o01",
+      "physical_page": 67,
+      "printed_page": 66,
+      "description": "蒸发使用水汽分压",
+      "target": "chapters/ch12-vapor.tex",
+      "marker": "p=p_d+p_v",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p067:o02",
+      "physical_page": 67,
+      "printed_page": 66,
+      "description": "空气对液体压强的小修正",
+      "target": "chapters/ch12-vapor.tex",
+      "marker": "v_l\\Delta p",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p067:o03",
+      "physical_page": 67,
+      "printed_page": 66,
+      "description": "饱和蒸气压的典型数量级",
+      "target": "chapters/ch12-vapor.tex",
+      "marker": "0.6",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p067:o04",
+      "physical_page": 67,
+      "printed_page": 66,
+      "description": "不饱和、挥发和开放环境输运",
+      "target": "chapters/ch12-vapor.tex",
+      "marker": "扩散",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p067:o05",
+      "physical_page": 67,
+      "printed_page": 66,
+      "description": "压力锅和密闭供热",
+      "target": "chapters/ch12-vapor.tex",
+      "marker": "近平衡",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p067:o06",
+      "physical_page": 67,
+      "printed_page": 66,
+      "description": "相对湿度与雨天饱和条件",
+      "target": "chapters/ch12-vapor.tex",
+      "marker": "降雨",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p067:o07",
+      "physical_page": 67,
+      "printed_page": 66,
+      "description": "露点和降温凝结",
+      "target": "chapters/ch12-vapor.tex",
+      "marker": "露点",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p067:o08",
+      "physical_page": 67,
+      "printed_page": 66,
+      "description": "沸腾温度与外界压强",
+      "target": "chapters/ch12-vapor.tex",
+      "marker": "p_{\\rm ext}",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch12:p067:o09",
+      "physical_page": 67,
+      "printed_page": 66,
+      "description": "内部汽化和剧烈起泡的条件",
+      "target": "chapters/ch12-vapor.tex",
+      "marker": "成核点",
+      "source_scan_viewed": true
+    }
+  ],
+  "source_figures": [
+    {
+      "source_figure": "4.1",
+      "physical_page": 66,
+      "target_label": "r2ch12:fig:001",
+      "source_scan_viewed": true,
+      "correction": "原图标题范氏等温线与实际势能横纵轴不符；保留势阱与二次近似，改正图注，另绘宏观等温线"
+    }
+  ],
+  "secondary_references": [
+    {
+      "book": "程书热光近代篇",
+      "number": "2.5.2—2.5.7",
+      "physical_pages": [
+        72,
+        73,
+        74,
+        76,
+        77,
+        78,
+        79
+      ],
+      "target": "chapters/ch12-vapor.tex",
+      "scope": "分压、饱和、凝结、湿度和露点；修正湿度量的定义"
+    },
+    {
+      "book": "程书热光近代篇",
+      "number": "例2.16",
+      "physical_pages": [
+        76,
+        77
+      ],
+      "target": "r2ch12:ex:05",
+      "scope": "选取高山外压和表压限压的子模型，使用明确常潜热方程"
+    },
+    {
+      "book": "物理学大题典5",
+      "number": "4.15",
+      "physical_pages": [
+        167
+      ],
+      "target": "r2ch12:ex:04",
+      "scope": "压强对冰熔点的影响，保留符号与小变化条件"
+    },
+    {
+      "book": "物理学大题典5",
+      "number": "4.16(3)",
+      "physical_pages": [
+        167,
+        168
+      ],
+      "target": "r2ch12:pr:14",
+      "scope": "潜热沿共存线的导数，保留两相压强导数项"
+    },
+    {
+      "book": "物理学大题典5",
+      "number": "4.22",
+      "physical_pages": [
+        171
+      ],
+      "target": "r2ch12:ex:08",
+      "scope": "两条蒸气压曲线交点与斜率；三种潜热统一由题设斜率确定"
+    },
+    {
+      "book": "物理学大题典5",
+      "number": "4.23、4.33",
+      "physical_pages": [
+        171,
+        172,
+        180
+      ],
+      "target": "r2ch12:pr:13",
+      "scope": "氦低压沸点数据反求有效平均汽化热"
+    },
+    {
+      "book": "物理学大题典5",
+      "number": "4.34—4.35",
+      "physical_pages": [
+        180,
+        181
+      ],
+      "target": "chapters/ch12-real.tex",
+      "scope": "临界参数及等面积构造，补数值根和稳定性检查"
+    },
+    {
+      "book": "物理学大题典5",
+      "number": "4.48",
+      "physical_pages": [
+        190,
+        191
+      ],
+      "target": "r2ch12:fig:tangent",
+      "scope": "自由能公切线与两种平衡条件"
+    }
+  ],
+  "module_text_counts": {
+    "相平衡": {
+      "source_ocr_han": 175,
+      "target_exposition_han": 1759,
+      "target_modules": [
+        "equilibrium",
+        "energy"
+      ],
+      "status": "not_reduced"
+    },
+    "气液相变": {
+      "source_ocr_han": 561,
+      "target_exposition_han": 2761,
+      "target_modules": [
+        "vapor",
+        "clapeyron",
+        "real"
+      ],
+      "status": "not_reduced"
+    }
+  },
+  "corrections": [
+    "摩尔潜热与总热量、摩尔焓单位分开",
+    "压力锅保持受约束的力学平衡",
+    "开放环境蒸发使用分压、扩散和对流解释",
+    "雨天不能推断所有位置相对湿度均为100%",
+    "原图势能与宏观等温线分开"
+  ],
+  "excluded_pages": [
+    {
+      "physical_page": 68,
+      "reason": "下一章统计物理起始，仅核对边界"
+    }
+  ],
+  "source_tex_sha256": {
+    "ch12-clapeyron.tex": "4a104ac1b16509fe746c0c3e148e9bfc90b6c45217380a2128db224e6c9d8698",
+    "ch12-diagrams.tex": "13d2e086dbb7b0ca5f8dbec4378612da758cfc4591fb5f469d14ea2ff785b12d",
+    "ch12-energy.tex": "b11d6c52e8d0f0d509fd0586b091d30d522fd2313563f8921a7602c6445e8a16",
+    "ch12-equilibrium.tex": "d064275398849703c98cd8c640a24d2dfdf16b7933ceac9123e67ad5e0ec1cda",
+    "ch12-examples.tex": "9dbfcb1b103d70112913179307230e9b491c1b20419f31ffd6ea79923274802d",
+    "ch12-practice.tex": "51b79b1e27a3f9ded69234dcd09c2c282ec937521c7baecfdbfd87eb8bab9291",
+    "ch12-real.tex": "27d1a61432a19a94249a510d5e1d1619277709af513661c46ff4d7b688b21433",
+    "ch12-solutions.tex": "a5b4334e28a9daa661a36bdf616805445858b3ed19da71eea02f37c0d1a017eb",
+    "ch12-vapor.tex": "2e81c2922282686f33f726a326c0c587aff7123c62f71f7a492efedd506a7923",
+    "ch12.tex": "48e98abe3f27038e7751f4158332d2ee56b2b5ba48b58cf959d7b2d1dea9cde0"
+  },
+  "limits": "中文计数仅辅助；原2教学页逐页目视。原势能图按原模型定性重绘，新增相图与公切线为结构示意；约化等温线及等面积图由明确方程绘制。"
+}

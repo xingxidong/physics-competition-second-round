@@ -1,0 +1,64 @@
+\section{指标语言与矢量运算}
+\subsection{先判断对象，再进行求和}
+本章使用三维定向欧氏空间中的右手正交归一基$\vect e_i$。
+$\vect a=a_i\vect e_i$中$\vect a$是矢量，$a_i$是它在这组基下的分量；
+更换基后分量改变，矢量本身并不因此变成另一个对象。
+一般曲线坐标中的基矢会随位置改变，不能把本节固定直角坐标的分量公式直接搬过去。
+
+爱因斯坦约定只省略一对重复指标的求和号。
+例如$a_i b_i=\sum_{i=1}^3a_i b_i$没有自由指标，是标量；
+$T_{ij}=a_i b_j$有两个自由指标，是二阶张量分量；
+$T_{ij}b_j$的自由指标只有$i$，得到矢量分量。
+等式两边的自由指标必须完全一致；同一项里一个指标出现三次通常意味着写错。
+哑指标可以整体改名，如$a_i b_i=a_j b_j$，
+但不能只改其中一个，也不能改成已经存在的自由指标。
+若$a=(1,2,3),b=(4,5,6)$，则$a_i b_i=32$，
+而$a_i b_j$是九个数，并非同一个内积。
+
+\Mfig{t01}{
+\draw[->](0,0)--(2,0)node[right]{$\vect e_1$};
+\draw[->](0,0)--(0,1.7)node[above]{$\vect e_2$};
+\draw[->,DeepBlue](0,0)--(1.6,1.2)node[above right]{$\vect a$};
+\draw[dashed](1.6,0)--(1.6,1.2)--(0,1.2);
+\node[below]at(.8,0){$a_1$};\node[left]at(0,.6){$a_2$};
+\node[align=left]at(5,1){分量依赖基\\缩并消去一对指标\\自由指标说明结果的类型};
+}{直角基下的分量与矢量，图中省略垂直纸面的第三个方向。}
+图\ref{h3:fig:t01}给出$\vect e_i\cdot\vect e_j=\delta_{ij}$。
+克罗内克符号$\delta_{ij}$在$i=j$时为1，否则为0；
+$\delta_{ij}a_j=a_i$，因此它代表恒等变换。
+列维--奇维塔符号$\epsilon_{ijk}$在$(123),(231),(312)$时为1，
+在奇置换时为$-1$，存在重复指标时为0。
+于是
+\[
+ \vect a\cdot\vect b=a_i b_i,\qquad
+ (\vect a\times\vect b)_i=\epsilon_{ijk}a_jb_k,\qquad
+ \vect a\cdot(\vect b\times\vect c)=\epsilon_{ijk}a_i b_j c_k.
+\]
+叉乘在三维依赖定向：反射会改变它相对于普通矢量的变换符号。
+只有在明确了右手基和同一组分量后，行列式记忆法才有确定意义。
+
+\input{advanced/h3-e01.tex}
+\subsection{把复杂矢量式还原为两种符号}
+最常用的缩并是
+$\epsilon_{ijk}\epsilon_{imn}=\delta_{jm}\delta_{kn}-\delta_{jn}\delta_{km}$。
+例如
+\[
+ [\vect a\times(\vect b\times\vect c)]_i
+ =\epsilon_{ijk}\epsilon_{klm}a_jb_lc_m
+ =b_i a_jc_j-c_i a_jb_j.
+\]
+因此
+\[
+ \vect a\times(\vect b\times\vect c)
+ =\vect b(\vect a\cdot\vect c)-\vect c(\vect a\cdot\vect b).
+\]
+交换外层顺序再用反交换性，可得
+$(\vect a\times\vect b)\times\vect c
+=\vect b(\vect a\cdot\vect c)-\vect a(\vect b\cdot\vect c)$。
+这两式的括号不能去掉：叉乘不结合。
+把三重积的三个循环排列相加会得到雅可比恒等式，
+但它比普通交换律更弱，练习将逐项证明。
+三重标积则在循环排列下保持不变，交换任意两个矢量变号；
+它是有向平行六面体体积，正负号记录定向。
+\input{advanced/h3-e02.tex}
+

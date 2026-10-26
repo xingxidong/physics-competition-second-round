@@ -1,0 +1,310 @@
+[
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch01_ch02.py",
+    "script_sha256": "3b1a166011e78f46041cce3f667813b4e5bf40131921fdad1f5ce61bea13e8b0",
+    "exit_code": 0,
+    "log": "logs/check_ch01_ch02.log",
+    "last_output": [
+      "passed 153 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch03.py",
+    "script_sha256": "8e5bfc6f85307c7e524fc4c7718913c4a4402b891fb7b1559f68f0d38c659d16",
+    "exit_code": 0,
+    "log": "logs/check_ch03.log",
+    "last_output": [
+      "passed 128 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch04.py",
+    "script_sha256": "7181c69d2cbec2ff0b511caea14e5e9fcfd975338097fdd121deeb930f566662",
+    "exit_code": 0,
+    "log": "logs/check_ch04.log",
+    "last_output": [
+      "passed 66 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch05.py",
+    "script_sha256": "09850b7521579551e72dd684dd965c3cb1befa851b2c972222b41bcf89a49b37",
+    "exit_code": 0,
+    "log": "logs/check_ch05.log",
+    "last_output": [
+      "passed 81 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch06.py",
+    "script_sha256": "3ea0c424922a06b48309575b68371109c97bdbe457856b4c8b380a9a5e9757fa",
+    "exit_code": 0,
+    "log": "logs/check_ch06.log",
+    "last_output": [
+      "passed 117 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch07.py",
+    "script_sha256": "767d740e19b458c753223c1a6467b878270d67b91eccf69f0e7e36f0b5061d52",
+    "exit_code": 0,
+    "log": "logs/check_ch07.log",
+    "last_output": [
+      "passed 114 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch08.py",
+    "script_sha256": "6a531f498c5fd3c801487f9346c127bb0d35a69355d0af09c4d96a139e69cf5b",
+    "exit_code": 0,
+    "log": "logs/check_ch08.log",
+    "last_output": [
+      "passed 130 of 130 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch09.py",
+    "script_sha256": "eed28013a179a11e34dff9322b02690e075a778d7d984edc96f95f2209532a7f",
+    "exit_code": 0,
+    "log": "logs/check_ch09.log",
+    "last_output": [
+      "passed 105 of 105 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch10.py",
+    "script_sha256": "dcaad375afe99f5010e10e00e254f530711baf2641cdc1e84ac4463c15c2d82c",
+    "exit_code": 0,
+    "log": "logs/check_ch10.log",
+    "last_output": [
+      "passed 128 of 128 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch11.py",
+    "script_sha256": "b026e59eec0a634e689b8f5ad4b90b9d221296d2a14434d8eb1f75b74307db29",
+    "exit_code": 0,
+    "log": "logs/check_ch11.log",
+    "last_output": [
+      "passed 169 of 169 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch12.py",
+    "script_sha256": "55230913c5e158cfb5155d221c346ce68ceaa51ad035ccf311f0996c2b0ffd71",
+    "exit_code": 0,
+    "log": "logs/check_ch12.log",
+    "last_output": [
+      "passed 128 of 128 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch13.py",
+    "script_sha256": "18d309eb0ef65b3e72860d9b5beda8ecbff3e39b86071e24c12e4717408ad037",
+    "exit_code": 0,
+    "log": "logs/check_ch13.log",
+    "last_output": [
+      "passed 140 of 140 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch14.py",
+    "script_sha256": "04188f635f9391ea98c097e7b801db2b7b89e5782709f58c8d80c1d7b8e23b30",
+    "exit_code": 0,
+    "log": "logs/check_ch14.log",
+    "last_output": [
+      "passed 188 of 188 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch15.py",
+    "script_sha256": "4e2a8e9c6ea68f5dc8cc20e4d5c670a45d77c0705e04469dfcd7128851d35283",
+    "exit_code": 0,
+    "log": "logs/check_ch15.log",
+    "last_output": [
+      "passed 302 of 302 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch16.py",
+    "script_sha256": "ad99e19fb9fb0c296589f8f909d3f0accae5a423b57296f3ca4100a8734e4057",
+    "exit_code": 0,
+    "log": "logs/check_ch16.log",
+    "last_output": [
+      "passed 275 of 275 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch17.py",
+    "script_sha256": "50c97716e69ee77fe3d1a7d62211604d8a7138b1f7a394a6c15edc82167ad142",
+    "exit_code": 0,
+    "log": "logs/check_ch17.log",
+    "last_output": [
+      "passed 260 of 260 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch18.py",
+    "script_sha256": "bfaed6f556771c9e5fb0fa6169256bb84e95e18267ca72cc058cfb8174fa3332",
+    "exit_code": 0,
+    "log": "logs/check_ch18.log",
+    "last_output": [
+      "passed 257 of 257 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch19.py",
+    "script_sha256": "1e9686f252b49d3258ef3a15274c75c12e286d9ad4be1f72930e948c962ccc54",
+    "exit_code": 0,
+    "log": "logs/check_ch19.log",
+    "last_output": [
+      "passed 194 of 194 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch20.py",
+    "script_sha256": "9bb765116cbf9d3cc9e00b7c2107a57875b196c490782e7cccdbde84d27251fd",
+    "exit_code": 0,
+    "log": "logs/check_ch20.log",
+    "last_output": [
+      "passed 301 of 301 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch21.py",
+    "script_sha256": "dca02d058a4423cabfcf7407d7748dc76034e06c2691d0a04ec5a0f66434ce86",
+    "exit_code": 0,
+    "log": "logs/check_ch21.log",
+    "last_output": [
+      "passed 436 of 436 checks"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch22.py",
+    "script_sha256": "053b632b193d418dfbb5c5779883f1ce1e25ce4bf8f7bfe400dcd45c8cb1f5e7",
+    "exit_code": 0,
+    "log": "logs/check_ch22.log",
+    "last_output": [
+      "{\"chapter\": \"22\", \"checks\": 621, \"passed\": 621, \"failed\": []}"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch23.py",
+    "script_sha256": "fb0c9196f534a88fb5608dd9518f09ee81d07e5a3f00aaded7bfa35c9b1b467a",
+    "exit_code": 0,
+    "log": "logs/check_ch23.log",
+    "last_output": [
+      "{\"chapter\": \"23\", \"checks\": 328, \"passed\": 328, \"failed\": []}"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch24.py",
+    "script_sha256": "1baef9aa1b679c70911fab8d343df07fbbc9ad4fcfa1512d58fc0600f2021171",
+    "exit_code": 0,
+    "log": "logs/check_ch24.log",
+    "last_output": [
+      "{\"chapter\": \"24\", \"checks\": 378, \"passed\": 378, \"failed\": []}"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_ch25.py",
+    "script_sha256": "d38d968987d10523af9edcd365c5dcfe7d43e47d0bcaf2de4ef279ec43ec57df",
+    "exit_code": 0,
+    "log": "logs/check_ch25.log",
+    "last_output": [
+      "{\"chapter\": \"25\", \"checks\": 446, \"passed\": 446, \"failed\": []}"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/26/check_physics.py",
+    "script_sha256": "92c38591abc68599b4f04b2fe271342a9a375eec98c85984c3e679e32e963030",
+    "exit_code": 0,
+    "log": "logs/26__check_physics.log",
+    "last_output": [
+      "107 independent physics checks passed."
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/27/check_physics.py",
+    "script_sha256": "8ad668e7bcca124c28d49039558abc3c9cb7922b3d203510636ba3beae8d6ba6",
+    "exit_code": 0,
+    "log": "logs/27__check_physics.log",
+    "last_output": [
+      "Physics checks passed: 171"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/28/check_physics.py",
+    "script_sha256": "dce3b6ab8bbb73d66db360adeb45bbc7da4b458b6c81e73b0da8eebd5e4bd462",
+    "exit_code": 0,
+    "log": "logs/28__check_physics.log",
+    "last_output": [
+      "Physics checks: 132 failed: []",
+      "Combined physics checks: 231 new: 99 failed: []",
+      "Full chapter physics: 351 new 120 failed []"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/H1/check_physics.py",
+    "script_sha256": "6503244405f4d3b792b64cf74b37c4f7a66c95c826fda573bd9f99653971a9e1",
+    "exit_code": 0,
+    "log": "logs/H1__check_physics.log",
+    "last_output": [
+      "Physics checks: 132 failed: []"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/H2/check_physics.py",
+    "script_sha256": "2f2ce54c1c188a7334f8a4f438e366f17c61a9e1017d3c2f65891a68056b75e4",
+    "exit_code": 0,
+    "log": "logs/H2__check_physics.log",
+    "last_output": [
+      "Physics: 87 checks; failures: []"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/H3/check_physics.py",
+    "script_sha256": "d9760fe80f9ec6b0aa1987e1b72b3f07e66934a03a0d8ae54e6a97efb1961df0",
+    "exit_code": 0,
+    "log": "logs/H3__check_physics.log",
+    "last_output": [
+      "Independent math/physics groups: 64 failures: []"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/H4/check_physics.py",
+    "script_sha256": "7303d426c61173fda5f1a039ef8dcd78506c666db21b70abcce85805e234af51",
+    "exit_code": 0,
+    "log": "logs/H4__check_physics.log",
+    "last_output": [
+      "Independent math/physics groups: 85 failures: []"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/H5/check_physics.py",
+    "script_sha256": "39abdd32f9624c225b0b218a0395973c59f10dedba93fb6456093b798f5aa797",
+    "exit_code": 0,
+    "log": "logs/H5__check_physics.log",
+    "last_output": [
+      "H5 independent groups 93 failures []"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/H6/check_physics.py",
+    "script_sha256": "20c2e190602c0e6b2569591d895faf20c958d17a35486630800098bfc18e57cf",
+    "exit_code": 0,
+    "log": "logs/H6__check_physics.log",
+    "last_output": [
+      "H6 independent physics groups: 141 failed: []"
+    ]
+  },
+  {
+    "script": "reviews/fullbook-figure-solution-20261024/check_26_h6_added_math.py",
+    "script_sha256": "ed18422ec6bb9ef47cd9e97a1e1ac9a776ba7705a0aa383f39d0b1285595ce4d",
+    "exit_code": 0,
+    "log": "logs/check_26_h6_added_math.log",
+    "last_output": [
+      "Added independent checks: 106 failed: []"
+    ]
+  }
+]

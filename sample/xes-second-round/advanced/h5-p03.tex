@@ -1,0 +1,40 @@
+\Ospace{13\baselineskip}
+\begin{practicebox}{B｜节点、角放大率与折射率比}
+一个折射球面$n=1,n'=1.5,\Phi=10\,\mathrm m^{-1}$。
+求主点、焦距及节点位置。再求某共轭面横向放大率$m=1/2$时的轴上角放大率，
+并说明为何不能只凭射影几何确定折射率比。
+\Ofig{p03q}{
+\draw[->](-1.5,0)--(4,0);
+\draw[DeepBlue]plot[domain=-1:1]({.3*\x*\x},\x);
+\draw[dashed](1,-.8)--(1,.8); \node[above]at(1,1){曲率中心？};
+\node[left]at(-.4,.7){$n=1$};\node[right]at(2,.7){$n'=1.5$};
+}{节点由光线方向不变定义，主点由等高共轭定义，两者应分别寻找。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+图\ref{h5:fig:p03q}的球面矩阵只有$R(\Phi)$，
+因此两主点都在顶点$z=0$，$f=n/\Phi=0.10$ m、$f'=n'/\Phi=0.15$ m。
+光焦度还给$R=(n'-n)/\Phi=0.05$ m。
+过曲率中心的光线在界面法向入射，不改变方向；
+因此两节点的延长线都指向同一个曲率中心$z=0.05$ m。
+这也由$s_N=f-f'=-0.05$ m、$s'_N=f'-f=0.05$ m得到。
+\Ofig{p03s}{
+\draw[->](-1.8,0)--(4,0);
+\draw[DeepBlue]plot[domain=-1:1]({.3*\x*\x},\x);
+\fill(1,0)circle(2pt)node[below]{$N=N'$};
+\draw[TextGray](-1.5,1)--(2.5,-.6);
+\node[below]at(0,-.45){$H=H'$};
+}{解图：同一折射面的主点与节点各自重合，但两对点并非同一位置。}
+对图\ref{h5:fig:p03s}涉及的任意一对共轭平面，
+以$(y,n\theta)$为状态，矩阵$B=0,A=m$。
+行列式$AD-BC=1$给$D=1/m$。
+轴上物点取$y=0$，故$n'\theta'=D\,n\theta$，于是
+$\mathcal A=\theta'/\theta=n/(n'm)=4/3$。
+节点的定义是通过两节点的光线方向相同，
+对应$\mathcal A=1$，因而其共轭倍率为$m=n/n'=2/3$。
+这里使用的是两条光线之间的Lagrange不变量或等价的矩阵行列式，
+并非声称任意单根光线都有$n y\theta$不变。
+射影几何只约束点线对应的分式线性形式，
+并未指定光线的约化倾角及光学辛结构。
+如果缺少这个物理条件，不能从“保直线”单独证明$f'/f=n'/n$。
+这里用不变量和球面法向光线得到相同节点，是对模型的交叉检查。
+\end{solution}\fi

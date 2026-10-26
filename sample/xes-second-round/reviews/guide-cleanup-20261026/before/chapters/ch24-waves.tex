@@ -1,0 +1,68 @@
+\begin{definitionbox}{从光路到可观察条纹}
+干涉题的起点是两束光实际走过的路径，终点是探测器记录的强度。计算时依次确定传播相位、界面和器件的附加相位、偏振分量的重合程度，以及时间平均后保留下来的相关性。光程差为零不保证明纹，完全偏振也不保证任意两时刻或两位置完全相干。
+
+本章以真空波长 $\lambda$ 为基准，$k_0=2\pi/\lambda$，介质波数 $k=nk_0$。采用 $\exp(-\ii\omega t)$ 时间约定；沿路径传播的空间因子为 $\exp(\ii k_0\int n\,\dd s)$。$\Delta\phi=\phi_2-\phi_1$，$\Delta\ell=\ell_2-\ell_1$。光强 $I$ 指与场振幅平方成正比的光学强度；本章不使用视觉加权的光度量。
+\end{definitionbox}
+\section{复振幅、相位与强度}
+\subsection{标量波模型怎样使用}
+在均匀、各向同性、无源、无吸收的介质中，选定偏振分量的实场满足
+\[
+ \left(\nabla^2-\frac1{v^2}\frac{\partial^2}{\partial t^2}\right)A=0,
+ \qquad v=\frac{c}{n},\qquad n=\sqrt{\varepsilon_r\mu_r}.
+\]
+透明非磁性介质常有 $\mu_r\simeq1$。令
+$A(\vect r,t)=\operatorname{Re}[U(\vect r)\e^{-\ii\omega t}]$，代入得到亥姆霍兹方程
+\begin{equation}
+ (\nabla^2+k^2)U=0,\qquad k=\frac{\omega}{v}.
+ \label{r2ch24:eq:helmholtz}
+\end{equation}
+方程的线性保证场可以叠加，不能由此推出强度总能直接相加。复数是计算工具，真正的电场取实部；复振幅中的模和辐角分别包含振幅与空间相位。
+
+平面行波 $U=U_0\e^{\ii\vect k\cdot\vect r}$ 的等相位面为平面，$\lvert\vect k\rvert=k$。三维向外球面波在源点外为 $U=C\e^{\ii kr}/r$；向内球面波用 $\e^{-\ii kr}/r$。理想无限长线源产生柱面波，其精确径向解涉及 Hankel 函数；$C\e^{\ii k\rho}/\sqrt{\rho}$ 只在 $k\rho\gg1$ 时作为远区形式，不能当作所有 $\rho$ 下的精确解。
+\IPfig{t01}{\IPwaves}{平面波、柱面波和球面波的波前及传播方向；后两者振幅衰减规律不同。}
+图~\ref{r2ch24:fig:t01} 中相邻波前沿法向传播。球面波的强度按 $r^{-2}$ 衰减，柱面波远区按 $\rho^{-1}$ 衰减，分别与球面积和单位长度柱面面积的增长相应。在非均匀介质中，若 $U=a\e^{\ii\phi}$，$\nabla\phi$ 只在几何光学成立的局部近似下作为波矢；振幅快速变化、驻波和焦散附近必须检查模型。
+
+\subsection{傍轴近似与相位误差}
+图~\ref{r2ch24:fig:t02} 中源平面点 $Q=(X,Y,-L)$ 到观察平面点 $P=(x,y,0)$ 的距离为
+\[
+ R=\sqrt{L^2+(x-X)^2+(y-Y)^2}.
+\]
+记 $\rho_\perp^2=(x-X)^2+(y-Y)^2$。当 $\rho_\perp/L\ll1$ 时，
+\[
+ R=L+\frac{\rho_\perp^2}{2L}-\frac{\rho_\perp^4}{8L^3}+\cdots,\qquad
+ \frac{\e^{\ii kR}}R\simeq
+ \frac{\e^{\ii kL}}L
+ \e^{\ii k(x^2+y^2)/(2L)}
+ \e^{-\ii k(xX+yY)/L}
+ \e^{\ii k(X^2+Y^2)/(2L)}.
+\]
+几何上的小量还须经 $k$ 放大后检查：保留二次相位时，被舍去的四次相位应满足 $k\rho_\perp^4/(8L^3)\ll1$。沿 $z$ 轴的局部平面波近似为 $U\simeq U_0\e^{\ii k(z+\theta_xx+\theta_yy)}$，其中 $k_x/k\simeq\theta_x$、$k_y/k\simeq\theta_y$。
+\IPfig{t02}{\IPpropagation}{源平面到观察平面的球面传播；$R$ 的二次展开保留波前曲率与离轴相位。}
+图~\ref{r2ch24:fig:t02} 中同一球面波在足够小区域内可近似平面波，条件是该区域内曲率导致的相位变化远小于一弧度；尺度为 $a$、曲率半径为 $R_c$ 时，常用判据为 $\pi a^2/(\lambda R_c)\ll1$。柱面波的两主曲率不同，不能无条件用一个球面波替代。
+
+后续的远场衍射还要检查孔径二次相位是否可略，典型量为 $a^2/(\lambda L)$。这是与傍轴条件不同的条件。两路干涉中若某个二次相位因子对两路完全相同，它会在相位差中消去；不能因为单路含有曲率项，就断言该干涉式必须满足远场条件。衍射积分及其近似在下一章系统讨论。
+
+\subsection{先叠加场，再取模平方}
+在同一介质、同一探测约定下，把正比例常数吸收入复振幅，令 $I_j=|U_j|^2$。同频、同偏振且相位稳定的两束光满足
+\begin{equation}
+ I=|U_1+U_2|^2=I_1+I_2+2\sqrt{I_1I_2}\cos\Delta\phi .
+ \label{r2ch24:eq:two}
+\end{equation}
+因此
+\[
+ I_{\max}=(\sqrt{I_1}+\sqrt{I_2})^2,\qquad
+ I_{\min}=(\sqrt{I_1}-\sqrt{I_2})^2,\qquad
+ V=\frac{I_{\max}-I_{\min}}{I_{\max}+I_{\min}}
+  =\frac{2\sqrt{I_1I_2}}{I_1+I_2}.
+\]
+$V$ 称条纹可见度。只有两路强度相等，暗纹才可能完全为零。总能量守恒由整个空间的能流和边界条件保证，不能要求每个位置的强度都等于 $I_1+I_2$。
+\IPfig{t03}{\IPphasors{$\sqrt{I_1}$}{$\sqrt{I_2}$}{$\Delta\phi$}}{相量首尾相接；合振幅长度的平方给出强度。}
+图~\ref{r2ch24:fig:t03} 中两相量的夹角就是相位差。若频率不同、相位在曝光期间漂移，或光源不同点之间没有相关性，仍然逐时刻叠加场，但必须对 $|U_1+U_2|^2$ 做时间或统计平均。将干涉项平均为零，需要具体原因；“来源不同”本身不是普遍判据，相互锁相的不同光源也可以相干。
+
+一条路径 $j$ 的总相位应写为
+\begin{equation}
+ \phi_j=\phi_{S,j}+k_0\int_jn\,\dd s
+ +\arg\!\left(\prod_jr_\alpha t_\beta\right)+\phi_{\mathrm{element},j}.
+ \label{r2ch24:eq:path}
+\end{equation}
+在相同横向基底中比较反射、透射系数，避免把基底反向造成的符号再算成一次附加相位。无吸收介质近法向反射的 $r=(n_{\rm in}-n_{\rm out})/(n_{\rm in}+n_{\rm out})$；由低折射率向高折射率一侧反射，$r<0$，产生 $\pi$ 相变。全反射、金属反射及跨过布儒斯特角的偏振分量，要用第21章的复振幅系数处理，不能统一代成 $\lambda/2$。

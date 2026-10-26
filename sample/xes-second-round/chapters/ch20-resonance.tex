@@ -1,0 +1,73 @@
+\section{谐振、品质因数与带宽}\label{r2ch20:resonance}
+\subsection{串联回路的电流谐振}
+串联$RLC$接恒定有效值的理想电压源$U$，阻抗为
+\[
+ Z=R+\ii\left(\omega L-\frac1{\omega C}\right),\qquad
+ I=\frac{U}{\sqrt{R^2+(\omega L-1/\omega C)^2}}.
+\]
+当$\omega_0=1/\sqrt{LC}$时，电压与电流同相，阻抗模最小，电流最大。这里$R$须包含电源内阻、线圈电阻以及负载中串联的损耗。若$R$或驱动幅值随频率显著改变，峰值条件应对完整函数求导。
+
+定义$\mathcal Q=\omega_0L/R=1/(\omega_0CR)$。在谐振处$U_L=U_C=\mathcal Q U$；两者反相抵消，故元件电压大于电源电压并不违背回路电压定律。电感和电容交换储能，电源提供每周期的耗散。设谐振电流有效值为$I$，总储能恒为$W=LI^2$，每周期损失$\Delta W=I^2R(2\pi/\omega_0)$，于是
+\[
+ \mathcal Q=2\pi\frac{W}{\Delta W}.
+\]
+这个式子中的$W$不是某一元件储能的周期平均值。对轻阻尼自由振荡，也可把它理解为每周期损失较小时的能量衰减尺度。
+\ChTwentyResonanceCircuits
+
+\subsection{半功率点与响应峰值}
+半功率点满足$I^2=I_{\max}^2/2$，故$|\omega L-1/(\omega C)|=R$。两个正根为
+\[
+ \omega_- =\frac{\sqrt{R^2+4L/C}-R}{2L},\qquad
+ \omega_+ =\frac{\sqrt{R^2+4L/C}+R}{2L}.
+\]
+因此$\Delta\omega=\omega_+-\omega_-=R/L$、$\omega_-\omega_+=\omega_0^2$，并有$\mathcal Q=\omega_0/\Delta\omega$。带宽公式在此理想串联模型中精确成立；把两半功率点写成$\omega_0\pm\Delta\omega/2$则只是高$\mathcal Q$近似。
+
+若观察电容电压，传递函数为
+\[
+ H_C=\frac1{1-\omega^2LC+\ii\omega RC}.
+\]
+令$x=\omega/\omega_0$，其模平方分母是$(1-x^2)^2+x^2/\mathcal Q^2$。对$x$求导得非零峰值频率
+\[
+ \omega_C=\omega_0\sqrt{1-\frac1{2\mathcal Q^2}},\qquad
+ \mathcal Q>\frac1{\sqrt2}.
+\]
+电感电压$H_L=-x^2H_C$的峰值位于$\omega_L=\omega_0/\sqrt{1-1/(2\mathcal Q^2)}$；不满足上述条件时，不存在对应的有限正频率局部峰。它们与电流峰$\omega_0$、欠阻尼自由振荡频率$\omega_d=\sqrt{\omega_0^2-(R/2L)^2}$均有区别。
+
+判断峰值时，先写出所观察的量，再决定对哪个函数求导。电容电压平方与 $D_C^{-1}$ 成正比，其中
+\[
+ D_C=(1-x^2)^2+\frac{x^2}{\mathcal Q^2},\qquad
+ D_C'=2x\left(2x^2-2+\frac1{\mathcal Q^2}\right).
+\]
+正频率驻点要求括号为零；若 $\mathcal Q\le1/\sqrt2$，这个正根消失，响应从直流值起单调下降。电感电压平方则与 $x^4/D_C$ 成正比，应同时对分子求导，不能沿用电容的极值条件。电流、元件电压和自由响应分别含有不同的频率因子或不同的边界条件，这就是三个“共振频率”需要分别计算的原因。图中的峰位分离可据此逐一解释。
+\ChTwentyResponse
+
+\subsection{并联谐振与线圈损耗}
+理想$L,C,R_p$并联时
+\[
+ Y=\frac1{R_p}+\ii\left(\omega C-\frac1{\omega L}\right).
+\]
+在$\omega_0$电纳虚部为零，端口阻抗最大为$R_p$。恒压源驱动时干路电流最小，但电感和电容的支路电流仍可很大，二者在端口相消。若改为恒流源驱动，则同一频率上端口电压最大。描述“响应最大”必须同时说明源与观测量。
+
+更常见的模型是串联损耗$r$的线圈与理想$C$并联：
+\[
+ Y=\frac1{r+\ii\omega L}+\ii\omega C
+ =\frac r{r^2+\omega^2L^2}
+ +\ii\left(\omega C-\frac{\omega L}{r^2+\omega^2L^2}\right).
+\]
+非零相位谐振频率满足
+\[
+ \omega_\phi^2=\frac1{LC}-\frac{r^2}{L^2}>0,
+ \qquad Z(\omega_\phi)=\frac L{rC}.
+\]
+由于电导实部也随频率改变，$\operatorname{Im}Y=0$一般不等于$|Y|$最小。令$\eta=r\sqrt{C/L}$、$y=\omega^2LC$，可写
+\[
+ \frac{|Z|^2}{L/C}=\frac{\eta^2+y}{(1-y)^2+\eta^2y}.
+\]
+求导得到内部阻抗峰$y_Z=\sqrt{1+2\eta^2}-\eta^2$，仅在$y_Z>0$时取该峰。弱损耗时两种频率接近，但在精确计算中不能互相替代。若电容也带串联电阻$r_C$，总导纳应写成两条支路导纳之和，重新求相位与幅值条件。
+
+\subsection{滤波中的零点与极点}
+把微分算符形式记为$s$，正弦稳态再令$s=\ii\omega$。传递函数的分子为零给出传输零点，分母的根给出自然响应指数。二者含义不同：陷波网络在一个频率的输出可以为零，内部电流和耗散未必为零。标准二阶分母$s^2+(\omega_0/\mathcal Q)s+\omega_0^2$还可用来定义非振荡滤波器的参数$\mathcal Q$；这不表示它一定具有尖锐的共振峰。
+
+以输出取在电容上的串联 $RC$ 为起点，时域方程为 $RC\dot u_C+u_C=u_{\rm in}$。将同一个指数形式代入，得到 $H_C(s)=1/(1+sRC)$；无驱动时，指数 $s=-1/(RC)$ 给出自然衰减。改取电阻电压，由 $u_R=u_{\rm in}-u_C$ 得 $H_R(s)=sRC/(1+sRC)$。两种输出共享同一衰减时间，却只有后者在 $s=0$ 处为零，所以其直流输出被抑制。
+
+这个比较表明：自然响应由储能元件、损耗和连接方式决定，传输零点还取决于驱动端与输出端如何选择。求传递函数通常采用零初值；若有初始储能，须另加由初值激发的响应。复杂网络中还可能发生极点与零点约消，某个端口看不到的内部模态仍应由完整电路方程判断。

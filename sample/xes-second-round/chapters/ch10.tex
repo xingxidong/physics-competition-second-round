@@ -1,0 +1,38 @@
+\chapter{热力学第二定律}
+\label{r2ch10:chapter}
+\input{chapters/ch10-diagrams.tex}
+\input{chapters/ch10-review-figures.tex}
+\begingroup
+\RenewDocumentEnvironment{solution}{+b}{%
+ \par\nobreak\smallskip\begingroup\small\noindent
+ {\bfseries\color{DeepBlue}解答}\quad #1\par\endgroup\smallskip
+}{}
+\RenewDocumentEnvironment{practicebox}{m}{%
+ \refstepcounter{practice}%
+ \begin{tcolorbox}[enhanced,breakable,colback=white,colframe=RuleGray,boxrule=0.5pt,arc=0mm,
+ title={练~\thepractice\quad #1},fonttitle=\bfseries,coltitle=Ink,colbacktitle=PaleGold,
+ borderline west={1.4pt}{0pt}{TextGray}]
+}{\end{tcolorbox}}
+\ifdefined\rTwoExercisesOnly
+\tikzset{every picture/.append style={scale=.9}}
+\input{chapters/ch10-practice.tex}
+\else
+\input{chapters/ch10-guide.tex}
+\begin{definitionbox}{能量交换与熵传递}
+系统吸热记 $Q>0$，对外做功记 $W>0$，仍有 $\Delta U=Q-W$；热机和制冷机中的 $Q_H,Q_L,W_{\rm in}$ 表示正的大小。熵变则同时涉及状态与交换温度。可逆等温膨胀使气体增加 $Q/T$ 的熵，热库减少同样多的熵；自由膨胀没有热量输入，气体仍可产生熵。因此，同一气体的状态熵变、热源的熵变和整体的熵产生分别反映不同内容。不可逆过程的初末熵差可以沿辅助可逆路径积分，实际热与功仍由真实边界交换确定，所有温度均用绝对温度。
+\end{definitionbox}
+\input{chapters/ch10-cycles.tex}
+\input{chapters/ch10-entropy.tex}
+\input{chapters/ch10-second-law.tex}
+\input{chapters/ch10-entropy-calculation.tex}
+\input{chapters/ch10-potentials.tex}
+\input{chapters/ch10-transport.tex}
+\input{chapters/ch10-examples.tex}
+
+\input{chapters/ch10-practice.tex}
+
+\input{chapters/ch10-solutions.tex}
+\fi
+\endgroup
+
+\let\bookcaption\FullTenOriginalCaption

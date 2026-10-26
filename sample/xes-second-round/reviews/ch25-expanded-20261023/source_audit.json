@@ -1,0 +1,341 @@
+{
+  "status": "reviewed",
+  "primary": {
+    "path": "参考资料/学而思资料/二轮/兴趣二阶春季.pdf",
+    "sha256": "7d47436e2942ee0a77afb18a8ea9abf4fa3d6e22831466ce6b19935b0fd9251c",
+    "theory_pages": [
+      131,
+      132
+    ],
+    "printed_theory_pages": [
+      127,
+      128
+    ],
+    "practice_pages": [
+      213,
+      214
+    ]
+  },
+  "original_theory": [
+    [
+      "131 光栅单元与阵列因子",
+      "ch25-grating.tex",
+      "grating,array",
+      "保留完整乘积；澄清因子分离不要求a远小于d"
+    ],
+    [
+      "131 主极大位置、高度、宽度",
+      "ch25-grating.tex",
+      "peak",
+      "高度保留单缝包络，宽度区分单侧与全宽并含cos因子"
+    ],
+    [
+      "131 球面波环带dS/r正比dr",
+      "ch25-zones.tex",
+      "spherical",
+      "由球面几何完整推导，保留倾斜因子缓变前提"
+    ],
+    [
+      "131 半波带、分组与微元叠加",
+      "ch25-zones.tex",
+      "zones,discrete,phasorcircle",
+      "同时保留分组、连续相量和衰减权重图，解释奇偶截断极限"
+    ],
+    [
+      "132 波带片半径及多实虚焦点",
+      "ch25-zones.tex",
+      "plate",
+      "保留半径公式与非唯一焦点，补充色散、有限共轭和效率"
+    ],
+    [
+      "132 基尔霍夫标量积分",
+      "ch25-integral.tex",
+      "prop",
+      "保留传播距离、面元与倾斜因子，注明近似边界模型"
+    ],
+    [
+      "132 倾斜因子内积与余弦形式",
+      "ch25-integral.tex",
+      "prop",
+      "使用两方向余弦；共同法线与传播一侧明确"
+    ],
+    [
+      "132 焦面夫琅和费二维积分",
+      "ch25-integral.tex",
+      "lens",
+      "补全共同单位模相位并说明何时可略"
+    ],
+    [
+      "132 矩孔强度",
+      "ch25-apertures.tex",
+      "rect",
+      "保留面积标度与两个sinc平方，并定义入射强度"
+    ],
+    [
+      "132 圆孔第一暗环半角",
+      "ch25-apertures.tex",
+      "airy,rayleigh",
+      "保留1.22lambda/D并推导贝塞尔零点，区分半径直径"
+    ]
+  ],
+  "original_questions": 3,
+  "original_question_mapping": [
+    {
+      "page": 213,
+      "question": 1,
+      "target": "练25.20",
+      "label": "r2ch25:pr:20",
+      "parts": [
+        "6m望远镜",
+        "500nm",
+        "1.42e11 AU",
+        "2.5e11/3.6e11太阳质量",
+        "照片间隔估计"
+      ],
+      "handling": "数据完整保留；补充相对圆轨道、共动观察者、横向投影及瑞利位移判据；另问条件缺失为何无真实最短时间"
+    },
+    {
+      "page": 213,
+      "question": 3,
+      "target": "练25.22",
+      "label": "r2ch25:pr:22",
+      "parts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "handling": "六屏全部逐一重绘和解答；F左下象限只开放1/2至1的四分之一环，内外均遮光，不能漏掉外侧遮挡"
+    },
+    {
+      "page": 214,
+      "question": 4,
+      "target": "练25.21",
+      "label": "r2ch25:pr:21",
+      "parts": [
+        "2N格，每格宽a",
+        "各格内部常n",
+        "相邻n差alpha*a",
+        "厚度d、透镜F、焦面Y",
+        "完整强度函数",
+        "关于焦点对称条件"
+      ],
+      "handling": "所有条件及原小问保留，补充忽略振幅差和N为正整数，证明delta属于pi整数倍的充要条件，另分析包络不作整体平移"
+    }
+  ],
+  "original_figures": [
+    {
+      "page": 131,
+      "original": "10.1(a)",
+      "target": [
+        "spherical"
+      ],
+      "meaning": "球面环带面积、路程r及dr关系"
+    },
+    {
+      "page": 131,
+      "original": "10.1(b)",
+      "target": [
+        "zones"
+      ],
+      "meaning": "源、波带和观察点的整条路径与半波差"
+    },
+    {
+      "page": 132,
+      "original": "10.2(a)",
+      "target": [
+        "discrete"
+      ],
+      "meaning": "交替整带振幅及缓变权重收敛"
+    },
+    {
+      "page": 132,
+      "original": "10.2(b)",
+      "target": [
+        "discrete",
+        "phasorcircle"
+      ],
+      "meaning": "微元连续相位轨迹；保留权重缓变及常权重近似之区别"
+    },
+    {
+      "page": 213,
+      "original": "题3屏A",
+      "target": [
+        "p22q",
+        "p22s"
+      ],
+      "meaning": "原透光区与复振幅"
+    },
+    {
+      "page": 213,
+      "original": "题3屏B",
+      "target": [
+        "p22q",
+        "p22s"
+      ],
+      "meaning": "原透光区与复振幅"
+    },
+    {
+      "page": 213,
+      "original": "题3屏C",
+      "target": [
+        "p22q",
+        "p22s"
+      ],
+      "meaning": "原透光区与复振幅"
+    },
+    {
+      "page": 213,
+      "original": "题3屏D",
+      "target": [
+        "p22q",
+        "p22s"
+      ],
+      "meaning": "原透光区与复振幅"
+    },
+    {
+      "page": 213,
+      "original": "题3屏E",
+      "target": [
+        "p22q",
+        "p22s"
+      ],
+      "meaning": "原透光区与复振幅"
+    },
+    {
+      "page": 213,
+      "original": "题3屏F",
+      "target": [
+        "p22q",
+        "p22s"
+      ],
+      "meaning": "原透光区与复振幅"
+    },
+    {
+      "page": 214,
+      "original": "题4装置",
+      "target": [
+        "p21q",
+        "p21s"
+      ],
+      "meaning": "阶梯介质、正常入射、透镜和焦面变量"
+    }
+  ],
+  "original_figure_groups": 4,
+  "original_subfigures": 11,
+  "exclusions": [
+    {
+      "page": 213,
+      "question": 2,
+      "reason": "偏振题已在第24章练24.24保留，本章不重复收录"
+    },
+    {
+      "page": 215,
+      "question": 5,
+      "reason": "色散归第26章"
+    },
+    {
+      "page": 215,
+      "question": 6,
+      "reason": "各向异性归第26章"
+    },
+    {
+      "page": 216,
+      "question": 7,
+      "reason": "辐射压归第26章"
+    },
+    {
+      "page": 133,
+      "reason": "已进入下一章物理光学"
+    }
+  ],
+  "secondary": [
+    {
+      "path": "参考资料/物理学大题典/物理学大题典 3 光学 第二版_14507227.pdf",
+      "pages_inspected": [
+        149,
+        150,
+        151,
+        152,
+        153,
+        154
+      ],
+      "printed_pages": [
+        140,
+        141,
+        142,
+        143,
+        144,
+        145
+      ],
+      "usage": "第2.71题半缝附加pi相位的模型用于例25.3；重新设定数值并自行积分、定位极大，不把副参考整题计入原章保留题",
+      "sha256": "6842f1ee7c7d4bf9becfac9417abbb85e3fe8550b72af4a6a731f23942096125"
+    },
+    {
+      "path": "参考资料/程书/热学、光学、近代物理学篇（程稼夫系列后续）.pdf",
+      "actual_author": "崔宏滨",
+      "pages_inspected": [
+        303,
+        304,
+        305
+      ],
+      "printed_pages": [
+        291,
+        292,
+        293
+      ],
+      "usage": "9.7节空间相干性：用以复核非相干源相加强度以及光源角宽对条纹和光谱分辨的影响；未移植题目。文件名中的程书为项目目录命名，非本书作者归属",
+      "sha256": "9962814af42b4c23dbbf17f878bde6cdd327562d2fe53d13b551b06bbb016335"
+    }
+  ],
+  "first_round_duplicate_review": {
+    "path": "sample/xes-original/restructured-complete/generated/chapters/ch30.tex",
+    "sha256": "a121f33ed8a8b8ec2cec3c7f0752ece188b4091d58664afdde5dcd96b4927ab6",
+    "examined": "第30章衍射、孔径分辨、光栅和布拉格理论及所有origexamplebox题干",
+    "findings": "基础单缝、圆孔、斜入射与相机采样存在知识重叠；本章A层作为必要诊断保留基础计算，B/C层增加完整积分、缺级与包络、频带采样推导、有限共轭、原题六屏及相位对称充要证明。没有仅换名称移植一轮原题。"
+  },
+  "official_checks": [
+    {
+      "url": "https://ocw.mit.edu/courses/2-71-optics-spring-2014/da64653098bef719b4537bb2d149c95d_MIT2_71S14_lec14_notes.pdf",
+      "purpose": "传播核、近远场和透镜二次相位抵消"
+    },
+    {
+      "url": "https://dlmf.nist.gov/10.21",
+      "purpose": "贝塞尔零点定义，数值由独立高精度计算求得"
+    },
+    {
+      "url": "https://xdb.lbl.gov/Section4/Sec_4-4.html",
+      "purpose": "波带片多级、成像关系及开闭型一级效率"
+    }
+  ],
+  "corrections": [
+    "原稿全息照相范围描述撤回；未将其写入学生章稿",
+    "光栅因子分离条件、高度包络与全宽因子澄清",
+    "半波带常权重无限序列须有收敛极限说明",
+    "星系题条件不足，保留数据并显式补充观测模型",
+    "F屏放大核对发现还遮挡左下象限外侧，题干、TikZ及解答全部按原图订正；I/I_free=1/16",
+    "相位光栅对称条件为delta属于pi整数倍，非仅2pi整数倍"
+  ],
+  "source_tex_sha256": {
+    "ch25-apertures.tex": "5beab9b25ae1d34e6494ea6e98f630c4e1ed85a8276dc0d68d74f55c67eb64f6",
+    "ch25-diagrams.tex": "312434e99c27409dcc33bda2c828d69ff45ea8b718080480f6f1d1c517a7d7f3",
+    "ch25-examples.tex": "127304287281407dc08a1c4d8fe5b0ef3feb8d78bc3d66dfc62845cf3944d33b",
+    "ch25-grating.tex": "d93397d4900d26daae26df59e6e91cead938fe9757c80b98d4c21265724d1006",
+    "ch25-integral.tex": "c38921e8c318062af0470c592c6ee111c5511d572f24290109a976cc85145e52",
+    "ch25-practice.tex": "edc250e260144faaac61019ed15c925d168624104b27d99901b46b6314396f8c",
+    "ch25-solutions.tex": "28bf59e64d68a70c261dd640e4bf6c8bc1335d217d0b0d82dfa2135a0ae43f6a",
+    "ch25-zones.tex": "27f9f5cc0b360105e3d27139eb87cd84b573966f8d9f5bceb62d6e269e613461",
+    "ch25.tex": "6e47d56d8f5ddd768afa76591d559cf86b9e4fcbf6c01c0f70a4fe4b0065b5c8"
+  },
+  "assets_sha256": {
+    "assets/ch25/airy.dat": "740095c77aa58f8635ede3ce93799af618a2dc9f503e439ac86537ae50798eab",
+    "assets/ch25/edge.dat": "25c77365574b17fc475ab2f91f73b70aa53f48e5b60eaf76aae107ff74ddfec1",
+    "assets/ch25/generate_data.py": "04e2e584b690e97c2b92345e1d041d0f78e37f6506f21b2b0d2ef6d9e88f1161",
+    "assets/ch25/phase-grating.dat": "860337132d9bdfe1b4610890a72d608755bf1a2591f1be68af093e0372a37f29",
+    "assets/ch25/rayleigh.dat": "3a340537d97cce829b37deeb6d38c2e361416c8f481b29063b8980e2459551b0",
+    "assets/ch25/slit.dat": "7f483dbeeb5a41ae9d830b57bfec39cc072d6e8d42b89cb44d1f73c0e87753c6"
+  },
+  "unresolved_findings": []
+}

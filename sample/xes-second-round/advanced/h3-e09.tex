@@ -1,0 +1,39 @@
+\Mspace{11\baselineskip}
+\begin{examplebox}{帕塞瓦尔恒等式与普朗歇雷定理}
+采用$\widehat f(k)=(2\pi)^{-1/2}\int_{\mathbb R}f(x)e^{-ikx}\dd x$。
+先对施瓦茨函数证明
+$\int\bar f g\,\dd x=\int\overline{\widehat f}\widehat g\,\dd k$，
+再说明它对一般$L^2$函数的意义。
+\Mfig{e09q}{
+\node[draw,fill=PaleBlue](x)at(0,0){$f(x),g(x)$};
+\node[draw,fill=PaleGold](k)at(5,0){$\widehat f(k),\widehat g(k)$};
+\draw[->](x)--node[above=9pt,align=center]{单位归一化\\傅里叶变换}(k);
+\node[below]at(0,-.5){位置空间};\node[below]at(5,-.5){波数空间};
+}{变换把同一内积从位置空间移到波数空间。}
+\end{examplebox}
+\begin{solution}
+图\ref{h3:fig:e09q}采用的正负号和归一化已经固定。
+对$g$使用逆变换，得到
+\[
+ \int\bar f(x)g(x)\dd x
+ =\int\widehat g(k)
+ \left[\frac1{\sqrt{2\pi}}\int\bar f(x)e^{ikx}\dd x\right]\dd k
+ =\int\overline{\widehat f(k)}\,\widehat g(k)\dd k.
+\]
+施瓦茨函数及其变换均绝对可积，故这次交换积分有依据。
+括号内是$\widehat f$的复共轭，不能漏掉指数符号的改变。
+\Mfig{e09s}{
+\node[draw,minimum width=3cm,minimum height=.9cm](a)at(0,0){$\|f\|_2^2=\int|f|^2\dd x$};
+\node[draw,minimum width=3cm,minimum height=.9cm](b)at(5,0){$\|\widehat f\|_2^2=\int|\widehat f|^2\dd k$};
+\draw[<->,DeepBlue,thick](a)--node[above]{相等}(b);
+\node[below]at(2.5,-.8){先证明稠密子空间，再按范数延拓};
+}{解图：范数保持使傅里叶变换能够连续延拓到整个$L^2$空间。}
+令$g=f$即得图\ref{h3:fig:e09s}的等式。
+若$f_n$为施瓦茨函数且$f_n\to f$于$L^2$，
+则$\|\widehat f_n-\widehat f_m\|_2=\|f_n-f_m\|_2$，
+所以$\widehat f_n$在完备空间$L^2$中有极限。
+等式同时保证极限与逼近序列无关，从而定义一般$f$的变换；
+取极限便保留内积及范数。这就是普朗歇雷延拓。
+此时积分表达式不必逐点绝对收敛，结论应理解为$L^2$等价类之间的恒等式。
+\end{solution}
+

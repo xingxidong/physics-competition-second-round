@@ -1,0 +1,67 @@
+\Espace{12\baselineskip}
+\begin{examplebox}{球外狄利克雷核与诺伊曼核}
+求$r>a,r'>a$的两类格林函数，统一满足$\Delta'G=-4\pi\delta$且无穷远衰减。
+球面上分别取$G_D=0$或$\partial_nG_N=0$，外问题的$n=-\hat r$。
+比较两类核所需的像源。
+\Efig{e06q}{
+\draw[fill=PaleBlue](0,0)circle(1);
+\fill(0,0)circle(1.3pt)node[below left]{$O$};
+\draw[->](0,0)--(-.7,.7)node[midway,above left]{$a$};
+\fill(3,0)circle(2pt)node[above]{$r'=r'n'$};
+\draw[dashed](0,0)--(3,0);
+\fill(.45,0)circle(1.5pt)node[below right=5pt]{$b=a^2/r'$};
+\draw[->](.7,.7)--(.35,.35)node[above right=7pt]{$n$};
+}{反演像点位于球内，有限球面的区域外法向指向球心。}
+\end{examplebox}
+\begin{solution}
+图\ref{h4:fig:e06q}中令$b=a^2/r'$。
+球面上$|an-r'n'|=(r'/a)|an-bn'|$，因此
+\[
+ G_D=\frac1{|r-r'|}-\frac{a/r'}{|r-bn'|}.
+\]
+第一项只在真实源点奇异，第二项在球外调和，且边界为零。
+它等效于$-a/r'$倍源强的单个反演像。
+交换$r,r'$后其对称性也可从
+第二项$-a/[r^2r'^2-2a^2r\cdot r'+a^4]^{1/2}$直接看出。
+
+诺伊曼条件固定导数而非值，先把源项在$r=a<r'$处展开：
+$\sum_l r^lP_l(\cos\gamma)/r'^{l+1}$。
+设修正项为$\sum_l c_l r^{-l-1}P_l$，
+逐阶求导时，源项给$l a^{l-1}/r'^{l+1}$，
+修正项给$-(l+1)c_la^{-l-2}$。
+令两者和为零，乘$a^{l+2}$后得
+$(l+1)c_l=l a^{2l+1}/r'^{l+1}$，因此
+$c_l=l\,a^{2l+1}/[(l+1)r'^{l+1}]$。
+\Efig{e06s1}{
+\draw[fill=PaleBlue](0,0)circle(1);
+\draw[DeepBlue,very thick](0,0)--(.65,0);
+\fill(.65,0)circle(2pt)node[above]{$+a/r'$};
+\node[below,align=center]at(0,-1.2){线像密度$-1/a$\\从$0$到$b$};
+\fill(3,0)circle(2pt)node[right]{真实单位源};
+}{解图一：诺伊曼修正由反演点像和一段连续线像共同组成。}
+因此显式核为
+\[
+ G_N=\frac1{|r-r'|}
+ +\sum_{l=1}^{\infty}\frac{l}{l+1}
+ \frac{a^{2l+1}}{(rr')^{l+1}}P_l(\cos\gamma).
+\]
+图\ref{h4:fig:e06s1}给同一核的积分形式：
+\[
+ G_N=\frac1{|r-r'|}+\frac{a/r'}{|r-bn'|}
+ -\frac1a\int_0^b\frac{\dd s}{|r-sn'|}.
+\]
+展开线像核，$l$阶系数为点像系数的$-1/(l+1)$，正好留下$l/(l+1)$。
+总像强度$a/r'-b/a=0$，也吻合$l=0$修正为零。
+
+\Efig{e06s2}{
+\node[draw](a)at(0,0){$G_D$：每阶同一比例};
+\node[draw](b)at(0,-1){$G_N$：每阶乘$l/(l+1)$};
+\draw[->](2.6,0)--(3.5,0)node[right]{单个点像};
+\draw[->](2.6,-1)--(3.5,-1)node[right]{须连续像分布};
+}{解图二：比较所有多极系数即可识别单点像是否足够。}
+图\ref{h4:fig:e06s2}说明“球外诺伊曼题不能照搬一个点像”，
+不代表不能构造连续像源。
+该外核在无穷远仍有$1/r$通量；它不需要满足有界全封闭区域的零通量条件。
+两种级数核都对称，并由边界与零远场给出各自唯一的球外解。
+\end{solution}
+

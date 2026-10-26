@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "path": "第27章_可编辑TeX与TikZ源码.zip",
+  "sha256": "e916b2ab38c47587e5b32dda57ee1706674f9ae2bb3306026bd4a6ff157c0265",
+  "files": 14,
+  "source_manifest": {
+    "chapters/ch27-collisions.tex": "765259b50525402e175356f299aaf1595075748a11ab48b6f6b75bac411b4a5a",
+    "chapters/ch27-continuum.tex": "85f153d40a074f2a5c21760fb1d7d5a7c29ffbb63cafa135fe8ee3de4a47476e",
+    "chapters/ch27-diagrams.tex": "96efb15702071187280acbc92e012a7c758e55717580bf145e9936d4f929c35a",
+    "chapters/ch27-dynamics.tex": "16e0eab23baf53a888c283b190369ffdfee16d3c559435a797029b364748d55b",
+    "chapters/ch27-examples.tex": "87db592ceabd54a045eaa5e594b8a28e00486d8107a2c322c3db3b22ea791f0c",
+    "chapters/ch27-kinematics.tex": "e180fb553637a1ee78558bbae8831f46dd9e0ce493eae7e9c8eaa08f264729a8",
+    "chapters/ch27-practice.tex": "bab189de5ade4c3b355c2cb85e7877d8e5a3e0ef6ddc683697c6f4bae9e76629",
+    "chapters/ch27-solutions.tex": "4a2a1dad3dec2b8d589330d5c02e3798f32517f0a544ad53f81faed5bf44ffe7",
+    "chapters/ch27.tex": "eadde9dae7e66ae5ec9a2fefdada2c28744eb76e7ba9d5ed0046ae1af823c38f",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "main.tex": "82290fc6e95d0ee5a3bd32af723f0f57b2cc7a0e9d72a5c76357076f2d4dae8f",
+    "training.tex": "40d64f288d22ab8dbdeac45703d0fb77aba43873e5b1ff9589bb010516e04aa5",
+    "README.md": "e49c5d07b5d790dde7ea8ee8e367a89425ff4253fa73a14805aee65e8b52a2f9"
+  },
+  "source_tex_sha256": {
+    "ch27-collisions.tex": "765259b50525402e175356f299aaf1595075748a11ab48b6f6b75bac411b4a5a",
+    "ch27-continuum.tex": "85f153d40a074f2a5c21760fb1d7d5a7c29ffbb63cafa135fe8ee3de4a47476e",
+    "ch27-diagrams.tex": "96efb15702071187280acbc92e012a7c758e55717580bf145e9936d4f929c35a",
+    "ch27-dynamics.tex": "16e0eab23baf53a888c283b190369ffdfee16d3c559435a797029b364748d55b",
+    "ch27-examples.tex": "87db592ceabd54a045eaa5e594b8a28e00486d8107a2c322c3db3b22ea791f0c",
+    "ch27-kinematics.tex": "e180fb553637a1ee78558bbae8831f46dd9e0ce493eae7e9c8eaa08f264729a8",
+    "ch27-practice.tex": "bab189de5ade4c3b355c2cb85e7877d8e5a3e0ef6ddc683697c6f4bae9e76629",
+    "ch27-solutions.tex": "4a2a1dad3dec2b8d589330d5c02e3798f32517f0a544ad53f81faed5bf44ffe7",
+    "ch27.tex": "eadde9dae7e66ae5ec9a2fefdada2c28744eb76e7ba9d5ed0046ae1af823c38f"
+  },
+  "entry_points": [
+    "main.tex",
+    "training.tex"
+  ]
+}

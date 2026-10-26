@@ -1,0 +1,229 @@
+\newcommand{\chThreeFig}[2]{\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\small,>=Latex]#1\end{tikzpicture}\bookcaption{#2}\end{minipage}\end{center}}
+
+\newcommand{\chThreeExampleA}{\begin{examplebox}{一个动滑轮：从绳长到约束反力}
+\FullThreeBindNextFigure{full:c03:q:ex:001}
+
+一根轻绳的一端固定在天花板，绕过承载质量 $M$ 的轻动滑轮，再绕过一个固定轻滑轮，另一端悬挂质量 $m$。绳不可伸长，滑轮均无摩擦，系统从静止释放。求两物体的加速度与绳张力。
+\label{r2ch03:ex:001}
+
+\FullThreePulleyQ
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:ex:001}
+结合题设图~\ref{full:c03:q:ex:001}，解答图~\ref{full:c03:s:ex:001}中，左轮随 $M$ 运动，绕它的两段绳长同时改变；受力图中该整体受到两份张力，这两个系数有不同的来源。
+
+
+取动滑轮及物体 $M$ 向下位移为 $x$，物体 $m$ 向下位移为 $y$。忽略不随位形变化的弧长，绳长约束为 $2x+y=C$，所以 $\ddot y=-2\ddot x$，而不是两者加速度大小相等。
+\chThreeFig{
+\draw[ground](-.6,3.3)--(3.8,3.3);\draw[thick](.15,3.3)--(.15,1.5);
+\draw[thick](.55,1.5)circle(.4);\draw[thick](.15,1.5)arc(180:360:.4);
+\draw[thick](.95,1.5)--(.95,2.7)arc(180:0:.4)--(1.75,.55);
+\draw[thick](1.35,2.7)circle(.4);\draw[thick](1.35,3.1)--(1.35,3.3);
+\draw[thick](.55,1.5)--(.55,.65);\draw[fill=SoftGray](.2,.05)rectangle(.9,.65);\node at(.55,.35){$M$};
+\draw[fill=SoftGray](1.4,-.05)rectangle(2.1,.55);\node at(1.75,.25){$m$};
+\draw[vector](-.35,1.2)--(-.35,.1)node[midway,left]{$x$};\draw[vector](2.5,1.2)--(2.5,.1)node[midway,right]{$y$};
+\begin{scope}[xshift=5cm]
+\node[point]at(0,1){};\draw[vector](0,1)--(0,2.2)node[above]{$2T$};\draw[vector](0,1)--(0,-.1)node[below]{$Mg$};
+\node[point]at(2,1){};\draw[vector](2,1)--(2,2)node[above]{$T$};\draw[vector](2,1)--(2,0)node[below]{$mg$};
+\end{scope}}{左：同一根绳有两段随动滑轮升降；右：分别对两个质量作受力分析。}
+先用牛顿方程。对动滑轮与 $M$ 的整体，两个绳段均向上拉；对 $m$ 则只有一个张力：
+\[
+ M\ddot x=Mg-2T,\qquad m\ddot y=mg-T.
+\]
+由第二式及约束得 $T=mg+2m\ddot x$，代入第一式：
+\[
+ (M+4m)\ddot x=(M-2m)g.
+\]
+因此
+\[
+ \boxed{\ddot x=\frac{M-2m}{M+4m}g},\qquad
+ \boxed{\ddot y=-\frac{2(M-2m)}{M+4m}g},\qquad
+ \boxed{T=\frac{3Mm}{M+4m}g}.
+\]
+再用一个广义坐标验证。$\dot y=-2\dot x$ 给出
+$T_{\rm kin}=(M+4m)\dot x^2/2$；两重力的虚功为
+$Mg\delta x+mg\delta y=(M-2m)g\delta x$。
+故广义力为 $(M-2m)g$，等效惯性系数为 $M+4m$，直接得到同一加速度。
+$m$ 在动能中带系数4，在广义力中带系数 $-2$，分别来自速度平方和位移方向，不能混成一个系数。
+当 $M=2m$ 时两物体无加速度，$T=mg$；当 $M<2m$ 时 $\ddot x<0$，表示动滑轮实际向上，正方向的选择不限制实际运动方向。
+\end{solution}\end{examplebox}}
+
+\newcommand{\chThreeExampleB}{\begin{examplebox}{三角形分布载荷：合力与作用线}
+\FullThreeBindNextFigure{full:c03:q:ex:002}
+
+水平无重梁长 $l$，左端 $A$ 为铰支座，右端 $B$ 只提供竖直支持。梁上竖直向下载荷的线密度为 $w(x)=w_0x/l$，$x$ 从 $A$ 起算。求等效集中力及两端支持力。
+\label{r2ch03:ex:002}
+
+\FullThreeLoadQ
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:ex:002}
+结合题设图~\ref{full:c03:q:ex:002}，解答图~\ref{full:c03:s:ex:002}中，载荷箭头从 $A$ 端的零长度逐渐增大；合力由面积计算，作用线还必须保留对 $A$ 的一阶矩。
+
+
+小段 $\dd x$ 上的力为 $w(x)\dd x$，不能把最大线密度 $w_0$ 直接当成总力。合力大小由积分给出：
+\[
+ W=\int_0^l\frac{w_0x}{l}\dd x=\frac12w_0l.
+\]
+\chThreeFig{
+\draw[very thick](0,0)--(6,0);\draw[guide](0,0)--(6,2.1);
+\foreach\x in{.6,1.2,1.8,2.4,3,3.6,4.2,4.8,5.4,6}{\draw[->,DeepBlue](\x,{.35*\x})--(\x,0);}
+\draw[fill=white](0,0)--(-.2,-.35)--(.2,-.35)--cycle;\draw[fill=white](6,0)--(5.8,-.35)--(6.2,-.35)--cycle;
+\node[below]at(0,-.4){$A$};\node[below]at(6,-.4){$B$};
+\draw[vector](4,2.8)--(4,.45)node[pos=0,above]{$W$};\draw[<->](0,-1)--(4,-1)node[midway,below]{$2l/3$};
+\draw[vector](-.6,-.2)--(-.6,.9)node[above]{$R_A$};\draw[vector](6.6,-.2)--(6.6,.9)node[above]{$R_B$};
+}{分布载荷的面积给出合力；其一阶矩决定等效作用线。}
+分布力对 $A$ 的顺时针力矩大小为
+\[
+ M_A=\int_0^l x\frac{w_0x}{l}\dd x=\frac13w_0l^2.
+\]
+若集中力作用于 $x=\bar x$，需同时满足 $W\bar x=M_A$，因此
+\[
+ \boxed{W=\frac12w_0l,\qquad \bar x=\frac{2l}{3}}.
+\]
+作用点偏向载荷密集的一端，不能取梁中点。绕 $A$ 取矩消去 $A$ 点的未知反力，得到 $R_Bl=M_A$；再由竖直平衡 $R_A+R_B=W$，有
+\[
+ \boxed{R_A=\frac16w_0l},\qquad \boxed{R_B=\frac13w_0l}.
+\]
+水平无外载，所以 $R_{Ax}=0$。两个支持力均为正，单边接触条件满足；它们之和及对任一端的力矩都与原分布载荷一致。这个集中力等效可用于求外部支承反力，若要求梁内某截面的剪力与弯矩，则必须按截面一侧的实际载荷重新积分。
+\end{solution}\end{examplebox}}
+
+\newcommand{\chThreeExampleC}{\begin{examplebox}{梯子靠墙：先求所需摩擦，再判极限}
+\FullThreeBindNextFigure{full:c03:q:ex:003}
+
+长 $l$、质量 $M$ 的均匀梯子一端 $A$ 放在粗糙水平地面，另一端 $B$ 靠光滑竖墙，与水平夹角为 $\theta$，$0<\theta<\pi/2$。地面的静摩擦因数为 $\mu_s$。求静止条件及各接触力。
+\label{r2ch03:ex:003}
+
+\FullThreeLadderQ
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:ex:003}
+结合题设图~\ref{full:c03:q:ex:003}，解答图~\ref{full:c03:s:ex:003}中，墙力水平向左，地面摩擦向右；先由力和力矩平衡求实际所需摩擦，再与静摩擦上限比较。
+
+
+以地面接触点为矩心，地面支持力和摩擦力均不产生力矩。墙光滑，所以墙力水平；梯子重力作用于中点。
+\chThreeFig{
+\draw[ground](-.8,0)--(4,0);\draw[ground](3,0)--(3,4.3);\draw[very thick](0,0)--(3,4);
+\node[below left]at(0,0){$A$};\node[above left]at(3,4){$B$};
+\draw[vector](3,4)--(1.8,4)node[above]{$N_B$};\draw[vector](1.5,2)--(1.5,.7)node[right]{$Mg$};
+\draw[vector](0,0)--(0,1.3)node[left]{$N_A$};\draw[vector](0,0)--(1.3,0)node[below]{$f_A$};
+\draw(.65,0)arc(0:53.13:.65);\node at(.86,.4){$\theta$};
+}{墙只提供水平法向力；地面摩擦指向墙，阻止梯脚向外滑。}
+取逆时针矩为正：
+\[
+ N_Bl\sin\theta-Mg\frac l2\cos\theta=0,
+ \qquad N_B=\frac{Mg}{2}\cot\theta.
+\]
+两方向的力平衡再给出
+\[
+ N_A=Mg,\qquad f_A=N_B=\frac{Mg}{2}\cot\theta.
+\]
+这一步求得的是所需摩擦，还没有假定它达到极限。只有当
+\[
+ f_A\le\mu_sN_A
+ \quad\Longleftrightarrow\quad
+ \boxed{\tan\theta\ge\frac1{2\mu_s}}
+\]
+时能保持静止。等号表示即将滑动；夹角更大时所需摩擦更小，此时仍写 $f_A=\mu_sN_A$ 就会错误地限制梯子只能处于一个角度。若 $\mu_s=0$，任何严格小于 $\pi/2$ 的倾角都不能平衡；竖直极限需另看几何接触与扰动，不能从本例直接推成稳定结论。
+\end{solution}\end{examplebox}}
+
+\newcommand{\chThreeExampleD}{\begin{examplebox}{两根铰杆受压：虚功求平衡及稳定性}
+\FullThreeBindNextFigure{full:c03:q:ex:004}
+
+两根长均为 $l$ 的无重杆 $AC,BC$ 在 $C$ 点铰接；$A$ 固定在水平面，$B$ 可沿光滑水平面滑动，$C$ 位于其上方。$A,B$ 之间连接劲度系数 $k$、原长 $d_0$ 的轻弹簧，$C$ 受竖直向下恒力 $P>0$。取两杆与水平的夹角均为 $\theta\in(0,\pi/2)$，求平衡方程和局部稳定条件。
+\label{r2ch03:ex:004}
+
+\FullThreeRodsQ
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:ex:004}
+结合题设图~\ref{full:c03:q:ex:004}，解答图~\ref{full:c03:s:ex:004}中，当 $\theta$ 增大，顶点 $C$ 升高而 $B$ 左移；因此顶点恒力与水平弹簧的虚功必须同时用这一个角度表达。
+
+
+几何关系是 $AB=2l\cos\theta$、$y_C=l\sin\theta$。取 $\theta$ 增大为正虚位移，则
+\[
+ \delta x_B=-2l\sin\theta\delta\theta,\qquad
+ \delta y_C=l\cos\theta\delta\theta.
+\]
+\chThreeFig{
+\coordinate(A)at(0,0);\coordinate(B)at(5,0);\coordinate(C)at(2.5,2.6);
+\draw[ground](-.5,0)--(5.5,0);\draw[very thick](A)--(C)--(B);\draw[spring](.3,-.65)--(4.7,-.65);
+\foreach\p in{A,B,C}{\draw[fill=white](\p)circle(.08);\node[above left]at(\p){$\p$};}
+\draw[vector](C)++(0,1.1)--(C)node[pos=0,above]{$P$};
+\draw[vector](B)--(3.8,0)node[midway,above]{$F_s$};
+\draw(.7,0)arc(0:46.12:.7);\node at(.95,.4){$\theta$};\node[below]at(2.5,-.8){$k,\ d_0$};
+}{端点距离与顶点高度都由同一角度控制，虚位移必须同时满足两杆定长。}
+记弹簧有符号伸长 $e=2l\cos\theta-d_0$。以向左为正记弹簧对 $B$ 的力为 $F_s=ke$；若 $e>0$，弹簧拉伸并向左拉，若 $e<0$，它则向右推。主动力的总虚功为
+\[
+ \delta W=-ke\,\delta x_B-P\,\delta y_C
+ =[2kle\sin\theta-Pl\cos\theta]\delta\theta.
+\]
+因此实际平衡要求 $e>0$，即弹簧应处于\textbf{拉伸}状态：它向内拉动底端，使铰点上升，才能抵抗向下的外力。由虚功得
+\[
+ \boxed{P=2k(2l\cos\theta-d_0)\tan\theta}.
+\]
+这里的符号检验纠正了“受向下压力就一定压缩水平弹簧”的直觉。势能写作
+\[
+ V(\theta)=\frac k2(2l\cos\theta-d_0)^2+Pl\sin\theta.
+\]
+$V'=0$ 与上面的虚功式一致。在平衡点代入 $P$ 消元，得到
+\[
+ V''=4kl^2\sin^2\theta-
+ \frac{2kl(2l\cos\theta-d_0)}{\cos\theta}.
+\]
+局部稳定要求 $V''>0$，化简为
+\[
+ \boxed{d_0>2l\cos^3\theta},\qquad
+ \text{同时须有 }d_0<2l\cos\theta.
+\]
+两个条件分别来自稳定性与 $P>0$，缺一不可。二阶项为零时须继续判断高阶项，不能仅由 $V'=0$ 宣布稳定。理想铰链和滑动支座的反力均未出现在虚功式中；若还要求杆内力，可再对顶节点隔离求解。
+\end{solution}\end{examplebox}}
+
+\newcommand{\chThreeExampleE}{\begin{examplebox}{旋转圆环上的珠子：有效势与分岔}
+\FullThreeBindNextFigure{full:c03:q:ex:005}
+
+半径为 $R$ 的光滑竖直圆环绕其竖直直径以给定恒角速度 $\Omega$ 转动，质量为 $m$ 的珠子套在环上。取珠子与最低点的圆心角为 $\theta$。求运动方程、平衡位置及其稳定性。
+\label{r2ch03:ex:005}
+
+\FullThreeHoopQ
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:ex:005}
+结合题设图~\ref{full:c03:q:ex:005}，解答图~\ref{full:c03:s:ex:005}中，珠子到竖轴的距离是 $R\sin\theta$，高度为 $-R\cos\theta$；随环转动与沿环滑动的速度正交。
+
+
+圆环由外部装置驱动，珠子随圆环的方位角是已知函数 $\Omega t$，只有沿环的 $\theta$ 是独立坐标。珠子高度为 $-R\cos\theta$，距竖直轴的水平距离为 $R\sin\theta$。沿环滑动与绕竖轴转动的速度正交，故
+\[
+ T=\frac12mR^2\dot\theta^2+\frac12mR^2\Omega^2\sin^2\theta,
+ \quad V=-mgR\cos\theta.
+\]
+\chThreeFig{
+\draw[curve](0,0)circle(1.7);\draw[axis](0,-2.2)--(0,2.3)node[above]{$z$};
+\coordinate(P)at(1.47224,-.85);\draw[guide](0,0)--(P)--(0,-.85);\node[point,label=right:$m$]at(P){};
+\draw[vector](P)--(1.47224,-1.8)node[right]{$mg$};
+\draw[<->](0,-.6)--(1.47224,-.6)node[midway,above]{$R\sin\theta$};
+\draw(0,-.5)arc(270:330:.5);\node at(.4,-.75){$\theta$};
+\draw[->](-.6,2)arc(180:480:.6 and .18);\node[right]at(.7,2){$\Omega$};
+\node[align=left,right]at(3,0){圆环绕竖直轴强迫转动\\珠子仍可沿环自由滑动};
+}{沿环运动和随环转动共同组成真实速度；驱动装置可以向珠子输入能量。}
+$L=T-V$。逐项计算得到
+\[
+ \frac{\dd}{\dd t}\frac{\partial L}{\partial\dot\theta}=mR^2\ddot\theta,
+ \qquad \frac{\partial L}{\partial\theta}
+ =mR^2\Omega^2\sin\theta\cos\theta-mgR\sin\theta,
+\]
+所以
+\[
+ \boxed{\ddot\theta=\sin\theta\left(\Omega^2\cos\theta-\frac gR\right)}.
+\]
+平衡有最低点 $\theta=0$、最高点 $\theta=\pi$；当 $\Omega^2R\ge g$ 时还可能有
+$\cos\theta_*=g/(\Omega^2R)$。在完整圆环上，非零解关于竖轴左右对称。
+定义沿环的有效势
+\[
+ V_{\rm eff}=-mgR\cos\theta-\frac12mR^2\Omega^2\sin^2\theta.
+\]
+最低点的二阶系数为 $mR(g-R\Omega^2)$，故 $\Omega^2R<g$ 时稳定、$\Omega^2R>g$ 时不稳定。最高点二阶系数为 $-mR(g+R\Omega^2)<0$，始终不稳定。非零平衡点处
+\[
+ V_{\rm eff}''(\theta_*)=mR^2\Omega^2\sin^2\theta_*>0,
+ \qquad \omega_{\rm small}=\Omega|\sin\theta_*|.
+\]
+临界 $\Omega^2R=g$ 时，最低点二阶项为零，但
+$V_{\rm eff}(\theta)-V_{\rm eff}(0)=mgR\theta^4/8+O(\theta^6)>0$，仍有弱回复，不能按普通非零频率的简谐振动处理。
+这里守恒的是 $H=mR^2\dot\theta^2/2+V_{\rm eff}$，并非珠子的机械能 $T+V$；后者会与保持圆环匀速转动的装置交换。
+\end{solution}\end{examplebox}}

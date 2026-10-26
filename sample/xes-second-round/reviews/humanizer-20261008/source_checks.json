@@ -1,0 +1,668 @@
+{
+  "status": "passed",
+  "chapters": [
+    {
+      "chapter": 1,
+      "edits": 25,
+      "layout_adjustments": 0,
+      "files_changed": 4,
+      "han_before": 34123,
+      "han_after": 34480
+    },
+    {
+      "chapter": 2,
+      "edits": 22,
+      "layout_adjustments": 0,
+      "files_changed": 3,
+      "han_before": 28920,
+      "han_after": 29222
+    },
+    {
+      "chapter": 3,
+      "edits": 27,
+      "layout_adjustments": 1,
+      "files_changed": 8,
+      "han_before": 29212,
+      "han_after": 29550
+    },
+    {
+      "chapter": 4,
+      "edits": 20,
+      "layout_adjustments": 0,
+      "files_changed": 5,
+      "han_before": 24058,
+      "han_after": 24400
+    },
+    {
+      "chapter": 5,
+      "edits": 8,
+      "layout_adjustments": 0,
+      "files_changed": 4,
+      "han_before": 8505,
+      "han_after": 8624
+    },
+    {
+      "chapter": 6,
+      "edits": 11,
+      "layout_adjustments": 0,
+      "files_changed": 4,
+      "han_before": 10672,
+      "han_after": 10906
+    },
+    {
+      "chapter": 7,
+      "edits": 16,
+      "layout_adjustments": 0,
+      "files_changed": 7,
+      "han_before": 16387,
+      "han_after": 16706
+    },
+    {
+      "chapter": 8,
+      "edits": 6,
+      "layout_adjustments": 0,
+      "files_changed": 2,
+      "han_before": 3627,
+      "han_after": 3776
+    }
+  ],
+  "files": [
+    {
+      "file": "chapters/ch01-background.tex",
+      "changed": true,
+      "before_sha256": "5ba1bf426cde3e08b8b9f5b7e4b06718b5b640becb472b2724d09976d4abd61e",
+      "after_sha256": "ce67c0aa50aaae04a79eaa094ef646ae94a4033652c01b83e5b91f8a5aae5d0f",
+      "math_fragments": 170,
+      "protected_constructs": 36
+    },
+    {
+      "file": "chapters/ch01-diagrams.tex",
+      "changed": false,
+      "before_sha256": "22c93df454d0e4bb06608ae307ab7ae93b58c2bbf52c503ef7a925d6b7d1bdbc",
+      "after_sha256": "22c93df454d0e4bb06608ae307ab7ae93b58c2bbf52c503ef7a925d6b7d1bdbc",
+      "math_fragments": 216,
+      "protected_constructs": 142
+    },
+    {
+      "file": "chapters/ch01-introduction.tex",
+      "changed": true,
+      "before_sha256": "0ca67a01de2e077edd133fbafd06470d15a8eb9828d7c94db0b49781ed4a4069",
+      "after_sha256": "7c9d51706519fda556524a540b8bd30345c6aff15c4e0948381b8e7972690fd0",
+      "math_fragments": 1,
+      "protected_constructs": 4
+    },
+    {
+      "file": "chapters/ch01-practice.tex",
+      "changed": false,
+      "before_sha256": "deb07c9f9250123c4c3841fcb72c5b0190cd6e730b0b70ac8024d1d41aa45d40",
+      "after_sha256": "deb07c9f9250123c4c3841fcb72c5b0190cd6e730b0b70ac8024d1d41aa45d40",
+      "math_fragments": 183,
+      "protected_constructs": 84
+    },
+    {
+      "file": "chapters/ch01-restoration-figures.tex",
+      "changed": false,
+      "before_sha256": "890f82a0c2ae4ef4aa46968c240e3151c555a564ef3661d399186991739e00f8",
+      "after_sha256": "890f82a0c2ae4ef4aa46968c240e3151c555a564ef3661d399186991739e00f8",
+      "math_fragments": 38,
+      "protected_constructs": 26
+    },
+    {
+      "file": "chapters/ch01-sample-examples.tex",
+      "changed": false,
+      "before_sha256": "4dfa017c7c3e047cddb9dc167cae3da4706a4cf2da6f985ab76d07657f4aba06",
+      "after_sha256": "4dfa017c7c3e047cddb9dc167cae3da4706a4cf2da6f985ab76d07657f4aba06",
+      "math_fragments": 297,
+      "protected_constructs": 82
+    },
+    {
+      "file": "chapters/ch01-sample-figures.tex",
+      "changed": false,
+      "before_sha256": "9019151cf0f589e205f7e02f6dc77022edefa6abf27bccd1d38a2c5763e19ec0",
+      "after_sha256": "9019151cf0f589e205f7e02f6dc77022edefa6abf27bccd1d38a2c5763e19ec0",
+      "math_fragments": 74,
+      "protected_constructs": 4
+    },
+    {
+      "file": "chapters/ch01-solutions.tex",
+      "changed": true,
+      "before_sha256": "9e3f065d8ddf49087bd50b6abc6932b6a53538f2b16032c398e674ceb6594089",
+      "after_sha256": "af96b6cbb498140c760b799a7c9ecde9643d845d3fa5dfa1f05439855790052f",
+      "math_fragments": 663,
+      "protected_constructs": 92
+    },
+    {
+      "file": "chapters/ch01-theory.tex",
+      "changed": true,
+      "before_sha256": "3b3b15a6fecb318950bb93efa4ea962190b0f7e6437a5a683fa3fe97bb744391",
+      "after_sha256": "b8a1f7db83bf4f19c4755370625eaf2a1bbb21f769de0f07f442b9617c54abc5",
+      "math_fragments": 580,
+      "protected_constructs": 216
+    },
+    {
+      "file": "chapters/ch01-training-layout.tex",
+      "changed": false,
+      "before_sha256": "cd9829cd5fdb96d614b446dab6f12c80bdf55bed0fe413ef8bd6c3ece8ae511b",
+      "after_sha256": "cd9829cd5fdb96d614b446dab6f12c80bdf55bed0fe413ef8bd6c3ece8ae511b",
+      "math_fragments": 0,
+      "protected_constructs": 2
+    },
+    {
+      "file": "chapters/ch01.tex",
+      "changed": false,
+      "before_sha256": "cef5ad80c565d811ea9071f35abeff3deb780278f63602baa29a2f6c81955cc4",
+      "after_sha256": "cef5ad80c565d811ea9071f35abeff3deb780278f63602baa29a2f6c81955cc4",
+      "math_fragments": 0,
+      "protected_constructs": 13
+    },
+    {
+      "file": "chapters/ch02-diagrams.tex",
+      "changed": false,
+      "before_sha256": "403da815f7d24302e1cb8a1b187306e8d15d7328b38c1b3fe0cf5bf0db8e6981",
+      "after_sha256": "403da815f7d24302e1cb8a1b187306e8d15d7328b38c1b3fe0cf5bf0db8e6981",
+      "math_fragments": 101,
+      "protected_constructs": 112
+    },
+    {
+      "file": "chapters/ch02-examples.tex",
+      "changed": false,
+      "before_sha256": "159fbcfa7958d6031d472f81949954e0ed0b7c222eb6f911baa5d8e53a4209c5",
+      "after_sha256": "159fbcfa7958d6031d472f81949954e0ed0b7c222eb6f911baa5d8e53a4209c5",
+      "math_fragments": 136,
+      "protected_constructs": 40
+    },
+    {
+      "file": "chapters/ch02-practice.tex",
+      "changed": false,
+      "before_sha256": "eebe951094a7601bbe7ca5acb717af9ed8180bfa850e03f4392325e9b944a5de",
+      "after_sha256": "eebe951094a7601bbe7ca5acb717af9ed8180bfa850e03f4392325e9b944a5de",
+      "math_fragments": 114,
+      "protected_constructs": 77
+    },
+    {
+      "file": "chapters/ch02-solutions.tex",
+      "changed": true,
+      "before_sha256": "78d8b6a6dea7da018fe6e9d67a62d03076a47bca5035626836cc8f69867c036a",
+      "after_sha256": "f3d5b090b78f7ea7c65bc04f5e4e1796fd9427fba6e5a529b3f4537b85b66d5d",
+      "math_fragments": 762,
+      "protected_constructs": 111
+    },
+    {
+      "file": "chapters/ch02-theory.tex",
+      "changed": true,
+      "before_sha256": "07e752b2d6e2cf1d6fee44b809fee7edd7b7e3ad81463af207bc00cc5cea8d96",
+      "after_sha256": "540aa831188f271c8a27d93553ff1fe8e9ed1f69885306aaa9261b46ba341417",
+      "math_fragments": 411,
+      "protected_constructs": 149
+    },
+    {
+      "file": "chapters/ch02.tex",
+      "changed": true,
+      "before_sha256": "f019c0460980c5233d928e637d9600b0ee63060d6d6b7c03e18f3f4fa688c463",
+      "after_sha256": "927a153e149f438b7fc260e13a773c147166517f517d2693d3b7e28a56df7f07",
+      "math_fragments": 0,
+      "protected_constructs": 9
+    },
+    {
+      "file": "chapters/ch03-analytical-detail.tex",
+      "changed": true,
+      "before_sha256": "5c1c790e9d7f67a064237ff6ca9d12e96ea245dbf95820afd13961b7281f072f",
+      "after_sha256": "c590382b942f7c7e71380b0b034521fb62d87247de8b3cefc3c48a3784193803",
+      "math_fragments": 66,
+      "protected_constructs": 5
+    },
+    {
+      "file": "chapters/ch03-constraint-detail.tex",
+      "changed": true,
+      "before_sha256": "f7904cb1e4fb6dbf1256e9a4ff8a04b3b6e700743e2d405917d3427b3871ee1e",
+      "after_sha256": "550d0aec859e0cd3fc407dd7af01f34fbf3a445743f23f832f2bd546e65a642d",
+      "math_fragments": 55,
+      "protected_constructs": 5
+    },
+    {
+      "file": "chapters/ch03-diagrams.tex",
+      "changed": false,
+      "before_sha256": "90f908d39585a81113eccbfc99eb85bf5ec1b7e820a2505b8d06e4a5f6d7d87f",
+      "after_sha256": "90f908d39585a81113eccbfc99eb85bf5ec1b7e820a2505b8d06e4a5f6d7d87f",
+      "math_fragments": 242,
+      "protected_constructs": 332
+    },
+    {
+      "file": "chapters/ch03-examples.tex",
+      "changed": false,
+      "before_sha256": "a840aad01ec64191499a478c7f8e12f88a3d22d27cdb1b69d320f3caf6e6fe71",
+      "after_sha256": "a840aad01ec64191499a478c7f8e12f88a3d22d27cdb1b69d320f3caf6e6fe71",
+      "math_fragments": 149,
+      "protected_constructs": 33
+    },
+    {
+      "file": "chapters/ch03-force-detail.tex",
+      "changed": true,
+      "before_sha256": "4d1d88612182a1ca131cbcb1dc0ff1edc9dd634db9987df71e41ef1ae96a5370",
+      "after_sha256": "eccdae144cbe0c5a3ef9b18ad31c51006049a71f6f4b11df58414277e5d14d10",
+      "math_fragments": 49,
+      "protected_constructs": 2
+    },
+    {
+      "file": "chapters/ch03-practice.tex",
+      "changed": false,
+      "before_sha256": "08b650decefed0db77bf84f6f054b9d1f01339c95466b80d63712bd6ffe4621a",
+      "after_sha256": "08b650decefed0db77bf84f6f054b9d1f01339c95466b80d63712bd6ffe4621a",
+      "math_fragments": 133,
+      "protected_constructs": 71
+    },
+    {
+      "file": "chapters/ch03-solutions.tex",
+      "changed": true,
+      "before_sha256": "3098816965a270c65d2a09e864902ca370a5686738409cabc5f82e6976c905eb",
+      "after_sha256": "cd52c1ebf092288be1212019724996f6594ae6378ea7f8759fc01adf0c6f378f",
+      "math_fragments": 547,
+      "protected_constructs": 83
+    },
+    {
+      "file": "chapters/ch03-statics-detail.tex",
+      "changed": true,
+      "before_sha256": "ed7c805133eda1ab1fefb339ce27d4e4f9a8c3df2e023aae454dd272f2d3d908",
+      "after_sha256": "97f865cfdaed832942b416c703d4f923f766d5e45aa2475adedd93c1ac5baf36",
+      "math_fragments": 24,
+      "protected_constructs": 0
+    },
+    {
+      "file": "chapters/ch03-theory.tex",
+      "changed": true,
+      "before_sha256": "75c19dc3d94ed7805e676c55ed94c452acb96cf66a88f19478277a2bdb8d29a1",
+      "after_sha256": "2520fb18077e98f3fe8d8f3d9802b0318d6bc11e559c9d89f32d4858ccf75399",
+      "math_fragments": 151,
+      "protected_constructs": 143
+    },
+    {
+      "file": "chapters/ch03-virtual-detail.tex",
+      "changed": true,
+      "before_sha256": "77d6291b53ec337331816aeb11d0750397beb6940f0add60da7fc958f2f716b1",
+      "after_sha256": "62e5a2c606e1b456d8590de4657657d978bcef25fd86ce236e20876d0cf562f3",
+      "math_fragments": 12,
+      "protected_constructs": 1
+    },
+    {
+      "file": "chapters/ch03.tex",
+      "changed": true,
+      "before_sha256": "f3f750fd4b6ceca082162f55016f195d2454815e7a3425d1b8d2b6a08f0515e4",
+      "after_sha256": "a77be31fe6e75d1c48174950c3f0881c0410df854337c21d72ebace242c60ba2",
+      "math_fragments": 0,
+      "protected_constructs": 9
+    },
+    {
+      "file": "chapters/ch04-benzene-trace.tex",
+      "changed": false,
+      "before_sha256": "456592ce2d2c0b25a3817d40ca8bae4caad5d4cc27ae09e5fb825c491db24e56",
+      "after_sha256": "456592ce2d2c0b25a3817d40ca8bae4caad5d4cc27ae09e5fb825c491db24e56",
+      "math_fragments": 47,
+      "protected_constructs": 62
+    },
+    {
+      "file": "chapters/ch04-damped-detail.tex",
+      "changed": true,
+      "before_sha256": "68725d688a644df65df3ddbb1974958948f31ed5c23e49d58570433b9fbe26f8",
+      "after_sha256": "3f1cd37bdaf5f409f602bb8e6823892419d8fd9f6f4aaa94b01ccb02105793f2",
+      "math_fragments": 106,
+      "protected_constructs": 9
+    },
+    {
+      "file": "chapters/ch04-diagrams.tex",
+      "changed": false,
+      "before_sha256": "f2fb5cf1b426eac3ef2d441c4ba3c5e8e40c2015673829b5e893cd2f5c164618",
+      "after_sha256": "f2fb5cf1b426eac3ef2d441c4ba3c5e8e40c2015673829b5e893cd2f5c164618",
+      "math_fragments": 86,
+      "protected_constructs": 203
+    },
+    {
+      "file": "chapters/ch04-examples.tex",
+      "changed": false,
+      "before_sha256": "60b4710cdee8cf021dcd08535e00db7c43bc6d09f632baa4cc7f17cb115cabfb",
+      "after_sha256": "60b4710cdee8cf021dcd08535e00db7c43bc6d09f632baa4cc7f17cb115cabfb",
+      "math_fragments": 97,
+      "protected_constructs": 37
+    },
+    {
+      "file": "chapters/ch04-extra-practice.tex",
+      "changed": false,
+      "before_sha256": "69c9ce53a0f68445d02f7e016ec7ac13640a10233bedce9212a37564a03a9978",
+      "after_sha256": "69c9ce53a0f68445d02f7e016ec7ac13640a10233bedce9212a37564a03a9978",
+      "math_fragments": 49,
+      "protected_constructs": 30
+    },
+    {
+      "file": "chapters/ch04-extra-solutions.tex",
+      "changed": false,
+      "before_sha256": "41133a3d72292f170c4063e15c84f394405017000ee5f7ddecbf91658ea48ad1",
+      "after_sha256": "41133a3d72292f170c4063e15c84f394405017000ee5f7ddecbf91658ea48ad1",
+      "math_fragments": 120,
+      "protected_constructs": 31
+    },
+    {
+      "file": "chapters/ch04-harmonic-detail.tex",
+      "changed": false,
+      "before_sha256": "d5273f9395cfe27823c2a1ecc33192e346ae6faba9e12329851f7d3f72db41a0",
+      "after_sha256": "d5273f9395cfe27823c2a1ecc33192e346ae6faba9e12329851f7d3f72db41a0",
+      "math_fragments": 14,
+      "protected_constructs": 0
+    },
+    {
+      "file": "chapters/ch04-lattice-detail.tex",
+      "changed": true,
+      "before_sha256": "9310c428d654dfb1354b5fac571e8965f21c642ba756e6972020bcf0a43879f5",
+      "after_sha256": "57a6510e278c7e68b97de473573e8c3642d11c4dea8844427b0e0e061aa5d156",
+      "math_fragments": 64,
+      "protected_constructs": 0
+    },
+    {
+      "file": "chapters/ch04-modes-detail.tex",
+      "changed": true,
+      "before_sha256": "757df0ad0f49058303712b5b1b1b396e944e39f8cb3024dca44be1750bc2cb6a",
+      "after_sha256": "54cc9894fd2f43731ccb0fbda174a1b132ca246e669cbe0ed30c57ad8b1ad21e",
+      "math_fragments": 81,
+      "protected_constructs": 7
+    },
+    {
+      "file": "chapters/ch04-nonlinear-detail.tex",
+      "changed": false,
+      "before_sha256": "9144235b570b8eb6e5cd351a13f9169803f2aca65ccc1c2cc2b94cea8f93e3f7",
+      "after_sha256": "9144235b570b8eb6e5cd351a13f9169803f2aca65ccc1c2cc2b94cea8f93e3f7",
+      "math_fragments": 19,
+      "protected_constructs": 0
+    },
+    {
+      "file": "chapters/ch04-practice.tex",
+      "changed": false,
+      "before_sha256": "544c07299ff5f952b5f71ad7cb175f0b5b7247614cfd4c5b9e7398b6b2be323c",
+      "after_sha256": "544c07299ff5f952b5f71ad7cb175f0b5b7247614cfd4c5b9e7398b6b2be323c",
+      "math_fragments": 32,
+      "protected_constructs": 28
+    },
+    {
+      "file": "chapters/ch04-solutions.tex",
+      "changed": true,
+      "before_sha256": "cf8130b32d6d61d84c8812e27f723c4ba690e35cf72b69587911b33e88b91081",
+      "after_sha256": "e4059dcd9a31d56dbe61341d4f32823d9ce0ee551cfd5bc9d0a4f650d3769c5f",
+      "math_fragments": 185,
+      "protected_constructs": 76
+    },
+    {
+      "file": "chapters/ch04-theory.tex",
+      "changed": true,
+      "before_sha256": "9cf78ae677f2a862838aad906f85404369b210e2f0a2619d5cd7353306cc3f0d",
+      "after_sha256": "0c60cbcc25c91541c28c028608d337137ceda0cd0f703b76417fdf4e2abc7917",
+      "math_fragments": 355,
+      "protected_constructs": 191
+    },
+    {
+      "file": "chapters/ch04.tex",
+      "changed": false,
+      "before_sha256": "9be04f86fbf47c5892217607f724f9c71ea86bbcc6996ff5ec272df187b8ac26",
+      "after_sha256": "9be04f86fbf47c5892217607f724f9c71ea86bbcc6996ff5ec272df187b8ac26",
+      "math_fragments": 0,
+      "protected_constructs": 9
+    },
+    {
+      "file": "chapters/ch05-diagrams.tex",
+      "changed": false,
+      "before_sha256": "c9aba30d1ab42fb664d91164343af0f32a0b0c0fd409f7ab4b6ddc17f0095d1c",
+      "after_sha256": "c9aba30d1ab42fb664d91164343af0f32a0b0c0fd409f7ab4b6ddc17f0095d1c",
+      "math_fragments": 77,
+      "protected_constructs": 46
+    },
+    {
+      "file": "chapters/ch05-examples.tex",
+      "changed": true,
+      "before_sha256": "8b83980325298bc0eb93139842fa11de37ccf8b52d6ca1f8f55f4404ce4afc28",
+      "after_sha256": "3d2ea0208b1f4d237f464d800bdbf0d5b90edc4e1a53cd25c58879098706d563",
+      "math_fragments": 118,
+      "protected_constructs": 27
+    },
+    {
+      "file": "chapters/ch05-practice.tex",
+      "changed": false,
+      "before_sha256": "37b8c1743fd4d9a7fe1c0e8f1f47f162f58b0fb1bb7dba10dcbe43d1d7a8e1c4",
+      "after_sha256": "37b8c1743fd4d9a7fe1c0e8f1f47f162f58b0fb1bb7dba10dcbe43d1d7a8e1c4",
+      "math_fragments": 42,
+      "protected_constructs": 22
+    },
+    {
+      "file": "chapters/ch05-solutions.tex",
+      "changed": true,
+      "before_sha256": "a41b1ee50ade80a8d1268c43046f4d760c3cc2c99dea33155f96b75a73dfa932",
+      "after_sha256": "5abc28f15a1e8c992fc8bdbd8dfb751f0ef56cb6bcc8a96e15238536f4a75696",
+      "math_fragments": 142,
+      "protected_constructs": 57
+    },
+    {
+      "file": "chapters/ch05-theory.tex",
+      "changed": true,
+      "before_sha256": "5bfa5f5df6e000e6430cde722ce61797581265154de9dc382ac3a4580da42c95",
+      "after_sha256": "98e0a4c227b4cf2d89192817dbf51617e56cb92c98e957b7a620f5109949db8b",
+      "math_fragments": 205,
+      "protected_constructs": 57
+    },
+    {
+      "file": "chapters/ch05.tex",
+      "changed": true,
+      "before_sha256": "7c889e2ed7b986a06df00cfd46a1de3530c164c4fd688ec004b03c3c3625139d",
+      "after_sha256": "0df02cc0587730d8a804388b81d78f5fb8b1a224ccad42a2fba152183be5adf7",
+      "math_fragments": 0,
+      "protected_constructs": 9
+    },
+    {
+      "file": "chapters/ch06-diagrams.tex",
+      "changed": false,
+      "before_sha256": "73479ef9709c4791a1fc496aaaf902450bdb79be013bc2cd86954aa2f7cbf25f",
+      "after_sha256": "73479ef9709c4791a1fc496aaaf902450bdb79be013bc2cd86954aa2f7cbf25f",
+      "math_fragments": 85,
+      "protected_constructs": 54
+    },
+    {
+      "file": "chapters/ch06-examples.tex",
+      "changed": true,
+      "before_sha256": "12ee75a7fa4781b31fbea83ca2cc6acee02d95150cb200c1da6063d8cde0052c",
+      "after_sha256": "98ee1049a28508630a7f9f676bba4bb9513fd56139772561738c990d6da38b75",
+      "math_fragments": 163,
+      "protected_constructs": 42
+    },
+    {
+      "file": "chapters/ch06-extra-practice.tex",
+      "changed": false,
+      "before_sha256": "2879cdc08fe403706169db5379e26ca11f2c23879ae6fa1eaa634cb2707e2ec1",
+      "after_sha256": "2879cdc08fe403706169db5379e26ca11f2c23879ae6fa1eaa634cb2707e2ec1",
+      "math_fragments": 23,
+      "protected_constructs": 12
+    },
+    {
+      "file": "chapters/ch06-extra-solutions.tex",
+      "changed": false,
+      "before_sha256": "2726697e95ff68b4c2983f2037af8f5cf810998cd8f705bbba5a3cb65775b353",
+      "after_sha256": "2726697e95ff68b4c2983f2037af8f5cf810998cd8f705bbba5a3cb65775b353",
+      "math_fragments": 87,
+      "protected_constructs": 22
+    },
+    {
+      "file": "chapters/ch06-practice.tex",
+      "changed": false,
+      "before_sha256": "a3ebbe5ada94136ce3c6116d412ec340ca27f2c5d7145cb1880cbf96c491cd4e",
+      "after_sha256": "a3ebbe5ada94136ce3c6116d412ec340ca27f2c5d7145cb1880cbf96c491cd4e",
+      "math_fragments": 53,
+      "protected_constructs": 24
+    },
+    {
+      "file": "chapters/ch06-solutions.tex",
+      "changed": true,
+      "before_sha256": "90fdf9c42f68ed03ace0adbf2fa3f28a4b0a5793e763402cd6c6d66012d6c239",
+      "after_sha256": "6c0ca240af7ea94d00aa7a9e0a6f9b29c8fca3cf4c7aaa955a4896c2b0bb94f2",
+      "math_fragments": 204,
+      "protected_constructs": 108
+    },
+    {
+      "file": "chapters/ch06-theory.tex",
+      "changed": true,
+      "before_sha256": "5938225ac1e15ba672ab37be9576c60bca40a79d2a7e62eef069207367e8ec43",
+      "after_sha256": "8761f9fd674e70e69be4a53d2a836e59a189de98e3ba24dbca8c9342a0326155",
+      "math_fragments": 151,
+      "protected_constructs": 81
+    },
+    {
+      "file": "chapters/ch06.tex",
+      "changed": true,
+      "before_sha256": "a1de99a6643d93e102d46ffd9599d55edead9ff5647493d9c80f0955519ca942",
+      "after_sha256": "dbbd4595d52c17898e23f1c042bf7ec0aa2d286c5b7c77d9d78070162e74f234",
+      "math_fragments": 0,
+      "protected_constructs": 12
+    },
+    {
+      "file": "chapters/ch07-boundaries-detail.tex",
+      "changed": true,
+      "before_sha256": "41a85d70e98c67f260ae8a7c8a79f0cb45b56d55eccb425b6265902624f3e2fa",
+      "after_sha256": "6a9f034262a1c6c6cd10bab64071bdb3cbb4ae8caf24418f558783ef5c9a46fc",
+      "math_fragments": 85,
+      "protected_constructs": 18
+    },
+    {
+      "file": "chapters/ch07-description-detail.tex",
+      "changed": true,
+      "before_sha256": "5dc093549c94d892643a676ec7383fb40c1c548f8e50e63aaf98fdd1eca900e4",
+      "after_sha256": "99aa5f194358d0cf0e997f3fcc00f4608aace85279b35fba1e959d23af979a88",
+      "math_fragments": 102,
+      "protected_constructs": 43
+    },
+    {
+      "file": "chapters/ch07-diagrams.tex",
+      "changed": false,
+      "before_sha256": "8fd1e6cb03d0e9f47a1a943f832f0e5ef0bf12895491c9e11366e344598867a7",
+      "after_sha256": "8fd1e6cb03d0e9f47a1a943f832f0e5ef0bf12895491c9e11366e344598867a7",
+      "math_fragments": 79,
+      "protected_constructs": 130
+    },
+    {
+      "file": "chapters/ch07-examples.tex",
+      "changed": true,
+      "before_sha256": "385a02fc619b9cf0944d8c6737f914bc893b01e8d096843d26bc6eda06b11855",
+      "after_sha256": "7e2416d358f9d2e11fc5c416eca7861fae517db7090d217d2b69dd40ae266a6a",
+      "math_fragments": 88,
+      "protected_constructs": 30
+    },
+    {
+      "file": "chapters/ch07-extra-diagrams.tex",
+      "changed": false,
+      "before_sha256": "eb0787ac29e33e69e857d1e85dfc93acf789c5b41132de048c0324166087a4fa",
+      "after_sha256": "eb0787ac29e33e69e857d1e85dfc93acf789c5b41132de048c0324166087a4fa",
+      "math_fragments": 73,
+      "protected_constructs": 120
+    },
+    {
+      "file": "chapters/ch07-extra-practice.tex",
+      "changed": false,
+      "before_sha256": "e909c76c275a324283e75013fde2a1c362159b5dad40c0ee1a39f4d8bf4326f7",
+      "after_sha256": "e909c76c275a324283e75013fde2a1c362159b5dad40c0ee1a39f4d8bf4326f7",
+      "math_fragments": 36,
+      "protected_constructs": 20
+    },
+    {
+      "file": "chapters/ch07-extra-solutions.tex",
+      "changed": false,
+      "before_sha256": "7fbf192cc02ef3bd3e6600066734cade2becdde2253304daf53577fa2fea3443",
+      "after_sha256": "7fbf192cc02ef3bd3e6600066734cade2becdde2253304daf53577fa2fea3443",
+      "math_fragments": 98,
+      "protected_constructs": 25
+    },
+    {
+      "file": "chapters/ch07-models-detail.tex",
+      "changed": true,
+      "before_sha256": "b28f798e9369c9d0d7e12745d9b406131b199ad3f21588c143204d2d0279a7a8",
+      "after_sha256": "223583d26677db089804d5180b7cd8841163bb8ddfc690350db00a7cc296cc64",
+      "math_fragments": 101,
+      "protected_constructs": 42
+    },
+    {
+      "file": "chapters/ch07-practice.tex",
+      "changed": false,
+      "before_sha256": "999c6d4d1f951b73758db48c364c29aa8502bc42824d6e757d164567642d722d",
+      "after_sha256": "999c6d4d1f951b73758db48c364c29aa8502bc42824d6e757d164567642d722d",
+      "math_fragments": 36,
+      "protected_constructs": 24
+    },
+    {
+      "file": "chapters/ch07-solutions.tex",
+      "changed": true,
+      "before_sha256": "b473b36e281fc651f03c93ed7d1a94c21dd6fb73031115975b3d5f1b46ebfa88",
+      "after_sha256": "4313503f7b1abf09a0080b86377108e2901d4933d3778e8597fe18f115b0f547",
+      "math_fragments": 162,
+      "protected_constructs": 79
+    },
+    {
+      "file": "chapters/ch07-theory.tex",
+      "changed": false,
+      "before_sha256": "e0e051179c769521107c8e6405f47b544c9f585e021c6e0b9ff3f3541e2d4984",
+      "after_sha256": "e0e051179c769521107c8e6405f47b544c9f585e021c6e0b9ff3f3541e2d4984",
+      "math_fragments": 0,
+      "protected_constructs": 4
+    },
+    {
+      "file": "chapters/ch07-waves-detail.tex",
+      "changed": true,
+      "before_sha256": "b57852a8c977db53103ac6c1796b01740190550ada2f85ed451408959088e2e4",
+      "after_sha256": "8ae00b54850084ca83659434a4d52c5b4b26c67ebd98b0261d9e01d31352aa62",
+      "math_fragments": 96,
+      "protected_constructs": 29
+    },
+    {
+      "file": "chapters/ch07.tex",
+      "changed": true,
+      "before_sha256": "a76d451505895547f442f1606e5496f5cc27241421ed2da9f8d4dc208fb83a21",
+      "after_sha256": "5c23e6c366caa90563e3741959b5881f8915648264ef7fb0d78e521a527a36ff",
+      "math_fragments": 0,
+      "protected_constructs": 15
+    },
+    {
+      "file": "chapters/ch08-diagrams.tex",
+      "changed": false,
+      "before_sha256": "57c1b1237b951df14489b7247e3c1d30a18d96fde6239f449a3e6208a1fe9604",
+      "after_sha256": "57c1b1237b951df14489b7247e3c1d30a18d96fde6239f449a3e6208a1fe9604",
+      "math_fragments": 69,
+      "protected_constructs": 68
+    },
+    {
+      "file": "chapters/ch08-practice.tex",
+      "changed": true,
+      "before_sha256": "135374947336849a14e7d6d2fba23494014bbba46e3bb2c1317849caf2431627",
+      "after_sha256": "a64de08f82e174fbe30bec951807e238d5b6793dbd9e09dbaf5f245130c8910e",
+      "math_fragments": 148,
+      "protected_constructs": 110
+    },
+    {
+      "file": "chapters/ch08-theory.tex",
+      "changed": true,
+      "before_sha256": "7fdb888bbbba7efda51e84891efdd7bc0940c1298597720e782a3e93922d5a80",
+      "after_sha256": "6879bcdd55c592a2f1bdc431d5d60696177fc2b7fcd7c8267ef99eae04b39513",
+      "math_fragments": 62,
+      "protected_constructs": 76
+    },
+    {
+      "file": "chapters/ch08.tex",
+      "changed": false,
+      "before_sha256": "84f67a35c95c82e82503308ef20bcabebfd7c8abea6c36ff998111c497e3d828",
+      "after_sha256": "84f67a35c95c82e82503308ef20bcabebfd7c8abea6c36ff998111c497e3d828",
+      "math_fragments": 0,
+      "protected_constructs": 4
+    }
+  ],
+  "mathematical_expressions_unchanged": true,
+  "diagram_and_dedicated_layout_sources_unchanged": true,
+  "layout_adjustments": [
+    {
+      "file": "chapters/ch03.tex",
+      "before": " \\clearpage\n \\input{chapters/ch03-practice.tex}",
+      "after": " \\input{chapters/ch03-practice.tex}",
+      "reason": "取消练习前的强制换页，避免例3.5的三行结尾单独占页；题解和图均保留",
+      "kind": "layout",
+      "line": 12
+    }
+  ],
+  "labels_and_inputs_unchanged": true
+}

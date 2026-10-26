@@ -1,0 +1,321 @@
+{
+  "status": "passed",
+  "count": 56,
+  "checks": [
+    {
+      "check": "壁面动量方向积分",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "小孔通量方向积分",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "小孔逃逸能量加权因子",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "弹簧活塞面积积分",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "弹簧末态温度物态约束",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "双室固定容积",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "双室B绝热不变量",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "双室A末态EOS",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "双室B末态EOS",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "双室总供热6p0V0",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "突压末容积解",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "突压末温解",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "突压内能变化",
+      "method": "独立数值复算",
+      "actual": 892.857142857143,
+      "manuscript_value": 892.86,
+      "tolerance": 0.01
+    },
+    {
+      "check": "突压焓增量",
+      "method": "独立数值复算",
+      "actual": 1250.0000000000002,
+      "manuscript_value": 1250,
+      "tolerance": 1e-09
+    },
+    {
+      "check": "混合终温能量",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "混合整体gamma",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "多方末温",
+      "method": "独立数值复算",
+      "actual": 261.16516898883725,
+      "manuscript_value": 261.17,
+      "tolerance": 0.01
+    },
+    {
+      "check": "多方积分功",
+      "method": "独立数值复算",
+      "actual": 1614.3639251340355,
+      "manuscript_value": 1614.4,
+      "tolerance": 0.1
+    },
+    {
+      "check": "多方吸热",
+      "method": "独立数值复算",
+      "actual": 807.1819625670178,
+      "manuscript_value": 807.2,
+      "tolerance": 0.1
+    },
+    {
+      "check": "多方热功局部守恒",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "喷管能量残差",
+      "method": "独立数值复算",
+      "actual": 8.003553375601768e-11,
+      "manuscript_value": 0,
+      "tolerance": 1e-08
+    },
+    {
+      "check": "喷管出口静温",
+      "method": "独立数值复算",
+      "actual": 443.2624113475178,
+      "manuscript_value": 443.26,
+      "tolerance": 0.01
+    },
+    {
+      "check": "喷管出口静压MPa",
+      "method": "独立数值复算",
+      "actual": 0.3936129710153854,
+      "manuscript_value": 0.394,
+      "tolerance": 0.001
+    },
+    {
+      "check": "喷管出口流速",
+      "method": "独立数值复算",
+      "actual": 337.43526502525015,
+      "manuscript_value": 337.4,
+      "tolerance": 0.1
+    },
+    {
+      "check": "喷管质量流率",
+      "method": "独立数值复算",
+      "actual": 0.10451700180281828,
+      "manuscript_value": 0.105,
+      "tolerance": 0.001
+    },
+    {
+      "check": "屏1吸收-发射守恒",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "屏2吸收-发射守恒",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "黑屏热流密度",
+      "method": "独立数值复算",
+      "actual": 330.77333333333337,
+      "manuscript_value": 330.8,
+      "tolerance": 0.1
+    },
+    {
+      "check": "变量热容积分",
+      "method": "独立数值复算",
+      "actual": 675.0,
+      "manuscript_value": 675,
+      "tolerance": 0
+    },
+    {
+      "check": "变量热容绝热积分",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "逸出剩余能量约束",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "逸出粒子ODE",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "逸出温度与粒子关系",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "混合小压缩终温",
+      "method": "独立数值复算",
+      "actual": 301.39481747504584,
+      "manuscript_value": 301.395,
+      "tolerance": 0.001
+    },
+    {
+      "check": "混合小压缩压强比",
+      "method": "独立数值复算",
+      "actual": 1.0147973652358446,
+      "manuscript_value": 1.0148,
+      "tolerance": 1e-05
+    },
+    {
+      "check": "单阶外载能量",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "两阶温度",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "三级外载终温与对外功排序",
+      "method": "数值不等式",
+      "passed": true
+    },
+    {
+      "check": "竖直弹簧热量系数",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "两热容储能守恒",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "热物体传热ODE",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "冷物体传热ODE",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "辐射球冷却ODE",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "大气静力压强剖面",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "大气2km压强",
+      "method": "独立数值复算",
+      "actual": 78468.62034365255,
+      "manuscript_value": 78470.0,
+      "tolerance": 10
+    },
+    {
+      "check": "干稳定气团周期",
+      "method": "独立数值复算",
+      "actual": 554.9897244233484,
+      "manuscript_value": 555,
+      "tolerance": 0.1
+    },
+    {
+      "check": "面积关系连续性残差",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "面积关系能量残差",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "停滞压强低速误差百分比",
+      "method": "独立数值复算",
+      "actual": -0.4076806050358872,
+      "manuscript_value": -0.408,
+      "tolerance": 0.001
+    },
+    {
+      "check": "非空罐终态EOS",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "非空罐焓流储能平衡",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "非空罐真空极限",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "非空罐无充气极限",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "同心壳内外功率守恒",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "同心壳2倍半径功率比",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    },
+    {
+      "check": "气体弹簧绝热线性刚度",
+      "method": "独立符号约束或积分残差",
+      "residual": "0"
+    }
+  ],
+  "scope": "对教材公式独立作积分、守恒残差、ODE、两态方程解、数值和极限核对；不以这些计算替代逐页题意和图形审阅。"
+}

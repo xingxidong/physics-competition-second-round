@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "outputs": {
+    "chapter-22-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第22章_光学成像_含详解.pdf",
+      "sha256": "341feab878bc2183c42116874216f616e325e3c8ee0dd92e04af1707c7d5825f",
+      "pages": 46,
+      "figures": 82,
+      "status": "sample_reviewed"
+    },
+    "chapter-22-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第22章_光学成像_无解答.pdf",
+      "sha256": "ce21d518abd27074dcd8791db820a684c3b536bef5aaeaaa9fc4ac2d1b89ecb1",
+      "pages": 11,
+      "figures": 24,
+      "status": "sample_reviewed"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/审阅样章/第22章_可编辑TeX与TikZ源码.zip",
+    "sha256": "b4634da459e270d7239158aa166c2aaebee79ec8868a0da87c3a01550215ec91"
+  },
+  "manifest": {
+    "path": "sample/xes-second-round/reviews/chapter-22-sample.json",
+    "sha256": "3368c2a7ef53263312c6c034e14c44121f5ad7908715b6a2661b451b2131c68a"
+  },
+  "evidence_sha256": {
+    "reviews/ch22-expanded-20261023/initial_state.json": "f9eafc7c3c8b87f1a03068e315f5a00973120ffe39f557d95610cdcede8c01c9",
+    "reviews/ch22-expanded-20261023/source_audit.json": "9887ed81c2d3fa18a728b40fe1d5dc5373b5da0cd4d06e7de575c5aa816c8a0c",
+    "reviews/ch22-expanded-20261023/physics_checks.json": "84ec9abe8223273b88e9ab6ea5b09798978b203fdf7962d4ac2220b8eaaf3182",
+    "reviews/ch22-expanded-20261023/content_checks.json": "3da2067e49d77d08f5029dd524fd39a69f9f05cae6e5a1c281399b08ff17a32b",
+    "reviews/ch22-expanded-20261023/pdf_checks.json": "13188bff6bef31ff878b828ea767e827c685cc3d9b4e737b56fd02fddf441941",
+    "reviews/ch22-expanded-20261023/visual_review.json": "822a4f81c9ed5bea6bf855b90c58a0e0fdfc3bf5189fccd0e5eb181f5e7de4d3",
+    "reviews/ch22-expanded-20261023/visual_evidence_sha256.json": "ec126ceea9136e31d3d8540140daa32a49f980ca4513eedfc2c19e17962eba92",
+    "reviews/ch22-expanded-20261023/package_checks.json": "4d51b79347ea6cc3de3fff373360bead29ae568cb3d95daea3f7b4acc40a958c",
+    "reviews/ch22-expanded-20261023/previous_chapters_check.json": "19d043ca9a04c8bdd78bb8c7cc8006c16129c20252c8df748691c16fd2a2e0d3",
+    "reviews/ch22-expanded-20261023/README.md": "e87e6afe1e7cb3fd3a3fca26cd8a61f4e270fcb1bfa6b819f45ed3c1212fb73d",
+    "reviews/ch22-expanded-20261023/SOURCE-README.md": "f9fbbcd6632aa6167daa15acced9b2880cda81a60dd10ceb25da8010c97cd4ac",
+    "reviews/ch22-expanded-20261023/build_ch22.py": "2102480956897e461e4361462787f4c5540138c56666254ffeb1f85b57301e9e",
+    "reviews/ch22-expanded-20261023/check_content.py": "914a689a1c42a4149abfc6c3904511a3526949441ea6f90d873dd00546f4d0ba",
+    "reviews/ch22-expanded-20261023/check_physics.py": "b19b0eb4296ffdf4a738182cce85ef5ceb83ab5f486ca9e8f986b3bf109b86a0",
+    "reviews/ch22-expanded-20261023/check_pdf.py": "034befcf43654c7c60eca94cb2b42e2007d1a4b1c6eb09d0c0934ebc8f8d403b",
+    "reviews/ch22-expanded-20261023/package_sources.py": "2119b8c16e8a1d648b27b61e05462d38b75223a17e6f2d335a1298c7a24242e2",
+    "reviews/ch22-expanded-20261023/prepare_review.py": "105456c129fe4492f44266decee31118299995a7f2f6e638f36169a637463e7e",
+    "reviews/ch22-expanded-20261023/ocr_sources.py": "bf2326f26f3008c4ec4c2075308af2b14cbd39777ac51dfc6310af6c4d4ae1fa",
+    "reviews/ch22-expanded-20261023/record_delivery.py": "31d69beb8132b5617583f3733760c4438f7908d5b0ef169ed5bdb4d0551d8bbb"
+  },
+  "chapter_status_sha256": "0602efee8efb9365e4a98433e8e829ef8999c9c52271ab34732b27a9b086e442",
+  "checked_links": [
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第22章_光学成像_含详解.pdf",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第22章_光学成像_无解答.pdf",
+    "output/pdf/二轮/审阅样章/第22章_可编辑TeX与TikZ源码.zip",
+    "sample/xes-second-round/reviews/ch22-expanded-20261023/README.md",
+    "sample/xes-second-round/reviews/ch22-expanded-20261023/source_audit.json",
+    "sample/xes-second-round/reviews/ch22-expanded-20261023/physics_checks.json",
+    "sample/xes-second-round/reviews/ch22-expanded-20261023/check_physics.py",
+    "sample/xes-second-round/reviews/ch22-expanded-20261023/content_checks.json",
+    "sample/xes-second-round/reviews/ch22-expanded-20261023/pdf_checks.json",
+    "sample/xes-second-round/reviews/ch22-expanded-20261023/visual_review.json",
+    "sample/xes-second-round/reviews/ch22-expanded-20261023/package_checks.json",
+    "sample/xes-second-round/reviews/chapter-22-sample.json",
+    "sample/xes-second-round/reviews/ch22-expanded-20261023/final_delivery_checks.json",
+    "output/pdf/二轮/审阅样章/第22章交付清单.md"
+  ],
+  "shared_style_unchanged": true,
+  "previous_chapters_unchanged": true,
+  "release_status": "not_ready"
+}

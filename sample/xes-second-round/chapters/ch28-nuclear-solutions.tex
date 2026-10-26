@@ -1,0 +1,189 @@
+\subsection{本节训练详解}
+\QUanswerheading{练28.25｜先配平电子，再取质量差}
+\begin{solution}
+图~\ref{r2ch28:fig:p25q} 左侧两个氢原子带两个电子，右侧氦原子也带两个电子，电子静质量相消。忽略两侧电子结合能差，质量亏损为
+\[
+ \Delta m=[2(1.007825)+2(1.008665)-4.002603]\,\mathrm u
+ =0.030377\,\mathrm u.
+\]
+于是
+\[
+ B=\Delta mc^2=28.2962\,\mathrm{MeV},\qquad
+ B/4=7.07404\,\mathrm{MeV}.
+\]
+\QUfig{p25s}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw](a)at(0,.7){$2m_H=2m_p+2m_e-\text{电子结合修正}$};
+\node[draw](b)at(0,-.4){$M_{\rm He}=M_\alpha+2m_e-\text{电子结合修正}$};
+\draw[component](4.2,.7)--(5.3,.7)--(5.3,-.4)--(4.2,-.4);
+\node[right,align=left]at(5.5,.15){同为 $2m_e$\\相减抵消};
+\end{tikzpicture}}{练28.25的解图：抵消的是两侧相同电子静质量，电子结合能差只是本题忽略的小修正。}
+若直接用裸质子替换 $m_H$，左侧少了近似 $2m_e$，而右侧仍有两个电子；所得 $B$ 将少约 $2m_ec^2=1.022\,\mathrm{MeV}$。图~\ref{r2ch28:fig:p25s} 可见这一误差源于质量对象混用，不能用提高质量数据的小数位数消除。求出的 $B>0$ 表示拆核需要供能；不能把 $B/4$ 当成每次衰变放出的能量。
+\end{solution}
+
+\QUanswerheading{练28.26｜相等的是反向动量}
+\begin{solution}
+图~\ref{r2ch28:fig:p26q} 的母核初静止，故
+$\vect p_\alpha+\vect p_D=0$。记公共动量大小为 $p$，有
+\[
+ \frac{K_\alpha}{K_D}=\frac{m_D}{m_\alpha}=58,\qquad
+ K_\alpha+K_D=5.000\,\mathrm{MeV}.
+\]
+所以
+\[
+ K_\alpha=5\frac{232}{236}=4.91525\,\mathrm{MeV},\qquad
+ K_D=5\frac4{236}=0.0847458\,\mathrm{MeV}.
+\]
+\QUfig{p26s}{\begin{tikzpicture}[font=\footnotesize]
+\fill(0,0)circle(2pt);
+\draw[vector](0,0)--(-2.4,0)node[left]{$\vect p_\alpha$};
+\draw[vector](0,0)--(2.4,0)node[right]{$\vect p_D$};
+\node at(0,1){$|\vect p_\alpha|=|\vect p_D|$};
+\node at(0,-.8){$K_\alpha:K_D=58:1,\qquad v_\alpha:v_D=58:1$};
+\end{tikzpicture}}{练28.26的解图：等长反向箭头表示动量，速度和动能却由质量分别决定。}
+由 $v=p/m$，速度比为58，动量大小比为1。若令 $Q=K_\alpha$，低估 $0.08475\,\mathrm{MeV}$，为真实 $Q$ 的 $1/59\simeq1.695\%$。图~\ref{r2ch28:fig:p26s} 的子核动能虽小却不为零，不能因其质量大而完全忽略动量。$\alpha$ 的 $K_\alpha/(m_\alpha c^2)\simeq4.915/(4\times931.5)=1.32\times10^{-3}$，子核更小，故非相对论近似适用；题给的质量数近似也限制了结果的实际精度。
+\end{solution}
+
+\QUanswerheading{练28.27｜原子质量中电子数的差要保留}
+\begin{solution}
+图~\ref{r2ch28:fig:p27q} 的上支通向 $Z-1$ 的 $Y$。正电子通道的 $Q$ 值为
+\[
+ Q_{\beta^+}=0.800-2(0.511)=-0.222\,\mathrm{MeV},
+\]
+故该基态到基态正电子衰变在能量上不允许。电子俘获使用母原子的一个束缚电子，按题设忽略其结合能与其他修正，
+$Q_{\rm EC}\simeq0.800\,\mathrm{MeV}>0$。下支通向另一子核 $W$，
+$Q_{\beta^-}\simeq0.800\,\mathrm{MeV}>0$。
+\QUfig{p27s}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw,align=center](a)at(0,0){原子质量差\\$0.800\,\mathrm{MeV}$};
+\node[draw,align=center](b)at(6,.7){$\beta^+$ 需要 $1.022\,\mathrm{MeV}$\\该通道能量不足};
+\node[draw,align=center](c)at(6,-.7){EC 与另一个子核的 $\beta^-$\\各有正 $Q$};
+\draw[component](a.east)--(b.west);\draw[component](a.east)--(c.west);
+\end{tikzpicture}}{练28.27的解图：相同数值的原子质量差，在不同通道中可产生不同的能量门槛。}
+图~\ref{r2ch28:fig:p27s} 只判断运动学允许，不计算跃迁概率。$\beta^-$ 末态包含 $W$、电子和反中微子，每次满足
+$K_W+K_e+E_{\bar\nu}\simeq Q$；动量也同时守恒。三者的能量分配可连续变化，所以电子并不固定获得0.800 MeV。即使接近谱端点，也须保留反冲才能作精确端点计算。
+\end{solution}
+
+\QUanswerheading{练28.28｜三段过程用各自的微分方程}
+\begin{solution}
+图~\ref{r2ch28:fig:p28q} 的前240 s同时产生和衰变，$\lambda=\ln2/(120\,\mathrm s)$。由
+$\dot N+\lambda N=P$，$N(0)=0$，解为 $N=P(1-\e^{-\lambda t})/\lambda$。在停止时，
+\[
+ N_{240}=\frac P\lambda(1-2^{-2})
+ =1.29843\times10^7,\qquad
+ \mathcal A_{240}=\lambda N_{240}=7.5000\times10^4\,\mathrm{Bq}.
+\]
+冷却60 s后，$N_{300}=N_{240}2^{-1/2}$。从300 s到420 s恰经过一个半衰期，衰变核数为 $N_{300}/2$，故
+\[
+ \mu=0.100\,N_{240}2^{-1/2}(1-2^{-1})
+ =4.59063\times10^5.
+\]
+\QUfig{p28s}{\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](0,0)--(8.7,0)node[right]{$t$};\draw[axis](0,0)--(0,2.6)node[above]{$\mathcal A/P$};
+\draw[guide](0,2)--(8,2)node[right]{1};
+\draw[DeepBlue,thick,domain=0:4,samples=70]plot(\x,{2*(1-exp(-.346574*\x))});
+\draw[DeepBlue,thick,domain=4:7,samples=70]plot(\x,{1.5*exp(-.346574*(\x-4))});
+\foreach \x/\v in {4/240,5/300,7/420}{\draw[guide](\x,0)--(\x,1.5); \node[below]at(\x,0){\v};}
+\node at(2,2.5){趋近饱和};\node at(6,2.3){停产后指数衰减};
+\end{tikzpicture}}{练28.28的解图：停产时活度连续，但其导数因源项消失而改变；纵轴标出饱和值。}
+图~\ref{r2ch28:fig:p28s} 的停产活度为饱和值 $P$ 的 $3/4$，不能用 $P(240\,\mathrm s)$ 代替核数。记录窗口内只衰变一半，也不能把初始计数率乘120 s。短产生时间极限 $N\simeq Pt$，长产生时间极限 $\mathcal A\to P$，都可从同一表达式得到。题目求的是期望次数，实际整数计数会围绕它涨落。
+\end{solution}
+
+\QUanswerheading{练28.29｜非线性修正与相减不能交换}
+\begin{solution}
+图~\ref{r2ch28:fig:p29q} 的固定死区对应
+$r=r_{\rm obs}/(1-r_{\rm obs}\tau_d)$。先分别恢复两次真实输入率：
+\[
+ r_{\rm tot}=\frac{1200}{1-1200\times10^{-4}}=1363.636\,\mathrm{s^{-1}},
+ \qquad
+ r_b=\frac{200}{1-200\times10^{-4}}=204.082\,\mathrm{s^{-1}}.
+\]
+故真实源净率
+$r_s=r_{\rm tot}-r_b=1159.555\,\mathrm{s^{-1}}$，源活度
+$\mathcal A=r_s/0.250=4638.22\,\mathrm{Bq}$。
+\QUfig{p29s}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw](a)at(0,.65){输出1200};\node[draw](b)at(0,-.65){输出200};
+\node[draw](c)at(4,.65){输入1363.636};\node[draw](d)at(4,-.65){输入204.082};
+\draw[component](a)--(c);\draw[component](b)--(d);
+\node[draw,align=center](e)at(8,0){相减\\1159.555};
+\draw[component](c.east)--(e.west);\draw[component](d.east)--(e.west);
+\end{tikzpicture}}{练28.29的解图：两次失效比例不同，分别恢复真实率后再扣本底。}
+先相减得到1000，再修正会给 $1000/(1-0.100)=1111.111\,\mathrm{s^{-1}}$，低于正确值约4.18\%。图~\ref{r2ch28:fig:p29s} 中总输出测量的失效比例更高，不能用一个净率的修正代替。两次 $r_{\rm obs}\tau_d$ 分别为0.12和0.02，均低于1；$\tau_d\to0$ 时两个方法都趋近线性相减。这里不把修正率代入 $\sqrt C$ 公式，因为死时间已使输出计数之间产生关联。
+\end{solution}
+
+\QUanswerheading{练28.30｜先积分再取相等常数极限}
+\begin{solution}
+图~\ref{r2ch28:fig:p30q} 给出 $N_1=N_0\e^{-\lambda t}$，
+$\dot N_2+\lambda N_2=\lambda N_0\e^{-\lambda t}$。乘积分因子 $\e^{\lambda t}$，
+$\dd(N_2\e^{\lambda t})/\dd t=\lambda N_0$，结合初值有
+\[
+ N_2(t)=\lambda tN_0\e^{-\lambda t}.
+\]
+导数为 $\lambda N_0\e^{-\lambda t}(1-\lambda t)$，故峰值在
+$t_*=1/\lambda$，$N_2(t_*)=N_0/\e$。
+\QUfig{p30s}{\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](0,0)--(5.6,0)node[right]{$x=\lambda t$};
+\draw[axis](0,0)--(0,2.8)node[above]{$N_2/N_0$};
+\draw[DeepBlue,thick,domain=0:5,samples=100]plot(\x,{5*\x*exp(-\x)});
+\draw[guide](1,0)--(1,1.8394); \fill(1,1.8394)circle(1.7pt);
+\node[above right]at(1,1.8394){$(1,1/\e)$};
+\node[anchor=west]at(6.2,1.3){$\mu=0.400N_0\int_0^1x\e^{-x}\dd x$};
+\end{tikzpicture}}{练28.30的解图：子核有非零峰值，有限窗内衰变总数须积分；纵轴作比例示意。}
+子核活度为 $\lambda N_2$，令 $x=\lambda t$ 得
+\[
+ \mu=0.400\int_0^{1/\lambda}\lambda N_2\dd t
+ =0.400N_0[1-2/\e]=0.105696N_0.
+\]
+图~\ref{r2ch28:fig:p30s} 的核数峰值并不是窗口累计计数。不同常数表达式含有
+$(\e^{-\lambda_1t}-\e^{-\lambda_2t})/(\lambda_2-\lambda_1)$，分子和分母同阶趋零；先展开指数或用上述方程，可得有限极限 $t\e^{-\lambda t}$。把两个零分别代入不是合法运算。窗口内母核已衰变 $N_0(1-1/\e)$，其中 $N_0/\e$ 仍暂存为子核，余下已发生子核衰变，正好为 $N_0(1-2/\e)$，独立核对了积分。
+\end{solution}
+
+\QUanswerheading{练28.31｜每个初始核对应一次伯努利尝试}
+\begin{solution}
+图~\ref{r2ch28:fig:p31q} 的单核在一个半衰期内衰变概率为 $1/2$；发生衰变后被记录概率为0.200，故记录概率 $p=0.100$。100个初始核各自至多贡献一次独立计数，
+\[
+ P(C=k)=\binom{100}{k}(0.1)^k(0.9)^{100-k},\quad 0\le k\le100,
+ \qquad \overline C=10,\quad \operatorname{Var}C=9.
+\]
+零计数概率为 $0.9^{100}=2.6561\times10^{-5}$。
+\QUfig{p31s}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw,align=center](a)at(0,0){100次独立尝试\\每次 $p=0.100$};
+\node[draw,align=center](b)at(6,0){$\overline C=10$\\$\sigma_C=3$};
+\draw[component](a.east)--(b.west);
+\node at(3,-1){同均值泊松：$\sigma_C=\sqrt{10}$，$P(0)=\e^{-10}$};
+\end{tikzpicture}}{练28.31的解图：有限核数和每核只能记录一次，使二项方差小于同均值泊松方差。}
+同均值泊松近似给方差10、零计数概率 $\e^{-10}=4.5400\times10^{-5}$。图~\ref{r2ch28:fig:p31s} 的方差仅相差10\%，但零计数这个尾部事件的相对差异更明显；不能只看平均次数判断整个分布近似程度。泊松极限要求单核记录概率趋小、独立尝试次数趋大，并保持总均值有限。它不要求每次实验的总计数必须很小；本题 $p=0.100$ 尚应保留严格二项结果。
+\end{solution}
+
+\QUanswerheading{练28.32｜先分解时间窗贡献，再恢复活度}
+\begin{solution}
+记图~\ref{r2ch28:fig:p32q} 第一窗中慢、快两核素的贡献为 $X,Y$。相邻窗平移 $\Delta$，两种成分分别乘 $1/2,1/4$，所以
+\[
+ X+Y=1600,\qquad X/2+Y/4=600.
+\]
+第二式乘4再减第一式，得 $X=800$，进而 $Y=800$。第三窗预测为
+$X/4+Y/16=200+50=250$，与题给一致，因而第三个数据是对模型的额外检验。
+\QUfig{p32s}{\begin{tikzpicture}[font=\footnotesize,yscale=.5]
+\foreach \x/\a/\b/\n in {0/2/2/1600,3/1/.5/600,6/.5/.125/250}{
+ \fill[PaleBlue](\x,0)rectangle(\x+1.5,\a);
+ \fill[PaleGold](\x,\a)rectangle(\x+1.5,\a+\b);
+ \draw[DeepBlue](\x,0)rectangle(\x+1.5,\a+\b);
+ \node[above]at(\x+.75,\a+\b){\n};}
+\node[below]at(.75,0){第一窗};\node[below]at(3.75,0){第二窗};\node[below]at(6.75,0){第三窗};
+\node[align=left,anchor=west]at(8.3,2){蓝：慢成分\\黄：快成分};
+\end{tikzpicture}}{练28.32的解图：柱高按实际期望计数同比例绘制，快成分在后续窗口中下降更快。}
+第一窗积分分别满足
+\[
+ X=\frac{\varepsilon\mathcal A_1(0)}{\lambda}(1-1/2),\quad
+ Y=\frac{\varepsilon\mathcal A_2(0)}{2\lambda}(1-1/4).
+\]
+即 $\mathcal A_1(0)=1600\lambda/\varepsilon$、
+$\mathcal A_2(0)=6400\lambda/(3\varepsilon)$，活度比
+$\mathcal A_2(0)/\mathcal A_1(0)=4/3$。图~\ref{r2ch28:fig:p32s} 第一窗两种计数相等，仍不代表初始活度相等，因为快成分在窗内衰减更多。
+强行用单指数公式，相邻两组分别给
+\[
+ T_{\rm app}^{(01)}=\frac{\Delta\ln2}{\ln(1600/600)}
+ =0.70670\Delta,\qquad
+ T_{\rm app}^{(12)}=\frac{\Delta\ln2}{\ln(600/250)}
+ =0.79174\Delta.
+\]
+两个值不同，说明单指数模型不能同时满足三窗。晚时快成分相对趋零，相邻计数比趋 $1/2$，表观半衰期才趋 $\Delta$。上述检验使用精确期望计数；面对实际测量涨落，应结合误差判断模型相容性，不能要求整数数据严格满足等式。
+\end{solution}

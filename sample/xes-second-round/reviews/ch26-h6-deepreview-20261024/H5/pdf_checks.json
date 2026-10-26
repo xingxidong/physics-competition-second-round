@@ -1,0 +1,712 @@
+{
+  "unit-h5-sample": {
+    "status": "passed",
+    "pages": 29,
+    "figure_count": 65,
+    "figures": [
+      {
+        "number": 1,
+        "page": 3,
+        "caption": "图H5.1：分层介质中只有切向动量分量守恒，局部折射定律随光线连续延伸。"
+      },
+      {
+        "number": 2,
+        "page": 3,
+        "caption": "图H5.2：固定端点，只在内部扰动路径；虚线不是另一条已知真实光线。"
+      },
+      {
+        "number": 3,
+        "page": 4,
+        "caption": "图H5.3：解图：交点沿界面变化时，两个分段光程的端点项必须相抵。"
+      },
+      {
+        "number": 4,
+        "page": 4,
+        "caption": "图H5.4：折射率在本题指等效波慢度，靠岸时波速降低。"
+      },
+      {
+        "number": 5,
+        "page": 4,
+        "caption": "图H5.5：解图：摆线的一半从离岸转向点进入岸边；图中取𝑎= 2 作尺度示意。"
+      },
+      {
+        "number": 6,
+        "page": 5,
+        "caption": "图H5.6：同一物像点间可有一族真实光线，不能先假定只有一条传播路径。"
+      },
+      {
+        "number": 7,
+        "page": 5,
+        "caption": "图H5.7：解图：借助光学度量把求折射率转为球面上的共轭点问题。"
+      },
+      {
+        "number": 8,
+        "page": 6,
+        "caption": "图H5.8：螺旋的轴向与方位分量都非零，不能用普通子午光线代替。"
+      },
+      {
+        "number": 9,
+        "page": 6,
+        "caption": "图H5.9：解图一：曲面轮廓是双曲线，但单根出射光线并未弯曲。"
+      },
+      {
+        "number": 10,
+        "page": 6,
+        "caption": "图H5.10：解图二：图作包络示意，束腰在𝑓前，非零方位动量阻止理想点聚焦。"
+      },
+      {
+        "number": 11,
+        "page": 7,
+        "caption": "图H5.11：球面两侧分别累计光程，矢高项携带曲率半径的符号。"
+      },
+      {
+        "number": 12,
+        "page": 8,
+        "caption": "图H5.12：六类截面形状示意。最终正负光焦度仍由半径、厚度及外界折射率代入矩阵判断。"
+      },
+      {
+        "number": 13,
+        "page": 8,
+        "caption": "图H5.13：主面间等高转移是等效作图规则，虚线不表示光在器件内实际水平传播。"
+      },
+      {
+        "number": 14,
+        "page": 9,
+        "caption": "图H5.14：四类极限用有限矩阵处理。共心图为关系示意，主点位置需由实际曲率或法向光线确定。"
+      },
+      {
+        "number": 15,
+        "page": 9,
+        "caption": "图H5.15：原图按光传播方向展开；刻线清晰与孔径共轭是两个独立的设计条件。"
+      },
+      {
+        "number": 16,
+        "page": 10,
+        "caption": "图H5.16：解图一：这里只追踪瞳面的共轭关系，图中线高按示意比例绘制。"
+      },
+      {
+        "number": 17,
+        "page": 10,
+        "caption": "图H5.17：解图二：刻线条件消除了只给孔径共轭时仍存在的一族曲率设计。"
+      },
+      {
+        "number": 18,
+        "page": 10,
+        "caption": "图H5.18：折转只改变空间布置；光学距离应沿展开的轴累计，不能量图上的竖直投影代替。"
+      },
+      {
+        "number": 19,
+        "page": 11,
+        "caption": "图H5.19：解图一：中继放大率−𝑡/𝑠由成像方程决定，单位放大只是一个选择。"
+      },
+      {
+        "number": 20,
+        "page": 11,
+        "caption": "图H5.20：解图二：场镜正确共轭瞳时，视场条件与通光孔径条件可分开计算。"
+      },
+      {
+        "number": 21,
+        "page": 12,
+        "caption": "图H5.21：CIE 明视觉光视效率曲线；图与源码包保留原始1 nm 数据，峰值不是整个光谱的常数权重。"
+      },
+      {
+        "number": 22,
+        "page": 13,
+        "caption": "图H5.22：波前形状决定几何扩散；二维截面相似不代表柱面、球面径向方程相同。"
+      },
+      {
+        "number": 23,
+        "page": 13,
+        "caption": "图H5.23：透镜把角谱映射到后焦面；同一计算保留相位时还可继续串联传播。"
+      },
+      {
+        "number": 24,
+        "page": 14,
+        "caption": "图H5.24：相位差可被几何路径扫描，条纹能见度还取决于源的统计相关和强度平衡。"
+      },
+      {
+        "number": 25,
+        "page": 15,
+        "caption": "图H5.25：所有光束均为正入射；为显示往返次序将各段错行放置，虚线连接同一界面的反射步骤。"
+      },
+      {
+        "number": 26,
+        "page": 15,
+        "caption": "图H5.26：解图：传播路径逐条相加，可避免膜反射中常见的方向负号遗漏。"
+      },
+      {
+        "number": 27,
+        "page": 15,
+        "caption": "图H5.27：一个周期的传递矩阵即可决定无限介质的Bloch 指数。"
+      },
+      {
+        "number": 28,
+        "page": 16,
+        "caption": "图H5.28：解图：取𝑛1/𝑛2 = 2 且光学厚度相等，绘制精确迹函数𝐹= 1 −9"
+      },
+      {
+        "number": 29,
+        "page": 16,
+        "caption": "图H5.29：先求单元振幅，再叠加各缝相位；两种零点有不同来源。"
+      },
+      {
+        "number": 30,
+        "page": 17,
+        "caption": "图H5.30：面积权重与传播相位一同进入积分，半波带只是计算同一积分的一种分组。"
+      },
+      {
+        "number": 31,
+        "page": 17,
+        "caption": "图H5.31：对称源只激发双缝的对称分量，无需枚举22020 条路径。"
+      },
+      {
+        "number": 32,
+        "page": 18,
+        "caption": "图H5.32：解图一：一层的本征值决定重复2019 次的全部干涉选择。"
+      },
+      {
+        "number": 33,
+        "page": 18,
+        "caption": "图H5.33：解图二：多层双缝在空间干涉之前，已经对入射白光作强烈光谱筛选。"
+      },
+      {
+        "number": 34,
+        "page": 18,
+        "caption": "图H5.34：题设须区分横向周期拼接、沿轴叠加与逐级分束，三者不会给出同一个“最少数”。"
+      },
+      {
+        "number": 35,
+        "page": 19,
+        "caption": "图H5.35：解图一：这里由相位的周期性产生光栅级次，不把几何偏折角直接等同于一级衍射角。"
+      },
+      {
+        "number": 36,
+        "page": 19,
+        "caption": "图H5.36：解图二：侧峰高度作示意放大，真实一级能量远小于零级。"
+      },
+      {
+        "number": 37,
+        "page": 19,
+        "caption": "图H5.37：单元内部相位为常数；把它换成连续斜坡会改变单元衍射包络。"
+      },
+      {
+        "number": 38,
+        "page": 20,
+        "caption": "图H5.38：解图一：阵列因子平移，固定的矩形单元包络仍以焦点为中心。"
+      },
+      {
+        "number": 39,
+        "page": 20,
+        "caption": "图H5.39：解图二：偶数𝑚为同相阵列，奇数𝑚为交替符号阵列，两者都关于焦点对称。"
+      },
+      {
+        "number": 40,
+        "page": 21,
+        "caption": "图H5.40：偏振椭圆描述单个确定态；统计混合还需相干矩阵的本征值。"
+      },
+      {
+        "number": 41,
+        "page": 22,
+        "caption": "图H5.41：图示为一种走离方向，正负取决于𝑣𝑒/𝑣𝑜，不能预设能流永远偏向某一侧。"
+      },
+      {
+        "number": 42,
+        "page": 22,
+        "caption": "图H5.42：横向梯度使偏离轴的光线弯回，初始倾角也会影响到达位置。"
+      },
+      {
+        "number": 43,
+        "page": 22,
+        "caption": "图H5.43：解图：同一初始高度、不同倾角的两根光线在半节距再次交于同一高度。"
+      },
+      {
+        "number": 44,
+        "page": 23,
+        "caption": "图H5.44：从第一镜前到第二镜后的矩阵包含中间的自由传播。"
+      },
+      {
+        "number": 45,
+        "page": 23,
+        "caption": "图H5.45：解图：主面位置按代数距离求，图示仅代表𝑎, 𝑏均为正的一类情况。"
+      },
+      {
+        "number": 46,
+        "page": 23,
+        "caption": "图H5.46：节点由光线方向不变定义，主点由等高共轭定义，两者应分别寻找。"
+      },
+      {
+        "number": 47,
+        "page": 24,
+        "caption": "图H5.47：解图：同一折射面的主点与节点各自重合，但两对点并非同一位置。"
+      },
+      {
+        "number": 48,
+        "page": 24,
+        "caption": "图H5.48：亮度用投影面积定义；朗伯面亮度恒定不意味着单位立体角通量恒定。"
+      },
+      {
+        "number": 49,
+        "page": 24,
+        "caption": "图H5.49：解图：跨折射率界面不能直接声称数值亮度不变。"
+      },
+      {
+        "number": 50,
+        "page": 24,
+        "caption": "图H5.50：先按光谱分量加权，再合成总光通量，不能先把总瓦数乘峰值效率。"
+      },
+      {
+        "number": 51,
+        "page": 25,
+        "caption": "图H5.51：解图：各向同性假设给强度Φ𝑣/(4𝜋)，再换算接收面照度。"
+      },
+      {
+        "number": 52,
+        "page": 25,
+        "caption": "图H5.52：延时控制谱的相位平均，强度不平衡则先限制能见度的最大值。"
+      },
+      {
+        "number": 53,
+        "page": 25,
+        "caption": "图H5.53：解图：零延时的能见度也只有0.8；谱宽决定随延时衰减的尺度。"
+      },
+      {
+        "number": 54,
+        "page": 26,
+        "caption": "图H5.54：反射抵消同时要求两束振幅匹配和相位反向，只有厚度条件并不足够。"
+      },
+      {
+        "number": 55,
+        "page": 26,
+        "caption": "图H5.55：解图：膜厚改变往返相位，折射率匹配则决定相量能否等长。"
+      },
+      {
+        "number": 56,
+        "page": 26,
+        "caption": "图H5.56：周期和缝宽对应两种不同的相位差，缺级是两个条件重合。"
+      },
+      {
+        "number": 57,
+        "page": 26,
+        "caption": "图H5.57：解图：结构因子有三级峰，但被单元零点消去；示意峰高未按实际包络比例。"
+      },
+      {
+        "number": 58,
+        "page": 27,
+        "caption": "图H5.58：各环带都到同一轴上点，径向变化主要体现在二次传播相位。"
+      },
+      {
+        "number": 59,
+        "page": 27,
+        "caption": "图H5.59：解图：归一化振幅1 −e𝑖𝜒的端点沿以1 为圆心、半径为1 的圆运动；图中坐标等比例放大。"
+      },
+      {
+        "number": 60,
+        "page": 27,
+        "caption": "图H5.60：偏振方向角与波片轴角分别定义，不能只把轴角写进相位。"
+      },
+      {
+        "number": 61,
+        "page": 28,
+        "caption": "图H5.61：解图：用实际时间演化说明转向，可避免左右旋名称的观察方向歧义。"
+      },
+      {
+        "number": 62,
+        "page": 28,
+        "caption": "图H5.62：线偏振片只投影到实方向，可能看不到圆偏振分量。"
+      },
+      {
+        "number": 63,
+        "page": 28,
+        "caption": "图H5.63：解图：两个独立的Stokes 分量来源使线偏振分析与完整偏振测量不同。"
+      },
+      {
+        "number": 64,
+        "page": 29,
+        "caption": "图H5.64：题中指定的是晶体内部波法线角，不能将它当作能流角。"
+      },
+      {
+        "number": 65,
+        "page": 29,
+        "caption": "图H5.65：解图：比较的是能流轨迹与给定波法线的几何直线，不是另一个普通光折射实验。"
+      }
+    ],
+    "pdf_sha256": "6e0dde75270900debe831aeeb0e0b303f7a85132ba980cd734548d0a0fc485e4",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "page_metrics": [
+      {
+        "page": 1,
+        "body_bottom_fraction": 0.399
+      },
+      {
+        "page": 2,
+        "body_bottom_fraction": 0.426
+      },
+      {
+        "page": 3,
+        "body_bottom_fraction": 1.0
+      },
+      {
+        "page": 4,
+        "body_bottom_fraction": 0.988
+      },
+      {
+        "page": 5,
+        "body_bottom_fraction": 0.769
+      },
+      {
+        "page": 6,
+        "body_bottom_fraction": 0.936
+      },
+      {
+        "page": 7,
+        "body_bottom_fraction": 0.996
+      },
+      {
+        "page": 8,
+        "body_bottom_fraction": 0.965
+      },
+      {
+        "page": 9,
+        "body_bottom_fraction": 0.997
+      },
+      {
+        "page": 10,
+        "body_bottom_fraction": 0.977
+      },
+      {
+        "page": 11,
+        "body_bottom_fraction": 0.983
+      },
+      {
+        "page": 12,
+        "body_bottom_fraction": 0.996
+      },
+      {
+        "page": 13,
+        "body_bottom_fraction": 0.996
+      },
+      {
+        "page": 14,
+        "body_bottom_fraction": 0.968
+      },
+      {
+        "page": 15,
+        "body_bottom_fraction": 0.974
+      },
+      {
+        "page": 16,
+        "body_bottom_fraction": 1.001
+      },
+      {
+        "page": 17,
+        "body_bottom_fraction": 0.944
+      },
+      {
+        "page": 18,
+        "body_bottom_fraction": 0.983
+      },
+      {
+        "page": 19,
+        "body_bottom_fraction": 0.952
+      },
+      {
+        "page": 20,
+        "body_bottom_fraction": 1.002
+      },
+      {
+        "page": 21,
+        "body_bottom_fraction": 0.991
+      },
+      {
+        "page": 22,
+        "body_bottom_fraction": 0.885
+      },
+      {
+        "page": 23,
+        "body_bottom_fraction": 0.911
+      },
+      {
+        "page": 24,
+        "body_bottom_fraction": 0.973
+      },
+      {
+        "page": 25,
+        "body_bottom_fraction": 0.837
+      },
+      {
+        "page": 26,
+        "body_bottom_fraction": 0.991
+      },
+      {
+        "page": 27,
+        "body_bottom_fraction": 0.957
+      },
+      {
+        "page": 28,
+        "body_bottom_fraction": 0.768
+      },
+      {
+        "page": 29,
+        "body_bottom_fraction": 0.574
+      }
+    ],
+    "white_text": [],
+    "outside_page": [],
+    "inputs": {
+      "advanced/h5-crystals.tex": "822b49ef777bd16451ea00c6cf7528bb86854cd7290d66fd92c5cdd55159a2ab",
+      "advanced/h5-diagrams.tex": "c0e5e9388a9b2d5a67ecc19a88674532f8c9d30767de5f34c8c3e10643571d95",
+      "advanced/h5-diffraction.tex": "ee37d761607ef662d110b965903602444c06e17dc8aeeff9e24fd58cd9a03cc3",
+      "advanced/h5-e01.tex": "a630ee8a01dad72947d5ccc74e3a45041659bfeb7459f5daf70c89260cbc973b",
+      "advanced/h5-e02.tex": "0d19e87870cd36daf07c32ec72d2f89b2d5c38aa00979678b1fe9f2bf67ea4cf",
+      "advanced/h5-e03.tex": "1b115adb9f7abc76ee641459f36546514d7fe3992c916d09a78adb7013fa45ef",
+      "advanced/h5-e04.tex": "220d090144295c6406d08d68c46d0be4388fe61e3d99dbbafbafbe82176b83db",
+      "advanced/h5-e05.tex": "71a35c1a601f886ecfa355fea09f9c199203022e195705ec47f92ddc0034d259",
+      "advanced/h5-e06.tex": "106162dae263bedc621a6fa1c1192a3ece6b240c1eece86c577f524e32c4234b",
+      "advanced/h5-e07.tex": "79e9081bd8e41bafe374d59cf268063ea9e15a547bc329dd97c5d5c750aaed31",
+      "advanced/h5-e08.tex": "7a57bebdd40ac1ddded93419a131f089a241ea42468fdd8ff8a61bd63408eabe",
+      "advanced/h5-e09.tex": "a37d6fa1eae4f4860f1edd0ab6bf7a4ea2eed1ee33781d3e7d0e907b66e82c28",
+      "advanced/h5-e10.tex": "7284bc7da2038553861edf535320389e6f41102345ca4cd13e10abbf479c32f6",
+      "advanced/h5-e11.tex": "56fe68be6ba45554779ef31afa8a7c218d662842d7ea71661c02a13ca9ba435a",
+      "advanced/h5-imaging.tex": "dcdbce01513e9d194c872b8173826d86947aa1c2b42e88d00b2443f09bedcec2",
+      "advanced/h5-interference.tex": "35c270819d057434565a7f76404b5b9977562f512176cfcfca40e9e8753d91ad",
+      "advanced/h5-p01.tex": "def0b45115bc415fa2bc846350011a8ef4d89b0b13b186e3f5a7f62b68e6172f",
+      "advanced/h5-p02.tex": "2c4b5cacfb45b4082d5d10afb4cfae7287079c652ff6203ba179442fd3c70ce8",
+      "advanced/h5-p03.tex": "472babaf39e1093341e23875733b833c63ba4df692a3616a4f0e11a690a9ef54",
+      "advanced/h5-p04.tex": "c4cac5622fb08490897aa38fcbd45e32f68cb02d1bec8b796cb2a24d2830bc59",
+      "advanced/h5-p05.tex": "654bd6b06066494184718f5bee7d30e498136712e1951c28769e630c7fb6f5c4",
+      "advanced/h5-p06.tex": "8a6c2c54d51eac18faca170f9a941891c4442c8bdab9cf11d61f8f17a77640c4",
+      "advanced/h5-p07.tex": "7bd915397a5a1776c2c4d5692f00bfe554f13bffbced3a7108f1aa544bb42770",
+      "advanced/h5-p08.tex": "e853df848e728450ef2ae53593c7d35ef05cf49a0af71b1dc40232437d018730",
+      "advanced/h5-p09.tex": "e502afcdd46e6b1b7138a0a96a999b8ef32e98134f4f26a47e486b6fdd731a93",
+      "advanced/h5-p10.tex": "572128031e5bef36e68d7408fcb8239c15ae975261f3a636d983726239f1891f",
+      "advanced/h5-p11.tex": "8b991ddaf002daef1cf746e0ebab3facaabb8da56e6ff452919ec18fc6200f87",
+      "advanced/h5-p12.tex": "4f0c02c7e00d70503c8c240b057dd2c9ddd5892b75602ef8db9d6838395fe46a",
+      "advanced/h5-photometry.tex": "6a65064a190383bbb32995a929bfab244ea769f8e9bcd1d666c8e7de28188fac",
+      "advanced/h5-polarization.tex": "6b77b8a4d13ce9e6885ab76e27e363c870349714f8853d6c2feeb6ce198dfd29",
+      "advanced/h5-practice.tex": "bfe1a804501a4a592e40b9c859bfefe622be2617ec7fb944b42c7d798bf512d0",
+      "advanced/h5-rays.tex": "98db1c2d565c0f72971dcb55fcd8a14226f30723f906f0304d0b56447e7b26ce",
+      "advanced/h5-systems.tex": "8b126b9f83f607c6fcda5120aa8b24fee03b7efa01ace1b08d6b211a674e4fb9",
+      "advanced/h5-waves.tex": "b01e24df777ba10db5d3a0f7842a41b887e001ac3926bce48c850a2106e86f12",
+      "advanced/h5.tex": "877caff814a0b886fc432d1cbddfaca3d00cbf7829f5e6d7008395e6fdf3297b",
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "bookmarks": [
+      [
+        1,
+        "H5 光学",
+        3
+      ],
+      [
+        2,
+        "变折射率中的光线与费马原理",
+        3
+      ],
+      [
+        2,
+        "从等光程到矩阵成像",
+        7
+      ],
+      [
+        3,
+        "符号必须先于代数",
+        7
+      ],
+      [
+        3,
+        "用约化倾角避免介质交界处混乱",
+        7
+      ],
+      [
+        2,
+        "主面、节点、无焦系统与孔径",
+        8
+      ],
+      [
+        2,
+        "光度、辐射度与光扩展量",
+        11
+      ],
+      [
+        2,
+        "标量波、传播核与傅里叶平面",
+        12
+      ],
+      [
+        2,
+        "相干性、膜系与周期介质",
+        14
+      ],
+      [
+        2,
+        "衍射、半波带与离散波前",
+        16
+      ],
+      [
+        2,
+        "偏振：从Jones矢量到相干矩阵",
+        20
+      ],
+      [
+        2,
+        "晶体中波法线与能流的分离",
+        21
+      ],
+      [
+        2,
+        "分层训练与图文详解",
+        22
+      ]
+    ]
+  },
+  "unit-h5-training-sample": {
+    "status": "passed",
+    "pages": 5,
+    "figure_count": 12,
+    "figures": [
+      {
+        "number": 1,
+        "page": 2,
+        "caption": "图H5.1：横向梯度使偏离轴的光线弯回，初始倾角也会影响到达位置。"
+      },
+      {
+        "number": 2,
+        "page": 2,
+        "caption": "图H5.2：从第一镜前到第二镜后的矩阵包含中间的自由传播。"
+      },
+      {
+        "number": 3,
+        "page": 2,
+        "caption": "图H5.3：节点由光线方向不变定义，主点由等高共轭定义，两者应分别寻找。"
+      },
+      {
+        "number": 4,
+        "page": 3,
+        "caption": "图H5.4：亮度用投影面积定义；朗伯面亮度恒定不意味着单位立体角通量恒定。"
+      },
+      {
+        "number": 5,
+        "page": 3,
+        "caption": "图H5.5：先按光谱分量加权，再合成总光通量，不能先把总瓦数乘峰值效率。"
+      },
+      {
+        "number": 6,
+        "page": 3,
+        "caption": "图H5.6：延时控制谱的相位平均，强度不平衡则先限制能见度的最大值。"
+      },
+      {
+        "number": 7,
+        "page": 3,
+        "caption": "图H5.7：反射抵消同时要求两束振幅匹配和相位反向，只有厚度条件并不足够。"
+      },
+      {
+        "number": 8,
+        "page": 4,
+        "caption": "图H5.8：周期和缝宽对应两种不同的相位差，缺级是两个条件重合。"
+      },
+      {
+        "number": 9,
+        "page": 4,
+        "caption": "图H5.9：各环带都到同一轴上点，径向变化主要体现在二次传播相位。"
+      },
+      {
+        "number": 10,
+        "page": 4,
+        "caption": "图H5.10：偏振方向角与波片轴角分别定义，不能只把轴角写进相位。"
+      },
+      {
+        "number": 11,
+        "page": 5,
+        "caption": "图H5.11：线偏振片只投影到实方向，可能看不到圆偏振分量。"
+      },
+      {
+        "number": 12,
+        "page": 5,
+        "caption": "图H5.12：题中指定的是晶体内部波法线角，不能将它当作能流角。"
+      }
+    ],
+    "pdf_sha256": "6553e6e9d33ecd1bc252f3726b3ef91c42caf496a91ef01ac1520e1d4641fdf0",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "page_metrics": [
+      {
+        "page": 1,
+        "body_bottom_fraction": 0.399
+      },
+      {
+        "page": 2,
+        "body_bottom_fraction": 0.9
+      },
+      {
+        "page": 3,
+        "body_bottom_fraction": 0.905
+      },
+      {
+        "page": 4,
+        "body_bottom_fraction": 0.746
+      },
+      {
+        "page": 5,
+        "body_bottom_fraction": 0.457
+      }
+    ],
+    "white_text": [],
+    "outside_page": [],
+    "inputs": {
+      "advanced/h5-crystals.tex": "822b49ef777bd16451ea00c6cf7528bb86854cd7290d66fd92c5cdd55159a2ab",
+      "advanced/h5-diagrams.tex": "c0e5e9388a9b2d5a67ecc19a88674532f8c9d30767de5f34c8c3e10643571d95",
+      "advanced/h5-diffraction.tex": "ee37d761607ef662d110b965903602444c06e17dc8aeeff9e24fd58cd9a03cc3",
+      "advanced/h5-e01.tex": "a630ee8a01dad72947d5ccc74e3a45041659bfeb7459f5daf70c89260cbc973b",
+      "advanced/h5-e02.tex": "0d19e87870cd36daf07c32ec72d2f89b2d5c38aa00979678b1fe9f2bf67ea4cf",
+      "advanced/h5-e03.tex": "1b115adb9f7abc76ee641459f36546514d7fe3992c916d09a78adb7013fa45ef",
+      "advanced/h5-e04.tex": "220d090144295c6406d08d68c46d0be4388fe61e3d99dbbafbafbe82176b83db",
+      "advanced/h5-e05.tex": "71a35c1a601f886ecfa355fea09f9c199203022e195705ec47f92ddc0034d259",
+      "advanced/h5-e06.tex": "106162dae263bedc621a6fa1c1192a3ece6b240c1eece86c577f524e32c4234b",
+      "advanced/h5-e07.tex": "79e9081bd8e41bafe374d59cf268063ea9e15a547bc329dd97c5d5c750aaed31",
+      "advanced/h5-e08.tex": "7a57bebdd40ac1ddded93419a131f089a241ea42468fdd8ff8a61bd63408eabe",
+      "advanced/h5-e09.tex": "a37d6fa1eae4f4860f1edd0ab6bf7a4ea2eed1ee33781d3e7d0e907b66e82c28",
+      "advanced/h5-e10.tex": "7284bc7da2038553861edf535320389e6f41102345ca4cd13e10abbf479c32f6",
+      "advanced/h5-e11.tex": "56fe68be6ba45554779ef31afa8a7c218d662842d7ea71661c02a13ca9ba435a",
+      "advanced/h5-imaging.tex": "dcdbce01513e9d194c872b8173826d86947aa1c2b42e88d00b2443f09bedcec2",
+      "advanced/h5-interference.tex": "35c270819d057434565a7f76404b5b9977562f512176cfcfca40e9e8753d91ad",
+      "advanced/h5-p01.tex": "def0b45115bc415fa2bc846350011a8ef4d89b0b13b186e3f5a7f62b68e6172f",
+      "advanced/h5-p02.tex": "2c4b5cacfb45b4082d5d10afb4cfae7287079c652ff6203ba179442fd3c70ce8",
+      "advanced/h5-p03.tex": "472babaf39e1093341e23875733b833c63ba4df692a3616a4f0e11a690a9ef54",
+      "advanced/h5-p04.tex": "c4cac5622fb08490897aa38fcbd45e32f68cb02d1bec8b796cb2a24d2830bc59",
+      "advanced/h5-p05.tex": "654bd6b06066494184718f5bee7d30e498136712e1951c28769e630c7fb6f5c4",
+      "advanced/h5-p06.tex": "8a6c2c54d51eac18faca170f9a941891c4442c8bdab9cf11d61f8f17a77640c4",
+      "advanced/h5-p07.tex": "7bd915397a5a1776c2c4d5692f00bfe554f13bffbced3a7108f1aa544bb42770",
+      "advanced/h5-p08.tex": "e853df848e728450ef2ae53593c7d35ef05cf49a0af71b1dc40232437d018730",
+      "advanced/h5-p09.tex": "e502afcdd46e6b1b7138a0a96a999b8ef32e98134f4f26a47e486b6fdd731a93",
+      "advanced/h5-p10.tex": "572128031e5bef36e68d7408fcb8239c15ae975261f3a636d983726239f1891f",
+      "advanced/h5-p11.tex": "8b991ddaf002daef1cf746e0ebab3facaabb8da56e6ff452919ec18fc6200f87",
+      "advanced/h5-p12.tex": "4f0c02c7e00d70503c8c240b057dd2c9ddd5892b75602ef8db9d6838395fe46a",
+      "advanced/h5-photometry.tex": "6a65064a190383bbb32995a929bfab244ea769f8e9bcd1d666c8e7de28188fac",
+      "advanced/h5-polarization.tex": "6b77b8a4d13ce9e6885ab76e27e363c870349714f8853d6c2feeb6ce198dfd29",
+      "advanced/h5-practice.tex": "bfe1a804501a4a592e40b9c859bfefe622be2617ec7fb944b42c7d798bf512d0",
+      "advanced/h5-rays.tex": "98db1c2d565c0f72971dcb55fcd8a14226f30723f906f0304d0b56447e7b26ce",
+      "advanced/h5-systems.tex": "8b126b9f83f607c6fcda5120aa8b24fee03b7efa01ace1b08d6b211a674e4fb9",
+      "advanced/h5-waves.tex": "b01e24df777ba10db5d3a0f7842a41b887e001ac3926bce48c850a2106e86f12",
+      "advanced/h5.tex": "877caff814a0b886fc432d1cbddfaca3d00cbf7829f5e6d7008395e6fdf3297b",
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "bookmarks": [
+      [
+        1,
+        "H5 光学",
+        2
+      ],
+      [
+        2,
+        "分层训练",
+        2
+      ]
+    ]
+  }
+}

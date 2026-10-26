@@ -1,0 +1,79 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "guide-cleanup-20261026",
+  "chapter": 1,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 10,
+    "practices": 24,
+    "solutions": 34,
+    "figures": 82,
+    "training_figures": 24
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch01-background.tex": "ce67c0aa50aaae04a79eaa094ef646ae94a4033652c01b83e5b91f8a5aae5d0f",
+    "chapters/ch01-diagrams.tex": "22c93df454d0e4bb06608ae307ab7ae93b58c2bbf52c503ef7a925d6b7d1bdbc",
+    "chapters/ch01-introduction.tex": "76930361947e76fb4b8bfc4545d8891821ec495742a550035b9c885ead3b15e9",
+    "chapters/ch01-practice.tex": "5b70714a2776a72c3a7c05db983b5a14fd456a72d1718fa5a0a16702a30a9dc6",
+    "chapters/ch01-restoration-figures.tex": "890f82a0c2ae4ef4aa46968c240e3151c555a564ef3661d399186991739e00f8",
+    "chapters/ch01-review-figures.tex": "853db8925c40c99deab3cfc3f11b8bc1e1775654f089df5786a118c42d123297",
+    "chapters/ch01-sample-examples.tex": "4386ed1059f938eb064d74cec69701921b2b0552ac5b7a864c01863db8c51873",
+    "chapters/ch01-sample-figures.tex": "7c9140c28fb5b8d81f626d1a3aa71e5593927f374459d676ae115cd1edb15aae",
+    "chapters/ch01-solutions.tex": "026746484fe66636845bc73307caffd747d5ee5b16d1b6dd6c312cd7abeb6fc4",
+    "chapters/ch01-theory.tex": "6967c885aadd649a06b7c73be0f4eba66444313737a0b94851d26ea18633c1fa",
+    "chapters/ch01-training-layout.tex": "cd9829cd5fdb96d614b446dab6f12c80bdf55bed0fe413ef8bd6c3ece8ae511b",
+    "chapters/ch01.tex": "bab3926528f20d602aafd14319c502651f3899f595be5667d196cb228b23f432",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第01章_运动学_含详解.pdf",
+      "sha256": "5ca5ca3c9cd0f160ee949cad393822f6d88b9cf4e933ae4a8cd3b5d279059d54",
+      "pages": 76,
+      "figures": 82,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第01章_运动学_无解答.pdf",
+      "sha256": "877961f1e9395fe9a9705573ec489a3bb0c2ad45eb21ec1857cf8bacae14c39d",
+      "pages": 11,
+      "figures": 24,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第01章_可编辑TeX与TikZ源码.zip",
+    "sha256": "f5636645c0c73eeea9d2c3c81ead0f2e260ece07a8ec5355125383c6d6de8086",
+    "files": 17,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "题目、解答和配图源逐题一致，沿用前一版独立物理检查；本轮不记作重跑。",
+    "report": "reviews/guide-cleanup-20261026/source_audit.json"
+  },
+  "prior_review": "reviews/guide-cleanup-20261026/before/review-records/chapter-01-sample.json",
+  "evidence_sha256": {
+    "reviews/guide-cleanup-20261026/source_audit.json": "ad78d3843fe60de56e924e0ecdcf963bc7e877a04a01b575dd33811854283a83",
+    "reviews/guide-cleanup-20261026/01/pdf_checks.json": "1f07df5c8ac658151f9c311ae94a843a358a73e38b711c9cb370d511b5ce384c",
+    "reviews/guide-cleanup-20261026/01/layout_continuity.json": "e78f05c34e681452c03f62a1aa8e1ec8195b64f1774a64a4551ec9a9ae81577a",
+    "reviews/guide-cleanup-20261026/visual_review.md": "50b06f037bf7c84f06656bc487d067473c1b8811604d8b3eae4f320ac84a1b90",
+    "reviews/guide-cleanup-20261026/packages/01-package.json": "882c2915e2c177e418641d724380f6a930f520de23b62f0257a78cc2a191e7d9"
+  },
+  "visual_review": "reviews/guide-cleanup-20261026/visual_review.md",
+  "unresolved_findings": [],
+  "release_status": "published",
+  "review_scope": "删除导学、自检与训练安排，具体物理条件并入正文；题目、解答和TikZ图源保持完整，复核当前分页与独立源码编译。",
+  "editorial_review": "reviews/guide-cleanup-20261026/REVISION.md"
+}

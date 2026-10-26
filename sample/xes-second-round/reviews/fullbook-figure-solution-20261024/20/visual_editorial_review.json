@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。",
+  "editorial_decision": "展开相量、支路功率、双初值、补偿区间、双T消元和LC选根；修窄峰采样、耦合拍曲线及电路标注。",
+  "pdfs": {
+    "lecture": {
+      "pages": 45,
+      "figures": 78,
+      "sha256": "d2a9874dbb6f79382effb1d363ceb4ee92353a90fdb1e744be597082f725f764"
+    },
+    "training": {
+      "pages": 10,
+      "figures": 24,
+      "sha256": "503c30c3508d9ef3b07d58c1b612c79a526b9d1ee5b387b5d01ee255dafff242"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/20/pdf_checks.json": "6e21d85f253978a16d57d04bd57802c6c9e324cb3e32d32e112c2042d166b4cd",
+    "reviews/fullbook-figure-solution-20261024/20/independent_checks.json": "9430e2f80e595724327e2b1f08c621652c2a3d6a995f66b292923bcaafab6855",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/20/render/lecture-figures-01.jpg": "be719444c4870acafae95dba34118b6f0d1eacba3707292267b8b47b8a01185c",
+    "reviews/fullbook-figure-solution-20261024/20/render/lecture-figures-02.jpg": "e485b85c4c287956efb27db25727cb4d99666ef5f202e637fe2fe6c73ec0daaf",
+    "reviews/fullbook-figure-solution-20261024/20/render/lecture-figures-03.jpg": "41984091fca70bdce269474578638b6a99353c58031618a3f25f7926857089cd",
+    "reviews/fullbook-figure-solution-20261024/20/render/lecture-figures-04.jpg": "c0b39ae7a18ef484e199e87e619e2195f423dc9f70020ec57c5c0dec9f5d6038",
+    "reviews/fullbook-figure-solution-20261024/20/render/lecture-figures-05.jpg": "ec3cde5f7b3b0ea0cb40a70f6204508a9fdc1ab16d6e9ee14d1b033d71385f84",
+    "reviews/fullbook-figure-solution-20261024/20/render/lecture-figures-06.jpg": "3a82fe0d46f7068e9ba96ae20f84b3f151b9bfc67737992b6d58947adae04168",
+    "reviews/fullbook-figure-solution-20261024/20/render/lecture-figures-07.jpg": "579f1555395e1ab8141e75dd42113e72d436cff506fa857df7ad1a7f8062f18f",
+    "reviews/fullbook-figure-solution-20261024/20/render/lecture-pages-01.jpg": "1be0fe981bf949491eb31233ff8ff262fd919a972d28217579a6f2a04e4adb18",
+    "reviews/fullbook-figure-solution-20261024/20/render/lecture-pages-02.jpg": "3e02d3edb3d4a907f63ab21a7b4deb060ac76cad4354aa941931778e98e38b00",
+    "reviews/fullbook-figure-solution-20261024/20/render/lecture-pages-03.jpg": "068924ddbd233843f9a62466d4f2a7741dfc76c7469c491deb77050e2fb8c8cc",
+    "reviews/fullbook-figure-solution-20261024/20/render/lecture-pages-04.jpg": "dd8246c73f97764d4819d94796c253f66943a65c267d696d9c41733395d13f47",
+    "reviews/fullbook-figure-solution-20261024/20/render/lecture-pages-05.jpg": "6647d518b863277c51711733b9d4c8f311e8731d041e8a95a6e562adb13906b0",
+    "reviews/fullbook-figure-solution-20261024/20/render/lecture-pages-06.jpg": "9937fb3d1327a086662a4803b9c181411a2d48ca815a248912af5d1e8d95817e",
+    "reviews/fullbook-figure-solution-20261024/20/render/training-pages-01.jpg": "e4c5224962279f80a18c67f4717900580576eccdc3bbb59538577bfed6984d42",
+    "reviews/fullbook-figure-solution-20261024/20/render/training-pages-02.jpg": "b22f6ca8a323376f8414fafd57bb3e975540ca9547276bb38e5e5ba1b27ca77b"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

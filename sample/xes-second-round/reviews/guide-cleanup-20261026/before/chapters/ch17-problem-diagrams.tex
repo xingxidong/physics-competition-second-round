@@ -1,0 +1,114 @@
+\newcommand{\ChSeventeenFiniteWire}{%
+\begin{chseventeenfigure}\begin{tikzpicture}
+\draw[thick](-2,0)--(4,0);
+\fill(0,1.8)circle(2pt)node[above]{$P$};
+\draw[dashed](0,0)--(0,1.8);\node[left]at(0,.6){$a$};
+\draw(-2,0)--(0,1.8)--(4,0);
+\draw(0,1.3)arc(-90:-138:.5);\node at(-.48,1.15){$\theta_1$};
+\draw(0,1)arc(-90:-24:.8);\node at(.63,.85){$\theta_2$};
+\draw[component](1,0)--(2,0)node[midway,below]{$I$};
+\node[below]at(-2,0){$-L$};\node[below]at(4,0){$2L$};
+\end{tikzpicture}\bookcaption{端点角相对垂线定义；各线元对$P$的场垂直同一平面。}\end{chseventeenfigure}}
+\newcommand{\ChSeventeenOverlap}{%
+\begin{chseventeenfigure}\begin{tikzpicture}
+\draw[thick](-.8,0)circle(1.5);\draw[thick](.8,0)circle(1.5);
+\fill(-.8,0)circle(2pt)node[below]{$\vect c_1$};
+\fill(.8,0)circle(2pt)node[below]{$\vect c_2$};
+\node at(-1.5,.65){$\odot\,j$};\node at(1.5,.65){$\otimes\,j$};
+\fill(0,.6)circle(1.5pt)node[above]{$P$};\draw[component](-.8,0)--(0,.6)node[midway,left]{$\vect r_1$};\draw[component](.8,0)--(0,.6)node[midway,right]{$\vect r_2$};
+\draw[vector](-.8,-1.9)--(.8,-1.9)node[midway,below]{$\vect c_2-\vect c_1$};
+\end{tikzpicture}\bookcaption{两相反均匀电流柱的叠加；公共区域的净电流为零，外部源仍可给出非零场。}\end{chseventeenfigure}}
+\newcommand{\ChSeventeenCoax}{%
+\begin{chseventeenfigure}\begin{tikzpicture}[scale=.9]
+\draw[thick](0,0)circle(.65);\draw[thick](0,0)circle(1.5);
+\draw[vector](0,0)--(.46,.46)node[midway,above left]{$a$};
+\draw[vector](0,0)--(-1.3,-.75)node[midway,below]{$b$};
+\node at(0,0){$\odot\,I$};\node at(1.2,1){$\otimes\,I$};
+\node at(0,-2.1){横截面};
+\begin{scope}[xshift=4cm]
+\draw(0,-1)--(5,-1)(0,1)--(5,1);
+\draw[dashed](0,0)--(5,0);
+\draw[component](1,.55)--(2,.55)node[midway,above]{$I$};
+\draw[component](4,1.3)--(3,1.3)node[midway,above]{返回};
+\draw[vector](2,-.2)--(2,-.9)node[left]{$\vect E$};
+\node at(3,-.5){$\otimes\,\vect B$};
+\draw[vector](3,0)--(4.5,0)node[above]{$v_z$};
+\draw[thick,DeepBlue]plot[domain=0:5,samples=80](\x,{.4*sin(180*\x)});
+\node at(2.5,-1.6){薄内外导体间可取直线或螺旋轨道};
+\end{scope}
+\end{tikzpicture}\bookcaption{同轴电缆的截面和轴向示意；内外电流反向，曲线只表示轨道形式。}\end{chseventeenfigure}}
+\newcommand{\ChSeventeenSkew}{%
+\begin{chseventeenfigure}\begin{tikzpicture}
+\coordinate(A)at(-2,1.7);\coordinate(B)at(2,1.7);
+\coordinate(C)at(-1,-2.4);\coordinate(D)at(1,-1);
+\draw[vector](-3,0)--(3,0)node[right]{$x$};
+\draw[vector](-1.5,-1.05)--(1.8,1.26)node[right]{$y$};
+\draw[vector](0,-2.8)--(0,2.5)node[above]{$z$};
+\draw[thick](A)--(B)--(D)--(C)--cycle;
+\foreach\p in {A,B,C,D}\fill(\p)circle(2pt)node[above left]{$\p$};
+\draw[component](-1.3,1.7)--(-.3,1.7)node[midway,above]{$I$};
+\fill(0,0)circle(2pt)node[below right]{$O$};
+\node at(6,.8){$AB\parallel x,\quad CD\parallel y$};
+\node at(6,0){中点高度分别为$+a,-a$};
+\node at(6,-.8){两段长度均为$2b$};
+\end{tikzpicture}\bookcaption{空间四边形的投影，交叉的轴线不是额外电路节点。}\end{chseventeenfigure}}
+\newcommand{\ChSeventeenSphere}{%
+\begin{chseventeenfigure}\begin{tikzpicture}
+\draw[fill=PaleBlue](0,0)circle(1.3);
+\draw[vector](0,0)--(1.3,0)node[midway,below]{$a$};
+\foreach\x in {-2,-.7,.7,2}\draw[component](\x,-1.8)--(\x,-.7);
+\foreach\x in {-2,-.7,.7,2}\draw[component](\x,.7)--(\x,1.8);
+\node at(0,2.2){$\vect B_0$};\node at(0,.4){$\mu$};
+\node[right]at(1.7,0){外部$\mu_0$，无自由面电流};
+\end{tikzpicture}\bookcaption{线性磁介质球的边界问题；箭头只给远场方向，实际外场还含偶极扰动。}\end{chseventeenfigure}}
+\newcommand{\ChSeventeenGrav}{%
+\begin{chseventeenfigure}\begin{tikzpicture}
+\draw[thick](0,0)ellipse(3 and 1);
+\fill[PaleBlue](0,0)circle(.6);\draw(0,0)circle(.6);
+\draw[vector](0,0)--(0,2)node[above]{$\vect S=\mathcal I\vect\omega$};
+\fill(-2.6,-.5)circle(2pt);
+\draw[vector](0,0)--(-2.6,-.5)node[midway,below]{$r$};
+\draw[component](-2.6,-.5)--(-1.7,-.86)node[below]{$\vect v$};
+\end{tikzpicture}\bookcaption{旋转球体及赤道轨道，场的系数与力的规则按题给类比模型成套使用。}\end{chseventeenfigure}}
+\newcommand{\ChSeventeenHelmholtz}{%
+\begin{chseventeenfigure}\begin{tikzpicture}
+\draw[thick](-2,0)ellipse(.6 and 1.5);\draw[thick](2,0)ellipse(.6 and 1.5);
+\draw[vector](-3,0)--(3.5,0)node[right]{$z$};
+\draw[component](-1.4,0)arc(0:70:.6 and 1.5)node[above]{$NI$};
+\draw[component](2.6,0)arc(0:70:.6 and 1.5)node[above]{$NI$};
+\draw[vector](-2,-2)--(2,-2)node[midway,below]{$d$};
+\draw[vector](-2,0)--(-2,-1.5)node[midway,left]{$R$};
+\fill(0,0)circle(2pt)node[below]{$O$};
+\end{tikzpicture}\bookcaption{两个共轴同向圆线圈；间距条件应由中心场的二阶导数确定。}\end{chseventeenfigure}}
+\newcommand{\ChSeventeenArc}{%
+\begin{chseventeenfigure}\begin{tikzpicture}
+\draw[thick](0,3)--(0,1.5)arc(90:0:1.5)--(3,0);
+\draw[dashed](0,0)--(0,1.5)(0,0)--(1.5,0);
+\fill(0,0)circle(2pt)node[below left]{$O$};
+\draw[component](0,2.7)--(0,2)node[left]{$I$};
+\draw[component](2,0)--(2.7,0);
+\node[left]at(0,.75){$R$};
+\node[align=center]at(4.5,1.5){两引线均沿过$O$的半径线\\连接处允许导线转折};
+\end{tikzpicture}\bookcaption{圆心位于两引线的延长线上，只有圆弧贡献圆心磁场。}\end{chseventeenfigure}}
+\newcommand{\ChSeventeenSplit}{%
+\begin{chseventeenfigure}\begin{tikzpicture}
+\draw[thick](0,0)circle(1.5);
+\coordinate(P)at(130:1.5);\coordinate(Q)at(0:1.5);
+\draw[component](130:2.8)--(P)node[midway,left]{$I$};
+\draw[component](Q)--(2.8,0)node[midway,above]{$I$};
+\draw[dashed](P)--(0,0)--(Q);\fill(0,0)circle(2pt)node[below]{$O$};
+\node[above]at(P){$P$};\node[below]at(Q){$Q$};
+\draw(.5,0)arc(0:130:.5);\node at(.4,.55){$\theta$};
+\draw[component](75:1.5)arc(75:50:1.5)node[above right]{$I_1$};
+\draw[component](210:1.5)arc(210:240:1.5)node[below left]{$I_2$};
+\end{tikzpicture}\bookcaption{均匀圆环在两点间分流，两弧电流绕圆心的方向相反。}\end{chseventeenfigure}}
+\newcommand{\ChSeventeenGap}{%
+\begin{chseventeenfigure}\begin{tikzpicture}
+\draw[fill=PaleBlue](0,0)circle(1.5);\draw[fill=white](0,0)circle(.9);
+\fill[white](.88,-.12)rectangle(1.6,.12);
+\draw(.9,-.12)--(1.5,-.12)(.9,.12)--(1.5,.12);
+\foreach\a in {130,140,150,160,170,180}\draw[thick](\a:.82)--(\a:1.6);
+\node at(-2,1){$N,I$};\node at(.1,1.2){$\mu$};
+\draw[vector](2,-.12)--(2,.12); \node[right]at(2,0){$g$};
+\draw[component](0,-1.2)arc(270:310:1.2)node[below right]{$\Phi$};
+\end{tikzpicture}\bookcaption{平均磁路模型包含磁芯和空气隙两段，气隙处的边缘场在本题中忽略。}\end{chseventeenfigure}}

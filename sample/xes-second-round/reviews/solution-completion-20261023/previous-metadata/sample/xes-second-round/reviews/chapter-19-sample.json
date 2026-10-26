@@ -1,0 +1,127 @@
+{
+  "status": "sample_reviewed",
+  "completed_on": "2026-10-13",
+  "counts": {
+    "examples": 8,
+    "practices": 14,
+    "solutions": 22,
+    "figures": 15
+  },
+  "independent_physics_checks": 61,
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch19-diagrams.tex": "f0861e4954379969c3f8b66bab95ef68f828a3f1378dfa5e1f962b4da99c33d0",
+    "chapters/ch19-dynamics.tex": "6f9af9333187b16c3ab462e650019e8b3ecdf1a2118dc4b432ba2947eaadbfb1",
+    "chapters/ch19-energy.tex": "18cf12ba02a8140befe5090aca90b25dd834fdda7c37a04c73e30b9618671197",
+    "chapters/ch19-equations.tex": "88c17f0c88b48bb045af25a34b857ef56a38f46e7ec202681117e1ac5bf6d88c",
+    "chapters/ch19-examples.tex": "d73e8fbe3743c4af113b6b60d8b46d9f9a3f554aeb7ee9011223d32e581e1c97",
+    "chapters/ch19-guide.tex": "bdc535f706b8b6b89b1ca398852c10bfb13522388fe92e71eebe05201cb402c9",
+    "chapters/ch19-potentials.tex": "a3d11b77e80f27366310d59e70efe21cdd7022e025e687c00a9bc6767e03baca",
+    "chapters/ch19-practice.tex": "a5dd65493b6ffe29c1fe0e96a8e2f8e56e4814863be37f0332bb704a1a079050",
+    "chapters/ch19-radiation.tex": "4472aa0fdd90d4df16af4a0034483d5f39ec26e4490e28caaf26dddf6c1f9b29",
+    "chapters/ch19-solutions.tex": "a04e4a08bc069afa477d4c77091d8b52059381f8381168ba22bc1f874c5f402f",
+    "chapters/ch19-waves.tex": "6b49ed00d432750b72122714d1dd6adbda057f4f631977d75c798cde622a16f4",
+    "chapters/ch19.tex": "fb34539461f6ff1308cd99da805fe3ce3b123975f99c05d042deda7a760c64bd",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "artifacts": {
+    "chapter-19-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第19章_麦克斯韦方程与电磁波_含详解.pdf",
+      "sha256": "0f09f7280a542c9a4efa1bf1180320fa22f3682c80f2694bfc46764142672173",
+      "pages": 28,
+      "figures": 15,
+      "status": "sample_reviewed"
+    },
+    "chapter-19-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第19章_麦克斯韦方程与电磁波_无解答.pdf",
+      "sha256": "826f054fe84997fda5facc611d86568fac4cb23c5c295960711593e5e20a58a9",
+      "pages": 6,
+      "figures": 7,
+      "status": "sample_reviewed"
+    }
+  },
+  "source_review_scope": {
+    "historical_review": {
+      "path": "reviews/ch10-19-quality-review-20261013/previous/ch19/review.json",
+      "sha256": "aaf304b1a81966ef92b28f0141c737e3479cf3037fe9a27a02f020fb6c16b810",
+      "role": "本轮修订前的源资料审查范围、原文落点与历史证据"
+    },
+    "current_revision": {
+      "record": "reviews/ch10-19-quality-review-20261013/content_checks.json",
+      "source_tex_sha256": {
+        "ch19-diagrams.tex": "f0861e4954379969c3f8b66bab95ef68f828a3f1378dfa5e1f962b4da99c33d0",
+        "ch19-dynamics.tex": "6f9af9333187b16c3ab462e650019e8b3ecdf1a2118dc4b432ba2947eaadbfb1",
+        "ch19-energy.tex": "18cf12ba02a8140befe5090aca90b25dd834fdda7c37a04c73e30b9618671197",
+        "ch19-equations.tex": "88c17f0c88b48bb045af25a34b857ef56a38f46e7ec202681117e1ac5bf6d88c",
+        "ch19-examples.tex": "d73e8fbe3743c4af113b6b60d8b46d9f9a3f554aeb7ee9011223d32e581e1c97",
+        "ch19-guide.tex": "bdc535f706b8b6b89b1ca398852c10bfb13522388fe92e71eebe05201cb402c9",
+        "ch19-potentials.tex": "a3d11b77e80f27366310d59e70efe21cdd7022e025e687c00a9bc6767e03baca",
+        "ch19-practice.tex": "a5dd65493b6ffe29c1fe0e96a8e2f8e56e4814863be37f0332bb704a1a079050",
+        "ch19-radiation.tex": "4472aa0fdd90d4df16af4a0034483d5f39ec26e4490e28caaf26dddf6c1f9b29",
+        "ch19-solutions.tex": "a04e4a08bc069afa477d4c77091d8b52059381f8381168ba22bc1f874c5f402f",
+        "ch19-waves.tex": "6b49ed00d432750b72122714d1dd6adbda057f4f631977d75c798cde622a16f4",
+        "ch19.tex": "fb34539461f6ff1308cd99da805fe3ce3b123975f99c05d042deda7a760c64bd"
+      }
+    },
+    "limits": "当前十章源稿全部审读；原始扫描资料完整性范围详见历史审阅，未宣称本轮逐页重审全部原件。"
+  },
+  "visual_review": {
+    "status": "passed",
+    "reviewed_on": "2026-10-13",
+    "artifact_sha256": {
+      "chapter-19-sample": "0f09f7280a542c9a4efa1bf1180320fa22f3682c80f2694bfc46764142672173",
+      "chapter-19-training-sample": "826f054fe84997fda5facc611d86568fac4cb23c5c295960711593e5e20a58a9"
+    },
+    "pages_checked": {
+      "lecture": 28,
+      "training": 6
+    },
+    "figures_checked": 15,
+    "method": "两版全部页面图集目视检查；含详解版全部编号图的图示图集检查；关键公式和修改图放大检查。最后文字、分页调整引起变化的80页再次检查，第16章最终p_F标签调整另行复核。",
+    "high_resolution_pages": [
+      10,
+      24
+    ],
+    "high_resolution_figures": [],
+    "evidence_sha256": {
+      "reviews/ch10-19-quality-review-20261013/ch19/render/chapter-19-sample-contact-01.jpg": "e8fd0412299d98c8f960a982b7161cc67ff5a74867ce083d2ddaca04c6a0d464",
+      "reviews/ch10-19-quality-review-20261013/ch19/render/chapter-19-sample-contact-02.jpg": "2d744b28f241926ef0c023cf9e057f8c4208e522cd8c0cc196ecc8e014dc677b",
+      "reviews/ch10-19-quality-review-20261013/ch19/render/chapter-19-sample-contact-03.jpg": "d7e7f355cf75492df59212ea2edfc5490895c4d9bbce65c5c8d697431a08c47e",
+      "reviews/ch10-19-quality-review-20261013/ch19/render/chapter-19-sample-contact-04.jpg": "4937c57e2624f3280a2aee42bb5bcc066fd5732c3c56efb3fe96ffd7adbdf561",
+      "reviews/ch10-19-quality-review-20261013/ch19/render/chapter-19-training-sample-contact-01.jpg": "c4084b80e0070454f442360fc4bb22366d4e76cee0f52b7c4fd9ee1f3c458e3a",
+      "reviews/ch10-19-quality-review-20261013/ch19/render/figures-contact-01.jpg": "7b4bff1f56048aba57a70fe09f02d28f1d528d587de40ebebffedabb4b7350a7",
+      "reviews/ch10-19-quality-review-20261013/ch19/render/figures-contact-02.jpg": "43e2734da35f0a3ba579dacfe03830fbbe490ca97d7cf43128ee978ebbbf8007",
+      "reviews/ch10-19-quality-review-20261013/ch19/render/chapter-19-sample-detail-10.png": "572da33f6cf9a3b5ad9401e04ed992c905c3fff16ce8f298f96aa44340c30f48",
+      "reviews/ch10-19-quality-review-20261013/ch19/render/chapter-19-sample-detail-24.png": "8c3a2d2c011f31e349a9d3a5c7edd14b5bcec14effc5539a94d010ea1856e0f7"
+    },
+    "unresolved_findings": []
+  },
+  "unresolved_findings": [],
+  "evidence_sha256": {
+    "reviews/ch10-19-quality-review-20261013/README.md": "d70c1da88d4e5415c0ea9cbdef1dbd51d7ab9ce085f9333182f34d302dc49a49",
+    "reviews/ch10-19-quality-review-20261013/before.json": "1b18665305ef75073d277898bf9066ec55d6244ebef259c07415784f8645ffe9",
+    "reviews/ch10-19-quality-review-20261013/findings.md": "2aeea0dd191cfc627cc2f9c4dbb1c9b966ebc2e954a097655200a7a55880447e",
+    "reviews/ch10-19-quality-review-20261013/content_checks.json": "e8e9fb18c6f76ad77d2e37fcb8fc90d9959afd70f81f4ca98b5fc20ff754ac8a",
+    "reviews/ch10-19-quality-review-20261013/math_checks.json": "65c45053aed2b6cdabe4681f5fe91a71af72defc96abd52be9b3fc3bcea62ccc",
+    "reviews/ch10-19-quality-review-20261013/pdf_checks.json": "76f679ba5c7b4e13c5b4e7d596ff295bc915a3b9c5f471ec39c99c69a2c4fa7b",
+    "reviews/ch10-19-quality-review-20261013/visual_review.json": "32825d238268ce90d34cbe9e39af9fecc04efecf9ca2c7bbff1583d0b4a46d63",
+    "reviews/ch10-19-quality-review-20261013/language_edits.json": "ee9f15f5eeae1e23cb3cf05e06918fea97260bf2f7ec514b6ca8544d73bdc74c",
+    "reviews/ch10-19-quality-review-20261013/learning_routes.json": "5969515f84a33edcae985ece4094294b44c5b3d703a65e412c5808137f1d4a39",
+    "reviews/ch10-19-quality-review-20261013/check_math.py": "4e5e9b56aa0d32519aa7ddba9f0dd53bbe1d3e0f86837756358be526a4a04cf9",
+    "reviews/ch10-19-quality-review-20261013/check_content.py": "8ef5484b1ebc46e78f0869b05507cfbdedb4f096970b36ce6091fb37ce0101bb",
+    "reviews/ch10-19-quality-review-20261013/inspect_pdfs.py": "ad0a35a05197762c7f2da5899f9d8faf31cd7135ee8957719d98102ea853a3b0",
+    "reviews/ch10-19-quality-review-20261013/prepare_delivery_records.py": "eda3d90db3eea24a55e7398cc4aaaf56621d2e2653d9a5bd0e485d875222b4f3",
+    "reviews/ch10-19-quality-review-20261013/finalize_revision.py": "67f08ce5d1561662af7f056f4f31ec129b4758aa8fc64b6e3c389ac838dc75e1"
+  },
+  "compiler": "Existing multi-file XeLaTeX project; two successful passes per edition.",
+  "limits": "Chapter 19 samples only; full-book release remains not_ready.",
+  "revision": "quality-review-20261013",
+  "scope": "第10—19章当前源稿通读、定点修正、复算及两版版面复核；原始资料范围沿用前次记录，非全书正式发布。",
+  "previous_review": {
+    "path": "reviews/ch10-19-quality-review-20261013/previous/ch19/review.json",
+    "sha256": "aaf304b1a81966ef92b28f0141c737e3479cf3037fe9a27a02f020fb6c16b810",
+    "role": "本轮修订前的源资料审查范围、原文落点与历史证据"
+  },
+  "notes": "修复角坐标编码，补贝塞尔递推及积分核验。 补学习和训练路线，按用户要求统一使用规范物理术语。"
+}

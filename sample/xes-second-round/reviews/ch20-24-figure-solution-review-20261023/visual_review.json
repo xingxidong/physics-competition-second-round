@@ -1,0 +1,374 @@
+{
+  "status": "reviewed",
+  "reviewed_on": "2026-10-23",
+  "method": "415幅修订前讲义图逐图检查；272页最终PDF版面复查；变更图放大检查并与题设、解答核对。未变更图结合原图与最终页面检查。",
+  "before_inventory": "before_inventory.json",
+  "before_lecture_figures": 415,
+  "after_lecture_figures": 417,
+  "artifacts": {
+    "chapter-20-sample": {
+      "pdf_sha256": "91e124b529cc6613d515413bf40071bc2a490dfc85f8cf2d98b552b678738ba7",
+      "reviewed_page_range_inclusive": [
+        1,
+        39
+      ],
+      "reviewed_figure_range_inclusive": [
+        1,
+        78
+      ],
+      "enlarged_final_lecture_figures": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "page_montages": [
+        "after/chapter-20-sample-pages-01.jpg",
+        "after/chapter-20-sample-pages-02.jpg",
+        "after/chapter-20-sample-pages-03.jpg",
+        "after/chapter-20-sample-pages-04.jpg",
+        "after/chapter-20-sample-pages-05.jpg",
+        "after/chapter-20-sample-pages-06.jpg",
+        "after/chapter-20-sample-pages-07.jpg"
+      ]
+    },
+    "chapter-20-training-sample": {
+      "pdf_sha256": "6d07d17cd63c2769940695bd540fb6285b8980b165240e0cb923031fde0a5c81",
+      "reviewed_page_range_inclusive": [
+        1,
+        10
+      ],
+      "reviewed_figure_range_inclusive": [
+        1,
+        24
+      ],
+      "enlarged_final_lecture_figures": [],
+      "page_montages": [
+        "after/chapter-20-training-sample-pages-01.jpg",
+        "after/chapter-20-training-sample-pages-02.jpg"
+      ]
+    },
+    "chapter-21-sample": {
+      "pdf_sha256": "3efe1122004341fb5e3fb255efdfcefaf936b61d0966fc20e7565b31f1156879",
+      "reviewed_page_range_inclusive": [
+        1,
+        42
+      ],
+      "reviewed_figure_range_inclusive": [
+        1,
+        82
+      ],
+      "enlarged_final_lecture_figures": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "page_montages": [
+        "after/chapter-21-sample-pages-01.jpg",
+        "after/chapter-21-sample-pages-02.jpg",
+        "after/chapter-21-sample-pages-03.jpg",
+        "after/chapter-21-sample-pages-04.jpg",
+        "after/chapter-21-sample-pages-05.jpg",
+        "after/chapter-21-sample-pages-06.jpg",
+        "after/chapter-21-sample-pages-07.jpg"
+      ]
+    },
+    "chapter-21-training-sample": {
+      "pdf_sha256": "e343b7b40e70817c48dbcb64ac78fe76a697d82f88187265cee54c09b830aa7f",
+      "reviewed_page_range_inclusive": [
+        1,
+        10
+      ],
+      "reviewed_figure_range_inclusive": [
+        1,
+        24
+      ],
+      "enlarged_final_lecture_figures": [],
+      "page_montages": [
+        "after/chapter-21-training-sample-pages-01.jpg",
+        "after/chapter-21-training-sample-pages-02.jpg"
+      ]
+    },
+    "chapter-22-sample": {
+      "pdf_sha256": "2eae034cae28baccd2998b987fb409299d81e7691d8980b0adbafee24e69a04b",
+      "reviewed_page_range_inclusive": [
+        1,
+        46
+      ],
+      "reviewed_figure_range_inclusive": [
+        1,
+        82
+      ],
+      "enlarged_final_lecture_figures": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        41,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "page_montages": [
+        "after/chapter-22-sample-pages-01.jpg",
+        "after/chapter-22-sample-pages-02.jpg",
+        "after/chapter-22-sample-pages-03.jpg",
+        "after/chapter-22-sample-pages-04.jpg",
+        "after/chapter-22-sample-pages-05.jpg",
+        "after/chapter-22-sample-pages-06.jpg",
+        "after/chapter-22-sample-pages-07.jpg",
+        "after/chapter-22-sample-pages-08.jpg"
+      ]
+    },
+    "chapter-22-training-sample": {
+      "pdf_sha256": "def705534ddbb721ca8624b41bbe68d75f026ad900265bb3416e6ab5a0e56919",
+      "reviewed_page_range_inclusive": [
+        1,
+        11
+      ],
+      "reviewed_figure_range_inclusive": [
+        1,
+        24
+      ],
+      "enlarged_final_lecture_figures": [],
+      "page_montages": [
+        "after/chapter-22-training-sample-pages-01.jpg",
+        "after/chapter-22-training-sample-pages-02.jpg"
+      ]
+    },
+    "chapter-23-sample": {
+      "pdf_sha256": "cbde1cc88b9df633e0ca44a7fc8d41d70e7c6268ba87e0de67d0fc711e3670ac",
+      "reviewed_page_range_inclusive": [
+        1,
+        45
+      ],
+      "reviewed_figure_range_inclusive": [
+        1,
+        70
+      ],
+      "enlarged_final_lecture_figures": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "page_montages": [
+        "after/chapter-23-sample-pages-01.jpg",
+        "after/chapter-23-sample-pages-02.jpg",
+        "after/chapter-23-sample-pages-03.jpg",
+        "after/chapter-23-sample-pages-04.jpg",
+        "after/chapter-23-sample-pages-05.jpg",
+        "after/chapter-23-sample-pages-06.jpg",
+        "after/chapter-23-sample-pages-07.jpg",
+        "after/chapter-23-sample-pages-08.jpg"
+      ]
+    },
+    "chapter-23-training-sample": {
+      "pdf_sha256": "fe514eef31e53eccc2b703492e74e98c0d21ba1884db2cb1f9d9393a890b685c",
+      "reviewed_page_range_inclusive": [
+        1,
+        10
+      ],
+      "reviewed_figure_range_inclusive": [
+        1,
+        18
+      ],
+      "enlarged_final_lecture_figures": [],
+      "page_montages": [
+        "after/chapter-23-training-sample-pages-01.jpg",
+        "after/chapter-23-training-sample-pages-02.jpg"
+      ]
+    },
+    "chapter-24-sample": {
+      "pdf_sha256": "988e05590273eb53fc478549a1a6c2ed99d9d767b5b63af7480a3373b57583fb",
+      "reviewed_page_range_inclusive": [
+        1,
+        47
+      ],
+      "reviewed_figure_range_inclusive": [
+        1,
+        105
+      ],
+      "enlarged_final_lecture_figures": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "page_montages": [
+        "after/chapter-24-sample-pages-01.jpg",
+        "after/chapter-24-sample-pages-02.jpg",
+        "after/chapter-24-sample-pages-03.jpg",
+        "after/chapter-24-sample-pages-04.jpg",
+        "after/chapter-24-sample-pages-05.jpg",
+        "after/chapter-24-sample-pages-06.jpg",
+        "after/chapter-24-sample-pages-07.jpg",
+        "after/chapter-24-sample-pages-08.jpg"
+      ]
+    },
+    "chapter-24-training-sample": {
+      "pdf_sha256": "6b2c259963622883fdb5f98a6e7b429198c7966a8eacb7f14a21bf28134b8c8e",
+      "reviewed_page_range_inclusive": [
+        1,
+        12
+      ],
+      "reviewed_figure_range_inclusive": [
+        1,
+        30
+      ],
+      "enlarged_final_lecture_figures": [],
+      "page_montages": [
+        "after/chapter-24-training-sample-pages-01.jpg",
+        "after/chapter-24-training-sample-pages-02.jpg"
+      ]
+    }
+  },
+  "unresolved_findings": []
+}

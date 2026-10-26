@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "path": "第21章_可编辑TeX与TikZ源码.zip",
+  "sha256": "f7261e6d4acbbfd210c1dcf1ac8526de181740818d585e72ffdabe26bd5c2ac2",
+  "files": 15,
+  "source_manifest": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch21-diagrams.tex": "a25cd53c81a21c3d0e18673a9ffae6fa0d7f70134e6d2e3133027c281bd9a3e8",
+    "chapters/ch21-examples.tex": "9c5c1b661192be36b2cec297bc68a7a8d62747acc4a575a2d3441ce0df13b60e",
+    "chapters/ch21-interface.tex": "b0939172e580b6729caf88af0d7cff530d49132593c5c4db2d114500ab4c62d5",
+    "chapters/ch21-interpretation.tex": "b48a8aac8e72b47572d873e35b2426a60c77235cc30e0d1733244a4778381fa9",
+    "chapters/ch21-practice.tex": "c9abc30cf8eab994a8dc5fdbba895df949a6a80ba928b48f0b2a9506e5310ecf",
+    "chapters/ch21-rays.tex": "1ed79b4f8907e11ae55e5d742fd6809856f0dd7d3d4916668ceb8ad0925cec52",
+    "chapters/ch21-solutions.tex": "55dad32e316a08fa7b7a9a68fe6e0a3dd273b1e6b55d7012d134c3081ec3bb51",
+    "chapters/ch21-waves.tex": "d0de27d32b9022ce2d9da392117f530786c86f2d532a6bee746471a1f2e7b8cb",
+    "chapters/ch21.tex": "654b95d5dd2d0ea3d6030f48e6a236093ab78165868a6dd47af59972b13bf37c",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "main.tex": "5ec6229ccbe368f373fb72130de5c24a4dc72693c794f9d89030eecb4e5b8712",
+    "training.tex": "7e981485e9d5c4f29c9de60600a14088efb683f71d1e878452a6b2c97ae82fea",
+    "README.md": "628b80eff7ecf528a5b5d78fd921049ae4b5222201705f443c32053686be1e95"
+  },
+  "entry_points": {
+    "main": {
+      "status": "passed",
+      "pages": 42,
+      "same_text_as_reviewed": true,
+      "text_sha256": "a76a5bd29faa2761384edd04ff42e7017b5fdbe646ba152f6e92d512b7fe74b8"
+    },
+    "training": {
+      "status": "passed",
+      "pages": 10,
+      "same_text_as_reviewed": true,
+      "text_sha256": "da4afda5e28873a54faaeb0736c63436bf6956d28c8113696812219c96fb59c0"
+    }
+  }
+}

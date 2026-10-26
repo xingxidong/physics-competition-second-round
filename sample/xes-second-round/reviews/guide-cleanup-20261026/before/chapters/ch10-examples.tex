@@ -1,0 +1,302 @@
+\section{方法例题}
+\label{r2ch10:sec:examples}
+\begin{examplebox}{效率相同，每周功也相同吗}
+\FullTenBindNextFigure{full:c10:q:ex:001}
+
+\label{r2ch10:ex:001}
+同样为 $1\,\mathrm{mol}$ 的单原子和双原子理想气体分别完成卡诺循环，热容恒定。两者高温等温膨胀起点体积都是 $V_0$，低温等温压缩起点体积都是 $64V_0$，高温、低温分别为 $4T_0,T_0$。求各自高温等温膨胀的终体积、两台热机的效率及每周功之比。
+
+\FullTenCarnotQ
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:ex:001}
+结合题设图~\ref{full:c10:q:ex:001}与解答图~\ref{full:c10:s:ex:001}，题图把共同的 $A,C$ 两态固定，解答图分别闭合两种气体的四个状态；绝热体积比由各自的 $\gamma$ 决定，而每周功取决于高温等温段的体积比。
+
+
+记高温等温膨胀为 $A\to B$，随后的绝热膨胀为 $B\to C$，$V_A=V_0,V_C=64V_0$。先由绝热关系求未知的 $B$ 点，不能把题目给出的 $64V_0$ 当成等温段终体积。单原子气体 $\gamma_1=5/3$，所以
+\[
+4T_0 V_{B,1}^{2/3}=T_0(64V_0)^{2/3},\qquad
+\boxed{V_{B,1}=64V_0/4^{3/2}=8V_0}.
+\]
+双原子气体 $\gamma_2=7/5$，同样有
+\[
+4T_0 V_{B,2}^{2/5}=T_0(64V_0)^{2/5},\qquad
+\boxed{V_{B,2}=64V_0/4^{5/2}=2V_0}.
+\]
+两者的 $B$ 点体积均大于 $V_A$，高温段确实为膨胀。低温等温终点 $D$ 还须满足 $V_C/V_D=V_B/V_A$，分别得到 $V_{D,1}=8V_0,V_{D,2}=32V_0$，再绝热压缩回 $A$，四段才完整闭合。
+
+两台热机温限相同，效率都为 $\boxed{1-T_0/(4T_0)=3/4}$。卡诺循环功为 $W=R(4T_0-T_0)\ln(V_B/V_A)$，于是
+\[
+W_1=3RT_0\ln8=9RT_0\ln2,\quad W_2=3RT_0\ln2,
+\qquad \boxed{W_2/W_1=1/3}.
+\]
+双原子气体的绝热温度随体积变化较慢，同样降低到四分之一温度需更大的绝热体积比。在本题固定的两个端点体积之间，它留给高温等温膨胀的体积比因而更小。卡诺定理固定的是效率，吸热量与每周功还由等温行程决定。
+\figEntropyGasComparison
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{柴油循环的状态表}
+\FullTenBindNextFigure{full:c10:q:ex:002}
+
+\label{r2ch10:ex:002}
+$1\,\mathrm{mol}$ 理想气体完成柴油循环，$\gamma=7/5,T_1=300\,\mathrm K$，压缩比 $r=16$，截止比 $a=2$。求四个状态温度、吸热、放热和效率，忽略热容变化。
+
+\FullTenDieselQ
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:ex:002}
+\FullTenDieselS
+结合题设图~\ref{full:c10:q:ex:002}与解答图~\ref{full:c10:s:ex:002}，两图的横轴都采用体积的对数，$2\to3$ 等压使温度与体积同比增大，$3\to4$ 必须回到与状态1相同的横坐标；用这一闭合关系确定 $T_4$ 后，才累计各段热量。
+
+
+定压和定容摩尔热容分别为 $C_{p,m}=7R/2,C_{V,m}=5R/2$。先求压缩终温：$T_2=T_1r^{\gamma-1}=300\times16^{2/5}\simeq909.43\,\mathrm K$。等压吸热段体积加倍，所以 $T_3=2T_2\simeq1818.86\,\mathrm K$。随后从 $2V_2$ 绝热膨胀到 $V_4=V_1=16V_2$，
+\[
+T_4=T_3(2/16)^{2/5}=300\times2^{7/5}\simeq791.70\,\mathrm K.
+\]
+可逆绝热两段没有吸放热；等压吸热与等容放热为
+\[
+Q_H=\frac72R(T_3-T_2)\simeq26.47\,\mathrm{kJ},\quad
+Q_L=\frac52R(T_4-T_1)\simeq10.22\,\mathrm{kJ}.
+\]
+于是 $W=Q_H-Q_L\simeq16.24\,\mathrm{kJ}$，$\boxed{\eta\simeq61.38\%}$。也可代入通式 $1-(a^\gamma-1)/[\gamma r^{\gamma-1}(a-1)]$ 互检。最高温度超过 $1800\,\mathrm K$，真实气体热容一般不再保持题设数值；本结果是恒热容理想模型的答案，而不是实际柴油机效率。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{布莱顿循环的最大净功}
+\FullTenBindNextFigure{full:c10:q:ex:003}
+
+\label{r2ch10:ex:003}
+理想布莱顿循环的最低、最高温度为 $300\,\mathrm K$ 和 $1200\,\mathrm K$，工作物质 $1\,\mathrm{mol}$，$\gamma=7/5$。求每周净功最大的压强比、四个温度、功和效率。
+
+\FullTenBraytonQ
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:ex:003}
+结合题设图~\ref{full:c10:q:ex:003}与解答图~\ref{full:c10:s:ex:003}，题图把两条等压段的温差显出，解答图再用准确的 $p$--$V$ 曲线表示最优循环；$T_2=xT_L,T_4=T_H/x$ 同时随压比改变，所以应对净功整体求导。
+
+
+按图~\ref{r2ch10:fig:brayton-solution} 标记四个状态：$1\to2$ 可逆绝热压缩、$2\to3$ 高压等压吸热、$3\to4$ 可逆绝热膨胀、$4\to1$ 低压等压放热。令 $r_p=p_2/p_1=p_3/p_4>1$，并记 $x=r_p^{(\gamma-1)/\gamma}=r_p^{2/7}$。两段绝热的 $Tp^{(1-\gamma)/\gamma}=\text{常量}$ 给出 $T_2=T_1x=300x$、$T_4=T_3/x=1200/x$。
+
+热量只在两段等压过程中交换。由 $C_{p,m}=\gamma R/(\gamma-1)=7R/2$，有 $Q_H=C_{p,m}(T_3-T_2)$、放热量大小 $Q_L=C_{p,m}(T_4-T_1)$。要求 $Q_H,Q_L>0$ 得 $1<x<4$。一周内能恢复原值，故净功 $W=Q_H-Q_L$：
+\[
+W=\frac72R\left(1200-300x-\frac{1200}{x}+300\right).
+\]
+求导得 $W'=(7R/2)(-300+1200/x^2)$，驻点 $x=2$；$W''=-(7R/2)2400/x^3<0$，且驻点在允许区间内。故
+\[
+\boxed{r_p=2^{7/2}\simeq11.314},\quad
+(T_1,T_2,T_3,T_4)=(300,600,1200,600)\,\mathrm K.
+\]
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[x=.8cm,y=.24cm,font=\footnotesize]
+\draw[axis](0,0)--(6.8,0)node[right]{$V\text{（共同尺度）}$};
+\draw[axis](0,0)--(0,13.3)node[above]{$p/p_1$};
+\draw[vector,domain=3:.53033,samples=55]plot(\x,{(3/\x)^1.4});
+\draw[vector](.53033,11.3137)--(1.06066,11.3137);
+\draw[vector,domain=1.06066:6,samples=55]plot(\x,{11.3137*(1.06066/\x)^1.4});
+\draw[vector](6,1)--(3,1);
+\foreach \x/\y in {3/1,.53033/11.3137,1.06066/11.3137,6/1}{\fill(\x,\y)circle(1.8pt);}
+\node[below]at(3,1){$1$};\node[above left]at(.53033,11.3137){$2$};\node[above right]at(1.06066,11.3137){$3$};\node[above right]at(6,1){$4$};
+\node[align=left]at(4.2,8){$1\to2,\ 3\to4$：绝热\\$2\to3,\ 4\to1$：等压};
+\end{tikzpicture}
+\bookcaption{最大净功工况的布莱顿循环，各状态和热交换方向与解答逐段对应。\label{r2ch10:fig:brayton-solution}}
+\end{minipage}\end{center}
+$Q_H=(7R/2)600$，$Q_L=(7R/2)300$，$W=1050R\,\mathrm K\simeq8.730\,\mathrm{kJ}$，效率为 $\boxed{1/2}$。同温限的卡诺效率为 $3/4$。当 $x\to4$ 时布莱顿效率趋近 $3/4$，但 $T_2\to T_3,T_4\to T_1$，吸放热和净功都趋于零，不能把这一极限作为最大净功工况。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{两个有限热容物体的最大功}
+\FullTenBindNextFigure{full:c10:q:ex:004}
+
+\label{r2ch10:ex:004}
+两个不发生形变的物体，恒定热容分别为 $C_1=1000\,\mathrm{J/K},C_2=2000\,\mathrm{J/K}$，初温为 $600\,\mathrm K,300\,\mathrm K$。它们与外界绝热，可让理想热机在二者之间工作，最终同温。求最大输出功，并与直接接触传热比较。
+
+\FullTenFiniteQ
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:ex:004}
+\FullTenFiniteS
+结合题设图~\ref{full:c10:q:ex:004}与解答图~\ref{full:c10:s:ex:004}，两图的热机都在两个有限物体之间取功，终温须由二者总熵不变确定；热体失去的能量与冷体得到的能量之差，沿向下的功箭头输出。
+
+
+工作热机完成循环，初末没有储能变化。若全过程可逆，两个物体的总熵变为零：
+\[
+C_1\ln\frac{T_f}{600}+C_2\ln\frac{T_f}{300}=0,
+\qquad \boxed{T_f=600^{1/3}300^{2/3}\simeq377.976\,\mathrm K}.
+\]
+整体对外绝热，输出功等于两个物体内能的总减少，因此
+\[
+\boxed{W_{\max}=C_1(600-T_f)+C_2(300-T_f)\simeq66.071\,\mathrm{kJ}}.
+\]
+冷物体内能增加，对应第二项为负；这不妨碍总功为正。任何有熵产生的同温终态都有 $(C_1+C_2)\ln T_f\ge C_1\ln600+C_2\ln300$，所以 $T_f$ 不会更低，输出功不会更大。
+
+若直接接触，没有对外输出功，能量守恒给 $T_d=(C_1 600+C_2 300)/(C_1+C_2)=400\,\mathrm K$。总熵增为 $C_1\ln(400/600)+C_2\ln(400/300)\simeq169.899\,\mathrm{J/K}>0$。不能用直接接触的 $400\,\mathrm K$ 作为可逆热机的终温，两者的能量分配不同。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{有限热体的可用功}
+\FullTenBindNextFigure{full:c10:q:ex:005}
+
+\label{r2ch10:ex:005}
+恒热容为 $1000\,\mathrm{J/K}$ 的热体初温 $600\,\mathrm K$，与 $300\,\mathrm K$ 的无限热库交换能量，不发生形变。求冷却到热库温度时可提取的最大功，并比较直接冷却时的功损失。
+
+\FullTenAvailableQ
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:ex:005}
+\FullTenAvailableS
+结合题设图~\ref{full:c10:q:ex:005}与解答图~\ref{full:c10:s:ex:005}，题图的箭头沿热体降温方向移动，解答图的函数给每一小段热量可转成的功比例；阴影的积分包含效率随温度降低而下降，不能以初始效率乘全部热量。
+
+
+以当时的热体温度 $T$ 为热源、热库温度 $T_0=300\,\mathrm K$ 为冷源，微小可逆热机吸取 $-C\dd T$，输出 $\delta W=(1-T_0/T)(-C\dd T)$。对全过程积分，
+\[
+W_{\max}=C\int_{T_0}^{600}\left(1-\frac{T_0}{T}\right)\dd T
+=C[300-300\ln2]=\boxed{92.056\,\mathrm{kJ}}.
+\]
+热体减少内能 $300\,\mathrm{kJ}$，热库可逆吸收 $CT_0\ln2\simeq207.944\,\mathrm{kJ}$，二者之差等于功。热体熵变为 $-C\ln2$，热库熵增为 $+C\ln2$，总和为零。
+
+直接冷却时没有输出功，全部 $300\,\mathrm{kJ}$ 进入热库。总熵增为 $C\ln(300/600)+300000/300=1000(1-\ln2)\,\mathrm{J/K}$，乘 $T_0$ 正好为 $92.056\,\mathrm{kJ}$，即相同初末热体状态下因不可逆性损失的可用功。若把初始卡诺效率 $1/2$ 乘全部热量，会得到 $150\,\mathrm{kJ}$，高估了后续降温阶段的效率。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{自由混合与可逆混合}
+\FullTenBindNextFigure{full:c10:q:ex:006}
+
+\label{r2ch10:ex:006}
+同温同压的 $1\,\mathrm{mol}$ 氦气和 $2\,\mathrm{mol}$ 氮气分占刚性容器两室，温度 $300\,\mathrm K$，两者均为理想气体。比较撤去隔板的绝热自由混合与用选择性半透膜实现的可逆等温混合，求熵变、热量和功。
+
+\FullTenMixQ
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:ex:006}
+结合题设图~\ref{full:c10:q:ex:006}与解答图~\ref{full:c10:s:ex:006}，题图的两室宽度对应初始体积比，解答图中的两张膜分别让 $A$、$B$ 通过；每张膜仅受被阻挡组分的净推力，逐组分的可用体积因而分别扩大到总体积。
+
+
+同温同压意味着初体积比 $V_A:V_B=1:2$，混合后两种气体均可占据 $V=V_A+V_B$。自由混合外壁绝热且刚性，$Q=W=0$，内能不变，终温仍为 $300\,\mathrm K$。各组分的状态熵变相加：
+\[
+\Delta S=R\ln3+2R\ln(3/2)=R(3\ln3-2\ln2)
+=\boxed{15.8768\,\mathrm{J/K}}.
+\]
+自由混合的环境熵不变，所以这些熵都是产生量。
+\figEntropySemipermeable
+在图~\ref{r2ch10:fig:028} 的中间构形中，左区只有 $A$，中区是混合物，右区只有 $B$。左膜允许 $A$ 通过、阻挡 $B$，所以 $A$ 的分压在左膜两侧相同，作用相消；只有右侧的 $B$ 对它产生向左的净推力。左膜向左移动，使 $B$ 从该膜到右壁的可用体积增加。右膜允许 $B$ 通过、阻挡 $A$，同理受到左侧 $A$ 向右的净推力；右移使 $A$ 从左壁到该膜的可用体积增加。用可调外载平衡这些净推力，两种气体就能在体积缓慢扩大的同时分别输出功。
+
+两膜分别到达左右外壁后，各组分都占据总体积 $V$。积分 $W_i=\int_{V_i}^V\nu_iRT\dd v/v$，得到各自的可逆等温膨胀功。保持温度的热库供热，理想气体整体内能变化仍为零：
+\[
+\boxed{W_{
+\rm rev}=T\Delta S\simeq4.7630\,\mathrm{kJ}},\qquad Q_{
+\rm rev}=W_{
+\rm rev}.
+\]
+气体的初末态与自由混合相同，所以气体熵变仍为 $15.8768\,\mathrm{J/K}$；环境热库熵变为 $-Q/T=-\Delta S$，整体无熵产生。若两室是同一种气体且同温同压，撤板只删掉人为标签，宏观状态不变，不能按可区分组分的公式赋予混合熵，也不能假设存在能识别“原左室粒子”的半透膜。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{非理想气体自由膨胀会降温}
+\FullTenBindNextFigure{full:c10:q:ex:007}
+
+\label{r2ch10:ex:007}
+物质的量为 $\nu=1\,\mathrm{mol}$ 的范德瓦耳斯气体，用摩尔体积 $v=V/\nu$ 写出的状态式为 $p=RT/(v-b)-a/v^2$，$C_{V,m}=3R/2$，取 $a=0.36\,\mathrm{Pa\,m^6/mol^2},b=4.3\times10^{-5}\,\mathrm{m^3/mol}$。气体在绝热刚性容器中向真空从 $10\,\mathrm L$ 膨胀至 $20\,\mathrm L$，初温 $300\,\mathrm K$。初末平衡态均位于该模型的稳定单相区，求终温和熵变。
+
+\FullTenVdwQ
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:ex:007}
+结合题设图~\ref{full:c10:q:ex:007}与解答图~\ref{full:c10:s:ex:007}，题图的气体和真空各占总容积的一半，解答图撤板后的外壁仍固定；没有热与外功，温降来自非理想气体内能的体积项，不能套理想气体等温结论。
+
+
+全程采用摩尔量：$v_1=0.010\,\mathrm{m^3/mol}$、$v_2=0.020\,\mathrm{m^3/mol}$。由摩尔能态关系 $(\partial u_m/\partial v)_T=T(\partial p/\partial T)_v-p=a/v^2$，得 $u_m=C_{V,m}T-a/v+\text{常数}$，总内能为 $U=\nu u_m$。自由膨胀实际热量和功均为零，故
+\[
+C_{V,m}(T_2-T_1)=a\left(\frac1{v_2}-\frac1{v_1}\right),\quad
+\boxed{T_2=300-\frac{18\,\mathrm{J/mol}}{3R/2}\simeq298.557\,\mathrm K}.
+\]
+引力势能增加，热运动部分减少，所以温度降低。熵微分为
+\[
+\dd S=\nu\frac{\dd u_m+p\dd v}{T}=\nu\left(\frac{C_{V,m}}T\dd T+\frac R{v-b}\dd v\right).
+\]
+沿辅助可逆路径积分到相同末态，
+\[
+\boxed{\Delta S=\nu\left[\frac32R\ln\frac{T_2}{T_1}
++R\ln\frac{v_2-b}{v_1-b}\right]\simeq5.7209\,\mathrm{J/K}>0}.
+\]
+温度降低使第一项负，但可用体积增加使第二项更大，整体熵仍增加。令 $a,b\to0$，终温恢复不变、熵变恢复 $\nu R\ln2$。这里使用平衡态公式算初末熵，并没有把自由膨胀画成实际的准静态等温或绝热曲线。
+\figEntropyVanDerWaals
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{等温拉伸液膜的功和热}
+\FullTenBindNextFigure{full:c10:q:ex:008}
+
+\label{r2ch10:ex:008}
+双面液膜的一条活动边长 $l=0.10\,\mathrm m$，在 $T_0=300\,\mathrm K$ 时缓慢向外移动 $\Delta x=0.020\,\mathrm m$。表面张力模型为 $\sigma(T)=\sigma_0-k(T-T_0)$，$\sigma_0=0.030\,\mathrm{N/m}$，$k=1.0\times10^{-4}\,\mathrm{N/(m\,K)}$。忽略其他能量变化，求外力、输入功、可逆吸热及表面内能变化。
+
+\FullTenFilmQ
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:ex:008}
+结合题设图~\ref{full:c10:q:ex:008}与解答图~\ref{full:c10:s:ex:008}，两图中的可动边长为 $l$，移动 $\Delta x$ 同时增加两面的面积；图上拉力给功，表面张力的温度导数另给熵与可逆热，两项共同构成内能增加。
+
+
+双面总面积增加 $\Delta A=2l\Delta x=0.0040\,\mathrm{m^2}$。两面都拉活动边，所需外力 $X=2\sigma_0l=0.0060\,\mathrm N$，外界输入功为
+\[
+W_{\rm in}=X\Delta x=\sigma_0\Delta A=\boxed{1.20\times10^{-4}\,\mathrm J}.
+\]
+表面熵 $S_s=-A\sigma'=kA$，所以等温增熵 $\Delta S_s=k\Delta A=4.0\times10^{-7}\,\mathrm{J/K}$，可逆吸热
+\[
+\boxed{Q_{
+\rm rev}=T_0\Delta S_s=1.20\times10^{-4}\,\mathrm J}.
+\]
+表面内能 $U_s=A(\sigma-T\sigma')$，在给定温度的面积变化导致
+\[
+\boxed{\Delta U_s=(\sigma_0+T_0k)\Delta A=2.40\times10^{-4}\,\mathrm J}.
+\]
+第一定律以液膜作系统：对外功为 $-W_{\rm in}$，故 $\Delta U_s=Q+W_{\rm in}$，三项一致。$\sigma_0\Delta A$ 只是自由能变化，若把它直接当内能变化，就会漏掉同样大小的热量。外界热库相应熵减少 $Q/T_0$，整个可逆操作没有总熵产生。
+\figEntropyFilm
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{理想混合物的反应平衡}
+\FullTenBindNextFigure{full:c10:q:ex:009}
+
+\label{r2ch10:ex:009}
+同温同压的理想气体混合物发生 $A\rightleftharpoons B$，总物质的量固定，$\mu_{m,B}^{\circ}-\mu_{m,A}^{\circ}=RT\ln2$。求平衡摩尔分数，并判断它是否为自由能极小值。
+
+\FullTenReactionQ
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:ex:009}
+\FullTenReactionS
+结合题设图~\ref{full:c10:q:ex:009}与解答图~\ref{full:c10:s:ex:009}，两图的容器维持同一 $T,p$，箭头只改变 $A,B$ 的组成；平衡要求沿这一反应方向的 $\mu_B-\mu_A$ 为零，并由二阶导数确认是极小值。
+
+
+反应一步使 $\dd n_B=\dd\xi,\dd n_A=-\dd\xi$，故 $G_\xi=\mu_{m,B}-\mu_{m,A}$。理想混合物的化学势给出
+\[
+G_\xi=RT\ln2+RT\ln\frac{p_B}{p_A}
+=RT\ln\frac{2x_B}{x_A}.
+\]
+平衡令其为零，得到 $x_B/x_A=1/2$，再用 $x_A+x_B=1$，得 $\boxed{x_A=2/3,x_B=1/3}$。标准压强和总压强都在分压比中消去，因为此反应总摩尔数不变。
+
+固定总量 $n$，$x_B=\xi/n+\text{常数}$，对反应驱动力再求导，
+\[
+G_{\xi\xi}=RT\left(\frac1{n_A}+\frac1{n_B}\right)>0.
+\]
+所以内部允许区间内该驻点为严格极小值。若初始 $x_B<1/3$，驱动力为负，正向反应降低 $G$；若 $x_B>1/3$，则反向降低 $G$。达到平衡不表示每个微观转化都停止，而表示宏观正反变化相抵。热力学没有给出达到该组成所需的时间。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{热电模块的最大制冷量}
+\FullTenBindNextFigure{full:c10:q:ex:010}
+
+\label{r2ch10:ex:010}
+热电模块两端保持 $T_h=320\,\mathrm K,T_c=300\,\mathrm K$，等效参数 $\alpha=0.050\,\mathrm{V/K},R=2.0\,\Omega,K=0.50\,\mathrm{W/K}$，均取常数，焦耳热均分到两端。求最大冷端吸热率对应的电流、输入功、制冷系数与总熵产生率。
+
+\FullTenCoolerQ
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:ex:010}
+结合题设图~\ref{full:c10:q:ex:010}与解答图~\ref{full:c10:s:ex:010}，题图的三支能流采用同一个模块边界，解答抛物线给固定两端温度下的冷端吸热率；先对该曲线求最大值，再用电功补齐热端排热与熵收支。
+
+
+冷端吸热率为 $\dot Q_c=\alpha T_cI-I^2R/2-K(T_h-T_c)=15I-I^2-10$，各项单位均为瓦。其二阶导数为 $-2\,\Omega<0$，驻点是最大值：
+\[
+\boxed{I_*=\alpha T_c/R=7.50\,\mathrm A},\qquad
+\boxed{\dot Q_{c,\max}=46.25\,\mathrm W}.
+\]
+热电反电动势 $\alpha(T_h-T_c)=1.00\,\mathrm V$，输入功 $P=I\alpha(T_h-T_c)+I^2R=7.50+112.50=\boxed{120.00\,\mathrm W}$。热端排热 $\dot Q_h=\dot Q_c+P=166.25\,\mathrm W$，因此
+\[
+\boxed{\varepsilon=46.25/120\simeq0.38542},\qquad
+\boxed{\dot S_{\rm gen}=166.25/320-46.25/300\simeq0.36536\,\mathrm{W/K}}.
+\]
+模块稳态自身熵不变，熵产生流向两个热库，故应算热库熵变率的总和。理想卡诺制冷系数为 $300/(320-300)=15$，实际模型的结果低得多。最大制冷量不是最大制冷系数；若问后者，应对 $\dot Q_c/P$ 求导并保证 $\dot Q_c>0$。
+\figEntropyCooler
+\end{solution}
+\end{examplebox}

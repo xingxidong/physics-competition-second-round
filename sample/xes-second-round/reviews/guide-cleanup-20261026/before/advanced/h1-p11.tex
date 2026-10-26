@@ -1,0 +1,30 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{B｜角速度是轴矢量}
+设$[\vect\omega]_\times\vect a=\vect\omega\times\vect a$。
+证明对$O\in SO(3)$，
+$O[\vect\omega]_\times O^{\mathsf T}=[O\vect\omega]_\times$；
+推广到$\det O=-1$时应怎样修改？
+\Hfig{p11q}{\draw[->](0,0)--(1.5,0)node[right]{$\vect a$};
+\draw[->](0,0)--(-.6,1)node[left]{$\vect b$};
+\draw[->,DeepBlue](0,0)--(0,1.8)node[above]{$\vect a\times\vect b$};
+\node at(3.5,.8){镜像会改变叉乘的手性};}{角速度是轴矢量的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h1:fig:p11q}中的叉乘由定向体积定义。
+利用$\epsilon_{ijk}O_{ia}O_{jb}O_{kc}=(\det O)\epsilon_{abc}$，
+有$(O\vect a)\times(O\vect b)=(\det O)O(\vect a\times\vect b)$。
+让该式作用于任意向量，得到
+\[
+ O[\vect\omega]_\times O^{\mathsf T}
+ =[(\det O)O\vect\omega]_\times.
+\]
+因此正交正旋转下与普通矢量同变换，反射下多一个行列式符号。
+\Hfig{p11s}{\node[draw]at(0,0){$O=\mathrm{diag}(-1,1,1)$};
+\draw[->](1.7,0)--(2.7,0);\node[draw]at(4.1,0){$\omega_z\mapsto-\omega_z$};
+\node at(2,1){$x$反射，右手旋向翻转};}{角速度是轴矢量的解图。}
+图\ref{h1:fig:p11s}给出反例检验：反射$x$坐标时，绕$z$的旋向翻转，
+而普通极矢量的$z$分量不变。这就是角速度、角动量等轴矢量与位置、速度的区别。
+若题目仅说“任意正交变换都按$O\vect\omega$变换”，必须补上$\det O=+1$的前提。
+\end{solution}
+\fi

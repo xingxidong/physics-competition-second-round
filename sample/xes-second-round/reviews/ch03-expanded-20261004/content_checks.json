@@ -1,0 +1,973 @@
+{
+  "status": "passed",
+  "scope": "原学生资料物理47—72页、习题物理22—35页（末页及部分习题页为空白）。源页联系表全部检查；台账只检验落点存在，不以标签存在代替内容审阅。",
+  "volume_method": "五个理论模块逐项计汉字；导言计入第一模块，排除例题、训练和解答，排除TeX注释。文字量是下限检查，并非语义等价证明。",
+  "volume": [
+    {
+      "module": "constraint",
+      "source_han": 6431,
+      "current_theory_han": 6535,
+      "ratio": 1.016
+    },
+    {
+      "module": "force",
+      "source_han": 3535,
+      "current_theory_han": 3624,
+      "ratio": 1.025
+    },
+    {
+      "module": "statics",
+      "source_han": 2467,
+      "current_theory_han": 2832,
+      "ratio": 1.148
+    },
+    {
+      "module": "virtual",
+      "source_han": 1134,
+      "current_theory_han": 1446,
+      "ratio": 1.275
+    },
+    {
+      "module": "analytical",
+      "source_han": 3402,
+      "current_theory_han": 3575,
+      "ratio": 1.051
+    }
+  ],
+  "source_inventory_objects": 132,
+  "source_figures": 29,
+  "solutions": 23,
+  "examples": 5,
+  "practices": 18,
+  "all_diagrams_vector": true,
+  "questions_unchanged": 17,
+  "question_corrections": {
+    "r2ch03:pr:015": "修正右壁势能参数为x-l-ut，并补明F的定义与u>0，使阱宽确为l+ut。"
+  },
+  "inventory": [
+    {
+      "source": "autumn-student-ch03",
+      "page": 47,
+      "id": "h01",
+      "type": "heading",
+      "target": "r2ch03:chapter"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 47,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:sec:constraint"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 47,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:sec:constraint"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 47,
+      "id": "h02",
+      "type": "heading",
+      "target": "r2ch03:sec:constraint"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 48,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:001"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 48,
+      "id": "fig01",
+      "type": "figure",
+      "target": "r2ch03:fig:001"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 48,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:002"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 48,
+      "id": "f01",
+      "type": "formula",
+      "target": "r2ch03:eq:002"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 49,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:003"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 49,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:003"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 49,
+      "id": "fig02",
+      "type": "figure",
+      "target": "r2ch03:fig:002"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 49,
+      "id": "p03",
+      "type": "paragraph",
+      "target": "r2ch03:eq:003"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 50,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:003"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 50,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:sec:constraint"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 50,
+      "id": "h01",
+      "type": "heading",
+      "target": "r2ch03:eq:004"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 50,
+      "id": "f01",
+      "type": "formula",
+      "target": "r2ch03:eq:004"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 51,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:004"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 51,
+      "id": "fig03",
+      "type": "figure",
+      "target": "r2ch03:fig:003"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 51,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:004"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 51,
+      "id": "fig04",
+      "type": "figure",
+      "target": "r2ch03:fig:004"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 52,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:004"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 52,
+      "id": "f01",
+      "type": "formula",
+      "target": "r2ch03:eq:004"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 52,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:005"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 52,
+      "id": "p03",
+      "type": "paragraph",
+      "target": "r2ch03:eq:005"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 53,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:006"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 53,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:006"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 53,
+      "id": "fig05",
+      "type": "figure",
+      "target": "r2ch03:fig:005"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 53,
+      "id": "p03",
+      "type": "paragraph",
+      "target": "r2ch03:eq:007"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 54,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:007"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 54,
+      "id": "fig06",
+      "type": "figure",
+      "target": "r2ch03:fig:006"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 54,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:008"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 54,
+      "id": "f01",
+      "type": "formula",
+      "target": "r2ch03:eq:009"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 54,
+      "id": "fig07",
+      "type": "figure",
+      "target": "r2ch03:fig:007"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 55,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:007"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 55,
+      "id": "h01",
+      "type": "heading",
+      "target": "r2ch03:sec:force-system"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 55,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:010"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 55,
+      "id": "fig08",
+      "type": "figure",
+      "target": "r2ch03:fig:008"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 55,
+      "id": "f01",
+      "type": "formula",
+      "target": "r2ch03:eq:010"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 56,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:011"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 56,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:011"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 56,
+      "id": "p03",
+      "type": "paragraph",
+      "target": "r2ch03:eq:011"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 57,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:011"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 57,
+      "id": "f01",
+      "type": "formula",
+      "target": "r2ch03:fig:009"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 57,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:fig:009"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 57,
+      "id": "fig09",
+      "type": "figure",
+      "target": "r2ch03:fig:009"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 58,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:fig:010"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 58,
+      "id": "fig10",
+      "type": "figure",
+      "target": "r2ch03:fig:010"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 58,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:012"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 58,
+      "id": "fig11",
+      "type": "figure",
+      "target": "r2ch03:fig:011"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 58,
+      "id": "fig12",
+      "type": "figure",
+      "target": "r2ch03:fig:012"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 59,
+      "id": "fig13",
+      "type": "figure",
+      "target": "r2ch03:fig:013"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 59,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:012"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 59,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:013"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 59,
+      "id": "fig14",
+      "type": "figure",
+      "target": "r2ch03:fig:014"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 59,
+      "id": "p03",
+      "type": "paragraph",
+      "target": "r2ch03:fig:015"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 59,
+      "id": "fig15",
+      "type": "figure",
+      "target": "r2ch03:fig:015"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 60,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:014"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 60,
+      "id": "f01",
+      "type": "formula",
+      "target": "r2ch03:eq:015"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 60,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:015"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 61,
+      "id": "h01",
+      "type": "heading",
+      "target": "r2ch03:sec:vector-statics"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 61,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:sec:vector-statics"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 61,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:016"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 62,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:017"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 62,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:018"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 62,
+      "id": "p03",
+      "type": "paragraph",
+      "target": "r2ch03:eq:018"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 63,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:019"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 63,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:019"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 63,
+      "id": "h01",
+      "type": "heading",
+      "target": "r2ch03:sec:virtual-work"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 64,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:sec:virtual-work"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 64,
+      "id": "h01",
+      "type": "heading",
+      "target": "r2ch03:sec:virtual-work"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 64,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:020"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 64,
+      "id": "fig16",
+      "type": "figure",
+      "target": "r2ch03:fig:016"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 65,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:021"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 65,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:022"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 65,
+      "id": "p03",
+      "type": "paragraph",
+      "target": "r2ch03:eq:022"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 66,
+      "id": "h01",
+      "type": "heading",
+      "target": "r2ch03:sec:lagrange"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 66,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:023"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 66,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:027"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 67,
+      "id": "h01",
+      "type": "heading",
+      "target": "r2ch03:eq:024"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 67,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:024"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 67,
+      "id": "f01",
+      "type": "formula",
+      "target": "r2ch03:eq:024"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 67,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:024"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 68,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:025"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 68,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:025"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 68,
+      "id": "p03",
+      "type": "paragraph",
+      "target": "r2ch03:eq:026"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 69,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:026"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 69,
+      "id": "h01",
+      "type": "heading",
+      "target": "r2ch03:eq:027"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 69,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:027"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 70,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:027"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 70,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:027"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 70,
+      "id": "p03",
+      "type": "paragraph",
+      "target": "r2ch03:eq:028"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 71,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:028"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 71,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch03:eq:029"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 71,
+      "id": "p03",
+      "type": "paragraph",
+      "target": "r2ch03:eq:030"
+    },
+    {
+      "source": "autumn-student-ch03",
+      "page": 72,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:eq:030"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 22,
+      "id": "h01",
+      "type": "heading",
+      "target": "r2ch03:sec:constraint"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 22,
+      "id": "pr01",
+      "type": "exercise",
+      "target": "r2ch03:pr:001"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 22,
+      "id": "fig01",
+      "type": "figure",
+      "target": "r2ch03:fig:017"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 22,
+      "id": "pr02",
+      "type": "exercise",
+      "target": "r2ch03:pr:002"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 22,
+      "id": "fig02",
+      "type": "figure",
+      "target": "r2ch03:fig:018"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 23,
+      "id": "pr03",
+      "type": "exercise",
+      "target": "r2ch03:pr:003"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 23,
+      "id": "fig03",
+      "type": "figure",
+      "target": "r2ch03:fig:019"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 23,
+      "id": "pr04",
+      "type": "exercise",
+      "target": "r2ch03:pr:004"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 23,
+      "id": "fig04",
+      "type": "figure",
+      "target": "r2ch03:fig:020"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 24,
+      "id": "pr05",
+      "type": "exercise",
+      "target": "r2ch03:pr:005"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 24,
+      "id": "pr06",
+      "type": "exercise",
+      "target": "r2ch03:pr:006"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 24,
+      "id": "fig06",
+      "type": "figure",
+      "target": "r2ch03:fig:022"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 25,
+      "id": "pr06b",
+      "type": "subquestion",
+      "target": "r2ch03:pr:006"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 26,
+      "id": "h01",
+      "type": "heading",
+      "target": "r2ch03:pr:007"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 26,
+      "id": "pr07",
+      "type": "exercise",
+      "target": "r2ch03:pr:007"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 26,
+      "id": "pr08",
+      "type": "exercise",
+      "target": "r2ch03:pr:008"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 26,
+      "id": "fig08",
+      "type": "figure",
+      "target": "r2ch03:fig:024"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 27,
+      "id": "pr09",
+      "type": "exercise",
+      "target": "r2ch03:pr:009"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 27,
+      "id": "fig09",
+      "type": "figure",
+      "target": "r2ch03:fig:025"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 27,
+      "id": "pr10",
+      "type": "exercise",
+      "target": "r2ch03:pr:010"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 28,
+      "id": "pr11",
+      "type": "exercise",
+      "target": "r2ch03:pr:011"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 28,
+      "id": "fig11",
+      "type": "figure",
+      "target": "r2ch03:fig:027"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 28,
+      "id": "pr12",
+      "type": "exercise",
+      "target": "r2ch03:pr:012"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 30,
+      "id": "h01",
+      "type": "heading",
+      "target": "r2ch03:pr:013"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 30,
+      "id": "pr13",
+      "type": "exercise",
+      "target": "r2ch03:pr:013"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 30,
+      "id": "pr14",
+      "type": "exercise",
+      "target": "r2ch03:pr:014"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 30,
+      "id": "fig14",
+      "type": "figure",
+      "target": "r2ch03:fig:030"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 31,
+      "id": "pr15",
+      "type": "exercise",
+      "target": "r2ch03:pr:015"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 31,
+      "id": "fig15",
+      "type": "figure",
+      "target": "r2ch03:fig:031"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 32,
+      "id": "pr16",
+      "type": "exercise",
+      "target": "r2ch03:pr:016"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 32,
+      "id": "fig16",
+      "type": "figure",
+      "target": "r2ch03:fig:032"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 33,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch03:pr:017"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 33,
+      "id": "pr17",
+      "type": "exercise",
+      "target": "r2ch03:pr:017"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 33,
+      "id": "fig17a",
+      "type": "figure",
+      "target": "r2ch03:fig:033"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 33,
+      "id": "fig17b",
+      "type": "figure",
+      "target": "r2ch03:fig:033"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 34,
+      "id": "pr18",
+      "type": "exercise",
+      "target": "r2ch03:pr:018"
+    },
+    {
+      "source": "autumn-practice-ch03",
+      "page": 34,
+      "id": "f18",
+      "type": "formula",
+      "target": "r2ch03:pr:018"
+    }
+  ]
+}

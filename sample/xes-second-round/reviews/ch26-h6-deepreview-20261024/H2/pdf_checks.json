@@ -1,0 +1,773 @@
+{
+  "unit-h2-sample": {
+    "status": "passed",
+    "pages": 31,
+    "figure_count": 62,
+    "figures": [
+      {
+        "number": 1,
+        "page": 3,
+        "caption": "图H2.1：交换量以流入体系1 为正，允许的交换由壁的性质决定。"
+      },
+      {
+        "number": 2,
+        "page": 4,
+        "caption": "图H2.2：给定气体的熵基本关系，不预先假设物态方程。"
+      },
+      {
+        "number": 3,
+        "page": 5,
+        "caption": "图H2.3：解图：复制体系保持每粒子状态不变，熵沿复制方向线性增长。"
+      },
+      {
+        "number": 4,
+        "page": 5,
+        "caption": "图H2.4：热力学函数的变换：先辨认被替换的变量，再读取偏导。"
+      },
+      {
+        "number": 5,
+        "page": 6,
+        "caption": "图H2.5：活动边框拉伸液膜，面积定义已包含两面。"
+      },
+      {
+        "number": 6,
+        "page": 7,
+        "caption": "图H2.6：解图：非线性表面张力曲线向上凸，给出负的表面过剩热容。"
+      },
+      {
+        "number": 7,
+        "page": 7,
+        "caption": "图H2.7：气体密度随高度下降；球的坐标从各自固定支点向上取正，𝑦𝐴< 0, 𝑦𝐵> 0。"
+      },
+      {
+        "number": 8,
+        "page": 8,
+        "caption": "图H2.8：解图一：固定高度气体的热容随重力增强单调上升。"
+      },
+      {
+        "number": 9,
+        "page": 8,
+        "caption": "图H2.9：解图二：反证循环只用于检验“支撑不改变状态”的假设。"
+      },
+      {
+        "number": 10,
+        "page": 9,
+        "caption": "图H2.10：解图三：热容对重力的响应由质心高度随温度变化的曲率决定。"
+      },
+      {
+        "number": 11,
+        "page": 9,
+        "caption": "图H2.11：相图中的共存线与范德瓦耳斯回环；回环中间段不代表稳定均匀相。"
+      },
+      {
+        "number": 12,
+        "page": 10,
+        "caption": "图H2.12：降低外场穿过𝐻𝑐(𝑇)，进入完全抗磁的超导相。"
+      },
+      {
+        "number": 13,
+        "page": 10,
+        "caption": "图H2.13：解图：超导态熵较低，共存线终点潜热消失而热容仍可跳变。"
+      },
+      {
+        "number": 14,
+        "page": 11,
+        "caption": "图H2.14：中央自旋受到近邻平均作用，有效场能量包含𝑞𝐽𝑚。"
+      },
+      {
+        "number": 15,
+        "page": 11,
+        "caption": "图H2.15：解图：零场自洽曲线与直线的三个交点，两个外侧交点对应稳定磁化。"
+      },
+      {
+        "number": 16,
+        "page": 12,
+        "caption": "图H2.16：共存时零序参量与两个非零序参量具有相同自由能。"
+      },
+      {
+        "number": 17,
+        "page": 12,
+        "caption": "图H2.17：解图：共存点位于两个局部稳定性界限之间；局部极小不一定是稳定相。"
+      },
+      {
+        "number": 18,
+        "page": 13,
+        "caption": "图H2.18：哈密顿流搬运概率密度；细粒化的系综熵并不因此增加。"
+      },
+      {
+        "number": 19,
+        "page": 13,
+        "caption": "图H2.19：壳内态概率尚未确定，不把个别态的能量另作约束。"
+      },
+      {
+        "number": 20,
+        "page": 14,
+        "caption": "图H2.20：解图：等概率将允许壳内的所有态同等对待，并具有全局最大熵。"
+      },
+      {
+        "number": 21,
+        "page": 15,
+        "caption": "图H2.21：二维动量圆环示意；高维改为球壳，一维则包括左右两个端点。"
+      },
+      {
+        "number": 22,
+        "page": 15,
+        "caption": "图H2.22：解图：二维非相对论态密度恒定，二维超相对论态密度正比于能量。"
+      },
+      {
+        "number": 23,
+        "page": 16,
+        "caption": "图H2.23：振子的离散能级位于势阱中；低温热容冻结不能由连续相空间积分得到。"
+      },
+      {
+        "number": 24,
+        "page": 16,
+        "caption": "图H2.24：独立振子绑定在各自位置，不是同一势阱中可交换的自由粒子。"
+      },
+      {
+        "number": 25,
+        "page": 17,
+        "caption": "图H2.25：解图：热容由零升向经典值𝑁𝑘，零点能不贡献固定频率热容。"
+      },
+      {
+        "number": 26,
+        "page": 17,
+        "caption": "图H2.26：两种统计的差别进入同一个能级的允许占据数。"
+      },
+      {
+        "number": 27,
+        "page": 18,
+        "caption": "图H2.27：解图：对𝑢> 0，玻色占据高于经典值，费米占据低于经典值。"
+      },
+      {
+        "number": 28,
+        "page": 18,
+        "caption": "图H2.28：加热只显著改变费米面附近的占据，但化学势也随温度调整。"
+      },
+      {
+        "number": 29,
+        "page": 19,
+        "caption": "图H2.29：解图：可激发能层的厚度正比于温度，使电子热容线性趋于零。"
+      },
+      {
+        "number": 30,
+        "page": 19,
+        "caption": "图H2.30：均匀三维理想玻色气体的凝聚比例，曲线只在指定模型下成立。"
+      },
+      {
+        "number": 31,
+        "page": 20,
+        "caption": "图H2.31：热波长与平均间距的比较决定量子交换修正是否小。"
+      },
+      {
+        "number": 32,
+        "page": 20,
+        "caption": "图H2.32：解图：交换效应使费米压强上移，玻色压强下移。"
+      },
+      {
+        "number": 33,
+        "page": 21,
+        "caption": "图H2.33：两种交换同时存在时，总熵变的各项必须一起检查。"
+      },
+      {
+        "number": 34,
+        "page": 21,
+        "caption": "图H2.34：解图：第二定律允许的交换方向是一个区域，不是单独的体积正负号。"
+      },
+      {
+        "number": 35,
+        "page": 22,
+        "caption": "图H2.35：复制体系增加总量，同时保持均匀体相的密度和温度不变。"
+      },
+      {
+        "number": 36,
+        "page": 22,
+        "caption": "图H2.36：解图：一级齐次量随复制线性增长，零级齐次量沿复制射线不变。"
+      },
+      {
+        "number": 37,
+        "page": 22,
+        "caption": "图H2.37：单组分单相中，化学势可由温度和压强确定。"
+      },
+      {
+        "number": 38,
+        "page": 23,
+        "caption": "图H2.38：解图：化学势对压强的偏导是正的每粒子体积。"
+      },
+      {
+        "number": 39,
+        "page": 23,
+        "caption": "图H2.39：从同一状态出发，定压变化可分解为定体积升温和定温体积变化。"
+      },
+      {
+        "number": 40,
+        "page": 23,
+        "caption": "图H2.40：解图：理想气体定体积线的斜率为𝑝/𝑇。"
+      },
+      {
+        "number": 41,
+        "page": 24,
+        "caption": "图H2.41：同一点的绝热和等温压缩响应对应不同的斜率。"
+      },
+      {
+        "number": 42,
+        "page": 24,
+        "caption": "图H2.42：解图：稳定单相中，绝热线通常较陡，因此𝜅𝑆≤𝜅𝑇。"
+      },
+      {
+        "number": 43,
+        "page": 24,
+        "caption": "图H2.43：同样的温升，在定压过程中还伴随体积改变。"
+      },
+      {
+        "number": 44,
+        "page": 25,
+        "caption": "图H2.44：解图：即使材料的热膨胀系数为负，稳定单相的热容差仍不为负。"
+      },
+      {
+        "number": 45,
+        "page": 25,
+        "caption": "图H2.45：除以温度后的自由能斜率由焓决定。"
+      },
+      {
+        "number": 46,
+        "page": 25,
+        "caption": "图H2.46：解图：焓差近似恒定时，Δ𝐺/𝑇对逆温度近似线性。"
+      },
+      {
+        "number": 47,
+        "page": 26,
+        "caption": "图H2.47：零场选取正磁化分支；负分支由对称性得到。"
+      },
+      {
+        "number": 48,
+        "page": 26,
+        "caption": "图H2.48：解图：磁化平方在临界点下方与温差成正比。"
+      },
+      {
+        "number": 49,
+        "page": 26,
+        "caption": "图H2.49：临界点上方弱场斜率随温度降低而增大。"
+      },
+      {
+        "number": 50,
+        "page": 27,
+        "caption": "图H2.50：解图：逆磁化率的直线外推截距为平均场临界温度。"
+      },
+      {
+        "number": 51,
+        "page": 27,
+        "caption": "图H2.51：巨正则体系同时与环境交换能量和粒子。"
+      },
+      {
+        "number": 52,
+        "page": 27,
+        "caption": "图H2.52：解图：只有体积广延的均匀体相才能把体积偏导替换为除以体积。"
+      },
+      {
+        "number": 53,
+        "page": 28,
+        "caption": "图H2.53：相同动量空间计数配上不同色散关系，改变平均能量。"
+      },
+      {
+        "number": 54,
+        "page": 28,
+        "caption": "图H2.54：解图：三维二次色散与线性色散的平均能量系数不同。"
+      },
+      {
+        "number": 55,
+        "page": 28,
+        "caption": "图H2.55：交换相同粒子的标签，不能把同一个物理态重复计数。"
+      },
+      {
+        "number": 56,
+        "page": 29,
+        "caption": "图H2.56：解图：在相同密度与温度下复制、合并，同种气体的熵保持可加。"
+      },
+      {
+        "number": 57,
+        "page": 29,
+        "caption": "图H2.57：非线性刚性转子的取向空间为三维旋转群。"
+      },
+      {
+        "number": 58,
+        "page": 29,
+        "caption": "图H2.58：解图：经典转动区内，三个角动量自由度贡献3𝑁𝑘𝑇/2。"
+      },
+      {
+        "number": 59,
+        "page": 30,
+        "caption": "图H2.59：外场偏好同向偶极，但有限温度下仍分布在各个取向。"
+      },
+      {
+        "number": 60,
+        "page": 30,
+        "caption": "图H2.60：解图：朗之万函数把弱场极化与饱和极化连接起来。"
+      },
+      {
+        "number": 61,
+        "page": 31,
+        "caption": "图H2.61：基态与激发态必须分别计数，不能把基态宏观粒子数藏入连续态密度。"
+      },
+      {
+        "number": 62,
+        "page": 31,
+        "caption": "图H2.62：解图：均匀三维理想气体的热容在𝑇𝑐处连续且有限，呈尖点趋势。"
+      }
+    ],
+    "pdf_sha256": "daf69f4621eed2537a002613ffd2a02f2c861a27e9876de998644794ea7be824",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "page_metrics": [
+      {
+        "page": 1,
+        "body_bottom_fraction": 0.399
+      },
+      {
+        "page": 2,
+        "body_bottom_fraction": 0.368
+      },
+      {
+        "page": 3,
+        "body_bottom_fraction": 0.97
+      },
+      {
+        "page": 4,
+        "body_bottom_fraction": 0.944
+      },
+      {
+        "page": 5,
+        "body_bottom_fraction": 1.004
+      },
+      {
+        "page": 6,
+        "body_bottom_fraction": 0.999
+      },
+      {
+        "page": 7,
+        "body_bottom_fraction": 0.997
+      },
+      {
+        "page": 8,
+        "body_bottom_fraction": 0.914
+      },
+      {
+        "page": 9,
+        "body_bottom_fraction": 0.988
+      },
+      {
+        "page": 10,
+        "body_bottom_fraction": 0.996
+      },
+      {
+        "page": 11,
+        "body_bottom_fraction": 0.996
+      },
+      {
+        "page": 12,
+        "body_bottom_fraction": 0.896
+      },
+      {
+        "page": 13,
+        "body_bottom_fraction": 0.998
+      },
+      {
+        "page": 14,
+        "body_bottom_fraction": 0.841
+      },
+      {
+        "page": 15,
+        "body_bottom_fraction": 0.997
+      },
+      {
+        "page": 16,
+        "body_bottom_fraction": 0.864
+      },
+      {
+        "page": 17,
+        "body_bottom_fraction": 0.988
+      },
+      {
+        "page": 18,
+        "body_bottom_fraction": 0.999
+      },
+      {
+        "page": 19,
+        "body_bottom_fraction": 0.998
+      },
+      {
+        "page": 20,
+        "body_bottom_fraction": 0.972
+      },
+      {
+        "page": 21,
+        "body_bottom_fraction": 0.942
+      },
+      {
+        "page": 22,
+        "body_bottom_fraction": 0.953
+      },
+      {
+        "page": 23,
+        "body_bottom_fraction": 0.786
+      },
+      {
+        "page": 24,
+        "body_bottom_fraction": 0.996
+      },
+      {
+        "page": 25,
+        "body_bottom_fraction": 0.969
+      },
+      {
+        "page": 26,
+        "body_bottom_fraction": 0.942
+      },
+      {
+        "page": 27,
+        "body_bottom_fraction": 0.96
+      },
+      {
+        "page": 28,
+        "body_bottom_fraction": 0.974
+      },
+      {
+        "page": 29,
+        "body_bottom_fraction": 0.985
+      },
+      {
+        "page": 30,
+        "body_bottom_fraction": 0.767
+      },
+      {
+        "page": 31,
+        "body_bottom_fraction": 0.779
+      }
+    ],
+    "white_text": [],
+    "outside_page": [],
+    "inputs": {
+      "advanced/h2-classical.tex": "ca39d8db4685aaf9291786e08246c1b5aec1d564c58691868b6f6de5a0dec6a0",
+      "advanced/h2-diagrams.tex": "b3bf825505a5bc81c2439a06b1b38f14ad8de7efb3afa6557dfe1707dbece6dd",
+      "advanced/h2-e01.tex": "42f870f422938df9c2d16d7e1d31ddea3b145eba997f7832c8d37c86280941a3",
+      "advanced/h2-e02.tex": "146040a70a95c0fa6a03b902bc3c54cbf1111dab499b4c2faddcdc18b41c49f5",
+      "advanced/h2-e03.tex": "2db0b011dab855ff7ade422ccabe89baa0db3791a2cb06d64513954459b0a3c6",
+      "advanced/h2-e04.tex": "01543a265d7cc3704df9573a1ca4d79eb06c002c7e2fd170fd9fb234618e4423",
+      "advanced/h2-e05.tex": "6bf583e4e5ea703692ee3474b3415a31d5eaa91896ad810ed6ce5a1e4f632de2",
+      "advanced/h2-e06.tex": "3ec0d0b2af3a5a4da1d9122cb59559481b235fbde35d442078bf5997ad95cbe3",
+      "advanced/h2-e07.tex": "e0c96b282a1c8e1309b36f549d856e05ef22f70486b96e0c5605baa898e3045c",
+      "advanced/h2-e08.tex": "8e8facfab5482af1f42c60714c8b52ba2df29a236cbf5861885ccc96818b1e95",
+      "advanced/h2-e09.tex": "ac8438433b7c9f147a5661f1698c4e42df433fc9787b924ad6469df46a3ad2fc",
+      "advanced/h2-e10.tex": "ba1e1965b20640437edf2d79e6f10b627a31e9ef7f50bbc74dd2b7f04124840c",
+      "advanced/h2-e11.tex": "0e070399a79326fca75eb3a2a43bc7d7fef6d41d6444e098d6e6710fa3ca6871",
+      "advanced/h2-e12.tex": "554bb83eb2763ec7132f1874323ac1f4cd01a864b6b3d931937eace159b6c97c",
+      "advanced/h2-ensembles.tex": "3b46f3b344bd79c5c16996e31c858219f297ed99a3b52bd4d5e9853508211450",
+      "advanced/h2-foundations.tex": "4371e85d2d26d4c3885c1a80a78d3b2bdff25d8b9190370900893bd0ec4bfe6b",
+      "advanced/h2-functions.tex": "ee59b271e6072c1908181b69245bcbe9b6a03e8eb92e9c7529cd80a844bf3027",
+      "advanced/h2-p01.tex": "446cbc620b2e64f96cbf54b4eb1d837b3cb30b9a2b852d91f62d005015c63432",
+      "advanced/h2-p02.tex": "0036097ad3734366cdbf3d955d586be6362c078a1efe6ab14e2716dfaa234630",
+      "advanced/h2-p03.tex": "350c8aa2c620cbeb5d3bea2198012ed57db8a75b30b402629238e2e6acb2f0d9",
+      "advanced/h2-p04.tex": "531d0e79eedc0992d5b55c91642768906de25e0251be15fbbba65bf3848ccd0c",
+      "advanced/h2-p05.tex": "7812a09a8c7a50890b5abf2cdbec7697a54293bbcf0791e87033fb19a2795845",
+      "advanced/h2-p06.tex": "19bc60cf9a62a8f29140e199852e6c0e93f73777691ce447200b820a373c99af",
+      "advanced/h2-p07.tex": "e05b1e30c543ee41f1ac946223e1001da2b5a387eebd659cefe04f2de9959ef5",
+      "advanced/h2-p08.tex": "2ef0bfb2b5385f419385ababc18f58154650179818af707587122e29afb07e97",
+      "advanced/h2-p09.tex": "287fb0be4587c02e0f7aeb704803fe641d205098ef24bc83abe1bed205780e20",
+      "advanced/h2-p10.tex": "eff6e09a3c23c5f9d9fd2d9636a40cbd4d350e97678e20ae2b2078bcffecd1ac",
+      "advanced/h2-p11.tex": "a7789537f4a53a5a488eb7458e4bc7406ded4f8ea8a560006c6fd5026fd857f2",
+      "advanced/h2-p12.tex": "88a0fecaee4bf201747a4c2bebf8cce8f3504a271b070d5d6914aaaf83617600",
+      "advanced/h2-p13.tex": "69f9888976abe3d0694e993a030abea7bcc147332d6c6afa385a2492bf56f8ae",
+      "advanced/h2-p14.tex": "c093319d9d0ea4e425a07504e458b64631e1d9878e4222d455b386b2b2824741",
+      "advanced/h2-p15.tex": "dcc4a86640994a239d27e3c2d72ed33fd53c96cff64682a9c74282df9ac25402",
+      "advanced/h2-phase.tex": "240ab3cd1012f29070e819b62a9490f184e92ce58df9d7722bdffa71032f1c83",
+      "advanced/h2-practice.tex": "34916b838f2214927d605146024690ef9505ba08c433abd21df8c01ae845d79e",
+      "advanced/h2-quantum.tex": "13191799a58119bc7dd524a469029c552dd73e5c26c712bd950370496a0b3db2",
+      "advanced/h2-special.tex": "35b4e256768ee1dcf1e1064ad13c13c5cbc5157a6e3a553a467ffc6edddc3cdf",
+      "advanced/h2.tex": "5d6118fcfe79b3bee51f15c8e6dafdc0e9e614c59c13a56fec2db710fe45d718",
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "bookmarks": [
+      [
+        1,
+        "H2 热学",
+        3
+      ],
+      [
+        2,
+        "从平衡状态到基本关系",
+        3
+      ],
+      [
+        3,
+        "状态、约束与过程不能混为一谈",
+        3
+      ],
+      [
+        3,
+        "广延性怎样限制物态方程",
+        4
+      ],
+      [
+        2,
+        "选择自然变量，建立响应关系",
+        5
+      ],
+      [
+        3,
+        "勒让德变换是在改变实验控制量",
+        5
+      ],
+      [
+        3,
+        "由可测量量重建内能与熵",
+        5
+      ],
+      [
+        2,
+        "有表面功和外场时，先重写基本关系",
+        6
+      ],
+      [
+        2,
+        "相平衡、稳定性与自发破缺",
+        9
+      ],
+      [
+        3,
+        "共存线来自化学势相等",
+        9
+      ],
+      [
+        3,
+        "从平均场到朗道自由能",
+        10
+      ],
+      [
+        2,
+        "相空间与三种系综",
+        13
+      ],
+      [
+        3,
+        "从哈密顿流理解概率守恒",
+        13
+      ],
+      [
+        3,
+        "环境允许交换什么，就使用什么权重",
+        13
+      ],
+      [
+        2,
+        "态密度与经典配分函数",
+        14
+      ],
+      [
+        3,
+        "先数相空间中的态，再加玻尔兹曼权重",
+        14
+      ],
+      [
+        3,
+        "独立不等于可交换，经典也不是零温极限",
+        16
+      ],
+      [
+        2,
+        "交换统计、简并与凝聚",
+        17
+      ],
+      [
+        3,
+        "把占据数作为求和变量",
+        17
+      ],
+      [
+        3,
+        "零温费米海与低温费米面",
+        18
+      ],
+      [
+        3,
+        "玻色凝聚需要先检查激发态容量",
+        19
+      ],
+      [
+        2,
+        "分层训练与图文详解",
+        21
+      ]
+    ]
+  },
+  "unit-h2-training-sample": {
+    "status": "passed",
+    "pages": 6,
+    "figure_count": 15,
+    "figures": [
+      {
+        "number": 1,
+        "page": 2,
+        "caption": "图H2.1：两种交换同时存在时，总熵变的各项必须一起检查。"
+      },
+      {
+        "number": 2,
+        "page": 2,
+        "caption": "图H2.2：复制体系增加总量，同时保持均匀体相的密度和温度不变。"
+      },
+      {
+        "number": 3,
+        "page": 2,
+        "caption": "图H2.3：单组分单相中，化学势可由温度和压强确定。"
+      },
+      {
+        "number": 4,
+        "page": 3,
+        "caption": "图H2.4：从同一状态出发，定压变化可分解为定体积升温和定温体积变化。"
+      },
+      {
+        "number": 5,
+        "page": 3,
+        "caption": "图H2.5：同一点的绝热和等温压缩响应对应不同的斜率。"
+      },
+      {
+        "number": 6,
+        "page": 3,
+        "caption": "图H2.6：同样的温升，在定压过程中还伴随体积改变。"
+      },
+      {
+        "number": 7,
+        "page": 4,
+        "caption": "图H2.7：除以温度后的自由能斜率由焓决定。"
+      },
+      {
+        "number": 8,
+        "page": 4,
+        "caption": "图H2.8：零场选取正磁化分支；负分支由对称性得到。"
+      },
+      {
+        "number": 9,
+        "page": 4,
+        "caption": "图H2.9：临界点上方弱场斜率随温度降低而增大。"
+      },
+      {
+        "number": 10,
+        "page": 5,
+        "caption": "图H2.10：巨正则体系同时与环境交换能量和粒子。"
+      },
+      {
+        "number": 11,
+        "page": 5,
+        "caption": "图H2.11：相同动量空间计数配上不同色散关系，改变平均能量。"
+      },
+      {
+        "number": 12,
+        "page": 5,
+        "caption": "图H2.12：交换相同粒子的标签，不能把同一个物理态重复计数。"
+      },
+      {
+        "number": 13,
+        "page": 6,
+        "caption": "图H2.13：非线性刚性转子的取向空间为三维旋转群。"
+      },
+      {
+        "number": 14,
+        "page": 6,
+        "caption": "图H2.14：外场偏好同向偶极，但有限温度下仍分布在各个取向。"
+      },
+      {
+        "number": 15,
+        "page": 6,
+        "caption": "图H2.15：基态与激发态必须分别计数，不能把基态宏观粒子数藏入连续态密度。"
+      }
+    ],
+    "pdf_sha256": "1c660ddd374030cd251651535ef175a442ce164dc87cdb2e1ac87cec960b3a85",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "page_metrics": [
+      {
+        "page": 1,
+        "body_bottom_fraction": 0.399
+      },
+      {
+        "page": 2,
+        "body_bottom_fraction": 0.859
+      },
+      {
+        "page": 3,
+        "body_bottom_fraction": 0.722
+      },
+      {
+        "page": 4,
+        "body_bottom_fraction": 0.777
+      },
+      {
+        "page": 5,
+        "body_bottom_fraction": 0.785
+      },
+      {
+        "page": 6,
+        "body_bottom_fraction": 0.819
+      }
+    ],
+    "white_text": [],
+    "outside_page": [],
+    "inputs": {
+      "advanced/h2-classical.tex": "ca39d8db4685aaf9291786e08246c1b5aec1d564c58691868b6f6de5a0dec6a0",
+      "advanced/h2-diagrams.tex": "b3bf825505a5bc81c2439a06b1b38f14ad8de7efb3afa6557dfe1707dbece6dd",
+      "advanced/h2-e01.tex": "42f870f422938df9c2d16d7e1d31ddea3b145eba997f7832c8d37c86280941a3",
+      "advanced/h2-e02.tex": "146040a70a95c0fa6a03b902bc3c54cbf1111dab499b4c2faddcdc18b41c49f5",
+      "advanced/h2-e03.tex": "2db0b011dab855ff7ade422ccabe89baa0db3791a2cb06d64513954459b0a3c6",
+      "advanced/h2-e04.tex": "01543a265d7cc3704df9573a1ca4d79eb06c002c7e2fd170fd9fb234618e4423",
+      "advanced/h2-e05.tex": "6bf583e4e5ea703692ee3474b3415a31d5eaa91896ad810ed6ce5a1e4f632de2",
+      "advanced/h2-e06.tex": "3ec0d0b2af3a5a4da1d9122cb59559481b235fbde35d442078bf5997ad95cbe3",
+      "advanced/h2-e07.tex": "e0c96b282a1c8e1309b36f549d856e05ef22f70486b96e0c5605baa898e3045c",
+      "advanced/h2-e08.tex": "8e8facfab5482af1f42c60714c8b52ba2df29a236cbf5861885ccc96818b1e95",
+      "advanced/h2-e09.tex": "ac8438433b7c9f147a5661f1698c4e42df433fc9787b924ad6469df46a3ad2fc",
+      "advanced/h2-e10.tex": "ba1e1965b20640437edf2d79e6f10b627a31e9ef7f50bbc74dd2b7f04124840c",
+      "advanced/h2-e11.tex": "0e070399a79326fca75eb3a2a43bc7d7fef6d41d6444e098d6e6710fa3ca6871",
+      "advanced/h2-e12.tex": "554bb83eb2763ec7132f1874323ac1f4cd01a864b6b3d931937eace159b6c97c",
+      "advanced/h2-ensembles.tex": "3b46f3b344bd79c5c16996e31c858219f297ed99a3b52bd4d5e9853508211450",
+      "advanced/h2-foundations.tex": "4371e85d2d26d4c3885c1a80a78d3b2bdff25d8b9190370900893bd0ec4bfe6b",
+      "advanced/h2-functions.tex": "ee59b271e6072c1908181b69245bcbe9b6a03e8eb92e9c7529cd80a844bf3027",
+      "advanced/h2-p01.tex": "446cbc620b2e64f96cbf54b4eb1d837b3cb30b9a2b852d91f62d005015c63432",
+      "advanced/h2-p02.tex": "0036097ad3734366cdbf3d955d586be6362c078a1efe6ab14e2716dfaa234630",
+      "advanced/h2-p03.tex": "350c8aa2c620cbeb5d3bea2198012ed57db8a75b30b402629238e2e6acb2f0d9",
+      "advanced/h2-p04.tex": "531d0e79eedc0992d5b55c91642768906de25e0251be15fbbba65bf3848ccd0c",
+      "advanced/h2-p05.tex": "7812a09a8c7a50890b5abf2cdbec7697a54293bbcf0791e87033fb19a2795845",
+      "advanced/h2-p06.tex": "19bc60cf9a62a8f29140e199852e6c0e93f73777691ce447200b820a373c99af",
+      "advanced/h2-p07.tex": "e05b1e30c543ee41f1ac946223e1001da2b5a387eebd659cefe04f2de9959ef5",
+      "advanced/h2-p08.tex": "2ef0bfb2b5385f419385ababc18f58154650179818af707587122e29afb07e97",
+      "advanced/h2-p09.tex": "287fb0be4587c02e0f7aeb704803fe641d205098ef24bc83abe1bed205780e20",
+      "advanced/h2-p10.tex": "eff6e09a3c23c5f9d9fd2d9636a40cbd4d350e97678e20ae2b2078bcffecd1ac",
+      "advanced/h2-p11.tex": "a7789537f4a53a5a488eb7458e4bc7406ded4f8ea8a560006c6fd5026fd857f2",
+      "advanced/h2-p12.tex": "88a0fecaee4bf201747a4c2bebf8cce8f3504a271b070d5d6914aaaf83617600",
+      "advanced/h2-p13.tex": "69f9888976abe3d0694e993a030abea7bcc147332d6c6afa385a2492bf56f8ae",
+      "advanced/h2-p14.tex": "c093319d9d0ea4e425a07504e458b64631e1d9878e4222d455b386b2b2824741",
+      "advanced/h2-p15.tex": "dcc4a86640994a239d27e3c2d72ed33fd53c96cff64682a9c74282df9ac25402",
+      "advanced/h2-phase.tex": "240ab3cd1012f29070e819b62a9490f184e92ce58df9d7722bdffa71032f1c83",
+      "advanced/h2-practice.tex": "34916b838f2214927d605146024690ef9505ba08c433abd21df8c01ae845d79e",
+      "advanced/h2-quantum.tex": "13191799a58119bc7dd524a469029c552dd73e5c26c712bd950370496a0b3db2",
+      "advanced/h2-special.tex": "35b4e256768ee1dcf1e1064ad13c13c5cbc5157a6e3a553a467ffc6edddc3cdf",
+      "advanced/h2.tex": "5d6118fcfe79b3bee51f15c8e6dafdc0e9e614c59c13a56fec2db710fe45d718",
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "bookmarks": [
+      [
+        1,
+        "H2 热学",
+        2
+      ],
+      [
+        2,
+        "分层训练",
+        2
+      ]
+    ]
+  }
+}

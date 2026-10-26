@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-24",
+  "scope": "28全章知识讲解、全部例题和分层训练解答",
+  "method": "逐模块阅读原文；对照题设、图示、公式、边界及物理结论，针对实际缺失步骤修订。自动检查和数值复算只作补充。",
+  "source_tex_sha256": {
+    "chapters/ch28-atom.tex": "4bcf8a116d37a465f652e819ee5b5fcb0089723d47e8be3530ebc4a066ce9e43",
+    "chapters/ch28-compton-examples.tex": "1d0aae2cbe7f786b2a78cdb6dee3c3f17ca6c4a4d53878d9d6a419f046831d65",
+    "chapters/ch28-compton-practice.tex": "63a033c0dbdf8d45fa7ffdc9d40bf40c121c9acbaf212a8ca2faed18afe1d9e9",
+    "chapters/ch28-compton-solutions.tex": "904047ad1a793b13fd7c255fd529bead371436e7fca2685894f3cac4b7d610cf",
+    "chapters/ch28-compton.tex": "38ab71dea470fa0781be5b183a9496a02b91f6128168fdf9312e38783c24c847",
+    "chapters/ch28-diagrams.tex": "82980a50ef31803968c9dd5c63b4b024712665fae07680d08c801ac17cee17e9",
+    "chapters/ch28-examples.tex": "2f4e644979487b736e345ef85fa00f3e5db9602cdcbb2d6d74a5cdcb98a38c22",
+    "chapters/ch28-nuclear-examples.tex": "60c28093207c2b7dc6f062997cb0195b44502b0963339436c92eb3e2af8e0a00",
+    "chapters/ch28-nuclear-practice.tex": "c9cf92517343eea215ab26782247d74d78ef601c3963824f56584834162c0335",
+    "chapters/ch28-nuclear-solutions.tex": "1da9efeca13e775cf049b4a41d39f11fbe128129ec280643e82e35a80062419d",
+    "chapters/ch28-nuclear.tex": "8c2d10e432d287e8c5dd44328ffe7d9aeb62a0f09d821eb1dcce58fdb91c0289",
+    "chapters/ch28-practice.tex": "4e6541cb5c82ba847da0eb052d8ed017da4b11a24f798a7309560c923900b33b",
+    "chapters/ch28-radiation.tex": "a346b38c44ac6b29a3a935870d3ab107035e7bc852c72e3dbf8105ef3e8ca380",
+    "chapters/ch28-semiclassical.tex": "c790f97f44059ecb20aaf4b5595dd7331c66255044e9d33ebd7e7f5a07e137f2",
+    "chapters/ch28-solutions.tex": "b0db093dd98c870e59fdf170c0f727772161daf3e12b134d3e05ecebbdecf628",
+    "chapters/ch28-waves.tex": "335ed5824a172266f3e9b0b3a199d6f2aae286b6207857e132271a878480f9b0",
+    "chapters/ch28.tex": "cc26b9aeca2fbb3cb068f17417202acd603fd1a676eb0690cd2c72874dccc079"
+  },
+  "examples_reviewed": 17,
+  "practices_reviewed": 38,
+  "solutions_reviewed": 55,
+  "revisions": [
+    "补出光子平均占据数的级数求和、不确定关系中的虚部和原子质量中的电子质量抵消。",
+    "势阱多项式的归一化、叠加态交叉积分、势阱突变后的投影与势垒连接均展开中间计算。",
+    "修正自由高斯包扩展图的等面积幅值、能量份额图的纵轴标记，以及例28.16的光子散射角与电子反冲角。",
+    "重写本章局部分页空间检查，避免强制换页造成仅留少量正文的页面；54页讲义和13页训练均无空白页。"
+  ],
+  "question_preservation": "../preservation_checks.json",
+  "language_review": "讲解按问题、建模、推导、解释和适用条件连接；未用知识点列表替代推导。正文未发现账、帐、帳及待补占位语。",
+  "unresolved_findings": []
+}
+

@@ -1,0 +1,41 @@
+\section{密度、流与辐射的协变表述（选读）}
+\subsection{总电荷不变，空间密度与电流共同变换}
+同一个孤立体系的守恒电荷 $Q$ 与观察系无关，但 $\rho=\dd Q/\dd V$ 中的体积必须在所用参考系同时取样，故 $\rho$ 本身不是四标量。对在自身静止系均匀分布的带电微团，沿运动方向长度缩短，体积变为 $\dd V_0/\gamma_u$，于是 $\rho=\gamma_u\rho_0,\vect j=\rho\vect u$。因此
+\[
+ J^\mu=(c\rho,\vect j)=\rho_0U^\mu
+\]
+为四矢量。对多种载流粒子逐类相加，仍是四矢量，即使总电流不能写成某个单一物质的 $\rho\vect u$。沿 $+x$ 换系有
+\begin{equation}
+ \rho'=\gamma(\rho-vj_x/c^2),\quad
+ j'_x=\gamma(j_x-v\rho),\quad \vect j'_\perp=\vect j_\perp.
+ \label{r2ch27:eq:current}
+\end{equation}
+\SRfig{current}{\SRcurrent{$\rho=0,\ I>0$}{$\rho'\ne0,\ I'\ne I$}}{正、负载流组分分别变换后再求和。实验室中电中性的导线在另一系中可以带电。}
+图~\ref{r2ch27:fig:current} 中不能仅收缩电子间距而保留正电荷密度不变，因为正电荷也在新系中运动。二者必须用同一个同时性切片分别计数。连续性方程为
+\[
+ \partial_\mu J^\mu=\frac{\partial\rho}{\partial t}+\nabla\cdot\vect j=0.
+\]
+对固定曲面穿越的电量是 $\dd Q=\vect j\cdot\dd\vect S\,\dd t$；若边界以 $\vect w$ 运动，则须用相对通量 $(\vect j-\rho\vect w)\cdot\dd\vect S$。同一组粒子的总电荷不变，不意味着由实验装置划定的开放区域内电量也不变：不同同时性切片会截取不同的粒子。这正是加速束流题中各段存留电荷需要重新积分的原因。
+
+\subsection{波四矢量、角元与辐射功率}
+相位不变给出 $K^\mu=(\omega/c,\vect k)$，其内积 $K\cdot X=\phi$。真空光满足 $K^2=0$；介质中的相速度、群速度以及介质本身的运动须分别处理，不能将所有色散波都当成类光四矢量。固定实验装置中的稳态光束和移动光源发出的短脉冲，其功率的时间定义也不同。
+
+设光源静止系中各向同性地发光，固有总功率 $P_0$。对在源系 $\dd\Omega_0$ 内发出的光，转到实验室的多普勒因子记为
+\[
+ D=\frac{\omega}{\omega_0}=\frac1{\gamma(1-\beta\cos\theta)},
+\]
+其中 $\theta$ 从源的运动方向量起。由光行差式对 $\cos\theta$ 微分，得 $\dd\Omega=D^{-2}\dd\Omega_0$；该束光的能量乘 $D$。若除以实验室中\emph{发射事件}的时间差 $\dd t=\gamma\dd\tau$，则
+\begin{equation}
+ \frac{\dd P_{\rm em}}{\dd\Omega}=\frac{P_0}{4\pi}\frac{D^3}{\gamma}.
+ \label{r2ch27:eq:beaming}
+\end{equation}
+若问远处固定探测器按\emph{到达时间}测量的功率，同一方向两光程不同，$\dd t_{\rm arr}=(1-\beta\cos\theta)\dd t=\dd\tau/D$，因此角分布改为 $P_0D^4/(4\pi)$。探测器距离变化及面积投影还应按具体几何补入。明确时间定义后，这两种常见幂次并不矛盾；对发射角分布积分回到总发射功率 $P_0$，可作为归一化检查。
+
+\subsection{功率密度与力密度}
+三维力密度 $\vect f=\dd\vect p/(\dd V\dd t)$，功率密度 $w=\dd E/(\dd V\dd t)$。相对论中 $c\dd t\dd V$ 是四维体积元，而 $\dd P^\mu$ 为四矢量，因此
+\[
+ f^\mu=(w/c,\vect f)
+\]
+为四力密度。它与单个粒子的四力 $\mathcal F^\mu=\gamma_u(\vect F\cdot\vect u/c,\vect F)$ 不能混同，因为一个按四维体积计，一个按粒子固有时计。对于电磁力，$\vect f=\rho\vect E+\vect j\times\vect B$、$w=\vect j\cdot\vect E$，共同变换才保持能量、动量传递的一致性。
+
+含应力的连续物质，能量密度与动量密度还须与动量通量一起组成能量动量张量。只把某一小块介质的“质量乘速度”单独变换，常会漏掉边界应力和场的贡献。本章训练以电流、表面电荷和可直接积分的束流为主；使用选读结论时仍须回到明确的计数体积、通量曲面与同时性条件。

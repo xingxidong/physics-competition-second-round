@@ -1,0 +1,362 @@
+
+\section{提示与详解}
+
+\subsection*{练~\ref{r2ch04:pr:001}\quad 弹性绳连接的两物块}
+\begin{solution}
+\FullFourBindNextFigure{full:c04:s:pr:001}
+\FullFourRopeS
+结合题设图~\ref{full:c04:q:pr:001}与解答图~\ref{full:c04:s:pr:001}，三条时刻线分别是松绳、左块停住和首次碰撞；速度连续，但各段加速度随约束状态改变。
+
+
+弹性绳只能受拉，故运动必须分为“绳绷紧”和“绳松弛”两段。图~\ref{r2ch04:fig:016} 中令伸长量为 $x$，右块相对左块的速度为 $\dot x$。取水平向右为正，把物块视为质点，接触发生于二者坐标相同。取最大静摩擦力等于滑动摩擦力。初始张力为 $k(l-l_0)=\SI{21.6}{N}$，分别大于两块的摩擦力 $\SI{10.8}{N}$ 和 $\SI{5.4}{N}$，故两块确实开始相向滑动。在该阶段，
+\[
+ M\ddot x_M=kx-\mu Mg,\qquad m\ddot x_m=-kx+\mu mg,
+ \qquad x=x_m-x_M-l_0.
+\]
+第二式除以 $m$ 后减去第一式除以 $M$，再用 $x(0)=0.90\,\mathrm m,\dot x(0)=0$，得到
+\begin{equation}
+ \ddot x+\Omega^2x=2\mu g,\qquad
+ \Omega^2=k\left(\frac1M+\frac1m\right)=20,\qquad
+ x(t)=0.30+0.60\cos(2\sqrt5\,t).
+ \label{r2ch04:eq:039}
+\end{equation}
+绳刚恢复原长时 $x=0$，所以
+\[
+ t_1=\frac{\pi}{3\sqrt5}=\SI{0.4683}{s},\qquad
+ \dot x_1=-\frac{3\sqrt{15}}5=\SI{-2.324}{m/s}.
+\]
+质心所受合外力为 $\mu(m-M)g$，故 $V_C=-t$（SI制）。在 $t_1$ 时，
+\[
+ v_{M1}=-t_1+\frac{\sqrt{15}}5=\SI{0.3063}{m/s},\qquad
+ v_{m1}=-t_1-\frac{2\sqrt{15}}5=\SI{-2.018}{m/s}.
+\]
+从释放到绳松弛，须检查 $v_M(t)>0,v_m(t)<0$：由上式积分可得
+$v_M(t)=-t+(2/\sqrt5)\sin(2\sqrt5t)$，
+$v_m(t)=-t-(4/\sqrt5)\sin(2\sqrt5t)$；在 $0<t\le t_1$ 均满足预设方向。绳随后松弛，两块只受地面摩擦力。以绳刚松弛为新计时起点，左块先在 $\tau_M=v_{M1}/(\mu g)=\SI{0.1021}{s}$ 后停下并保持静止；在此过程中，两块位置分别改变
+$v_{M1}\tau_M-\mu g\tau_M^2/2$ 和
+$v_{m1}\tau_M+\mu g\tau_M^2/2$。于是此时两块间隙为
+\[
+ d=l_0+(v_{m1}-v_{M1})\tau_M+\mu g\tau_M^2=\SI{0.09403}{m},\qquad w_2=-(v_{m1}+\mu g\tau_M)=\SI{1.711}{m/s}.
+\]
+记 $t_2=t_1+\tau_M$，$w_2$ 为此时右块向左的速率，区别于绳刚松弛时的有符号速度 $v_{m1}$。右块继续左移，设再经过 $\tau$ 相碰，则 $d-w_2\tau+\tfrac12\mu g\tau^2=0$。因为右块的剩余制动距离 $w_2^2/(2\mu g)=\SI{0.4881}{m}>d$，碰撞必在它停下之前发生。取第一次到达的较小根，
+\[
+ \tau=\frac{w_2-\sqrt{w_2^2-2\mu gd}}{\mu g}=\SI{0.05772}{s}.
+\]
+所以
+\[
+ \boxed{t=t_1+\tau_M+\tau=\SI{0.6283}{s}},\qquad
+ \boxed{v_{\rm rel}=\sqrt{w_2^2-2\mu gd}=\SI{1.538}{m/s}}.
+\]
+若把弹性绳误当成可受压弹簧，会得到错误的“半周期后相碰且相对速度为零”；绳张力降到零以后，原来的回复力关系便不再适用，所以必须在这一时刻换用松绳阶段的方程。
+
+\end{solution}
+
+\subsection*{练~\ref{r2ch04:pr:002}\quad 瓦特飞球调速器}
+\begin{solution}
+\FullFourBindNextFigure{full:c04:s:pr:002}
+\FullFourGovernorS
+结合题设图~\ref{full:c04:q:pr:002}与解答图~\ref{full:c04:s:pr:002}，两条有效势在同一 $h_0$ 处极小，固定角动量时曲率更大；几何惯性系数仍须由球的径向和竖直速度共同计算。
+
+
+按图~\ref{r2ch04:fig:017} 记套筒间距为 $h$，球到轴的距离为
+$\rho=\sqrt{l^2-h^2/4}$。两球的转动惯量为 $I(h)=2m\rho^2$。恒角速度时，在共转系中的有效势能为
+\begin{equation}
+ U_{\omega}(h)=-(M+m)gh-m\omega_0^2\left(l^2-\frac{h^2}{4}\right).
+ \label{r2ch04:eq:040}
+\end{equation}
+由 $U_\omega'(h_0)=0$，
+\[
+ \boxed{h_0=\frac{2(M+m)g}{m\omega_0^2}},\qquad
+ \rho_0=\sqrt{l^2-\frac{h_0^2}{4}}.
+\]
+存在该平衡的几何条件是 $0<h_0<2l$。
+
+当 $h$ 缓慢变化时，两球同时具有竖直和径向速度。上套筒为高度原点，向下为正，则两球的高度坐标均为 $h/2$，下套筒坐标为 $h$。由几何约束，
+\[
+ \dot\rho=-\frac{h}{4\rho}\dot h,\qquad
+ T_h=\frac12M\dot h^2+2\cdot\frac m2\left(\frac{\dot h^2}{4}+\dot\rho^2\right).
+\]
+代入 $4\rho^2+h^2=4l^2$ 后，总动能中与 $\dot h^2$ 有关的部分为
+\begin{equation}
+ T_h=\frac12\mathcal M(h)\dot h^2,\qquad
+ \mathcal M(h)=M+\frac{ml^2}{2\rho^2}.
+ \label{r2ch04:eq:041}
+\end{equation}
+重力势能为 $-(M+m)gh$。固定转速需要电动机交换能量，故不能直接把两球转动动能当成守恒机械能的一部分；在 $h$ 的运动方程中转动贡献的广义力为 $I'(h)\omega_0^2/2$，对应势能项 $-I\omega_0^2/2$。几何条件还可写为 $\omega_0^2>(M+m)g/(ml)$。
+
+令 $h=h_0+\eta$，完整的单坐标方程为
+$\mathcal M(h)\ddot h+\mathcal M'(h)\dot h^2/2+U'(h)=0$。
+一阶近似中 $\dot\eta^2$ 为二阶小量，得到
+$\mathcal M(h_0)\ddot\eta+U''(h_0)\eta=0$。
+固定转速时 $U_\omega''(h_0)=m\omega_0^2/2$，故
+\[
+ \boxed{\Omega_{\omega}^2=
+ \frac{m\omega_0^2/2}{M+ml^2/(2\rho_0^2)}}.
+\]
+
+自由转动时应固定角动量 $J=I_0\omega_0$，相应的有效势能改为
+$U_J=-(M+m)gh+J^2/[2I(h)]$。它可由消去循环角坐标 $\varphi$ 得到：先写
+$\mathscr L=T_h+I\dot\varphi^2/2-V$，再作
+$\mathscr R=\mathscr L-J\dot\varphi=T_h-V-J^2/(2I)$。
+直接把 $\dot\varphi=J/I$ 代入原拉格朗日量而不减去 $J\dot\varphi$，会使有效势能符号出错。
+
+记 $f=\rho^2=l^2-h^2/4$，则
+\[
+ U_J'=-(M+m)g+\frac{J^2h}{8mf^2},\qquad
+ U_J''=\frac{J^2}{8m}\left(\frac1{f^2}+\frac{h^2}{f^3}\right).
+\]
+代入 $J=2m\rho_0^2\omega_0$ 可见 $U_J'(h_0)=0$；在同一个平衡点，
+\begin{equation}
+ U_J''(h_0)=\frac{m\omega_0^2}{2}\left(1+\frac{h_0^2}{\rho_0^2}\right),\qquad
+ \boxed{\Omega_J^2=
+ \frac{\frac12m\omega_0^2(1+h_0^2/\rho_0^2)}{M+ml^2/(2\rho_0^2)}}.
+ \label{r2ch04:eq:042}
+\end{equation}
+因此自由转动时，套筒扰动引起的转速反馈额外增加回复刚度，$\Omega_J>\Omega_\omega$。各频率平方的量纲均为 $\mathrm{s}^{-2}$。
+
+\end{solution}
+
+\subsection*{练~\ref{r2ch04:pr:003}\quad 弹簧悬挂软链的衰减振动}
+\begin{solution}
+\FullFourBindNextFigure{full:c04:s:pr:003}
+\FullFourChainS
+结合题设图~\ref{full:c04:q:pr:003}与解答图~\ref{full:c04:s:pr:003}，曲线的半幅点由 $1/(1+\tau)$ 给出；衰减系数须从链环并入和停止的实际能量损失导出。
+
+
+图~\ref{r2ch04:fig:018} 中令悬垂链长为 $y$，弹簧长为 $H-y$。平衡时弹簧拉力等于悬垂链重：
+\begin{equation}
+ k(H-y_0)=\lambda gy_0,\qquad
+ \boxed{y_0=\frac{kH}{k+\lambda g}},\qquad
+ \boxed{x_0=H-y_0=\frac{\lambda gH}{k+\lambda g}}.
+ \label{r2ch04:eq:043}
+\end{equation}
+还需 $L>y_0$，否则没有链段留在地板上。
+
+小振动时运动链段的质量近似为 $\lambda y_0$，回复力对 $\delta=y-y_0$ 的线性系数为 $k+\lambda g$，故
+\begin{equation}
+ \lambda y_0\ddot\delta+(k+\lambda g)\delta=0,\qquad
+ \boxed{\Omega=\sqrt{\frac{k+\lambda g}{\lambda y_0}}
+ =\frac{k+\lambda g}{\sqrt{\lambda kH}}}.
+ \label{r2ch04:eq:044}
+\end{equation}
+这一步把 $y$ 在惯性系数中的变化视为高阶小量，与小振动近似一致。
+
+本题采用链堆静止、链环在地面处完全非弹性接合或停止的理想模型，忽略有限弯曲半径和链环弹跳。其势能可直接写为
+\[
+ V(y)=\tfrac12k(H-y)^2+\tfrac12\lambda gy^2,
+ \quad V''(y_0)=k+\lambda g.
+\]
+向上提链时，动量流使运动方程成为
+$\lambda y\ddot y=k(H-y)-\lambda gy-\lambda\dot y^2$；
+向下放链时离开的链环带走动量，方程为
+$\lambda y\ddot y=k(H-y)-\lambda gy$。
+将两式分别代入
+\[
+ \frac{\dd}{\dd t}\left[\tfrac12\lambda y\dot y^2+V(y)\right]
+ =\tfrac12\lambda\dot y^3+
+ [\lambda y\ddot y+V'(y)]\dot y
+\]
+都得到 $\dot E=-\lambda|\dot y|^3/2$。因此两段虽然运动方程不同，耗能率可以统一表示。
+
+当链以速度 $|\dot y|$ 在地板处被停止或从静止链堆中被并入运动段时，单位时间交换的质量为 $\lambda|\dot y|$，平均不可逆损失功率为 $P_{\rm loss}=\tfrac12\lambda|\dot y|^3$。令 $\delta=A(t)\cos\Omega t$，且 $A$ 在一个周期内近似不变。利用
+$\langle|\sin^3\Omega t|\rangle=4/(3\pi)$ 与
+$E=\tfrac12\lambda y_0\Omega^2A^2$，得到
+\begin{equation}
+ \frac{\dd A}{\dd t}=-\frac{2\Omega}{3\pi y_0}A^2,\qquad
+ \boxed{A(t)=\frac{A_0}{1+\dfrac{2\Omega A_0}{3\pi y_0}t}}.
+ \label{r2ch04:eq:045}
+\end{equation}
+这里 $A_0=|\delta_0|$。平均计算中的积分为
+\[
+ \frac1{2\pi}\int_0^{2\pi}|\sin u|^3\,\dd u
+ =\frac2\pi\int_0^{\pi/2}\sin^3u\,\dd u=\frac4{3\pi}.
+\]
+慢变近似要求 $A\ll y_0$；还应有 $A\ll L-y_0,H-y_0$，保证全程存在地面链堆且弹簧仍有正长度。振幅呈代数衰减而非指数衰减，因为损失率正比于速度三次方，并非线性黏滞阻尼。
+
+\end{solution}
+
+\subsection*{练~\ref{r2ch04:pr:004}\quad 可分离斜劈上的弹性轻杆}
+\begin{solution}
+\FullFourBindNextFigure{full:c04:s:pr:004}
+结合题设图~\ref{full:c04:q:pr:004}与解答图~\ref{full:c04:s:pr:004}，支持力曲线的第二个极大发生于 $3\pi/\Omega$，第二个极小在 $4\pi/\Omega$，只有后一个时刻才使用落地条件。
+
+
+斜劈可沿水平方向移动，质点的高度还取决于它相对斜面的位移。因此要分别写出这两种位移，再由几何关系将它们与杆长联系起来。按图~\ref{r2ch04:fig:019} 只分析右半边：设斜劈水平位移为 $X$，质点沿斜面距底端为 $s$，杆长为 $L=2(X+s\cos\theta)$，质点高度 $y=s\sin\theta$。利用左右对称性，把两斜劈和两质点的动能写成 $L,y$：
+\begin{equation}
+ T=m\left(\frac12\dot L^2-\cot\theta\,\dot L\dot y+\csc^2\theta\,\dot y^2\right),\qquad
+ V=2mgy+\frac12k(L-L_0)^2.
+ \label{r2ch04:eq:046}
+\end{equation}
+令 $\theta=45^\circ$，拉格朗日方程给出
+\[
+ m\ddot L-m\ddot y+k(L-L_0)=0,\qquad
+ -m\ddot L+4m\ddot y+2mg=0.
+\]
+记 $\Omega^2=4k/(3m)$，结合 $L(0)=L_0,\dot L(0)=0$，得到
+\begin{equation}
+ L(t)=L_0-\frac{mg}{2k}+\frac{mg}{2k}\cos\Omega t,\qquad
+ y(t)=\frac{L_0}{2}-\frac{gt^2}{4}-\frac{g}{6\Omega^2}(1-\cos\Omega t).
+ \label{r2ch04:eq:047}
+\end{equation}
+由单个质点的竖直方程 $m\ddot y=N\cos45^\circ-mg$，
+\[
+ N(t)=\sqrt2\,mg\left(\frac12-\frac16\cos\Omega t\right).
+\]
+释放瞬间是运动区间的端点，不计入释放后的极值次数。对 $t>0$ 求导，
+\[
+ \dot N=\frac{\sqrt2mg\Omega}{6}\sin\Omega t.
+\]
+故第一个和第二个极小分别发生于 $2\pi/\Omega,4\pi/\Omega$；第一个和第二个极大分别发生于 $\pi/\Omega,3\pi/\Omega$。第二个极大发生在落地之前，时间顺序如图所示。
+\chFourFullFig{\begin{tikzpicture}[x=.76cm,y=2cm]
+\draw[axis] (0,0)--(14.3,0) node[right]{$\Omega t$};
+\draw[axis] (0,0)--(0,.9) node[above]{$N/(\sqrt2mg)$};
+\draw[curve,domain=0:12.5664,samples=180] plot (\x,{.5-cos(deg(\x))/6});
+\foreach \x/\lab in {3.1416/\pi,6.2832/2\pi,9.4248/3\pi,12.5664/4\pi}{\draw[guide] (\x,0)--(\x,.68);\node[below] at (\x,0){$\lab$};}
+\node[above] at (9.4248,.69){第二次极大};\node[above,align=center] at (12.3,.8){第二次极小\\恰好落地};\draw[guide] (12.3,.8)--(12.5664,.36);
+\end{tikzpicture}}{支持力的极值顺序与模型的有效时间区间}
+
+把落地条件 $y(4\pi/\Omega)=0$ 代入式~\eqref{r2ch04:eq:047}，得
+\[
+ \frac{L_0}{2}=\frac g4\frac{16\pi^2}{\Omega^2},\qquad
+ L_0=\frac{8\pi^2g}{\Omega^2}=\frac{6\pi^2mg}{k}.
+\]
+在第二次极大时 $\cos\Omega t=-1$，故
+\begin{equation}
+ \boxed{L_{N\text{第二次极大}}=L_0-\frac{mg}{k}
+ =(6\pi^2-1)\frac{mg}{k}}.
+ \label{r2ch04:eq:048}
+\end{equation}
+还须检查求解期间的约束有效性。令 $u=\Omega t>0$，则
+$\dot y=-g(3u+\sin u)/(6\Omega)<0$，因为 $3u+\sin u>0$；因此高度单调减小，直到 $u=4\pi$ 才首次为零。
+支持力的最小值为 $\sqrt2mg/3>0$，质点不会脱离斜面。
+右斜劈位移满足
+\[
+ X=\frac L2-y=\frac{gt^2}{4}-\frac{g}{6\Omega^2}(1-\cos\Omega t),\qquad
+ \dot X=\frac{g}{6\Omega}(3u-\sin u)>0,
+\]
+说明两个斜劈确实一直向外分离，未触发额外的相互接触约束。
+
+\end{solution}
+
+\subsection*{练~\ref{r2ch04:pr:005}\quad 球面上的三个等电荷}
+\begin{solution}
+\FullFourBindNextFigure{full:c04:s:pr:005}
+结合题设图~\ref{full:c04:q:pr:005}与解答图~\ref{full:c04:s:pr:005}，面内箭头对应一个内部形变，三个出纸面的标记对应伞形模；整体转动的三个零模还要另行计数。
+
+
+先证明全局最小势能构型。令三位置矢量为 $\boldsymbol r_i$，两两距离为 $d_{ij}$。由 $|\boldsymbol r_i|=R$，
+\[
+ \sum_{i<j}d_{ij}^2=9R^2-|\boldsymbol r_1+\boldsymbol r_2+\boldsymbol r_3|^2\le9R^2.
+\]
+函数 $s^{-1/2}$ 在 $s>0$ 上为凸函数，故
+\[
+ \sum_{i<j}\frac1{d_{ij}}
+ \ge\frac3{\sqrt{\frac13\sum_{i<j}d_{ij}^2}}
+ \ge\frac{\sqrt3}{R}.
+\]
+两步同时取等号要求三个距离相等且三位置矢量之和为零。于是图~\ref{r2ch04:fig:020} 的稳定构型为：三点位于任意一个过球心的大圆上，圆心角均为 $120^\circ$，三点构成边长 $\sqrt3R$ 的正三角形。
+
+每个粒子在球面上有两个自由度，总计6个。平衡正三角形的空间取向有3个整体转动自由度，因此还有3个内部振动自由度。
+
+在第 $i$ 个平衡点取沿大圆切向坐标 $a_i$ 和垂直于大圆平面的切向坐标 $b_i$，实际位移为 $R a_i,R b_i$。设平衡径向单位矢量为 $\boldsymbol e_i$，面内切向为 $\boldsymbol t_i$，大圆法向为 $\boldsymbol e_z$。球面约束要求保留二阶径向回缩：
+\[
+ \frac{\boldsymbol r_i}{R}=
+ \left[1-\frac{a_i^2+b_i^2}{2}\right]\boldsymbol e_i
+ +a_i\boldsymbol t_i+b_i\boldsymbol e_z+\order{3}.
+\]
+面内两粒子的势能是 $kQ^2/[2R\sin(\Delta\theta/2)]$；在 $\Delta\theta=2\pi/3$ 处二阶导数为 $5\sqrt3kQ^2/(36R)$。一次项对三条边求和后抵消，故二次项为该导数乘 $\sum(a_i-a_j)^2/2$。
+
+面外扰动给出
+$d_{ij}^2/R^2=3-(b_i^2+b_j^2)/2-2b_ib_j$。
+用 $(3+\epsilon)^{-1/2}=3^{-1/2}-\epsilon/(6\sqrt3)+\order{\epsilon^2}$ 展开各对势能，求和后恰组成 $(b_1+b_2+b_3)^2$。
+把总势能展开到二阶，除去常数后可写成
+\begin{equation}
+ V^{(2)}=\frac{kQ^2}{2R}\left[
+ \frac{5\sqrt3}{36}\sum_{i<j}(a_i-a_j)^2
+ +\frac{\sqrt3}{9}(b_1+b_2+b_3)^2\right].
+ \label{r2ch04:eq:049}
+\end{equation}
+$a_1=a_2=a_3$ 和满足 $b_1+b_2+b_3=0$ 的两维子空间是三种整体转动零模。余下的两个面内模简并，另有一个三点同向离开大圆的“伞形”模。由 $T=\tfrac12mR^2\sum(\dot a_i^2+\dot b_i^2)$，三种内部自由度只产生两个不同频率：
+\begin{equation}
+ \boxed{\omega_{\rm in}^2=\frac{5\sqrt3}{12}\frac{kQ^2}{mR^3}}
+ \quad(\text{二重简并}),\qquad
+ \boxed{\omega_{\rm out}^2=\frac{\sqrt3}{3}\frac{kQ^2}{mR^3}}
+ \quad(\text{非简并}).
+ \label{r2ch04:eq:050}
+\end{equation}
+具体地，面内的刚度矩阵正比于 $3\mathsf I-\boldsymbol 1\boldsymbol 1^{\mathsf T}$：
+$(1,1,1)$ 的特征值为零，$(1,-1,0)$ 和 $(1,1,-2)$ 的特征值均为 $3$。
+面外的矩阵正比于 $\boldsymbol1\boldsymbol1^{\mathsf T}$：$(1,1,1)$ 的特征值为 $3$，与它正交的两个方向特征值为零。
+每一频率平方都由相应势能二次项的二阶导数除以 $mR^2$ 得到，不能遗漏求二阶导数产生的因子 $2$。
+
+\chFourFullFig{\begin{tikzpicture}[scale=.8]
+\foreach \shift/\title in {0/面内形变,6/面外伞形模}{\begin{scope}[xshift=\shift cm]
+\draw[guide] (0,0) circle(1.5);\draw (90:1.5)--(210:1.5)--(330:1.5)--cycle;
+\foreach \a in {90,210,330}{\fill (\a:1.5) circle(2pt);}
+\node at (0,-2){\title};\end{scope}}
+\draw[vector] (90:1.5)--++(-.65,0);\draw[vector] (210:1.5)--++(-.325,.563);
+\begin{scope}[xshift=6cm]\foreach \a in {90,210,330}{\draw (\a:1.5) circle(.14);\fill (\a:1.5) circle(.025);}\end{scope}
+\node at (6,2){三个粒子均沿法向出纸面};
+\end{tikzpicture}}{一个面内振动方向与非简并的面外振动方向}
+两式均具有 $\mathrm{s}^{-2}$ 的量纲；整体转动不改变任意两点距离，故其频率严格为零。
+
+\end{solution}
+
+\subsection*{练~\ref{r2ch04:pr:006}\quad 弹簧摆势能的三阶展开与内共振}
+\begin{solution}
+\FullFourBindNextFigure{full:c04:s:pr:006}
+\FullFourExpansionS
+结合题设图~\ref{full:c04:q:pr:006}与解答图~\ref{full:c04:s:pr:006}，$x,y$ 的零点都在平衡点，图中两箭头先表示线性回复力；由准确长度展开所得的 $x^2y$ 项才负责两方向的能量交换。
+
+
+图~\ref{r2ch04:fig:021} 中平衡长度
+$r_e=l_0+mg/k$。小球相对悬点的实际距离为
+\[
+ r=\sqrt{x^2+(r_e+y)^2}
+ =r_e+y+\frac{x^2}{2r_e}-\frac{x^2y}{2r_e^2}+\order{4}.
+\]
+先把 $r=(r_e+y)\sqrt{1+x^2/(r_e+y)^2}$ 展开。平方根保留 $x^2/[2(r_e+y)^2]$，再用
+$1/(r_e+y)=1/r_e-y/r_e^2+\cdots$，便得到上式的 $x^2$、$x^2y$ 两项。
+势能为 $V=\tfrac12k(r-l_0)^2-mg(r_e+y)$。记静态伸长 $s_e=r_e-l_0$，
+则到三阶有
+\[
+ (r-l_0)^2=s_e^2+2s_ey+y^2+\frac{s_e}{r_e}x^2
+ +\left(\frac1{r_e}-\frac{s_e}{r_e^2}\right)x^2y+\order{4}.
+\]
+线性项 $ks_ey-mgy$ 因平衡关系 $ks_e=mg$ 抵消，而
+$1/r_e-s_e/r_e^2=l_0/r_e^2$。去掉与坐标无关的常量，得到
+\begin{equation}
+ V=\frac12\frac{mg}{r_e}x^2+\frac12ky^2
+ +\frac{k l_0}{2r_e^2}x^2y+\order{4}.
+ \label{r2ch04:eq:051}
+\end{equation}
+所以
+\[
+ \boxed{\omega_1^2=\frac g{r_e}},\qquad
+ \boxed{\omega_2^2=\frac km},\qquad
+ \boxed{a=c=d=0,\quad b=\frac{k l_0}{2r_e^2}}.
+\]
+$a=c=0$ 来自系统关于 $x\mapsto-x$ 的左右对称性；$d=0$ 是因为严格沿竖直方向运动时，弹簧势能在平衡点附近恰为二次函数。
+
+耦合项 $x^2y$ 使 $x^2$ 中的 $2\omega_1$ 分量驱动纵向振动，因此最低阶内共振条件为
+\begin{equation}
+ \boxed{\omega_2\simeq2\omega_1}
+ \quad\Longleftrightarrow\quad
+ \boxed{\frac{k}{m}\simeq\frac{4g}{l_0+mg/k}}.
+ \label{r2ch04:eq:052}
+\end{equation}
+为看清倍频驱动的来源，把三阶势能代入牛顿方程：
+\[
+ \ddot x+\omega_1^2x+\frac{2b}{m}xy=0,\qquad
+ \ddot y+\omega_2^2y=-\frac bm x^2.
+\]
+先取横向的零阶运动 $x=A\cos\omega_1t$，则纵向受力中含有常量和 $2\omega_1$ 分量。远离共振时，其特解为
+\[
+ y_p=-\frac{bA^2}{2m\omega_2^2}
+ -\frac{bA^2}{2m(\omega_2^2-4\omega_1^2)}\cos2\omega_1t.
+\]
+还需加上由初值确定的纵向自由振动。分母接近零时，该逐阶近似失效，必须把横向振幅也作为随时间变化的量，共同处理两个方程；恒定幅度的横向振动不能无限提供能量。共振条件还可整理为
+$kl_0\simeq3mg$。总能量在两个振动方向之间交换，实际交换幅度和周期取决于初始相位及失谐量。
+
+\end{solution}
+\input{chapters/ch04-extra-solutions.tex}

@@ -1,0 +1,195 @@
+% 逐题图文复核：独立的题设图、隔离图、过程图与结果图。
+\newcommand{\FullThreeBindNextFigure}[1]{\gdef\FullThreePendingFigureLabel{#1}\xdef\FullThreeExpectedFigureNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullThreeOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullThreeOriginalCaption{#1\ifdefined\FullThreePendingFigureLabel\ifnum\value{figure}=\FullThreeExpectedFigureNumber\relax\label{\FullThreePendingFigureLabel}\fi\fi}}
+\newcommand{\FullThreePulleyQ}{\chThreeFig{
+\draw[ground](-.4,2.8)--(3.2,2.8);\draw[thick](0,2.8)--(0,1)arc(180:360:.35)--(.7,2.25)arc(180:0:.35)--(1.4,.65);
+\draw[fill=white](.35,1)circle(.35);\draw[fill=white](1.05,2.25)circle(.35);
+\draw[thick](1.05,2.6)--(1.05,2.8);\draw[thick](.35,1)--(.35,.25);
+\draw[fill=PaleBlue](.05,-.25)rectangle(.65,.25);\node at(.35,0){$M$};
+\draw[fill=PaleBlue](1.1,.15)rectangle(1.7,.65);\node at(1.4,.4){$m$};
+\node[align=left,right]at(2.3,1.5){左轮随 $M$ 运动\\右轮固定};
+}{同一根绳的绕法；只有左轮下方质量随动滑轮一起运动。}}
+\newcommand{\FullThreeLoadQ}{\chThreeFig{
+\draw[very thick](0,0)--(4,0);\draw[guide](0,0)--(4,1.5);
+\foreach \x in {.5,1,1.5,2,2.5,3,3.5,4}{\draw[component](\x,{.375*\x})--(\x,0);}
+\draw[fill=white](0,0)--(-.18,-.3)--(.18,-.3)--cycle;
+\draw[fill=white](4,0)--(3.82,-.3)--(4.18,-.3)--cycle;
+\node[below]at(0,-.35){$A$};\node[below]at(4,-.35){$B$};
+\draw[<->](0,-.8)--(4,-.8)node[midway,below]{$l$};\node[right]at(4,1.5){$w_0$};
+\node[above]at(2,1.6){$w(x)=w_0x/l$};
+}{载荷箭头长度与 $x$ 成正比；零点在铰支座 $A$ 处。}}
+\newcommand{\FullThreeLadderQ}{\chThreeFig{
+\draw[ground](-.4,0)--(3.4,0);\draw[ground](2.4,0)--(2.4,3.7);
+\draw[very thick](0,0)--(2.4,3.2)node[midway,above left]{$M,l$};
+\node[below left]at(0,0){$A$};\node[above left]at(2.4,3.2){$B$};
+\draw(.6,0)arc(0:53.13:.6);\node at(.9,.35){$\theta$};
+\node[align=left,right]at(3.4,1.6){墙光滑\\地面静摩擦因数 $\mu_s$};
+}{梯脚在左，墙在右；倾角从水平向梯身量起。}}
+\newcommand{\FullThreeRodsQ}{\chThreeFig{
+\coordinate(A)at(0,0);\coordinate(B)at(4,0);\coordinate(C)at(2,2);
+\draw[ground](-.3,0)--(4.5,0);\draw[very thick](A)--(C)--(B);
+\draw[spring](.2,-.65)--(3.8,-.65);\node[below]at(2,-.75){$k,d_0$};
+\foreach \p/\s in {A/left,B/right,C/above left}{\node[point,label=\s:$\p$]at(\p){};}
+\draw[vector](2,3.1)--(C)node[pos=0,above]{$P$};
+\draw(.6,0)arc(0:45:.6);\node at(.85,.3){$\theta$};\node[left]at(.8,1.1){$l$};\node[right]at(3.2,1.1){$l$};
+}{两杆同长，底端 $B$ 可滑动；水平弹簧与向下恒力共同决定平衡。}}
+\newcommand{\FullThreeHoopQ}{\chThreeFig{
+\draw[curve](0,0)circle(1.2);\draw[axis](0,-1.6)--(0,1.8)node[above]{$z$};
+\coordinate(P)at(.9,-.79373);\node[point,label=right:$m$]at(P){};
+\draw[thick](0,0)--(P)node[midway,above]{$R$};\draw(0,-.45)arc(270:318.59:.45);\node at(.3,-.64){$\theta$};
+\draw[->](-.45,1.55)arc(180:480:.45 and .12);\node[right]at(.6,1.55){$\Omega$};
+}{圆环在此刻的平面内画成圆；竖直直径同时是外部驱动的转轴。}}
+\newcommand{\FullThreeConeQ}{\chThreeFig{
+\draw[ground](-2.6,0)--(-1,0);\draw[ground](1,0)--(2.8,0);
+\draw[very thick](-2.11111,2)--(0,-1.8)--(2.11111,2)--cycle;
+\draw[guide](0,-2.05)--(0,2.3);\node[below]at(0,-1.8){$A$};
+\draw[<->](0,.15)--(1,.15)node[midway,above]{$r$};
+\draw[<->](2.6,-1.8)--(2.6,2)node[midway,right]{$h$};
+\draw(0,-1.15)arc(90:60.945:.65);\node at(.28,-.95){$\alpha$};
+\node[point]at(-1,0){};\node[point]at(1,0){};
+}{竖直位形的轴截面；锥顶 $A$ 在孔面下方，孔半径为 $r$，锥的总高为 $h$。}}
+\newcommand{\FullThreeDecayQ}{\chThreeFig{
+\coordinate(A)at(0,0);\coordinate(B)at(4,0);\coordinate(C)at(2,3.4641);\coordinate(P)at(2,1.2);
+\draw[thick](A)--(B)--(C)--cycle;\node[point,label=above:$P$]at(P){};
+\draw[component](P)--(2,0)node[midway,right]{$T_1$};
+\draw[component](P)--(1.01962,1.76603)node[midway,above]{$T_2$};
+\draw[component](P)--(2.98038,1.76603)node[midway,above]{$T_3$};
+\node[align=left,right]at(4.8,1.6){三段均垂直对应边\\图中距离与动能成正比\\光子问题改用 $E_i$};
+}{三元能量图的坐标定义；等边三角形内一点到三边的距离和恒定。}}
+\newcommand{\FullThreeDispersionQ}{\chThreeFig{
+\draw[axis](-.2,0)--(3.5,0)node[right]{$p$};\draw[axis](0,-.2)--(0,3.1)node[above]{$K$};
+\draw[curve,domain=0:2.6,samples=60]plot(\x,{.22*\x*\x+.4*\x});
+\draw[guide](0,0)--(2.7,1.08)node[right]{$cp$};
+\node[above left]at(2.4,2.2272){$p^2/(2m)+cp$};
+}{色散关系只以动量大小 $p\ge0$ 为自变量；原点处沿射线的右斜率为 $c$。}}
+\newcommand{\FullThreeCylindersS}{\chThreeFig{
+\draw[curve](0,0)circle(1);\node at(-.45,.45){$B$};\coordinate(C)at(-.34202,-.93969);
+\draw[vector](0,0)--(0,-1.65)node[below]{$mg$};
+\draw[vector](1,0)--(.2,0)node[midway,below=5pt]{$N_{B\rm w}$};
+\draw[component](1,0)--(1,.95)node[right]{$t$};
+\draw[vector](C)--(.20521,.56382);
+\node[above]at(-.1,1.18){$N_{AB}$};\draw[guide](.1,1.12)--(.20521,.65);
+\draw[component](C)--(-1.18774,-.63187)node[left]{$t$};
+\node[point]at(C){};\node[below left]at(C){接触 $A$};
+\node[align=left,right]at(2.8,.2){$B$—墙摩擦向上\\$A$ 对 $B$ 的切向力斜向左上\\地面对 $A$ 的摩擦向右};
+}{隔离圆柱 $B$；两处切向力矩相互抵消，法向力均沿接触公法线。}}
+\newcommand{\FullThreeTrussS}{\chThreeFig{
+\begin{scope}
+\node[point,label=left:$4$]at(0,0){};
+\draw[vector](0,0)--(-1,-1)node[left]{$c=N_{24}$};\draw[vector](0,0)--(1,-1)node[right]{$c=N_{47}$};
+\draw[vector](0,0)--(0,1.45)node[above]{$N_{34}$};\end{scope}
+\begin{scope}[xshift=6cm]
+\node[point,label=above:$3$]at(0,0){};
+\draw[component](0,0)--(-1,-1)node[left]{$a=N_{31}$};\draw[component](0,0)--(1,-1)node[right]{$a=N_{36}$};
+\draw[vector](0,0)--(0,-1.55)node[below]{$N_{34}+P/2$};\end{scope}
+}{两个关键节点的隔离图；杆力先按受拉画出，解得 $a<0$ 后应将相应箭头反向。}}
+\newcommand{\FullThreeCartImpactS}{\chThreeFig{
+\draw[ground](-1,0)--(5,0);\coordinate(O)at(3,.4);\coordinate(H)at(.02679,0);
+\draw[curve](O)circle(.4);\draw[very thick](H)--(3.99107,.53333);\node[above]at(O){$O$};\node[below]at(H){$H$};
+\draw[vector](H)--(.02679,1.25)node[above]{$J_H$};\draw[vector](3,0)--(3,1.3)node[above]{$J_W$};
+\draw[component](H)--(-.85,0)node[above]{$\mu J_H$};\draw[component](3,0)--(2.15,0)node[below]{$\mu J_W$};
+\draw[vector](3.8,.8)--(4.8,.8)node[above]{$V_0$};
+\node at(2,-.8){图取碰后继续向右滑动的分支};
+}{碰撞阶段轮轴锁死；两处向上的法向冲量与向左的摩擦冲量共同改变全车动量。}}
+\newcommand{\FullThreeCartStagesS}{\chThreeFig{
+\begin{scope}
+\draw[axis](0,0)--(3,0)node[right]{$t$};\draw[axis](0,0)--(0,2.7)node[above]{速度};
+\draw[curve](0,2.2)--(2,1.6);\draw[component](0,0)--(2,1.6);\draw[guide](2,0)--(2,1.6)--(0,1.6);
+\node[left]at(0,2.2){$V_0$};\node[left]at(0,1.6){$V_1$};\node[below]at(2,0){$t_1$};
+\node[right]at(2,1.6){$V=r\omega_w$};\node at(1.2,-.65){第一阶段：轮、把手均滑动};\end{scope}
+\begin{scope}[xshift=6.2cm]
+\draw[axis](0,0)--(3.8,0)node[right]{$t-t_1$};\draw[axis](0,0)--(0,2.7)node[above]{$V$};
+\fill[Blue!10](0,0)--(0,1.6)--(3.1,0)--cycle;\draw[curve](0,1.6)--(3.1,0);\node[left]at(0,1.6){$V_1$};
+\node at(1,.45){$X_2$};\node at(1.6,-.65){第二阶段：轮纯滚，把手仍滑动};\end{scope}
+}{两阶段的时间轴分别缩放；第一图两条线相交后改用新的减速度，不能把第一段直线延伸到停止。}}
+\newcommand{\FullThreeHelixS}{\chThreeFig{
+\draw[guide](-.7,1.03923)--(3.3,-1.27017);\coordinate(P)at(1.1,0);
+\node[point,label=below right:$P$]at(P){};
+\draw[vector](P)--(1.7,1.03923)node[above]{$N$};
+\draw[component](P)--(.06077,.6)node[left]{$\mu N$};
+\draw[vector](P)--(1.1,-1.3)node[below]{$Mg$};
+\draw[guide](1.1,0)--(2.4,0);\draw(1.7,0)arc(0:-30:.6);\node at(1.95,-.25){$\alpha$};
+\draw[component](2.3,-.69282)--(3.07942,-1.14282)node[right]{$+s$};
+\node[align=left,right]at(4.2,.3){展开柱面：水平为 $R\phi$\\向下位移 $z=s\sin\alpha$\\图取下滑时的摩擦方向};
+}{在展开的柱面上分解重力、法向力和摩擦；$N$ 是全长均匀导向模型的总法向大小。}}
+\newcommand{\FullThreeUnwindingS}{\chThreeFig{
+\begin{scope}
+\draw[curve](0,0)circle(.9);\coordinate(P)at(.9,0);\coordinate(B)at(.9,1.6);
+\draw[thick](P)--(B)node[midway,right]{$xR$};\node[point,label=above:$B$]at(B){};
+\draw[vector](0,0)--(P)node[midway,below]{$R\uvec e_r$};
+\draw[component](P)--(1.8,0)node[right]{$\uvec e_r$};\draw[component](P)--(.9,.7)node[left]{$\uvec e_t$};
+\node at(.6,-1.4){尚在筒面展开};\end{scope}
+\begin{scope}[xshift=5.4cm]
+\draw[curve](0,0)circle(.9);\coordinate(Q)at(.9,0);\coordinate(B)at(2.17279,1.27279);
+\draw[thick](Q)--(B)node[midway,above left]{$XR$};\draw[thick](-.9,0)--(-2.17279,-1.27279);
+\node[point,label=below:$Q$]at(Q){};\node[point,label=above:$B$]at(B){};\node[below]at(-.9,0){$Q'$};
+\draw[guide](-1.2,0)--(2.8,0);\draw(1.35,0)arc(0:45:.45);\node at(1.65,.23){$\theta$};
+\node at(.6,-1.7){完全离筒后，绳长固定};\end{scope}
+}{先用切点的活动基矢表示位置，再在离筒后改用固定绳端 $Q,Q'$；两个阶段的几何约束不同。}}
+\newcommand{\FullThreeHoseS}{\chThreeFig{
+\begin{scope}[x=3cm,y=.15cm]
+\draw[axis](0,0)--(1.2,0)node[right]{$u$};\draw[axis](0,0)--(0,18)node[above]{$v^2/(gR)$};
+\draw[curve,domain=.2:1,samples=70]plot(\x,{(2+4*(1-\x^1.5)/3)/\x});
+\node[below]at(1,0){$1$};\node[left]at(0,2){$2$};\end{scope}
+\begin{scope}[xshift=5.6cm,x=3cm,y=.3cm]
+\draw[axis](0,0)--(1.2,0)node[right]{$u$};\draw[axis](0,0)--(0,9)node[above]{$F/(MgR/L)$};
+\draw[curve,domain=.2:1,samples=70]plot(\x,{5/(3*\x)-5*sqrt(\x)/3});\node[point]at(1,0){};\node[below]at(1,0){$1$};\end{scope}
+}{取初态边界 $v_0^2=2gR$：展开时 $u$ 由1减小，速度与张力随后增大；曲线不外推到末端失效区。}}
+\newcommand{\FullThreeCylinderS}{\chThreeFig{
+\draw[curve](0,0)circle(1.5);\coordinate(C)at(1.11847,1.59735);\draw[curve](C)circle(.45);
+\draw[guide](0,0)--(C);\draw[guide](0,0)--(0,2.2);\node[left]at(0,0){$O$};\node[above left]at(C){$C$};
+\draw[vector](C)--(1.72125,2.45846)node[above]{$N$};
+\draw[component](C)--(.38123,2.11357)node[left]{$f$};
+\draw[vector](C)--(1.11847,.39735)node[right]{$mg$};
+\draw[component](2,1.3)--(2.73724,.78378)node[right]{$v$};
+\draw(0,.6)arc(90:55:.6);\node at(.3,.8){$\theta$};
+\node[align=left,right]at(3.8,1.3){$N=mg\cos\theta-mv^2/(R+r)$\\纯滚：$f\le\mu N$\\滑动：$f=\mu N$};
+}{法向向外、摩擦沿坡向上；滑动后先由平动求 $v^2$，再把同一个 $N$ 代入自转方程。}}
+\newcommand{\FullThreeLinkS}{\chThreeFig{
+\coordinate(B)at(0,0);\coordinate(A)at(.85732,1.1068);\coordinate(C)at(.85732,-1.1068);
+\draw[very thick](A)--(B)--(C);\foreach \p/\s in {A/above,B/left,C/below}{\node[point,label=\s:$\p$]at(\p){};}
+\draw[guide](0,0)--(1.7,0);\draw(.48,-.6197)arc(-52.2388:52.2388:.78384);\node[right]at(.8,.2){$\phi$};
+\node[point,label=below:$G$]at(.57155,0){};\draw[<->](1.5,-1.1068)--(1.5,1.1068)node[midway,right]{$d_{AC}$};
+\begin{scope}[xshift=4cm]
+\draw[axis](0,0)--(3.5,0)node[right]{$\phi$};\draw[axis](0,0)--(0,3.5)node[above]{能量};
+\draw[curve,domain=.15:3.14159,samples=80]plot(\x,{3/(2-cos(\x r))});
+\draw[guide](.1,1.33333)--(3.25,1.33333)node[right]{$E$};\draw[guide](1.82348,0)--(1.82348,1.33333);
+\node[below]at(1.82348,0){$\phi_{\min}$};\node[below]at(pi,0){$\pi$};\end{scope}
+}{左图是最短距离位形；右图的有效势 $L^2/[2I(\phi)]$ 与能量线相交时，夹角变化率为零。}}
+\newcommand{\FullThreeTripodS}{\chThreeFig{
+\coordinate(Y)at(0,2.5);\coordinate(A)at(2,0);\draw[very thick](Y)--(A);
+\draw[ground](-.4,0)--(3,0);\draw[guide](0,0)--(Y);\node[above left]at(Y){$Y$};\node[below]at(A){$A_i$};
+\node[left]at(0,1.3){$h$};\node[below]at(1,0){$\rho$};\node[right]at(1.55,.8){$L$};
+\draw[vector](1,1.25)--(1,.35)node[right]{$P_i$};
+\draw[vector](Y)--(.8,1.95)node[above right]{$\vect T_i$};\draw[vector](A)--(1.2,1.45)node[above left]{$\vect R_i$};
+\draw[component](2.3,-.5)--(3.2,-.5)node[right]{$\vect e_i$};
+\node[align=left,right]at(3.8,1.6){隔离第 $i$ 根杆\\图取 $\lambda_i<0$ 的受压分支\\重力作用在杆中点};
+}{顶铰力与地面反力分别作用于杆两端；杆自身有重力，不能直接把它当作二力杆。}}
+\newcommand{\FullThreeActionS}{\chThreeFig{
+\draw[axis](-2.3,0)--(2.5,0)node[right]{$\theta$};\draw[axis](0,-1.7)--(0,1.9)node[above]{$p_\theta$};
+\draw[curve](0,0)ellipse(1.8 and 1);\draw[thick,dashed](0,0)ellipse(1.3323 and 1.35105);
+\node[below]at(1.8,0){$A_0$};\node[above right]at(1.3323,0){$A_1$};
+\node[align=left,right]at(3,.5){实线：虫在悬点\\虚线：虫在杆端\\两椭圆面积相同};
+}{冻结缓变参数后的相轨道；末态摆角半轴缩小、动量半轴增大，面积 $2\pi E/\omega$ 保持不变。}}
+\newcommand{\FullThreeAtomsS}{\chThreeFig{
+\foreach \shift/\sign/\mode in {0/1/{$x_+$},5.5/-1/{$x_-$}}{\begin{scope}[xshift=\shift cm]
+\draw[guide](-.5,0)--(3.7,0);\node[point]at(0,0){};\node[point]at(2.8,0){};
+\draw[vector](0,.3)--(.9,.3);\draw[vector](2.8,.3)--({2.8+\sign*.9},.3);
+\node at(1.4,1){\mode};\ifnum\sign=1\node at(1.4,-.6){$\omega_+=\sqrt{(k-\lambda)/m}$};
+\else\node at(1.4,-.6){$\omega_-=\sqrt{(k+\lambda)/m}$};\fi\end{scope}}
+}{位移同向的模式变软，位移反向的模式变硬；两个零点能相加后的一阶频移相消。}}
+\newcommand{\FullThreeFieldsS}{\chThreeFig{
+\begin{scope}[scale=.8]
+\begin{scope}
+\draw[curve](0,0)circle(1);\coordinate(P)at(1,0);\node[point]at(P){};
+\draw[vector](P)--(1,-1.1)node[right]{$\vect p\parallel\vect v$};
+\draw[component](P)--(-.3,0)node[above]{$q\vect v\times\vect B$};\node at(-1.2,1.3){$\odot B$};
+\node at(0,-1.8){磁场：$p,v$ 大小恒定};\end{scope}
+\begin{scope}[xshift=5.4cm]
+\draw[axis](-.2,0)--(3.4,0)node[right]{$p_x$};\draw[axis](0,-.2)--(0,2.2)node[above]{$p_y$};
+\draw[guide](0,.8)--(3,.8);\coordinate(Q)at(1.8,.8);\node[point]at(Q){};
+\draw[vector](0,0)--(Q)node[midway,above left]{$\vect p$};\draw[component](Q)--(2.8,.8)node[above]{$qE$};
+\node[left]at(0,.8){常量};\node at(1.5,-.65){电场：图取 $qE>0$};\end{scope}
+\end{scope}
+}{左图取 $qB>0$；右图在动量平面中保持 $p_y$，轨迹斜率为 $p_y/p_x$。}}

@@ -1,0 +1,212 @@
+{
+  "status": "reviewed",
+  "primary": {
+    "path": "参考资料/学而思资料/二轮/兴趣二阶春季.pdf",
+    "sha256": "7d47436e2942ee0a77afb18a8ea9abf4fa3d6e22831466ce6b19935b0fd9251c",
+    "pages": 224,
+    "theory_pages": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129
+    ],
+    "practice_pages": [
+      207,
+      208,
+      209,
+      210,
+      211,
+      212
+    ],
+    "cross_chapter_polarization": {
+      "page": 213,
+      "question": 2
+    },
+    "boundary_pages": {
+      "p120": "前章末空白",
+      "p130": "干涉章末空白",
+      "p131": "衍射章起",
+      "p206": "相对论习题末",
+      "p213": "第13讲第2题偏振归本章，其余题留相应后章"
+    }
+  },
+  "original_questions": 8,
+  "original_subparts_preserved": [
+    {
+      "source": "第12讲第1题",
+      "pages": [
+        207
+      ],
+      "target": "p09",
+      "preserved": [
+        "半球、球心发光、930nm、3.4/1、裸反射率、膜折射率及膜厚"
+      ],
+      "clarification": "薄膜近似，内部出射按传播顺序重编号"
+    },
+    {
+      "source": "第12讲第2题",
+      "pages": [
+        207
+      ],
+      "target": "p10",
+      "preserved": [
+        "20初环、吞20环、末10环、初中心级次、末第5环、632.8nm、谱宽1e-3nm、1/8周期、精度与量程"
+      ],
+      "clarification": "保留原数据，揭示整数环数歧义；另列初末边缘均亮的补充条件下唯一答案；精确余弦避免大角度误用傍轴"
+    },
+    {
+      "source": "第12讲第3题",
+      "pages": [
+        208
+      ],
+      "target": "p27",
+      "preserved": [
+        "半球凸起、y偏振、几何反射、局部周期、方位旋转后可见度"
+      ],
+      "clarification": "明确角度从水平径向起算、局部电场平方探测响应；不假设强度相等，给出一般式及等强特例"
+    },
+    {
+      "source": "第12讲第4题",
+      "pages": [
+        209
+      ],
+      "target": "p16",
+      "preserved": [
+        "两个外凸正交圆柱面、R1/R2、垂直入射、反射、条纹形状与级次"
+      ],
+      "clarification": "明确气隙为两曲率正项相加，所得为椭圆；补数值检验"
+    },
+    {
+      "source": "第12讲第5题",
+      "pages": [
+        209
+      ],
+      "target": "p28",
+      "preserved": [
+        "2020双缝、D/L/L0/L1、同宽、改单缝I0、a中心强度、b最亮可见波长、c半高波段五位有效数字、d白光颜色间距级次"
+      ],
+      "clarification": "明确离散等幅傍轴模型和可见区380—780nm，说明形式增益与基准通光损耗；有限谱宽限制高阶可见度"
+    },
+    {
+      "source": "第12讲第6题",
+      "pages": [
+        210
+      ],
+      "target": "p29",
+      "preserved": [
+        "窄单缝、对称双凸镜R30cm/n1.5、双棱镜30角分/n1.005、500nm、一级30角分、首零点间宽度0.1mm、所需数目及布局、四位有效数字"
+      ],
+      "clarification": "原布局未限定，补横向周期拼接、实物实像模型并给53个构造；不宣称任意布局全局最少，不凭空假设轴向倍增"
+    },
+    {
+      "source": "第12讲第7题a,b",
+      "pages": [
+        211,
+        212
+      ],
+      "target": "p30",
+      "preserved": [
+        "移动光栅、第m级频移、圆周N线、正负一级、静态相消、转角与拍信号数"
+      ],
+      "clarification": "定义正级次与频移符号，完整强度周期计一次；区分单通道计数和方向识别"
+    },
+    {
+      "source": "第13讲第2题",
+      "pages": [
+        213
+      ],
+      "target": "p24",
+      "preserved": [
+        "x最大1.5I0、y强度I0、四分之一波片快轴y、新最大方向30度、原相干度、新检偏分布"
+      ],
+      "clarification": "明确+30度、e^-iωt、J与gamma共轭顺序，给复相干度而不只给模"
+    }
+  ],
+  "theory_page_map": {
+    "121": "波动方程；平面、柱面、球面波；柱面远区形式纠正",
+    "122": "时间约定、复振幅、亥姆霍兹方程、线性与局部平面波",
+    "123": "源与观察平面、傍轴展开、球面曲率和局部方向",
+    "124": "近似的相位误差、远场边界、相干和不相干叠加",
+    "125": "杨氏、双面镜、双棱镜及公共照明区",
+    "126": "劳埃德、比累对切透镜、散斑、迈克耳孙、等厚与等倾",
+    "127": "等倾观察、多光束FP、等比级数、复相干度",
+    "128": "相干矩阵、线/圆/椭圆、自然光、部分偏振、检偏投影；修正圆偏振重复矩阵及偏振/相干混同",
+    "129": "波片相位、空间与时间相干、谱宽尺度；补宽度定义"
+  },
+  "original_figure_mapping": {
+    "9.1": [
+      "t01",
+      "3种波前"
+    ],
+    "9.2": [
+      "t02",
+      "源/观察两平面与球面展开"
+    ],
+    "9.3": [
+      "t04",
+      "t05",
+      "t06",
+      "t07",
+      "t08",
+      "杨氏及4种虚光源装置"
+    ],
+    "9.4": [
+      "t12",
+      "迈克耳孙分束与补偿板"
+    ],
+    "9.5": [
+      "t10",
+      "t11",
+      "t21",
+      "薄膜两路、点源和扩展源观察"
+    ],
+    "9.6": [
+      "t13",
+      "等倾光路与圆环"
+    ],
+    "9.7": [
+      "t14",
+      "FP准直腔会聚观察"
+    ],
+    "9.8": [
+      "t14",
+      "t15",
+      "多次透射与Airy曲线"
+    ]
+  },
+  "original_figure_groups": 8,
+  "original_theory_subpanels": 16,
+  "original_practice_diagrams": 6,
+  "source_tex_sha256": {
+    "ch24-amplitude.tex": "66e06404b253dfb1775fa9cd59bd827fd332f232a45d8e9cf28bc0a59137ef65",
+    "ch24-coherence.tex": "dbcc5f21ac38f173867a744d244e76bad99077dce4df3c956fd943b19a5240e9",
+    "ch24-diagrams.tex": "0fb5b93391120892c790ec7564cfb29bf7242614c95371fcb1b48e961adee8e9",
+    "ch24-examples.tex": "7bec35e08f7a0b67576d311e6e352b570cba36f54cc7d72030ca04cedc35a9ac",
+    "ch24-polarization.tex": "9537776d736eff78e705a38d0d8d8d388642d61a978dffd18a6011c7c69d1d7d",
+    "ch24-practice.tex": "0bef6f9e4ec59949062a12c1b41e24cd643736673cdbfc1a43c5870958237b71",
+    "ch24-solutions.tex": "f593a7e3e19162f46921503f8fae7aa13df3f0151c3b58b23ba0b5c7b38d7022",
+    "ch24-wavefront.tex": "cc1b69c5f142bf419792b82fc4bbfe4bf057a22c9ec1e936cbd1dc9a82669d4e",
+    "ch24-waves.tex": "537f5d15020cc78d8d4ec152cdb9e739d1d7cbadd4388759569f0abdc54953ec",
+    "ch24.tex": "df7f7160853d6e013cbb26698cea268694bc10592b88f08db6a05c84f77400d1"
+  },
+  "assets_sha256": {},
+  "numerical_reference_checks": [
+    {
+      "url": "https://ocw.mit.edu/courses/2-71-optics-spring-2014/9f1cabaaa8aca1b730d3c329ad63658d_MIT2_71S14_lec11_notes.pdf",
+      "purpose": "复场叠加、迈克耳孙往返、多光束FP求和核对"
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/2-71-optics-spring-2014/c683c04243df558f6048cc11924ff44f_MIT2_71S14_lec22_notes.pdf",
+      "purpose": "Jones投影、波片和相位延迟核对；不复制其图"
+    },
+    {
+      "url": "https://www.maths.tcd.ie/~dbennett/kazan/fresnel.pdf",
+      "purpose": "双棱镜两虚源、周期和实验光路核对"
+    }
+  ]
+}

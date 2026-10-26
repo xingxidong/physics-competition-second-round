@@ -1,0 +1,2460 @@
+{
+  "status": "passed",
+  "source_sha256": "b982d7bb5b525ddad8f12d25d43c8abafba6530f3cf3112e1263b1df9df20edb",
+  "scope": "学生资料物理27—46页；既有独立台账包括习题物理9—21页。本次保留原理论段落及21道题干，扩写讲解并增加例题。",
+  "volume_method": "仅数各理论模块汉字，排除页眉页脚及LaTeX注释。新增例题、习题、解答均不计入理论文字量；此项是篇幅底线检查，不代替逐段内容审阅。",
+  "volume": [
+    {
+      "module": "牛顿定律",
+      "source_chinese_characters": 5812,
+      "current_theory_chinese_characters": 6559,
+      "ratio": 1.129
+    },
+    {
+      "module": "动量定律",
+      "source_chinese_characters": 1302,
+      "current_theory_chinese_characters": 1383,
+      "ratio": 1.062
+    },
+    {
+      "module": "角动量定律",
+      "source_chinese_characters": 893,
+      "current_theory_chinese_characters": 1007,
+      "ratio": 1.128
+    },
+    {
+      "module": "能量定律",
+      "source_chinese_characters": 3378,
+      "current_theory_chinese_characters": 3715,
+      "ratio": 1.1
+    },
+    {
+      "module": "位力定律*",
+      "source_chinese_characters": 1092,
+      "current_theory_chinese_characters": 1152,
+      "ratio": 1.055
+    },
+    {
+      "module": "碰撞问题",
+      "source_chinese_characters": 2803,
+      "current_theory_chinese_characters": 2810,
+      "ratio": 1.002
+    }
+  ],
+  "source_inventory_objects": 344,
+  "source_figures": 10,
+  "original_theory_paragraphs_retained": 110,
+  "question_statements_unchanged": 21,
+  "solutions": 27,
+  "all_diagrams_vector": true,
+  "inventory": [
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 27,
+      "id": "h01",
+      "type": "heading",
+      "target": "r2ch02:chapter"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 27,
+      "id": "h02",
+      "type": "heading",
+      "target": "r2ch02:sec:newton"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 27,
+      "id": "h03",
+      "type": "heading",
+      "target": "r2ch02:sec:history"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 27,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch02:sec:history"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 27,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch02:sec:history"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 27,
+      "id": "p03",
+      "type": "paragraph",
+      "target": "r2ch02:sec:history"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 27,
+      "id": "p04",
+      "type": "paragraph",
+      "target": "r2ch02:sec:history"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 27,
+      "id": "p05",
+      "type": "paragraph",
+      "target": "r2ch02:sec:history"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 27,
+      "id": "p06",
+      "type": "paragraph",
+      "target": "r2ch02:sec:history"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 27,
+      "id": "p07",
+      "type": "paragraph",
+      "target": "r2ch02:sec:history"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 27,
+      "id": "p08",
+      "type": "paragraph",
+      "target": "r2ch02:sec:history"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 27,
+      "id": "p09",
+      "type": "paragraph",
+      "target": "r2ch02:sec:history"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 28,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch02:sec:history"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 28,
+      "id": "th01",
+      "type": "theorem",
+      "target": "r2ch02:sec:newton-first"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 28,
+      "id": "th02",
+      "type": "theorem",
+      "target": "r2ch02:sec:newton-second"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 28,
+      "id": "th03",
+      "type": "theorem",
+      "target": "r2ch02:sec:newton-third"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 28,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch02:sec:newton-first"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 28,
+      "id": "h01",
+      "type": "heading",
+      "target": "r2ch02:sec:newton-first"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 28,
+      "id": "p03",
+      "type": "paragraph",
+      "target": "r2ch02:sec:newton-first"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 28,
+      "id": "f01",
+      "type": "formula",
+      "target": "r2ch02:eq:001"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 28,
+      "id": "p04",
+      "type": "paragraph",
+      "target": "r2ch02:sec:newton-first"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 28,
+      "id": "p05",
+      "type": "paragraph",
+      "target": "r2ch02:sec:newton-first"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 28,
+      "id": "h02",
+      "type": "heading",
+      "target": "r2ch02:sec:newton-second"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 28,
+      "id": "p06",
+      "type": "paragraph",
+      "target": "r2ch02:sec:newton-second"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 28,
+      "id": "fn01",
+      "type": "footnote",
+      "target": "r2ch02:sec:newton-first"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 29,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch02:sec:newton-second"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 29,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch02:sec:newton-second"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 29,
+      "id": "p03",
+      "type": "paragraph",
+      "target": "r2ch02:sec:newton-second"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 29,
+      "id": "d01",
+      "type": "definition",
+      "target": "r2ch02:sec:newton-second"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 29,
+      "id": "d02",
+      "type": "definition",
+      "target": "r2ch02:sec:newton-second"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 29,
+      "id": "f01",
+      "type": "formula",
+      "target": "r2ch02:eq:002"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 29,
+      "id": "p04",
+      "type": "paragraph",
+      "target": "r2ch02:sec:newton-second"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 29,
+      "id": "h01",
+      "type": "heading",
+      "target": "r2ch02:sec:newton-third"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 29,
+      "id": "p05",
+      "type": "paragraph",
+      "target": "r2ch02:sec:newton-third"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 29,
+      "id": "p06",
+      "type": "paragraph",
+      "target": "r2ch02:sec:newton-third"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 29,
+      "id": "p07",
+      "type": "paragraph",
+      "target": "r2ch02:sec:newton-third"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 29,
+      "id": "fn02",
+      "type": "footnote",
+      "target": "r2ch02:sec:newton-second"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 29,
+      "id": "fn03",
+      "type": "footnote",
+      "target": "r2ch02:sec:newton-second"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 29,
+      "id": "fn04",
+      "type": "footnote",
+      "target": "r2ch02:sec:newton-second"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 30,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch02:sec:newton-third"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 30,
+      "id": "proof01",
+      "type": "proof",
+      "target": "r2ch02:sec:newton-third"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 30,
+      "id": "f01",
+      "type": "formula",
+      "target": "r2ch02:eq:003"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 30,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch02:sec:newton-third"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 30,
+      "id": "p03",
+      "type": "paragraph",
+      "target": "r2ch02:sec:newton-third"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 30,
+      "id": "h01",
+      "type": "heading",
+      "target": "r2ch02:sec:centre-of-mass"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 30,
+      "id": "p04",
+      "type": "paragraph",
+      "target": "r2ch02:sec:centre-of-mass"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 30,
+      "id": "f02",
+      "type": "formula",
+      "target": "r2ch02:sec:centre-of-mass"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 30,
+      "id": "d01",
+      "type": "definition",
+      "target": "r2ch02:eq:004"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 30,
+      "id": "p05",
+      "type": "paragraph",
+      "target": "r2ch02:sec:centre-of-mass"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 30,
+      "id": "proof02",
+      "type": "proof",
+      "target": "r2ch02:sec:centre-of-mass"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 30,
+      "id": "p06",
+      "type": "paragraph",
+      "target": "r2ch02:sec:centre-of-mass"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 30,
+      "id": "fn05",
+      "type": "footnote",
+      "target": "r2ch02:sec:newton-third"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 31,
+      "id": "f01",
+      "type": "formula",
+      "target": "r2ch02:sec:centre-of-mass"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 31,
+      "id": "f02",
+      "type": "formula",
+      "target": "r2ch02:sec:centre-of-mass"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 31,
+      "id": "p01",
+      "type": "paragraph",
+      "target": "r2ch02:sec:centre-of-mass"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 31,
+      "id": "f03",
+      "type": "formula",
+      "target": "r2ch02:sec:centre-of-mass"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 31,
+      "id": "d01",
+      "type": "definition",
+      "target": "r2ch02:sec:centre-of-mass"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 31,
+      "id": "f04",
+      "type": "formula",
+      "target": "r2ch02:sec:centre-of-mass"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 31,
+      "id": "f05",
+      "type": "formula",
+      "target": "r2ch02:sec:centre-of-mass"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 31,
+      "id": "proof01",
+      "type": "proof",
+      "target": "r2ch02:sec:centre-of-mass"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 31,
+      "id": "f06",
+      "type": "formula",
+      "target": "r2ch02:eq:005"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 31,
+      "id": "p02",
+      "type": "paragraph",
+      "target": "r2ch02:sec:centre-of-mass"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 31,
+      "id": "proof02",
+      "type": "proof",
+      "target": "r2ch02:eq:005"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 31,
+      "id": "f07",
+      "type": "formula",
+      "target": "r2ch02:eq:005"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 31,
+      "id": "d02",
+      "type": "definition",
+      "target": "r2ch02:sec:cm-properties"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 31,
+      "id": "th01",
+      "type": "theorem",
+      "target": "r2ch02:sec:cm-properties"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 31,
+      "id": "th02",
+      "type": "theorem",
+      "target": "r2ch02:sec:cm-properties"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 31,
+      "id": "th03",
+      "type": "theorem",
+      "target": "r2ch02:sec:cm-properties"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 31,
+      "id": "th04",
+      "type": "theorem",
+      "target": "r2ch02:sec:cm-properties"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 31,
+      "id": "th05",
+      "type": "theorem",
+      "target": "r2ch02:sec:cm-properties"
+    },
+    {
+      "source": "autumn-student-ch02-newton",
+      "page": 31,
+      "id": "th06",
+      "type": "theorem",
+      "target": "r2ch02:sec:cm-properties"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 32,
+      "id": "o01",
+      "type": "heading",
+      "target": "r2ch02:sec:noninertial"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 32,
+      "id": "o02",
+      "type": "paragraph",
+      "target": "r2ch02:sec:noninertial"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 32,
+      "id": "o03",
+      "type": "formula",
+      "target": "r2ch02:eq:006"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 32,
+      "id": "o04",
+      "type": "formula",
+      "target": "r2ch02:eq:007"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 32,
+      "id": "o05",
+      "type": "paragraph",
+      "target": "r2ch02:sec:noninertial"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 32,
+      "id": "o06",
+      "type": "definition",
+      "target": "r2ch02:sec:noninertial"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 32,
+      "id": "o07",
+      "type": "definition",
+      "target": "r2ch02:sec:noninertial"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 32,
+      "id": "o08",
+      "type": "definition",
+      "target": "r2ch02:sec:noninertial"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 32,
+      "id": "o09",
+      "type": "paragraph",
+      "target": "r2ch02:sec:noninertial"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 32,
+      "id": "o10",
+      "type": "heading",
+      "target": "r2ch02:sec:momentum"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 32,
+      "id": "o11",
+      "type": "paragraph",
+      "target": "r2ch02:sec:momentum"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 32,
+      "id": "o12",
+      "type": "heading",
+      "target": "r2ch02:sec:point-momentum"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 32,
+      "id": "o13",
+      "type": "definition",
+      "target": "r2ch02:sec:point-momentum"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 33,
+      "id": "o01",
+      "type": "formula",
+      "target": "r2ch02:eq:002"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 33,
+      "id": "o02",
+      "type": "paragraph",
+      "target": "r2ch02:sec:point-momentum"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 33,
+      "id": "o03",
+      "type": "footnote",
+      "target": "r2ch02:sec:point-momentum"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 33,
+      "id": "o04",
+      "type": "heading",
+      "target": "r2ch02:sec:system-momentum"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 33,
+      "id": "o05",
+      "type": "formula",
+      "target": "r2ch02:sec:system-momentum"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 33,
+      "id": "o06",
+      "type": "definition",
+      "target": "r2ch02:eq:008"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 33,
+      "id": "o07",
+      "type": "proof",
+      "target": "r2ch02:sec:system-momentum"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 33,
+      "id": "o08",
+      "type": "paragraph",
+      "target": "r2ch02:sec:system-momentum"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 33,
+      "id": "o09",
+      "type": "formula",
+      "target": "r2ch02:sec:system-momentum"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 33,
+      "id": "o10",
+      "type": "proof",
+      "target": "r2ch02:sec:system-momentum"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 33,
+      "id": "o11",
+      "type": "formula",
+      "target": "r2ch02:eq:009"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 33,
+      "id": "o12",
+      "type": "formula",
+      "target": "r2ch02:sec:system-momentum"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 34,
+      "id": "o01",
+      "type": "paragraph",
+      "target": "r2ch02:sec:system-momentum"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 34,
+      "id": "o02",
+      "type": "paragraph",
+      "target": "r2ch02:sec:system-momentum"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 34,
+      "id": "o03",
+      "type": "heading",
+      "target": "r2ch02:sec:angular"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 34,
+      "id": "o04",
+      "type": "paragraph",
+      "target": "r2ch02:sec:point-angular"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 34,
+      "id": "o05",
+      "type": "heading",
+      "target": "r2ch02:sec:point-angular"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 34,
+      "id": "o06",
+      "type": "definition",
+      "target": "r2ch02:eq:010"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 34,
+      "id": "o07",
+      "type": "formula",
+      "target": "r2ch02:eq:010"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 34,
+      "id": "o08",
+      "type": "proof",
+      "target": "r2ch02:sec:point-angular"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 34,
+      "id": "o09",
+      "type": "paragraph",
+      "target": "r2ch02:sec:point-angular"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 34,
+      "id": "o10",
+      "type": "paragraph",
+      "target": "r2ch02:sec:point-angular"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 34,
+      "id": "o11",
+      "type": "paragraph",
+      "target": "r2ch02:sec:point-angular"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 34,
+      "id": "o12",
+      "type": "footnote",
+      "target": "r2ch02:sec:point-angular"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 35,
+      "id": "o01",
+      "type": "heading",
+      "target": "r2ch02:sec:system-angular"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 35,
+      "id": "o02",
+      "type": "definition",
+      "target": "r2ch02:eq:011"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 35,
+      "id": "o03",
+      "type": "definition",
+      "target": "r2ch02:eq:011"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 35,
+      "id": "o04",
+      "type": "formula",
+      "target": "r2ch02:sec:system-angular"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 35,
+      "id": "o05",
+      "type": "proof",
+      "target": "r2ch02:sec:system-angular"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 35,
+      "id": "o06",
+      "type": "formula",
+      "target": "r2ch02:eq:011"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 35,
+      "id": "o07",
+      "type": "formula",
+      "target": "r2ch02:sec:system-angular"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 35,
+      "id": "o08",
+      "type": "proof",
+      "target": "r2ch02:sec:system-angular"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 35,
+      "id": "o09",
+      "type": "definition",
+      "target": "r2ch02:eq:012"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 35,
+      "id": "o10",
+      "type": "formula",
+      "target": "r2ch02:eq:012"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 35,
+      "id": "o11",
+      "type": "proof",
+      "target": "r2ch02:sec:system-angular"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 35,
+      "id": "o12",
+      "type": "formula",
+      "target": "r2ch02:sec:system-angular"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 35,
+      "id": "o13",
+      "type": "paragraph",
+      "target": "r2ch02:sec:system-angular"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 36,
+      "id": "o01",
+      "type": "heading",
+      "target": "r2ch02:sec:energy"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 36,
+      "id": "o02",
+      "type": "paragraph",
+      "target": "r2ch02:sec:energy"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 36,
+      "id": "o03",
+      "type": "heading",
+      "target": "r2ch02:sec:point-energy"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 36,
+      "id": "o04",
+      "type": "definition",
+      "target": "r2ch02:eq:013"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 36,
+      "id": "o05",
+      "type": "formula",
+      "target": "r2ch02:eq:014"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 36,
+      "id": "o06",
+      "type": "proof",
+      "target": "r2ch02:sec:point-energy"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 36,
+      "id": "o07",
+      "type": "paragraph",
+      "target": "r2ch02:sec:point-energy"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 36,
+      "id": "o08",
+      "type": "heading",
+      "target": "r2ch02:sec:system-kinetic"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 36,
+      "id": "o09",
+      "type": "definition",
+      "target": "r2ch02:sec:system-kinetic"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 36,
+      "id": "o10",
+      "type": "formula",
+      "target": "r2ch02:eq:015"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 36,
+      "id": "o11",
+      "type": "paragraph",
+      "target": "r2ch02:sec:system-kinetic"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 36,
+      "id": "o12",
+      "type": "formula",
+      "target": "r2ch02:sec:system-kinetic"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 36,
+      "id": "o13",
+      "type": "proof",
+      "target": "r2ch02:sec:system-kinetic"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 37,
+      "id": "o01",
+      "type": "formula",
+      "target": "r2ch02:sec:system-kinetic"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 37,
+      "id": "o02",
+      "type": "proof",
+      "target": "r2ch02:sec:system-kinetic"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 37,
+      "id": "o03",
+      "type": "definition",
+      "target": "r2ch02:eq:016"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 37,
+      "id": "o04",
+      "type": "formula",
+      "target": "r2ch02:eq:016"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 37,
+      "id": "o05",
+      "type": "proof",
+      "target": "r2ch02:sec:system-kinetic"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 37,
+      "id": "o06",
+      "type": "formula",
+      "target": "r2ch02:sec:system-kinetic"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 37,
+      "id": "o07",
+      "type": "paragraph",
+      "target": "r2ch02:sec:other-energy"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 37,
+      "id": "o08",
+      "type": "heading",
+      "target": "r2ch02:sec:other-energy"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 37,
+      "id": "o09",
+      "type": "formula",
+      "target": "r2ch02:sec:other-energy"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 37,
+      "id": "o10",
+      "type": "paragraph",
+      "target": "r2ch02:sec:other-energy"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 37,
+      "id": "o11",
+      "type": "paragraph",
+      "target": "r2ch02:sec:other-energy"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 37,
+      "id": "o12",
+      "type": "paragraph",
+      "target": "r2ch02:sec:other-energy"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 38,
+      "id": "o01",
+      "type": "heading",
+      "target": "r2ch02:sec:conservative"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 38,
+      "id": "o02",
+      "type": "paragraph",
+      "target": "r2ch02:sec:conservative"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 38,
+      "id": "o03",
+      "type": "definition",
+      "target": "r2ch02:eq:017"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 38,
+      "id": "o04",
+      "type": "formula",
+      "target": "r2ch02:eq:017"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 38,
+      "id": "o05",
+      "type": "formula",
+      "target": "r2ch02:sec:conservative"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 38,
+      "id": "o06",
+      "type": "formula",
+      "target": "r2ch02:sec:conservative"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 38,
+      "id": "o07",
+      "type": "paragraph",
+      "target": "r2ch02:sec:conservative"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 38,
+      "id": "o08",
+      "type": "formula",
+      "target": "r2ch02:sec:conservative"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 38,
+      "id": "o09",
+      "type": "formula",
+      "target": "r2ch02:sec:conservative"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 38,
+      "id": "o10",
+      "type": "proof",
+      "target": "r2ch02:eq:018"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 38,
+      "id": "o11",
+      "type": "paragraph",
+      "target": "r2ch02:sec:conservative"
+    },
+    {
+      "source": "autumn-student-ch02-momentum-energy",
+      "page": 38,
+      "id": "o12",
+      "type": "paragraph",
+      "target": "r2ch02:sec:conservative"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 39,
+      "id": "o01",
+      "type": "footnote",
+      "target": "r2ch02:sec:conservative"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 39,
+      "id": "o02",
+      "type": "heading",
+      "target": "r2ch02:sec:constraints"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 39,
+      "id": "o03",
+      "type": "paragraph",
+      "target": "r2ch02:sec:constraints"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 39,
+      "id": "o04",
+      "type": "formula",
+      "target": "r2ch02:sec:constraints"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 39,
+      "id": "o05",
+      "type": "definition",
+      "target": "r2ch02:sec:constraints"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 39,
+      "id": "o06",
+      "type": "formula",
+      "target": "r2ch02:sec:constraints"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 39,
+      "id": "o07",
+      "type": "paragraph",
+      "target": "r2ch02:sec:constraints"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 39,
+      "id": "o08",
+      "type": "formula",
+      "target": "r2ch02:sec:constraints"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 39,
+      "id": "o09",
+      "type": "formula",
+      "target": "r2ch02:sec:constraints"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 39,
+      "id": "o10",
+      "type": "formula",
+      "target": "r2ch02:eq:019"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 39,
+      "id": "o11",
+      "type": "formula",
+      "target": "r2ch02:eq:019"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 39,
+      "id": "o12",
+      "type": "proof",
+      "target": "r2ch02:sec:constraints"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 39,
+      "id": "o13",
+      "type": "heading",
+      "target": "r2ch02:sec:dissipation"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 39,
+      "id": "o14",
+      "type": "paragraph",
+      "target": "r2ch02:sec:dissipation"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 39,
+      "id": "o15",
+      "type": "definition",
+      "target": "r2ch02:sec:dissipation"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 40,
+      "id": "o01",
+      "type": "formula",
+      "target": "r2ch02:sec:dissipation"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 40,
+      "id": "o02",
+      "type": "paragraph",
+      "target": "r2ch02:sec:dissipation"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 40,
+      "id": "o03",
+      "type": "formula",
+      "target": "r2ch02:sec:dissipation"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 40,
+      "id": "o04",
+      "type": "proof",
+      "target": "r2ch02:sec:dissipation"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 40,
+      "id": "o05",
+      "type": "paragraph",
+      "target": "r2ch02:sec:dissipation"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 40,
+      "id": "o06",
+      "type": "definition",
+      "target": "r2ch02:sec:dissipation"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 40,
+      "id": "o07",
+      "type": "formula",
+      "target": "r2ch02:eq:020"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 40,
+      "id": "o08",
+      "type": "paragraph",
+      "target": "r2ch02:sec:dissipation"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 40,
+      "id": "o09",
+      "type": "formula",
+      "target": "r2ch02:sec:dissipation"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 40,
+      "id": "o10",
+      "type": "paragraph",
+      "target": "r2ch02:sec:dissipation"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 40,
+      "id": "o11",
+      "type": "heading",
+      "target": "r2ch02:sec:virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 40,
+      "id": "o12",
+      "type": "paragraph",
+      "target": "r2ch02:sec:virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 40,
+      "id": "o13",
+      "type": "heading",
+      "target": "r2ch02:sec:point-virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 40,
+      "id": "o14",
+      "type": "definition",
+      "target": "r2ch02:eq:021"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 41,
+      "id": "o01",
+      "type": "formula",
+      "target": "r2ch02:eq:021"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 41,
+      "id": "o02",
+      "type": "formula",
+      "target": "r2ch02:sec:point-virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 41,
+      "id": "o03",
+      "type": "proof",
+      "target": "r2ch02:sec:point-virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 41,
+      "id": "o04",
+      "type": "formula",
+      "target": "r2ch02:eq:022"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 41,
+      "id": "o05",
+      "type": "paragraph",
+      "target": "r2ch02:sec:brownian"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 41,
+      "id": "o06",
+      "type": "formula",
+      "target": "r2ch02:sec:brownian"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 41,
+      "id": "o07",
+      "type": "formula",
+      "target": "r2ch02:sec:brownian"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 41,
+      "id": "o08",
+      "type": "proof",
+      "target": "r2ch02:sec:brownian"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 41,
+      "id": "o09",
+      "type": "formula",
+      "target": "r2ch02:eq:023"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 41,
+      "id": "o10",
+      "type": "formula",
+      "target": "r2ch02:eq:023"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 41,
+      "id": "o11",
+      "type": "paragraph",
+      "target": "r2ch02:sec:brownian"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 41,
+      "id": "o12",
+      "type": "heading",
+      "target": "r2ch02:sec:system-virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 41,
+      "id": "o13",
+      "type": "formula",
+      "target": "r2ch02:eq:024"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 41,
+      "id": "o14",
+      "type": "definition",
+      "target": "r2ch02:sec:system-virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 41,
+      "id": "o15",
+      "type": "formula",
+      "target": "r2ch02:sec:system-virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 42,
+      "id": "o01",
+      "type": "paragraph",
+      "target": "r2ch02:sec:system-virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 42,
+      "id": "o02",
+      "type": "formula",
+      "target": "r2ch02:sec:system-virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 42,
+      "id": "o03",
+      "type": "formula",
+      "target": "r2ch02:sec:system-virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 42,
+      "id": "o04",
+      "type": "paragraph",
+      "target": "r2ch02:sec:system-virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 42,
+      "id": "o05",
+      "type": "formula",
+      "target": "r2ch02:sec:system-virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 42,
+      "id": "o06",
+      "type": "proof",
+      "target": "r2ch02:sec:system-virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 42,
+      "id": "o07",
+      "type": "formula",
+      "target": "r2ch02:sec:system-virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 42,
+      "id": "o08",
+      "type": "formula",
+      "target": "r2ch02:sec:system-virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 42,
+      "id": "o09",
+      "type": "paragraph",
+      "target": "r2ch02:sec:system-virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 42,
+      "id": "o10",
+      "type": "formula",
+      "target": "r2ch02:sec:system-virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 42,
+      "id": "o11",
+      "type": "definition",
+      "target": "r2ch02:sec:system-virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 42,
+      "id": "o12",
+      "type": "footnote",
+      "target": "r2ch02:sec:system-virial"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 42,
+      "id": "o13",
+      "type": "heading",
+      "target": "r2ch02:sec:collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 42,
+      "id": "o14",
+      "type": "paragraph",
+      "target": "r2ch02:sec:collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 42,
+      "id": "o15",
+      "type": "heading",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 42,
+      "id": "o16",
+      "type": "paragraph",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 42,
+      "id": "o17",
+      "type": "paragraph",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 42,
+      "id": "o18",
+      "type": "formula",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 42,
+      "id": "o19",
+      "type": "formula",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 43,
+      "id": "o01",
+      "type": "paragraph",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 43,
+      "id": "o02",
+      "type": "paragraph",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 43,
+      "id": "o03",
+      "type": "numbered_figure",
+      "target": "r2ch02:fig:001"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 43,
+      "id": "o04",
+      "type": "paragraph",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 43,
+      "id": "o05",
+      "type": "formula",
+      "target": "r2ch02:eq:025"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 43,
+      "id": "o06",
+      "type": "formula",
+      "target": "r2ch02:eq:025"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 43,
+      "id": "o07",
+      "type": "formula",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 43,
+      "id": "o08",
+      "type": "formula",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 44,
+      "id": "o01",
+      "type": "formula",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 44,
+      "id": "o02",
+      "type": "paragraph",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 44,
+      "id": "o03",
+      "type": "formula",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 44,
+      "id": "o04",
+      "type": "formula",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 44,
+      "id": "o05",
+      "type": "formula",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 44,
+      "id": "o06",
+      "type": "proof",
+      "target": "r2ch02:eq:026"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 44,
+      "id": "o07",
+      "type": "formula",
+      "target": "r2ch02:eq:026"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 44,
+      "id": "o08",
+      "type": "proof",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 44,
+      "id": "o09",
+      "type": "formula",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 44,
+      "id": "o10",
+      "type": "definition",
+      "target": "r2ch02:eq:027"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 44,
+      "id": "o11",
+      "type": "formula",
+      "target": "r2ch02:eq:027"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 44,
+      "id": "o12",
+      "type": "definition",
+      "target": "r2ch02:eq:027"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 44,
+      "id": "o13",
+      "type": "paragraph",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 44,
+      "id": "o14",
+      "type": "paragraph",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 44,
+      "id": "o15",
+      "type": "paragraph",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 44,
+      "id": "o16",
+      "type": "paragraph",
+      "target": "r2ch02:sec:point-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 45,
+      "id": "o01",
+      "type": "heading",
+      "target": "r2ch02:sec:rigid-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 45,
+      "id": "o02",
+      "type": "paragraph",
+      "target": "r2ch02:sec:rigid-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 45,
+      "id": "o03",
+      "type": "theorem",
+      "target": "r2ch02:eq:028"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 45,
+      "id": "o04",
+      "type": "definition",
+      "target": "r2ch02:sec:rigid-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 45,
+      "id": "o05",
+      "type": "formula",
+      "target": "r2ch02:sec:rigid-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 45,
+      "id": "o06",
+      "type": "numbered_figure",
+      "target": "r2ch02:fig:002"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 45,
+      "id": "o07",
+      "type": "formula",
+      "target": "r2ch02:sec:rigid-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 45,
+      "id": "o08",
+      "type": "proof",
+      "target": "r2ch02:sec:rigid-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 45,
+      "id": "o09",
+      "type": "theorem",
+      "target": "r2ch02:sec:rigid-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 45,
+      "id": "o10",
+      "type": "heading",
+      "target": "r2ch02:sec:multiple-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 45,
+      "id": "o11",
+      "type": "paragraph",
+      "target": "r2ch02:sec:multiple-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 46,
+      "id": "o01",
+      "type": "numbered_figure",
+      "target": "r2ch02:fig:003"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 46,
+      "id": "o02",
+      "type": "paragraph",
+      "target": "r2ch02:sec:multiple-collision"
+    },
+    {
+      "source": "autumn-student-ch02-virial-collision",
+      "page": 46,
+      "id": "o03",
+      "type": "paragraph",
+      "target": "r2ch02:sec:multiple-collision"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 9,
+      "id": "h01",
+      "type": "heading",
+      "target": "r2ch02:sec:practice-point"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 9,
+      "id": "pr01",
+      "type": "exercise",
+      "target": "r2ch02:pr:001"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 9,
+      "id": "pr01a",
+      "type": "subquestion",
+      "target": "r2ch02:pr:001"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 9,
+      "id": "pr01b",
+      "type": "subquestion",
+      "target": "r2ch02:pr:001"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 9,
+      "id": "pr02",
+      "type": "exercise",
+      "target": "r2ch02:pr:002"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 9,
+      "id": "pr02a",
+      "type": "subquestion",
+      "target": "r2ch02:pr:002"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 9,
+      "id": "pr02b",
+      "type": "subquestion",
+      "target": "r2ch02:pr:002"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 9,
+      "id": "pr03",
+      "type": "exercise",
+      "target": "r2ch02:pr:003"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 9,
+      "id": "f03",
+      "type": "formula",
+      "target": "r2ch02:pr:003"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 9,
+      "id": "pr03a",
+      "type": "subquestion",
+      "target": "r2ch02:pr:003"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 9,
+      "id": "pr03b",
+      "type": "subquestion",
+      "target": "r2ch02:pr:003"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 10,
+      "id": "pr04",
+      "type": "exercise",
+      "target": "r2ch02:pr:004"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 10,
+      "id": "pr04a",
+      "type": "subquestion",
+      "target": "r2ch02:pr:004"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 10,
+      "id": "pr04b",
+      "type": "subquestion",
+      "target": "r2ch02:pr:004"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 11,
+      "id": "pr05",
+      "type": "exercise",
+      "target": "r2ch02:pr:005"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 11,
+      "id": "fig05",
+      "type": "figure",
+      "target": "r2ch02:fig:005"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 11,
+      "id": "fig05a",
+      "type": "figure_component",
+      "target": "r2ch02:pr:005"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 11,
+      "id": "pr05a",
+      "type": "subquestion",
+      "target": "r2ch02:pr:005"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 11,
+      "id": "pr05b",
+      "type": "subquestion",
+      "target": "r2ch02:pr:005"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 11,
+      "id": "pr06",
+      "type": "exercise",
+      "target": "r2ch02:pr:006"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 11,
+      "id": "f06",
+      "type": "formula",
+      "target": "r2ch02:pr:006"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 11,
+      "id": "pr06a",
+      "type": "subquestion",
+      "target": "r2ch02:pr:006"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 11,
+      "id": "pr06b",
+      "type": "subquestion",
+      "target": "r2ch02:pr:006"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 12,
+      "id": "pr07",
+      "type": "exercise",
+      "target": "r2ch02:pr:007"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 12,
+      "id": "c07",
+      "type": "condition",
+      "target": "r2ch02:pr:007"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 12,
+      "id": "pr07a",
+      "type": "subquestion",
+      "target": "r2ch02:pr:007"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 12,
+      "id": "pr07b",
+      "type": "subquestion",
+      "target": "r2ch02:pr:007"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 13,
+      "id": "h01",
+      "type": "heading",
+      "target": "r2ch02:sec:practice-system"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 13,
+      "id": "pr01",
+      "type": "exercise",
+      "target": "r2ch02:pr:008"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 13,
+      "id": "c01",
+      "type": "condition",
+      "target": "r2ch02:pr:008"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 13,
+      "id": "pr01a",
+      "type": "subquestion",
+      "target": "r2ch02:pr:008"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 13,
+      "id": "pr01b",
+      "type": "subquestion",
+      "target": "r2ch02:pr:008"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 13,
+      "id": "pr02",
+      "type": "exercise",
+      "target": "r2ch02:pr:009"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 13,
+      "id": "pr02a",
+      "type": "subquestion",
+      "target": "r2ch02:pr:009"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 13,
+      "id": "pr02b",
+      "type": "subquestion",
+      "target": "r2ch02:pr:009"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 13,
+      "id": "pr02c",
+      "type": "subquestion",
+      "target": "r2ch02:pr:009"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 13,
+      "id": "pr02d",
+      "type": "subquestion",
+      "target": "r2ch02:pr:009"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 13,
+      "id": "fig02",
+      "type": "figure",
+      "target": "r2ch02:fig:007"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 14,
+      "id": "pr03",
+      "type": "exercise",
+      "target": "r2ch02:pr:010"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 14,
+      "id": "c03",
+      "type": "condition",
+      "target": "r2ch02:pr:010"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 14,
+      "id": "pr03a",
+      "type": "subquestion",
+      "target": "r2ch02:pr:010"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 14,
+      "id": "pr03b",
+      "type": "subquestion",
+      "target": "r2ch02:pr:010"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 14,
+      "id": "pr04",
+      "type": "exercise",
+      "target": "r2ch02:pr:011"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 14,
+      "id": "f04",
+      "type": "formula",
+      "target": "r2ch02:pr:011"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 15,
+      "id": "pr05",
+      "type": "exercise",
+      "target": "r2ch02:pr:012"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 15,
+      "id": "pr06",
+      "type": "exercise",
+      "target": "r2ch02:pr:013"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 15,
+      "id": "f06",
+      "type": "formula",
+      "target": "r2ch02:pr:013"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 15,
+      "id": "pr06a",
+      "type": "subquestion",
+      "target": "r2ch02:pr:013"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 16,
+      "id": "pr07",
+      "type": "exercise",
+      "target": "r2ch02:pr:014"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 16,
+      "id": "f07a",
+      "type": "formula",
+      "target": "r2ch02:pr:014"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 16,
+      "id": "f07b",
+      "type": "formula",
+      "target": "r2ch02:pr:014"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 16,
+      "id": "f07c",
+      "type": "formula",
+      "target": "r2ch02:pr:014"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 16,
+      "id": "pr07a",
+      "type": "subquestion",
+      "target": "r2ch02:pr:014"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 16,
+      "id": "pr07b",
+      "type": "subquestion",
+      "target": "r2ch02:pr:014"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 16,
+      "id": "pr07c",
+      "type": "subquestion",
+      "target": "r2ch02:pr:014"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 16,
+      "id": "c07",
+      "type": "condition",
+      "target": "r2ch02:pr:014"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 17,
+      "id": "h01",
+      "type": "heading",
+      "target": "r2ch02:sec:practice-collision"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 17,
+      "id": "pr01",
+      "type": "exercise",
+      "target": "r2ch02:pr:015"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 17,
+      "id": "c01",
+      "type": "condition",
+      "target": "r2ch02:pr:015"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 17,
+      "id": "pr01a",
+      "type": "subquestion",
+      "target": "r2ch02:pr:015"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 17,
+      "id": "pr01b",
+      "type": "subquestion",
+      "target": "r2ch02:pr:015"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 17,
+      "id": "pr02",
+      "type": "exercise",
+      "target": "r2ch02:pr:016"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 17,
+      "id": "pr02a",
+      "type": "subquestion",
+      "target": "r2ch02:pr:016"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 17,
+      "id": "pr02b",
+      "type": "subquestion",
+      "target": "r2ch02:pr:016"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 17,
+      "id": "pr02c",
+      "type": "subquestion",
+      "target": "r2ch02:pr:016"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 17,
+      "id": "pr02d",
+      "type": "subquestion",
+      "target": "r2ch02:pr:016"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 17,
+      "id": "fig02",
+      "type": "figure",
+      "target": "r2ch02:fig:008"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 18,
+      "id": "pr03",
+      "type": "exercise",
+      "target": "r2ch02:pr:017"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 18,
+      "id": "fig03",
+      "type": "figure",
+      "target": "r2ch02:fig:009"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 19,
+      "id": "pr04",
+      "type": "exercise",
+      "target": "r2ch02:pr:018"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 19,
+      "id": "pr04a",
+      "type": "subquestion",
+      "target": "r2ch02:pr:018"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 19,
+      "id": "pr04b",
+      "type": "subquestion",
+      "target": "r2ch02:pr:018"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 19,
+      "id": "fig04",
+      "type": "figure",
+      "target": "r2ch02:fig:010"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 20,
+      "id": "p05",
+      "type": "paragraph",
+      "target": "r2ch02:pr:019"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 20,
+      "id": "pr05",
+      "type": "exercise",
+      "target": "r2ch02:pr:019"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 20,
+      "id": "f05",
+      "type": "formula",
+      "target": "r2ch02:pr:019"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 20,
+      "id": "pr05a",
+      "type": "subquestion",
+      "target": "r2ch02:pr:019"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 20,
+      "id": "pr05b",
+      "type": "subquestion",
+      "target": "r2ch02:pr:019"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 20,
+      "id": "pr05c",
+      "type": "subquestion",
+      "target": "r2ch02:pr:019"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 20,
+      "id": "pr06",
+      "type": "exercise",
+      "target": "r2ch02:pr:020"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 20,
+      "id": "fig06",
+      "type": "figure",
+      "target": "r2ch02:fig:011"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 21,
+      "id": "pr07",
+      "type": "exercise",
+      "target": "r2ch02:pr:021"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 21,
+      "id": "fig07",
+      "type": "figure",
+      "target": "r2ch02:fig:012"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 21,
+      "id": "f07a",
+      "type": "formula",
+      "target": "r2ch02:pr:021"
+    },
+    {
+      "source": "autumn-practice-ch02",
+      "page": 21,
+      "id": "f07b",
+      "type": "formula",
+      "target": "r2ch02:pr:021"
+    }
+  ]
+}

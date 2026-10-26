@@ -1,0 +1,37 @@
+\ifdefined\rTwoExercisesOnly\clearpage\else\Ospace{14\baselineskip}\fi
+\begin{practicebox}{C｜相干矩阵与线偏振测量的盲区}
+取单位一致的相干矩阵
+$J=\begin{psmallmatrix}3&\ii\\-\ii&1\end{psmallmatrix}$。
+求总强度、偏振度、本征值及“完全偏振光加不偏振背景”的强度分解。
+若只旋转线偏振片，测得的最大、最小光强是多少？
+为何其能见度不能直接等同于总偏振度？
+\Ofig{p11q}{
+\node[draw,fill=PaleBlue](a)at(0,0){输入$J$};
+\node[draw](b)at(3,0){线偏振片$\theta$};
+\node[draw](c)at(6,0){测$I_\theta$};
+\draw[->](a)--(b);\draw[->](b)--(c);
+}{线偏振片只投影到实方向，可能看不到圆偏振分量。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+图\ref{h5:fig:p11q}输入矩阵Hermitian，$\operatorname{tr}J=4,\det J=2>0$，
+所以半正定且为部分偏振。
+本征方程为$\lambda^2-4\lambda+2=0$，
+$\lambda_\pm=2\pm\sqrt2$，
+总偏振度$\mathcal P=(\lambda_+-\lambda_-)/4=1/\sqrt2$。
+分解$J=\lambda_-I_2+2\sqrt2\,|e_+\rangle\langle e_+|$，
+故不偏振背景强度$2\lambda_-=4-2\sqrt2$，纯偏振部分强度$2\sqrt2$，
+相加恢复4。这里纯态的偏振一般为椭圆，不要求线偏振。
+\Ofig{p11s}{
+\node[draw](a)at(0,0){$S_1=2,\ S_2=0$};
+\node[draw](b)at(4.6,0){$S_3=-2$};
+\node[below]at(0,-.6){旋转线偏振片可测};
+\node[below]at(4.6,-.6){需增加相位分析器};
+}{解图：两个独立的Stokes分量来源使线偏振分析与完整偏振测量不同。}
+图\ref{h5:fig:p11s}采用本章$S_3=-2\Im J_{xy}$约定。
+线偏振片给$I_\theta=a^{\mathsf T}Ja
+=3\cos^2\theta+\sin^2\theta$，虚的交叉项抵消；
+最大3、最小1，线性分析的对比度为$(3-1)/(3+1)=1/2$。
+它只测$\sqrt{S_1^2+S_2^2}/S_0$，漏掉$S_3$，
+所以低于总偏振度$1/\sqrt2$。
+若在线偏振片前加适当四分之一波片，可把圆分量转换为可分析的线分量。
+\end{solution}\fi

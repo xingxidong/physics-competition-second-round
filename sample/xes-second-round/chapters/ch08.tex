@@ -1,0 +1,27 @@
+\chapter{流体}
+\label{r2ch08:chapter}
+\input{chapters/ch08-diagrams.tex}
+\input{chapters/ch08-extra-diagrams.tex}
+\input{chapters/ch08-review-figures.tex}
+\begingroup
+\RenewDocumentEnvironment{practicebox}{m}{%
+ \refstepcounter{practice}%
+ \begin{tcolorbox}[enhanced,breakable,colback=white,colframe=RuleGray,
+ boxrule=0.5pt,arc=0mm,title={练~\thepractice\quad #1},fonttitle=\bfseries,
+ coltitle=Ink,colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]
+}{\end{tcolorbox}}
+\ifdefined\rTwoExercisesOnly
+\input{chapters/ch08-practice.tex}
+\input{chapters/ch08-extra-practice.tex}
+\else
+水在弯管中以不变速率通过，管壁仍会受力，因为速度的方向正在改变；水在旋转桶中相对桶壁静止，液面却会弯曲，因为质元仍有径向加速度。这两个现象说明，流体问题中的“静止”和“定常”必须结合观察方式理解。连续性把不同截面的流速联系起来，伯努利关系连接同一流线上的机械能，控制体动量平衡则解释管道和射流装置的反力。加入黏性后，壁面条件决定速度剖面；求出的流速又反过来检验所用近似。
+\input{chapters/ch08-theory.tex}
+\input{chapters/ch08-examples.tex}
+\input{chapters/ch08-practice.tex}
+\input{chapters/ch08-extra-practice.tex}
+\input{chapters/ch08-solutions.tex}
+\input{chapters/ch08-extra-solutions.tex}
+\fi
+\endgroup
+
+\let\bookcaption\FullEightOriginalCaption

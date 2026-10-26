@@ -1,0 +1,60 @@
+本1
+
+数学基础                                                                   第五章“统计物理基础
+
+72
+
+。 概率模型:经典概型(classic models) 中原子事件构成的集合是有限的,一般为等概率分布. 也可以想象
+不是等概率的样本空间. 事件是部分原子事件构成的子集. 一般写作:
+
+zen，Qn=f{o}
+Pd=P(Uw= Po)
+
+。 概率模型: 几何概型(geometric models) 中的样本空间是与 有”具有类似的结构的连续空间,一般认
+为参数化. 比如原子事件抽象为区间 (a, b] 内的一个数, 或是二维球面 3 = {(b,p)jlg € (0. 7), 9 €
+[o, 2r)} U {8 = 0, 9 = r} 上的一个点.而概率则是一个归一化的概率分布函数(prabability distribu-
+
+tion function):
++     ’
+[w= p(a)de = 1
+
+fiar= fv, eas =1
++ 独立事件(indepedent events): 对于经典概型,事件 4 与事件 B ar:
+
+P(ANB) = P(A)P(B)
+如果把事件的交写作直接的乘积 AN B= AB, WHF O\A 写作 A, LAER FU POR:
+P(AB) = P(A)P(B) ; P(4局) = P(A)P(B)
+P(AB) = P(A)P(B) ; P(AB) = P(A)P(B)
+
+在样本空间定义一个函数变量 X : ww 2) = X(ci),那么可以根据不同的函数结果对样本空间进行
+分类,每一个结果就是一个事件,概率为 P(zi). 此时变量 X 与变量 Y 独立即定义为:
+
+YaivWi + Plays) = P(wi)P(ys)
+对于定义在 (z, y) < R? 上的几何概型,概率分布关于两个坐标独立的条件为可以找到两个坐标各自
+
+的概率分布函数:
+Wavy : p(x. y) = Pe(@)Py(y)
+
+。 两种概型下变量 X 的期望(expectation)忆 = (X) 与方差(variancejo2 = ((X — E)*) 的定义:
+下= 并 PlwJxXtw) = [Xe
+
+sen
+
+0? = 》 Plwi)(X(wi) -可?= /xm - E)*dp
+
+rors)
+
+。 两种概型下统计精(statistic entrophy) 或信息精(information entropy) 的定义;
+=- Y Pw) Pw) =-
+s=-T Plw)n Pw)   [mPeoar
+
+sea
+
+。 在及上的分布若要求 "? 取固定值,那么正态分布(normal distribution) TURK:
+
+= Niu. 02) = 4
+P(x) = N(u, 0°) = Te
+
+如果还要求期望为零,那么上式 / = 0. 注意这等价于说,如果一个一维粒子的平均动量为 0 而平均动
+能为 (mu2/2) = kT /2, HRA AAA:
+

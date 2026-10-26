@@ -1,0 +1,585 @@
+{
+  "status": "passed",
+  "original": "参考资料/学而思资料/二轮/讲义 .pdf",
+  "physical_pages": [
+    131,
+    160
+  ],
+  "source_pages": 30,
+  "content_pages": 29,
+  "header_only_pages": [
+    160
+  ],
+  "mapping": [
+    {
+      "number": "4.0.1",
+      "pages": [
+        131
+      ],
+      "target": "advanced/h4-e01.tex",
+      "coverage": "复标量平面波能量密度、动量密度及比值；约定正频率粒子流归一化"
+    },
+    {
+      "number": "4.1.1",
+      "pages": [
+        136
+      ],
+      "target": "advanced/h4-p01.tex",
+      "coverage": "高斯、sinc、傅里叶积分、周期梳四种表示及分布语义"
+    },
+    {
+      "number": "4.1.2",
+      "pages": [
+        137
+      ],
+      "target": "advanced/h4-p02.tex",
+      "coverage": "圆锥立体角、半顶角微元、球坐标立体角元"
+    },
+    {
+      "number": "4.1.3",
+      "pages": [
+        138
+      ],
+      "target": "advanced/h4-e02.tex",
+      "coverage": "同向与反向两类电场线方程、零场点与分界面"
+    },
+    {
+      "number": "4.1.4",
+      "pages": [
+        138,
+        139
+      ],
+      "target": "advanced/h4-e03.tex",
+      "coverage": "全部七问：焦线等势面、电场线、长旋转椭球电容、扁旋转椭球、电荷密度、等效像源、接地点电荷的感应总量"
+    },
+    {
+      "number": "4.1.5",
+      "pages": [
+        140
+      ],
+      "target": "advanced/h4-p03.tex",
+      "coverage": "对称无迹张量独立分量2n+1，证明迹映射满秩并包括n=0,1"
+    },
+    {
+      "number": "4.1.6",
+      "pages": [
+        141
+      ],
+      "target": "advanced/h4-p04.tex",
+      "coverage": "偶极力与力矩，固定偶极及无旋外场条件"
+    },
+    {
+      "number": "4.1.7",
+      "pages": [
+        141
+      ],
+      "target": "advanced/h4-e04.tex",
+      "coverage": "倾斜偶极与孤立中性导体球；完整矢量力、力矩与感应作用能"
+    },
+    {
+      "number": "4.1.8",
+      "pages": [
+        143
+      ],
+      "target": "advanced/h4-p05.tex",
+      "coverage": "一维弹性位移极化率和电极化率；明示k=U''及轴向模型"
+    },
+    {
+      "number": "4.1.9",
+      "pages": [
+        143
+      ],
+      "target": "advanced/h4-p06.tex",
+      "coverage": "定温取向极化配分函数、Langevin函数、弱场与饱和"
+    },
+    {
+      "number": "4.1.10",
+      "pages": [
+        145
+      ],
+      "target": "advanced/h4-e05.tex",
+      "coverage": "半空间狄利克雷及诺伊曼格林函数、电像与边界积分"
+    },
+    {
+      "number": "4.1.11",
+      "pages": [
+        145
+      ],
+      "target": "advanced/h4-e06.tex",
+      "coverage": "球外两类核、各阶系数与诺伊曼点像加连续线像"
+    },
+    {
+      "number": "4.1.12",
+      "pages": [
+        145
+      ],
+      "target": "advanced/h4-e07.tex",
+      "coverage": "正负半球边值展开、前三项、球心场及赤道间隙适用范围"
+    },
+    {
+      "number": "4.1.13",
+      "pages": [
+        145
+      ],
+      "target": "advanced/h4-p07.tex",
+      "coverage": "任意两面+V、四面−V的立方体中心势；六面调和测度"
+    },
+    {
+      "number": "4.1.14",
+      "pages": [
+        146
+      ],
+      "target": "advanced/h4-e08.tex",
+      "coverage": "接地球内均匀带电直径的精确积分、偶数阶展开与源轴奇性"
+    },
+    {
+      "number": "4.2.1",
+      "pages": [
+        148
+      ],
+      "target": "advanced/h4-p08.tex",
+      "coverage": "库仑规范由稳恒连续性与边界衰减推出；一般规范变换的限制"
+    },
+    {
+      "number": "4.2.2",
+      "pages": [
+        149
+      ],
+      "target": "advanced/h4-e09.tex",
+      "coverage": "线圈组磁能二次型、互感对称、固定电流及磁通的广义力"
+    },
+    {
+      "number": "4.2.3",
+      "pages": [
+        151
+      ],
+      "target": "advanced/h4-p09.tex",
+      "coverage": "超导软线圈双端质量运动、磁通约束、x(t)、i(t)、截止时间"
+    },
+    {
+      "number": "4.2.4",
+      "pages": [
+        152
+      ],
+      "target": "advanced/h4-e10.tex",
+      "coverage": "均匀磁化球内外H与B、退磁场及表面电流检验"
+    },
+    {
+      "number": "4.2.5",
+      "pages": [
+        152
+      ],
+      "target": "advanced/h4-p10.tex",
+      "coverage": "自由电流环等效偶极层、立体角定向、标势割面和多值性"
+    },
+    {
+      "number": "4.2.6",
+      "pages": [
+        153
+      ],
+      "target": "advanced/h4-e11.tex",
+      "coverage": "双线反向电流、偶极极限、超导圆柱孔内有限间距与极限解"
+    },
+    {
+      "number": "4.2.7",
+      "pages": [
+        153
+      ],
+      "target": "advanced/h4-e12.tex",
+      "coverage": "全部三组内容：两种单柱表面电流、三柱公共体连续性与远场、两柱结果"
+    },
+    {
+      "number": "4.3.1",
+      "pages": [
+        155,
+        156
+      ],
+      "target": "advanced/h4-e13.tex",
+      "coverage": "黄昆方程全部六问：动能坐标、极化、耦合对称、两介电常数、LO/TO、LST"
+    },
+    {
+      "number": "4.3.2",
+      "pages": [
+        157
+      ],
+      "target": "advanced/h4-p11.tex",
+      "coverage": "排除非零频率TE00；独立处理kc=0及单连通TEM唯一性"
+    },
+    {
+      "number": "4.3.3",
+      "pages": [
+        157
+      ],
+      "target": "advanced/h4-e14.tex",
+      "coverage": "TE11与TM11全部六场分量及四壁电荷、电流和局部连续性"
+    },
+    {
+      "number": "4.4.1",
+      "pages": [
+        158
+      ],
+      "target": "advanced/h4-p12.tex",
+      "coverage": "偶极矩导数一般边界式、局域全空间式与谐振相位"
+    },
+    {
+      "number": "4.4.2",
+      "pages": [
+        158,
+        159
+      ],
+      "target": "advanced/h4-e15.tex",
+      "coverage": "双星总四极辐射功率、啁啾质量全部指数及常数；区分轨道与引力波频率"
+    }
+  ],
+  "knowledge_blocks": [
+    {
+      "target": "advanced/h4-gauge.tex",
+      "source_physical_range": [
+        131,
+        134
+      ],
+      "coverage": "复场作用量、Noether流、局域规范与协变导数、Maxwell方程和完整Lorentz力"
+    },
+    {
+      "target": "advanced/h4-electrostatics.tex",
+      "source_physical_range": [
+        135,
+        138
+      ],
+      "coverage": "电荷分布、亥姆霍兹及区域条件、立体角、能量与互易、椭球模型"
+    },
+    {
+      "target": "advanced/h4-multipoles.tex",
+      "source_physical_range": [
+        139,
+        141
+      ],
+      "coverage": "两套多极矩约定、T0至T4及递推、STF、接触项与外场力"
+    },
+    {
+      "target": "advanced/h4-dielectrics.tex",
+      "source_physical_range": [
+        142,
+        143
+      ],
+      "coverage": "体面束缚源、边界、固定电荷和固定电势能量、局域场与极化"
+    },
+    {
+      "target": "advanced/h4-boundaries.tex",
+      "source_physical_range": [
+        144,
+        147
+      ],
+      "coverage": "Green表示与两类规范、兼容性、球/直角/柱坐标分离、球谐加法、电容矩阵"
+    },
+    {
+      "target": "advanced/h4-magnetostatics.tex",
+      "source_physical_range": [
+        148,
+        151
+      ],
+      "coverage": "Coulomb规范、Biot–Savart、能量与互感、磁矩反对称性、接触项"
+    },
+    {
+      "target": "advanced/h4-magneticmatter.tex",
+      "source_physical_range": [
+        152,
+        153
+      ],
+      "coverage": "磁化电流和磁荷、球内外退磁、标势多值、超导边值与磁能"
+    },
+    {
+      "target": "advanced/h4-waves.tex",
+      "source_physical_range": [
+        154,
+        156
+      ],
+      "coverage": "宏观波速、能流与动量适用性、Fresnel、导体趋肤、黄昆与LST"
+    },
+    {
+      "target": "advanced/h4-guides.tex",
+      "source_physical_range": [
+        157
+      ],
+      "coverage": "TE/TM场恢复、模态与截止、表面源及无TE00"
+    },
+    {
+      "target": "advanced/h4-radiation.tex",
+      "source_physical_range": [
+        158,
+        159
+      ],
+      "coverage": "推迟核、远场、Larmor、电偶极导数、GR四极与啁啾"
+    }
+  ],
+  "original_figures": [
+    {
+      "page": 151,
+      "object": "超导软线圈及双端质点",
+      "targets": [
+        "advanced/h4-p09.tex"
+      ],
+      "treatment": "TikZ重绘闭合回路、端点质量、x与电流，解图给x(t)"
+    },
+    {
+      "page": 153,
+      "object": "单柱两种表面电流、相交圆柱及各柱电流子图",
+      "targets": [
+        "advanced/h4-e12.tex"
+      ],
+      "treatment": "TikZ公共曲面边缘、单柱截面电流及磁场、统一磁化到远场的解图；三片电流明确写入题设"
+    }
+  ],
+  "corrections_and_conditions": [
+    {
+      "type": "convention",
+      "pages": [
+        131,
+        133
+      ],
+      "detail": "复场记为ψ以区别电势φ；守恒流总体符号选使正频率模n>0，说明一般复场n并非正定。协变与逆变用+---统一，未把惯例差异称算错。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        132,
+        133
+      ],
+      "detail": "局域规范必须保留协变导数平方的全部项；不能删去A²、φ²项后仍宣称精确局域规范不变。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        134
+      ],
+      "detail": "带电粒子力方程恢复显含时间矢势项−q∂tA，构成完整电场。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        136
+      ],
+      "detail": "高斯δ正则化归一化为1/(sqrt(2π)ε)，与指数的宽度ε一致。"
+    },
+    {
+      "type": "condition",
+      "pages": [
+        136
+      ],
+      "detail": "δ′作用给−f′(0)；原文自身定义的D0与δ′负号可相容，不把这条正确关系误称错误。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        136
+      ],
+      "detail": "Σe^{inx}/(2π)是实线上的2π周期δ梳；只在圆周分布语境表示周期δ。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        137
+      ],
+      "detail": "原给正散度积分的Φ配F=+∇Φ符号不符；统一F=−∇Φ+∇×A，补有限区域表面积分和拓扑条件。"
+    },
+    {
+      "type": "authored_revision",
+      "pages": [
+        137
+      ],
+      "detail": "独立测试又发现初稿辅助势Φ=−divW符号错，已改Φ=divW并重跑测试；保留修订痕迹的诊断含义。"
+    },
+    {
+      "type": "condition",
+      "pages": [
+        138,
+        139
+      ],
+      "detail": "椭球A、B明确为半轴；等效焦线和焦盘只匹配导体外场，不当作真实内部场。七问均保留。"
+    },
+    {
+      "type": "condition",
+      "pages": [
+        139,
+        141
+      ],
+      "detail": "无迹公式只在r>0按普通函数成立；原点电偶极场另保留−pδ/(3ε0)接触项。"
+    },
+    {
+      "type": "completion",
+      "pages": [
+        141
+      ],
+      "detail": "中性孤立球不能直接套接地球：追加中心像电荷，感应能有1/2因子，并给完整切向力和力矩。"
+    },
+    {
+      "type": "condition",
+      "pages": [
+        142,
+        143
+      ],
+      "detail": "固定自由电荷与固定电势分别使用相应能量；明确一维弹簧k=U''，随机固定轴系综会另有1/3。"
+    },
+    {
+      "type": "condition",
+      "pages": [
+        144,
+        145
+      ],
+      "detail": "ΔG=−4πδ；有界Neumann的非零常通量与加权零均值规范成套定义，说明兼容条件及外球无穷远通量。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        145
+      ],
+      "detail": "球外Neumann结果不能用单点像，但可用点像加连续线像；不沿用完全无电像表示的过强说法。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        146
+      ],
+      "detail": "柱坐标分离中的轴向双曲函数自变量应含z而非径向ρ；说明原点正则与外区不同径向基。"
+    },
+    {
+      "type": "condition",
+      "pages": [
+        147
+      ],
+      "detail": "电容矩阵正定要求固定电势参考；全导体共同平移的规范可使完整矩阵奇异。"
+    },
+    {
+      "type": "condition",
+      "pages": [
+        148
+      ],
+      "detail": "全空间电流势自动满足Coulomb规范需稳恒、局域与适当边界，有限开路电流段不能直接推广。"
+    },
+    {
+      "type": "condition",
+      "pages": [
+        149,
+        151
+      ],
+      "detail": "固定电流使用+∂UB求力并计源做功，固定磁通使用−∂UB；软线圈双端等质量的有效质量是m/2。"
+    },
+    {
+      "type": "convention",
+      "pages": [
+        152
+      ],
+      "detail": "统一H=−∇ψ，ψ单位A；B标势需乘μ0。明确立体角法向后ψ=IΩ/(4π)，区分符号约定与原式量纲混用。"
+    },
+    {
+      "type": "model_clarification",
+      "pages": [
+        153
+      ],
+      "detail": "电流放在超导圆柱的真空孔中；指定理想迈斯纳、无俘获磁通，避免把有源轴线当无源超导实体内部。"
+    },
+    {
+      "type": "completion",
+      "pages": [
+        153
+      ],
+      "detail": "三片表面电流写为同一M=i0 ez的M×n，按分布curl(M1V)证明边缘连续；三柱与两柱体积分别使用。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        154
+      ],
+      "detail": "一般介质波速为1/sqrt(εμ)，波算符需相应系数；平均复振幅能流含1/2。"
+    },
+    {
+      "type": "condition",
+      "pages": [
+        154
+      ],
+      "detail": "真空动量守恒严格写出；介质Abraham/Minkowski动量和应力须连同物质交换，不能只替换E、B并称力仅来自自由源。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        155
+      ],
+      "detail": "Fresnel的反射、透射标签按边界重新推导；统一固定切向E分量比，TM全场振幅须再换cos角因子。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        155,
+        156
+      ],
+      "detail": "黄昆W定义为缩放位移，动能是dotW²/2；恢复双方同一局域场并明确K为短程恢复，六问含LO/TO及LST。"
+    },
+    {
+      "type": "condition",
+      "pages": [
+        155,
+        156
+      ],
+      "detail": "ε∞指离子冻结而电子仍能响应的频段；机械准静态TO与有限光速的横向极化激元分开。"
+    },
+    {
+      "type": "completion",
+      "pages": [
+        157
+      ],
+      "detail": "波导六分量及四壁σ、K按统一指向腔内法向给出；kc=0独立证明，不能除以0。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        158
+      ],
+      "detail": "exp(−iωt)时dotp=−iωp，辐射矢势恢复原漏掉的i；推迟核按波算符整体符号统一。"
+    },
+    {
+      "type": "model_clarification",
+      "pages": [
+        158,
+        159
+      ],
+      "detail": "GR四极辐射公式作为独立输入，不能把单电荷电磁辐射系数直接替换为G；轨道频率f=ω/(2π)，引力波频率为2f。"
+    },
+    {
+      "type": "pagination",
+      "pages": [
+        160
+      ],
+      "detail": "原160页仅页眉页码，没有知识或习题，未将其复制为空白内容页。"
+    }
+  ],
+  "primary_references": [
+    {
+      "url": "https://www.damtp.cam.ac.uk/user/tong/em/el4.pdf",
+      "scope": "规范、作用量与相对论电磁学"
+    },
+    {
+      "url": "https://www.damtp.cam.ac.uk/user/tong/em/el3.pdf",
+      "scope": "Maxwell方程、辐射与电磁波"
+    },
+    {
+      "url": "https://www.damtp.cam.ac.uk/user/tong/em/el6.pdf",
+      "scope": "物质中的场、本构与介质能量"
+    },
+    {
+      "url": "https://farside.ph.utexas.edu/teaching/jk1/lectures/node35.html",
+      "scope": "Neumann球边值核；其基本解符号与本章不同，须作规范转换"
+    },
+    {
+      "url": "https://repository.hkust.edu.hk/ir/bitstream/1783.1-167761/1/1783.1-167761.pdf",
+      "scope": "黄昆位移坐标及耦合系数对称性"
+    },
+    {
+      "url": "https://dcc.ligo.org/public/0126/P1600161/016/BBHBasicsANDPFullAuth.pdf",
+      "scope": "圆双星四极功率、轨道衰减与啁啾质量"
+    },
+    {
+      "url": "https://lscsoft.docs.ligo.org/lalsuite/dev/lalinspiral/group__lalinspiral__inspiral.html",
+      "scope": "啁啾质量与频率演化的规范交叉核对"
+    }
+  ]
+}

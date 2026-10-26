@@ -1,0 +1,33 @@
+\Qspace{14\baselineskip}
+\begin{practicebox}{B｜黑体光子数与平均能量}
+体积$V$的空腔内有温度$T$的平衡光子气体。由模式计数求数密度、
+平均单光子能量及压强，解释为何不能把每个光子能量直接写成$3k_{\rm B}T$。
+\Qfig{p08q}{
+\draw(0,0)rectangle(4,1.8);
+\foreach \x/\y/\a in{.6/.5/30,1.5/1.2/110,2.5/.4/160,3.2/1.3/250}
+{\draw[->,DeepBlue](\x,\y)--++(\a:.5);}
+\node at(2,-.4){两种横向偏振，$\mu_\gamma=0$};
+}{热平衡允许壁吸收、发射光子，光子数不是外加固定约束。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+图\ref{h6:fig:p08q}单位体积模式密度为$\omega^2/(\pi^2c^3)$，
+平均占据数$(e^{\hbar\omega/(k_{\rm B}T)}-1)^{-1}$。
+令$x=\hbar\omega/(k_{\rm B}T)$，用
+$\int_0^\infty x^{s-1}/(e^x-1)\,\dd x=\Gamma(s)\zeta(s)$，得
+\[
+ n_\gamma=\frac{2\zeta(3)}{\pi^2}
+ \left(\frac{k_{\rm B}T}{\hbar c}\right)^3,\quad
+ u=\frac{\pi^2(k_{\rm B}T)^4}{15\hbar^3c^3},\quad
+ \overline E=\frac{\pi^4}{30\zeta(3)}k_{\rm B}T\simeq2.701178k_{\rm B}T.
+\]
+\Qfig{p08s}{
+\draw[thick](0,-1)--(0,1.2);
+\draw[->,DeepBlue](-1.7,-.7)--(0,0)node[midway,below]{$p$};
+\draw[->,DeepBlue](0,0)--(-1.7,.7);
+\draw[->](.3,0)--(1.5,0)node[right]{$2p\cos\theta$};
+}{解图：壁的动量通量来自法向动量反转，角平均给$1/3$。}
+图\ref{h6:fig:p08s}各向同性分布满足$\langle p_xv_x\rangle=\langle pc\rangle/3$，
+因此$p=u/3$。固定粒子数的经典超相对论Boltzmann气体才有$\overline E=3k_{\rm B}T$；
+这里的Bose占据与零化学势改变数目和平均值。模式的零点能不计入热光子数与上述热谱。
+\end{solution}\fi
+

@@ -1,0 +1,30 @@
+\Kspace{10\baselineskip}
+\begin{practicebox}{A｜齐次函数的欧拉定理}
+可微函数$A(\lambda x_1,\ldots,\lambda x_n)=\lambda^rA(x_1,\ldots,x_n)$。
+证明$rA=\sum_i x_iA_{x_i}$，并讨论$r=0$。
+用该式解释广延量和强度量的区别。
+\Kfig{p02q}{\draw[thick](0,0)rectangle(1.1,.9);\draw[->](1.5,.45)--(2.7,.45)node[midway,above]{$\lambda$份};
+\draw[thick](3.1,0)rectangle(5.3,.9);
+\node[below]at(.55,-.15){$(U,V,N)$};\node[below]at(4.2,-.15){$(\lambda U,\lambda V,\lambda N)$};}{复制体系增加总量，同时保持均匀体相的密度和温度不变。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h2:fig:p02q}的复制是沿参数$\lambda$的一条射线。
+在固定$x_i$下对恒等式求$\lambda$导数：
+\[
+ \sum_i x_i\frac{\partial A}{\partial(\lambda x_i)}
+ =r\lambda^{r-1}A(x_1,\ldots,x_n).
+\]
+令$\lambda=1$即得$rA=\sum_i x_iA_{x_i}$。
+当$r\ne0$时可以除以$r$；当$r=0$时只能得到
+$\sum_i x_iA_{x_i}=0$，不能写出$A=(1/r)\sum_i\cdots$。
+\Kfig{p02s}{\draw[->](0,0)--(3.6,0)node[right]{$\lambda$};\draw[->](0,0)--(0,2)node[above]{$A$};
+\draw[DeepBlue,thick](0,0)--(3,1.7)node[right]{$r=1$};
+\draw[TextGray,thick](.2,.8)--(3,.8)node[right]{$r=0$};}{解图：一级齐次量随复制线性增长，零级齐次量沿复制射线不变。}
+图\ref{h2:fig:p02s}中$U,S,V,N$属于一级齐次量，
+温度、压强、化学势等是零级齐次量。
+对一级齐次函数的偏导为零级齐次，这解释了$T=U_S$为何是强度量。
+结论以简单均匀体相的可加性为前提；表面与长程非加性作用需另行保留。
+\end{solution}
+\fi
+

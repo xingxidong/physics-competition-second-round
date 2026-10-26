@@ -1,0 +1,68 @@
+第二章“ 导体与介质                                                                                                                    2.2 电像法
+
+这样就存在两个互反函数 fog = id. 且两者泰勒展开第一项都为一次项:
+
+2
+fjaft+hPOte- , fig = 2
+gs)=ns' + gs? te , = a4
+关于这样的函数有一个著名的拉格朗日反演定理(Lagrange inversion theorem), 如果用下角标表示泰
+勒展开的系数:
+1 fid\”
+fn 7 n (=)
+写的更明确一点就是:
+a”             dz一1     8    n
+at) t=0 ~ dAnt (a5)  «<0
+
+这个定理的证明如下: 把 g(s) 代入 f 的泰勒展开式:
+s= 3 fing” (
+
+m=1
+
+两边对 。求导数后乘以 8" /"(s):
+(5)]
+(x)   8 De Sn Cs)
+
+[go"(s)] <—          m—n   《
+orG) 7°    页-和
+
+msn
+
+1一oo              ‘
+= fas 1) 4  ie joe Lu)
+
+也
+msn
+
+1
+    n gi + 2gos+-->    n    —  lfn4t        2     1
+=nfprs nets to +s    》    i  (gis + gos” 十…)
+
+l=—n+1
+
+=s"fh
+
+CLs   cL                 /
+=nfns    (14 Bo4    oot S42 ee tastes t-)
+g               S    8
+
+后一项中, 任意 s 的老函数的导数都不会带来 s-! 的结果项. 故等号右侧唯一的 s"-!1 HAZ nfrs”?.
+从而可以提取左侧的 s"-: 项系数得到右侧的 nf. 原命题得证.
+
+将这个结果重新表示 f(t) 的泰勒展开, 得到:
+
+i"  at     s    n
+
+n=1
+
+现在,把此前的 g(s) 代入:
+1一过一V1一22zt十达
+
+. 4a        s=0
+ale
+=a (2? 1)'
+两边再次对 z REM:
+foe) 1  l
+4 eae em > aaa! ( (2-1)
+> [See  -过ae » Alz)=  sae (1)
+
+高二物理竞赛                                                          41

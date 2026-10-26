@@ -1,0 +1,453 @@
+{
+  "status": "passed",
+  "count": 107,
+  "checks": [
+    {
+      "name": "nk real 3",
+      "status": "passed"
+    },
+    {
+      "name": "nk imag 4",
+      "status": "passed"
+    },
+    {
+      "name": "nk real 4",
+      "status": "passed"
+    },
+    {
+      "name": "nk imag 0.4",
+      "status": "passed"
+    },
+    {
+      "name": "nk real 1",
+      "status": "passed"
+    },
+    {
+      "name": "nk imag 2",
+      "status": "passed"
+    },
+    {
+      "name": "nk real -2",
+      "status": "passed"
+    },
+    {
+      "name": "nk imag 0.1",
+      "status": "passed"
+    },
+    {
+      "name": "nk real 0.2",
+      "status": "passed"
+    },
+    {
+      "name": "nk imag 7",
+      "status": "passed"
+    },
+    {
+      "name": "Lorentz real 0.1",
+      "status": "passed"
+    },
+    {
+      "name": "Lorentz imag 0.1",
+      "status": "passed"
+    },
+    {
+      "name": "power balance 0.1",
+      "status": "passed"
+    },
+    {
+      "name": "driven power from complex phase 0.1",
+      "status": "passed"
+    },
+    {
+      "name": "Lorentz real 0.5",
+      "status": "passed"
+    },
+    {
+      "name": "Lorentz imag 0.5",
+      "status": "passed"
+    },
+    {
+      "name": "power balance 0.5",
+      "status": "passed"
+    },
+    {
+      "name": "driven power from complex phase 0.5",
+      "status": "passed"
+    },
+    {
+      "name": "Lorentz real 0.98",
+      "status": "passed"
+    },
+    {
+      "name": "Lorentz imag 0.98",
+      "status": "passed"
+    },
+    {
+      "name": "power balance 0.98",
+      "status": "passed"
+    },
+    {
+      "name": "driven power from complex phase 0.98",
+      "status": "passed"
+    },
+    {
+      "name": "Lorentz real 1",
+      "status": "passed"
+    },
+    {
+      "name": "Lorentz imag 1",
+      "status": "passed"
+    },
+    {
+      "name": "power balance 1",
+      "status": "passed"
+    },
+    {
+      "name": "driven power from complex phase 1",
+      "status": "passed"
+    },
+    {
+      "name": "Lorentz real 1.02",
+      "status": "passed"
+    },
+    {
+      "name": "Lorentz imag 1.02",
+      "status": "passed"
+    },
+    {
+      "name": "power balance 1.02",
+      "status": "passed"
+    },
+    {
+      "name": "driven power from complex phase 1.02",
+      "status": "passed"
+    },
+    {
+      "name": "Lorentz real 1.8",
+      "status": "passed"
+    },
+    {
+      "name": "Lorentz imag 1.8",
+      "status": "passed"
+    },
+    {
+      "name": "power balance 1.8",
+      "status": "passed"
+    },
+    {
+      "name": "driven power from complex phase 1.8",
+      "status": "passed"
+    },
+    {
+      "name": "Lorentz real 3",
+      "status": "passed"
+    },
+    {
+      "name": "Lorentz imag 3",
+      "status": "passed"
+    },
+    {
+      "name": "power balance 3",
+      "status": "passed"
+    },
+    {
+      "name": "driven power from complex phase 3",
+      "status": "passed"
+    },
+    {
+      "name": "static susceptibility",
+      "status": "passed"
+    },
+    {
+      "name": "linewidth half left",
+      "status": "passed"
+    },
+    {
+      "name": "linewidth half right",
+      "status": "passed"
+    },
+    {
+      "name": "Lorentz area",
+      "status": "passed"
+    },
+    {
+      "name": "dipole angular integral",
+      "status": "passed"
+    },
+    {
+      "name": "natural angular integral",
+      "status": "passed"
+    },
+    {
+      "name": "e01 thickness",
+      "status": "passed"
+    },
+    {
+      "name": "e02 kz",
+      "status": "passed"
+    },
+    {
+      "name": "e02 cutoff length",
+      "status": "passed"
+    },
+    {
+      "name": "e03 n",
+      "status": "passed"
+    },
+    {
+      "name": "e03 kappa",
+      "status": "passed"
+    },
+    {
+      "name": "e04 n",
+      "status": "passed"
+    },
+    {
+      "name": "e04 ng",
+      "status": "passed"
+    },
+    {
+      "name": "e04 delay",
+      "status": "passed"
+    },
+    {
+      "name": "e06 colors",
+      "status": "passed"
+    },
+    {
+      "name": "e06 polarization",
+      "status": "passed"
+    },
+    {
+      "name": "pulse continuity start 0.01",
+      "status": "passed"
+    },
+    {
+      "name": "pulse continuity end 0.01",
+      "status": "passed"
+    },
+    {
+      "name": "pulse impulse 0.01",
+      "status": "passed"
+    },
+    {
+      "name": "pulse continuity start 0.2",
+      "status": "passed"
+    },
+    {
+      "name": "pulse continuity end 0.2",
+      "status": "passed"
+    },
+    {
+      "name": "pulse impulse 0.2",
+      "status": "passed"
+    },
+    {
+      "name": "pulse continuity start 2",
+      "status": "passed"
+    },
+    {
+      "name": "pulse continuity end 2",
+      "status": "passed"
+    },
+    {
+      "name": "pulse impulse 2",
+      "status": "passed"
+    },
+    {
+      "name": "p02 half length",
+      "status": "passed"
+    },
+    {
+      "name": "p03 depth",
+      "status": "passed"
+    },
+    {
+      "name": "p04 polarizability ratio",
+      "status": "passed"
+    },
+    {
+      "name": "p05 direction ratio",
+      "status": "passed"
+    },
+    {
+      "name": "p07 frequency linewidth",
+      "status": "passed"
+    },
+    {
+      "name": "p08 mode (1, 0)",
+      "status": "passed"
+    },
+    {
+      "name": "p08 mode (2, 0)",
+      "status": "passed"
+    },
+    {
+      "name": "p08 mode (0, 1)",
+      "status": "passed"
+    },
+    {
+      "name": "p08 mode (1, 1)",
+      "status": "passed"
+    },
+    {
+      "name": "plasma velocities 1.1",
+      "status": "passed"
+    },
+    {
+      "name": "plasma velocities 2",
+      "status": "passed"
+    },
+    {
+      "name": "plasma velocities 4",
+      "status": "passed"
+    },
+    {
+      "name": "p10 fraction",
+      "status": "passed"
+    },
+    {
+      "name": "p11 scaling",
+      "status": "passed"
+    },
+    {
+      "name": "p12 inverse polarization",
+      "status": "passed"
+    },
+    {
+      "name": "optical theorem 0.1",
+      "status": "passed"
+    },
+    {
+      "name": "optical theorem 1",
+      "status": "passed"
+    },
+    {
+      "name": "optical theorem 3",
+      "status": "passed"
+    },
+    {
+      "name": "Cauchy fourth order 0.01",
+      "status": "passed"
+    },
+    {
+      "name": "Cauchy fourth order 0.3",
+      "status": "passed"
+    },
+    {
+      "name": "Cauchy fourth order 1.5",
+      "status": "passed"
+    },
+    {
+      "name": "Gaussian broadening",
+      "status": "passed"
+    },
+    {
+      "name": "spectrum change of variable",
+      "status": "passed"
+    },
+    {
+      "name": "p16 frequency",
+      "status": "passed"
+    },
+    {
+      "name": "p16 effective charge mass",
+      "status": "passed"
+    },
+    {
+      "name": "p16 resonance wavelength",
+      "status": "passed"
+    },
+    {
+      "name": "sphere potential boundary 1.1",
+      "status": "passed"
+    },
+    {
+      "name": "sphere D boundary 1.1",
+      "status": "passed"
+    },
+    {
+      "name": "sphere potential boundary 1.5",
+      "status": "passed"
+    },
+    {
+      "name": "sphere D boundary 1.5",
+      "status": "passed"
+    },
+    {
+      "name": "sphere potential boundary 2",
+      "status": "passed"
+    },
+    {
+      "name": "sphere D boundary 2",
+      "status": "passed"
+    },
+    {
+      "name": "helix pitch 0.001",
+      "status": "passed"
+    },
+    {
+      "name": "helix pitch 0.01",
+      "status": "passed"
+    },
+    {
+      "name": "electron tau",
+      "status": "passed"
+    },
+    {
+      "name": "Thomson cross section",
+      "status": "passed"
+    },
+    {
+      "name": "equilibrium spectrum coefficient",
+      "status": "passed"
+    },
+    {
+      "name": "plot table er",
+      "status": "passed"
+    },
+    {
+      "name": "plot table ei",
+      "status": "passed"
+    },
+    {
+      "name": "plot table n",
+      "status": "passed"
+    },
+    {
+      "name": "plot table kappa",
+      "status": "passed"
+    },
+    {
+      "name": "line table normalization",
+      "status": "passed"
+    },
+    {
+      "name": "natural scattering table",
+      "status": "passed"
+    },
+    {
+      "name": "pulse table",
+      "status": "passed"
+    }
+  ],
+  "source_tex_sha256": {
+    "ch26-diagrams.tex": "2a2f93873333b05f035506ba403ca4ebd51d6a0a798c6bc466955e911e5d5de8",
+    "ch26-examples.tex": "d06856c823acc8911dc1578e04e542131593adfcb072bceddce8d9844ebce1f4",
+    "ch26-oscillator.tex": "adc4d552a005e18be7df0277037933f971501ceb8dce30d435f2b773a5d08e7d",
+    "ch26-practice.tex": "74dc1f506fd7379cc93036820a0a2be87f266548620133268f47165fb159c5fe",
+    "ch26-radiation.tex": "e536f33d9c9efeadf1ecf100b5bab1290e4e19120ae53ee287f7bc5cb732b696",
+    "ch26-solutions.tex": "20ca1afc631c9c600ccc357cb2eda1dcaa487c77c52a0ea1fc7a604c9d4caf3f",
+    "ch26-spectrum.tex": "95498dcc6f8702800430cf9b3e1ce32cedfa19702aaff030542faa6bdd42cce1",
+    "ch26-waves.tex": "82245e6933cda1e5af32475c9580dc940ab678faafaf49d2b072086b803bd03b",
+    "ch26.tex": "8e03518fc6cc518891c7ae04eabb37740afe45e2489c174d890df5de715721ec"
+  },
+  "assets_sha256": {
+    "assets/ch26/angular.dat": "066279f621e45b23375d0015ff16092f6de3d7ec3901688c473286138d0684d8",
+    "assets/ch26/generate_data.py": "007111f477c022d047a43d98f6fb8533ab76338ec43b094ce714d566e763c3fc",
+    "assets/ch26/line.dat": "93c72037975f0e57f912bd5c5cf947acd9f33e7114c5e1c3d6524bb540923c3e",
+    "assets/ch26/lorentz.dat": "5bbae8849475b08524978c27ab09f1a23e39a322fc50ada9e3a435d3a6ee3ca7",
+    "assets/ch26/pulse.dat": "561a01a229b8fd262ef34206b5b79d0751206d153743350f6bf20586db6f1e88"
+  },
+  "unresolved_findings": []
+}

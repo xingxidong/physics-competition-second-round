@@ -1,0 +1,100 @@
+{
+  "status": "passed",
+  "reviewed_on": "2026-10-24",
+  "source_tex_sha256": {
+    "ch28-atom.tex": "4bcf8a116d37a465f652e819ee5b5fcb0089723d47e8be3530ebc4a066ce9e43",
+    "ch28-diagrams.tex": "49fa6a0e51dd56c3667ebba0d1b3f057a33600a809d22709e69c64c63b28a7fd",
+    "ch28-examples.tex": "59816a46b18cc0c0f307e9778ae2b356bb4e42f447e325f55902ffc398eea6e0",
+    "ch28-nuclear-examples.tex": "60c28093207c2b7dc6f062997cb0195b44502b0963339436c92eb3e2af8e0a00",
+    "ch28-nuclear-practice.tex": "c9cf92517343eea215ab26782247d74d78ef601c3963824f56584834162c0335",
+    "ch28-nuclear-solutions.tex": "1da9efeca13e775cf049b4a41d39f11fbe128129ec280643e82e35a80062419d",
+    "ch28-nuclear.tex": "a2569363791ea38aa4066e69bddd101eacd1d806ec9edda8d2c6e4086fd49051",
+    "ch28-practice.tex": "4e6541cb5c82ba847da0eb052d8ed017da4b11a24f798a7309560c923900b33b",
+    "ch28-radiation.tex": "fcc94260c1af0d0fe8d1829a660fd2bcc9ca5e743296c6bd6cdb30bdb7783e91",
+    "ch28-semiclassical.tex": "c790f97f44059ecb20aaf4b5595dd7331c66255044e9d33ebd7e7f5a07e137f2",
+    "ch28-solutions.tex": "f6d32f58a1dd1402940f80f36cc93f3f86d738f2f11b2545357a816ce9090537",
+    "ch28-waves.tex": "4a73911be0383f798596cb5050dc8e8da1ccfb81554160265bf9c87ed8911ed8",
+    "ch28.tex": "8962a3e3221130f5ed186d775d1fa139a8b542d661f305d85d4c52696117ca90"
+  },
+  "pdf_sha256": {
+    "chapter-28-sample": "18f97ef3179be845f987976eadaf61fd4066e41fb65b9ff67e7539dd04c253b4",
+    "chapter-28-training-sample": "89177e9053ecb21b01f625071327eca5e8eb8a89a16792352b7f1e4fde786cca"
+  },
+  "method": "查看新增页面与新增图形拼版，并复看所有发生变化的拼版；其余20张拼版与前次已复核版本的SHA-256相同。自动检查作为补充。",
+  "inherited_visual_review": {
+    "path": "reviews/ch28-expanded-20261024/visual_review.json",
+    "sha256": "5493384abc9e9a96e6fc874874440499f00b77a433eab46dbfa31b17f4fae2a2"
+  },
+  "counts": {
+    "lecture_pages": 44,
+    "training_pages": 11,
+    "lecture_figures": 102,
+    "training_figures": 32,
+    "page_atlases": 10,
+    "figure_atlases": 23,
+    "changed_atlases": 13,
+    "unchanged_atlases": 20
+  },
+  "reviewed_image_sha256": {
+    "render/chapter-28-training-sample-atlas-01.jpg": "1764751e7880e43d5f492bb5194612c3647a9f0af506c288dfc977ae38cb4a4f",
+    "render/chapter-28-training-sample-atlas-03.jpg": "243c89542024f5d51c8785f18f01445d1602c1640d62f20c9807f5f454440e24",
+    "render/chapter-28-training-sample-atlas-02.jpg": "4e964bc17828502bbaaa7dac08ddd965ee1697ff8e3dd0d32d73fab8683f6262",
+    "render/chapter-28-sample-pages-08.jpg": "14303d58562f36a5435a6ea876f7d3a2e1053514805bb0f18b427af8c9a1c958",
+    "render/chapter-28-training-sample-atlas-06.jpg": "11ffe53ae896b5f3654f4046dfd503c7ec99ed637e82644890564a778e00df36",
+    "render/chapter-28-training-sample-atlas-05.jpg": "ce615d1f078565e6bd7e21d64f9650d28c517408d715cea389bcd54d23192c26",
+    "render/chapter-28-training-sample-atlas-04.jpg": "d27818e1413f55d1b9682f59b35cad5e732a30212f584a8056833bc55d89589b",
+    "render/chapter-28-sample-atlas-13.jpg": "befc2012f67f1e0fb7d2fb7f0d24f66cfbf5040affd019ead0585a49fd41e46a",
+    "render/chapter-28-sample-atlas-07.jpg": "69e053bd50ec7a1df9e2d1119b944c4494b2e3574b7091f6a0d327622b011859",
+    "render/chapter-28-sample-atlas-06.jpg": "342e8c91e15fbde4f67064e549e0d894d73b8dfda85429c39724b44316f50f85",
+    "render/chapter-28-sample-atlas-12.jpg": "781969a2772f0180ba2d36e2cace3964522109425adeb2b150dc64788099fd35",
+    "render/chapter-28-sample-atlas-04.jpg": "5ab8c0fc25c9a299e884df64d1a329098971352f9de70f5978c4c7bea8a1e608",
+    "render/chapter-28-sample-atlas-10.jpg": "5b60e212a809f5b066d7522318a61c89350a0227108096e80157b3fe28e8f270",
+    "render/chapter-28-sample-atlas-11.jpg": "1552a8ba63ea6039b2f215ae6eb2b379add226fa67013122e51071c442d3e67f",
+    "render/chapter-28-sample-atlas-05.jpg": "05fcbe825cfe5f8108b97776164f7f70c6c295f29b372df034685fcf8359151e",
+    "render/chapter-28-sample-atlas-01.jpg": "a30e7e6fa0fdcb70ed8ea0ad19befd1b638036f2e41abd99d4c7cd2afe0fd078",
+    "render/chapter-28-sample-atlas-15.jpg": "c3f33cf7c19b7b904281e2804bdae9c0557f9a5ca6d14c68d19e64f1d47813a8",
+    "render/chapter-28-sample-atlas-14.jpg": "efd6a20eac56ba8c4fdc5a62b40a31afe91a9c4bfd6fc4a452526e2cd2f0a562",
+    "render/chapter-28-sample-atlas-16.jpg": "cc650da53796c8a2c47f9f45850ea5a60200cc199880001c424ae690dfc07e3a",
+    "render/chapter-28-sample-atlas-02.jpg": "d03a908988dbdd47798257f9960c2f40266bea9e8ffe72d327eef6672bcb1119",
+    "render/chapter-28-sample-atlas-03.jpg": "f7822f63fed7b396f81b888b5ddd6b15b6f1962927ee2bfc58c826ff98b8e761",
+    "render/chapter-28-sample-atlas-17.jpg": "f17bebcfddbd247db3444e0abed08f79f0cbaa5a3207ae7b9213e1c360a31f27",
+    "render/chapter-28-training-sample-pages-01.jpg": "eef8e1323bc7ef3098cd8c0d997b21e496a99b87507683d161a98d025fab77dd",
+    "render/chapter-28-training-sample-pages-02.jpg": "c349f90808af5f975033229c41381dd7627cdd34f77342cde598fe3f6d7c387f",
+    "render/chapter-28-sample-atlas-08.jpg": "514cf045765f843855d3b13eb479f117a92f9f638897fa880096ae8ef1c78627",
+    "render/chapter-28-sample-atlas-09.jpg": "57db9f244455552f79a3858853645882aafccf3184bc9308a22fac41efd1a42d",
+    "render/chapter-28-sample-pages-07.jpg": "dc3de9a7156334a20ef10f623672097929f463b3589063c7014b2f1aa6b4900c",
+    "render/chapter-28-sample-pages-06.jpg": "6070f582b834e13264ada8c272e8d1a8bee5dd8f3207f7ce2145d3a52c417195",
+    "render/chapter-28-sample-pages-04.jpg": "ab09e69b38506b7b58e852e9f9dc399b09ee73615135dae197b57b6cdea544e7",
+    "render/chapter-28-sample-pages-05.jpg": "bfd6693a078d4f370e3fab7eae03e95d6317768c69fc331f1773f8b84b7de78c",
+    "render/chapter-28-sample-pages-01.jpg": "dfa04530da263ce3609cfdbd2efec479fdfbbff5f13d73e7ce2954e752a327e9",
+    "render/chapter-28-sample-pages-02.jpg": "c8827a777ac8c1e751676503066bb60f747dd3658576721d33d44ee21405d505",
+    "render/chapter-28-sample-pages-03.jpg": "2e71776dc02829343e93ef2ed9f98ecb49aa6e65075edf76af441fa36dfb7f23"
+  },
+  "changed_atlases_reviewed": [
+    "chapter-28-sample-atlas-13.jpg",
+    "chapter-28-sample-atlas-14.jpg",
+    "chapter-28-sample-atlas-15.jpg",
+    "chapter-28-sample-atlas-16.jpg",
+    "chapter-28-sample-atlas-17.jpg",
+    "chapter-28-sample-pages-01.jpg",
+    "chapter-28-sample-pages-06.jpg",
+    "chapter-28-sample-pages-07.jpg",
+    "chapter-28-sample-pages-08.jpg",
+    "chapter-28-training-sample-atlas-04.jpg",
+    "chapter-28-training-sample-atlas-05.jpg",
+    "chapter-28-training-sample-atlas-06.jpg",
+    "chapter-28-training-sample-pages-02.jpg"
+  ],
+  "resolved_findings": [
+    "把练28.30解图中的计数积分移到曲线右侧，消除交叠。",
+    "练28.32的连续时间窗改为相邻共边框，端点记号统一。",
+    "保持混合成分柱高的共同纵向比例，调整图高，使末段分析与整份解答同页，消除仅数行文字的末页。"
+  ],
+  "page_findings": {
+    "blank_pages": [],
+    "internal_sparse_candidates": [],
+    "overflows": [],
+    "unresolved_references": []
+  },
+  "unresolved_findings": []
+}

@@ -1,0 +1,38 @@
+\Mspace{11\baselineskip}
+\begin{examplebox}{一般二阶方程怎样化为自伴形式}
+设$P,Q,R_0,R_1$为实函数，考虑
+$Py''+Qy'+(R_0+\lambda R_1)y=0$。
+在$P\ne0$的区间将它写为$-(py')'+qy=\lambda wy$，并说明何时可以据此建立正权内积。
+\Mfig{e06q}{
+\draw[->](0,0)--(6,0)node[right]{$x$};
+\draw[DeepBlue,very thick](1,0)--(5,0);
+\foreach \x/\t in {1/a,5/b}{\draw(\x,-.12)--(\x,.12)node[above]{$\t$};}
+\node[below]at(3,-.2){区间内$P(x)\ne0$};
+}{先选定没有主系数零点的区间，再作等价变形。}
+\end{examplebox}
+\begin{solution}
+图\ref{h3:fig:e06q}中先除以$P$，再取
+\[
+ p(x)=\exp\!\left(\int_{x_0}^x\frac{Q(s)}{P(s)}\dd s\right)>0.
+\]
+因为$p'=pQ/P$，乘以$p$后前两项为$(py')'$。移项得到
+\[
+ -(py')'-\frac{pR_0}{P}y=\lambda\frac{pR_1}{P}y,
+ \qquad q=-\frac{pR_0}{P},\quad w=\frac{pR_1}{P}.
+\]
+\Mfig{e06s}{
+\node[draw,fill=PaleBlue](a)at(0,0){$py''+p'y'$};
+\node[draw](b)at(3,0){$(py')'$};
+\draw[->](a)--(b);
+\node[below]at(1.5,-.6){$p'/p=Q/P$};
+\node[right,align=left]at(4,0){$p>0$\\还需$w>0$};
+}{解图：积分因子把二阶项和一阶项合为同一个通量的导数。}
+图\ref{h3:fig:e06s}中的乘积求导验证了等价性；积分下限只改变一个正常数倍。
+但形式变换本身没有保证正权：必须有$R_1/P>0$，才可用
+$\langle f,g\rangle_w=\int w\bar f g$作正定内积。
+例如$P=1,Q=R_0=0,R_1=-1$会给$w=-1$，不能沿用正权谱结论。
+若端点有限，$p,p',q,w$适当连续，且$p,w$在闭区间正而不退化，
+再加使拉格朗日边界型消失的自伴边界条件，才是常规正则问题。
+$P$或权在端点退化时，要另审端点允许解及边界条件；不能把“可写成散度形式”直接等同于所有谱定理均适用。
+\end{solution}
+

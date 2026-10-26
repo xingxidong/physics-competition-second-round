@@ -1,0 +1,84 @@
+\section{多极矩、偶极子与感应作用}
+\subsection{远场展开为什么只保留对称无迹部分}
+设源局限在$r'<r$，对源坐标泰勒展开核，
+\[
+ \frac1{|\vect r-\vect r'|}
+ =\sum_{n=0}^\infty\frac{(-1)^n}{n!}
+ x'_{i_1}\cdots x'_{i_n}\partial_{i_1}\cdots\partial_{i_n}\frac1r.
+\]
+导数张量全对称；任意两指标缩并产生$\Delta(1/r)=0$，所以在$r>0$无迹。
+定义$T_n=(-1)^nr^{2n+1}\nabla^n(1/r)$，则
+$T_0=1,T_1=r,T_2=3rr-r^2I$，
+\[
+ (T_3)_{ijk}=15x_ix_jx_k-3r^2(x_i\delta_{jk}+x_j\delta_{ik}+x_k\delta_{ij}),
+ \quad T_{n+1}=(2n+1)rT_n-r^2\nabla T_n.
+\]
+最后一个递推来自对$r^{-2n-1}T_n$求导；各项最后应按全对称指标理解。
+四阶为$105\,r^{\otimes4}-15r^2\operatorname{Sym}_6(rrI)
++3r^4\operatorname{Sym}_3(II)$，这里$\operatorname{Sym}_j$表示$j$个不同排列的和，
+不是再除以$j$的平均。直接缩并可检查迹为零。
+
+令原始矩$Q_n=\int\rho\,r'^{\otimes n}\dd V'$，
+$\mathcal D_n=\int\rho T_n(r')\dd V'$。因
+$T_n=(2n-1)!!\,\operatorname{STF}(r^{\otimes n})$，
+势可写为
+\[
+ \phi=\frac1{4\pi\epsilon_0}\sum_{n\ge0}
+ \frac{Q_n:T_n(r)}{n!\,r^{2n+1}}
+ =\frac1{4\pi\epsilon_0}\sum_{n\ge0}
+ \frac{\mathcal D_n:r^{\otimes n}}{n!\,r^{2n+1}}.
+\]
+迹部分与核的缩并为零，故不是每个原始矩分量都可在远场独立观测。
+$n$阶对称无迹张量有$2n+1$个自由分量，练习将证明这个计数。
+
+\Efig{t03}{
+\foreach \x/\s/\t in {0/{q}/{单极},3/{+\ -}/{偶极},6/{+\ -\ -\ +}/{四极}}{
+\node[draw,fill=PaleBlue,minimum width=2.5cm,minimum height=.7cm]at(\x,0){$\s$};
+\node[below]at(\x,-.6){\t};}
+\node[above]at(3,.7){远处依次分辨总量、方向与形状};
+}{低阶矩消失后，下一阶矩决定首个非零远场。}
+图\ref{h4:fig:t03}不能单凭电荷数目判断首项；
+例如对称放置的电荷可能使偶极矩为零。
+常用的$\vect p=\int\rho\vect r'$及
+$D_{ij}=\int\rho(3x'_ix'_j-r'^2\delta_{ij})$给
+\[
+ \phi_p=\frac{\vect p\cdot\vect r}{4\pi\epsilon_0r^3},\qquad
+ \phi_D=\frac{r_iD_{ij}r_j}{8\pi\epsilon_0r^5},\qquad
+ \vect E_D=\frac{5(\vect r\cdot D\vect r)\vect r-2r^2D\vect r}
+ {8\pi\epsilon_0r^7}.
+\]
+更高阶理想点矩可由反号平移逐次构造：
+$\rho_p=-p_i\partial_i\delta$，
+$\rho_{Q_2}=\frac12(Q_2)_{ij}\partial_i\partial_j\delta$，
+三阶有$-\frac1{3!}(Q_3)_{ijk}\partial_i\partial_j\partial_k\delta$。
+一般为$(-1)^nQ_n:\nabla^n\delta/n!$。这里$Q_n$是原始点矩，勿与另含倍数的$\mathcal D_n$混淆。
+置于光滑外势中，$U=\sum Q_n:\nabla^n\phi_{\rm ext}/n!$，平移构造的正负号恰好相消。
+
+\subsection{点偶极场的接触项与外场力}
+在原点外，
+$E_p=[3(\vect p\cdot\hat r)\hat r-\vect p]/(4\pi\epsilon_0r^3)$。
+全空间分布的海森矩阵却满足
+\[
+ \partial_i\partial_j\frac1r=
+ \operatorname{PV}\frac{3x_ix_j-r^2\delta_{ij}}{r^5}
+ -\frac{4\pi}{3}\delta_{ij}\delta^{(3)}(\vect r).
+\]
+旋转对称性要求接触项正比$\delta_{ij}$；取迹并用$\Delta(1/r)=-4\pi\delta$便确定系数。
+所以电偶极场还要加$-\vect p\,\delta^{(3)}(\vect r)/(3\epsilon_0)$。
+它影响含源区域的积分，在远场计算中不单独产生一条场线。
+
+\Efig{t04}{
+\draw(0,0)circle(.8);\draw[->,DeepBlue](0,0)--(.55,.6)node[right]{$p$};
+\draw[->](.55,.2)--(1.25,.45);
+\node[right,align=left]at(2,.4){球外核$\propto r^{-3}$\\球内极限保留接触项\\不能把$r=0$直接代入};
+}{小球极限把外场表达式与点源处的分布贡献区分开。}
+图\ref{h4:fig:t04}的接触项不等于给外偶极子再加一项“自力”。
+外场作用能为$U=-\vect p\cdot E_{\rm ext}$，
+故固定偶极矩的平移力为$\nabla(\vect p\cdot E_{\rm ext})$。
+在静电无旋外场中等于$(\vect p\cdot\nabla)E_{\rm ext}$；
+两电荷受力相加及力矩极限的证明在练习中完成。
+若外场由导体感应、且随$\vect p$线性改变，
+有效能量为$-\frac12\vect p\cdot E_{\rm ind}$，系数来自逐渐建立偶极矩的积分。
+下面的中性球问题同时检验这个因子与孤立导体的净电量约束。
+\input{advanced/h4-e04.tex}
+

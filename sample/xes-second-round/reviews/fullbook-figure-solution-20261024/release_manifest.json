@@ -1,0 +1,1038 @@
+{
+  "revision": "fullbook-figure-solution-20261024",
+  "completed_on": "2026-10-26",
+  "status": "published",
+  "scope": "主线1—28章及高阶H1—H6；六分卷、主线总册、全书总册；全部单章讲义与无解答训练。",
+  "checks": {
+    "status": "passed",
+    "chapters": 34,
+    "questions": 960,
+    "solutions": 960,
+    "source_packages": 42,
+    "compiled_entries": 76,
+    "blank_pages": 0,
+    "unresolved_findings": []
+  },
+  "artifacts": [
+    {
+      "tag": "01",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第01章_运动学_含详解.pdf",
+      "sha256": "4f309745dbef88b4a320cf904ab01f3b84bb6a1faef997b8fe2b689982f7d8fa",
+      "pages": 76,
+      "figures": 82
+    },
+    {
+      "tag": "01",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第01章_运动学_无解答.pdf",
+      "sha256": "e8c6b4cf2a4057dd829d5ba42b27de59ad406f2c19bbcef29791b991e3021f2f",
+      "pages": 11,
+      "figures": 24
+    },
+    {
+      "tag": "02",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第02章_动力学_含详解.pdf",
+      "sha256": "e48dffb14782e05dfe84afdba6f4c64227bc299c714d729dec3ba8b1f59e7dc4",
+      "pages": 63,
+      "figures": 58
+    },
+    {
+      "tag": "02",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第02章_动力学_无解答.pdf",
+      "sha256": "4ec6e67ea608671b7b6c951c0729c52397cca14cdff2185c3d9ea87e42870e80",
+      "pages": 10,
+      "figures": 21
+    },
+    {
+      "tag": "03",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第03章_静力学_含详解.pdf",
+      "sha256": "5f37294d2d306a0d63f7a3efa7b8a4759ddded0d398adc857013c8a205988142",
+      "pages": 61,
+      "figures": 63
+    },
+    {
+      "tag": "03",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第03章_静力学_无解答.pdf",
+      "sha256": "c233f904a1890f9ed6043fd1427f0caa316f29078d9e9734c82ba8f7f9df0751",
+      "pages": 9,
+      "figures": 18
+    },
+    {
+      "tag": "04",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第04章_简谐振动_含详解.pdf",
+      "sha256": "c1fbb303293221a7543e6551fd007484084dfd8776ae3b6ac24c4fac21e6712f",
+      "pages": 55,
+      "figures": 55
+    },
+    {
+      "tag": "04",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第04章_简谐振动_无解答.pdf",
+      "sha256": "357142d93e4b696298b787153728e59738fbaec303b74f8f3f70a80f5548d819",
+      "pages": 7,
+      "figures": 14
+    },
+    {
+      "tag": "05",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第05章_万有引力_含详解.pdf",
+      "sha256": "f59beda30c5582933db1cf767c4f722571a54933f76d1e908a633a8105e1dc97",
+      "pages": 23,
+      "figures": 25
+    },
+    {
+      "tag": "05",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第05章_万有引力_无解答.pdf",
+      "sha256": "2dbcee24c835d60c07cb23ccd7ab9fef22e532baa11e1a8797712917f1fb8f9d",
+      "pages": 4,
+      "figures": 6
+    },
+    {
+      "tag": "06",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第06章_刚体_含详解.pdf",
+      "sha256": "04369e3e0f36fca99c9655125d8cff9580adfb4b24affd2b487f635818433bce",
+      "pages": 30,
+      "figures": 34
+    },
+    {
+      "tag": "06",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第06章_刚体_无解答.pdf",
+      "sha256": "052f087f37c275ab296fa56755cca0927ce588d5281d1ab952f49466a954098d",
+      "pages": 6,
+      "figures": 10
+    },
+    {
+      "tag": "07",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第07章_弹性体_含详解.pdf",
+      "sha256": "f26950dc2c1c336d540808a0c26d7ce8b00411aeda6b7b0148b1b1aa53885ad4",
+      "pages": 39,
+      "figures": 51
+    },
+    {
+      "tag": "07",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第07章_弹性体_无解答.pdf",
+      "sha256": "1d38badf286e28505bbdba676fc41808f488855b33f972c6d23f559076976cbe",
+      "pages": 6,
+      "figures": 12
+    },
+    {
+      "tag": "08",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第08章_流体_含详解.pdf",
+      "sha256": "a37f777298e12944f278129a712333d55689f3b954dd255f99f2fa0f27b2b161",
+      "pages": 33,
+      "figures": 43
+    },
+    {
+      "tag": "08",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第08章_流体_无解答.pdf",
+      "sha256": "6900340340b78e6ecedd5c6a63a2ca58faed4f082c0818e4953d0bc202b8f0a1",
+      "pages": 7,
+      "figures": 12
+    },
+    {
+      "tag": "09",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第09章_热力学第一定律_含详解.pdf",
+      "sha256": "7940addaff7ed8644fff8ea9830df5074da4bfec92d7c3f27f4aeeeb15183fd0",
+      "pages": 44,
+      "figures": 64
+    },
+    {
+      "tag": "09",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第09章_热力学第一定律_无解答.pdf",
+      "sha256": "c11aa72789d04222c90a80b6f0799e0422bdbb3c90d0c55e23e999323022e680",
+      "pages": 7,
+      "figures": 16
+    },
+    {
+      "tag": "10",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第10章_热力学第二定律_含详解.pdf",
+      "sha256": "b53d86db3c4599962d2d7087b12f4e7cae15083323bbb5f3aed2acd9f700a9fc",
+      "pages": 66,
+      "figures": 86
+    },
+    {
+      "tag": "10",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第10章_热力学第二定律_无解答.pdf",
+      "sha256": "a44527d7e3ac6300ec5dc31ac0116999b606ff338ebb65ccfc2ed1c8aaf242d1",
+      "pages": 8,
+      "figures": 20
+    },
+    {
+      "tag": "11",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第11章_液体与固体的性质_含详解.pdf",
+      "sha256": "981b2869f2fae559abd8ca8adde179cfb86a3e294a0800fb0dd211e82729d668",
+      "pages": 43,
+      "figures": 68
+    },
+    {
+      "tag": "11",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第11章_液体与固体的性质_无解答.pdf",
+      "sha256": "09546083f7caef21630dbc53210f1992a123e2c2f939f3cb96ef80283bc6c9d2",
+      "pages": 7,
+      "figures": 18
+    },
+    {
+      "tag": "12",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第12章_相与相变_含详解.pdf",
+      "sha256": "c069abd45f5670ad8826fc3f5219bb9bfca685d58acaf1646a41df83ae645302",
+      "pages": 40,
+      "figures": 67
+    },
+    {
+      "tag": "12",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第12章_相与相变_无解答.pdf",
+      "sha256": "6e9e493dbebd8a70fd8f51236c2255fce5e8aedf44c5cbe7a7b4e14102db3eb8",
+      "pages": 8,
+      "figures": 18
+    },
+    {
+      "tag": "13",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第13章_统计物理_含详解.pdf",
+      "sha256": "e2a4595a805e70cf8b48f68abc33379b5fa13f595379777bb4db598f41f7494d",
+      "pages": 44,
+      "figures": 71
+    },
+    {
+      "tag": "13",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第13章_统计物理_无解答.pdf",
+      "sha256": "c72e596da93b427b6221fed5253fdeb2ef5b5e14c7cfc4d03ececb36d1fb6729",
+      "pages": 8,
+      "figures": 20
+    },
+    {
+      "tag": "14",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第14章_静电场_含详解.pdf",
+      "sha256": "a6e7bddc46ed7d8eaea9fa2e335c27b2c79822a9dac34808659e75817b272431",
+      "pages": 62,
+      "figures": 91
+    },
+    {
+      "tag": "14",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第14章_静电场_无解答.pdf",
+      "sha256": "511737b7e1495d4ec2bf5dc72d124517795a7a9675725294c61f51b0dc199227",
+      "pages": 10,
+      "figures": 25
+    },
+    {
+      "tag": "15",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第15章_导体与介质_含详解.pdf",
+      "sha256": "e5c33e5169954e883d5d985c323b492c602c2f3bbe4ffaba3b332e09fee8cfc7",
+      "pages": 68,
+      "figures": 101
+    },
+    {
+      "tag": "15",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第15章_导体与介质_无解答.pdf",
+      "sha256": "a2bec01494067fc3926ae4a7bb316157421708299e1cbe9ca5366fcc105ec8ab",
+      "pages": 12,
+      "figures": 30
+    },
+    {
+      "tag": "16",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第16章_稳恒电流_含详解.pdf",
+      "sha256": "ea00819ea1ee949471c2ee614e55cf2acf77cab206899090fa93fba49d6d3d38",
+      "pages": 49,
+      "figures": 78
+    },
+    {
+      "tag": "16",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第16章_稳恒电流_无解答.pdf",
+      "sha256": "e0190f2e0efc4ae96174789264d2949bcf64ed6fa0897a86238cfd37ac330242",
+      "pages": 9,
+      "figures": 21
+    },
+    {
+      "tag": "17",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第17章_静磁场_含详解.pdf",
+      "sha256": "ee81f11728098712d59242f4a5455634af8416920d128330e8fd95136c255e8c",
+      "pages": 38,
+      "figures": 54
+    },
+    {
+      "tag": "17",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第17章_静磁场_无解答.pdf",
+      "sha256": "c738849cdee7b0d388950675e2637d6b38bdd8dfa533318cce040553d470c0b4",
+      "pages": 7,
+      "figures": 14
+    },
+    {
+      "tag": "18",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第18章_电磁感应_含详解.pdf",
+      "sha256": "1a3460f6e1b027207908ff27bfca26e96a14e68a27191521234e363b527b7600",
+      "pages": 33,
+      "figures": 48
+    },
+    {
+      "tag": "18",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第18章_电磁感应_无解答.pdf",
+      "sha256": "67bdeae3793e4b34422cfe7e1f464f9c5366c48a17f73c23d1c9770362369bd1",
+      "pages": 8,
+      "figures": 15
+    },
+    {
+      "tag": "19",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第19章_麦克斯韦方程与电磁波_含详解.pdf",
+      "sha256": "a7e61bc1d2258823bd0c59331f11224d6758793bdd53a374c02181b074403b4b",
+      "pages": 38,
+      "figures": 50
+    },
+    {
+      "tag": "19",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第19章_麦克斯韦方程与电磁波_无解答.pdf",
+      "sha256": "121a25757974f34eb12355a44977e9196087ef9537c72d8d8a56feee421df243",
+      "pages": 7,
+      "figures": 14
+    },
+    {
+      "tag": "20",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第20章_交流电_含详解.pdf",
+      "sha256": "d2a9874dbb6f79382effb1d363ceb4ee92353a90fdb1e744be597082f725f764",
+      "pages": 45,
+      "figures": 78
+    },
+    {
+      "tag": "20",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第20章_交流电_无解答.pdf",
+      "sha256": "503c30c3508d9ef3b07d58c1b612c79a526b9d1ee5b387b5d01ee255dafff242",
+      "pages": 10,
+      "figures": 24
+    },
+    {
+      "tag": "21",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第21章_光波与光线_含详解.pdf",
+      "sha256": "62952540a98e374c01ecdc5bbf07cfbdd2c602cce1d2afbc2db93a9cc3718d84",
+      "pages": 43,
+      "figures": 82
+    },
+    {
+      "tag": "21",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第21章_光波与光线_无解答.pdf",
+      "sha256": "67cba399c7c025635bc605d68dd4de2b68c7fdf8db9753a1443f9d39d6c31f19",
+      "pages": 10,
+      "figures": 24
+    },
+    {
+      "tag": "22",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第22章_光学成像_含详解.pdf",
+      "sha256": "f1299cc99d45637868979582f5e9ac298f040672fa5afcc3fe7cc00ba7cf5d09",
+      "pages": 50,
+      "figures": 82
+    },
+    {
+      "tag": "22",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第22章_光学成像_无解答.pdf",
+      "sha256": "8f18f30100eae7293bc07838adef791482bea5f54ffdc1e6d6992c2783168bcc",
+      "pages": 12,
+      "figures": 24
+    },
+    {
+      "tag": "23",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第23章_光学仪器_含详解.pdf",
+      "sha256": "e7c81ceec54fa698039565ebcd2a527f423b3bbd5e19f1933925ca436c94dfb9",
+      "pages": 46,
+      "figures": 71
+    },
+    {
+      "tag": "23",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第23章_光学仪器_无解答.pdf",
+      "sha256": "e6b7d5d349877391734ef9de60139b3dc27beb84011611614647012020421e56",
+      "pages": 11,
+      "figures": 18
+    },
+    {
+      "tag": "24",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第24章_光的干涉与偏振_含详解.pdf",
+      "sha256": "dd12e93d6880fa493685f6638153caae6a1a29266b110133a40ac5dfb9dcdfe7",
+      "pages": 54,
+      "figures": 106
+    },
+    {
+      "tag": "24",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第24章_光的干涉与偏振_无解答.pdf",
+      "sha256": "acd0376b4a30f9b88153f13d0f8e6347c7d84f282d373f544f8c7bf258022f1d",
+      "pages": 13,
+      "figures": 30
+    },
+    {
+      "tag": "25",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第25章_光的衍射_含详解.pdf",
+      "sha256": "7025a78f8d67e46519a9f97053a5505b7194fce7030a5bc175dfefa9b6c0b4c5",
+      "pages": 45,
+      "figures": 91
+    },
+    {
+      "tag": "25",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第25章_光的衍射_无解答.pdf",
+      "sha256": "2bbd07ebe0cba655aebafc7ffb99b93f21af5655da68328dc9ec6064882072c5",
+      "pages": 11,
+      "figures": 24
+    },
+    {
+      "tag": "26",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第26章_物理光学_含详解.pdf",
+      "sha256": "3f70b79cd90414dcc3f3db864e2f79c064ca7a30e6334af1290c5a127b8be459",
+      "pages": 38,
+      "figures": 71
+    },
+    {
+      "tag": "26",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第26章_物理光学_无解答.pdf",
+      "sha256": "58fa25103cb0dac37167bfda14885192ffb59419f81b292d63eefa9f65481b91",
+      "pages": 7,
+      "figures": 18
+    },
+    {
+      "tag": "27",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第27章_相对论_含详解.pdf",
+      "sha256": "8f9750a4a060aec073d7d7cc05a4cbf5cd70dceb282bc5a3ccb4ab33c68310a3",
+      "pages": 40,
+      "figures": 77
+    },
+    {
+      "tag": "27",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第27章_相对论_无解答.pdf",
+      "sha256": "c5af6d370493e7f8237be7d886ee42584b9373f79361d0266d7fdd2229c938a8",
+      "pages": 11,
+      "figures": 26
+    },
+    {
+      "tag": "28",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_第28章_量子论_含详解.pdf",
+      "sha256": "d61e70310492600d47187b88ed3bda6c158c34a8f06f8c6b61d1a74ff651b4db",
+      "pages": 54,
+      "figures": 122
+    },
+    {
+      "tag": "28",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_第28章_量子论_无解答.pdf",
+      "sha256": "0bac4d6e150558c35ba5b61a7b47e2729bc2581f80f7dc478db0fbec93ff1771",
+      "pages": 13,
+      "figures": 38
+    },
+    {
+      "tag": "H1",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_H1_力学_含详解.pdf",
+      "sha256": "8240a8e13263bc032d9d4d0220d81654c6fa5eb520f5bbd196c6cd2068087a17",
+      "pages": 41,
+      "figures": 92
+    },
+    {
+      "tag": "H1",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_H1_力学_无解答.pdf",
+      "sha256": "38673cd8ec05b0368e4817292b59b2596bba609313a444871c65ec21099d8660",
+      "pages": 9,
+      "figures": 24
+    },
+    {
+      "tag": "H2",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_H2_热学_含详解.pdf",
+      "sha256": "3dec5552b6232454a74075c61b4e43e2d22bfbf544410b24e9791a8d9bd5ef21",
+      "pages": 31,
+      "figures": 62
+    },
+    {
+      "tag": "H2",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_H2_热学_无解答.pdf",
+      "sha256": "fabc23c36ea4a5c5ce5fea78cf0641fd0b0e269b38c94990f850fa7cdf7be6c3",
+      "pages": 6,
+      "figures": 15
+    },
+    {
+      "tag": "H3",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_H3_数学工具_含详解.pdf",
+      "sha256": "37995c43f5a4aeb07e65ad266fbf49a30fe049d60ba7b8c2d86dc5b00671c675",
+      "pages": 32,
+      "figures": 62
+    },
+    {
+      "tag": "H3",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_H3_数学工具_无解答.pdf",
+      "sha256": "1108382a9c6b8aa2f279096722260530f0901363c5732902746ce4281548aec3",
+      "pages": 4,
+      "figures": 10
+    },
+    {
+      "tag": "H4",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_H4_电磁学_含详解.pdf",
+      "sha256": "5937fbc723242b0a6d19d118ef195149a5f5d28706bd5e372a8f95b7da79ddff",
+      "pages": 35,
+      "figures": 74
+    },
+    {
+      "tag": "H4",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_H4_电磁学_无解答.pdf",
+      "sha256": "ca74f4c865237664cd32b53f70039101c869ae20fc2af6fd570fa95a998e43c8",
+      "pages": 5,
+      "figures": 12
+    },
+    {
+      "tag": "H5",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_H5_光学_含详解.pdf",
+      "sha256": "7cd4d727ff8f5f85d54dd95d696e77dbe7dccc686dc9fa55bec3ea6ebdbcb7c5",
+      "pages": 29,
+      "figures": 65
+    },
+    {
+      "tag": "H5",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_H5_光学_无解答.pdf",
+      "sha256": "410c87e92cf48d39a82b8a6af5e6152c29be244be0c51a9a324b437da22547df",
+      "pages": 5,
+      "figures": 12
+    },
+    {
+      "tag": "H6",
+      "kind": "lecture",
+      "filename": "高中物理竞赛二轮讲义_H6_近代物理_含详解.pdf",
+      "sha256": "d6a9b54094b3c5a2fb04e4ce7fcaae0ab191a6279d2c4d9aba746acad6996129",
+      "pages": 28,
+      "figures": 65
+    },
+    {
+      "tag": "H6",
+      "kind": "training",
+      "filename": "高中物理竞赛二轮训练_H6_近代物理_无解答.pdf",
+      "sha256": "28b98113d198d65f71e1159f116dcf00530313420450ac5699a0ab7fd829862f",
+      "pages": 5,
+      "figures": 14
+    },
+    {
+      "tag": "volume-mechanics",
+      "kind": "aggregate",
+      "filename": "高中物理竞赛二轮讲义_第1卷_力学.pdf",
+      "sha256": "eb2ee0053b0c0a84a5965c0880079857a851f10c80cc717fa952f8de63031005",
+      "pages": 368,
+      "figures": 411
+    },
+    {
+      "tag": "volume-thermal",
+      "kind": "aggregate",
+      "filename": "高中物理竞赛二轮讲义_第2卷_热学与统计物理.pdf",
+      "sha256": "dd4c5aced9debceca71fe947173fab521c26362dd38911a281f3cdb14a9f7d48",
+      "pages": 230,
+      "figures": 356
+    },
+    {
+      "tag": "volume-electromagnetism",
+      "kind": "aggregate",
+      "filename": "高中物理竞赛二轮讲义_第3卷_电磁学.pdf",
+      "sha256": "4025890d4152a1832d694162bfb46f75e7818b64b61ac03b0a496a742423988c",
+      "pages": 322,
+      "figures": 500
+    },
+    {
+      "tag": "volume-optics",
+      "kind": "aggregate",
+      "filename": "高中物理竞赛二轮讲义_第4卷_光学.pdf",
+      "sha256": "95a5fecfee581f1d08c2bfda827489c00b363ef5e86f06f4459cb3d892a8f1ce",
+      "pages": 267,
+      "figures": 503
+    },
+    {
+      "tag": "volume-modern",
+      "kind": "aggregate",
+      "filename": "高中物理竞赛二轮讲义_第5卷_近代物理.pdf",
+      "sha256": "e8f85525f403c3da857a8adf29f353545d4270cad9b82e757735fc05207d13c1",
+      "pages": 92,
+      "figures": 199
+    },
+    {
+      "tag": "volume-advanced",
+      "kind": "aggregate",
+      "filename": "高中物理竞赛二轮讲义_第6卷_高阶深化.pdf",
+      "sha256": "c5603bd9b267ac91877bb623b225a0eda31942b1332ee385c4ded80fd453c373",
+      "pages": 187,
+      "figures": 420
+    },
+    {
+      "tag": "main",
+      "kind": "aggregate",
+      "filename": "高中物理竞赛二轮讲义_主线全册.pdf",
+      "sha256": "8e12885f7af0a7d1ce7abf1513c9035733700e20614cfe3a182f4f9db543ce18",
+      "pages": 1273,
+      "figures": 1969
+    },
+    {
+      "tag": "complete",
+      "kind": "aggregate",
+      "filename": "高中物理竞赛二轮讲义_主线与高阶深化.pdf",
+      "sha256": "25f1a0e09d571d8557599d5df4821ec918777f84ac2d16473b0a08428d533b9d",
+      "pages": 1459,
+      "figures": 2389
+    },
+    {
+      "tag": "01",
+      "kind": "source",
+      "filename": "第01章_可编辑TeX与TikZ源码.zip",
+      "sha256": "22c3ff906640f17dd118b75d8a1d8c3db981c3aba4d9c8458c9389233df95116",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "02",
+      "kind": "source",
+      "filename": "第02章_可编辑TeX与TikZ源码.zip",
+      "sha256": "bd4da5a875bc92964ac593338ff456c2ed5d6742f55d100c537e8110bc48c8d3",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "03",
+      "kind": "source",
+      "filename": "第03章_可编辑TeX与TikZ源码.zip",
+      "sha256": "6cb9ffaf8dd18c4cd2b3d7f5606f60209c4a032dba037e3bbbdaaabf72dc6e49",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "04",
+      "kind": "source",
+      "filename": "第04章_可编辑TeX与TikZ源码.zip",
+      "sha256": "a36bad94fd48bdfb2e1201c5c8e0245f048016d54f8809db474085942589bc27",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "05",
+      "kind": "source",
+      "filename": "第05章_可编辑TeX与TikZ源码.zip",
+      "sha256": "800ac28f162bd88b9fa099f8467b68202b81eb560b2796e1256afc341e15b9ae",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "06",
+      "kind": "source",
+      "filename": "第06章_可编辑TeX与TikZ源码.zip",
+      "sha256": "d3bff07d9c5ca3fcf1d73a5f293fc091f77b61be2e5599a4e7ecc4bb749aa458",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "07",
+      "kind": "source",
+      "filename": "第07章_可编辑TeX与TikZ源码.zip",
+      "sha256": "19a0cf815234d0c4bb247111cc6727578280f90b5638aa7e661097f76eed116a",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "08",
+      "kind": "source",
+      "filename": "第08章_可编辑TeX与TikZ源码.zip",
+      "sha256": "2f80bdad233b4ea50827927a513cbf381a221e36b71d44a2056fc4e74805988c",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "09",
+      "kind": "source",
+      "filename": "第09章_可编辑TeX与TikZ源码.zip",
+      "sha256": "d574eda108d9576b13f25747abe994f142743b29c9acabd8e7a2e5fbdf617329",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "10",
+      "kind": "source",
+      "filename": "第10章_可编辑TeX与TikZ源码.zip",
+      "sha256": "17724934ab4d02e7b3c16315e9b0ac34f105915491787cfa78fe8b21d3068e70",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "11",
+      "kind": "source",
+      "filename": "第11章_可编辑TeX与TikZ源码.zip",
+      "sha256": "7ff2bf60984c404c63084f332691eb42bfa1e24aea99a7e56388b05fe0eae3ba",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "12",
+      "kind": "source",
+      "filename": "第12章_可编辑TeX与TikZ源码.zip",
+      "sha256": "7d58e728ed5adf4b786ab5152f6c1eae575ae10d05350177f178dbcf22fdbeb2",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "13",
+      "kind": "source",
+      "filename": "第13章_可编辑TeX与TikZ源码.zip",
+      "sha256": "9bbd9c68ccb2d4e889a2b520d1c443834e922e72f821b7a80495543b247b0d55",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "14",
+      "kind": "source",
+      "filename": "第14章_可编辑TeX与TikZ源码.zip",
+      "sha256": "1227e69fb530f6dd3007c840722aa3ae43b9589bb897d3511dc360860daf141e",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "15",
+      "kind": "source",
+      "filename": "第15章_可编辑TeX与TikZ源码.zip",
+      "sha256": "c0ad9a73b8a1c9eeea02efa4acd3545cb74f96532e5e4fdb585d8db265169436",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "16",
+      "kind": "source",
+      "filename": "第16章_可编辑TeX与TikZ源码.zip",
+      "sha256": "724cb32276d0e8b54e68744e1871debe7f63345a1abddfe64f7ae9790a573e92",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "17",
+      "kind": "source",
+      "filename": "第17章_可编辑TeX与TikZ源码.zip",
+      "sha256": "c901ac1d1aa15e7c2b96fd32e40bd8e25b3a9e794e59248f3ddbf37d4ca6b2ac",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "18",
+      "kind": "source",
+      "filename": "第18章_可编辑TeX与TikZ源码.zip",
+      "sha256": "166b2226bf5d684489678188ecc09ed8bbf22e92f93ad7ddb5c526699bb35ae9",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "19",
+      "kind": "source",
+      "filename": "第19章_可编辑TeX与TikZ源码.zip",
+      "sha256": "90913929fe9307e8596d39957d37174ffaecb71206515a4d7cf54b9677aa9dac",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "20",
+      "kind": "source",
+      "filename": "第20章_可编辑TeX与TikZ源码.zip",
+      "sha256": "fc96751054eb5a99e55b81ec0b8b51a764137cd25dacc284e2c4a2fe83b8504f",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "21",
+      "kind": "source",
+      "filename": "第21章_可编辑TeX与TikZ源码.zip",
+      "sha256": "f3714cacffe1b4af8af1cb6cde287c5b98c6b51aaad9c0433cde2d77e2deef2e",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "22",
+      "kind": "source",
+      "filename": "第22章_可编辑TeX与TikZ源码.zip",
+      "sha256": "8b90cf3ad5990c666b487a36586689d212d9d10825e5f99ebe04ba66460f49a7",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "23",
+      "kind": "source",
+      "filename": "第23章_可编辑TeX与TikZ源码.zip",
+      "sha256": "8f67e98bc25fff9bdd03156c42953c8ee870c162c8c165bec4f2b644af869383",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "24",
+      "kind": "source",
+      "filename": "第24章_可编辑TeX与TikZ源码.zip",
+      "sha256": "7f1cebf2ef3b4d6f6fa7fad8aded96816795eb593258154b9c163ba3e7a67ed0",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "25",
+      "kind": "source",
+      "filename": "第25章_可编辑TeX与TikZ源码.zip",
+      "sha256": "9365c3f0b422ac9ba43dca0b9a7faadc485ab766897096acdfb11c02f989dfb9",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "26",
+      "kind": "source",
+      "filename": "第26章_可编辑TeX与TikZ源码.zip",
+      "sha256": "58c80d395ac5cba0cfb04f44dc38ccd2b57e437d276b030b74037732bd799deb",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "27",
+      "kind": "source",
+      "filename": "第27章_可编辑TeX与TikZ源码.zip",
+      "sha256": "5cb25259db644f95a7572a5c1978256e8b031ad5d68a8b1fb653fe9262f6e3b2",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "28",
+      "kind": "source",
+      "filename": "第28章_可编辑TeX与TikZ源码.zip",
+      "sha256": "8cb013f7d970ac167a3a0ec7aee7c97c99fcfd88b920cddcb45c9e7dad1d66d7",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "H1",
+      "kind": "source",
+      "filename": "H1_力学_可编辑TeX与TikZ源码.zip",
+      "sha256": "1f755779de9875e90608ff92ad2bdbf6d7804c4939d4d2175c5c4c7230f5b39b",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "H2",
+      "kind": "source",
+      "filename": "H2_热学_可编辑TeX与TikZ源码.zip",
+      "sha256": "ba4f4972c4da51deb2857063de567746bf5c87934d91daf1814d687d5c524d88",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "H3",
+      "kind": "source",
+      "filename": "H3_数学工具_可编辑TeX与TikZ源码.zip",
+      "sha256": "964e1ee672c395bc348be0f5dd8f1e50ed2d36e60e3a230f4b549d4b00c02aee",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "H4",
+      "kind": "source",
+      "filename": "H4_电磁学_可编辑TeX与TikZ源码.zip",
+      "sha256": "22951b899823b0d40684ab544f747e05207ce3c13ca53dc1b188313175b00153",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "H5",
+      "kind": "source",
+      "filename": "H5_光学_可编辑TeX与TikZ源码.zip",
+      "sha256": "b793eb6247e6d10e5e6d7eee6ca43a006b88e72ffb5bc9ddfae6ff76e1b91537",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "H6",
+      "kind": "source",
+      "filename": "H6_近代物理_可编辑TeX与TikZ源码.zip",
+      "sha256": "47c4432d359eae43a43fa571bc5a085db4c5989e49d1131af7ccec3e727b2b4f",
+      "entries": [
+        "main.tex",
+        "training.tex"
+      ]
+    },
+    {
+      "tag": "volume-mechanics",
+      "kind": "source",
+      "filename": "高中物理竞赛二轮讲义_第1卷_力学_可编辑TeX与TikZ源码.zip",
+      "sha256": "8ea9c1989f6fe19539e0f98a1a516f845f8a3a7d81c1c27ef01830c9f194d0f3",
+      "entries": [
+        "main.tex"
+      ]
+    },
+    {
+      "tag": "volume-thermal",
+      "kind": "source",
+      "filename": "高中物理竞赛二轮讲义_第2卷_热学与统计物理_可编辑TeX与TikZ源码.zip",
+      "sha256": "fd728b228c5ce4ee9618c546777bde66c7d358ce2ab82619096363ed985fb5fd",
+      "entries": [
+        "main.tex"
+      ]
+    },
+    {
+      "tag": "volume-electromagnetism",
+      "kind": "source",
+      "filename": "高中物理竞赛二轮讲义_第3卷_电磁学_可编辑TeX与TikZ源码.zip",
+      "sha256": "56f1b68d759e50112da7e81600817c578ee7f34523d7e63b87ddb2c2c2fdefdd",
+      "entries": [
+        "main.tex"
+      ]
+    },
+    {
+      "tag": "volume-optics",
+      "kind": "source",
+      "filename": "高中物理竞赛二轮讲义_第4卷_光学_可编辑TeX与TikZ源码.zip",
+      "sha256": "08ca121644b010adb411bd7440ffb9af3de80854c639c4b9116d6ad4209190ab",
+      "entries": [
+        "main.tex"
+      ]
+    },
+    {
+      "tag": "volume-modern",
+      "kind": "source",
+      "filename": "高中物理竞赛二轮讲义_第5卷_近代物理_可编辑TeX与TikZ源码.zip",
+      "sha256": "86dc8a74eb05670eb59fe8bfd2a4d0b3d163a37f808232cf1b0bcae82321e059",
+      "entries": [
+        "main.tex"
+      ]
+    },
+    {
+      "tag": "volume-advanced",
+      "kind": "source",
+      "filename": "高中物理竞赛二轮讲义_第6卷_高阶深化_可编辑TeX与TikZ源码.zip",
+      "sha256": "412c825f1f037dfcf9a30e6288a1f277212628056babe1e210755838d197d793",
+      "entries": [
+        "main.tex"
+      ]
+    },
+    {
+      "tag": "main",
+      "kind": "source",
+      "filename": "高中物理竞赛二轮讲义_主线全册_可编辑TeX与TikZ源码.zip",
+      "sha256": "ec9e4b3b4836b8762f2050fa2c237ae5afa6e89b95483cc693396820a5ee9240",
+      "entries": [
+        "main.tex"
+      ]
+    },
+    {
+      "tag": "complete",
+      "kind": "source",
+      "filename": "高中物理竞赛二轮讲义_主线与高阶深化_可编辑TeX与TikZ源码.zip",
+      "sha256": "6a4d6efae3305102ea5c4e10ac0b321785bc41bcc54cd577c02dca336e93d577",
+      "entries": [
+        "main.tex"
+      ]
+    }
+  ]
+}

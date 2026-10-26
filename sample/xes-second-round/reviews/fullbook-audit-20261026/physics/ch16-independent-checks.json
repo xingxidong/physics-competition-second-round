@@ -1,0 +1,1107 @@
+{
+  "chapter": "16",
+  "passed": 275,
+  "total": 275,
+  "checks": [
+    {
+      "name": "all twenty-nine questions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:01 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:02 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:03 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:04 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:05 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:06 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:07 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:08 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:09 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:10 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:11 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:12 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:13 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:14 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:15 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:16 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:17 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:18 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:19 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:pr:20 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:ex:01 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:ex:02 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:ex:03 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:ex:04 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:ex:05 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:ex:06 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:ex:07 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:ex:08 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch16:ex:09 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "lecture real q/s anchors unique",
+      "passed": true
+    },
+    {
+      "name": "lecture resolved references",
+      "passed": true
+    },
+    {
+      "name": "training real q/s anchors unique",
+      "passed": true
+    },
+    {
+      "name": "training resolved references",
+      "passed": true
+    },
+    {
+      "name": "Poisson collision mean age",
+      "passed": true
+    },
+    {
+      "name": "Fermi sphere average energy",
+      "passed": true
+    },
+    {
+      "name": "Sommerfeld first coefficient integral",
+      "passed": true
+    },
+    {
+      "name": "classical Lorenz estimate",
+      "passed": true
+    },
+    {
+      "name": "degenerate Lorenz estimate",
+      "passed": true
+    },
+    {
+      "name": "Drude positive absorption 0.3",
+      "passed": true
+    },
+    {
+      "name": "Drude conductivity real part 0.3",
+      "passed": true
+    },
+    {
+      "name": "Drude positive absorption 2.0",
+      "passed": true
+    },
+    {
+      "name": "Drude conductivity real part 2.0",
+      "passed": true
+    },
+    {
+      "name": "radial sigma proportional r resistance 0.4",
+      "passed": true
+    },
+    {
+      "name": "radial sigma proportional r resistance 1",
+      "passed": true
+    },
+    {
+      "name": "tapered circular wire resistance integral",
+      "passed": true
+    },
+    {
+      "name": "tapered circular wire average area",
+      "passed": true
+    },
+    {
+      "name": "average area reciprocal is smaller",
+      "passed": true
+    },
+    {
+      "name": "symbolic bridge X",
+      "passed": true
+    },
+    {
+      "name": "symbolic bridge Y",
+      "passed": true
+    },
+    {
+      "name": "symbolic bridge upward current",
+      "passed": true
+    },
+    {
+      "name": "numerical bridge X",
+      "passed": true
+    },
+    {
+      "name": "numerical bridge Y",
+      "passed": true
+    },
+    {
+      "name": "numerical bridge upward current",
+      "passed": true
+    },
+    {
+      "name": "numerical bridge power",
+      "passed": true
+    },
+    {
+      "name": "numerical bridge Thevenin current",
+      "passed": true
+    },
+    {
+      "name": "bridge mesh independent solve",
+      "passed": true
+    },
+    {
+      "name": "two sources common voltage",
+      "passed": true
+    },
+    {
+      "name": "source ideal and resistor powers balance",
+      "passed": true
+    },
+    {
+      "name": "star delta open third terminal (1.0, 2.0, 4.0)",
+      "passed": true
+    },
+    {
+      "name": "star delta open third terminal (0.4, 3.0, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "maximum power derivative",
+      "passed": true
+    },
+    {
+      "name": "maximum load power efficiency",
+      "passed": true
+    },
+    {
+      "name": "cube body diagonal resistance",
+      "passed": true
+    },
+    {
+      "name": "cube layer potential (0, 0, 0)",
+      "passed": true
+    },
+    {
+      "name": "cube layer potential (0, 0, 1)",
+      "passed": true
+    },
+    {
+      "name": "cube layer potential (0, 1, 0)",
+      "passed": true
+    },
+    {
+      "name": "cube layer potential (0, 1, 1)",
+      "passed": true
+    },
+    {
+      "name": "cube layer potential (1, 0, 0)",
+      "passed": true
+    },
+    {
+      "name": "cube layer potential (1, 0, 1)",
+      "passed": true
+    },
+    {
+      "name": "cube layer potential (1, 1, 0)",
+      "passed": true
+    },
+    {
+      "name": "cube layer potential (1, 1, 1)",
+      "passed": true
+    },
+    {
+      "name": "hypercube edge count 1",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (1, 1)",
+      "passed": true
+    },
+    {
+      "name": "hypercube body diagonal layers 1",
+      "passed": true
+    },
+    {
+      "name": "hypercube edge count 2",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (2, 1)",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (2, 2)",
+      "passed": true
+    },
+    {
+      "name": "hypercube body diagonal layers 2",
+      "passed": true
+    },
+    {
+      "name": "hypercube edge count 3",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (3, 1)",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (3, 2)",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (3, 3)",
+      "passed": true
+    },
+    {
+      "name": "hypercube body diagonal layers 3",
+      "passed": true
+    },
+    {
+      "name": "hypercube edge count 4",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (4, 1)",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (4, 2)",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (4, 3)",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (4, 4)",
+      "passed": true
+    },
+    {
+      "name": "hypercube body diagonal layers 4",
+      "passed": true
+    },
+    {
+      "name": "hypercube edge count 5",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (5, 1)",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (5, 2)",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (5, 3)",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (5, 4)",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (5, 5)",
+      "passed": true
+    },
+    {
+      "name": "hypercube body diagonal layers 5",
+      "passed": true
+    },
+    {
+      "name": "hypercube edge count 6",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (6, 1)",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (6, 2)",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (6, 3)",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (6, 4)",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (6, 5)",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct versus spectral (6, 6)",
+      "passed": true
+    },
+    {
+      "name": "hypercube body diagonal layers 6",
+      "passed": true
+    },
+    {
+      "name": "compensated zero Hall 0.0",
+      "passed": true
+    },
+    {
+      "name": "compensated magnetoresistance 0.0",
+      "passed": true
+    },
+    {
+      "name": "compensated zero Hall 0.4",
+      "passed": true
+    },
+    {
+      "name": "compensated magnetoresistance 0.4",
+      "passed": true
+    },
+    {
+      "name": "compensated zero Hall 2.0",
+      "passed": true
+    },
+    {
+      "name": "compensated magnetoresistance 2.0",
+      "passed": true
+    },
+    {
+      "name": "complex Hall tensors inverse 0.0",
+      "passed": true
+    },
+    {
+      "name": "open transverse Hall sign 0.0",
+      "passed": true
+    },
+    {
+      "name": "complex Hall tensors inverse 0.8",
+      "passed": true
+    },
+    {
+      "name": "open transverse Hall sign 0.8",
+      "passed": true
+    },
+    {
+      "name": "weighted output coefficients",
+      "passed": true
+    },
+    {
+      "name": "all eight weighted input states (0, 0, 0)",
+      "passed": true
+    },
+    {
+      "name": "all eight weighted input states (0, 0, 1)",
+      "passed": true
+    },
+    {
+      "name": "all eight weighted input states (0, 1, 0)",
+      "passed": true
+    },
+    {
+      "name": "all eight weighted input states (0, 1, 1)",
+      "passed": true
+    },
+    {
+      "name": "all eight weighted input states (1, 0, 0)",
+      "passed": true
+    },
+    {
+      "name": "all eight weighted input states (1, 0, 1)",
+      "passed": true
+    },
+    {
+      "name": "all eight weighted input states (1, 1, 0)",
+      "passed": true
+    },
+    {
+      "name": "all eight weighted input states (1, 1, 1)",
+      "passed": true
+    },
+    {
+      "name": "aluminum electron density",
+      "passed": true
+    },
+    {
+      "name": "aluminum drift speed",
+      "passed": true
+    },
+    {
+      "name": "classical mean thermal speed",
+      "passed": true
+    },
+    {
+      "name": "aluminum field",
+      "passed": true
+    },
+    {
+      "name": "aluminum Joule density",
+      "passed": true
+    },
+    {
+      "name": "stopping coil charge to mass inference",
+      "passed": true
+    },
+    {
+      "name": "atmosphere neutralize 99 percent seconds",
+      "passed": true
+    },
+    {
+      "name": "MHD pressure work partition 0.3",
+      "passed": true
+    },
+    {
+      "name": "MHD volume force 0.3",
+      "passed": true
+    },
+    {
+      "name": "MHD pressure work partition 0.7",
+      "passed": true
+    },
+    {
+      "name": "MHD volume force 0.7",
+      "passed": true
+    },
+    {
+      "name": "MHD pressure work partition 1.2",
+      "passed": true
+    },
+    {
+      "name": "MHD volume force 1.2",
+      "passed": true
+    },
+    {
+      "name": "weak two carrier Hall 1.0",
+      "passed": true
+    },
+    {
+      "name": "weak two carrier Hall 4.0",
+      "passed": true
+    },
+    {
+      "name": "weak two carrier Hall 9.0",
+      "passed": true
+    },
+    {
+      "name": "relaxation surface continuity 0.0",
+      "passed": true
+    },
+    {
+      "name": "relaxation displacement jump 0.0",
+      "passed": true
+    },
+    {
+      "name": "relaxation surface continuity 0.3",
+      "passed": true
+    },
+    {
+      "name": "relaxation displacement jump 0.3",
+      "passed": true
+    },
+    {
+      "name": "relaxation surface continuity 1.0",
+      "passed": true
+    },
+    {
+      "name": "relaxation displacement jump 1.0",
+      "passed": true
+    },
+    {
+      "name": "relaxation surface continuity 3.0",
+      "passed": true
+    },
+    {
+      "name": "relaxation displacement jump 3.0",
+      "passed": true
+    },
+    {
+      "name": "fractal fixed point G",
+      "passed": true
+    },
+    {
+      "name": "fractal fixed point H",
+      "passed": true
+    },
+    {
+      "name": "fractal finite wire graph versus elimination 0",
+      "passed": true
+    },
+    {
+      "name": "fractal finite wire graph versus elimination 1",
+      "passed": true
+    },
+    {
+      "name": "fractal finite wire graph versus elimination 2",
+      "passed": true
+    },
+    {
+      "name": "fractal finite wire graph versus elimination 3",
+      "passed": true
+    },
+    {
+      "name": "fractal adjacent limit",
+      "passed": true
+    },
+    {
+      "name": "circular ladder direct spectral 3",
+      "passed": true
+    },
+    {
+      "name": "circular ladder direct spectral 4",
+      "passed": true
+    },
+    {
+      "name": "circular ladder direct spectral 5",
+      "passed": true
+    },
+    {
+      "name": "circular ladder direct spectral 8",
+      "passed": true
+    },
+    {
+      "name": "circular ladder direct spectral 16",
+      "passed": true
+    },
+    {
+      "name": "rhombic plus center edge count",
+      "passed": true
+    },
+    {
+      "name": "rhombic plus center resistance",
+      "passed": true
+    },
+    {
+      "name": "rhombic face potentials (-1, 0, 0)",
+      "passed": true
+    },
+    {
+      "name": "rhombic face potentials (1, 0, 0)",
+      "passed": true
+    },
+    {
+      "name": "rhombic face potentials (0, -1, 0)",
+      "passed": true
+    },
+    {
+      "name": "rhombic face potentials (0, 1, 0)",
+      "passed": true
+    },
+    {
+      "name": "rhombic face potentials (0, 0, -1)",
+      "passed": true
+    },
+    {
+      "name": "rhombic face potentials (0, 0, 1)",
+      "passed": true
+    },
+    {
+      "name": "rhombic corner potentials (-1, -1, 1)",
+      "passed": true
+    },
+    {
+      "name": "rhombic corner potentials (-1, 1, -1)",
+      "passed": true
+    },
+    {
+      "name": "rhombic corner potentials (-1, 1, 1)",
+      "passed": true
+    },
+    {
+      "name": "rhombic corner potentials (1, -1, -1)",
+      "passed": true
+    },
+    {
+      "name": "rhombic corner potentials (1, -1, 1)",
+      "passed": true
+    },
+    {
+      "name": "rhombic corner potentials (1, 1, -1)",
+      "passed": true
+    },
+    {
+      "name": "surface cube 56 vertices 108 edges",
+      "passed": true
+    },
+    {
+      "name": "surface cube direct resistance",
+      "passed": true
+    },
+    {
+      "name": "surface cube seven solved representatives (0, 0, 1)",
+      "passed": true
+    },
+    {
+      "name": "surface cube seven solved representatives (0, 0, 2)",
+      "passed": true
+    },
+    {
+      "name": "surface cube seven solved representatives (0, 0, 3)",
+      "passed": true
+    },
+    {
+      "name": "surface cube seven solved representatives (0, 1, 1)",
+      "passed": true
+    },
+    {
+      "name": "surface cube seven solved representatives (0, 1, 2)",
+      "passed": true
+    },
+    {
+      "name": "surface cube seven solved representatives (0, 1, 3)",
+      "passed": true
+    },
+    {
+      "name": "surface cube seven solved representatives (0, 2, 2)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (0, 0, 0)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (0, 0, 1)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (0, 0, 2)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (0, 0, 3)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (0, 1, 0)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (0, 1, 1)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (0, 1, 2)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (0, 1, 3)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (0, 2, 0)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (0, 2, 1)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (0, 2, 2)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (0, 2, 3)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (0, 3, 0)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (0, 3, 1)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (0, 3, 2)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (0, 3, 3)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (1, 0, 0)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (1, 0, 1)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (1, 0, 2)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (1, 0, 3)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (1, 1, 0)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (1, 1, 3)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (1, 2, 0)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (1, 2, 3)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (1, 3, 0)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (1, 3, 1)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (1, 3, 2)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (1, 3, 3)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (2, 0, 0)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (2, 0, 1)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (2, 0, 2)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (2, 0, 3)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (2, 1, 0)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (2, 1, 3)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (2, 2, 0)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (2, 2, 3)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (2, 3, 0)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (2, 3, 1)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (2, 3, 2)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (2, 3, 3)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (3, 0, 0)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (3, 0, 1)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (3, 0, 2)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (3, 0, 3)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (3, 1, 0)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (3, 1, 1)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (3, 1, 2)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (3, 1, 3)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (3, 2, 0)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (3, 2, 1)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (3, 2, 2)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (3, 2, 3)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (3, 3, 0)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (3, 3, 1)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (3, 3, 2)",
+      "passed": true
+    },
+    {
+      "name": "surface cube inversion (3, 3, 3)",
+      "passed": true
+    },
+    {
+      "name": "seven to two equation one",
+      "passed": true
+    },
+    {
+      "name": "seven to two equation two",
+      "passed": true
+    },
+    {
+      "name": "variable bridge full response ((1.0, 2.0, 3.0, 4.0), 0.01)",
+      "passed": true
+    },
+    {
+      "name": "variable bridge full response ((1.0, 2.0, 3.0, 4.0), 0.7)",
+      "passed": true
+    },
+    {
+      "name": "variable bridge full response ((1.0, 2.0, 3.0, 4.0), 5.0)",
+      "passed": true
+    },
+    {
+      "name": "variable bridge full response ((1.0, 2.0, 3.0, 4.0), 100.0)",
+      "passed": true
+    },
+    {
+      "name": "variable bridge full response ((0.5, 3.0, 2.0, 0.7), 0.01)",
+      "passed": true
+    },
+    {
+      "name": "variable bridge full response ((0.5, 3.0, 2.0, 0.7), 0.7)",
+      "passed": true
+    },
+    {
+      "name": "variable bridge full response ((0.5, 3.0, 2.0, 0.7), 5.0)",
+      "passed": true
+    },
+    {
+      "name": "variable bridge full response ((0.5, 3.0, 2.0, 0.7), 100.0)",
+      "passed": true
+    },
+    {
+      "name": "parallel sources total power 0.3",
+      "passed": true
+    },
+    {
+      "name": "parallel sources total power 1.0",
+      "passed": true
+    },
+    {
+      "name": "parallel sources total power 4.0",
+      "passed": true
+    },
+    {
+      "name": "matched varying area resistance",
+      "passed": true
+    },
+    {
+      "name": "Rayleigh derivative 0",
+      "passed": true
+    },
+    {
+      "name": "Rayleigh derivative 1",
+      "passed": true
+    },
+    {
+      "name": "Rayleigh derivative 2",
+      "passed": true
+    },
+    {
+      "name": "Rayleigh derivative 3",
+      "passed": true
+    },
+    {
+      "name": "Rayleigh derivative 4",
+      "passed": true
+    },
+    {
+      "name": "complete graph 2",
+      "passed": true
+    },
+    {
+      "name": "complete graph 3",
+      "passed": true
+    },
+    {
+      "name": "complete graph 4",
+      "passed": true
+    },
+    {
+      "name": "complete graph 5",
+      "passed": true
+    },
+    {
+      "name": "complete graph 6",
+      "passed": true
+    },
+    {
+      "name": "complete graph 7",
+      "passed": true
+    },
+    {
+      "name": "complete graph 8",
+      "passed": true
+    },
+    {
+      "name": "complete graph 9",
+      "passed": true
+    },
+    {
+      "name": "ladder two sided bounds 1",
+      "passed": true
+    },
+    {
+      "name": "ladder two sided bounds 2",
+      "passed": true
+    },
+    {
+      "name": "ladder two sided bounds 3",
+      "passed": true
+    },
+    {
+      "name": "ladder two sided bounds 4",
+      "passed": true
+    },
+    {
+      "name": "ladder two sided bounds 5",
+      "passed": true
+    },
+    {
+      "name": "ladder two sided bounds 6",
+      "passed": true
+    },
+    {
+      "name": "ladder two sided bounds 7",
+      "passed": true
+    },
+    {
+      "name": "ladder two sided bounds 8",
+      "passed": true
+    },
+    {
+      "name": "open diffusion drift cancellation",
+      "passed": true
+    }
+  ]
+}

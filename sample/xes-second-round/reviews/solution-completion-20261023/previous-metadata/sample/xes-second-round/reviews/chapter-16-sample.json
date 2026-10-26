@@ -1,0 +1,142 @@
+{
+  "status": "sample_reviewed",
+  "completed_on": "2026-10-13",
+  "counts": {
+    "examples": 9,
+    "practices": 20,
+    "solutions": 29,
+    "figures": 37
+  },
+  "independent_physics_checks": 67,
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch16-diagrams.tex": "7843434504933bd3fa666de78033409650d35ce0deb4d350ba93aa7f630d5852",
+    "chapters/ch16-elements-diagram.tex": "aedcc3b42bd34e4f13b34a6d6fa58b9a6f4227aeed0ec7b7a9f781b6d27976ab",
+    "chapters/ch16-examples.tex": "5bbead04b7f8de2367b740b49641fe714a9ae925fda3a06c87bf725c302b3c10",
+    "chapters/ch16-fractal-diagram.tex": "801b8eb824f1394f840c68ee57690ebae0a680a2f0bdec79cd41c863fd3a7649",
+    "chapters/ch16-guide.tex": "e716587d32a33a1677cf6cc04bf46d1d43c0c59e82b7fcd98e676550361b43e0",
+    "chapters/ch16-laws.tex": "be26c6139991a6fc60b9757a5c609bdba87d9a3d5d3901b1734618ae4a8baa2b",
+    "chapters/ch16-microscopic.tex": "6013c290f56209900610ceba2f277eb2461c532347e03de167e9fe08505035f2",
+    "chapters/ch16-practice.tex": "9d735e19a3f54c2f12be4e8ad0bd831166cf58d3ffd67898c4a3a75767f94b34",
+    "chapters/ch16-problem-diagrams.tex": "c6a0798b322e8d36873300ad3b4ec7e77a993d317463eee1d7d75716e680b3cf",
+    "chapters/ch16-rhombic-diagram.tex": "af4032afd2ceb27f3ffbcef118c5db0bc3c060df6971af8a4152b0d7e1b77d7a",
+    "chapters/ch16-solutions.tex": "c7241bbae08103ce6c82718ef01ac2c0d530dc4f2137290f60b51046333a6aca",
+    "chapters/ch16-surface-diagram.tex": "75202dbdaa8256c265b597971b468f7d77e512fa5dd452a36fc78f49ef021794",
+    "chapters/ch16-theorems.tex": "7d52db806a4cccf71970b727f91eb90a7af4484471a90abec23eb30f25cb1fcc",
+    "chapters/ch16-topology.tex": "1faea874744783abae4ed3cae5b789ae1df84fa10ef491e8f6b200881465c820",
+    "chapters/ch16.tex": "2df67ebdc4424234209e674550a155b889157f604e7cc33c6945898512af1149",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "artifacts": {
+    "chapter-16-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第16章_稳恒电流_含详解.pdf",
+      "sha256": "194a743a3d77c4f43c8454714d05e6d74c2768937b8f89aeec9ba2e75f5a4ccd",
+      "pages": 37,
+      "figures": 37,
+      "status": "sample_reviewed"
+    },
+    "chapter-16-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第16章_稳恒电流_无解答.pdf",
+      "sha256": "0f45a33fa90ff3520811c9689110a679d21166385980553a3d1a98e38a8b07d5",
+      "pages": 8,
+      "figures": 12,
+      "status": "sample_reviewed"
+    }
+  },
+  "source_review_scope": {
+    "historical_review": {
+      "path": "reviews/ch10-19-quality-review-20261013/previous/ch16/review.json",
+      "sha256": "ff9b06f11a862a7ed73640df1afc7ee747c9f11186597dd678a7a47e173893bc",
+      "role": "本轮修订前的源资料审查范围、原文落点与历史证据"
+    },
+    "current_revision": {
+      "record": "reviews/ch10-19-quality-review-20261013/content_checks.json",
+      "source_tex_sha256": {
+        "ch16-diagrams.tex": "7843434504933bd3fa666de78033409650d35ce0deb4d350ba93aa7f630d5852",
+        "ch16-elements-diagram.tex": "aedcc3b42bd34e4f13b34a6d6fa58b9a6f4227aeed0ec7b7a9f781b6d27976ab",
+        "ch16-examples.tex": "5bbead04b7f8de2367b740b49641fe714a9ae925fda3a06c87bf725c302b3c10",
+        "ch16-fractal-diagram.tex": "801b8eb824f1394f840c68ee57690ebae0a680a2f0bdec79cd41c863fd3a7649",
+        "ch16-guide.tex": "e716587d32a33a1677cf6cc04bf46d1d43c0c59e82b7fcd98e676550361b43e0",
+        "ch16-laws.tex": "be26c6139991a6fc60b9757a5c609bdba87d9a3d5d3901b1734618ae4a8baa2b",
+        "ch16-microscopic.tex": "6013c290f56209900610ceba2f277eb2461c532347e03de167e9fe08505035f2",
+        "ch16-practice.tex": "9d735e19a3f54c2f12be4e8ad0bd831166cf58d3ffd67898c4a3a75767f94b34",
+        "ch16-problem-diagrams.tex": "c6a0798b322e8d36873300ad3b4ec7e77a993d317463eee1d7d75716e680b3cf",
+        "ch16-rhombic-diagram.tex": "af4032afd2ceb27f3ffbcef118c5db0bc3c060df6971af8a4152b0d7e1b77d7a",
+        "ch16-solutions.tex": "c7241bbae08103ce6c82718ef01ac2c0d530dc4f2137290f60b51046333a6aca",
+        "ch16-surface-diagram.tex": "75202dbdaa8256c265b597971b468f7d77e512fa5dd452a36fc78f49ef021794",
+        "ch16-theorems.tex": "7d52db806a4cccf71970b727f91eb90a7af4484471a90abec23eb30f25cb1fcc",
+        "ch16-topology.tex": "1faea874744783abae4ed3cae5b789ae1df84fa10ef491e8f6b200881465c820",
+        "ch16.tex": "2df67ebdc4424234209e674550a155b889157f604e7cc33c6945898512af1149"
+      }
+    },
+    "limits": "当前十章源稿全部审读；原始扫描资料完整性范围详见历史审阅，未宣称本轮逐页重审全部原件。"
+  },
+  "visual_review": {
+    "status": "passed",
+    "reviewed_on": "2026-10-13",
+    "artifact_sha256": {
+      "chapter-16-sample": "194a743a3d77c4f43c8454714d05e6d74c2768937b8f89aeec9ba2e75f5a4ccd",
+      "chapter-16-training-sample": "0f45a33fa90ff3520811c9689110a679d21166385980553a3d1a98e38a8b07d5"
+    },
+    "pages_checked": {
+      "lecture": 37,
+      "training": 8
+    },
+    "figures_checked": 37,
+    "method": "两版全部页面图集目视检查；含详解版全部编号图的图示图集检查；关键公式和修改图放大检查。最后文字、分页调整引起变化的80页再次检查，第16章最终p_F标签调整另行复核。",
+    "high_resolution_pages": [
+      5,
+      6,
+      33
+    ],
+    "high_resolution_figures": [
+      1
+    ],
+    "evidence_sha256": {
+      "reviews/ch10-19-quality-review-20261013/ch16/render/chapter-16-sample-contact-01.jpg": "c9a7021e88046393ba175374bbf5d26c0753551120c05cd9d4c5493481e2b5cd",
+      "reviews/ch10-19-quality-review-20261013/ch16/render/chapter-16-sample-contact-02.jpg": "1a5bb67e21f0ee058270801f9d19567d3c74efcca07067df7a684ceb689c0608",
+      "reviews/ch10-19-quality-review-20261013/ch16/render/chapter-16-sample-contact-03.jpg": "a603dee2e19792cd8f69e3944e862306b4ee63f1407f7b4d9de61cc252f74476",
+      "reviews/ch10-19-quality-review-20261013/ch16/render/chapter-16-sample-contact-04.jpg": "596304d20e0eb5316f217d052792fe44f147e13e0a16b23a103ce165a0135226",
+      "reviews/ch10-19-quality-review-20261013/ch16/render/chapter-16-sample-contact-05.jpg": "541e9671da775df23f62aba7b7f3900328e659cacecae833998c1cd3e91902d9",
+      "reviews/ch10-19-quality-review-20261013/ch16/render/chapter-16-training-sample-contact-01.jpg": "87934b87e640ebf2607029d3b75af383c3e4989bb811f7a677fbd04930ccbd86",
+      "reviews/ch10-19-quality-review-20261013/ch16/render/figures-contact-01.jpg": "2e1ca86d2273185e7f3f6e858ea429ca4503397117ba1111151fc59ab869f8f8",
+      "reviews/ch10-19-quality-review-20261013/ch16/render/figures-contact-02.jpg": "85a379e1fc51a8b4cd566566c1e9dae8e9eeb002ad67c173efea03aaf4cbed06",
+      "reviews/ch10-19-quality-review-20261013/ch16/render/figures-contact-03.jpg": "75fdd5a141ce17be5e6dc6451169373f133f4a15898d63f8d35d99cbb858680f",
+      "reviews/ch10-19-quality-review-20261013/ch16/render/figures-contact-04.jpg": "92d4e56c3fc544a9cc227f79eda922641a7da0da8cbf2f5044a75de608c3e615",
+      "reviews/ch10-19-quality-review-20261013/ch16/render/figures-contact-05.jpg": "ed0e99fb9cd35abeaef7a497bf456e00fc930b9fca6a0070835d4152ff296467",
+      "reviews/ch10-19-quality-review-20261013/ch16/render/chapter-16-sample-detail-05.png": "c04952e0219ca673844d91bd747dbb3557bd1d1a843824d0c4a88a53cd0ea066",
+      "reviews/ch10-19-quality-review-20261013/ch16/render/chapter-16-sample-detail-06.png": "6e8d447a4aba1b20ae9a9466141750ee7b49d6db5450c0cadd72ee41847098b9",
+      "reviews/ch10-19-quality-review-20261013/ch16/render/chapter-16-sample-detail-33.png": "00c59498f92ae1a80f6620957e00baf61365f8c2d199012b8e1448476a6d73f0",
+      "reviews/ch10-19-quality-review-20261013/ch16/render/figure-01.png": "8328789ac86701f580301bdd157fd2ed55adb6c7699c8a8de1056ce238667b78"
+    },
+    "unresolved_findings": []
+  },
+  "unresolved_findings": [],
+  "evidence_sha256": {
+    "reviews/ch10-19-quality-review-20261013/README.md": "d70c1da88d4e5415c0ea9cbdef1dbd51d7ab9ce085f9333182f34d302dc49a49",
+    "reviews/ch10-19-quality-review-20261013/before.json": "1b18665305ef75073d277898bf9066ec55d6244ebef259c07415784f8645ffe9",
+    "reviews/ch10-19-quality-review-20261013/findings.md": "2aeea0dd191cfc627cc2f9c4dbb1c9b966ebc2e954a097655200a7a55880447e",
+    "reviews/ch10-19-quality-review-20261013/content_checks.json": "e8e9fb18c6f76ad77d2e37fcb8fc90d9959afd70f81f4ca98b5fc20ff754ac8a",
+    "reviews/ch10-19-quality-review-20261013/math_checks.json": "65c45053aed2b6cdabe4681f5fe91a71af72defc96abd52be9b3fc3bcea62ccc",
+    "reviews/ch10-19-quality-review-20261013/pdf_checks.json": "76f679ba5c7b4e13c5b4e7d596ff295bc915a3b9c5f471ec39c99c69a2c4fa7b",
+    "reviews/ch10-19-quality-review-20261013/visual_review.json": "32825d238268ce90d34cbe9e39af9fecc04efecf9ca2c7bbff1583d0b4a46d63",
+    "reviews/ch10-19-quality-review-20261013/language_edits.json": "ee9f15f5eeae1e23cb3cf05e06918fea97260bf2f7ec514b6ca8544d73bdc74c",
+    "reviews/ch10-19-quality-review-20261013/learning_routes.json": "5969515f84a33edcae985ece4094294b44c5b3d703a65e412c5808137f1d4a39",
+    "reviews/ch10-19-quality-review-20261013/check_math.py": "4e5e9b56aa0d32519aa7ddba9f0dd53bbe1d3e0f86837756358be526a4a04cf9",
+    "reviews/ch10-19-quality-review-20261013/check_content.py": "8ef5484b1ebc46e78f0869b05507cfbdedb4f096970b36ce6091fb37ce0101bb",
+    "reviews/ch10-19-quality-review-20261013/inspect_pdfs.py": "ad0a35a05197762c7f2da5899f9d8faf31cd7135ee8957719d98102ea853a3b0",
+    "reviews/ch10-19-quality-review-20261013/prepare_delivery_records.py": "eda3d90db3eea24a55e7398cc4aaaf56621d2e2653d9a5bd0e485d875222b4f3",
+    "reviews/ch10-19-quality-review-20261013/finalize_revision.py": "67f08ce5d1561662af7f056f4f31ec129b4758aa8fc64b6e3c389ac838dc75e1"
+  },
+  "compiler": "Existing multi-file XeLaTeX project; two successful passes per edition.",
+  "limits": "Chapter 16 samples only; full-book release remains not_ready.",
+  "revision": "quality-review-20261013",
+  "scope": "第10—19章当前源稿通读、定点修正、复算及两版版面复核；原始资料范围沿用前次记录，非全书正式发布。",
+  "previous_review": {
+    "path": "reviews/ch10-19-quality-review-20261013/previous/ch16/review.json",
+    "sha256": "ff9b06f11a862a7ed73640df1afc7ee747c9f11186597dd678a7a47e173893bc",
+    "role": "本轮修订前的源资料审查范围、原文落点与历史证据"
+  },
+  "notes": "区分电源效率适用条件和霍尔边界，补低温积分推导。 补学习和训练路线，按用户要求统一使用规范物理术语。"
+}

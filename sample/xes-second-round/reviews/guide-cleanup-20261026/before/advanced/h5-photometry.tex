@@ -1,0 +1,59 @@
+\section{光度、辐射度与光扩展量}
+光学仪器传递的是辐射能，眼睛对不同波长的响应却不同。
+应先把辐射度量按波长分解，再用明视觉权重$V(\lambda)$换算。
+SI固定频率$540\times10^{12}\,\mathrm{Hz}$处的光视效能为
+$683\,\mathrm{lm/W}$；这不是说所有颜色的1 W都等于683 lm。
+采用以555 nm峰值归一的CIE曲线时，峰值系数约$K_m=683.002\,\mathrm{lm/W}$；
+常规竞赛计算取683足够，但要说明定标频率与波长所用介质。
+\[
+ \Phi_v=K_m\int V(\lambda)P_\lambda(\lambda)\,\dd\lambda,\qquad
+ \eta_{\rm rad}=\frac{\Phi_v}{\int P_\lambda\,\dd\lambda}.
+\]
+电灯铭牌的电功率还包含发热等损耗，$\Phi_v/P_{\rm electric}$不能直接当成$\eta_{\rm rad}$。
+原理上，不同谱可有相同流明数，而能量和颜色都不同。
+\Ofig{t04}{
+\begin{axis}[width=9cm,height=4.8cm,xlabel={$\lambda/\mathrm{nm}$},ylabel={$V(\lambda)$},
+xmin=360,xmax=830,ymin=0,ymax=1.05]
+\addplot[DeepBlue,thick]table[col sep=comma,x index=0,y index=1]{assets/ch23/CIE_sle_photopic.csv};
+\end{axis}
+}{CIE明视觉光视效率曲线；图与源码包保留原始1 nm数据，峰值不是整个光谱的常数权重。}
+图\ref{h5:fig:t04}采用CIE开放数据，来源为CIE 018:2019表1，数据标识为
+\begin{center}\texttt{10.25039/CIE.DS.dktna2s3}\end{center}
+SI定标依据BIPM的坎德拉定义。
+若只作原表的5 nm近似，必须承认数值积分精度相应降低。
+
+\begin{center}\begin{tabular}{c|c|c|c}
+量&辐射量与单位&光度量与单位&定义\\\hline
+通量&$\Phi_e$，W&$\Phi_v$，lm&单位时间通过的能量或光量\\
+强度&$I_e$，W/sr&$I_v$，cd&$\dd\Phi/\dd\Omega$\\
+辐亮度/亮度&$L_e$，W/(m$^2$sr)&$L_v$，cd/m$^2$&$\dd^2\Phi/(\dd A\cos\theta\,\dd\Omega)$\\
+辐照度/照度&$E_e$，W/m$^2$&$E_v$，lx&入射$\dd\Phi/\dd A$\\
+出射度&$M_e$，W/m$^2$&$M_v$，lm/m$^2$&出射$\dd\Phi/\dd A$
+\end{tabular}\end{center}
+通量是总量，强度按方向分解，亮度还除以投影面积；照度则汇总到达受光面的所有入射方向。
+朗伯面具有方向无关的$L$，但$\dd I=L\cos\theta\,\dd A$随方向改变。
+对整个出射半球取$\dd\Omega=\sin\theta\,\dd\theta\,\dd\varphi$，
+故$M=L\int_0^{2\pi}\dd\varphi\int_0^{\pi/2}\cos\theta\sin\theta\,\dd\theta
+=2\pi L(1/2)=\pi L$。
+点光源给受光面$E=I\cos\theta/r^2$，这里的余弦属于受光面，不能和发光面投影混为一项。
+
+无损、几何光学、频率固定且介质各向同性时，
+\[
+ \dd G=n^2\cos\theta\,\dd A\,\dd\Omega,\qquad
+ \frac{L_e}{n^2}=\text{沿光线不变}.
+\]
+前式是光扩展量。以平界面上一小块面积为例，Snell定律
+$n\sin\theta=n'\sin\theta'$微分为
+$n\cos\theta\,\dd\theta=n'\cos\theta'\,\dd\theta'$，
+方位角不变。两式相乘，得
+$n^2\cos\theta\,\dd\Omega=n'^2\cos\theta'\,\dd\Omega'$，
+乘面积便说明折射时$\dd G$不变。
+两截面间自由传播时，同一细光束也保持这一定向面积组合。
+再由$\dd\Phi_e=(L_e/n^2)\dd G$和通量守恒，得到后式。
+因此“亮度不变”在两端折射率相同时成立；跨不同介质应保留$n^2$。
+近轴二维光线的行列式不变量
+$n(y_1\theta_2-y_2\theta_1)$是同一守恒律的局部形式。
+吸收、散射、光阑裁切会减少通量或可用光扩展量，不能用无损公式反推增益。
+黑体的辐射光视效能也可由上述谱积分求得：
+把$P_\lambda\propto[\lambda^5(\e^{hc/(\lambda k_BT)}-1)]^{-1}$代入并以全部波长辐射归一；
+只有可见部分被$V$加权，温度升高不会使效能一直增加。

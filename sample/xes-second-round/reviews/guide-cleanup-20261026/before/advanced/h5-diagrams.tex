@@ -1,0 +1,7 @@
+\newcommand{\Ospace}[1]{\par\begingroup\dimen0=\pagegoal\advance\dimen0 by-\pagetotal\ifdim\dimen0<#1\penalty-9999\fi\endgroup}
+\newcommand{\Ofig}[3]{\par\smallskip\noindent\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[>=Stealth,line width=.7pt,every node/.append style={font=\small},x=1cm,y=1cm]
+#2
+\end{tikzpicture}\bookcaption{#3\label{h5:fig:#1}}\end{minipage}\par\smallskip}
+\newcommand{\Olens}[2]{\draw[<->,DeepBlue,thick](#1,-#2)--(#1,#2);}
+\newcommand{\Oaxis}{\draw[->](-.4,0)--(8,0)node[right]{$z$};}

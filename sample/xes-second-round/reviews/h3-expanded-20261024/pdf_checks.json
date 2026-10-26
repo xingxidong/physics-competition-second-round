@@ -1,0 +1,814 @@
+{
+  "unit-h3-sample": {
+    "status": "passed",
+    "pages": 31,
+    "figure_count": 62,
+    "figures": [
+      {
+        "number": 1,
+        "page": 3,
+        "caption": "图H3.1：直角基下的分量与矢量，图中省略垂直纸面的第三个方向。"
+      },
+      {
+        "number": 2,
+        "page": 3,
+        "caption": "图H3.2：单位基的定向与𝜖123 = 1 相对应。"
+      },
+      {
+        "number": 3,
+        "page": 4,
+        "caption": "图H3.3：解图：每次缩并减少自由指标，结果的阶数随之降低。"
+      },
+      {
+        "number": 4,
+        "page": 4,
+        "caption": "图H3.4：沿𝑢轴的微小右手旋转，使𝑣沿𝑢× 𝑣方向改变。"
+      },
+      {
+        "number": 5,
+        "page": 5,
+        "caption": "图H3.5：解图：不同转轴的非交换性由第三个叉乘方向表示。"
+      },
+      {
+        "number": 6,
+        "page": 5,
+        "caption": "图H3.6：张量积保留两个输入方向，缩并后才变成线性变换的作用。"
+      },
+      {
+        "number": 7,
+        "page": 6,
+        "caption": "图H3.7：全对称性把指标的排列问题转为各指标出现次数的计数。"
+      },
+      {
+        "number": 8,
+        "page": 6,
+        "caption": "图H3.8：解图：分隔线允许相邻或位于两端，因此零次出现也被计入。"
+      },
+      {
+        "number": 9,
+        "page": 6,
+        "caption": "图H3.9：楔积是定向面积元素，三维叉乘是其霍奇对偶。"
+      },
+      {
+        "number": 10,
+        "page": 7,
+        "caption": "图H3.10：体积、曲面和有孔区域提供不同的积分约束，定向必须先确定。"
+      },
+      {
+        "number": 11,
+        "page": 8,
+        "caption": "图H3.11：先区分𝑟与𝒓，图中以一个截面表示三维球面。"
+      },
+      {
+        "number": 12,
+        "page": 8,
+        "caption": "图H3.12：解图一：每个包住原点的球面都携带相同的总通量。"
+      },
+      {
+        "number": 13,
+        "page": 8,
+        "caption": "图H3.13：解图二：海森矩阵沿径向与横向的响应不同。"
+      },
+      {
+        "number": 14,
+        "page": 10,
+        "caption": "图H3.14：区域、外法向及法向导数共同决定边界项的符号。"
+      },
+      {
+        "number": 15,
+        "page": 10,
+        "caption": "图H3.15：解图一：格林公式是对特定乘积场使用散度定理。"
+      },
+      {
+        "number": 16,
+        "page": 10,
+        "caption": "图H3.16：解图二：能量积分为零使内部解为常数，边界再确定该常数。"
+      },
+      {
+        "number": 17,
+        "page": 11,
+        "caption": "图H3.17：函数展开的投影几何，与普通欧氏直角三角形的结构相同。"
+      },
+      {
+        "number": 18,
+        "page": 12,
+        "caption": "图H3.18：两端固定弦的前三个模态，内部零点数随阶数增加。"
+      },
+      {
+        "number": 19,
+        "page": 12,
+        "caption": "图H3.19：先选定没有主系数零点的区间，再作等价变形。"
+      },
+      {
+        "number": 20,
+        "page": 12,
+        "caption": "图H3.20：解图：积分因子把二阶项和一阶项合为同一个通量的导数。"
+      },
+      {
+        "number": 21,
+        "page": 13,
+        "caption": "图H3.21：圆盘径向面积元含𝑥d𝑥，这也预示了正交权。"
+      },
+      {
+        "number": 22,
+        "page": 13,
+        "caption": "图H3.22：解图：原点正则性与外端零值共同选出离散径向模态。"
+      },
+      {
+        "number": 23,
+        "page": 15,
+        "caption": "图H3.23：前六个勒让德多项式，共同满足𝑃𝑛(1) = 1。"
+      },
+      {
+        "number": 24,
+        "page": 15,
+        "caption": "图H3.24：次数链把递推关系转化为矩阵中的非零位置。"
+      },
+      {
+        "number": 25,
+        "page": 15,
+        "caption": "图H3.25：解图：相邻次数的耦合成为对称三对角矩阵。"
+      },
+      {
+        "number": 26,
+        "page": 16,
+        "caption": "图H3.26：前六个厄米多项式按加权范数归一：̃"
+      },
+      {
+        "number": 27,
+        "page": 17,
+        "caption": "图H3.27：广义拉盖尔多项式的四个参数切片：灰线𝑛= 0，蓝虚线𝑛= 1，蓝实线𝑛= 2。"
+      },
+      {
+        "number": 28,
+        "page": 17,
+        "caption": "图H3.28：波动、扩散与静态边值问题有不同的信息传播方式。"
+      },
+      {
+        "number": 29,
+        "page": 19,
+        "caption": "图H3.29：达朗贝尔公式的依赖区间，边界为两条特征线。"
+      },
+      {
+        "number": 30,
+        "page": 19,
+        "caption": "图H3.30：两条高斯核面积相同；狄拉克分布通过作用于测试函数定义。"
+      },
+      {
+        "number": 31,
+        "page": 20,
+        "caption": "图H3.31：变换把同一内积从位置空间移到波数空间。"
+      },
+      {
+        "number": 32,
+        "page": 20,
+        "caption": "图H3.32：解图：范数保持使傅里叶变换能够连续延拓到整个𝐿2 空间。"
+      },
+      {
+        "number": 33,
+        "page": 20,
+        "caption": "图H3.33：左端固定，右端的位移是给定的时间函数。"
+      },
+      {
+        "number": 34,
+        "page": 21,
+        "caption": "图H3.34：解图：减去瞬时直线边界延拓后，剩余位移服从齐次边界条件。"
+      },
+      {
+        "number": 35,
+        "page": 21,
+        "caption": "图H3.35：分布外力先在空间投影，再驱动各个弦模态。"
+      },
+      {
+        "number": 36,
+        "page": 22,
+        "caption": "图H3.36：解图：共振源持续同相输入能量，模态振幅随时间增长。"
+      },
+      {
+        "number": 37,
+        "page": 22,
+        "caption": "图H3.37：初始分布通过整条直线上的空间频率展开。"
+      },
+      {
+        "number": 38,
+        "page": 22,
+        "caption": "图H3.38：解图：热核随时间展宽、峰值降低，同时保留单位总量。"
+      },
+      {
+        "number": 39,
+        "page": 23,
+        "caption": "图H3.39：球面上的角向条件与径向边界分别筛选不同常数。"
+      },
+      {
+        "number": 40,
+        "page": 24,
+        "caption": "图H3.40：反射𝑥↦−𝑥的符号由𝑙+ 𝑚共同决定。"
+      },
+      {
+        "number": 41,
+        "page": 24,
+        "caption": "图H3.41：解图：负阶改变规范化系数，不产生新的独立多项式分支。"
+      },
+      {
+        "number": 42,
+        "page": 25,
+        "caption": "图H3.42：三种势具有不同的径向或半轴边界，但都由可归一性筛选本征解。"
+      },
+      {
+        "number": 43,
+        "page": 26,
+        "caption": "图H3.43：三向量从同一原点出发，循环排列保持各项的次序。"
+      },
+      {
+        "number": 44,
+        "page": 26,
+        "caption": "图H3.44：解图：按向量方向分组后，每一组系数分别为零。"
+      },
+      {
+        "number": 45,
+        "page": 26,
+        "caption": "图H3.45：反对称性把有序下标简化为不重复的下标集合。"
+      },
+      {
+        "number": 46,
+        "page": 26,
+        "caption": "图H3.46：解图：三维空间各阶维数相加为八，而非三或九。"
+      },
+      {
+        "number": 47,
+        "page": 27,
+        "caption": "图H3.47：把𝑣对偶为有向面积形式后，与𝑢楔积产生有向体积。"
+      },
+      {
+        "number": 48,
+        "page": 27,
+        "caption": "图H3.48：解图：最后一次对偶把有向体积形式化为其标量系数。"
+      },
+      {
+        "number": 49,
+        "page": 27,
+        "caption": "图H3.49：投影示意：将𝑔分解为沿𝑓的分量与正交余项。"
+      },
+      {
+        "number": 50,
+        "page": 27,
+        "caption": "图H3.50：解图：正交分解的勾股关系直接给出不等式。"
+      },
+      {
+        "number": 51,
+        "page": 28,
+        "caption": "图H3.51：变量代换把奇端点区间变成余弦模态区间。"
+      },
+      {
+        "number": 52,
+        "page": 28,
+        "caption": "图H3.52：解图：整数余弦在端点有零斜率，确定离散本征值。"
+      },
+      {
+        "number": 53,
+        "page": 28,
+        "caption": "图H3.53：把次数平移和求导同时放入母函数，避免逐阶猜测。"
+      },
+      {
+        "number": 54,
+        "page": 28,
+        "caption": "图H3.54：解图：两个级数在收敛圆内相等，因此每一阶系数相等。"
+      },
+      {
+        "number": 55,
+        "page": 29,
+        "caption": "图H3.55：低阶导数图像可直接检查积分结果及权的选择。"
+      },
+      {
+        "number": 56,
+        "page": 29,
+        "caption": "图H3.56：解图：积分值由两个端点的乘积决定，内部低次项因正交性消失。"
+      },
+      {
+        "number": 57,
+        "page": 29,
+        "caption": "图H3.57：先确定分类所用的变量和主部，再讨论源项及势。"
+      },
+      {
+        "number": 58,
+        "page": 29,
+        "caption": "图H3.58：解图：实主部分类与复振幅演化需要分别说明。"
+      },
+      {
+        "number": 59,
+        "page": 30,
+        "caption": "图H3.59：振荡尾部可以相消，但绝对值尾部仍不可积。"
+      },
+      {
+        "number": 60,
+        "page": 30,
+        "caption": "图H3.60：解图：全实轴积分随𝑘的符号跳变，在𝑘= 0 取零。"
+      },
+      {
+        "number": 61,
+        "page": 31,
+        "caption": "图H3.61：标准正态密度的面积为一，变换常数仍由所用约定决定。"
+      },
+      {
+        "number": 62,
+        "page": 31,
+        "caption": "图H3.62：解图：自傅里叶形状成立，零频值却不是概率特征函数的零点值。"
+      }
+    ],
+    "pdf_sha256": "80bf4f7557a8ab68c978e42dec0e99362348e2b7e32a3c1d0e796916866151ff",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "page_metrics": [
+      {
+        "page": 1,
+        "body_bottom_fraction": 0.399,
+        "blank": false
+      },
+      {
+        "page": 2,
+        "body_bottom_fraction": 0.397,
+        "blank": false
+      },
+      {
+        "page": 3,
+        "body_bottom_fraction": 0.974,
+        "blank": false
+      },
+      {
+        "page": 4,
+        "body_bottom_fraction": 0.974,
+        "blank": false
+      },
+      {
+        "page": 5,
+        "body_bottom_fraction": 0.997,
+        "blank": false
+      },
+      {
+        "page": 6,
+        "body_bottom_fraction": 0.987,
+        "blank": false
+      },
+      {
+        "page": 7,
+        "body_bottom_fraction": 0.961,
+        "blank": false
+      },
+      {
+        "page": 8,
+        "body_bottom_fraction": 0.991,
+        "blank": false
+      },
+      {
+        "page": 9,
+        "body_bottom_fraction": 0.924,
+        "blank": false
+      },
+      {
+        "page": 10,
+        "body_bottom_fraction": 0.906,
+        "blank": false
+      },
+      {
+        "page": 11,
+        "body_bottom_fraction": 0.993,
+        "blank": false
+      },
+      {
+        "page": 12,
+        "body_bottom_fraction": 0.997,
+        "blank": false
+      },
+      {
+        "page": 13,
+        "body_bottom_fraction": 1.0,
+        "blank": false
+      },
+      {
+        "page": 14,
+        "body_bottom_fraction": 1.005,
+        "blank": false
+      },
+      {
+        "page": 15,
+        "body_bottom_fraction": 1.001,
+        "blank": false
+      },
+      {
+        "page": 16,
+        "body_bottom_fraction": 0.988,
+        "blank": false
+      },
+      {
+        "page": 17,
+        "body_bottom_fraction": 0.997,
+        "blank": false
+      },
+      {
+        "page": 18,
+        "body_bottom_fraction": 0.981,
+        "blank": false
+      },
+      {
+        "page": 19,
+        "body_bottom_fraction": 0.99,
+        "blank": false
+      },
+      {
+        "page": 20,
+        "body_bottom_fraction": 0.974,
+        "blank": false
+      },
+      {
+        "page": 21,
+        "body_bottom_fraction": 0.966,
+        "blank": false
+      },
+      {
+        "page": 22,
+        "body_bottom_fraction": 0.997,
+        "blank": false
+      },
+      {
+        "page": 23,
+        "body_bottom_fraction": 1.001,
+        "blank": false
+      },
+      {
+        "page": 24,
+        "body_bottom_fraction": 0.978,
+        "blank": false
+      },
+      {
+        "page": 25,
+        "body_bottom_fraction": 0.964,
+        "blank": false
+      },
+      {
+        "page": 26,
+        "body_bottom_fraction": 0.954,
+        "blank": false
+      },
+      {
+        "page": 27,
+        "body_bottom_fraction": 0.884,
+        "blank": false
+      },
+      {
+        "page": 28,
+        "body_bottom_fraction": 0.962,
+        "blank": false
+      },
+      {
+        "page": 29,
+        "body_bottom_fraction": 0.997,
+        "blank": false
+      },
+      {
+        "page": 30,
+        "body_bottom_fraction": 0.689,
+        "blank": false
+      },
+      {
+        "page": 31,
+        "body_bottom_fraction": 0.545,
+        "blank": false
+      }
+    ],
+    "white_text": [],
+    "outside_page": [],
+    "inputs": {
+      "advanced/h3-diagrams.tex": "b8964069fdc85d8405537c1808d3405ba6fb32e791e6e03b181cb04e43df645a",
+      "advanced/h3-e01.tex": "cbc3240cc9cc8df9df3372053654c7d0d943e8a107248ea2bdce17fd56650b68",
+      "advanced/h3-e02.tex": "c07501892fcec0fa959412fb967936a12cbdd2d2f1af73f6080d32bf8d5f07e9",
+      "advanced/h3-e03.tex": "95135f466b972e18514353a06b581f05c0327a7464cd0f63e83917ba81c6b543",
+      "advanced/h3-e04.tex": "d6ea066b65b21c50ccc0baa0b8f4cc207991fc158b7f849b9e00a07ed1628e9c",
+      "advanced/h3-e05.tex": "a409c525136e2c4768dcb30a56a406e73a66be9fb250629d5804c4b2f0b0364f",
+      "advanced/h3-e06.tex": "417c5e6fba763223d8933108ee62c30469be33eed24cdc82db1a4248fc2d3645",
+      "advanced/h3-e07.tex": "410641045c2264215e811569a37cccfb2d9a557786145c21f4f903656c1b461e",
+      "advanced/h3-e08.tex": "b22fea647a4b6047d01f80b3995640346df2bf62daea109423c2dd2990514ba6",
+      "advanced/h3-e09.tex": "b4848748fcd62c76b4ffe166716eeb8cab5b4f7ece813c4116cab00b812449ef",
+      "advanced/h3-e10.tex": "5e535f2bfe0f7848218993296bd1ef09197ca931d54a1bdfb684175a9e4de781",
+      "advanced/h3-e11.tex": "1f05b2822ef4bf4bc7ea5e475566cde1be7201c2251b8c9cf8d179596b68998f",
+      "advanced/h3-e12.tex": "a0a29e97013f2d650327e450672363456669405415b206e0dda22726fa24eda3",
+      "advanced/h3-e13.tex": "f2b233a28c561c59928a19e817944f511bac0716c8c40ce2a9b3621203b430b4",
+      "advanced/h3-fields.tex": "ea08e58b6a682641d80654a4a987a4b4892d1d897004ea0f93127cf96dbf8834",
+      "advanced/h3-fourier.tex": "8975a7480a64abc58d01565ceaa300b6898390f341fd6cee3cdff344b17c3821",
+      "advanced/h3-indices.tex": "d318a08e37b506d17fc9422ffda0fae9e346d3a4f72818975f491115c2b3a2b8",
+      "advanced/h3-p01.tex": "9ff241922f27efb185eb56df5bafc76ef52fc56e2b95907d101416d6947283e8",
+      "advanced/h3-p02.tex": "8e1729c928961062480d7744841a6d0011c2c61301a1b0c507ec31debdc94629",
+      "advanced/h3-p03.tex": "17b280a9bb963ab49bf7cb5fb421409e375eba3df2ec60100956f98202d05d6c",
+      "advanced/h3-p04.tex": "878987e4bf2a611a1964da0acdaa76b364842cd724f8e642cdc3d7aa655a15ba",
+      "advanced/h3-p05.tex": "bc6415db03edc4a3c5189d22ae0da1a974b0409d77b6f390ea0b6ce14c428149",
+      "advanced/h3-p06.tex": "1643faeec03fbaf2d30bd357eb51465f3454b2ffd399dbdd0bd8e6b0e9a53c86",
+      "advanced/h3-p07.tex": "1713a2d2ec8172cf683df49dec561cc5ea763166aed4dffbafbfb7855b36c17b",
+      "advanced/h3-p08.tex": "bfeb58508e0ad074f7fedbb56626bb628efccc7f47e2beceeaee653fbf04baa2",
+      "advanced/h3-p09.tex": "7e10b8e176e75deafcc200a3f806a87d6ba4f2e5327a7b7c71bb40a245e2b136",
+      "advanced/h3-p10.tex": "0ddb12d5370de9b635c37187058172a4cae0490b7bdbcf79525a11c3507eff0b",
+      "advanced/h3-pde.tex": "daf677170f54739618165595b2b362d55d425711bd35c8f1c490c28db48a2aaa",
+      "advanced/h3-polynomials.tex": "6057689203738665e614f54b571cf0405125a1d7045e0fe28b7fa8df29bc94c6",
+      "advanced/h3-practice.tex": "73e8c8bc62594e8776a443065400d53e6e5e74f88e88d5697a691b8eaee31b71",
+      "advanced/h3-spectral.tex": "3eab7e47eeb2289fe54fc93009f2ec475cfe2a234d2d87a0da4ba8107c6f9833",
+      "advanced/h3-sphere.tex": "ac908374ec0718657ed29dc8b6ba6a77e0333bc57f65f1ccb0d1b8a4bf826d95",
+      "advanced/h3-tensors.tex": "d860aadaebd6eb52f021e0232fc9fde0fc44f8a19868b1e7816cf3d4b6d23b61",
+      "advanced/h3.tex": "939382bc22e9193363a55347dbdf8b822d61788871e980242dcc42e668bd51c0",
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "bookmarks": [
+      [
+        1,
+        "H3 数学工具",
+        3
+      ],
+      [
+        2,
+        "指标语言与矢量运算",
+        3
+      ],
+      [
+        3,
+        "先判断对象，再进行求和",
+        3
+      ],
+      [
+        3,
+        "把复杂矢量式还原为两种符号",
+        4
+      ],
+      [
+        2,
+        "张量积、交替性与霍奇对偶",
+        5
+      ],
+      [
+        3,
+        "矩阵乘法来自哪一个指标被缩并",
+        5
+      ],
+      [
+        3,
+        "楔积保留面积信息，霍奇对偶需要度量和定向",
+        6
+      ],
+      [
+        2,
+        "场的微分、区域与边界",
+        7
+      ],
+      [
+        3,
+        "梯度、雅可比、散度和旋度各保留什么信息",
+        7
+      ],
+      [
+        3,
+        "乘积公式应由分量证明，不能把算符当普通矢量",
+        9
+      ],
+      [
+        3,
+        "积分定理把局部导数变为边界数据",
+        9
+      ],
+      [
+        2,
+        "函数空间、投影与斯特姆–刘维尔问题",
+        11
+      ],
+      [
+        3,
+        "把函数当作矢量时，必须先选内积",
+        11
+      ],
+      [
+        3,
+        "边界条件决定算符是否自伴",
+        11
+      ],
+      [
+        2,
+        "正交多项式的生成与归一化",
+        13
+      ],
+      [
+        3,
+        "权函数、微分方程与罗德里格斯公式",
+        13
+      ],
+      [
+        3,
+        "勒让德族：从母函数到三对角耦合",
+        14
+      ],
+      [
+        3,
+        "厄米族：高斯权与升降阶",
+        15
+      ],
+      [
+        3,
+        "广义拉盖尔族：半轴上的正交结构",
+        16
+      ],
+      [
+        2,
+        "偏微分方程的结构与边界模态",
+        17
+      ],
+      [
+        3,
+        "分类只看主部，求解仍要看初边条件",
+        17
+      ],
+      [
+        3,
+        "分离变量与五类弦边界",
+        18
+      ],
+      [
+        3,
+        "无限弦的特征线与达朗贝尔公式",
+        18
+      ],
+      [
+        2,
+        "傅里叶变换、外源与扩散核",
+        19
+      ],
+      [
+        3,
+        "先固定变换规范，再使用狄拉克分布",
+        19
+      ],
+      [
+        3,
+        "非齐次数据先消除，再投影",
+        20
+      ],
+      [
+        3,
+        "热核、平滑与时间方向",
+        22
+      ],
+      [
+        2,
+        "球坐标分离与物理边值问题",
+        23
+      ],
+      [
+        3,
+        "角向的单值性与极点正则性怎样量子化指标",
+        23
+      ],
+      [
+        3,
+        "同一种分离法怎样进入三个量子模型",
+        25
+      ],
+      [
+        2,
+        "分层训练与图文详解",
+        26
+      ]
+    ]
+  },
+  "unit-h3-training-sample": {
+    "status": "passed",
+    "pages": 4,
+    "figure_count": 10,
+    "figures": [
+      {
+        "number": 1,
+        "page": 2,
+        "caption": "图H3.1：三向量从同一原点出发，循环排列保持各项的次序。"
+      },
+      {
+        "number": 2,
+        "page": 2,
+        "caption": "图H3.2：反对称性把有序下标简化为不重复的下标集合。"
+      },
+      {
+        "number": 3,
+        "page": 2,
+        "caption": "图H3.3：把𝑣对偶为有向面积形式后，与𝑢楔积产生有向体积。"
+      },
+      {
+        "number": 4,
+        "page": 2,
+        "caption": "图H3.4：投影示意：将𝑔分解为沿𝑓的分量与正交余项。"
+      },
+      {
+        "number": 5,
+        "page": 3,
+        "caption": "图H3.5：变量代换把奇端点区间变成余弦模态区间。"
+      },
+      {
+        "number": 6,
+        "page": 3,
+        "caption": "图H3.6：把次数平移和求导同时放入母函数，避免逐阶猜测。"
+      },
+      {
+        "number": 7,
+        "page": 3,
+        "caption": "图H3.7：低阶导数图像可直接检查积分结果及权的选择。"
+      },
+      {
+        "number": 8,
+        "page": 3,
+        "caption": "图H3.8：先确定分类所用的变量和主部，再讨论源项及势。"
+      },
+      {
+        "number": 9,
+        "page": 4,
+        "caption": "图H3.9：振荡尾部可以相消，但绝对值尾部仍不可积。"
+      },
+      {
+        "number": 10,
+        "page": 4,
+        "caption": "图H3.10：标准正态密度的面积为一，变换常数仍由所用约定决定。"
+      }
+    ],
+    "pdf_sha256": "687ecb20bebf40b81a8367f0d5684605c88933ed777224697b853e8709e7761c",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "page_metrics": [
+      {
+        "page": 1,
+        "body_bottom_fraction": 0.399,
+        "blank": false
+      },
+      {
+        "page": 2,
+        "body_bottom_fraction": 0.906,
+        "blank": false
+      },
+      {
+        "page": 3,
+        "body_bottom_fraction": 0.81,
+        "blank": false
+      },
+      {
+        "page": 4,
+        "body_bottom_fraction": 0.467,
+        "blank": false
+      }
+    ],
+    "white_text": [],
+    "outside_page": [],
+    "inputs": {
+      "advanced/h3-diagrams.tex": "b8964069fdc85d8405537c1808d3405ba6fb32e791e6e03b181cb04e43df645a",
+      "advanced/h3-e01.tex": "cbc3240cc9cc8df9df3372053654c7d0d943e8a107248ea2bdce17fd56650b68",
+      "advanced/h3-e02.tex": "c07501892fcec0fa959412fb967936a12cbdd2d2f1af73f6080d32bf8d5f07e9",
+      "advanced/h3-e03.tex": "95135f466b972e18514353a06b581f05c0327a7464cd0f63e83917ba81c6b543",
+      "advanced/h3-e04.tex": "d6ea066b65b21c50ccc0baa0b8f4cc207991fc158b7f849b9e00a07ed1628e9c",
+      "advanced/h3-e05.tex": "a409c525136e2c4768dcb30a56a406e73a66be9fb250629d5804c4b2f0b0364f",
+      "advanced/h3-e06.tex": "417c5e6fba763223d8933108ee62c30469be33eed24cdc82db1a4248fc2d3645",
+      "advanced/h3-e07.tex": "410641045c2264215e811569a37cccfb2d9a557786145c21f4f903656c1b461e",
+      "advanced/h3-e08.tex": "b22fea647a4b6047d01f80b3995640346df2bf62daea109423c2dd2990514ba6",
+      "advanced/h3-e09.tex": "b4848748fcd62c76b4ffe166716eeb8cab5b4f7ece813c4116cab00b812449ef",
+      "advanced/h3-e10.tex": "5e535f2bfe0f7848218993296bd1ef09197ca931d54a1bdfb684175a9e4de781",
+      "advanced/h3-e11.tex": "1f05b2822ef4bf4bc7ea5e475566cde1be7201c2251b8c9cf8d179596b68998f",
+      "advanced/h3-e12.tex": "a0a29e97013f2d650327e450672363456669405415b206e0dda22726fa24eda3",
+      "advanced/h3-e13.tex": "f2b233a28c561c59928a19e817944f511bac0716c8c40ce2a9b3621203b430b4",
+      "advanced/h3-fields.tex": "ea08e58b6a682641d80654a4a987a4b4892d1d897004ea0f93127cf96dbf8834",
+      "advanced/h3-fourier.tex": "8975a7480a64abc58d01565ceaa300b6898390f341fd6cee3cdff344b17c3821",
+      "advanced/h3-indices.tex": "d318a08e37b506d17fc9422ffda0fae9e346d3a4f72818975f491115c2b3a2b8",
+      "advanced/h3-p01.tex": "9ff241922f27efb185eb56df5bafc76ef52fc56e2b95907d101416d6947283e8",
+      "advanced/h3-p02.tex": "8e1729c928961062480d7744841a6d0011c2c61301a1b0c507ec31debdc94629",
+      "advanced/h3-p03.tex": "17b280a9bb963ab49bf7cb5fb421409e375eba3df2ec60100956f98202d05d6c",
+      "advanced/h3-p04.tex": "878987e4bf2a611a1964da0acdaa76b364842cd724f8e642cdc3d7aa655a15ba",
+      "advanced/h3-p05.tex": "bc6415db03edc4a3c5189d22ae0da1a974b0409d77b6f390ea0b6ce14c428149",
+      "advanced/h3-p06.tex": "1643faeec03fbaf2d30bd357eb51465f3454b2ffd399dbdd0bd8e6b0e9a53c86",
+      "advanced/h3-p07.tex": "1713a2d2ec8172cf683df49dec561cc5ea763166aed4dffbafbfb7855b36c17b",
+      "advanced/h3-p08.tex": "bfeb58508e0ad074f7fedbb56626bb628efccc7f47e2beceeaee653fbf04baa2",
+      "advanced/h3-p09.tex": "7e10b8e176e75deafcc200a3f806a87d6ba4f2e5327a7b7c71bb40a245e2b136",
+      "advanced/h3-p10.tex": "0ddb12d5370de9b635c37187058172a4cae0490b7bdbcf79525a11c3507eff0b",
+      "advanced/h3-pde.tex": "daf677170f54739618165595b2b362d55d425711bd35c8f1c490c28db48a2aaa",
+      "advanced/h3-polynomials.tex": "6057689203738665e614f54b571cf0405125a1d7045e0fe28b7fa8df29bc94c6",
+      "advanced/h3-practice.tex": "73e8c8bc62594e8776a443065400d53e6e5e74f88e88d5697a691b8eaee31b71",
+      "advanced/h3-spectral.tex": "3eab7e47eeb2289fe54fc93009f2ec475cfe2a234d2d87a0da4ba8107c6f9833",
+      "advanced/h3-sphere.tex": "ac908374ec0718657ed29dc8b6ba6a77e0333bc57f65f1ccb0d1b8a4bf826d95",
+      "advanced/h3-tensors.tex": "d860aadaebd6eb52f021e0232fc9fde0fc44f8a19868b1e7816cf3d4b6d23b61",
+      "advanced/h3.tex": "939382bc22e9193363a55347dbdf8b822d61788871e980242dcc42e668bd51c0",
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "bookmarks": [
+      [
+        1,
+        "H3 数学工具",
+        2
+      ],
+      [
+        2,
+        "分层训练",
+        2
+      ]
+    ]
+  }
+}

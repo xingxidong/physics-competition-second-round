@@ -1,0 +1,89 @@
+\Espace{16\baselineskip}
+\begin{examplebox}{相交圆柱的表面电流与远场}
+（1）无限长半径$R$圆柱轴为$\zeta$、幅角从$\xi$轴量起，
+分别求表面电流$K=i_0e_\varphi$及$K=i_0\cos\varphi\,e_\zeta$的内外场。
+（2）令$V$为三个正交圆柱$x^2+y^2\le R^2$、
+$y^2+z^2\le R^2$、$z^2+x^2\le R^2$的公共部分。
+其边界各片分别载
+$K_x=-i_0(y/R)e_x$、$K_y=i_0(x/R)e_y$、
+$K_z=i_0e_{\varphi_z}$。证明电流连续并求远场。
+也给出仅保留$x,y$两个圆柱公共体的结果。
+\Efig{e12q}{
+\begin{scope}[x={(.8cm,-.3cm)},y={(.7cm,.35cm)},z={(0cm,.9cm)}]
+\foreach \a in {15,45,...,345}{
+\pgfmathsetmacro{\h}{min(abs(sin(\a)),abs(cos(\a)))}
+\draw[DeepBlue](-\h,{cos(\a)},{sin(\a)})--(\h,{cos(\a)},{sin(\a)});
+\draw[TextGray]({cos(\a)},-\h,{sin(\a)})--({cos(\a)},\h,{sin(\a)});
+\draw[RuleGray]({cos(\a)},{sin(\a)},-\h)--({cos(\a)},{sin(\a)},\h);}
+\foreach \sg in {-1,1}{
+\draw[DeepBlue,thick]plot[domain=0:360,samples=97,variable=\t]
+({\sg*min(abs(sin(\t)),abs(cos(\t)))},{cos(\t)},{sin(\t)});
+\draw[TextGray,thick]plot[domain=0:360,samples=97,variable=\t]
+({cos(\t)},{\sg*min(abs(sin(\t)),abs(cos(\t)))},{sin(\t)});
+\draw[RuleGray,thick]plot[domain=0:360,samples=97,variable=\t]
+({cos(\t)},{sin(\t)},{\sg*min(abs(sin(\t)),abs(cos(\t)))});}
+\draw[->](0,0,0)--(2,0,0)node[right]{$x$};
+\draw[->](0,0,0)--(0,2,0)node[right]{$y$};
+\draw[->](0,0,0)--(0,0,2)node[above]{$z$};
+\end{scope}
+\node[right,align=left]at(3.8,.6){每片取自身圆柱外法向\\边缘处电流不能终止\\$V$为三柱公共体};
+}{三组曲面边缘与短母线示意公共体，每一片电流都有指定的轴与幅角参考。}
+\end{examplebox}
+\begin{solution}
+先处理图\ref{h4:fig:e12q}的单圆柱模型。环向$K=i_0e_\varphi$是无限长螺线管：
+$B_{\rm in}=\mu_0i_0e_\zeta,B_{\rm out}=0$。
+边界条件$n\times(B_{\rm out}-B_{\rm in})/\mu_0=K$检验了正方向。
+
+对轴向余弦电流，取$\zeta=z,\xi=x$，则它等效于柱内均匀磁化$M=-i_0e_y$，
+因为$(M\times e_\varrho)_z=i_0\cos\varphi$。
+相应标势为
+$\psi_{\rm in}=-i_0\varrho\sin\varphi/2$、
+$\psi_{\rm out}=-i_0R^2\sin\varphi/(2\varrho)$。
+于是
+\[
+ B_{\rm in}=-\frac{\mu_0i_0}{2}e_y,\quad
+ B_{\varrho,{\rm out}}=-\frac{\mu_0i_0R^2}{2\varrho^2}\sin\varphi,\quad
+ B_{\varphi,{\rm out}}=\frac{\mu_0i_0R^2}{2\varrho^2}\cos\varphi .
+\]
+内侧由$B=\mu_0(H+M)$得到，不能把$H=-\nabla\psi$直接当成$B/\mu_0$。
+
+\Efig{e12s1}{
+\draw(0,0)circle(1.1);
+\draw[->,DeepBlue](0,.6)--(0,-.6)node[right]{$B_{\rm in}\parallel-\xi_\perp$};
+\draw(.95,0)circle(.1);\fill(.95,0)circle(1pt);
+\draw(-.95,0)circle(.1);\draw(-1.02,-.07)--(-.88,.07);\draw(-1.02,.07)--(-.88,-.07);
+\node[below]at(0,-1.4){$\cos\varphi$使两侧轴向电流反号};
+}{解图一：余弦轴向电流在内部产生均匀横向磁场。}
+图\ref{h4:fig:e12s1}中$\xi_\perp$指从$\xi$转过正$90^\circ$的横向，
+这里即$y$。对公共体的三片，取\emph{同一个}辅助均匀磁化$M=i_0e_z$：
+\[
+ M\times(0,y/R,z/R)=-i_0(y/R)e_x,\quad
+ M\times(x/R,0,z/R)=i_0(x/R)e_y,\quad
+ M\times e_{\varrho_z}=i_0e_{\varphi_z}.
+\]
+三式正好是题定电流，故整个闭曲面的源分布为
+$j=\nabla\times(M\,1_V)$，自动满足$\nabla\cdot j=0$（分布意义）。
+这同时包含相交边缘的流入流出抵消，不能把三片当作互不相连的有限螺线管。
+
+总磁矩由$j=\nabla\times(M1_V)$分部积分，得$m=\int_VM\dd V=i_0|V|e_z$。
+三柱体按各坐标绝对值的大小分成$48$个相同片，
+在$x\ge y\ge z\ge0$片中
+$0<y<R/\sqrt2,\ y<x<\sqrt{R^2-y^2},0<z<y$，所以
+\[
+ |V_3|=48\int_0^{R/\sqrt2}y(\sqrt{R^2-y^2}-y)\dd y
+ =8(2-\sqrt2)R^3.
+\]
+两柱公共体的截面积积分给$|V_2|=16R^3/3$。
+
+\Efig{e12s2}{
+\node[draw,fill=PaleBlue](a)at(0,0){$\nabla\times(M1_V)$};
+\draw[->](a)--(3,0)node[right]{$m=i_0|V|e_z$};
+\node[below]at(1.5,-.8){局部曲面细节在最低阶远场中只留下体积};
+}{解图二：识别统一磁化后，远场问题化为求公共体体积。}
+由图\ref{h4:fig:e12s2}，
+$B_{\rm far}=\mu_0[3(m\cdot\hat r)\hat r-m]/(4\pi r^3)+\cdots$。
+两柱与三柱都按各自体积代入。
+公共体中心反演对称，下一项相对主项为$O(R^2/r^2)$；
+本结论要求$r\gg R$，并没有把复杂近场说成精确的点偶极场。
+\end{solution}
+

@@ -1,0 +1,111 @@
+{
+  "status": "passed",
+  "original_theory_pages": [
+    91,
+    92,
+    93,
+    94,
+    95,
+    96
+  ],
+  "original_practice_pages": [
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    156
+  ],
+  "source_figures": [
+    {
+      "original": "5.1 spacetime Faraday construction",
+      "current_macro": "ChEighteenWorldTube",
+      "format": "editable TikZ",
+      "preserved": [
+        "fixed and moving worldtube",
+        "t and t+dt",
+        "x/y axes",
+        "Ex/Ey",
+        "Bz flux",
+        "uxdt/uydt"
+      ]
+    }
+  ],
+  "original_practices": {
+    "1": "18.1",
+    "2": "18.2",
+    "3": "18.3",
+    "4": "18.4",
+    "5": "18.5",
+    "6": "18.6",
+    "7": "18.7"
+  },
+  "deferred_source_resolved": {
+    "source_physical_page": 156,
+    "original_question": "电介质第7题RC暂态",
+    "mapped_to": "18.8",
+    "status": "complete"
+  },
+  "module_chinese": {
+    "induction": {
+      "source": 3317,
+      "current": 3348
+    },
+    "inductance": {
+      "source": 32,
+      "current": 1059
+    }
+  },
+  "examples": 8,
+  "practices": 14,
+  "solutions": 22,
+  "corrections": [
+    "motional and transformer labels in source interchanged; fixed",
+    "E=-grad(phi)-dtA is exact potential identity; instantaneous integrals are approximate",
+    "source low-speed force comparison must not claim exact force invariance",
+    "frozen-hole flux differs from Meissner zero-normal-field boundary",
+    "ideal disconnection of nonzero inductor current needs singular voltage or physical regularization",
+    "exact LC transfer needs rational opposite-parity phases",
+    "rolling dielectric uses rest-frame response and isolated neutral electrodes; normal force recalculated"
+  ],
+  "supplement_sources": [
+    {
+      "file": "程稼夫电磁学篇",
+      "physical_pages": [
+        417,
+        418,
+        459,
+        460,
+        469,
+        470
+      ],
+      "use": "motional-force derivation, self-inductance and mutual energy terminology"
+    },
+    {
+      "file": "物理学大题典2",
+      "physical_pages": [
+        181,
+        182,
+        208,
+        209,
+        210
+      ],
+      "use": "2.22 accelerating charged cylinder used example18.8; 2.54 two remote coax loops used example18.6"
+    }
+  ],
+  "primary_reference": {
+    "url": "https://arxiv.org/html/1704.01835v1",
+    "section": "II equations2–5",
+    "use": "moving electric dipole Rontgen coupling; induced polarization elimination independently derived"
+  },
+  "source_tex_sha256": {
+    "ch18-inductance.tex": "bf640cc2f5dc2df4fc738e476e6ddf37e8ce803c0a2e2a0f604f3397f5daeb05",
+    "ch18.tex": "0b87876a62ee628005886f8e04bdfab0c310d9b9ac98170af57f32f21295a94c",
+    "ch18-practice.tex": "b7db2c3732dd342d12403c25135288a90b57bc3dd6a567b10192a4264acb20b2",
+    "ch18-diagrams.tex": "66d08e3c9ffcba2aa3228615b0d62a9e3705101c8ac2c9eb92b5e90e52efc2da",
+    "ch18-induction.tex": "71e65bbe26cd346cbd079b9988cca0fcdab30b964725c59b4ff7ef311072d696",
+    "ch18-solutions.tex": "bed1ddb099a3115bd010975ffe6d614c7c1bc7e25905f7317eb84d326d743adc",
+    "ch18-examples.tex": "baccce88a5e9a7ace688c3529f773f0715bca5ae2c2730e575c2bd7d1964451b"
+  }
+}

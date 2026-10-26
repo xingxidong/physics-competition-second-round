@@ -1,0 +1,126 @@
+% 可编辑 TikZ；题图只给条件，解答图展示实际过程和计算所用边界。
+\newcommand{\FullTwelveBindNextFigure}[1]{\gdef\FullTwelvePendingLabel{#1}\xdef\FullTwelveExpectedNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullTwelveOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullTwelveOriginalCaption{#1\ifdefined\FullTwelvePendingLabel\ifnum\value{figure}=\FullTwelveExpectedNumber\relax\label{\FullTwelvePendingLabel}\fi\fi}}
+\newcommand{\FullTwelveFigure}[2]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\ifdefined\rTwoExercisesOnly\begin{tikzpicture}[font=\small,x=.82cm,y=.82cm]#1\end{tikzpicture}\else\begin{tikzpicture}[font=\small]#1\end{tikzpicture}\fi\bookcaption{#2}\end{minipage}\par\smallskip}
+\newcommand{\FullTwelveIceQ}{\FullTwelveFigure{
+\draw[thick](0,3)--(0,0)--(7,0)--(7,3);\fill[PaleBlue](.03,.03)rectangle(6.97,1.6);\draw[thick,fill=white](1,.6)--(.7,1.8)--(2.1,2.3)--(2.5,1.1)--cycle;\node[above,align=center]at(1.5,2.5){冰0.20 kg\\$-10\,{}^\circ\mathrm C$};\node[align=center]at(5,.9){水0.50 kg\\$40\,{}^\circ\mathrm C$};\node at(3.5,-.7){常压、整体保温；容器热容忽略};
+}{例1的冰水初态；质量和初温分别用于各自的显热项，末态是否有冰由热量决定}}
+\newcommand{\FullTwelvePistonQ}{\FullTwelveFigure{
+\draw[thick](0,3.6)--(0,0)--(4,0)--(4,3.6);\fill[PaleBlue](.04,.04)rectangle(3.96,.6);\draw[very thick](0,1.6)--(4,1.6);\draw[dashed](0,3.2)--(4,3.2);\node at(2,.3){液体};\node at(2,1.1){蒸气};\draw[vector](4.7,1.6)--(4.7,3.2);\node[right,align=left]at(5,2.4){$V_1=20\,\mathrm L$\\$V_2=40\,\mathrm L$};\draw[vector](2,4.5)--(2,3.6)node[pos=0,above]{$p=50.0\,\mathrm{kPa}$};\node at(2,-.8){$\nu=2.00\,\mathrm{mol},\quad T=350\,\mathrm K$ 恒定};
+}{可动活塞提供相变所需体积；题图液层只标识相的位置，不表示已知的液相比例}}
+\newcommand{\FullTwelveDewQ}{\FullTwelveFigure{
+\draw[thick](0,0)rectangle(5,2.8);\node[align=center]at(2.5,1.4){初态无液水\\$300\,\mathrm K,\ \phi=.600$\\$V=20.0\,\mathrm L$};\draw[vector](5.5,1.4)--(7,1.4)node[midway,above]{冷却};\node[right,align=left]at(7.2,1.4){末温280 K\\凝结质量待求};\node at(2.5,-.7){刚性、密闭；干空气与水的总量分别守恒};
+}{固定容积的湿空气冷却；凝结发生以前水汽分压随绝对温度降低}}
+\newcommand{\FullTwelveDewS}{\rTwoTwelveDew}
+\newcommand{\FullTwelveMeltQ}[3]{\FullTwelveFigure{
+\draw[thick](0,3)--(0,0)--(6,0)--(6,3);\fill[PaleBlue](.03,.03)rectangle(3,1.7);\fill[PaleGold](3,.03)rectangle(5.97,1.7);\draw[very thick](0,1.7)--(6,1.7);\node at(1.5,.8){固相 $v_s$};\node at(4.5,.8){液相 $v_l$};\draw[vector](3,3.5)--(3,2)node[pos=0,above]{压强增加 #1};\node at(3,-.7){初始熔点 #2，熔化热 #3};
+}{平面固液两相在共同压强下比较化学势；两相摩尔体积的差决定升压后熔点的方向}}
+\newcommand{\FullTwelveIcePressureQ}{\FullTwelveMeltQ{$2.00\,\mathrm{MPa}$}{$273.15\,\mathrm K$}{$6.010\,\mathrm{kJ/mol}$}}
+\newcommand{\FullTwelveIcePressureS}{\FullTwelveFigure{
+\draw[axis](0,0)--(5,0)node[right]{$\Delta p/\mathrm{MPa}$};\draw[axis](0,-2.3)--(0,1)node[above]{$\Delta T/\mathrm K$};\draw[->,Blue,thick](0,0)--(4,-1.5);\draw[guide](4,0)--(4,-1.5)--(0,-1.5);\node[above]at(4,0){$2$};\node[left]at(0,-1.5){$-.150$};\node at(2.8,1){$v_l-v_s=-1.65\,\mathrm{cm^3/mol}$};
+}{熔点变化的局部直线；横轴一单位为0.5 MPa，纵轴一单位为0.1 K，熔化体积差为负}}
+\newcommand{\FullTwelveCookerQ}{\FullTwelveFigure{
+\draw[thick,rounded corners](0,0)rectangle(5,2.6);\fill[PaleBlue](.04,.04)rectangle(4.96,.7);\draw[very thick](-.2,2.6)--(5.2,2.6);\draw[thick](2.5,2.6)--(2.5,3.5);\draw[thick](2,3.5)--(3,3.5);\node at(2.5,1.65){水与纯蒸气};\node[right,align=left]at(5.5,1.6){高山大气压\\$53.0\,\mathrm{kPa}$};\node at(2.5,4.2){阀的固定表压142 kPa};
+}{同一个限压阀控制锅内外压差；锅内已经排出空气，水汽分压等于总压强}}
+\newcommand{\FullTwelveIsothermQ}[1]{\FullTwelveFigure{
+\begin{axis}[width=9cm,height=5cm,xmin=.45,xmax=4,ymin=0,ymax=1.1,axis lines=left,xlabel={$x=v/v_c$},ylabel={$\pi=p/p_c$}]
+\addplot[Blue,thick,domain=.45:4,samples=250]{6.8/(3*x-1)-3/(x*x)};
+\ifnum#1=1\addplot[TextGray,dashed]coordinates{(.45,.6)(4,.6)};\node[above]at(axis cs:2.6,.6){$\pi=.600$};\else\node at(axis cs:2.3,.85){共存水平线待求};\fi
+\node at(axis cs:2.5,.25){$\tau=.850$};\end{axis}
+}{同一约化温度的数学等温线；压强、局部稳定性与化学平衡需分别判断}}
+\newcommand{\FullTwelveMaxwellQ}{\FullTwelveIsothermQ{0}}
+\newcommand{\FullTwelveMaxwellS}{\rTwoTwelveMaxwell}
+\newcommand{\FullTwelveWrongLevelQ}{\FullTwelveIsothermQ{1}}
+\newcommand{\FullTwelveNucleationQ}{\FullTwelveFigure{
+\draw[dashed,thick](-2,-1.6)rectangle(5,1.8);\draw[fill=PaleBlue,thick](1.5,.1)circle(.8);\draw[<->](1.5,.1)--(2.3,.1)node[midway,above]{$r$};\node at(1.5,2.4){蒸气：$300\,\mathrm K,\ \mathcal S=1.010$};\node[align=center]at(1.5,-2.3){液体：$\sigma=.0720\,\mathrm{N/m}$\\$v_l=18.0\,\mathrm{cm^3/mol}$};\draw[<->,thick](2.6,.6)--(4,.6)node[midway,above]{物质交换};
+}{小液滴形成时同时增加表面积与凝聚物质量；半径决定表面代价和体积收益的竞争}}
+\newcommand{\FullTwelveNucleationS}{\rTwoTwelveNucleation}
+\newcommand{\FullTwelveTripleQ}{\FullTwelveFigure{
+\node[draw,fill=PaleBlue,minimum width=2.5cm,minimum height=1.3cm](S)at(0,0){固体};\node[draw,fill=PaleGold,minimum width=2.5cm,minimum height=1.3cm](L)at(6,0){液体};\node[draw,minimum width=3cm](G)at(3,2){共同蒸气};\draw[<->,thick](S)--(G);\draw[<->,thick](L)--(G);\node at(0,-1.2){$\ln(p_s/\mathrm{mmHg})=23.03-3754/T$};\node at(6,-2){$\ln(p_l/\mathrm{mmHg})=19.49-3063/T$};
+}{两条蒸气压关系使用同一压强单位和同一蒸气相；三相共存要求两种凝聚相也达到等化学势}}
+\newcommand{\FullTwelveVaporizationQ}{\FullTwelveFigure{
+\draw[thick](0,3.2)--(0,0)--(4,0)--(4,3.2);\fill[PaleBlue](.03,.03)rectangle(3.97,.8);\draw[very thick](0,1.1)--(4,1.1);\draw[dashed](0,2.9)--(4,2.9);\draw[vector](4.7,1.1)--(4.7,2.9);\node[right,align=left]at(5,2){$0.500\,\mathrm{mol}$\\$300\,\mathrm K$ 恒温\\$p=100\,\mathrm{kPa}$};\draw[vector](-1,1.6)--(0,1.6)node[pos=0,left]{$Q$};\node at(2,-.7){液体全部汽化，活塞缓慢外移};
+}{等温等压汽化既改变内能也推动外载；液体初体积按题给摩尔体积计算，图不按巨大体积比缩放}}
+\newcommand{\FullTwelveVaporizationS}{\rTwoTwelveEnergy}
+\newcommand{\FullTwelveIceMixS}{\FullTwelveFigure{
+\draw[axis](0,0)--(8,0)node[right]{$Q/\mathrm{kJ}$};\draw[Blue,line width=3pt](0,.5)--(1.68,.5);\draw[DeepBlue,line width=3pt](1.68,.5)--(4.18,.5);\draw[guide](1.68,0)--(1.68,1.2);\draw[guide](4.18,0)--(4.18,1.2);\node[below]at(1.68,0){$16.8$};\node[below]at(4.18,0){$41.8$};\node at(.84,1){冰升至0度};\node at(2.93,1){熔冰25.0 kJ};\draw[vector](0,2)--(4.18,2)node[midway,above]{温水可供热量41.8 kJ};\node at(3,-1.1){全部熔化还需133.6 kJ，故保留冰水两相};\node at(3,-1.8){$m_s=.325150\,\mathrm{kg},\quad m_l=.274850\,\mathrm{kg}$};
+}{一绘图单位为10 kJ；先给冰显热，再把余热用于部分熔化，末态仍在熔点}}
+\newcommand{\FullTwelveRigidS}{\FullTwelveFigure{
+\foreach\x/\lab in{0/总量0.500 g,5/总量0.100 g}{\draw[thick](\x,0)rectangle(\x+3.5,2);\node at(\x+1.75,2.7){\lab};}
+\fill[PaleBlue](.03,.03)rectangle(3.47,.45);\node[align=center]at(1.75,1.2){蒸气0.247417 g\\40.0 kPa};\node[align=center]at(6.75,1.1){全部为蒸气\\16.167 kPa};\node at(1.75,-.6){液水0.252583 g};\node at(6.75,-.6){液水为零};\node at(4.2,-1.4){共同 $V=1.00\,\mathrm L,T=350\,\mathrm K$；液层仅作相标识};
+}{先用饱和压强计算所需蒸气质量；同一容积与温度下，水量不同可以分别落在两相和单相分支}}
+\newcommand{\FullTwelveCompressionQ}{\FullTwelveFigure{
+\draw[thick](0,3.5)--(0,0)--(4,0)--(4,3.5);\draw[very thick](0,3)--(4,3);\draw[dashed](0,.9)--(4,.9);\draw[vector](4.7,3)--(4.7,.9);\node at(2,2.2){初态纯蒸气};\node at(2,1.5){$p_i=1.80\,\mathrm{kPa}$};\node[right,align=left]at(5,2){$V_i=10.0\,\mathrm L$\\$V_f=3.00\,\mathrm L$};\node at(2,-.7){保持300 K，气体是否凝结待判断};
+}{活塞按给定体积比压缩；凝结起点应由水汽分压达到饱和值求出}}
+\newcommand{\FullTwelveCompressionS}{\rTwoTwelveCompression}
+\newcommand{\FullTwelveHumidCompressionQ}{\FullTwelveFigure{
+\draw[thick](0,3.5)--(0,0)--(4,0)--(4,3.5);\draw[very thick](0,3)--(4,3);\draw[dashed](0,.6)--(4,.6);\draw[vector](4.7,3)--(4.7,.6);\node[align=center]at(2,1.9){干空气和水汽\\$300\,\mathrm K,\ p_0=100\,\mathrm{kPa}$\\$\phi_0=.400$，无液水};\node[right,align=left]at(5,2){$V_0=20.0\,\mathrm L$\\$V_f=4.00\,\mathrm L$};\node at(2,-.7){整体密闭、等温；两种气体的相变性质不同};
+}{湿空气体积压缩为五分之一；干空气继续保持气态，水汽是否守恒取决于凝结边界}}
+\newcommand{\FullTwelveHumidCompressionS}{\FullTwelveFigure{
+\draw[axis](0,0)--(5.8,0)node[right]{$V/\mathrm L$};\draw[axis](0,0)--(0,3.8)node[above]{$p_v/\mathrm{kPa}$};\draw[->,Blue,thick,domain=5:2,samples=70]plot(\x,{6/\x});\draw[->,Blue,thick](2,3)--(1,3);\foreach\x/\lab in{1/4,2/8,5/20}{\draw[guide](\x,0)--(\x,{min(3,6/\x)});\node[below]at(\x,0){$\lab$};}\node[left]at(0,3){$3$};\node[left]at(0,1.2){$1.2$};\node[align=center]at(3.3,4.4){末态干空气494 kPa\\水汽3 kPa，总压497 kPa};
+}{横轴一绘图单位为4 L；水汽在8 L达到饱和，此后平台只适用于水汽分压}}
+\newcommand{\FullTwelveConstantPressureQ}{\FullTwelveFigure{
+\draw[thick](0,3.4)--(0,0)--(4,0)--(4,3.4);\draw[very thick](0,2.7)--(4,2.7);\draw[dashed](0,1.8)--(4,1.8);\node[align=center]at(2,1){湿空气包\\初态300 K、相对湿度50\%};\draw[vector](2,4.4)--(2,3)node[pos=0,above]{恒定外压};\draw[vector](4.7,2.7)--(4.7,1.8);\node[right]at(5,2.2){缓慢冷却};\node at(2,-.8){凝结前组成不变；另与定容过程比较};
+}{恒压冷却允许气体包收缩；不能把固定容积下的分压变化移用于这一边界}}
+\newcommand{\FullTwelveConstantPressureS}{\FullTwelveFigure{
+\begin{axis}[width=9cm,height=5cm,xmin=280,xmax=301,ymin=.6,ymax=3.2,axis lines=left,xlabel={$T/\mathrm K$},ylabel={$p_v/\mathrm{kPa}$},legend style={font=\small,draw=none,at={(.03,.97)},anchor=north west}]
+\addplot[Blue,thick,domain=280:300,samples=100]{3*exp(-44000/8.31446*(1/x-1/300))};\addlegendentry{饱和曲线}
+\addplot[DeepBlue,dashed,domain=288.6574461:300]{1.5};\addlegendentry{恒压凝结前}
+\addplot[TextGray,domain=288.0170537:300]{1.5*x/300};\addlegendentry{定容凝结前}
+\addplot[only marks,mark=*]coordinates{(288.6574461,1.5)(288.0170537,1.44008527)};\end{axis}
+}{两条路径各自与饱和线相交；恒压露点288.657 K，定容露点288.017 K，图中纵轴从0.6 kPa起}}
+\newcommand{\FullTwelveWetDryS}{\FullTwelveFigure{
+\draw[axis](0,0)--(4,0)node[right]{$p/\mathrm{kPa}$};\draw[Blue,line width=3pt](0,.8)--(2.01,.8);\draw[DeepBlue,line width=3pt](2.01,.8)--(2.34,.8);\draw[guide](2.01,0)--(2.01,1.4);\draw[guide](2.34,0)--(2.34,1.9);\draw[guide](3.17,0)--(3.17,2.2);\node[below]at(2.01,0){$2.010$};\node[above]at(2.34,1.9){$2.340$};\node[above]at(3.17,2.2){$3.170$};\node at(1.1,1.5){实际水汽分压};\node at(2,-1){湿球饱和值扣0.330 kPa；相对湿度再除干球饱和值};
+}{一绘图单位为1 kPa；蒸发修正降低推得的水汽分压，湿球的饱和压强不是实际分压}}
+\newcommand{\FullTwelveDeepBubbleQ}{\rTwoTwelveBoiling}
+\newcommand{\FullTwelveDeepBubbleS}{\FullTwelveFigure{
+\draw[thick,fill=PaleBlue](-2,-1.7)rectangle(3,2.2);\draw[fill=white,thick](.5,.2)circle(.9);\draw[<->](.5,.2)--(1.4,.2)node[midway,above]{$r$};\draw[vector](-1.7,.2)--(-.5,.2);\draw[vector](2.7,.2)--(1.5,.2);\node at(.5,2.8){外液压强 $p_l=100+49.0=149.0\,\mathrm{kPa}$};\node[align=center]at(.5,-2.5){泡内还需单界面压差0.120 kPa\\$p_b=149.120\,\mathrm{kPa},\quad T=384.49\,\mathrm K$};
+}{图中水平箭头表示外液对气泡的压力作用；泡内压强还必须补偿液气界面曲率}}
+\newcommand{\FullTwelveAirCookerQ}{\FullTwelveFigure{
+\draw[thick](0,0)rectangle(6,3);\fill[PaleBlue](.04,.04)rectangle(5.96,.7);\node at(3,.3){足量液水};\node[align=center]at(3,1.9){水汽饱和，另有干空气\\初温300 K，$p_{d0}=97.0\,\mathrm{kPa}$};\draw[vector](3,-1.3)--(3,-.1)node[pos=0,below]{加热至总压200 kPa};\node at(3,3.6){刚性密闭，气体空间不变};
+}{干空气的摩尔数固定，水汽可由液水继续补充；相平衡只约束水汽分压}}
+\newcommand{\FullTwelveAirCookerS}{\FullTwelveFigure{
+\begin{axis}[width=10cm,height=5.5cm,xmin=300,xmax=395,ymin=0,ymax=340,axis lines=left,xlabel={$T/\mathrm K$},ylabel={$p/\mathrm{kPa}$},legend style={font=\small,draw=none,at={(.03,.97)},anchor=north west}]
+\addplot[Blue,thick,domain=300:395,samples=110]{97*x/300+3*exp(-44000/8.31446*(1/x-1/300))};\addlegendentry{总压}
+\addplot[DeepBlue,dashed,domain=300:395]{97*x/300};\addlegendentry{干空气}
+\addplot[TextGray,domain=300:395,samples=110]{3*exp(-44000/8.31446*(1/x-1/300))};\addlegendentry{水汽}
+\addplot[guide]coordinates{(300,200)(368.8478568,200)(368.8478568,0)};\addplot[only marks,mark=*]coordinates{(368.8478568,200)};\end{axis}
+}{总压曲线在368.848 K达到200 kPa；此时两种分压为119.261与80.739 kPa}}
+\newcommand{\FullTwelveHeatEngineS}{\FullTwelveFigure{
+\node[draw,fill=PaleGold](H)at(0,2){热水373.15 K降至273.15 K};\node[draw](E)at(0,0){可逆热机};\node[draw,fill=PaleBlue](C)at(0,-2){0摄氏度冰水};\draw[vector](H)--node[right]{$Q_h=418.000\,\mathrm{kJ}$}(E);\draw[vector](E)--node[right]{$Q_c=356.185\,\mathrm{kJ}$}(C);\draw[vector](E)--(4,0)node[right]{$W=61.815\,\mathrm{kJ}$};\node at(3,-3){熔冰 $Q_c/L_f=1.06642\,\mathrm{kg}$};
+}{整个过程的累计能量流；热源温度连续下降，最大功由瞬时可逆效率积分得到}}
+\newcommand{\FullTwelveNormalMeltQ}{\FullTwelveMeltQ{$4.00\,\mathrm{MPa}$}{$500\,\mathrm K$}{$10.0\,\mathrm{kJ/mol}$}}
+\newcommand{\FullTwelveNormalMeltS}{\FullTwelveFigure{
+\draw[axis](0,0)--(5,0)node[right]{$\Delta T/\mathrm K$};\draw[axis](0,0)--(0,3.7)node[above]{$\Delta p/\mathrm{MPa}$};\draw[->,Blue,thick](0,0)--(4,3);\draw[guide](4,0)--(4,3)--(0,3);\node[below]at(4,0){$.200$};\node[left]at(0,3){$4.00$};\node at(2.6,4.8){$v_l-v_s=+1.00\,\mathrm{cm^3/mol}$};
+}{熔化体积差为正时升压提高熔点；实际斜率为20 MPa/K，坐标两轴采用各自标注的比例}}
+\newcommand{\FullTwelveSaturationFit}[1]{\FullTwelveFigure{
+\draw[axis](0,0)--(5,0)node[right]{$T/\mathrm K$};\draw[axis](0,0)--(0,4.8)node[above]{$p_{\rm sat}/\mathrm{kPa}$};\foreach\x/\y/\lab in{1/1/300,4/4/330}{\fill(\x,\y)circle(.05);\draw[guide](\x,0)--(\x,\y)--(0,\y);\node[below]at(\x,0){$\lab$};}\node[left]at(0,1){$2$};\node[left]at(0,4){$8$};
+\ifnum#1=1\draw[Blue,thick,domain=300:330,samples=100]plot({(\x-290)/10},{exp((4574.771392/300)*(\x-300)/\x)});\fill(2.5,2.067115)circle(.05);\draw[TextGray](2.5,2.067115)--(3.2,1.5)node[right]{315 K：4.134 kPa};\fi
+}{两个实测端点；横轴平移至290 K并以10 K为一单位，纵轴以2 kPa为一单位，插值需使用常潜热积分式}}
+\newcommand{\FullTwelveSaturationFitQ}{\FullTwelveSaturationFit{0}}
+\newcommand{\FullTwelveSaturationFitS}{\FullTwelveSaturationFit{1}}
+\newcommand{\FullTwelveHeliumQ}{\FullTwelveFigure{
+\foreach\x/\temp/\press in{0/4.20/760,5/1.20/1.00}{\draw[thick](\x,2.7)--(\x,0)--(\x+3,0)--(\x+3,2.7);\fill[PaleBlue](\x+.04,.04)rectangle(\x+2.96,.8);\node at(\x+1.5,.4){液氦};\node at(\x+1.5,1.7){$\temp\,\mathrm K$};\node[above]at(\x+1.5,3.1){$\press\,\mathrm{mmHg}$};}
+}{两个独立沸腾平衡状态；气相与液相在各自给定压强下共存，模型采用同一个有效常潜热}}
+\newcommand{\FullTwelveHeliumS}{\FullTwelveFigure{
+\draw[axis](0,0)--(6,0)node[right]{$(1/T)/\mathrm{K^{-1}}$};\draw[axis](0,0)--(0,4.2)node[above]{$\ln[p/(1\,\mathrm{mmHg})]$};\draw[Blue,thick]({6/4.2},{.5*ln(760)})--(5,0);\draw[guide]({6/4.2},0)--({6/4.2},{.5*ln(760)})--(0,{.5*ln(760)});\node[below]at({6/4.2},0){$1/4.20$};\node[below]at(5,0){$1/1.20$};\node[left]at(0,{.5*ln(760)}){$\ln760$};\node at(3.4,3.9){实际斜率 $=-l/R$};
+}{两点确定的是关于温度倒数的平均斜率；横轴一绘图单位为 $1/6\,\mathrm{K^{-1}}$，纵轴一单位为2}}
+\newcommand{\FullTwelveLatentQ}{\FullTwelveFigure{
+\draw[thick](0,0)rectangle(7,2.6);\fill[PaleBlue](.03,.03)rectangle(3.5,2.57);\node at(1.75,1.4){液相};\node at(5.25,1.4){理想蒸气};\draw[<->,thick](2.4,.8)--(4.6,.8);\node at(3.5,3.3){同一共存态：300 K、3.00 kPa};\node[align=center]at(3.5,-1){$l=44.0\,\mathrm{kJ/mol},\quad v_l=18.0\,\mathrm{cm^3/mol}$\\$\alpha_l=2.50\times10^{-4}\,\mathrm{K^{-1}}$};
+}{沿共存线变温时压强也改变；两相焓变化要沿同一条温压路径相减}}
+\newcommand{\FullTwelveLatentS}{\FullTwelveFigure{
+\draw[axis](0,0)--(5,0)node[right]{$T-T_0$};\draw[axis](0,0)--(0,3.6)node[above]{$p-p_0$};\draw[vector,Blue](0,0)--(4,2.8)node[above right]{共存方向};\draw[->,TextGray,dashed](0,0)--(4,0);\draw[->,TextGray,dashed](4,0)--(4,2.8);\node[below]at(2,0){$\dd T$};\node[right]at(4,1.3){$\dd p$};\node[align=center]at(2.4,-1.3){等压项：$(c_{pg}-c_{pl})\dd T$\\压强项：$-v_l(1-T\alpha_l)\dd p$};
+}{把共存线上的微小变化分为定压变温与定温变压两部分；两个方向共同进入潜热的全导数}}
+\newcommand{\FullTwelveCriticalQ}{\FullTwelveFigure{
+\draw[thick](0,3.6)--(0,0)--(5,0)--(5,3.6);\draw[very thick](0,2.7)--(5,2.7);\node[align=center]at(2.5,1.3){范德瓦尔斯物质\\$a=.364\,\mathrm{Pa\,m^6/mol^2}$\\$b=4.27\times10^{-5}\,\mathrm{m^3/mol}$};\draw[vector](5.7,2.7)--(5.7,1.8);\node at(2.5,-.7){改变温度与摩尔体积，寻找两个转折点合并的状态};
+}{摩尔体积 $v$ 与活塞所围总体积 $V=\nu v$ 分别计量；临界条件由同一等温线的两个体积导数给出}}
+\newcommand{\FullTwelveDropletsQ}{\FullTwelveFigure{
+\draw[fill=PaleBlue,thick](0,0)circle(.16);\draw[fill=PaleBlue,thick](5,0)circle(1.6);\node[below]at(0,-.4){10.0 nm};\node[below]at(5,-1.8){100 nm};\node at(2.5,2.3){共同温度300 K，环境水汽分压 $p_v$};\node[align=center]at(2.5,-2.8){$\sigma=.0720\,\mathrm{N/m},\quad v_l=18.0\,\mathrm{cm^3/mol}$\\两个平衡分压与变化方向待求};
+}{两滴按半径比 $1:10$ 绘制；相同温度的不同曲率可以对应不同平衡蒸气压}}
+\newcommand{\FullTwelvePressureShiftQ}{\FullTwelveFigure{
+\draw[thick](0,0)rectangle(7,3);\fill[PaleBlue](.04,.04)rectangle(6.96,1);\draw[thick](0,1)--(7,1);\node at(3.5,.5){不可压缩液体：$v_l=18.0\,\mathrm{cm^3/mol}$};\node[align=center]at(3.5,2){不溶的非凝结性气体\\液体压强 $0.100\to10.0\,\mathrm{MPa}$};\node at(3.5,3.7){保持300 K，蒸气与液体始终平衡};
+}{外加气体改变液体所受总压强；气相中待求的是该液体的平衡蒸气分压}}
+\newcommand{\FullTwelvePressureShiftS}{\FullTwelveFigure{
+\draw[axis](0,0)--(5.7,0)node[right]{$\Delta p_l/\mathrm{MPa}$};\draw[axis](0,0)--(0,4.5)node[above]{$100(p_v/p_{v0}-1)$};\draw[Blue,thick,domain=0:4.95,samples=80]plot(\x,{50*(exp(.01443268715*\x)-1)});\draw[guide](4.95,0)--(4.95,{50*(exp(.01443268715*4.95)-1)})--(0,{50*(exp(.01443268715*4.95)-1)});\node[below]at(4.95,0){$9.90$};\node[left]at(0,{50*(exp(.01443268715*4.95)-1)}){$7.406$};\node at(2.8,5.8){$RT\ln(p_v/p_{v0})=v_l\Delta p_l$};
+}{横轴一绘图单位为2 MPa，纵轴一单位为两个百分点；压强修正按指数关系累计}}

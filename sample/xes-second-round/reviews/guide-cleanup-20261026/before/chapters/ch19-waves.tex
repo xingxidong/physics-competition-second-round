@@ -1,0 +1,74 @@
+\section{真空、介质与良导体中的平面电磁波}
+\subsection{无源方程的非零解}
+无源真空中$\rho_q=0,\vect j=0$，两个场无散。对法拉第方程再取旋度，利用安培--麦克斯韦方程及矢量恒等式，得到
+\[
+ \nabla^2\vect E-c^{-2}\partial_t^2\vect E=0,\qquad
+ \nabla^2\vect B-c^{-2}\partial_t^2\vect B=0.
+\]
+“无源”只表示考察区域中没有电荷、电流，不表示场必须为零；初始波或远处源传入的波都可以满足这些方程。齐次方程的解承担了独立传播的场自由度。
+
+取$\vect E=\vect E_0\e^{\ii(\vect k\cdot\vect r-\omega t)}$、
+$\vect B=\vect B_0\e^{\ii(\vect k\cdot\vect r-\omega t)}$，代入四条方程，
+\[
+ \vect k\cdot\vect E_0=\vect k\cdot\vect B_0=0,\quad
+ \vect B_0=\frac{\vect k\times\vect E_0}{\omega},\quad
+ k=\omega/c,\quad E_0=cB_0.
+\]
+传播方向、两个场构成右手关系，电、磁都横向；两个横向偏振方向可线性组合。若选$\varphi=0,\vect A=\vect A_0\e^{\ii(\vect k\cdot\vect r-\omega t)}$，洛伦茨规范要求$\vect k\cdot\vect A_0=0$，并有$\vect E_0=\ii\omega\vect A_0$、$\vect B_0=\ii\vect k\times\vect A_0$。相位约定改变时这些虚数符号也改变，真实振幅关系保持一致。
+\ChNineteenPlaneWave
+波的相位$\vect k\cdot\vect r-\omega t$恒定的面以$\omega/k$移动。单色平面波在全空间无限延伸，是分析基元而非有限能量的真实脉冲；实际波包由许多这样的分量叠加。均匀真空中频率与波数线性相关，相速度与群速度都是$c$；介质的色散则会使二者不同。
+\subsection{极化、磁化与宏观方程}
+介质中的总电荷和总电流须分清自由部分与束缚部分。极化电荷为
+$\rho_{\rm b}=-\nabla\cdot\vect P$，随时间变化的极化对应
+$\vect j_{\rm p}=\partial_t\vect P$，两者自动满足连续性；磁化体电流为$\nabla\times\vect M$。定义$\vect D=\varepsilon_0\vect E+\vect P$、
+$\vect H=\vect B/\mu_0-\vect M$，完整宏观形式为
+\[
+ \nabla\cdot\vect D=\rho_{\rm f},\quad
+ \nabla\cdot\vect B=0,\quad
+ \nabla\times\vect E=-\partial_t\vect B,\quad
+ \nabla\times\vect H=\vect j_{\rm f}+\partial_t\vect D.
+\]
+这里$\partial_t\vect D$已经含极化电流和真空位移电流，不能再额外加一遍$\partial_t\vect P$。磁化电流则已吸收入$\vect H$的定义。形式的简洁来自把材料响应单独放入结构关系，不是把材料内的电荷和电流说成不存在。
+
+均匀、线性、各向同性且无损无色散时，$\vect D=\varepsilon\vect E$、$\vect B=\mu\vect H$。无自由源区域的平面波给
+\[
+ k=\omega\sqrt{\mu\varepsilon},\quad
+ v_{\rm ph}=\frac1{\sqrt{\mu\varepsilon}},\quad
+ Z=\frac{E_0}{H_0}=\sqrt{\frac\mu\varepsilon},\quad
+ \vect H_0=\frac1Z\uvec k\times\vect E_0.
+\]
+电场与磁场强度的比$Z$是波阻抗，单位为欧姆；电场与磁通密度的比则为$v_{\rm ph}$，单位为速度。混用$H$与$B$会漏掉磁导率。
+
+实际极化、磁化会有弛豫和共振，频率响应一般是复数；各向异性材料还可用张量描述。复数并不是可测量场本身变成了虚数，而是把相位差与耗散放入振幅表示。回到实验量时必须取实部，计算平均功率时则使用复共轭。
+\subsection{传导电流、复介电常数与衰减}
+如果材料有电导率$\sigma$，$\vect j_{\rm f}=\sigma\vect E$。采用本章的$\e^{-\ii\omega t}$约定，
+\[
+ \nabla\times\vect H=(\sigma-\ii\omega\varepsilon)\vect E
+ =-\ii\omega\varepsilon_{\rm eff}\vect E,\qquad
+ \varepsilon_{\rm eff}=\varepsilon+\frac{\ii\sigma}{\omega}.
+\]
+被动传导的虚部为正。如果改用$\e^{+\ii\omega t}$，它会变成负号；两种表示描述同一衰减，不能把一个约定的材料参数配上另一个约定的波相位。
+
+均匀介质中$k=\omega\sqrt{\mu\varepsilon_{\rm eff}}$，选择向$+z$传播且衰减的支路，写$k=k'+\ii k''$、$k''\ge0$，则振幅为$\e^{-k''z}$，强度为$\e^{-2k''z}$。波阻抗仍为$Z=\omega\mu/k$，现在也是复数，反映$E,H$之间的相位差。传播速度不能再直接用一个复数$1/\sqrt{\mu\varepsilon_{\rm eff}}$当成可测量速度，应区分相位、群传播与衰减尺度。
+
+吸收传导项进入复介电常数，可统一处理漏电介质与导体。在应用时仍须注意电导率及磁导率的频率适用范围；用一个常数$\sigma$描述材料只是当前模型，不能覆盖任意高频响应。
+\subsection{良导体与趋肤效应}
+良导体满足$\sigma\gg\omega\varepsilon$，若$\mu$近似为实数，
+\[
+ k\simeq(1+\ii)\sqrt{\frac{\mu\sigma\omega}{2}}
+ =\frac{1+\ii}{\delta},\qquad
+ \delta=\sqrt{\frac2{\mu\sigma\omega}},\qquad
+ Z\simeq(1-\ii)\sqrt{\frac{\mu\omega}{2\sigma}}.
+\]
+电、磁场都在深度$\delta$尺度内明显衰减，内部$E/H$比真空波阻抗小很多。说电场弱须带上这个比值与边界条件，不能把内部磁场当成不衰减的常量。
+\ChNineteenSkin
+频率越高，$\delta$越小，交流电流主要集中在导体表面附近，这就是趋肤效应。在长导线中有效载流截面减小，电阻损耗可因此上升。平面半空间的指数解适用于局部曲率半径远大于$\delta$的区域；细导线或频率较低时，需要求圆柱几何的完整场分布。
+
+完美导体是趋肤深度趋零、表面阻抗趋零的理想极限。它能给出反射的领先结果，却不能计算有限的吸收热；有限导体的平均吸收功率与$\operatorname{Re}Z$有关。计算波入射到“良导体”时，应说明是否只取这个领先极限，还是保留具体$\sigma$、频率和表面阻抗修正。
+\subsection{复振幅的能流与耗散检查}
+用复振幅计算平均量时，$\langle\vect S\rangle=\operatorname{Re}(\vect E_0\times\vect H_0^*)/2$，传导热功率为$\sigma|E_0|^2/2$。若忘记复共轭，具有相位差的场会给出错误的功率；若忘记二分之一，则把峰值平方当成了周期平均。即使$E,H$具有复数表示，得到的平均能流和平均热也必须是实数。
+
+在良导体半空间中，以表面切向电场振幅$E_s$归一，$E(z)=E_s\exp[-z/\delta]\exp[\ii z/\delta]$，磁场振幅为$E/Z$。平均进入导体的法向能流为$|E_s|^2\operatorname{Re}(1/Z)/2$，热密度为$\sigma|E_s|^2\exp(-2z/\delta)/2$。沿深度积分热量率得$\sigma\delta|E_s|^2/4$，与表面流入能量相同，因为$\operatorname{Re}(1/Z)=\sigma\delta/2$。这个检查把复阻抗、趋肤衰减和能量守恒直接联系起来。
+
+波数实部控制相位随位置前进，虚部控制振幅衰减，两者不能任意独立选择。材料响应固定以后，传播方程与被动边界条件一起确定平方根支路。若选了让振幅随深度增长的支路，却又没有从导体深处提供能量的源，得到的就是另一个物理边界问题，而非同一个吸收解。
+判断波的传播方向需要同时使用电场和磁场。两个瞬时电场方向相同的波，如果磁场方向相反，它们的能流方向就相反；反射边界中这种组合尤其常见。静态场也可以叠加在波上，此时总场的某个瞬时分量不再直接代表单独的波振幅，应先按已给模型分出各部分再作传播和功率判断。

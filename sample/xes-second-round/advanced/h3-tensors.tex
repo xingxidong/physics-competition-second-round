@@ -1,0 +1,79 @@
+\section{张量积、交替性与霍奇对偶}
+\subsection{矩阵乘法来自哪一个指标被缩并}
+二阶张量$\vect u\otimes\vect v$的分量为$u_i v_j$。
+若用欧氏内积把第二个指标与$\vect w$缩并，得到
+$(\vect u\otimes\vect v)\vect w=\vect u(\vect v\cdot\vect w)$。
+两个张量的并置是四阶对象$A_{ij}B_{kl}$；
+只有明确收缩$j,k$后才得到矩阵积$(AB)_{il}=A_{ij}B_{jl}$。
+因此张量积与矩阵乘法不是同一种运算。
+完全缩并$A:B=A_{ij}B_{ij}=\operatorname{tr}(A^{\mathsf T}B)$，
+而$\operatorname{tr}(AB)=A_{ij}B_{ji}$，二者不能混写。
+
+转置交换两个指标：$(A^{\mathsf T})_{ij}=A_{ji}$。
+二阶对象总能唯一分解为
+$A=S+W$，$S=(A+A^{\mathsf T})/2$，$W=(A-A^{\mathsf T})/2$。
+在三维，二者分别有6和3个独立分量。
+三阶及更高阶张量一般还含混合对称部分，不能仅用“全对称加全反对称”表示整个空间。
+
+\Mfig{t02}{
+\draw[->](0,0)--(2.1,.2)node[right]{$\vect u$};
+\draw[->](0,0)--(.5,1.7)node[above]{$\vect v$};
+\draw[->,DeepBlue](3,.7)--(4.2,.7);
+\node[draw,align=center]at(5.6,.7){$A_{ij}=u_i v_j$\\$A\vect w=\vect u(\vect v\cdot\vect w)$};
+\node[below]at(1,-.4){有序的两个指标};
+}{张量积保留两个输入方向，缩并后才变成线性变换的作用。}
+图\ref{h3:fig:t02}的顺序不能任意交换。
+对$r$阶张量，定义归一化的对称化与反对称化投影
+\[
+ (\mathcal ST)_{i_1\cdots i_r}
+ =\frac1{r!}\sum_{\sigma\in S_r}T_{i_{\sigma(1)}\cdots i_{\sigma(r)}},
+ \quad
+ (\mathcal AT)_{i_1\cdots i_r}
+ =\frac1{r!}\sum_{\sigma\in S_r}\operatorname{sgn}(\sigma)
+ T_{i_{\sigma(1)}\cdots i_{\sigma(r)}}.
+\]
+再次作用不改变结果，所以$\mathcal S^2=\mathcal S,\mathcal A^2=\mathcal A$。
+归一化的$r!$是这些算符成为投影的关键。
+\input{advanced/h3-e03.tex}
+
+\subsection{楔积保留面积信息，霍奇对偶需要度量和定向}
+交替形式的楔积满足
+$\alpha\wedge\beta=(-1)^{rs}\beta\wedge\alpha$
+（$\alpha,\beta$分别为$r,s$次形式）。
+我们采用标准规范：
+$\dd x^i\wedge\dd x^j=\dd x^i\otimes\dd x^j-\dd x^j\otimes\dd x^i$，
+所以它等于$2\mathcal A(\dd x^i\otimes\dd x^j)$。
+一般$r,s$次交替张量的楔积为
+$(r+s)!\mathcal A(\alpha\otimes\beta)/(r!s!)$；
+漏掉这个因子会使面积、体积出现二倍或六倍错误。
+
+\Mfig{t03}{
+\draw[fill=PaleBlue](0,0)--(2,0)--(2.7,1.3)--(.7,1.3)--cycle;
+\draw[->,thick](0,0)--(2,0)node[midway,below]{$u$};
+\draw[->,thick](0,0)--(.7,1.3)node[midway,left]{$v$};
+\draw[->,DeepBlue](1.35,.65)--(1.35,2.1)node[above]{$\star(u^\flat\wedge v^\flat)$};
+\node[align=left]at(5.6,.9){先得到定向面积\\再对偶为法向矢量};
+}{楔积是定向面积元素，三维叉乘是其霍奇对偶。}
+图\ref{h3:fig:t03}使用欧氏度量将矢量对应到一形式：
+$u^\flat=u_i\dd x^i$，最后再把一形式对应回矢量。
+令体积形式$\mathrm{vol}=\dd x^1\wedge\dd x^2\wedge\dd x^3$，
+霍奇对偶由$\alpha\wedge\star\beta=\langle\alpha,\beta\rangle\mathrm{vol}$确定。
+于是
+\[
+ \star1=\mathrm{vol},\quad \star\dd x^1=\dd x^2\wedge\dd x^3,\quad
+ \star(\dd x^1\wedge\dd x^2)=\dd x^3,\quad \star\mathrm{vol}=1,
+\]
+其余按循环排列，反向排列变号。
+在本章三维正定欧氏度量下，所有次数都有$\star\star\alpha=\alpha$；
+在其他维数或不定号度量下必须保留相应符号。
+叉乘和三重标积因此分别是
+$\vect u\times\vect v=[\star(u^\flat\wedge v^\flat)]^\sharp$、
+$\star(u^\flat\wedge v^\flat\wedge w^\flat)$。
+
+若另引入几何代数的乘积，关系应是
+$uv=u\cdot v+u\wedge v$。
+其中$u\wedge v$仍是二阶交替对象，不能直接把它当成叉乘矢量，
+更不能不说明定义便用同一个并置符号代替楔积、内积和矩阵乘法。
+维数计算和$\star(u^\flat\wedge\star v^\flat)=u\cdot v$
+将在练习中完成，帮助检验这些运算的输入、输出类型。
+

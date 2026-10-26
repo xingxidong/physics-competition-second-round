@@ -1,0 +1,58 @@
+\Ospace{18\baselineskip}
+\begin{examplebox}{螺旋光线的出射双曲面与残余束腰}
+圆柱光纤内，光线绕轴以半径$r$、每圈轴向前进$h$的螺旋传播，
+该处折射率为$n$。（1）求$n'(r)$；（2）从$z=0$端面入真空后，
+所有方位的出射光形成什么曲面？（3）端面加薄凸透镜$f$，求近轴束腰半径与位置。
+忽略端面反射；如不能出射，应说明原因。
+\Ofig{e04q}{
+\draw[RuleGray](0,-1)--(0,1);\draw[RuleGray](5,-1)--(5,1);
+\draw[RuleGray](0,1)--(5,1);\draw[RuleGray](0,-1)--(5,-1);
+\draw[DeepBlue,thick,->]plot[domain=0:720,samples=90]({\x/150},{.8*cos(\x)});
+\node[above]at(2.4,1.2){圆柱投影：半径$r$、螺距$h$};
+\draw[->](5,0)--(6.3,0)node[right]{$z$};
+}{螺旋的轴向与方位分量都非零，不能用普通子午光线代替。}
+\end{examplebox}
+\begin{solution}
+（1）图\ref{h5:fig:e04q}令$b=h/(2\pi)$。
+单位切向$t=(r e_\varphi+b e_z)/\sqrt{r^2+b^2}$；
+$r$恒定使沿线$n$恒定，且$\dd t/\dd s=-r e_r/(r^2+b^2)$。
+光线方程的径向分量给
+$n'(r)=-nr/(r^2+b^2)$。这是在指定半径处的局部条件；
+若同一螺距在一段半径内都适用，积分才给$n(r)\propto(r^2+b^2)^{-1/2}$。
+
+（2）端面法向为$e_z$，切向波矢连续。
+真空出射角满足$\sin\theta_{\rm out}=\eta=nr/\sqrt{r^2+b^2}$。
+只有$0\le\eta<1$有向前传播的透射光；$\eta>1$全反射，$\eta=1$为掠射极限。
+令$q=\tan\theta_{\rm out}=\eta/\sqrt{1-\eta^2}$，各方位$\varphi$的光线为
+$r_\perp(z)=r e_r(\varphi)+qz e_\varphi(\varphi)$。
+两单位矢量正交，所以$X^2+Y^2=r^2+q^2z^2$，即单叶双曲面的前半部。
+
+\Ofig{e04s1}{
+\draw[->](-.3,0)--(5.2,0)node[right]{$z$};
+\draw[DeepBlue]plot[domain=0:4.5]({\x},{sqrt(.5+.08*\x*\x)});
+\draw[DeepBlue]plot[domain=0:4.5]({\x},{-sqrt(.5+.08*\x*\x)});
+\draw[<->](0,0)--(0,.707)node[left]{$r$};
+\node[right,align=left]at(5.7,.7){每根光线为直线\\包络截面半径随$z$增加};
+}{解图一：曲面轮廓是双曲线，但单根出射光线并未弯曲。}
+（3）近轴要求$q\ll1,r/f\ll1$，图\ref{h5:fig:e04s1}出射光经薄透镜获得径向角增量$-r e_r/f$，
+方位角分量$q e_\varphi$不变。
+于是$\rho(z)^2=r^2(1-z/f)^2+q^2z^2$。
+展开$\rho^2=r^2-2r^2z/f+(r^2/f^2+q^2)z^2$，
+令$\dd\rho^2/\dd z=-2r^2/f+2(r^2/f^2+q^2)z=0$。
+二次项系数为正，故该驻点为唯一极小；
+把$z_*$代回$\rho^2$后得到
+\[
+ z_*=\frac{fr^2}{r^2+q^2f^2},\qquad
+ w_*=\frac{r|q|f}{\sqrt{r^2+q^2f^2}} .
+\]
+\Ofig{e04s2}{
+\Olens{0}{1.2}\draw[->](-.3,0)--(5.8,0)node[right]{$z$};
+\draw[DeepBlue]plot[domain=0:5]({\x},{sqrt(.8*(1-\x/3)^2+.06*\x*\x)});
+\draw[DeepBlue]plot[domain=0:5]({\x},{-sqrt(.8*(1-\x/3)^2+.06*\x*\x)});
+\draw[dashed](1.8,-1.2)--(1.8,1.2)node[above]{$z_*$};
+\draw[dashed](3,-1.2)--(3,1.2)node[above]{$f$};
+}{解图二：图作包络示意，束腰在$f$前，非零方位动量阻止理想点聚焦。}
+图\ref{h5:fig:e04s2}的残余束腰来自方位分量，透镜的径向折射不能消除它。
+$q\to0$才有$z_*\to f,w_*\to0$的射线极限；真实波束还受衍射限制。
+若出射角很大，上述薄透镜角增量不再准确，不能把近轴式当精确大角度答案。
+\end{solution}

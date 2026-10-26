@@ -1,0 +1,85 @@
+\newcommand{\chThirteenFigure}[3]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering #1\bookcaption{#2\ifcsname FullThirteenLegacySeen#3\endcsname\else\label{r2ch13:fig:#3}\expandafter\gdef\csname FullThirteenLegacySeen#3\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\chThirteenDirections}{\chThirteenFigure{\begin{tikzpicture}[scale=.85]
+\draw[ground] (0,0) circle(1.5);\draw[guide] (-1.5,0) arc(180:360:1.5 and .35);\draw[thin] (1.5,0) arc(0:180:1.5 and .35);
+\draw[axis] (0,-1.8)--(0,2) node[above]{$z$};\draw[vector] (0,0)--(1.05,1.07) node[right]{$\vect v$};\draw[thin] (0,.6) arc(90:46:.6);\node at (.3,.8){$\theta$};
+\draw[curve] (-1.05,1.07) arc(180:360:1.05 and .23);\node[right,align=left] at (2,1){$\dd\Omega=\sin\theta\dd\theta\dd\varphi$\\$f_\theta=\sin\theta/2$};
+\end{tikzpicture}}{均匀方向按球面面积取样，极角本身并非均匀分布}{directions}}
+\newcommand{\chThirteenBranches}{\chThirteenFigure{\begin{tikzpicture}
+\draw[axis](-2.2,0)--(2.5,0)node[right]{$x$};\draw[axis](0,0)--(0,2.6)node[above]{$E=x^2/2$};\draw[curve,domain=-2:2,samples=70]plot(\x,{.5*\x*\x});
+\draw[guide](-1.4,.98)--(1.4,.98);\fill(-1.4,.98)circle(2pt);\fill(1.4,.98)circle(2pt);\node[below]at(-1.4,0){$-\sqrt{2E}$};\node[below]at(1.4,0){$+\sqrt{2E}$};
+\node[align=left,right]at(3,.9){同一能量有两条分支\\各支贡献均须相加};\end{tikzpicture}}{平方变换将正负两个取值映射到同一非负取值}{branches}}
+\newcommand{\chThirteenBinaryEntropy}{\chThirteenFigure{\begin{tikzpicture}\begin{axis}[width=9cm,height=4.2cm,xmin=0,xmax=1,ymin=0,ymax=.8,xlabel={$p$},ylabel={$h(p)$},axis lines=left,xtick={0,.5,1},ytick={0,.693147},yticklabels={0,$\ln2$}]
+\addplot[DeepBlue,thick,domain=.001:.999,samples=90]{-x*ln(x)-(1-x)*ln(1-x)};\addplot[densely dashed,TextGray]coordinates{(.5,0)(.5,.693147)};
+\end{axis}\end{tikzpicture}}{二元信息熵在等概率处最大；确定结果的熵为零}{binary}}
+\newcommand{\chThirteenJoint}{\chThirteenFigure{\begin{tikzpicture}
+\foreach \x/\y/\t in {0/0/{p_{11}},2/0/{p_{12}},0/1.3/{p_{21}},2/1.3/{p_{22}}}{\draw[fill=PaleBlue](\x,\y)rectangle++(2,1.3);\node at(\x+1,\y+.65){$\t$};}
+\node[left]at(0,.65){$X_1$};\node[left]at(0,1.95){$X_2$};\node[above]at(1,2.6){$Y_1$};\node[above]at(3,2.6){$Y_2$};\node[right,align=left]at(4.5,1.3){边缘概率由行、列求和\\独立要求每格满足 $p_{ij}=p_iq_j$};
+\end{tikzpicture}}{联合分布包含相关信息，仅给边缘分布还不能确定每个格点}{joint}}
+\newcommand{\chThirteenPhaseEllipse}{\chThirteenFigure{\begin{tikzpicture}
+\draw[axis](-2.5,0)--(2.7,0)node[right]{$q$};\draw[axis](0,-1.3)--(0,1.5)node[above]{$p$};\draw[curve](0,0)ellipse(2 and 1);\draw[vector](-.4,.98)--(.4,.98);
+\node[below]at(2,0){$A$};\node[below]at(-2,0){$-A$};\node[right,align=left]at(3,.3){相角均匀\\转折点附近位置变化慢};\end{tikzpicture}}{固定能量的振子轨道；均匀相角投影到位置轴后密度不均匀}{ellipse}}
+\newcommand{\chThirteenBath}{\chThirteenFigure{\begin{tikzpicture}
+\draw[fill=PaleBlue,ground](0,0)rectangle(7,2.5);\node at(4.7,1.6){热库 $E_{\rm tot}-E_i$};\draw[fill=white,ground](.5,.5)rectangle(2.8,2);\node at(1.65,1.25){小系统 $E_i$};\draw[vector](2.8,.8)--(4,.8);\draw[vector](4,1.1)--(2.8,1.1);
+\end{tikzpicture}}{总体能量固定，小系统的能量可随热库交换而涨落}{bath}}
+\newcommand{\chThirteenVelocityShell}{\chThirteenFigure{\begin{tikzpicture}
+\fill[PaleBlue](0,0)circle(1.65);\fill[white](0,0)circle(1.4);\draw[ground](0,0)circle(1.4);\draw[thin](0,0)circle(1.65);\draw[axis](0,0)--(2.1,0)node[right]{$v_x$};\draw[axis](0,0)--(0,2.1)node[above]{$v_y$};\draw[vector](0,0)--(.99,.99)node[midway,above left]{$v$};
+\node[align=left,right]at(2.8,.5){三维球壳体积 $4\pi v^2\dd v$\\图为球壳的二维截面};\end{tikzpicture}}{从速度矢量分布求速率分布时必须计入球壳测度}{shell}}
+\newcommand{\chThirteenMaxwellTemperatures}{\chThirteenFigure{\begin{tikzpicture}\begin{axis}[width=10cm,height=4.5cm,xmin=0,xmax=4,ymin=0,ymax=1.7,axis lines=left,xlabel={$v/v_{\rm mp}(T_0)$},ylabel={无量纲密度},legend style={at={(.98,.98)},anchor=north east,draw=none,font=\small}]
+\addplot[DeepBlue,thick,domain=0:4,samples=90]{4/sqrt(pi)*x^2/(.5^1.5)*exp(-x^2/.5)};\addlegendentry{$T_0/2$}
+\addplot[Blue,thick,domain=0:4,samples=90]{4/sqrt(pi)*x^2*exp(-x^2)};\addlegendentry{$T_0$}
+\addplot[TextGray,dashed,domain=0:4,samples=90]{4/sqrt(pi)*x^2/(2^1.5)*exp(-x^2/2)};\addlegendentry{$2T_0$}
+\end{axis}\end{tikzpicture}}{同一质量的气体升温后速率曲线展宽、右移；各曲线面积仍为1}{temperatures}}
+\newcommand{\chThirteenImpact}{\chThirteenFigure{\begin{tikzpicture}
+\fill[PaleBlue](0,0)rectangle(3,2);\draw[ground](3,-.3)--(3,2.3);\draw[guide](0,0)--(0,2);\draw[vector](.5,.7)--(3,.7);\node[above]at(1.4,.7){$v_x>0$};\draw[component](3,1.4)--(.6,1.4);\node[above]at(1.8,1.4){反射};\draw[<->](0,-.4)--(3,-.4)node[midway,below]{$v_x\dd t$};\node[right]at(3,2){面元 $A$};
+\end{tikzpicture}}{到达壁面的粒子来自法向厚度为 $v_x\dd t$ 的柱体；反射还传递两倍法向动量}{impact}}
+\newcommand{\chThirteenWorkHeat}{\chThirteenFigure{\begin{tikzpicture}
+\foreach \x/\text in {0/初态,3/移动能级,6/改变占据}{\draw[ground](\x,0)--++(1.5,0);\node[below]at(\x+.75,-.2){\text};}
+\draw[ground](0,1.5)--(1.5,1.5)(3,2.1)--(4.5,2.1)(6,2.1)--(7.5,2.1);\draw[guide](3,1.5)--(4.5,1.5);\draw[vector](3.2,1.5)--(3.2,2.1);
+\foreach\x in {.25,.55,.85,1.15,3.25,3.55,3.85,4.15,6.3,6.75,7.2}{\fill(\x,.1)circle(2pt);}\fill(.75,1.6)circle(2pt);\fill(3.75,2.2)circle(2pt);\fill(6.5,2.2)circle(2pt);\fill(7,2.2)circle(2pt);
+\end{tikzpicture}}{功项移动能级，热项重新分配占据；两项分别对应内能微分中的能级变化与占据概率变化}{workheat}}
+\newcommand{\chThirteenDrawTree}{\chThirteenFigure{\begin{tikzpicture}[level distance=2cm,level 1/.style={sibling distance=4.6cm},level 2/.style={sibling distance=2.2cm}]
+\node{首次取球}child{node{红}child{node{红}edge from parent node[left]{$3/5$}}child{node{蓝}edge from parent node[right]{$2/5$}}edge from parent node[left]{$4/6$}}child{node{蓝}child{node{红}edge from parent node[left]{$4/5$}}child{node{蓝}edge from parent node[right]{$1/5$}}edge from parent node[right]{$2/6$}};
+\end{tikzpicture}}{不放回抽样使第二次概率依赖第一次结果}{tree}}
+\newcommand{\chThirteenEnergyDensity}{\chThirteenFigure{\begin{tikzpicture}\begin{axis}[width=9cm,height=4.2cm,axis lines=left,xmin=0,xmax=4,ymin=0,ymax=2.9,xlabel={$E$},ylabel={$f_E(E)$}]
+\addplot[DeepBlue,thick,domain=.04:4,samples=100]{exp(-x)/sqrt(pi*x)};\node[anchor=west,font=\small]at(axis cs:1,1.5){零附近发散，但积分有限};\end{axis}\end{tikzpicture}}{单分量高斯速度对应的平方能量密度；靠近零的奇点可积}{energy}}
+\newcommand{\chThirteenGroupTree}{\chThirteenFigure{\begin{tikzpicture}
+\node at(0,0){骰子};\node at(3,1){奇数组 $0.6$};\node at(3,-1){偶数组 $0.4$};\draw[component](.5,.1)--(2,1);\draw[component](.5,-.1)--(2,-1);\node[right]at(5,1){条件概率 $(2/3,1/6,1/6)$};\node[right]at(5,-1){条件概率 $(1/2,1/4,1/4)$};
+\end{tikzpicture}}{先分组再识别组内点，组内熵按所在组概率加权}{group}}
+\newcommand{\chThirteenInterval}{\chThirteenFigure{\begin{tikzpicture}\begin{axis}[width=9cm,height=4.3cm,axis lines=left,xmin=0,xmax=3,ymin=0,ymax=1,xlabel={$x=v/v_{\rm mp}$},ylabel={$G(x)$}]
+\addplot[draw=none,fill=Blue,fill opacity=.22,domain=1:2,samples=60] {4/sqrt(pi)*x^2*exp(-x^2)}\closedcycle;\addplot[DeepBlue,thick,domain=0:3,samples=100]{4/sqrt(pi)*x^2*exp(-x^2)};\addplot[guide]coordinates{(1,0)(1,.8302)};\addplot[guide]coordinates{(2,0)(2,.1653)};
+\end{axis}\end{tikzpicture}}{阴影面积给出 $v_{\rm mp}$ 到 $2v_{\rm mp}$ 的粒子比例}{interval}}
+\newcommand{\chThirteenExit}{\chThirteenFigure{\begin{tikzpicture}\begin{axis}[width=9cm,height=4.4cm,axis lines=left,xmin=0,xmax=3,ymin=0,ymax=1, xlabel={$x=v/v_{\rm mp}$},ylabel={概率密度},legend style={at={(.98,.98)},anchor=north east,draw=none,font=\small}]
+\addplot[Blue,thick,domain=0:3,samples=90]{4/sqrt(pi)*x^2*exp(-x^2)};\addlegendentry{容器随机选粒子}
+\addplot[DeepBlue,thick,dashed,domain=0:3,samples=90]{2*x^3*exp(-x^2)};\addlegendentry{从小孔逸出}
+\end{axis}\end{tikzpicture}}{逸出样本按穿孔频率加权，快粒子所占比例更大}{exit}}
+\newcommand{\chThirteenGravity}{\chThirteenFigure{\begin{tikzpicture}\begin{axis}[width=8.8cm,height=4.2cm,axis lines=left,xmin=0,xmax=3,ymin=0,ymax=1.1,xlabel={$z/H$},ylabel={$n(z)/n(0)$}]
+\addplot[DeepBlue,thick,domain=0:3,samples=70]{exp(-x)};\addplot[guide]coordinates{(1,0)(1,.367879)};\node[anchor=west,font=\small]at(axis cs:1.4,.65){$H=kT/(mg)$};\end{axis}\end{tikzpicture}}{等温重力场中数密度随高度指数降低，图不表示绝热大气}{gravity}}
+\newcommand{\chThirteenLevels}{\chThirteenFigure{\begin{tikzpicture}
+\draw[ground](0,0)--(2,0)node[right]{$0,\ g_0=1$};\foreach\x in{0,.75,1.5}{\draw[ground](\x,1.8)--++(.5,0);}\node[right]at(2,1.8){$\Delta,\ g_1=3$};\draw[<->](-.5,0)--(-.5,1.8)node[midway,left]{$\Delta$};\node[right,align=left]at(5,.8){三个不同微观态\\处于同一能量高度};\end{tikzpicture}}{同一激发能级的简并度影响整个能级的占据概率}{levels}}
+\newcommand{\chThirteenCapacity}{\chThirteenFigure{\begin{tikzpicture}\begin{axis}[width=9cm,height=4.3cm,axis lines=left,xmin=0,xmax=3,ymin=0,ymax=1.2,xlabel={$kT/\Delta$},ylabel={$C/(Nk)$},legend style={at={(.98,.98)},anchor=north east,draw=none,font=\small}]
+\addplot[Blue,thick,domain=.05:3,samples=110]{(1/x)^2*exp(-1/x)/(1+exp(-1/x))^2};\addlegendentry{$g_1/g_0=1$}
+\addplot[DeepBlue,dashed,thick,domain=.05:3,samples=110]{(1/x)^2*3*exp(-1/x)/(1+3*exp(-1/x))^2};\addlegendentry{$g_1/g_0=3$}
+\end{axis}\end{tikzpicture}}{两能级热容低温和高温都趋零，简并度同时改变峰高和峰位}{capacity}}
+\newcommand{\chThirteenAdiabatic}{\chThirteenFigure{\begin{tikzpicture}\begin{axis}[width=8.8cm,height=4.2cm,axis lines=left,xmin=.8,xmax=2.2,ymin=.8,ymax=2.2,xlabel={$\omega/\omega_0$},ylabel={$T/T_0$},legend style={at={(.03,.97)},anchor=north west,draw=none,font=\small}]
+\addplot[DeepBlue,thick,domain=1:2]{x};\addlegendentry{可逆绝热}
+\addplot[Blue,dashed,thick,domain=1:2]{1};\addlegendentry{等温}
+\end{axis}\end{tikzpicture}}{频率加倍时，经典振子可逆绝热温度加倍；等温过程需向热库放热}{adiabatic}}
+\newcommand{\chThirteenThreeStates}{\chThirteenFigure{\begin{tikzpicture}\begin{axis}[width=8cm,height=4cm,ybar,bar width=16pt,xmin=-.5,xmax=2.5,ymin=0,ymax=.75,xlabel={$\varepsilon_i/\varepsilon$},ylabel={$p_i$},xtick={0,1,2},axis lines=left]
+\addplot[fill=Blue,draw=DeepBlue]coordinates{(0,.616204)(1,.267592)(2,.116204)};\end{axis}\end{tikzpicture}}{固定平均能量的三状态最大熵分布；状态数不是能量上限的倍数}{threestates}}
+\newcommand{\chThirteenPhotons}{\chThirteenFigure{\begin{tikzpicture}
+\draw[ground](3,-1.7)--(3,1.7);\draw[vector](0,1.2)--(3,0);\draw[vector](3,0)--(0,-1.2);\draw[guide](-.3,0)--(3.8,0)node[right]{法线};\node[above]at(.7,1.25){入射方向};\node[right]at(3,1.1){壁面};\node[below]at(.7,-1.25){镜面反射};\draw[thin](2.2,.32)arc(158.199:180:.862);\draw[thin](2.138,0)arc(180:201.801:.862);\node at(1.9,.18){$\theta$};\node at(1.9,-.18){$\theta$};
+\end{tikzpicture}}{光子的能流和法向动量流具有不同角权重；图示为截面}{photons}}
+\newcommand{\chThirteenOscillator}{\chThirteenFigure{\begin{tikzpicture}\begin{axis}[width=9cm,height=4.2cm,axis lines=left,xmin=-1.1,xmax=1.1,ymin=0,ymax=2,xlabel={$q/A$},ylabel={无量纲位置密度}]
+\addplot[DeepBlue,thick,domain=-.98:.98,samples=120]{1/(pi*sqrt(1-x*x))};\addplot[draw=none,fill=Blue,fill opacity=.22,domain=-.5:.5,samples=50]{1/(pi*sqrt(1-x*x))}\closedcycle;
+\end{axis}\end{tikzpicture}}{固定能量振子的时间取样偏重转折点；中央阴影概率须对密度积分}{oscillator}}
+\newcommand{\chThirteenWalk}{\chThirteenFigure{\begin{tikzpicture}
+\draw[axis](-3,0)--(3.5,0)node[right]{$x$};\foreach\x in{-3,-2,-1,0,1,2,3}{\draw[fill=white](\x,0)circle(.07);}\draw[vector](0,.5)--(1,.5)node[midway,above]{$p$};\draw[component](0,-.5)--(-1,-.5)node[midway,below]{$1-p$};\draw[<->](1,-.9)--(2,-.9)node[midway,below]{$a$};
+\end{tikzpicture}}{每一步位移为 $+a$ 或 $-a$；有偏行走同时具有漂移与扩散}{walk}}
+\newcommand{\chThirteenZipper}{\chThirteenFigure{\begin{tikzpicture}
+\foreach\x in{0,1,2,3,4}{\draw[ground](\x,.5)--(\x+.7,.5);\draw[ground](\x,-.5)--(\x+.7,-.5);}\foreach\x in{2,3,4}{\draw[ground](\x+.35,-.5)--(\x+.35,.5);}\node[above]at(.85,.8){已打开两节};\node[above]at(3.3,.8){仍闭合};\draw[component](-.6,0)--(.1,0);\node[left]at(-.6,0){仅从一端打开};
+\end{tikzpicture}}{拉链模型的允许状态按连续打开节数计；不是五个独立二能级开关}{zipper}}
+\newcommand{\chThirteenTail}{\chThirteenFigure{\begin{tikzpicture}\begin{axis}[width=8.8cm,height=4cm,axis lines=left,xmin=0,xmax=4,ymin=0,ymax=1,xlabel={$v/v_{\rm mp}$},ylabel={$G$}]
+\addplot[draw=none,fill=Blue,fill opacity=.22,domain=2:4,samples=70]{4/sqrt(pi)*x*x*exp(-x*x)}\closedcycle;\addplot[DeepBlue,thick,domain=0:4,samples=100]{4/sqrt(pi)*x*x*exp(-x*x)};\addplot[guide]coordinates{(2,0)(2,.1653)};
+\end{axis}\end{tikzpicture}}{超过两倍最概然速率的粒子来自尾部面积；密度在端点的值不是概率}{tail}}
+\newcommand{\chThirteenGapChange}{\chThirteenFigure{\begin{tikzpicture}
+\draw[ground](0,0)--(2,0);\draw[ground](0,1)--(2,1)node[right]{$kT$};\draw[ground](5,0)--(7,0);\draw[ground](5,2)--(7,2)node[right]{$2kT$};\draw[vector](3,1)--(4.5,1);\node[above]at(3.7,1){等温};\node[below]at(1,-.2){$p_1=0.26894$};\node[below]at(6,-.2){$p_2=0.11920$};\end{tikzpicture}}{增加能隙时激发概率下降；移动能级做正功，重新分配占据向热库放热}{gapchange}}

@@ -1,0 +1,87 @@
+{
+  "status": "sample_reviewed",
+  "completed_on": "2026-10-04",
+  "revision": "expanded-oscillations-with-verified-figures",
+  "scope": "第4章审阅稿；非全书发布",
+  "artifacts": {
+    "chapter-04-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第04章_简谐振动_含详解.pdf",
+      "sha256": "77bd30b89f345ec6e6a2b5a7cdad10140d7880ecaa01381a1945395b1244e70a",
+      "pages": 49
+    },
+    "chapter-04-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第04章_简谐振动_无解答.pdf",
+      "sha256": "247a256407528d385c9d7032e6795241c6d5bf0271809cb3e18568d9e64025f8",
+      "pages": 6
+    }
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch04-benzene-trace.tex": "456592ce2d2c0b25a3817d40ca8bae4caad5d4cc27ae09e5fb825c491db24e56",
+    "chapters/ch04-damped-detail.tex": "d8a5b585fa30ef23513488d43c76fa0e898fb16472069b159e2222e1a25e8283",
+    "chapters/ch04-diagrams.tex": "0578996501e48a9ef56c195ef781f54ae358a629e8f835edf57c8c76918d1037",
+    "chapters/ch04-examples.tex": "60b4710cdee8cf021dcd08535e00db7c43bc6d09f632baa4cc7f17cb115cabfb",
+    "chapters/ch04-extra-practice.tex": "69c9ce53a0f68445d02f7e016ec7ac13640a10233bedce9212a37564a03a9978",
+    "chapters/ch04-extra-solutions.tex": "41133a3d72292f170c4063e15c84f394405017000ee5f7ddecbf91658ea48ad1",
+    "chapters/ch04-harmonic-detail.tex": "d5273f9395cfe27823c2a1ecc33192e346ae6faba9e12329851f7d3f72db41a0",
+    "chapters/ch04-lattice-detail.tex": "9310c428d654dfb1354b5fac571e8965f21c642ba756e6972020bcf0a43879f5",
+    "chapters/ch04-modes-detail.tex": "9836813b0a37db70f7ba75723cadd45f7c2ab863e41a93eb8e08ff75c69716d6",
+    "chapters/ch04-nonlinear-detail.tex": "9144235b570b8eb6e5cd351a13f9169803f2aca65ccc1c2cc2b94cea8f93e3f7",
+    "chapters/ch04-practice.tex": "ed4c2f6e2233ff2977e98bd453162b0549fa5f2a55966d53acd18c338f52c945",
+    "chapters/ch04-solutions.tex": "3804759c6b0e4da6a5cb9163a248007ad7aeaa4e67461acdef6198beacb94cf4",
+    "chapters/ch04-theory.tex": "9cf78ae677f2a862838aad906f85404369b210e2f0a2619d5cd7353306cc3f0d",
+    "chapters/ch04.tex": "9be04f86fbf47c5892217607f724f9c71ea86bbcc6996ff5ec272df187b8ac26",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "evidence_sha256": {
+    "reviews/ch04-expanded-20261004/README.md": "108e9825d26fbb8b4cce87bbd7aa9fd2eccb95358b873c694bb0bb7e40bfa4b0",
+    "reviews/ch04-expanded-20261004/before.json": "69a9680089d85cfce5437ac8cbd1422193971345a4fe2200bb18d9bb7a6967c0",
+    "reviews/ch04-expanded-20261004/benzene-vectorization.json": "4b444c09a2d5a2263f37ba6863492ae1093ab34966abe4e0d37a1c68a3341438",
+    "reviews/ch04-expanded-20261004/build_sample.py": "6d4c8a3db70c0c5e080bc1914f19a5566ecabc2d99919a6aa5b524482c443b9f",
+    "reviews/ch04-expanded-20261004/check_content.py": "f72931579e77adc599bd35beacbf0ce8ef8b2f0f43e3bf3cbad7420a376f7c29",
+    "reviews/ch04-expanded-20261004/check_physics.py": "9e1fd9d54014f9c856214b0919142f2e1ef0747d5412ee01f3e5711c83b5a52c",
+    "reviews/ch04-expanded-20261004/check_sample.py": "71a87fe9b923585fee899e0181f2faefedcf10bb6d0f45605bd6a319f9165d9e",
+    "reviews/ch04-expanded-20261004/content_checks.json": "109cf70b7f3f1a94b201bb0584bc649edf464fa91338df206e154b45727f56bb",
+    "reviews/ch04-expanded-20261004/finalize.py": "124bd42dbb127714e974dc13862351d327bb2fbdd6893bf4fa5fc0ef20707367",
+    "reviews/ch04-expanded-20261004/pdf_checks.json": "cbbf9503d5e8ba2e034e153cf0973983653ded58a188c03e00a892c61eb00cae",
+    "reviews/ch04-expanded-20261004/physics_checks.json": "1f4933ae2a53b6a709ae612cfb05a4645560ed86bceddc7ea1487ece6c92e98d",
+    "reviews/ch04-expanded-20261004/render/chapter-04-sample-contact-01.jpg": "f4a3629f0f3e776e6a66fdcd4b69bc5093cc91c47fc187274936e082358b75fe",
+    "reviews/ch04-expanded-20261004/render/chapter-04-sample-contact-02.jpg": "83e4001c98b5c4a3eacccfea7134daaed578ba111842fba2a38b39a27f1bfcc1",
+    "reviews/ch04-expanded-20261004/render/chapter-04-sample-contact-03.jpg": "34331a893976a7bf0a145396670c9fee1fd4b10d7f9d0a7e0c1ce526251cafc0",
+    "reviews/ch04-expanded-20261004/render/chapter-04-sample-contact-04.jpg": "9bb2cf957a6d90130b027dcc05407ba371d419d946c00a63d52b344f22aa79ee",
+    "reviews/ch04-expanded-20261004/render/chapter-04-sample-contact-05.jpg": "b0d35134b371e92c617b0ee0da19a0333ba1b79d980bff34a915cf577e0c2d3e",
+    "reviews/ch04-expanded-20261004/render/chapter-04-sample-contact-06.jpg": "6eccc042c6bb7550849a38d0d79b6e80284670eb575f5e868052c14ba3455714",
+    "reviews/ch04-expanded-20261004/render/chapter-04-training-sample-contact-01.jpg": "0b6c89f14990d64d7b7079f6cffd22a5627d384e8aa763328f35719dd6e9904d",
+    "reviews/ch04-expanded-20261004/render/figures-contact-01.jpg": "ab7665bcd32504ad8792b24b0b2c75a4125d047fd26441d43e3d526a51440b59",
+    "reviews/ch04-expanded-20261004/render/figures-contact-02.jpg": "1741318c91ea33a386f8c2e5ca5d2bf0bcc981c3a26687c5af48466466f01023",
+    "reviews/ch04-expanded-20261004/render/figures-contact-03.jpg": "6d7162aa043c8d13ade533ec408678838730bdc6df3606cbd2fdec2db17d27d8",
+    "reviews/ch04-expanded-20261004/render/figures-contact-04.jpg": "6f2e039245ddf4e1a8e826a4eacabde8f48497b7aa5b22a34f9de2af0322f2cb",
+    "reviews/ch04-expanded-20261004/render/figures-contact-05.jpg": "bfc6dd7f11c6a6a3172e2d8441e685e0e0ac0ba7957d3c140ce847c77b1b6da7"
+  },
+  "visual_review": {
+    "pages": "49页讲义与6页训练版逐页联系表核查",
+    "figures": 33,
+    "zoomed_figure_numbers": [
+      13,
+      20,
+      24,
+      30
+    ],
+    "notes": "保留19幅原资料题图/理论图，另有底稿补充的2幅图；新增12幅图。苯分子图30模式转为逐模矢量轮廓，曲线用解析式绘制。"
+  },
+  "pedagogical_review": {
+    "solutions": 19,
+    "examples": 5,
+    "training": 14,
+    "record": "reviews/ch04-expanded-20261004/README.md"
+  },
+  "source_review_scope": "学生资料物理73—98页、习题物理36—39页；原六题保留，五理论模块排除例题后的汉字量均达到原资料。",
+  "compile_note": "项目既有XeLaTeX导出成功；内置编辑器受多文件及系统字体读取限制，原生预览未验证成功。",
+  "model_limits": [
+    "链题采用地面链堆静止、完全非弹性接合/停止的理想模型，振幅须小且缓变。",
+    "斜劈题计数只包含释放后的正时间极值；落地后不延用原运动方程。",
+    "苯分子图按所给资料逐模矢量描绘，标注频率是资料中的示意数值，未独立开展分子光谱计算。"
+  ],
+  "unresolved_findings": []
+}

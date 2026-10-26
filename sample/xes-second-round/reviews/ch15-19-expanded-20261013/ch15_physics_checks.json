@@ -1,0 +1,202 @@
+{
+  "status": "passed",
+  "count": 39,
+  "checks": [
+    {
+      "name": "charged middle-node constraint",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "charged middle-node energy",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "grounded-sphere image force from energy",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "neutral-sphere image force from energy",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "neutral-sphere far-field leading term",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "nonlinear work integrated along charge curve",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "Langevin weak-field expansion",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "Langevin x=3",
+      "method": "independent numerical evaluation",
+      "passed": true
+    },
+    {
+      "name": "reverse-connected capacitor dissipation",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "pull-in force at critical voltage",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "pull-in curvature at critical voltage",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "graded-permittivity bound volume charge",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "graded-permittivity total bound charge",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "charged soap-bubble equilibrium",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "charged soap-bubble linear frequency",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "dipole transverse Green derivative a=1, d=1.4",
+      "method": "independent numerical evaluation",
+      "passed": true
+    },
+    {
+      "name": "dipole radial Green derivative a=1, d=1.4",
+      "method": "independent numerical evaluation",
+      "passed": true
+    },
+    {
+      "name": "dipole transverse Green derivative a=0.7, d=2.1",
+      "method": "independent numerical evaluation",
+      "passed": true
+    },
+    {
+      "name": "dipole radial Green derivative a=0.7, d=2.1",
+      "method": "independent numerical evaluation",
+      "passed": true
+    },
+    {
+      "name": "dipole transverse Green derivative a=2, d=5",
+      "method": "independent numerical evaluation",
+      "passed": true
+    },
+    {
+      "name": "dipole radial Green derivative a=2, d=5",
+      "method": "independent numerical evaluation",
+      "passed": true
+    },
+    {
+      "name": "dipole far-field radial kernel",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "dipole far-field transverse kernel",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "charged insulating spherical-layer field energy",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "solid-sphere energy limit",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "thin-sphere energy limit",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "hemisphere pressure integral",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "reciprocity charge partition sums",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "electron cloud integrated charge",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "electron cloud potential differentiated",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "electron cloud restoring-field slope",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "dielectric cavity coefficient aa",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "dielectric cavity coefficient bb",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "dielectric cavity coefficient cc",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "dielectric cavity coefficient dd",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "liquid-surface integrated bound charge",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "liquid total bound charge includes source-local term",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "switch process 1 heat",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "switch process 3 heat",
+      "method": "independent symbolic derivation",
+      "passed": true
+    }
+  ],
+  "limits": "These derivations check selected formulas and constraints; they do not replace source-page and visual review."
+}

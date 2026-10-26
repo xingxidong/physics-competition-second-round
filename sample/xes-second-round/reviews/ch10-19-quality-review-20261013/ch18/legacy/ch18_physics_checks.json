@@ -1,0 +1,227 @@
+{
+  "status": "passed",
+  "count": 37,
+  "checks": [
+    {
+      "name": "rolling zero mean displacement constraint",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "rolling induced electromagnetic translational inertia",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "rolling induced rotational inertia",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "rolling full force/torque friction ratio",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "rolling no-field acceleration limit",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "rolling no-contrast acceleration limit",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "cube actual motional-EMF network integrated through stretch",
+      "method": "independent numerical integration",
+      "passed": true
+    },
+    {
+      "name": "cube integral KCL in all vertices after stretch",
+      "method": "independent numerical integration",
+      "passed": true
+    },
+    {
+      "name": "cube actual motional-EMF network integrated through compress",
+      "method": "independent numerical integration",
+      "passed": true
+    },
+    {
+      "name": "cube integral KCL in all vertices after compress",
+      "method": "independent numerical integration",
+      "passed": true
+    },
+    {
+      "name": "frozen-grid force vanishes at cooling height",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "frozen-grid period eliminates unknown mass",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "frozen-grid upward and restoring force sample",
+      "method": "independent numerical integration",
+      "passed": true
+    },
+    {
+      "name": "shunt close circuit differential equation",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "shunt close current continuity",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "shunt open circuit differential equation",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "shunt open current continuity",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "parallel mutual equal terminal voltage",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "parallel mutual main-loop voltage",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "parallel mutual difference-flux invariant",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "same-direction coax inner current fraction",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "LC transfer coupled equation 1",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "LC transfer coupled equation 2",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "exact LC transfer phase and zero currents m=2,n=1",
+      "method": "independent numerical integration",
+      "passed": true
+    },
+    {
+      "name": "exact LC transfer phase and zero currents m=3,n=2",
+      "method": "independent numerical integration",
+      "passed": true
+    },
+    {
+      "name": "exact LC transfer phase and zero currents m=4,n=1",
+      "method": "independent numerical integration",
+      "passed": true
+    },
+    {
+      "name": "RC transient entire node equation",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "RC initial capacitor discharge current",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "RC initial voltage continuity",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "RC missing-load limit",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "sliding rod energy conservation",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "sliding rod damped coupled ODE terminal values",
+      "method": "independent numerical integration",
+      "passed": true
+    },
+    {
+      "name": "Faraday disk distributed emf",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "RL source/field/heat energy",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "finite voltage pulse all-time heat",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "accelerating charged shell internal induced electric energy",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "charged shell electric/magnetic energy ratio",
+      "method": "independent symbolic derivation",
+      "passed": true
+    }
+  ],
+  "cube_direct_integration": {
+    "stretch": {
+      "charges": [
+        0.24999999999999997,
+        0.25000000000000006,
+        0.24999999999999994,
+        0.25,
+        0.25000000000000006,
+        0.25,
+        0.24999999999999997,
+        0.25000000000000006,
+        4.0574277831294937e-19,
+        -2.7755575615628914e-17,
+        2.3316900946337365e-17,
+        4.163336342344337e-17
+      ],
+      "quadrature_error": 2.714881386616304e-14
+    },
+    "compress": {
+      "charges": [
+        0.2500000000000001,
+        5.898059818321144e-17,
+        7.979727989493313e-17,
+        0.2500000000000001,
+        5.204170427930421e-17,
+        0.2500000000000001,
+        0.2500000000000001,
+        5.204170427930421e-17,
+        6.1859951424007365e-18,
+        0.25,
+        -1.2020277999609035e-17,
+        -0.25
+      ],
+      "quadrature_error": 2.081719988420883e-14
+    }
+  }
+}

@@ -1,0 +1,393 @@
+\section{训练题提示与详细解答}
+\subsection*{练~\ref{r2ch19:pr:capacitor}}
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:pr:capacitor}
+\FullNineteenCapS
+结合题设图~\ref{full:c19:q:pr:capacitor}与解答图~\ref{full:c19:s:pr:capacitor}，题图给板间轴对称模型，解答图抽出同一个薄环带。电场与磁场的贝塞尔径向函数不同，但平方积分使用相同的$2\pi r d\dd r$测度。
+
+
+设$k=\omega/c$，板间场复振幅满足
+$-\partial_rE_z=\ii\omega B_\varphi$、
+$r^{-1}\partial_r(rB_\varphi)=-\ii\omega E_z/c^2$。消去磁场，得到
+$r^{-1}(rE_z')'+k^2E_z=0$，轴线上正则的解为
+\[
+ E_z=E_aJ_0(kr),\qquad B_\varphi=-\frac{\ii E_a}{c}J_1(kr).
+\]
+这里$J_\nu$是第一类贝塞尔函数，$J_0(x)=1-x^2/4+x^4/64+\cdots$，
+$J_1(x)=x/2-x^3/16+x^5/384+\cdots$；它们来自圆柱波动方程，不需先假定场仍处处均匀。若令$J_0(x)=\sum_{n=0}^\infty a_nx^{2n}$，代回$J_0''+J_0'/x+J_0=0$即得$a_{n+1}=-a_n/[4(n+1)^2]$，取$a_0=1$便逐项得到上述级数。再定义$J_1=-J_0'$、$J_2=2J_1/x-J_0$，就有$(xJ_1)'=xJ_0$；因此电荷积分和下面的平方积分也能由求导核对，而不必另记特殊函数积分表。
+
+单极板电荷与电流振幅为
+$Q_a=2\pi\varepsilon_0E_a aJ_1(x)/k$、$I_a=-\ii\omega Q_a$，
+$x=ka$。电场与磁场相差四分之一周期，故两部分瞬时能量分别与$Q(t)^2$、$I(t)^2$成正比。利用
+\[
+ \int_0^a rJ_0(kr)^2\dd r=\frac{a^2}{2}(J_0(x)^2+J_1(x)^2),
+\]
+\[
+ \int_0^a rJ_1(kr)^2\dd r=\frac{a^2}{2}(J_1(x)^2-J_0(x)J_2(x)),
+\]
+第一式的原函数是$x^2(J_0^2+J_1^2)/2$，第二式是$x^2(J_1^2-J_0J_2)/2$，对$x$求导分别得到$xJ_0^2$与$xJ_1^2$，下限均为零。换回$x=kr$时补$1/k^2$，即得上式。比较场能积分与题给能量定义，得
+\[
+ C_{\rm eff}=\frac{\varepsilon_0\pi a^2}{d}
+ \frac{4J_1(x)^2}{x^2[J_0(x)^2+J_1(x)^2]},
+ \quad
+ L_{\rm eff}=\frac{\mu_0d}{4\pi}
+ \left[1-\frac{J_0(x)J_2(x)}{J_1(x)^2}\right].
+\]
+为看清首项是否相消，先分别展开比值的分子与分母：
+\[
+ \frac{4J_1^2}{x^2}=1-\frac{x^2}{4}+\frac{5x^4}{192}+\order{x^6},
+ \qquad J_0^2+J_1^2=1-\frac{x^2}{4}+\frac{x^4}{32}+\order{x^6}.
+\]
+两式的$x^2$系数相同，相除后四阶系数为$5/192-1/32=-1/192$。电感部分则有$J_0J_2/J_1^2=1/2-x^2/24+\order{x^4}$，代入$L_{\rm eff}$并提出零频率值，分别得到
+\[
+ C_{\rm eff}=C_0[1-x^4/192+\order{x^6}],\quad
+ C_0=\varepsilon_0\pi a^2/d,
+ \qquad
+ L_{\rm eff}=L_0[1+x^2/12+\order{x^4}],\quad
+ L_0=\mu_0d/(8\pi).
+\]
+电容的$x^2$项相消，因为在固定总电荷下场的首个径向修正平均值为零，电场能的新增不均匀项从$x^4$开始。电感的零频率极限已代表板间位移电流的磁能，外接导线的额外自感未包含在这里。$W$具有能量单位，无功功率须另由每周期的交换过程定义。
+\end{solution}
+\subsection*{练~\ref{r2ch19:pr:shell}}
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:pr:shell}
+\FullNineteenShellS
+结合题设图~\ref{full:c19:q:pr:shell}与解答图~\ref{full:c19:s:pr:shell}，题图的旋转面电荷给环向表面电流，解答图再叠加静电场、感生场与径向能流。壳内磁场随时间增长，能量由表面电流的负电场功输入。
+
+
+取$\omega=\beta t$，面电流$K_\varphi=\sigma_q\beta at$。准静态场为
+\[
+ B_z=\begin{cases}\mu_0\sigma_q\beta at,&r<a,\\0,&r>a,\end{cases}
+ \quad
+ E_\varphi=\begin{cases}-\mu_0\sigma_q\beta ar/2,&r<a,\\
+ -\mu_0\sigma_q\beta a^3/(2r),&r>a.\end{cases}
+\]
+径向静电场为内$E_r=0$、外$E_r=\sigma_qa/(\varepsilon_0r)$，它来自壳的给定净电荷。壳内
+$\vect S=E_\varphi B_z\uvec r/\mu_0
+=-\mu_0\sigma_q^2\beta^2a^2tr\,\uvec r/2$，沿径向向内；壳外当前近似阶$B=0$，所以$\vect S=0$。
+
+内电场不随时间变化，$\dot u_E=0$；磁能密度的导数为
+$\dot u_B=\mu_0\sigma_q^2\beta^2a^2t$。径向散度
+$\nabla\cdot\vect S=r^{-1}\partial_r(rS_r)
+=-\mu_0\sigma_q^2\beta^2a^2t$，与无体电流区域的坡印廷定理相符。壳上$K_\varphi E_\varphi(a)
+=-\mu_0\sigma_q^2\beta^2a^3t/2$，电流对场供能；乘周长$2\pi a$，单位长度输入为$\pi\mu_0\sigma_q^2\beta^2a^4t$，恰等于
+$\dd[\pi\mu_0\sigma_q^2\beta^2a^4t^2/2]/\dd t$。
+
+内外电场能在恒角加速度近似阶段是常量，不能由此推断接通最初就瞬时建立了整个空间的场。初始传播阶段、远区与端部需迟滞解；本题给出的“忽略推迟”模型只能在相应近区使用。持续增加的磁能由维持转动加速的外部装置提供。
+\end{solution}
+\subsection*{练~\ref{r2ch19:pr:reflection}}
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:pr:reflection}
+\FullNineteenReflectionS
+结合题设图~\ref{full:c19:q:pr:reflection}与解答图~\ref{full:c19:s:pr:reflection}，题图给入射波、反射波和从金属指向真空的法线，解答图在入射正峰值比较表面场。两份横向电场相消、两份磁场相加，面电流及压力由这些总场决定。
+
+
+领先完美导体极限要求表面切向电场为零，反射电场为
+$\vect E_r=-E_0\cos(\omega t+kz)\uvec x$。反射波沿$-z$，其磁场沿$+y$；表面总磁场
+$\vect B_s=2E_0\cos\omega t\,\uvec y/c$。
+从金属向真空的法向为$-\uvec z$，边界关系给
+\[
+ \vect K=(-\uvec z)\times\vect H_s
+ =\frac{2E_0}{\mu_0c}\cos\omega t\,\uvec x.
+\]
+面电流受力应使用面两侧平均磁场，金属内场为零，故瞬时压力
+$p(t)=2\varepsilon_0E_0^2\cos^2\omega t$，平均为
+$\langle p\rangle=\varepsilon_0E_0^2=2I_{\rm inc}/c$，方向向金属内。
+
+有限良导体的表面阻抗为$Z_s$，令$Z_0=\mu_0c$，电场反射系数
+$r_E=(Z_s-Z_0)/(Z_s+Z_0)$，表面磁场振幅
+$H_s=2E_0/(Z_s+Z_0)$。此时场在趋肤层内衰减，表面“面电流”是对体电流的等效积分；修正的吸收与平均压力须从实际反射、透射功率计算。$Z_s\to0$恢复上述结果。
+\end{solution}
+\subsection*{练~\ref{r2ch19:pr:cross}}
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:pr:cross}
+\FullNineteenCrossS
+结合题设图~\ref{full:c19:q:pr:cross}与解答图~\ref{full:c19:s:pr:cross}，题图固定右手坐标与场方向，解答左图用可反号的经典参数给真实轨迹。右图把触零的临界线与严格穿零的区域分开，经典极限应与相对论曲线在低速处衔接。
+
+
+经典模型令$u=E/B$、$\omega_c=qB/m$，运动方程
+$\dot v_x=\omega_cv_y$、$\dot v_y=\omega_c(u-v_x)$。解为
+\[
+ v_x=u+(v_0-u)\cos\omega_ct,\quad
+ v_y=-(v_0-u)\sin\omega_ct,
+\]
+\[
+ x=ut+\frac{v_0-u}{\omega_c}\sin\omega_ct,\quad
+ y=\frac{v_0-u}{\omega_c}(\cos\omega_ct-1).
+\]
+严格反号要求$v_0>2u$。首个$v_x=0$时刻
+$t_*=\arccos[-u/(v_0-u)]/|\omega_c|$，并有
+\[
+ x_*=ut_*+\frac{\sqrt{v_0(v_0-2u)}}{|\omega_c|},\quad
+ y_*=-\frac{v_0}{\omega_c},\quad
+ v_{y*}=-\operatorname{sgn}(qB)\sqrt{v_0(v_0-2u)}.
+\]
+$v_0=2u$时$v_x$仅在半周期触零，不反号；$v_0<2u$时没有横向反转。电荷符号决定$y$的方向，不改变这个横向条件。
+
+相对论中选$A_x=-By,\varphi=-Ey$。轴向正则动量与静态哈密顿量守恒：
+$p_x-qBy=p_0$、
+$W-qEy=W_0$，
+$p_0=\gamma_0mv_0,W_0=\gamma_0mc^2$。消去$y$，
+\[
+ W-up_x=K,\qquad
+ K=\gamma_0m(c^2-uv_0),\qquad
+ p_y^2=\frac{(K+up_x)^2}{c^2}-m^2c^2-p_x^2.
+\]
+到$p_x=0$必须仍有正的$W=K$且$p_y^2>0$，严格转向条件为
+\[
+ K>mc^2\quad\Longleftrightarrow\quad
+ u<\frac{v_0}{1+\sqrt{1-v_0^2/c^2}}.
+\]
+在该条件下初始$p_x$沿可达轨道下降并穿零，转向点
+$v_x=0$、
+$v_y=-\operatorname{sgn}(qB)c\sqrt{1-(mc^2/K)^2}$。
+等号为触零临界，非相对论极限恢复$u<v_0/2$。
+
+不能转向时还需分场的类型。若$u<c$，可变到以$u$沿$x$移动的纯磁场系，机械动量在该系周期转动，实验室$v_x$周期变化且不反号。若$u>c$，能量持续增加，由
+$v_x=(c^2/u)(1-K/W)$趋于$c^2/u$；$K>0$从下方趋近，$K<0$从上方趋近，$K=0$保持这个分量。最终$v_y$趋于$\operatorname{sgn}(q)c\sqrt{1-c^2/u^2}$。临界$u=c$时$v_x\to c,v_y\to0$。这些结论均对应题目明确的右手坐标与场方向。
+\end{solution}
+\subsection*{练~\ref{r2ch19:pr:chirp}}
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:pr:chirp}
+\FullNineteenChirpS
+结合题设图~\ref{full:c19:q:pr:chirp}与解答图~\ref{full:c19:s:pr:chirp}，题图的轨道绕共同质心，解答图将半径比例与四极幅度联系起来。两质量的贡献必须先相干相加，再按同一个轨道角频率计算辐射和能量损失。
+
+
+记$M=m_1+m_2,\mu=m_1m_2/M$。质心系的两半径为$m_2R/M,m_1R/M$，质量四极矩幅度中的组合
+$m_1r_1^2+m_2r_2^2=\mu R^2$。按给定四极规则，
+\[
+ P_G=\frac{32G}{5c^5}\mu^2R^4\Omega^6
+ =\frac{32G^4m_1^2m_2^2M}{5c^5R^5},
+ \qquad\Omega^2=\frac{GM}{R^3}.
+\]
+先相加质量四极矩再平方，不能把两个单星的独立功率直接相加。
+
+轨道能量$E_{\rm orb}=-GM\mu/(2R)$，$\dot E_{\rm orb}=-P_G$，得到
+\[\dot R=-\frac{64G^3\mu M^2}{5c^5R^3},\qquad
+\dot\Omega=\frac{96G^{5/3}\mu M^{2/3}}{5c^5}\Omega^{11/3}.\]
+令
+$\mathcal M=\mu^{3/5}M^{2/5}=(m_1m_2)^{3/5}/M^{1/5}$，则
+\[
+ \dot f=\frac{96}{5}(2\pi)^{8/3}
+ \left(\frac{G\mathcal M}{c^3}\right)^{5/3}f^{11/3}.
+\]
+因此$\alpha=3/5,\beta=1/5,\gamma=5/3,\delta=11/3$，
+$\lambda=5/[96(2\pi)^{8/3}]$。主导四极引力波频率$f_{\rm GW}=2f$，用它表示时$(2\pi)^{8/3}$改为$\pi^{8/3}$。轨道频率和波频率差一个二，不能只改名称而保持系数不变。这是慢速、弱场、准圆轨道的领先演化式，合并末段不能继续用同一牛顿近似。
+\end{solution}
+\subsection*{练~\ref{r2ch19:pr:dipoles}}
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:pr:dipoles}
+\FullNineteenDipolesS
+结合题设图~\ref{full:c19:q:pr:dipoles}与解答图~\ref{full:c19:s:pr:dipoles}，题图保留两根独立转杆的角度，解答图只画各模态的横向偶极变化。同相变化叠加，反相变化先抵消，有限间距的传播相位再给出更小的下一项。
+
+
+每杆转动惯量$J=ml^2/2$，偶极矩大小$p=ql$。相互作用为
+\[U=\frac{p^2}{4\pi\varepsilon_0R^3}(\sin\theta_1\sin\theta_2-2\cos\theta_1\cos\theta_2).\]小角展开，记$K_d=p^2/(4\pi\varepsilon_0R^3)$，
+$U=-2K_d+K_d(\theta_1^2+\theta_2^2+\theta_1\theta_2)$，故
+$J\ddot\theta_1=-K_d(2\theta_1+\theta_2)$，
+$J\ddot\theta_2=-K_d(2\theta_2+\theta_1)$。
+
+同相、反相频率为
+$\omega_+^2=3K_d/J=6q^2/(4\pi\varepsilon_0mR^3)$、
+$\omega_-^2=K_d/J=2q^2/(4\pi\varepsilon_0mR^3)$。初值给
+\[
+ \theta_1=\frac{\theta_{10}+\theta_{20}}2\cos\omega_+t
+ +\frac{\theta_{10}-\theta_{20}}2\cos\omega_-t,
+\]
+\[
+ \theta_2=\frac{\theta_{10}+\theta_{20}}2\cos\omega_+t
+ -\frac{\theta_{10}-\theta_{20}}2\cos\omega_-t.
+\]
+长波辐射中，总横向偶极矩$p_y=p(\theta_1+\theta_2)$，同相模态辐射增强，反相模态的领先电偶极辐射抵消。令纯同相模态为$\theta_1=\theta_2=A_+\cos\omega_+t$，其总能量可在最大角速度时计算：两个杆各有$J\omega_+^2A_+^2/2$，相加得$W_+=J\omega_+^2A_+^2$。总横向偶极振幅为$2pA_+$，平均辐射因此为$(2pA_+)^2\omega_+^4/(12\pi\varepsilon_0c^3)=p^2\omega_+^4A_+^2/(3\pi\varepsilon_0c^3)$。由$\dot W_+=2W_+\dot A_+/A_+=-\overline P_+$，振幅衰减率等于功率除以两倍模态能量，所以
+$A_+(t)\simeq A_+(0)\e^{-\Gamma_+t}$，
+$\Gamma_+=p^2\omega_+^2/(6\pi\varepsilon_0Jc^3)$。
+
+反相模态仍有更高阶辐射。令两中心在$x=\pm R/2$，纯反相振动为$\theta_1=-\theta_2=A_-\cos\omega_-t$。沿单位观测方向$\vect n$，两源的传播相位给出横向辐射振幅之差
+\[
+ pA_-\left(\e^{-\ii kRn_x/2}-\e^{\ii kRn_x/2}\right)
+ =-2\ii pA_-\sin\frac{kRn_x}{2}
+ \simeq-\ii pA_-kRn_x,\qquad k=\omega_-/c.
+\]
+这个附加因子按$kR$变小，平方后角功率又乘$n_x^2$。横向$y$偶极的角因子为$1-n_y^2$，故需要
+\[
+ \int n_x^2(1-n_y^2)\dd\Omega
+ =\frac{4\pi}{3}-\frac{4\pi}{15}=\frac{16\pi}{15}.
+\]
+其中球面各向同性给$\langle n_x^2\rangle=1/3$；以极轴取$x$可积出$\langle n_x^4\rangle=\frac12\int_{-1}^1u^4\dd u=1/5$，再用$\langle n_x^2(n_x^2+n_y^2+n_z^2)\rangle=1/3$得到$\langle n_x^2n_y^2\rangle=(1/3-1/5)/2=1/15$。于是
+\[
+ \overline P_-=
+ \frac{p^2\omega_-^4A_-^2(kR)^2}{32\pi^2\varepsilon_0c^3}
+ \frac{16\pi}{15}
+ =\frac{p^2\omega_-^4A_-^2(kR)^2}{30\pi\varepsilon_0c^3}.
+\]
+与同相情形一样，反相总模态能量为$W_-=J\omega_-^2A_-^2$，故$\Gamma_-=\overline P_-/(2W_-)$，即
+\[\Gamma_-\simeq\frac{p^2\omega_-^2}{60\pi\varepsilon_0Jc^3}\left(\frac{\omega_-R}{c}\right)^2.\]
+它远小于同阶的同相阻尼。弱辐射时上述两个余弦的振幅分别缓慢指数下降，频率修正可忽略；若仅保留点状总电偶极模型，反相阻尼在该近似阶恰为零，并非在所有阶都不辐射。
+\end{solution}
+\subsection*{练~\ref{r2ch19:pr:laser}}
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:pr:laser}
+\FullNineteenLaserS
+结合题设图~\ref{full:c19:q:pr:laser}与解答图~\ref{full:c19:s:pr:laser}，题图给泵浦、能级与双向腔，解答图把粒子数过程和超过阈值后的输出放在一起。两束光共同进入饱和分母，不能分别按不受限制的小信号增益放大。
+
+
+（a）$\dot n_2=-An_2$，故$n_2=n_2(0)\e^{-At}$，平均寿命$\tau_2=1/A$。
+（b）热平衡上、下跃迁率相等：
+$An_2+Bn_2n_\nu=Bn_1n_\nu$，所以
+$n_\nu=(A/B)/[\e^{h\nu/(k_BT)}-1]$。本题$B$按单色光子数密度定义，与按谱能量密度定义的常见系数单位不同，不能不加换算就代入另一种$A/B$关系。
+
+（c）弱光极限，泵浦提供$D$，稳态$n_2=D/A$、$n_1=D\tau_1$，反转要求$A\tau_1<1$。泵浦率提高两种粒子数，但这一理想三能级模型的寿命不等式不能仅靠增大$D$弥补。
+（d）保留受激过程，
+\[
+ \dot n_2=D-An_2-B(n_2-n_1)n_\nu,\quad
+ \dot n_1=An_2+B(n_2-n_1)n_\nu-n_1/\tau_1.
+\]
+两式相加，稳态给$n_1=D\tau_1$，继而
+$n_2=D(1+B\tau_1n_\nu)/(A+Bn_\nu)$、
+$\Delta n=D(1-A\tau_1)/(A+Bn_\nu)$。单位长度新增光强为
+$\dd I=h\nu B\Delta n n_\nu\dd z=(B/c)\Delta n I\dd z$，故
+\[
+ G(I)=\frac{G_0}{1+I/I_s},\quad
+ G_0=\frac{BD(1-A\tau_1)}{cA},\quad I_s=\frac{Ah\nu c}{B}.
+\]
+增益随光强饱和，不能在任意强光下保持$G_0$不变。
+
+（e）弱光绕腔一周的放大为$R_m\e^{2G_0L_c}$，阈值$G_0>0$且
+$L_c>L_{\rm th}=\ln(1/R_m)/(2G_0)$；等号为零输出阈值。
+（f）稳态反向束光强为$I_+(z),I_-(z)$，总光强$S_I=I_++I_-$进入饱和，方程
+$I_+'=G(S_I)I_+$、
+$I_-'=-G(S_I)I_-$。
+对乘积求导，$\partial_z(I_+I_-)=G(S_I)I_+I_--G(S_I)I_+I_-=0$，所以$I_+I_-$恒定。完美镜在$z=0$，令$I_+(0)=I_-(0)=I_0$，便可用一个实函数写$I_\pm=I_0\e^{\pm u(z)}$，总光强为$S_I=2I_0\cosh u$。将$I_+'=G(S_I)I_+$除以$I_+$，得$u'=G_0/[1+2I_0\cosh u/I_s]$。另一端$I_-(L_c)=R_mI_+(L_c)$，故
+$u_L=\ln(1/R_m)/2$。积分
+\[
+ G_0L_c=\int_0^{u_L}\left(1+\frac{2I_0\cosh u}{I_s}\right)\dd u
+ =u_L+\frac{2I_0}{I_s}\sinh u_L.
+\]
+由$R_m=\e^{-2u_L}$，输出关系中的$(1-R_m)\e^{u_L}=\e^{u_L}-\e^{-u_L}=2\sinh u_L$，所以$I_{\rm out}=(1-R_m)I_+(L_c)=2I_0\sinh u_L$。从积分式消去$I_0$，最终
+\[
+ I_{\rm out}=I_s[G_0L_c-\tfrac12\ln(1/R_m)]
+ =h\nu D(1-A\tau_1)(L_c-L_{\rm th})
+\]
+在阈值以上成立，阈值以下没有该模型的非零激光稳态。由于$0<1-A\tau_1\le1$且$L_c-L_{\rm th}<L_c$，输出满足$I_{\rm out}<h\nu D L_c$，不会超过单位横截面内泵浦到跃迁能隙的功率。输出对长度线性增长，受泵浦与寿命损耗限制。这里忽略相位干涉、其他损耗和泵浦饱和，故它给的是题设理想模型的稳态输出关系。
+\end{solution}
+\subsection*{练~\ref{r2ch19:pr:gauge}}
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:pr:gauge}
+\FullNineteenGaugeS
+结合题设图~\ref{full:c19:q:pr:gauge}与解答图~\ref{full:c19:s:pr:gauge}，题图给两个候选函数，解答图在$z=0$截面画出新增梯度的方向。局部无旋、无散保留原场与库仑条件，远处增长却违反衰减边界。
+
+
+两函数的拉普拉斯均为零，梯度分别为$(y,x,0)$与$(2x,2y,-4z)$，旋度均为零。故新增梯度不改变$\vect B$，其散度为零也保留库仑条件。它们随距离增长，不满足新增势在无穷远衰减的条件，所以若这个边界条件也已固定，就不能使用这两个余留变换。物理场始终相同，但表示还须服从所选求解边界。
+\end{solution}
+\subsection*{练~\ref{r2ch19:pr:polarization}}
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:pr:polarization}
+\FullNineteenPolarS
+结合题设图~\ref{full:c19:q:pr:polarization}与解答图~\ref{full:c19:s:pr:polarization}，题图的两个横向分量相差四分之一周期，解答图跟随同一相位的电场端点。磁场由绕传播轴转过直角的方向确定，两者叉乘始终沿正轴。
+
+
+令$\psi=\omega t-kz$，$\vect B=\uvec z\times\vect E/c
+=(-B_1\sin\psi\,\uvec x+A\cos\psi\,\uvec y)/c$。
+平均能量密度$\langle u\rangle=\varepsilon_0(A^2+B_1^2)/2$，
+$\langle\vect S\rangle=\varepsilon_0c(A^2+B_1^2)\uvec z/2$，
+$\langle\vect g\rangle=\varepsilon_0(A^2+B_1^2)\uvec z/(2c)$。
+端点轨迹$(E_x/A)^2+(E_y/B_1)^2=1$，一般为椭圆；$A=B_1$时为圆偏振，瞬时强度也为常量。旋向须说明沿哪个方向观察，不能只给一个没有观察约定的左右名称。
+\end{solution}
+\subsection*{练~\ref{r2ch19:pr:skin}}
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:pr:skin}
+结合题设图~\ref{full:c19:q:pr:skin}与解答图~\ref{full:c19:s:pr:skin}，题图规定表面峰值与导体深度，解答图分别画振幅和热密度的衰减。沿深度积热时要对振幅平方加权，表面能流则使用含共轭的平均功率。
+
+
+取导体占 $z>0$，表面磁场沿 $y$、电场沿 $x$，时间因子为 $\e^{-\ii\omega t}$，以 $H_s$ 为表面磁场\emph{峰值}。良导体近似下，安培方程可略去位移电流。与法拉第方程联立，得到 $\partial_z^2H=-\ii\mu\sigma\omega H$。令 $H\propto\e^{\ii kz}$，则 $k^2=\ii\mu\sigma\omega$。选择向内部衰减的根，
+\[
+ k=\frac{1+\ii}{\delta},\quad \delta=\sqrt{\frac2{\mu\sigma\omega}},\qquad
+ H(z)=H_s\e^{\ii z/\delta-z/\delta}.
+\]
+再由 $-\partial_zH=\sigma E$，
+\[
+ E(z)=Z_sH(z),\qquad Z_s=-\frac{\ii k}{\sigma}
+ =\frac{1-\ii}{\sigma\delta}=(1-\ii)\sqrt{\frac{\mu\omega}{2\sigma}}.
+\]
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\footnotesize]
+\begin{axis}[width=9cm,height=4cm,axis lines=left,xmin=0,xmax=3,ymin=0,ymax=1.12,xlabel={$z/\delta$},ylabel={归一化模或热密度},legend style={draw=none,font=\footnotesize}]
+\addplot[DeepBlue,thick,domain=0:3,samples=70]{exp(-x)};\addlegendentry{$|H|/H_s=|E|/|E_s|$}
+\addplot[TextGray,dashed,domain=0:3,samples=70]{exp(-2*x)};\addlegendentry{$\overline q(z)/\overline q(0)$}
+\end{axis}\end{tikzpicture}
+\bookcaption{良导体半空间的解图：场振幅按 $\e^{-z/\delta}$ 衰减，局部焦耳热按其平方衰减。\label{r2ch19:fig:skin-power-solution}}\end{minipage}\end{center}
+图~\ref{r2ch19:fig:skin-power-solution} 的虚线对应 $\overline q=\sigma|E|^2/2$，因此单位表面积的总热功率为
+\[
+ \frac{P_J}{A}=\int_0^\infty\frac{\sigma|Z_s|^2H_s^2}{2}\e^{-2z/\delta}\dd z
+ =\frac{\sigma|Z_s|^2H_s^2\delta}{4}
+ =\frac{H_s^2}{2\sigma\delta}.
+\]
+表面输入的平均坡印廷流为 $\overline S_z(0)=\operatorname{Re}(E_sH_s^*)/2=H_s^2\operatorname{Re}Z_s/2=H_s^2/(2\sigma\delta)$，与积分热功率相等。该核对同时检验了衰减支路、阻抗相位和平均值的二分之一。若改用有效值磁场，功率式应相应去掉峰值约定中的二分之一。
+\end{solution}
+\subsection*{练~\ref{r2ch19:pr:pulse}}
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:pr:pulse}
+\FullNineteenPulseS
+结合题设图~\ref{full:c19:q:pr:pulse}与解答图~\ref{full:c19:s:pr:pulse}，题图规定全部截获和作用时间，解答图将入射、出射场动量分别保留符号。板获得的是场动量的减少量，反射时不能只计入射部分。
+
+
+脉冲入射动量为$U/c$。完全吸收给平板冲量$U/c$、平均力$U/(c\Delta t)$；完全反射把脉冲动量从$+U/c$变成$-U/c$，平板冲量$2U/c$、平均力$2U/(c\Delta t)$。只截获一半能量时各结果减半。这里平均力只由总冲量与给定作用时间决定，瞬时峰值力还需脉冲时间轮廓。
+\end{solution}
+\subsection*{练~\ref{r2ch19:pr:damping}}
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:pr:damping}
+\FullNineteenDampingS
+结合题设图~\ref{full:c19:q:pr:damping}与解答图~\ref{full:c19:s:pr:damping}，题图的机械振子在每周期仅损失少量能量，解答图把慢变振幅包络与能量包络区分开。能量正比振幅平方，所以从辐射功率求振幅率时必须除以两倍机械能。
+
+
+缓慢变化振幅$a(t)$下，机械能$W=m\omega_0^2a^2/2$，平均辐射为$q^2\omega_0^4a^2/(12\pi\varepsilon_0c^3)$。由$\dot W=-\langle P\rangle$，
+$\dot a=-\Gamma a$，
+$\Gamma=q^2\omega_0^2/(12\pi\varepsilon_0mc^3)$。
+所以$a=a_0\e^{-\Gamma t}$，能量按$\e^{-2\Gamma t}$衰减，品质因数$\mathcal Q\simeq\omega_0/(2\Gamma)$。成立条件为$\Gamma\ll\omega_0$，以及最大速度$\omega_0a_0\ll c$；用无阻尼轨道算每周期辐射，再慢慢更新振幅是一致的领先近似。
+\end{solution}
+\subsection*{练~\ref{r2ch19:pr:oblique}}
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:pr:oblique}
+\FullNineteenObliqueS
+结合题设图~\ref{full:c19:q:pr:oblique}与解答图~\ref{full:c19:s:pr:oblique}，题图中的入射角由实际板法线量起，解答图分别比较两束光的法向动量。截获功率与动量投影各带一个余弦，切向分量则在反射前后相同。
+
+
+取实际板面积为$A$，截获功率为$IA\cos\theta$。单位入射能量在反射前后改变的法向动量为$2\cos\theta/c$，两者相乘给板的法向力，再除以实际面积，得到
+\[
+ p=\frac1A(IA\cos\theta)\frac{2\cos\theta}{c}
+ =\frac{2I\cos^2\theta}{c}.
+\]
+一个投影来自截获功率，另一个来自动量的法向分量。镜面反射的切向动量不变，平均切向力为零。
+\end{solution}
+\subsection*{练~\ref{r2ch19:pr:lorentz}}
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:pr:lorentz}
+结合题设图~\ref{full:c19:q:pr:lorentz}与解答图~\ref{full:c19:s:pr:lorentz}，题图的同一恢复和阻尼方程决定复极化，解答相位图以低于共振的一侧为例。正的材料虚部与正的机械耗散对应，计算时须始终使用题给的时间因子。
+
+
+设$\Delta=\omega_0^2-\omega^2$，振幅$x_a=qE_a/[m(\Delta-\ii\gamma\omega)]$，极化$P_a=nqx_a$。于是
+\[
+ \varepsilon(\omega)=\varepsilon_0+
+ \frac{nq^2}{m(\omega_0^2-\omega^2-\ii\gamma\omega)},\qquad
+ \operatorname{Im}\varepsilon=
+ \frac{nq^2\gamma\omega}{m(\Delta^2+\gamma^2\omega^2)}>0.
+\]
+极化电流复振幅为 $j_{P,a}=-\ii\omega P_a$，所以用复振幅求周期平均功率时，
+\[
+ \overline p=\frac12\operatorname{Re}(j_{P,a}E_a^*)
+ =\frac\omega2\operatorname{Im}\varepsilon\,|E_a|^2
+ =\frac{nq^2\gamma\omega^2|E_a|^2}
+ {2m(\Delta^2+\gamma^2\omega^2)}.
+\]
+机械阻尼的平均耗散为 $nm\gamma\overline{\dot x^2}=nm\gamma\omega^2|x_a|^2/2$，代入 $|x_a|^2=q^2|E_a|^2/[m^2(\Delta^2+\gamma^2\omega^2)]$，逐项得到完全相同的式子。
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](-.3,0)--(4.8,0)node[right]{实部};\draw[axis](0,-.3)--(0,2.8)node[above]{虚部};
+\draw[vector](0,0)--(3.8,0)node[below]{$E_a$};
+\draw[vector](0,0)--(2.5,1.8)node[above right]{$P_a$};
+\draw(.8,0)arc(0:35.75:.8)node[midway,right]{$\phi$};
+\node[align=left]at(6,1.5){$P_a/E_a=\varepsilon-\varepsilon_0$\\$\operatorname{Im}\varepsilon>0$\\$\overline p=nm\gamma\overline{\dot x^2}$};
+\end{tikzpicture}
+\bookcaption{振子介质的相位解图，以低于共振的情况示意。复极化的正相角在 $\e^{-\ii\omega t}$ 约定下表示时间响应滞后。\label{r2ch19:fig:lorentz-power-solution}}\end{minipage}\end{center}
+图~\ref{r2ch19:fig:lorentz-power-solution} 将材料相位滞后和正耗散对应起来。$\gamma=0$ 且远离共振时虚部消失；无阻尼的精确共振不能用本题有限稳态振幅公式取代。
+\end{solution}

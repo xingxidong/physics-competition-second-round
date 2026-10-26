@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "tag": "12",
+  "filename": "第12章_可编辑TeX与TikZ源码.zip",
+  "sha256": "7d58e728ed5adf4b786ab5152f6c1eae575ae10d05350177f178dbcf22fdbeb2",
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch12-clapeyron.tex": "9842eed38f16d98075068ad39c9f9309ffa41b21f5b6af5f12435115f73bc1c0",
+    "chapters/ch12-diagrams.tex": "eeb036109e8f05be6007ccebe4e73ad4936ce4fe6a4febf043cf30136e05033f",
+    "chapters/ch12-energy.tex": "b11d6c52e8d0f0d509fd0586b091d30d522fd2313563f8921a7602c6445e8a16",
+    "chapters/ch12-equilibrium.tex": "d064275398849703c98cd8c640a24d2dfdf16b7933ceac9123e67ad5e0ec1cda",
+    "chapters/ch12-examples.tex": "60249b0f69b91de654ce3bcef92e3afc25bf10fc13873359512b4ddf3879feb5",
+    "chapters/ch12-guide.tex": "39c93110b76738d56449a864832e2ed9900f9b972d89611e63baf4bb48cee3ff",
+    "chapters/ch12-practice.tex": "dd41229d594e2b1266d00faf92c4d442d78da40f87f51500eb37ae097ff5dd6a",
+    "chapters/ch12-real.tex": "27d1a61432a19a94249a510d5e1d1619277709af513661c46ff4d7b688b21433",
+    "chapters/ch12-review-figures.tex": "4a5c844de030f2e863859532b5e917e9c61d21b4e50eb5b021564a2f02dce4fe",
+    "chapters/ch12-solutions.tex": "f957a8f5fbe52c7a61716edc9186ad7a75a146a06d6f0d20e0a0313bc8fb0326",
+    "chapters/ch12-vapor.tex": "a83a2835def6e1149d52aedf63aeaffd4d84d3e588938d904054964be4c6e83f",
+    "chapters/ch12.tex": "d9dd33d5dd12a14ad6651026868f85bbbf24ef0a2fadeb957d9b59aa8606d7cf",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "source_manifest": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch12-clapeyron.tex": "9842eed38f16d98075068ad39c9f9309ffa41b21f5b6af5f12435115f73bc1c0",
+    "chapters/ch12-diagrams.tex": "eeb036109e8f05be6007ccebe4e73ad4936ce4fe6a4febf043cf30136e05033f",
+    "chapters/ch12-energy.tex": "b11d6c52e8d0f0d509fd0586b091d30d522fd2313563f8921a7602c6445e8a16",
+    "chapters/ch12-equilibrium.tex": "d064275398849703c98cd8c640a24d2dfdf16b7933ceac9123e67ad5e0ec1cda",
+    "chapters/ch12-examples.tex": "60249b0f69b91de654ce3bcef92e3afc25bf10fc13873359512b4ddf3879feb5",
+    "chapters/ch12-guide.tex": "39c93110b76738d56449a864832e2ed9900f9b972d89611e63baf4bb48cee3ff",
+    "chapters/ch12-practice.tex": "dd41229d594e2b1266d00faf92c4d442d78da40f87f51500eb37ae097ff5dd6a",
+    "chapters/ch12-real.tex": "27d1a61432a19a94249a510d5e1d1619277709af513661c46ff4d7b688b21433",
+    "chapters/ch12-review-figures.tex": "4a5c844de030f2e863859532b5e917e9c61d21b4e50eb5b021564a2f02dce4fe",
+    "chapters/ch12-solutions.tex": "f957a8f5fbe52c7a61716edc9186ad7a75a146a06d6f0d20e0a0313bc8fb0326",
+    "chapters/ch12-vapor.tex": "a83a2835def6e1149d52aedf63aeaffd4d84d3e588938d904054964be4c6e83f",
+    "chapters/ch12.tex": "d9dd33d5dd12a14ad6651026868f85bbbf24ef0a2fadeb957d9b59aa8606d7cf",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "main.tex": "5e29493352b50c0ed7c315bc0da48d32fb81e8a1e9a668bbf7d78e927d65a47d",
+    "training.tex": "97339a0d85f7be3be293123824f673baa9e4af5607d1482e896991dc61c01308",
+    "README.md": "4d57caaa5bc7c6de4ef31c12d87867ac67383bbe67df284b5ff52d8849c97eaf"
+  },
+  "entry_points": [
+    "main.tex",
+    "training.tex"
+  ],
+  "compile_checks": {
+    "main.tex": {
+      "status": "passed",
+      "pages": 40,
+      "pdf_sha256": "a47d7f1d7d55b6623d97e4cec7e699ce5e6f62e0e1362700b262242668970ce2",
+      "project_pdf_sha256": "c069abd45f5670ad8826fc3f5219bb9bfca685d58acaf1646a41df83ae645302",
+      "same_text": true,
+      "identical_rendered_pages": 40,
+      "compiler_receipt": "12-7d58e728ed5a-main-compiler.json",
+      "compiler_receipt_sha256": "b31eaeeda3405a5e60ff8b19628956113049c698ee4438cd41d5bf32981ebc8d"
+    },
+    "training.tex": {
+      "status": "passed",
+      "pages": 8,
+      "pdf_sha256": "550b87482a2150937cf680f4caa0767942e02d80ab77176b8509210ec954fbb3",
+      "project_pdf_sha256": "6e9e493dbebd8a70fd8f51236c2255fce5e8aedf44c5cbe7a7b4e14102db3eb8",
+      "same_text": true,
+      "identical_rendered_pages": 8,
+      "compiler_receipt": "12-7d58e728ed5a-training-compiler.json",
+      "compiler_receipt_sha256": "e5e6d2c0bec3b7b1630b0f4f2d874953297bc3ff3e933a0aa0dae5a4009b6ade"
+    }
+  }
+}

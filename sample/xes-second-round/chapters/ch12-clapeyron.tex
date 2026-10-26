@@ -1,0 +1,60 @@
+\section{共存曲线的斜率}\label{r2ch12:clapeyron}
+\subsection{由化学势微分逐步推导}
+单组分物质的摩尔吉布斯关系是
+\[
+ \dd\mu=-s\dd T+v\dd p.
+\]
+沿两相共存线，$\mu_1(T,p)=\mu_2(T,p)$ 不仅在一个点成立，微小移动后也成立，因此
+\[
+ -s_1\dd T+v_1\dd p=-s_2\dd T+v_2\dd p.
+\]
+移项，把 $l=T(s_2-s_1)$ 代入，得到克拉珀龙方程
+\begin{equation}\label{r2ch12:eq:clapeyron}
+ \frac{\dd p}{\dd T}
+ =\frac{s_2-s_1}{v_2-v_1}
+ =\frac{l}{T(v_2-v_1)}.
+\end{equation}
+汽化时一般 $l>0,v_g>v_l$，故饱和蒸气压随温度升高而增大。普通物质熔化时体积增大，升压提高熔点；冰熔化时 $v_l-v_s<0$，升压反而降低熔点。这里的下标方向必须与潜热方向一致，不能只记一个正号。
+
+若温压变化不大，把右侧物性视为常量，熔点变化可近似写成
+\[
+ \Delta T\simeq\frac{T(v_l-v_s)}{l_f}\Delta p.
+\]
+压融冰的效应可以估计，但它不意味着冰刀在任意低温下都能靠压强形成足量水膜；低温时所需压强可能很大，摩擦发热及表面性质也会参与实际过程。
+\rTwoTwelveSlope
+
+\subsection{气液共存的积分近似}
+当蒸气近似理想气体且 $v_g\gg v_l$，有 $v_g\simeq RT/p$，克拉珀龙方程化为
+\[
+ \frac{\dd\ln p}{\dd T}=\frac{l(T)}{RT^2}.
+\]
+这一常用近似形式称为克劳修斯--克拉珀龙关系。若还把摩尔潜热视为温区内的常量，积分得到
+\begin{equation}\label{r2ch12:eq:CC}
+ \ln\frac{p_2}{p_1}
+ =\frac lR\left(\frac1{T_1}-\frac1{T_2}\right),\qquad
+ p(T)=p_0\exp\left[-\frac lR\left(\frac1T-\frac1{T_0}\right)\right].
+\end{equation}
+升温时括号为负，指数为正，压强增大，符号与物理趋势一致。对数必须作用于压强比，或约定单位后的无量纲数。$T$ 使用绝对温度。已知两个沸点--压强数据，可以反求这个温区的有效平均潜热；它未必等于任何一个端点的精确潜热。
+
+在 $\ln p$--$1/T$ 图中，常潜热近似给出直线，斜率为 $-l/R$。若温区较大、蒸气显著非理想或接近临界点，就应返回式\eqref{r2ch12:eq:clapeyron}，使用 $l(T)$ 与两个相的真实摩尔体积。把常数指数式延伸到临界点，会错误地保留非零潜热。
+\rTwoTwelveLogPressure
+
+\subsection{潜热的温度变化不能只换一个比热}
+任一单相有
+\[
+ \dd h=c_p\dd T+
+ \left[v-T\left(\frac{\partial v}{\partial T}\right)_p\right]\dd p.
+\]
+沿共存线，两相都随同一 $p(T)$ 改变。对 $l=h_2-h_1$ 求导得到
+\begin{equation}\label{r2ch12:eq:latentderivative}
+ \frac{\dd l}{\dd T}=c_{p2}-c_{p1}
+ +\left[(v_2-v_1)-T(\alpha_2v_2-\alpha_1v_1)\right]
+ \frac{\dd p}{\dd T},
+\end{equation}
+其中 $\alpha_i=v_i^{-1}(\partial v_i/\partial T)_p$。若气相理想，$v_g-T(\partial v_g/\partial T)_p=0$；若液体体积项又很小，才近似有 $\dd l/\dd T\simeq c_{pg}-c_{pl}$。当气相定压比热小于液相定压比热时，这个导数为负，表示汽化潜热随温度升高而降低；在同一近似下，降温则使潜热增大。粗略取比热常量可作温区内估计，不应拿它代替实测饱和数据。
+
+同一三相点的焓是端态量，所以
+\[
+ l_{s\to g}=l_{s\to l}+l_{l\to g}.
+\]
+利用固体和液体的两条蒸气压曲线，可先求交点，再由各自斜率求潜热，最后用这条关系求熔化热。三条路径的参考温度和压强必须一致。

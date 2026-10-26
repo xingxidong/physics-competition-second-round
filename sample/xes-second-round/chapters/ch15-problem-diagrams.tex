@@ -1,0 +1,135 @@
+% Problem geometry and circuit topology, shared by both editions.
+\newcommand{\ChFifteenCavityProcess}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.7]
+\foreach \x/\lab in {0/{初始中性},5/{接地后断线},10/{电荷移走}}{
+\begin{scope}[xshift=\x cm]
+\filldraw[fill=RuleGray,even odd rule](0,0)circle(1.7)(0,0)circle(1);
+\ifnum\x<10\fill[Ink](0,0)circle(2pt)node[above right]{$q$};\node at(0,-1.3){$-q$};\fi
+\ifnum\x=0\node[above]at(0,1.8){$+q$};\fi
+\ifnum\x=5\node[above]at(0,1.8){$0$};\fi
+\ifnum\x=10\node[above]at(0,1.8){$-q$};\fi
+\node at(0,-2.2){\lab};\end{scope}}
+\end{tikzpicture}\bookcaption{先按是否接地分配电荷，再按断线后的净电荷守恒比较初末能量。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenThreePlates}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\foreach\x/\lab in {0/{$A,U$},3/{$M,V_M$},7/{$B,0$}}{
+\filldraw[fill=RuleGray](\x,0)rectangle(\x+.12,2);\node[above]at(\x,2.2){\lab};}
+\draw[<->](.12,-.5)--(3,-.5)node[midway,below]{$d_1$};
+\draw[<->](3.12,-.5)--(7,-.5)node[midway,below]{$d_2$};
+\draw[vector](.8,1)--(2.1,1)node[midway,above]{$E_1$};
+\draw[vector](4.2,1)--(5.8,1)node[midway,above]{$E_2$};
+\node[right]at(7.6,1){$F_x=\frac{\varepsilon_0S}{2}(E_2^2-E_1^2)$};
+\end{tikzpicture}\bookcaption{中板左右表面分属两个场区；箭头用于定义有向场，实际分量可为负。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenCorner}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.8]
+\draw[ground](-2.7,0)--(2.7,0)(0,-2.2)--(0,2.2);
+\foreach\x/\y/\q in {1.6/1.3/{q},-1.6/1.3/{-q},1.6/-1.3/{-q},-1.6/-1.3/{+q}}{
+\fill(\x,\y)circle(2pt)node[above right]{$\q$};}
+\draw[guide](-1.6,-1.3)rectangle(1.6,1.3);
+\node[right]at(3,1.2){真实区域：$x>0,y>0$};
+\node[right]at(3,.3){其余三个点是辅助像电荷};
+\end{tikzpicture}\bookcaption{两次反射产生三个像；对角像的符号为正。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenDielectricImage}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\fill[PaleBlue](-3,-1.8)rectangle(3,0);\draw[ground](-3,0)--(3,0);
+\fill(0,1.3)circle(2pt)node[right]{$q$};
+\draw[guide](0,-1.3)circle(2pt)node[right]{$q'=\dfrac{\varepsilon_1-\varepsilon_2}{\varepsilon_1+\varepsilon_2}q$};
+\draw[<->](-.6,0)--(-.6,1.3)node[midway,left]{$h$};
+\node[left]at(-3,.8){$\varepsilon_1$};\node[left]at(-3,-.8){$\varepsilon_2$};
+\end{tikzpicture}\bookcaption{求源所在半空间的势时使用反射像；另一半空间使用等效透射源。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenInsertion}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\draw[ground](0,0)--(7,0)(0,1.5)--(7,1.5);
+\filldraw[fill=PaleBlue](0,.1)rectangle(3,1.4);\node at(1.5,.75){$\varepsilon_r$};
+\node at(5,.75){真空};\draw[vector](-1,.75)--(.2,.75);
+\draw[<->](0,-.45)--(3,-.45)node[midway,below]{$x$};
+\draw[<->](0,2)--(7,2)node[midway,above]{$L$};
+\draw[<->](7.5,0)--(7.5,1.5)node[midway,right]{$d$};
+\end{tikzpicture}\bookcaption{并排的介质区与真空区共享电压；插入改变两支路的面积。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenBridge}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\foreach\x/\y/\lab in {0/0/{A},3/1.5/{X},3/-1.5/{Y},6/0/{B}}{
+\fill(\x,\y)circle(2pt)node[above right]{$\lab$};}
+\foreach\xa/\ya/\xb/\yb/\lab in {0/0/3/1.5/{C},3/1.5/6/0/{2C},0/0/3/-1.5/{2C},3/-1.5/6/0/{C},3/1.5/3/-1.5/{C}}{
+\draw(\xa,\ya)--(\xb,\yb)node[midway,fill=white,inner sep=4pt]{$\lab$};}
+\node[left]at(0,0){$U$};\node[right]at(6,0){$0$};
+\end{tikzpicture}\bookcaption{每条标记支路代表一个电容；节点$X$保留预置净电荷。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenBipolar}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.65]
+\begin{scope}
+\foreach\eta in {.5,1,1.6,-.5,-1,-1.6}{
+\pgfmathsetmacro{\cc}{1/tanh(\eta)}\pgfmathsetmacro{\rr}{abs(1/sinh(\eta))}
+\draw[DeepBlue](\cc,0)circle(\rr);}
+\foreach\y in {-1.7,-.6,.6,1.7}{\pgfmathsetmacro{\rr}{sqrt(1+\y*\y)}\draw[guide](0,\y)circle(\rr);}
+\fill(1,0)circle(2pt)node[below]{$+\lambda$};\fill(-1,0)circle(2pt)node[below]{$-\lambda$};
+\node at(0,-4.7){等势圆与正交场线圆};
+\end{scope}
+\begin{scope}[xshift=9cm]
+\draw[thick](0,0)circle(2.7);\draw[thick](.8,0)circle(.9);
+\fill(0,0)circle(1.5pt);\fill(.8,0)circle(1.5pt);
+\draw[<->](0,-.4)--(.8,-.4)node[midway,below]{$d$};
+\draw[component](.8,0)--(1.7,0)node[right]{$a$};
+\draw[component](0,0)--(125:2.7)node[above]{$b$};
+\node at(0,-4.7){内含圆柱截面};
+\end{scope}
+\end{tikzpicture}\bookcaption{辅助线电荷的等势圆可选作导体边界；内含与外离对应不同的圆族组合。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenDipoleSphere}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\filldraw[fill=RuleGray](0,0)circle(1.2);\fill(0,0)circle(1.5pt)node[below]{$O$};
+\draw[guide](0,0)--(5,0);\fill(4,0)circle(2pt);
+\draw[vector](4,0)--(5.1,.9)node[right]{$\vect p$};
+\draw[component](4,0)--(5.6,0)node[right]{$\uvec n$};
+\draw(4.6,0)arc(0:39:.6)node[right]{$\theta$};
+\draw[<->](0,-.6)--(4,-.6)node[midway,below]{$d$};
+\draw[component](0,0)--(130:1.2)node[above]{$a$};
+\end{tikzpicture}\bookcaption{径向和横向偶极分量分别进入感应核；球的净电荷约束为零。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenGate}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\foreach\y/\lab in {0/{B},1.1/{C},3/{A}}{
+\draw[ground](0,\y)--(6,\y);\node[left]at(0,\y){$\lab$};}
+\node[right]at(6,0){$0$};\node[right]at(6,1.1){$\mathcal E'$};
+\node[right]at(6,3){$\mathcal E$};
+\draw[<->](7.4,0)--(7.4,1.1)node[midway,right]{$x$};
+\draw[<->](8.5,0)--(8.5,3)node[midway,right]{$l$};
+\end{tikzpicture}\bookcaption{两个电源分别固定$A$和$C$相对于$B$的电势。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenHemisphere}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\draw[ground](-3,0)--(3,0);\filldraw[fill=RuleGray](-1.8,0)arc(180:0:1.8)--cycle;
+\foreach\x in {-2.5,-1,0,1,2.5}\draw[vector](\x,2.3)--(\x,3.1);
+\node[right]at(2.5,2.8){$E_0$};
+\draw[component](0,0)--(55:1.8)node[midway,left]{$R$};
+\draw[vector](55:1.8)--(55:2.45)node[right]{$E_n$};
+\draw(0,.6)arc(90:55:.6)node[above]{$\theta$};
+\end{tikzpicture}\bookcaption{接触时半球与平板同为零势；球面的压力竖直分量承担重量。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenDielectricCavity}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\filldraw[fill=PaleBlue,even odd rule](0,0)circle(2)(0,0)circle(.9);
+\draw[vector](0,-.25)--(0,.45)node[right]{$p$};
+\draw[component](0,0)--(40:.9)node[above]{$a$};
+\draw[component](0,0)--(-30:2)node[right]{$b$};
+\node at(-1.3,.1){$\kappa\varepsilon_0$};
+\node at(3,.1){真空};\node at(0,-.5){真空};
+\end{tikzpicture}\bookcaption{球腔和球体的两界面分别匹配势与法向电位移；材料内面的外法线指向腔内。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenSwitches}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\coordinate(L)at(0,0);\coordinate(R)at(8,0);\coordinate(T)at(4,2.3);\coordinate(M)at(4,0);
+\foreach\p in {L,R,T,M}{\fill(\p)circle(2pt)node[above right]{$\p$};}
+\draw(L)--(0,2.3)--(T)node[pos=.65,fill=white,inner sep=4pt]{$C$};
+\draw(L)--(M)node[midway,fill=white,inner sep=4pt]{$C$};
+\draw(M)--(R)node[midway,fill=white,inner sep=4pt]{$C$};
+\draw(T)--(8,2.3)node[midway,fill=white,inner sep=4pt]{$S_1$}--(R);
+\draw(T)--(M)node[midway,fill=white,inner sep=4pt]{$S_2$};
+\draw(L)--(0,-1.3)--(8,-1.3)node[pos=.5,fill=white,inner sep=4pt]{$S_3,\ \mathcal E$}--(R);
+\draw(L)--(0,-2.3)--(8,-2.3)node[pos=.5,fill=white,inner sep=4pt]{$S_4$}--(R);
+\end{tikzpicture}\bookcaption{标记$C$的三条支路为电容；$S_3$支路串有电源，$S_4$支路用于短接主节点。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenSlabGap}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\draw[ground](0,0)--(6,0)(0,3)--(6,3);
+\filldraw[fill=PaleBlue](0,.8)rectangle(6,2.1);
+\node at(3,1.5){$\varepsilon_r$};\node at(3,.35){真空};
+\node at(3,2.6){真空};\node[left]at(0,3){$U$};\node[left]at(0,0){$0$};
+\draw[<->](6.5,.8)--(6.5,2.1)node[midway,right]{$t$};
+\draw[<->](7.6,0)--(7.6,3)node[midway,right]{$d$};
+\draw[vector](5,2.7)--(5,2.25);\draw[vector](5,1.85)--(5,1.1);
+\draw[vector](5,.65)--(5,.2);
+\end{tikzpicture}\bookcaption{无自由界面电荷时电位移贯穿三层，场强随介电常数改变。}\end{minipage}\end{center}}

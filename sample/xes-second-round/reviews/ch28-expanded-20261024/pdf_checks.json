@@ -1,0 +1,869 @@
+{
+  "chapter-28-sample": {
+    "status": "passed",
+    "pages": 32,
+    "figure_count": 75,
+    "figures": [
+      {
+        "number": 1,
+        "page": 4,
+        "caption": "图28.1：朗伯因子来自面元投影；腔内各向同性并不意味着各方向穿出面元的功率相同。"
+      },
+      {
+        "number": 2,
+        "page": 4,
+        "caption": "图28.2：发射极提供束缚，电场控制电子能否到达收集极；截止电压由最大动能决定。"
+      },
+      {
+        "number": 3,
+        "page": 5,
+        "caption": "图28.3：库仑圆轨道只用于玻尔模型的半经典计算；有限核质量须换成两体相对运动。"
+      },
+      {
+        "number": 4,
+        "page": 6,
+        "caption": "图28.4：波包将平面波的相位与粒子的局域概率联系起来；包络宽度不是波长。"
+      },
+      {
+        "number": 5,
+        "page": 7,
+        "caption": "图28.5：无限深势阱的前三个空间本征函数；图中不是将波函数画在真实空间的运动轨道上。"
+      },
+      {
+        "number": 6,
+        "page": 8,
+        "caption": "图28.6：谐振子的作用量闭合回路；两个转折点使能级含零点能。"
+      },
+      {
+        "number": 7,
+        "page": 8,
+        "caption": "图28.7：均匀磁场中的回旋运动示意；电子在右侧向上运动，洛伦兹力指向导引中心C。"
+      },
+      {
+        "number": 8,
+        "page": 9,
+        "caption": "图28.8：例28.1：小孔接近理想黑体发射面，所求圆锥按法线定义。"
+      },
+      {
+        "number": 9,
+        "page": 9,
+        "caption": "图28.9：例28.1 的解图：锥内功率占比随半角增加，到整个外半球时为1。"
+      },
+      {
+        "number": 10,
+        "page": 9,
+        "caption": "图28.10：例28.2：同一装置可用反向电压测截止，用充分收集时的电流测粒子数。"
+      },
+      {
+        "number": 11,
+        "page": 10,
+        "caption": "图28.11：例28.2 的解图：能量支路决定截止电压，计数支路决定电流。"
+      },
+      {
+        "number": 12,
+        "page": 10,
+        "caption": "图28.12：例28.3：两光子动量的切向分量相同，法向分量反号。"
+      },
+      {
+        "number": 13,
+        "page": 10,
+        "caption": "图28.13：例28.3 的解图：动量差沿法线；另一个余弦来自每秒截获的光子数。"
+      },
+      {
+        "number": 14,
+        "page": 11,
+        "caption": "图28.14：例28.4：能级以电离极限为零点，均处在零点以下。"
+      },
+      {
+        "number": 15,
+        "page": 11,
+        "caption": "图28.15：例28.4 的解图：发射能量为上能级减下能级，结果为正。"
+      },
+      {
+        "number": 16,
+        "page": 11,
+        "caption": "图28.16：例28.5：相对坐标的长度是两粒子的间距。"
+      },
+      {
+        "number": 17,
+        "page": 11,
+        "caption": "图28.17：例28.5 的解图：约化质量对应整个间距，每个实物粒子只走相对轨道的一半。"
+      },
+      {
+        "number": 18,
+        "page": 12,
+        "caption": "图28.18：例28.6：电子的加速能量是动能，须先由动能求动量。"
+      },
+      {
+        "number": 19,
+        "page": 12,
+        "caption": "图28.19：例28.6 的解图：同一波长固定相同的动量，能量由各自色散关系决定；曲线比例仅示意。"
+      },
+      {
+        "number": 20,
+        "page": 12,
+        "caption": "图28.20：例28.7：所给形状满足硬墙边界，但不预先假设它是能量本征态。"
+      },
+      {
+        "number": 21,
+        "page": 13,
+        "caption": "图28.21：例28.7 的解图：左右概率相等，所给概率密度并非基态的正弦平方。"
+      },
+      {
+        "number": 22,
+        "page": 13,
+        "caption": "图28.22：例28.8：空间划分固定，两个本征态各自的相位随时间变化。"
+      },
+      {
+        "number": 23,
+        "page": 13,
+        "caption": "图28.23：例28.8 的解图：位置概率振荡，能量概率却保持不变。"
+      },
+      {
+        "number": 24,
+        "page": 14,
+        "caption": "图28.24：例28.9：骤变瞬间右半新区域的波函数仍为零。"
+      },
+      {
+        "number": 25,
+        "page": 14,
+        "caption": "图28.25：例28.9 的解图：骤变保留原函数，不会自动把它变成新基态。"
+      },
+      {
+        "number": 26,
+        "page": 14,
+        "caption": "图28.26：例28.10：过窄的空间分布增加动能，过宽的分布增加势能。"
+      },
+      {
+        "number": 27,
+        "page": 15,
+        "caption": "图28.27：例28.10 的解图：高斯态同时达到不确定关系和能量的下界。"
+      },
+      {
+        "number": 28,
+        "page": 15,
+        "caption": "图28.28：练28.1：孔口只采集向外运动的光，腔壁压强来自法向动量输运。"
+      },
+      {
+        "number": 29,
+        "page": 15,
+        "caption": "图28.29：练28.2：换变量会同时改变横坐标区间与纵坐标密度。"
+      },
+      {
+        "number": 30,
+        "page": 16,
+        "caption": "图28.30：练28.3：截止曲线的斜率与截距提供不同的物理信息。"
+      },
+      {
+        "number": 31,
+        "page": 16,
+        "caption": "图28.31：练28.4：先用定义约去量纲，再判断无量纲比值。"
+      },
+      {
+        "number": 32,
+        "page": 16,
+        "caption": "图28.32：练28.5：核质量改变相对运动的惯性，核电荷保持相同。"
+      },
+      {
+        "number": 33,
+        "page": 16,
+        "caption": "图28.33：练28.6：𝜃𝐵从晶面量起；布拉格反射偏转角为2𝜃𝐵。"
+      },
+      {
+        "number": 34,
+        "page": 17,
+        "caption": "图28.34：练28.7：初态概率密度是方差为𝑠2 的高斯分布。"
+      },
+      {
+        "number": 35,
+        "page": 17,
+        "caption": "图28.35：练28.8：阴影为积分区间，不代表粒子只能在此处出现。"
+      },
+      {
+        "number": 36,
+        "page": 17,
+        "caption": "图28.36：练28.9：边界条件与归一化共同决定标准差。"
+      },
+      {
+        "number": 37,
+        "page": 17,
+        "caption": "图28.37：练28.10：吸收光子使原子同时获得内部激发和质心动量。"
+      },
+      {
+        "number": 38,
+        "page": 18,
+        "caption": "图28.38：练28.11：两侧波数不同，同样波幅携带的概率流也不同。"
+      },
+      {
+        "number": 39,
+        "page": 18,
+        "caption": "图28.39：练28.12：有限宽垒的内部一般含增长与衰减两项。"
+      },
+      {
+        "number": 40,
+        "page": 18,
+        "caption": "图28.40：练28.13：两个波沿同一闭合空间坐标反向传播。"
+      },
+      {
+        "number": 41,
+        "page": 19,
+        "caption": "图28.41：练28.14：势能中的𝑟是两体间距；两粒子均运动。"
+      },
+      {
+        "number": 42,
+        "page": 19,
+        "caption": "图28.42：练28.15：以五粒子示意低能级填充规则，精确答案须保留有限求和。"
+      },
+      {
+        "number": 43,
+        "page": 19,
+        "caption": "图28.43：练28.16：自由区波动方程与边界条件共同确定驻波。"
+      },
+      {
+        "number": 44,
+        "page": 20,
+        "caption": "图28.44：练28.17：入射方向为+𝑥；所给30∘属于轻靶核，不能当成重弹丸的散射角。"
+      },
+      {
+        "number": 45,
+        "page": 20,
+        "caption": "图28.45：练28.18：保留菱形路径、三片晶体和两个出口；四个短斜线分别表示晶片上的作用位置。"
+      },
+      {
+        "number": 46,
+        "page": 20,
+        "caption": "图28.46：练28.19：右侧向上的电子动量对应逆时针回旋，机械角动量沿+𝑧。"
+      },
+      {
+        "number": 47,
+        "page": 21,
+        "caption": "图28.47：练28.20：相位沿闭合圆路累积，但路径的驻相与相位单值是两个条件。"
+      },
+      {
+        "number": 48,
+        "page": 21,
+        "caption": "图28.48：练28.21：空间激发与只翻转未配对自旋不是同一过程。"
+      },
+      {
+        "number": 49,
+        "page": 21,
+        "caption": "图28.49：练28.22：粒子所处环上没有磁场，正则动量与机械动量仍可不同。"
+      },
+      {
+        "number": 50,
+        "page": 22,
+        "caption": "图28.50：练28.23：阴影未画出的三角区就是作用量积分所在的禁阻区。"
+      },
+      {
+        "number": 51,
+        "page": 22,
+        "caption": "图28.51：练28.24：能级随𝑛2 变化，复现要求核对全部整数𝑛的相位。"
+      },
+      {
+        "number": 52,
+        "page": 22,
+        "caption": "图28.52：练28.1 的解图：孔口通量和壁面压强涉及不同的角度积分。"
+      },
+      {
+        "number": 53,
+        "page": 23,
+        "caption": "图28.53：练28.2 的解图：两种区间能量相等，谱密度的峰位不必互为倒数。"
+      },
+      {
+        "number": 54,
+        "page": 23,
+        "caption": "图28.54：练28.3 的解图：横截距是阈频，正频率区的实验点用同一条直线联系。"
+      },
+      {
+        "number": 55,
+        "page": 23,
+        "caption": "图28.55：练28.4 的解图：两个相邻比例均为𝛼，跨两级的比例为𝛼2。"
+      },
+      {
+        "number": 56,
+        "page": 24,
+        "caption": "图28.56：练28.5 的解图：谱线相对位移被放大示意，真实差别约为万分之几。"
+      },
+      {
+        "number": 57,
+        "page": 24,
+        "caption": "图28.57：练28.6 的解图：两段额外路程各含一个晶面间距的投影。"
+      },
+      {
+        "number": 58,
+        "page": 24,
+        "caption": "图28.58：练28.7 的解图：中心平移与宽度增加是两个同时发生的过程，曲线面积保持相同。"
+      },
+      {
+        "number": 59,
+        "page": 25,
+        "caption": "图28.59：练28.8 的解图：中部阴影面积约占总面积的81.8%。"
+      },
+      {
+        "number": 60,
+        "page": 25,
+        "caption": "图28.60：练28.9 的解图：硬墙定态不达到高斯最小不确定度，乘积随𝑛增大。"
+      },
+      {
+        "number": 61,
+        "page": 26,
+        "caption": "图28.61：练28.10 的解图：自由原子的发射线与吸收线分别位于内部能级差两侧。"
+      },
+      {
+        "number": 62,
+        "page": 26,
+        "caption": "图28.62：练28.11 的解图：概率流守恒比较带速度因子的输运量。"
+      },
+      {
+        "number": 63,
+        "page": 26,
+        "caption": "图28.63：练28.12 的解图：图示包络衰减，精确匹配仍包含两个指数项。"
+      },
+      {
+        "number": 64,
+        "page": 27,
+        "caption": "图28.64：练28.13 的解图：相同平均密度可对应驻波起伏或均匀行波。"
+      },
+      {
+        "number": 65,
+        "page": 27,
+        "caption": "图28.65：练28.14 的解图：形成完整周期需要两粒子同时存活，成对时间尺度比单粒子寿命更短。"
+      },
+      {
+        "number": 66,
+        "page": 28,
+        "caption": "图28.66：练28.15 的解图：未配对自旋影响基态简并，却不改变空间能级的长度标度。"
+      },
+      {
+        "number": 67,
+        "page": 28,
+        "caption": "图28.67：练28.16 的解图：基态已需要非零波数，阱内不可能处处为常数非零。"
+      },
+      {
+        "number": 68,
+        "page": 29,
+        "caption": "图28.68：练28.17 的解图：实验室反冲速度是质心平移速度与质心系靶核速度的矢量和；箭长为示意。"
+      },
+      {
+        "number": 69,
+        "page": 29,
+        "caption": "图28.69：练28.18 的解图：绕水平底边倾转，将面内横向距离投影为高度；图为沿底边观察的截面。"
+      },
+      {
+        "number": 70,
+        "page": 30,
+        "caption": "图28.70：练28.19 的解图：量子化使用正则作用量，机械环量与磁通项必须一起计算。"
+      },
+      {
+        "number": 71,
+        "page": 30,
+        "caption": "图28.71：练28.20 的解图：比较邻近试探圆时，动量随势能改变，不能保持动量常量。"
+      },
+      {
+        "number": 72,
+        "page": 31,
+        "caption": "图28.72：练28.21 的解图：第3 层另一个自旋态仍可占据，因此第2 层的粒子能先跃迁到那里。"
+      },
+      {
+        "number": 73,
+        "page": 31,
+        "caption": "图28.73：练28.22 的解图：相邻整数指标对应平移的能量抛物线，最低能支在交点切换，图中仅截取有限"
+      },
+      {
+        "number": 74,
+        "page": 32,
+        "caption": "图28.74：练28.23 的解图：积分的是平方根高度，禁阻作用量不是势能三角形的几何面积。"
+      },
+      {
+        "number": 75,
+        "page": 32,
+        "caption": "图28.75：练28.24 的解图：半复现时的概率为镜像，整体负相位不影响密度。"
+      }
+    ],
+    "pdf_sha256": "1803703184115b9dd3b0f63590e50d359f6852abb8e4ffdbaf820ef6ecaa7023",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "page_metrics": [
+      {
+        "page": 1,
+        "body_bottom_fraction": 0.399,
+        "blank": false
+      },
+      {
+        "page": 2,
+        "body_bottom_fraction": 0.368,
+        "blank": false
+      },
+      {
+        "page": 3,
+        "body_bottom_fraction": 0.942,
+        "blank": false
+      },
+      {
+        "page": 4,
+        "body_bottom_fraction": 0.979,
+        "blank": false
+      },
+      {
+        "page": 5,
+        "body_bottom_fraction": 1.004,
+        "blank": false
+      },
+      {
+        "page": 6,
+        "body_bottom_fraction": 1.005,
+        "blank": false
+      },
+      {
+        "page": 7,
+        "body_bottom_fraction": 0.988,
+        "blank": false
+      },
+      {
+        "page": 8,
+        "body_bottom_fraction": 0.996,
+        "blank": false
+      },
+      {
+        "page": 9,
+        "body_bottom_fraction": 0.95,
+        "blank": false
+      },
+      {
+        "page": 10,
+        "body_bottom_fraction": 0.954,
+        "blank": false
+      },
+      {
+        "page": 11,
+        "body_bottom_fraction": 0.948,
+        "blank": false
+      },
+      {
+        "page": 12,
+        "body_bottom_fraction": 1.004,
+        "blank": false
+      },
+      {
+        "page": 13,
+        "body_bottom_fraction": 0.981,
+        "blank": false
+      },
+      {
+        "page": 14,
+        "body_bottom_fraction": 0.979,
+        "blank": false
+      },
+      {
+        "page": 15,
+        "body_bottom_fraction": 0.924,
+        "blank": false
+      },
+      {
+        "page": 16,
+        "body_bottom_fraction": 0.89,
+        "blank": false
+      },
+      {
+        "page": 17,
+        "body_bottom_fraction": 0.931,
+        "blank": false
+      },
+      {
+        "page": 18,
+        "body_bottom_fraction": 0.898,
+        "blank": false
+      },
+      {
+        "page": 19,
+        "body_bottom_fraction": 0.892,
+        "blank": false
+      },
+      {
+        "page": 20,
+        "body_bottom_fraction": 0.904,
+        "blank": false
+      },
+      {
+        "page": 21,
+        "body_bottom_fraction": 0.868,
+        "blank": false
+      },
+      {
+        "page": 22,
+        "body_bottom_fraction": 0.917,
+        "blank": false
+      },
+      {
+        "page": 23,
+        "body_bottom_fraction": 0.992,
+        "blank": false
+      },
+      {
+        "page": 24,
+        "body_bottom_fraction": 0.987,
+        "blank": false
+      },
+      {
+        "page": 25,
+        "body_bottom_fraction": 0.956,
+        "blank": false
+      },
+      {
+        "page": 26,
+        "body_bottom_fraction": 0.948,
+        "blank": false
+      },
+      {
+        "page": 27,
+        "body_bottom_fraction": 0.842,
+        "blank": false
+      },
+      {
+        "page": 28,
+        "body_bottom_fraction": 0.959,
+        "blank": false
+      },
+      {
+        "page": 29,
+        "body_bottom_fraction": 0.978,
+        "blank": false
+      },
+      {
+        "page": 30,
+        "body_bottom_fraction": 0.998,
+        "blank": false
+      },
+      {
+        "page": 31,
+        "body_bottom_fraction": 0.991,
+        "blank": false
+      },
+      {
+        "page": 32,
+        "body_bottom_fraction": 0.833,
+        "blank": false
+      }
+    ],
+    "white_text": [],
+    "outside_page": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch28-atom.tex": "4bcf8a116d37a465f652e819ee5b5fcb0089723d47e8be3530ebc4a066ce9e43",
+      "chapters/ch28-diagrams.tex": "49fa6a0e51dd56c3667ebba0d1b3f057a33600a809d22709e69c64c63b28a7fd",
+      "chapters/ch28-examples.tex": "59816a46b18cc0c0f307e9778ae2b356bb4e42f447e325f55902ffc398eea6e0",
+      "chapters/ch28-practice.tex": "4e6541cb5c82ba847da0eb052d8ed017da4b11a24f798a7309560c923900b33b",
+      "chapters/ch28-radiation.tex": "fcc94260c1af0d0fe8d1829a660fd2bcc9ca5e743296c6bd6cdb30bdb7783e91",
+      "chapters/ch28-semiclassical.tex": "c790f97f44059ecb20aaf4b5595dd7331c66255044e9d33ebd7e7f5a07e137f2",
+      "chapters/ch28-solutions.tex": "f6d32f58a1dd1402940f80f36cc93f3f86d738f2f11b2545357a816ce9090537",
+      "chapters/ch28-waves.tex": "4a73911be0383f798596cb5050dc8e8da1ccfb81554160265bf9c87ed8911ed8",
+      "chapters/ch28.tex": "3eaa61b0f94bd62b4539ca7e6bae0c0822f2fe5d92ff0c82365c8415759c316b",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "bookmarks": [
+      [
+        1,
+        "量子论",
+        3
+      ],
+      [
+        2,
+        "黑体辐射：从模态计数到能流",
+        3
+      ],
+      [
+        3,
+        "谱密度必须和所用变量一起定义",
+        3
+      ],
+      [
+        3,
+        "从各向同性的腔内能量到半空间发射",
+        3
+      ],
+      [
+        2,
+        "光子的能量、动量和探测",
+        4
+      ],
+      [
+        3,
+        "光电效应同时约束能量和粒子数",
+        4
+      ],
+      [
+        2,
+        "库仑束缚：玻尔模型的结果与限度",
+        5
+      ],
+      [
+        3,
+        "先分离质心，再量子化相对运动",
+        5
+      ],
+      [
+        3,
+        "三个长度和一个无量纲参数",
+        5
+      ],
+      [
+        2,
+        "物质波、概率与边界条件",
+        6
+      ],
+      [
+        3,
+        "相位给出能动量，包络才表示局域粒子",
+        6
+      ],
+      [
+        3,
+        "薛定谔方程使波函数能够演化",
+        6
+      ],
+      [
+        3,
+        "无限深势阱：能级来自两个端点共同约束",
+        7
+      ],
+      [
+        2,
+        "作用量、统计与外场（选读）",
+        7
+      ],
+      [
+        3,
+        "闭合条件量子化的是带条件的作用量",
+        7
+      ],
+      [
+        3,
+        "外场中须分清机械动量与正则动量",
+        8
+      ],
+      [
+        2,
+        "例题与方法",
+        9
+      ],
+      [
+        2,
+        "分层训练",
+        15
+      ],
+      [
+        2,
+        "训练提示与详细解答",
+        22
+      ]
+    ]
+  },
+  "chapter-28-training-sample": {
+    "status": "passed",
+    "pages": 9,
+    "figure_count": 24,
+    "figures": [
+      {
+        "number": 1,
+        "page": 2,
+        "caption": "图28.1：练28.1：孔口只采集向外运动的光，腔壁压强来自法向动量输运。"
+      },
+      {
+        "number": 2,
+        "page": 2,
+        "caption": "图28.2：练28.2：换变量会同时改变横坐标区间与纵坐标密度。"
+      },
+      {
+        "number": 3,
+        "page": 3,
+        "caption": "图28.3：练28.3：截止曲线的斜率与截距提供不同的物理信息。"
+      },
+      {
+        "number": 4,
+        "page": 3,
+        "caption": "图28.4：练28.4：先用定义约去量纲，再判断无量纲比值。"
+      },
+      {
+        "number": 5,
+        "page": 3,
+        "caption": "图28.5：练28.5：核质量改变相对运动的惯性，核电荷保持相同。"
+      },
+      {
+        "number": 6,
+        "page": 3,
+        "caption": "图28.6：练28.6：𝜃𝐵从晶面量起；布拉格反射偏转角为2𝜃𝐵。"
+      },
+      {
+        "number": 7,
+        "page": 4,
+        "caption": "图28.7：练28.7：初态概率密度是方差为𝑠2 的高斯分布。"
+      },
+      {
+        "number": 8,
+        "page": 4,
+        "caption": "图28.8：练28.8：阴影为积分区间，不代表粒子只能在此处出现。"
+      },
+      {
+        "number": 9,
+        "page": 4,
+        "caption": "图28.9：练28.9：边界条件与归一化共同决定标准差。"
+      },
+      {
+        "number": 10,
+        "page": 4,
+        "caption": "图28.10：练28.10：吸收光子使原子同时获得内部激发和质心动量。"
+      },
+      {
+        "number": 11,
+        "page": 5,
+        "caption": "图28.11：练28.11：两侧波数不同，同样波幅携带的概率流也不同。"
+      },
+      {
+        "number": 12,
+        "page": 5,
+        "caption": "图28.12：练28.12：有限宽垒的内部一般含增长与衰减两项。"
+      },
+      {
+        "number": 13,
+        "page": 5,
+        "caption": "图28.13：练28.13：两个波沿同一闭合空间坐标反向传播。"
+      },
+      {
+        "number": 14,
+        "page": 5,
+        "caption": "图28.14：练28.14：势能中的𝑟是两体间距；两粒子均运动。"
+      },
+      {
+        "number": 15,
+        "page": 6,
+        "caption": "图28.15：练28.15：以五粒子示意低能级填充规则，精确答案须保留有限求和。"
+      },
+      {
+        "number": 16,
+        "page": 6,
+        "caption": "图28.16：练28.16：自由区波动方程与边界条件共同确定驻波。"
+      },
+      {
+        "number": 17,
+        "page": 6,
+        "caption": "图28.17：练28.17：入射方向为+𝑥；所给30∘属于轻靶核，不能当成重弹丸的散射角。"
+      },
+      {
+        "number": 18,
+        "page": 7,
+        "caption": "图28.18：练28.18：保留菱形路径、三片晶体和两个出口；四个短斜线分别表示晶片上的作用位置。"
+      },
+      {
+        "number": 19,
+        "page": 7,
+        "caption": "图28.19：练28.19：右侧向上的电子动量对应逆时针回旋，机械角动量沿+𝑧。"
+      },
+      {
+        "number": 20,
+        "page": 7,
+        "caption": "图28.20：练28.20：相位沿闭合圆路累积，但路径的驻相与相位单值是两个条件。"
+      },
+      {
+        "number": 21,
+        "page": 8,
+        "caption": "图28.21：练28.21：空间激发与只翻转未配对自旋不是同一过程。"
+      },
+      {
+        "number": 22,
+        "page": 8,
+        "caption": "图28.22：练28.22：粒子所处环上没有磁场，正则动量与机械动量仍可不同。"
+      },
+      {
+        "number": 23,
+        "page": 8,
+        "caption": "图28.23：练28.23：阴影未画出的三角区就是作用量积分所在的禁阻区。"
+      },
+      {
+        "number": 24,
+        "page": 9,
+        "caption": "图28.24：练28.24：能级随𝑛2 变化，复现要求核对全部整数𝑛的相位。"
+      }
+    ],
+    "pdf_sha256": "9e814e1acc321d81e718fe309549d3391047dc6c8ca6abbe63e3c52951a7c45b",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "page_metrics": [
+      {
+        "page": 1,
+        "body_bottom_fraction": 0.399,
+        "blank": false
+      },
+      {
+        "page": 2,
+        "body_bottom_fraction": 0.943,
+        "blank": false
+      },
+      {
+        "page": 3,
+        "body_bottom_fraction": 0.928,
+        "blank": false
+      },
+      {
+        "page": 4,
+        "body_bottom_fraction": 0.944,
+        "blank": false
+      },
+      {
+        "page": 5,
+        "body_bottom_fraction": 0.955,
+        "blank": false
+      },
+      {
+        "page": 6,
+        "body_bottom_fraction": 0.955,
+        "blank": false
+      },
+      {
+        "page": 7,
+        "body_bottom_fraction": 0.974,
+        "blank": false
+      },
+      {
+        "page": 8,
+        "body_bottom_fraction": 0.806,
+        "blank": false
+      },
+      {
+        "page": 9,
+        "body_bottom_fraction": 0.221,
+        "blank": false
+      }
+    ],
+    "white_text": [],
+    "outside_page": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch28-atom.tex": "4bcf8a116d37a465f652e819ee5b5fcb0089723d47e8be3530ebc4a066ce9e43",
+      "chapters/ch28-diagrams.tex": "49fa6a0e51dd56c3667ebba0d1b3f057a33600a809d22709e69c64c63b28a7fd",
+      "chapters/ch28-examples.tex": "59816a46b18cc0c0f307e9778ae2b356bb4e42f447e325f55902ffc398eea6e0",
+      "chapters/ch28-practice.tex": "4e6541cb5c82ba847da0eb052d8ed017da4b11a24f798a7309560c923900b33b",
+      "chapters/ch28-radiation.tex": "fcc94260c1af0d0fe8d1829a660fd2bcc9ca5e743296c6bd6cdb30bdb7783e91",
+      "chapters/ch28-semiclassical.tex": "c790f97f44059ecb20aaf4b5595dd7331c66255044e9d33ebd7e7f5a07e137f2",
+      "chapters/ch28-solutions.tex": "f6d32f58a1dd1402940f80f36cc93f3f86d738f2f11b2545357a816ce9090537",
+      "chapters/ch28-waves.tex": "4a73911be0383f798596cb5050dc8e8da1ccfb81554160265bf9c87ed8911ed8",
+      "chapters/ch28.tex": "3eaa61b0f94bd62b4539ca7e6bae0c0822f2fe5d92ff0c82365c8415759c316b",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "bookmarks": [
+      [
+        1,
+        "量子论",
+        2
+      ],
+      [
+        2,
+        "分层训练",
+        2
+      ]
+    ]
+  }
+}

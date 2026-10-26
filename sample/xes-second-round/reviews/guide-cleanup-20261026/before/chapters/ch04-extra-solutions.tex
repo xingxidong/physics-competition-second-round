@@ -1,0 +1,245 @@
+\subsection*{练~\ref{r2ch04:pr:007}\quad 初相位与首次到达}
+\begin{solution}
+\FullFourBindNextFigure{full:c04:s:pr:007}
+结合题设图~\ref{full:c04:q:pr:007}与解答图~\ref{full:c04:s:pr:007}，状态沿相圆顺时针运行，初态在右上象限；到达左下目标状态前先经过右侧转折点。
+
+
+由位移得到 $\cos\varphi=1/2$，由速度 $v=-A\omega\sin(\omega t+\varphi)$ 得到 $\sin\varphi=-\sqrt3/2$。两条件合起来给出 $\varphi=-\pi/3$。若只用反余弦，会把速度方向不同的 $\pi/3$ 也列为可能值。
+
+随时间增加，相位从 $-\pi/3$ 单调增大。第一次满足 $\cos(\omega t+\varphi)=-1/2$ 的相位为 $2\pi/3$，所以
+\[
+ \boxed{t=\frac{\pi}{\omega}},\qquad
+ \boxed{v=-\frac{\sqrt3}{2}\omega A}.
+\]
+先经过右侧最大位移，再向左到达目标点。不能直接把两个位移的反余弦主值相减而忽略速度符号。
+\chFourFullFig{\begin{tikzpicture}[scale=1.25]
+\draw[axis] (-1.4,0)--(1.5,0) node[right]{$x/A$};\draw[axis] (0,-1.3)--(0,1.35) node[above]{$v/(\omega A)$};\draw[curve] (0,0) circle(1);
+\fill (.5,.866) circle(2pt) node[above right]{初态};\fill (-.5,-.866) circle(2pt) node[below left]{首次到达};
+\draw[vector] (30:1) arc(30:-35:1);\draw[vector] (-90:1) arc(-90:-115:1);
+\end{tikzpicture}}{状态沿相圆顺时针运动，位置和速度共同确定相位}
+\end{solution}
+
+\subsection*{练~\ref{r2ch04:pr:008}\quad 干摩擦的分段运动}
+\begin{solution}
+\FullFourBindNextFigure{full:c04:s:pr:008}
+\FullFourDryS
+结合题设图~\ref{full:c04:q:pr:008}与解答图~\ref{full:c04:s:pr:008}，浅色静摩擦带只在速度为零时用于判停；四个半周期的转折位置决定总路程和耗能。
+
+
+令 $\omega=\sqrt{k/m}$。向左滑动时 $m\ddot x=-kx+F_f$，故该段绕 $x=d$ 作简谐运动。从右侧转向点 $x=A>d$ 静止出发，有
+\[
+ x=d+(A-d)\cos\omega t.
+\]
+首个再次速度为零的时刻是 $\pi/\omega$，位置 $x=2d-A$。到达这一点后，先比较弹簧力与最大静摩擦力，只有 $|x|>d$ 才会反向继续滑动。
+
+向右滑动时相应中心改为 $-d$，半周期映射为 $x_{\rm next}=-2d-x_{\rm start}$。逐段应用这两个映射，得到
+\[
+ 8d\ \longrightarrow\ -6d\ \longrightarrow\ 4d\ \longrightarrow\ -2d\ \longrightarrow\ 0.
+\]
+前三个中间转向点的弹簧力均大于最大静摩擦力，所以会反向运动；最终到 $0$ 时弹簧力为零，系统停下。每段用时均为 $\pi/\omega$，因此
+\[
+ \boxed{x_{\rm stop}=0},\qquad \boxed{t_{\rm stop}=4\pi\sqrt{m/k}}.
+\]
+总路程为 $(14+10+6+2)d=32d$，摩擦耗能为 $32F_fd=32kd^2$，恰好等于初始弹性势能 $k(8d)^2/2$。一般初始幅度并不保证最后停在原点：只要某次速度为零且 $|x|\le d$，静摩擦即可使振子留在那里。
+\end{solution}
+
+\subsection*{练~\ref{r2ch04:pr:009}\quad 峰值比与能量比}
+\begin{solution}
+\FullFourBindNextFigure{full:c04:s:pr:009}
+\FullFourPeakEnergyS
+结合题设图~\ref{full:c04:q:pr:009}与解答图~\ref{full:c04:s:pr:009}，两个正侧峰都位于速度零轴，故峰值机械能只由弹性势能决定；两峰之间的瞬时能量仍随相位变化。
+
+
+欠阻尼位移写为 $x=C\e^{-\beta t}\cos(\omega_dt+\phi)$。同侧极值对应相差 $2\pi$ 的相位，虽然该相位一般不等于 $0$，相邻极值间隔仍严格为 $T_d=2\pi/\omega_d$。相隔五周期的峰值比是 $\e^{-5\beta T_d}=1/2$，所以
+\[
+ \boxed{\beta=\frac{\ln2}{5T_d}=\SI{0.13863}{s^{-1}}},\qquad
+ \boxed{\omega_d=\frac{2\pi}{T_d}=\SI{6.28319}{rad/s}}.
+\]
+利用 $\omega_d^2=\omega_0^2-\beta^2$ 和 $Q=\omega_0/(2\beta)$，得
+\[
+ \boxed{\omega_0=\SI{6.28471}{rad/s}},\qquad \boxed{Q\approx22.667}.
+\]
+在两个位移极值处速度均为零，能量只含 $m\omega_0^2x^2/2$，故后者与前者之比为 $1/4$。这是相同振动相位之间的严格关系。任意时刻却有
+\[
+ E=\frac{mC^2}{2}\e^{-2\beta t}
+ \left[\omega_0^2\cos^2\psi+(\beta\cos\psi+\omega_d\sin\psi)^2\right],
+ \qquad\psi=\omega_dt+\phi.
+\]
+方括号随相位变化，因此不能把相隔整数周期的结论直接当作所有时刻的精确指数定律。小阻尼时对一个周期平均，才得到常用的缓变能量包络。
+\end{solution}
+
+\subsection*{练~\ref{r2ch04:pr:010}\quad 两种共振曲线}
+\begin{solution}
+\FullFourBindNextFigure{full:c04:s:pr:010}
+\FullFourResonanceS
+结合题设图~\ref{full:c04:q:pr:010}与解答图~\ref{full:c04:s:pr:010}，左图位移峰在 $u=1/\sqrt2$，右图功率峰在 $u=1$；右图半高点之间的横向距离才是所求功率带宽。
+
+
+令 $r=\omega/\omega_0$，位移振幅为
+\[
+ A=\frac{F_0}{m\omega_0^2}\frac1{\sqrt{(1-r^2)^2+r^2}}
+ =\frac{F_0}{m\omega_0^2}(r^4-r^2+1)^{-1/2}.
+\]
+分母平方对 $r$ 求导，得 $2r(2r^2-1)=0$。比较边界 $r=0$ 与内部驻点，最小值位于 $r=1/\sqrt2$，对应分母平方 $3/4$，故
+\[
+ \boxed{\omega_A=\omega_0/\sqrt2},\qquad
+ \boxed{A_{\max}=\frac{2F_0}{\sqrt3m\omega_0^2}}.
+\]
+稳态平均输入功率等于平均阻尼耗能功率，
+\[
+ \overline P=2m\beta\langle\dot x^2\rangle=m\beta\omega^2A^2
+ =\frac{F_0^2}{2m\omega_0}\frac{r^2}{r^4-r^2+1}.
+\]
+注意 $r^2/(r^4-r^2+1)=1/[(r-r^{-1})^2+1]$，故峰值严格位于 $r=1$，值为 $F_0^2/(2m\omega_0)$。
+半高条件是 $(r-r^{-1})^2=1$。取两个正根，得到
+\[
+ \boxed{\omega_-=\frac{\sqrt5-1}{2}\omega_0},\qquad
+ \boxed{\omega_+=\frac{\sqrt5+1}{2}\omega_0},\qquad
+ \boxed{\Delta\omega=\omega_0=2\beta}.
+\]
+输入功率还含有速度振幅平方中的因子 $\omega^2$，所以它的峰值与位移振幅峰值不同。这里 $Q=1$，并非尖锐共振；仍可使用精确功率带宽，不能将位移平方曲线的带宽不加区分地代入。
+\end{solution}
+
+\subsection*{练~\ref{r2ch04:pr:011}\quad 质量内积与模态系数}
+\begin{solution}
+\FullFourBindNextFigure{full:c04:s:pr:011}
+\FullFourUnequalS
+结合题设图~\ref{full:c04:q:pr:011}与解答图~\ref{full:c04:s:pr:011}，反相模中轻球的角振幅为重球的两倍且方向相反；以 $m,2m$ 加权以后，两模才正交。
+
+
+小角度下弹簧伸长为 $l(\theta_2-\theta_1)$。动能、势能分别为
+\[
+ T=\tfrac12ml^2(\dot\theta_1^2+2\dot\theta_2^2),\quad
+ V=\tfrac12mgl(\theta_1^2+2\theta_2^2)+\tfrac12kl^2(\theta_2-\theta_1)^2.
+\]
+记 $\omega_g^2=g/l,\kappa=k/m$，两方程为
+\[
+ \ddot\theta_1+(\omega_g^2+\kappa)\theta_1-\kappa\theta_2=0,\quad
+ \ddot\theta_2+(\omega_g^2+\kappa/2)\theta_2-(\kappa/2)\theta_1=0.
+\]
+设 $\delta=\omega^2-\omega_g^2$，特征行列式化为
+$(\kappa-\delta)(\kappa/2-\delta)-\kappa^2/2
+=\delta(\delta-3\kappa/2)=0$。于是
+\[
+ \omega_S^2=g/l,\quad \boldsymbol u_S=(1,1)^{\mathsf T};\qquad
+ \omega_A^2=g/l+3k/(2m),\quad\boldsymbol u_A=(2,-1)^{\mathsf T}.
+\]
+以质量矩阵 $\mathsf M=ml^2\operatorname{diag}(1,2)$ 计算，有
+$\boldsymbol u_S^{\mathsf T}\mathsf M\boldsymbol u_A=ml^2(2-2)=0$。
+普通欧氏内积却为 $1$，可见不能把质量不同的系统按普通内积强行投影。
+
+初速度为零，只需余弦项。由
+$(\Theta,0)=C_S(1,1)+C_A(2,-1)$，得 $C_S=C_A=\Theta/3$。因此
+\[
+ \boxed{\theta_1=\frac\Theta3\cos\omega_St+\frac{2\Theta}3\cos\omega_At},\quad
+ \boxed{\theta_2=\frac\Theta3(\cos\omega_St-\cos\omega_At)}.
+\]
+代回 $t=0$ 同时满足全部初值。两模有效质量分别为 $3ml^2,6ml^2$，相应能量为 $ml^2\Theta^2\omega_S^2/6$ 和 $ml^2\Theta^2\omega_A^2/3$；两者之和为 $mgl\Theta^2/2+kl^2\Theta^2/2$，等于初始势能。
+\end{solution}
+
+\subsection*{练~\ref{r2ch04:pr:012}\quad 有限链的边界条件}
+\begin{solution}
+\FullFourBindNextFigure{full:c04:s:pr:012}
+结合题设图~\ref{full:c04:q:pr:012}与解答图~\ref{full:c04:s:pr:012}，三行箭头分别表示三个相对振幅向量，固定端是零位移边界；中间质点的初态只激发两种对称模。
+
+
+令两端虚拟位移 $x_0=x_4=0$。三质点统一满足
+$m\ddot x_j=k(x_{j-1}-2x_j+x_{j+1})$。
+取 $u_j=\sin(qj)$ 自动满足左边界，右边界给出 $\sin4q=0$；排除全零向量后，独立的三个解为 $q=\pi/4,\pi/2,3\pi/4$。
+代入内部差分方程得到 $\omega^2=2k(1-\cos q)/m$，因此
+\[
+ \begin{array}{c|c}
+ \omega^2&\text{可选振型}\\\hline
+ (2-\sqrt2)k/m&(1,\sqrt2,1)\\
+ 2k/m&(1,0,-1)\\
+ (2+\sqrt2)k/m&(1,-\sqrt2,1)
+ \end{array}
+\]
+记三频率由低到高为 $\omega_1,\omega_2,\omega_3$。初始向量 $(0,a,0)$ 关于中心对称，与反对称的第二模正交。写成
+\[
+ (0,a,0)=\frac{a}{2\sqrt2}(1,\sqrt2,1)-\frac{a}{2\sqrt2}(1,-\sqrt2,1),
+\]
+便有
+\[
+ \boxed{x_1=x_3=\frac{a}{2\sqrt2}(\cos\omega_1t-\cos\omega_3t)},\qquad
+ \boxed{x_2=\frac a2(\cos\omega_1t+\cos\omega_3t)}.
+\]
+固定边界破坏整体平移对称性，全部频率均非零。不能把无限链允许的 $K=0$ 刚体平移直接搬到本题。
+\chFourFullFig{\begin{tikzpicture}[x=1.4cm,y=.7cm]
+\foreach \y/\lab in {2/低频模,0/中频模,-2/高频模}{\draw[guide] (0,\y)--(4,\y);\node[left] at (0,\y){\lab};}
+\foreach \x/\v in {1/.6,2/.8485,3/.6}{\fill (\x,2) circle(2pt);\draw[vector] (\x,2)--(\x,{2+\v});}
+\foreach \x/\v in {1/.6,3/-.6}{\fill (\x,0) circle(2pt);\draw[vector] (\x,0)--(\x,\v);}\fill (2,0) circle(2pt);
+\foreach \x/\v in {1/.6,2/-.8485,3/.6}{\fill (\x,-2) circle(2pt);\draw[vector] (\x,-2)--(\x,{-2+\v});}
+\node at (2,-3.4){纵向位移振幅以竖直箭头表示};
+\end{tikzpicture}}{三个模态的相对振幅与相位}
+\end{solution}
+
+\subsection*{练~\ref{r2ch04:pr:013}\quad 双原子链的频率区间}
+\begin{solution}
+\FullFourBindNextFigure{full:c04:s:pr:013}
+\FullFourDiatomicS
+结合题设图~\ref{full:c04:q:pr:013}与解答图~\ref{full:c04:s:pr:013}，两条曲线在区边分别终止于声学带顶和光学带底，浅色区为禁带；声速则由区中心声学支的斜率求出。
+
+
+用同一原胞相位表示重、轻原子位移 $u_n=A\e^{\mathrm i(Kna-\omega t)},v_n=B\e^{\mathrm i(Kna-\omega t)}$。运动方程给出
+\[
+ (2k-M\omega^2)A=k(1+\e^{-\mathrm iKa})B,\qquad
+ (2k-m\omega^2)B=k(1+\e^{\mathrm iKa})A.
+\]
+非平凡解要求
+$Mm\omega^4-2k(M+m)\omega^2+4k^2\sin^2(Ka/2)=0$。
+代入 $M=4m$，得
+\[
+ \omega_\pm^2=\frac{k}{m}\left[\frac54\pm
+ \sqrt{\frac{25}{16}-\sin^2\frac{Ka}{2}}\right].
+\]
+第一布里渊区为 $-\pi/a\le K\le\pi/a$。根号在区中心最大、区边最小，因而
+\[
+ \boxed{\omega_{-,\max}=\sqrt{\frac{k}{2m}}},\qquad
+ \boxed{\omega_{+,\min}=\sqrt{\frac{2k}{m}}},\qquad
+ \boxed{\omega_{+,\max}=\sqrt{\frac{5k}{2m}}}.
+\]
+开区间 $(\sqrt{k/(2m)},\sqrt{2k/m})$ 中无传播简正模。色散曲线见图~\ref{r2ch04:fig:015}，其两支边界恰为上述数值。
+
+为求长波声速，令 $z=Ka\ll1$，根号展开为
+$\sqrt{25/16-z^2/4+\order{z^4}}=5/4-z^2/10+\order{z^4}$。所以
+\[
+ \omega_-^2=\frac{ka^2}{10m}K^2+\order{K^4},\qquad
+ \boxed{c_s=a\sqrt{\frac{k}{10m}}}.
+\]
+$K=0$ 的光学模中，把 $\omega_+^2=5k/(2m)$ 代入第一行方程，得到 $-8kA=2kB$，即 $\boxed{B/A=-4}$。两种原子反相，且每胞质量中心不动：$4mA+mB=0$。相反，声学模在 $K=0$ 为同相等位移的整体平移。
+\end{solution}
+
+\subsection*{练~\ref{r2ch04:pr:014}\quad 单摆周期的积分展开}
+\begin{solution}
+\FullFourBindNextFigure{full:c04:s:pr:014}
+\FullFourPendulumS
+结合题设图~\ref{full:c04:q:pr:014}与解答图~\ref{full:c04:s:pr:014}，能量线与势能曲线相交处速度为零，正是原周期积分的奇性端点；换元要同时处理分子和分母。
+
+
+由释放时机械能与任意角度处机械能相等，
+\[
+ \frac12ml^2\dot\theta^2=mgl(\cos\theta-\cos\theta_{\max}).
+\]
+利用运动对称性，将从 $0$ 到最大角度所需时间乘以 $4$，得
+\[
+ T=4\sqrt{\frac l{2g}}\int_0^{\theta_{\max}}
+ \frac{\dd\theta}{\sqrt{\cos\theta-\cos\theta_{\max}}}.
+\]
+端点处分母为零，积分仍然收敛；但直接在原积分中展开分母，可能破坏端点附近各小量之间的关系。为消去端点奇性，令
+$q=\sin(\theta_{\max}/2)$，作代换 $\sin(\theta/2)=q\sin u$，则
+\[
+ \cos\theta-\cos\theta_{\max}=2q^2\cos^2u,\quad
+ \dd\theta=\frac{2q\cos u}{\sqrt{1-q^2\sin^2u}}\,\dd u.
+\]
+端点的奇性消去，积分成为
+\[
+ T=4\sqrt{\frac lg}\int_0^{\pi/2}\frac{\dd u}{\sqrt{1-q^2\sin^2u}}.
+\]
+在固定区间内一致展开 $(1-q^2\sin^2u)^{-1/2}=1+q^2\sin^2u/2+\order{q^4}$，并用 $\int_0^{\pi/2}\sin^2u\,\dd u=\pi/4$，得
+\[
+ T=2\pi\sqrt{\frac lg}\left[1+\frac{q^2}{4}+\order{q^4}\right]
+ =\boxed{2\pi\sqrt{\frac lg}\left[1+\frac{\theta_{\max}^2}{16}+\order{\theta_{\max}^4}\right]}.
+\]
+角度须换为弧度。因此 $10^\circ=\pi/18$ 对应增量 $\pi^2/5184\approx0.1904\%$；$20^\circ=\pi/9$ 对应 $\pi^2/1296\approx0.7615\%$。这些数值是首阶近似。振幅越大，恢复力 $mg\sin\theta$ 相对线性近似越弱，周期增大的符号也与物理判断一致。
+\end{solution}

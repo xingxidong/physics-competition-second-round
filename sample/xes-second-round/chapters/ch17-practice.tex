@@ -1,0 +1,116 @@
+\begingroup
+\section{分层训练}
+\begin{definitionbox}{从电流几何走向边界与运动}
+径向引线与圆弧先展示电流元方向如何决定某一部分场恰为零，空间四边形再把这种判断推广到三维叠加。磁介质球、旋转球壳和气隙磁芯把同一场方程放在不同边界下使用，求出的系数与极限应能互相衔接。准粒子和同轴电缆中的运动进一步要求把场源几何与动量守恒结合起来，稳定性则由允许变化的全部自由度决定。分层标记反映推导深度；每次采用近似，都应在得到结果后回到相应尺度检验它是否成立。
+\end{definitionbox}
+
+未另说明时使用真空磁导率，忽略辐射反作用。A题用于基本计算，B题强调对称、边界和守恒，C题包含完整模型或稳定性分析。
+\begin{practicebox}{B｜空间四边形电流}
+\FullSeventeenBindNextFigure{full:c17:q:pr:skew}
+
+\label{r2ch17:pr:skew}
+$A=(-b,0,a),B=(b,0,a),C=(0,-b,-a),D=(0,b,-a)$，其中$a,b>0$。四条直导线沿$A\to B\to D\to C\to A$组成闭合回路，通电流$I>0$。求原点磁场的大小与方向。
+\ChSeventeenSkew
+\end{practicebox}
+\begin{practicebox}{B｜柱状导线的平动电流与转动电流}
+\FullSeventeenBindNextFigure{full:c17:q:pr:wire}
+
+\label{r2ch17:pr:wire}
+无限长、半径$a$的柱状导线，在两种情形下求电荷、电流及内外电磁场：（1）均匀直流$I$沿轴线；（2）绕轴以角速度$\omega$旋转。指出仅有$I$或$\omega$为什么不能确定全部电荷分布。为给出确定解，第一问另给电阻率$\rho_\Omega$，允许导线携带线净电荷$\lambda$；第二问取理想导体，净电荷$\lambda$均匀分布在侧面并随导体旋转，忽略离心和磁力引起的微小电荷再分布。中性、无其他电流的情况作为极限讨论。
+
+\FullSeventeenWireQ
+\end{practicebox}
+\begin{practicebox}{C｜非抛物线色散的准粒子}
+\FullSeventeenBindNextFigure{full:c17:q:pr:quasi}
+
+\label{r2ch17:pr:quasi}
+二维材料中准粒子的电荷为$q\ne0$，动量大小为$p$，动能
+$K(p)=p^2/(2m)+v_0p$，$v_0>0$。（1）由功率关系说明$\vect v=\partial K/\partial\vect p$，求速度范围。（2）证明它是物质波的群速度。（3）在垂直面的匀强磁场中忽略散射，证明为匀速圆周运动并求周期。（4）改用面内$+x$方向匀强电场$E$，初始位置$x=0$、动量$(0,p_{y0})$，求运动到$x$时的切线斜率及允许区域。
+
+\FullSeventeenQuasiQ
+\end{practicebox}
+\begin{practicebox}{B｜磁介质球的退磁场}
+\FullSeventeenBindNextFigure{full:c17:q:pr:sphere}
+
+\label{r2ch17:pr:sphere}
+半径$a$、线性磁导率$\mu$的球体置于真空中，远处匀强场$\vect B_0=B_0\uvec z$。球面无自由电流。求球内磁化、内外场，并用边界条件验证。
+\ChSeventeenSphere
+\end{practicebox}
+\begin{practicebox}{C｜同轴电缆中的相对论螺旋运动}
+\FullSeventeenBindNextFigure{full:c17:q:pr:coax}
+
+\label{r2ch17:pr:coax}
+同轴薄导体半径为$a,b$，$b/a=\e^{2\pi}$。内导体沿$+z$通$I$，外导体返回，远处电阻$R_L$与稳压源相连，电缆电阻忽略。两导体间是真空，电荷$q$的微小质量粒子可沿$+z$以$c/5$匀速直线运动。（1）求$R_L$。（2）另考虑$p\gg mc$、速度大小近似$c$的等距螺旋，$v_r=0$、$v_\varphi/v_z=\tan\alpha$。求动量大小和允许的$\alpha$，保留$qI$的符号。（3）$\tan\alpha=3/4$、$v_z>0$时，一螺距时间为$t_h$。检查小扰动稳定性，求振动周期。忽略辐射及粒子对外场的影响；扰动幅度须小到不接触导体。
+\FullSeventeenCoaxParticleQ
+\end{practicebox}
+\begin{practicebox}{C｜旋转球体与引磁类比}
+\FullSeventeenBindNextFigure{full:c17:q:pr:grav}
+
+\label{r2ch17:pr:grav}
+旋转原子核的磁矩会影响外部电子运动。引力中的类似问题曾推动对惯性和参考系的研究：马赫提出惯性可能与远处物质分布相关，爱因斯坦发展广义相对论，Lense与Thirring研究旋转天体造成的参考系拖曳。为了研究电磁学与引力的形式联系，这里使用下列指定的弱场类比模型，其系数不作为完整广义相对论的推导。
+
+（1）球体电荷与质量密度之比处处为$\gamma$，质量分布球对称但径向可以不均匀，绕过球心轴以$\vect\omega$转动，转动惯量为$\mathcal I$。求赤道面上$r\gg a$处磁场，用$\varepsilon_0,c$表示系数。（2）模型中的$\vect E_g=GM\uvec r/r^2$与$\vect E=Q\uvec r/(4\pi\varepsilon_0r^2)$对应，质量流与电流也用同样的系数替换。求赤道面$\vect B_g$。（3）给定力$\vect F=-m(\vect E_g+2\vect v\times\vect B_g)$，求定半径赤道圆轨道的有符号角速度修正，以天体角动量$\vect S$表示。讨论顺行与逆行。
+\ChSeventeenGrav
+\end{practicebox}
+\begin{practicebox}{B｜亥姆霍兹线圈}
+\FullSeventeenBindNextFigure{full:c17:q:pr:helmholtz}
+
+\label{r2ch17:pr:helmholtz}
+两个同半径$R$、同匝数$N$的圆形线圈共轴，同向通电流$I$，中心位于$z=\pm d/2$。求使中心附近轴线场最均匀的间距，中心场，以及首个非零空间修正项。说明“近似匀强”不等于整个空间匀强。
+\ChSeventeenHelmholtz
+\end{practicebox}
+\begin{practicebox}{A｜径向直线与四分之一圆弧}
+\FullSeventeenBindNextFigure{full:c17:q:pr:arc}
+
+\label{r2ch17:pr:arc}
+长直导线沿一条半径方向进入半径$R$的四分之一圆弧，再沿另一条半径方向离开，两条直线相互垂直，电流$I$连续。求圆心磁场。用右手规则给出方向。
+\ChSeventeenArc
+\end{practicebox}
+\begin{practicebox}{B｜圆环分流的圆心场}
+\FullSeventeenBindNextFigure{full:c17:q:pr:split}
+
+\label{r2ch17:pr:split}
+均匀圆环半径$R$、截面和电阻率均匀。电流$I$沿径向引线从$P$进入圆环，在$Q$流出，$\angle POQ=\theta$，$0<\theta<2\pi$。求两弧电流及圆心磁场，引线沿过圆心的直线，交叉处无额外连接。
+\ChSeventeenSplit
+\end{practicebox}
+\begin{practicebox}{B｜均匀带电球壳旋转}
+\FullSeventeenBindNextFigure{full:c17:q:pr:rotating}
+
+\label{r2ch17:pr:rotating}
+半径$a$球壳均匀带总电荷$Q$，以$\vect\omega=\omega\uvec z$旋转。求面电流、磁矩、球内场和球外场。忽略电荷再分布。
+
+\FullSeventeenRotatingQ
+\end{practicebox}
+\begin{practicebox}{B｜非均匀磁化的长圆柱}
+\FullSeventeenBindNextFigure{full:c17:q:pr:nonuniform}
+
+\label{r2ch17:pr:nonuniform}
+半径$a$、无限长圆柱的给定磁化为$\vect M=Cr^2\uvec z$，$C$为常量，无自由电流。无外加场，远处磁场趋零。求体、面束缚电流及内外$\vect B$，检查边界。
+
+\FullSeventeenNonuniformQ
+\end{practicebox}
+\begin{practicebox}{B｜无限磁介质中的球形真空腔}
+\FullSeventeenBindNextFigure{full:c17:q:pr:cavity}
+
+\label{r2ch17:pr:cavity}
+磁导率$\mu$的无限线性介质中挖半径$a$的真空球腔，远处介质中的场强为$\vect H_0=H_0\uvec z$。腔面无自由电流。求腔内$\vect H,\vect B$及腔外磁标势，检查$\mu=\mu_0$的极限。
+
+\FullSeventeenCavityQ
+\end{practicebox}
+\begin{practicebox}{B｜相隔很远的共轴小线圈}
+\FullSeventeenBindNextFigure{full:c17:q:pr:loops}
+
+\label{r2ch17:pr:loops}
+两个小圆线圈磁矩为$m_1\uvec z,m_2\uvec z$，间距$z$远大于各自半径，电流由电源保持。求线圈2的轴向力，并判断同向、反向磁矩的吸引与排斥。核对两个线圈的总力。
+
+\FullSeventeenLoopsQ
+\end{practicebox}
+\begin{practicebox}{B｜带气隙的环形磁芯}
+\FullSeventeenBindNextFigure{full:c17:q:pr:gap}
+
+\label{r2ch17:pr:gap}
+磁芯截面积$S$均匀、平均磁路长$l$，切去窄气隙宽$g\ll l$。芯内磁导率为$\mu$，绕$N$匝、通电流$I$。忽略漏磁与气隙边缘场。求磁通、磁芯与气隙的场强、自感及各部分能量。说明气隙为什么可能主导磁路。
+\ChSeventeenGap
+\end{practicebox}
+
+\endgroup

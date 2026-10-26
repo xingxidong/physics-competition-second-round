@@ -1,0 +1,345 @@
+\section{分层训练}\label{r2ch01:sec:practice-motion}\label{r2ch01:sec:practice-frames}
+
+\subsection{A层：方法巩固}
+
+\begin{practicebox}{参数、轨迹与运动方向}
+\FullOneBindNextFigure{full:c01:q:pr:n01}
+
+\label{r2ch01:pr:n01}
+
+取长度尺度 $\ell$ 和时间尺度 $\tau$，质点在 $t\geq0$ 满足
+\[
+ x=\ell(2+3q),\qquad y=\ell(3q^2-2q),\qquad q=t/\tau.
+\]
+求轨迹方程及实际经过的范围、速度和加速度；求 $y$ 最小时的位置、时刻和速率。
+
+
+
+\FullOneParametricQ
+\end{practicebox}
+
+\begin{practicebox}{匀加速圆周运动中的方向关系}
+\FullOneBindNextFigure{full:c01:q:pr:n02}
+
+\label{r2ch01:pr:n02}
+
+质点从静止开始沿半径为 $R$ 的圆周运动，切向加速度大小恒为 $a_0>0$。
+令它走过的弧长对应的圆心角为 $\theta\geq0$（不对 $2\pi$ 取模）。求 $v(t)$、$\theta(t)$，
+以及 $t>0$ 时总加速度与速度方向的夹角 $\phi$；求两加速度分量大小相等的时刻。
+
+
+
+\FullOneCircleQ
+\end{practicebox}
+
+\begin{practicebox}{飞行器抛物的两种观察}
+\FullOneBindNextFigure{full:c01:q:pr:n03}
+
+\label{r2ch01:pr:n03}
+
+飞行器在离水平地面高 $H$ 处以恒速 $U>0$ 沿 $+x$ 飞行。
+它把小包以相对自身的水平速度 $-w\uvec e_x$ 抛出，$w>0$。忽略空气阻力。
+求落地时间、小包与飞行器的水平距离，以及小包落地前对地的速度。
+分别讨论 $U>w$、$U=w$、$U<w$ 时速度的水平指向。
+
+
+
+\FullOnePlaneQ
+\end{practicebox}
+
+\begin{practicebox}{最近距离不一定意味着相遇}
+\FullOneBindNextFigure{full:c01:q:pr:n04}
+
+\label{r2ch01:pr:n04}
+
+两质点的相对位矢初始为 $\vect r_0=(L,H)$，相对速度恒为 $\vect v=(-u,-v)$，其中 $L,H,u,v>0$。
+求 $t\geq0$ 的最近时刻与最小距离，并写出相遇条件。若去掉各量为正的限制，应如何修正最近时刻？
+
+
+
+\FullOneClosestQ
+\end{practicebox}
+
+\begin{practicebox}{光斑在直墙上的运动}
+\FullOneBindNextFigure{full:c01:q:pr:n05}
+
+\label{r2ch01:pr:n05}
+
+点光源 $O$ 到直墙的垂直距离为 $h$。窄光束在包含墙面法线的平面中以恒角速度 $\Omega>0$ 转动。
+从墙的垂足起沿墙量坐标 $y$，光束偏离法线的角为 $\theta=\Omega t$，讨论 $|\theta|<\pi/2$。
+忽略传播延迟，求光斑的速度和加速度，说明 $\theta\to\pi/2$ 时结果发散的含义。
+\rTwoOneFig{\draw[ground](3,-.5)--(3,2.8);\node[left]at(0,0){$O$};
+\draw[guide](0,0)--(3,0)node[midway,below]{$h$};\draw[vector](0,0)--(3,2);
+\node[right]at(3,0){$H$};\node[right]at(3,2){$P$};\draw(.6,0)arc(0:33.69:.6);\node at(.9,.27){$\theta$};
+\node[right]at(3,1){$y$};}{光斑是光束与墙的几何交点。}
+
+
+
+\end{practicebox}
+
+\begin{practicebox}{扩张圆与直线的交点}
+\FullOneBindNextFigure{full:c01:q:pr:n06}
+
+\label{r2ch01:pr:n06}
+
+平面上的圆以固定点 $O$ 为圆心，半径按 $r=ct$ 增长，$c>0$。固定直线的方程为 $y=h>0$。
+取圆与直线右侧交点 $P$，求其坐标、速度和加速度，并讨论交点刚出现时的行为。
+\rTwoOneFig{\draw[axis](-.3,0)--(3.6,0)node[right]{$x$};\draw[axis](0,-.2)--(0,3.2)node[above]{$y$};
+\draw[curve](0,0)circle(2.5);\draw[ground](-2.9,1.5)--(3.2,1.5);
+\node[point,label=above right:$P$]at(2,1.5){};\draw[guide](0,0)--(2,1.5)node[midway,below right]{$ct$};
+\node[left]at(0,1.5){$h$};}{几何交点随圆扩张而移动；图中取右侧分支。}
+
+
+
+\end{practicebox}
+
+\begin{practicebox}{三个等时位置确定加速度}
+\FullOneBindNextFigure{full:c01:q:pr:006}
+
+物体作匀加速曲线运动，在 $t=1\ \mathrm s,2\ \mathrm s,3\ \mathrm s$ 时依次经过 $A,B,C$。已知 $AB=8\ \mathrm m$，$BC=6\ \mathrm m$，且 $AB\perp BC$。求质点的加速度，并说明方向。
+\label{r2ch01:pr:006}
+
+
+
+\FullOneDifferenceQ
+\end{practicebox}
+
+\subsection{B层：复赛综合}
+
+\begin{practicebox}{极坐标下的斜抛运动}
+\FullOneBindNextFigure{full:c01:q:pr:001}
+
+从原点以初速度 $v_0$、仰角 $\alpha$ 抛出质点。写出极坐标运动方程和轨迹方程，并判断在什么条件下质点从发射到落地始终远离原点。
+\label{r2ch01:pr:001}
+
+
+
+\FullOnePolarProjectile
+\end{practicebox}
+
+\begin{practicebox}{线性阻力火箭与平方阻力着陆}
+\FullOneBindNextFigure{full:c01:q:pr:003}
+
+（1）某固体燃料火箭竖直运动，满足
+\[
+  \dot v=k\e^{-\lambda t}-\frac{v}{\tau}-g.
+\]
+求 $v(t),y(t)$。初始速度和高度分别记为 $v_i,y_i$；由地面静止发射时取 $v_i=y_i=0$。
+
+（2）飞机着陆后以降落伞制动，初速度为 $v_0$，取滑行方向为 $x$ 正向、$x(0)=0$，满足 $\dot v=-\beta v^2$，其中 $\beta>0$。求 $v(x)$ 和 $v(t)$。
+\label{r2ch01:pr:003}
+各参数 $k,\tau,\beta$ 为正，$\lambda\geq0$，$g>0$。本题把运动方程作为已知条件，不要求建立火箭动力学模型。
+
+
+\FullOneRocket
+\end{practicebox}
+
+\begin{practicebox}{椭圆上四种运动规律}
+\FullOneBindNextFigure{full:c01:q:pr:004}
+
+椭圆参数方程为 $x=a\cos u, y=b\sin u$，$a>b>0$，焦点为 $F(c,0)$，$c^2=a^2-b^2$。分别求质点的速度和加速度：（a）绕焦点面积速度恒定；（b）绕中心面积速度恒定；（c）绕焦点角速度恒定；（d）绕中心角速度恒定。
+\label{r2ch01:pr:004}
+
+\rTwoOneFig{\draw[axis](-3.3,0)--(3.5,0)node[right]{$x$};\draw[axis](0,-1.7)--(0,2)node[above]{$y$};
+\draw[curve](0,0)ellipse(3 and 1.5);\coordinate(P)at(1.5,1.299);\node[point,label=above right:$P$]at(P){};
+\node[point,label=below:{$F(c,0)$}]at(2.598,0){};\draw[guide](0,0)--(P);\draw[guide](2.598,0)--(P);
+\node[below left]at(0,0){$O$};}{同一椭圆上，绕中心和绕焦点的极角不是参数 $u$，三者须区分。}
+
+
+
+\end{practicebox}
+
+\begin{practicebox}{心脏线的最大曲率半径}
+\FullOneBindNextFigure{full:c01:q:pr:005}
+
+极坐标曲线 $r=A(1-\cos\theta)$ 称为心脏线。画出曲线并求曲率半径的最大值。
+\label{r2ch01:pr:005}
+
+
+
+\FullOneCardioidQ
+\end{practicebox}
+
+\begin{practicebox}{刚体瞬心与空间瞬心}
+\FullOneBindNextFigure{full:c01:q:pr:010}
+
+平面刚体上固定点 $A$ 的速度为 $\vect u(t)$，角速度为 $\vect\omega=\omega(t)\uvec k$。求刚体速度瞬心 $C$ 和空间速度瞬心 $C'$ 的速度，并证明
+$\vect a_C=\vect v_{C'}\times\vect\omega$。
+\label{r2ch01:pr:010}
+
+
+
+\FullOneInstantCenter
+\end{practicebox}
+
+\begin{practicebox}{圆柱与斜杆同时纯滚}
+\FullOneBindNextFigure{full:c01:q:pr:011}
+
+半径为 $r$ 的圆柱在水平面上向右纯滚，柱心速度恒为 $v_0$。一长杆斜靠圆柱并与圆柱表面纯滚，杆端 $A$ 在地面上滑动但不离地。求杆与地面夹角为 $\phi$ 时的角速度和角加速度。
+\label{r2ch01:pr:011}
+
+\figRodCylinder
+
+
+
+\end{practicebox}
+
+\begin{practicebox}{转盘推动切杆}
+\FullOneBindNextFigure{full:c01:q:pr:012}
+
+半径 $R=4\sqrt3\ \mathrm{cm}$ 的圆盘以恒定角速度 $\omega=1.5\ \mathrm{rad\,s^{-1}}$ 绕圆周上的固定点 $O$ 逆时针转动。扭转弹簧使杆始终紧压在圆盘上，杆与圆盘相切并绕固定点 $O_1$ 转动。图示瞬间 $O,C,O_1$ 沿水平线依次共线，$C$ 为圆心，$D$ 位于杆过 $O_1$ 的右下方延长线上。杆与水平线夹角 $\phi=30^\circ$，且 $O_1D=4\ \mathrm{cm}$。求 $D$ 点的速度和加速度。
+\label{r2ch01:pr:012}
+
+\figTangentRod
+
+
+
+\end{practicebox}
+
+\begin{practicebox}{从卵形柱面展开的绳}
+\FullOneBindNextFigure{full:c01:q:pr:013}
+
+质点由不可伸长轻绳缠绕在固定的光滑凸卵形柱面上。运动限制在水平面内，重力由支持力平衡，初速度垂直绷紧的绳段。给质点初速度后，绳逐渐从柱面展开，质点动能保持为 $T$。说明动能为何守恒；当已展开的直绳段长为 $l$ 时，求绳中拉力。
+\label{r2ch01:pr:013}
+
+\figInvolute
+
+
+
+\end{practicebox}
+
+\begin{practicebox}{曲柄—套筒—摇杆机构}
+\FullOneBindNextFigure{full:c01:q:pr:014}
+
+曲柄 $OA$ 长为 $r$，与套筒 $AC$ 铰接，$AC=a$。套筒沿摇杆 $O_1CB$ 滑动并带动摇杆转动。套筒 $AC$ 始终与摇杆垂直，图示 $A$ 在 $C$ 右方。图示瞬间摇杆竖直，$O_1C=b$；曲柄与竖直方向夹角为 $\phi_0$，此时顺时针角速度大小为 $\omega$。求此瞬间摇杆的角速度和角加速度。若曲柄角速度随时间变化，将其顺时针角加速度记为 $\varepsilon=\dot\omega$；同时给出匀速转动的特例。
+\label{r2ch01:pr:014}
+
+\figRocker
+
+
+
+\end{practicebox}
+
+\begin{practicebox}{有风条件下的往返航程}
+\FullOneBindNextFigure{full:c01:q:pr:n07}
+
+\label{r2ch01:pr:n07}
+
+飞机相对空气的速率恒为 $V$，可用燃料支持的飞行时间为 $T_0$。风速矢量恒为 $\vect w$，
+其大小 $w<V$。飞机沿给定地面直线方向 $\uvec e$ 去往目的地，再沿原路返回。
+设 $w_\parallel=\vect w\cdot\uvec e$，$w_\perp$ 为风的垂直分量大小。
+求最远目的地距离 $D$；固定 $w$ 时，哪个地面航向使 $D$ 最大？
+\rOneWind
+
+
+
+\end{practicebox}
+
+\begin{practicebox}{旋轮线的曲率与尖点}
+\FullOneBindNextFigure{full:c01:q:pr:n08}
+
+\label{r2ch01:pr:n08}
+
+给定运动方程
+\[
+ x=R(\theta-\sin\theta),\quad y=R(1-\cos\theta),\quad\theta=\Omega t,
+ \qquad R,\Omega>0.
+\]
+求一拱 $0<\theta<2\pi$ 内的速率、切向加速度、法向加速度和曲率半径；
+讨论最高点与两端尖点，说明哪些量在尖点必须用极限理解。
+\rOneCycloid
+
+
+
+\end{practicebox}
+
+\begin{practicebox}{转盘上再次转动的杆}
+\FullOneBindNextFigure{full:c01:q:pr:n09}
+
+\label{r2ch01:pr:n09}
+
+水平盘绕固定点 $O$ 以角速度 $\Omega>0$ 逆时针匀速转动，盘上固定点 $A$ 满足 $OA=a$。
+长 $b$ 的杆 $AP$ 又相对盘以同样的角速度 $\Omega$ 逆时针转动。$t=0$ 时 $OA$、$AP$ 都沿地面系的 $+x$ 方向。
+求 $P$ 对地的速度与加速度，求它们的大小最大值，并给出 $\Omega t=\pi/2$ 时的矢量结果。
+\rOneTwoRotations
+
+
+
+\end{practicebox}
+
+\begin{practicebox}{两根绳与两级动滑轮}
+\FullOneBindNextFigure{full:c01:q:pr:n10}
+
+\label{r2ch01:pr:n10}
+
+各绳不可伸长且始终绷紧，轮半径忽略，所有变长绳段均竖直。
+绳I一端固定在顶端，向下绕过动滑轮 $P$，再向上经过固定导向轮后向下连接端点 $A$。
+绳II一端固定在 $P$ 的轴上，向下绕过更低的动滑轮 $Q$，再向上经过另一固定导向轮后向下连接端点 $B$。
+所有高度坐标 $y$ 从同一顶端水平线向下量。若 $\dot y_A=u(t)$、$\dot y_B=v(t)$，求两动滑轮的速度和加速度。
+\rTwoOneFig{
+\begin{scope}\draw[ground](-.5,3)--(2.7,3);\draw[thick](0,3)--(0,1.5)arc(180:360:.35)--(.7,3)--(1.5,3)--(1.5,1.9);
+\draw[fill=white](.35,1.5)circle(.35);\node[right]at(.75,1.45){$P$};\node[right]at(1.5,1.9){$A$};\node at(.8,.4){绳I};\end{scope}
+\begin{scope}[xshift=5cm]\draw[ground](-.5,3)--(2.7,3);\node[left]at(0,2.25){$P$轴};
+\draw[thick](0,2.25)--(0,.9)arc(180:360:.35)--(.7,3)--(1.5,3)--(1.5,1.8);
+\draw[fill=white](.35,.9)circle(.35);\node[right]at(.75,.85){$Q$};\node[right]at(1.5,1.8){$B$};\node at(.8,.1){绳II};\end{scope}
+}{两根绳分别画出；绳II左端随 $P$ 轴运动，不能把它当作固定端。}
+
+
+
+\end{practicebox}
+
+\subsection{C层：决赛衔接}
+
+\begin{practicebox}{斜坡上的炮击控制面积}
+\FullOneBindNextFigure{full:c01:q:pr:002}
+
+在倾角满足 $0\leq\alpha<\pi/2$ 的足够宽广斜坡上建有高为 $h$ 的竖直塔台，塔顶火炮可沿任意方向发射初速度大小为 $v_0$ 的炮弹。忽略空气阻力，求炮弹在斜坡上能够到达区域的面积。
+\label{r2ch01:pr:002}
+
+\figSlopeRange
+
+
+
+\end{practicebox}
+
+\begin{practicebox}{匀速目标的纯追踪曲线}
+\FullOneBindNextFigure{full:c01:q:pr:007}
+
+目标从地面以恒定速度 $u$ 竖直上升；与起点水平相距 $L$ 处同时发射速率恒为 $v$ 的导弹，且 $v>u$。导弹速度始终指向目标。求导弹轨迹及其总弧长。
+\label{r2ch01:pr:007}
+
+
+
+\FullOnePursuitQ
+\end{practicebox}
+
+\begin{practicebox}{轮上定点滚锥的复合加速度}
+\FullOneBindNextFigure{full:c01:q:pr:008}
+
+半径为 $r$ 的轮I由曲柄 $OA$ 带动，绕同半径的固定轮II作外纯滚，曲柄角速度大小恒为 $\omega_0$。母线长为 $r$、顶角为 $90^\circ$ 的圆锥以顶点 $A$ 为定点，在轮I表面纯滚；相对轮I，圆锥底面中心 $D$ 的速率为 $\omega_0r$。在图示 $O,A,C$ 共线瞬间，取 $\uvec y$ 沿 $AC$、$\uvec z$ 向上，$\uvec x\times\uvec y=\uvec z$；$B$ 位于 $A$ 正上方且 $AB=r$，曲柄角速度为 $\omega_0\uvec z$，$D$ 相对轮I沿 $+\uvec x$ 运动。求 $B$ 的绝对加速度，并讨论相对滚向反转时的结果。
+\label{r2ch01:pr:008}
+
+\figConeRolling
+
+
+
+\end{practicebox}
+
+\begin{practicebox}{空间刚体的螺旋轴}
+\FullOneBindNextFigure{full:c01:q:pr:009}
+
+所有位置坐标以米计，速度分量以米每秒计。某刚体在给定时刻有
+\[
+ A(0,0,0),\quad B(1,1,0),\quad C(1,1,1),
+\]
+\[
+ \vect v_A=(2,1,-3),\quad \vect v_B=(0,3,-1),\quad
+ \vect v_C=(-1,2,-1).
+\]
+判断是否存在一条直线，使该直线上各点的速度均平行于该直线；若存在，求螺旋轴、刚体角速度和轴向速度。
+\label{r2ch01:pr:009}
+
+
+
+\FullOneScrewQ
+\end{practicebox}

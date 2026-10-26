@@ -1,0 +1,70 @@
+{
+  "status": "passed",
+  "tag": "19",
+  "filename": "第19章_可编辑TeX与TikZ源码.zip",
+  "sha256": "e724ca8079a84f35a3630760f5d546a5c3031731130318ba238f05000ec21db5",
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch19-diagrams.tex": "54396210eefb4237cd7561d352be79e4df6dc35a0250b93aa3515cad9e66a9bb",
+    "chapters/ch19-dynamics.tex": "6f9af9333187b16c3ab462e650019e8b3ecdf1a2118dc4b432ba2947eaadbfb1",
+    "chapters/ch19-energy.tex": "18cf12ba02a8140befe5090aca90b25dd834fdda7c37a04c73e30b9618671197",
+    "chapters/ch19-equations.tex": "88c17f0c88b48bb045af25a34b857ef56a38f46e7ec202681117e1ac5bf6d88c",
+    "chapters/ch19-examples.tex": "8c2a76a0750297ef3675ba91b9a01f7f3488c50683064542f3f716f53e4effd0",
+    "chapters/ch19-guide.tex": "691bef3ce2a4ddefa9afca4b1fd21cb007a953eebd34acd6f152e6f7846810d3",
+    "chapters/ch19-potentials.tex": "5ed82b2c1ac8dbe4596b24e655150c580133ffccfd35b6132e368f7ef20b3bac",
+    "chapters/ch19-practice.tex": "fc9f32645f79fd1c3e18c07abe62c38ef3ae8dc980badff8915650346f396615",
+    "chapters/ch19-radiation.tex": "4472aa0fdd90d4df16af4a0034483d5f39ec26e4490e28caaf26dddf6c1f9b29",
+    "chapters/ch19-review-figures.tex": "542dd63c7af0c349e15fa460f3b9f22f4a4fd8d2bcb0477da2922f4b5c22b50e",
+    "chapters/ch19-solutions.tex": "2a7bcfa8d5beb7fa1bf1957e2a135c8e9c5b3494e01736b7532d2b2c9fd3bd4b",
+    "chapters/ch19-waves.tex": "6b49ed00d432750b72122714d1dd6adbda057f4f631977d75c798cde622a16f4",
+    "chapters/ch19.tex": "e99499c8aef4c1674a07ef98325b6b3eaea5c40768be0e29306bd6ecd6a36f15",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "source_manifest": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch19-diagrams.tex": "54396210eefb4237cd7561d352be79e4df6dc35a0250b93aa3515cad9e66a9bb",
+    "chapters/ch19-dynamics.tex": "6f9af9333187b16c3ab462e650019e8b3ecdf1a2118dc4b432ba2947eaadbfb1",
+    "chapters/ch19-energy.tex": "18cf12ba02a8140befe5090aca90b25dd834fdda7c37a04c73e30b9618671197",
+    "chapters/ch19-equations.tex": "88c17f0c88b48bb045af25a34b857ef56a38f46e7ec202681117e1ac5bf6d88c",
+    "chapters/ch19-examples.tex": "8c2a76a0750297ef3675ba91b9a01f7f3488c50683064542f3f716f53e4effd0",
+    "chapters/ch19-guide.tex": "691bef3ce2a4ddefa9afca4b1fd21cb007a953eebd34acd6f152e6f7846810d3",
+    "chapters/ch19-potentials.tex": "5ed82b2c1ac8dbe4596b24e655150c580133ffccfd35b6132e368f7ef20b3bac",
+    "chapters/ch19-practice.tex": "fc9f32645f79fd1c3e18c07abe62c38ef3ae8dc980badff8915650346f396615",
+    "chapters/ch19-radiation.tex": "4472aa0fdd90d4df16af4a0034483d5f39ec26e4490e28caaf26dddf6c1f9b29",
+    "chapters/ch19-review-figures.tex": "542dd63c7af0c349e15fa460f3b9f22f4a4fd8d2bcb0477da2922f4b5c22b50e",
+    "chapters/ch19-solutions.tex": "2a7bcfa8d5beb7fa1bf1957e2a135c8e9c5b3494e01736b7532d2b2c9fd3bd4b",
+    "chapters/ch19-waves.tex": "6b49ed00d432750b72122714d1dd6adbda057f4f631977d75c798cde622a16f4",
+    "chapters/ch19.tex": "e99499c8aef4c1674a07ef98325b6b3eaea5c40768be0e29306bd6ecd6a36f15",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "main.tex": "bb5c971773cd4f5d3a8ca966833d5df6f91f59feb80723c6a5f5a261ee7c181c",
+    "training.tex": "216043cd2e1d6d78303b7cb0761aaf73f63486166b1f5068069e736937b83816",
+    "README.md": "4d57caaa5bc7c6de4ef31c12d87867ac67383bbe67df284b5ff52d8849c97eaf"
+  },
+  "entry_points": [
+    "main.tex",
+    "training.tex"
+  ],
+  "compile_checks": {
+    "main.tex": {
+      "status": "passed",
+      "pages": 38,
+      "pdf_sha256": "3d627726d930b24540ea75cf29383f4d25c6ebd5dc31d93d0ec97e16e34b7592",
+      "project_pdf_sha256": "f1b25b06d2a3f31476e0025912ae9829edb4ae3439447e89dc7ccd502c74a14d",
+      "same_text": true,
+      "identical_rendered_pages": 38,
+      "compiler_receipt": "19-e724ca8079a8-main-compiler.json",
+      "compiler_receipt_sha256": "e854e30888625080d5db19caf99e812504ec72a3faba6cf6cd620d7c24106877"
+    },
+    "training.tex": {
+      "status": "passed",
+      "pages": 7,
+      "pdf_sha256": "0bb7f609301f7303c90bedf2eb2ccdadb41158959cf9c03e14bd7a0089bacac8",
+      "project_pdf_sha256": "31979461b27aa690ae3494a061a605d1979928df24799e835ab4dd68d33f8d66",
+      "same_text": true,
+      "identical_rendered_pages": 7,
+      "compiler_receipt": "19-e724ca8079a8-training-compiler.json",
+      "compiler_receipt_sha256": "7252c91d584cf542ad46c02915f7e3c8a738a79d696e9923bce02fda1f84c8b4"
+    }
+  }
+}

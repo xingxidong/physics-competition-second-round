@@ -1,0 +1,114 @@
+% Editable TikZ drawings. Arrows and curves use the stated coordinate conventions.
+\NewDocumentCommand{\SRfig}{m+m+m}{\par\smallskip\noindent\begin{minipage}{\linewidth}\centering\small\color{Ink}#2\par\bookcaption{#3\label{r2ch27:fig:#1}}\end{minipage}\par\smallskip}
+\newcommand{\SRaxes}[2]{\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\draw[axis](-2,0)--(5.5,0)node[right]{$x$};\draw[axis](0,-.3)--(0,4.8)node[above]{$ct$};
+\draw[guide](-2,2)--(0,0)--(4.4,4.4)node[above right]{光线};
+\draw[DeepBlue,thick](0,0)--({#1*4.4},4.4)node[above]{$ct'$};
+\draw[DeepBlue,thick](0,0)--(5,{#1*5})node[right]{$x'$};
+\fill(3,3.4)circle(1.8pt);\node[right]at(3,3.4){P};\draw[guide](0,3.4)--(3,3.4)--(3,0);
+\node[below left]at(0,0){O};\node[align=left,anchor=west]at(5.8,2.8){$\beta=#1$\\#2};\end{tikzpicture}}
+\newcommand{\SRtrip}[2]{\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\draw[axis](-.4,0)--(4.2,0)node[right]{$x/(cT)$};\draw[axis](0,-.3)--(0,4.5)node[above]{$t/T$};
+\draw[TextGray,very thick](0,0)--(0,4);\draw[DeepBlue,very thick](0,0)--({2*#1},2)--(0,4);
+\foreach \x/\y/\name in {0/0/A,0/4/C}{\fill(\x,\y)circle(1.8pt);\node[left=3pt]at(\x,\y){\name};}
+\fill({2*#1},2)circle(1.8pt);\node[right]at({2*#1},2){B};\draw[guide](0,2)--({2*#1},2);
+\node[align=left,anchor=west]at(4.5,2.5){#2};\end{tikzpicture}}
+\newcommand{\SRrays}[4]{\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\draw[axis](-.3,0)--(3.7,0)node[right]{$x$};\draw[vector](0,0)--({3*cos(#1)},{3*sin(#1)})node[above]{$#2$};
+\draw[TextGray](.75,0)arc(0:#1:.75);\node at(1.05,.35){$\theta$};
+\begin{scope}[xshift=6cm]\draw[axis](-.4,0)--(3.7,0)node[right]{$x'$};
+\pgfmathsetmacro{\SRcp}{(cos(#1)-.6)/(1-.6*cos(#1))}\pgfmathsetmacro{\SRsp}{sin(#1)/1.25/(1-.6*cos(#1))}
+\draw[vector](0,0)--({3*\SRcp},{3*\SRsp})node[above]{$#3$};\node[below,align=center]at(1.3,-.65){示例 $\beta=.6$\\#4};\end{scope}\end{tikzpicture}}
+\newcommand{\SRmassshell}{\begin{tikzpicture}\begin{axis}[width=10cm,height=4.3cm,axis lines=left,xmin=0,xmax=4,ymin=0,ymax=4.3,xlabel={$p/(mc)$},ylabel={$E/(mc^2)$},font=\footnotesize,legend style={draw=none,font=\scriptsize,at={(.03,.97)},anchor=north west}]
+\addplot[DeepBlue,thick,domain=0:4,samples=81]{sqrt(1+x*x)};\addlegendentry{$E^2-p^2c^2=m^2c^4$}
+\addplot[TextGray,dashed,domain=0:4]{x};\addlegendentry{$E=pc$}\end{axis}\end{tikzpicture}}
+\newcommand{\SRforce}{\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\draw[TextGray,thick](-2,0)arc(180:330:2);\coordinate(P)at(0,-2);\fill(P)circle(2pt);
+\draw[vector](P)--(2,-2)node[right]{$\vect u$};\draw[component](P)--(0,0)node[above]{$\vect F_n$};
+\draw[vector](P)--(2,-.5)node[right]{$\vect F$};\draw[component](P)--(2,-2)node[midway,below]{$\vect F_t$};
+\draw[guide](0,0)--(P);\node[left]at(0,-1){$R$};\node[align=left,anchor=west]at(4,-.7){$F_t=m\gamma_u^3\dot u$\\$F_n=m\gamma_u u^2/R$};\end{tikzpicture}}
+\newcommand{\SRthreshold}[4]{\begin{tikzpicture}[font=\footnotesize,x=.85cm,y=.75cm]
+\node[anchor=east]at(-.2,1.5){初态};\fill(.7,1.5)circle(2pt)(4,1.5)circle(2pt);
+\node[below]at(.7,1.5){$#1$};\node[below]at(4,1.5){$#2$ 静止};\draw[vector](.9,1.5)--(2.6,1.5)node[midway,above]{$p_a$};
+\node[anchor=east]at(-.2,-.2){实验室末态};\foreach\x in {.7,3,5.3}{\fill(\x,-.2)circle(2pt);\draw[vector](\x,-.2)--++(.8,0);}
+\node[anchor=west,align=left]at(6.5,-.2){#3};
+\node[anchor=east]at(-.2,-1.9){动量中心系};\foreach\x in {.7,3,5.3}\fill(\x,-1.9)circle(2pt);
+\node[anchor=west,align=left]at(6.5,-1.9){#4};\end{tikzpicture}}
+\newcommand{\SRcurrent}[2]{\begin{tikzpicture}[font=\footnotesize,x=.8cm]
+\foreach\x in {0,1,2,3,4,5}{\node at(\x,.55){$+$};\node at(\x,-.25){$-$};}
+\draw[component](4,-.7)--(2,-.7)node[midway,below]{电子};\draw[vector](1,1.25)--(3,1.25)node[midway,above]{$I$};
+\node[align=left,anchor=west]at(6.2,.6){#1\\换系后：#2};\end{tikzpicture}}
+\newcommand{\SRrod}[3]{\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\draw[axis](-.3,0)--(4.5,0)node[right]{$x$};\draw[very thick,DeepBlue](0,0)--({3.5*cos(#1)},{3.5*sin(#1)})node[above]{$l$};\draw[TextGray](.6,0)arc(0:#1:.6);\node at(.9,.25){$\theta$};
+\draw[guide]({3.5*cos(#1)},0)--({3.5*cos(#1)},{3.5*sin(#1)});\node[below,align=center]at(1.7,-.6){#2};
+\begin{scope}[xshift=6.4cm]\draw[axis](-.3,0)--(4.5,0)node[right]{$x$};
+\begin{scope}[shift={(.6,.6)},rotate=#1]\draw[DeepBlue,thick](0,-.7)--(0,.7)(2.2,-.7)--(2.2,.7);\draw[vector](-.3,0)--(3,0)node[right]{$c\vect n$};\draw[<->](0,-1)--(2.2,-1)node[midway,below]{$l$};\end{scope}
+\node[below,align=center]at(1.7,-.6){#3};\end{scope}\end{tikzpicture}}
+\newcommand{\SRdecay}[3]{\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\node[draw,circle,minimum size=10mm](M)at(-3,0){$#1$};\draw[component](M.east)--(-.7,0)node[midway,above]{衰变};
+\fill(0,0)circle(2pt);\draw[vector](0,0)--(2.5,1.25)node[right]{$#2$};\draw[vector](0,0)--(-2,-1)node[left]{$#3$};
+\draw[axis](0,0)--(3.5,0)node[right]{$x$};\end{tikzpicture}}
+\newcommand{\SRcollision}[3]{\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\fill(-3,1)circle(2.5pt)(3,1)circle(2.5pt);\draw[vector](-2.8,1)--(-.9,1);\draw[vector](2.8,1)--(1.4,1);
+\node[above]at(-3,1){#1};\node[above]at(3,1){#2};\draw[component](0,.6)--(0,-.3);
+\node[draw,minimum width=3cm,minimum height=.65cm,align=center]at(0,-.9){#3};\end{tikzpicture}}
+\newcommand{\SRaccelerator}[1]{\begin{tikzpicture}[font=\footnotesize,x=.85cm,y=.85cm]
+\draw[thick](0,-.6)--(0,3.9)(3,-.6)--(3,3.9);\draw[DeepBlue,thick](3,0)arc(-90:90:1.5);
+\draw[vector](-1.7,0)--(2,0);\draw[vector](2.4,3)--(-1.7,3);\draw[vector](4.5,1.1)--(4.5,1.9);
+\foreach\x/\y/\lab in {3/0/X,4.5/1.5/Y,3/3/Z}{\fill(\x,\y)circle(1.6pt);\node[right=4pt]at(\x,\y){\lab};}
+\draw[<->](0,-.7)--(3,-.7)node[midway,below]{$L$};\draw[<->](-.6,0)--(-.6,3)node[midway,left]{$D$};
+\draw[component](2.3,1.5)--(.7,1.5)node[midway,above]{$\vect E=-E_0\uvec x$};\node at(3.7,2.1){$\odot B$};
+\node[align=left,anchor=west]at(6,1.7){#1};\end{tikzpicture}}
+\newcommand{\SRwire}[1]{\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\draw[very thick](-3,0)--(4,0);\draw[vector](-2,.3)--(0,.3)node[midway,above]{$I$};
+\fill(1,2)circle(2pt);\node[above]at(1,2){$q$};\draw[vector](1,2)--(3,2)node[midway,above]{$v$};
+\draw[<->](-2.7,0)--(-2.7,2)node[midway,left]{$a$};\node at(1,.8){$\odot B_z$};\draw[axis](-3,-.5)--(4,-.5)node[right]{$x$};
+\node[align=left,anchor=west]at(5,1){#1};\end{tikzpicture}}
+\newcommand{\SRelipse}[1]{\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\draw[axis](-2.6,0)--(2.9,0)node[right]{$x_0$};\draw[axis](0,-1.8)--(0,2)node[above]{$y_0$};\draw[DeepBlue,thick](0,0)ellipse(2.2 and 1.3);
+\draw[vector](2.2,-.2)--(2.2,.7)node[right]{$u$};\node[below]at(1.1,0){$a$};\node[left]at(0,.7){$b$};
+\begin{scope}[xshift=6.9cm]\draw[axis](-1.8,0)--(2.3,0)node[right]{$x$};\draw[axis](0,-1.8)--(0,2)node[above]{$y$};\draw[DeepBlue,thick](0,0)circle(1.3);
+\draw[component](0,0)--({1.3*cos(40)},{1.3*sin(40)});\node at(.55,.16){$\theta$};\draw[vector](.3,1.8)--(1.8,1.8)node[right]{$v$};\node[align=center]at(0,-2.1){#1};\end{scope}\end{tikzpicture}}
+\newcommand{\SRloop}[1]{\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\draw[DeepBlue,thick]plot[smooth cycle,tension=.8]coordinates{(0,0)(-1.3,.7)(-1.1,2)(-1.8,3.3)(-.3,4)(1.9,3.2)(2.3,1.5)(1,0)};
+\fill(.3,-.08)circle(2pt);\node[below]at(.3,-.08){O，接缝};\draw[vector](2.28,1.6)--(2.15,2.6)node[right]{$p(s)$};
+\node at(.3,2){面积 $A$};\node[align=left,anchor=west]at(4,2.4){#1};\end{tikzpicture}}
+\newcommand{\SRpursuit}[1]{\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\coordinate(D)at(0,0);\coordinate(R)at(3,2.3);\coordinate(B)at(5.8,2.3);
+\draw[axis](-.4,2.3)--(6.8,2.3)node[right]{$x$};\draw[vector](R)--(4.5,2.3)node[midway,above]{$v$};\fill(D)circle(2pt)(R)circle(2pt)(B)circle(1.5pt);
+\node[below]at(D){D};\node[above]at(R){R};\node[above]at(B){B：接收};\draw[vector](D)--(1.5,1.15)node[midway,left]{$v$};
+\draw[guide](D)--(R)node[midway,above left]{$r$};\draw[DeepBlue,thick,->](D)--(B)node[midway,below]{$c\vect n$};
+\draw[guide](0,0)--(4,0);\node at(1.2,.7){$\theta$};\node[align=left]at(4.5,-.65){#1};\end{tikzpicture}}
+\newcommand{\SRphotonbox}{\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\draw[DeepBlue,thick](-1,-1)--(-1,1)--(1,1)--(1,-1)--cycle;
+\draw[vector](-2.6,2)--(-1,1);\draw[vector](-2.6,-2)--(-1,-1);\draw[vector](1,1)--(2.6,2);\draw[vector](1,-1)--(2.6,-2);
+\foreach\x/\y in {-1/-1,-1/1,1/1,1/-1}\fill(\x,\y)circle(1.5pt);
+\node at(0,1.35){$e^\pm$ 内线};\node at(-2.6,2.3){$\gamma_1$};\node at(-2.6,-2.3){$\gamma_2$};\node at(2.6,2.3){$\gamma_3$};\node at(2.6,-2.3){$\gamma_4$};
+\end{tikzpicture}\quad
+\begin{tikzpicture}[font=\footnotesize,scale=.8]\draw[axis](-1.8,0)--(3,0)node[right]{$x$};
+\draw[vector](-1,1.732)--(0,0)node[pos=0,above]{$\nu_0$};\draw[vector](-1,-1.732)--(0,0)node[pos=0,below]{$\nu_0$};
+\pgfmathsetmacro{\SReout}{3/(2*(2-cos(30)))}
+\draw[vector](0,0)--({1.6*\SReout*cos(30)},{1.6*\SReout*sin(30)})node[right]{$\nu_3$};
+\draw[vector](0,0)--({1.6*(1-\SReout*cos(30))},{-1.6*\SReout*sin(30)})node[right]{$\nu_4$};
+\draw[TextGray](-.4,.6928)arc(120:240:.8);\node[left]at(-.85,0){$120^\circ$};\end{tikzpicture}}
+\newcommand{\SRmossbauer}[1]{\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\draw(-3,-.8)rectangle(-1,1);\draw(2,-.8)rectangle(4,1);\fill(-2,.1)circle(3pt)(3,.1)circle(3pt);
+\node[below]at(-2,-.8){$N$：发射};\node[below]at(3,-.8){$N'$：吸收};\draw[component](-2.1,.1)--(-2.8,.1);\draw[vector](-1.6,.1)--(2.5,.1)node[midway,above]{$h\nu$};
+\draw[component](3,1.45)--(1.8,1.45)node[midway,above]{$v$};\node[align=center]at(.5,-1.7){#1};\end{tikzpicture}}
+\newcommand{\SRring}[1]{\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\draw[DeepBlue,thick](0,0)circle(1.8);\draw[vector](0,-1.8)--(1.4,-1.8)node[right]{切向辐射};\draw[component](1.8,0)--(1.8,1)node[above]{$u$};
+\draw[<->](0,0)--(1.8,0)node[midway,below]{$R$};\node[align=left,anchor=west]at(4,.5){#1};\end{tikzpicture}}
+\newcommand{\SRpursuitpath}{\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\draw[axis](-.4,3.3)--(5.5,3.3)node[right]{$x$};\draw[guide](0,0)--(0,3.3);\node[left]at(0,1.6){$L$};
+\draw[DeepBlue,thick,domain=.07:1,samples=100]plot({3.3*(.5*ln(1/\x)-(1-\x*\x)/4)},{3.3*(1-\x)});
+\fill(0,0)circle(2pt)(0,3.3)circle(2pt)(1.23596,2.31)circle(2pt)(2.73746,3.3)circle(2pt);
+\node[below]at(0,0){D$_0$};\node[above]at(0,3.3){R$_0$};\node[below]at(1.23596,2.31){D};\node[above]at(2.73746,3.3){R};
+\draw[guide](1.23596,2.31)--(2.73746,3.3);\draw[vector](1.23596,2.31)--(1.9867,2.805)node[midway,left]{$v$};\draw[vector](2.73746,3.3)--(4,3.3)node[midway,above]{$v$};
+\node[align=left,anchor=west]at(5.4,1.5){参数 $q=\tan(\theta/2)$\\$y_D/L=1-q$\\$x_D/L=\tfrac12\ln(1/q)-\tfrac14(1-q^2)$};\end{tikzpicture}}
+\newcommand{\SRtelescope}{\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\draw[TextGray](-1.4,-.2)arc(180:0:1.4);\draw[TextGray](-1.4,-.2)--(-1.4,-.7)--(1.4,-.7)--(1.4,-.2);
+\draw[axis](-1.8,0)--(4.8,0)node[right]{$x$};\draw[very thick](-.105,.108)--(2.295,2.444)(.105,-.108)--(2.505,2.228);
+\draw[vector](3.04,3.2964)--(.8424,0)node[pos=.65,right=4pt]{$c\vect n$};\node[above]at(3.04,3.2964){恒星};
+\draw[guide](2.4,2.3364)--(4,2.3364);\draw[TextGray](2.85,2.3364)arc(0:56.3099:.45);\node[right]at(2.95,2.64){$\theta_{\rm sky}$};
+\draw[TextGray](.6,0)arc(0:44.231:.6);\node at(.9,.36){$\alpha$};\fill(0,0)circle(1.7pt)(.8424,0)circle(1.7pt);\node[below left]at(0,0){筒底初位};\node[below right]at(.8424,0){接收位置};
+\draw[vector](2,-.7)--(3.7,-.7)node[midway,below]{$v$};\node[align=left,anchor=west]at(5,1.7){恒星系快照\\镜筒随台座向右移动\\来光穿过移动的筒口和筒底};\end{tikzpicture}}

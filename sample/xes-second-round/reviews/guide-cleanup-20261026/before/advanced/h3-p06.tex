@@ -1,0 +1,30 @@
+\Mspace{11\baselineskip}
+\begin{practicebox}{B｜勒让德导数递推}
+证明$P'_{n+1}(x)-xP'_n(x)=(n+1)P_n(x)$，$n\ge0$。
+\Mfig{p06q}{
+\node[draw](a)at(0,0){$P'_{n+1}$};\node[draw](b)at(4,0){$xP'_n+(n+1)P_n$};
+\draw[<->,DeepBlue](a)--(b);\node[below]at(2,-.6){比较母函数同次幂系数};
+}{把次数平移和求导同时放入母函数，避免逐阶猜测。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+令$F(x,t)=\sum_{n\ge0}P_n(x)t^n=(1-2xt+t^2)^{-1/2}$。
+将图\ref{h3:fig:p06q}的各项乘$t^n$求和，
+$\sum_{n\ge0}P'_{n+1}t^n=(F_x-P'_0)/t=F_x/t$，
+$\sum_{n\ge0}xP'_nt^n=xF_x$，所以左侧为$F_x/t-xF_x$，
+右侧为$F+tF_t$；$P'_0=0$保证移位无常数遗漏。
+记$D=1-2xt+t^2$，则
+\[
+ (t^{-1}-x)F_x=(1-xt)D^{-3/2},
+ \quad F+tF_t=[D+t(x-t)]D^{-3/2}=(1-xt)D^{-3/2}.
+\]
+\Mfig{p06s}{
+\node[draw,fill=PaleBlue]at(0,0){同一函数$(1-xt)D^{-3/2}$};
+\draw[->](3,0)--(4.2,0); \node[right]at(4.2,0){逐次比较$t^n$};
+}{解图：两个级数在收敛圆内相等，因此每一阶系数相等。}
+由图\ref{h3:fig:p06s}比较系数即得。取$n=0$得$P'_1=1$，
+取$n=1$得$3x-x=2x$，检查低阶与平移下标均一致。
+母函数的求导在足够小的$|t|$内合法，也可按形式幂级数证明。
+\end{solution}
+\fi
+

@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "上轮已完成全章知识、题目、解答及全部图页的深审。本轮重跑独立检查，当前PDF与上轮已审PDF逐页像素及文字比较，图注位置变化和全部实际变动页分别复核。第26章38页最终分页25—38及更新目录已另行目视。",
+  "editorial_decision": "沿用上轮全章深审的物理内容，本轮复核图注锚点和合编兼容，修练7、13编号孤留及分层标题分页，逐看所有重分页。",
+  "pdfs": {
+    "lecture": {
+      "pages": 38,
+      "figures": 71,
+      "sha256": "3f70b79cd90414dcc3f3db864e2f79c064ca7a30e6334af1290c5a127b8be459"
+    },
+    "training": {
+      "pages": 7,
+      "figures": 18,
+      "sha256": "58fa25103cb0dac37167bfda14885192ffb59419f81b292d63eefa9f65481b91"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/26/pdf_checks.json": "db642eb6e71371d0c0a0cb90c5d0f82fa1685d116670c06a6803ee22c0fae2c1",
+    "reviews/fullbook-figure-solution-20261024/26/physics_checks.json": "ca9d28f96d7f4fb3f7d53df9291493c55239a06492c901f563f8d80c7a41341b",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/26/render/lecture-figures-01.jpg": "3f5780d491aecb8f36426d0a7fc595cb6d3486dc9a72df9c6cd91d9e99f49528",
+    "reviews/fullbook-figure-solution-20261024/26/render/lecture-figures-02.jpg": "eb816deedb81a8c7e0527ec04fa9c80e57d7c8b0fb4706d6e17273ba81ac6a96",
+    "reviews/fullbook-figure-solution-20261024/26/render/lecture-figures-03.jpg": "6e1aacb3e47d5521d160d97de691ceee2557538c72ed657bb9bb6b494fd5ffed",
+    "reviews/fullbook-figure-solution-20261024/26/render/lecture-figures-04.jpg": "33fbe884c805f2f4eb62346f80b4f4829d29ad7e151d58c03ce68530efbec0ab",
+    "reviews/fullbook-figure-solution-20261024/26/render/lecture-figures-05.jpg": "63058a21e8b4071c32c0fde835d7818aa7bec841d7aaa785d00086bb8794678a",
+    "reviews/fullbook-figure-solution-20261024/26/render/lecture-figures-06.jpg": "685f211fd85bb42aac7026794686883ff09ce18d4f81b8bcb6ae740963b7df09",
+    "reviews/fullbook-figure-solution-20261024/26/render/lecture-pages-01.jpg": "556c6ef4198e78a775721971b3a7e6744df38aeeea7c94671ae14eeb6b40e3ae",
+    "reviews/fullbook-figure-solution-20261024/26/render/lecture-pages-02.jpg": "01346c4055d065ea6f33aef09de1e223d3c10b84aab14e9f9ec98215d5c12c49",
+    "reviews/fullbook-figure-solution-20261024/26/render/lecture-pages-03.jpg": "3156292d8084eae9783c7fe902eb9ba07ac98db111c744c4a13b011b71f3a0b8",
+    "reviews/fullbook-figure-solution-20261024/26/render/lecture-pages-04.jpg": "4154fc1d2b5d8638d012e613c6445ab99e6b81cebbbb1a0caf9600e5aadc52bc",
+    "reviews/fullbook-figure-solution-20261024/26/render/lecture-pages-05.jpg": "6158a6346ba9ea0b06f2f782ad6d4ecdae4c0e1d3b703cabe1438747e32ae8bd",
+    "reviews/fullbook-figure-solution-20261024/26/render/training-pages-01.jpg": "93e4aeb9264c0e81315219e7ba57a5d9a4f6bdfc2fdd9832af29823e0550905a",
+    "reviews/ch26-h6-deepreview-20261024/26/visual_review.json": "852d0d334e20b80bc1c4e6b1a047da7843e8a9780e3545677f36417a06b5563c",
+    "reviews/ch26-h6-deepreview-20261024/26/editorial_review.json": "6cf77c89023b6642b487ec73f2ed632fda16950ad6cf03cdbc55e868c815f26a",
+    "reviews/fullbook-figure-solution-20261024/26-h6-visual-continuity.json": "4bae65a96e62e3ce4920ab2e83e12adba909ba57e6d190f6624f0fcc253e1560",
+    "reviews/fullbook-figure-solution-20261024/closing-26-h6-checks.json": "e1f2fe36004a2972fab5b48e1fa06b8431b54eaa818ca8073d50916805e33697"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

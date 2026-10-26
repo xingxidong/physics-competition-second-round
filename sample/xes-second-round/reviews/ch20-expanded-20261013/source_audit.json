@@ -1,0 +1,300 @@
+{
+  "status": "reviewed",
+  "completed_on": "2026-10-14",
+  "primary": {
+    "path": "参考资料/学而思资料/二轮/兴趣二阶春季.pdf",
+    "sha256": "7d47436e2942ee0a77afb18a8ea9abf4fa3d6e22831466ce6b19935b0fd9251c",
+    "pages": 224,
+    "theory_physical_pages": [
+      111,
+      112,
+      113
+    ],
+    "practice_physical_pages": [
+      188,
+      189,
+      190,
+      191
+    ],
+    "blank_excluded_pages": [
+      114,
+      192
+    ],
+    "scope": "本章逐页核对7个教学页；预览目录中其他页仅用于定位章节及筛选参考，不能据此认定整本已审查。"
+  },
+  "page_object_map": {
+    "111": [
+      [
+        "拟稳条件与导线、元件传播延迟",
+        "ch20-signals.tex"
+      ],
+      [
+        "瞬时正弦量与KCL/KVL条件",
+        "ch20-signals.tex"
+      ],
+      [
+        "有效值及平均发热",
+        "ch20-signals.tex"
+      ],
+      [
+        "相量表示、阻抗极坐标和代数形式",
+        "ch20-signals.tex;ch20-networks.tex"
+      ]
+    ],
+    "112": [
+      [
+        "复导纳、电导电纳",
+        "ch20-networks.tex"
+      ],
+      [
+        "R/L/C的阻抗与相位",
+        "ch20-networks.tex"
+      ],
+      [
+        "视在、有功、无功功率",
+        "ch20-power.tex"
+      ],
+      [
+        "损耗角与余损耗角",
+        "ch20-networks.tex"
+      ]
+    ],
+    "113": [
+      [
+        "串联RLC谐振、Q、元件电压与带宽",
+        "ch20-resonance.tex"
+      ],
+      [
+        "有损并联的相位谐振及幅值条件",
+        "ch20-resonance.tex"
+      ],
+      [
+        "图7.1串联和两损耗支路并联图",
+        "ChTwentyResonanceCircuits"
+      ]
+    ],
+    "188": [
+      [
+        "题1a 单节LC电压转移",
+        "r2ch20:pr:08"
+      ],
+      [
+        "题1b 无限LC输入阻抗及适用条件",
+        "r2ch20:pr:21"
+      ],
+      [
+        "题1c 无损网络有功输入的能量解释",
+        "r2ch20:pr:21"
+      ],
+      [
+        "题2 cos三次方输入与R串(R并L)",
+        "r2ch20:pr:17"
+      ]
+    ],
+    "189": [
+      [
+        "题3a 二极管、电容整流滤波",
+        "r2ch20:pr:22"
+      ],
+      [
+        "题3b 三组D/C及1:1隔离变压器共地三倍压",
+        "r2ch20:pr:22"
+      ]
+    ],
+    "190": [
+      [
+        "题4 双T的电容比、陷波频率、Q",
+        "r2ch20:pr:20"
+      ],
+      [
+        "题5a 调谐范围与整数匝数",
+        "r2ch20:pr:19"
+      ],
+      [
+        "题5b 1151和1214 kHz串音",
+        "r2ch20:pr:19"
+      ],
+      [
+        "题6a 有功无功视在量",
+        "r2ch20:pr:18"
+      ],
+      [
+        "题6b 等效阻抗与功率因数",
+        "r2ch20:pr:18"
+      ]
+    ],
+    "191": [
+      [
+        "题6c 串并联电容的完整允许区间",
+        "r2ch20:pr:18"
+      ],
+      [
+        "题6d 串联补偿是否改变负载工作状态",
+        "r2ch20:pr:18"
+      ],
+      [
+        "题7 开缝圆柱旋转电刷稳态波形",
+        "r2ch20:pr:24"
+      ]
+    ]
+  },
+  "original_questions": 7,
+  "original_figure_groups": 6,
+  "original_figure_subpanels": 10,
+  "figure_mapping": [
+    {
+      "source_page": 113,
+      "source": "图7.1 两子图",
+      "subpanels": 2,
+      "target": "ChTwentyResonanceCircuits",
+      "retained": "串联RLC电压源；并联电容/线圈各自串联损耗；源、元件标注",
+      "change": "并联相位零点与幅值峰不强行标为同一频率"
+    },
+    {
+      "source_page": 188,
+      "source": "题1两子图",
+      "subpanels": 2,
+      "target": "ChTwentyLCFilter;ChTwentyLadder",
+      "retained": "单节串L并C的输入输出；重复串L并C与无穷端",
+      "change": "分为练8和21；单节另加有负载计算"
+    },
+    {
+      "source_page": 188,
+      "source": "题2",
+      "subpanels": 1,
+      "target": "ChTwentyHarmonicCircuit",
+      "retained": "电源、串联R、并联R与L及电感输出",
+      "change": "增加输入输出标注"
+    },
+    {
+      "source_page": 189,
+      "source": "题3元件接口与连接框",
+      "subpanels": 3,
+      "target": "ChTwentyTriplerParts;ChTwentyTriplerSolution",
+      "retained": "三个四端D/C组；1:1变压器四端；输入输出及共地",
+      "change": "题图保留接口，解答另绘完整接线与浮置副边极性"
+    },
+    {
+      "source_page": 190,
+      "source": "题4双T",
+      "subpanels": 1,
+      "target": "ChTwentyTwinT",
+      "retained": "上支路R,R与中点C；下支路C,C与中点R/2；共同地和输入输出",
+      "change": "中点分别命名，明确源内阻为零、输出开路"
+    },
+    {
+      "source_page": 191,
+      "source": "题7开缝圆柱及电刷",
+      "subpanels": 1,
+      "target": "ChTwentySlit",
+      "retained": "轴线细线、高电压、转刷、缝、圆柱几何D/d与转速",
+      "change": "轴对称截面代替透视；a约D/2、h=(D-d)/2；电刷明确接低势端并与轴线绝缘，修正原文连线的短接歧义；增加Rg,Lg,Cg分析图"
+    }
+  ],
+  "theory_modules": [
+    {
+      "module": "7.1 基础相量与元件",
+      "source_pages": [
+        111,
+        112
+      ],
+      "target_files": [
+        "ch20-signals.tex",
+        "ch20-networks.tex",
+        "ch20-power.tex"
+      ],
+      "source_ocr_chinese_chars": 315,
+      "target_chinese_chars": 2048,
+      "limitation": "OCR字数仅作下限辅助；完整性由原页视觉审查、逐项映射和推导对照判断。"
+    },
+    {
+      "module": "7.2 谐振电路",
+      "source_pages": [
+        113
+      ],
+      "target_files": [
+        "ch20-resonance.tex"
+      ],
+      "source_ocr_chinese_chars": 153,
+      "target_chinese_chars": 701,
+      "limitation": "OCR字数仅作下限辅助；完整性由原页视觉审查、逐项映射和推导对照判断。"
+    }
+  ],
+  "additional_sources": [
+    {
+      "path": "参考资料/物理学大题典/物理学大题典 2 电磁学与电动力学 第二版__14493113.pdf",
+      "sha256": "bca9c4a39e57c2422199edfeecb699a1f548728efc028a59827bdbadc0355d22",
+      "selected_physical_pages": [
+        345,
+        348,
+        349,
+        351,
+        352
+      ],
+      "models": [
+        [
+          "3.27 无限梯形LC",
+          "练21，加入因果取根、色散与回波条件"
+        ],
+        [
+          "3.28 L串(R并C)",
+          "例3，区分支路电流与端口相位"
+        ],
+        [
+          "3.29 互感与电容联合优化",
+          "例10，重新联立优化并校验M上界与C正性"
+        ],
+        [
+          "3.31 RC模拟互感转移",
+          "练13，限定开路、频率和相位误差"
+        ],
+        [
+          "3.32 三元件黑箱",
+          "练11，明确理想谐振奇点条件后求唯一拓扑"
+        ]
+      ]
+    },
+    {
+      "path": "参考资料/程书/中学奥林匹克竞赛物理教程 电磁学篇 第二版 程稼夫.pdf",
+      "sha256": "af61e78886b90146526551091eb4800daa258e683add0cfe9b7fcfd8a8973b9c",
+      "selected_physical_pages": [
+        541
+      ],
+      "models": [
+        [
+          "练5-5 串联谐振",
+          "例5，扩展到精确半功率点及电容电压峰"
+        ]
+      ]
+    }
+  ],
+  "first_round_deduplication": {
+    "path": "sample/xes-original/restructured-complete/generated/chapters/ch25.tex",
+    "sha256": "677cc862af49825ec8fd41cedbd90aac222afd2f22594fee025273213e122bed",
+    "findings": "基础定义、相量和谐振参数作为必要回顾保留；例1改为多频RL功率并与同有效值正弦驱动作比较，避免重复一轮的同一电阻均方算例。例5新增电容峰，例6显式求实际线圈阻抗峰；重点新题为负载RC、黑箱识别、有限误差的转移等效、联合互感匹配、谐波失真、LC传播、双T及倍压。原配套7题全部保留求解任务，分层基础题承担前置检查。"
+  },
+  "corrections": [
+    "原111页的UI发热式限定纯电阻同相；学生正文明确一般P=UI cosφ。",
+    "原112页容抗量纲错误：改为XC=-1/(ωC)，容抗大小1/(ωC)，ωC是电纳大小。",
+    "原无功功率写绝对值；正文采用带符号Qr，并明确S与复功率的区别。",
+    "有损并联相位零点与阻抗峰严格分算。",
+    "题5为由横截面积估算每匝周长补圆截面条件；保留原极简直流电阻模型并说明高Q不代表真实收音机。",
+    "题6补50 Hz和线性感性条件，求不少于0.95的完整电容区间；串联补偿改变原负载电压与功率。",
+    "题7明确电源回流及绝缘，保留环向自感和周期冲激条件；RC为条件近似，不能把实际电晕看成任意恒定电导。",
+    "大题典3.29的分项最小化不能当作联合极值；以实际两回路方程和功率不等式重新求解。",
+    "黑箱原来的有限大电流描述不足以构成精确理想奇点，现题干明确采用理想频率扫描模型。"
+  ],
+  "source_tex_sha256": {
+    "ch20-diagrams.tex": "71f66cb78d3f6339b05b964d348feec31fd0766cfcb46c7c4a408b12880239b4",
+    "ch20-solutions.tex": "fcbc3de04a0ac6d07bcf7804c5ff6ea9263e207ec76cab60952e925faca661b0",
+    "ch20-power.tex": "b846ab897ce677665f5d6ac9a1c02d65d11ff6b760ec9f2445b6c5f06439cc47",
+    "ch20-guide.tex": "d1ea9e0308b5007e266704faa50b6dfb6221c6a4c522be15941b65d0b75d3a92",
+    "ch20.tex": "6ee33cf69621b18c8951a88282792207fb26ff17b76c91db637bb7e01b272ddf",
+    "ch20-practice.tex": "3d67f511094f10eee1f8f00b9f1703a60e0c95eea6df6110a9cb32545055699b",
+    "ch20-examples.tex": "3e536782d00b4562f1f6db3f2799e8e79fea94a23d572a0e1754bf0f98a5d8a6",
+    "ch20-signals.tex": "b65a271f0992586c5caae95353895b12b786636eb5f0e5ba40262faaf9327b17",
+    "ch20-networks.tex": "de802e9d3403aef8823d0abc0b0c87c37e339924d21dd4bf17a2dbcaa4334398",
+    "ch20-transients.tex": "6d3ee5960f75dbabd40b7274c81d23801f7700c3ec14fbd3c79d21cffa165238",
+    "ch20-resonance.tex": "5762f75f807f6c5fef286f37662fb90fbf3867ef4555ee922917f97abe277cc5"
+  }
+}

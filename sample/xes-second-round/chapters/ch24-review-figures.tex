@@ -1,0 +1,188 @@
+% Figure anchors are bound inside the actual caption paragraph.
+\input{chapters/ch24-review-band-data.tex}
+\renewcommand{\IPbands}{\IPbandsComputed}
+\newcommand{\FullTwentyFourBindNextFigure}[1]{\gdef\FullTwentyFourPendingLabel{#1}\xdef\FullTwentyFourExpectedNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullTwentyFourOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullTwentyFourOriginalCaption{#1\ifdefined\FullTwentyFourPendingLabel\ifnum\value{figure}=\FullTwentyFourExpectedNumber\relax\label{\FullTwentyFourPendingLabel}\fi\fi}}
+\newcommand{\FullTwentyFourSolutionHeading}[1]{\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<10\baselineskip\newpage\fi\subsection*{#1}}
+\newcommand{\IPDoubleSpectrum}[2]{\begin{tikzpicture}[font=\small]
+\draw[axis](-3,0)--(3.4,0)node[right]{$\nu-\bar\nu$};\draw[axis](-3,0)--(-3,2.2)node[above]{谱线功率};
+\draw[vector](-1.5,0)--(-1.5,1.7);\draw[vector](1.5,0)--(1.5,1.7);
+\node[above]at(-1.5,1.7){等功率};\node[above]at(1.5,1.7){等功率};
+\draw[<->,TextGray](-1.5,-.5)--(1.5,-.5)node[midway,below]{$\Delta\nu_s=#1\,\mathrm{GHz}$};
+\ifdim#2 pt>0pt
+\begin{scope}[xshift=6.3cm]
+\draw[axis](-1.7,0)--(1.9,0)node[right]{$(\nu-\nu_j)/\Delta\nu_l$};\draw[axis](0,0)--(0,1.9);
+\draw[DeepBlue,thick,domain=-1.5:1.5,samples=121]plot(\x,{1.6/(1+4*(\x)^2)});
+\draw[guide](-1.5,.8)--(1.5,.8);\draw[<->,TextGray](-.5,.8)--(.5,.8);
+\node[align=center,anchor=north]at(0,-.5){每条线的Lorentz局部形状\\$\Delta\nu_l=#2\,\mathrm{MHz}$};
+\end{scope}
+\else\node[anchor=north]at(0,-1.2){每条线均取极窄谱线极限};\fi
+\end{tikzpicture}}
+% Case-specific Newton rings: Q shows measured data only; S shows computed orders.
+\newcommand{\IPNewtonData}[1]{\begin{tikzpicture}[font=\small,scale=.8]
+\draw[axis](-.3,0)--(2.7,0)node[right]{$r$};
+\draw[DeepBlue,thick,domain=0:2.2,samples=61]plot(\x,{.4705882353+.3676470588*(\x)^2});
+\draw[<->,TextGray](0,0)--(0,.4705882353)node[midway,left]{$t_0$};
+\draw[guide](1.2,0)--(1.2,1)(2.2,0)--(2.2,2.25);
+\node[below]at(1.2,0){$r_4$};\node[below]at(2.2,0){$r_9$};
+\node[anchor=north,align=center]at(1.2,-.7){$t=t_0+r^2/(2R)$\\纵向放大};
+\begin{scope}[xshift=6.3cm]
+\ifnum#1=1
+\foreach\m in{2,...,9}{\pgfmathsetmacro{\ipNR}{.7*sqrt(1.36*(.5*\m-.9411764706))}\draw[TextGray](0,0)circle(\ipNR);}
+\pgfmathsetmacro{\ipFirst}{.7*sqrt(1.36*(1-.9411764706))}
+\draw[DeepBlue,thick](0,0)circle(\ipFirst);\draw[TextGray](-\ipFirst,0)--(-2,.8)node[left]{$m=2$};
+\node[align=center]at(0,3.1){$R=1.36\,\mathrm m,\ t_0=.47059\,\mu\mathrm m$\\$r_m^2=R(m\lambda-2t_0)$};
+\else\node[align=center]at(0,3.1){题设给出的两条暗环\\中心明暗尚待求解};\fi
+\draw[DeepBlue,thick](0,0)circle(.84)(0,0)circle(1.54);
+\draw[guide](-1.7,0)--(1.8,0);\draw[<->,TextGray](0,-.06)--(.84,-.06);
+\node[below,fill=white,inner sep=1pt]at(.45,-.12){$r_4$};
+\draw[<->,TextGray](0,.1)--(0,1.54);\node[above]at(0,1.54){$r_9$};
+\node[anchor=north,align=center]at(0,-2.15){蓝圈标出$m=4,9$\\环半径按同一比例};
+\end{scope}\end{tikzpicture}}
+\renewcommand{\IPmichelson}[2]{\begin{tikzpicture}[font=\small,scale=.85]
+\draw[very thick,DeepBlue](-.6,-.6)--(.6,.6)node[above right]{$G_1$};
+\draw[thick,TextGray](-.76,-.6)--(.44,.6);
+\draw[ground](-.8,3)--(.8,3)node[above right]{#1};
+\draw[ground](4,-.8)--(4,.8)node[above]{#2};
+\draw[thick,TextGray](1.5,-.55)--(2.5,.45)node[above right]{$G_2$};
+\draw[DeepBlue,thick](-3,0)--(4,0)(0,3)--(0,-2.2);
+\draw[vector](-2.5,0)--(-1.2,0);\draw[vector](.65,0)--(1.25,0);
+\draw[vector](3.3,0)--(2.7,0);\draw[vector](0,.6)--(0,1.3);
+\draw[vector](0,2.6)--(0,1.9);\draw[vector](0,-.6)--(0,-1.5);
+\fill(0,0)circle(1.5pt)node[below left]{$O$};
+\node[left]at(-3,0){$S$};\node[below]at(0,-2.2){探测端};
+\node[left]at(-.15,1.55){$\ell_1$};\node[below]at(3.2,-.25){$\ell_2$};
+\node[anchor=west,align=left]at(1.2,-1.5){两臂都在$O$分、合束\\去、回程共线，分别以箭头标向};
+\node[align=center,anchor=north]at(.6,-2.9){图示$G_1$后表面分束膜，玻璃厚度及板内折射放大省略\\上臂路径过$G_1$玻璃3次；右臂过$G_1$1次、过$G_2$2次};
+\end{tikzpicture}}
+\newcommand{\IPLargeRings}{\begin{tikzpicture}[font=\scriptsize]
+\begin{axis}[width=6cm,height=5.2cm,xmin=0,xmax=60,ymin=9,ymax=21,xlabel={$\theta/{}^\circ$},ylabel={$m=20\cos\theta$},xtick={0,41.409622,60},xticklabels={0,41.41,60},ytick={10,15,20}]
+\addplot[DeepBlue,thick,domain=0:60,samples=121]{20*cos(x)};
+\draw[TextGray,dashed](axis cs:41.409622,9)--(axis cs:41.409622,15)--(axis cs:0,15);
+\fill[DeepBlue](axis cs:41.409622,15)circle(1.7pt);
+\end{axis}
+\begin{scope}[xshift=8.2cm,yshift=2cm]
+\foreach\m in{10,...,19}{\pgfmathsetmacro{\ipRing}{1.8*tan(acos(\m/20))/sqrt(3)}\draw[TextGray](0,0)circle(\ipRing);}
+\pgfmathsetmacro{\ipRingF}{1.8*tan(acos(15/20))/sqrt(3)}
+\draw[DeepBlue,very thick](0,0)circle(\ipRingF);\fill(0,0)circle(1.3pt);
+\draw[<->,DeepBlue](0,0)--(135:\ipRingF)node[above left]{$m=15$};
+\node[anchor=north,align=center]at(0,-2.05){蓝圈为向外第五环\\最外圈$\theta=60^\circ,\ m=10$\\圆半径$\propto\tan\theta$};
+\end{scope}\end{tikzpicture}}
+\newcommand{\IPBumpPolarization}{\begin{tikzpicture}[font=\small]
+\begin{axis}[width=10cm,height=5.2cm,xmin=0,xmax=180,ymin=0,ymax=1.1,xlabel={$\varphi/{}^\circ$},ylabel={$p=|\vect e_i\cdot\vect e_r|$},xtick={0,54.73561,90,125.26439,180},xticklabels={0,54.74,90,125.26,180},ytick={0,.5,1},title={$\theta=30^\circ:\quad p=|1-\tfrac32\sin^2\varphi|$}]
+\addplot[DeepBlue,thick,domain=0:54.73561,samples=81]{abs(1-1.5*sin(x)^2)};
+\addplot[DeepBlue,thick,domain=54.73561:125.26439,samples=101]{abs(1-1.5*sin(x)^2)};
+\addplot[DeepBlue,thick,domain=125.26439:180,samples=81]{abs(1-1.5*sin(x)^2)};
+\fill[DeepBlue](axis cs:54.73561,0)circle(1.5pt)(axis cs:125.26439,0)circle(1.5pt);
+\node[above]at(axis cs:90,.5){中间再次增至$.5$};
+\end{axis}\end{tikzpicture}}
+\newcommand{\IPArrayResult}{\begin{tikzpicture}[font=\small,scale=.86]
+\draw[axis](-3.8,0)--(6.5,0)node[right]{$z$};\fill(-3,0)circle(1.5pt)node[above]{$S$};
+\draw[vector](0,-.75)--(0,.75)node[above]{$L$及相位阵列};
+\foreach\y in{-.608,-.456,...,.456}\draw[TextGray](-.12,\y)--(-.02,{\y+.076})--(-.12,{\y+.152});
+\draw[ground](5,-1.7)--(5,1.7)node[above]{像平面};
+\foreach\h in{-.6,.6}{
+\draw[TextGray,dashed](-3,0)--(0,\h)--(5,0);
+\draw[DeepBlue](-3,0)--(0,\h)--(5,1.0578);
+\draw[DeepBlue](0,\h)--(5,-1.0578);}
+\fill[DeepBlue](5,1.0578)circle(1.4pt)node[right]{$+1:\ y=b\tan30'$};
+\fill[DeepBlue](5,-1.0578)circle(1.4pt)node[right]{$-1:\ y=-b\tan30'$};
+\node[right]at(5,0){$0$级};\draw[white,line width=4pt](-1.6,0)--(-1.3,0);
+\draw[thick](-1.65,-.12)--(-1.55,.12)(-1.35,-.12)--(-1.25,.12);
+\draw[<->,TextGray](-3,-2.1)--(0,-2.1)node[midway,below]{$a=30.00\,\mathrm m$};
+\draw[<->,TextGray](0,-2.1)--(5,-2.1)node[midway,below]{$b=.30303\,\mathrm m$};
+\node[align=center,anchor=north]at(1.3,-2.85){$N=53,\ d=57.296\,\mu\mathrm m$；一级中心距轴$2.6445\,\mathrm{mm}$\\灰虚线为未偏转的成像支路，蓝线在透镜处叠加$\pm30'$偏转\\示意单元数省略；横向$1$图示单位对应$2.5\,\mathrm{mm}$};
+\end{tikzpicture}}
+\renewcommand{\IPmoving}{\begin{tikzpicture}[font=\small,scale=.83]
+\draw[DeepBlue,thick](0,0)circle(1.5);
+\foreach\a in{0,12,...,348}\draw[TextGray](\a:1.18)--(\a:1.5);
+\draw[vector](1.75,0)arc(0:75:1.75)node[midway,right]{$\Omega$};
+\fill[DeepBlue](1.35,0)circle(2pt);\node[below right]at(1.35,0){照明点$\otimes$};
+\draw[vector](1.35,.1)--(1.35,1)node[above]{$\vect v$};
+\node[align=center,anchor=north]at(0,-2){沿入射方向看盘面\\刻线数量仅作示意，实际为$N$道};
+\begin{scope}[xshift=5.8cm]
+\draw[axis](-2,0)--(3.1,0)node[right]{$z$};\draw[axis](0,-1.5)--(0,1.6)node[above]{$\xi$};
+\draw[thick,TextGray](0,-1.2)--(0,1.2);
+\draw[vector](-1.8,0)--(0,0)node[midway,above]{$\nu_0$};
+\draw[vector](0,0)--(2.6,1)node[above]{$+1:\nu_0+f_g$};
+\draw[vector](0,0)--(2.6,-1)node[below]{$-1:\nu_0-f_g$};
+\node[align=center,anchor=north]at(.5,-2){照明点的局部侧视，$\xi$为切向\\$f_g=N\Omega/(2\pi)$；出射夹角放大};
+\end{scope}\end{tikzpicture}}
+\newcommand{\IPBeatAngle}{\begin{tikzpicture}[font=\small]
+\begin{axis}[width=10.8cm,height=4.8cm,xlabel={$u=N\Theta/\pi$},ylabel={$I/I_{\max}$},xmin=-1.1,xmax=2.1,ymin=0,ymax=1.35,xtick={-1,0,.5,1,1.5,2},samples=401]
+\addplot[DeepBlue,thick,domain=-1.1:2.1]{sin(180*x)^2};
+\draw[<->,TextGray](axis cs:0,1.15)--(axis cs:1,1.15)node[midway,above]{一个完整强度周期};
+\end{axis}\end{tikzpicture}}
+\newcommand{\IPRecovery}[3]{\begin{tikzpicture}[font=\small]
+\pgfmathsetmacro{\ipTX}{2.2/(#2)}\pgfmathsetmacro{\ipPk}{(1-atan((#3)/(#2))/180)/(#2)}
+\pgfmathsetmacro{\ipVP}{(#1)*exp(-pi*(#3)*\ipPk)*abs(cos(180*(#2)*\ipPk))}
+\begin{axis}[width=11cm,height=5.4cm,xlabel={$\tau/\mathrm{ns}$},ylabel={$V$},xmin=0,xmax=\ipTX,ymin=0,ymax={1.25*(#1)},tick label style={font=\scriptsize}]
+\foreach\aa/\bb in{0/.5,.5/1.5,1.5/2.2}{\addplot[DeepBlue,thick,domain=\aa:\bb,samples=161,variable=\u]({\u/(#2)},{(#1)*exp(-pi*(#3)/(#2)*\u)*abs(cos(180*\u))});}
+\draw[TextGray,dotted](axis cs:\ipPk,0)--(axis cs:\ipPk,\ipVP);\fill[DeepBlue](axis cs:\ipPk,\ipVP)circle(1.5pt);
+\node[above,fill=white,inner sep=1pt]at(axis cs:\ipPk,\ipVP){$\tau_{\rm pk}\simeq\pgfmathprintnumber[fixed,precision=4]{\ipPk}\,\mathrm{ns}$};
+\node[above]at(axis cs:{.5/(#2)},{.08*(#1)}){首零点};
+\end{axis}\end{tikzpicture}}
+\RenewDocumentCommand{\IPairy}{O{.8}}{\begin{tikzpicture}[font=\scriptsize]
+\pgfmathsetmacro{\ipAR}{#1}\pgfmathsetmacro{\ipAF}{4*\ipAR/(1-\ipAR)^2}\pgfmathsetmacro{\ipAH}{asin(1/sqrt(\ipAF))/180}
+\begin{axis}[width=6.7cm,height=4.8cm,xlabel={$\delta/(2\pi)$},ylabel={$\mathcal T$},xmin=-.55,xmax=.55,ymin=0,ymax=1.12,legend style={at={(.98,.98)},anchor=north east,font=\scriptsize},samples=801]
+\addplot[DeepBlue,thick,domain=-.55:.55]{1/(1+\ipAF*sin(180*x)^2)};\addlegendentry{$R=#1$}
+\addplot[TextGray,dashed,domain=-.55:.55]{1/(1+1.25*sin(180*x)^2)};\addlegendentry{$R=.2$}
+\end{axis}
+\begin{axis}[at={(6.9cm,0)},anchor=south west,width=5.7cm,height=4.8cm,xlabel={$(\delta-2\pi m)/(2\pi)$},xmin=-.04,xmax=.04,ymin=0,ymax=1.12,samples=401,title={共振峰局部：$R=#1$},scaled x ticks=false,xtick={-.04,0,.04}]
+\addplot[DeepBlue,thick,domain=-.04:.04]{1/(1+\ipAF*sin(180*x)^2)};
+\addplot[TextGray,dashed,domain=-.04:.04]{.5};
+\draw[<->,DeepBlue] (axis cs:-\ipAH,.5)--(axis cs:\ipAH,.5);
+\node[above,fill=white,inner sep=1pt]at(axis cs:0,.59){半高全宽};
+\draw[TextGray,dotted](axis cs:-\ipAH,0)--(axis cs:-\ipAH,.5)(axis cs:\ipAH,0)--(axis cs:\ipAH,.5);
+\end{axis}
+\end{tikzpicture}}
+\renewcommand{\IPfilm}[3]{\begin{tikzpicture}[font=\small,scale=.9]
+\pgfmathsetmacro{\ipI}{35}\pgfmathsetmacro{\ipR}{asin(sin(\ipI)/1.5)}\pgfmathsetmacro{\ipX}{2*1.1*tan(\ipR)}
+\fill[PaleBlue](-2.7,-1.1)rectangle(4,0);\draw[ground](-2.7,0)--(4,0)(-2.7,-1.1)--(4,-1.1);
+\node[left]at(-2.7,.75){#1};\node[left]at(-2.7,-.55){#2};\node[left]at(-2.7,-1.55){#3};
+\draw[vector]({-2*sin(\ipI)},{2*cos(\ipI)})--(0,0);\draw[vector](0,0)--({2*sin(\ipI)},{2*cos(\ipI)});
+\draw[vector](0,0)--({\ipX/2},-1.1);\draw[vector]({\ipX/2},-1.1)--(\ipX,0);\draw[vector](\ipX,0)--({\ipX+2*sin(\ipI)},{2*cos(\ipI)});
+\draw[guide](0,-1.2)--(0,1.3);\draw[guide](\ipX,0)--({\ipX*sin(\ipI)^2},{\ipX*sin(\ipI)*cos(\ipI)});
+\draw(0,-.5)arc(270:{270+\ipR}:.5);\node at(.18,-.72){$r$};
+\node[align=center,anchor=north]at(.6,-1.9){同一出射波前上的投影给$\Delta\ell=2n_1t\cos r$\\代表几何取$n_1/n_0=1.5,\ i=35^\circ$，折点由Snell定律计算};
+\end{tikzpicture}}
+\newcommand{\IPNormalFilm}[3]{\begin{tikzpicture}[font=\small]
+\fill[PaleBlue](-1.5,-1.1)rectangle(1,0);\draw[ground](-1.5,0)--(1,0)(-1.5,-1.1)--(1,-1.1);
+\node[left]at(-1.5,.8){#1};\node[left]at(-1.5,-.55){#2};\node[left]at(-1.5,-1.55){#3};
+\draw[DeepBlue,thick,<->,>=Latex](0,1.65)--(0,.05);\draw[DeepBlue,thick,<->,>=Latex](0,-.05)--(0,-1.05);
+\fill(0,0)circle(1.3pt)(0,-1.1)circle(1.3pt);\node[above]at(0,1.8){同轴入射、返回};
+\node[draw=RuleGray,align=center,text width=5.6cm]at(4.7,1.1){第1路：在上界面直接反射\\振幅系数$r_{01}$};
+\node[draw=RuleGray,align=center,text width=5.6cm]at(4.7,-.4){第2路：透入膜内，在下界面反射后透出\\$t_{01}\ \longrightarrow\ \e^{\ii\beta}\ \longrightarrow\ r_{12}\ \longrightarrow\ \e^{\ii\beta}\ \longrightarrow\ t_{10}$};
+\node[align=center,anchor=north]at(2.8,-2){正入射时往返各段在同一直线上，右侧按传播先后列出系数\\$\beta=k_0n_ft$；相邻后续出射项再多一次膜内往返};
+\end{tikzpicture}}
+\renewcommand{\IPwaves}{\begin{tikzpicture}[font=\small,scale=.78]
+\begin{scope}
+\foreach\x in{-.8,-.2,.4,1}\draw[DeepBlue,thick](\x,-1.25)--(\x,1.25);
+\draw[vector](-1.3,.15)--(1.6,.15);\node[above]at(.1,1.6){平面波};\node[align=center]at(.1,-1.9){平行等相位面\\局部法线给传播方向};
+\end{scope}
+\begin{scope}[xshift=4.6cm]
+\foreach\r in{.55,1,1.45}{
+\draw[DeepBlue,thick](0,-.75)ellipse[x radius=\r,y radius={.30*\r}];
+\draw[DeepBlue,thick](0,.75)ellipse[x radius=\r,y radius={.30*\r}];
+\draw[DeepBlue](-\r,-.75)--(-\r,.75)(\r,-.75)--(\r,.75);}
+\draw[very thick,TextGray](0,-1.35)--(0,1.35)node[above]{线源};\draw[vector](0,0)--(1.8,0);
+\node[above]at(0,1.9){柱面波};\node[align=center]at(0,-1.9){轴向均匀、沿径向传播\\远区振幅$\propto\rho^{-1/2}$};
+\end{scope}
+\begin{scope}[xshift=9.2cm]
+\foreach\r in{.55,1,1.45}{\draw[DeepBlue,thick](0,0)circle(\r);\draw[DeepBlue,thin](0,0)ellipse[x radius=\r,y radius={.30*\r}];}
+\fill(0,0)circle(1.6pt);\draw[vector](0,0)--(1.8,0);\draw[vector](0,0)--(-1.15,1.15);
+\node[above]at(0,1.9){球面波};\node[align=center]at(0,-1.9){点源、向各径向传播\\振幅$\propto r^{-1}$};
+\end{scope}\end{tikzpicture}}
+\renewcommand{\IPcylinders}{\begin{tikzpicture}[font=\small,x={(.9cm,-.3cm)},y={(.75cm,.3cm)},z={(0,1cm)}]
+\foreach\v in{-1.2,-.8,...,1.2}{
+\draw[DeepBlue,domain=-1.2:1.2,samples=41,variable=\u]plot(\u,\v,{.7*(\u)^2});
+\draw[TextGray,domain=-1.2:1.2,samples=41,variable=\u]plot(\u,\v,{-.175*(\v)^2});}
+\foreach\u in{-1.2,-.8,...,1.2}{
+\draw[DeepBlue,domain=-1.2:1.2,samples=41,variable=\v]plot(\u,\v,{.7*(\u)^2});
+\draw[TextGray,domain=-1.2:1.2,samples=41,variable=\v]plot(\u,\v,{-.175*(\v)^2});}
+\draw[axis](0,0,0)--(2,0,0)node[right]{$x$};\draw[axis](0,0,0)--(0,2,0)node[right]{$y$};\draw[axis](0,0,0)--(0,0,2.7)node[above]{$z$};
+\fill(0,0,0)circle(1.5pt)node[below]{$O$};\draw[vector](.35,.3,2.5)--(.35,.3,1.5)node[midway,right]{入射};
+\node[align=left,anchor=west]at(2.8,0,1.5){蓝面：$z_+=x^2/(2R_1)$\\灰面：$z_-=-y^2/(2R_2)$\\$t=z_+-z_-$};
+\node[align=center]at(1,1,-1.3){两柱面在$O$共用切平面，柱轴互相正交\\网格画出两项曲率，局部间隙处处非负};
+\end{tikzpicture}}

@@ -1,0 +1,977 @@
+{
+  "status": "passed",
+  "count": 192,
+  "checks": [
+    {
+      "name": "surface conjugate (1, 1.5, 10, -30)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "surface magnification (1, 1.5, 10, -30)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "independent paraxial Snell final height (1, 1.5, -0.007)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "independent paraxial Snell final height (1, 1.5, 0.011)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "surface conjugate (1, 1.6, 12, -40)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "surface magnification (1, 1.6, 12, -40)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "independent paraxial Snell final height (1, 1.6, -0.007)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "independent paraxial Snell final height (1, 1.6, 0.011)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "surface conjugate (1.5, 1, 1e+30, -30)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "surface magnification (1.5, 1, 1e+30, -30)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "independent paraxial Snell final height (1.5, 1, -0.007)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "independent paraxial Snell final height (1.5, 1, 0.011)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "thin lens coordinate (12, 18)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "thin lens height (12, 18)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "two-ray convergence (12, 18, -0.005)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "two-ray convergence (12, 18, 0.009)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "thin lens coordinate (80, -120)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "thin lens height (80, -120)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "two-ray convergence (80, -120, -0.005)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "two-ray convergence (80, -120, 0.009)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "thin lens coordinate (-15, -30)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "thin lens height (-15, -30)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "two-ray convergence (-15, -30, -0.005)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "two-ray convergence (-15, -30, 0.009)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "thin lens coordinate (20, -30)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "thin lens height (20, -30)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "two-ray convergence (20, -30, -0.005)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "two-ray convergence (20, -30, 0.009)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "thin lens coordinate (15, -30)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "thin lens height (15, -30)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "two-ray convergence (15, -30, -0.005)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "two-ray convergence (15, -30, 0.009)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "thin lens coordinate (20, -60)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "thin lens height (20, -60)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "two-ray convergence (20, -60, -0.005)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "two-ray convergence (20, -60, 0.009)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "relative-index immersed focal length",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "contact focal length air",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "contact focal length water",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "plate shift from reduced propagation",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "plate focus from independent slopes",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "angle magnification unequal indices",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "longitudinal magnification unequal indices",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "matrix determinant sample 0",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "element-by-element ray trace 0",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Lagrange invariant sample 0",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "principal plane factorization 0",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "matrix determinant sample 1",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "element-by-element ray trace 1",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Lagrange invariant sample 1",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "principal plane factorization 1",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "matrix determinant sample 2",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "element-by-element ray trace 2",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Lagrange invariant sample 2",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "principal plane factorization 2",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "matrix determinant sample 3",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "element-by-element ray trace 3",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Lagrange invariant sample 3",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "principal plane factorization 3",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "matrix determinant sample 4",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "element-by-element ray trace 4",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Lagrange invariant sample 4",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "principal plane factorization 4",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "matrix determinant sample 5",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "element-by-element ray trace 5",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Lagrange invariant sample 5",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "principal plane factorization 5",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "matrix determinant sample 6",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "element-by-element ray trace 6",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Lagrange invariant sample 6",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "principal plane factorization 6",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "matrix determinant sample 7",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "element-by-element ray trace 7",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Lagrange invariant sample 7",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "principal plane factorization 7",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "matrix determinant sample 8",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "element-by-element ray trace 8",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Lagrange invariant sample 8",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "principal plane factorization 8",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "matrix determinant sample 9",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "element-by-element ray trace 9",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Lagrange invariant sample 9",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "principal plane factorization 9",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "example4 matrix",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "example4 global coordinate",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "example4 total m",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "thick lens power",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "thick lens principal offsets",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "thick lens back focal",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Bessel screen (100, 20.0)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Bessel reciprocal focal (100, 20.0)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Bessel screen (100, 80.0)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Bessel reciprocal focal (100, 80.0)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Bessel screen (90, 30.0)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Bessel reciprocal focal (90, 30.0)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Bessel screen (90, 60.0)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Bessel reciprocal focal (90, 60.0)",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Bessel error finite difference",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "moving lens lab speed",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "stationary image second derivative finite difference",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "decentered image lab height",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "afocal zero power 5",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "afocal beam ratio 5",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "afocal angle ratio 5",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "afocal zero power -5",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "afocal beam ratio -5",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "afocal angle ratio -5",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "example8 matrix",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "example8 finite virtual image",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "example9 image plane",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "example9 m",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "exact spherical intersection h=1",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Snell tangential check h=1",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "exact spherical intersection h=2",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Snell tangential check h=2",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "exact spherical intersection h=0.01",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "Snell tangential check h=0.01",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "spherical paraxial limit",
+      "passed": true,
+      "method": "explicit boundary or admissibility condition"
+    },
+    {
+      "name": "hemisphere round trip",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "hemisphere virtual coordinate s=0.02",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "hemisphere virtual coordinate s=0.04",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "hemisphere touching image endpoints",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "hemisphere image order",
+      "passed": true,
+      "method": "explicit boundary or admissibility condition"
+    },
+    {
+      "name": "prism effective object distance",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "prism final coordinate from exit face",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "prism folded magnification",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "prism total reflection",
+      "passed": true,
+      "method": "explicit boundary or admissibility condition"
+    },
+    {
+      "name": "mirror displacement f=5",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "mirror total m f=5 d=10.0",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "mirror final object-to-image B f=5 d=10.0",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "mirror real output f=5 d=10.0",
+      "passed": true,
+      "method": "explicit boundary or admissibility condition"
+    },
+    {
+      "name": "mirror total m f=5 d=12",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "mirror final object-to-image B f=5 d=12",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "mirror real output f=5 d=12",
+      "passed": true,
+      "method": "explicit boundary or admissibility condition"
+    },
+    {
+      "name": "mirror displacement f=6",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "mirror total m f=6 d=15.0",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "mirror final object-to-image B f=6 d=15.0",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "mirror real output f=6 d=15.0",
+      "passed": true,
+      "method": "explicit boundary or admissibility condition"
+    },
+    {
+      "name": "mirror total m f=6 d=13",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "mirror final object-to-image B f=6 d=13",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "mirror real output f=6 d=13",
+      "passed": true,
+      "method": "explicit boundary or admissibility condition"
+    },
+    {
+      "name": "exact endpoint chromatic power identity",
+      "passed": true,
+      "method": "explicit boundary or admissibility condition"
+    },
+    {
+      "name": "back focal chromatic derivative identity",
+      "passed": true,
+      "method": "explicit boundary or admissibility condition"
+    },
+    {
+      "name": "power achromat derivative zero",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "power achromat does not fix back focal",
+      "passed": true,
+      "method": "explicit boundary or admissibility condition"
+    },
+    {
+      "name": "four-lens initial screen condition",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "four-lens initial m",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "first lens specified image",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "four-lens exactly one ordered solution",
+      "passed": true,
+      "method": "explicit boundary or admissibility condition"
+    },
+    {
+      "name": "four-lens changed screen condition",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "four-lens changed m",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "independent four-lens final height theta=-0.008",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "independent four-lens final height theta=0.012",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "ball power",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "ball coincident cardinal point",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "ball front-surface object global virtual image",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "ball surface object m",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "original two-lens final coordinate",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "original two-lens m",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "plano principal plane front",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "plano principal plane back",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "inverse matrix test D",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "focal object angular slope",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "aplanatic signed optical length 0.1",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "aplanatic exact Snell 0.1",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "aplanatic forward transmitted branch 0.1",
+      "passed": true,
+      "method": "explicit boundary or admissibility condition"
+    },
+    {
+      "name": "aplanatic signed optical length 0.25",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "aplanatic exact Snell 0.25",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "aplanatic forward transmitted branch 0.25",
+      "passed": true,
+      "method": "explicit boundary or admissibility condition"
+    },
+    {
+      "name": "aplanatic signed optical length 0.4",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "aplanatic exact Snell 0.4",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "aplanatic forward transmitted branch 0.4",
+      "passed": true,
+      "method": "explicit boundary or admissibility condition"
+    },
+    {
+      "name": "skew input closest point derivative",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "skew output closest point derivative",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "skew true image coordinate",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "closest points are not conjugate",
+      "passed": true,
+      "method": "explicit boundary or admissibility condition"
+    },
+    {
+      "name": "skew paraxial radiation force",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "skew orbital torque",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "daylight power concentration",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "daylight afocal compression",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "daylight afocal output parallel",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "daylight mirror reflection direction",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "daylight mirror incidence",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "daylight mirror projected aperture",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "moving dispersion invariant beta=0.0",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "moving angle ratio beta=0.0",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "moving dispersion invariant beta=0.1",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "moving angle ratio beta=0.1",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "moving dispersion invariant beta=0.25",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "moving angle ratio beta=0.25",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "moving static Snell",
+      "passed": true,
+      "method": "independent numerical or symbolic comparison"
+    },
+    {
+      "name": "normal-incidence phase and energy directions differ",
+      "passed": true,
+      "method": "explicit boundary or admissibility condition"
+    }
+  ],
+  "source_tex_sha256": {
+    "ch22-matrix.tex": "34f573175177b795b805236722bea6985bb25f5408147ebd1281e53ed51c3976",
+    "ch22.tex": "dad18720f5ab1229e9b10ca1100d034ffec42417cb0724a9cf8214d42746f0a6",
+    "ch22-foundations.tex": "e0234a6187896f7fc5cb21f624cf312b42f13c6cf9ce91196fbeb931d8664766",
+    "ch22-examples.tex": "2582c0478871c44b912610e1ee7cd387ae923cbea392708ddc529e3f310a7fb4",
+    "ch22-systems.tex": "d68762a213bf9286e1919cd17c95fc94ee4e15916f68ca30b342ade42326b9c4",
+    "ch22-solutions.tex": "45c21e096b4fe6ea863eb5956a7a4794646982fc41ab00ea0f0afcd1a5ea503d",
+    "ch22-practice.tex": "80bf069be9aa21b1668248a51c4a117a45634f06ecf3a03e481fcb074a4989e4",
+    "ch22-diagrams.tex": "a3ff176197d97b9213492ea541e85386930737592ea196823a43fbb622af115f"
+  },
+  "limits": "独立核验所列公式、边界与各原题主要结果；不把有限近轴精度外推为精确非近轴模型。"
+}

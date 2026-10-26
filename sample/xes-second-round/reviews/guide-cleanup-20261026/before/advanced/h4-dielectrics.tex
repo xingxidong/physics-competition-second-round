@@ -1,0 +1,50 @@
+\section{电介质的极化与能量}
+单位体积的电偶极矩为$\vect P$。由偶极势叠加
+$\phi_P=\int P(r')\cdot(\vect r-\vect r')/(4\pi\epsilon_0|\vect r-\vect r'|^3)\dd V'$，
+对源坐标分部积分得到体电荷$\rho_b=-\nabla\cdot P$，
+介质与真空边界面电荷$\sigma_b=P\cdot n$，其中$n$从介质指向外侧。
+若两侧均有极化且$n$从1指向2，则
+$\sigma_b=(P_1-P_2)\cdot n$，必须先定义“跳变量”的方向。
+
+\Efig{t05}{
+\fill[PaleBlue](0,-.6)rectangle(3,1.3);\draw[thick](3,-.6)--(3,1.3);
+\foreach \y in {-.1,.6}{\draw[->,DeepBlue](.7,\y)--(2.3,\y);}
+\node[above]at(1.5,1.3){$\vect P_1$};
+\draw[->](3,.3)--(4.1,.3)node[right]{$n:1\to2$};
+\node[above]at(4.7,1.3){$\vect P_2=0$};
+\node[below]at(2,-.85){右表面$\sigma_b=P_1\cdot n$};
+}{极化沿箭头排列时，终止于边界的正端形成正束缚面电荷。}
+图\ref{h4:fig:t05}也可用薄柱高斯积分验证面电荷符号。
+定义$\vect D=\epsilon_0\vect E+\vect P$后，$\nabla\cdot D=\rho_f$，
+介面条件是$n\cdot(D_2-D_1)=\sigma_f$、$n\times(E_2-E_1)=0$。
+这些式子没有说$E$的法向分量必连续。
+
+以固定自由电荷、固定温度为条件，取材料极化自由能
+$f_{\rm mat}=f_0(T)+P^2/(2\epsilon_0\chi_e)$，$\chi_e>0$。
+总泛函是$\int[f_{\rm mat}+\epsilon_0E^2/2]\dd V$，
+但$E$并非独立变量，必须同时满足$\nabla\cdot(\epsilon_0E+P)=\rho_f$。
+在固定$\rho_f$下，
+$\epsilon_0\int E\cdot\delta E=-\int E\cdot\delta P$，
+边界项在相应固定电量与衰减条件下消失。
+故极值给$P/(\epsilon_0\chi_e)=E$，
+于是$D=\epsilon E,\ \epsilon=\epsilon_0(1+\chi_e)$。
+把平衡值代回，总增量为$u=\frac12E\cdot D$。
+若边界电势由电源固定，求机械力前还应作相应勒让德变换并计入电源功；
+不能在不同约束之间直接照搬能量导数。
+
+微观极化率采用$p=\alpha_{\rm mol}E_{\rm loc}$的SI定义。
+稀薄独立分子近似$E_{\rm loc}\simeq E$给$\chi_e=n\alpha_{\rm mol}/\epsilon_0$。
+弹性位移和热取向分别在练习中求出；
+前者由恢复力控制，后者由取向熵抑制，所以温度依赖不同。
+若采用球形局域场$E_{\rm loc}=E+P/(3\epsilon_0)$，则
+\[
+ \frac{\epsilon_r-1}{\epsilon_r+2}
+ =\frac{n\alpha_{\rm mol}}{3\epsilon_0}.
+\]
+具体消元时令$x=P/(\epsilon_0E)=\epsilon_r-1$、
+$a=n\alpha_{\rm mol}/\epsilon_0$。
+$P=n\alpha_{\rm mol}(E+P/3\epsilon_0)$变成$x=a(1+x/3)$，
+所以$x/(x+3)=a/3$，即上式。
+这是在立方对称、局域场近似等条件下得到的关系，
+并非任意晶体、任意强场都可直接使用。后面的离子晶格题将把电子与离子响应分开处理。
+

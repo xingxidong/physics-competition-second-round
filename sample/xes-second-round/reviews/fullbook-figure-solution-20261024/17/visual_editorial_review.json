@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。",
+  "editorial_decision": "展开空间积分、磁介质边界、螺旋稳定性、亥姆霍兹系数与场能恒等式；重建三维链环并独立核绕数。",
+  "pdfs": {
+    "lecture": {
+      "pages": 38,
+      "figures": 54,
+      "sha256": "ee81f11728098712d59242f4a5455634af8416920d128330e8fd95136c255e8c"
+    },
+    "training": {
+      "pages": 7,
+      "figures": 14,
+      "sha256": "c738849cdee7b0d388950675e2637d6b38bdd8dfa533318cce040553d470c0b4"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/17/pdf_checks.json": "3befccef3b42ee775038dc6e5b91df6103ec56b734181b40f4a3cbc2fde3c832",
+    "reviews/fullbook-figure-solution-20261024/ch17-independent-checks.json": "abed4f253839c9ef6be33cd5dac05b37c313b941127d892dad899155ebc20a59",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/17/render/lecture-figures-01.jpg": "5ad81ef5b8105945b16d77acac1930f0b7de49933a10a521e9c7b7bf86264186",
+    "reviews/fullbook-figure-solution-20261024/17/render/lecture-figures-02.jpg": "eea53f385aff1e4345fd052efca552db68a18885287fb2322f6de587e6739658",
+    "reviews/fullbook-figure-solution-20261024/17/render/lecture-figures-03.jpg": "e346e51553e0c26263156e3d4a3d673e4ec1293e876731a6cc0f690207774f23",
+    "reviews/fullbook-figure-solution-20261024/17/render/lecture-figures-04.jpg": "0ea9f0ba5f8ea1c1b11da934fb3c5f4521d90335935f967f35a8af9944afeb57",
+    "reviews/fullbook-figure-solution-20261024/17/render/lecture-figures-05.jpg": "72e1f2ae8867fd52b0e0dd89d7daa09b4aa0948533da2ee06d133817212b6f2a",
+    "reviews/fullbook-figure-solution-20261024/17/render/lecture-pages-01.jpg": "a23e67771abc0a8d2d566ff310eddbf8f0cd3dc89448f021eb70d14ebe9e0e8c",
+    "reviews/fullbook-figure-solution-20261024/17/render/lecture-pages-02.jpg": "355649d15bd2bf5164aea8bb4f760455aab85725d1140b805079aeca3812c58c",
+    "reviews/fullbook-figure-solution-20261024/17/render/lecture-pages-03.jpg": "b6fff00b8de8c855a85a1527efaffd5007383a86b16099b04c5090742cbd4230",
+    "reviews/fullbook-figure-solution-20261024/17/render/lecture-pages-04.jpg": "45b2fe0c0fb578c78cfdb4728301e95c93d4f8040c895c0940ddbbd0631be123",
+    "reviews/fullbook-figure-solution-20261024/17/render/lecture-pages-05.jpg": "960c719a32a71c1cf01cab27d97fa0b81b366cc92c985e00aa0df09a3c12c484",
+    "reviews/fullbook-figure-solution-20261024/17/render/training-pages-01.jpg": "1457eb48b04d446c83fc17a12e731fbf487112e0d9472141084003b192194702"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

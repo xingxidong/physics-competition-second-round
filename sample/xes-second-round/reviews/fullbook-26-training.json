@@ -1,0 +1,174 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-audit-20261026",
+  "scope": "全书结构、图号和已交付文件检查；重新运行各章独立计算；重点核读57段解答，包含逐章短解答和6道较长综合题。补充自由陀螺、重陀螺及两道练习的中间步骤。改变的页面逐页目视检查，源码包实际解压编译并逐页比较。",
+  "pdf_sha256": "b7ffb91ac7028f327f62f7c01e29a3d4d350ec53a39376293754a70b51ec5819",
+  "inputs": {
+    "assets/ch26/angular.dat": "066279f621e45b23375d0015ff16092f6de3d7ec3901688c473286138d0684d8",
+    "assets/ch26/generate_data.py": "007111f477c022d047a43d98f6fb8533ab76338ec43b094ce714d566e763c3fc",
+    "assets/ch26/line.dat": "93c72037975f0e57f912bd5c5cf947acd9f33e7114c5e1c3d6524bb540923c3e",
+    "assets/ch26/lorentz.dat": "5bbae8849475b08524978c27ab09f1a23e39a322fc50ada9e3a435d3a6ee3ca7",
+    "assets/ch26/pulse.dat": "561a01a229b8fd262ef34206b5b79d0751206d153743350f6bf20586db6f1e88",
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch26-diagrams.tex": "2a2f93873333b05f035506ba403ca4ebd51d6a0a798c6bc466955e911e5d5de8",
+    "chapters/ch26-examples.tex": "d06856c823acc8911dc1578e04e542131593adfcb072bceddce8d9844ebce1f4",
+    "chapters/ch26-oscillator.tex": "adc4d552a005e18be7df0277037933f971501ceb8dce30d435f2b773a5d08e7d",
+    "chapters/ch26-practice.tex": "74dc1f506fd7379cc93036820a0a2be87f266548620133268f47165fb159c5fe",
+    "chapters/ch26-radiation.tex": "e536f33d9c9efeadf1ecf100b5bab1290e4e19120ae53ee287f7bc5cb732b696",
+    "chapters/ch26-solutions.tex": "20ca1afc631c9c600ccc357cb2eda1dcaa487c77c52a0ea1fc7a604c9d4caf3f",
+    "chapters/ch26-spectrum.tex": "95498dcc6f8702800430cf9b3e1ce32cedfa19702aaff030542faa6bdd42cce1",
+    "chapters/ch26-waves.tex": "82245e6933cda1e5af32475c9580dc940ab678faafaf49d2b072086b803bd03b",
+    "chapters/ch26.tex": "8e03518fc6cc518891c7ae04eabb37740afe45e2489c174d890df5de715721ec",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "checks": {
+    "page_layout": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-audit-20261026/26/pdf_checks.json",
+        "reviews/fullbook-audit-20261026/source_audit.json",
+        "reviews/fullbook-audit-20261026/REVISION.md",
+        "reviews/fullbook-audit-20261026/visual_review.md",
+        "reviews/fullbook-audit-20261026/physics-runs.json",
+        "reviews/fullbook-audit-20261026/added-math.json",
+        "reviews/fullbook-audit-20261026/manual-review.md",
+        "reviews/fullbook-audit-20261026/26/layout_continuity.json",
+        "reviews/fullbook-audit-20261026/26/layout/lecture-changed-01.jpg",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-lecture.json",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-training.json"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-audit-20261026/26/pdf_checks.json": "06591245151a9453b5d462a097f4a87386c57557ef4e7228dc20ebcb45023f2a",
+        "reviews/fullbook-audit-20261026/source_audit.json": "fd9ea05310809ac547edee792117b502679f653e64ed8a78dee80dc97e4ae5d9",
+        "reviews/fullbook-audit-20261026/REVISION.md": "87f889a6e95390f535ec8f4404c959fd7af6933dc8c92830865e15ed0ad82410",
+        "reviews/fullbook-audit-20261026/visual_review.md": "199b620aaf129488e2c08a280bf0dfbcbca0a924d8ca6767ed325c6d32f20777",
+        "reviews/fullbook-audit-20261026/physics-runs.json": "3428f95367e3344b43f83e7e9aeb24f1561492c8711562755b814301c2a2510b",
+        "reviews/fullbook-audit-20261026/added-math.json": "39bebf6f8e0ff9dc4c3f479a72581480f43cc211fcb7aa52b719cbbbedad69d0",
+        "reviews/fullbook-audit-20261026/manual-review.md": "de83dd63269614966a031a0b525fd620d3903e23c418dcd5f98159265a40289d",
+        "reviews/fullbook-audit-20261026/26/layout_continuity.json": "a4249a0340751d113e5cfe529adbf4be3decb4ce7b79c21f27b4336490898894",
+        "reviews/fullbook-audit-20261026/26/layout/lecture-changed-01.jpg": "d6e5569c033e83abd949823b65b2ae2a26474a43b42a1420621f83ed788f4f2d",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-lecture.json": "6368241510c55cb482dc1f56f3432fca5607dd417b13b208912a9b6ba82cf568",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-training.json": "02ec55abe4c2a2934c2e730d8228b74ab8c92a1073ac96dae456ec5a229ba544"
+      }
+    },
+    "figures": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-audit-20261026/26/pdf_checks.json",
+        "reviews/fullbook-audit-20261026/source_audit.json",
+        "reviews/fullbook-audit-20261026/REVISION.md",
+        "reviews/fullbook-audit-20261026/visual_review.md",
+        "reviews/fullbook-audit-20261026/physics-runs.json",
+        "reviews/fullbook-audit-20261026/added-math.json",
+        "reviews/fullbook-audit-20261026/manual-review.md",
+        "reviews/fullbook-audit-20261026/26/layout_continuity.json",
+        "reviews/fullbook-audit-20261026/26/layout/lecture-changed-01.jpg",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-lecture.json",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-training.json"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-audit-20261026/26/pdf_checks.json": "06591245151a9453b5d462a097f4a87386c57557ef4e7228dc20ebcb45023f2a",
+        "reviews/fullbook-audit-20261026/source_audit.json": "fd9ea05310809ac547edee792117b502679f653e64ed8a78dee80dc97e4ae5d9",
+        "reviews/fullbook-audit-20261026/REVISION.md": "87f889a6e95390f535ec8f4404c959fd7af6933dc8c92830865e15ed0ad82410",
+        "reviews/fullbook-audit-20261026/visual_review.md": "199b620aaf129488e2c08a280bf0dfbcbca0a924d8ca6767ed325c6d32f20777",
+        "reviews/fullbook-audit-20261026/physics-runs.json": "3428f95367e3344b43f83e7e9aeb24f1561492c8711562755b814301c2a2510b",
+        "reviews/fullbook-audit-20261026/added-math.json": "39bebf6f8e0ff9dc4c3f479a72581480f43cc211fcb7aa52b719cbbbedad69d0",
+        "reviews/fullbook-audit-20261026/manual-review.md": "de83dd63269614966a031a0b525fd620d3903e23c418dcd5f98159265a40289d",
+        "reviews/fullbook-audit-20261026/26/layout_continuity.json": "a4249a0340751d113e5cfe529adbf4be3decb4ce7b79c21f27b4336490898894",
+        "reviews/fullbook-audit-20261026/26/layout/lecture-changed-01.jpg": "d6e5569c033e83abd949823b65b2ae2a26474a43b42a1420621f83ed788f4f2d",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-lecture.json": "6368241510c55cb482dc1f56f3432fca5607dd417b13b208912a9b6ba82cf568",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-training.json": "02ec55abe4c2a2934c2e730d8228b74ab8c92a1073ac96dae456ec5a229ba544"
+      }
+    },
+    "physics": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-audit-20261026/26/pdf_checks.json",
+        "reviews/fullbook-audit-20261026/source_audit.json",
+        "reviews/fullbook-audit-20261026/REVISION.md",
+        "reviews/fullbook-audit-20261026/visual_review.md",
+        "reviews/fullbook-audit-20261026/physics-runs.json",
+        "reviews/fullbook-audit-20261026/added-math.json",
+        "reviews/fullbook-audit-20261026/manual-review.md",
+        "reviews/fullbook-audit-20261026/26/layout_continuity.json",
+        "reviews/fullbook-audit-20261026/26/layout/lecture-changed-01.jpg",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-lecture.json",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-training.json"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-audit-20261026/26/pdf_checks.json": "06591245151a9453b5d462a097f4a87386c57557ef4e7228dc20ebcb45023f2a",
+        "reviews/fullbook-audit-20261026/source_audit.json": "fd9ea05310809ac547edee792117b502679f653e64ed8a78dee80dc97e4ae5d9",
+        "reviews/fullbook-audit-20261026/REVISION.md": "87f889a6e95390f535ec8f4404c959fd7af6933dc8c92830865e15ed0ad82410",
+        "reviews/fullbook-audit-20261026/visual_review.md": "199b620aaf129488e2c08a280bf0dfbcbca0a924d8ca6767ed325c6d32f20777",
+        "reviews/fullbook-audit-20261026/physics-runs.json": "3428f95367e3344b43f83e7e9aeb24f1561492c8711562755b814301c2a2510b",
+        "reviews/fullbook-audit-20261026/added-math.json": "39bebf6f8e0ff9dc4c3f479a72581480f43cc211fcb7aa52b719cbbbedad69d0",
+        "reviews/fullbook-audit-20261026/manual-review.md": "de83dd63269614966a031a0b525fd620d3903e23c418dcd5f98159265a40289d",
+        "reviews/fullbook-audit-20261026/26/layout_continuity.json": "a4249a0340751d113e5cfe529adbf4be3decb4ce7b79c21f27b4336490898894",
+        "reviews/fullbook-audit-20261026/26/layout/lecture-changed-01.jpg": "d6e5569c033e83abd949823b65b2ae2a26474a43b42a1420621f83ed788f4f2d",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-lecture.json": "6368241510c55cb482dc1f56f3432fca5607dd417b13b208912a9b6ba82cf568",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-training.json": "02ec55abe4c2a2934c2e730d8228b74ab8c92a1073ac96dae456ec5a229ba544"
+      }
+    },
+    "source_completeness": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-audit-20261026/26/pdf_checks.json",
+        "reviews/fullbook-audit-20261026/source_audit.json",
+        "reviews/fullbook-audit-20261026/REVISION.md",
+        "reviews/fullbook-audit-20261026/visual_review.md",
+        "reviews/fullbook-audit-20261026/physics-runs.json",
+        "reviews/fullbook-audit-20261026/added-math.json",
+        "reviews/fullbook-audit-20261026/manual-review.md",
+        "reviews/fullbook-audit-20261026/26/layout_continuity.json",
+        "reviews/fullbook-audit-20261026/26/layout/lecture-changed-01.jpg",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-lecture.json",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-training.json"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-audit-20261026/26/pdf_checks.json": "06591245151a9453b5d462a097f4a87386c57557ef4e7228dc20ebcb45023f2a",
+        "reviews/fullbook-audit-20261026/source_audit.json": "fd9ea05310809ac547edee792117b502679f653e64ed8a78dee80dc97e4ae5d9",
+        "reviews/fullbook-audit-20261026/REVISION.md": "87f889a6e95390f535ec8f4404c959fd7af6933dc8c92830865e15ed0ad82410",
+        "reviews/fullbook-audit-20261026/visual_review.md": "199b620aaf129488e2c08a280bf0dfbcbca0a924d8ca6767ed325c6d32f20777",
+        "reviews/fullbook-audit-20261026/physics-runs.json": "3428f95367e3344b43f83e7e9aeb24f1561492c8711562755b814301c2a2510b",
+        "reviews/fullbook-audit-20261026/added-math.json": "39bebf6f8e0ff9dc4c3f479a72581480f43cc211fcb7aa52b719cbbbedad69d0",
+        "reviews/fullbook-audit-20261026/manual-review.md": "de83dd63269614966a031a0b525fd620d3903e23c418dcd5f98159265a40289d",
+        "reviews/fullbook-audit-20261026/26/layout_continuity.json": "a4249a0340751d113e5cfe529adbf4be3decb4ce7b79c21f27b4336490898894",
+        "reviews/fullbook-audit-20261026/26/layout/lecture-changed-01.jpg": "d6e5569c033e83abd949823b65b2ae2a26474a43b42a1420621f83ed788f4f2d",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-lecture.json": "6368241510c55cb482dc1f56f3432fca5607dd417b13b208912a9b6ba82cf568",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-training.json": "02ec55abe4c2a2934c2e730d8228b74ab8c92a1073ac96dae456ec5a229ba544"
+      }
+    },
+    "pdf_structure": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-audit-20261026/26/pdf_checks.json",
+        "reviews/fullbook-audit-20261026/source_audit.json",
+        "reviews/fullbook-audit-20261026/REVISION.md",
+        "reviews/fullbook-audit-20261026/visual_review.md",
+        "reviews/fullbook-audit-20261026/physics-runs.json",
+        "reviews/fullbook-audit-20261026/added-math.json",
+        "reviews/fullbook-audit-20261026/manual-review.md",
+        "reviews/fullbook-audit-20261026/26/layout_continuity.json",
+        "reviews/fullbook-audit-20261026/26/layout/lecture-changed-01.jpg",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-lecture.json",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-training.json"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-audit-20261026/26/pdf_checks.json": "06591245151a9453b5d462a097f4a87386c57557ef4e7228dc20ebcb45023f2a",
+        "reviews/fullbook-audit-20261026/source_audit.json": "fd9ea05310809ac547edee792117b502679f653e64ed8a78dee80dc97e4ae5d9",
+        "reviews/fullbook-audit-20261026/REVISION.md": "87f889a6e95390f535ec8f4404c959fd7af6933dc8c92830865e15ed0ad82410",
+        "reviews/fullbook-audit-20261026/visual_review.md": "199b620aaf129488e2c08a280bf0dfbcbca0a924d8ca6767ed325c6d32f20777",
+        "reviews/fullbook-audit-20261026/physics-runs.json": "3428f95367e3344b43f83e7e9aeb24f1561492c8711562755b814301c2a2510b",
+        "reviews/fullbook-audit-20261026/added-math.json": "39bebf6f8e0ff9dc4c3f479a72581480f43cc211fcb7aa52b719cbbbedad69d0",
+        "reviews/fullbook-audit-20261026/manual-review.md": "de83dd63269614966a031a0b525fd620d3903e23c418dcd5f98159265a40289d",
+        "reviews/fullbook-audit-20261026/26/layout_continuity.json": "a4249a0340751d113e5cfe529adbf4be3decb4ce7b79c21f27b4336490898894",
+        "reviews/fullbook-audit-20261026/26/layout/lecture-changed-01.jpg": "d6e5569c033e83abd949823b65b2ae2a26474a43b42a1420621f83ed788f4f2d",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-lecture.json": "6368241510c55cb482dc1f56f3432fca5607dd417b13b208912a9b6ba82cf568",
+        "reviews/fullbook-audit-20261026/before/reviews/fullbook-26-training.json": "02ec55abe4c2a2934c2e730d8228b74ab8c92a1073ac96dae456ec5a229ba544"
+      }
+    }
+  },
+  "unresolved_findings": []
+}

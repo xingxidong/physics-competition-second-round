@@ -1,0 +1,521 @@
+{
+  "status": "passed",
+  "original": "参考资料/学而思资料/二轮/讲义 .pdf",
+  "physical_pages": [
+    191,
+    221
+  ],
+  "source_pages": 31,
+  "content_pages": 31,
+  "mapping": [
+    {
+      "number": "6.1.1",
+      "pages": [
+        193,
+        194
+      ],
+      "target": "advanced/h6-e01.tex",
+      "coverage": "三问：长度变化率、固有加速度与力、Born刚性恒定加速下频移；限定原未充分指定的历史"
+    },
+    {
+      "number": "6.1.2",
+      "pages": [
+        194
+      ],
+      "target": "advanced/h6-e02.tex",
+      "coverage": "全部两大问：速度、磁场、三区电荷、换系后速度和电荷、用试验粒子推场"
+    },
+    {
+      "number": "6.1.3",
+      "pages": [
+        194,
+        195
+      ],
+      "target": "advanced/h6-e03.tex",
+      "coverage": "全部三问：静系磁场及收缩、移动圆筒面源、含位移电流的边界场"
+    },
+    {
+      "number": "6.1.4",
+      "pages": [
+        195
+      ],
+      "target": "advanced/h6-e04.tex",
+      "coverage": "阈能及30°衰变电子端点；原未给入射能量，提供参数式、阈能值及上确界"
+    },
+    {
+      "number": "6.2.1",
+      "pages": [
+        201
+      ],
+      "target": "advanced/h6-e05.tex",
+      "coverage": "三问及分问扩充：双表面平衡、平衡支热容、绝热周期、恒温和有限接触体稳定性"
+    },
+    {
+      "number": "6.2.2",
+      "pages": [
+        203
+      ],
+      "target": "advanced/h6-e06.tex",
+      "coverage": "Laplace核的三种阻尼形式与初始条件"
+    },
+    {
+      "number": "6.3.1",
+      "pages": [
+        209
+      ],
+      "target": "advanced/h6-e07.tex",
+      "coverage": "完整四问：约束变分、球内最低态、不塌缩严格界、最优球内试探态"
+    },
+    {
+      "number": "6.3.2",
+      "pages": [
+        210
+      ],
+      "target": "advanced/h6-e08.tex",
+      "coverage": "势阱能级、归一化、量子数、正交完备"
+    },
+    {
+      "number": "6.3.3",
+      "pages": [
+        210
+      ],
+      "target": "advanced/h6-e09.tex",
+      "coverage": "矩形势垒匹配和透射，修正4因子并补阈顶和垒上结果"
+    },
+    {
+      "number": "6.3.4",
+      "pages": [
+        210
+      ],
+      "target": "advanced/h6-e10.tex",
+      "coverage": "谐振子能级和归一化波函数，修正Hermite自变量及系数"
+    },
+    {
+      "number": "6.3.5",
+      "pages": [
+        211
+      ],
+      "target": "advanced/h6-p01.tex",
+      "coverage": "Cauchy--Schwarz证明及复等号条件"
+    },
+    {
+      "number": "6.3.6",
+      "pages": [
+        212
+      ],
+      "target": "advanced/h6-p02.tex",
+      "coverage": "三角不等式及同向等号条件"
+    },
+    {
+      "number": "6.3.7",
+      "pages": [
+        213
+      ],
+      "target": "advanced/h6-p03.tex",
+      "coverage": "分别处理H到H*与H*自映射，避免原题定义域混淆"
+    },
+    {
+      "number": "6.3.8",
+      "pages": [
+        215,
+        216
+      ],
+      "target": "advanced/h6-p04.tex",
+      "coverage": "X/P域、区间投影、平移伴随；澄清单点谱密度"
+    },
+    {
+      "number": "6.3.9",
+      "pages": [
+        216
+      ],
+      "target": "advanced/h6-p05.tex",
+      "coverage": "连续谱与Fourier完备、平移广义本征值、真实区间投影本征空间"
+    },
+    {
+      "number": "6.3.10",
+      "pages": [
+        217
+      ],
+      "target": "advanced/h6-p06.tex",
+      "coverage": "共轭转置证明与换基"
+    },
+    {
+      "number": "6.3.11",
+      "pages": [
+        217,
+        218
+      ],
+      "target": "advanced/h6-p07.tex",
+      "coverage": "投影、三个Pauli矩阵及升降算符全部本征空间，修正原错误结论"
+    },
+    {
+      "number": "6.3.12",
+      "pages": [
+        221
+      ],
+      "target": "advanced/h6-e11.tex",
+      "coverage": "指数级数、矩阵、本征值、幺正、行列式与物理半角"
+    }
+  ],
+  "knowledge_blocks": [
+    {
+      "target": "advanced/h6-spacetime.tex",
+      "source_physical_range": [
+        191,
+        192
+      ],
+      "coverage": "不变量、固有时、同时性、boost、速度、快度与坐标曲率区别"
+    },
+    {
+      "target": "advanced/h6-dynamics.tex",
+      "source_physical_range": [
+        193,
+        195
+      ],
+      "coverage": "四速度、动量、力、加速度、纵横分解、电流、波矢及阈值"
+    },
+    {
+      "target": "advanced/h6-photons.tex",
+      "source_physical_range": [
+        196,
+        201
+      ],
+      "coverage": "规范及物理偏振、Fourier实条件、模式计数、Planck、Gamma/zeta、余切成对围道、Bernoulli生成式与偏振态"
+    },
+    {
+      "target": "advanced/h6-response.tex",
+      "source_physical_range": [
+        202,
+        206
+      ],
+      "coverage": "因果核、KK、AL/预加速/Schott能量、散射三极限及经典热平衡RJ"
+    },
+    {
+      "target": "advanced/h6-schrodinger.tex",
+      "source_physical_range": [
+        209,
+        209
+      ],
+      "coverage": "演化与定态、概率流、动能二次型及库仑下界"
+    },
+    {
+      "target": "advanced/h6-oned.tex",
+      "source_physical_range": [
+        210,
+        210
+      ],
+      "coverage": "各区方程与边界、阱、垒、谐振子"
+    },
+    {
+      "target": "advanced/h6-states.tex",
+      "source_physical_range": [
+        211,
+        214
+      ],
+      "coverage": "Hilbert完备、射线、Riesz、复内积、投影概率与条件态"
+    },
+    {
+      "target": "advanced/h6-operators.tex",
+      "source_physical_range": [
+        213,
+        220
+      ],
+      "coverage": "伴随、定义域、Fourier、连续谱、谱分解和共同本征基"
+    },
+    {
+      "target": "advanced/h6-spin.tex",
+      "source_physical_range": [
+        207,
+        221
+      ],
+      "coverage": "SG、磁矩、Pauli、Bloch、测量顺序、指数半角与旋转"
+    }
+  ],
+  "original_figures": [
+    {
+      "pages": [
+        194
+      ],
+      "targets": [
+        "e02q",
+        "e02s"
+      ],
+      "coverage": "加速器方向、XYZ及同时截面"
+    },
+    {
+      "pages": [
+        195
+      ],
+      "targets": [
+        "e03q",
+        "e03s"
+      ],
+      "coverage": "椭圆到圆筒及移动面源"
+    },
+    {
+      "pages": [
+        207
+      ],
+      "targets": [
+        "t14",
+        "p13q",
+        "p13s"
+      ],
+      "coverage": "序列SG的筛选与相干区别"
+    },
+    {
+      "pages": [
+        218
+      ],
+      "targets": [
+        "p07q",
+        "p07s",
+        "e10s"
+      ],
+      "coverage": "二态升降与谐振子无限梯级区分"
+    }
+  ],
+  "corrections_and_conditions": [
+    {
+      "pages": [
+        191,
+        192
+      ],
+      "detail": "坐标的非直线外观不等于非零时空曲率；一般协变不能单独推出引力场方程。"
+    },
+    {
+      "pages": [
+        193
+      ],
+      "detail": "四力应为m乘四加速度；纵横惯性分量、四力正交关系统一。"
+    },
+    {
+      "pages": [
+        193,
+        194
+      ],
+      "detail": "原杆长L混用；改L0固有、ℓ实验室。准静态局部条件按a0L0/c²=γ³aL0/c²控制，原aL≪c²在极大γ时不充分。频移须指定Born刚性及恒定固有加速。"
+    },
+    {
+      "pages": [
+        194
+      ],
+      "detail": "电子向右加速的E箭头须向左；零速注入以小正速度极限处理。"
+    },
+    {
+      "pages": [
+        194
+      ],
+      "detail": "有进出流的开放区域电荷取不同同时截面，不能逐区域直接声称电荷不变。"
+    },
+    {
+      "pages": [
+        194,
+        195
+      ],
+      "detail": "移动圆筒面电流包含平移电荷流；场的移动边界须保留位移电流面项。"
+    },
+    {
+      "pages": [
+        195
+      ],
+      "detail": "衰变电子端点缺入射中微子能量；给一般Eν、阈能特例与全能量上确界。题给质量作为模型常数保留，不沿用原项目2030预测作现状。"
+    },
+    {
+      "pages": [
+        196,
+        197
+      ],
+      "detail": "纯规范模不计物理光子；实场复Fourier系数必须配对，防止模重复计数。"
+    },
+    {
+      "pages": [
+        198,
+        199
+      ],
+      "detail": "Planck低频展开系数为1/12与−1/720；余切级数成对求和，采用避开整数的围道。"
+    },
+    {
+      "pages": [
+        200,
+        201
+      ],
+      "detail": "态矢乘n不产生n光子；投影后的条件态需归一化。"
+    },
+    {
+      "pages": [
+        201
+      ],
+      "detail": "双表面Laplace压差4α/R，表面能与辐射能共同计入热容。负热容的稳定性依赖接触体。"
+    },
+    {
+      "pages": [
+        202,
+        203
+      ],
+      "detail": "惯性Lorentz核h(0)=0不是因果性的普遍必要条件；KK需明确时间号约定、解析与高频条件。"
+    },
+    {
+      "pages": [
+        203,
+        204
+      ],
+      "detail": "AL方程属于经典近似，适用外力变化时间远大于τ；不称QED精确式。排除失控解会预加速。"
+    },
+    {
+      "pages": [
+        204,
+        205
+      ],
+      "detail": "Schott全导数项解释瞬时能量；散射损失不等于全部转热。"
+    },
+    {
+      "pages": [
+        206
+      ],
+      "detail": "由独立场谱及窄共振积分重推RJ律为ω²，原ω³幂次与量纲不符。"
+    },
+    {
+      "pages": [
+        207,
+        208
+      ],
+      "detail": "电子g大小2.0023193，磁矩带负号；SG用中性原子束说明，振幅模不是概率，含相对相位。"
+    },
+    {
+      "pages": [
+        209
+      ],
+      "detail": "自由Schrödinger动能项负号恢复；叠加态也是合法态，非定态不等于非物理态。"
+    },
+    {
+      "pages": [
+        209
+      ],
+      "detail": "球内最低态需硬壁Dirichlet边界；严格库仑下界与试探态上界分开。"
+    },
+    {
+      "pages": [
+        210
+      ],
+      "detail": "势垒透射分母补4；谐振子Hermite自变量为√(mω/ℏ)x且归一化系数修正。"
+    },
+    {
+      "pages": [
+        211,
+        213
+      ],
+      "detail": "左矢为H到C的连续线性泛函；Riesz对应反线性；反算符在不同定义域的两个复合不能混同。"
+    },
+    {
+      "pages": [
+        214,
+        216
+      ],
+      "detail": "连续|x>,|p>不是L²态；单点外积是谱密度，区间投影才是有界正交投影；动量完备积分变量为p。"
+    },
+    {
+      "pages": [
+        215,
+        216
+      ],
+      "detail": "形式分部积分只证对称；自伴须比较定义域。平移幺正通常不自伴。"
+    },
+    {
+      "pages": [
+        217,
+        218
+      ],
+      "detail": "P2矩阵右下元改1；升降定义补1/2；升降算符有零本征值的非零本征矢但无完整本征基。"
+    },
+    {
+      "pages": [
+        218,
+        220
+      ],
+      "detail": "有限维自伴谱和对易共同基的证明补全；无限维加定义域、强对易条件。"
+    },
+    {
+      "pages": [
+        219,
+        220
+      ],
+      "detail": "结果概率与投影后归一化态分开；简并投影到整个子空间；期望与跃迁振幅区分。"
+    },
+    {
+      "pages": [
+        221
+      ],
+      "detail": "exp(+iθnσ)对应物理主动角−2θ；2π旋转的整体负号与4π恢复明确。"
+    }
+  ],
+  "primary_references": [
+    {
+      "url": "https://www.damtp.cam.ac.uk/user/tong/qm/qm.pdf",
+      "scope": "量子态、边界、势垒、谐振子及自旋基础；独立推导复核"
+    },
+    {
+      "url": "https://www.damtp.cam.ac.uk/user/examples/D21L.pdf",
+      "scope": "经典辐射反作用及预加速近似"
+    },
+    {
+      "url": "https://physics.nist.gov/cuu/pdf/all.pdf",
+      "scope": "CODATA电子g数值大小与符号"
+    },
+    {
+      "url": "https://arxiv.org/abs/1708.05128",
+      "scope": "GRAND物理背景，未作为2026建设状态依据"
+    }
+  ],
+  "new_training": "p08—p14七题，原6.3.5—6.3.11七题列为p01—p07；总11例14练。",
+  "source_sha256": "7fc1fe760505033b0dfbd434d206188f66849af0c1ffaafa446dabb237b1c95b",
+  "source_tex_sha256": {
+    "h6-diagrams.tex": "bb7aa4b4ac9335c3d9ea6c87fe2875170538d53f403f525c9a4d6a4f97e92386",
+    "h6-dynamics.tex": "e68165eadbae4036ea7cb6f2c4db759cf71cff697e58f04c6b535ddc03e2d299",
+    "h6-e01.tex": "b04362b8aa841dd6b603d05bb9e531ad711d6788b85085432678659871c9be3f",
+    "h6-e02.tex": "d2f9e51c66b0b53450c3b0483a928110818032ef2a23c868d836a9cd17d55bc9",
+    "h6-e03.tex": "1559d5c343c6e4ee2d9c111606e430e347e653b5160ce03606587db4818410dc",
+    "h6-e04.tex": "2015147af45133d8b2f2179d19e1ed8567bc7f1a2397810c39f2e0432a8f4a2a",
+    "h6-e05.tex": "6bb901fe940c50a8d7edc09a91f69b8732e8973d13cfb356c7623e85d7eef6d7",
+    "h6-e06.tex": "a2ba60f858162734bccc4cbad69c7b42161559c8e1435a44a2e8e580d8c76719",
+    "h6-e07.tex": "fc61825884a084b4fcb556a00bec9b1302a62a725c369c1c2bde1ed0640732b7",
+    "h6-e08.tex": "5f9858d04f96341ee90fe108c48d85406fb51dec363093d1ba69e705a994bb59",
+    "h6-e09.tex": "8fe2b884c92c2b5f50dec79adc9cb4c2fa5a0b27d8f0f50ff9cc861cf34a6394",
+    "h6-e10.tex": "ebf6959d8edbc9224d3190114fd227147380620e9dfec96cd8198cf0dbfbe4e5",
+    "h6-e11.tex": "ff1f945fb65f5dc5bfcf1329a4c0758acf2865042d71a9ee972f80313bd0049f",
+    "h6-oned.tex": "e55ef74d20795c7136b5cd4dd6795286fe46bfcd35a6e4f3ee0f88357a8f9ec5",
+    "h6-operators.tex": "776319a14cd59ebb1e8d1337752a0681d0dbec8a4a787808d61f24afbb2c663d",
+    "h6-p01.tex": "59cfd3e0011e2898915d612a2a9148b537266843b586ef0504e7aa6ff15cc69b",
+    "h6-p02.tex": "0230772702b85546b0f187e444d943c8606c4fdab879ae803542c7ce95f7f3d6",
+    "h6-p03.tex": "357257d87efb0f0daf167f1969f0df4258c05d431e61e2db3a2eb2f3079e5772",
+    "h6-p04.tex": "34c96eeca9d87d1b5ec2d9a2c1954f86282c045758f5eee8ba0fc129393ea000",
+    "h6-p05.tex": "469a95d6bccbd7d69d02e917de99eb2fe548211a733dc9a8cca1b336e355b4a4",
+    "h6-p06.tex": "7439c319bb3364861528e3b2944d9bf95cc87e2d0a3dbaba10d0b01925c066de",
+    "h6-p07.tex": "1268c99b9f600518ed14d49c933c026d991209cca43b4c8e0ea0551757e4e0a2",
+    "h6-p08.tex": "ac7b6c50fa3dca60a7de39f71e18d7795d35735532258856d555284b5827162d",
+    "h6-p09.tex": "d04c61fdfd17a301cbb04a3f6490970ef7555827e4b8fbebb97b23fd600518cf",
+    "h6-p10.tex": "11f2ce3db3cc777d8774f2f74a3b179b946411b39b21702bb8a0118d0eccd37d",
+    "h6-p11.tex": "5246a25d82db316ec01651b2534d78d97ef8c814ff54fc56f6b327acdabdacd6",
+    "h6-p12.tex": "37a17307eee55e8f5e33380666d1ee125967d38068b9d70351624f0979e7237d",
+    "h6-p13.tex": "fabf0dd428effdc86c1593be0acfb7a476f8088d683e22be3ef5668dd923b975",
+    "h6-p14.tex": "46bdfb88d6926e249d3096381c83e62b0cdcc9c4296ebae30bf81bd20d96a5e3",
+    "h6-photons.tex": "813b2ca250313fba6e146984c0e325f7d91abe8c4dde9c20b28461b2c0b61714",
+    "h6-practice.tex": "d8b4a5e6977cae17c2e3fdda2da8d323d32d78cf53d2e9b6c6b3348c04be5122",
+    "h6-response.tex": "8a267b88b9f32b5866b34d6e1564199bc6926e4e0ad34abfd555c50cae2ca65a",
+    "h6-schrodinger.tex": "384fb4bfe158315fd1772033560da4d9c5b0f350790f148f927032621fdeee54",
+    "h6-spacetime.tex": "2136c095dd15dd0803c46f0fe713a1f18f5c58423710a0b044ab2ca25d65867c",
+    "h6-spin.tex": "f21ef9c589d9905a076b8a9c03e2b3cf779c2bfea181cb3c4afdc1d0b05cc0eb",
+    "h6-states.tex": "bb81e8bbe284a5180ca8b5ba131f6c20dce938cdb4283bfe2272aa02ece7bc9a",
+    "h6.tex": "660eed720ff77175620fdeae3c11222f922f4feb9e2ad341249b9eb967c887c8"
+  },
+  "source_page_atlas_sha256": {
+    "atlas-01.jpg": "82204b99850d6fffe438f653e195c42a28ca4824a846059a1dd6c14343db3e7e",
+    "atlas-02.jpg": "6878d7e15a57c3eb08ea4d9a113e3894e2bc3297194b2e7a4649efd57274c6c6",
+    "atlas-03.jpg": "fc46316b3adcf94dcf7919989c38b50049c4c5a907404403c8a8d6a21233ee01",
+    "atlas-04.jpg": "9890723083d3427956d240c57664ee2f39852be274dc7f90a546b26d0c8d7520",
+    "atlas-05.jpg": "68e38b2301be190765d76c2f566b6606cd338889b655b788b9268057744fc074",
+    "atlas-06.jpg": "86b7a73133678601f4a990289a2694453be031427d4e2e1ac48207676f1925f8",
+    "atlas-07.jpg": "df24ebd2f637da73210ffd7d17b32447fe995fe35cc544fcaee08b43bc88dbf6",
+    "atlas-08.jpg": "2ba2fdb324c46a7b1dfe311e373000fa8d58ca6d5fcc7b39083c6069cba71470"
+  }
+}

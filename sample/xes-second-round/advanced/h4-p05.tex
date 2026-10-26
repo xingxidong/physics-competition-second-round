@@ -1,0 +1,36 @@
+\Espace{12\baselineskip}
+\begin{practicebox}{B｜弹性位移极化}
+分子由$\pm Q$组成，相对位移$x$的小振动势能为$U_0+kx^2/2$，
+$k>0$。电场沿弹簧轴，分子数密度$n$，忽略局域场修正。
+求$p=\alpha_{\rm mol}E$中的极化率及该方向$\chi_e$。
+\Efig{p05q}{
+\draw[fill=PaleGold](-1,0)circle(.2)node{$-$};
+\draw[fill=PaleBlue](1,0)circle(.2)node{$+$};
+\draw[decorate,decoration={coil,segment length=4pt,amplitude=3pt}](-.8,0)--(.8,0);
+\draw[->,DeepBlue](1.5,.5)--(3,.5)node[right]{$E$};
+\node[below]at(0,-.5){相对位移$x$，恢复力$kx$};
+}{场使正负电荷相对移动，极化由恢复力与电场力平衡确定。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h4:fig:p05q}中相对坐标的电势能为
+$U(x)=U_0+kx^2/2-QEx$。
+极值条件$kx=QE$，且$U''=k>0$保证稳定。
+因此$x=QE/k$，$p=Qx=Q^2E/k$，
+$\alpha_{\rm mol}=Q^2/k$。
+宏观$P=np=\epsilon_0\chi_eE$，所以$\chi_e=nQ^2/(\epsilon_0k)$。
+\Efig{p05s}{
+\draw[->](-.2,0)--(3.5,0)node[right]{$x$};
+\draw[DeepBlue,domain=0:3,samples=40]plot({\x},{.4*(\x-1.5)^2});
+\draw[dashed](1.5,0)--(1.5,1.2)node[above]{$x_{\rm eq}=QE/k$};
+\node[below]at(1.5,-.3){场使势阱最低点平移};
+}{解图：二阶近似下的势阱保持曲率，平衡位移随场线性增加。}
+图\ref{h4:fig:p05s}代回的机械有效能量下降为$-\alpha_{\rm mol}E^2/2$，
+这与建立诱导偶极矩时的$1/2$相符。
+本题$k$明确是势能二阶导数，即劲度系数。
+若分子只允许沿一根固定轴运动，其极化率是$\alpha_{\rm mol}ee$；
+随机固定轴的取向平均再给$1/3$。本题选择沿轴响应，
+或等价的三维各向同性恢复模型，不额外加入这个因子。
+\end{solution}
+\fi
+

@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。",
+  "editorial_decision": "展开最概然分布、热容峰唯一性、二维矩积分及浅柱展开；校正能级简并、光子反射和密度刻度。",
+  "pdfs": {
+    "lecture": {
+      "pages": 44,
+      "figures": 71,
+      "sha256": "e2a4595a805e70cf8b48f68abc33379b5fa13f595379777bb4db598f41f7494d"
+    },
+    "training": {
+      "pages": 8,
+      "figures": 20,
+      "sha256": "c72e596da93b427b6221fed5253fdeb2ef5b5e14c7cfc4d03ececb36d1fb6729"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/13/pdf_checks.json": "842edf8be038307a4abdab31c87eaaf8960476024b71aa7186984421fb16dee6",
+    "reviews/fullbook-figure-solution-20261024/ch13-independent-checks.json": "b78839d592a289fdc3f4f74bd67d98e8e74bd0af0b763d3688e3d45f7a8e9ce2",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/13/render/lecture-figures-01.jpg": "6cb2a9602487f0cc9f50865c960f813da5ef01275d099f5c47796cad86da8d31",
+    "reviews/fullbook-figure-solution-20261024/13/render/lecture-figures-02.jpg": "a3dba29a6c1c49677cb3aafe8bebcc421e89e4a9fc424b2372ed1c21df0b5ffa",
+    "reviews/fullbook-figure-solution-20261024/13/render/lecture-figures-03.jpg": "0789b3ab4978f3d20f64ecabe42c9e2203451d2a61bd329963e99fabd117e9f2",
+    "reviews/fullbook-figure-solution-20261024/13/render/lecture-figures-04.jpg": "38784f7d20f8d0a8348fa4a09eb4d5fe3800960beb7e544566b42c6b9dbd995c",
+    "reviews/fullbook-figure-solution-20261024/13/render/lecture-figures-05.jpg": "f2aafb0868adadd2347fe3a497b3cf20d8148bd7d32de888c2f15229a3036bcf",
+    "reviews/fullbook-figure-solution-20261024/13/render/lecture-figures-06.jpg": "8bdabe3b3d8574d4d9526a9042b44b8a978585768668a97d4355a3ff24f3e31b",
+    "reviews/fullbook-figure-solution-20261024/13/render/lecture-pages-01.jpg": "fa6e3adceca4a90bccd8fade3a8325c00a7a537ad9d4414f5141ceaae8e7cb1b",
+    "reviews/fullbook-figure-solution-20261024/13/render/lecture-pages-02.jpg": "f7279dba825403890aeb259d08ffe0dd5c4a92d6d1bc8eeb91f1153e9c95d623",
+    "reviews/fullbook-figure-solution-20261024/13/render/lecture-pages-03.jpg": "60f663a910a2c78a38ba9e37c064918139cacf56f123699dad345d23d7f98916",
+    "reviews/fullbook-figure-solution-20261024/13/render/lecture-pages-04.jpg": "a40dca3facb8535dd585a4183fdf09cafaf26b2071f498a40d0a87f119858dda",
+    "reviews/fullbook-figure-solution-20261024/13/render/lecture-pages-05.jpg": "64f9e78c012f2487f2a83e8a5abc10f4fe567eb5ac4953320f46c03107171640",
+    "reviews/fullbook-figure-solution-20261024/13/render/lecture-pages-06.jpg": "cb997d3a286a2bab4e900071bdaf9cc5cf78ec5815bd5ad689084388cf24d7b1",
+    "reviews/fullbook-figure-solution-20261024/13/render/training-pages-01.jpg": "44d120f263b9a01688597a1225a2d273587ede294349450add112da6f4410725"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

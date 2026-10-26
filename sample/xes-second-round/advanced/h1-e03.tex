@@ -1,0 +1,47 @@
+\Hspace{10\baselineskip}
+\begin{examplebox}{平移与转动参考系}
+给定$\bar{\vect r}=A(\theta)^{\mathsf T}(\vect r-\vect X)$，其中
+$A=\left(\begin{smallmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{smallmatrix}\right)$，
+$\vect X=(X,Y)$与$\theta$均随时间变化。说明变换意义，写外力的元功，并导出新坐标的运动方程。
+\Hfig{e03q}{
+ \draw[->](0,0)--(1.5,0)node[right]{$x$};\draw[->](0,0)--(0,1.4)node[above]{$y$};
+ \draw[->,TextGray](0,0)--(2,1)node[midway,above]{$\vect X$};
+ \draw[->,DeepBlue](2,1)--(3.5,1.7)node[right]{$\bar x$};
+ \draw[->,DeepBlue](2,1)--(1.45,2.2)node[above]{$\bar y$};
+ \fill(2.8,2)circle(2pt)node[right]{$P$};
+}{题图：$\bar x,\bar y$的原点平移，基矢相对惯性系转动。}
+\end{examplebox}
+\begin{solution}
+图\ref{h1:fig:e03q}的逆变换是$\vect r=\vect X+A\bar{\vect r}$。记
+$\vect\Omega=\dot\theta\,\vect e_z$，在随动基矢中
+$\dot{\vect r}=\dot{\vect X}+A(\dot{\bar{\vect r}}+\vect\Omega\times\bar{\vect r})$。
+因此
+\[
+ \dd W=(A^{\mathsf T}\vect F)\cdot\dd\bar{\vect r}
+ +\vect F\cdot[\dot{\vect X}+A(\vect\Omega\times\bar{\vect r})]\dd t .
+\]
+只有固定时刻的虚功中，第二项才不出现。把上述速度代入$T=m|\dot{\vect r}|^2/2$，
+也可再对速度求导。对随动向量$w$有
+$\dd(Aw)/\dd t=A(\dot w+\vect\Omega\times w)$，
+因此加速度为
+$\ddot{\vect X}+A[\ddot{\bar{\vect r}}+
+2\vect\Omega\times\dot{\bar{\vect r}}+
+\dot{\vect\Omega}\times\bar{\vect r}+
+\vect\Omega\times(\vect\Omega\times\bar{\vect r})]$。
+代入$m\ddot{\vect r}=\vect F$并左乘$A^{\mathsf T}$，得到
+\begin{align*}
+ m\ddot{\bar{\vect r}}={}&A^{\mathsf T}\vect F-mA^{\mathsf T}\ddot{\vect X}
+ -2m\vect\Omega\times\dot{\bar{\vect r}}\\
+ &-m\dot{\vect\Omega}\times\bar{\vect r}
+ -m\vect\Omega\times(\vect\Omega\times\bar{\vect r}).
+\end{align*}
+\Hfig{e03s}{
+ \fill(0,0)circle(2pt)node[left]{$\bar O$};\fill(2,0)circle(2pt)node[below]{$P$};
+ \draw[->](2,0)--(2,1)node[above]{$\dot{\bar{\vect r}}$};
+ \draw[->,DeepBlue](2,0)--(3.5,0)node[below right]{$-2m\vect\Omega\times\dot{\bar{\vect r}}$};
+ \node at(1,1.8){$\vect\Omega=+\Omega\vect e_z$};
+}{解图：向上相对运动时，科里奥利惯性力为蓝色向右的箭头。}
+图\ref{h1:fig:e03s}采用$\Omega>0$，惯性力$-2m\vect\Omega\times\dot{\bar{\vect r}}$向右；
+必须把方程右侧的负号纳入方向判断。纯平移极限只留下$-m\ddot{\vect X}$，
+匀角速静止点的离心项向外，这两种极限可检验变换的正负号。
+\end{solution}

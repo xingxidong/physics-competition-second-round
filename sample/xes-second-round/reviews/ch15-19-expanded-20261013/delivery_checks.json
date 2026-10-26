@@ -1,0 +1,97 @@
+{
+  "status": "passed",
+  "reviewed_on": "2026-10-13",
+  "totals": {
+    "pages": 194,
+    "lecture_pages": 160,
+    "training_pages": 34,
+    "examples": 45,
+    "practices": 92,
+    "solutions": 137,
+    "figures": 117,
+    "independent_physics_checks": 222
+  },
+  "artifacts": [
+    {
+      "chapter": 15,
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第15章_导体与介质_含详解.pdf",
+      "sha256": "4d3732aac717434187f5e4b0f8869d85fb4614d2e32189270e50e95417385781",
+      "pages": 48,
+      "figures": 28,
+      "status": "sample_reviewed"
+    },
+    {
+      "chapter": 15,
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第15章_导体与介质_无解答.pdf",
+      "sha256": "88706076a7b0f939a43ea41c7e73bd550d237bf7d413a03c3db64398fa6520e3",
+      "pages": 7,
+      "figures": 7,
+      "status": "sample_reviewed"
+    },
+    {
+      "chapter": 16,
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第16章_稳恒电流_含详解.pdf",
+      "sha256": "dbd77ea629f7dd237cd72eafcc4c4a8e22f33cc167f20bb7e2f21e8e7e65e0ad",
+      "pages": 37,
+      "figures": 37,
+      "status": "sample_reviewed"
+    },
+    {
+      "chapter": 16,
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第16章_稳恒电流_无解答.pdf",
+      "sha256": "59ca9e4068bfc97eed44b50aa73dae229d6c9bdae91b694d15f0cda93c429932",
+      "pages": 8,
+      "figures": 12,
+      "status": "sample_reviewed"
+    },
+    {
+      "chapter": 17,
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第17章_静磁场_含详解.pdf",
+      "sha256": "128a38e6f40351514150f78e03720c531a22ab12df5dab8831a8ba762a5f9915",
+      "pages": 27,
+      "figures": 21,
+      "status": "sample_reviewed"
+    },
+    {
+      "chapter": 17,
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第17章_静磁场_无解答.pdf",
+      "sha256": "1a028f66929e549219a3ba2c7def21f8b2c9a2f0fdca54bfdca4b5bcd281e4cb",
+      "pages": 6,
+      "figures": 8,
+      "status": "sample_reviewed"
+    },
+    {
+      "chapter": 18,
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第18章_电磁感应_含详解.pdf",
+      "sha256": "dba786e8fd634d72a1744dafaaac9dd3012a4928d37d90327d07c1eaa7333ba6",
+      "pages": 21,
+      "figures": 16,
+      "status": "sample_reviewed"
+    },
+    {
+      "chapter": 18,
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第18章_电磁感应_无解答.pdf",
+      "sha256": "b3f7b74ea54d89ea0be9f877a024cffb0f05d71ad7a0e6db5e74d924350e4285",
+      "pages": 7,
+      "figures": 10,
+      "status": "sample_reviewed"
+    },
+    {
+      "chapter": 19,
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第19章_麦克斯韦方程与电磁波_含详解.pdf",
+      "sha256": "d86c28f2199bd30710d7889744631fca21616a82fa6ff11342f3f0dbb5f131ef",
+      "pages": 27,
+      "figures": 15,
+      "status": "sample_reviewed"
+    },
+    {
+      "chapter": 19,
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第19章_麦克斯韦方程与电磁波_无解答.pdf",
+      "sha256": "f517572a0bdb3a447e6b5567ed40731a3f1ebb225ae2856d6adeb1cb3391ac3f",
+      "pages": 6,
+      "figures": 7,
+      "status": "sample_reviewed"
+    }
+  ],
+  "scope": "Chapters 15–19 reviewed samples; not a full-book release."
+}

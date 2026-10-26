@@ -1,0 +1,115 @@
+% Figure entry points are explicit in each question/solution; these cards hold
+% the corresponding editable geometry, conditions and reasoning references.
+\newcommand{\ACExQ}[1]{\ifcase#1\or
+\ACFigure{r2ch20:fig:e1q}{\ACSeries{0}{$R=5\,\Omega$，$\omega L=5\,\Omega$\\$u(t)$含直流、基波与三次谐波\\每个频率使用各自的阻抗}{i(t)}{u(t)}}{多频电源与同一串联$RL$负载。图中电流方向按电源向负载供电取正。}
+\or\ACFigure{r2ch20:fig:e2q}{\FullTwentyLoadedQ}{测量电阻$R_L$与电容同跨输出节点；两支路共同影响低频增益和半功率频率。}
+\or\ACFigure{r2ch20:fig:e3q}{\ACExisting{\ChTwentyLRC}}{电感与$R\parallel C$串联，$I_R$只经过电阻支路，输入电流还包含电容支路。}
+\or\ACFigure{r2ch20:fig:e4q}{\ACPort{10\,\mathrm V}{Z_s=4+3\ii\,\Omega}{U_L}{$Z_L=R_L+\ii X_L$\\比较复负载与纯电阻两种约束}}{同一戴维南电源的两种负载选择。源电抗是否允许由负载抵消，是两个优化问题的区别。}
+\or\ACFigure{r2ch20:fig:e5q}{\ACSeries{1}{$L=10\,\mathrm{mH}$，$C=1\,\mu\mathrm F$\\$R=20\,\Omega$，$U=2\,\mathrm V$\\扫频时保持源有效值不变}{\underline I}{\underline U}}{串联回路及元件位置。电流、电容电压和电感电压可以有不同的响应峰。}
+\or\ACFigure{r2ch20:fig:e6q}{\ACLossyCoil{$r=20\,\Omega$，$L=10\,\mathrm{mH}$\\$C=1\,\mu\mathrm F$\\线圈电阻随该支路一起参与分流}}{有损线圈与理想电容并联。求端口同相须检验导纳虚部，求阻抗峰还须检验其模。}
+\or\ACFigure{r2ch20:fig:e7q}{\ACTransformer{$n=N_1/N_2=2$\\$E=100\,\mathrm V$，$R_s=8\,\Omega$\\$Z_L=8+6\ii\,\Omega$}}{原边内阻、电源与副边复负载。原边端电压是扣除内阻压降后的线圈电压。}
+\or\ACFigure{r2ch20:fig:e8q}{\ACSeries{0}{$u=U_m\operatorname{sgn}(\sin\omega t)$\\正、负半周期分别保持恒压\\电感电流跨跳变时连续}{i(t)}{u(t)}}{方波驱动的$RL$回路。电压可跳变，电感电流仍由相邻半周期的连续条件衔接。}
+\or\ACFigure{r2ch20:fig:e9q}{\ACSeries{4}{$u=U_m\cos(\omega t+\alpha)$\\$i(0)=0$，开关在$t=0$接通\\$\tau=L/R$}{i(t)}{u(t)}}{接通相位与初始储能。开关前的零电流限制完整响应，不能只取相量特解。}
+\or\ACFigure{r2ch20:fig:e10q}{\ACExisting{\ChTwentyCoupledMatch}}{两个电流均流入同名端。副边由$L,R_2$闭合，原边的$C$和互感$M$是两个独立调节量。}
+\fi}
+
+\newcommand{\ACExS}[1]{\ifcase#1\or
+\ACFigure{r2ch20:fig:e1s}{\ACPlot{2+6*cos(deg(x))+8*sin(deg(x))+3*cos(deg(3*x))}{.4-.2*cos(deg(x))+1.4*sin(deg(x))+.06*cos(deg(3*x))+.18*sin(deg(3*x))}{6.283185}{-12}{14}{$\omega t$}{瞬时量}{$u/\mathrm V$：实线\\$i/\mathrm A$：虚线\\纵轴分别按各自单位读取\\电流波形由三个频率的响应相加}}{多频电压和计算得到的稳态电流。两曲线的单位不同，只用来比较各自波形与相位。}
+图\ref{r2ch20:fig:e1s}中电流不与整条电压曲线保持一个固定相位差；必须把直流、基波、三次谐波分别计算，再求总电流的均方值。
+\or\ACFigure{r2ch20:fig:e2s}{\ACPlot{.5/sqrt(1+x*x)}{}{3}{0}{.55}{$x=\omega\tau$}{$|H|$}{$H(0)=1/2$\\$|H(1)|=1/(2\sqrt2)$\\$\tau=(R\parallel R_L)C$\\半功率相对于加载后的低频值}}{有限测量负载下的实际幅频曲线。截止点应比较$1/2$与$1/(2\sqrt2)$，不是与空载增益1比较。}
+图\ref{r2ch20:fig:e2s}的低频增益与横坐标时间尺度都含$R_L$；输出节点的两条分流支路共同决定这两个量。
+\or\ACFigure{r2ch20:fig:e3s}{\ACPhases{0}{-90}{\underline U}{\underline I_R}{$\underline U$作相位参考\\$I_R$滞后输入电压$90^\circ$\\输入电流还应加上电容电流\\两支箭头长度分别归一}}{电阻支路电流与输入电压的相位比较。图中的$U$是总端电压，不能当作电阻两端电压。}
+图\ref{r2ch20:fig:e3s}只给$\underline I_R$相对输入的相位；电阻局部电压仍与$\underline I_R$同相，耗散须用该支路的$I_R^2R$计算。
+\or\ACFigure{r2ch20:fig:e4s}{\ACPlot{100*x/(4+x)^2}{100*x/((4+x)^2+9)}{14}{0}{6.6}{$R_L/\Omega$}{$P_L/\mathrm W$}{实线：同时取$X_L=-3\,\Omega$\\虚线：限制$X_L=0$\\峰分别在$R_L=4,5\,\Omega$}}{两种可调范围对应不同功率曲线。消除电抗后得到的上界包含了额外的调节自由度。}
+图\ref{r2ch20:fig:e4s}中两曲线在$R_L\to0$和$R_L\to\infty$时均趋于零，求导所得正根才是各自允许范围内的峰。
+\or\ACFigure{r2ch20:fig:e5s}{\ACPlot{1/sqrt(1+25*(x-1/max(x,.00001))^2)}{1/sqrt((1-x*x)^2+x*x/25)}{2}{0}{5.4}{$x=\omega/\omega_0$}{幅值比}{实线：$I/I_0$\\虚线：$U_C/U$\\$\mathcal Q=5$\\电容电压峰略在$x=1$左侧}}{电流与电容电压的响应。半功率带宽由电流曲线定义，电容电压峰另由其自身函数求导。}
+图\ref{r2ch20:fig:e5s}中的两个纵向比值都无量纲；$U_C/U$的峰高不能当作$I/I_0$的峰高，也不能把两峰频率混用。
+\or\ACFigure{r2ch20:fig:e6s}{\ACPlot{sqrt((.04+x*x)/((1-x*x)^2+.04*x*x))}{}{1.5}{0}{5.4}{$x=\omega\sqrt{LC}$}{$|Z|/\sqrt{L/C}$}{$\eta^2=r^2C/L=.04$\\相位零点$x_\phi=\sqrt{.96}$\\模峰$x_Z=\sqrt{\sqrt{1.08}-.04}$\\二者相近但不重合}}{有损并联网络的阻抗模。曲线上模峰的位置不能单由电纳虚部为零确定。}
+图\ref{r2ch20:fig:e6s}的横坐标把两频率放到同一尺度；电导也随频率变化，所以必须分别求相位条件与模的导数。
+\or\ACFigure{r2ch20:fig:e7s}{\ACPhases{0}{-30.96376}{\underline E}{\underline I_1}{$Z_{\rm tot}=40+24\ii\,\Omega$\\$\arg I_1=-\arctan(24/40)$\\箭头长度分别归一\\负载功率由反映电阻$32\,\Omega$计算}}{以电源电动势为参考的电流相位。原边内阻和反映负载串联，二者共用$I_1$。}
+图\ref{r2ch20:fig:e7s}中的实部功率由$8I_1^2$与$32I_1^2$组成；箭头用$E$作参考，因此不能省略原边内阻压降。
+\or\ACFigure{r2ch20:fig:e8s}{\ACPlot{(x<2 ? 1+(-tanh(1)-1)*exp(-x) : -1+(tanh(1)+1)*exp(-(x-2)))}{(x<2 ? 1 : -1)}{4}{-1.15}{1.15}{$t/\tau$}{归一化瞬时量}{图示$T=4\tau$\\实线：$iR/U_m$\\虚线：$u/U_m$\\每半周期按指数规律衔接}}{时域稳态的过程图。图示参数下两端电流相等，半周期末分别达到$\pm\tanh1$。}
+图\ref{r2ch20:fig:e8s}中电流在电压跳变处连续，负半周期是正半周期的反对称延续，这正是确定$I_p$的两个边界条件。
+\or\ACFigure{r2ch20:fig:e9s}{\ACPlot{cos(deg(x))-exp(-x)}{-sin(deg(x))}{6.283185}{-1.5}{1.2}{$t/\tau$}{$i/I_m$}{代表图取$\omega\tau=1$\\实线：$\alpha=\phi$，指数项最大\\虚线：$\alpha=\phi+\pi/2$，无指数项}}{两种接通相位的完整电流。两曲线都满足初始电流为零，但自然响应系数不同。}
+图\ref{r2ch20:fig:e9s}中的虚线从零起并不意味着电源电压也从零起；相位选择要与稳态电流的滞后角$\phi$一起比较。
+\or\ACFigure{r2ch20:fig:e10s}{\ACPlot{x/(1+x)^2}{}{5}{0}{.28}{$x=A/R_1$}{$P_2R_1/U^2$}{先调$C$使$B=0$\\再由$M$改变反映电阻$A$\\$A=R_1$处取峰$1/4$\\还须检查$M\le L$、$C>0$}}{耦合功率的两步优化。图线只表示总电抗已补偿后的功率上界。}
+图\ref{r2ch20:fig:e10s}把电容调节与互感调节的作用分开；只有$B=0$且$A=R_1$均可实现，曲线的峰才是原电路可达到的值。
+\fi}
+
+\newcommand{\ACPrQ}[1]{\ifcase#1\or
+\ACFigure{r2ch20:fig:p1q}{\ACSimpleLoad{$\underline U=10\e^{\ii\pi/6}\,\mathrm V$\\$Z=3+4\ii\,\Omega$\\理想电压源直接跨接负载}}{有效值相量驱动复阻抗。上端对下端为电压正向，电流按从源上端流向负载取正。}
+\or\ACFigure{r2ch20:fig:p2q}{\ACLossyCap{在同一角频率$\omega$比较$Z_{\parallel}=Z_{\rm series}$，不要求内部电流相同。}}{有漏电电容的两种端口模型。左侧电阻的阻值为$1/G$，不是$G$。}
+\or\ACFigure{r2ch20:fig:p3q}{\ACPowerLoads{$\mathcal S_1=300+400\ii\,\mathrm{VA}$\\$\mathcal S_2=500-200\ii\,\mathrm{VA}$\\两支路电压取同一相位参考}}{两个并联负载。给定的是各支路复功率，虚部符号表示不同的无功方向。}
+\or\ACFigure{r2ch20:fig:p4q}{\ACParallel{$R=50\,\Omega$\\$\omega L=20\,\Omega$\\$1/(\omega C)=25\,\Omega$}{0}{100\,\mathrm V}}{三个理想元件并联。相同电压分别决定三支路的电流，再由节点关系求干路电流。}
+\or\ACFigure{r2ch20:fig:p5q}{\ACSeries{1}{$R=10\,\Omega$，$L=20\,\mathrm{mH}$\\$C=2\,\mu\mathrm F$，$U=1\,\mathrm V$\\电流谐振时比较磁能与电能}{\underline I}{\underline U}}{受迫谐振回路。电源补充电阻耗散，电感与电容之间周期性交换储能。}
+\or\ACFigure{r2ch20:fig:p6q}{\ACSeries{2}{输出取电阻两端\\输入源理想，输出无其他负载\\$H=\underline U_o/\underline U_{\rm in}$}{\underline I}{\underline U_{\rm in}}}{高通的输入、输出与元件次序。输出跨电阻，不能沿用取电容电压的低通公式。}
+\or\ACFigure{r2ch20:fig:p7q}{\ACSeriesDots{$L_1=4\,\mathrm{mH}$，$L_2=9\,\mathrm{mH}$\\$k=.5$；标点表示同名端\\两图都以向右电流为正}}{同一对线圈的两种串联接法。第二行交换第二线圈的接线端，改变互感项符号。}
+\or\ACFigure{r2ch20:fig:p8q}{\ACExisting{\ChTwentyLCFilter}}{串联$L$、并联$C$的单节网络。题目分别考虑输出开路及跨接$R_L$。}
+\or\ACFigure{r2ch20:fig:p9q}{\ACExisting{\ChTwentyTwoRC}}{第二级经电阻从节点1取电流，两节点必须联立求解。}
+\or\ACFigure{r2ch20:fig:p10q}{\ACSeries{1}{源电压幅值固定\\观察电容电压$U_C$\\以$\mathcal Q$参数比较不同阻尼}{\underline I}{\underline U}}{电容电压峰的问题。正频率有峰与否，取决于$\mathcal Q$而非仅有$LC$固有尺度。}
+\or\ACFigure{r2ch20:fig:p11q}{\ACUnknown{直流：$1.5\,\mathrm V\to1.5\,\mathrm{mA}$\\$60\,\mathrm{Hz}$：$1\,\mathrm V\to10\,\mathrm{mA}$\\$1000\,\mathrm{Hz}$存在串联LC奇点}}{待辨认的二端网络与三项测量条件。图中没有预先指定内部拓扑。}
+\or\ACFigure{r2ch20:fig:p12q}{\ACPort{\underline E}{Z_s=R_s+\ii X_s}{U_L}{$Z_L=R_L>0$，只调实电阻\\$R_s>0$，$E$及$X_s$固定}}{受限匹配。负载没有可调电抗，不能先把源电抗抵消。}
+\or\ACFigure{r2ch20:fig:p13q}{\ACExisting{\ChTwentyRCMutual}}{图中右侧电阻属于网络内部，开路输出只表示未另接外部负载。}
+\or\ACFigure{r2ch20:fig:p14q}{\ACHarmonics{电压仅有基波；电流有两频\\$U,I_1,I_3$按各自单位示意\\条形高度不预设实际比例\\不同频率不能作同频相量相加}}{电压、电流的频率分量。平均有功只含与电压同频的电流分量。}
+\or\ACFigure{r2ch20:fig:p15q}{\ACTransformer{$Z_L=R_L>0$\\$n=N_1/N_2$可调\\$E,R_s,R_L$固定}}{通过匝比改变原边所见电阻。变压器传递功率，电源内阻仍会耗散。}
+\or\ACFigure{r2ch20:fig:p16q}{\ACSeries{5}{$q(0)=0$，$i(0)=0$\\$R^2<4L/C$，电路欠阻尼\\正弦源在$t=0$接通}{i=\dot q}{u(t)}}{两个独立初值共同约束RLC完整响应。改变接通相位只提供一个调节参数。}
+\or\ACFigure{r2ch20:fig:p17q}{\ACExisting{\ChTwentyHarmonicCircuit}}{外串联电阻与$R\parallel L$分压，电感电压须按$\omega$与$3\omega$分别求出。}
+\or\ACFigure{r2ch20:fig:p18q}{\ACCompensation{$U=220\,\mathrm V$，$f=50\,\mathrm{Hz}$，原负载感性；比较两种电容接法。}}{同一原负载的并联、串联补偿。只在左图的理想恒压条件下，原负载电压保持不变。}
+\or\ACFigure{r2ch20:fig:p19q}{\ACTuning{磁芯截面面积$A$，平均磁路$\ell_m$\\线圈参数由$N$决定\\串联可变$C$确定调谐范围}}{环形线圈的几何参数和调谐支路。磁路长度、导线每匝长度以及导线截面积是三个不同的几何量。}
+\or\ACFigure{r2ch20:fig:p20q}{\ACExisting{\ChTwentyTwinT}}{两个T网络共用输入与输出，各中点分别接地。节点间的负载关系必须保留。}
+\or\ACFigure{r2ch20:fig:p21q}{\ACExisting{\ChTwentyLadder}}{半无限LC链。题设的端口在串联电感之前，向远端无回波是选根的条件。}
+\or\ACFigure{r2ch20:fig:p22q}{\ACExisting{\ChTwentyTriplerParts}}{三组独立二极管、电容和一只隔离变压器。低端$0,0'$必须共地，其他接口由所设计拓扑连接。}
+\or\ACFigure{r2ch20:fig:p23q}{\FullTwentyCoupledQ}{两个相同无损LC回路。两电流均流入同名端，且按题设$q_j$的定义有$i_j=\dot q_j$。}
+\or\ACFigure{r2ch20:fig:p24q}{\ACExisting{\ChTwentySlit}}{壳体、电刷、窄缝和环向等效参数。展开坐标$x$沿壳体取正，缝电压按$u=V(0)-V(\ell)$定义。}
+\fi}
+
+\newcommand{\ACPrS}[1]{\ifcase#1\or
+\ACFigure{r2ch20:fig:p1s}{\ACPhases{30}{-23.1301}{\underline U}{\underline I}{$\arg Z=53.1301^\circ$\\$\arg I=30^\circ-\arg Z$\\电压、电流箭头分别按其有效值归一}}{电压与电流的相位图。箭头夹角由阻抗决定，箭头长度使用不同的归一化单位。}
+图\ref{r2ch20:fig:p1s}中电流角为负而电压角为正；求平均功率应使用两者之差，不能把电压自身相位当作功率因数角。
+\or\ACFigure{r2ch20:fig:p2s}{\ACLossyCap{$R_s=G/(G^2+\omega^2C_p^2)$，$C_s=(G^2+\omega^2C_p^2)/(\omega^2C_p)$。}}{在固定频率把同一端口阻抗分解为实部与容性虚部。右图参数随频率改变。}
+图\ref{r2ch20:fig:p2s}中串联参数须使整个复阻抗相等；漏电流不经过电容，因此不能逐支路直接替换。
+\or\ACFigure{r2ch20:fig:p3s}{\ACPowerSum}{复功率的首尾相加图。无功分量一正一负，总视在功率是合矢量的模。}
+图\ref{r2ch20:fig:p3s}把两支路的实部与虚部分别相加；总电流由同一电压参考下的$\mathcal S=\underline U\underline I^*$还原。
+\or\ACFigure{r2ch20:fig:p4s}{\ACParallel{$\underline I_R=2\,\mathrm A$\\$\underline I_L=-5\ii\,\mathrm A$\\$\underline I_C=4\ii\,\mathrm A$\\干路为三支路相量之和}{1}{100\,\mathrm V}}{支路电流方向和分量。图中电流箭头表示统一的正方向，实际相位包含在复数系数中。}
+图\ref{r2ch20:fig:p4s}中三支路同时跨接电源；先把电感、电容的正交电流相消，再与电阻电流合成干路。
+\or\ACFigure{r2ch20:fig:p5s}{\ACPlot{sin(deg(x))^2}{cos(deg(x))^2}{6.283185}{0}{1.1}{$\omega_0t$}{$W_j/W$}{取$i=\sqrt2I\sin\omega_0t$\\实线：$W_B/W$\\虚线：$W_E/W$\\两曲线逐点相加恒为1}}{谐振时两种储能的交换。分母$W=LI^2$是总储能，不是单一元件的平均储能。}
+图\ref{r2ch20:fig:p5s}的两条曲线交替达到1；每周期损耗应另由$P T$计算，不能从任一曲线的平均高度直接读出。
+\or\ACFigure{r2ch20:fig:p6s}{\ACPlot{x/sqrt(1+x*x)}{}{4}{0}{1.1}{$x=\omega RC$}{$|H|$}{$H=\ii x/(1+\ii x)$\\$x=1$时$H=(1+\ii)/2$\\输出相位超前输入$45^\circ$}}{高通的幅频图。直流输出为零，高频输出趋近输入；相位还须保留复分压。}
+图\ref{r2ch20:fig:p6s}的低频支路近似与频率成正比，对应输出取电阻电压的微分响应。
+\or\ACFigure{r2ch20:fig:p7s}{\ACSeriesDots{$M=3\,\mathrm{mH}$\\上图$L_+=19\,\mathrm{mH}$\\下图$L_-=7\,\mathrm{mH}$\\两种磁能均非负}}{互感符号与等效电感的结果图。翻转第二线圈的连接改变交叉项，不能改变其自感符号。}
+图\ref{r2ch20:fig:p7s}中两线圈的点位决定两支电流是否同时进入同名端；这一步决定采用$+2M$还是$-2M$。
+\or\ACFigure{r2ch20:fig:p8s}{\ACPlot{1/sqrt((1-x*x)^2+.25*x*x)}{1/sqrt((1-x*x)^2+x*x)}{2}{0}{2.3}{$x=\omega\sqrt{LC}$}{$|H|$}{代表曲线分别取$\sqrt{L/C}/R_L$\\为$1/2$（实线）与1（虚线）\\负载导纳提供阻尼\\开路无损极限另行判断}}{两种有限负载下的幅频曲线。电容支路与负载并联，越强的耗散使理想LC奇点变成有限峰。}
+图\ref{r2ch20:fig:p8s}展示的是有损的有界稳态；把$R_L\to\infty$再取共振频率，不能从这些曲线推断一个有限的无损稳态电压。
+\or\ACFigure{r2ch20:fig:p9s}{\ACPlot{1/sqrt((1-x*x)^2+9*x*x)}{1/(1+x*x)}{3}{0}{1.1}{$x=\omega RC$}{$|H|$}{实线：两级直接连接\\虚线：两级之间有理想缓冲\\实际分母的线性项系数为3}}{实际两节点网络与理想缓冲级联的比较。差别来自第二级对节点1的取电流。}
+图\ref{r2ch20:fig:p9s}的两曲线直流增益都为1，但中频不同；这一差别应由节点方程解释，不能用增益相乘消去。
+\or\ACFigure{r2ch20:fig:p10s}{\ACPlot{1/sqrt((1-x*x)^2+x*x)}{1/(1+x*x)}{2.5}{0}{1.3}{$x=\omega/\omega_0$}{$|U_C/U|$}{实线：$\mathcal Q=1$，有正频率峰\\虚线：$\mathcal Q=1/2$，单调下降\\峰存在的分界为$1/\sqrt2$}}{不同品质因数下的电容电压响应。小品质因数并不使参数定义失效，但可能不再有共振峰。}
+图\ref{r2ch20:fig:p10s}中的虚线等于$1/(1+x^2)$，其最大值只在零频率取得；非零峰必须从分母导数检验。
+\or\ACFigure{r2ch20:fig:p11s}{\ACIdentified{$R=1.0\,\mathrm{k}\Omega$\\$L\simeq.96321\,\mathrm{mH}$\\$C\simeq26.298\,\mu\mathrm F$\\串联LC支路在$1000\,\mathrm{Hz}$短接}}{由测量条件确定的内部连接。直流时电容使右支路开路，电阻独自决定端口电流。}
+图\ref{r2ch20:fig:p11s}把直流测量与LC奇点分配到不同支路；60 Hz数据再决定该LC支路的电抗大小。
+\or\ACFigure{r2ch20:fig:p12s}{\ACPlot{x/((1+x)^2+1)}{x/(1+x)^2}{5}{0}{.28}{$x=R_L/R_s$}{$P_LR_s/E^2$}{代表图取$|X_s|=R_s$\\实线：纯电阻负载\\虚线：同时消除源电抗\\一般实负载最优值为$|Z_s|$}}{纯电阻匹配与共轭匹配的比较。图示源电抗非零，两个约束的峰值位置和高度均不同。}
+图\ref{r2ch20:fig:p12s}中的横坐标按$R_s$归一；源电抗没有被消除时，只能沿实线调整负载，不能达到虚线的功率上界。
+\or\ACFigure{r2ch20:fig:p13s}{\FullTwentyMutualPhase}{实际RC转移阻抗与理想互感转移阻抗。两箭头保持真实夹角，长度相同不等于相位完全相同。}
+图\ref{r2ch20:fig:p13s}中的相位差来自分母$1+2\ii\omega RC$；先用该差确定$RC$，再用模相等确定$R$。
+\or\ACFigure{r2ch20:fig:p14s}{\ACPlot{cos(deg(x))}{cos(deg(x))+cos(deg(3*x))}{6.283185}{-2.2}{2.2}{$\omega t$}{归一化波形}{代表图取$\phi=\alpha=0$、$I_3=I_1$\\实线：$u/(\sqrt2U)$\\虚线：$i/(\sqrt2I_1)$\\基波同相仍有电流畸变}}{基波同相而真实功率因数小于1的一例。三次谐波增加电流均方值，却不增加与基波电压的平均乘积。}
+图\ref{r2ch20:fig:p14s}中只比较同频基波会遗漏虚线的额外起伏；真实功率因数的分母必须用总电流有效值。
+\or\ACFigure{r2ch20:fig:p15s}{\ACPlot{x/(1+x)^2}{}{5}{0}{.28}{$x=n^2R_L/R_s$}{$P_LR_s/E^2$}{$x=1$取峰$1/4$\\原边反映电阻为$n^2R_L$\\匹配时原边端电压$E/2$}}{匝比把固定负载沿功率曲线移动。峰值来自电阻匹配，变压器本身不增加输入功率。}
+图\ref{r2ch20:fig:p15s}中匝比进入横坐标的平方；求得$n$后，还须按电压变比还原实际副边电压。
+\or\ACFigure{r2ch20:fig:p16s}{\ACInitialPhase}{稳态电荷的两个零初值条件。实点与空圈分属不同相位，不存在同时满足两者的位置。}
+图\ref{r2ch20:fig:p16s}分别对应电荷的余弦与电流的正弦条件；有非零驱动且$\omega>0$时，两个齐次常数不能靠单一接通相位同时消去。
+\or\ACFigure{r2ch20:fig:p17s}{\ACPlot{.3*cos(deg(x))-.15*sin(deg(x))}{9*cos(deg(3*x))/74-3*sin(deg(3*x))/148}{6.283185}{-.4}{.4}{$\omega t$}{$u_{L,n}/E_m$}{实线：输出的基波分量\\虚线：输出的三次谐波分量\\两者相加才是$u_L(t)$\\相位须从各自复传递函数读取}}{两频稳态响应的分解图。三次余弦分解的输入系数和网络响应共同决定输出振幅。}
+图\ref{r2ch20:fig:p17s}中的两条曲线属于不同频率，不能在同一固定相量图中直接作矢量相加；应在时域求和。
+\or\ACFigure{r2ch20:fig:p18s}{\ACCompensation{原负载$Z=6+8\ii\,\Omega$；左图$U_Z=220\,\mathrm V$不变，右图在滞后0.95处$U_Z=348.333\,\mathrm V$。}}{两种补偿接法的电压比较。串联电容改变原负载电流，不能维持原来的2904 W功率。}
+图\ref{r2ch20:fig:p18s}中左图按无功功率相减，右图按串联电抗相减；二者的允许电容区间须分别推导。
+\or\ACFigure{r2ch20:fig:p19s}{\ACSelectivity}{采用题设极简损耗模型的邻频响应。纵轴取对数，以显示1214 kHz处很小的电流比。}
+图\ref{r2ch20:fig:p19s}的高窄峰建立在只保留导线直流电阻的假设上；源频率处与邻频处要使用同一已调好的电容值。
+\or\ACFigure{r2ch20:fig:p20s}{\ACPlot{abs(1-x*x)/sqrt((1-x*x)^2+16*x*x)}{}{3}{0}{1.05}{$x=\omega RC$}{$|H|$}{$C'=2C$，$\mathcal Q=1/4$\\$x=1$时分子为零\\内部节点电压与电流仍可非零}}{双T网络的陷波结果。输出零点不等于内部所有支路都断流。}
+图\ref{r2ch20:fig:p20s}的零点由三节点联立方程的分子给出；分母则决定自然响应与品质因数，两者不能混为一谈。
+\or\ACFigure{r2ch20:fig:p21s}{\ACPlot{2*sin(deg(x/2))}{cos(deg(x/2))}{3.141593}{0}{2.2}{$k$}{无量纲量}{实线：$\omega\sqrt{LC}$\\虚线：$(\dd\omega/\dd k)\sqrt{LC}$\\$k=\pi$为带边\\虚线趋零表示传播包络变慢}}{离散LC链的色散与群速度。$k$按每一节的相位增量定义，不是有量纲的连续介质波数。}
+图\ref{r2ch20:fig:p21s}的传播分支配合无回波条件选择输入阻抗的根；群速度趋零并不意味着电感、电容出现焦耳耗散。
+\or\ACFigure{r2ch20:fig:p22s}{\ACExisting{\ChTwentyTriplerSolution}}{三倍压的一种连接与节点标记。$D_2$从$b$指向$x$，副边满足$V_a-V_b=u(t)$。}
+图\ref{r2ch20:fig:p22s}中先建立$b=U_m$，再在负峰给$C_2$建立$x-a=U_m$，最后在正峰通过$D_3$给输出电容充电；下面依次检验这三个过程。
+\or\ACFigure{r2ch20:fig:p23s}{\FullTwentyBeatsS}{两个正常模式叠加后的电荷。初始只给第一回路充电，两条曲线展示电荷振幅的缓慢交换。}
+图\ref{r2ch20:fig:p23s}只展示电荷，不把某条曲线平方直接当作某个回路的全部能量；守恒检验必须保留互感磁能。
+\or\ACFigure{r2ch20:fig:p24s}{\ACSlitAnalysis}{沿缝展开后的瞬时电流分布。两段斜率由径向均匀注入决定，电刷位置处有抽取电流造成的跳变。}
+图\ref{r2ch20:fig:p24s}中沿$x$积分得到平均环流；它同时进入$R_g\bar i$与$L_g\dot{\bar i}$，而端点电流由缝电容的充电方向确定。
+\fi}

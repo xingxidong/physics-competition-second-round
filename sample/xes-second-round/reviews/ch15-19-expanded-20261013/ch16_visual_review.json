@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "reviewed_on": "2026-10-13",
+  "all_pages_viewed": {
+    "lecture": 37,
+    "training": 8
+  },
+  "numbered_lecture_figures_viewed": 37,
+  "original_pages_viewed": [
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    158,
+    159,
+    160,
+    161,
+    163,
+    164,
+    165,
+    166,
+    167
+  ],
+  "artifact_sha256": {
+    "chapter-16-sample": "dbd77ea629f7dd237cd72eafcc4c4a8e22f33cc167f20bb7e2f21e8e7e65e0ad",
+    "chapter-16-training-sample": "59ca9e4068bfc97eed44b50aa73dae229d6c9bdae91b694d15f0cda93c429932"
+  },
+  "corrections": [
+    "circuit-loop equation moved below loop",
+    "circular network terminals separated with leader lines",
+    "fractal reduction labels separated",
+    "removed training rhombic reduction answer"
+  ],
+  "findings": [],
+  "scope": "All final page contact sheets inspected; all 37 lecture figure crops inspected in previous revision and affected figures rechecked at final hashes. Training has intentional working space; bridge figure continues on next page."
+}

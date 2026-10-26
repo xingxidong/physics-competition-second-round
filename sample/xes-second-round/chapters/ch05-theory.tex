@@ -1,0 +1,316 @@
+\section{有心力下的质点运动}
+\label{r2ch05:sec:central}
+
+天体之间的万有引力是有心力（central force）的典型例子。设两个质点的位置为 $\vect r_1,\vect r_2$，相对位矢 $\vect R=\vect r_2-\vect r_1$，$R=|\vect R|$。若相互作用是保守的，并只依赖两点间距离，则
+\begin{equation}
+ V=V(R),\qquad
+ \vect F_2=-\nabla_2V=-V'(R)\uvec e_R,\qquad
+ \vect F_1=-\vect F_2.
+ \label{r2ch05:eq:001}
+\end{equation}
+力的方向始终沿两质点连线，牛顿第三定律也自动满足。若中心质点质量远大于运动质点，或被外力固定，可把中心近似视为静止。一般二体问题同样能够化为相对运动：以约化质量 $\mu_r=m_1m_2/(m_1+m_2)$ 代替质点质量，以 $\vect R$ 代替位置矢量，仍得到同形式的有心力方程。因此固定力心是一种特殊情形，而地月、双星等体系也可通过相对运动使用有心力方法。
+
+以下先讨论质量为 $m$ 的质点在固定力心 $O$ 周围的运动，记 $\vect r=r\uvec e_r$，径向力为 $F(r)\uvec e_r$。牛顿方程在极坐标中的两个分量为
+\begin{equation}
+ m(\ddot r-r\dot\theta^2)=F(r),\qquad
+ m(r\ddot\theta+2\dot r\dot\theta)=0.
+ \label{r2ch05:eq:002}
+\end{equation}
+第二式的正号来自 $\vect a$ 的横向分量；若误写成减号，会同时破坏角动量守恒和面积速度定律。
+
+
+有心力沿半径方向，因而对力心的力矩为零。讨论能量守恒还需其他条件：这里采用的力大小仅依赖距离，不显含时间，且不含阻尼作用。对于速度相关或随时间改变的径向力，零力矩仍可保证角动量守恒，机械能却未必守恒。一般相互作用也未必都能归结为两质点间的瞬时中心力，模型前提应在列方程以前核对。
+
+以孤立二体为例，设 $\vect R=\vect r_2-\vect r_1$，两方程相减可得
+\[
+ \ddot{\vect R}=\left(\frac1{m_1}+\frac1{m_2}\right)\vect F_2,
+ \qquad \mu_r\ddot{\vect R}=\vect F_2.
+\]
+两方程相加则给质心匀速运动。将各位置写成质心位置加相对位置后，动能分解为
+\[
+ T=\frac12(m_1+m_2)V_C^2+\frac12\mu_r\dot{\vect R}^{\,2}.
+\]
+因而相对能量与质心平动能分开守恒。固定力心由外界支架保持静止时，应直接使用运动质点质量 $m$；孤立双星的相对问题才使用 $\mu_r$，不能同时把质量和引力参数都误当成固定中心的值。弹簧固定端、均匀球体外部引力等也可能产生中心力，是否适用不取决于物体是否称为“天体”。
+
+\subsection{运动平面、角动量与能量}
+\label{r2ch05:sec:invariants}
+
+有心力对力心的力矩为零，所以角动量 $\vect L=\vect r\times m\vect v$ 守恒。$\vect r$ 始终垂直于固定的 $\vect L$，运动因而限制在由初始 $\vect r_0,\vect v_0$ 决定的平面内。若 $L=0$，初速度沿径向，运动退化到一条直线；此时没有唯一轨道平面，后面的除以 $h$ 的公式不适用。以下轨道角变量的讨论取 $L>0$，并沿运动方向选取角度正向。在该平面中
+\begin{equation}
+ L=mr^2\dot\theta,\qquad
+ h\equiv\frac Lm=r^2\dot\theta=2\frac{\dd A}{\dd t}=\text{常量}.
+ \label{r2ch05:eq:003}
+\end{equation}
+$h$ 称为比角动量，它也是面积速度的两倍。这是开普勒第二定律对任意有心力的推广，而不是平方反比力独有的结论。
+
+若 $F(r)=-\dd V/\dd r$，机械能也守恒：
+\begin{equation}
+ E=\frac m2\bigl(\dot r^2+r^2\dot\theta^2\bigr)+V(r)
+   =\frac m2\dot r^2+V_{\rm eff}(r),\qquad
+ V_{\rm eff}(r)=V(r)+\frac{mh^2}{2r^2}.
+ \label{r2ch05:eq:004}
+\end{equation}
+最后一项称为离心势垒。它并不是新的相互作用，而是角动量守恒把横向动能写成半径函数后的结果。量纲检查为 $mh^2/r^2\sim M(L^2/T)^2/L^2=ML^2/T^2$，确为能量。
+
+能量也可写成哈密顿量的形式。对于本章不显含时间的自然力学系统，拉格朗日量是
+$\mathscr L=m(\dot r^2+r^2\dot\theta^2)/2-V(r)$，其共轭动量为
+$p_r=\partial\mathscr L/\partial\dot r=m\dot r$、$p_\theta=\partial\mathscr L/\partial\dot\theta=mr^2\dot\theta=L$。
+对速度作勒让德变换，得到
+\[
+ H=p_r\dot r+p_\theta\dot\theta-\mathscr L
+ =\frac{p_r^2}{2m}+\frac{p_\theta^2}{2mr^2}+V(r)=E.
+\]
+这里 $H$ 与机械能相等依赖于所用动能的二次型及无速度势条件。角坐标没有显含在 $\mathscr L$ 中，
+对应其共轭动量守恒；时间没有显含在拉格朗日量中，对应 $H$ 守恒。
+这里得到的两个积分不变量与牛顿方程所得相同，数值都由初态确定。换成哈密顿形式只改变方程的表达，系统并未增加独立的初始数据。
+
+有心力问题常以两种方式出现。束缚问题给定某一有限位置和速度，要求轨道、转折点与周期；散射问题则让粒子从远处以速度 $v_\infty$ 和瞄准距离 $b$ 入射，要求出射方向及散射角 $\chi$。图~\ref{r2ch05:fig:001} 把两种几何画在一起。束缚轨道有近心点、远心点；散射轨道只有一个最近距离，并要求势能在无穷远具有合适的参考极限。
+\figCentralStates
+
+
+轨迹描述质点经过的位置；完整的运动还要说明质点何时到达这些位置。$r(\theta)$ 只说明经过哪些位置，没有指定何时经过；即使两条轨迹重合，时间参数化也可能不同。给定初始位置 $r_0$、径向速度 $v_{r0}$ 和横向速度 $v_{\theta0}$，先计算
+\[
+ h=r_0v_{\theta0},\qquad E=\frac m2(v_{r0}^2+v_{\theta0}^2)+V(r_0).
+\]
+当 $v_{r0}=0$，初态处于一个径向驻点，但它可能是近心点、远心点，也可能恰是圆轨道；还须看径向加速度和有效势的局部形状。纯排斥且向外的中心力没有由自身维持的圆轨道，因为圆周运动需要向心加速度；具有吸引力也不自动保证任意初态束缚。
+
+散射的入射参数 $b$ 是无穷远直线与力心之间的垂直距离，不是实际最近距离。弹性中心力散射中，只要粒子能够返回无穷远且势能参考值两端相同，出射速率就等于入射速率；引力和斥力都能改变方向。径向方程时间可逆，所以入、出两支关于最近点的径向对称。若存在吸收、阻尼或落入奇点，不能再假定有一条对称的出射支。
+
+由束缚能级或散射截面研究相互作用的思想，在量子问题中也有对应形式，但其概率解释与本章质点轨迹不同。光线经过引力场时的精确偏折属于相对论问题，也不能将本章非相对论有质量质点的结果直接换上光速当作完整答案。
+
+\subsection{有效势能与幂律力的稳定性}
+\label{r2ch05:sec:effective}
+
+利用式~\eqref{r2ch05:eq:004}，二维的轨道问题先被化成半径方向的一维运动：
+\begin{equation}
+ \frac m2\dot r^2=E-V_{\rm eff}(r),\qquad
+ \dot r=\pm\sqrt{\frac{2}{m}\,[E-V_{\rm eff}(r)]}.
+ \label{r2ch05:eq:005}
+\end{equation}
+允许区域必须满足 $E\ge V_{\rm eff}$；等号处是径向转折点。圆轨道对应 $V'_{\rm eff}(R)=0$，若同时 $V''_{\rm eff}(R)>0$，则小的径向扰动产生回复作用，圆轨道稳定。
+
+考虑幂律引力
+\begin{equation}
+ F(r)=-kr^n\quad(k>0),\qquad
+ V(r)=\begin{cases}
+ \dfrac{k}{n+1}r^{n+1},&n\ne-1,\\[1mm]
+ k\ln(r/r_*),&n=-1.
+ \end{cases}
+ \label{r2ch05:eq:006}
+\end{equation}
+这里 $r_*>0$ 是选定的参考长度，使对数的自变量无量纲；改变它只平移势能零点。对 $n\ne-3$，圆轨道条件与驻点处曲率为
+\begin{equation}
+ R=\left(\frac{mh^2}{k}\right)^{1/(n+3)},\qquad
+ V''_{\rm eff}(R)=\frac{mh^2}{R^4}(n+3).
+ \label{r2ch05:eq:007}
+\end{equation}
+因此 $n>-3$ 时圆轨道稳定，$n<-3$ 时不稳定；$n=-3$ 是临界情形。此时 $V_{\rm eff}\propto(mh^2-k)/(2r^2)$：当 $h^2=k/m$ 时有效势能处处为零，存在一族中性但不具回复力的圆运动；偏离该条件后不再存在圆轨道，具体径向分支还须结合初态判断。图~\ref{r2ch05:fig:002} 中三类曲线的驻点形状直接反映上述判据。平方反比引力对应 $n=-2$，位于稳定区。
+\figPowerLawEffective
+
+将离心项逐次求导，可以直接看清稳定条件来自哪里：
+\[
+ V_{\mathrm{cf}}'= -\frac{mh^2}{r^3},\qquad
+ V_{\mathrm{cf}}''=\frac{3mh^2}{r^4},\qquad
+ V_{\mathrm{eff}}'=kr^n-\frac{mh^2}{r^3}.
+\]
+在圆轨道处 $kR^n=mh^2/R^3$，再代入
+$V_{\mathrm{eff}}''=nkr^{n-1}+3mh^2/r^4$，才得到 $n+3$ 的判据。
+这里必须保持同一个角动量 $h$ 来求导；若一边改变半径一边强制角速度不变，就已经换成另一种受外力矩驱动的问题。
+令 $r=R+x$，径向方程线性化给出
+\[
+ \ddot x+\omega_r^2x=0,\qquad
+ \omega_r^2=\frac{V_{\mathrm{eff}}''(R)}m=(n+3)\frac{h^2}{R^4}.
+\]
+圆轨道角频率 $\Omega=h/R^2$，于是 $\omega_r/\Omega=\sqrt{n+3}$。
+当 $n<-3$ 时频率平方为负，扰动指数增长；当 $n=-3$ 且 $mh^2=k$ 时，
+径向方程为 $\ddot r=0$，微小径向初速度产生持续漂移。因此“中性”只表示没有回复力，不能把它等同于对任意速度扰动都稳定。
+
+还须区分局部稳定与全局束缚。$-3<n<-1$ 时选 $V(\infty)=0$，势阱内负能量运动可以束缚，正能量仍可逃逸；$n>-1$ 时势能在远处趋向正无穷，有限能量受到外侧势垒限制。$n=-1$ 的对数势也在远处增加，不能为它规定有限的 $V(\infty)=0$。
+图中的 $P$ 是驻点；$r_1,r_2$ 是给定能量线与势能曲线的交点。$Q$ 标示远处极限，不应把图上有限位置的标记当成新的有限半径圆轨道。
+
+
+临界幂律 $n=-3$ 还可以直接积分，用来检验“无回复力”到底意味着什么。
+令 $C=mh^2-k$，则 $V_{\rm eff}=C/(2r^2)$，径向方程为
+$m\ddot r=C/r^3$。将它与能量式联立，有
+\[
+ \frac{\dd^2(r^2)}{\dd t^2}=2\dot r^2+2r\ddot r=\frac{4E}{m},
+ \quad r^2(t)=r_0^2+2r_0v_{r0}t+\frac{2E}{m}t^2.
+\]
+其中 $E=mv_{r0}^2/2+C/(2r_0^2)$，解只取 $r>0$ 的允许时间段。
+当 $C=0$、$v_{r0}=0$ 时，任意半径都可保持圆运动；稍给径向速度便有
+$r=r_0+v_{r0}t$，偏差不会回到原半径。$C\ne0$ 时，向内落入、反弹或向外逃逸的具体过程
+还取决于初始径向速度与能量，不能仅凭 $h$ 大于或小于临界值就断言从此始终向某一方向运动。
+这一特例也提醒我们：势能的形状先决定可能的运动，初态才决定实际选择哪一个分支。
+
+设束缚运动在 $r_p,r_a$ 之间往返。由式~\eqref{r2ch05:eq:005} 与 $\dot\theta=h/r^2$ 得径向周期及从近心点到远心点的转角
+\begin{equation}
+ T_r=2\int_{r_p}^{r_a}\frac{\dd r}
+ {\sqrt{\dfrac{2}{m}[E-V_{\rm eff}(r)]}},\qquad
+ \Delta\theta_{p\to a}=\int_{r_p}^{r_a}
+ \frac{h\,\dd r}{r^2\sqrt{\dfrac{2}{m}[E-V_{\rm eff}(r)]}}.
+ \label{r2ch05:eq:008}
+\end{equation}
+在向外支应取 $\dot r>0$，向内支取负号；两个半程时间相同，才在周期式前乘2。普通转折点处 $E-V_{\rm eff}$ 与到端点的距离成正比，积分只有可积的平方根奇点。但若能量线恰好与不稳定驻点相切，分母可能与距离一次成正比，积分会对数发散。两个有限端点本身并不能保证周期有限。若一个完整径向周期的转角不是 $2\pi$ 的有理分数，轨道不会闭合，而会形成进动的花瓣形轨迹。
+
+散射态在无穷远取 $V(\infty)=0$，则 $E=mv_\infty^2/2$、$h=bv_\infty$。若 $r_0$ 是最近距离，入射和出射关于近心线对称，故
+\begin{equation}
+ \chi_{\mathrm s}=\pi-2\int_{r_0}^{\infty}
+ \frac{bv_\infty\,\dd r}
+ {r^2\sqrt{v_\infty^2-\dfrac{2V(r)}m-\dfrac{b^2v_\infty^2}{r^2}}}.
+ \label{r2ch05:eq:009}
+\end{equation}
+平方反比力属于长程力；对更快衰减的作用，上式在经典散射中更接近通常的短程力模型。这里 $\chi_{\mathrm s}$ 是带符号的偏转：对于一次不过度绕转的吸引散射为负，排斥散射为正。通常所说的散射角大小是 $\chi=|\chi_{\mathrm s}|$；若轨道绕转多圈，则须由最终两条速度方向的点乘确定 $0\le\chi\le\pi$，不能把累计极角直接当作速度夹角。
+
+
+在幂律力中，只有 $n<-1$ 才可将无穷远势能选为有限的零值，并采用有限 $v_\infty$ 的上述入射条件。$n\ge-1$ 时吸引势能向外发散，所谓“从无穷远带有限速率入射”的初态并不存在；这和某个形式积分是否收敛是不同的问题。反平方力的势能虽趋于零，却仍是长程作用，不能将“无穷远势能为零”当成严格的短程力定义。
+
+实际计算散射积分时，先解 $E=V_{\rm eff}(r_0)$，选择粒子从远处入射首先遇到的允许边界，再进行积分。若有效势有多重转折点或奇点，不能任取一个代入公式。回到无穷远的散射、落入中心的捕获和临界绕转，必须先从允许区域判断。
+
+\subsection{比耐方程}
+\label{r2ch05:sec:binet}
+
+先不作倒数变换，利用 $\dot\theta=h/r^2$，有
+\[
+ \dot r=\frac h{r^2}\frac{\dd r}{\dd\theta},\qquad
+ \ddot r=\frac{h^2}{r^4}\frac{\dd^2r}{\dd\theta^2}
+ -\frac{2h^2}{r^5}\left(\frac{\dd r}{\dd\theta}\right)^2.
+\]
+代入径向牛顿方程并乘以 $r^4/(mh^2)$，得到
+\[
+ r''-r-\frac2r(r')^2=\frac{r^4F(r)}{mh^2}.
+\]
+撇号在这里表示对角度求导。这个直接的轨迹方程仍包含一阶导数的平方。
+作反演 $r=1/u$ 时，
+\[
+ r'=-\frac{u'}{u^2},\qquad
+ r''=-\frac{u''}{u^2}+\frac{2(u')^2}{u^3},
+\]
+其中第二项恰好和原方程的 $2(r')^2/r$ 抵消。反演把大半径对应到小 $u$，
+但它只是求解变量的更换，并没有把真实作用力替换成另一个物理场。
+
+若目标是直接求轨迹 $r(\theta)$，令 $u(\theta)=1/r$。由 $\dot\theta=h/r^2=hu^2$ 可逐步得到
+\[
+ \dot r=\frac{\dd r}{\dd\theta}\dot\theta=-h\frac{\dd u}{\dd\theta},
+ \qquad
+ \ddot r=-h^2u^2\frac{\dd^2u}{\dd\theta^2}.
+\]
+代入径向方程 $m(\ddot r-r\dot\theta^2)=F(r)$，得到比耐方程（Binet equation）
+\begin{equation}
+ \frac{\dd^2u}{\dd\theta^2}+u
+ =-\frac{F(1/u)}{mh^2u^2}.
+ \label{r2ch05:eq:010}
+\end{equation}
+反演 $u=1/r$ 的作用是消去直接轨迹方程中含一阶导数平方的非线性几何项。并非所有有心力都因此变成线性方程，但平方反比力恰好会使右端成为常数。
+
+比耐方程将时间参数消去，先求径向距离与极角的关系；需要时间信息时，还要恢复角度与时间的对应。求得正值区间内的 $u(\theta)$ 后，仍可由
+\[
+ t-t_0=\int_{\theta_0}^{\theta}\frac{\dd\vartheta}{h\,u^2(\vartheta)}
+\]
+恢复运动的时间顺序。$h>0$ 时角度单调增加，所以可以作为自变量；半径在转折点改变增减方向，
+并不妨碍角度继续增加。反过来，$h=0$ 时角度恒定，这正是倒数轨迹方法失效而须改用径向能量积分的原因。
+求出的数学解若有 $u\le0$ 部分，也不能当成正半径的物理轨道继续使用。
+
+\section{平方反比引力与开普勒运动}
+\label{r2ch05:sec:kepler}
+
+固定中心质量为 $M$，定义引力参数 $\mathcal G=GM$。若采用以高斯常数平方表示该中心引力强度的记号，则写作 $k_G^2=GM$，此时 $k_G$ 与 $GM$ 的量纲不同。本章统一用 $\mathcal G$，避免与前面幂律力的系数 $k$ 混用。质点 $m$ 受到
+\begin{equation}
+ F(r)=-\frac{GMm}{r^2}=-\frac{m\mathcal G}{r^2},\qquad
+ V(r)=-\frac{GMm}{r}.
+ \label{r2ch05:eq:011}
+\end{equation}
+库仑平方反比力也可用同一套方程，只需按电荷符号决定作用是吸引还是排斥。以下 $\mathcal G>0$ 专指引力。
+
+把式~\eqref{r2ch05:eq:011} 代入比耐方程，得到 $u''+u=\mathcal G/h^2$。选取近日点方向为 $\theta=0$，解为圆锥曲线
+\begin{equation}
+ u=\frac{\mathcal G}{h^2}(1+e\cos\theta),\qquad
+ r=\frac{p}{1+e\cos\theta},\qquad
+ p=\frac{h^2}{\mathcal G}.
+ \label{r2ch05:eq:012}
+\end{equation}
+$e$ 是离心率：$0\le e<1$ 为椭圆，$e=1$ 为抛物线，$e>1$ 为双曲线。圆轨道是 $e=0$ 的椭圆特例。
+
+\subsection{用有效势积分独立求出轨道}
+
+比耐方程中的两个积分常数必须由初态确定；有效势方法可以把它们直接和能量、角动量对应起来。
+设单位质量能量 $\varepsilon=E/m$。由 $\dot r=-hu'$，能量式成为
+\[
+ \varepsilon=\frac{h^2}{2}(u')^2+\frac{h^2u^2}{2}-\mathcal G u.
+\]
+先乘以 $2/h^2$，再对 $u$ 配方：
+\[
+ (u')^2+\left(u-\frac{\mathcal G}{h^2}\right)^2
+ =\frac{\mathcal G^2}{h^4}+\frac{2\varepsilon}{h^2}\equiv C^2.
+\]
+右端必须非负，这是同一个 $h$ 下能量不能低于圆轨道能量的要求。
+令 $y=(u-\mathcal G/h^2)/C$，在 $C>0$ 时分离变量得到
+$\dd y/\sqrt{1-y^2}=\pm\dd\theta$。用连续角相位衔接转折点两侧，解为
+\[
+ u=\frac{\mathcal G}{h^2}+C\cos(\theta-\theta_p),\qquad
+ e=\frac{Ch^2}{\mathcal G}.
+\]
+$\theta_p$ 确定近心方向；沿它重新选极轴便回到前面的圆锥曲线。
+$C=0$ 时单独得到圆轨道，不能除以 $C$。
+这一推导既保留了有效势积分路线，也解释了为什么离心率由守恒量决定，而轨道朝向还需要初始位置和速度方向。
+
+由能量式代入轨道解，可把轨道几何与守恒量直接相连：
+\begin{equation}
+ e=\sqrt{1+\frac{2Eh^2}{m\mathcal G^2}},\qquad
+ p=a(1-e^2),\qquad
+ E=-\frac{m\mathcal G}{2a}\quad(E<0).
+ \label{r2ch05:eq:013}
+\end{equation}
+这里 $a$ 是椭圆半长轴。对双曲线若把 $a$ 取正长度，能量写成 $E=+m\mathcal G/(2a)$，而 $p=a(e^2-1)$。这种分情形写法比在一个式子里隐藏正负号更不易出错。
+
+椭圆半短轴 $b=a\sqrt{1-e^2}$，面积为 $\pi ab$。由面积速度 $h/2$ 可得周期
+\begin{equation}
+ h=\sqrt{\mathcal Gp},\qquad
+ T=\frac{\pi ab}{h/2}=2\pi\sqrt{\frac{a^3}{\mathcal G}}.
+ \label{r2ch05:eq:014}
+\end{equation}
+这就是开普勒第三定律。量纲为 $\sqrt{L^3/(L^3T^{-2})}=T$。式中只出现半长轴而不出现离心率，意味着同一半长轴的所有开普勒椭圆具有相同周期。
+
+对二体系统，若讨论相对轨道，应将 $\mathcal G$ 替换为 $G(m_1+m_2)$；若只研究一颗质量可忽略的行星绕太阳，则近似为 $GM$。后面的双星题正是前一种情形。
+
+
+\subsection{从给定初态到轨道参数与经过时间}
+
+对给定的 $r_0,v_{r0},v_{\theta0}$，先算
+$h=r_0v_{\theta0}$ 和 $\varepsilon=(v_{r0}^2+v_{\theta0}^2)/2-\mathcal G/r_0$，
+再算 $p=h^2/\mathcal G$ 与 $e^2=1+2\varepsilon h^2/\mathcal G^2$。
+非圆轨道的初始真近点角应同时满足
+\[
+ e\cos\theta_0=\frac p{r_0}-1,\qquad
+ e\sin\theta_0=\frac{hv_{r0}}{\mathcal G}.
+\]
+第二式由轨道求导得到。两式共同确定象限，单用反余弦会丢掉正在靠近还是远离力心的信息。
+任意位置的速度还满足活力公式
+\[
+ v^2=2\left(\varepsilon+\frac{\mathcal G}{r}\right)
+ =\mathcal G\left(\frac2r-\frac1a\right)\quad(\text{椭圆}).
+\]
+近日点和远日点分别为 $r_p=a(1-e)$、$r_a=a(1+e)$，因此
+$a=(r_p+r_a)/2$、$e=(r_a-r_p)/(r_a+r_p)$。用给定两端距离求轨道时，
+半长轴不是中心天体到椭圆几何中心的距离，中心天体位于焦点而非椭圆中心。
+
+\figOrbitParameters
+
+分类时也要保留几何定义的例外：抛物线的 $e=1$、$\varepsilon=0$，有有限的 $p$ 和近日点 $p/2$，却没有有限半长轴与周期；双曲线只在 $1+e\cos\theta>0$ 的角区间内代表正半径，不能将极坐标公式机械画满一周。纯径向的 $h=0$ 则是退化运动，虽然有时形式上得到 $e=1$，并不等于所有径向运动的能量都为零。
+
+若还要求何时到达某一点，椭圆可引入偏近点角 $\mathcal E$。取焦点为原点且近日点向右，
+\[
+ x=a(\cos\mathcal E-e),\quad y=a\sqrt{1-e^2}\sin\mathcal E,
+ \quad r=a(1-e\cos\mathcal E).
+\]
+直接计算 $x\,\dd y-y\,\dd x=ab(1-e\cos\mathcal E)\,\dd\mathcal E$，
+再用面积速度 $h/2$，从近日点时刻 $t_p$ 积分得到
+\[
+ \boxed{n_K(t-t_p)=\mathcal E-e\sin\mathcal E},\qquad n_K=\sqrt{\mathcal G/a^3}.
+\]
+左边随时间匀速增加，真近点角却不是匀速变量。给时间时通常先数值求 $\mathcal E$，
+然后由参数式求坐标；给位置时则选定入射或出射支再反求时间。
+这个过程将轨道形状与时间演化明确分开，也与开普勒第三定律在一整周时一致。
+
+平方反比排斥力可将比耐方程右端取负，但可达到的正半径区间随之改变，不存在仅由这种力维持的椭圆束缚轨道。对于库仑力，可定义有符号参数
+$\mathcal K=-Qq/(4\pi\epsilon_0m)$，则 $F=-m\mathcal K/r^2$。
+异号电荷给 $\mathcal K>0$，同号电荷给 $\mathcal K<0$；只替换力的参数后仍须重新检查能量零点、允许角区间和束缚条件。

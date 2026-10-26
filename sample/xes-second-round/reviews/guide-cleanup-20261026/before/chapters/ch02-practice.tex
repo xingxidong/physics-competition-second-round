@@ -1,0 +1,245 @@
+\begingroup
+% 在调用者的局部分组内使用，保证每道训练题的题干与题图不拆页。
+\RenewDocumentEnvironment{practicebox}{m}{%
+  \refstepcounter{practice}%
+  \begin{tcolorbox}[enhanced,unbreakable,colback=white,colframe=RuleGray,
+    boxrule=0.5pt,arc=0mm,title={练~\thepractice\quad #1},fonttitle=\bfseries,
+    coltitle=Ink,colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]
+}{\end{tcolorbox}}
+\section{分层训练：质点动力学}
+\label{r2ch02:sec:practice-point}
+
+\begin{practicebox}{偏置一维随机行走}
+\FullTwoBindNextFigure{full:c02:q:pr:001}
+
+一只跛脚的猫从原点出发，每一步以概率 $p$ 向右走一单位，以概率 $1-p$ 向左走一单位。求走完 $n$ 步后横坐标的期望与标准差。
+\label{r2ch02:pr:001}
+
+\FullTwoWalk{0}
+\end{practicebox}
+
+
+\begin{practicebox}{三维自由程模型}
+\FullTwoBindNextFigure{full:c02:q:pr:002}
+
+用以下模型简化扩散过程：质点从原点出发，在三维欧氏空间中随机游走，每一步的自由程都等于 $\lambda$，速率都是 $v$，方向完全随机；步与步之间的碰撞时间忽略。自由程很短、碰撞很频繁时，求经过时间 $t$ 后 $\langle r^2\rangle$ 及三个坐标平方的均值。
+\label{r2ch02:pr:002}
+
+\FullTwoFreePath{0}
+\end{practicebox}
+
+
+\begin{practicebox}{圆滚线上的支持力和摩擦}
+\FullTwoBindNextFigure{full:c02:q:pr:003}
+
+质量为 $m$ 的质点从光滑圆滚线尖端无初速下滑，圆滚线为
+\[
+ x=a(2\theta+\sin2\theta),\qquad y=-a(1+\cos2\theta).
+\]
+求任一点的压力。若轨道粗糙、动摩擦因数恒为 $\mu$，质点到最低点恰好停止，求 $\mu$。
+\label{r2ch02:pr:003}
+
+\FullTwoCycloidQ
+\end{practicebox}
+
+
+\begin{practicebox}{地球自转造成的落体偏移}
+\FullTwoBindNextFigure{full:c02:q:pr:004}
+
+地球以角速度 $\Omega$ 自转，质点在纬度 $\varphi$ 上空高度 $h$ 处自由下落。忽略空气阻力，把离心效应计入当地 $g$，求科里奥利力造成的水平偏移和下落时间延缓。
+\label{r2ch02:pr:004}
+
+\FullTwoCoriolis{0}
+\end{practicebox}
+
+
+\begin{practicebox}{滑轮—桌面系统的瞬时加速度}
+\FullTwoBindNextFigure{full:c02:q:pr:005}
+
+如图~\ref{r2ch02:fig:005}，桌面光滑，轻绳不可伸长，滑轮轻且半径可忽略，绳与滑轮间无摩擦，两物体质量相同，右侧绳段初始与水平面成 $\theta_0=30^\circ$，系统由静止释放。求绳段夹角变为 $\theta$ 时 $B$ 的左行加速度，并判断何时 $B$ 脱离水平桌面。
+\label{r2ch02:pr:005}
+
+\figPulleyTable
+\end{practicebox}
+
+
+\begin{practicebox}{磁场稳定倒置二维势阱}
+\FullTwoBindNextFigure{full:c02:q:pr:006}
+
+带电量 $q$、质量 $m$ 的点电荷在光滑 $x$--$y$ 平面运动，势能
+$V=-Ix^2/2-Jy^2/2$，$I,J>0$。垂直平面加匀强磁场 $B$，求原点成为束缚平衡的条件；并讨论 $I=J$ 时简正圆模的角动量和能量。
+\label{r2ch02:pr:006}
+
+\FullTwoMagnetic{0}
+\end{practicebox}
+
+
+\begin{practicebox}{弹性绳绕细圆柱收短}
+\FullTwoBindNextFigure{full:c02:q:pr:007}
+
+一根原长为零、劲度系数为 $k$ 的弹性绳一端连质量 $m$ 的物块，另一端绕在半径很小的圆柱上，圆柱半径为 $a$。初始物块在弹性绳拉力下近似作半径 $r_0$ 的匀速圆周运动；绳一旦绕上圆柱即锁定，不能在柱面上相对滑动。若此后始终可近似为圆周运动，求半径和速率随时间的关系。
+\label{r2ch02:pr:007}
+
+\FullTwoWindingQ
+\end{practicebox}
+
+
+\section{分层训练：质点系动力学}
+\label{r2ch02:sec:practice-system}
+
+\begin{practicebox}{离散小球链落孔与连续极限}
+\FullTwoBindNextFigure{full:c02:q:pr:008}
+
+$N$ 个质量均为 $m$ 的小球用长为 $l$ 的轻绳相连，盘在光滑桌面小孔附近。一个小球先从孔口下落；每个小球越过孔口后立即与下方小球共速。求最后一个小球越过孔口时的速度，并取连续链极限。
+\label{r2ch02:pr:008}
+
+\FullTwoChain{0}
+\end{practicebox}
+
+
+\begin{practicebox}{地月共转系与潮汐等势面}
+\FullTwoBindNextFigure{full:c02:q:pr:009}
+
+地球质量为 $M$，月球质量为 $m$，地月距离为 $L$。按圆轨道模型求：（a）地月绕转角速度 $\Omega$；（b）地月质心离地心距离 $l$；（c）取地月质心为原点 $O$、以角速度 $\Omega$ 转动，使地月在系中静止，地球半径为 $R$，求图~\ref{r2ch02:fig:007} 中轨道平面内地心极坐标为 $(r=R+h,\phi)$ 的点的引力势及有效势；（d）在 $L\gg R$、$h\ll R$ 下求等势面函数 $h(\phi)$，并说明是否需要 $l\ll R$ 或 $l\gg R$。
+\label{r2ch02:pr:009}
+
+\figEarthMoon
+\end{practicebox}
+
+
+\begin{practicebox}{横向冲量后的二体弹簧}
+\FullTwoBindNextFigure{full:c02:q:pr:010}
+
+质量均为 $m$ 的两个质点由原长 $l$、劲度系数 $k$ 的弹簧连接，原在光滑水平面静止。一个质点受到垂直弹簧方向的冲量 $I$。求两质点间的最大距离和最大瞬时速率。取 $m=1\,\mathrm{kg}$、$k=1\,\mathrm{N/m}$、$I=1\,\mathrm{N\,s}$；$l$ 保留为参数。
+\label{r2ch02:pr:010}
+
+\FullTwoSpringQ
+\end{practicebox}
+
+
+\begin{practicebox}{吸能核反应的阈能}
+\FullTwoBindNextFigure{full:c02:q:pr:011}
+
+动能为 $E_0$ 的 ${}^{4}\mathrm{He}$ 核轰击静止的 ${}^{7}\mathrm{Li}$ 核，先形成 ${}^{11}\mathrm B$，再分裂成 ${}^{10}\mathrm B$ 与中子；反应吸收 $Q=2.8\,\mathrm{MeV}$。求阈能。
+\label{r2ch02:pr:011}
+
+\FullTwoThreshold{0}
+\end{practicebox}
+
+
+\begin{practicebox}{开普勒运动的时间平均}
+\FullTwoBindNextFigure{full:c02:q:pr:012}
+
+求天体在一个开普勒周期内动能与引力势能的平均值。
+\label{r2ch02:pr:012}
+
+\FullTwoKepler{0}
+\end{practicebox}
+
+
+\begin{practicebox}{弱吸引气体的第二位力修正}
+\FullTwoBindNextFigure{full:c02:q:pr:013}
+
+若气体分子间存在微弱的球对称吸引势 $u(r)$，证明状态方程可写为
+\[
+ \left(p+\frac{a\nu^2}{V^2}\right)V=\nu RT,
+\]
+并讨论 $a$ 的形式。
+\label{r2ch02:pr:013}
+
+\FullTwoGas{0}
+\end{practicebox}
+
+
+\begin{practicebox}{磁场中的带电刚性偶极子}
+\FullTwoBindNextFigure{full:c02:q:pr:014}
+
+质量均为 $m$、电量分别为 $+q,-q$ 的两球用长 $l$ 的刚性轻杆相连，保持在一个平面内运动，受垂直于平面的匀强磁场 $\vect B$ 作用。体系的机械动量、对固定原点的角动量和动能分别为
+\[
+ \vect P=m\vect v_++m\vect v_-,\qquad
+ \vect L=\vect r_+\times m\vect v_++\vect r_-\times m\vect v_-,
+ \qquad E=\frac m2(v_+^2+v_-^2).
+\]
+判断三者是否守恒，并用质心位矢 $\vect R$ 及其导数、相对位矢 $\vect l=\vect r_+-\vect r_-$、角速度 $\vect\omega$ 和 $\vect B$ 表示相应导数。
+\label{r2ch02:pr:014}
+
+\FullTwoDipole{0}
+\end{practicebox}
+
+
+\section{分层训练：碰撞}
+\label{r2ch02:sec:practice-collision}
+
+\begin{practicebox}{弹性碰撞链的阻抗匹配}
+\FullTwoBindNextFigure{full:c02:q:pr:015}
+
+质量 $m_0$ 的质点以速度 $v$ 依次与 $n-1$ 个可任选质量的静止质点碰撞，最后撞上质量 $m_n$ 的静止质点。每次均为完全弹性正碰，且相邻质点只碰一次。怎样选择中间质量使 $m_n$ 的末速最大？并求此时各质点的末速度。
+\label{r2ch02:pr:015}
+
+\FullTwoCollisionChain{0}
+\end{practicebox}
+
+
+\begin{practicebox}{碰撞耗能与弹簧支承斜面}
+\FullTwoBindNextFigure{full:c02:q:pr:016}
+
+（1）两质点作非弹性正碰，碰前接触相对速率为 $v$，碰后分离相对速率为 $v'$，传递冲量为 $I$，求损失能量。
+
+（2）重力竖直向下，等腰直角斜面倚靠粗糙竖墙，下端由竖直弹簧支承，初始处于平衡。两直角边均长 $a$，墙面动摩擦因数 $\mu=0.5$；弹簧原长 $2a$、平衡长度 $a$，故斜面水平底边距地面 $a$。地面 $A$ 点在斜面最右端右侧 $2.5a$ 处，石子从 $A$ 抛出，在斜面斜边中点 $B$ 垂直斜面发生完全弹性碰撞；石子与斜面质量相等，碰后斜面向下。求石子反弹后的地面落点，以及弹簧相对于碰前平衡位置的最大再次压缩量。
+\label{r2ch02:pr:016}
+
+\figWedgeImpact
+\end{practicebox}
+
+
+\begin{practicebox}{铰接正六边形的冲量响应}
+\FullTwoBindNextFigure{full:c02:q:pr:017}
+
+六根全同均匀杆光滑铰接成正六边形。静止时在底边中点施加竖直瞬时冲量，使底边获得向上速度 $v$。求顶边速度 $v'$。
+\label{r2ch02:pr:017}
+
+\figHexagonImpulse
+\end{practicebox}
+
+
+\begin{practicebox}{带自转实心球的粗糙碰撞}
+\FullTwoBindNextFigure{full:c02:q:pr:018}
+
+半径 $R$ 的实心匀质球从球底离地高度 $h$ 处竖直下落，初始竖直速度为零，有绕水平轴的初角速度 $\omega_0$。球—地恢复系数为 $e$、摩擦因数为 $\mu$。求第二落点与第一落点的水平距离，并把反弹方向与地面的夹角 $\theta$ 和 $\omega_0$ 的关系画成图。
+\label{r2ch02:pr:018}
+
+\figSphereBounceQuestion
+\end{practicebox}
+
+
+\begin{practicebox}{飞行中 $\pi$ 介子的二体衰变（选读）}
+\FullTwoBindNextFigure{full:c02:q:pr:019}
+
+动量为 $200\,\mathrm{GeV}/c$ 的 $\pi$ 介子经 $\pi\to\mu+\nu$ 衰变。已知 $\tau_\pi=2.60\times10^{-8}\,\mathrm s$，$m_\pi c^2=139.6\,\mathrm{MeV}$，$m_\mu c^2=105.7\,\mathrm{MeV}$，中微子静质量忽略。求平均飞行距离、$\mu$ 相对母粒子方向的最大角度，以及中微子实验室动量范围。
+\label{r2ch02:pr:019}
+
+\FullTwoDecay{0}
+\end{practicebox}
+
+
+\begin{practicebox}{转板端点的周期横跳}
+\FullTwoBindNextFigure{full:c02:q:pr:020}
+
+“反复横跳”（Repetition Side Step）情景中，坂本在可绕中心自由转动的匀质木板上周期地从一端跳到另一端，每次起跳速度都垂直木板，人的质量等于木板质量。木板在竖直平面内转动，重力竖直向下。求实现图示左右对称周期运动时，起跳瞬间木板与竖直方向的夹角。
+\label{r2ch02:pr:020}
+
+\figSideStepQuestion
+\end{practicebox}
+
+
+\begin{practicebox}{墙—小块—大块间的频繁弹性碰撞}
+\FullTwoBindNextFigure{full:c02:q:pr:021}
+
+小物块质量为 $m$、初速 $u_0$，在固定墙和初始静止的大物块之间频繁碰撞。大物块质量 $M=km$，初距墙 $x_0$，地面完全光滑，每次碰撞完全弹性，且 $k\gg1$。求频繁碰撞近似下大物块到达 $x$ 的时间，并分别估计大小物块之间的碰撞次数和计入撞墙后的总碰撞次数。
+\label{r2ch02:pr:021}
+
+\figFrequentCollisions
+\end{practicebox}
+
+
+\endgroup

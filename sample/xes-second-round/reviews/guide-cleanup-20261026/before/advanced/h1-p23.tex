@@ -1,0 +1,30 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{B｜两种伯努利积分的条件}
+定常理想流体受单位质量势$\Phi$作用。
+(i) 若每条流线等熵，证明$u+p/\rho+v^2/2+\Phi$沿流线不变；
+(ii) 常密度不可压缩时，证明$p/\rho+v^2/2+\Phi$沿流线不变，且无旋时全场同常数。
+说明两式为何不能直接用于黏性耗散流。
+\Hfig{p23q}{\draw[->,DeepBlue](0,0)..controls(1,1.5)and(3,-.5)..(4,1);
+\fill(1,.6)circle(2pt)node[above]{$A$};\fill(3,.6)circle(2pt)node[below]{$B$};
+\node at(2,2){沿同一条流线比较};}{两种伯努利积分的条件的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h1:fig:p23q}中定常欧拉方程点乘$\vect v$：
+$\vect v\cdot\nabla(v^2/2+\Phi)=-(1/\rho)\vect v\cdot\nabla p$。
+热力学关系$\dd u=T\dd s+p\,\dd\rho/\rho^2$给
+$\dd(u+p/\rho)=T\dd s+\dd p/\rho$。
+同一流线上$\dd s=0$，故
+$\vect v\cdot\nabla(u+p/\rho+v^2/2+\Phi)=0$，完成第一式。
+等熵指质元的熵保持，并不要求宏观速度趋零。
+\Hfig{p23s}{\node[draw]at(0,0){$\rho=\text{常数}$};\draw[->](1.2,0)--(2.2,0);
+\node[draw]at(4,0){$B=p/\rho+v^2/2+\Phi$};
+\node at(2.4,1){$\nabla B=\vect v\times\vect\omega$};}{两种伯努利积分的条件的解图。}
+常密度时$\dd p/\rho$本身为全微分，第二式无需再引入内能或等熵假设。
+重排欧拉方程得图\ref{h1:fig:p23s}的$\nabla B=\vect v\times\vect\omega$；
+无旋时连通区域中$\nabla B=0$，故常数全场相同。
+有旋时只能保证$\vect v\cdot\nabla B=0$。
+黏性时欧拉方程多出应力散度，机械能经耗散转成内能，
+管流需加压降或损失项，不能把两端压强、速度、高度直接按无损式等同。
+\end{solution}
+\fi

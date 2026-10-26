@@ -1,0 +1,180 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "练1.16 moving basis acceleration 0",
+      "relative_error": 2.16322683547487e-08,
+      "tolerance": 3e-05
+    },
+    {
+      "check": "练1.16 moving basis acceleration 0.4",
+      "relative_error": 2.4499063923182255e-08,
+      "tolerance": 3e-05
+    },
+    {
+      "check": "练1.16 moving basis acceleration 1.3",
+      "relative_error": 1.1460187023813673e-08,
+      "tolerance": 3e-05
+    },
+    {
+      "check": "练1.13 both components of contact velocity 0.25",
+      "relative_error": 1.1661115599278339e-15,
+      "tolerance": 3e-05
+    },
+    {
+      "check": "练1.13 half-angle tangent geometry 0.25",
+      "relative_error": 1.0547118733938987e-15,
+      "tolerance": 3e-05
+    },
+    {
+      "check": "练1.13 both components of contact velocity 0.6",
+      "relative_error": 3.5415659957783777e-16,
+      "tolerance": 3e-05
+    },
+    {
+      "check": "练1.13 half-angle tangent geometry 0.6",
+      "relative_error": 2.220446049250313e-16,
+      "tolerance": 3e-05
+    },
+    {
+      "check": "练1.13 both components of contact velocity 1.05",
+      "relative_error": 4.13620255754227e-16,
+      "tolerance": 3e-05
+    },
+    {
+      "check": "练1.13 half-angle tangent geometry 1.05",
+      "relative_error": 2.220446049250313e-16,
+      "tolerance": 3e-05
+    },
+    {
+      "check": "练1.9 time and position equations 0",
+      "relative_error": 1.8485689169876556e-11,
+      "tolerance": 3e-05
+    },
+    {
+      "check": "练1.9 time and position equations 0.3",
+      "relative_error": 2.2910069865101983e-11,
+      "tolerance": 3e-05
+    },
+    {
+      "check": "练1.9 time and position equations 2",
+      "relative_error": 3.906669859405226e-12,
+      "tolerance": 3e-05
+    },
+    {
+      "check": "练1.9 time and position equations 5",
+      "relative_error": 1.6224799281872038e-11,
+      "tolerance": 3e-05
+    },
+    {
+      "check": "练1.9 resonant branch 0",
+      "relative_error": 3.598026722712047e-10,
+      "tolerance": 3e-05
+    },
+    {
+      "check": "练1.9 resonant branch 0.2",
+      "relative_error": 3.1193333943355175e-10,
+      "tolerance": 3e-05
+    },
+    {
+      "check": "练1.9 resonant branch 0.8",
+      "relative_error": 4.452211839962886e-11,
+      "tolerance": 3e-05
+    },
+    {
+      "check": "例1.3 bounded-angle extrema (0.4, 1.7, 0.2)",
+      "relative_error": 0.0,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "例1.3 bounded-angle extrema (0.4, 1.7, 1)",
+      "relative_error": 1.1250000930829174e-10,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "例1.3 bounded-angle extrema (0.4, 1.7, 0.9523809523809523)",
+      "relative_error": 1.0609065089050791e-16,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "例1.3 bounded-angle extrema (0.4, 1.7, 3)",
+      "relative_error": 2.6502899506158156e-16,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "例1.3 bounded-angle extrema (0.4, 1.7, 6)",
+      "relative_error": 2.336543031108518e-16,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "例1.3 bounded-angle extrema (1, 2, 0.2)",
+      "relative_error": 0.0,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "例1.3 bounded-angle extrema (1, 2, 1)",
+      "relative_error": 0.0,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "例1.3 bounded-angle extrema (1, 2, 0.6666666666666666)",
+      "relative_error": 9.08364292875128e-17,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "例1.3 bounded-angle extrema (1, 2, 3)",
+      "relative_error": 0.0,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "例1.3 bounded-angle extrema (1, 2, 6)",
+      "relative_error": 0.0,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "例1.3 bounded-angle extrema (1.2, 1.2, 0.2)",
+      "relative_error": 0.0,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "例1.3 bounded-angle extrema (1.2, 1.2, 1)",
+      "relative_error": 0.0,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "例1.3 bounded-angle extrema (1.2, 1.2, 0.8333333333333334)",
+      "relative_error": 0.0,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "例1.3 bounded-angle extrema (1.2, 1.2, 3)",
+      "relative_error": 0.0,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "例1.3 bounded-angle extrema (1.2, 1.2, 6)",
+      "relative_error": 0.0,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "rolling drawing tangent",
+      "relative_error": 2.4227066319770785e-07,
+      "tolerance": 3e-05
+    },
+    {
+      "check": "例1.5 arc inversion 0",
+      "relative_error": 0.0,
+      "tolerance": 3e-05
+    },
+    {
+      "check": "例1.5 arc inversion 0.8",
+      "relative_error": 1.2257120518027192e-16,
+      "tolerance": 3e-05
+    },
+    {
+      "check": "例1.5 arc inversion 2.5",
+      "relative_error": 0.0,
+      "tolerance": 3e-05
+    }
+  ]
+}

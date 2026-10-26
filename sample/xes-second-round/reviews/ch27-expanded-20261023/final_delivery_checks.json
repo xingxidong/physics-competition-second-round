@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-24",
+  "source_tex_sha256": {
+    "ch27-collisions.tex": "765259b50525402e175356f299aaf1595075748a11ab48b6f6b75bac411b4a5a",
+    "ch27-continuum.tex": "85f153d40a074f2a5c21760fb1d7d5a7c29ffbb63cafa135fe8ee3de4a47476e",
+    "ch27-diagrams.tex": "96efb15702071187280acbc92e012a7c758e55717580bf145e9936d4f929c35a",
+    "ch27-dynamics.tex": "16e0eab23baf53a888c283b190369ffdfee16d3c559435a797029b364748d55b",
+    "ch27-examples.tex": "87db592ceabd54a045eaa5e594b8a28e00486d8107a2c322c3db3b22ea791f0c",
+    "ch27-kinematics.tex": "e180fb553637a1ee78558bbae8831f46dd9e0ce493eae7e9c8eaa08f264729a8",
+    "ch27-practice.tex": "bab189de5ade4c3b355c2cb85e7877d8e5a3e0ef6ddc683697c6f4bae9e76629",
+    "ch27-solutions.tex": "4a2a1dad3dec2b8d589330d5c02e3798f32517f0a544ad53f81faed5bf44ffe7",
+    "ch27.tex": "eadde9dae7e66ae5ec9a2fefdada2c28744eb76e7ba9d5ed0046ae1af823c38f"
+  },
+  "pdf_sha256": {
+    "chapter-27-sample": "98e671f34afd9532cd0197e0a2b9db0340ffcd0ad255a034c91b819f283f1633",
+    "chapter-27-training-sample": "306a1436169c48de4c7fb2b7320b9ca5381c1579a8c9cc2af3605fc2b8cbad26"
+  },
+  "editable_zip_sha256": "e916b2ab38c47587e5b32dda57ee1706674f9ae2bb3306026bd4a6ff157c0265",
+  "metadata_sha256": "cc61884069e30a4c25a1678f7eb38df41ddaad7f64a9cd58fb9049e6d3a2b9c0",
+  "chapter_status_sha256": "de2327a29557d526cc9871f06ed02860338e7bcaeebf5275a370093d697d45d7",
+  "evidence_sha256": {
+    "reviews/ch27-expanded-20261023/source_audit.json": "5933c49c7cb6a9a44c3e9ba589eb82ffbfc794d2884620cf10f1a954e423e78b",
+    "reviews/ch27-expanded-20261023/editorial_review.json": "baf0bbc3c46e0a4adb2386c7fb60cff387273c4b52fe410893bd5b8255b50982",
+    "reviews/ch27-expanded-20261023/content_checks.json": "81af5621159ac297a85dc80addfe9307cb9bcee2bb3a1fbea092c79fb8cde051",
+    "reviews/ch27-expanded-20261023/physics_checks.json": "5a2005d274455fc1ff88c5ab9f22bcc22ce5aabe1ddd5499c2c1fa30a3627a36",
+    "reviews/ch27-expanded-20261023/pdf_checks.json": "fe68b834444d595cfbe1018afbf25d873ee8bae13998583a890f009a0d710abb",
+    "reviews/ch27-expanded-20261023/visual_review.json": "afe2cf7f37fd2159cbf26b871c8fbed6c3990cf617036eb5c6e841ebc13b24b6",
+    "reviews/ch27-expanded-20261023/package_checks.json": "3709addca68c7797887cc65780d1aa12a6ce00368392786a4399bcc47ff28667",
+    "reviews/ch27-expanded-20261023/bundle_compile_checks.json": "410275c547155e2c8a57f8c31bb56479d764e7555ffe279021e76451289e5029"
+  },
+  "protected_source_files": 279,
+  "unchanged_previous_outputs": 63,
+  "document_sha256": {
+    "README.md": "21fb9ef5a291abb967ac7e5734639583b83d2a5dd0a3beb9e0f87132d86d0c0a",
+    "sample/xes-second-round/README.md": "fa0449993a1a44fadb4d0b5793b5a4ae455479953d42802ee437f67f7bd205c9",
+    "output/pdf/二轮/审阅样章/README.md": "6af7ceeaaa8a579536827abf4a58e669bc947bfc0947a45395270bad77722470",
+    "output/pdf/二轮/审阅样章/第27章交付清单.md": "40d97de8810e23d607b53a185e2b1f2df677122f2810babc7205e7680c3a2303",
+    "sample/xes-second-round/reviews/ch27-expanded-20261023/README.md": "8dab92efc5c74877057d437b8ee53c8976fcdeb2bb2bf27b72fbf6731d5c2219"
+  },
+  "other_chapters_unchanged": true,
+  "release_status": "not_ready",
+  "next_chapter": 28,
+  "unresolved_findings": []
+}

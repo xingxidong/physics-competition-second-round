@@ -1,0 +1,25 @@
+{
+  "prefix": "2026-10-24：后续H5《光学》、H6《近代物理》全部完成，两章共56页含详解讲义、10页训练册，22例26练48份图文解答、130幅讲义TikZ图。H6全部18道原题及分问已保留，141组核验及42文件源码包双入口独立编译通过。见[H5—H6交付清单](/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/H5—H6交付清单.md)。现有高阶目录已完成至H6末章。",
+  "readmes": [
+    {
+      "path": "README.md",
+      "baseline": "root-README.md"
+    },
+    {
+      "path": "sample/xes-second-round/README.md",
+      "baseline": "project-README.md",
+      "row": "| 高阶 H6 近代物理 | 28 | 5 | 审阅样章 |"
+    },
+    {
+      "path": "output/pdf/二轮/审阅样章/README.md",
+      "baseline": "output-README.md",
+      "row": "| 高阶 H6 近代物理 | [28页](/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_H6_近代物理_含详解.pdf) | [5页](/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_H6_近代物理_无解答.pdf) | 11 / 14 / 25 | 65 |"
+    }
+  ],
+  "documents": [
+    "sample/xes-second-round/reviews/h6-expanded-20261024/README.md",
+    "output/pdf/二轮/审阅样章/H6交付清单.md",
+    "output/pdf/二轮/审阅样章/H5—H6交付清单.md",
+    "output/pdf/二轮/审阅样章/H5交付清单.md"
+  ]
+}

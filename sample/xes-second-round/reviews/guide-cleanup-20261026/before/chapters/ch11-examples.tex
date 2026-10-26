@@ -1,0 +1,208 @@
+\section{例题与方法选择}
+\label{r2ch11:examples}
+\begin{examplebox}{化学式单位与晶格热容}
+\FullElevenBindNextFigure{full:c11:q:ex:01}
+\label{r2ch11:ex:01}
+有 $0.50\,\mathrm{mol}$ 氯化钠晶体，在经典晶格热容近似成立、热膨胀可忽略的温区，从 $300\,\mathrm K$ 加热到 $350\,\mathrm K$。求所需热量。若误把“每摩尔热容 $3R$”直接用于氯化钠化学式单位，会发生什么错误？
+
+\FullElevenAtomsQ
+\end{examplebox}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:ex:01}
+\FullElevenAtomsS
+结合题设图~\ref{full:c11:q:ex:01}与解答图~\ref{full:c11:s:ex:01}，题图的一个计量单元含两种原子实，解答图把单元数乘以每单元的原子数；晶格能量的三个方向属于每个原子，不属于每个化学式单位。
+
+
+每个化学式单位含一个钠离子和一个氯离子，原子实的物质的量为 $\nu_a=2\times0.50=1.00\,\mathrm{mol}$。三维晶格中每个原子有三个动能和三个势能平方项，经典平均热能为 $3k_BT$。所以样品热容
+\[
+ C_V=3\nu_aR=24.943\,\mathrm{J\,K^{-1}}.
+\]
+温区内热容取常数，$Q=C_V(350-300)=1.247\times10^3\,\mathrm J$。若把 $0.50\,\mathrm{mol}$ 化学式单位当成同样多的原子，所得 $623.6\,\mathrm J$ 少了一半。这不是氯化钠多出气体分子的转动自由度，而是晶格粒子数本来有两倍。采用实测 $C_p(T)$ 时则应按样品的化学计量单位积分，不能再额外乘两倍。
+\end{solution}
+
+\begin{examplebox}{两端固定的串联双杆}
+\FullElevenBindNextFigure{full:c11:q:ex:02}
+\label{r2ch11:ex:02}
+两杆串联接在刚性支座之间，初始无应力。两杆均有截面积 $A=1.0\,\mathrm{cm^2}$，长度均为 $0.50\,\mathrm m$，参数为 $E_1=200\,\mathrm{GPa}$、$\alpha_1=12\times10^{-6}\,\mathrm{K^{-1}}$，$E_2=100\,\mathrm{GPa}$、$\alpha_2=20\times10^{-6}\,\mathrm{K^{-1}}$。均匀升温 $50\,\mathrm K$，求内力及两杆实际长度变化。忽略支座形变和失稳。
+
+\FullElevenSeriesQ
+\end{examplebox}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:ex:02}
+\FullElevenSeriesS
+结合题设图~\ref{full:c11:q:ex:02}与解答图~\ref{full:c11:s:ex:02}，题图中的两端间距固定而接头可以移动，解答图将每根杆的热伸长与弹性缩短分别画出；两段实际变化相消，共同轴向力由这个长度约束确定。
+
+
+串联杆无中间外力，轴向力相同，记拉力为 $F$，压缩将对应负值。每杆的实际伸长为自由热伸长加弹性伸长：
+\[
+ \Delta L_i=\alpha_i L_i\Delta T+\frac{FL_i}{AE_i}.
+\]
+支座间距固定，$\Delta L_1+\Delta L_2=0$，所以
+\[
+ F=-\frac{(\alpha_1L_1+\alpha_2L_2)\Delta T}
+ {L_1/(AE_1)+L_2/(AE_2)}=-1.067\times10^4\,\mathrm N.
+\]
+这里自由热伸长之和为 $0.800\,\mathrm{mm}$，总轴向柔度为 $0.50/(10^{-4}\times200\times10^9)+0.50/(10^{-4}\times100\times10^9)=7.50\times10^{-8}\,\mathrm{m/N}$，所以负的内力恰好抵消这段自由伸长。共同应力 $s=F/A=-106.7\,\mathrm{MPa}$。杆1自由伸长 $0.300\,\mathrm{mm}$，弹性缩短 $0.267\,\mathrm{mm}$，实际伸长 $+0.0333\,\mathrm{mm}$；杆2自由伸长 $0.500\,\mathrm{mm}$，弹性缩短 $0.533\,\mathrm{mm}$，实际变化为 $-0.0333\,\mathrm{mm}$。升温并不保证每根受约束杆都变长，两个实际变化相加为零是直接的兼容检验。
+\end{solution}
+
+\begin{examplebox}{连通管测量液体膨胀系数}
+\FullElevenBindNextFigure{full:c11:q:ex:03}
+\label{r2ch11:ex:03}
+U形管两端敞开，装同一种液体，两臂温度均匀且分别为 $T_1=20\,^{\circ}\mathrm C$、$T_2=80\,^{\circ}\mathrm C$。从共同参考水平起，两液柱高度为 $h_1=20.00\,\mathrm{cm}$、$h_2=20.96\,\mathrm{cm}$。采用 $V(T)=V(0)[1+\beta T]$，忽略弯月面、玻璃膨胀及底部连接区的附加压差，求 $\beta$。
+
+\rTwoElevenUTube
+\end{examplebox}
+
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:ex:03}
+\FullElevenUTubeS
+结合题设图~\ref{full:c11:q:ex:03}与解答图~\ref{full:c11:s:ex:03}，题图的两液面从同一水平量高，解答图把两臂截成独立液柱；上端均受大气压，底部压强相等，所以较热、较轻的一臂必须更高。
+
+
+开口处压强相同，参考水平处压力相等，$\rho_1gh_1=\rho_2gh_2$。质量不变时 $\rho_i=\rho(0)/(1+\beta T_i)$。消去 $\rho(0)$ 与 $g$，得到
+\[
+ \frac{h_1}{1+\beta T_1}=\frac{h_2}{1+\beta T_2},\quad
+ \beta=\frac{h_2-h_1}{h_1T_2-h_2T_1}
+ =8.130\times10^{-4}\,\mathrm{K^{-1}}.
+\]
+分式交叉相乘的中间式为 $h_1+\beta h_1T_2=h_2+\beta h_2T_1$，故 $\beta(h_1T_2-h_2T_1)=h_2-h_1$。分母采用同一厘米长度单位后为 $20.00\times80-20.96\times20=1180.8\,\mathrm{cm\,K}$，分子为0.96 cm，得到上式的系数。较热一侧密度较小，需要较高液柱才能给出同一压力，符合结果。摄氏温度在此只因为体积关系明确以 $0\,^{\circ}\mathrm C$ 为基准；温差一度等于一开尔文。若改以 $20\,^{\circ}\mathrm C$ 为基准，则线性模型下的系数变为 $\beta_{20}=\beta/(1+20\beta)=8.00\times10^{-4}\,\mathrm{K^{-1}}$，两种写法给出相同密度比。
+\end{solution}
+
+\begin{examplebox}{定温拉伸液膜的功与热}
+\FullElevenBindNextFigure{full:c11:q:ex:04}
+\label{r2ch11:ex:04}
+两面液膜的活动边长 $l=5.0\,\mathrm{cm}$，在 $300\,\mathrm K$ 下可逆移动 $\Delta x=2.0\,\mathrm{cm}$。表面张力为 $\sigma=0.030\,\mathrm{N\,m^{-1}}$，温度导数 $\sigma'=-1.0\times10^{-4}\,\mathrm{N\,m^{-1}\,K^{-1}}$。忽略体相的能量变化，求外界功、吸热和表面内能增量。
+
+\rTwoElevenFilm
+\end{examplebox}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:ex:04}
+结合题设图~\ref{full:c11:q:ex:04}与解答图~\ref{full:c11:s:ex:04}，题图标出活动边向右的外拉力与向左的液膜合力，解答图的窄条是每面新增面积；两面的面积同时增加，而热量另由表面熵变化确定。
+
+
+图~\ref{r2ch11:fig:film-work-solution} 中，活动边移动 $\Delta x$，每一面新增面积为 $l\Delta x$，两面总面积增加 $\Delta A=2l\Delta x=2.0\times10^{-3}\,\mathrm{m^2}$。两面表面张力都向左拉活动边，合力为 $2\sigma l$，外力缓慢向右移动它，故输入功为 $W_{\rm in}=\int2\sigma l\dd x=\sigma\Delta A=6.0\times10^{-5}\,\mathrm J$。
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\footnotesize]
+\fill[PaleBlue](0,0)rectangle(4,2);\fill[PaleGold](4,0)rectangle(5,2);
+\draw[thick](5,0)--(0,0)--(0,2)--(5,2);\draw[TextGray,dashed](4,0)--(4,2);
+\draw[very thick](5,0)--(5,2);\draw[<->](5.5,0)--(5.5,2)node[midway,right]{$l$};
+\draw[<->](4,-.4)--(5,-.4)node[midway,below]{$\Delta x$};
+\draw[vector](5,1.2)--(6.6,1.2)node[right]{$F_{\rm ext}$};
+\draw[vector](5,.6)--(3.6,.6)node[left]{$2\sigma l$};
+\node at(2,1.5){液膜有两面};
+\end{tikzpicture}
+\bookcaption{例11.4的功图：阴影窄条是每一面的新增面积，力的方向与外界输入功一致。\ifcsname FullElevenLegacyr2ch11:fig:film-work-solution\endcsname\else\label{r2ch11:fig:film-work-solution}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:film-work-solution\endcsname{1}\fi}\end{minipage}\end{center}
+为确定热量，不能把表面自由能直接当作内能。对固定组成的可逆表面，$\dd F_s=-S_s\dd T+\sigma\dd A$，故Maxwell关系给出 $(\partial S_s/\partial A)_T=-(\partial\sigma/\partial T)_A=-\sigma'$。本题在恒温下增加面积，因而 $\Delta S_s=-\sigma'\Delta A=2.0\times10^{-7}\,\mathrm{J\,K^{-1}}$，可逆恒温吸热
+\[
+ Q=T\Delta S_s=6.0\times10^{-5}\,\mathrm J.
+\]
+由第一定律，$\Delta U_s=Q+W_{\rm in}=1.2\times10^{-4}\,\mathrm J$。也可直接用 $\Delta U_s=(\sigma-T\sigma')\Delta A$ 复核。把表面自由能当成内能会漏掉吸热；把液膜当成一面会把三个结果都少算一半。
+\end{solution}
+
+\begin{examplebox}{外压降低后的球形肥皂泡}
+\FullElevenBindNextFigure{full:c11:q:ex:05}
+\label{r2ch11:ex:05}
+一个半径 $R_0=1.00\,\mathrm{mm}$ 的球形薄膜气泡，初始外压 $p_0=1.00\times10^5\,\mathrm{Pa}$，$\sigma=0.025\,\mathrm{N\,m^{-1}}$。在保持气体物质的量和温度不变的条件下，缓慢将外压降到零。求理想模型下最终半径。忽略膜厚、重力、蒸发和膜破裂。
+
+\rTwoElevenBubble
+\end{examplebox}
+
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:ex:05}
+\FullElevenBubbleS
+结合题设图~\ref{full:c11:q:ex:05}与解答图~\ref{full:c11:s:ex:05}，题图保持气体数量和温度，解答曲线按外压下降方向追踪平衡半径；始终使用气体内压等于外压加薄膜压差，外压为零时内压仍不为零。
+
+
+气体压强不是外压，初始 $p_{g0}=p_0+4\sigma/R_0$。用理想气体的恒温关系消去气体物质的量，任意平衡状态满足
+\[
+ (p_e+4\sigma/R)R^3=(p_0+4\sigma/R_0)R_0^3.
+\]
+最终 $p_e=0$，因而 $4\sigma R_f^2=p_0R_0^3+4\sigma R_0^2$，
+\[
+ R_f=R_0\sqrt{1+\frac{p_0R_0}{4\sigma}}
+ =R_0\sqrt{1001}=31.64\,\mathrm{mm}.
+\]
+最终内压仍为 $4\sigma/R_f\simeq3.16\,\mathrm{Pa}$，并非零。最终外压为零时，略去与半径无关的参考项，自由能为
+\[
+F(R)=-nRT\ln(V/V_*)+8\pi\sigma R^2,\qquad V=4\pi R^3/3.
+\]
+因此 $F_R=-3nRT/R+16\pi\sigma R$，平衡给 $3nRT=16\pi\sigma R_f^2$。再求导并代入这一平衡条件，
+\[
+F_{RR}(R_f)=3nRT/R_f^2+16\pi\sigma=32\pi\sigma>0.
+\]
+故此简化模型的径向平衡稳定。这里的稳定性保持气体数量、温度不变，只讨论半径微扰；真实薄膜能否在大面积下保持张力和完整性，仍取决于材料条件。
+\end{solution}
+
+\begin{examplebox}{倾斜毛细管的高度与液柱长度}
+\FullElevenBindNextFigure{full:c11:q:ex:06}
+\label{r2ch11:ex:06}
+细管半径 $r=0.50\,\mathrm{mm}$，与水平面成 $30^\circ$，插入大液槽。给定 $\rho=1000\,\mathrm{kg\,m^{-3}}$、$\sigma=0.072\,\mathrm{N\,m^{-1}}$、接触角 $60^\circ$，取 $g=9.8\,\mathrm{m\,s^{-2}}$。求液面竖直升高与沿管长度，忽略弯月面液量。
+
+\FullElevenInclinedQ
+\end{examplebox}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:ex:06}
+\FullElevenInclinedS
+结合题设图~\ref{full:c11:q:ex:06}与解答图~\ref{full:c11:s:ex:06}，两图均取管轴与水平成30度；竖直压头使用 $h$，沿管距离使用 $\ell$，二者由直角三角形相连，管径与接触角只决定毛细压差。
+
+
+弯月面附加压差的大小为 $2\sigma\cos\theta/r$，由同一高度处内外压差为零及静水关系，$\rho gh=2\sigma\cos\theta/r$。代入得 $h=1.469\times10^{-2}\,\mathrm m=1.469\,\mathrm{cm}$。沿管长度 $\ell=h/\sin30^\circ=2.939\,\mathrm{cm}$。倾斜改变长度而不改变给定曲率与静水压所决定的竖直高度。若管长度不足 $\ell$、槽面明显下降或液体抵达封闭端，原来的边界条件便须重写。
+\end{solution}
+
+\begin{examplebox}{低温热容数据中的两种贡献}
+\FullElevenBindNextFigure{full:c11:q:ex:07}
+\label{r2ch11:ex:07}
+某普通金属按每摩尔原子计量的热容满足 $C_m=\gamma T+\beta_DT^3$。测得 $T=2\,\mathrm K$ 时 $C_m/T=3.8\times10^{-3}\,\mathrm{J\,mol^{-1}\,K^{-2}}$，$T=4\,\mathrm K$ 时为 $6.2\times10^{-3}$，单位相同。求两系数、德拜温度和电子项等于晶格项的温度；并求 $3\,\mathrm K$ 下摩尔热容。
+
+\FullElevenFitQ
+\end{examplebox}
+
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:ex:07}
+\rTwoElevenFit
+结合题设图~\ref{full:c11:q:ex:07}与解答图~\ref{full:c11:s:ex:07}，题图只标已测两点，解答图才把相同数据连成直线并外推；横坐标是 $T^2$，因而直线斜率给晶格系数，截距给电子系数。
+
+
+线性化得 $C_m/T=\gamma+\beta_DT^2$，两点横坐标是4和16，而不是2和4。相减得 $\beta_D=2.0\times10^{-4}\,\mathrm{J\,mol^{-1}\,K^{-4}}$，回代得 $\gamma=3.0\times10^{-3}\,\mathrm{J\,mol^{-1}\,K^{-2}}$。按每摩尔原子计量，式\eqref{r2ch11:debye}给出
+\[
+ \Theta_D=\left(\frac{12\pi^4R}{5\beta_D}\right)^{1/3}=213.4\,\mathrm K.
+\]
+两项相等满足 $\gamma T=\beta_DT^3$，正温度解为 $T_* =\sqrt{\gamma/\beta_D}=3.873\,\mathrm K$。$3\,\mathrm K$ 时电子项为 $0.0090$，晶格项为 $0.0054$，总热容 $0.0144\,\mathrm{J\,mol^{-1}\,K^{-1}}$。测量温度远小于 $\Theta_D$，低温展开自洽；如果化学式单位含多个原子，应先调整德拜式的原子数归一化。
+\end{solution}
+
+\begin{examplebox}{交替弹簧链的声学支与光学支}
+\FullElevenBindNextFigure{full:c11:q:ex:08}
+\label{r2ch11:ex:08}
+一维链原子质量均为 $m$，最近邻弹簧交替为 $K_1=10K$ 和 $K_2=K$，原胞长度为 $a$。设第 $n$ 个原胞的两个位移为 $u_n,v_n$，强弹簧连接 $u_n,v_n$，弱弹簧连接 $v_n,u_{n+1}$。求两支色散，并求零波数、区边频率和长波声速。
+
+\rTwoElevenAlternating
+\end{examplebox}
+
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:ex:08}
+结合题设图~\ref{full:c11:q:ex:08}与解答图~\ref{full:c11:s:ex:08}，题图明确强键在原胞内部、弱键跨原胞连接，解答图的两支频率来自这两类相邻作用；两个零波数振型分别同相、反相，不能将两支计数再乘原子数。
+
+
+先写每个原子的邻居，避免只凭单原子链的公式猜测：
+\[
+ m\ddot u_n=K_1(v_n-u_n)+K_2(v_{n-1}-u_n),\quad
+ m\ddot v_n=K_1(u_n-v_n)+K_2(u_{n+1}-v_n).
+\]
+代入 $u_n=U\e^{\ii(qna-\omega t)}$、$v_n=V\e^{\ii(qna-\omega t)}$，得齐次方程
+\[
+ \begin{pmatrix}K_1+K_2-m\omega^2&-(K_1+K_2\e^{-\ii qa})\\
+ -(K_1+K_2\e^{\ii qa})&K_1+K_2-m\omega^2\end{pmatrix}
+ \binom UV=0.
+\]
+非零振型要求行列式为零。两个非对角元的乘积是 $(K_1+K_2\e^{-\ii qa})(K_1+K_2\e^{\ii qa})=K_1^2+K_2^2+2K_1K_2\cos qa$，因此 $(K_1+K_2-m\omega^2)^2$ 等于这个非负实数。开方取两个符号并解出 $\omega^2$，得到
+\[
+ \omega_\pm^2=\frac{K_1+K_2\pm\sqrt{K_1^2+K_2^2+2K_1K_2\cos qa}}{m}.
+\]
+在 $q=0$，两支为0和 $\sqrt{22K/m}$，对应原胞内同向和反向振动；在 $q=\pi/a$，两支为 $\sqrt{2K/m}$、$\sqrt{20K/m}$。小 $q$ 下，把根号展开为 $(K_1+K_2)-K_1K_2(qa)^2/[2(K_1+K_2)]$，声学支因此满足
+\[
+ \omega_-\simeq c_s|q|,\qquad
+ c_s=a\sqrt{\frac{K_1K_2}{2m(K_1+K_2)}}=a\sqrt{\frac{5K}{11m}}.
+\]
+$N$ 个原胞有 $2N$ 个位移自由度，恰好对应两支各 $N$ 个模式；不能在两支计数之后再把每个原子增加一个模式。图中频率极限与以上四个端点一致。
+\rTwoElevenBranches
+\end{solution}

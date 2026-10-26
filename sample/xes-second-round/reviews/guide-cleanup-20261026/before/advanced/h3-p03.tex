@@ -1,0 +1,27 @@
+\Mspace{11\baselineskip}
+\begin{practicebox}{A｜霍奇对偶恢复内积}
+在三维定向欧氏空间中，采用正交单位基及体积形式
+$\Omega=e^1\wedge e^2\wedge e^3$，证明
+$*(u^\flat\wedge *v^\flat)=u\cdot v$。
+\Mfig{p03q}{
+\draw[->](0,0)--(2,0)node[right]{$u$};\draw[->](0,0)--(1.2,1.1)node[above]{$v$};
+\draw[fill=PaleBlue](3,0)--(4.5,0)--(5.1,.8)--(3.6,.8)--cycle;
+\node[above]at(4.1,1){$*v^\flat$};
+}{把$v$对偶为有向面积形式后，与$u$楔积产生有向体积。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+按图\ref{h3:fig:p03q}约定写$u^\flat=u_ie^i,v^\flat=v_ie^i$，
+则$*v^\flat=v_1e^2\wedge e^3+v_2e^3\wedge e^1+v_3e^1\wedge e^2$。
+与$u^\flat$楔积时，含重复基形式的项全为零；余下三个循环排列都与$\Omega$同向。
+故$u^\flat\wedge*v^\flat=(u_1v_1+u_2v_2+u_3v_3)\Omega$。
+\Mfig{p03s}{
+\node[draw](a)at(0,0){$(u\cdot v)\Omega$};
+\node[draw,fill=PaleBlue](b)at(5,0){$u\cdot v$};\draw[->](a)--node[above]{$*\Omega=1$}(b);
+}{解图：最后一次对偶把有向体积形式化为其标量系数。}
+图\ref{h3:fig:p03s}再作用$*$即得结论。
+这里先用欧氏度量将向量变成一形式；省略$\flat$时也必须保留这层含义。
+改变空间定向会同时改变两次霍奇对偶，最终内积不变。
+\end{solution}
+\fi
+

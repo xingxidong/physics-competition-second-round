@@ -1,0 +1,35 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{C｜涡量方程的源项与拉伸}
+从无黏性流体的欧拉方程出发，体力保守。
+推导涡量的随体导数，给出正压流体的简式及矩阵式；
+用刚性转动核对涡量与局部角速度的因子。
+\Hfig{p21q}{\draw[thick,DeepBlue](0,0)ellipse(.8 and .3);
+\draw[thick,DeepBlue](0,2)ellipse(.5 and .2);
+\draw(-.8,0)--(-.5,2);\draw(.8,0)--(.5,2);
+\draw[->](1.3,.3)--(1.3,1.8)node[right]{涡管拉伸};}{涡量方程的源项与拉伸的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+使用$\nabla\times[(\vect v\cdot\nabla)\vect v]
+=-\nabla\times(\vect v\times\vect\omega)$和$\nabla\cdot\vect\omega=0$，
+对$\partial_t\vect v+(\vect v\cdot\nabla)\vect v=-\nabla p/\rho-\nabla\Phi$取旋度：
+\[
+ \frac{D\vect\omega}{Dt}
+ =(\vect\omega\cdot\nabla)\vect v
+ -(\nabla\cdot\vect v)\vect\omega+
+ \frac{\nabla\rho\times\nabla p}{\rho^2}.
+\]
+最后一项是斜压源，只有正压或两梯度平行时才消失。
+\Hfig{p21s}{\draw[->](-1.3,0)--(1.5,0)node[right]{$x$};
+\draw[->](0,-1.2)--(0,1.5)node[above]{$y$};
+\draw[->,DeepBlue](1,0)--(1,.8);\draw[->,DeepBlue](0,1)--(-.8,1);
+\node at(3.6,.7){$\vect v=(-\Omega y,\Omega x,0)$};\node at(3.6,-.2){$\omega_z=2\Omega$};}{涡量方程的源项与拉伸的解图。}
+图\ref{h1:fig:p21q}的拉伸项为$G\vect\omega$。
+由于$W\vect\omega=(\vect\omega/2)\times\vect\omega=0$，正压时可写
+$D\vect\omega/Dt=(D-\operatorname{tr}D\,1)\vect\omega$。
+图\ref{h1:fig:p21s}的刚性转动给$D=0$、$\vect\omega=2\Omega\vect e_z$，涡量保持，
+而局部转动角速度为$\Omega\vect e_z$。
+若最初无旋且正压、无黏性、无奇异边界源，方程齐次，光滑解中涡量保持为零；
+去掉这些前提则不能推出无旋性永久保持。
+\end{solution}
+\fi

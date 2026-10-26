@@ -1,0 +1,90 @@
+{
+  "status": "sample_reviewed",
+  "completed_on": "2026-10-04",
+  "revision": "expanded-statics-with-redrawn-figures-and-model-audit",
+  "scope": "第3章审阅稿；非全书发布",
+  "artifacts": {
+    "chapter-03-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第03章_静力学_含详解.pdf",
+      "sha256": "06a2adc682008746214696e5590672a9e7af88daf1692bc86b28b0adf0f9f01b",
+      "pages": 52
+    },
+    "chapter-03-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第03章_静力学_无解答.pdf",
+      "sha256": "fae6291cfe6e96e6c34dd7fae0760441979fb58dae0826e20552b41879080283",
+      "pages": 8
+    }
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch03-analytical-detail.tex": "5c1c790e9d7f67a064237ff6ca9d12e96ea245dbf95820afd13961b7281f072f",
+    "chapters/ch03-constraint-detail.tex": "f7904cb1e4fb6dbf1256e9a4ff8a04b3b6e700743e2d405917d3427b3871ee1e",
+    "chapters/ch03-diagrams.tex": "78edc38f647e71e056e2824d6b0ea088c5d54fdac448338f80abafb59aa3276c",
+    "chapters/ch03-examples.tex": "a840aad01ec64191499a478c7f8e12f88a3d22d27cdb1b69d320f3caf6e6fe71",
+    "chapters/ch03-force-detail.tex": "4d1d88612182a1ca131cbcb1dc0ff1edc9dd634db9987df71e41ef1ae96a5370",
+    "chapters/ch03-practice.tex": "bc3e2a539bc5015a503ad6413d72a53b8406ddaa44a04fa6a8e3ca539dd329fa",
+    "chapters/ch03-solutions.tex": "9170047e97d3dccf41b01835b504d1aaeb76611a6ec85e7519be50c4ceef6926",
+    "chapters/ch03-statics-detail.tex": "ed7c805133eda1ab1fefb339ce27d4e4f9a8c3df2e023aae454dd272f2d3d908",
+    "chapters/ch03-theory.tex": "75c19dc3d94ed7805e676c55ed94c452acb96cf66a88f19478277a2bdb8d29a1",
+    "chapters/ch03-virtual-detail.tex": "77d6291b53ec337331816aeb11d0750397beb6940f0add60da7fc958f2f716b1",
+    "chapters/ch03.tex": "f3f750fd4b6ceca082162f55016f195d2454815e7a3425d1b8d2b6a08f0515e4",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "evidence_sha256": {
+    "reviews/ch03-expanded-20261004/README.md": "9e31708620d4117b2efcaddd2dfc535ce962856908824120862799eb410af6b5",
+    "reviews/ch03-expanded-20261004/before.json": "74f83c37254f155f1ae17d4717cb9755a922b8aaeeb3476d1dfc6a71d306a2f1",
+    "reviews/ch03-expanded-20261004/build_sample.py": "e5ea10366f5f2f63c716cabe874c40213b4db1635962bc1d140b3e4d4bab3c07",
+    "reviews/ch03-expanded-20261004/check_content.py": "1d7f49b2e88d3941be864a916bb37fc13cc0483fd8a5925f1bc552ea4df434b0",
+    "reviews/ch03-expanded-20261004/check_physics.py": "0569e855111c9bc3e7903bbea8c69468eb421b5030671f945412eeac93b1a029",
+    "reviews/ch03-expanded-20261004/check_sample.py": "cdedc61a6e12e52d0503d6cb0ec07824cf0e402141a813d8b9d29f05ff0795c1",
+    "reviews/ch03-expanded-20261004/content_checks.json": "80c07175a453c2e6923067b7f3e6c231380af566df7b2e12de71b826cf60350c",
+    "reviews/ch03-expanded-20261004/finalize.py": "9779d1f339069ee2d3253cfe4f55192b74aecbec6d81c19c49fbfc6f2a3cfce5",
+    "reviews/ch03-expanded-20261004/pdf_checks.json": "d0e7338aaae58996ed7f7d5dfe1ba13616f5788814d087254c27ec94def8feef",
+    "reviews/ch03-expanded-20261004/physics_checks.json": "8343039e2c1b9ba4db1e64f7b24f06bcb6375749ef83b310cb6f06211a0678a3",
+    "reviews/ch03-expanded-20261004/previous_review.json": "7e73308428da900148ab96e28221cd65349625ebbfeebdc1fb03671f1a2a3349",
+    "reviews/ch03-expanded-20261004/render/chapter-03-sample-contact-01.jpg": "63b7e0a22a07985eb0628d4bb95168b6a9eb4482080da2577485243cef10e6bc",
+    "reviews/ch03-expanded-20261004/render/chapter-03-sample-contact-02.jpg": "5237cf5778c83302b107dfec84d88c9ed9fe11a481e8ddd778357b5d6706dc8c",
+    "reviews/ch03-expanded-20261004/render/chapter-03-sample-contact-03.jpg": "20aef42f65ba53fc7694b8dc4561ef5aafbf2bbbf30aec39b8270173d7d82ba3",
+    "reviews/ch03-expanded-20261004/render/chapter-03-sample-contact-04.jpg": "1dc3455c6bf551bd9ffe522c6c20e7baea5f88584b68198e5ca25dc42852e4d4",
+    "reviews/ch03-expanded-20261004/render/chapter-03-sample-contact-05.jpg": "07e12cc1926630af8e191890fc1dd521b6d0855f16da990cb173e2eb5eec8bc1",
+    "reviews/ch03-expanded-20261004/render/chapter-03-sample-contact-06.jpg": "226a0c767d977e5f67b49708d7d72b2b1bb080e81a90e4188356ab06f4da9403",
+    "reviews/ch03-expanded-20261004/render/chapter-03-training-sample-contact-01.jpg": "4bef874636e33519f3166a88201dab08fac9bf60babaee994c5f73d7c165991d",
+    "reviews/ch03-expanded-20261004/render/figures-contact-01.jpg": "7b901b94f1b67dcdb930da5414e399296ff42890caf52a8e2c5f43e1650e4fa2",
+    "reviews/ch03-expanded-20261004/render/figures-contact-02.jpg": "5c90c914e8a18ba4abb22b06af579c3092117883fc29354e52d5e290e94b6eb9",
+    "reviews/ch03-expanded-20261004/render/figures-contact-03.jpg": "ca0d645579e05090dc9f9c921bc98f8d0c89afea74472a93799ea5c00155dc0e",
+    "reviews/ch03-expanded-20261004/render/figures-contact-04.jpg": "4e6ab399fc1b8171162c0fd88fc6aeae19372fb8870904d5d367b3081d81bc3a",
+    "reviews/ch03-expanded-20261004/render/figures-contact-05.jpg": "da3ef08127c3e1280a0defa3561b2c3f1d8daaffdbba76b68af8c7a73e05a524",
+    "tests/test_ch03_physics.py": "9bfe1c1e171e50837d2fa96b3980ba7a8932b1740a3e487ee78c887ba3e01647"
+  },
+  "visual_review": {
+    "pages": "52页讲义与8页训练版联系表检查",
+    "figures": 40,
+    "zoomed_figure_numbers": [
+      11,
+      30,
+      31,
+      33
+    ],
+    "notes": "图与图注固定为整体，题干与图保持同页；修订运动方向、初始位形与标签位置。"
+  },
+  "pedagogical_review": {
+    "solutions_and_model_discussions": 23,
+    "examples": 5,
+    "training": 18,
+    "record": "reviews/ch03-expanded-20261004/README.md"
+  },
+  "source_review_scope": "学生资料物理47—72页、习题物理22—35页；132项既有落点保留，五理论模块排除新增例题后的文字量均达到原资料。",
+  "compile_note": "现有项目XeLaTeX导出成功，内置编辑器受多文件/系统字体读取限制，未验证原生预览成功。",
+  "model_limits": [
+    "这些回归不等于穷尽所有题目所有模型。",
+    "练3.3题设未定铰链和粗糙界面，保留明确的模型诊断。",
+    "练3.6给出法向冲量非负的同时接触分支；其他几何的离地/再碰撞不提供同一滑停公式。",
+    "练3.7单位长度支持力只在明确的均匀导向理想化下给定。",
+    "练3.9绷紧模型要求v0^2>=2gR；松弛段不套用绷紧解。"
+  ],
+  "unresolved_findings": [
+    "练3.3的唯一最小摩擦数值需要明确铰轴与粗糙接触模型；现稿已给出不充分性证明。",
+    "练3.6离地与再碰撞、练3.9松弛段不在当前所给公式分支内，已在正文明确范围。"
+  ]
+}

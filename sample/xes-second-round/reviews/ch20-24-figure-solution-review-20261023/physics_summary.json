@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "previous_checks_repeated": 739,
+  "new_geometry_and_retention_checks": 130,
+  "total": 869,
+  "evidence": [
+    "chapter20_physics_checks.json",
+    "chapter21_physics_checks.json",
+    "additional_physics_checks.json",
+    "chapter22_physics_checks.json",
+    "chapter23_physics_checks.json",
+    "chapter24_physics_checks.json",
+    "new_geometry_checks.json"
+  ]
+}

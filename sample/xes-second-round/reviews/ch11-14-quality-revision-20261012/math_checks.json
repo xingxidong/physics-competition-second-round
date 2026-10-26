@@ -1,0 +1,286 @@
+{
+  "status": "passed",
+  "existing_check_counts": {
+    "11": 71,
+    "12": 104,
+    "13": 113,
+    "14": 89
+  },
+  "existing_checks": 377,
+  "new_targeted_checks": 55,
+  "checks": [
+    {
+      "name": "wave velocity sign",
+      "passed": true
+    },
+    {
+      "name": "kinetic period average",
+      "passed": true
+    },
+    {
+      "name": "bond period average",
+      "passed": true
+    },
+    {
+      "name": "Gamma integral s=0.3333333333333333",
+      "actual": 2.6789385347013837,
+      "expected": 2.678938534707748,
+      "passed": true
+    },
+    {
+      "name": "Gamma recurrence s=0.3333333333333333",
+      "actual": 0.892979511569383,
+      "expected": 0.8929795115671278,
+      "passed": true
+    },
+    {
+      "name": "Gamma integral s=0.5",
+      "actual": 1.77245385090511,
+      "expected": 1.7724538509055159,
+      "passed": true
+    },
+    {
+      "name": "Gamma recurrence s=0.5",
+      "actual": 0.8862269254536113,
+      "expected": 0.886226925452555,
+      "passed": true
+    },
+    {
+      "name": "Gamma integral s=1",
+      "actual": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "Gamma recurrence s=1",
+      "actual": 0.9999999999999998,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "Gamma integral s=1.3333333333333333",
+      "actual": 0.8929795115693832,
+      "expected": 0.8929795115692494,
+      "passed": true
+    },
+    {
+      "name": "Gamma recurrence s=1.3333333333333333",
+      "actual": 1.190639348756236,
+      "expected": 1.1906393487591775,
+      "passed": true
+    },
+    {
+      "name": "Gamma integral s=1.5",
+      "actual": 0.8862269254536113,
+      "expected": 0.8862269254527578,
+      "passed": true
+    },
+    {
+      "name": "Gamma recurrence s=1.5",
+      "actual": 1.3293403881761792,
+      "expected": 1.3293403881804169,
+      "passed": true
+    },
+    {
+      "name": "Gamma integral s=2.5",
+      "actual": 1.3293403881761792,
+      "expected": 1.329340388179137,
+      "passed": true
+    },
+    {
+      "name": "Gamma recurrence s=2.5",
+      "actual": 3.3233509704401003,
+      "expected": 3.323350970440448,
+      "passed": true
+    },
+    {
+      "name": "Gaussian moment j=0",
+      "actual": 0.6797050239961117,
+      "expected": 0.6797050239961139,
+      "passed": true
+    },
+    {
+      "name": "Gaussian moment j=1",
+      "actual": 0.29411764705882304,
+      "expected": 0.29411764705882354,
+      "passed": true
+    },
+    {
+      "name": "Gaussian moment j=2",
+      "actual": 0.19991324235179822,
+      "expected": 0.1999132423517982,
+      "passed": true
+    },
+    {
+      "name": "Gaussian moment j=3",
+      "actual": 0.17301038062283738,
+      "expected": 0.17301038062283738,
+      "passed": true
+    },
+    {
+      "name": "Gaussian moment j=4",
+      "actual": 0.17639403736923373,
+      "expected": 0.17639403736923373,
+      "passed": true
+    },
+    {
+      "name": "Maxwell tail after integration by parts",
+      "actual": 0.04601170568923136,
+      "expected": 0.04601170568923137,
+      "passed": true
+    },
+    {
+      "name": "cubic-potential normalized mean beta=0.73",
+      "actual": 0.4566210045662102,
+      "expected": 0.4566210045662101,
+      "passed": true
+    },
+    {
+      "name": "cubic-potential derivative boundary beta=0.73",
+      "actual": -3.608224830031759e-16,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "name": "cubic-potential normalized mean beta=2.1",
+      "actual": 0.15873015873016383,
+      "expected": 0.15873015873015872,
+      "passed": true
+    },
+    {
+      "name": "cubic-potential derivative boundary beta=2.1",
+      "actual": -3.0558888752807434e-14,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "name": "uniform-ball inner field energy",
+      "passed": true
+    },
+    {
+      "name": "uniform-ball outer field energy",
+      "passed": true
+    },
+    {
+      "name": "uniform-ball assembly equals whole-space field energy",
+      "passed": true
+    },
+    {
+      "name": "decreasing-density potential derivative",
+      "passed": true
+    },
+    {
+      "name": "decreasing-density maximum location",
+      "passed": true
+    },
+    {
+      "name": "decreasing-density maximum value",
+      "passed": true
+    },
+    {
+      "name": "zero-point gradient component 0",
+      "passed": true
+    },
+    {
+      "name": "zero-point Hessian 00",
+      "passed": true
+    },
+    {
+      "name": "zero-point Hessian 01",
+      "passed": true
+    },
+    {
+      "name": "zero-point Hessian 02",
+      "passed": true
+    },
+    {
+      "name": "zero-point gradient component 1",
+      "passed": true
+    },
+    {
+      "name": "zero-point Hessian 10",
+      "passed": true
+    },
+    {
+      "name": "zero-point Hessian 11",
+      "passed": true
+    },
+    {
+      "name": "zero-point Hessian 12",
+      "passed": true
+    },
+    {
+      "name": "zero-point gradient component 2",
+      "passed": true
+    },
+    {
+      "name": "zero-point Hessian 20",
+      "passed": true
+    },
+    {
+      "name": "zero-point Hessian 21",
+      "passed": true
+    },
+    {
+      "name": "zero-point Hessian 22",
+      "passed": true
+    },
+    {
+      "name": "zero-point potential constant",
+      "passed": true
+    },
+    {
+      "name": "planar characteristic polynomial",
+      "passed": true
+    },
+    {
+      "name": "u principal-axis eigenvector 0",
+      "passed": true
+    },
+    {
+      "name": "u principal-axis eigenvector 1",
+      "passed": true
+    },
+    {
+      "name": "v principal-axis eigenvector 0",
+      "passed": true
+    },
+    {
+      "name": "v principal-axis eigenvector 1",
+      "passed": true
+    },
+    {
+      "name": "principal-axis orthogonality",
+      "passed": true
+    },
+    {
+      "name": "principal-axis angle in degrees",
+      "actual": 13.607461353613129,
+      "expected": 13.61,
+      "passed": true
+    },
+    {
+      "name": "field-line exponent",
+      "passed": true
+    },
+    {
+      "name": "great-circle cross-product integral component 0",
+      "actual": -0.3365523423545079,
+      "expected": -0.33655234235450787,
+      "passed": true
+    },
+    {
+      "name": "great-circle cross-product integral component 1",
+      "actual": -0.5829257563643226,
+      "expected": -0.5829257563643226,
+      "passed": true
+    },
+    {
+      "name": "great-circle cross-product integral component 2",
+      "actual": 0.14229204809793017,
+      "expected": 0.14229204809793017,
+      "passed": true
+    }
+  ],
+  "limits": "定点核验新增公式及变化的物理关系；不以复算数量证明全章零错误。"
+}

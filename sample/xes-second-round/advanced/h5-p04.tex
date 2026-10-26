@@ -1,0 +1,35 @@
+\Ospace{13\baselineskip}
+\begin{practicebox}{A｜朗伯面、照度与亮度上限}
+朗伯发光面亮度为$L_v$，面积为$A$。
+求半球出射光通量。若该面在折射率$n_s$介质内，经理想无损光学进入空气，
+求空气中沿透射光线的亮度，并给接收点照度的理想上限。
+\Ofig{p04q}{
+\fill[PaleBlue](-1.5,-.2)rectangle(1.5,0);\draw[thick](-1.5,0)--(1.5,0);
+\draw[->](0,0)--(0,1.7)node[above]{$n_{\rm face}$};
+\draw[->,DeepBlue](0,0)--(1.5,1)node[right]{$\theta$};
+\node[right]at(2.3,.3){$\dd\Phi=L_v\cos\theta\,\dd A\,\dd\Omega$};
+}{亮度用投影面积定义；朗伯面亮度恒定不意味着单位立体角通量恒定。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+图\ref{h5:fig:p04q}中$\dd\Omega=\sin\theta\,\dd\theta\,\dd\varphi$，
+对半球积分：
+$\Phi_v=AL_v\int_0^{2\pi}\dd\varphi\int_0^{\pi/2}\cos\theta\sin\theta\,\dd\theta
+=\pi AL_v$，出射度$M_v=\pi L_v$。
+若把投影余弦漏掉，会错误得到$2\pi AL_v$。
+\Ofig{p04s}{
+\node[draw,fill=PaleBlue](a)at(0,0){源：$L_v,n_s$};
+\node[draw](b)at(4.5,0){空气：$L_v/n_s^2$};
+\draw[->,DeepBlue](a)--(b);
+\node[below]at(2.3,-.7){守恒的是$L_v/n^2$及光扩展量};
+}{解图：跨折射率界面不能直接声称数值亮度不变。}
+图\ref{h5:fig:p04s}由无损光扩展量守恒给
+$L_{v,\rm air}=L_v/n_s^2$，这里假定同一频率权重且忽略反射。
+接收点若所有入射半球方向都被源的像填满，
+$E_{v,\max}=\int_{\rm hemi}L_{v,\rm air}\cos\theta\,\dd\Omega
+=\pi L_v/n_s^2$。
+有限数值孔径$\theta_{\max}$时上限为
+$\pi L_v\sin^2\theta_{\max}/n_s^2$。
+这只是可用光线能填满相应方向时的上界；
+全反射、孔径不足和吸收都会降低它。聚光不能任意增加无损系统的辐亮度，
+但通过扩大接收立体角可以增加照度。
+\end{solution}\fi

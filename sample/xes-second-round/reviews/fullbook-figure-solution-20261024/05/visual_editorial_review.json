@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。最终图注锚点更新以已审页面为基准逐页比较，全部17个非图注变动页另行目视。",
+  "editorial_decision": "补轨道题图及彗星解答图，展开轨道求导、速度投影和环带阻力积分，修图注拥挤及题框分页。",
+  "pdfs": {
+    "lecture": {
+      "pages": 23,
+      "figures": 25,
+      "sha256": "f59beda30c5582933db1cf767c4f722571a54933f76d1e908a633a8105e1dc97"
+    },
+    "training": {
+      "pages": 4,
+      "figures": 6,
+      "sha256": "2dbcee24c835d60c07cb23ccd7ab9fef22e532baa11e1a8797712917f1fb8f9d"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/05/pdf_checks.json": "42309a4c230940a7f2a7485685187f4eb3c9f18e1850aa896729080a8ae55d77",
+    "reviews/fullbook-figure-solution-20261024/ch05-independent-checks.json": "7813c5acd756a59c4529687894bdbf0f4e71c78b495a1aa9a819469b280f7b02",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-01.jpg": "a63625dd1f9bf67b4b4d45748f45751902e0988d3981ff03977654a7b262a1ff",
+    "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-02.jpg": "cce9cb2dc8665e67b800568b10fe604de35490a40568e0e6be81e71cdea00c96",
+    "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-03.jpg": "5fcaa6128547116f71a638f1c8ac4c6c480b67cef8e3c0a309f3210bf57aa897",
+    "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-01.jpg": "ca55a1910b8d0d75c24000fedae2b42315cac2f5e5717109cd95488c4aeaf731",
+    "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-02.jpg": "0d5b099381f57a51389b17f406d3454a726aa733c5853a411140d77e3a305ed1",
+    "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-03.jpg": "13a46968afa15f78d9b823ee6e38cf52aea7107a5709565e303e3993ebdbbbf4",
+    "reviews/fullbook-figure-solution-20261024/05/render/training-pages-01.jpg": "7d71b457eb39a8562193dc09b9c0bf3379b20e4ef9ea580a6fabc1fc068abe4f",
+    "reviews/fullbook-figure-solution-20261024/01-07-caption-continuity.json": "bfd715ff3961be7b0b72f307b466b86df22133d30cebac746ade67625dbd7cce"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

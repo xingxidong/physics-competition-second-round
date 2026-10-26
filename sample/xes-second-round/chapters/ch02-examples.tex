@@ -1,0 +1,263 @@
+% 随正文使用的例题；题号由所在章自动编排。
+\newcommand{\chTwoFig}[2]{\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\small,>=Latex]#1\end{tikzpicture}
+\bookcaption{#2}\end{minipage}\end{center}}
+
+\newcommand{\chTwoExampleA}{\begin{examplebox}{加速车厢中的悬球：两种参考系}
+\FullTwoBindNextFigure{full:c02:q:ex:001}
+
+车厢以恒定加速度 $a>0$ 沿水平向右运动。质量为 $m$ 的小球由轻绳悬挂，并已相对车厢保持静止。求绳与竖直方向的夹角和张力，分别在地面系与车厢系解释。
+\label{r2ch02:ex:001}
+
+\FullTwoCarQ
+\begin{solution}
+\FullTwoBindNextFigure{full:c02:s:ex:001}
+结合题设图~\ref{full:c02:q:ex:001}，解答图~\ref{full:c02:s:ex:001}中，左图的小球对地向右加速；右图采用车厢系，补上的惯性力向左，因此两种列式对应同一后倾角。
+
+
+相对车厢静止意味着小球与车厢具有相同的对地加速度 $a\uvec e_x$，并不意味着对地加速度为零。
+绳应向后倾斜：只有张力向右的分量才能使小球向右加速。设后倾角为 $\theta$。
+\chTwoFig{
+\draw[ground](-1,2.6)--(2.6,2.6);\coordinate(O)at(1.5,2.6);\coordinate(P)at(.5,.8);
+\draw[thick](O)--(P);\draw[guide](O)--(1.5,.6);\node[point]at(P){};
+\draw[vector](P)--(1.1,1.88)node[left]{$T$};\draw[vector](P)--(.5,-.3)node[below]{$mg$};
+\draw[->](1.5,1.9)arc(270:240.95:.7);\node at(1.25,1.65){$\theta$};
+\draw[vector](2.5,1.8)--(3.7,1.8)node[right]{$a$};
+\node at(1,-.8){地面系：只画真实力};
+\begin{scope}[xshift=6cm]
+\node[point]at(0,.8){};\draw[vector](0,.8)--(.6,1.88)node[above]{$T$};
+\draw[vector](0,.8)--(0,-.3)node[below]{$mg$};
+\draw[component](0,.8)--(-1.3,.8)node[left]{$ma$};
+\node at(0,-.8){车厢系：补平动惯性力};
+\end{scope}}{同一悬球的两种列式；惯性力只出现在加速的车厢系中。}
+在地面惯性系中，水平方向和竖直方向分别有
+\[
+ T\sin\theta=ma,\qquad T\cos\theta=mg.
+\]
+两式相除得 $\tan\theta=a/g$；平方相加消去角度，得到
+\[
+ \boxed{\theta=\arctan(a/g)},\qquad \boxed{T=m\sqrt{g^2+a^2}}.
+\]
+车厢系中小球相对加速度为零，但必须补向左的惯性力 $ma$，于是
+$T\sin\theta-ma=0$、$T\cos\theta-mg=0$，与地面系结果一致。
+若错把“相对静止”直接代入地面系 $\sum\vect F=0$，就会错误地得到绳竖直。
+$a\to0$ 时恢复竖直悬挂和 $T=mg$；张力始终不小于重力。
+这里研究的是已形成的相对静止状态，若车厢突然开始加速，小球一般会围绕该方向摆动，不能立刻套用静态角度。
+\end{solution}\end{examplebox}}
+
+\newcommand{\chTwoExampleB}{\begin{examplebox}{物块滑上木板：动量守恒而动能减少}
+\FullTwoBindNextFigure{full:c02:q:ex:002}
+
+质量为 $m$ 的小物块以速率 $u$ 向右滑上一块质量为 $M$、起初静止的长木板。地面光滑，块板间动摩擦因数为 $\mu>0$，木板足够长。求共速时刻、共同速度、相对滑动距离及机械能损失。
+\label{r2ch02:ex:002}
+
+\FullTwoBoardQ
+\begin{solution}
+\FullTwoBindNextFigure{full:c02:s:ex:002}
+结合题设图~\ref{full:c02:q:ex:002}，解答图~\ref{full:c02:s:ex:002}中，两条速度线相交时块板共速；两线间面积给出相对滑动距离，再乘摩擦力才得到系统耗能。
+
+
+以物块和木板共同组成系统，水平合外力为零；块板间摩擦是内力，所以水平总动量守恒。
+摩擦对物块向左，对木板向右，大小同为 $f=\mu mg$。
+\chTwoFig{
+\draw[ground](-.5,0)--(5,0);\draw[thick,fill=SoftGray](0,.1)rectangle(4.4,.5);
+\draw[thick,fill=PaleBlue](1.3,.5)rectangle(2.2,1.1);\node at(1.75,.8){$m$};\node at(3.5,.3){$M$};
+\draw[vector](2.3,.9)--(3.5,.9)node[right]{$u$};
+\draw[component](1.5,1.45)--(.3,1.45)node[left]{$f$};
+\draw[component](2.7,-.55)--(4,-.55)node[right]{$f$};
+\begin{scope}[xshift=6.1cm]
+\draw[axis](0,0)--(3,0)node[right]{$t$};\draw[axis](0,0)--(0,2.5)node[above]{$v$};
+\draw[curve](0,2.1)--(2,.7)--(2.7,.7);\draw[component](0,0)--(2,.7);
+\draw[guide](2,0)--(2,.7)--(0,.7);\node[below]at(2,0){$t_*$};\node[left]at(0,.7){$V$};\node[left]at(0,2.1){$u$};
+\end{scope}}{左：摩擦在两物体上反向；右：两条速度线在共速时相交，随后相对滑动停止。}
+在滑动阶段分别列牛顿方程：$\dot v_m=-\mu g$、$\dot v_M=\mu mg/M$。
+带初值积分为 $v_m=u-\mu gt$、$v_M=\mu mgt/M$。
+令两者相等，得到
+\[
+ \boxed{t_* =\frac{Mu}{\mu g(M+m)}},\qquad
+ \boxed{V=\frac{mu}{M+m}}.
+\]
+同一 $V$ 也可由 $mu=(M+m)V$ 直接得到，但只有动力学方程给出所需时间。
+相对速度线性下降：$v_m-v_M=u-\mu g(1+m/M)t$。对它积分，
+\[
+ s_{\rm rel}=\int_0^{t_*}(v_m-v_M)\dd t
+ =\frac12ut_* =\boxed{\frac{Mu^2}{2\mu g(M+m)}}.
+\]
+机械能损失应计算两个物体的总动能差：
+\[
+ Q=\frac12mu^2-\frac12(M+m)V^2
+ =\boxed{\frac{mM}{2(M+m)}u^2}.
+\]
+另一方面，摩擦的总功为 $-f s_{\rm rel}$，其绝对值恰为上式的 $Q$。
+物块所受摩擦做负功，木板所受摩擦做正功，两者总功才等于负的机械能损失。
+$\mu$ 改变时间和滑动距离，却不改变终态 $V$ 与 $Q$；该结论以木板足够长、最终确能共速为前提。
+\end{solution}\end{examplebox}}
+
+\newcommand{\chTwoExampleC}{\begin{examplebox}{穿孔拉绳：有心力可以做功}
+\FullTwoBindNextFigure{full:c02:q:ex:003}
+
+光滑水平桌面上的质点质量为 $m$，用轻绳穿过固定小孔 $O$。初始半径为 $r_0$、切向速率为 $v_0$。缓慢向下拉绳，使半径减为 $r_1<r_0$，起末两时刻径向速度均可忽略。求末态切向速率及拉力对质点所做的功。
+\label{r2ch02:ex:003}
+
+\FullTwoPullQ
+\begin{solution}
+\FullTwoBindNextFigure{full:c02:s:ex:003}
+结合题设图~\ref{full:c02:q:ex:003}，解答图~\ref{full:c02:s:ex:003}中，力始终指向孔 $O$，但质点有向内位移；零力矩保证角动量守恒，并不阻止拉力做正功。
+
+
+桌面对质点的支持力与重力平衡，水平拉力始终指向 $O$，对 $O$ 的力矩为零，因此绕竖直轴的角动量守恒。
+\chTwoFig{
+\draw[guide](0,0)circle(1.8);\draw[curve](0,0)circle(.95);\node[point,label=below:$O$]at(0,0){};
+\draw[thick](0,0)--(1.8,0);\node[point,label=below:$P_0$]at(1.8,0){};
+\draw[vector](1.8,0)--(1.8,1.25)node[right]{$v_0$};
+\draw[vector](.95,0)--(.95,1.65)node[above]{$v_1$};
+\draw[component](1.8,0)--(.6,0)node[midway,below]{$T$};
+\node[above]at(-1.2,0){$r_0$};\node[below]at(-.5,0){$r_1$};
+\node[align=left,right]at(3,.5){俯视图\\半径缩小，角速度增大\\拉力与径向位移同向};
+}{两圆表示起末状态的半径；收绳过程中轨迹在两者之间缓慢向内绕转。}
+极坐标下 $L=mr^2\dot\theta=mr v_\theta$，所以
+\[
+ mr_0v_0=mr_1v_1,\qquad \boxed{v_1=\frac{r_0}{r_1}v_0}.
+\]
+拉力虽然没有力矩，但收绳时有向内的径向位移，因而做正功。
+起末径向动能均可忽略，由动能定理
+\[
+ \boxed{W=\frac12m(v_1^2-v_0^2)
+ =\frac12mv_0^2\left(\frac{r_0^2}{r_1^2}-1\right)>0}.
+\]
+还可从力积分验证。在缓慢变化的圆周近似下，
+$T\simeq mv_\theta^2/r=L^2/(mr^3)$，而 $\vect T\cdot\dd\vect r=-T\dd r$，故
+\[
+ W\simeq-\int_{r_0}^{r_1}\frac{L^2}{mr^3}\dd r
+ =\frac{L^2}{2m}\left(\frac1{r_1^2}-\frac1{r_0^2}\right).
+\]
+代入 $L=mr_0v_0$ 与能量法一致。角动量守恒不要求动能守恒，两者分别检查力矩和功；径向拉力恰好说明它们可以同时“一守恒、一增加”。
+\end{solution}\end{examplebox}}
+
+\newcommand{\chTwoExampleD}{\begin{examplebox}{圆轨道内侧运动：能量条件之外还要检查接触}
+\FullTwoBindNextFigure{full:c02:q:ex:004}
+
+质点从固定光滑竖直圆轨道内侧的最低点以速率 $v_0$ 向上运动，圆半径为 $R$。轨道只能向圆心推质点。求任意位置速率与支持力，并求保持接触绕过最高点所需的最小初速。
+\label{r2ch02:ex:004}
+
+\FullTwoLoopQ
+\begin{solution}
+\FullTwoBindNextFigure{full:c02:s:ex:004}
+结合题设图~\ref{full:c02:q:ex:004}，解答图~\ref{full:c02:s:ex:004}中，$\theta$ 从向下半径量起，径向正方向指向圆心；$N$ 只能为非负，必须在能量式之外检查。
+
+
+以最低点势能为零，位置角 $\theta$ 从竖直向下半径量起。高度为 $h=R(1-\cos\theta)$。
+\chTwoFig{
+\draw[curve](0,0)circle(1.7);\node[point,label=left:$O$]at(0,0){};
+\coordinate(P)at(1.47224,-.85);\draw[guide](0,-1.7)--(0,0)--(P);
+\node[point,label=right:$P$]at(P){};
+\draw[vector](P)--(.6062,-.35)node[above]{$N$};
+\draw[vector](P)--(1.47224,-2)node[below]{$mg$};
+\draw[component](P)--(1.97,.012)node[above]{$\vect v$};
+\draw(0,-.55)arc(270:330:.55);\node at(.45,-.72){$\theta$};
+\node[below]at(0,-1.7){最低点};\node[above]at(0,1.7){最高点};
+\node[align=left,right]at(3,.4){法向取指向圆心\\$N\geq0$ 为接触条件};
+}{支持力沿指向圆心的法向；重力在这一方向上的投影为 $-mg\cos\theta$。}
+支持力垂直速度，不做功，因此
+\[
+ \frac12mv^2+mgR(1-\cos\theta)=\frac12mv_0^2,
+ \qquad v^2=v_0^2-2gR(1-\cos\theta).
+\]
+沿指向圆心方向列牛顿方程，注意重力投影的符号：
+\[
+ N-mg\cos\theta=\frac{mv^2}{R},\qquad
+ \boxed{N=m\left(\frac{v_0^2}{R}-2g+3g\cos\theta\right)}.
+\]
+上升半周中 $\cos\theta$ 从1降至 $-1$，支持力单调减小，最苛刻位置是最高点。
+在那里 $N_{\rm top}=m(v_0^2/R-5g)$，所以全程接触要求
+\[
+ \boxed{v_0\geq\sqrt{5gR}}.
+\]
+只用能量得到的 $v_0\geq2\sqrt{gR}$ 仅保证最高点处的速度平方非负，不能保证轨道有能力提供所需向心力。
+临界初速时最高点 $v^2=gR$、$N=0$，是恰好接触的极限状态。
+若实际先出现 $N=0$，此后质点进入抛体运动，不能把圆周公式继续延伸到负支持力区间。
+\end{solution}\end{examplebox}}
+
+\newcommand{\chTwoExampleE}{\begin{examplebox}{四次势阱中的平均能量}
+\FullTwoBindNextFigure{full:c02:q:ex:005}
+
+质量为 $m$ 的质点在一维势阱 $V(x)=\kappa x^4/4$ 中作非零振幅的周期运动，$\kappa>0$。不求完整的 $x(t)$，求一个周期内的平均动能和平均势能占总能量的比例。
+\label{r2ch02:ex:005}
+
+\FullTwoQuarticQ
+\begin{solution}
+\FullTwoBindNextFigure{full:c02:s:ex:005}
+结合题设图~\ref{full:c02:q:ex:005}，解答图~\ref{full:c02:s:ex:005}中，$-A,A$ 是给定能量线与势阱的两个交点；转折处停留较久，故不能把位置等间隔取样当成时间平均。
+
+
+力为 $F=-V'(x)=-\kappa x^3$。令 $G=xp=mx\dot x$，直接求导得
+\[
+ \dot G=m\dot x^2+mx\ddot x=2T+xF=2T-\kappa x^4=2T-4V.
+\]
+\chTwoFig{
+\draw[axis](-2.1,0)--(2.1,0)node[right]{$x$};\draw[axis](0,-.15)--(0,2.8)node[above]{$V$};
+\draw[curve,domain=-1.6:1.6,samples=80]plot(\x,{.35*(\x)^4});
+\draw[component](-1.8,1.4)--(1.8,1.4)node[right]{$E$};
+\draw[guide](-1.41421,0)--(-1.41421,1.4);\draw[guide](1.41421,0)--(1.41421,1.4);
+\node[below]at(-1.41421,0){$-A$};\node[below]at(1.41421,0){$A$};
+\node[align=left,right]at(3,.6){转折点：$V=E$\\两端速度为零\\平均须按时间加权};
+}{四次势阱和给定能量线；运动限制在两个转折点之间。}
+周期末位置与速度都回到初值，所以 $G(\mathcal T)=G(0)$，对上式按时间积分再除以周期，有
+\[
+ 0=\frac{G(\mathcal T)-G(0)}{\mathcal T}
+ =2\langle T\rangle-4\langle V\rangle.
+\]
+再用能量守恒 $E=\langle T\rangle+\langle V\rangle$，联立得到
+\[
+ \boxed{\langle T\rangle=\frac23E},\qquad
+ \boxed{\langle V\rangle=\frac13E}.
+\]
+若振幅为 $A$，则 $E=\kappa A^4/4$，两均值分别为 $\kappa A^4/6$ 和 $\kappa A^4/12$。
+不能用对位置 $x$ 的均匀平均代替时间平均；质点在转折点附近速度小、停留时间长。
+谐振子的动能与势能各占一半来自二次势，这个结论不能直接照搬到四次势阱。
+\end{solution}\end{examplebox}}
+
+\newcommand{\chTwoExampleF}{\begin{examplebox}{质点黏在铰接杆端：选对矩心处理外冲量}
+\FullTwoBindNextFigure{full:c02:q:ex:006}
+
+长 $l$、质量 $M$ 的均匀细杆在光滑水平桌面上静止，一端 $O$ 由固定竖直轴铰接。质量 $m$ 的小质点以速度 $u$ 垂直撞击另一端 $A$ 并黏住。求碰后角速度、动能损失和轴对系统的冲量。
+\label{r2ch02:ex:006}
+
+\FullTwoRodQ
+\begin{solution}
+\FullTwoBindNextFigure{full:c02:s:ex:006}
+结合题设图~\ref{full:c02:q:ex:006}，解答图~\ref{full:c02:s:ex:006}中，入射冲量的力臂是 $OA=l$；固定轴在 $O$ 处的外冲量虽不对该点产生角冲量，却会改变总线动量。
+
+
+取俯视图中碰前杆沿 $-y$，质点沿 $+x$ 撞向 $A$。固定轴提供外冲量，系统总线动量不守恒；但该冲量对 $O$ 力矩为零，因此短碰撞阶段绕 $O$ 的角动量守恒。
+\chTwoFig{
+\draw[axis](0,0)--(2.8,0)node[right]{$x$};\draw[axis](0,0)--(0,.8)node[above]{$y$};
+\draw[very thick](0,0)--(0,-2.5);\draw[fill=white](0,0)circle(.12);\node[left]at(-.1,0){$O$};
+\node[right]at(0,-1.2){$M$};\node[right]at(0,-2.5){$A$};
+\draw[fill=PaleBlue](-1.7,-2.5)circle(.15);\node[below]at(-1.7,-2.65){$m$};
+\draw[vector](-1.45,-2.5)--(-.3,-2.5)node[midway,above]{$u$};
+\draw[<->](.7,0)--(.7,-2.5)node[midway,right]{$l$};
+\draw[->](0,-.8)arc(270:345:.8);\node at(1.05,-.7){$\omega$};
+\node[align=left,right]at(3,-1.3){轴冲量对 $O$ 无矩\\黏合后共用角速度\\固定轴处不做功};
+}{俯视碰撞几何；逆时针角速度为正，撞前质点对轴的角动量为 $mul$。}
+杆对端轴转动惯量为 $Ml^2/3$，黏住的质点贡献 $ml^2$。所以
+\[
+ mul=(M/3+m)l^2\omega,\qquad
+ \boxed{\omega=\frac{mu}{(M/3+m)l}}.
+\]
+碰后只有绕固定轴的转动动能，故损失为
+\[
+ Q=\frac12mu^2-\frac12(M/3+m)l^2\omega^2
+ =\boxed{\frac12mu^2\frac{M/3}{M/3+m}}>0.
+\]
+轴本身不移动，轴力不做功；损失来自黏合过程的形变和内能，不能把角动量守恒再误加成动能守恒。
+碰后杆质心的速度是 $\omega l/2$、质点的速度是 $\omega l$，二者在此刻均向右，因此
+\[
+ P_x^+=(M/2+m)l\omega.
+\]
+外冲量等于系统动量增量，代入角速度后
+\[
+ \boxed{J_{O,x}=P_x^+-mu=\frac{muM}{6(M/3+m)}},\qquad J_{O,y}=0.
+\]
+轴对系统的冲量向右。这个方向应由方程确定，不能凭“固定轴阻碍运动”的直觉预设向左。
+\end{solution}\end{examplebox}}

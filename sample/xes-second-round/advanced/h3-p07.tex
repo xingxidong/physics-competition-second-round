@@ -1,0 +1,35 @@
+\Mspace{11\baselineskip}
+\begin{practicebox}{B｜勒让德导数的无权范数}
+证明
+$\int_{-1}^1[P'_n(x)]^2\dd x=n(n+1)$，并解释为什么这里不能误加权$1-x^2$。
+\Mfig{p07q}{
+\draw[->](-2,0)--(2,0)node[right]{$x$};
+\draw[DeepBlue,thick](-1.5,-.9)--(1.5,.9);
+\node[below]at(-1.5,-.9){$P'_2(-1)=-3$};\node[above]at(1.5,.9){$P'_2(1)=3$};
+\node[right]at(2,-.6){$P'_2=3x$};
+}{低阶导数图像可直接检查积分结果及权的选择。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+$n=0$显然成立。$n\ge1$时分部积分：
+\[
+ \int_{-1}^1(P_n')^2\dd x=[P_nP_n']_{-1}^1-\int_{-1}^1P_nP_n''\dd x.
+\]
+$P_n''$次数小于$n$（$n=1$时为零），故最后积分由正交性为零。
+勒让德方程在$x=1$取极限给
+$-2P_n'(1)+n(n+1)P_n(1)=0$，故$P_n'(1)=n(n+1)/2$；
+宇称给$P_n'(-1)=(-1)^{n+1}n(n+1)/2$。
+上、下端的乘积分别为$n(n+1)/2$与$-n(n+1)/2$，
+故上端减下端给出$n(n+1)$。
+\Mfig{p07s}{
+\node[draw](a)at(0,0){$[P_nP_n']_{-1}^1=n(n+1)$};
+\node[draw,fill=PaleBlue](b)at(0,-1){$\int P_nP_n''=0$};
+\draw[->](3,-.5)--(4,-.5); \node[right]at(4,-.5){无权导数范数};
+}{解图：积分值由两个端点的乘积决定，内部低次项因正交性消失。}
+图\ref{h3:fig:p07s}保留了本题真正的边界贡献。
+图\ref{h3:fig:p07q}给$n=2$时$\int9x^2\dd x=6$，吻合。
+另一个公式$\int(1-x^2)(P_n')^2\dd x=2n(n+1)/(2n+1)$来自自伴能量式，
+与本题权不同，数值也不同。
+\end{solution}
+\fi
+

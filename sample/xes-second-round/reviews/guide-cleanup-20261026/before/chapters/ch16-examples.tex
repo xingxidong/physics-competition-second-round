@@ -1,0 +1,232 @@
+\section{例题与详细解答}
+\begin{examplebox}{渐变半径导线的电阻和场}
+\FullSixteenBindNextFigure{full:c16:q:ex:01}
+\label{r2ch16:ex:01}
+均匀材料电阻率为$\rho_\Omega$，导线长$L$，圆截面半径按$a(x)=a_0(1+x/L)$变化。假设变化足够缓慢，可把每段视为一维电流，求电阻、固定电流$I$时的场和功率，并比较以平均截面积计算的结果。
+
+\FullSixteenWireQ
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:ex:01}
+\FullSixteenWireS
+结合题设图~\ref{full:c16:q:ex:01}与解答图~\ref{full:c16:s:ex:01}，题图的薄片面积随位置增大，解答曲线显示同一总电流下的密度与场随之降低。相邻薄片的电势降串联相加，局部耗散也应乘回各自体积。
+
+
+总电流守恒，所以$J(x)=I/[\pi a_0^2(1+x/L)^2]$，
+$E_x(x)=\rho_\Omega J(x)$。将各小段电势降相加，
+\[
+ R=\int_0^L\frac{\rho_\Omega\dd x}{\pi a_0^2(1+x/L)^2}
+ =\frac{\rho_\Omega L}{2\pi a_0^2}.
+\]
+局部焦耳功率密度为$\rho_\Omega J^2$，乘面积积分，
+$P=\int_0^L\rho_\Omega J(x)^2S(x)\dd x=I^2R$。
+平均面积为$\bar S=L^{-1}\int_0^LS(x)\dd x=7\pi a_0^2/3$，
+把它当作均匀导线给$R_{\rm avg}=3\rho_\Omega L/(7\pi a_0^2)$，比真实一维积分小。
+电阻需要平均$1/S$，不能用平均$S$的倒数取代；半径变化若很陡，近过渡区的三维电流弯曲还会带来额外修正。
+\end{solution}\end{examplebox}
+\begin{examplebox}{径向非均匀导电介质}
+\FullSixteenBindNextFigure{full:c16:q:ex:02}
+\label{r2ch16:ex:02}
+两同心球电极半径为$a,b$，$a<b$。球间介电常数为$\varepsilon$、电导率为$\sigma(r)=\sigma_0r/a$。内外电压为$U>0$，求稳恒电阻、电场、自由体电荷密度及耗散功率。
+
+\FullSixteenRadialQ
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:ex:02}
+结合题设图~\ref{full:c16:q:ex:02}与解答图~\ref{full:c16:s:ex:02}，两图保留相同球形边界。连续性固定穿过每个高斯球的总电流，本构再给电场；随半径变化的电导率使电场的散度不为零。
+
+
+稳恒状态没有持续积累电荷，连续性方程为 $\nabla\cdot\vect J=0$。对图~\ref{r2ch16:fig:radial-current-solution} 中任意同心球面积分，得到 $4\pi r^2J_r=I$，球面越大，局部电流密度越小。再用局部欧姆定律 $\vect J=\sigma(r)\vect E$，有
+\[
+ J_r=\frac{I}{4\pi r^2},\qquad
+ E_r=\frac{J_r}{\sigma_0r/a}=\frac{Ia}{4\pi\sigma_0r^3}.
+\]
+内球电势较高，电压为 $U=\int_a^bE_r\dd r=Ia(1/a^2-1/b^2)/(8\pi\sigma_0)$，故
+\[
+ R=\frac UI=\frac a{8\pi\sigma_0}\left(\frac1{a^2}-\frac1{b^2}\right),\qquad
+ \rho_q=\varepsilon\nabla\cdot\vect E
+ =-\frac{\varepsilon Ia}{4\pi\sigma_0r^4}.
+\]
+这里的电荷密度由高斯定律计算，不能将 $\nabla\cdot\vect J=0$ 误当成 $\nabla\cdot\vect E=0$。具体地，$r^2E_r=Ia/(4\pi\sigma_0r)$，对 $r$ 求导并除以 $r^2$，即得到上式的负体电荷密度。稳恒并不要求自由体电荷为零，电极表面电荷和这部分体电荷共同维持场的空间分布。
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\fill[PaleBlue,even odd rule](0,0)circle(2.3)(0,0)circle(.8);
+\draw[thick](0,0)circle(.8)(0,0)circle(2.3);\draw[guide](0,0)circle(1.5);
+\draw[component](0,0)--(135:.8)node[above left]{$a$};\draw[component](0,0)--(65:2.3)node[above]{$b$};
+\draw[vector](1.5,0)--(2.8,0)node[right]{$I=4\pi r^2J_r$};
+\node at(0,0){$U$};\node at(0,-1.75){$\sigma(r)=\sigma_0r/a$};
+\node[align=left]at(5,1.2){虚线球面：半径 $r$\\连续性决定 $J_r$\\本构决定 $E_r$};
+\end{tikzpicture}
+\bookcaption{例16.2的径向电流图：穿过各球面的电流相同，局部电流密度和场强并不相同。\label{r2ch16:fig:radial-current-solution}}
+\end{minipage}\end{center}
+功率按各薄球壳的局部焦耳热独立核对：
+\[
+ P=\int_a^b\sigma E_r^2\,4\pi r^2\dd r
+ =\frac{I^2a}{4\pi\sigma_0}\int_a^b\frac{\dd r}{r^3}
+ =\frac{I^2a}{8\pi\sigma_0}\left(\frac1{a^2}-\frac1{b^2}\right)=I^2R=UI.
+\]
+$b\to a$时电阻趋零；令$\sigma$改成常数，再积$1/r^2$，则恢复球形均匀导电壳的结果。
+\end{solution}\end{examplebox}
+\begin{examplebox}{两个电源并联时谁在充电}
+\FullSixteenBindNextFigure{full:c16:q:ex:03}
+\label{r2ch16:ex:03}
+两个源的电动势与内阻分别为$\mathcal E_1=6\,\mathrm V,r_1=2\,\Omega$和$\mathcal E_2=3\,\mathrm V,r_2=1\,\Omega$，同极性并联，外接$R_L=3\,\Omega$。求端电压、各源输出电流和各功率。
+
+\FullSixteenExThreeQ
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:ex:03}
+\FullSixteenSourcePowerS
+结合题设图~\ref{full:c16:q:ex:03}与解答图~\ref{full:c16:s:ex:03}，题图的源输出电流统一向上，解答图则按理想源的能量转换分别核算。较低源的负输出不等于负内阻热，它同时吸收储能并在自身内阻发热。
+
+
+取两源向负载输出的电流为正，KCL为
+$(6-V)/2+(3-V)/1=V/3$，得$V=36/11\,\mathrm V$。
+于是$I_1=15/11\,\mathrm A$，$I_2=-3/11\,\mathrm A$，
+$I_L=12/11\,\mathrm A$，满足$I_1+I_2=I_L$。
+第二个源被反向充电；它的端口吸收功率为$-VI_2=108/121\,\mathrm W$。
+
+理想源能量转换率分别为$\mathcal E_1I_1=90/11\,\mathrm W$、
+$\mathcal E_2I_2=-9/11\,\mathrm W$；两内阻发热为$450/121$和$9/121\,\mathrm W$，
+负载发热$432/121\,\mathrm W$。正负源功率和为$81/11=891/121\,\mathrm W$，
+恰等于三电阻耗散之和。源的端口功率与理想电动势项的功率不同，差值是内阻热。
+\end{solution}\end{examplebox}
+\begin{examplebox}{用桥口等效源求检流计电流}
+\FullSixteenBindNextFigure{full:c16:q:ex:04}
+\label{r2ch16:ex:04}
+电桥两外端保持$V_A=\mathcal E,V_B=0$。四臂按$AX,XB,AY,YB$排列，阻值为$R,R,R,2R$，桥臂$XY$的阻值为$R$。求从$Y$流向$X$的电流。
+\ChSixteenBridgeSymbolic
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:ex:04}
+\FullSixteenExFourS
+结合题设图~\ref{full:c16:q:ex:04}与解答图~\ref{full:c16:s:ex:04}，题图的桥臂位于两个分压节点之间，解答等效图把较高的$Y$画在上端。有向电流仍为$Y\to X$，对应原图向上的检流计电流，位置重排不改变端口关系。
+
+
+先断开桥臂，两分压点的电势为$V_X=\mathcal E/2,V_Y=2\mathcal E/3$，
+所以桥口从$Y$到$X$的开路电压为$\mathcal E/6$。
+外端理想电压源置零时$A,B$短接，从桥口看进去的电阻为
+$R_{\rm th}=R\parallel R+R\parallel2R=7R/6$。
+接回桥电阻$R$，得到
+$I_{Y\to X}=(\mathcal E/6)/(R+7R/6)=\mathcal E/(13R)$。
+
+直接节点法核验：
+$(V_X-\mathcal E)/R+V_X/R+(V_X-V_Y)/R=0$，
+$(V_Y-\mathcal E)/R+V_Y/(2R)+(V_Y-V_X)/R=0$。
+解得$V_X=7\mathcal E/13,V_Y=8\mathcal E/13$，桥电流相同。
+断桥求开路电压和关闭独立源求内阻是两步不同的操作，不能在求开路电压时把供电源也关闭。
+\end{solution}\end{examplebox}
+\begin{examplebox}{不等阻星形的三角形等效}
+\FullSixteenBindNextFigure{full:c16:q:ex:05}
+\label{r2ch16:ex:05}
+三端星形网络的电阻为$R_1,R_2,R_3$，中心节点无外接支路。求等效三角形三个电阻，并核验任两端测量、第三端开路时的等效电阻。
+\FullSixteenStarQ
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:ex:05}
+\ChSixteenStarMesh
+结合题设图~\ref{full:c16:q:ex:05}与解答图~\ref{full:c16:s:ex:05}，题图只给原来的三个星支路，解答图再连接三个外端形成等效三角形。中心无额外注入使其电势可由KCL消去，端口关系要对任意三端电势同时成立。
+
+
+令$g_i=1/R_i,G=g_1+g_2+g_3$，中心KCL给$V_0=\sum g_iV_i/G$。
+代回每个外端电流，外端$i,j$间应有电导$g_ig_j/G$，
+所以
+$R_{ij}^{\Delta}=G/(g_ig_j)=R_i+R_j+R_iR_j/R_k$，
+其中$k$是第三端。这不是只匹配一个两端电阻，而是同时匹配三个端口的任意电势下的电流关系。
+
+核验端1、2而端3开路：星形中端3无电流，结果为$R_1+R_2$。
+三角形中$R_{12}^{\Delta}$与$R_{13}^{\Delta}+R_{32}^{\Delta}$并联。
+记$D=R_1R_2+R_2R_3+R_3R_1$，三角边分别为$D/R_3,D/R_2,D/R_1$，
+代入并联式得到$R_1+R_2$，其余两对同理。
+若中心还连着电源或第四条支路，不能继续使用三端变换，应保留相应约束或使用一般星--网消元。
+\end{solution}\end{examplebox}
+\begin{examplebox}{负载功率与源内阻}
+\FullSixteenBindNextFigure{full:c16:q:ex:06}
+\label{r2ch16:ex:06}
+实际电源由理想电动势$\mathcal E>0$与唯一耗散内阻$r>0$串联组成，因而戴维南参数为$\mathcal E,r$，外接可变正电阻$R_L$。求使负载功率最大的电阻、最大功率及此时源的能量利用比例。
+
+\FullSixteenLoadQ
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:ex:06}
+\FullSixteenLoadS
+结合题设图~\ref{full:c16:q:ex:06}与解答图~\ref{full:c16:s:ex:06}，题图明确唯一的串联内阻，解答曲线分别比较负载功率与能量利用比例。它们使用同一个电流，却有不同的极值位置。
+
+
+$I=\mathcal E/(r+R_L)$，负载功率
+$P_L=\mathcal E^2R_L/(r+R_L)^2$。
+求导得$\dd P_L/\dd R_L=\mathcal E^2(r-R_L)/(r+R_L)^3$，
+所以$R_L=r$处为最大值，$P_{\max}=\mathcal E^2/(4r)$。
+源能量转换率为$\mathcal E I$，负载所得比例为
+$\eta=P_L/(\mathcal E I)=R_L/(r+R_L)$；最大功率点$\eta=1/2$。
+若$R_L$继续增大，比例提高而电流和绝对功率降低。
+若只知道某个复杂有源网络的戴维南参数，只能确定端口行为，不能据此推断原网络所有内部耗散和真实能量利用比例。本题的$1/2$还依赖题设只有这一串联内阻耗散。最大负载功率与最高能量比例是不同目标，数学极值也依赖给定源参数保持不变的前提。
+\end{solution}\end{examplebox}
+\begin{examplebox}{立方体体对角线的分层}
+\FullSixteenBindNextFigure{full:c16:q:ex:07}
+\label{r2ch16:ex:07}
+立方体每条边电阻均为$R$，在体对角线的两端接电源。求等效电阻，写出另外六节点的电势，并说明为何这些节点可以合并。
+\FullSixteenCubeQ
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:ex:07}
+\FullSixteenCubeS
+结合题设图~\ref{full:c16:q:ex:07}与解答图~\ref{full:c16:s:ex:07}，题图给真实八节点和十二条棱，解答图把等势节点按汉明层合并。每两层间的真实边数给并联电导，不能只数三维图中可见的边。
+
+
+取激励两端为二进制坐标$000,111$。交换三个坐标不改变网络和激励，
+所以含一个1的三个节点等势，含两个1的三个节点也等势。
+相邻层间的边数为$3,6,3$，分别并联，三组串联给
+$R_{\rm eq}=R/3+R/6+R/3=5R/6$。
+若$V_{000}=U,V_{111}=0$，电流$I=6U/(5R)$，
+第一组降$2U/5$、第二组降$U/5$，因此一层节点势$3U/5$，二层为$2U/5$。
+每个节点的入流和出流相同，可逐个验证。
+换成邻角激励时，交换坐标的对称群改变，不能继续把同样三个节点合并。
+\end{solution}\end{examplebox}
+\begin{examplebox}{霍尔系数为零仍有磁电阻}
+\FullSixteenBindNextFigure{full:c16:q:ex:08}
+\label{r2ch16:ex:08}
+某材料中电子与空穴密度都为$n_0$，迁移率大小都为$\mu$。在静态磁场$B\uvec z$中，分别求横向开路时的霍尔电阻率和纵向电阻率，比较单电子载流子的结果。
+
+\FullSixteenCompensatedQ
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:ex:08}
+\FullSixteenCompensatedS
+结合题设图~\ref{full:c16:q:ex:08}与解答图~\ref{full:c16:s:ex:08}，题图保留两类载流子，解答图显示它们的横向响应相消后纵向电阻仍随磁场增大。横向开路约束的是总电流，不是分别令两类横向速度为零。
+
+
+每一类载流子纵向电导为$en_0\mu/(1+\mu^2B^2)$，
+横向电导大小为$en_0\mu^2B/(1+\mu^2B^2)$而符号相反。
+两类相加后$\sigma_{xy}=0$，$\sigma_{xx}=2en_0\mu/(1+\mu^2B^2)$，
+故$\rho_{yx}=0$，$\rho_{xx}=(1+\mu^2B^2)/(2en_0\mu)$。
+电流沿$x$时并无宏观霍尔场，却需要随磁场增加的纵向场，出现正磁电阻。
+
+单电子模型中横向开路的霍尔场恰好抵消磁偏转，纵向电阻率不变；
+双载流子不能用同一个霍尔场同时消除两类的横向偏转。
+两种横向贡献相互抵消而各类仍有横向运动，散射和纵向输运因此受磁场影响。
+这个例子说明霍尔系数为零不意味着没有载流子，也不意味着磁场对输运没有影响。
+\end{solution}\end{examplebox}
+
+\begin{examplebox}{三位电阻网络的加权输出}
+\FullSixteenBindNextFigure{full:c16:q:ex:09}
+\label{r2ch16:ex:09}
+如图三个输入端由理想源保持$V_1,V_2,V_3$，各取0或$U$。输入各经$2R$接到竖直网络的三个节点，竖直相邻节点间为$R$，最上和最下节点分别经$2R$接地。输出端开路，求输出电压并列出八种输入的结果。
+\ChSixteenWeightedOutput
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:ex:09}
+\FullSixteenWeightedS
+结合题设图~\ref{full:c16:q:ex:09}与解答图~\ref{full:c16:s:ex:09}，题图每个节点都连到一个输入支路，解答图对应三条KCL再逐步消元。输出开路排除了负载电流，所得权重因此属于指定端口条件。
+
+
+三个内部电势从上到下记为$x,y,z$，输出为$x$。
+乘去公共因子后，KCL为$4x-2y=V_1$、
+$-2x+5y-2z=V_2$、$4z-2y=V_3$。
+第一、三式给$x=V_1/4+y/2,z=V_3/4+y/2$，
+代第二式得$3y=V_2+(V_1+V_3)/2$，再代回得到
+\[
+ V_{\rm out}=\frac13V_1+\frac16V_2+\frac1{12}V_3.
+\]
+八种输入的结果如下，输入数字表示相应电压除以$U$：
+\begin{center}\begin{tabular}{cc@{\qquad}cc}\toprule
+输入&$V_{\rm out}/U$&输入&$V_{\rm out}/U$\\\midrule
+$000$&$0$&$100$&$1/3$\\
+$001$&$1/12$&$101$&$5/12$\\
+$010$&$1/6$&$110$&$1/2$\\
+$011$&$1/4$&$111$&$7/12$\\\bottomrule
+\end{tabular}\end{center}
+各输入在其他输入源置零时的贡献可以线性相加，但若输出端接入有限负载，
+上节点多了一条电流支路，以上开路系数必须重新计算。
+\end{solution}\end{examplebox}

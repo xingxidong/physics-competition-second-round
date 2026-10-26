@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "tag": "02",
+  "filename": "第02章_可编辑TeX与TikZ源码.zip",
+  "sha256": "bd4da5a875bc92964ac593338ff456c2ed5d6742f55d100c537e8110bc48c8d3",
+  "inputs": {
+    "assets/ch02/newtons-cradle.png": "fa67806ac9c1016a995f6aafd09e9093c1a14ad1a1027e5cd7cb9a2273de69fb",
+    "assets/ch02/side-step-scenario.png": "f5f9d22d4bf72ed4157f4b199171175f2cc86dc5067ef36d0131dba15a14ff41",
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch02-diagrams.tex": "403da815f7d24302e1cb8a1b187306e8d15d7328b38c1b3fe0cf5bf0db8e6981",
+    "chapters/ch02-examples.tex": "978b52a638e1c68cf479a4b5be3b3c3720a32193540740afcb06f8377f8424b0",
+    "chapters/ch02-practice.tex": "ab74f872ebbb4f82206f76d6ae5162156f31812e9daaea84bbff9f585907861d",
+    "chapters/ch02-review-figures.tex": "53771b8b43dfb4c9090b8de1e1482c78ed25af004b1980de74667c3958b0cf2c",
+    "chapters/ch02-solutions.tex": "872c7d0cbe2ed8e86037f920830f5b5c288f026cdca2df545e08ef631eeaf8e4",
+    "chapters/ch02-theory.tex": "26be60a62839b1811fed6ed07837698da24b22d740bbe2e05974fe4689dfa849",
+    "chapters/ch02.tex": "6e6f5edbbc189860573a2b9c27e5ab37dd260976711c46f05ccc1ac64d57c55a",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "source_manifest": {
+    "assets/ch02/newtons-cradle.png": "fa67806ac9c1016a995f6aafd09e9093c1a14ad1a1027e5cd7cb9a2273de69fb",
+    "assets/ch02/side-step-scenario.png": "f5f9d22d4bf72ed4157f4b199171175f2cc86dc5067ef36d0131dba15a14ff41",
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch02-diagrams.tex": "403da815f7d24302e1cb8a1b187306e8d15d7328b38c1b3fe0cf5bf0db8e6981",
+    "chapters/ch02-examples.tex": "978b52a638e1c68cf479a4b5be3b3c3720a32193540740afcb06f8377f8424b0",
+    "chapters/ch02-practice.tex": "ab74f872ebbb4f82206f76d6ae5162156f31812e9daaea84bbff9f585907861d",
+    "chapters/ch02-review-figures.tex": "53771b8b43dfb4c9090b8de1e1482c78ed25af004b1980de74667c3958b0cf2c",
+    "chapters/ch02-solutions.tex": "872c7d0cbe2ed8e86037f920830f5b5c288f026cdca2df545e08ef631eeaf8e4",
+    "chapters/ch02-theory.tex": "26be60a62839b1811fed6ed07837698da24b22d740bbe2e05974fe4689dfa849",
+    "chapters/ch02.tex": "6e6f5edbbc189860573a2b9c27e5ab37dd260976711c46f05ccc1ac64d57c55a",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "assets/ch02/newtons-cradle-provenance.md": "20d6fce7e25268678a8715fffdb6c519f03e5937684cbb4ccd96f81ed373e64d",
+    "main.tex": "ec0000d4d237fdad96108f6b610c12fb45ababd013bbc5937cd32defee33d742",
+    "training.tex": "0d519ba74bcd7c2a8c7d949c04acb0fcabe80fea6f3e61400f1330ebe3e14a59",
+    "README.md": "4d57caaa5bc7c6de4ef31c12d87867ac67383bbe67df284b5ff52d8849c97eaf"
+  },
+  "entry_points": [
+    "main.tex",
+    "training.tex"
+  ],
+  "compile_checks": {
+    "main.tex": {
+      "status": "passed",
+      "pages": 63,
+      "pdf_sha256": "3f54a1552ddd301a417a42e36964412967e2fd8c0fab6e69e427668497502f56",
+      "project_pdf_sha256": "e48dffb14782e05dfe84afdba6f4c64227bc299c714d729dec3ba8b1f59e7dc4",
+      "same_text": true,
+      "identical_rendered_pages": 63,
+      "compiler_receipt": "02-bd4da5a875bc-main-compiler.json",
+      "compiler_receipt_sha256": "d311875d89d0a2fcb83526a8ffc7f3423fada1a556b420c7e7d4824f6bb121f3"
+    },
+    "training.tex": {
+      "status": "passed",
+      "pages": 10,
+      "pdf_sha256": "f34e234c162454e92c69f674eecf8bd495da73bee548262a648cb6c0ab9dd589",
+      "project_pdf_sha256": "4ec6e67ea608671b7b6c951c0729c52397cca14cdff2185c3d9ea87e42870e80",
+      "same_text": true,
+      "identical_rendered_pages": 10,
+      "compiler_receipt": "02-bd4da5a875bc-training-compiler.json",
+      "compiler_receipt_sha256": "7cb5f28e3c1db331583158e47913892b2b389a079101a7409b83737c364e733f"
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-audit-20261026",
+  "advanced_unit": "H1",
+  "title": "力学",
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "counts": {
+    "examples": 18,
+    "practices": 24,
+    "solutions": 42,
+    "figures": 92,
+    "training_figures": 24,
+    "levels": {
+      "A": 4,
+      "B": 12,
+      "C": 8
+    }
+  },
+  "inputs": {
+    "advanced/h1-analytical.tex": "24e738c3f989a6e998c78525a53edaa9d177d16b6ff5a86147927ad68e1b268f",
+    "advanced/h1-diagrams.tex": "3973a16f5e54df3f43ddff72c62e320c0469fc4091682d1168894bdf6a20489c",
+    "advanced/h1-e01.tex": "85465a3c16a4e583478545a2489857b51eba0c9eb3bd908e5045eafe1f7af9d2",
+    "advanced/h1-e02.tex": "e27fac730c5b10e042a9211398d2377a7864839b7af3d4a1519b7e143a4a0e75",
+    "advanced/h1-e03.tex": "fa0bbdf859b1648bef3b769489ba6c724b900ae9fed34efd83dbf4902eba5287",
+    "advanced/h1-e04.tex": "e39326c9c8e08b757ed4bb4a1beb05b93e7839acb56fe4532ee737b7e3eb0779",
+    "advanced/h1-e05.tex": "0eece46882874990afc5296e798683364243de36298dad4d47d36c06e52c15eb",
+    "advanced/h1-e06.tex": "c8035d7c4c755048c6b32b5238ffdb8b1036a90e19c7125bb4e4e9d1c82ceb9b",
+    "advanced/h1-e07.tex": "26ee882c1a67103400856889add0a25be1f68f60d4efaca1bdefe8cf8f7c2d09",
+    "advanced/h1-e08.tex": "1861d743c592694bf6d21da2228df0177ab84bf5d217369b7b2b4bf6c5c70f4d",
+    "advanced/h1-e09.tex": "b786cffeecf64262eca7b1eba21923b5b2a68006cbc2ad439853c34c58fc46ae",
+    "advanced/h1-e10.tex": "abbe2a8b7f8fe9a0f76447286435cbd0ebb8d1642ddaec8f37300818807d6281",
+    "advanced/h1-e11.tex": "e06b6079eec2fb6cb601c2dcb948833a041b70c84c7fb501e03fd0b386c2cee1",
+    "advanced/h1-e12.tex": "6a7cdaeb5b61e73b0d41882a24a9b9b964716d04694c4b2d97e3ad97c769c130",
+    "advanced/h1-e13.tex": "7f917a29e21f3e73a3b50555476fbeecb12954cde9d14e8ff26a9bdf123da19b",
+    "advanced/h1-e14.tex": "b5338de970148d7e080cd5fb2ea5fc460bf286ec760296be5bfe426ea0a4d01a",
+    "advanced/h1-e15.tex": "a7d434bd656086dadbb846c530104e7bc0c7ea1110909aa415fa3ea45c55a757",
+    "advanced/h1-e16.tex": "6378b359306d7f59436c5b02cb503eb7efd06c8f9242187a249f2ebd54abf050",
+    "advanced/h1-e17.tex": "7b39d2b5d06f2d9882d00a66c1c24db7e0f8cbd1423c944ca293bf35c5c42ae2",
+    "advanced/h1-e18.tex": "0c29558d4ca60acb328a70551791efe479b8135b2126febdbb8dd7682e3917f3",
+    "advanced/h1-elastic.tex": "41f3bf81395c81a9e99e564e63568b41f3339684afe68484d5aca1a113ff0e31",
+    "advanced/h1-fluid.tex": "9b7bd76e4f6482b1c00bc50c6af27d7443a43bd0bc882b88a41342277497cba1",
+    "advanced/h1-p01.tex": "d20bad8e3df5e10be13bdf86d0f2707719d65bffa9d662fd29fbaccf52adb621",
+    "advanced/h1-p02.tex": "a1726ab5c6785b30b4c06489d82e261822f397f24769a00c96a15f981d37b4a3",
+    "advanced/h1-p03.tex": "b0c351d6e2aa76a14458542fda1b74801780ec430c529f4849246b10bb54dd47",
+    "advanced/h1-p04.tex": "996f81d6f368c96bfd42c1c9b0f829a664b267cab69b87159fafcb8cbf576c4d",
+    "advanced/h1-p05.tex": "6da289bb53af4ddb23a7bdecdd8012a1050ea8d84728b80ab53694f30005a7c7",
+    "advanced/h1-p06.tex": "763ea6a6d72107ddbfcb91ff3597dea2f12e4337fd763d81c658a9181d589f53",
+    "advanced/h1-p07.tex": "5e5e750c3203c40bbd5ac2d69005cabf4eb3db1800c487539bbf3345ef0b747b",
+    "advanced/h1-p08.tex": "3e134b6f666f07461a112bcdfbf1c65b46cbd8eb12027a27b2f632193c2a3487",
+    "advanced/h1-p09.tex": "d3688ca5fe9ab894228e9dc3e8eb45d803947d94c13509c39d74c8c9c090d195",
+    "advanced/h1-p10.tex": "b42332e9ed66eb3b89da726e4453e1b8eb851aba88ac81ba280335ed524fa25d",
+    "advanced/h1-p11.tex": "a6bfeafad7e48e052356d856c0a52a96f37fa66eb54e453a90b5d5ec80534b3a",
+    "advanced/h1-p12.tex": "39a78a8900aa31adf08c8e5448e4ecccbf9a60723264e23635a450892910d216",
+    "advanced/h1-p13.tex": "20fb47c498cce1142b8ef1e70e39920beb28e08115d5caa953d3d6f716f6b708",
+    "advanced/h1-p14.tex": "2bb52b830897cc292e74e4e2e7278a9cea22601aa949640086ca9677ceec8cf8",
+    "advanced/h1-p15.tex": "8f557abdf65473691e6989623db4bb2820b98447bdcbbcfa5bc5091f1aba7847",
+    "advanced/h1-p16.tex": "f6821b5384556e41a903dcb755056bfb9604da5bd6be07b5f9470df4f3052ff1",
+    "advanced/h1-p17.tex": "ecd8c19265559a7a71dbe8926f361344923fa3046a3cba379b9478b171d6e52f",
+    "advanced/h1-p18.tex": "726c38313321d7dce1e2445ab1e01b86d915069ef167e8336760f1bb7d0f0bab",
+    "advanced/h1-p19.tex": "0e77145050bac37a01dd7e4f6d65fedc4c6763f23ec2ae6e5b8f53f89a8ec0c1",
+    "advanced/h1-p20.tex": "21f3b1f1600b5c34b14df215b71904150c5bfaa08d3e0f8afd475b1c36c554fe",
+    "advanced/h1-p21.tex": "329c319d22e42e71cf578d5a4939a48c4f10ad8440ff638d3354eed7d2fb931b",
+    "advanced/h1-p22.tex": "9d330fc59da777cd6b8f262ecdf3c90bdec17c500b37d4c9abf033609c5993e6",
+    "advanced/h1-p23.tex": "9505e637c6f885100477ab6303779f97f5801ac02a647c2db61269006799956f",
+    "advanced/h1-p24.tex": "d405805bfb65c97a48334f515011c51e1ae95ea96440325ba2e75cd134a2621e",
+    "advanced/h1-practice.tex": "38c4ebb1948987faa78632bf12ac6a1717b9cb7e1b16aca76188b930f4e75bfc",
+    "advanced/h1-rigid.tex": "a116845ac2b8f7e2529e04c573ce4d604c30120d34f99a4bb80e1e285e89106f",
+    "advanced/h1-variation.tex": "911dd06a53e80bf6c1d8c0d46879755a4420cb5c791e51e524c975a0dc6e3cdd",
+    "advanced/h1.tex": "6f277e4568621b060fd3f1a2749f2b0cc13e810efb6f539febd201bccb237b97",
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_H1_力学_含详解.pdf",
+      "sha256": "1434fd077798184f62a8562224431fcab92c16b4348b0f6994e277d6773251eb",
+      "pages": 42,
+      "figures": 92,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_H1_力学_无解答.pdf",
+      "sha256": "c79aab969df2f6a1614a80ce33b9457e1cd03e2b4273bbb86f10d6617d51a71e",
+      "pages": 8,
+      "figures": 24,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/H1_力学_可编辑TeX与TikZ源码.zip",
+    "sha256": "ea39e6fab55506378daf7b96c848d54bc9f260f4dc9fcb4180ec18370603e0a0",
+    "files": 55,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "source_mapping": "reviews/h1-expanded-20261024/source_audit.json",
+  "evidence_sha256": {
+    "reviews/fullbook-audit-20261026/source_audit.json": "fd9ea05310809ac547edee792117b502679f653e64ed8a78dee80dc97e4ae5d9",
+    "reviews/fullbook-audit-20261026/H1/pdf_checks.json": "09e82e697073679ea7039cfcd038cfa1c11aba3f709a8bff4cf597b3f55f38ea",
+    "reviews/fullbook-audit-20261026/H1/layout_continuity.json": "064b61db89728f523a600063907b7e7b1697863e3526093ef122c4faefc4ff4a",
+    "reviews/fullbook-audit-20261026/visual_review.md": "199b620aaf129488e2c08a280bf0dfbcbca0a924d8ca6767ed325c6d32f20777",
+    "reviews/fullbook-audit-20261026/packages/H1-package.json": "e2353ecb82aa206c4e1c9b946cdd3336e9c9bfe2a55dd34f62baa79688f8bb87"
+  },
+  "unresolved_findings": [],
+  "release_status": "published",
+  "review_scope": "全书结构复核和各章独立计算重跑，补充本章相关推导；保留全部题目及TikZ图源，检查改变的页面并核对独立源码编译。",
+  "knowledge_revised": true,
+  "prior_review": "reviews/fullbook-audit-20261026/before/reviews/unit-h1-sample.json",
+  "physics_checks_this_revision": {
+    "scope": "本轮重新运行覆盖34章的独立检查，另用符号运算验证补充推导；本报告不将抽查写成全部题目逐题人工重解。",
+    "report": "reviews/fullbook-audit-20261026/physics-runs.json"
+  },
+  "visual_review": "reviews/fullbook-audit-20261026/visual_review.md",
+  "editorial_review": "reviews/fullbook-audit-20261026/REVISION.md",
+  "question_preservation": "reviews/ch26-h6-deepreview-20261024/preservation_checks.json",
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  }
+}

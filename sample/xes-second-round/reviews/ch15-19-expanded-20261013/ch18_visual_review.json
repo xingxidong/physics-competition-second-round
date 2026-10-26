@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "reviewed_on": "2026-10-13",
+  "all_pages_viewed": {
+    "lecture": 21,
+    "training": 7
+  },
+  "numbered_lecture_figures_viewed": 16,
+  "original_pages_viewed": [
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    156
+  ],
+  "artifact_sha256": {
+    "chapter-18-sample": "dba786e8fd634d72a1744dafaaac9dd3012a4928d37d90327d07c1eaa7333ba6",
+    "chapter-18-training-sample": "b3f7b74ea54d89ea0be9f877a024cffb0f05d71ad7a0e6db5e74d924350e4285"
+  },
+  "corrections": [
+    "motion labels and Bz retained in original spacetime construction",
+    "draw external B first to keep rolling-disk labels readable",
+    "chapter-local unbreakable exercises preserve question/figure pairs"
+  ],
+  "findings": [],
+  "scope": "All 28 pages and 16 figure crops inspected, enlarged affected final figure crops rechecked; last changes confined to two vector diagrams with unchanged pagination."
+}

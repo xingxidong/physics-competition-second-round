@@ -1,0 +1,68 @@
+\section{交换统计、简并与凝聚}
+\subsection{把占据数作为求和变量}
+近独立量子气体的单粒子能级为$\epsilon_i$，多体能量和粒子数是
+$E=\sum_i n_i\epsilon_i,\ N=\sum_i n_i$。
+费米子的同一完整单粒子态只能有$n_i=0,1$；
+玻色子则允许$n_i=0,1,2,\ldots$。不同自旋态应分别计数，
+不能把空间轨道相同误当作完整单粒子态相同。
+以$\eta=+1$表示费米、$\eta=-1$表示玻色，
+两种统计可以在保留同一个符号约定后统一书写。
+\input{advanced/h2-e10.tex}
+
+\subsection{零温费米海与低温费米面}
+三维非相对论费米气体有内禀简并度$g_s$。
+零温时所有$\epsilon<\epsilon_F$的态占满，
+\[
+ N=\frac{g_sV}{6\pi^2}\left(\frac{2m\epsilon_F}{\hbar^2}\right)^{3/2},
+ \quad U_0=\frac35N\epsilon_F,\quad
+ p_0=\frac25n\epsilon_F.
+\]
+简并压来自占据限制和动量分布，即使没有粒子间排斥势也存在。
+升温时只有费米面附近宽度约$kT$的能层显著改变占据。
+可参与热激发的粒子约占$kT/\epsilon_F$，由此先预期
+$C_V$应与$T$成正比；求系数则必须同时保持总粒子数不变。
+\input{advanced/h2-e11.tex}
+
+\subsection{玻色凝聚需要先检查激发态容量}
+以下专指三维均匀盒中的、单内态的非相对论理想玻色气体，
+在热力学极限下把基态能量选为零。令
+$g_\nu(z)=\sum_{\ell=1}^{\infty}z^\ell/\ell^\nu$，
+$z=\e^{\mu/(kT)}\le1$，则
+\[
+ N_{\rm ex}=\frac{V}{\lambda_T^3}g_{3/2}(z),\qquad
+ U=\frac32\frac{VkT}{\lambda_T^3}g_{5/2}(z).
+\]
+这两个积分结果来自例8的三维态密度。把玻色因子展开为
+\[
+ \frac1{z^{-1}\e^x-1}=\sum_{\ell\ge1}z^\ell\e^{-\ell x},\qquad
+ \int_0^\infty x^{\nu-1}\e^{-\ell x}\dd x=\frac{\Gamma(\nu)}{\ell^\nu}.
+\]
+逐项积分后，
+粒子数取$\nu=3/2$、能量取$\nu=5/2$，系数分别整理为上式。
+由于$z$最多趋于1，激发态容量有上限
+$N_{\rm ex,max}=V\zeta(3/2)/\lambda_T^3$。
+当$N$超过这个上限，多出的粒子进入基态：
+\[
+ T_c=\frac{2\pi\hbar^2}{mk}
+ \left(\frac{n}{\zeta(3/2)}\right)^{2/3},\qquad
+ \frac{N_0}{N}=1-(T/T_c)^{3/2}\quad(T<T_c).
+\]
+有限体系中$\mu<0$且
+$N_0=(\e^{-\mu/kT}-1)^{-1}$，
+大量凝聚时$\mu\simeq-kT/N_0$；
+只有在热力学极限的凝聚区才能把$\mu$取为零。
+不能把激发态积分称为“经典气体”积分：它仍使用玻色分布。
+
+\Kfig{t06}{
+\draw[->](0,0)--(4.3,0)node[right]{$T/T_c$};\draw[->](0,0)--(0,2.1)node[above]{$N_0/N$};
+\draw[DeepBlue,thick,domain=0:2.7,samples=60]plot({\x},{1.7*(1-(\x/2.7)^1.5)});
+\draw[DeepBlue,thick](2.7,0)--(4,0);
+\draw[dashed](2.7,0)--(2.7,1.8);\node[below]at(2.7,0){$1$};\node[left]at(0,1.7){$1$};
+\node[align=left]at(6,1.2){激发态达到容量上限\\基态容纳宏观粒子数};
+}{均匀三维理想玻色气体的凝聚比例，曲线只在指定模型下成立。}
+图\ref{h2:fig:t06}中的基态粒子不携带这里选取的激发能，
+但激发态随温度变化，热容并非零。练习将推导$T_c$两侧的热容，
+并区分均匀盒气体的有限尖点与其他陷阱模型的行为。
+最后回到高温稀薄区域，比较量子统计怎样逐渐接近经典气体。
+\input{advanced/h2-e12.tex}
+

@@ -1,0 +1,256 @@
+{
+  "status": "reviewed",
+  "primary": {
+    "path": "参考资料/学而思资料/二轮/兴趣二阶春季.pdf",
+    "sha256": "7d47436e2942ee0a77afb18a8ea9abf4fa3d6e22831466ce6b19935b0fd9251c",
+    "theory_pages": [
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "printed_theory_pages": [
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138
+    ],
+    "practice_pages": [
+      215,
+      216
+    ]
+  },
+  "original_theory": [
+    [
+      133,
+      "复波矢、相位面与振幅面、真空正交条件及波导横向驻波",
+      "ch26-waves.tex",
+      "complex,guide",
+      "保留 k·k 而非共轭模；TE允许单个零指标，TM双正；补足边界条件"
+    ],
+    [
+      134,
+      "波导截止、比尔—朗伯—布格定律、介质麦克斯韦方程",
+      "ch26-waves.tex",
+      "guide,cutoff,beer",
+      "保留四个平面波分量解释；消光区分散射与吸收；统一B和H的SI量纲"
+    ],
+    [
+      135,
+      "有电导率的复介电常数、复折射率实虚部及非均匀波",
+      "ch26-waves.tex",
+      "complex",
+      "更正平方根二倍因子及量纲；限定两实向量平行时才直接以n和κ表模"
+    ],
+    [
+      136,
+      "历史、电子常数、有效质量、回复力、阻尼与动态极化率",
+      "ch26-oscillator.tex",
+      "history,osc",
+      "保留历史与两人物信息；电子质量更正为10^-31kg；γ=mΓ，不混用量纲"
+    ],
+    [
+      137,
+      "P=Np、介电响应、ωp、实虚部、近共振线型与参数测量",
+      "ch26-oscillator.tex",
+      "dispersion,linewidth",
+      "更正静态分母为ω0²；区分色散型实部、对称损耗峰及半高全宽/半宽"
+    ],
+    [
+      138,
+      "水的多带光谱、不同极化机制、多振子求和与塞尔迈耶关系",
+      "ch26-oscillator.tex",
+      "water,mechanisms",
+      "保留双轴水谱和三个微观机制图；明确水图是定性重绘；修正频段绝对对应和取向弛豫的概念"
+    ],
+    [
+      139,
+      "塞尔迈耶到柯西的开方展开；偶极辐射、电子自力与矩形外力",
+      "ch26-oscillator.tex,ch26-radiation.tex",
+      "cauchy,dipole,preacc",
+      "保留四阶项及逐段通解；以一般F0,T取代未标单位的±0.5脉冲"
+    ],
+    [
+      140,
+      "失控、时间尺度、辐射能量全导数、ω³阻尼与周期辐射功率",
+      "ch26-radiation.tex",
+      "preacc,dipole",
+      "原T≪τ方向错误，改Tvar≫τ；并列无提前/无未来失控选择，增加降阶适用性"
+    ],
+    [
+      141,
+      "经典电子半径、散射截面、三频区与任意驱动下的振子能量",
+      "ch26-radiation.tex,ch26-spectrum.tex",
+      "dipole,spectral",
+      "保留高能外推数量级与经典限制；修正实振动能量中相位分量的A²+B²"
+    ],
+    [
+      142,
+      "频率叠加、帕塞瓦尔、各向同性谱密度、窄线积分、经典均分与紫外灾难",
+      "ch26-spectrum.tex",
+      "spectral",
+      "明确功率谱归一化，不把连续傅里叶幅直接当随机谱；修正RJ角频率幂次及系数"
+    ]
+  ],
+  "original_figures": [
+    {
+      "source": "11.1 矩形波导照片，物理133页",
+      "target": "guide",
+      "information": "保留矩形开口、长轴、宽a高b，改为可编辑透视结构图"
+    },
+    {
+      "source": "11.2 爱因斯坦与洛伦兹照片，物理136页",
+      "target": "history",
+      "information": "保留左爱因斯坦右洛伦兹的身份关系，以人物示意和贡献文字表达，非照片复制"
+    },
+    {
+      "source": "11.3 两幅复介电函数曲线，物理137页",
+      "target": "dispersion,linewidth",
+      "information": "实部、虚部、共振带和半高全宽均保留，函数计算数据可再生"
+    },
+    {
+      "source": "11.4 水可见—红外双轴光谱，物理138页",
+      "target": "water",
+      "information": "保留可见窗口、约3/6微米及长波吸收、双纵轴和色散转折；手动坐标定性重绘，不作测量数据交付"
+    },
+    {
+      "source": "11.5 频率响应与三个微观小图，物理138页",
+      "target": "mechanisms",
+      "information": "保留取向/离子/电子三个机制及阶梯实部和损耗示意，纠正频带解释"
+    },
+    {
+      "source": "第7题黑球与平行光束，物理216页",
+      "target": "p18q,p18s",
+      "information": "保留全部质量半径强度信息，解图补偏轴材料点轨迹及螺距"
+    }
+  ],
+  "original_figure_objects": 6,
+  "original_questions": 3,
+  "original_question_mapping": [
+    {
+      "source": "物理215页第5题",
+      "target": "练26.16",
+      "preserved": "ρ=8.93e-2，0.4至9微米，常数项1.36e-4，斜率1.06e-18m²，忽略分子振子；补充mH使问题自足",
+      "result": "ω0=2.1351e16s^-1，有效e/m=1.2842e11C/kg，不强行改成自由电子值"
+    },
+    {
+      "source": "物理215页第6题",
+      "target": "练26.17",
+      "preserved": "单色自然光、均匀无耗非磁性球、R远小于波长、n、S；补内场准静态条件",
+      "result": "球面边界推导α，求角分布/总截面/功率/偏振度"
+    },
+    {
+      "source": "物理216页第7题及原图",
+      "target": "练26.18",
+      "preserved": "均匀黑球M,R，圆偏振平行激光I,λ，无重力，经典近似及螺距",
+      "result": "质心直线，偏轴材料点定螺距非匀速螺旋，h=8π²R²/(5λ)；给经典力矩推导及时间窗"
+    }
+  ],
+  "secondary": [
+    {
+      "path": "参考资料/物理学大题典/物理学大题典 3 光学 第二版_14507227.pdf",
+      "reviewed_physical_pages": [
+        147,
+        148
+      ],
+      "use": "题2.65的有耗介质传播式核对复波数和振幅衰减尺度；不迁入整道雷达题",
+      "sha256": "6842f1ee7c7d4bf9becfac9417abbb85e3fe8550b72af4a6a731f23942096125"
+    },
+    {
+      "path": "参考资料/程书/热学、光学、近代物理学篇（程稼夫系列后续）.pdf",
+      "reviewed_physical_pages": [
+        272,
+        273,
+        274,
+        275
+      ],
+      "use": "吸收薄层方程、柯西式、正常/反常色散及散射概念；不迁入重复基础题",
+      "sha256": "9962814af42b4c23dbbf17f878bde6cdd327562d2fe53d13b551b06bbb016335"
+    }
+  ],
+  "first_round_deduplication": [
+    {
+      "path": "sample/xes-original/restructured-complete/generated/chapters/ch10.tex",
+      "sha256": "8572136e163998cd29d9a32eebeac5eec0068d70c02dec404736ab25a348b4ba",
+      "decision": "保留本章原有独立推导，基础波动/偏振/热谱只用于衔接，训练采用新任务；不因一轮出现过而删理论"
+    },
+    {
+      "path": "sample/xes-original/restructured-complete/generated/chapters/ch26.tex",
+      "sha256": "ecf81f617b1d6894a3a9668a8f7dd3e431d14d999327aa5c682fc135a4a77cd0",
+      "decision": "保留本章原有独立推导，基础波动/偏振/热谱只用于衔接，训练采用新任务；不因一轮出现过而删理论"
+    },
+    {
+      "path": "sample/xes-original/restructured-complete/generated/chapters/ch27.tex",
+      "sha256": "09c2623b5de82e9c4e35dfd73b65b82e7562103055376cf582a42f055ba8b6ae",
+      "decision": "保留本章原有独立推导，基础波动/偏振/热谱只用于衔接，训练采用新任务；不因一轮出现过而删理论"
+    },
+    {
+      "path": "sample/xes-original/restructured-complete/generated/chapters/ch30.tex",
+      "sha256": "a121f33ed8a8b8ec2cec3c7f0752ece188b4091d58664afdde5dcd96b4927ab6",
+      "decision": "保留本章原有独立推导，基础波动/偏振/热谱只用于衔接，训练采用新任务；不因一轮出现过而删理论"
+    },
+    {
+      "path": "sample/xes-original/restructured-complete/generated/chapters/ch32.tex",
+      "sha256": "37745afbe3785b49e58df989c32c0d8a96bac41c859e5f2d66f8d492003836b4",
+      "decision": "保留本章原有独立推导，基础波动/偏振/热谱只用于衔接，训练采用新任务；不因一轮出现过而删理论"
+    }
+  ],
+  "external_primary_sources": [
+    {
+      "title": "UT Austin: Thomson and Rayleigh scattering",
+      "urls": [
+        "https://farside.ph.utexas.edu/teaching/jk1/lectures/node107.html",
+        "https://farside.ph.utexas.edu/teaching/jk1/lectures/node108.html"
+      ],
+      "checked": "散射截面、低频四次方及自然光角分布"
+    },
+    {
+      "title": "University of Rochester: Radiation reaction II",
+      "urls": [
+        "https://www.pas.rochester.edu/~dmw/phy218/Lectures/Lect_70b.pdf"
+      ],
+      "checked": "失控与提前加速的数学缺陷及自场含义"
+    },
+    {
+      "title": "UT Austin: Planck Radiation Law",
+      "urls": [
+        "https://farside.ph.utexas.edu/teaching/sm1/Thermalhtml/node103.html"
+      ],
+      "checked": "角频率RJ谱为kBTω²/(π²c³)，不是原章ω³表达式"
+    }
+  ],
+  "source_cjk_ocr": 5986,
+  "new_theory_cjk": 6658,
+  "retention_note": "长度仅作辅助预警；以逐页知识、推导、脚注和图义的显式映射判定保留。所有模型限制在学生正文中说明，出处只在内部审计。",
+  "source_tex_sha256": {
+    "ch26-diagrams.tex": "7b1ffe9586b5bede1a7976003c8fb43cd0b8c0b5471bbf040f4ec1fb11b8a6f0",
+    "ch26-examples.tex": "bfccaaf2daeeba5d723b939d5671e890428b5bb4446cf4f29365413678579cb9",
+    "ch26-oscillator.tex": "f1fd87b4fc997cfeb3658abf0145340042a75e2e1722d7bf8e0376c612378efd",
+    "ch26-practice.tex": "7616c8b76fb020c74a93c3d462d5feec89ae70ce73da161836c11fd6d164e860",
+    "ch26-radiation.tex": "a65eee67f71d523507f6fc423af531f0aa40c623368f6ad3919eb7a5db26d864",
+    "ch26-solutions.tex": "17c36cfc0f20337ae03aae492c3bae6735374d9ba65095cc5513c1470125fd69",
+    "ch26-spectrum.tex": "95498dcc6f8702800430cf9b3e1ce32cedfa19702aaff030542faa6bdd42cce1",
+    "ch26-waves.tex": "82245e6933cda1e5af32475c9580dc940ab678faafaf49d2b072086b803bd03b",
+    "ch26.tex": "853e6c0f347eadeb0b4d175e59321f7c02cf2d96316fb8db8258926ecd3c2f72"
+  },
+  "assets_sha256": {
+    "assets/ch26/angular.dat": "066279f621e45b23375d0015ff16092f6de3d7ec3901688c473286138d0684d8",
+    "assets/ch26/generate_data.py": "007111f477c022d047a43d98f6fb8533ab76338ec43b094ce714d566e763c3fc",
+    "assets/ch26/line.dat": "93c72037975f0e57f912bd5c5cf947acd9f33e7114c5e1c3d6524bb540923c3e",
+    "assets/ch26/lorentz.dat": "5bbae8849475b08524978c27ab09f1a23e39a322fc50ada9e3a435d3a6ee3ca7",
+    "assets/ch26/pulse.dat": "561a01a229b8fd262ef34206b5b79d0751206d153743350f6bf20586db6f1e88"
+  },
+  "unresolved_findings": []
+}

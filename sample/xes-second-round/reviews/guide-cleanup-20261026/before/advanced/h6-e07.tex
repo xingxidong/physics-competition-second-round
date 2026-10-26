@@ -1,0 +1,75 @@
+\Qspace{17\baselineskip}
+\begin{examplebox}{球内最低动能与氢原子变分上界}
+电子波函数归一化，动能算符$T=-\hbar^2\nabla^2/(2m)$。
+(1)波函数限制在半径$R$球内，硬壁边界$\psi(R)=0$，证明最低动能态满足$T\psi=T_{\min}\psi$。
+(2)求$T_{\min}$与对应波函数，解释局域化代价。
+(3)加入库仑势$-\kappa/r$，$\kappa=e^2/(4\pi\varepsilon_0)$，说明原子不会塌缩。
+(4)用第2问波函数作球半径可变的试探态，求最优半径及能量。
+\Qfig{e07q}{
+\draw[thick](0,0)circle(1.2);\fill(0,0)circle(2pt)node[below]{$r=0$};
+\draw[->](0,0)--(.85,.85)node[midway,left]{$R$};
+\node at(3,.5){$\psi(R)=0$};\node at(3,-.3){球外$\psi=0$};
+}{硬壁条件必须明确；若允许常数波函数配自由边界，最低动能将不同。}
+\end{examplebox}
+\begin{solution}
+固定归一化，对泛函$\int[\hbar^2|\nabla\psi|^2/(2m)-\lambda|\psi|^2]\,\dd^3r$
+变分。图\ref{h6:fig:e07q}球面上$\delta\psi=0$使分部积分边界项消失，
+任意内部$\delta\psi^*$给$T\psi=\lambda\psi$，取内积即$\lambda=\langle T\rangle$。
+这先给驻值条件；最低值还要选取Dirichlet Laplacian的最低本征值。
+
+展开球谐函数，每个角动量通道的径向二次型多出
+$\hbar^2l(l+1)/(2mr^2)\ge0$，最低态取$l=0$。
+令$u=r\psi$，有$u(0)=u(R)=0$、$u''+k^2u=0$，
+最低无内部节点解为$u=A\sin(\pi r/R)$。因此
+\[
+ \psi_R(r)=\frac{\sin(\pi r/R)}{\sqrt{2\pi R}\,r}\ (0<r<R),
+ \qquad T_{\min}=\frac{\pi^2\hbar^2}{2mR^2}.
+\]
+在$r=0$取连续极限，球外为零；归一化用
+$4\pi A^2\int_0^R\sin^2(\pi r/R)\,\dd r=1$核查。
+原子被压缩时梯度增大，$R^{-2}$动能增长快于$-R^{-1}$势能降低。
+
+\Qfig{e07s}{
+\draw[->](0,0)--(5.5,0)node[right]{$R$};\draw[->](0,-1.5)--(0,2)node[above]{$E$};
+\draw[DeepBlue,thick]plot[domain=.55:5,samples=80](\x,{.9/(\x*\x)-1.8/\x});
+\draw[dashed](1,-1)--(1,0)node[above]{$R_*$};
+\node at(3,-1.35){$A/R^2-B/R$};
+}{解图：试探态能量在有限半径取极小；它给基态能量上界。}
+更严格的稳定性不应只依赖一个试探族。令$a_B=\hbar^2/(m\kappa)$，
+将平方展开，交叉项为
+\[
+ \frac1{a_B}\int\hat r\cdot\nabla|\psi|^2\,\dd^3r
+ =-\frac2{a_B}\int\frac{|\psi|^2}{r}\,\dd^3r .
+\]
+这里用了$\nabla\cdot\hat r=2/r$和消失的边界项，
+而平方中的最后一项积分为$1/a_B^2$。
+乘$\hbar^2/(2m)$，再用$\hbar^2/(ma_B)=\kappa$，得到
+\[
+ \langle H\rangle=
+ \frac{\hbar^2}{2m}\int\left|\nabla\psi+\frac{\hat r}{a_B}\psi\right|^2\,\dd^3r
+ -\frac{\hbar^2}{2ma_B^2}
+ \ge-\frac{m\kappa^2}{2\hbar^2}.
+\]
+取$\psi\propto e^{-r/a_B}$等号成立，证明库仑Hamiltonian有有限下界。
+这处理基态稳定性；跃迁辐射速率则需再引入与电磁场的耦合，不能用经典轨道辐射直接判定定态塌缩。
+
+第4问计算
+$\langle1/r\rangle=C/R$，
+$C=2\int_0^1\sin^2(\pi u)\,\dd u/u
+=\gamma_{\rm E}+\ln(2\pi)-\operatorname{Ci}(2\pi)\simeq2.437653$。
+这里余弦积分的关系来自
+$2\sin^2(\pi u)=1-\cos(2\pi u)$及
+$\operatorname{Ci}(z)=\gamma_{\rm E}+\ln z+\int_0^z(\cos t-1)\,\dd t/t$。
+所以图\ref{h6:fig:e07s}的$E(R)=\pi^2\hbar^2/(2mR^2)-\kappa C/R$。
+其导数为$-\pi^2\hbar^2/(mR^3)+\kappa C/R^2$；
+令导数为零求$R_*$，再代回能量，得
+\[
+ R_*=\frac{\pi^2a_B}{C}\simeq4.048814a_B,\qquad
+ E_{\rm trial}=-\frac{m\kappa^2C^2}{2\pi^2\hbar^2}
+ =0.6020661E_{\rm H}.
+\]
+其中$E_{\rm H}=-m\kappa^2/(2\hbar^2)$。试探能量较真实基态高，
+约$-8.19$ eV而非$-13.6$ eV，方向符合变分原理；
+紧支撑的球内正弦态并非精确氢原子基态。
+\end{solution}
+

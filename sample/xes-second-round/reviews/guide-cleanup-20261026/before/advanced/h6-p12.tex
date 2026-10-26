@@ -1,0 +1,38 @@
+\Qspace{15\baselineskip}
+\begin{practicebox}{C｜有限区间动量：对称不等于自伴}
+在$L^2(0,L)$上取$P=-i\hbar\partial_x$。
+(1)定义域为$H_0^1(0,L)$（两端均零）时，比较$D(P)$与$D(P^\dagger)$。
+(2)求自伴边界族$\psi(L)=e^{i\phi}\psi(0)$的本征值。
+(3)周期常数态有$\Delta P=0$，为何不违反$\Delta X\Delta P\ge\hbar/2$？
+\Qfig{p12q}{
+\draw[->](0,0)--(5,0)node[right]{$x$};
+\draw[thick](0,0)--(0,1.5);\draw[thick](4,0)--(4,1.5);
+\draw[DeepBlue]plot[domain=0:4,samples=60](\x,{sin(45*\x)});
+\node[below]at(4,0){$L$};\node at(2,1.5){两端零};
+}{同一微分表达式配不同边界，可能定义不同的算符。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+分部积分给
+$\langle f|Pg\rangle-\langle Pf|g\rangle=-i\hbar[f^*g]_0^L$。
+图\ref{h6:fig:p12q}两端零使边界项消失，故$P$对称。
+但求伴随时只要求$g\in H_0^1$，并不限制$f$边界；
+$D(P^\dagger)=H^1(0,L)$，严格大于$D(P)$，所以不自伴。
+\Qfig{p12s}{
+\draw[DeepBlue,thick](0,0)ellipse(1.5 and .6);
+\draw[->](1.5,0)arc(0:80:1.5 and .6);
+\node at(3,.4){$\psi(L)=e^{i\phi}\psi(0)$};
+\node at(3,-.4){端点以相位连接};
+}{解图：准周期边界使两端边界型相抵，并把伴随域限制为同一边界条件。}
+图\ref{h6:fig:p12s}的准周期域使$f^*(L)g(L)=f^*(0)g(0)$；
+反求伴随域也要求同一相位关系，因此该族自伴。
+解$-i\hbar\psi'=p\psi$，
+$\psi_n=L^{-1/2}e^{i(2\pi n+\phi)x/L}$，
+$p_n=\hbar(2\pi n+\phi)/L$，$n\in\mathbb Z$。
+
+周期常数态$\psi=L^{-1/2}$是$p=0$本征态，$\Delta X=L/\sqrt{12}$有限。
+但$X\psi=x/\sqrt L$不满足周期边界，因此不在$P$的定义域，
+$\langle XP-PX\rangle$不能当$i\hbar$使用。
+Robertson推导需要相应共同定义域；此例违反的是推导条件，不是不确定度原理。
+它也说明讨论可观测量时必须把边界与微分表达式一并给出。
+\end{solution}\fi
+

@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。最终图注锚点更新以已审页面为基准逐页比较，全部17个非图注变动页另行目视。",
+  "editorial_decision": "补全部题图和解答图，展开波包能量及悬绳求根，校正微元张力、膜边界、剪切、扭线及声管比例。",
+  "pdfs": {
+    "lecture": {
+      "pages": 39,
+      "figures": 51,
+      "sha256": "f26950dc2c1c336d540808a0c26d7ce8b00411aeda6b7b0148b1b1aa53885ad4"
+    },
+    "training": {
+      "pages": 6,
+      "figures": 12,
+      "sha256": "1d38badf286e28505bbdba676fc41808f488855b33f972c6d23f559076976cbe"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/07/pdf_checks.json": "c30802ebaa1a759fae6e632887465f1949ee57f263e6e1b7c65cf72fdef7a5e3",
+    "reviews/fullbook-figure-solution-20261024/ch07-independent-checks.json": "a0b325b35c22beafe243e91d97f8e35e300b333250622ac48c20f024e509417c",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/07/render/lecture-figures-01.jpg": "6060d2ed4fb96a981427256dee0ac1b91590ecb63b558427802b3932a6a98975",
+    "reviews/fullbook-figure-solution-20261024/07/render/lecture-figures-02.jpg": "d261501e3ee6cdd4b0c2d07553a2868715308ffa63fa1724da82817bd42c857a",
+    "reviews/fullbook-figure-solution-20261024/07/render/lecture-figures-03.jpg": "ac43587590501a2c74309b375a7e393f07a65bf2aff1d6af849ff138958ff803",
+    "reviews/fullbook-figure-solution-20261024/07/render/lecture-figures-04.jpg": "11ece7abcfcbb49b52a420d21e80c41ebd4460311f0914b60d05e67a921a9b03",
+    "reviews/fullbook-figure-solution-20261024/07/render/lecture-figures-05.jpg": "535b6f372861e25a48e4dbe8adb029071a69ed25053e264316175c353bc74ce7",
+    "reviews/fullbook-figure-solution-20261024/07/render/lecture-pages-01.jpg": "b64f154326088a499b4cc3e23aebd0e4075c22f3916a56de8f11e46366eccbf6",
+    "reviews/fullbook-figure-solution-20261024/07/render/lecture-pages-02.jpg": "5ff84cae5d09685e4ff6c45423b3215b67c2a1c38e62ef7448aaf7f57ac69c07",
+    "reviews/fullbook-figure-solution-20261024/07/render/lecture-pages-03.jpg": "f9331aa34cda830e0981132443f8797e333ad03fd90a60b968732aa44b6669cb",
+    "reviews/fullbook-figure-solution-20261024/07/render/lecture-pages-04.jpg": "eef2ac13783aa04b230f6453f28147bd1a06a0afb6ce4a0e5e1c1180b81a3fdf",
+    "reviews/fullbook-figure-solution-20261024/07/render/lecture-pages-05.jpg": "963e49e566bb30c166f46b0645bdbe46fdfa5fc7a5ee521d5b8a42434ebcf0c3",
+    "reviews/fullbook-figure-solution-20261024/07/render/training-pages-01.jpg": "604586002ff7291ef48bfb4f32907cc905b426a051927e18fa1da830e4a5bc0d",
+    "reviews/fullbook-figure-solution-20261024/01-07-caption-continuity.json": "bfd715ff3961be7b0b72f307b466b86df22133d30cebac746ade67625dbd7cce"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

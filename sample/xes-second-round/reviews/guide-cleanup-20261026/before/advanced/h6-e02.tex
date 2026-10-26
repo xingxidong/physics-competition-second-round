@@ -1,0 +1,73 @@
+\Qspace{20\baselineskip}
+\begin{examplebox}{电子回转加速器与开放区域的电荷}
+理想平行板区长$L$、两条直线路径间距$D$。电子从$(0,0)$以趋于零的速度注入，
+沿下直线加速到$X=(L,0)$，经右侧半圆磁区依次通过
+$Y=(L+D/2,D/2)$、$Z=(L,D)$，再沿上直线减速到$(0,D)$。
+电场为$-E e_x$，$E>0$；磁区仅有匀强磁场。忽略自场和边缘场，稳态注入电流的大小为$I$。
+(1)求$X$速率、磁场方向和大小、两条电场路径及磁区内的电子总电荷。
+(2)在沿$+x$以$X$速率运动的$S'$系，求$Y,Z$的速度、上述三个开放区域的电子电荷；
+不直接套用场变换公式，求两区的场。
+\Qfig{e02q}{
+\draw[->](-.4,0)--(5,0)node[right]{$x$};\draw[->](0,-.2)--(0,2.9)node[above]{$y$};
+\draw[DeepBlue,thick,->](0,0)--(3,0)node[below right]{$X$};
+\draw[DeepBlue,thick,->](3,0)arc(-90:0:1.2)node[right]{$Y$};
+\draw[DeepBlue,thick,->](4.2,1.2)arc(0:90:1.2)node[above]{$Z$};
+\draw[DeepBlue,thick,->](3,2.4)--(0,2.4);
+\draw[->](1.9,1.3)--(.7,1.3)node[left]{$E$};
+\node at(3.5,1.3){$\odot B$};
+\draw[<->](-.5,0)--(-.5,2.4)node[midway,left]{$D$};
+\node[below]at(1.5,-.2){$L$};
+}{电子电荷为$-e$，向右加速要求电场向左；磁场向纸外使其向上转弯。}
+\end{examplebox}
+\begin{solution}
+图\ref{h6:fig:e02q}中电场做正功$eEL$，故记
+$\Gamma=1+eEL/(mc^2)$、$p=mc\sqrt{\Gamma^2-1}$，
+则$v=pc^2/(\Gamma mc^2)=c\sqrt{1-\Gamma^{-2}}$。
+圆弧曲率半径$r=D/2$，Lorentz力满足$evB=pv/r$，所以
+$B=2p/(eD)$、方向$+e_z$。
+在电场段$\dot p=eE$，单段历时$t_a=p/(eE)$；磁段速率不变，
+$t_B=\pi D/(2v)=\pi\Gamma m/(eB)$。
+稳态中的粒子数等于注入率乘停留时间，因此
+\[
+ Q_{\text{下}}=Q_{\text{上}}=-It_a,\qquad Q_B=-It_B .
+\]
+严格零注入速率使入口线密度发散，但停留时间与积分电荷有限；
+本题采用小正注入速率趋于零的理想极限。
+
+$S'$的boost因子也是$\Gamma$。
+在$Y$处$v_x=0,v_y=v$，故
+$v_Y'=-v e_x+(v/\Gamma)e_y$；
+在$Z$处$v_x=-v$，故$v_Z'=-2v e_x/(1+\beta^2)$，$\beta=v/c$。
+两个结果都小于$c$，而$X$在$S'$中瞬时静止。
+
+\Qfig{e02s}{
+\draw[->](0,0)--(5.4,0)node[right]{$x$};\draw[->](0,0)--(0,2.5)node[above]{$ct$};
+\draw[thick](1,0)--(1,2.3);\draw[thick](4,0)--(4,2.3);
+\draw[DeepBlue,->](.3,.8)--(4.8,1.8)node[right]{$t'=\text{常数}$};
+\draw[dashed](.3,.8)--(4.8,.8)node[right]{$t=\text{常数}$};
+\node[above]at(2.4,2.1){区域端面世界线};
+}{解图：同一装置区域的换系电荷取决于同时截面；开放区域不能直接声称总电荷不变。}
+图\ref{h6:fig:e02s}区域固定在实验室，但$t'$截面倾斜。
+稳态四电流变换$\rho'=\Gamma(\rho-vj_x/c^2)$，
+而该截面内的体积元$dV'=dV/\Gamma$，故
+$Q'=\int(\rho-vj_x/c^2)\,\dd V$。
+沿电子路径$\int j_x\,\dd V=-I\Delta x$，于是
+\[
+ Q'=-I(T-v\Delta x/c^2),\quad
+ Q'_{\text{下}}=-I(t_a-vL/c^2),\quad
+ Q'_{\text{上}}=-I(t_a+vL/c^2),\quad Q'_B=-It_B .
+\]
+上下路径的修正相反；整条路径净$\Delta x=0$，总电子电荷才在此稳态模型中相同。
+
+最后用测试粒子确定场。共线电场对任意纵向速度的粒子只有纵向力，
+纵向力换系不变，故电区$E'=-Ee_x,B'=0$。
+在磁区取正试验电荷$q$，令它在实验室以$v e_x$运动，则
+$F_y=-qvB$；它在$S'$瞬时静止，横向固有力为$\Gamma F_y$，
+所以$E_y'=-\Gamma vB$。
+再取实验室静止的正电荷，其四力为零；在$S'$速度为$-v e_x$，
+故$E'+(-ve_x)\times B'=0$，推出$B_z'=\Gamma B$。
+三维对称性排除其余分量。因此磁区
+$E'=-\Gamma vB e_y$、$B'=\Gamma B e_z$。
+全过程由四力及速度变换得到场，且明确区分了试验电荷与电子束电荷。
+\end{solution}
+

@@ -1,0 +1,39 @@
+\Ospace{14\baselineskip}
+\begin{practicebox}{C｜非常光的波法线与能流走离}
+无色散单轴晶体$n_o=1.6,n_e=1.5$，光轴为$z$。
+非常光的$k$位于$xz$面且与$z$成$45^\circ$。
+求有效相折射率、能流方向，以及穿过法向为$z$、厚$d=1$ cm晶体后，
+能流中心相对沿该波法线的直线所产生的横向偏移。
+\Ofig{p12q}{
+\fill[PaleBlue](0,0)rectangle(4,2.2);
+\draw[->](0,-.2)--(0,2.8)node[above]{$z$};
+\draw[->,DeepBlue](0,0)--(2,2)node[above right]{$k$};
+\draw[->,TextGray](0,0)--(2.6,2.2)node[right]{$S$};
+\node at(3.2,.5){光轴$\parallel z$};
+}{题中指定的是晶体内部波法线角，不能将它当作能流角。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+图\ref{h5:fig:p12q}的色散关系为
+$\omega^2=c^2k_x^2/n_e^2+c^2k_z^2/n_o^2$，
+所以$n_{\rm eff}^{-2}=\sin^2\theta/n_e^2+\cos^2\theta/n_o^2$，
+在$\theta=45^\circ$有$n_{\rm eff}\simeq1.5476$。
+不要把$n_o,n_e$的平方作算术平均，那对应的是另一种错误的速度关系。
+\Ofig{p12s}{
+\draw[->](0,0)--(0,2.8)node[above]{$z$};
+\draw[thick](0,2.2)--(3.2,2.2)node[right]{出射面};
+\draw[DeepBlue](0,0)--(2.2,2.2);
+\draw[TextGray,thick](0,0)--(2.5031,2.2);
+\draw[<->](2.2,2.5)--(2.5031,2.5)node[right]{$\Delta x$};
+\node[left]at(0,1.1){$d$};
+}{解图：比较的是能流轨迹与给定波法线的几何直线，不是另一个普通光折射实验。}
+由图\ref{h5:fig:p12s}，能流沿群速度
+$\nabla_k\omega$。
+对色散式分别求导，
+$v_{gx}=c^2k_x/(\omega n_e^2)$、
+$v_{gz}=c^2k_z/(\omega n_o^2)$。
+两分量相除后得到
+$\tan\psi=(n_o^2/n_e^2)\tan\theta=2.56/2.25$，
+$\psi\simeq48.688^\circ$，走离角约$3.688^\circ$。
+故所求$\Delta x=d(\tan\psi-\tan\theta)\simeq1.3778$ mm。
+出射方向仍须按界面切向波矢连续求解。
+\end{solution}\fi

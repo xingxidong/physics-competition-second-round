@@ -1,0 +1,43 @@
+\Qspace{13\baselineskip}
+\begin{examplebox}{Pauli矩阵指数与半角旋转}
+$n$是三维实单位矢量，$\sigma$为Pauli矩阵组成的向量。
+求$U(\theta)=\exp(i\theta n\cdot\sigma)$，并求其本征值、行列式与物理旋转角。
+\Qfig{e11q}{
+\draw[->](0,0)--(0,2)node[above]{$n$};
+\draw[->,DeepBlue](0,0)--(1.8,.6)node[right]{$r$};
+\draw[->](0,0)--(-1.5,.6)node[left]{$r'$};
+\draw[->](1.1,.4)arc(20:160:1.1 and .45);
+\node at(2.8,1.7){$e^{i\theta n\cdot\sigma}$};
+}{态的幺正变换在Bloch空间产生绕$n$的旋转，角度须由指数符号和半角核对。}
+\end{examplebox}
+\begin{solution}
+对图\ref{h6:fig:e11q}指定的轴$n$，Pauli乘法关系给
+$(n\cdot\sigma)^2=\sum_{ij}n_in_j(\delta_{ij}I+i\epsilon_{ijk}\sigma_k)=I$，
+因为对称的$n_in_j$与反对称张量相缩为零。
+指数级数的偶次幂均为$I$、奇次幂均为$n\cdot\sigma$，所以
+\[
+ \boxed{U(\theta)=I\cos\theta+i(n\cdot\sigma)\sin\theta}.
+\]
+它的显式矩阵为
+$\begin{psmallmatrix}
+\cos\theta+in_z\sin\theta&i(n_x-in_y)\sin\theta\\
+i(n_x+in_y)\sin\theta&\cos\theta-in_z\sin\theta
+\end{psmallmatrix}$。
+$U^\dagger U=I$，两个本征值$e^{\pm i\theta}$，行列式为1。
+\Qfig{e11s}{
+\draw[->](0,0)--(2,0)node[right]{$x$};
+\draw[->](0,0)--(0,1.8)node[above]{$y$};
+\draw[->,DeepBlue](0,0)--(1.4,0)node[below]{$r_0$};
+\draw[->,thick](0,0)--(.7,-1.21)node[below]{$r'$};
+\draw[->](.6,0)arc(0:-60:.6);\node at(1,-.5){$-2\theta$};
+}{解图：取$n=e_z$，初始$x+$的相对相位变为$e^{-2i\theta}$，Bloch方向顺时针转动。}
+图\ref{h6:fig:e11s}直接核查：
+$U|x+\rangle=(e^{i\theta},e^{-i\theta})^{\rm T}/\sqrt2$，
+所以$\langle\sigma_x\rangle=\cos2\theta$、
+$\langle\sigma_y\rangle=-\sin2\theta$。
+物理主动旋转角是$-2\theta$；若要求正角$\varphi$，须用
+$\exp[-i\varphi n\cdot\sigma/2]$。
+此时$\varphi=2\pi$给$-I$，$\varphi=4\pi$给$I$。
+全局相位不改变孤立态的概率，但与另一条相干路径比较时相位差可以被测出。
+\end{solution}
+

@@ -1,0 +1,78 @@
+\ifdefined\rTwoExercisesOnly
+\section{康普顿散射训练}
+\else
+\subsection{光子散射分层训练}
+\fi
+\begin{definitionbox}{本组训练约定}
+练28.33、35为A层，34、36为B层，37、38为C层。除题目另有规定，靶为初静止自由电子，每次碰撞只有一个末态光子和一个反冲电子；取 $m_ec^2=511.0\,\mathrm{keV}$、$hc=1.240\,\mathrm{keV\,nm}$。康普顿波长由这两个题给常数相除，不再混用另一组舍入值。
+\end{definitionbox}
+\begin{practicebox}{A｜波长位移与电子能量}
+波长 $\lambda=0.01000\,\mathrm{nm}$ 的光子在初静止电子上散射，散射角为 $60.00^\circ$。求波长位移、散射光子能量和电子动能。再用动量差与电子相对论能量关系检验结果，说明为什么位移公式中的常数是 $h/(m_ec)$。
+\QUfig{p33q}{\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](-2,0)--(3,0)node[right]{初始光路};
+\draw[vector](-1.8,.12)--(-.2,.12)node[midway,above]{$\lambda$};
+\draw[vector](0,0)--(1.3,2.2517)node[above]{$\lambda'$};
+\draw[TextGray](.7,0)arc(0:60:.7);\node at(1,.65){$60^\circ$};
+\node[align=left,anchor=west]at(4,1){$0.01000\,\mathrm{nm}$\\电子初静止};
+\end{tikzpicture}}{练28.33：散射角属于光子，位移取决于相同的入射与散射方向。}
+\end{practicebox}
+
+\begin{practicebox}{B｜光子能量减半需要什么入射能量}
+若散射光子能量恰为入射能量的一半，求光子散射角与入射能量 $E$ 的关系，并给出事件可能发生的最小 $E$。在这个最小值处，电子的反冲方向和动能是什么？若光子能量固定低于该值，增加入射强度能否使单次事件满足要求？
+\QUfig{p34q}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw](a)at(0,0){入射光子 $E$};
+\node[draw](b)at(6,.6){末态光子 $E/2$};
+\node[draw](c)at(6,-.6){反冲电子};
+\draw[component](a.east)--(b.west);\draw[component](a.east)--(c.west);
+\node at(3,-1.4){要求存在 $0\le\theta\le\pi$};
+\end{tikzpicture}}{练28.34：能量分配必须同时满足可实现的散射角范围。}
+\end{practicebox}
+
+\begin{practicebox}{A｜单次散射的沉积能量边缘}
+一理想探测器内，$662.0\,\mathrm{keV}$ 光子只在一个初静止自由电子上散射；电子随后把全部动能留在探测器内，散射光子则直接逃逸。求单次事件的最大沉积能量及此时逃逸光子的能量。该上限能否解释662.0 keV全能峰？若不能，至少还需要怎样的能量沉积过程？
+\QUfig{p35q}{\begin{tikzpicture}[font=\footnotesize]
+\draw[DeepBlue](-1,-1.2)rectangle(4,2);
+\draw[vector](-3,0)--(0,0)node[midway,above]{$662.0\,\mathrm{keV}$};
+\fill(0,0)circle(2pt);\draw[vector](0,0)--(2.2,2.7)node[right]{光子逃逸};
+\draw[vector](0,0)--(2.7,-.7)node[right]{电子停下};
+\node at(1.5,1.6){探测器边界};
+\end{tikzpicture}}{练28.35：只记录电子动能，未留下的光子能量不能计入沉积。}
+\end{practicebox}
+
+\begin{practicebox}{B｜方向恢复不代表能量恢复}
+一个初始沿 $+x$、能量511.0 keV的光子先在静止电子1上散射而沿 $+y$，再在另一个初静止电子2上散射而沿 $+x$。求每步之后的光子能量、两电子分别获得的动能以及总波长位移。为什么不能把两次碰撞合成一次零散射角碰撞？与一次180度散射的末态能量作比较。
+\QUfig{p36q}{\begin{tikzpicture}[font=\footnotesize]
+\coordinate(A)at(0,0);\coordinate(B)at(0,2.3);
+\draw[vector](-2.4,0)--(A)node[midway,above]{$E_0$};
+\draw[vector](A)--(B)node[midway,right]{$E_1$};
+\draw[vector](B)--(2.9,2.3)node[midway,above]{$E_2$};
+\draw[component](A)--(1.5,-.75)node[right]{电子1};
+\draw[component](B)--(-.8,3.5)node[left]{电子2};
+\node[below left]at(A){$O_1$};\node[above left]at(B){$O_2$};
+\end{tikzpicture}}{练28.36：两次均为90度光子散射，各自面对不同的初静止电子。}
+\end{practicebox}
+
+\begin{practicebox}{C｜改变靶质量后的反冲尺度}
+能量10.00 keV的光子分别在两个初静止自由靶上作90度弹性散射，靶的静能分别为511.0 keV和 $100.0\times931.5\,\mathrm{MeV}$。假定靶的内部状态均不改变，只研究运动学，结构对散射发生几率的影响不作讨论。由守恒推出一般质量 $M$ 的能量转移，计算两靶的动能及其比值，并说明 $M\to\infty$ 极限。
+\QUfig{p37q}{\begin{tikzpicture}[font=\footnotesize]
+\foreach \x/\m in {0/$M_1$,5/$M_2$}{
+ \draw[vector](\x-1.5,0)--(\x,0);
+ \draw[vector](\x,0)--(\x,1.6);
+ \fill(\x,0)circle(2pt);\node[below]at(\x,0){\m};
+ \node[above]at(\x,1.6){$90^\circ$};}
+\node at(2.5,-1){入射能量相同，两个自由靶的静质量不同};
+\end{tikzpicture}}{练28.37：比较的是整体弹性反冲，不能默认真实复合靶在该角度必然这样散射。}
+\end{practicebox}
+
+\QUneedspace{220pt}
+\begin{practicebox}{C｜两个出射角能否来自同一次事件}
+入射光子能量为511.0 keV。某组假设观测给出：光子在入射轴上方60度散射，电子在该轴下方30度反冲。判断这组角度能否来自初静止自由电子上的一次康普顿散射。若保持这两个角度，入射能量应改为多少？此时末态光子能量和电子动能分别是多少？用两方向动量再检查一次。
+\QUfig{p38q}{\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](-2,0)--(3.5,0)node[right]{$x$};
+\draw[vector](-1.8,.12)--(-.2,.12)node[midway,above]{$511.0\,\mathrm{keV}$};
+\draw[vector](0,0)--(1.25,2.165)node[above]{光子};
+\draw[vector](0,0)--(2.6,-1.501)node[right]{电子};
+\node at(.9,.7){$60^\circ$};\node at(1.1,-.35){$30^\circ$};
+\node[below]at(.6,-2.1){待检验的观测角，并非预先保证可实现};
+\end{tikzpicture}}{练28.38：足够多的观测量可用于检验初静止、自由电子及单次散射假设。}
+\end{practicebox}

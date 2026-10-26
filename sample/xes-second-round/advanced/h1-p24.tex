@@ -1,0 +1,59 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{C｜共轴下落圆柱的黏度测量}
+半径$R$的圆柱杯装密度$\rho_0$的牛顿液体。
+半径$r<R$、高度$a$、密度$\rho>\rho_0$的圆柱完全浸没后共轴以终速$v$向下。
+采用充分发展轴向层流模型，忽略上下端的局部回流损失；外壁静止，两壁无滑移。
+环隙上行体积流量恰补偿圆柱排开的体积。求$\eta$，计入侧面剪力和上下端压力差。
+\Hfig{p24q}{\draw[thick](-1.6,2.8)--(-1.6,0)--(1.6,0)--(1.6,2.8);
+\draw[fill=PaleBlue](-.7,.8)rectangle(.7,2.2);
+\draw[->,DeepBlue](0,3.2)--(0,2.5)node[midway,right]{$v$向下};
+\draw[<->](-1.6,-.4)--(1.6,-.4)node[midway,below]{$2R$};\node at(0,1.5){半径$r$};
+\draw[->](-1.15,.7)--(-1.15,1.8);\draw[->](1.15,.7)--(1.15,1.8);
+\node at(3,1.6){环隙上行};\node at(3,.7){柱高$a$，半径$r$};}{共轴下落圆柱的黏度测量的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h1:fig:p24q}取$z$向上，轴向流速$u(s)$，$s$为距轴半径。
+定义超出静水压的驱动梯度$G=-\dd p/\dd z-\rho_0g$。
+轴向方程$\eta(su')'/s=-G$与$u(r)=-v,u(R)=0$给
+\[
+ u(s)=\frac{G}{4\eta}(R^2-s^2)+C\ln(s/R),\quad
+ C=\frac{v+G(R^2-r^2)/(4\eta)}{\ln(R/r)}.
+\]
+记$\Lambda=\ln(R/r)$、$\Delta=R^2-r^2$。
+对环隙积分并用$Q=\pi r^2v$，得到
+\[
+ \frac{\pi G}{8\eta}\left(R^4-r^4-\frac{\Delta^2}{\Lambda}\right)
+ +\pi v\left(r^2-\frac{\Delta}{2\Lambda}\right)=\pi r^2v.
+\]
+因此$G=4\eta v\Delta/[\Lambda(R^4-r^4)-\Delta^2]$。
+\Hfig{p24s}{\draw[->](0,0)--(4,0)node[right]{$s$};
+\draw[->](0,-1)--(0,1.9)node[above]{$u$};
+\draw[dashed](.6,-.8)--(.6,1.5)node[above]{$r$};
+\draw[dashed](3.4,-.8)--(3.4,1.5)node[above]{$R$};
+\draw[thick,DeepBlue](.6,-.65)..controls(1.1,1.8)and(2.5,1.8)..(3.4,0);
+\node at(2,-1.3){内壁$-v$，外壁$0$，净流量向上};}{共轴下落圆柱的黏度测量的解图。}
+图\ref{h1:fig:p24s}中柱面黏滞上托力为
+$2\pi ra\eta u'(r)=-\pi Ga r^2+2\pi a\eta C$；
+上下端超静水压差另提供$\pi r^2Ga$，二者含$G$的显式项相消。
+终速平衡给
+$(\rho-\rho_0)g\pi r^2a=2\pi a\eta C$。
+为明确消元，记$D_*=\Lambda(R^4-r^4)-\Delta^2$。
+代入$G$后，
+$C=v[1+\Delta^2/D_*]/\Lambda
+=v(R^4-r^4)/D_*$。
+再由平衡式得$\eta=(\rho-\rho_0)gr^2D_*/[2v(R^4-r^4)]$；
+用$R^4-r^4=\Delta(R^2+r^2)$约去公共因子，得到
+\[
+ \boxed{\displaystyle
+ \eta=\frac{(\rho-\rho_0)gr^2}{2v}
+ \left[\ln\frac Rr-\frac{R^2-r^2}{R^2+r^2}\right].}
+\]
+令$\Lambda>0$，括号等于$\Lambda-\tanh\Lambda>0$。
+窄缝$\delta=R-r\ll r$时，
+$\eta\sim(\rho-\rho_0)g\delta^3/(6vr)$，
+显示压力回流贡献很强；只用侧面剪应力会漏掉它。
+高度$a$相消来自体重、压力和侧力均与$a$成正比，不意味着端部效应在短柱中也能忽略。
+终速、小雷诺数层流、无滑移和端部可忽略是反推黏度的条件。
+\end{solution}
+\fi

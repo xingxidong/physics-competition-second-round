@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "reviewed_on": "2026-10-13",
+  "artifact_sha256": {
+    "chapter-15-sample": "4d3732aac717434187f5e4b0f8869d85fb4614d2e32189270e50e95417385781",
+    "chapter-15-training-sample": "88706076a7b0f939a43ea41c7e73bd550d237bf7d413a03c3db64398fa6520e3"
+  },
+  "pages_checked": {
+    "lecture": 48,
+    "training": 7
+  },
+  "figures_checked": 28,
+  "method": "两版55页图集查看，28幅讲义图分组放大。图10、15、23另行放大；修改图注分页、末例分页、训练29题分页和内问题偶极场线后重新渲染并检查受影响页面。源26理论页和参考模型扫描另行对照。",
+  "evidence_sha256": {
+    "chapter-15-sample-contact-01.jpg": "a460d0da35126f31f4a8ae2914238ff331e10590c5fe31290043db069732779e",
+    "chapter-15-sample-contact-02.jpg": "7b21121e8a300040538a0aa52b903c09f65eed0091aa869c18c4823a39c65a8e",
+    "chapter-15-sample-contact-03.jpg": "0a6523107d6bcffc1e59402d75a7f0a5365651881fe7df42db13e45a8f292a71",
+    "chapter-15-sample-contact-04.jpg": "a22dffb27bce241dba409d5893186011735197842a9178049d08c145ae102683",
+    "chapter-15-sample-contact-05.jpg": "e3765b4d4411ea3fd4d500656326b8a12efa087129dae369d809f1a91688a1c9",
+    "chapter-15-sample-contact-06.jpg": "3073546a605c99971808f882e5143ecea62c6d0232fac92214a8e769483f3601",
+    "chapter-15-training-sample-contact-01.jpg": "0448977d3bc0a2ecff59b185108c03de6efdebc0c365839f73a35dac4284742a",
+    "figures-contact-01.jpg": "16587840a4f353bece8abf9004091a425cb5f550c320941768e9c8b623a7425c",
+    "figures-contact-02.jpg": "8006a28973bc395c9132d9c2a4e61f59615256287bbcb988456a4a30052f820c",
+    "figures-contact-03.jpg": "2ba5d0b088d6321ff584585236dec56a82398085c819970e22695a6ff0954e0d",
+    "figures-contact-04.jpg": "53f42c21a8fc8774340c8b876088b6ffb08b883e5f1c0525adbb9f86b0a99a62"
+  },
+  "unresolved_findings": []
+}

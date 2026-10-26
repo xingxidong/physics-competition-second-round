@@ -1,0 +1,32 @@
+\Kspace{10\baselineskip}
+\begin{practicebox}{B｜膨胀系数与压强温度系数}
+固定粒子数，定义
+$\alpha=V^{-1}(\partial V/\partial T)_p$，
+$\beta_p=p^{-1}(\partial p/\partial T)_V$，
+$\kappa_T=-V^{-1}(\partial V/\partial p)_T$。
+证明$\alpha=p\beta_p\kappa_T$，并检验理想气体。
+\Kfig{p04q}{\draw[->](0,0)--(4,0)node[right]{$T$};\draw[->](0,0)--(0,2.2)node[above]{$V$};
+\draw[thick,DeepBlue](.4,.4)--(3.2,1.8)node[right]{$p$固定};
+\fill(1.5,.95)circle(2pt)node[below]{$A$};
+\draw[dashed](1.5,.95)--(2.5,.95)--(2.5,1.45);}{从同一状态出发，定压变化可分解为定体积升温和定温体积变化。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h2:fig:p04q}对应物态方程的局部微分：
+\[
+ \dd V=V\alpha\dd T-V\kappa_T\dd p.
+\]
+定体积时$\dd V=0$，故$(\partial p/\partial T)_V=\alpha/\kappa_T$，
+在相关导数存在、$\kappa_T\ne0$时得到
+$\alpha=\kappa_T(\partial p/\partial T)_V=p\beta_p\kappa_T$。
+也可从$\dd p=p_T\dd T+p_V\dd V$沿定压线求$\dd V/\dd T$，得到同一式。
+\Kfig{p04s}{\draw[->](0,0)--(3.5,0)node[right]{$T$};\draw[->](0,0)--(0,2)node[above]{$p$};
+\draw[DeepBlue,thick](.2,.2)--(2.9,1.8)node[right]{$V$固定};
+\node[align=left]at(5.5,1){理想气体\\$\alpha=1/T$\\$\kappa_T=1/p$\\$\beta_p=1/T$};}{解图：理想气体定体积线的斜率为$p/T$。}
+图\ref{h2:fig:p04s}给出$p\beta_p\kappa_T
+=p(1/T)(1/p)=1/T=\alpha$，量纲也吻合。
+$\beta_p$要求$p\ne0$；在$p=0$附近应使用不含$p^{-1}$的形式
+$\alpha=\kappa_Tp_T$，避免把符号定义引入的奇点误当成物理奇点。
+\end{solution}
+\fi
+

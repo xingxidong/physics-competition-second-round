@@ -1,0 +1,202 @@
+{
+  "status": "passed",
+  "count": 39,
+  "checks": [
+    {
+      "name": "dipole Cartesian curl",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "dipole divergence outside source",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "near-axis divergence through leading order",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "near-axis curl through first order",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "loop at z=R radial coefficient",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "loop at z=R axial quadratic coefficient",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "skew loop direct Biot-Savart a=1.0,b=1.0",
+      "method": "independent numerical integration",
+      "passed": true
+    },
+    {
+      "name": "skew loop direct Biot-Savart a=0.4,b=1.7",
+      "method": "independent numerical integration",
+      "passed": true
+    },
+    {
+      "name": "skew loop direct Biot-Savart a=2.0,b=0.6",
+      "method": "independent numerical integration",
+      "passed": true
+    },
+    {
+      "name": "circle direct vector integral z=0.0",
+      "method": "independent numerical integration",
+      "passed": true
+    },
+    {
+      "name": "circle direct vector integral z=0.5",
+      "method": "independent numerical integration",
+      "passed": true
+    },
+    {
+      "name": "circle direct vector integral z=1.0",
+      "method": "independent numerical integration",
+      "passed": true
+    },
+    {
+      "name": "circle direct vector integral z=3.0",
+      "method": "independent numerical integration",
+      "passed": true
+    },
+    {
+      "name": "coax magnetic energy integral",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "coax electric energy integral",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "coax distributed LC identity",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "solid wire internal inductance",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "magnetic sphere interior boundary solution",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "magnetic sphere dipole boundary solution",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "vacuum cavity boundary solution",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "sphere no-contrast limit",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "rotating shell magnetic moment from latitude rings",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "rotating shell center field from Biot-Savart",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "quasiparticle velocity",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "quasiparticle energy inversion",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "magnetic barrier x equation",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "magnetic barrier y equation",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "coax helix stationary radial Hamiltonian",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "coax radial Hessian frequency",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "coax nonlinear ODE small-oscillation period",
+      "method": "independent numerical integration",
+      "passed": true
+    },
+    {
+      "name": "coax stability versus helix-time ratio",
+      "method": "independent numerical integration",
+      "passed": true
+    },
+    {
+      "name": "Helmholtz central second derivative",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "Helmholtz fourth-order coefficient",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "coax load from force cancellation",
+      "method": "independent numerical integration",
+      "passed": true
+    },
+    {
+      "name": "uniform split-ring center cancellation",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "inhomogeneous magnetization Ampere equation",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "constant-flux energy force",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "gap magnetic energy versus inductance",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "given gravitomagnetic-model angular correction",
+      "method": "independent symbolic derivation",
+      "passed": true
+    }
+  ],
+  "coax_numerical_period": 6.08675
+}

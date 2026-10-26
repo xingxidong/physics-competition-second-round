@@ -1,0 +1,273 @@
+{
+  "unit": "H2",
+  "original": "参考资料/学而思资料/二轮/讲义 .pdf",
+  "physical_pages": [
+    67,
+    86
+  ],
+  "source_page_count": 20,
+  "numbered_problems": 27,
+  "all_numbered_problems_mapped": true,
+  "mapping": [
+    {
+      "number": "2.1.1",
+      "page": 69,
+      "target": "advanced/h2-p01.tex",
+      "coverage": "温度压强不等时的体积变化；区分熵增允许与具体动力学"
+    },
+    {
+      "number": "2.1.2",
+      "page": 69,
+      "target": "advanced/h2-p02.tex",
+      "coverage": "欧拉齐次函数定理，增加零次齐次边界说明"
+    },
+    {
+      "number": "2.1.3",
+      "page": 69,
+      "target": "advanced/h2-e01.tex",
+      "coverage": "萨克尔—特特罗德熵给U,S,p,mu及广延检验"
+    },
+    {
+      "number": "2.1.4",
+      "page": 70,
+      "target": "advanced/h2-p03.tex",
+      "coverage": "欧拉关系和吉布斯—杜亥姆关系，化学势两偏导"
+    },
+    {
+      "number": "2.1.5",
+      "page": 71,
+      "target": "advanced/h2-p04.tex",
+      "coverage": "alpha与相对压强温度系数、等温压缩系数关系"
+    },
+    {
+      "number": "2.1.6",
+      "page": 71,
+      "target": "advanced/h2-p05.tex",
+      "coverage": "热容比与压缩率比"
+    },
+    {
+      "number": "2.1.7",
+      "page": 71,
+      "target": "advanced/h2-p06.tex",
+      "coverage": "两个热容之差"
+    },
+    {
+      "number": "2.1.8",
+      "page": 73,
+      "target": "advanced/h2-p07.tex",
+      "coverage": "吉布斯—亥姆霍兹关系"
+    },
+    {
+      "number": "2.1.9",
+      "page": 73,
+      "target": "advanced/h2-e02.tex",
+      "coverage": "全部三问：表面内能、等温拉伸的功与热、固定面积过剩热容"
+    },
+    {
+      "number": "2.1.10",
+      "page": 73,
+      "target": "advanced/h2-e03.tex",
+      "coverage": "续页74；全部五问：气体能量热容、重力响应及双极限、反证循环、质心曲率定理、气体检验和金属球条件结论"
+    },
+    {
+      "number": "2.1.11",
+      "page": 75,
+      "target": "advanced/h2-e04.tex",
+      "coverage": "正常—超导转变潜热、零场临界热容跳变"
+    },
+    {
+      "number": "2.1.12",
+      "page": 76,
+      "target": "advanced/h2-e05.tex",
+      "coverage": "平均场临界温度，明确自旋±1与±1/2规范"
+    },
+    {
+      "number": "2.1.13",
+      "page": 76,
+      "target": "advanced/h2-p08.tex",
+      "coverage": "自发磁化曲线、饱和值、临界指数"
+    },
+    {
+      "number": "2.1.14",
+      "page": 76,
+      "target": "advanced/h2-p09.tex",
+      "coverage": "居里—外斯定律系数及B/H、总量/密度规范"
+    },
+    {
+      "number": "2.1.15",
+      "page": 77,
+      "target": "advanced/h2-e06.tex",
+      "coverage": "六次朗道式一级相变可能性，求共存与亚稳界限"
+    },
+    {
+      "number": "2.2.1",
+      "page": 79,
+      "target": "advanced/h2-e07.tex",
+      "coverage": "微正则等概率为全局最大熵，明确约束"
+    },
+    {
+      "number": "2.2.2",
+      "page": 82,
+      "target": "advanced/h2-p10.tex",
+      "coverage": "巨配分函数给N,p,S及U，固定量明确"
+    },
+    {
+      "number": "2.2.3",
+      "page": 83,
+      "target": "advanced/h2-e08.tex",
+      "coverage": "1/2/3维非相对论与超相对论全部六种态密度"
+    },
+    {
+      "number": "2.2.4",
+      "page": 83,
+      "target": "advanced/h2-p11.tex",
+      "coverage": "子系及总配分函数、两类气体总能量和压强"
+    },
+    {
+      "number": "2.2.5",
+      "page": 83,
+      "target": "advanced/h2-p12.tex",
+      "coverage": "经典理想气体熵及常数，N!与广延性"
+    },
+    {
+      "number": "2.2.6",
+      "page": 83,
+      "target": "advanced/h2-e09.tex",
+      "coverage": "独立一维谐振子的量子配分函数、经典积分和热容；明确固定中心模型"
+    },
+    {
+      "number": "2.2.7",
+      "page": 84,
+      "target": "advanced/h2-p13.tex",
+      "coverage": "三转动自由度刚性转子；固定中心与可平动气体两种计数"
+    },
+    {
+      "number": "2.2.8",
+      "page": 84,
+      "target": "advanced/h2-p14.tex",
+      "coverage": "无动能经典电偶极的配分函数和弱场极化"
+    },
+    {
+      "number": "2.2.9",
+      "page": 85,
+      "target": "advanced/h2-e10.tex",
+      "coverage": "费米/玻色分布及巨势，全态求和及收敛条件"
+    },
+    {
+      "number": "2.2.10",
+      "page": 85,
+      "target": "advanced/h2-e11.tex",
+      "coverage": "固定N的低温费米热容，补充化学势的T平方修正"
+    },
+    {
+      "number": "2.2.11",
+      "page": 86,
+      "target": "advanced/h2-p15.tex",
+      "coverage": "BEC热容两侧公式与定性曲线，均匀三维模型"
+    },
+    {
+      "number": "2.2.12",
+      "page": 86,
+      "target": "advanced/h2-e12.tex",
+      "coverage": "全部四问：MB基准、弱简并条件、mu/U/p修正、有效vdW参数及解释"
+    }
+  ],
+  "theory": [
+    {
+      "pages": [
+        67,
+        69
+      ],
+      "target": "h2-foundations.tex",
+      "coverage": "平衡态、状态变量、第一至第三定律、准静态与可逆条件、广延强度、基本关系、零点能积分、欧拉与杜亥姆"
+    },
+    {
+      "pages": [
+        70,
+        72
+      ],
+      "target": "h2-functions.tex",
+      "coverage": "焓、两自由能、巨势与其相反数、四个麦克斯韦关系、能态方程完整证明、热容及四响应定义"
+    },
+    {
+      "pages": [
+        73,
+        74
+      ],
+      "target": "h2-special.tex; h2-e02.tex; h2-e03.tex",
+      "coverage": "表面功与重力广义力，原题所有分问"
+    },
+    {
+      "pages": [
+        75,
+        77
+      ],
+      "target": "h2-phase.tex",
+      "coverage": "vdW临界常数及对比态方程的证明、相平衡、Clapeyron与Ehrenfest条件、平均场、朗道连续相变熵及热容、GL空间泛函及规范意义"
+    },
+    {
+      "pages": [
+        78,
+        82
+      ],
+      "target": "h2-ensembles.tex",
+      "coverage": "正则坐标、辛矩阵、哈密顿流、Liouville证明、H定理的额外假设、细粒化熵、微正则/正则/巨正则权重及偏导"
+    },
+    {
+      "pages": [
+        83,
+        84
+      ],
+      "target": "h2-classical.tex",
+      "coverage": "态密度、经典配分函数、全同性、熵、能量均分及其量子失效"
+    },
+    {
+      "pages": [
+        85,
+        86
+      ],
+      "target": "h2-quantum.tex",
+      "coverage": "占据计数、Fermi能与简并压、Sommerfeld、BEC激发容量及基态、弱简并"
+    }
+  ],
+  "source_figures": [
+    {
+      "page": 72,
+      "description": "未编号热力学函数记忆图",
+      "target": "t02",
+      "treatment": "改为自然变量及勒让德变换图，四个Maxwell符号由二阶偏导推导，不保留易混淆的颜色记忆规则"
+    },
+    {
+      "page": 74,
+      "description": "未编号悬挂球与地板球",
+      "target": "e03q/e03s2/e03s3",
+      "treatment": "保留A悬挂、B地板，补支点有向坐标、反证循环及曲率图"
+    }
+  ],
+  "corrections": [
+    "准静态不自动可逆；补摩擦与有限驱动力条件。",
+    "基本关系不是任意实际过程的deltaQ=TdS；开放物质交换需保留mu dN。",
+    "第三定律与基态熵、基态能量分别陈述，保留残余熵和经典低温失效条件。",
+    "化学势压强偏导为+v；一级相变时化学势连续而一阶导数可跳变。",
+    "原表巨势定义、符号及微分混用；统一Omega=U-TS-muN=-pV=-kTlnXi，同时明确Gamma=-Omega。",
+    "原统计熵密度式缺k及概率归一化；fine-grained熵守恒不与碰撞H定理混为一谈。",
+    "原微正则有限能壳平均能量等于下界并非严格事实，改为窄壳近似。",
+    "Weiss交换计数及自旋规范明确，避免能量重复计数和临界系数混用；T=Tc非零磁化尚未出现。",
+    "二维超相对论态密度分母是2pi而非2pi平方。",
+    "表面A按两面总面积；经验系数c取常数，实际密度温变则对完整gamma(T)求导；表面过剩热容与总热容区分。",
+    "重力题采用包含外场势能的E和固定g热容；球的比较由alpha平方+alpha温导决定，不给任意材料无条件结论。",
+    "超导题补SI制、热力学H场和每单位体积规范。",
+    "振子、转子及无动能偶极原题简述模型不充分；明确独立固定中心模型，并给转子自由气体版本，不声称恢复未知口述条件。",
+    "原BEC激发态被误称经典气体，改为玻色分布；三维均匀理想气体热容有限连续，不能画成发散或套陷阱热容。",
+    "自然单位制热波长按标准相元为sqrt(2pi/(mT))；原sqrt(pi/(mT))缺sqrt2。",
+    "弱简并有效a随温度变，区分交换统计修正与真实势能，固定N低温费米气体必须移动mu。"
+  ],
+  "primary_cross_checks": [
+    "https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S1.html",
+    "https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S3.html",
+    "https://arxiv.org/pdf/1502.01337"
+  ],
+  "omitted_teaching_objects": [],
+  "unresolved_findings": []
+}
+

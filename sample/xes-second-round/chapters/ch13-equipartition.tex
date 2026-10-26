@@ -1,0 +1,28 @@
+\section{玻尔兹曼分布与能均分的边界}
+近独立子系统的总能量可写为 $U=\sum_i\langle h_i(q_i,p_i)\rangle$。单子系统在固定测度下的正则密度为
+\[
+ \rho(q,p)=\frac{\e^{-\beta h(q,p)}}{z},\qquad
+ z=\int\e^{-\beta h(q,p)}\dd\Gamma,\qquad\beta=\frac1{kT}.
+\]
+平均能量就是 $\langle h\rangle=z^{-1}\int h\e^{-\beta h}\dd\Gamma$。积分中的相空间单元使 $z$ 无量纲；计算同一模型的概率比和平均值时，固定的归一因子会相消。
+
+对独立二次能量项 $h_x=Ax^2/2$，积分端点为整条实数轴且边界项消失时，分部积分给出
+\[
+ 0=\int_{-\infty}^{\infty}\frac{\dd}{\dd x}(x\e^{-\beta Ax^2/2})\dd x
+ =\int\e^{-\beta Ax^2/2}\dd x-\beta A\int x^2\e^{-\beta Ax^2/2}\dd x,
+\]
+因此 $\langle Ax^2/2\rangle=kT/2$。经典平动有三个二次项，平均为 $3kT/2$；一个一维经典谐振子有动能和势能两个二次项，平均总能量为 $kT$。这里数的是能量中的独立二次项，一个振动模式并非只有一个这样的项。
+
+更一般的分部积分结论是 $\langle x\,\partial h/\partial x\rangle=kT$，但仍需检查积分边界和归一性。对 $q\geq0$、势能 $aq^r$，取 $a>0,r>0$，在有限正温度下有
+\[
+ 0=[q\e^{-\beta aq^r}]_0^\infty
+ =\int_0^\infty\e^{-\beta aq^r}\dd q
+ -\beta ar\int_0^\infty q^r\e^{-\beta aq^r}\dd q.
+\]
+除以坐标的归一化积分便得 $\langle aq^r\rangle=1/(\beta r)=kT/r$。用换元 $t=\beta aq^r$ 和伽马函数也能核验这一结果。只有 $r=2$ 才得到一半。重力势能 $mgz$ 在半无限竖直柱中平均为 $kT$；若柱高有限，顶部的边界项 $L\e^{-L/H}$ 不为零，平均势能随之改变。
+
+离散能级也不能按二次项个数一律均分。非简并两能级 $0,\Delta$ 的单粒子配分函数 $z=1+\e^{-\beta\Delta}$，平均能量为 $\Delta/(1+\e^{\beta\Delta})$；低温时激发概率指数小，高温时能量趋向 $\Delta/2$，并不无限随温度增长。量子谐振子包含零点能，热激发能为 $\hbar\omega/(\e^{\beta\hbar\omega}-1)$；只有 $kT\gg\hbar\omega$ 时才恢复经典 $kT$ 极限。分子转动、振动模式是否参与热容，应与各自能级间隔比较。
+
+三维定长电偶极子的取向能为 $-d\mathcal E\cos\theta$，其中 $d$ 是偶极矩大小，$\mathcal E$ 是均匀电场。方向测度含 $\sin\theta$，令 $x=d\mathcal E/(kT)$，取向积分正比于 $\int_{-1}^1\e^{x\mu}\dd\mu=2\sinh x/x$。对 $x$ 求对数导数得到 $\langle\cos\theta\rangle=\coth x-1/x$，故平均取向能为 $-d\mathcal E(\coth x-1/x)$，同样不能简单赋予 $kT/2$。这里仅计取向势能，若偶极子还有转动动能，应另外计算。
+
+把统计公式用于双原子分子、固体或重力场时，先明确哪些变量连续、哪些能级离散，哪些相互作用已经忽略。若采用平均场，单粒子能量中的场还要与整体平均状态自洽，不能把它误认为真正无相互作用。经典理想气体还要求量子简并效应可忽略；温度足够低或密度足够高时，Maxwell--Boltzmann近似需要重新检查。

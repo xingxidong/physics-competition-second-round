@@ -1,0 +1,733 @@
+[
+  {
+    "path": "advanced/h3-e12.tex",
+    "removed": 17,
+    "added": 24
+  },
+  {
+    "path": "advanced/h3-e12.tex",
+    "removed": 19,
+    "added": 28
+  },
+  {
+    "path": "advanced/h3-e01.tex",
+    "removed": 14,
+    "added": 225
+  },
+  {
+    "path": "advanced/h3-e03.tex",
+    "removed": 35,
+    "added": 110
+  },
+  {
+    "path": "advanced/h3-e04.tex",
+    "removed": 22,
+    "added": 194
+  },
+  {
+    "path": "advanced/h3-e07.tex",
+    "removed": 34,
+    "added": 222
+  },
+  {
+    "path": "advanced/h3-e08.tex",
+    "removed": 18,
+    "added": 152
+  },
+  {
+    "path": "advanced/h3-e10.tex",
+    "removed": 29,
+    "added": 228
+  },
+  {
+    "path": "advanced/h3-e11.tex",
+    "removed": 9,
+    "added": 131
+  },
+  {
+    "path": "advanced/h3-e12.tex",
+    "removed": 5,
+    "added": 155
+  },
+  {
+    "path": "advanced/h3-p04.tex",
+    "removed": 21,
+    "added": 197
+  },
+  {
+    "path": "advanced/h3-p05.tex",
+    "removed": 43,
+    "added": 120
+  },
+  {
+    "path": "advanced/h3-p06.tex",
+    "removed": 38,
+    "added": 124
+  },
+  {
+    "path": "advanced/h3-p07.tex",
+    "removed": 41,
+    "added": 51
+  },
+  {
+    "path": "advanced/h3-p10.tex",
+    "removed": 31,
+    "added": 212
+  },
+  {
+    "path": "advanced/h3-fields.tex",
+    "removed": 7,
+    "added": 338
+  },
+  {
+    "path": "advanced/h3-spectral.tex",
+    "removed": 19,
+    "added": 149
+  },
+  {
+    "path": "advanced/h3-pde.tex",
+    "removed": 323,
+    "added": 507
+  },
+  {
+    "path": "advanced/h3-polynomials.tex",
+    "removed": 40,
+    "added": 285
+  },
+  {
+    "path": "advanced/h4-e01.tex",
+    "removed": 55,
+    "added": 261
+  },
+  {
+    "path": "advanced/h4-e03.tex",
+    "removed": 9,
+    "added": 147
+  },
+  {
+    "path": "advanced/h4-e03.tex",
+    "removed": 44,
+    "added": 203
+  },
+  {
+    "path": "advanced/h4-e04.tex",
+    "removed": 30,
+    "added": 199
+  },
+  {
+    "path": "advanced/h4-e04.tex",
+    "removed": 29,
+    "added": 164
+  },
+  {
+    "path": "advanced/h4-e05.tex",
+    "removed": 24,
+    "added": 169
+  },
+  {
+    "path": "advanced/h4-e06.tex",
+    "removed": 21,
+    "added": 109
+  },
+  {
+    "path": "advanced/h4-e08.tex",
+    "removed": 42,
+    "added": 225
+  },
+  {
+    "path": "advanced/h4-e13.tex",
+    "removed": 13,
+    "added": 162
+  },
+  {
+    "path": "advanced/h4-e15.tex",
+    "removed": 47,
+    "added": 244
+  },
+  {
+    "path": "advanced/h4-e15.tex",
+    "removed": 20,
+    "added": 100
+  },
+  {
+    "path": "advanced/h4-p03.tex",
+    "removed": 26,
+    "added": 207
+  },
+  {
+    "path": "advanced/h4-p06.tex",
+    "removed": 53,
+    "added": 182
+  },
+  {
+    "path": "advanced/h4-p09.tex",
+    "removed": 37,
+    "added": 156
+  },
+  {
+    "path": "advanced/h4-electrostatics.tex",
+    "removed": 17,
+    "added": 24
+  },
+  {
+    "path": "advanced/h4-p01.tex",
+    "removed": 17,
+    "added": 24
+  },
+  {
+    "path": "advanced/h4-dielectrics.tex",
+    "removed": 28,
+    "added": 172
+  },
+  {
+    "path": "advanced/h4-guides.tex",
+    "removed": 18,
+    "added": 348
+  },
+  {
+    "path": "advanced/h4-magneticmatter.tex",
+    "removed": 39,
+    "added": 271
+  },
+  {
+    "path": "advanced/h4-radiation.tex",
+    "removed": 26,
+    "added": 322
+  },
+  {
+    "path": "advanced/h4-gauge.tex",
+    "removed": 23,
+    "added": 402
+  },
+  {
+    "path": "advanced/h4-gauge.tex",
+    "removed": 45,
+    "added": 311
+  },
+  {
+    "path": "advanced/h4-e14.tex",
+    "removed": 26,
+    "added": 707
+  },
+  {
+    "path": "advanced/h4-e14.tex",
+    "removed": 35,
+    "added": 129
+  },
+  {
+    "path": "advanced/h5-e02.tex",
+    "removed": 28,
+    "added": 93
+  },
+  {
+    "path": "advanced/h5-e02.tex",
+    "removed": 31,
+    "added": 105
+  },
+  {
+    "path": "advanced/h5-e03.tex",
+    "removed": 6,
+    "added": 132
+  },
+  {
+    "path": "advanced/h5-e04.tex",
+    "removed": 9,
+    "added": 125
+  },
+  {
+    "path": "advanced/h5-e05.tex",
+    "removed": 35,
+    "added": 230
+  },
+  {
+    "path": "advanced/h5-e06.tex",
+    "removed": 31,
+    "added": 382
+  },
+  {
+    "path": "advanced/h5-e08.tex",
+    "removed": 40,
+    "added": 211
+  },
+  {
+    "path": "advanced/h5-e11.tex",
+    "removed": 30,
+    "added": 227
+  },
+  {
+    "path": "advanced/h5-p02.tex",
+    "removed": 22,
+    "added": 116
+  },
+  {
+    "path": "advanced/h5-p03.tex",
+    "removed": 116,
+    "added": 284
+  },
+  {
+    "path": "advanced/h5-p06.tex",
+    "removed": 13,
+    "added": 265
+  },
+  {
+    "path": "advanced/h5-p07.tex",
+    "removed": 40,
+    "added": 190
+  },
+  {
+    "path": "advanced/h5-p09.tex",
+    "removed": 35,
+    "added": 166
+  },
+  {
+    "path": "advanced/h5-p10.tex",
+    "removed": 31,
+    "added": 130
+  },
+  {
+    "path": "advanced/h5-p12.tex",
+    "removed": 18,
+    "added": 100
+  },
+  {
+    "path": "advanced/h5-imaging.tex",
+    "removed": 79,
+    "added": 184
+  },
+  {
+    "path": "advanced/h5-imaging.tex",
+    "removed": 30,
+    "added": 152
+  },
+  {
+    "path": "advanced/h5-imaging.tex",
+    "removed": 99,
+    "added": 300
+  },
+  {
+    "path": "advanced/h5-waves.tex",
+    "removed": 108,
+    "added": 305
+  },
+  {
+    "path": "advanced/h5-interference.tex",
+    "removed": 39,
+    "added": 229
+  },
+  {
+    "path": "advanced/h5-interference.tex",
+    "removed": 57,
+    "added": 233
+  },
+  {
+    "path": "advanced/h5-interference.tex",
+    "removed": 19,
+    "added": 251
+  },
+  {
+    "path": "advanced/h5-polarization.tex",
+    "removed": 47,
+    "added": 118
+  },
+  {
+    "path": "advanced/h5-polarization.tex",
+    "removed": 107,
+    "added": 288
+  },
+  {
+    "path": "advanced/h5-crystals.tex",
+    "removed": 55,
+    "added": 247
+  },
+  {
+    "path": "advanced/h5-photometry.tex",
+    "removed": 43,
+    "added": 149
+  },
+  {
+    "path": "advanced/h5-photometry.tex",
+    "removed": 45,
+    "added": 268
+  },
+  {
+    "path": "advanced/h5-systems.tex",
+    "removed": 32,
+    "added": 85
+  },
+  {
+    "path": "advanced/h5-p09.tex",
+    "removed": 250,
+    "added": 584
+  },
+  {
+    "path": "advanced/h5-e07.tex",
+    "removed": 184,
+    "added": 333
+  },
+  {
+    "path": "advanced/h5-e08.tex",
+    "removed": 142,
+    "added": 254
+  },
+  {
+    "path": "advanced/h6-dynamics.tex",
+    "removed": 84,
+    "added": 212
+  },
+  {
+    "path": "advanced/h6-schrodinger.tex",
+    "removed": 17,
+    "added": 236
+  },
+  {
+    "path": "advanced/h6-response.tex",
+    "removed": 36,
+    "added": 314
+  },
+  {
+    "path": "advanced/h6-response.tex",
+    "removed": 13,
+    "added": 117
+  },
+  {
+    "path": "advanced/h6-photons.tex",
+    "removed": 90,
+    "added": 246
+  },
+  {
+    "path": "advanced/h6-e03.tex",
+    "removed": 57,
+    "added": 283
+  },
+  {
+    "path": "advanced/h6-e07.tex",
+    "removed": 29,
+    "added": 217
+  },
+  {
+    "path": "advanced/h6-e07.tex",
+    "removed": 60,
+    "added": 239
+  },
+  {
+    "path": "advanced/h6-e08.tex",
+    "removed": 53,
+    "added": 243
+  },
+  {
+    "path": "advanced/h6-e10.tex",
+    "removed": 73,
+    "added": 294
+  },
+  {
+    "path": "advanced/h6-p03.tex",
+    "removed": 39,
+    "added": 261
+  },
+  {
+    "path": "advanced/h6-p04.tex",
+    "removed": 49,
+    "added": 216
+  },
+  {
+    "path": "advanced/h6-p11.tex",
+    "removed": 49,
+    "added": 227
+  },
+  {
+    "path": "advanced/h6-p14.tex",
+    "removed": 84,
+    "added": 191
+  },
+  {
+    "path": "advanced/h1-analytical.tex",
+    "removed": 6,
+    "added": 246
+  },
+  {
+    "path": "advanced/h1-analytical.tex",
+    "removed": 55,
+    "added": 184
+  },
+  {
+    "path": "advanced/h1-elastic.tex",
+    "removed": 11,
+    "added": 177
+  },
+  {
+    "path": "advanced/h1-fluid.tex",
+    "removed": 37,
+    "added": 135
+  },
+  {
+    "path": "advanced/h1-e03.tex",
+    "removed": 48,
+    "added": 291
+  },
+  {
+    "path": "advanced/h1-e05.tex",
+    "removed": 45,
+    "added": 265
+  },
+  {
+    "path": "advanced/h1-e06.tex",
+    "removed": 29,
+    "added": 190
+  },
+  {
+    "path": "advanced/h1-e10.tex",
+    "removed": 75,
+    "added": 293
+  },
+  {
+    "path": "advanced/h1-e11.tex",
+    "removed": 92,
+    "added": 299
+  },
+  {
+    "path": "advanced/h1-e12.tex",
+    "removed": 42,
+    "added": 116
+  },
+  {
+    "path": "advanced/h1-p13.tex",
+    "removed": 50,
+    "added": 190
+  },
+  {
+    "path": "advanced/h1-p14.tex",
+    "removed": 18,
+    "added": 175
+  },
+  {
+    "path": "advanced/h1-p15.tex",
+    "removed": 32,
+    "added": 244
+  },
+  {
+    "path": "advanced/h1-p24.tex",
+    "removed": 10,
+    "added": 179
+  },
+  {
+    "path": "advanced/h2-functions.tex",
+    "removed": 60,
+    "added": 200
+  },
+  {
+    "path": "advanced/h2-phase.tex",
+    "removed": 44,
+    "added": 182
+  },
+  {
+    "path": "advanced/h2-phase.tex",
+    "removed": 42,
+    "added": 223
+  },
+  {
+    "path": "advanced/h2-ensembles.tex",
+    "removed": 29,
+    "added": 172
+  },
+  {
+    "path": "advanced/h2-quantum.tex",
+    "removed": 17,
+    "added": 203
+  },
+  {
+    "path": "advanced/h2-e03.tex",
+    "removed": 29,
+    "added": 132
+  },
+  {
+    "path": "advanced/h2-e05.tex",
+    "removed": 34,
+    "added": 156
+  },
+  {
+    "path": "advanced/h2-e06.tex",
+    "removed": 38,
+    "added": 155
+  },
+  {
+    "path": "advanced/h2-e11.tex",
+    "removed": 48,
+    "added": 300
+  },
+  {
+    "path": "advanced/h2-e11.tex",
+    "removed": 31,
+    "added": 223
+  },
+  {
+    "path": "advanced/h2-p13.tex",
+    "removed": 16,
+    "added": 234
+  },
+  {
+    "path": "advanced/h2-p15.tex",
+    "removed": 27,
+    "added": 229
+  },
+  {
+    "path": "chapters/ch26-oscillator.tex",
+    "removed": 47,
+    "added": 281
+  },
+  {
+    "path": "chapters/ch26-radiation.tex",
+    "removed": 64,
+    "added": 215
+  },
+  {
+    "path": "chapters/ch26-solutions.tex",
+    "removed": 58,
+    "added": 198
+  },
+  {
+    "path": "chapters/ch26-solutions.tex",
+    "removed": 35,
+    "added": 284
+  },
+  {
+    "path": "chapters/ch27-kinematics.tex",
+    "removed": 55,
+    "added": 81
+  },
+  {
+    "path": "chapters/ch27-collisions.tex",
+    "removed": 42,
+    "added": 137
+  },
+  {
+    "path": "chapters/ch27-solutions.tex",
+    "removed": 56,
+    "added": 239
+  },
+  {
+    "path": "chapters/ch27-solutions.tex",
+    "removed": 13,
+    "added": 245
+  },
+  {
+    "path": "chapters/ch27-solutions.tex",
+    "removed": 67,
+    "added": 207
+  },
+  {
+    "path": "chapters/ch27-solutions.tex",
+    "removed": 119,
+    "added": 196
+  },
+  {
+    "path": "chapters/ch28-radiation.tex",
+    "removed": 19,
+    "added": 97
+  },
+  {
+    "path": "chapters/ch28-waves.tex",
+    "removed": 18,
+    "added": 192
+  },
+  {
+    "path": "chapters/ch28-nuclear.tex",
+    "removed": 27,
+    "added": 221
+  },
+  {
+    "path": "chapters/ch28-examples.tex",
+    "removed": 26,
+    "added": 30
+  },
+  {
+    "path": "chapters/ch28-examples.tex",
+    "removed": 24,
+    "added": 90
+  },
+  {
+    "path": "chapters/ch28-examples.tex",
+    "removed": 53,
+    "added": 189
+  },
+  {
+    "path": "chapters/ch28-examples.tex",
+    "removed": 39,
+    "added": 231
+  },
+  {
+    "path": "chapters/ch28-solutions.tex",
+    "removed": 84,
+    "added": 256
+  },
+  {
+    "path": "chapters/ch28-solutions.tex",
+    "removed": 16,
+    "added": 275
+  },
+  {
+    "path": "chapters/ch28-solutions.tex",
+    "removed": 25,
+    "added": 34
+  },
+  {
+    "path": "chapters/ch28-compton.tex",
+    "removed": 42,
+    "added": 140
+  },
+  {
+    "path": "chapters/ch28-compton-examples.tex",
+    "removed": 135,
+    "added": 139
+  },
+  {
+    "path": "advanced/h2-quantum.tex",
+    "removed": 145,
+    "added": 174
+  },
+  {
+    "path": "advanced/h2-e11.tex",
+    "removed": 30,
+    "added": 53
+  },
+  {
+    "path": "advanced/h5-e06.tex",
+    "removed": 25,
+    "added": 31
+  },
+  {
+    "path": "advanced/h5-p06.tex",
+    "removed": 153,
+    "added": 181
+  },
+  {
+    "path": "advanced/h6-e03.tex",
+    "removed": 15,
+    "added": 18
+  },
+  {
+    "path": "advanced/h6-photons.tex",
+    "removed": 203,
+    "added": 247
+  },
+  {
+    "path": "advanced/h6-p14.tex",
+    "removed": 46,
+    "added": 30
+  },
+  {
+    "path": "chapters/ch28-diagrams.tex",
+    "removed": 121,
+    "added": 168
+  },
+  {
+    "path": "advanced/h2-p14.tex",
+    "removed": 46,
+    "added": 18
+  },
+  {
+    "path": "chapters/ch28-diagrams.tex",
+    "removed": 247,
+    "added": 252
+  }
+]
+

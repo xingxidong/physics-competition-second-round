@@ -1,0 +1,76 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "chapter": 21,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 10,
+    "practices": 24,
+    "solutions": 34,
+    "figures": 82,
+    "training_figures": 24
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch21-diagrams.tex": "88d47b9493ebd4919dfca791dc9c692e21e44b9dee93c0ac4ad4bee57d35ceb5",
+    "chapters/ch21-examples.tex": "c417c9fb51b74f42c76e7226d97a10298207e6bea27d17a80b967f17d17228bc",
+    "chapters/ch21-interface.tex": "40f5220a0919f9ab6a67b05834133c4d49954e607327789e5e3aebbdfd7918bc",
+    "chapters/ch21-interpretation.tex": "b48a8aac8e72b47572d873e35b2426a60c77235cc30e0d1733244a4778381fa9",
+    "chapters/ch21-practice.tex": "bf1e6915a23ca3eedc35c5f3c68a9080fcbb35ecd62a61a5db5a0c0bb02e32a8",
+    "chapters/ch21-rays.tex": "1a07aeeca8eb304c32eb047897c54ffed8aa3f919e82c4af8ad8ff718b757256",
+    "chapters/ch21-review-figures.tex": "34772b4bdbb911d5caa21c5bf1c061655914103a8f11c9b3e56b54e8cf37d8ff",
+    "chapters/ch21-solutions.tex": "9d1976e1991a7b20bba3e2a95e93b0b047f823d62f6222fc33431795b287a2b9",
+    "chapters/ch21-waves.tex": "d0de27d32b9022ce2d9da392117f530786c86f2d532a6bee746471a1f2e7b8cb",
+    "chapters/ch21.tex": "4a56bd78117decc7e62ea4916f51a366995452c7b8fabd691585e537d17ca4f0",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第21章_光波与光线_含详解.pdf",
+      "sha256": "62952540a98e374c01ecdc5bbf07cfbdd2c602cce1d2afbc2db93a9cc3718d84",
+      "pages": 43,
+      "figures": 82,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第21章_光波与光线_无解答.pdf",
+      "sha256": "67cba399c7c025635bc605d68dd4de2b68c7fdf8db9753a1443f9d39d6c31f19",
+      "pages": 10,
+      "figures": 24,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第21章_可编辑TeX与TikZ源码.zip",
+    "sha256": "f3714cacffe1b4af8af1cb6cde287c5b98c6b51aaad9c0433cde2d77e2deef2e",
+    "files": 15,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/21/independent_checks.json"
+  },
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/chapter-21-sample.json",
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/21/visual_editorial_review.json": "71d7e312dc1e1cc16766d263285279de4c26c7f24e4aebbc19815136570e92ad",
+    "reviews/fullbook-figure-solution-20261024/21/pdf_checks.json": "56d645cf30d2cf144908f5a28d16f193a828879337c8cf0795ade1db381253b4",
+    "reviews/fullbook-figure-solution-20261024/21/independent_checks.json": "cb76e5ce84f60b59a1e25b5d321a7b95b2b442dde9627389de8ebe6d89526582",
+    "reviews/fullbook-figure-solution-20261024/packages/21-package.json": "b5e13c88c4109183cf8445e84a7c18e53fb7bebdd5a23465ba1156a87fc09c2c"
+  },
+  "visual_review": "reviews/fullbook-figure-solution-20261024/21/visual_editorial_review.json",
+  "unresolved_findings": [],
+  "release_status": "ready",
+  "review_scope": "展开GH相位求导、Fermat迭代、主虹消元及波导截止；修光路实际几何、层界面、光谱及坐标。",
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/21/visual_editorial_review.json"
+}

@@ -1,0 +1,151 @@
+\section{例题与方法}
+\begin{examplebox}{类空事件的同时系与顺序反转}\label{r2ch27:ex:01}
+实验室 $S$ 中两事件满足 $\Delta x=900\,$m、$\Delta t=2.00\,\mu$s，$\Delta y=\Delta z=0$。求可使两事件同时的惯性系速度、该系的空间距离，以及在沿 $+x$ 以 $.800c$ 运动的系中两事件的时间差。数值取 $c=3.00\times10^8\,$m/s。
+\SRfig{e01q}{\begin{tikzpicture}[font=\footnotesize,x=.003cm,y=.003cm]\draw[axis](-60,0)--(1050,0)node[right]{$x/\mathrm m$};\draw[axis](0,-50)--(0,850)node[above]{$ct/\mathrm m$};\draw[guide](0,0)--(800,800);\fill(0,0)circle(1.6pt)(900,600)circle(1.6pt);\node[below left]at(0,0){A};\node[right]at(900,600){B $(900,600)$};\end{tikzpicture}}{例27.1：B在过A的未来光锥之外，图中纵坐标为 $ct$。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch27:fig:e01q} 中 $c\Delta t=600\,$m 小于 $\Delta x$，所以先判为类空。使 $\Delta t'=0$ 的速度须满足 $v=c^2\Delta t/\Delta x=2c/3$，此时 $\gamma=3/\sqrt5$，为允许的亚光速换系。用间隔不变求距离比逐项相减更稳妥：
+\[
+ |\Delta x'|=\sqrt{\Delta x^2-c^2\Delta t^2}=300\sqrt5\ \mathrm m=670.82\ \mathrm m.
+\]
+再换到 $v=.800c$ 的系，$\gamma=5/3$，得 $\Delta t'=(5/3)[2.00-.800\times3.00]\,\mu\mathrm s=-.66667\,\mu$s。
+\SRfig{e01s}{\begin{tikzpicture}[font=\footnotesize,scale=.75]\draw[axis](-.3,0)--(5,0)node[right]{$x$};\draw[axis](0,-.2)--(0,4)node[above]{$ct$};\draw[DeepBlue,thick](0,0)--(4.5,3)node[right]{$t'=0,\ \beta=2/3$};\draw[TextGray,dashed](0,0)--(4.5,3.6)node[above]{$t''=0,\ \beta=.8$};\fill(4.5,3)circle(2pt);\node[below right]at(4.5,3){B};\node[below left]at(0,0){A};\end{tikzpicture}}{例27.1的解图：B在第二条同时线下方，故在第二个运动系中早于A。}
+图~\ref{r2ch27:fig:e01s} 的两条同时线对应两种不同换系。负时间差并不意味着B可向A发送超光速信息；类空间隔已排除了这种因果联系。若误把 $\Delta x/\Delta t=1.50c$ 当作换系速度，会要求不存在的惯性系。
+\end{solution}
+
+\begin{examplebox}{杆与隧道：给每个测量事件命名}\label{r2ch27:ex:02}
+固有长度 $L_0=300\,$m 的杆以 $.600c$ 穿过长 $240\,$m 的静止隧道。在实验室某时刻，杆后端恰在入口A、前端恰在出口B。求杆系中这两个对齐事件的时间差；说明杆系测得的隧道长度为什么与杆长并不矛盾。
+\SRfig{e02q}{\begin{tikzpicture}[font=\footnotesize,x=.9cm]\draw[thick](0,.7)--(6,.7)(0,-.7)--(6,-.7);\draw[very thick,DeepBlue](0,0)--(6,0);\node[left]at(0,0){A};\node[right]at(6,0){B};\draw[vector](2,1.3)--(4,1.3)node[midway,above]{$.600c$};\draw[<->](0,-1.2)--(6,-1.2)node[midway,below]{$240\,$m，实验室同时};\end{tikzpicture}}{例27.2：题图给的是一对实验室同时的对齐事件。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch27:fig:e02q} 的实验室 $\gamma=1.25$，杆长 $L=L_0/\gamma=240\,$m，条件相容。令入口对齐为事件A $(t,x)=(0,0)$，出口对齐为事件B $(0,240\,\mathrm m)$。两事件变换后为
+\[
+ A:(t',x')=(0,0),\qquad B:(t',x')=(-.600\,\mu\mathrm s,300\,\mathrm m).
+\]
+因而前端对齐先发生。杆系中隧道长为 $240/1.25=192\,$m，短于杆；它从右向左通过静止杆，不存在一个杆系时刻使两端同时对齐。
+\SRfig{e02s}{\begin{tikzpicture}[font=\footnotesize,x=.8cm,y=.7cm]\draw[axis](-.4,0)--(6,0)node[right]{$x'$};\draw[axis](0,-2)--(0,2)node[above]{$ct'$};\draw[DeepBlue,thick](0,-1.7)--(0,1.7)(5,-1.7)--(5,1.7);\fill(0,0)circle(1.8pt)(5,-1)circle(1.8pt);\node[left]at(0,0){A};\node[right]at(5,-1){B};\draw[guide](0,-1)--(5,-1);\node[align=left,anchor=west]at(6,.4){杆两端世界线竖直\\B早于A};\end{tikzpicture}}{例27.2的解图：两对齐事件落在不同的杆系时间切片上。纵横比例仅作示意。}
+图~\ref{r2ch27:fig:e02s} 给出矛盾消失的具体原因：长度比较需要同时，题设的同时性只属于实验室。若隧道两口有门，并在实验室同时短暂关闭，杆系中出口门也先关再开；完整题目还应给出关门持续时间，不能只凭长度判断碰撞。
+\end{solution}
+
+\begin{examplebox}{横向发射不能只合成纵向速度}\label{r2ch27:ex:03}
+飞船 $S'$ 相对实验室以 $.800c$ 沿 $+x$ 运动。船上粒子以 $u'_x=0,u'_y=.600c$ 发射。求实验室速度分量、速率及洛伦兹因子。
+\SRfig{e03q}{\begin{tikzpicture}[font=\footnotesize]\draw[thick](0,0)rectangle(4,1);\draw[vector](1.5,.5)--(1.5,2.5)node[above]{$u'_y=.600c$};\draw[vector](4.5,.5)--(6.5,.5)node[midway,above]{$v=.800c$};\node at(3,.5){$S'$};\end{tikzpicture}}{例27.3：粒子的横向速度由飞船的钟计时，必须同时变换时间分母。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch27:fig:e03q} 的横向箭头属于船系。逆速度变换把 $v$ 改为 $-v$，并交换撇号。因为 $u'_x=0$，纵向分量为 $u_x=v=.800c$；横向分量为 $u_y=u'_y/\gamma_v=.360c$。于是
+\[
+ u=c\sqrt{.800^2+.360^2}=.87727c<c.
+\]
+直接用该速率计算，$\gamma_u=1/\sqrt{1-.7696}=25/12$。也可由粒子四速度的时间分量变换验证 $\gamma_u=\gamma_v\gamma_{u'}(1+vu'_x/c^2)=(5/3)(5/4)=25/12$。
+\SRfig{e03s}{\begin{tikzpicture}[font=\footnotesize,scale=.85]\draw[axis](-.3,0)--(5,0)node[right]{$x$};\draw[axis](0,-.3)--(0,2.8)node[above]{$y$};\draw[vector](0,0)--(4,1.8)node[above right]{$\vect u$};\draw[guide](4,0)--(4,1.8)--(0,1.8);\node[below]at(2,0){$.800c$};\node[right]at(4,.9){$.360c$};\end{tikzpicture}}{例27.3的解图：速度三角形的两直角边是同一实验室时间定义下的分量。}
+图~\ref{r2ch27:fig:e03s} 中飞行角为 $\arctan(.360/.800)=24.23^\circ$。直接将 $.600c$ 作为实验室横向分量，会得到错误的分量和总速率；错误源于混用了两个参考系的计时。
+\end{solution}
+
+\begin{examplebox}{匀速退行镜的双重多普勒频移}\label{r2ch27:ex:04}
+一面镜以 $.600c$ 沿 $+x$ 匀速运动，真空光从后方沿 $+x$ 正入射，入射频率为 $\nu$。忽略镜反冲，求沿 $-x$ 返回的光在实验室中的频率及每个光子的能量变化。
+\SRfig{e04q}{\begin{tikzpicture}[font=\footnotesize]\draw[very thick](4,-1)--(4,1);\draw[vector](0,.4)--(3,.4)node[midway,above]{$\nu$};\draw[component](4.4,.8)--(6,.8)node[midway,above]{$.600c$};\draw[axis](-.2,-1.4)--(6,-1.4)node[right]{$x$};\end{tikzpicture}}{例27.4：镜速视作由外界保持，或镜质量大到单次反冲可忽略。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch27:fig:e04q} 中入射光与镜速同向。先进入镜系，$\nu'_{\rm in}=\gamma(1-\beta)\nu=.500\nu$。镜静止且理想反射，故 $\nu'_{\rm out}=\nu'_{\rm in}$，但传播方向改为 $-x'$。再逆变换回实验室，$\nu_{\rm r}=\gamma(1-\beta)\nu'_{\rm out}$，因此
+\[
+ \frac{\nu_{\rm r}}\nu=\gamma^2(1-\beta)^2
+ =\frac{1-\beta}{1+\beta}=\frac14.
+\]
+\SRfig{e04s}{\begin{tikzpicture}[font=\footnotesize]\node[draw,align=center](a)at(0,0){实验室入射\\$h\nu$};\node[draw,align=center](b)at(4,0){镜系反射\\入、出均 $h\nu/2$};\node[draw,align=center](c)at(8,0){实验室返回\\$h\nu/4$};\draw[component](a)--(b);\draw[component](b)--(c);\end{tikzpicture}}{例27.4的解图：两次变换之间，只有镜系中的入射与反射频率相同。}
+图~\ref{r2ch27:fig:e04s} 中单光子损失 $3h\nu/4$，对应向镜及保持镜速的外部系统传递能量。光子给镜的动量为 $h(\nu+\nu_{\rm r})/c=5h\nu/(4c)$，乘镜速 $.600c$ 恰为 $3h\nu/4$，与做功相符。若镜反冲不可忽略，镜系只可在碰撞前瞬时建立，还须联立镜的末态四动量，不能继续令反射前后镜系光频相等。
+\end{solution}
+
+\begin{examplebox}{恒力下达到指定总能量}\label{r2ch27:ex:05}
+静质量为 $m$ 的粒子从原点静止出发，受沿 $+x$ 的恒力 $F$。当总能量达到 $2mc^2$ 时，求实验室时间、位移、速度和粒子钟的走时。
+\SRfig{e05q}{\begin{tikzpicture}[font=\footnotesize]\fill(0,0)circle(3pt);\node[below]at(0,0){$m,\ u_0=0$};\draw[vector](.3,0)--(2.8,0)node[midway,above]{$F$};\draw[axis](-.5,-.8)--(6,-.8)node[right]{$x$};\node[align=left]at(5,.5){终态 $E=2mc^2$};\end{tikzpicture}}{例27.5：给定的是实验室三维力，先积分动量。}
+\end{examplebox}
+\begin{solution}
+沿图~\ref{r2ch27:fig:e05q} 的恒力方向取正，$\dot p=F,p(0)=0$ 给 $p=Ft$。终态质量壳给出 $pc=\sqrt{E^2-m^2c^4}=\sqrt3mc^2$，故 $t=\sqrt3mc/F$；$u=pc^2/E=\sqrt3c/2$。能量增量为 $mc^2$，用 $\dd E=F\dd x$ 得 $x=mc^2/F$。
+
+固有时不能取 $t/\gamma_{\rm final}$，因为途中 $\gamma$ 在变。正确积分为
+\[
+ \tau=\int_0^{\sqrt3mc/F}\frac{\dd t}{\sqrt{1+(Ft/mc)^2}}
+ =\frac{mc}{F}\operatorname{arsinh}\sqrt3
+ =\frac{mc}{F}\ln(2+\sqrt3).
+\]
+\SRfig{e05s}{\begin{tikzpicture}\begin{axis}[width=9cm,height=4cm,axis lines=left,xmin=0,xmax=1.2,ymin=0,ymax=2,xlabel={$Fx/(mc^2)$},ylabel={$Ft/(mc)$},font=\footnotesize]\addplot[DeepBlue,thick,domain=0:1.2,samples=80]{sqrt(x*x+2*x)};\addplot[only marks,mark=*]coordinates{(1,1.73205)};\node[anchor=west]at(axis cs:.5,.6){$(1,\sqrt3)$ 为终态};\end{axis}\end{tikzpicture}}{例27.5的解图：恒力世界线；终态由能量条件选定，固有时沿整条曲线累积。}
+图~\ref{r2ch27:fig:e05s} 的无量纲坐标满足 $(1+Fx/mc^2)^2-(Ft/mc)^2=1$。三个计算分别用动量、功和固有时，最后落到同一个终态。沿全程固有加速度为 $F/m$，实验室加速度却为 $F/(m\gamma^3)$。
+\end{solution}
+
+\begin{examplebox}{固定靶完全非弹性结合}\label{r2ch27:ex:06}
+一个总能量为 $3mc^2$ 的粒子撞上静止的同质量粒子，两者结合成一个复合体，没有辐射或碎片逸出。求复合体的不变质量、实验室速度及内部静能增加。
+\SRfig{e06q}{\begin{tikzpicture}[font=\footnotesize]\fill(0,0)circle(3pt)(4,0)circle(3pt);\draw[vector](.2,0)--(2,0)node[midway,above]{$E_a=3mc^2$};\node[below]at(0,0){$m$};\node[below]at(4,0){$m$，静止};\end{tikzpicture}}{例27.6：初态总动量不为零，复合体在实验室不会静止。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch27:fig:e06q} 中靶粒子不贡献初动量。入射粒子 $p_ac=\sqrt{9-1}\,mc^2=2\sqrt2mc^2$，完整初态为 $E_\Sigma=4mc^2,P_\Sigma=2\sqrt2mc$。因此
+\[
+ Mc^2=\sqrt{E_\Sigma^2-P_\Sigma^2c^2}=2\sqrt2mc^2,
+ \qquad V=\frac{P_\Sigma c^2}{E_\Sigma}=\frac c{\sqrt2}.
+\]
+\SRfig{e06s}{\begin{tikzpicture}[font=\footnotesize]\node[draw,minimum width=3.5cm,minimum height=.8cm](M)at(0,0){$M=2\sqrt2m$};\draw[vector](M.east)--(4,0)node[midway,above]{$V=c/\sqrt2$};\node[align=center]at(.5,-1.2){$\gamma_V=\sqrt2$，$\gamma_V Mc^2=4mc^2$};\end{tikzpicture}}{例27.6的解图：复合体的整体运动与内部静能增加须分开。}
+图~\ref{r2ch27:fig:e06s} 中内部静能增加为 $(2\sqrt2-2)mc^2$。初始总动能为 $2mc^2$，复合体整体动能为 $(4-2\sqrt2)mc^2$；后者与静能增加之和恰为 $2mc^2$。所以能量并未在非弹性碰撞中消失，也不能把全部入射动能都当成复合体静能增加。
+\end{solution}
+
+\begin{examplebox}{运动母粒子的两体辐射衰变}\label{r2ch27:ex:07}
+母粒子质量为 $2m$，在实验室以 $.600c$ 沿 $+x$ 运动，衰变为质量 $m$ 的粒子与一个光子。求母粒子系中光子的能量，以及实验室光子能量的上下限。
+\SRfig{e07q}{\SRdecay{2m}{\gamma}{m}}{例27.7：母粒子系中两子粒子动量相反，光子能量尚未给定。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch27:fig:e07q} 的两支末动量在母粒子系中相反。能量守恒为 $2mc^2=\varepsilon^*+E_m^*$，动量守恒给 $p_m^*c=\varepsilon^*$。代入 $E_m^{*2}-(p_m^*c)^2=m^2c^4$，得
+\[
+ (2mc^2-\varepsilon^*)^2-\varepsilon^{*2}=m^2c^4,
+ \quad \varepsilon^*=\frac34mc^2,\quad E_m^*=\frac54mc^2.
+\]
+实验室光子能量为 $\varepsilon=\gamma_V\varepsilon^*(1+\beta_V\cos\theta^*)$。$\gamma_V=5/4$，所以
+\[
+ \varepsilon_{\max}=\frac32mc^2,\qquad
+ \varepsilon_{\min}=\frac38mc^2.
+\]
+\SRfig{e07s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](0,0)--(6,0)node[right]{$\varepsilon/(mc^2)$};\draw[DeepBlue,very thick](1.125,0)--(4.5,0);\draw[guide](1.125,-.3)--(1.125,.5)(4.5,-.3)--(4.5,.5);\node[below]at(1.125,-.3){$3/8$};\node[below]at(4.5,-.3){$3/2$};\node[above]at(1.125,.5){后向发射};\node[above]at(4.5,.5){前向发射};\end{tikzpicture}}{例27.7的解图：端点分别来自母粒子系后向和前向的光子。}
+图~\ref{r2ch27:fig:e07s} 的连续区间来自角度变化，不是母粒子系中的谱线本身变宽。全部实验室末态能量仍为 $\gamma_V2mc^2=2.50mc^2$；在最大光能端点，另一粒子能量为 $1.00mc^2$，恰好可在实验室静止，这也检验了结果。
+\end{solution}
+
+\begin{examplebox}{生成新粒子的额外阈能}\label{r2ch27:ex:08}
+质量 $m$ 的入射粒子撞击静止的同种粒子，产生两个原粒子及一个质量 $.150m$ 的新粒子。只讨论运动学条件。求入射动能阈值，并与新增静能比较。
+\SRfig{e08q}{\SRthreshold{m}{m}{末态质量和 $2.150m$}{无相对动量时达到阈值}}{例27.8：第三个末态粒子的生成还须满足总动量守恒。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch27:fig:e08q} 的静止靶使实验室初态不变量为 $2m^2c^4+2mc^2E_a$。阈值处动量中心系中三个粒子都静止，其总能量为 $2.150mc^2$。令两者平方相等，并扣除入射静能：
+\[
+ K_{\rm th}=\frac{(2.150m)^2-(2m)^2}{2m}c^2=.31125mc^2.
+\]
+新增静能仅为 $.150mc^2$；差值 $.16125mc^2$ 是实验室阈值末态仍须具有的整体动能。此时初态总能量 $E_\Sigma=2.31125mc^2$，末态不变质量 $M_f=2.150m$，所以共同洛伦兹因子为 $\gamma_{\rm cm}=2.31125/2.150=1.075$。
+\SRfig{e08s}{\begin{tikzpicture}[font=\footnotesize]\foreach\x/\lab in {0/m,3/m,6/{.150m}}{\fill(\x,0)circle(2pt);\node[below]at(\x,0){$\lab$};\draw[vector](\x,.2)--++(1.2,0);}\node at(3,1){实验室：各粒子共同 $\gamma=1.075$};\node at(3,-1){共同速度 $V=c\sqrt{1-1/1.075^2}$};\end{tikzpicture}}{例27.8的解图：阈值末态同速，不同质量粒子的动量大小仍不同。}
+图~\ref{r2ch27:fig:e08s} 不能画成实验室全静止，否则无法承接入射动量。若改用等能对撞，总动量可为零，生成同样静质量只需总动能 $.150mc^2$；固定靶与对撞的差别由初态不变量体现。
+\end{solution}
+
+\begin{examplebox}{康普顿散射：先消去未测电子}\label{r2ch27:ex:09}
+能量 $\varepsilon=mc^2$ 的光子沿 $+x$ 入射到静止电子，在 $xy$ 平面内向 $+y$ 方向散射。求散射光子能量、电子动能、末速度大小与方向。忽略束缚效应。
+\SRfig{e09q}{\begin{tikzpicture}[font=\footnotesize]\draw[vector](-3,0)--(0,0)node[midway,above]{$mc^2/c$};\fill(0,0)circle(2.5pt);\node[below]at(0,0){$e^-$ 静止};\draw[vector](0,.2)--(0,2.2)node[above]{$\varepsilon'/c$};\draw[axis](.5,-.7)--(4,-.7)node[right]{$x$};\end{tikzpicture}}{例27.9：题设散射角为实验室的 $90^\circ$。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch27:fig:e09q} 中光子转过直角。设初电子四动量为 $P=(mc,0)$，入、出光子为 $K,K'$。末电子为 $P'=P+K-K'$，且 $P'^2=P^2=m^2c^2$。展开并用 $K^2=K'^2=0$，得
+\[
+ mc^2(\varepsilon-\varepsilon')=\varepsilon\varepsilon'(1-\cos\theta),
+ \quad \varepsilon'=\frac{\varepsilon}{1+\varepsilon(1-\cos\theta)/(mc^2)}.
+\]
+代入本题，$\varepsilon'=mc^2/2$、$K_e=mc^2/2$，末电子总能量 $E_e=3mc^2/2$。动量分量是 $p_x=mc,p_y=-mc/2$，故 $p=\sqrt5mc/2$、$u=pc^2/E_e=\sqrt5c/3$。
+\SRfig{e09s}{\begin{tikzpicture}[font=\footnotesize,scale=.85]\draw[axis](-.2,0)--(4.5,0)node[right]{$p_x$};\draw[axis](0,-2.7)--(0,1)node[above]{$p_y$};\draw[vector](0,0)--(3,-1.5)node[right]{$\vect p_e$};\draw[guide](3,0)--(3,-1.5);\node[above]at(1.5,0){$mc$};\node[right]at(3,-.75){$-mc/2$};\end{tikzpicture}}{例27.9的解图：电子承担入射动量与出射光子动量之差，方向在 $x$ 轴下方。}
+图~\ref{r2ch27:fig:e09s} 给出末电子方向 $-\arctan(1/2)=-26.565^\circ$。质量壳检查为 $E_e^2-p^2c^2=(9/4-5/4)m^2c^4=m^2c^4$。把电子动能当作总能量代入速度公式，会得到超光速的伪结果。
+\end{solution}
+
+\begin{examplebox}{密度和力密度为什么一起变换}\label{r2ch27:ex:10}
+一小团单一带电物质在自身静止系中的均匀电荷密度为 $\rho_0$、体积为 $V_0$。某事件处其静止系受力密度沿 $+x$，大小 $f_0$，瞬时功率密度为零。实验室中该团以 $.600c$ 沿 $+x$ 运动。求该事件附近实验室的电荷密度、电流密度、体积、力密度与功率密度。
+\SRfig{e10q}{\begin{tikzpicture}[font=\footnotesize]\draw[thick](0,0)rectangle(3,1.2);\foreach\x in {.5,1.5,2.5}\node at(\x,.6){$+$};\draw[vector](3.4,.6)--(5.5,.6)node[midway,above]{$.600c$};\node[below]at(1.5,0){固有体积 $V_0$};\end{tikzpicture}}{例27.10：所有密度均针对各系同时取样的体积，力密度是局部量。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch27:fig:e10q} 中物质团沿 $+x$ 运动，实验室相对于物质系是速度为 $-.600c$ 的推促，$\gamma=1.25$。四电流的变换为
+\[
+ (c\rho_0,0,0,0)\ \longrightarrow\ (1.25c\rho_0,.750c\rho_0,0,0).
+\]
+故 $\rho=1.25\rho_0,j_x=.750\rho_0c$。体积为 $V=V_0/1.25=.800V_0$，于是总电荷 $\rho V=\rho_0V_0$ 不变。
+
+将四力密度 $(0,f_0,0,0)$ 作同样变换，得 $(w/c,f_x,0,0)=(.750f_0,1.25f_0,0,0)$，所以 $f_x=1.25f_0,w=.750cf_0$。
+\SRfig{e10s}{\begin{tikzpicture}[font=\footnotesize]\draw[thick,fill=PaleBlue](0,0)rectangle(2.4,1.2);\node[align=center]at(1.2,.6){$V=.8V_0$\\$\rho=1.25\rho_0$};\draw[vector](2.8,.6)--(5,.6)node[midway,above]{$f_x=1.25f_0$};\node[align=left]at(7,.5){$j_x=\rho u$\\$w=f_xu$};\end{tikzpicture}}{例27.10的解图：体积缩短使电荷密度上升，运动与受力共同产生实验室功率密度。}
+图~\ref{r2ch27:fig:e10s} 给出独立检验：$f_xu=(1.25f_0)(.600c)=.750cf_0=w$。这里讨论同一事件附近的局部瞬时量，不要求受到该力后整团永远保持均匀刚性；也不能将四力密度的空间分量与单粒子三维力的变换混为一谈。
+\end{solution}

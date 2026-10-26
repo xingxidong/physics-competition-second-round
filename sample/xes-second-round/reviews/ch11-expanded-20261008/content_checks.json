@@ -1,0 +1,969 @@
+{
+  "status": "passed",
+  "counts": {
+    "examples": 8,
+    "practices": 18,
+    "solutions": 26
+  },
+  "source_objects": [
+    {
+      "id": "winter:ch11:p052:o01",
+      "physical_page": 52,
+      "printed_page": 51,
+      "description": "凝聚态与固液结构",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "凝聚态",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p052:o02",
+      "physical_page": 52,
+      "printed_page": 51,
+      "description": "单晶多晶非晶及缺陷",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "间隙原子",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p052:o03",
+      "physical_page": 52,
+      "printed_page": 51,
+      "description": "晶粒方向平均",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "择优取向",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p052:o04",
+      "physical_page": 52,
+      "printed_page": 51,
+      "description": "四类结合机制",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "分子晶体",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p052:o05",
+      "physical_page": 52,
+      "printed_page": 51,
+      "description": "原子实与价电子的有效能量",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "绝热近似",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p053:o01",
+      "physical_page": 53,
+      "printed_page": 52,
+      "description": "点阵原胞与双原子基元",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "两个碳原子",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p053:o02",
+      "physical_page": 53,
+      "printed_page": 52,
+      "description": "两个平移矢量的整数组合",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "整数平移",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p053:o03",
+      "physical_page": 53,
+      "printed_page": 52,
+      "description": "平衡点二次展开与三重对称",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "三重旋转",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p053:o04",
+      "physical_page": 53,
+      "printed_page": 52,
+      "description": "独立振子近似与耦合缺陷",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "邻近原子",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p053:o05",
+      "physical_page": 53,
+      "printed_page": 52,
+      "description": "十二项均分与每原子3kT",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "六个动能",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p053:o06",
+      "physical_page": 53,
+      "printed_page": 52,
+      "description": "原子摩尔数及NaCl计数",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "氯化钠",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p054:o01",
+      "physical_page": 54,
+      "printed_page": 53,
+      "description": "结合能与固定条件",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "结合能",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p054:o02",
+      "physical_page": 54,
+      "printed_page": 53,
+      "description": "CpCv差值及固体近似",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "不是恒等",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p054:o03",
+      "physical_page": 54,
+      "printed_page": 53,
+      "description": "电子热容和量子失效温区",
+      "target": "chapters/ch11-electrons.tex",
+      "marker": "几万开尔文",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p054:o04",
+      "physical_page": 54,
+      "printed_page": 53,
+      "description": "低温Debye及线性电子项",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "电子项",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p054:o05",
+      "physical_page": 54,
+      "printed_page": 53,
+      "description": "弹性链串联及模量量纲",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "截面积",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p054:o06",
+      "physical_page": 54,
+      "printed_page": 53,
+      "description": "谐势不膨胀与非谐机制",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "平均位移",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p054:o07",
+      "physical_page": 54,
+      "printed_page": 53,
+      "description": "LJ适用范围及二阶导",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "72D",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p055:o01",
+      "physical_page": 55,
+      "printed_page": 54,
+      "description": "三阶导和局部三次项",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "1512D",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p055:o02",
+      "physical_page": 55,
+      "printed_page": 54,
+      "description": "Boltzmann局部积分近似",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "玻尔兹曼权重",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p055:o03",
+      "physical_page": 55,
+      "printed_page": 54,
+      "description": "高斯四阶矩与平均位移",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "四阶矩",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p055:o04",
+      "physical_page": 55,
+      "printed_page": 54,
+      "description": "线膨胀和体膨胀关系",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "主方向",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p055:o05",
+      "physical_page": 55,
+      "printed_page": 54,
+      "description": "常系数外推与低温失效",
+      "target": "chapters/ch11-classical.tex",
+      "marker": "绝对零度",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p055:o06",
+      "physical_page": 55,
+      "printed_page": 54,
+      "description": "连续杆波与三极化速度",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "三个极化",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p056:o01",
+      "physical_page": 56,
+      "printed_page": 55,
+      "description": "单原子链色散",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "色散",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p056:o02",
+      "physical_page": 56,
+      "printed_page": 55,
+      "description": "无限链积分与DTFT",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "离散时间",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p056:o03",
+      "physical_page": 56,
+      "printed_page": 55,
+      "description": "第一布里渊区等价波数",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "倒格矢",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p056:o04",
+      "physical_page": 56,
+      "printed_page": 55,
+      "description": "有限边界的引入理由",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "远离边界",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p056:o05",
+      "physical_page": 56,
+      "printed_page": 55,
+      "description": "周期边界和N模式",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "恰好",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p056:o06",
+      "physical_page": 56,
+      "printed_page": 55,
+      "description": "复杂相位表示",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "模式坐标",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p057:o01",
+      "physical_page": 57,
+      "printed_page": 56,
+      "description": "DFT坐标变换及逆变换",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "任意时刻",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p057:o02",
+      "physical_page": 57,
+      "printed_page": 56,
+      "description": "单位根正交性",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "单位根",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p057:o03",
+      "physical_page": 57,
+      "printed_page": 56,
+      "description": "实坐标的共轭约束",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "独立的实",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p057:o04",
+      "physical_page": 57,
+      "printed_page": 56,
+      "description": "动能Parseval形式",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "动能和势能",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p057:o05",
+      "physical_page": 57,
+      "printed_page": 56,
+      "description": "相邻差分及势能对角化",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "交叉项",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p057:o06",
+      "physical_page": 57,
+      "printed_page": 56,
+      "description": "无限链正弦余弦系数",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "余弦、正弦",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p057:o07",
+      "physical_page": 57,
+      "printed_page": 56,
+      "description": "独立模式的时间演化",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "初速度",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p058:o01",
+      "physical_page": 58,
+      "printed_page": 57,
+      "description": "广义谐振子与集体行为",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "广义",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p058:o02",
+      "physical_page": 58,
+      "printed_page": 57,
+      "description": "经典一维与三维热容",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "宏观每粒子",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p058:o03",
+      "physical_page": 58,
+      "printed_page": 57,
+      "description": "氢原子量子化类比",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "氢原子",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p058:o04",
+      "physical_page": 58,
+      "printed_page": 57,
+      "description": "量子谐振子能级与不确定性",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "不确定关系",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p058:o05",
+      "physical_page": 58,
+      "printed_page": 57,
+      "description": "相空间量子计数脚注",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "相空间面积",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p058:o06",
+      "physical_page": 58,
+      "printed_page": 57,
+      "description": "元激发能量与波矢",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "晶格动量",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p059:o01",
+      "physical_page": 59,
+      "printed_page": 58,
+      "description": "准粒子与原子运动区别",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "远距离迁移",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p059:o02",
+      "physical_page": 59,
+      "printed_page": 58,
+      "description": "群速度及能量动量微分",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "半经典动力学",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p059:o03",
+      "physical_page": 59,
+      "printed_page": 58,
+      "description": "声子与声波",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "声子",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p059:o04",
+      "physical_page": 59,
+      "printed_page": 58,
+      "description": "非谐缺陷与散射脚注",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "晶界",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p059:o05",
+      "physical_page": 59,
+      "printed_page": 58,
+      "description": "固定模式数与非守恒占据",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "固定的是",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p059:o06",
+      "physical_page": 59,
+      "printed_page": 58,
+      "description": "液体旋子脚注",
+      "target": "chapters/ch11-liquids.tex",
+      "marker": "不必一律",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p060:o01",
+      "physical_page": 60,
+      "printed_page": 59,
+      "description": "单模式Bose平均能量",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "几何级数",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p060:o02",
+      "physical_page": 60,
+      "printed_page": 59,
+      "description": "高温经典极限",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "指数展开",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p060:o03",
+      "physical_page": 60,
+      "printed_page": 59,
+      "description": "低温T4能量和T3热容",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "三次方",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p060:o04",
+      "physical_page": 60,
+      "printed_page": 59,
+      "description": "热导率散射纯度与尺寸",
+      "target": "chapters/ch11-quantum.tex",
+      "marker": "样品尺寸",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p060:o05",
+      "physical_page": 60,
+      "printed_page": 59,
+      "description": "金属特征与电子热容矛盾",
+      "target": "chapters/ch11-electrons.tex",
+      "marker": "矛盾",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p060:o06",
+      "physical_page": 60,
+      "printed_page": 59,
+      "description": "传导束缚成键电子",
+      "target": "chapters/ch11-electrons.tex",
+      "marker": "延展态",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p060:o07",
+      "physical_page": 60,
+      "printed_page": 59,
+      "description": "Drude电导热导",
+      "target": "chapters/ch11-electrons.tex",
+      "marker": "弛豫时间",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p061:o01",
+      "physical_page": 61,
+      "printed_page": 60,
+      "description": "经典Drude量级与局限",
+      "target": "chapters/ch11-electrons.tex",
+      "marker": "没有一致",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p061:o02",
+      "physical_page": 61,
+      "printed_page": 60,
+      "description": "Bloch能带满带与部分填充",
+      "target": "chapters/ch11-electrons.tex",
+      "marker": "布洛赫",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p061:o03",
+      "physical_page": 61,
+      "printed_page": 60,
+      "description": "Pauli与Fermi简并",
+      "target": "chapters/ch11-electrons.tex",
+      "marker": "泡利",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p061:o04",
+      "physical_page": 61,
+      "printed_page": 60,
+      "description": "本征半导体和迁移率",
+      "target": "chapters/ch11-electrons.tex",
+      "marker": "有效态密度",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p061:o05",
+      "physical_page": 61,
+      "printed_page": 60,
+      "description": "掺杂pn结扩散漂移",
+      "target": "chapters/ch11-electrons.tex",
+      "marker": "内建电场",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p061:o06",
+      "physical_page": 61,
+      "printed_page": 60,
+      "description": "液体体积压缩性剪切及例外",
+      "target": "chapters/ch11-liquids.tex",
+      "marker": "剪切模量",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p061:o07",
+      "physical_page": 61,
+      "printed_page": 60,
+      "description": "快速淀粉支承现象",
+      "target": "chapters/ch11-liquids.tex",
+      "marker": "剪切增稠",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p061:o08",
+      "physical_page": 61,
+      "printed_page": 60,
+      "description": "近邻分布与散射测量",
+      "target": "chapters/ch11-liquids.tex",
+      "marker": "结构因子",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p062:o01",
+      "physical_page": 62,
+      "printed_page": 61,
+      "description": "径向分布三态曲线",
+      "target": "chapters/ch11-liquids.tex",
+      "marker": "壳层峰",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p062:o02",
+      "physical_page": 62,
+      "printed_page": 61,
+      "description": "范德瓦尔斯液体和LJ",
+      "target": "chapters/ch11-liquids.tex",
+      "marker": "色散吸引",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p062:o03",
+      "physical_page": 62,
+      "printed_page": 61,
+      "description": "极性缔合液体与反常结构",
+      "target": "chapters/ch11-liquids.tex",
+      "marker": "氢键网络",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p062:o04",
+      "physical_page": 62,
+      "printed_page": 61,
+      "description": "金属液体及导电导热",
+      "target": "chapters/ch11-liquids.tex",
+      "marker": "熔融金属",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p062:o05",
+      "physical_page": 62,
+      "printed_page": 61,
+      "description": "量子液体第二声与超流",
+      "target": "chapters/ch11-liquids.tex",
+      "marker": "第二声",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p062:o06",
+      "physical_page": 62,
+      "printed_page": 61,
+      "description": "液体多体难点与密度泛函",
+      "target": "chapters/ch11-liquids.tex",
+      "marker": "密度泛函",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p063:o01",
+      "physical_page": 63,
+      "printed_page": 62,
+      "description": "液体热容与异常膨胀",
+      "target": "chapters/ch11-liquids.tex",
+      "marker": "普遍精确",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p063:o02",
+      "physical_page": 63,
+      "printed_page": 62,
+      "description": "液体与气体黏度温度趋势",
+      "target": "chapters/ch11-liquids.tex",
+      "marker": "黏度往往",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p063:o03",
+      "physical_page": 63,
+      "printed_page": 62,
+      "description": "表面和固液界面",
+      "target": "chapters/ch11-surface.tex",
+      "marker": "过渡层",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p063:o04",
+      "physical_page": 63,
+      "printed_page": 62,
+      "description": "三种界面自由能变化",
+      "target": "chapters/ch11-surface.tex",
+      "marker": "固—气",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p063:o05",
+      "physical_page": 63,
+      "printed_page": 62,
+      "description": "线张力和双面计数",
+      "target": "chapters/ch11-surface.tex",
+      "marker": "两面",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p063:o06",
+      "physical_page": 63,
+      "printed_page": 62,
+      "description": "YoungLaplace与正交方向曲率",
+      "target": "chapters/ch11-surface.tex",
+      "marker": "任意两条",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p063:o07",
+      "physical_page": 63,
+      "printed_page": 62,
+      "description": "接触角润湿和极限",
+      "target": "chapters/ch11-surface.tex",
+      "marker": "铺展系数",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p063:o08",
+      "physical_page": 63,
+      "printed_page": 62,
+      "description": "自由能非内能及吸放热",
+      "target": "chapters/ch11-surface.tex",
+      "marker": "内能增量",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p063:o09",
+      "physical_page": 63,
+      "printed_page": 62,
+      "description": "BEC和干涉",
+      "target": "chapters/ch11-extreme.tex",
+      "marker": "干涉实验",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p064:o01",
+      "physical_page": 64,
+      "printed_page": 63,
+      "description": "He4与He3超流",
+      "target": "chapters/ch11-extreme.tex",
+      "marker": "毫开尔文",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p064:o02",
+      "physical_page": 64,
+      "printed_page": 63,
+      "description": "超导和Meissner与Cooper对",
+      "target": "chapters/ch11-extreme.tex",
+      "marker": "迈斯纳",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p064:o03",
+      "physical_page": 64,
+      "printed_page": 63,
+      "description": "等离子体电离与模型条件",
+      "target": "chapters/ch11-extreme.tex",
+      "marker": "部分电离",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p064:o04",
+      "physical_page": 64,
+      "printed_page": 63,
+      "description": "中子星粒子变化与守恒",
+      "target": "chapters/ch11-extreme.tex",
+      "marker": "中子星",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p064:o05",
+      "physical_page": 64,
+      "printed_page": 63,
+      "description": "夸克胶子物态",
+      "target": "chapters/ch11-extreme.tex",
+      "marker": "短寿命",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p064:o06",
+      "physical_page": 64,
+      "printed_page": 63,
+      "description": "每自由度T4与7/8因子",
+      "target": "chapters/ch11-extreme.tex",
+      "marker": "化学势近零",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p064:o07",
+      "physical_page": 64,
+      "printed_page": 63,
+      "description": "光子两极化和黑体通量",
+      "target": "chapters/ch11-extreme.tex",
+      "marker": "偏振",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch11:p064:o08",
+      "physical_page": 64,
+      "printed_page": 63,
+      "description": "两味QGP24加16计数",
+      "target": "chapters/ch11-extreme.tex",
+      "marker": "24",
+      "source_scan_viewed": true
+    }
+  ],
+  "source_figures": [
+    {
+      "source_figure": "3.1",
+      "physical_page": 52,
+      "target_label": "r2ch11:fig:001",
+      "source_scan_viewed": true
+    },
+    {
+      "source_figure": "3.2",
+      "physical_page": 53,
+      "target_label": "r2ch11:fig:002",
+      "source_scan_viewed": true
+    },
+    {
+      "source_figure": "3.3",
+      "physical_page": 54,
+      "target_label": "r2ch11:fig:003",
+      "source_scan_viewed": true
+    },
+    {
+      "source_figure": "3.4",
+      "physical_page": 56,
+      "target_label": "r2ch11:fig:004",
+      "source_scan_viewed": true
+    },
+    {
+      "source_figure": "3.5",
+      "physical_page": 61,
+      "target_label": "r2ch11:fig:005",
+      "source_scan_viewed": true
+    },
+    {
+      "source_figure": "3.6",
+      "physical_page": 62,
+      "target_label": "r2ch11:fig:006",
+      "source_scan_viewed": true
+    }
+  ],
+  "secondary_references": [
+    {
+      "book": "物理学大题典8",
+      "number": "1.39",
+      "physical_pages": [
+        62,
+        63,
+        64,
+        65
+      ],
+      "printed_pages": [
+        53,
+        54,
+        55,
+        56
+      ],
+      "target": "r2ch11:ex:08",
+      "scope": "等质量交替弹簧链；保留边界与小q推导"
+    },
+    {
+      "book": "物理学大题典8",
+      "number": "1.41",
+      "physical_pages": [
+        66,
+        67,
+        68
+      ],
+      "printed_pages": [
+        57,
+        58,
+        59
+      ],
+      "target": "r2ch11:pr:18",
+      "scope": "取空位独立散射、热激活和声速修正子模型"
+    },
+    {
+      "book": "物理学大题典8",
+      "number": "1.42",
+      "physical_pages": [
+        68,
+        69,
+        70
+      ],
+      "printed_pages": [
+        59,
+        60,
+        61
+      ],
+      "target": "r2ch11:pr:17",
+      "scope": "逐键平均能量及振幅尺度；明确峰值与模型局限"
+    },
+    {
+      "book": "程书热光近代篇",
+      "number": "例2.4",
+      "physical_pages": [
+        59,
+        60
+      ],
+      "printed_pages": [
+        47,
+        48
+      ],
+      "target": "r2ch11:ex:03",
+      "scope": "同温度定义和密度关系的连通管膨胀测量"
+    },
+    {
+      "book": "程书热光近代篇",
+      "number": "2.2.1—2.2.4",
+      "physical_pages": [
+        60,
+        62,
+        64
+      ],
+      "printed_pages": [
+        48,
+        50,
+        52
+      ],
+      "target": "r2ch11:surface",
+      "scope": "表面张力、两主曲率、浸润的补充核对"
+    }
+  ],
+  "module_text_counts": {
+    "classical": {
+      "source_ocr_han": 2893,
+      "target_exposition_han": 3074,
+      "status": "not_reduced"
+    },
+    "quantum": {
+      "source_ocr_han": 2920,
+      "target_exposition_han": 2999,
+      "status": "not_reduced"
+    },
+    "electrons": {
+      "source_ocr_han": 1219,
+      "target_exposition_han": 1353,
+      "status": "not_reduced"
+    },
+    "liquids": {
+      "source_ocr_han": 1604,
+      "target_exposition_han": 1844,
+      "status": "not_reduced"
+    },
+    "surface": {
+      "source_ocr_han": 394,
+      "target_exposition_han": 1122,
+      "status": "not_reduced"
+    },
+    "extreme": {
+      "source_ocr_han": 447,
+      "target_exposition_han": 855,
+      "status": "not_reduced"
+    }
+  },
+  "excluded_pages": [
+    {
+      "physical_page": 65,
+      "reason": "空白延续页，无教学对象"
+    },
+    {
+      "physical_page": 66,
+      "reason": "下一章起始页，仅核对边界"
+    }
+  ],
+  "source_tex_sha256": {
+    "ch11-classical.tex": "8493fbf92901f872a5d44904354bdecc8981b768bc41ad1d55e334f10961e709",
+    "ch11-diagrams.tex": "cb87527599b1e5c7afb4f3860bf585a2dfa80adf7151ca97691b68c01f201a5e",
+    "ch11-electrons.tex": "a84f9d8ca45f1d357acc791a74b04ecf4021f7aeafd044d5f5c059c2ba09907d",
+    "ch11-examples.tex": "b7661bbb7a95c1fb8494c5ac302f185b1bf100692dbf6ed74698e7687ad2b1e4",
+    "ch11-extreme.tex": "a1d6815a95650b5100b12f849df490de17ff0a4fdc53eb966b8022d632028c36",
+    "ch11-liquids.tex": "4d9e6b4dd9210614d35d5ae4cc843f2f447ebc1a2db183d2531508a995c8c6a6",
+    "ch11-practice.tex": "dea20ba1024287b0a5335355562bf9e96f4168459a24961b701eb0134ff0361c",
+    "ch11-quantum.tex": "e13b0b0947f56153fff2fabeaf4c0d5d9414f61ed4a8340e7157b3d364d62d80",
+    "ch11-solutions.tex": "78cb2c3eb3ca65d31c7f08b006b22a2cc2b9b434591abb0f5719e0e46a7fe223",
+    "ch11-surface.tex": "4d6760a80f2313c1ba1acb1a9f12d6010ec644aa9d2f618727b54a2822bc8b26",
+    "ch11.tex": "521805bc981decfa928c7f9b11e5467b7a87d282d6fc77200d3d0a3052ba701d"
+  },
+  "limits": "中文计数仅作辅助，不是逐对象或逐图核对的替代；图3.6保留三态结构特征、轴范围和峰列，为定性重绘而非精确实验数据；照片3.5重绘快速支承与慢速下沉机制。"
+}

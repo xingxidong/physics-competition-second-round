@@ -1,0 +1,159 @@
+\section{例题与方法}
+\begin{examplebox}{由复介电常数确定透射衰减}\label{r2ch26:ex:01}
+非磁性被动介质在真空波长 $600\,$nm 处的相对介电常数为 $3+4\ii$。均匀平面波沿 $+z$ 传播，忽略端面反射。求 $n,\kappa$，以及强度降为入射值 $1/10$ 所需厚度和该厚度引入的传播相位。
+\POfig{e01q}{\POslab{$L$}{$\widetilde\varepsilon_r=3+4\ii$}}{例26.1：只计算材料内部的传播因子。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch26:fig:e01q} 中沿 $+z$ 取场因子 $\exp[\ii(kz-\omega t)]$，于是 $k=(n+\ii\kappa)2\pi/\lambda_0$ 的虚部产生 $\exp(-2\pi\kappa z/\lambda_0)$ 的振幅衰减。被动介质选择 $n>0,\kappa>0$ 的分支。把 $(n+\ii\kappa)^2=3+4\ii$ 分实、虚部，并取模，得
+\[
+ n^2-\kappa^2=3,\quad 2n\kappa=4,\quad
+ n^2+\kappa^2=|3+4\ii|=5.
+\]
+前后两式相加、相减即得 $n=2,\kappa=1$。强度与振幅模平方成正比，所以
+\[
+ \frac{I(L)}{I(0)}=\exp\left(-\frac{4\pi\kappa L}{\lambda_0}\right)
+ =\frac1{10},\qquad \mu L=\ln10.
+\]
+由此得到
+\[
+ \mu=4\pi/\lambda_0=2.0944\times10^7\ \mathrm{m^{-1}},\quad
+ L=\frac{\ln10}{\mu}=109.94\ \mathrm{nm}.
+\]
+\POfig{e01s}{\POdecay{$s=\kappa\omega L/c=\tfrac12\ln10$}}{例26.1的解图：强度到 $1/10$ 时，振幅是 $1/\sqrt{10}$。}
+沿图~\ref{r2ch26:fig:e01s} 的振幅曲线，$s=\ln10/2$；传播相位 $\phi=n\omega L/c=(n/2\kappa)\ln10=2.30259\,$rad。该相位是材料内相位；若问相对等厚真空的额外相位，应改为 $(n-1)\omega L/c$。
+\end{solution}
+
+\begin{examplebox}{同一波导的传播区与截止区}\label{r2ch26:ex:02}
+矩形真空波导 $a=2.00\,$cm，$b=1.00\,$cm，理想导体壁。讨论 TE$_{10}$ 模式。取 $c=3.00\times10^8\,$m/s，求截止频率，$10.0\,$GHz 时的 $k_z,v_p,v_g$，以及 $5.00\,$GHz 时振幅衰减至 $1/\e$ 的长度。
+\POfig{e02q}{\POguide{TE$_{10}$\\$a=2.00\,$cm\\$b=1.00\,$cm}}{例26.2：横向半波由宽边 $a$ 决定。}
+\end{examplebox}
+\begin{solution}
+先由图~\ref{r2ch26:fig:e02q} 的金属边界确定横向变化，再讨论沿轴传播。TE$_{10}$ 的纵向磁场可取 $H_z\propto\cos(\pi x/a)$，在两侧壁满足法向导数为零；横向波数因此为 $k_c=\pi/a$，与窄边 $b$ 无关。代入亥姆霍兹方程，得到
+\[
+ k_z^2+k_c^2=\frac{\omega^2}{c^2},\qquad
+ \omega_c=ck_c,\qquad \nu_c=\frac{c}{2a}=7.50\ \mathrm{GHz}.
+\]
+当 $\nu>\nu_c$ 时取向 $+z$ 传播的实根。由色散关系分别求相速度与群速度：
+\[
+ v_p=\frac{\omega}{k_z}=\frac c{\sqrt{1-(\nu_c/\nu)^2}},\qquad
+ v_g=\frac{\dd\omega}{\dd k_z}=
+ \frac{c^2k_z}{\omega}=c\sqrt{1-(\nu_c/\nu)^2}.
+\]
+$10.0\,$GHz 时，根号内为 $1-.75^2=.4375$，故
+\[
+ k_z=\frac{2\pi\nu}c\sqrt{1-(\nu_c/\nu)^2}=138.53\ \mathrm{m^{-1}},\quad
+ v_g=.661438c,\quad v_p=1.51186c.
+\]
+\POfig{e02s}{\POguide{$\omega^2=c^2(k_z^2+k_c^2)$\\传播：$k_z$ 实数\\截止：$k_z=\ii q$}}{例26.2的解图：同一个横向边界条件对应两种轴向行为。}
+图~\ref{r2ch26:fig:e02s} 的截止分支满足 $k_z^2<0$。对于从入口向半无限波导内衰减的场，取 $k_z=\ii q$、$q>0$，轴向因子为 $\exp(-qz)$。在 $5.00\,$GHz 有 $q=(\pi/a)\sqrt{1-(5/7.5)^2}=117.08\,\mathrm{m^{-1}}$，所以由 $qz=1$ 得振幅衰减长度 $q^{-1}=8.541\,$mm。不能把 $1/q$ 再除以2，后者才是场强平方的 $1/\e$ 长度。传播区还满足 $v_pv_g=c^2$；$v_p>c$ 并不表示包络或能量超光速。
+\end{solution}
+
+\begin{examplebox}{由静态响应与线宽重建共振参数}\label{r2ch26:ex:03}
+单振子介质满足 $n^2(0)=1.04$，共振角频率 $\omega_0$，窄线半高全宽为 $.020\omega_0$。求 $\omega_p/\omega_0$、$Q$，以及在 $\omega=\omega_0$ 处的 $\varepsilon_r',\varepsilon_r'',n,\kappa$。此模型非磁性，背景相对介电常数取1。
+\POfig{e03q}{\POline{全宽 $.020\omega_0$}}{例26.3：峰宽与静态强度分别约束两个不同参数。}
+\end{examplebox}
+\begin{solution}
+对图~\ref{r2ch26:fig:e03q} 使用单振子模型
+\[
+ \widetilde\varepsilon_r(\omega)
+ =1+\frac{\omega_p^2}{\omega_0^2-\omega^2-\ii\Gamma\omega}.
+\]
+在窄线区令 $\Delta=\omega-\omega_0$，分母模平方近似为 $\omega_0^2(4\Delta^2+\Gamma^2)$。峰值的一半出现在 $\Delta=\pm\Gamma/2$，所以图中的\emph{全宽}等于 $\Gamma$，而不是 $2\Gamma$。因此 $\Gamma=.020\omega_0$、$Q=\omega_0/\Gamma=50$。令 $\omega=0$，得 $n^2(0)-1=\omega_p^2/\omega_0^2=.04$，故 $\omega_p=.200\omega_0$。在共振处再代入同一模型，
+\[
+ \widetilde\varepsilon_r(\omega_0)
+ =1+\frac{.04\omega_0^2}{-\ii(.020)\omega_0^2}
+ =1+2\ii.
+\]
+\POfig{e03s}{\POosc{共振时 $\chi=2\ii$\\响应滞后外场四分之一周期}}{例26.3的解图：共振处有显著相位滞后，不能把虚部删去。}
+按图~\ref{r2ch26:fig:e03s} 的复响应，令 $\widetilde n=n+\ii\kappa$。实、虚部满足 $n^2-\kappa^2=1$、$2n\kappa=2$，而模长给出 $n^2+\kappa^2=\sqrt5$。相加、相减并取正衰减分支，得到
+\[
+ n=\sqrt{(\sqrt5+1)/2}=1.27202,\qquad
+ \kappa=\sqrt{(\sqrt5-1)/2}=.786151.
+\]
+虽然 $\varepsilon_r'=1$，折射率实部并不是1；$n\simeq\sqrt{\varepsilon_r'}$ 的小损耗近似在此无效。
+\end{solution}
+
+\begin{examplebox}{柯西色散与脉冲延迟}\label{r2ch26:ex:04}
+透明材料在某窄带满足 $n=1.500+.00400/\lambda_0^2$，其中 $\lambda_0$ 以 $\mu$m 为单位。中心波长 $.500\,\mu$m 的窄带脉冲通过 $L=.100\,$m 材料，求相折射率、群折射率及相对真空的群延迟。说明近似条件。
+\POfig{e04q}{\POpacket{$\lambda_0=.500\,\mu$m}}{例26.4：相位移动和包络到达时刻由不同折射率描述。}
+\end{examplebox}
+\begin{solution}
+由图~\ref{r2ch26:fig:e04q} 的中心波长，$n=1.500+.00400/.500^2=1.516$。群延迟来自包络，须对 $k=n(\omega)\omega/c$ 求导，而不是直接把相折射率代入速度。由于 $\lambda_0=2\pi c/\omega$，有 $\omega\dd n/\dd\omega=-\lambda_0\dd n/\dd\lambda_0$，所以群折射率为
+\[
+ n_g=n-\lambda_0\frac{\dd n}{\dd\lambda_0}=A+3B/\lambda_0^2=1.548.
+\]
+\POfig{e04s}{\POslab{$L=.100\,$m}{$t_g=n_gL/c$\\$\Delta t=(n_g-1)L/c$}}{例26.4的解图：比较材料与真空中跨越同一长度的包络到达时刻。}
+图~\ref{r2ch26:fig:e04s} 得 $\Delta t=.548\times.100/c=.18267\,$ns（取 $c=3.00\times10^8\,$m/s）。需要窄带、透明、色散展开一阶有效，端面相位与多次反射可忽略。若脉冲展宽严重，应计算频谱乘传播因子，不能只移动一个不变的包络。
+\end{solution}
+
+\begin{examplebox}{消光功率怎样分为散射和吸收}\label{r2ch26:ex:05}
+一个电子振子有辐射阻尼率 $\Gamma_r=\tau\omega^2$ 和非辐射阻尼率 $\Gamma_a=3\Gamma_r$。单频稳态位移幅为 $x_0$。求外场平均供能、散射功率、非辐射吸收功率及两种截面之比。
+\POfig{e05q}{\POosc{$\Gamma=\Gamma_a+\Gamma_r$\\$\Gamma_a=3\Gamma_r$}}{例26.5：振子有两个不同的能量转移通道。}
+\end{examplebox}
+\begin{solution}
+将受迫振子方程乘以速度，图~\ref{r2ch26:fig:e05q} 中外场的瞬时供能等于机械能增加率与两个耗散通道之和。周期稳态的机械能平均变化率为零，因而 $\overline{F_{\rm ext}\dot x}=m(\Gamma_a+\Gamma_r)\overline{\dot x^2}$。由 $x(t)=\operatorname{Re}(x_0\e^{-\ii\omega t})$，有 $\overline{\dot x^2}=\omega^2|x_0|^2/2$。因此
+\[
+ P_a=\tfrac12m\Gamma_a\omega^2|x_0|^2,\quad
+ P_r=\tfrac12m\Gamma_r\omega^2|x_0|^2,\quad P_{\rm ext}=P_a+P_r.
+\]
+\POfig{e05s}{\POdipole{$P_r=P_{\rm ext}/4$\\$P_a=3P_{\rm ext}/4$}}{例26.5的解图：只有 $P_r$ 按偶极辐射角分布离开；其余部分进入非辐射通道。}
+图~\ref{r2ch26:fig:e05s} 的远区功率用拉莫尔公式验证为 $m\tau\omega^4|x_0|^2/2=P_r$。各截面都除以同一入射能流，故 $\sigma_r:\sigma_a:\sigma_{\rm ext}=1:3:4$。外场损失的全部功率并不都转化为材料内能。
+\end{solution}
+
+\begin{examplebox}{散射角与偏振度}\label{r2ch26:ex:06}
+自然光照射稀薄小粒子，粒子满足瑞利极限，折射率在 $450\,$nm 至 $650\,$nm 可近似不变。求两波长总散射截面之比；在 $\theta=60^\circ$ 观察时，求散射光线偏振度及角强度相对于正前向的比值。
+\POfig{e06q}{\POsphere[60]{$\theta=60^\circ$\\自然光，两偏振等强}}{例26.6：$\theta$ 从入射光的传播方向量起。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch26:fig:e06q} 的粒径与材料固定，瑞利截面中的材料因子近似不变，只有 $k^4=(2\pi/\lambda_0)^4$ 改变，所以 $\sigma_{450}/\sigma_{650}=(650/450)^4=4.35315$。把自然光分成散射平面内、外两个等强且互不相干的入射偏振。偶极辐射场只保留垂直观察方向的分量：平面内振幅投影为 $\cos\theta$，平面外投影为1，故强度分别为 $C\cos^2\theta$ 与 $C$，其中 $C$ 为共同因子。在 $60^\circ$ 处，两者之比为 $1:4$。
+\POfig{e06s}{\POangular}{例26.6的解图：$60^\circ$ 处的总强度为前向的 $5/8$。}
+从图~\ref{r2ch26:fig:e06s} 的分布得 $\Pi=(1-1/4)/(1+1/4)=3/5$，角强度比 $(1+1/4)/2=5/8$。偏振度和强度比不是同一个比值；自然光先分成两个不相干偏振，再分别投影，不能把两个振幅相加。
+\end{solution}
+
+\begin{examplebox}{有限外力脉冲与提前加速}\label{r2ch26:ex:07}
+对形式方程 $a-\tau\dot a=F(t)/m$，外力在 $0<t<T$ 为 $F_0$，其余为零。选择未来不失控的连续加速度解。求 $t<0$ 的加速度、脉冲前的速度改变量和全时段速度改变量，并解释物理限度。
+\POfig{e07q}{\POforce}{例26.7：外力在 $0<t<T$ 为常数，其余时段为零。}
+\end{examplebox}
+\begin{solution}
+先在图~\ref{r2ch26:fig:e07q} 的三个时段分别解方程。外力为零时齐次解为 $a=C\e^{t/\tau}$；为避免 $t\to+\infty$ 时失控，必须取 $a(t>T)=0$。在 $0<t<T$，特解为 $F_0/m$，通解为 $a=F_0/m+C_1\e^{t/\tau}$。由 $a(T^-)=a(T^+)=0$ 确定 $C_1$，再用 $t=0$ 的连续条件，得到
+\[
+ a(t)=\frac{F_0}{m}
+ \begin{cases}
+ (1-\e^{-T/\tau})\e^{t/\tau},&t<0,\\
+ 1-\e^{(t-T)/\tau},&0\le t\le T,\\
+ 0,&t>T.
+ \end{cases}
+\]
+这也直接给出式~\eqref{r2ch26:eq:preacc} 在矩形脉冲下的结果。对第一段从 $-\infty$ 积分到0，脉冲前速度改变量为
+\[
+ \Delta v_{<0}=\frac{F_0\tau}m(1-\e^{-T/\tau}).
+\]
+\POfig{e07s}{\POpulse}{例26.7的解图：提前部分面积与脉冲内缺少的面积相等。}
+图~\ref{r2ch26:fig:e07s} 在 $0<t<T$ 的面积为 $F_0[T-\tau(1-\e^{-T/\tau})]/m$，两部分相加得 $\Delta v=F_0T/m$。总冲量一致不能消除提前加速的因果问题。该结果展示了把有效方程外推到突变外力的缺陷；可用的降阶近似要求外力平滑且变化时间远大于 $\tau$。
+\end{solution}
+
+\begin{examplebox}{频谱归一化与窄共振积分}\label{r2ch26:ex:08}
+平稳电场的单边谱满足 $\langle E_x^2\rangle=\int_0^\infty S_{E_x}(\omega)\dd\omega$。在弱阻尼振子的共振附近，$S_{E_x}\simeq S_0$，阻尼率为 $\Gamma$。求该方向振子平均机械能；若这是各向同性热辐射且只有辐射阻尼，推出经典平衡谱。
+\POfig{e08q}{\POspectrum[S_{E_x}]{$S_{E_x}(\omega_0)\simeq S_0$}}{例26.8：谱在共振宽度内近似常量，并非在所有频率都取白噪声。}
+\end{examplebox}
+\begin{solution}
+先把图~\ref{r2ch26:fig:e08q} 的电场谱转成位移谱。线性响应的模平方为 $e^2/(m^2D)$，其中 $D=(\omega_0^2-\omega^2)^2+\Gamma^2\omega^2$，所以
+\[
+ \langle x^2\rangle=\frac{e^2}{m^2}\int_0^\infty\frac{S_{E_x}(\omega)}{D}\dd\omega,
+ \qquad
+ \langle\dot x^2\rangle=\frac{e^2}{m^2}\int_0^\infty\frac{\omega^2S_{E_x}(\omega)}{D}\dd\omega.
+\]
+本题的 $\langle K_x\rangle$ 表示该方向振子的\emph{平均总机械能}，包含动能与势能：
+\[
+ \langle K_x\rangle=\frac m2\langle\dot x^2+\omega_0^2x^2\rangle
+ =\frac{e^2}{2m}\int_0^\infty
+ \frac{(\omega^2+\omega_0^2)S_{E_x}(\omega)}{D}\dd\omega.
+\]
+单边谱的归一化已经包含在题给定义中，此处不能再随意乘二。在 $\Gamma\ll\omega_0$ 且共振峰占主导时，令 $\Delta=\omega-\omega_0$，把峰内谱取为 $S_0$，并用 $\omega^2+\omega_0^2\simeq2\omega_0^2$、$D\simeq4\omega_0^2[\Delta^2+(\Gamma/2)^2]$。原积分下限是 $-\omega_0$；因峰宽远小于到原点的距离，可以在此近似中延拓至 $-\infty$，于是
+\[
+ \langle K_x\rangle\simeq\frac{e^2S_0}{4m}\int_{-\infty}^{\infty}\frac{\dd\Delta}{\Delta^2+(\Gamma/2)^2}
+ =\frac{\pi e^2S_0}{2m\Gamma}.
+\]
+\POfig{e08s}{\POline{先积分，再取窄线极限}}{例26.8的解图：峰高随 $1/\Gamma^2$ 增大，积分面积随 $1/\Gamma$ 增大。}
+其中使用 $\int_{-\infty}^{\infty}\dd\Delta/(\Delta^2+a^2)=\pi/a$。图~\ref{r2ch26:fig:e08s} 提醒不能先令 $\Gamma=0$。各向同性使三个电场分量等分，而辐射总能量密度满足 $u=\varepsilon_0\langle E^2\rangle$，故 $S_0=u_{\omega_0}/(3\varepsilon_0)$。再取 $\Gamma=\tau\omega_0^2$、$\tau=e^2/(6\pi\varepsilon_0mc^3)$，得 $\langle K_x\rangle=\pi^2c^3u_{\omega_0}/\omega_0^2$。动能、势能两个二次项各占 $k_BT/2$，令总和等于 $k_BT$，得到 $u_\omega=k_BT\omega^2/(\pi^2c^3)$。这一结论在高频外推会导致发散，不能作为全频段真实热谱。
+\end{solution}

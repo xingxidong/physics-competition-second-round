@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-24",
+  "scope": "26",
+  "method": "人工查看全部最新整页缩略图与编号图局部放大图；对较密标签与修订图单独核对。",
+  "pdfs": {
+    "chapter-26-sample": {
+      "pdf_sha256": "36093b7d5d98111d76875200a3d74284dee9de4bf288fd83262676933d3a137d",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "figures_reviewed": 71,
+      "blank_pages": [],
+      "unresolved_overlaps_or_clipping": []
+    },
+    "chapter-26-training-sample": {
+      "pdf_sha256": "17c3e0a5ab8a6595b9c419b19a6c91a732f6fb4d9c341f5f7fa226384c512f2b",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "figures_reviewed": 18,
+      "blank_pages": [],
+      "unresolved_overlaps_or_clipping": []
+    }
+  },
+  "checked": [
+    "题干、解答与图内的点、变量、角度、方向和边界一致",
+    "每题均有TikZ题图与解答内图，解答引用图号",
+    "文字、公式、标签未出框或重叠",
+    "封面、目录和末页自然留白；无空白页、答题预留页或人为填充页"
+  ],
+  "revisions": [
+    "71幅图的方向、极角、功率分配、复振幅与强度衰减已逐图对照；保留现有可编辑TikZ。"
+  ],
+  "render_manifest": "render_manifest.json",
+  "unresolved_findings": []
+}
+

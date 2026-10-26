@@ -1,0 +1,178 @@
+{
+  "lecture": {
+    "before_pages": 50,
+    "pages": 49,
+    "unchanged_body_pages": [
+      {
+        "page": 1,
+        "prior_page": 1
+      },
+      {
+        "page": 2,
+        "prior_page": 2
+      },
+      {
+        "page": 5,
+        "prior_page": 5
+      },
+      {
+        "page": 6,
+        "prior_page": 6
+      },
+      {
+        "page": 7,
+        "prior_page": 7
+      },
+      {
+        "page": 8,
+        "prior_page": 8
+      },
+      {
+        "page": 9,
+        "prior_page": 9
+      },
+      {
+        "page": 10,
+        "prior_page": 10
+      },
+      {
+        "page": 11,
+        "prior_page": 11
+      },
+      {
+        "page": 12,
+        "prior_page": 12
+      },
+      {
+        "page": 13,
+        "prior_page": 13
+      },
+      {
+        "page": 14,
+        "prior_page": 14
+      },
+      {
+        "page": 15,
+        "prior_page": 15
+      },
+      {
+        "page": 16,
+        "prior_page": 16
+      },
+      {
+        "page": 17,
+        "prior_page": 17
+      },
+      {
+        "page": 18,
+        "prior_page": 18
+      },
+      {
+        "page": 19,
+        "prior_page": 19
+      },
+      {
+        "page": 20,
+        "prior_page": 20
+      },
+      {
+        "page": 21,
+        "prior_page": 21
+      },
+      {
+        "page": 22,
+        "prior_page": 22
+      },
+      {
+        "page": 23,
+        "prior_page": 23
+      },
+      {
+        "page": 48,
+        "prior_page": 49
+      },
+      {
+        "page": 49,
+        "prior_page": 50
+      }
+    ],
+    "changed_pages": [
+      3,
+      4,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ]
+  },
+  "training": {
+    "before_pages": 12,
+    "pages": 12,
+    "unchanged_body_pages": [
+      {
+        "page": 1,
+        "prior_page": 1
+      },
+      {
+        "page": 4,
+        "prior_page": 4
+      },
+      {
+        "page": 5,
+        "prior_page": 5
+      },
+      {
+        "page": 6,
+        "prior_page": 6
+      },
+      {
+        "page": 7,
+        "prior_page": 7
+      },
+      {
+        "page": 8,
+        "prior_page": 8
+      },
+      {
+        "page": 9,
+        "prior_page": 9
+      },
+      {
+        "page": 10,
+        "prior_page": 10
+      },
+      {
+        "page": 11,
+        "prior_page": 11
+      },
+      {
+        "page": 12,
+        "prior_page": 12
+      }
+    ],
+    "changed_pages": [
+      2,
+      3
+    ]
+  }
+}

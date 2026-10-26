@@ -1,0 +1,475 @@
+{
+  "status": "passed",
+  "checks": 117,
+  "failed": [],
+  "results": [
+    {
+      "name": "all sixteen original questions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch06:pr:007 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch06:pr:008 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch06:pr:009 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch06:pr:010 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch06:ex:001 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch06:ex:002 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch06:ex:003 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch06:ex:004 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch06:ex:005 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch06:ex:006 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch06:pr:001 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch06:pr:002 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch06:pr:003 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch06:pr:004 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch06:pr:005 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch06:pr:006 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "lecture all labels bind unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "lecture references resolve",
+      "passed": true
+    },
+    {
+      "name": "training all labels bind unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "training references resolve",
+      "passed": true
+    },
+    {
+      "name": "rod inertia from mass integral",
+      "passed": true
+    },
+    {
+      "name": "compound pendulum interior global minimum",
+      "passed": true
+    },
+    {
+      "name": "percussion zero hinge impulse d=0.2",
+      "passed": true
+    },
+    {
+      "name": "percussion point inside rod d=0.2",
+      "passed": true
+    },
+    {
+      "name": "percussion zero hinge impulse d=0.8",
+      "passed": true
+    },
+    {
+      "name": "percussion point inside rod d=0.8",
+      "passed": true
+    },
+    {
+      "name": "percussion zero hinge impulse d=2",
+      "passed": true
+    },
+    {
+      "name": "percussion point inside rod d=2",
+      "passed": true
+    },
+    {
+      "name": "pure rolling kappa=0.4 force and torque",
+      "passed": true
+    },
+    {
+      "name": "pure rolling kappa=0.4 power cancellation",
+      "passed": true
+    },
+    {
+      "name": "pure rolling kappa=0.5 force and torque",
+      "passed": true
+    },
+    {
+      "name": "pure rolling kappa=0.5 power cancellation",
+      "passed": true
+    },
+    {
+      "name": "pure rolling kappa=1 force and torque",
+      "passed": true
+    },
+    {
+      "name": "pure rolling kappa=1 power cancellation",
+      "passed": true
+    },
+    {
+      "name": "spool lower tangent alpha=0",
+      "passed": true
+    },
+    {
+      "name": "spool lower tangent alpha=0.5",
+      "passed": true
+    },
+    {
+      "name": "spool lower tangent alpha=1.3",
+      "passed": true
+    },
+    {
+      "name": "spool tangent drawn exactly perpendicular to pull",
+      "passed": true
+    },
+    {
+      "name": "embedding b=0.2 angular impulse",
+      "passed": true
+    },
+    {
+      "name": "embedding b=0.2 hinge impulse and dissipated energy",
+      "passed": true
+    },
+    {
+      "name": "embedding b=1 angular impulse",
+      "passed": true
+    },
+    {
+      "name": "embedding b=1 hinge impulse and dissipated energy",
+      "passed": true
+    },
+    {
+      "name": "embedding b=1.8 angular impulse",
+      "passed": true
+    },
+    {
+      "name": "embedding b=1.8 hinge impulse and dissipated energy",
+      "passed": true
+    },
+    {
+      "name": "Euler axis 1 exact invariants",
+      "passed": true
+    },
+    {
+      "name": "Euler axis 1 transverse perturbations bounded",
+      "passed": true
+    },
+    {
+      "name": "Euler axis 2 exact invariants",
+      "passed": true
+    },
+    {
+      "name": "Euler axis 3 exact invariants",
+      "passed": true
+    },
+    {
+      "name": "Euler axis 3 transverse perturbations bounded",
+      "passed": true
+    },
+    {
+      "name": "Euler middle-axis growing eigenvector",
+      "passed": true
+    },
+    {
+      "name": "gyro precession root 0.412294 vector torque",
+      "passed": true
+    },
+    {
+      "name": "gyro precession root 4.14568 vector torque",
+      "passed": true
+    },
+    {
+      "name": "gyro slow root rationalization",
+      "passed": true
+    },
+    {
+      "name": "gyro signed roots cos=0.5 spin=-8",
+      "passed": true
+    },
+    {
+      "name": "acute zero-spin gyro has no steady precession",
+      "passed": true
+    },
+    {
+      "name": "gyro signed roots cos=0.5 spin=8",
+      "passed": true
+    },
+    {
+      "name": "gyro signed roots cos=-0.5 spin=-8",
+      "passed": true
+    },
+    {
+      "name": "gyro signed roots cos=-0.5 spin=0",
+      "passed": true
+    },
+    {
+      "name": "gyro signed roots cos=-0.5 spin=8",
+      "passed": true
+    },
+    {
+      "name": "horizontal gyro requires nonzero axial spin",
+      "passed": true
+    },
+    {
+      "name": "tidal r=1 total L and energy derivative",
+      "passed": true
+    },
+    {
+      "name": "tidal r=3 total L and energy derivative",
+      "passed": true
+    },
+    {
+      "name": "tidal r=10 total L and energy derivative",
+      "passed": true
+    },
+    {
+      "name": "moving pole t=0.1 direct torque law",
+      "passed": true
+    },
+    {
+      "name": "moving pole t=0.1 transport term",
+      "passed": true
+    },
+    {
+      "name": "moving pole t=0.1 full power",
+      "passed": true
+    },
+    {
+      "name": "moving pole t=0.7 direct torque law",
+      "passed": true
+    },
+    {
+      "name": "moving pole t=0.7 transport term",
+      "passed": true
+    },
+    {
+      "name": "moving pole t=0.7 full power",
+      "passed": true
+    },
+    {
+      "name": "moving pole t=1.4 direct torque law",
+      "passed": true
+    },
+    {
+      "name": "moving pole t=1.4 transport term",
+      "passed": true
+    },
+    {
+      "name": "moving pole t=1.4 full power",
+      "passed": true
+    },
+    {
+      "name": "conical body Euler torque including distributed inertia",
+      "passed": true
+    },
+    {
+      "name": "conical body point approximation is special",
+      "passed": true
+    },
+    {
+      "name": "top velocity triangle has correct signed components",
+      "passed": true
+    },
+    {
+      "name": "coin phi=0.1 contact zero speed",
+      "passed": true
+    },
+    {
+      "name": "coin phi=0.1 torque equals inertial L derivative",
+      "passed": true
+    },
+    {
+      "name": "coin phi=0.35 contact zero speed",
+      "passed": true
+    },
+    {
+      "name": "coin phi=0.35 torque equals inertial L derivative",
+      "passed": true
+    },
+    {
+      "name": "coin phi=0.6 contact zero speed",
+      "passed": true
+    },
+    {
+      "name": "coin phi=0.6 torque equals inertial L derivative",
+      "passed": true
+    },
+    {
+      "name": "billiard arbitrary spin reaches zero contact slip",
+      "passed": true
+    },
+    {
+      "name": "billiard velocity and angular impulse formulas",
+      "passed": true
+    },
+    {
+      "name": "billiard exact total kinetic loss",
+      "passed": true
+    },
+    {
+      "name": "ellipse positive density and exact focus centre of mass",
+      "passed": true
+    },
+    {
+      "name": "ellipse mass and focal moment from integration",
+      "passed": true
+    },
+    {
+      "name": "ellipse theta=0.1 direct Newton angular balance",
+      "passed": true
+    },
+    {
+      "name": "ellipse theta=0.1 exact supporting contact",
+      "passed": true
+    },
+    {
+      "name": "ellipse theta=0.6 direct Newton angular balance",
+      "passed": true
+    },
+    {
+      "name": "ellipse theta=0.6 exact supporting contact",
+      "passed": true
+    },
+    {
+      "name": "ellipse theta=1.5708 direct Newton angular balance",
+      "passed": true
+    },
+    {
+      "name": "ellipse theta=1.5708 exact supporting contact",
+      "passed": true
+    },
+    {
+      "name": "ellipse theta=2.5 direct Newton angular balance",
+      "passed": true
+    },
+    {
+      "name": "ellipse theta=2.5 exact supporting contact",
+      "passed": true
+    },
+    {
+      "name": "ellipse theta=3 direct Newton angular balance",
+      "passed": true
+    },
+    {
+      "name": "ellipse theta=3 exact supporting contact",
+      "passed": true
+    },
+    {
+      "name": "ellipse upright angular speed and support",
+      "passed": true
+    },
+    {
+      "name": "ellipse horizontal support and signed left friction",
+      "passed": true
+    },
+    {
+      "name": "ellipse full Lagrange integration reaches upright with predicted speed",
+      "passed": true
+    },
+    {
+      "name": "massive pulley force and torque",
+      "passed": true
+    },
+    {
+      "name": "unwinding Newton and torque equations",
+      "passed": true
+    },
+    {
+      "name": "unwinding tension total power zero",
+      "passed": true
+    },
+    {
+      "name": "slope mu=0.12 actual rolling transition",
+      "passed": true
+    },
+    {
+      "name": "slope mu=0.12 integrated total dissipation",
+      "passed": true
+    },
+    {
+      "name": "slope mu=0.5 actual rolling transition",
+      "passed": true
+    },
+    {
+      "name": "slope mu=0.5 integrated total dissipation",
+      "passed": true
+    },
+    {
+      "name": "slope mu=1.2 actual rolling transition",
+      "passed": true
+    },
+    {
+      "name": "slope mu=1.2 integrated total dissipation",
+      "passed": true
+    },
+    {
+      "name": "plate tensor rotation and off-diagonal sign",
+      "passed": true
+    },
+    {
+      "name": "plate actual L arrow has calculated direction",
+      "passed": true
+    },
+    {
+      "name": "plate bearing torque and zero power",
+      "passed": true
+    },
+    {
+      "name": "old rod figure midpoint corrected",
+      "passed": true
+    },
+    {
+      "name": "new rod figure midpoint",
+      "passed": true
+    },
+    {
+      "name": "embedded ball and rod preserve exact hinge distances",
+      "passed": true
+    },
+    {
+      "name": "conical figure y cross z is outward x",
+      "passed": true
+    },
+    {
+      "name": "ellipse horizontal QF triangle",
+      "passed": true
+    }
+  ]
+}

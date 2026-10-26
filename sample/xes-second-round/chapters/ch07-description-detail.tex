@@ -1,0 +1,149 @@
+\section{弹性体的物理描述}
+\label{r2ch07:sec:description}
+
+弹性是材料在撤去使它发生形变的外力后，能够恢复原有平衡构形的性质。这里的“恢复”不等于立即静止：若没有耗散，物体还会围绕原构形振动。实际材料可能同时表现出弹性、黏性和塑性。弹性响应与形变有关，黏性响应还与形变速率有关；塑性变形则可能在卸载后留下不可恢复的部分。黏弹性材料的当前应力还可能依赖之前的受力历史。因此，观察到一根杆会伸长，并不足以断言它在所有条件下都满足胡克定律。
+
+以下采用小形变、线性且无耗散的连续介质模型。所谓连续介质，是将微观结构在适当体积内平均后描述其状态：在比微观结构大得多、又比研究尺度小得多的体积内，可以定义平滑的位移和应力。细棒、张紧弦、薄膜和三维介质会用到不同的近似，必须在写方程前说明。弹性体需要追踪材料点的位移；这与只记录空间某处速度的流体描述有所不同。
+
+\subsection{材料坐标、位移梯度与局部转动}
+
+用参考构形中某个材料点的位置 $\vect R=(X,Y,Z)$ 给这个点编号。它在时刻 $t$ 的实际位置是 $\vect r(\vect R,t)$，位移场定义为
+\begin{equation}
+ \vect r=\vect r(\vect R,t),\qquad
+ \vect u(\vect R,t)=\vect r(\vect R,t)-\vect R,\qquad
+ \dd\vect u=\mathsf H\,\dd\vect R+O(|\dd\vect R|^2),\quad
+ H_{ij}=\frac{\partial u_i}{\partial X_j}.
+ \label{r2ch07:eq:001}
+\end{equation}
+在同一时刻比较相邻两点，参考间距为 $\dd\vect R$，实际间距为 $(\mathsf 1+\mathsf H)\dd\vect R$。位移本身大，不一定代表形变大；整块材料平移一米，任意两点的距离仍可不变。决定局部相对运动的是九个偏导数组成的位移梯度。这里采用列矢量，矩阵的第 $j$ 列对应沿 $X_j$ 方向移动引起的位移变化，后面的指标顺序都按这个约定。
+
+位移梯度也不能直接等同于形变。小角度刚体转动的位移为 $\vect u=\vect a+\vect\theta\times\vect R$，相应的梯度是
+\[
+ \mathsf H_{\rm rot}=
+ \begin{pmatrix}0&-\theta_z&\theta_y\\
+ \theta_z&0&-\theta_x\\-\theta_y&\theta_x&0\end{pmatrix}.
+\]
+它是反对称矩阵。于是可以把一般梯度唯一地分成
+\begin{equation}
+ \mathsf H=\boldsymbol\varepsilon+\boldsymbol\Omega,\qquad
+ \boldsymbol\varepsilon=\frac12(\mathsf H+\mathsf H^{\mathsf T}),\qquad
+ \boldsymbol\Omega=\frac12(\mathsf H-\mathsf H^{\mathsf T}).
+ \label{r2ch07:eq:002}
+\end{equation}
+反对称部分表示局部小转动，转角矢量是 $\tfrac12\nabla\times\vect u$。对称部分为何表示形变，可以直接检查两点间距：保留位移梯度的一阶项，
+\[
+ |(\mathsf 1+\mathsf H)\dd\vect R|^2-|\dd\vect R|^2
+ =2\dd\vect R^{\mathsf T}\boldsymbol\varepsilon\dd\vect R.
+\]
+反对称部分在这个二次型中相消。沿单位方向 $\uvec n$ 的长度相对改变量便是 $\uvec n^{\mathsf T}\boldsymbol\varepsilon\uvec n$。这个论证只适用于小位移梯度；有限转动须使用完整的运动映射，不能把一阶应变公式用到任意转角。
+
+\subsection{正应变与工程剪应变}
+
+应变张量的分量及常用记号为
+\begin{equation}
+ \varepsilon_{ij}=\frac12\left(\frac{\partial u_i}{\partial X_j}
+ +\frac{\partial u_j}{\partial X_i}\right),\qquad
+ \boldsymbol\varepsilon=
+ \begin{pmatrix}
+ \varepsilon_x&\gamma_{xy}/2&\gamma_{zx}/2\\
+ \gamma_{xy}/2&\varepsilon_y&\gamma_{yz}/2\\
+ \gamma_{zx}/2&\gamma_{yz}/2&\varepsilon_z
+ \end{pmatrix}.
+ \label{r2ch07:eq:003}
+\end{equation}
+对角元是沿坐标轴的正应变。两个原来互相垂直的短边，形变后的夹角相对直角减少了 $\gamma_{xy}$，这叫工程剪应变。它等于张量非对角元的两倍，这个因子在势能和胡克定律中都不能漏掉。
+
+图~\ref{r2ch07:fig:001} 上部是受拉长条；选取方向不同的微元，观察到的正应变与剪应变分量会不同，斜放微元的相邻边夹角也会改变。下部独立展示正向伸长与简单剪切两种标准形变；实线与虚线原状的比较，分别突出长度与角度的变化。取简单剪切 $u_x=Y\tan\alpha,u_y=0$，有
+\begin{equation}
+ \varepsilon_x=\frac{\delta L_x}{L_x},\qquad
+ \gamma_{xy}=\frac{\partial u_y}{\partial X}+\frac{\partial u_x}{\partial Y}
+ =\tan\alpha\simeq\alpha.
+ \label{r2ch07:eq:004}
+\end{equation}
+正应变、剪应变和角度的弧度值都无量纲。换坐标会改变分量，却不会改变一个实际微元是否发生形变。还应区分“材料的变形”和“参考坐标的旋转”；后者只是观察方式改变。
+\figStrain
+
+\subsection{应力为什么是张量}
+\label{r2ch07:sec:strainstress}
+
+说明某点的内部受力，既要给出点的位置，还要给出经过该点的切面。相同一点，切面法向不同，面力的方向和大小可以不同。取包围一小块材料的外向面元 $\dd\vect S=\uvec n\dd S$，约定外侧材料对所研究内侧材料的力为 $\dd\vect F$。面力除以面积得到牵引力密度 $\vect t(\uvec n)$。在没有额外面偶力的经典连续介质中，它与法向量线性相关：
+\begin{equation}
+ \dd\vect F=\boldsymbol\sigma\cdot\dd\vect S,\qquad
+ \dd F_i=\sum_j\sigma_{ij}\dd S_j,\qquad
+ \vect t(\uvec n)=\boldsymbol\sigma\uvec n.
+ \label{r2ch07:eq:005}
+\end{equation}
+线性关系可以从小四面体的力平衡理解。四个面的力都正比于面积，尺度为 $a^2$；体力和有限加速度所需的惯性力正比于体积，尺度为 $a^3$。当 $a\to0$，主导的面积力必须相平衡。斜面的投影面积是法向各分量乘斜面面积，因而斜面牵引力是三个坐标面牵引力的线性组合。这个过程说明线性来自微元力平衡，并不要求应力在整个物体中处处相同。
+
+$\sigma_{ij}$ 的第二个指标指出面的法向，第一个指标指出力的分量。对小立方体取力矩，互相垂直两组剪力的总力矩主项为 $(\sigma_{xy}-\sigma_{yx})a^3$；有限角加速度的惯性力矩是更高阶量。在不含独立体偶力和偶应力的模型中，这要求应力张量对称：
+\begin{equation}
+ \boldsymbol\sigma=
+ \begin{pmatrix}
+ \sigma_x&\tau_{xy}&\tau_{zx}\\
+ \tau_{xy}&\sigma_y&\tau_{yz}\\
+ \tau_{zx}&\tau_{yz}&\sigma_z
+ \end{pmatrix},\qquad
+ \sigma_n=\frac{\dd F_n}{\dd S},\qquad \tau=\frac{\dd F_\tau}{\dd S}.
+ \label{r2ch07:eq:006}
+\end{equation}
+应力单位是帕斯卡，正应力垂直面，剪应力平行面。若面法向恰为 $\uvec e_y$，牵引力是 $(\tau_{xy},\sigma_y,\tau_{zy})$；任意斜面的正应力则为 $\uvec n^{\mathsf T}\boldsymbol\sigma\uvec n$，不能仅取某个对角元。图~\ref{r2ch07:fig:002} 示意两类面力。我们采用拉应力为正，故各向同性压强 $p>0$ 对应 $\boldsymbol\sigma=-p\mathsf 1$。
+\figStress
+
+\subsection{线弹性本构关系与四种材料参数}
+\label{r2ch07:sec:constitutive}
+
+运动学给出应变，动力学需要应力，中间还差材料规律。一般线弹性写成 $\sigma_{ij}=C_{ijkl}\varepsilon_{kl}$。四阶张量形式上有 $3^4=81$ 个分量；应力与应变的对称性使它成为两个六分量对象间的映射，留下 $6^2=36$ 个参数。若存在弹性势能，交换加载顺序所得功相同，带来 $C_{ijkl}=C_{klij}$ 的互易对称性，于是一般各向异性材料只需 $6\times7/2=21$ 个独立参数。各向同性又要求任何旋转坐标都不改变规律，独立参数减少为两个。
+
+各向同性胡克定律可写成拉梅形式
+\begin{equation}
+ \boxed{\boldsymbol\sigma=2G\boldsymbol\varepsilon
+ +\lambda\operatorname{tr}(\boldsymbol\varepsilon)\mathsf 1},
+ \label{r2ch07:eq:007}
+\end{equation}
+其中 $G$ 是剪变模量，$\lambda$ 是另一拉梅参数。迹 $\operatorname{tr}\boldsymbol\varepsilon=\varepsilon_x+\varepsilon_y+\varepsilon_z$，在小形变下就是体积相对改变量。展开为
+\begin{equation}
+ \sigma_i=2G\varepsilon_i+\lambda(\varepsilon_x+\varepsilon_y+\varepsilon_z),
+ \qquad \tau_{ij}=G\gamma_{ij}\quad(i\ne j).
+ \label{r2ch07:eq:008}
+\end{equation}
+纯剪切时，厚度为 $h$ 的层顶面横移 $\delta$，剪应变约为 $\delta/h$，所以 $F_\tau/S=G\delta/h$。三个剪切分量相互独立；正应变则通过体积变化耦合，沿一个方向拉伸会影响其他方向。
+
+把三个正应力相加，得 $\operatorname{tr}\boldsymbol\sigma=(2G+3\lambda)\operatorname{tr}\boldsymbol\varepsilon$。均匀压缩时三方向应力均为 $-p$，因此 $p=-K\Delta V/V$，且 $K=\lambda+2G/3$。大气压力等初始应力可以作为参考平衡态；下文的应力和形变通常指在它上面的增量，不必把环境压力重复加进纵向胡克定律。
+
+单轴拉伸的条件是 $\sigma_x=\sigma,\sigma_y=\sigma_z=0$，并不是横向应变为零。令 $\varepsilon_x=\varepsilon,\varepsilon_y=\varepsilon_z=\varepsilon_\perp$，由横向方程先得 $\varepsilon_\perp=-\lambda\varepsilon/[2(\lambda+G)]$，再代入纵向方程，定义杨氏模量和泊松比：
+\begin{equation}
+ K=\lambda+\frac23G,\qquad E=\frac{G(3\lambda+2G)}{\lambda+G},\qquad
+ \nu=\frac{\lambda}{2(\lambda+G)},\qquad E=2G(1+\nu).
+ \label{r2ch07:eq:009}
+\end{equation}
+于是 $F_n/S=E\delta L/L$，横向相对变化为 $-\nu\delta L/L$。多数常见材料 $\nu>0$，拉长时会变细；稳定性本身并不排除 $\nu<0$ 的材料。势能正定要求 $G>0,K>0$，对应 $-1<\nu<1/2$。所有模量的单位都是压强，$\nu$ 无量纲；模量数量级取决于材料，不宜给软橡胶和金属套用同一个数值。图~\ref{r2ch07:fig:003} 把剪切、压缩和单轴拉伸画在一起，解题时应先判别实验约束，再选参数。
+\figElasticModuli
+\subsection{从具体位移场读出形变}
+若所有点都有相同位移 $\vect u=\vect a(t)$，空间导数为零，所以没有应变；速度和加速度却可以非零。物体整体在运动，不表示它在形变。这个最简单的位移场说明，应变是相邻点的相对运动信息，不是某点位移的大小。
+
+绕 $z$ 轴小角转动也不改变两点距离，但位移梯度不再为零。此时 $u_x=-\theta Y,u_y=\theta X,u_z=0$，所以 $\partial_Yu_x=-\theta$，$\partial_Xu_y=\theta$，两项的对称平均为零。这说明应变张量排除了刚体转动。反对称部分的轴矢量是 $\tfrac12\nabla\times\vect u$；这个因子二可以由此例直接验证。若误把单独的 $\partial_Yu_x$ 当作剪应变，就会把不变形的转动算成弹性储能。
+
+把转动的两项交叉导数只保留一项，就得到简单剪切 $u_x=\gamma Y,u_y=u_z=0$。此时 $\varepsilon_{xy}=\gamma/2$，工程剪应变为 $\gamma$，局部小转角却也为 $-\gamma/2$。一个剪切位移场一般同时含转动与形变；通过转正后比较微元，留下的才是应变。简单剪切中上、下边平行，竖边倾斜；两组材料线原有的夹角发生了变化，坐标轴的定义保持不变。应变应由材料线之间的相对变化计算。小量近似下这个角度改变与 $\gamma$ 相等。
+
+还可以检验有限转动的限制。若完整转动矩阵是 $\mathsf Q$，则 $\vect u=(\mathsf Q-\mathsf I)\vect R$。直接用线性应变求对称部分，会留下二阶小量；精确的距离变化应由 $\tfrac12(\mathsf F^{\mathsf T}\mathsf F-\mathsf I)$ 给出，其中 $\mathsf F=\mathsf Q$，故严格为零。本章丢弃二阶量的前提是位移梯度小，而不只是某个位置的位移小。杆可整体平移很远但几乎不应变；也可在很小区域内位移很小却梯度很大。
+
+\subsection{切面改变时怎样求同一点的内力}
+在单轴拉伸状态 $\boldsymbol\sigma=\operatorname{diag}(\sigma,0,0)$ 中，取法向 $\uvec n=(\cos\theta,\sin\theta,0)$ 的斜面，牵引为 $\vect t=\boldsymbol\sigma\uvec n=(\sigma\cos\theta,0,0)$。沿法向投影与平面内投影分别给出
+\[
+ \sigma_n=\uvec n\cdot\vect t=\sigma\cos^2\theta,\qquad
+ \tau_n=\vect t\cdot(-\sin\theta,\cos\theta,0)
+ =-\sigma\sin\theta\cos\theta.
+\]
+因此即使坐标面上的剪应力为零，斜面上也可能有剪应力；“正应力”和“剪应力”必须相对选定的面讨论。$\theta=0$ 时回到纯拉伸，$\theta=\pi/2$ 时该切面牵引为零，$\theta=\pi/4$ 时剪应力绝对值最大。另一侧体元的受力符号相反，这是作用反作用，不是同一点出现两套矛盾应力。
+
+对任意对称应力张量，可以选主轴使其对角化；主轴面上没有剪应力。主轴随位置改变并不妨碍逐点本构关系成立。各向同性的含义是材料规律在旋转坐标后保持相同，并非每个实际受力状态都具有相同的三个主应力；只有静水压力等特殊加载才有这个性质。
+
+把本构关系反过来还可写出便于计算的形式：
+\[
+ \varepsilon_x=\frac{\sigma_x-\nu(\sigma_y+\sigma_z)}E,\qquad
+ \gamma_{xy}=\frac{\tau_{xy}}G,\qquad
+ K=\frac{E}{3(1-2\nu)},\quad
+ \lambda=\frac{E\nu}{(1+\nu)(1-2\nu)}.
+\]
+另外两条正应变式循环更换指标。单轴应力时横向应变是 $-\nu\sigma_x/E$；侧向被夹具完全限制时，横向反力则不为零。测得伸长后推算模量，必须先知道试样侧面是否自由。$\nu$ 接近 $1/2$ 时体积很难改变，$K$ 远大于 $G$；这说明“拉伸困难”“剪切困难”“压缩困难”不能只用一个刚度量来概括。
+图~\ref{r2ch07:fig:001} 的斜放微元还可定量检查。设单轴拉伸的应变为 $\varepsilon_x=\varepsilon,\varepsilon_y=-\nu\varepsilon$，把材料线方向取成与 $x$ 轴成 $45^\circ$ 的 $\uvec n$ 和与它垂直的 $\uvec t$。沿新方向的正应变由 $\uvec n\cdot\boldsymbol\varepsilon\uvec n$ 给出，为 $(1-\nu)\varepsilon/2$；新坐标的剪切分量为 $\uvec n\cdot\boldsymbol\varepsilon\uvec t$，按 $\uvec t=(-1,1,0)/\sqrt2$ 的约定，工程剪应变为 $-(1+\nu)\varepsilon$。同一个拉伸状态在斜坐标中同时表现为正应变与剪应变。把微元画成斜放的菱形，并不意味着给材料另施加了一组剪切载荷；它只是帮助观察同一应变张量在不同方向上的投影。

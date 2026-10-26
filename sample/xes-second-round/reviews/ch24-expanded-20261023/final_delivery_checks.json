@@ -1,0 +1,72 @@
+{
+  "status": "passed",
+  "outputs": {
+    "chapter-24-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第24章_光的干涉与偏振_含详解.pdf",
+      "sha256": "f50ea6a5fbc97966bb44ba635964afd3b62e0de4a17559f06534007089c41216",
+      "pages": 47,
+      "figures": 105,
+      "status": "sample_reviewed"
+    },
+    "chapter-24-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第24章_光的干涉与偏振_无解答.pdf",
+      "sha256": "eb4b36289b891e7af186c2910c419ec93ca79b99d293e180977d1a18336fa534",
+      "pages": 12,
+      "figures": 30,
+      "status": "sample_reviewed"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/审阅样章/第24章_可编辑TeX与TikZ源码.zip",
+    "sha256": "710721d25632b3dff7f6bf1e52e5fa7c96e7d9e678bd43a023739adcc8659748"
+  },
+  "manifest": {
+    "path": "sample/xes-second-round/reviews/chapter-24-sample.json",
+    "sha256": "3ddf592812304362ae154aa35e0f9161518a9d9a7d7a653abf30ef9cf38ae8a9"
+  },
+  "evidence_sha256": {
+    "reviews/ch24-expanded-20261023/README.md": "3f1ab6fec4debd4be0a9d91d4307d89dbd3059ec8452672d98c92a26f445cda4",
+    "reviews/ch24-expanded-20261023/SOURCE-README.md": "9d53640baab2da02cc60d6210e9f2c7a18e5bdba0711839f90983520f2c80621",
+    "reviews/ch24-expanded-20261023/prepare_review.py": "48c7de84e62cdae1a8f3fbddf19b38798d6277c7b340269b05a5ba47d3d29ac0",
+    "reviews/ch24-expanded-20261023/ocr_sources.py": "c0e5c8e4c6ef9c304807fd3723d9794614ca93a39fa3648cc0dd9bcce42bc5df",
+    "reviews/ch24-expanded-20261023/initial_state.json": "400b3d22907c471f7db2d1a5f35d410d5435e9d3c5b755637d893aaf2618cfdc",
+    "reviews/ch24-expanded-20261023/previous_outputs.json": "d1fae5def13f6726d1129b76522b9dff5636521f24054484825e59321aaa99a9",
+    "reviews/ch24-expanded-20261023/source_audit.json": "03e732364862f8dafa2511a9e1ead1c46e2f4a92a8c0f47eb0668d7ffd2a20be",
+    "reviews/ch24-expanded-20261023/content_checks.json": "64c669fa10839ca53e909a672adf91449be92587117d9af2c9aa711956b9e9c6",
+    "reviews/ch24-expanded-20261023/physics_checks.json": "11380c90f06e211ecddbb4f7de3427e88080abd414a3feb5387f41a555a7a607",
+    "reviews/ch24-expanded-20261023/pdf_checks.json": "6a23be1c0f6f7648153a9bc2a854a9d705aa5736a5b3785a25718c081f6c8c29",
+    "reviews/ch24-expanded-20261023/visual_review.json": "71e1d220deacb6b2d31d23a0fdcf017a7cfec4aa4255534197452168cc760c2c",
+    "reviews/ch24-expanded-20261023/source_evidence_sha256.json": "286edda2da2cae6f2bcbdfdd24c43324c16d939de87d3f4bcc3a3297ec988419",
+    "reviews/ch24-expanded-20261023/visual_evidence_sha256.json": "75c73d3c7944572306437f3924999f171036626dd02290d9c553664b2488afc8",
+    "reviews/ch24-expanded-20261023/previous_chapters_check.json": "e92fae641563a8b4383807246102c994f2f65bac7c717013187f71dae2309a30",
+    "reviews/ch24-expanded-20261023/package_checks.json": "db3318b75076b99ad7ddc7e4626a6cbaf4d0a531471dd342de8b1a4000529c5f",
+    "reviews/ch24-expanded-20261023/bundle_compile_checks.json": "b8c9eb51765319eb8d0b13109b44d2700b5e8a92683a0eb7e4e243d53a05a657",
+    "reviews/ch24-expanded-20261023/build_ch24.py": "4fdca8afe32249289385da5d2265ff6f05be57ff6381f1e2b2d7cf7ca335a9af",
+    "reviews/ch24-expanded-20261023/check_content.py": "e84e1b9aee2ce27000ea2eb6d197452da222a60cc7ac3d13fe7ebb160e5df0ce",
+    "reviews/ch24-expanded-20261023/check_physics.py": "f8fed4e28c3b1be2176c0f5db55f2b76e0988c701a3440339e869934794e42d6",
+    "reviews/ch24-expanded-20261023/check_pdf.py": "c0efb796f2c2c207d1434df51d3434e0ad605792d2ddec378ca46dfb3ee4f03c",
+    "reviews/ch24-expanded-20261023/package_sources.py": "6245331a4831fed9a092be4b52aa4976d4d1434b5757a7e9ae08a4b589f81889",
+    "reviews/ch24-expanded-20261023/check_bundle.py": "05f9e2124cd147edfa3e7622f7f64322d7b65dfd01ce1b884105af7cd56adcb6",
+    "reviews/ch24-expanded-20261023/record_delivery.py": "04a5736ffb6be6aaa07ea740aa1f0314b6dfa6801ce0a5f7f5c6d19ac047f6e8"
+  },
+  "chapter_status_sha256": "3e4d1fe09744a95fbf4d1d442c9ce33518373aa9b98282baadd831ab2e99c3c3",
+  "checked_links": [
+    "sample/xes-second-round/reviews/ch24-expanded-20261023/source_audit.json",
+    "sample/xes-second-round/reviews/ch24-expanded-20261023/physics_checks.json",
+    "sample/xes-second-round/reviews/ch24-expanded-20261023/content_checks.json",
+    "sample/xes-second-round/reviews/ch24-expanded-20261023/pdf_checks.json",
+    "sample/xes-second-round/reviews/ch24-expanded-20261023/visual_review.json",
+    "sample/xes-second-round/reviews/ch24-expanded-20261023/第24章_可编辑TeX与TikZ源码.zip",
+    "sample/xes-second-round/reviews/ch24-expanded-20261023/package_checks.json",
+    "sample/xes-second-round/reviews/ch24-expanded-20261023/bundle_compile_checks.json",
+    "sample/xes-second-round/reviews/ch24-expanded-20261023/final_delivery_checks.json",
+    "output/pdf/二轮/审阅样章/第24章交付清单.md",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第24章_光的干涉与偏振_含详解.pdf",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第24章_光的干涉与偏振_无解答.pdf",
+    "output/pdf/二轮/审阅样章/第24章_可编辑TeX与TikZ源码.zip",
+    "sample/xes-second-round/reviews/ch24-expanded-20261023/README.md"
+  ],
+  "shared_style_unchanged": true,
+  "previous_chapters_unchanged": true,
+  "release_status": "not_ready"
+}

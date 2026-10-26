@@ -1,0 +1,53 @@
+\Kspace{11\baselineskip}
+\begin{examplebox}{从单态巨配分函数推导费米、玻色分布}
+完整单粒子态$i$的能量为$\epsilon_i$，令
+$a_i=\e^{-\beta(\epsilon_i-\mu)}$。
+分别对$n_i=0,1$和$n_i=0,1,2,\ldots$求巨配分函数与平均占据数，
+推导均匀气体的$pV$，并说明玻色求和的收敛条件。
+\Kfig{e10q}{
+\draw(0,.5)--(2,.5)node[right]{$\epsilon_i$};
+\fill(.65,.5)circle(3pt);\node[above]at(1,1){费米：至多1个};
+\draw(4,.5)--(6,.5)node[right]{$\epsilon_i$};
+\foreach \x in{4.4,4.8,5.2,5.6}{\fill(\x,.5)circle(3pt);}
+\node[above]at(5,1){玻色：可重复占据};
+\node[below]at(3,0){每个点表示一个粒子，态已包括自旋等标签};
+}{两种统计的差别进入同一个能级的允许占据数。}
+\end{examplebox}
+\begin{solution}
+图\ref{h2:fig:e10q}左侧只有两个项，
+$\Xi_i^{\rm F}=1+a_i$；
+右侧是几何级数，
+$\Xi_i^{\rm B}=(1-a_i)^{-1}$，要求$a_i<1$。
+平均占据数可由加权求和，也可用$a_i\partial_{a_i}\ln\Xi_i$：
+\[
+ \bar n_i^{\rm F}=\frac{a_i}{1+a_i}
+ =\frac1{\e^{\beta(\epsilon_i-\mu)}+1},\qquad
+ \bar n_i^{\rm B}=\frac{a_i}{1-a_i}
+ =\frac1{\e^{\beta(\epsilon_i-\mu)}-1}.
+\]
+近独立态的$\Xi=\prod_i\Xi_i$。
+统一记$\eta=+1$为费米、$-1$为玻色，则
+\[
+ \ln\Xi=\eta\sum_i\ln(1+\eta a_i),\qquad
+ \Omega=-\eta kT\sum_i\ln(1+\eta a_i).
+\]
+均匀热力学极限中$\Omega=-pV$，所以
+$pV=\eta kT\sum_i\ln(1+\eta a_i)$。
+\Kfig{e10s}{
+\draw[->](0,0)--(4.2,0)node[right]{$u=(\epsilon-\mu)/(kT)$};
+\draw[->](0,0)--(0,2.4)node[above]{$\bar n$};
+\draw[DeepBlue,thick,domain=.4:3.7,samples=80]plot({\x},{1/(exp(\x)-1)});
+\draw[TextGray,thick,domain=0:3.7,samples=80]plot({\x},{1/(exp(\x)+1)});
+\node[right]at(4.5,1.8){蓝实线：玻色};
+\node[right]at(4.5,1.3){灰实线：费米};
+\draw[dashed,domain=.1:3.7]plot({\x},{exp(-\x)});
+\node[right]at(4.5,.8){虚线：经典$\e^{-u}$};
+}{解图：对$u>0$，玻色占据高于经典值，费米占据低于经典值。}
+图\ref{h2:fig:e10s}只画了$u>0$的比较区域；费米分布也允许$u<0$，
+此时占据趋于1。玻色气体必须有$\mu<\epsilon_0$才能逐态求和收敛。
+把基态能量选为零后，有限体系需$\mu<0$；
+凝聚极限$\mu\to0^-$应单独处理基态，不能把发散的基态项隐藏在连续积分中。
+在$a_i\ll1$时，两种分布都退化为$\bar n_i\simeq a_i$，
+经典极限由小占据得到，不是任意温度下把分母中的$\pm1$随意删去。
+\end{solution}
+

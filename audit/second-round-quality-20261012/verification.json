@@ -1,0 +1,721 @@
+{
+  "date": "2026-10-12",
+  "scope": "第09—14章；完整阅读117份章末训练解答，理论、例题、原图及版面作重点抽查，未独立重算全部171题。",
+  "chapters": [
+    {
+      "chapter": 9,
+      "counts_from_manifest": {
+        "examples": 8,
+        "practices": 16,
+        "solutions": 24,
+        "figures": 30
+      },
+      "pdfs": [
+        {
+          "name": "chapter-09-sample",
+          "path": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第09章_热力学第一定律_含详解.pdf",
+          "sha256": "f1d7dd4eb93bbdb7ed72c522e68c619f3fd0ac0510c9cf2cb7be88fa2c0ffd3d",
+          "manifest_matches": true,
+          "pages": 38
+        },
+        {
+          "name": "chapter-09-training-sample",
+          "path": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第09章_热力学第一定律_无解答.pdf",
+          "sha256": "72899ad71eb2ff36df578294a594e3c70751eaaa115552918a3e546ca399d4e4",
+          "manifest_matches": true,
+          "pages": 6
+        }
+      ],
+      "chapter_inputs": [
+        {
+          "path": "chapters/ch09-applications.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch09-diagrams.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch09-equilibrium.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch09-examples.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch09-first-law.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch09-ideal-gas.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch09-open-system.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch09-practice.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch09-solutions.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch09.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "style.tex",
+          "manifest_matches": true
+        }
+      ],
+      "practice_count": 16,
+      "practice_solution_count": 16,
+      "chinese_chars_per_practice_solution": {
+        "median": 156.5,
+        "min": 93,
+        "max": 206,
+        "lengths": [
+          128,
+          158,
+          93,
+          190,
+          141,
+          206,
+          177,
+          154,
+          126,
+          147,
+          167,
+          184,
+          132,
+          155,
+          205,
+          205
+        ]
+      },
+      "existing_physics_check_rerun": {
+        "status": "passed",
+        "count": 56,
+        "evidence": "/Users/dongxingxi/Documents/物理竞赛一轮资料/audit/second-round-quality-20261012/ch09-checks/physics_checks.json",
+        "stdout": "Passed 56 independent calculations"
+      }
+    },
+    {
+      "chapter": 10,
+      "counts_from_manifest": {
+        "examples": 10,
+        "practices": 20,
+        "solutions": 30,
+        "figures": 37
+      },
+      "pdfs": [
+        {
+          "name": "chapter-10-sample",
+          "path": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第10章_热力学第二定律_含详解.pdf",
+          "sha256": "ca7489f37c54b56866211b2cd49c841f330b4969d9a7724a36a1e3f49f5054a5",
+          "manifest_matches": true,
+          "pages": 49
+        },
+        {
+          "name": "chapter-10-training-sample",
+          "path": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第10章_热力学第二定律_无解答.pdf",
+          "sha256": "34be1f05d3a7d83c13caddc8f49e706527cb523eb954b37e2690d23a922de09e",
+          "manifest_matches": true,
+          "pages": 6
+        }
+      ],
+      "chapter_inputs": [
+        {
+          "path": "chapters/ch10-cycles.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch10-diagrams.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch10-entropy-calculation.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch10-entropy.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch10-examples.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch10-potentials.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch10-practice.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch10-second-law.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch10-solutions.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch10-transport.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch10.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "style.tex",
+          "manifest_matches": true
+        }
+      ],
+      "practice_count": 20,
+      "practice_solution_count": 20,
+      "chinese_chars_per_practice_solution": {
+        "median": 135.5,
+        "min": 92,
+        "max": 221,
+        "lengths": [
+          116,
+          130,
+          106,
+          177,
+          220,
+          111,
+          145,
+          129,
+          113,
+          92,
+          147,
+          221,
+          133,
+          138,
+          142,
+          122,
+          170,
+          187,
+          107,
+          177
+        ]
+      },
+      "existing_physics_check_rerun": {
+        "status": "passed",
+        "count": 120,
+        "evidence": "/Users/dongxingxi/Documents/物理竞赛一轮资料/audit/second-round-quality-20261012/ch10-checks/physics_checks.json",
+        "stdout": "passed 120"
+      }
+    },
+    {
+      "chapter": 11,
+      "counts_from_manifest": {
+        "examples": 8,
+        "practices": 18,
+        "solutions": 26,
+        "figures": 29
+      },
+      "pdfs": [
+        {
+          "name": "chapter-11-sample",
+          "path": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第11章_液体与固体的性质_含详解.pdf",
+          "sha256": "e28dd68ff28491047bb2d747a8b70ddb384ede2e0e93a222d30174a4477e92ad",
+          "manifest_matches": true,
+          "pages": 32
+        },
+        {
+          "name": "chapter-11-training-sample",
+          "path": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第11章_液体与固体的性质_无解答.pdf",
+          "sha256": "ddba08337161cd635fa747df9e8bc764b0c9ec3f79bcfb684c506ef0827f4a02",
+          "manifest_matches": true,
+          "pages": 5
+        }
+      ],
+      "chapter_inputs": [
+        {
+          "path": "chapters/ch11-classical.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch11-diagrams.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch11-electrons.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch11-examples.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch11-extreme.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch11-liquids.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch11-practice.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch11-quantum.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch11-solutions.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch11-surface.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch11.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "style.tex",
+          "manifest_matches": true
+        }
+      ],
+      "practice_count": 18,
+      "practice_solution_count": 18,
+      "chinese_chars_per_practice_solution": {
+        "median": 103.5,
+        "min": 52,
+        "max": 137,
+        "lengths": [
+          89,
+          102,
+          110,
+          111,
+          93,
+          59,
+          137,
+          108,
+          78,
+          52,
+          104,
+          103,
+          101,
+          97,
+          123,
+          109,
+          136,
+          114
+        ]
+      },
+      "existing_physics_check_rerun": {
+        "status": "passed",
+        "count": 71,
+        "evidence": "/Users/dongxingxi/Documents/物理竞赛一轮资料/audit/second-round-quality-20261012/ch11-checks/physics_checks.json",
+        "stdout": "passed 71"
+      }
+    },
+    {
+      "chapter": 12,
+      "counts_from_manifest": {
+        "examples": 8,
+        "practices": 18,
+        "solutions": 26,
+        "figures": 26
+      },
+      "pdfs": [
+        {
+          "name": "chapter-12-sample",
+          "path": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第12章_相与相变_含详解.pdf",
+          "sha256": "4bb6d5946661320eb89100fd609de8ab128407b3b2578a66ed1736ca3d3e0782",
+          "manifest_matches": true,
+          "pages": 28
+        },
+        {
+          "name": "chapter-12-training-sample",
+          "path": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第12章_相与相变_无解答.pdf",
+          "sha256": "c6f9805d3edf256d5b531cd5a9444caa024e154102bc7c698d2385acf8e832c5",
+          "manifest_matches": true,
+          "pages": 5
+        }
+      ],
+      "chapter_inputs": [
+        {
+          "path": "chapters/ch12-clapeyron.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch12-diagrams.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch12-energy.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch12-equilibrium.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch12-examples.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch12-practice.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch12-real.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch12-solutions.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch12-vapor.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch12.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "style.tex",
+          "manifest_matches": true
+        }
+      ],
+      "practice_count": 18,
+      "practice_solution_count": 18,
+      "chinese_chars_per_practice_solution": {
+        "median": 111.0,
+        "min": 76,
+        "max": 155,
+        "lengths": [
+          76,
+          110,
+          96,
+          112,
+          117,
+          106,
+          79,
+          108,
+          155,
+          116,
+          79,
+          93,
+          137,
+          124,
+          76,
+          154,
+          152,
+          142
+        ]
+      },
+      "existing_physics_check_rerun": {
+        "status": "passed",
+        "count": 104,
+        "evidence": "/Users/dongxingxi/Documents/物理竞赛一轮资料/audit/second-round-quality-20261012/ch12-checks/physics_checks.json",
+        "stdout": "passed 104 independent calculations and physical constraints"
+      }
+    },
+    {
+      "chapter": 13,
+      "counts_from_manifest": {
+        "examples": 10,
+        "practices": 20,
+        "solutions": 30,
+        "figures": 26
+      },
+      "pdfs": [
+        {
+          "name": "chapter-13-sample",
+          "path": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第13章_统计物理_含详解.pdf",
+          "sha256": "ac7489b0bf83a5ea62be12734ffe888a3ca8ab9f70823028553a480625ad61af",
+          "manifest_matches": true,
+          "pages": 31
+        },
+        {
+          "name": "chapter-13-training-sample",
+          "path": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第13章_统计物理_无解答.pdf",
+          "sha256": "4907a1ef1b41db8f19b8f661aa3e3740a305befdeec3936b1b8ae8e7fe854f3f",
+          "manifest_matches": true,
+          "pages": 4
+        }
+      ],
+      "chapter_inputs": [
+        {
+          "path": "chapters/ch13-diagrams.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch13-ensemble.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch13-entropy.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch13-equipartition.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch13-examples.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch13-maxwell.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch13-moments.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch13-practice.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch13-probability.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch13-solutions.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch13-workheat.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch13.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "style.tex",
+          "manifest_matches": true
+        }
+      ],
+      "practice_count": 20,
+      "practice_solution_count": 20,
+      "chinese_chars_per_practice_solution": {
+        "median": 73.0,
+        "min": 50,
+        "max": 129,
+        "lengths": [
+          129,
+          50,
+          55,
+          77,
+          62,
+          69,
+          50,
+          58,
+          99,
+          60,
+          60,
+          109,
+          85,
+          95,
+          65,
+          62,
+          88,
+          112,
+          120,
+          107
+        ]
+      },
+      "existing_physics_check_rerun": {
+        "status": "passed",
+        "count": 113,
+        "evidence": "/Users/dongxingxi/Documents/物理竞赛一轮资料/audit/second-round-quality-20261012/ch13-checks/physics_checks.json",
+        "stdout": "passed 113\n{\n  \"ex3\": {\n    \"H\": 1.6094379124341003,\n    \"group_H\": 0.6730116670092565,\n    \"even_H\": 1.0397207708399179,\n    \"odd_H\": 0.8675632284814612\n  },\n  \"ex4\": {\n    \"vmp\": 394.836895549922,\n    \"vmean\": 445.52572733919897,\n    \"vrms\": 483.57446286094347,\n    \"fraction\": 0.5263949987816485\n  },\n  \"ex5\": {\n    \"mean\": 476.28703677044183,\n    \"vmp\": 422.0983962300734,\n    \"flux\": 2.874777470416943e+27,\n    \"Ndot\": 2.874777470416943e+19,\n    \"emol\": 4988.6775708000005,\n    \"vexit\": 561.1124458942769\n  },\n  \"ex6\": {\n    \"H\": 8787.150726020407,\n    \"ratio\": 0.5660840808687327\n  },\n  \"ex7\": {\n    \"q\": 0.28876540577240617,\n    \"U_over_Nk\": 173.2592434634437,\n    \"C_over_Nk\": 0.8215197848060152,\n    \"S_over_Nk\": 0.9182837654579434,\n    \"peak_x\": 2.8449889661552916,\n    \"peak_T\": 210.89712724293548\n  },\n  \"ex8\": {\n    \"adiabatic_T\": 600,\n    \"W_adiabatic_mol\": 2494.3387854000002,\n    \"W_isothermal_mol\": 1728.9438964613287\n  },\n  \"ex9\": {\n    \"x\": 0.4342585459106649,\n    \"beta_e\": 0.8341151943524012,\n    \"p\": [\n      0.6162040603780009,\n      0.26759187924399824,\n      0.11620406037800089\n    ],\n    \"H\": 0.9012347006341614,\n    \"H_comparator\": 0.8979457248567798\n  },\n  \"ex10\": {\n    \"pressure\": 1.3333333333333332e-06,\n    \"flux\": 299.792458,\n    \"power\": 2.99792458,\n    \"reflect_force\": 1.3333333333333334e-08,\n    \"absorb_force\": 6.666666666666667e-09\n  },\n  \"pr4\": {\n    \"varmean\": 0.4768,\n    \"stdmean\": 0.6905070600652827\n  },\n  \"pr5\": {\n    \"mean\": 300000.0,\n    \"std\": 458.257569495584,\n    \"relative\": 0.0015275252316519466\n  },\n  \"pr6\": {\n    \"Hjoint\": 1.1935496040981333,\n    \"I\": 0.1927447570217573\n  },\n  \"pr7\": {\n    \"deltaH\": 0.33650583350462826\n  },\n  \"pr9\": {\n    \"small\": 0.008164965809277261,\n    \"large\": 2.581988897471611e-12\n  },\n  \"pr10\": {\n    \"tail\": 0.04601170568923137\n  },\n  \"pr13\": {\n    \"massdot\": 1.069304387008821e-06\n  },\n  \"pr15\": {\n    \"mean_nm\": 159.99999999999994,\n    \"std_nm\": 39.191835884530846\n  },\n  \"pr16\": {\n    \"mean_z_over_H\": 0.6869647145006688\n  },\n  \"pr18\": {\n    \"p\": 0.11920292202211755,\n    \"cv\": 0.419974341614026,\n    \"s\": 0.3653338550872077,\n    \"T_negative\": -364.0956906507349\n  },\n  \"pr19\": {\n    \"z\": 1.96875,\n    \"mean_n\": 0.9047619047619048\n  },\n  \"pr20\": {\n    \"W_over_NkT\": 0.18633367647525034,\n    \"dU_over_NkT\": -0.03053557732576001,\n    \"Q_over_NkT\": -0.21686925380101038\n  }\n}"
+      }
+    },
+    {
+      "chapter": 14,
+      "counts_from_manifest": {
+        "examples": 10,
+        "practices": 25,
+        "solutions": 35,
+        "figures": 41
+      },
+      "pdfs": [
+        {
+          "name": "chapter-14-sample",
+          "path": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第14章_静电场_含详解.pdf",
+          "sha256": "d8e8518f4959d8a751b72f872659dd3b2395002811befb0facf08a656b59373d",
+          "manifest_matches": true,
+          "pages": 48
+        },
+        {
+          "name": "chapter-14-training-sample",
+          "path": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第14章_静电场_无解答.pdf",
+          "sha256": "48d7ebb4563d2c4efa104fa370d2f5742118a5a12fc1a6467d90b73d6e716dc3",
+          "manifest_matches": true,
+          "pages": 6
+        }
+      ],
+      "chapter_inputs": [
+        {
+          "path": "chapters/ch14-charge.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch14-diagrams.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch14-dipoles.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch14-energy.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch14-examples.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch14-fieldmath.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch14-gausspotential.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch14-polarization.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch14-practice.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch14-solutions.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch14-symmetric.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "chapters/ch14.tex",
+          "manifest_matches": true
+        },
+        {
+          "path": "style.tex",
+          "manifest_matches": true
+        }
+      ],
+      "practice_count": 25,
+      "practice_solution_count": 25,
+      "chinese_chars_per_practice_solution": {
+        "median": 79,
+        "min": 34,
+        "max": 525,
+        "lengths": [
+          64,
+          165,
+          122,
+          74,
+          44,
+          75,
+          82,
+          106,
+          44,
+          110,
+          59,
+          53,
+          63,
+          34,
+          75,
+          79,
+          70,
+          60,
+          116,
+          102,
+          164,
+          184,
+          205,
+          115,
+          525
+        ]
+      },
+      "existing_physics_check_rerun": {
+        "status": "passed",
+        "count": 89,
+        "evidence": "/Users/dongxingxi/Documents/物理竞赛一轮资料/audit/second-round-quality-20261012/ch14-checks/physics_checks.json",
+        "stdout": "89 independent physics checks passed"
+      }
+    }
+  ],
+  "baseline": [
+    {
+      "chapter": 2,
+      "practice_solutions": 21,
+      "median_chinese_chars": 384,
+      "files": [
+        "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/chapters/ch02-solutions.tex"
+      ]
+    },
+    {
+      "chapter": 3,
+      "practice_solutions": 18,
+      "median_chinese_chars": 253.5,
+      "files": [
+        "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/chapters/ch03-solutions.tex"
+      ]
+    },
+    {
+      "chapter": 4,
+      "practice_solutions": 14,
+      "median_chinese_chars": 194.5,
+      "files": [
+        "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/chapters/ch04-solutions.tex",
+        "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/chapters/ch04-extra-solutions.tex"
+      ]
+    }
+  ],
+  "findings_status": "revision_required",
+  "limits": "中文长度只描述章末训练解答，不含例题，不作质量分数；既有数值脚本通过不能证明推导与图形信息完整。",
+  "new_targeted_checks": {
+    "ch11_pr17_velocity": {
+      "u": "A*cos(a*n*q - omega*t)",
+      "correct_derivative": "A*omega*sin(a*n*q - omega*t)",
+      "printed_velocity": "-A*omega*sin(a*n*q - omega*t)",
+      "printed_matches_derivative": false,
+      "energy_square_matches": true
+    },
+    "ch13_pr17_direct_quadrature": {
+      "mean_V_in_kT_units": 0.333333333333337,
+      "expected": 0.3333333333333333,
+      "matches": true
+    },
+    "ch14_pr14_independent_integrals": {
+      "U_in": "Q**2*k_e/(10*R)",
+      "U_out": "Q**2*k_e/(2*R)",
+      "U_total": "3*Q**2*k_e/(5*R)",
+      "matches": true
+    },
+    "ch14_pr23_principal_axes": {
+      "dimensionless_eigenvalues": [
+        "-3*sqrt(17)/2 - 3/2",
+        "-3/2 + 3*sqrt(17)/2"
+      ],
+      "positive_curvature_y_over_x": "sqrt(2)*(-3*sqrt(17) - 11)/8",
+      "negative_curvature_y_over_x": "sqrt(2)*(-11 + 3*sqrt(17))/8",
+      "reason": "数学结论正确；正文缺少主轴相对xi、eta方向的说明。"
+    }
+  }
+}

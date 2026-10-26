@@ -1,0 +1,52 @@
+\Ospace{17\baselineskip}
+\begin{examplebox}{三层介质的Stokes关系与多光束求和}
+介质$0,1,2$均透明、非磁，正入射，膜1单程相位$\delta$。
+用同一切向电场正方向定义第一界面$r_1,t_1$、反向$r'_1,t'_1$，
+第二界面$r_2,t_2$及反向量。
+证明实系数界面的$r_i+r_i'=0,\ t_it_i'+r_i^2=1$，
+再求整个膜层的振幅反射与透射系数，并说明能流归一化。
+\Ofig{e07q}{
+\fill[PaleBlue](2,-1)rectangle(4.5,1);
+\draw[thick](2,-1)--(2,1);\draw[thick](4.5,-1)--(4.5,1);
+\draw[->,DeepBlue](0,.65)--(4.5,.65);
+\draw[dashed,TextGray](4.5,.65)--(4.5,0);
+\draw[->,DeepBlue](4.5,0)--(2,0);
+\draw[dashed,TextGray](2,0)--(2,-.65);
+\draw[->,DeepBlue](2,-.65)--(6,-.65);
+\node at(.6,-.3){$n_0$};\node at(3.25,1.3){$n_1,\delta$};\node at(5.6,.6){$n_2$};
+}{所有光束均为正入射；为显示往返次序将各段错行放置，虚线连接同一界面的反射步骤。每次往返增加相位$2\delta$。}
+\end{examplebox}
+\begin{solution}
+图\ref{h5:fig:e07q}界面满足$1+r_{ab}=t_{ab}$、
+$Y_a(1-r_{ab})=Y_bt_{ab}$，所以
+$r_{ab}=(Y_a-Y_b)/(Y_a+Y_b),t_{ab}=2Y_a/(Y_a+Y_b)$。
+交换$a,b$立即给$r_{ba}=-r_{ab}$及
+$t_{ab}t_{ba}=4Y_aY_b/(Y_a+Y_b)^2=1-r_{ab}^2$。
+这是给定实正导纳和同一电场参考方向下的振幅关系；
+吸收、全反射的复数系数不能简单套上所有实数推论。
+
+透射第一条路径振幅$t_1t_2\e^{\ii\delta}$；
+多一次往返乘$r'_1r_2\e^{2\ii\delta}$。
+几何级数求和得
+\[
+ t=\frac{t_1t_2\e^{\ii\delta}}{1-r'_1r_2\e^{2\ii\delta}}
+   =\frac{t_1t_2\e^{\ii\delta}}{1+r_1r_2\e^{2\ii\delta}} .
+\]
+反射包括首面$r_1$和进膜后至少在第二面反射一次的项，
+\[
+ r=r_1+\frac{t_1t'_1r_2\e^{2\ii\delta}}{1-r'_1r_2\e^{2\ii\delta}}
+ =\frac{r_1+r_2\e^{2\ii\delta}}{1+r_1r_2\e^{2\ii\delta}} .
+\]
+\Ofig{e07s}{
+\node[draw](a)at(0,0){首束};
+\node[draw](b)at(3,0){一次往返};
+\node[draw](c)at(6,0){两次往返};
+\draw[->](a)--node[above]{$q$}(b);\draw[->](b)--node[above]{$q$}(c);
+\node[below]at(3,-.7){$q=r'_1r_2\e^{2\ii\delta},\quad \sum q^j=(1-q)^{-1}$};
+}{解图：传播路径逐条相加，可避免膜反射中常见的方向负号遗漏。}
+图\ref{h5:fig:e07s}的级数对$|q|<1$收敛，完全反射极限需另按极限处理。
+功率系数为$R=|r|^2,\ T=(Y_2/Y_0)|t|^2$，无损时$R+T=1$。
+$n_0\ne n_2$时只验$|r|^2+|t|^2$会误判能量守恒。
+当$\delta=0$，两式化为介质0直接到介质2的Fresnel系数，
+是对多个界面符号的独立检查。
+\end{solution}

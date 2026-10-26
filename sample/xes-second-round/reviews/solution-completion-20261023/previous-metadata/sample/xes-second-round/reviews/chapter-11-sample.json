@@ -1,0 +1,129 @@
+{
+  "status": "sample_reviewed",
+  "completed_on": "2026-10-13",
+  "revision": "quality-review-20261013",
+  "scope": "第10—19章当前源稿通读、定点修正、复算及两版版面复核；原始资料范围沿用前次记录，非全书正式发布。",
+  "artifacts": {
+    "chapter-11-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第11章_液体与固体的性质_含详解.pdf",
+      "sha256": "79f03abef71b6e5c321801685581cc6931714bfb587e58395582152fe697ba6c",
+      "pages": 32,
+      "figures": 29,
+      "status": "sample_reviewed"
+    },
+    "chapter-11-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第11章_液体与固体的性质_无解答.pdf",
+      "sha256": "108832f35feb9ae289e1f7967ca81af16921dedb2ac1633c792d8ff05414bfc5",
+      "pages": 5,
+      "figures": 5,
+      "status": "sample_reviewed"
+    }
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch11-classical.tex": "8493fbf92901f872a5d44904354bdecc8981b768bc41ad1d55e334f10961e709",
+    "chapters/ch11-diagrams.tex": "dd783e829f3a1838f504f0e7c91ba4fdd457555f5825d86bee7a11377a4c8c5c",
+    "chapters/ch11-electrons.tex": "a84f9d8ca45f1d357acc791a74b04ecf4021f7aeafd044d5f5c059c2ba09907d",
+    "chapters/ch11-examples.tex": "4a83266c5d1b6fbd920eaff1ff522fd05ac31aac58c618603f3f82b879f52aa3",
+    "chapters/ch11-extreme.tex": "a1d6815a95650b5100b12f849df490de17ff0a4fdc53eb966b8022d632028c36",
+    "chapters/ch11-guide.tex": "aa48cbef1817a1de43ad1f6e7564fac0430f5d195ac34374cf9e71d8b560cf66",
+    "chapters/ch11-liquids.tex": "4d9e6b4dd9210614d35d5ae4cc843f2f447ebc1a2db183d2531508a995c8c6a6",
+    "chapters/ch11-practice.tex": "ff3e1ad75bed3da7df71d16f18de7f18f70ccc17e2caf97c8b9582aa45e4580c",
+    "chapters/ch11-quantum.tex": "63d2bf368a6ead651263bb6a4286936a0456778ec5fdd92ce2a78650d16808a5",
+    "chapters/ch11-solutions.tex": "83e52f21f92b6bf6692185472622e82dffdaeb46172de40d9cee2dc0b77c7b3c",
+    "chapters/ch11-surface.tex": "4d6760a80f2313c1ba1acb1a9f12d6010ec644aa9d2f618727b54a2822bc8b26",
+    "chapters/ch11.tex": "5bd15f1ac3776352b6aa8ede7bca6b03302fc1838227d61d0a8368aa7913c9d9",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "counts": {
+    "examples": 8,
+    "practices": 18,
+    "solutions": 26,
+    "figures": 29
+  },
+  "source_review_scope": {
+    "historical_review": {
+      "path": "reviews/ch10-19-quality-review-20261013/previous/ch11/review.json",
+      "sha256": "3c8a9b0684f7ad93b283fab75df3eb014290878217ff7ab2cf774987e77cf32a",
+      "role": "本轮修订前的源资料审查范围、原文落点与历史证据"
+    },
+    "current_revision": {
+      "record": "reviews/ch10-19-quality-review-20261013/content_checks.json",
+      "source_tex_sha256": {
+        "ch11-classical.tex": "8493fbf92901f872a5d44904354bdecc8981b768bc41ad1d55e334f10961e709",
+        "ch11-diagrams.tex": "dd783e829f3a1838f504f0e7c91ba4fdd457555f5825d86bee7a11377a4c8c5c",
+        "ch11-electrons.tex": "a84f9d8ca45f1d357acc791a74b04ecf4021f7aeafd044d5f5c059c2ba09907d",
+        "ch11-examples.tex": "4a83266c5d1b6fbd920eaff1ff522fd05ac31aac58c618603f3f82b879f52aa3",
+        "ch11-extreme.tex": "a1d6815a95650b5100b12f849df490de17ff0a4fdc53eb966b8022d632028c36",
+        "ch11-guide.tex": "aa48cbef1817a1de43ad1f6e7564fac0430f5d195ac34374cf9e71d8b560cf66",
+        "ch11-liquids.tex": "4d9e6b4dd9210614d35d5ae4cc843f2f447ebc1a2db183d2531508a995c8c6a6",
+        "ch11-practice.tex": "ff3e1ad75bed3da7df71d16f18de7f18f70ccc17e2caf97c8b9582aa45e4580c",
+        "ch11-quantum.tex": "63d2bf368a6ead651263bb6a4286936a0456778ec5fdd92ce2a78650d16808a5",
+        "ch11-solutions.tex": "83e52f21f92b6bf6692185472622e82dffdaeb46172de40d9cee2dc0b77c7b3c",
+        "ch11-surface.tex": "4d6760a80f2313c1ba1acb1a9f12d6010ec644aa9d2f618727b54a2822bc8b26",
+        "ch11.tex": "5bd15f1ac3776352b6aa8ede7bca6b03302fc1838227d61d0a8368aa7913c9d9"
+      }
+    },
+    "limits": "当前十章源稿全部审读；原始扫描资料完整性范围详见历史审阅，未宣称本轮逐页重审全部原件。"
+  },
+  "independent_physics_checks": 77,
+  "visual_review": {
+    "status": "passed",
+    "reviewed_on": "2026-10-13",
+    "artifact_sha256": {
+      "chapter-11-sample": "79f03abef71b6e5c321801685581cc6931714bfb587e58395582152fe697ba6c",
+      "chapter-11-training-sample": "108832f35feb9ae289e1f7967ca81af16921dedb2ac1633c792d8ff05414bfc5"
+    },
+    "pages_checked": {
+      "lecture": 32,
+      "training": 5
+    },
+    "figures_checked": 29,
+    "method": "两版全部页面图集目视检查；含详解版全部编号图的图示图集检查；关键公式和修改图放大检查。最后文字、分页调整引起变化的80页再次检查，第16章最终p_F标签调整另行复核。",
+    "high_resolution_pages": [
+      9
+    ],
+    "high_resolution_figures": [
+      22
+    ],
+    "evidence_sha256": {
+      "reviews/ch10-19-quality-review-20261013/ch11/render/chapter-11-sample-contact-01.jpg": "fdbfecdc7da447ff14bed93ebd63374e419ecb7e8a26c9cc49bbc83246401780",
+      "reviews/ch10-19-quality-review-20261013/ch11/render/chapter-11-sample-contact-02.jpg": "5eb5b7c2751ab92f6df6ca43a863f9107ce36e201a7cd54a14e6d3f627139a3a",
+      "reviews/ch10-19-quality-review-20261013/ch11/render/chapter-11-sample-contact-03.jpg": "e8879e8fc7dc0f11d4a548a33debb39fdfd99053f30890bf496c17b678ce0042",
+      "reviews/ch10-19-quality-review-20261013/ch11/render/chapter-11-sample-contact-04.jpg": "7a52042299d8055a0ee489f547e83830eea1d67de62e53a0b8a034f5a113b5b5",
+      "reviews/ch10-19-quality-review-20261013/ch11/render/chapter-11-training-sample-contact-01.jpg": "307d55859da65c3594451f9dff24d3a0d3c79100ed2ce495c6d26d727d664d4c",
+      "reviews/ch10-19-quality-review-20261013/ch11/render/figures-contact-01.jpg": "eb7b9d29bb5be3228cddc8d4f9e15e3512ef93edb7eca20cc7dd9675fc1f9a53",
+      "reviews/ch10-19-quality-review-20261013/ch11/render/figures-contact-02.jpg": "e84d185d8f3d99054f4d18d081bf738f279ba9a9e24fcb071def9c25e7201317",
+      "reviews/ch10-19-quality-review-20261013/ch11/render/figures-contact-03.jpg": "6050e1853874a9a0527380db462b1ce281de57b0cf7e2ae226aec278697b900d",
+      "reviews/ch10-19-quality-review-20261013/ch11/render/figures-contact-04.jpg": "1355a8385e8793f50b3c11e736d7a3721a93df1d19a3f9142f2f01cbaf3fcd47",
+      "reviews/ch10-19-quality-review-20261013/ch11/render/chapter-11-sample-detail-09.png": "b556f4359d62d93a603ba3a9e14b2621e037c59601a404c92439f22e128668fd",
+      "reviews/ch10-19-quality-review-20261013/ch11/render/figure-22.png": "dfef5b2891afdfac85f87dcc2f23abfaa74b4870fd762eb93f8f323682fda066"
+    },
+    "unresolved_findings": []
+  },
+  "unresolved_findings": [],
+  "native_editor_limit": "内置编译器不能读取多文件工程样式及系统字体；失败诊断保留，项目XeLaTeX生成的PDF已独立验证。",
+  "notes": "补零频平移解、端板导向约束和热容计量对象。 补学习和训练路线，按用户要求统一使用规范物理术语。",
+  "evidence_sha256": {
+    "reviews/ch10-19-quality-review-20261013/README.md": "d70c1da88d4e5415c0ea9cbdef1dbd51d7ab9ce085f9333182f34d302dc49a49",
+    "reviews/ch10-19-quality-review-20261013/before.json": "1b18665305ef75073d277898bf9066ec55d6244ebef259c07415784f8645ffe9",
+    "reviews/ch10-19-quality-review-20261013/findings.md": "2aeea0dd191cfc627cc2f9c4dbb1c9b966ebc2e954a097655200a7a55880447e",
+    "reviews/ch10-19-quality-review-20261013/content_checks.json": "e8e9fb18c6f76ad77d2e37fcb8fc90d9959afd70f81f4ca98b5fc20ff754ac8a",
+    "reviews/ch10-19-quality-review-20261013/math_checks.json": "65c45053aed2b6cdabe4681f5fe91a71af72defc96abd52be9b3fc3bcea62ccc",
+    "reviews/ch10-19-quality-review-20261013/pdf_checks.json": "76f679ba5c7b4e13c5b4e7d596ff295bc915a3b9c5f471ec39c99c69a2c4fa7b",
+    "reviews/ch10-19-quality-review-20261013/visual_review.json": "32825d238268ce90d34cbe9e39af9fecc04efecf9ca2c7bbff1583d0b4a46d63",
+    "reviews/ch10-19-quality-review-20261013/language_edits.json": "ee9f15f5eeae1e23cb3cf05e06918fea97260bf2f7ec514b6ca8544d73bdc74c",
+    "reviews/ch10-19-quality-review-20261013/learning_routes.json": "5969515f84a33edcae985ece4094294b44c5b3d703a65e412c5808137f1d4a39",
+    "reviews/ch10-19-quality-review-20261013/check_math.py": "4e5e9b56aa0d32519aa7ddba9f0dd53bbe1d3e0f86837756358be526a4a04cf9",
+    "reviews/ch10-19-quality-review-20261013/check_content.py": "8ef5484b1ebc46e78f0869b05507cfbdedb4f096970b36ce6091fb37ce0101bb",
+    "reviews/ch10-19-quality-review-20261013/inspect_pdfs.py": "ad0a35a05197762c7f2da5899f9d8faf31cd7135ee8957719d98102ea853a3b0",
+    "reviews/ch10-19-quality-review-20261013/prepare_delivery_records.py": "eda3d90db3eea24a55e7398cc4aaaf56621d2e2653d9a5bd0e485d875222b4f3",
+    "reviews/ch10-19-quality-review-20261013/finalize_revision.py": "67f08ce5d1561662af7f056f4f31ec129b4758aa8fc64b6e3c389ac838dc75e1"
+  },
+  "previous_review": {
+    "path": "reviews/ch10-19-quality-review-20261013/previous/ch11/review.json",
+    "sha256": "3c8a9b0684f7ad93b283fab75df3eb014290878217ff7ab2cf774987e77cf32a",
+    "role": "本轮修订前的源资料审查范围、原文落点与历史证据"
+  }
+}

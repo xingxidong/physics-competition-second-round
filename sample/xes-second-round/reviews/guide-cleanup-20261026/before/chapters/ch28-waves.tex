@@ -1,0 +1,59 @@
+\section{物质波、概率与边界条件}
+\subsection{相位给出能动量，包络才表示局域粒子}
+选取平面波约定 $\psi=A\e^{\ii(\vect k\cdot\vect r-\omega t)}$，相应的算符为
+\[
+ \hat E=\ii\hbar\partial_t,\qquad
+ \hat{\vect p}=-\ii\hbar\nabla,\qquad
+ E=\hbar\omega,\quad \vect p=\hbar\vect k .
+\]
+相反的指数约定需要同时改变算符约定，不能只把指数取共轭而保持动量标签不变。非相对论自由粒子的机械能为 $E=p^2/(2m)$，故
+\[
+ \lambda=\frac hp,\qquad v_{\rm ph}=\frac\omega k=\frac v2,\qquad
+ v_{\rm g}=\frac{\dd\omega}{\dd k}=v.
+\]
+若把静能保留在 $\omega$ 中，相速度会改变，但群速度仍由色散关系给出。相速度可以超过 $c$，不据此判断信号超光速。
+
+全空间中的严格平面波不是可归一化的局域态。波包由不同 $k$ 的振幅叠加组成，概率密度为 $\rho=|\psi|^2$，在有限区间探测到粒子的概率为 $\int_{\text{区间}}\rho\dd x$，不是 $\psi$ 本身。
+\QUfig{t04}{\QUpacket{归一化：$\int|\psi|^2\dd x=1$\\宽度由概率分布定义\\包络中心以群速度运动}}{波包将平面波的相位与粒子的局域概率联系起来；包络宽度不是波长。}
+图~\ref{r2ch28:fig:t04} 中，宽波包可由较窄的波数带构成，窄波包则需要较宽波数带。对归一化态，定义 $\langle A\rangle=\int\psi^*\hat A\psi\dd x$、$\Delta A=\sqrt{\langle A^2\rangle-\langle A\rangle^2}$。把 $f=(x-\langle x\rangle)\psi$ 和 $g=(\hat p-\langle p\rangle)\psi$ 代入柯西不等式，有
+\[
+ \Delta x^2\Delta p^2\ge|\langle f,g\rangle|^2
+ \ge\left|\frac{\langle[x,\hat p]\rangle}{2\ii}\right|^2
+ =\frac{\hbar^2}{4}.
+\]
+中间一步用到了
+$2i\Im\langle f,g\rangle
+=\langle\psi|[(x-\langle x\rangle),(\hat p-\langle p\rangle)]|\psi\rangle
+=\langle[x,\hat p]\rangle$。
+再用$|z|\ge|\Im z|$及$[x,\hat p]=i\hbar$。
+这里假设波函数及边界使积分分部合法。$\Delta x$ 是标准差，既不是容器全长，也不是最大可能位移；不确定关系不等于仪器粗糙造成的误差。能量—时间估计也不能不加说明地把时间换成一个位置式的算符标准差。
+
+\subsection{薛定谔方程使波函数能够演化}
+自由粒子的色散关系与上述算符形式相容，加入实的、局域的势能 $V$ 后采用动力学方程
+\[
+ \ii\hbar\frac{\partial\psi}{\partial t}
+ =-\frac{\hbar^2}{2m}\nabla^2\psi+V\psi .
+\]
+这是量子力学的动力学假设，不是单凭德布罗意关系就能证明的普遍结论。取其共轭式并相减，得到连续性方程
+\[
+ \partial_t\rho+\nabla\cdot\vect j=0,\qquad
+ \vect j=\frac{\hbar}{m}\operatorname{Im}(\psi^*\nabla\psi).
+\]
+概率密度静止不必表示粒子被钉在原处；实的束缚定态可有 $j=0$，同时具有非零动能与动量不确定度。定态写成 $\psi=\phi(\vect r)\e^{-\ii Et/\hbar}$，空间函数满足定态方程。若势能有限且没有 $\delta$ 型奇异项，一维界面两侧 $\phi,\phi'$ 连续；无限高势壁则给出波函数在边界为零。
+
+\subsection{无限深势阱：能级来自两个端点共同约束}
+对 $0<x<L$ 的零势能区，$\phi''+k^2\phi=0$。左端条件 $\phi(0)=0$ 去掉余弦项，右端条件 $\phi(L)=0$ 要求 $kL=n\pi$。再由归一化确定振幅：
+\begin{equation}
+ \phi_n(x)=\sqrt{\frac2L}\sin\frac{n\pi x}{L},\qquad
+ E_n=\frac{n^2\pi^2\hbar^2}{2mL^2},\quad n=1,2,\ldots .
+ \label{r2ch28:well}
+\end{equation}
+阱外波函数为零。$n=0$ 只给出处处为零、不能归一化的函数，所以不存在零动能基态。
+\QUfig{t05}{\begin{tikzpicture}[font=\footnotesize]
+\foreach \n/\y in {1/0,2/1.4,3/2.8}{\draw[guide](0,\y)--(4,\y);\draw[DeepBlue,thick,domain=0:4,samples=100]plot(\x,{\y+.5*sin(180*\n*\x/4)});\node[left]at(0,\y){$n=\n$};}
+\draw[ground](0,-.7)--(0,3.6);\draw[ground](4,-.7)--(4,3.6);
+\node[below]at(0,-.7){$0$};\node[below]at(4,-.7){$L$};
+\node[align=left,anchor=west]at(5.5,1.5){每条虚线是该波形的零线\\振幅有正负，概率密度非负};\end{tikzpicture}}{无限深势阱的前三个空间本征函数；图中不是将波函数画在真实空间的运动轨道上。}
+图~\ref{r2ch28:fig:t05} 中，第 $n$ 态有 $n-1$ 个内部节点。态的整体复相位不影响概率，但两个态之间的相对相位会进入叠加态的干涉项。用单个能级的概率密度推断叠加态永远静止，会漏掉能量差产生的时间变化。
+
+有限势垒中，即便 $E<V$，波函数也不必为零，而是在禁阻区满足指数型方程。平直宽势垒的衰减尺度为 $\kappa^{-1}=\hbar/\sqrt{2m(V-E)}$。远离转折点、势变化足够缓慢时，透射概率的主要指数为 $\exp[-2\int\kappa(x)\dd x]$；前因子与边界匹配有关，不能把这个近似指数冒充任意薄势垒的精确透射率。

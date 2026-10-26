@@ -1,0 +1,51 @@
+\Qspace{14\baselineskip}
+\begin{examplebox}{矩形势垒的透射系数与阈顶极限}
+$V=V_0>0$在$0<x<a$，其余为零，质量处处为$m$。
+粒子从左入射，$0<E<V_0$。证明正确的透射系数，
+并求$E\to V_0$及$E>V_0$的延拓结果。
+\Qfig{e09q}{
+\draw[->](-2,0)--(4.5,0)node[right]{$x$};
+\draw[thick](-2,0)--(0,0)--(0,1.7)--(2,1.7)--(2,0)--(4,0);
+\draw[->,DeepBlue](-1.8,.7)--(-.4,.7)node[midway,above]{入射};
+\draw[->](2.5,.7)--(4,.7)node[midway,above]{透射};
+\node[below]at(0,0){$0$};\node[below]at(2,0){$a$};\node at(1,2){$V_0$};
+}{左右波数相同，所以透射概率等于透射与入射振幅模平方之比。}
+\end{examplebox}
+\begin{solution}
+按图\ref{h6:fig:e09q}设左区$\psi=e^{ikx}+r e^{-ikx}$，
+右区$\psi=t e^{ik(x-a)}$，
+$k=\sqrt{2mE}/\hbar$；垒内$\kappa=\sqrt{2m(V_0-E)}/\hbar$。
+不必反复解四个系数，先把垒内的二阶方程写成传递式：
+\[
+ \binom{\psi(a)}{\psi'(a)}
+ =\begin{pmatrix}\cosh\kappa a&\sinh(\kappa a)/\kappa\\
+ \kappa\sinh\kappa a&\cosh\kappa a\end{pmatrix}
+ \binom{\psi(0)}{\psi'(0)}.
+\]
+两端连续条件给$(\psi(a),\psi'(a))=(t,ikt)$，
+$(\psi(0),\psi'(0))=(1+r,ik(1-r))$。
+逆传递并作$\psi(0)+\psi'(0)/(ik)=2$，得到
+$t^{-1}=\cosh\kappa a+\frac{i}{2}(\kappa/k-k/\kappa)\sinh\kappa a$。
+\Qfig{e09s}{
+\draw[->](-1.6,0)--(4.5,0)node[right]{$x$};
+\draw[dashed](0,-.2)--(0,1.8);\draw[dashed](2,-.2)--(2,1.8);
+\draw[DeepBlue,thick]plot[smooth]coordinates{(-1.4,1.2)(-.6,.7)(0,1)(.7,.55)(1.4,.35)(2,.3)(3,.3)(4,.3)};
+\node[below]at(0,0){$0$};\node[below]at(2,0){$a$};\node at(1,1.5){两支指数共同匹配};
+}{解图：垒内并非只保留一根衰减指数；两端匹配才能得到正确前因子。}
+图\ref{h6:fig:e09s}的电流$j=(\hbar/m)\Im(\psi^*\psi')$给$T=|t|^2$，
+利用$\cosh^2-\sinh^2=1$整理得
+\[
+ \boxed{T=\left[1+\frac{V_0^2}{4E(V_0-E)}\sinh^2(\kappa a)\right]^{-1}} .
+\]
+分母中的4不可遗漏；$R+T=1$，$a\to0$时$T\to1$。
+厚垒$\kappa a\gg1$时
+$T\simeq16E(V_0-E)e^{-2\kappa a}/V_0^2$，不能只凭指数猜前因子。
+
+取$\kappa\to0$，$\sinh\kappa a\simeq\kappa a$，得到
+$T(E=V_0)=[1+mV_0a^2/(2\hbar^2)]^{-1}$，有限且连续。
+对$E>V_0$令$q=\sqrt{2m(E-V_0)}/\hbar$，
+延拓$\kappa=iq$后
+$T=[1+V_0^2\sin^2(qa)/(4E(E-V_0))]^{-1}$。
+$qa=\ell\pi$时共振透射$T=1$；这由两界面的相干叠加产生。
+\end{solution}
+

@@ -1,0 +1,252 @@
+\section{热力学函数、物性关系与最大功}
+\subsection{基本关系是平衡态之间的恒等式}
+固定组成、只有体积功的简单系统，平衡态可以用 $S,V$ 描述，内能函数 $U(S,V)$ 满足
+\begin{equation}
+\dd U=T\dd S-p\dd V,\qquad
+T=\left(\frac{\partial U}{\partial S}\right)_V,\quad
+p=-\left(\frac{\partial U}{\partial V}\right)_S.
+\label{r2ch10:eq:fundamental}
+\end{equation}
+可逆过程给出 $\delta Q_{\rm rev}=T\dd S$、$\delta W_{\rm rev}=p\dd V$，于是从第一定律导出这个关系。它最终是状态函数的微分恒等式，可以比较任意相邻平衡态；若真实过程不可逆，也可用它连接初末态的辅助平衡路径。但不能据此把实际 $\delta Q$ 换成 $T\dd S$，也不能假定严重非平衡时全系统仍有一个统一的 $T,p$。
+
+若体系还有组分、磁化、弹性应变或其他独立状态坐标，基本关系必须把这些坐标和共轭力写全。将气体混合只当成固定组成的二变量系统，就无法描述组成变化；仅说“因为过程不可逆，基本关系由等式变成不等式”也不正确。状态恒等式、实际能量交换式、熵产生不等式各自承担不同的作用。
+
+热力学势通过勒让德变换更换自然变量。内能以 $S,V$ 为变量；加入 $pV$ 把体积变量换成压强；减去 $TS$ 把熵变量换成温度。逐项求微分可得
+\begin{align}
+H&=U+pV,&\dd H&=T\dd S+V\dd p,\label{r2ch10:eq:potentials}\\
+F&=U-TS,&\dd F&=-S\dd T-p\dd V,\nonumber\\
+G&=U+pV-TS,&\dd G&=-S\dd T+V\dd p.\nonumber
+\end{align}
+例如 $\dd H=\dd U+p\dd V+V\dd p$，两项体积微分抵消，便得到第二种自然变量 $S,p$。$F$ 为亥姆霍兹自由能，$G$ 为吉布斯自由能；它们的“自由”要结合外界约束理解，不能说所有条件下都等于能提取的功。
+
+\begin{center}
+\begin{tabular}{lll}\toprule
+函数与自然变量 & 第一共轭关系 & 第二共轭关系\\\midrule
+$U(S,V)$ & $U_S=T$ & $U_V=-p$\\
+$H(S,p)$ & $H_S=T$ & $H_p=V$\\
+$F(T,V)$ & $F_T=-S$ & $F_V=-p$\\
+$G(T,p)$ & $G_T=-S$ & $G_p=V$\\\bottomrule
+\end{tabular}
+\end{center}
+这张表适用于固定粒子数的简单压缩系统。下标表示其余自然变量不变的偏导，不是沿任意过程的导数。若把 $U$ 换写成 $U(T,V)$，便不再有 $U_T=T$；$U_T$ 在固定体积时是 $C_V$。先注明变量，能避免把同一个下标误解成不同的实验条件。
+
+\subsection{麦克斯韦关系及面积映射}
+在平衡态光滑单相区域，混合二阶偏导可以交换次序。由四个势分别得到
+\begin{align}
+\left(\frac{\partial T}{\partial V}\right)_S&=-\left(\frac{\partial p}{\partial S}\right)_V,&
+\left(\frac{\partial T}{\partial p}\right)_S&=\left(\frac{\partial V}{\partial S}\right)_p,\label{r2ch10:eq:maxwell}\\
+\left(\frac{\partial S}{\partial V}\right)_T&=\left(\frac{\partial p}{\partial T}\right)_V,&
+\left(\frac{\partial S}{\partial p}\right)_T&=-\left(\frac{\partial V}{\partial T}\right)_p.\nonumber
+\end{align}
+例如由 $F_T=-S,F_V=-p$，令 $F_{TV}=F_{VT}$，即 $-S_V=-p_T$，得到第三式。另一处负号来自 $G_T=-S,G_p=V$，不能把四式都记成正号。熵的偏导常难直接测量，右边的压强或体积响应却可测，所以这些关系能把抽象状态函数连接到实验物性。
+
+同一可逆简单压缩循环在 $p$—$V$ 图和 $T$—$S$ 图中满足 $\oint p\dd V=\oint T\dd S$。在局部、坐标变换可逆的区域，有
+\begin{equation}
+\frac{\partial(T,S)}{\partial(p,V)}
+=\left(\frac{\partial T}{\partial p}\right)_V\left(\frac{\partial S}{\partial V}\right)_p
+-\left(\frac{\partial T}{\partial V}\right)_p\left(\frac{\partial S}{\partial p}\right)_V=1.
+\label{r2ch10:eq:jacobian}
+\end{equation}
+小矩形的两条位移 $\dd p,\dd V$ 变换后成为两个向量；它们所张成的有向面积是这个行列式乘 $\dd p\dd V$。行列式为正表明方向保持，为1表明具有相同能量量纲的两个面积相等。图中横轴分别是 $V,S$，纵轴分别是 $p,T$，交换坐标次序时行列式符号也要随之交换。
+\figEntropyMapping
+
+雅可比还有偏导换元功能。例如
+\[
+\left(\frac{\partial T}{\partial V}\right)_S
+=\frac{\partial(T,S)}{\partial(V,S)}
+=\frac{\partial(p,V)}{\partial(V,S)}
+=-\left(\frac{\partial p}{\partial S}\right)_V,
+\]
+这里使用链式相乘及式\eqref{r2ch10:eq:jacobian}，再次得到第一条麦克斯韦关系。面积映射只适用于指定状态区域的坐标，遇到相变、不可逆路径或有额外自由度时，不能不加条件地拿二维图替代完整状态空间。
+
+\subsection{能态关系的三种推导}
+给定状态方程 $p=p(T,V)$，内能关于体积的等温偏导受到第二定律约束：
+\begin{equation}
+\left(\frac{\partial U}{\partial V}\right)_T
+=T\left(\frac{\partial p}{\partial T}\right)_V-p.
+\label{r2ch10:eq:energy-state}
+\end{equation}
+第一种推导从 $U(S,V)$ 的二阶导数出发。记 $U_S=T,U_V=-p$，在 $V$ 固定时 $\dd T=U_{SS}\dd S$，因此 $S_T|_V=1/U_{SS}$，$p_T|_V=-U_{VS}/U_{SS}$。在 $T$ 固定时，$0=U_{SS}\dd S+U_{SV}\dd V$，所以 $S_V|_T=-U_{SV}/U_{SS}$。链式法则给出
+\[
+U_V|_T=U_V|_S+U_S S_V|_T=U_V-\frac{U_SU_{SV}}{U_{SS}}
+=-p+T p_T|_V.
+\]
+这一步要求相应偏导存在且所作换元不奇异；在临界区域或有热容奇异时要另行讨论极限。
+
+第二种推导直接用 $U=F+TS$：固定 $T$ 求体积偏导，$U_V|_T=F_V|_T+T S_V|_T$，再代入 $F_V=-p$ 和 $S_V|_T=p_T|_V$，马上得到式\eqref{r2ch10:eq:energy-state}。这说明自然变量合适的势能减少换元步骤，短推导没有省略物理条件。
+
+第三种推导采用相差 $\dd T$ 的两条等温线和相差 $\dd V$ 的两条等容线。小循环在 $p$—$V$ 图的面积为 $p_T|_V\dd T\dd V$；在 $T$—$S$ 图的面积为 $\dd T\dd S$，其中沿等温微元
+\[
+T\dd S=\dd U+p\dd V=(U_V|_T+p)\dd V.
+\]
+令两个面积相等并约去 $\dd T\dd V$，同样得到待证关系。此循环的等容段也可能与外界交换热，不能把它直接当成只在两个温度吸放热的卡诺循环，进而无条件套用卡诺效率；这里用的是面积与第一定律，而非该假设。
+\figEntropyEnergyTheorem
+
+对理想气体 $p=\nu RT/V$，右边为零，因此 $U=U(T)$，但没有进一步证明 $C_V$ 必须是常数。$U(T)=U(T_*)+\nu\int_{T_*}^T C_{V,m}(t)\dd t$。分子振动或转动自由度逐渐被激发时，热容会随温度变化，内能通常连续；不能仅把一个自由度在某温度突然打开，就令内能无端跳跃。真正一阶相变的潜热还涉及相共存，应单独计入，不等同于一般自由度的平滑激发。
+
+若范德瓦耳斯模型 $p=\nu RT/(V-\nu b)-a\nu^2/V^2$ 的等容热容恒定，代入能态式得到 $U_V|_T=a\nu^2/V^2$，积分可得 $U=\nu C_{V,m}T-a\nu^2/V+\text{常数}$。这展示了体积相关内能如何由物态式决定；选择热容函数时还要符合相应微分一致性，不能独立随意指定所有物性。
+
+\subsection{液膜的表面自由能和表面内能}
+设液体组成、总量及其他约束固定，用 $A$ 表示全部液面的面积，表面张力为 $\sigma$，则表面部分的基本关系为 $\dd U_s=T\dd S_s+\sigma\dd A$。液膜若有两面，$A$ 应包含两面总面积；若改用单面面积，功项应乘2。对应自由能微分为 $\dd F_s=-S_s\dd T+\sigma\dd A$。
+
+当 $\sigma$ 仅依赖温度而不依赖面积，积分得 $F=\sigma(T)A+f(T)$。将与面积无关的体相背景 $f(T)$ 分离，所定义的表面过剩量满足
+\begin{equation}
+F_s=\sigma A,\quad S_s=-A\sigma'(T),\quad
+U_s=A[\sigma-T\sigma'],\quad C_{A,s}=-TA\sigma''.
+\label{r2ch10:eq:surface}
+\end{equation}
+常说的 $\sigma A$ 是表面自由能，不是任意温度下的表面内能。等温增加面积 $\Delta A$，外界输入功 $\sigma\Delta A$，可逆吸热为 $Q_{\rm rev}=-T\sigma'\Delta A$，两者合起来才是内能增加。许多液体的 $\sigma'<0$，因此等温拉伸吸热。这个趋势属于相应物质的物性，不能单凭熵的绝对值非负就证明任意定义的表面过剩熵总为正。
+
+一个常用示意函数为 $\sigma=\sigma_0(1-T/T_c)^m$，以 $m=11/9$ 为例，指数在 $1<m<2$ 范围内，并仅用于适用温度区域。它给出 $\sigma''>0$，从而表面过剩热容 $C_{A,s}<0$。这不意味着液体整体有负热容，因为扣掉体相背景的表面贡献不是一个可以单独隔离的稳定热系统；整体热容还包含体相和气相。也不能把表面过剩热容的负值与路径过程热容混为一谈。
+\figEntropySurface
+
+当 $T\to T_c^-$，此模型中 $\sigma\to0$，且因 $m>1$ 有 $\sigma'\to0$，固定面积下 $F_s,U_s\to0$。图中明确取 $\sigma_0=70\,\mathrm{mN/m},T_c=560\,\mathrm K,m=11/9$ 展示该函数，而非某种液体的实测曲线。由解析式直接求导，$\sigma'=-(m\sigma_0/T_c)(1-T/T_c)^{m-1}<0$，而 $\sigma''=m(m-1)\sigma_0T_c^{-2}(1-T/T_c)^{m-2}>0$，故曲线下降且向上弯曲，与等温拉伸吸热、表面过剩热容为负相一致。临界点附近实际界面厚度和涨落变化，固定锐界面的近似仍有适用限度。
+
+\subsection{膨胀、压缩及热容关系}
+总热容与摩尔热容应区别。本小节 $C_V,C_p$ 表示整个固定物质的量系统的热容，定义
+\[
+\alpha_p=\frac1V\left(\frac{\partial V}{\partial T}\right)_p,\quad
+\beta_V=\frac1p\left(\frac{\partial p}{\partial T}\right)_V,\quad
+\kappa_T=-\frac1V\left(\frac{\partial V}{\partial p}\right)_T.
+\]
+等温压缩系数 $\kappa_T$ 的单位为压强倒数，体积模量是它的倒数。等熵压缩系数 $\kappa_S$ 的偏导下标改为 $S$。在二变量光滑状态区域，由体积微分
+\[
+\dd V=V\alpha_p\dd T-V\kappa_T\dd p
+\]
+令 $\dd V=0$，便得 $\alpha_p=p\beta_V\kappa_T$。这是状态方程的数学换元关系，尚未使用热容或熵。
+
+对任意单参数路径 $X$，若三个所需导数存在，设 $\dd p=\lambda_p\dd x,\dd V=\lambda_V\dd x,\dd T=\lambda_T\dd x$，则 $\alpha_X=\lambda_V/(V\lambda_T)$、$\beta_X=\lambda_p/(p\lambda_T)$、$\kappa_X=-\lambda_V/(V\lambda_p)$，所以 $\alpha_X=-p\beta_X\kappa_X$。等容、等压或等温路径可能使分母为零，不能把未定义的导数当成零再使用此式。任意路径关系的负号，也不能和前面的固定变量恒等式弄反。
+
+由基本关系与麦克斯韦关系可将熵微分写成
+\begin{align}
+\dd S&=\frac{C_V}{T}\dd T+\left(\frac{\partial p}{\partial T}\right)_V\dd V,\label{r2ch10:eq:entropy-response}\\
+&=\frac{C_p}{T}\dd T-\left(\frac{\partial V}{\partial T}\right)_p\dd p.\nonumber
+\end{align}
+第一式在定压条件下代入 $\dd V=V\alpha_p\dd T$，与第二式比较，得到
+\begin{equation}
+C_p-C_V=TV\alpha_p\left(\frac{\partial p}{\partial T}\right)_V
+=\frac{TV\alpha_p^2}{\kappa_T}=pVT\alpha_p\beta_V.
+\label{r2ch10:eq:heatcapacity-difference}
+\end{equation}
+等熵条件下第二式给出 $\dd T/\dd p|_S=TV\alpha_p/C_p$，再代入体积微分，得到 $\kappa_S=\kappa_T-TV\alpha_p^2/C_p$。结合上一式即
+\begin{equation}
+\frac{C_p}{C_V}=\frac{\kappa_T}{\kappa_S}.
+\label{r2ch10:eq:compressibility-ratio}
+\end{equation}
+稳定单相系统一般有 $C_V>0,\kappa_T>0$，故 $C_p\ge C_V$，$\kappa_S\le\kappa_T$。对通常具有正热膨胀系数的材料，可理解为绝热压缩引起升温，升温又帮助增加压强。对负热膨胀材料，温度变化方向可以相反，但上述含平方项的稳定性结论仍成立。理想气体有 $\alpha_p=\beta_V=1/T,\kappa_T=1/p$，恢复 $C_p-C_V=\nu R$。这些一般物性关系既可用来校验实验数据，也可用来求难测的等熵响应。
+
+\subsection{吉布斯—亥姆霍兹关系}
+由 $G_T|_p=-S$ 和 $H=G+TS$，固定压强求导：
+\[
+\left(\frac{\partial(G/T)}{\partial T}\right)_p
+=\frac1T G_T|_p-\frac{G}{T^2}=-\frac{TS+G}{T^2}=-\frac{H}{T^2}.
+\]
+因此
+\begin{equation}
+\left(\frac{\partial(G/T)}{\partial T}\right)_p=-\frac{H}{T^2},\qquad
+\left(\frac{\partial(F/T)}{\partial T}\right)_V=-\frac{U}{T^2}.
+\label{r2ch10:eq:gibbs-helmholtz}
+\end{equation}
+比较同温同压的两种组成或反应初末态，可对差值使用 $\partial(\Delta G/T)/\partial T=-\Delta H/T^2$，把反应自由能的温度依赖与反应焓联系起来。偏导时固定粒子组成或指定反应计量状态；不能沿任意温压同时改变的路径，把偏导换成没有说明条件的全导数。
+
+应用这条关系时，应先明确参考数据。例如已知某固定压强下 $T_0$ 时的 $\Delta G(T_0)$，并在一小段温区内把 $\Delta H$ 近似为常量，积分得到
+\[
+ \frac{\Delta G(T)}T-\frac{\Delta G(T_0)}{T_0}
+ =\Delta H\left(\frac1T-\frac1{T_0}\right),\qquad
+ \Delta G(T)=\frac{T}{T_0}\Delta G(T_0)
+       +\Delta H\left(1-\frac{T}{T_0}\right).
+\]
+给定焓差只能确定 $\Delta G/T$ 的温度变化率，仍需一个自由能参考值，才能判断转变方向。若焓差随温度明显变化，就把它留在 $-\int_{T_0}^T\Delta H(t)t^{-2}\dd t$ 中；若压强也变化，则还要计入 $G_p=V$ 对应的项。这样使用公式，可以分清已知物性、积分常数与过程条件。
+
+由 $F_V|_T=-p$ 和 $G_p|_T=V$ 还可得到
+\[
+\left(\frac{\partial(F/V)}{\partial V}\right)_T=-\frac{G}{V^2},\qquad
+\left(\frac{\partial(G/p)}{\partial p}\right)_T=-\frac{F}{p^2}.
+\]
+例如第一式的分子是 $VF_V-F=-pV-F=-G$。这些式子均来自同一微分结构，记住自然变量和共轭量，就能当场推导，减少对孤立公式的依赖。
+
+\subsection{极值判据与可用功}
+孤立系统总内能、总体积和组分总量固定，自发变化朝可达状态集合中总熵增加的方向进行，稳定平衡是熵的局部极大值。设内部参数为 $\xi$，必要条件为 $S_\xi=0$，稳定还要求允许扰动下二阶变化为负。只找到驻点并不保证稳定，多个局部极值还可能涉及亚稳态和动力学障碍。等熵、等体积条件下对应内能极小原理；它是更换约束后的等价判据，不是声称孤立系统的实际内能会自行降低。
+
+较易实现的外界条件是恒温热库 $T_0$ 和恒外压 $p_0$。固定质量闭口系统对外输出有用的非体积功 $W_u$，满足
+\[
+\Delta U=Q-p_0\Delta V-W_u,\qquad \Delta S\ge Q/T_0.
+\]
+消去热量，得到
+\begin{equation}
+W_u\le-\Delta[U+p_0V-T_0S]
+=-\Delta B,
+\label{r2ch10:eq:exergy}
+\end{equation}
+其中环境参数 $T_0,p_0$ 为常数。等号需要整个过程可逆；无有用功输出时 $\Delta B\le0$。若初末都在 $T_0,p_0$，$B$ 的变化等于 $G$ 的变化，于是最大非体积功为 $G_i-G_f$。若体积固定、初末同温 $T_0$，可输出的其他功不超过 $F_i-F_f$。若只有恒温约束而允许体积功，恒温初末态之间的\emph{总}输出功不超过 $F_i-F_f$，随后才从中扣环境排挤功。
+\figEntropyMaxWork
+
+在恒温、恒体积、无外功且组分总量固定的条件下，自发变化使 $F$ 降低，稳定平衡为 $F$ 的极小值。恒温、恒压且无非体积功时则使 $G$ 降低，平衡为 $G$ 的极小值。液膜固定边框时，由 $F_s=\sigma A$ 可见面积趋于减小，这为最小曲面提供热力学判据；具体曲面仍需几何约束和变分计算，不能从一个总面积数值直接得到全部形状。
+
+最大功取决于环境。一个有限热容热物体从 $T_i$ 降到环境 $T_0$，即使最后体积不变，它的初始温度也不是 $T_0$，所以不能简单用实际 $F(T_i)-F(T_0)$ 计算可用功。应使用 $U-T_0S$；固定热容时结果为 $C[(T_i-T_0)-T_0\ln(T_i/T_0)]$。熵产生 $S_{\rm gen}$ 会减少可用功 $T_0S_{\rm gen}$，在相同初末态及相同环境下可以直接比较可逆过程与实际过程。
+
+体积功、轴功、电功和化学反应提供的功也应按边界区分。燃烧气体推动活塞得到的功依然是气体边界功，不能只因气体压强不同于外界压强就把它重新命名为非体积功。稳流装置的轴功则须由包含焓流项的控制体能量方程计算，不能把闭口恒温恒压的 $-\Delta G$ 无条件当成所有发动机的轴功公式。
+
+\subsection{化学势及组分交换}
+单一均匀相、具有广延性时 $G(T,p,N)$ 对粒子数成正比，可写 $G=N\mu(T,p)$，$\mu$ 是每粒子的化学势。令 $s=S/N,v=V/N$，固定 $N$ 有 $\dd\mu=-s\dd T+v\dd p$，因此
+\[
+\dd G=-S\dd T+V\dd p+\mu\dd N.
+\]
+或者从 $U=Nu$、$S=Ns$、$V=Nv$ 及 $\dd u=T\dd s-p\dd v$ 展开，得到
+\[
+\dd U=T\dd S-p\dd V+(u-Ts+pv)\dd N,
+\]
+括号中正是 $\mu$。同样有 $\dd F=-S\dd T-p\dd V+\mu\dd N$，$\dd H=T\dd S+V\dd p+\mu\dd N$。若用物质的量，系数应改为摩尔化学势，不能把每粒子量和每摩尔量混用。
+
+多组分一般为
+\begin{equation}
+\dd U=T\dd S-p\dd V+\sum_i\mu_i\dd N_i,\qquad
+\dd G=-S\dd T+V\dd p+\sum_i\mu_i\dd N_i.
+\label{r2ch10:eq:chemical}
+\end{equation}
+在光滑平衡态区域并保持广延性时，欧拉关系给出 $G=\sum_i\mu_iN_i$。与微分式比较还得 $S\dd T-V\dd p+\sum_iN_i\dd\mu_i=0$，所以化学势不是全部互相独立的状态参量。这里完整写入组分坐标使状态描述充分；任意非平衡系统的全局基本关系仍需局部平衡或更多内部变量，不能仅加化学势就自动获得适用于一切瞬时状态的等式。
+
+在同温同压下，让同一种粒子从相 $A$ 向相 $B$ 转移 $\dd N>0$，整体粒子数不变，$\dd G=(\mu_B-\mu_A)\dd N$。若 $\mu_A>\mu_B$，转移可降低 $G$，平衡时化学势相等。不是所有不同物质在平衡时化学势都相同；化学反应的条件由计量关系决定。对 $\sum_i\nu_i A_i=0$，产物系数为正，$\dd N_i=\nu_i\dd\xi$，有 $\dd G=(\sum_i\nu_i\mu_i)\dd\xi$，平衡要求该组合为零。
+\figEntropyChemical
+
+在理想混合气体中，摩尔化学势可写为 $\mu_{m,i}(T,p_i)=\mu_{m,i}^{\circ}(T)+RT\ln(p_i/p^{\circ})$，这里 $p_i=x_ip$。这一压强依赖由 $\dd\mu_m=V_m\dd p$ 的等温积分得到，组分的参考函数由物性决定。它说明粒子流动和反应的驱动力，也为下一节的化学势梯度、电化学势及交叉输运提供变量。
+
+\subsection{如何从给定物态式恢复热力学函数}
+一个热力学模型通常需要状态方程和一项量热信息。只知道 $p(T,V)$，能够确定 $U$ 的体积依赖，却不能确定内能随温度变化的那一项。由式\eqref{r2ch10:eq:energy-state}，选固定参考体积 $V_*$，可写
+\[
+U(T,V)=u_*(T)+\int_{V_*}^{V}\left[Tp_T(T,v)-p(T,v)\right]\dd v.
+\]
+$u_*(T)$ 要用参考体积下的热容确定。给定函数后还要检查混合偏导的一致性。固定体积求温度导数，$U_T=C_V$；再对体积求导，得到
+\[
+\left(\frac{\partial C_V}{\partial V}\right)_T
+=T\left(\frac{\partial^2p}{\partial T^2}\right)_V.
+\]
+因此，若状态方程对温度不是线性的，就不能任意另给一个完全不依赖体积的热容。这个检查常能在积分之前发现不相容的题设。对理想气体或上述范德瓦耳斯式，右边为零，等容热容可以只依赖温度，但仍需由量热或微观模型给出它的具体函数。
+
+确定 $U$ 后，由 $\dd S=(\dd U+p\dd V)/T$ 求熵。选择一条方便的等容加等温路径，将两项分别积分，并检查 $S_{TV}=S_{VT}$。进一步用 $F=U-TS$ 求自由能，再对体积求导恢复压强。这形成一个闭合检查：从物态式出发建立势函数，最后必须返回同一个物态式。若任意添加与体积有关的“积分常数”，可能使最后的压强改变；若添加的是熵参考常数乘温度，其体积导数为零，但粒子数变化时可能改变化学势参考。
+
+范德瓦耳斯模型提供一个具体例子。固定 $\nu$，熵为
+\[
+S-S_* =\nu C_{V,m}\ln\frac{T}{T_*}
+ +\nu R\ln\frac{V-\nu b}{V_*-\nu b}.
+\]
+排斥参数 $b$ 改变可用体积，引力参数 $a$ 则出现在内能中。它并未直接出现在上述熵的体积项里，因为 $U_V+p=\nu RT/(V-\nu b)$，引力项正好抵消。在孤立刚性容器内自由膨胀时，$U$ 不变却不再保证温度不变；体积变大使引力势能项变得较不负，热运动能量相应减少。这同时解释了自由膨胀降温和熵增为何可以并存。
+
+\subsection{可测响应与稳定性的边界}
+物性关系中“固定什么”决定了测量内容。等温压缩需要与热源充分交换热，等熵压缩则要求过程足够接近可逆绝热；声音传播常接近后者，因为一个振动周期内热扩散来不及消除局部温差。由 $\kappa_S<\kappa_T$ 可知相同压力微扰下，绝热体积响应通常小于等温响应。对固定质量密度 $\rho$ 的流体，绝热声速满足 $c_s^2=1/(\rho\kappa_S)$，这里采用小扰动、局部平衡且忽略耗散的近似。不能把静态等温压缩系数直接代入而忽略热响应差异。
+
+某些材料在特定温区会热缩冷胀，即 $\alpha_p<0$。这并不使 $C_p-C_V$ 变成负数，因为热容差含的是 $\alpha_p^2$；同时由 $\alpha_p=p\beta_V\kappa_T$，相应固定体积的压强温度响应也改变符号。若只根据常见气体的直觉推断所有系数正负，会错过这种情况。稳定性约束的是合适条件下的曲率和响应组合，并不要求每一种交叉响应都为正。
+
+相变边界尤其要区别。两相共存时，可改变相比例而温度、压强暂时不变，某些以 $T,p$ 为独立变量的偏导换元可能变得奇异。单相区域内的麦克斯韦关系仍可使用，但跨越相界的有限变化要加入潜热和体积跃变。对两相化学势相等的关系求微分，$-s_1\dd T+v_1\dd p=-s_2\dd T+v_2\dd p$，得到克拉佩龙式
+\[
+\frac{\dd p_{\rm coex}}{\dd T}=\frac{s_2-s_1}{v_2-v_1}
+=\frac{\ell}{T(v_2-v_1)}.
+\]
+这里 $\ell$ 与 $v_i$ 均按同一种单位粒子数或摩尔数定义。液气相变中若气相体积远大于液相、蒸气近似理想且潜热近似恒定，才可进一步积分为 $\ln p=-L_m/(RT)+\text{常数}$。这是化学势判据的应用，也说明相界斜率不能由单一相的热容公式代替。
+
+\subsection{反应方向、平衡和最大功的区别}
+固定温压时，反应进度 $\xi$ 的驱动力为 $\Delta_rG=\sum_i\nu_i\mu_i$。正向小变化使 $\dd G=\Delta_rG\dd\xi$；若 $\Delta_rG<0$，正向有降低自由能的趋势。平衡时这项为零，但稳定还要求在允许的组成扰动下自由能曲率为正。初始有驱动力的反应不必立即开始，速率还受活化过程约束。给定催化剂能改变速率，不能据此改变同温同压下的平衡化学势条件。
+
+对理想混合物，化学势中的 $RT\ln x_i$ 使平衡条件成为组分比例关系。若反应使总摩尔数改变，分压 $p_i=x_ip$ 中的总压强也会进入平衡式。计算时应先用计量关系表示各组分摩尔数，再计算总摩尔数和摩尔分数，最后代入；不能把反应前的摩尔分数一直当成常数。约定的标准压强用于使对数无量纲，改变参考约定会同时改变标准化学势，不应改变最终可测的平衡组成。
+
+当反应被用来输出电功时，理想可逆装置可以逐步调节外部负载，使每一步接近平衡，从而把可用自由能下降变成非体积功。直接燃烧并把热释放到环境中，通常增加整体熵，减少同一初末态下能提取的有用功。最大功计算关注热力学极限，反应热则来自焓变，两者只在熵项恰好不贡献时相同。由 $\Delta G=\Delta H-T\Delta S$ 可见，不能不检查反应熵就把热量、自由能下降和电功上限写成同一个数。

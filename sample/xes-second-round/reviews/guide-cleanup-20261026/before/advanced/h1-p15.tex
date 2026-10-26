@@ -1,0 +1,39 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{C｜极小曲面的条件与充分性}
+固定空间闭边界，曲面$\vect r(u,v)$跨在其上。
+用法向变分导出面积驻值条件；再对单值图形$z=f(x,y)$写出方程，
+区分驻面积与真正的面积极小。
+\Hfig{p15q}{\draw[DeepBlue](0,0)..controls(1,1.2)and(3,-.2)..(4,1);
+\draw[DeepBlue](0,0)..controls(1,-1)and(3,-.6)..(4,1);
+\draw[TextGray](1,-.35)..controls(2,.8)..(3,.7);
+\node at(2,1.8){固定边界，内部作法向变分};}{极小曲面的条件与充分性的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+令$g_{ab}=\vect r_{,a}\cdot\vect r_{,b}$，
+$b_{ab}=\vect n\cdot\vect r_{,ab}$，$2H=g^{ab}b_{ab}$。
+图\ref{h1:fig:p15q}中取$\delta\vect r=\eta\vect n$，边界$\eta=0$。
+由$\delta g_{ab}=-2\eta b_{ab}$，
+$\delta\sqrt g=\sqrt g\,g^{ab}\delta g_{ab}/2$，所以
+$\delta A=-2\int H\eta\,\dd S$。
+任意$\eta$给出必要条件$H=0$。
+\Hfig{p15s}{\draw[->](0,0)--(1.7,0)node[right]{$x$};
+\draw[->](0,0)--(-.7,-.6)node[left]{$y$};
+\draw[->](0,0)--(0,1.8)node[above]{$z$};
+\draw[thick](.2,.4)..controls(1,.9)and(2,.5)..(2.5,1);
+\draw[->,DeepBlue](1.2,.7)--(1,1.5)node[above]{$\eta\vect n$};}{极小曲面的条件与充分性的解图。}
+图\ref{h1:fig:p15s}若是图形，面积泛函为$\int\sqrt{1+|\nabla f|^2}\dd x\dd y$，
+欧拉方程为
+\[
+ (1+f_y^2)f_{xx}-2f_xf_yf_{xy}+(1+f_x^2)f_{yy}=0.
+\]
+被积函数关于$\nabla f$严格凸，故满足同一边界值的光滑图形解在图形类中为全局极小；
+证明时令$F(p)=\sqrt{1+|p|^2}$，其Hessian满足
+$z^{\mathsf T}F''(p)z=[(1+|p|^2)|z|^2-(p\cdot z)^2]/(1+|p|^2)^{3/2}>0$。
+故另一图形$f+\eta$与$f$的面积差至少为
+$\int F'(\nabla f)\cdot\nabla\eta$。
+分部积分后，这一项因$\eta$在边界为零和
+$\nabla\cdot[\nabla f/\sqrt{1+|\nabla f|^2}]=0$而消失。
+但一般参数曲面仅有$H=0$还不足以判定稳定性，仍须二阶变分或整体比较，不能把所有驻面积曲面都叫全局最小。
+\end{solution}
+\fi

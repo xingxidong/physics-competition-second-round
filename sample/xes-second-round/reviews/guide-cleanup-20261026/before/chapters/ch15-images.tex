@@ -1,0 +1,85 @@
+\section{电像法与格林函数}\label{r2ch15:images}
+\subsection{先说明替代区域，再寻找像电荷}
+电像法的目标是在待求的非金属区域内，用少数虚构电荷的场替代复杂感应电荷的场。像电荷应放在待求区域之外；构造出的电势必须在区域内满足真实的泊松方程，又在实际导体表面满足全部边界条件。完成这两步后，唯一性定理才允许把候选函数认作真实解。像电荷不是导体内真实存在的集中电荷，也不要求它在金属区域内产生正确的场。真实金属内部场为零，而包含像电荷的辅助模型在那里通常有非零场甚至奇点，两者并不矛盾。
+
+将真实点电荷写成密度形式时，可引入狄拉克$\delta$分布。它的含义通过积分定义：对连续测试函数$f$，
+\begin{equation}
+ \int \delta(\vect r-\vect R)f(\vect r)\dd V=f(\vect R),
+ \qquad \rho(\vect r)=q\delta(\vect r-\vect R).
+\end{equation}
+可把它想成总积分保持为一、支撑区域逐渐收缩的密度序列的极限；“原点无限大、其余为零”只是帮助记忆的说法，不能当作普通函数逐点运算。它允许把任意连续分布写成点源的叠加，随后将单位点源的解对源位置积分。积分变量$\vect R$是源点，观察点$\vect r$在积分时固定，这两个位置必须区别。
+
+\subsection{接地平面的镜像}
+令导体占据$z\le0$，真实电荷$q$位于$\vect R=(0,0,h)$，$h>0$。取镜像位置$\vect R^*=(0,0,-h)$，放置电荷$-q$。在平面$z=0$上，每一点到两电荷的距离相等，两项势恰好抵消，因此在$z>0$有
+\begin{equation}
+ \varphi(\vect r)=\frac{q}{4\pi\varepsilon_0}
+ \left(\frac1{|\vect r-\vect R|}-\frac1{|\vect r-\vect R^*|}\right).
+ \label{r2ch15:planeimage}
+\end{equation}
+它在上半空间只有真实电荷处的奇点，远处趋零，故满足接地平面的全部条件。也可从面电荷产生的场作理解：导体内部，感应电荷的场必须抵消真实电荷的场；同一平面面电荷在上下两侧有镜面对称性，由下方的抵消关系即可推知其在上方等效于镜像负电荷。图中辅助模型画在一侧，实际金属及其感应面电荷画在另一侧，以免把像电荷误认为物质结构。
+\ChFifteenPlaneImage
+
+令$s=\sqrt{x^2+y^2}$为平面上到电荷投影点的距离。由$\sigma=\varepsilon_0E_z(0^+)=-\varepsilon_0\partial_z\varphi(0^+)$得
+\begin{equation}
+ \sigma(s)=-\frac{qh}{2\pi(s^2+h^2)^{3/2}},\qquad
+ Q_{\rm ind}=\int_0^\infty\sigma(s)2\pi s\dd s=-q.
+\end{equation}
+面密度不是均匀的，投影点附近最密集，远处按$s^{-3}$衰减。总电荷积分可用$u=s^2+h^2$化为$\int u^{-3/2}\dd u$，有限结果表明平板面积虽无穷大，感应总电荷仍可以有限。真实电荷受力只需取像电荷在真实位置产生的场：
+\begin{equation}
+ \vect F=-\frac{q^2}{16\pi\varepsilon_0h^2}\uvec z.
+\end{equation}
+负号表示总被吸向平面。若求相互作用能，应沿移动真实电荷的过程积分，不能把两个自由电荷的势能直接照搬；相应的二分之一将在能量一节说明。
+
+单位点源的电势核称为这个边界的格林函数，按本章约定含有$1/\varepsilon_0$：
+\begin{equation}
+ G(\vect r,\vect R)=\frac1{4\pi\varepsilon_0}
+ \left(\frac1{|\vect r-\vect R|}-\frac1{|\vect r-\vect R^*|}\right).
+\end{equation}
+给定上半空间的连续电荷$\rho(\vect R)$，电势就是$\int_D G\rho\,\dd V_R$。每个核都在平面上为零，积分后仍为零；每个核在源位置产生单位点源，积分后给出指定密度，因此同一个构造自动保留微分方程与边界条件。若仅改变共同的电势参考，可整体加常数$V$，平面及无穷远的参考也随之一起移动。不能一边要求无限平面保持非零常数势，一边仍把无穷远设成零却省略相应远场条件。也不能任意指定这个半空间感应面的总电荷而同时保留原先零远场的解，因为它已经由$Q_{\rm ind}=-Q_{\rm real}$固定。
+
+\subsection{球面内外的反演电像}
+半径为$a$的接地导体球置于原点。真实点电荷$q$位于$\vect R$，$R>a$。寻找与它同径向的像电荷，取
+\begin{equation}
+ \vect R^*=\frac{a^2}{R^2}\vect R,\qquad q^*=-\frac aR q.
+ \label{r2ch15:sphereimage}
+\end{equation}
+对球面上任一点$\vect r$，利用$r=a$展开距离平方，可得
+\[
+ |\vect r-\vect R^*|^2
+ =a^2+\frac{a^4}{R^2}-2\frac{a^2}{R^2}\vect r\cdot\vect R
+ =\frac{a^2}{R^2}|\vect r-\vect R|^2.
+\]
+因此$|\vect r-\vect R^*|=(a/R)|\vect r-\vect R|$，配合$q^*/q=-a/R$，两项势在整个球面同时抵消。这一恒定距离比也可由反演点满足$OR\,OR^*=a^2$及图中的相似三角形读出。重要的不是让某一个点势为零，而是让整条边界都满足同一个条件。
+\ChFifteenSphereImage
+球外解为
+\begin{equation}
+ \varphi(\vect r)=\frac1{4\pi\varepsilon_0}
+ \left(\frac q{|\vect r-\vect R|}+\frac{q^*}{|\vect r-\vect R^*|}\right),\quad r>a.
+\end{equation}
+像电荷在球内，不给球外增加额外奇点。包围球、却不包围真实电荷的高斯面积分表明，感应总电荷等于$q^*$，不是一般都等于$-q$。球外真实电荷受力的大小为$k_{\rm e}q^2aR/(R^2-a^2)^2$，指向球心；当$R-a\ll a$时，结果退化成距离表面$h=R-a$的平面电像力，提供一个有效的局部检验。
+
+若真实电荷位于球形空腔内，$0<R<a$，同一对关系仍成立，不过像点现在位于空腔之外。于是同一个势公式在$r<a$有效，球面为零，空腔内除真实点电荷外无其他奇点。此时$q^*$不是内壁感应总电荷：像点在高斯面外，不能拿它的电量替代腔壁总电量；金属内高斯面已知内壁总电荷始终为$-q$。当$R\to0$时，像点趋向无穷远、像电量也增大，但像势趋于有限常数$-q/(4\pi\varepsilon_0a)$，腔内势为$k_{\rm e}q(1/r-1/a)$。取极限时应对势整体求极限，不能只看像电量发散就判定解失效。
+
+\subsection{接规定电势的球与孤立带电球}
+对球外分布$\rho(\vect R)$，将球面电像解写成核
+\begin{equation}
+ G_a(\vect r,\vect R)=\frac1{4\pi\varepsilon_0}
+ \left(\frac1{|\vect r-\vect R|}-\frac{a/R}{|\vect r-\vect R^*|}\right).
+\end{equation}
+若球面电势规定为$V$，无穷远为零，先用格林函数构造接地部分，再加一个在球面取$V$、球外调和并在无穷远消失的函数$Va/r$：
+\begin{equation}
+ \varphi_V(\vect r)=\frac{Va}{r}+\int_{R>a}G_a(\vect r,\vect R)\rho(\vect R)\dd V_R.
+\end{equation}
+这里的分子是球半径$a$，不是随积分变化的源距离$R$。它等效于在球心增加电荷$4\pi\varepsilon_0aV$，其作用是把球面从零势抬到指定值，并不改变球面的等势性质。
+
+若球孤立且总电荷为$Q$，则不能预先指定$V$。接地部分在球上造成
+\[
+ Q_g=-\int_{R>a}\frac aR\rho(\vect R)\dd V_R.
+\]
+再在辅助模型球心放电荷$Q_c=Q-Q_g$，即得
+\begin{equation}
+ \varphi_Q(\vect r)=\frac{k_{\rm e}}r
+ \left(Q+\int_{R>a}\frac aR\rho(\vect R)\dd V_R\right)
+ +\int_{R>a}G_a(\vect r,\vect R)\rho(\vect R)\dd V_R.
+\end{equation}
+它满足球面等势且球上总电荷为$Q$。单个球外点电荷时，只需保留反演像$q^*=-qa/R$，再加球心像$Q+qa/R$；中性孤立球对应$Q=0$。球心像造成的排斥修正不能漏掉，否则就把孤立球错当成接地球。球内问题若以腔壁为零势，则可对$R<a$使用同一核积分；外部电荷只可能整体改变这块金属的电势，不改变腔内相对于腔壁的场分布。

@@ -1,0 +1,268 @@
+% 全书图文复核：题设图与解答中的过程图分别调用、分别编号。
+\newcommand{\FullOneBindNextFigure}[1]{\gdef\FullOnePendingFigureLabel{#1}\xdef\FullOneExpectedFigureNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullOneOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullOneOriginalCaption{#1\ifdefined\FullOnePendingFigureLabel\ifnum\value{figure}=\FullOneExpectedFigureNumber\relax\label{\FullOnePendingFigureLabel}\fi\fi}}
+\newcommand{\FullOneParametricQ}{\rTwoOneFig{
+\draw[axis](0,0)--(5.6,0)node[right]{$x/\ell$};
+\draw[axis](0,-.65)--(0,1.6)node[above]{$y/\ell$};
+\draw[curve,domain=0:1.05,samples=60]plot({2+3*\x},{3*\x*\x-2*\x});
+\node[point,label=above left:{$q=0$}]at(2,0){};
+\draw[->,Blue](3.35,-.292)--(3.65,-.192);\node[below]at(3,-.5){$q$ 增大};
+}{参数从零开始增加，只取抛物线的一段；坐标按同一长度尺度绘制。}}
+\newcommand{\FullOneCircleQ}{\rTwoOneFig{
+\draw[curve](0,0)circle(1.15);\draw[guide](0,0)--(1.15,0)node[midway,below]{$R$};
+\node[left]at(0,0){$O$};\node[point,label=right:$P$]at(1.15,0){};
+\draw[vector](1.15,0)--(1.15,1.05)node[right]{$\vect v$};
+\draw[component](1.3,.55)--(1.3,1.25)node[above]{$a_\tau=a_0$};
+\node[align=left,right]at(2.4,0){从静止出发\\图取逆时针运动};
+}{圆周上的速度沿切线；给定恒定的是切向加速度。}}
+\newcommand{\FullOnePlaneQ}{\rTwoOneFig{
+\draw[ground](-.4,0)--(5.2,0);\coordinate(P)at(1,1.7);
+\node[point,label=above:$P$]at(P){};\draw[guide](P)--(1,0);
+\draw[<->](.45,0)--(.45,1.7)node[midway,left]{$H$};
+\draw[vector](P)--(2.6,1.7)node[right]{$U$};
+\draw[component](P)--(-.2,1.7)node[left]{$-w$};
+\draw[axis](3.5,.3)--(4.8,.3)node[right]{$x$};
+}{释放瞬间的两种水平速度：$U$ 对地，$-w$ 对飞行器；地面保持静止。}}
+\newcommand{\FullOneClosestQ}{\rTwoOneFig{
+\draw[axis](-.6,0)--(3.7,0)node[right]{$x$};\draw[axis](0,-.3)--(0,2.7)node[above]{$y$};
+\coordinate(P)at(3,2);\draw[vector](0,0)--(P)node[midway,above left]{$\vect r_0$};
+\draw[vector](P)--(1.8,1.4)node[midway,below right]{$(-u,-v)$};
+\draw[guide](3,0)--(P)--(0,2);\node[below]at(3,0){$L$};\node[left]at(0,2){$H$};
+}{相对位置从第一象限出发；图中速度分量均为负，并不预设能够相遇。}}
+\newcommand{\FullOneDifferenceQ}{\rTwoOneFig{
+\coordinate(A)at(0,0);\coordinate(B)at(2.4,0);\coordinate(C)at(2.4,1.8);
+\draw[curve](A)--(B)--(C);\draw(2.16,0)--(2.16,.24)--(2.4,.24);
+\node[below]at(A){$A,\ t=1\,\mathrm s$};\node[below]at(B){$B,\ t=2\,\mathrm s$};
+\node[above]at(C){$C,\ t=3\,\mathrm s$};
+\node[below]at(1.2,-.35){$AB=8\,\mathrm m$};\node[right]at(2.4,.9){$BC=6\,\mathrm m$};
+}{实线表示两个位置间的位移，不把折线误作质点的实际轨迹。}}
+\newcommand{\FullOnePolarProjectile}{\rTwoOneFig{
+\draw[axis](-.2,0)--(4.5,0)node[right]{$x$};\draw[axis](0,-.2)--(0,2.3)node[above]{$z$};
+\draw[curve,domain=0:4,samples=60]plot(\x,{1.4*\x-.35*\x*\x});
+\coordinate(P)at(2.8,1.176);\draw[vector](0,0)--(P)node[midway,below right]{$r$};
+\draw[vector](0,0)--(.65,.91)node[above]{$v_0$};
+\draw(.55,0)arc(0:54.46:.55);\node at(.72,.42){$\alpha$};
+\draw(1.05,0)arc(0:22.78:1.05);\node at(1.33,.23){$\theta$};
+\node[point,label=above right:$P$]at(P){};\node[below left]at(0,0){$O$};
+}{发射角 $\alpha$ 固定，位矢角 $\theta$ 随时间改变；图示点仍在落地之前。}}
+\newcommand{\FullOneRocket}{\rTwoOneFig{
+\begin{scope}
+\draw[ground](-.5,0)--(2.7,0);\draw[axis](0,0)--(0,2.5)node[above]{$y$};
+\draw[fill=PaleBlue](.75,1.2)rectangle(1.15,1.9);
+\draw[vector](.95,1.9)--(.95,2.7)node[above]{$v>0$};
+\draw[component](.75,1.25)--(.75,.45)node[left]{$-g-v/\tau$};
+\draw[vector](1.15,1.7)--(1.15,2.35)node[right]{$k\e^{-\lambda t}$};
+\node at(1,-.5){(a) 向上为正};\end{scope}
+\begin{scope}[xshift=5cm]
+\draw[axis](-.2,0)--(3.6,0)node[right]{$x$};
+\draw[fill=PaleBlue](.7,.1)rectangle(1.5,.55);
+\draw[vector](1.5,.4)--(2.7,.4)node[right]{$v>0$};
+\draw[component](.7,.4)--(-.2,.4)node[above]{$-\beta v^2$};
+\node at(1.4,-.5){(b) 着陆后沿前进方向为正};\end{scope}
+}{两问分别规定正方向；箭头表示运动及加速度的方向，长度不共用量纲标尺。}}
+\newcommand{\FullOneCardioidQ}{\rTwoOneFig{
+\draw[axis](-2.8,0)--(1.1,0)node[right]{$x$};\draw[axis](0,-1.6)--(0,1.7)node[above]{$y$};
+\draw[curve,domain=0:360,samples=180]plot({(1-cos(\x))*cos(\x)},{(1-cos(\x))*sin(\x)});
+\coordinate(P)at(-.75,1.29904);\draw[vector](0,0)--(P)node[midway,right]{$r$};
+\draw(.35,0)arc(0:120:.35);\node[above]at(.2,.4){$\theta$};
+\node[below right]at(0,0){$O$};\node[point,label=left:$P$]at(P){};
+}{心脏线的极点就是尖点；图中长度按 $A$ 缩放。}}
+\newcommand{\FullOneInstantCenter}{\rTwoOneFig{
+\coordinate(A)at(0,0);\coordinate(C)at(0,1.7);\coordinate(D)at(1,2.1);
+\draw[vector](A)--(1.3,0)node[right]{$\vect u$};\draw[guide](A)--(C);
+\node[point,label=below left:$A$]at(A){};\node[point,label=left:{$C=C'(t)$}]at(C){};
+\node[point,label=above:{$C'(t+\dd t)$}]at(D){};
+\draw[vector](C)--(D)node[midway,below right]{$\vect v_{C'}\dd t$};
+\draw[->](-.4,1.7)arc(180:270:.4);\node[left]at(-.4,1.1){$\omega>0$};
+\node[align=left,right]at(2,1){$C$：当前材料点\\$C'$：几何瞬心位置};
+}{相邻时刻的几何瞬心由不同材料点占据；图中的微小位移作了放大。}}
+\newcommand{\FullOnePursuitQ}{\rTwoOneFig{
+\draw[axis](-.2,0)--(3.8,0)node[right]{$x$};\draw[axis](0,-.2)--(0,2.9)node[above]{$y$};
+\coordinate(T)at(0,1.8);\coordinate(M)at(2.3,.5);
+\draw[guide](3,0)--(0,0);\node[below]at(3,0){发射点};\node[below]at(1.5,0){$L$};
+\node[point,label=left:目标]at(T){};\node[point,label=below:导弹]at(M){};
+\draw[guide](M)--(T);\draw[vector](M)--(1.38,1.02)node[above right]{$v$};
+\draw[vector](T)--(0,2.65)node[left]{$u$};
+}{任一中间时刻，导弹速度沿当时的视线；视线不是固定发射方向。}}
+\newcommand{\FullOneScrewQ}{\rTwoOneFig{
+\begin{scope}[x={(1cm,0cm)},y={(-.55cm,-.35cm)},z={(0cm,1cm)}]
+\draw[axis](0,0,0)--(2.8,0,0)node[right]{$x$};
+\draw[axis](0,0,0)--(0,2.2,0)node[left]{$y$};
+\draw[axis](0,0,0)--(0,0,2)node[above]{$z$};
+\coordinate(A)at(0,0,0);\coordinate(B)at(1,1,0);\coordinate(C)at(1,1,1);
+\draw[thick](A)--(B)--(C);\draw[guide](B)--(1,0,0);
+\node[point,label=below right:$A$]at(A){};\node[point,label=below left:$B$]at(B){};
+\node[point,label=above left:$C$]at(C){};
+\end{scope}\node[align=left,right]at(3.4,.5){$\vect v_A=(2,1,-3)$\\$\vect v_B=(0,3,-1)$\\$\vect v_C=(-1,2,-1)$};
+}{三点的空间位置及速度数据；连接线只表示相对位置。}}
+\newcommand{\FullOneSquareQ}{\rTwoOneFig{
+\coordinate(C)at(0,0);\coordinate(P)at(1.2,1.2);\coordinate(Q)at(-1.2,1.2);
+\coordinate(R)at(-1.2,-1.2);\coordinate(S)at(1.2,-1.2);
+\draw[thick](P)--(Q)--(R)--(S)--cycle;\draw[guide](C)--(P)node[midway,right]{$r_0$};
+\foreach \a/\b in {P/Q,Q/R,R/S,S/P}{\draw[vector](\a)--($(\a)!.45!(\b)$);\node[point,label=above right:$\a$]at(\a){};}
+\node[below left]at(C){$C$};\node[align=left,right]at(2,.2){初始正方形\\每个箭头速率均为 $v$};
+}{取逆时针顺次追逐；所有初始速度都沿一条边指向下一顶点。}}
+\newcommand{\FullOneRiverS}{\rTwoOneFig{
+\draw[axis](0,0)--(3.4,0)node[right]{$x$};\draw[axis](0,0)--(0,2.9)node[above]{$y$};
+\draw[ground](-1.5,0)--(3.2,0);\draw[ground](-1.5,2.4)--(3.2,2.4);
+\draw[curve,domain=0:2.4,samples=60]plot({.6*\x*(\x-2.4)},\x);
+\coordinate(M)at(-.864,1.2);\node[point,label=left:$M$]at(M){};
+\draw[guide](M)--(0,1.2)node[right]{$d/2$};\draw[vector](M)--(-.864,1.95)node[above left]{$V_y$};
+\node[below left]at(0,0){$A$};\node[above left]at(0,2.4){$B$};
+\draw[component](1.2,1.2)--(2.3,1.2)node[right]{$\kappa d/2$};
+}{最大上游偏移在 $M$：此处水流恰好抵消船头速度的上游分量，轨迹切线竖直。}}
+\newcommand{\FullOneCurvatureS}{\rTwoOneFig{
+\draw[curve,domain=0:2.7,samples=60]plot(\x,{\x*\x/4});\coordinate(P)at(2,1);
+\node[point,label=below right:$P$]at(P){};
+\draw[vector](P)--(2.8,1.8)node[right]{$2b\uvec\tau$};
+\draw[component](P)--(1.2,1.8)node[left]{$(v^2/\rho)\uvec n$};
+\draw[vector](P)--(2,2.6)node[above]{$\vect a$};
+\draw[guide](1.2,1.8)--(2,2.6)--(2.8,1.8);
+\node[align=left,right]at(3.6,1){$q=x/\ell$\\$\rho=\ell(1+q^2)^{3/2}$};
+}{加速度沿切向与主法向作正交分解；箭头长度仅为示意，不预设两分量相等。}}
+\newcommand{\FullOneInterceptS}{\rTwoOneFig{
+\coordinate(A)at(0,0);\coordinate(B)at(2.8,0);\coordinate(C)at(2.8,1.8);
+\draw[curve](A)--(C)node[midway,above left]{$uT$};\draw[guide](A)--(B)--(C);
+\node[below]at(A){$A$};\node[below]at(B){$B$};\node[above]at(C){$C$};
+\node[below]at(1.4,0){$L$};\node[right]at(2.8,.9){$vT$};
+\begin{scope}[xshift=5cm]
+\draw[vector](0,0)--(2,1.3)node[above right]{$\vect v_{\rm interceptor}$};
+\draw[component](2,1.3)--(2,0)node[right]{$-v\uvec e_y$};
+\draw[vector](0,0)--(2,0)node[midway,below]{$\vect v_{\rm rel}$};
+\end{scope}
+}{左图用相遇点构成直角三角形；右图减去目标速度后，相对速度必须水平指向目标。}}
+\newcommand{\FullOneSpiralS}{\rTwoOneFig{
+\coordinate(P)at(1.7,.7);\draw[guide](0,0)--(2.5,1.0294);
+\draw[vector](0,0)--(P)node[midway,below]{$r=ut$};\node[point,label=below right:$P$]at(P){};
+\draw[vector](P)--(.55,.2265)node[below]{$-\Omega^2r\uvec e_r$};
+\draw[component](P)--(1.167,1.994)node[above]{$2\Omega u\uvec e_\theta$};
+\draw[guide](.55,.2265)--(.017,1.5205)--(1.167,1.994);
+\draw[vector](P)--(.017,1.5205)node[left]{$\vect a$};
+\node[below left]at(0,0){$O$};
+}{向心项沿负径向，两个相等的横向贡献合成 $2\Omega u\uvec e_\theta$。}}
+\newcommand{\FullOneLadderS}{\rTwoOneFig{
+\draw[ground](0,2.7)--(0,0)--(3.9,0);\draw[thick](0,2.2)--(3,0);
+\node[left]at(0,2.2){$B$};\node[below]at(3,0){$A$};
+\draw[vector](3,0)--(4,0)node[above]{$u$};
+\draw[vector](0,2.2)--(0,1.35)node[left]{$\dot y<0$};
+\draw[component](.25,2.2)--(.25,.85)node[right]{$\ddot y<0$};
+\draw[guide](0,2.2)--(3,2.2)--(3,0);\node[above]at(3,2.2){$C$};
+\node[above]at(1.5,2.2){$x$};\node[right]at(3,1.1){$y$};
+}{速度瞬心为 $C$，但加速度仍由定长约束二次求导；墙端速度与加速度都向下。}}
+\newcommand{\FullOneHoistS}{\rTwoOneFig{
+\coordinate(Q)at(0,2);\coordinate(P)at(2.8,0);\draw[thick](Q)--(P);\draw[guide](0,0)--(Q);
+\draw[ground](-.4,0)--(4,0);\draw[thick](-.12,2)--(-.12,.7);
+\draw[fill=white](Q)circle(.12);\draw[fill=PaleBlue](-.42,.3)rectangle(.18,.7);
+\node[above]at(Q){$Q$};\node[below]at(P){$P$};\node[below]at(1.4,0){$x$};\node[left]at(0,1.1){$h$};
+\draw[vector](P)--(3.8,0)node[above]{$u$};\draw[vector](-.55,.5)--(-.55,1.25)node[left]{$-\dot y$};
+\draw[component](1.4,1)--(2.05,.5357)node[above right]{$u\,x/\sqrt{x^2+h^2}$};
+}{小车速度投影到斜绳方向后决定收绳速率；物块向上的速率小于 $u$。}}
+\newcommand{\FullOneWheelS}{\rTwoOneFig{
+\draw[ground](-.4,0)--(4.2,0);\draw[curve](1.2,1.2)circle(1.2);
+\node[point,label=left:$O$]at(1.2,1.2){};\node[point,label=below:{$P=G$}]at(1.2,0){};
+\node[point,label=above:$H$]at(1.2,2.4){};
+\draw[vector](1.2,0)--(1.2,.8)node[right]{$U^2/R$};
+\draw[vector](1.2,2.4)--(2.7,2.4)node[above]{$2A$};
+\draw[component](1.2,2.4)--(1.2,1.55)node[right]{$U^2/R$};
+\node[align=left,right]at(3.2,1){$\vect v_P=0$\\$\vect v_H=2U\uvec e_x$\\图按 $A>0$ 示意};
+}{材料点 $P,H$ 的加速度分解；$P$ 与几何接地点 $G$ 只在此刻重合。}}
+\newcommand{\FullOneLightS}{\rTwoOneFig{
+\coordinate(O)at(0,0);\coordinate(H)at(2,0);\coordinate(P)at(2,1.5);
+\draw[ground](2,-.4)--(2,2.8);\draw[guide](O)--(H);\draw[curve](O)--(P);
+\draw(.65,0)arc(0:36.87:.65);\node at(.95,.27){$\theta$};
+\node[below left]at(O){$O$};\node[below right]at(H){$H$};\node[right]at(P){$P$};
+\node[below]at(1,0){$h$};\node[right]at(2,.65){$y$};
+\draw[vector](2.35,1.5)--(2.35,2.4)node[right]{$\dot y$};
+}{由直角三角形 $OHP$ 读出 $y/h=\tan\theta$；图取 $\theta>0$，加速度也向上。}}
+\newcommand{\FullOneExpansionS}{\rTwoOneFig{
+\draw[curve](0,0)circle(1.8);\draw[ground](-2.2,1.08)--(2.5,1.08);
+\coordinate(P)at(1.44,1.08);\draw[guide](0,0)--(P)node[midway,below right]{$ct$};
+\draw[guide](0,0)--(0,1.08)--(P);\node[left]at(0,.54){$h$};\node[above]at(.7,1.08){$x$};
+\node[point,label=above right:$P$]at(P){};\node[below left]at(0,0){$O$};
+\draw[vector](P)--(2.5,1.08)node[below]{$\dot x>0$};
+\draw[component](P)--(.6,1.08)node[below]{$\ddot x<0$};
+}{右侧交点满足 $x^2+h^2=c^2t^2$；其速度向右，加速度向左。}}
+\newcommand{\FullOneEllipseS}{\rTwoOneFig{
+\draw[curve](0,0)ellipse(2.5 and 1.5);\coordinate(P)at(1.25,1.29904);\coordinate(F)at(2,0);
+\node[point,label=below:$C$]at(0,0){};\node[point,label=below:$F$]at(F){};
+\node[point,label=above:$P$]at(P){};\draw[guide](0,0)--(P);\draw[guide](F)--(P)node[midway,right]{$R$};
+\draw[vector](P)--(.35,1.61081)node[left]{$\vect r_u\dot u$};
+\draw[component](P)--(1.65,.60622);\node at(1.2,.32){$\vect a_{(a)}$};\draw[guide](1.4,.45)--(1.62,.63);
+\draw[vector](P)--(.75,.77942)node[left=2mm]{$\vect a_{(b)}$};
+\node[align=left,right]at(3.1,.3){(a) 焦点面积速度恒定\\(b) 中心面积速度恒定};
+}{速度总沿椭圆切线；两个面积规律分别使加速度指向焦点与中心，不能互换。}}
+\newcommand{\FullOneTangentS}{\rTwoOneFig{
+\coordinate(O)at(0,0);\coordinate(C)at(1,0);\coordinate(A)at(3,0);\coordinate(B)at(1.5,.86603);
+\draw[curve](C)circle(1);\draw[thick](-.1,1.7898)--(4,-.57735);
+\draw[guide](O)--(A)--(B);\draw[component](B)--(C)node[midway,left]{$R$};
+\node[below left]at(O){$O$};\node[below]at(C){$C$};\node[above right]at(A){$O_1$};\node[above]at(B){$B$};
+\node[right]at(3.55,-.5){$D$};\draw[vector](3.55,-.31754)--(3.55,.65)node[right]{$\vect a_D$};
+\draw[component](A)--(2.2,-.46188)node[below]{$\uvec n$};\draw[vector](A)--(2.2,.46188)node[above]{$\uvec t$};
+}{法向距离约束为 $\uvec n\cdot\overrightarrow{O_1C}=R$；结果图中 $D$ 的加速度竖直向上。}}
+\newcommand{\FullOneInvoluteS}{\rTwoOneFig{
+\draw[curve](0,0)ellipse(1.2 and .8);\coordinate(Q)at(0,.8);\coordinate(P)at(2.8,.8);
+\draw[thick](Q)--(P)node[midway,above]{$l$};\node[point,label=above:$Q$]at(Q){};\node[point,label=above:$P$]at(P){};
+\draw[vector](P)--(1.8,.8)node[midway,below]{$F_T$};
+\draw[vector](P)--(2.8,1.9)node[right]{$\vect v_P$};
+\draw[guide](Q)--(0,1.8);\node[left]at(0,1.3){$-\uvec n$};
+\draw[guide](2.55,.8)--(2.55,1.05)--(2.8,1.05);
+}{绳段 $QP$ 为局部曲率半径；速度垂直于绳，拉力指向当前切点 $Q$。}}
+\newcommand{\FullOneWindS}{\rTwoOneFig{
+\foreach \shift/\sign/\caption in {0/1/去程,5.5/-1/返程}{\begin{scope}[xshift=\shift cm]
+\draw[axis](-2.3,0)--(2.8,0)node[right]{$\uvec e$};
+\draw[component](0,0)--(.65,1)node[above]{$\vect w$};
+\draw[vector](.65,1)--({\sign*1.8+.65},0)node[midway,above]{$\vect V$};
+\draw[vector](0,0)--({\sign*1.8+.65},0)node[midway,below]{$\vect v_g$};
+\draw[guide](.65,1)--(.65,0);\node at(0,-.65){\caption};\end{scope}}
+}{去返两程空速都抵消同一横风；沿航迹的空速大小为 $s=\sqrt{V^2-w_\perp^2}$。}}
+\newcommand{\FullOneCycloidS}{\rTwoOneFig{
+\draw[axis](-.2,0)--(6.9,0)node[right]{$x/R$};\draw[axis](0,-.2)--(0,2.7)node[above]{$y/R$};
+\draw[curve,domain=0:360,samples=150]plot({\x*pi/180-sin(\x)},{1-cos(\x)});
+\coordinate(P)at({pi/2-1},1);\node[point,label=above left:$P$]at(P){};
+\draw[vector](P)--++(.7,.7)node[right]{$\vect v$};\draw[component](P)--++(.8,0)node[below]{$\vect a$};
+\draw[vector](pi,2)--(pi,1)node[right]{$\vect a(\pi)$};
+\node[above]at(pi,2){最高点};\node[below]at(0,0){尖点};\node[below]at(2*pi,0){尖点};
+}{在 $\theta=\pi/2$，速度斜向右上，加速度水平向右；最高点的加速度竖直向下。}}
+\newcommand{\FullOneTwoRotationsS}{\rTwoOneFig{
+\coordinate(O)at(0,0);\coordinate(A)at(0,1.8);\coordinate(P)at(-1.7,1.8);
+\draw[thick](O)--(A)--(P);\node[below]at(O){$O$};\node[right]at(A){$A$};\node[above left]at(P){$P$};
+\node[right]at(0,.8){$a$};\node[above]at(-.8,1.8){$b$};
+\draw[vector](P)--(-2.7,1.8)node[above]{$-a\Omega\uvec e_x$};
+\draw[component](P)--(-1.7,.6)node[left]{$-2b\Omega\uvec e_y$};
+\begin{scope}[xshift=3cm]
+\draw[vector](0,1.8)--(1.8,1.8)node[above]{$4b\Omega^2\uvec e_x$};
+\draw[component](0,1.8)--(0,.5)node[left]{$-a\Omega^2\uvec e_y$};
+\node at(.9,-.1){加速度的两项};\end{scope}
+}{取 $\Omega t=\pi/2$：$OA$ 向上，$AP$ 向左；两次转动的角速度分别为 $\Omega,2\Omega$。}}
+\newcommand{\FullOnePulleysS}{\rTwoOneFig{
+\foreach \shift/\labela/\labelb/\leftterm/\rightterm/\start in {0/P/A/{$y_P$}/{$y_P$}/2.5,5.2/Q/B/{$y_Q-y_P$}/{$y_Q$}/2}{
+\begin{scope}[xshift=\shift cm]
+\draw[ground](-.6,2.5)--(3.6,2.5);\draw[thick](0,\start)--(0,.8)arc(180:360:.35)--(.7,2.5)--(2.3,2.5)--(2.3,1.1);
+\ifdim\start cm<2.1cm\node[above left]at(0,\start){$P$轴};\fi
+\draw[fill=white](.35,.8)circle(.35);\node[right]at(.8,.7){$\labela$};\node[right]at(2.3,1.1){$\labelb$};
+\node[left]at(0,1.6){\leftterm};\node[right]at(.7,1.6){\rightterm};
+\draw[axis](3.2,2.3)--(3.2,.5)node[below]{$+y$};\end{scope}}
+}{分别数绳段：绳I有两段 $y_P$；绳II左端随 $P$ 下降时，左段缩短，故出现 $-y_P$。}}
+\newcommand{\FullOneSlopeS}{\rTwoOneFig{
+\begin{scope}
+\draw[axis](-.3,0)--(3.4,0)node[right]{$x$};\draw[axis](0,-1.8)--(0,1.8)node[above]{$y$};
+\fill[Blue!10](1.2,0)circle(1.5);\draw[curve](1.2,0)circle(1.5);
+\node[point,label=below:{$C_*$}]at(1.2,0){};\draw[<->](1.2,0)--(1.2,1.5)node[midway,right]{$R_*$};
+\node[below]at(1.2,-1.8){水平投影};\end{scope}
+\begin{scope}[xshift=5.8cm]
+\draw[ground](-.4,.2)--(3,-1.5);\draw[axis](0,0)--(3,0)node[right]{$x$};
+\draw[axis](0,0)--(0,1.8)node[above]{$z$};\draw[thick](0,0)--(0,1.3)node[left]{$h$};
+\draw[curve,domain=0:2.5,samples=40]plot(\x,{1.3+.6*\x-.648*\x*\x});
+\node[above]at(0,1.3){$G$};\node[right]at(2.5,-1.25){$L$};
+\node at(1.3,-1.8){$\dd A_{xy}=\cos\alpha\,\dd A_{\rm slope}$};\end{scope}
+}{可达区域投影是偏移圆；坡面面积由投影面积除以 $\cos\alpha$ 得到。}}
+\newcommand{\FullOneConeS}{\rTwoOneFig{
+\draw[axis](0,0)--(3.5,0)node[right]{$+\uvec y$};\draw[axis](0,0)--(0,2.8)node[above]{$+\uvec z$};
+\coordinate(A)at(0,0);\coordinate(B)at(0,2);\coordinate(D)at(1,1);
+\draw[thick](A)--(B)--(2,0)--cycle;\draw[guide](A)--(D);
+\node[below left]at(A){$A$};\node[left]at(B){$B$};\node[above right]at(D){$D$};\node[below]at(2,0){$C$};
+\draw[vector](B)--(1,2)node[right]{$2r\omega_0^2\uvec y$};
+\draw[component](B)--(0,.7)node[left]{$-4r\omega_0^2\uvec z$};
+\node[align=left,right]at(3.5,1.4){$\sigma=+1$\\$+\uvec x$ 指向纸外\\$\uvec x\times\uvec y=\uvec z$};
+}{在 $yz$ 截面分解图示滚向的 $B$ 点加速度；反向滚动时水平项须重新合成。}}

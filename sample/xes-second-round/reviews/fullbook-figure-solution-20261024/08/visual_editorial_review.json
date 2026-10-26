@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。",
+  "editorial_decision": "展开泊肃叶积分、压差计换算、平板流、沉降指数解及毛细管方程；修圆环加权、同高取压孔与流映射。",
+  "pdfs": {
+    "lecture": {
+      "pages": 33,
+      "figures": 43,
+      "sha256": "a37f777298e12944f278129a712333d55689f3b954dd255f99f2fa0f27b2b161"
+    },
+    "training": {
+      "pages": 7,
+      "figures": 12,
+      "sha256": "6900340340b78e6ecedd5c6a63a2ca58faed4f082c0818e4953d0bc202b8f0a1"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/08/pdf_checks.json": "6ee866164681289c014b3a07469035c4de46018d4b3ea50e25e9426e2d560082",
+    "reviews/fullbook-figure-solution-20261024/ch08-independent-checks.json": "6d61a96ad1b9d902aa14e9b889cdced7e1255a6e9e425c2a126cc994444f8543",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/08/render/lecture-figures-01.jpg": "be814e8ccf7545a2ae7c38254cc7cdb4b65b667dabafcd0723fb465307bad8ab",
+    "reviews/fullbook-figure-solution-20261024/08/render/lecture-figures-02.jpg": "ecfc33022dd83a006fc3cb6fe0488e6696173074778d60118c69c261d4196eb7",
+    "reviews/fullbook-figure-solution-20261024/08/render/lecture-figures-03.jpg": "dc8ffe27daec7692abb2320d1d7fa6f43192a1b2c1a30bdf34f75a203a2b39be",
+    "reviews/fullbook-figure-solution-20261024/08/render/lecture-figures-04.jpg": "8e344a422496827327897ac8dac26d898d70b1e283b5da24af6e2b74443122dd",
+    "reviews/fullbook-figure-solution-20261024/08/render/lecture-pages-01.jpg": "3bb9ace47071898bf813d8675d78311211f92382045edb2fe74b800a2a961441",
+    "reviews/fullbook-figure-solution-20261024/08/render/lecture-pages-02.jpg": "34909d1b9bd95e5b2ebe4161bed870d4cfbcac13c85ea93ca0fe8cf8dbeaa9ee",
+    "reviews/fullbook-figure-solution-20261024/08/render/lecture-pages-03.jpg": "26ab9034eb4c67286f5c3c81ecb4395aabd5ae8fa7e5c98b4300085a7cb8d090",
+    "reviews/fullbook-figure-solution-20261024/08/render/lecture-pages-04.jpg": "524e6cf6454fad2f1f89de6d7a55817cb0d29547fa4b1dc1c63c99fa444b75be",
+    "reviews/fullbook-figure-solution-20261024/08/render/lecture-pages-05.jpg": "13bc255e07f5cb7c127faf4d6ead48f6d113c7d492733e688631f2a9fe474421",
+    "reviews/fullbook-figure-solution-20261024/08/render/training-pages-01.jpg": "90f67545c516f3795e38300608bcd7ceda18af33dd5e99454d9561a65c626c00"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

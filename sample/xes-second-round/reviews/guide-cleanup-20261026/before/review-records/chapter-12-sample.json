@@ -1,0 +1,78 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "chapter": 12,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 8,
+    "practices": 18,
+    "solutions": 26,
+    "figures": 67,
+    "training_figures": 18
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch12-clapeyron.tex": "9842eed38f16d98075068ad39c9f9309ffa41b21f5b6af5f12435115f73bc1c0",
+    "chapters/ch12-diagrams.tex": "eeb036109e8f05be6007ccebe4e73ad4936ce4fe6a4febf043cf30136e05033f",
+    "chapters/ch12-energy.tex": "b11d6c52e8d0f0d509fd0586b091d30d522fd2313563f8921a7602c6445e8a16",
+    "chapters/ch12-equilibrium.tex": "d064275398849703c98cd8c640a24d2dfdf16b7933ceac9123e67ad5e0ec1cda",
+    "chapters/ch12-examples.tex": "60249b0f69b91de654ce3bcef92e3afc25bf10fc13873359512b4ddf3879feb5",
+    "chapters/ch12-guide.tex": "39c93110b76738d56449a864832e2ed9900f9b972d89611e63baf4bb48cee3ff",
+    "chapters/ch12-practice.tex": "dd41229d594e2b1266d00faf92c4d442d78da40f87f51500eb37ae097ff5dd6a",
+    "chapters/ch12-real.tex": "27d1a61432a19a94249a510d5e1d1619277709af513661c46ff4d7b688b21433",
+    "chapters/ch12-review-figures.tex": "4a5c844de030f2e863859532b5e917e9c61d21b4e50eb5b021564a2f02dce4fe",
+    "chapters/ch12-solutions.tex": "f957a8f5fbe52c7a61716edc9186ad7a75a146a06d6f0d20e0a0313bc8fb0326",
+    "chapters/ch12-vapor.tex": "a83a2835def6e1149d52aedf63aeaffd4d84d3e588938d904054964be4c6e83f",
+    "chapters/ch12.tex": "d9dd33d5dd12a14ad6651026868f85bbbf24ef0a2fadeb957d9b59aa8606d7cf",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第12章_相与相变_含详解.pdf",
+      "sha256": "c069abd45f5670ad8826fc3f5219bb9bfca685d58acaf1646a41df83ae645302",
+      "pages": 40,
+      "figures": 67,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第12章_相与相变_无解答.pdf",
+      "sha256": "6e9e493dbebd8a70fd8f51236c2255fce5e8aedf44c5cbe7a7b4e14102db3eb8",
+      "pages": 8,
+      "figures": 18,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第12章_可编辑TeX与TikZ源码.zip",
+    "sha256": "7d58e728ed5adf4b786ab5152f6c1eae575ae10d05350177f178dbcf22fdbeb2",
+    "files": 17,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/ch12-independent-checks.json"
+  },
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/chapter-12-sample.json",
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/12/visual_editorial_review.json": "d4ee171d88902e9724e4e1a76d082fbff3509d705f128c505011fa592979372d",
+    "reviews/fullbook-figure-solution-20261024/12/pdf_checks.json": "64f028443c9c1f24ad508a8ad03145d6c31ed7eac91a8d4af213348b84c3d868",
+    "reviews/fullbook-figure-solution-20261024/ch12-independent-checks.json": "9372006d74ae96a2e0e13f19b108d632b6c6d0331501ffe5f68b8076c5349ef0",
+    "reviews/fullbook-figure-solution-20261024/packages/12-package.json": "89c61b4db8a9f640fdeb0e262289459ef02ea9cb2f5d7abbab6d9c3c64bc1092"
+  },
+  "visual_review": "reviews/fullbook-figure-solution-20261024/12/visual_editorial_review.json",
+  "unresolved_findings": [],
+  "release_status": "ready",
+  "review_scope": "展开露点、混合气体、Maxwell迭代、成核稳定性和临界因子；校正等面积图、压缩方向、液量比和露点路径。",
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/12/visual_editorial_review.json"
+}

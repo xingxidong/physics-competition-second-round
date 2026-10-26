@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "tag": "volume-mechanics",
+  "pages": 368,
+  "figure_count": 411,
+  "pdf_sha256": "eb2ee0053b0c0a84a5965c0880079857a851f10c80cc717fa952f8de63031005",
+  "chapters": [
+    {
+      "chapter": "01",
+      "first_page": 5,
+      "body_pages": 74,
+      "identical_reviewed_body_pages": 74,
+      "changed_pages": []
+    },
+    {
+      "chapter": "02",
+      "first_page": 79,
+      "body_pages": 61,
+      "identical_reviewed_body_pages": 61,
+      "changed_pages": []
+    },
+    {
+      "chapter": "03",
+      "first_page": 140,
+      "body_pages": 59,
+      "identical_reviewed_body_pages": 59,
+      "changed_pages": []
+    },
+    {
+      "chapter": "04",
+      "first_page": 199,
+      "body_pages": 53,
+      "identical_reviewed_body_pages": 53,
+      "changed_pages": []
+    },
+    {
+      "chapter": "05",
+      "first_page": 252,
+      "body_pages": 21,
+      "identical_reviewed_body_pages": 21,
+      "changed_pages": []
+    },
+    {
+      "chapter": "06",
+      "first_page": 273,
+      "body_pages": 28,
+      "identical_reviewed_body_pages": 28,
+      "changed_pages": []
+    },
+    {
+      "chapter": "07",
+      "first_page": 301,
+      "body_pages": 37,
+      "identical_reviewed_body_pages": 37,
+      "changed_pages": []
+    },
+    {
+      "chapter": "08",
+      "first_page": 338,
+      "body_pages": 31,
+      "identical_reviewed_body_pages": 31,
+      "changed_pages": []
+    }
+  ],
+  "errors": [],
+  "changed_body_pages": [],
+  "blank_pages": []
+}

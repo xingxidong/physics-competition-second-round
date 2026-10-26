@@ -1,0 +1,61 @@
+\section{相干性、膜系与周期介质}
+场始终按复振幅相加，探测器测量的却是时间或系综平均。
+若两束光的复包络为$U_1,U_2$，定义
+$\Gamma_{12}=\langle U_1^*U_2\rangle,\ 
+\gamma_{12}=\Gamma_{12}/\sqrt{I_1I_2}$，$I_i=\langle|U_i|^2\rangle$，
+便有
+\[
+ I=I_1+I_2+2\sqrt{I_1I_2}\Re(\gamma_{12}\e^{\ii\delta}),\qquad
+ \mathcal V=\frac{2\sqrt{I_1I_2}}{I_1+I_2}|\gamma_{12}|\le1 .
+\]
+扫描$\delta$且$I_i,\gamma_{12}$近似不变时，余弦项可取$\pm|\gamma_{12}|$，
+所以$I_{\max,\min}=I_1+I_2\pm2\sqrt{I_1I_2}|\gamma_{12}|$。
+代入$\mathcal V=(I_{\max}-I_{\min})/(I_{\max}+I_{\min})$便得到上式；
+上界来自$|\gamma_{12}|\le1$及$2\sqrt{I_1I_2}\le I_1+I_2$。
+不相干叠加是交叉项平均为零；不是叠加原理失效。
+若偏振不同，还要在交叉项乘两偏振矢量的内积。
+\Ofig{t07}{
+\draw[thick](0,-.9)--(0,.9);
+\fill(0,.55)circle(2pt)node[left]{$1$};\fill(0,-.55)circle(2pt)node[left]{$2$};
+\draw[DeepBlue](0,.55)--(4,.35); \draw[TextGray](0,-.55)--(4,.35);
+\draw(4,-1)--(4,1)node[above]{$I(\delta)$};
+\node[right,align=left]at(4.6,.1){$\gamma_{12}$：统计相关\\$\delta$：受控传播相位};
+}{相位差可被几何路径扫描，条纹能见度还取决于源的统计相关和强度平衡。}
+空间相干由扩展源不同点的相位平均决定。均匀一维不相干源宽$b$、距离$R$，
+双孔间距$d$时，源坐标$X$贡献的相位差为$kdX/R$，各点强度相同且彼此不相干，故
+\[
+ \gamma=\frac1b\int_{-b/2}^{b/2}\e^{\ii kdX/R}\dd X
+ =\frac{\sin(kbd/(2R))}{kbd/(2R)}
+ =\operatorname{sinc}\!\left(\frac{\pi bd}{\lambda R}\right).
+\]
+这里$\operatorname{sinc}u=\sin u/u$；
+第一零点为$d=\lambda R/b$，并非所有源都只有一个普适的“相干长度”。
+时间相干是功率谱的归一化傅里叶变换：
+$\gamma(\tau)=\int S(\omega)\e^{-\ii\omega\tau}\dd\omega/\int S(\omega)\dd\omega$。
+粗略$\ell_c\sim c/\Delta\nu\sim\lambda^2/\Delta\lambda$，
+但数值系数依赖谱形及使用全宽、均方宽还是半高宽。
+
+正入射于非磁、无吸收的两均匀介质界面，采用同一切向电场正方向，
+$r_{12}=(n_1-n_2)/(n_1+n_2)$、$t_{12}=2n_1/(n_1+n_2)$；
+$r_{21}=-r_{12},\ t_{12}t_{21}=1-r_{12}^2$。
+$r,t$是\emph{振幅系数}，功率$R=|r|^2,T=(n_2/n_1)|t|^2$。
+斜入射要改用相应TE/TM导纳，不能不加定义地沿用同一“透射率”。
+
+对一层均匀膜，也可用连续状态$(E,H)^{\mathsf T}$。
+在时间因子$\e^{-\ii\omega t}$下，正向传播矩阵为
+\[
+ P_j=\begin{pmatrix}\cos\delta_j&\ii\sin\delta_j/Y_j\\
+ \ii Y_j\sin\delta_j&\cos\delta_j\end{pmatrix},
+ \qquad \delta_j=k_0n_jd_j,\quad Y_j=n_j/Z_0 .
+\]
+这个矩阵可由两向行波直接导出：
+$E(z)=E_+\e^{ik_jz}+E_-\e^{-ik_jz}$，
+$H(z)=Y_j(E_+\e^{ik_jz}-E_-\e^{-ik_jz})$。
+在$z=0$解得$E_\pm=[E(0)\pm H(0)/Y_j]/2$，
+再代入$z=d_j$，把指数的和、差分别写成$2\cos\delta_j$和$2i\sin\delta_j$，
+即得到矩阵的两行。其行列式是$\cos^2\delta_j+\sin^2\delta_j=1$，
+界面由切向场连续自动纳入。
+若改用两向行波幅$(E_+,E_-)$，必须把两边导纳的基变换也写出；
+矩阵元素的共轭关系来自有条件的互易、无损和规范，不能推出$|r'|=-|r|$这种不可能的等式。
+\input{advanced/h5-e07.tex}
+\input{advanced/h5-e08.tex}

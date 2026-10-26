@@ -1,0 +1,230 @@
+{
+  "status": "passed",
+  "artifacts": {
+    "20": {
+      "chapter-20-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第20章_交流电_含详解.pdf",
+        "sha256": "91e124b529cc6613d515413bf40071bc2a490dfc85f8cf2d98b552b678738ba7",
+        "pages": 39,
+        "figures": 78,
+        "status": "sample_reviewed"
+      },
+      "chapter-20-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第20章_交流电_无解答.pdf",
+        "sha256": "6d07d17cd63c2769940695bd540fb6285b8980b165240e0cb923031fde0a5c81",
+        "pages": 10,
+        "figures": 24,
+        "status": "sample_reviewed"
+      }
+    },
+    "21": {
+      "chapter-21-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第21章_光波与光线_含详解.pdf",
+        "sha256": "3efe1122004341fb5e3fb255efdfcefaf936b61d0966fc20e7565b31f1156879",
+        "pages": 42,
+        "figures": 82,
+        "status": "sample_reviewed"
+      },
+      "chapter-21-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第21章_光波与光线_无解答.pdf",
+        "sha256": "e343b7b40e70817c48dbcb64ac78fe76a697d82f88187265cee54c09b830aa7f",
+        "pages": 10,
+        "figures": 24,
+        "status": "sample_reviewed"
+      }
+    },
+    "22": {
+      "chapter-22-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第22章_光学成像_含详解.pdf",
+        "sha256": "2eae034cae28baccd2998b987fb409299d81e7691d8980b0adbafee24e69a04b",
+        "pages": 46,
+        "figures": 82,
+        "status": "sample_reviewed"
+      },
+      "chapter-22-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第22章_光学成像_无解答.pdf",
+        "sha256": "def705534ddbb721ca8624b41bbe68d75f026ad900265bb3416e6ab5a0e56919",
+        "pages": 11,
+        "figures": 24,
+        "status": "sample_reviewed"
+      }
+    },
+    "23": {
+      "chapter-23-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第23章_光学仪器_含详解.pdf",
+        "sha256": "cbde1cc88b9df633e0ca44a7fc8d41d70e7c6268ba87e0de67d0fc711e3670ac",
+        "pages": 45,
+        "figures": 70,
+        "status": "sample_reviewed"
+      },
+      "chapter-23-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第23章_光学仪器_无解答.pdf",
+        "sha256": "fe514eef31e53eccc2b703492e74e98c0d21ba1884db2cb1f9d9393a890b685c",
+        "pages": 10,
+        "figures": 18,
+        "status": "sample_reviewed"
+      }
+    },
+    "24": {
+      "chapter-24-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第24章_光的干涉与偏振_含详解.pdf",
+        "sha256": "988e05590273eb53fc478549a1a6c2ed99d9d767b5b63af7480a3373b57583fb",
+        "pages": 47,
+        "figures": 105,
+        "status": "sample_reviewed"
+      },
+      "chapter-24-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第24章_光的干涉与偏振_无解答.pdf",
+        "sha256": "6b2c259963622883fdb5f98a6e7b429198c7966a8eacb7f14a21bf28134b8c8e",
+        "pages": 12,
+        "figures": 30,
+        "status": "sample_reviewed"
+      }
+    }
+  },
+  "editable_sources": {
+    "20": {
+      "path": "第20章_可编辑TeX与TikZ源码.zip",
+      "sha256": "f8845678916100ded144b5a1cc083cc60794cbe8317edde43bd80943acfbc24e"
+    },
+    "21": {
+      "path": "第21章_可编辑TeX与TikZ源码.zip",
+      "sha256": "f7261e6d4acbbfd210c1dcf1ac8526de181740818d585e72ffdabe26bd5c2ac2"
+    },
+    "22": {
+      "path": "第22章_可编辑TeX与TikZ源码.zip",
+      "sha256": "aece9f9236eeb82748bfc52855b7831820f240186efb87de312622a620bbbacc"
+    },
+    "23": {
+      "path": "第23章_可编辑TeX与TikZ源码.zip",
+      "sha256": "e7f5335cf3beda2e155d8222558ca8808ba0dd42843dba35ce0f24660616ee47"
+    },
+    "24": {
+      "path": "第24章_可编辑TeX与TikZ源码.zip",
+      "sha256": "d752ba70c55d73d10730243d0b35277e86efeb61d5909f9fa29c7a407de738db"
+    }
+  },
+  "collection": {
+    "path": "output/pdf/二轮/审阅样章/第20—24章_图文与解答修订合集.zip",
+    "sha256": "c523fa2ed47779b12db5b56ec37b1860e202db896065e405b8053bba6ed2935e",
+    "files": 17,
+    "manifest": {
+      "高中物理竞赛二轮讲义_第20章_交流电_含详解.pdf": "91e124b529cc6613d515413bf40071bc2a490dfc85f8cf2d98b552b678738ba7",
+      "高中物理竞赛二轮训练_第20章_交流电_无解答.pdf": "6d07d17cd63c2769940695bd540fb6285b8980b165240e0cb923031fde0a5c81",
+      "第20章_可编辑TeX与TikZ源码.zip": "f8845678916100ded144b5a1cc083cc60794cbe8317edde43bd80943acfbc24e",
+      "高中物理竞赛二轮讲义_第21章_光波与光线_含详解.pdf": "3efe1122004341fb5e3fb255efdfcefaf936b61d0966fc20e7565b31f1156879",
+      "高中物理竞赛二轮训练_第21章_光波与光线_无解答.pdf": "e343b7b40e70817c48dbcb64ac78fe76a697d82f88187265cee54c09b830aa7f",
+      "第21章_可编辑TeX与TikZ源码.zip": "f7261e6d4acbbfd210c1dcf1ac8526de181740818d585e72ffdabe26bd5c2ac2",
+      "高中物理竞赛二轮讲义_第22章_光学成像_含详解.pdf": "2eae034cae28baccd2998b987fb409299d81e7691d8980b0adbafee24e69a04b",
+      "高中物理竞赛二轮训练_第22章_光学成像_无解答.pdf": "def705534ddbb721ca8624b41bbe68d75f026ad900265bb3416e6ab5a0e56919",
+      "第22章_可编辑TeX与TikZ源码.zip": "aece9f9236eeb82748bfc52855b7831820f240186efb87de312622a620bbbacc",
+      "高中物理竞赛二轮讲义_第23章_光学仪器_含详解.pdf": "cbde1cc88b9df633e0ca44a7fc8d41d70e7c6268ba87e0de67d0fc711e3670ac",
+      "高中物理竞赛二轮训练_第23章_光学仪器_无解答.pdf": "fe514eef31e53eccc2b703492e74e98c0d21ba1884db2cb1f9d9393a890b685c",
+      "第23章_可编辑TeX与TikZ源码.zip": "e7f5335cf3beda2e155d8222558ca8808ba0dd42843dba35ce0f24660616ee47",
+      "高中物理竞赛二轮讲义_第24章_光的干涉与偏振_含详解.pdf": "988e05590273eb53fc478549a1a6c2ed99d9d767b5b63af7480a3373b57583fb",
+      "高中物理竞赛二轮训练_第24章_光的干涉与偏振_无解答.pdf": "6b2c259963622883fdb5f98a6e7b429198c7966a8eacb7f14a21bf28134b8c8e",
+      "第24章_可编辑TeX与TikZ源码.zip": "d752ba70c55d73d10730243d0b35277e86efeb61d5909f9fa29c7a407de738db",
+      "README.md": "cfefefeb00e7bcc3a6d177d669d06164f1e9f34d4fa5ec95b5fadd8cb3c342f4"
+    }
+  },
+  "manifests": {
+    "sample/xes-second-round/reviews/chapter-20-sample.json": "fdd9f6c5a32bf2c63fc851019e3aabcf9b12e17385db3dc60ee36b1c7f6ff084",
+    "sample/xes-second-round/reviews/chapter-21-sample.json": "674487d37e6626a803576e64023be48bf72b20eb13037e0a361d5b8c28fc4f51",
+    "sample/xes-second-round/reviews/chapter-22-sample.json": "74187929a6e0c94927adab1380d94278793f8d841e003a6be5b70005e5fcf399",
+    "sample/xes-second-round/reviews/chapter-23-sample.json": "3f96058e67dba3de1a14363dee6ce89c44bb720e28e2056b8ad25bc64c0d3748",
+    "sample/xes-second-round/reviews/chapter-24-sample.json": "21e1d586149eaba9405b8984f7760def859340647d3f3cd8153ef19cb6771ddb"
+  },
+  "evidence_sha256": {
+    "reviews/ch20-24-figure-solution-review-20261023/README.md": "9dad7a8bc4e7c2c1cdb9fa5f33cc66c1ace9c3d1b9eb9d3ded95738d43d68d56",
+    "reviews/ch20-24-figure-solution-review-20261023/prepare.py": "896439dd85ed620c5d9a7329dba83eea8639854e51a9b1c54669df190e6713ef",
+    "reviews/ch20-24-figure-solution-review-20261023/run_checks.py": "b99d7345d2531fdf13d789cedf14bd69c298fffbc56d13df3b0a392092874650",
+    "reviews/ch20-24-figure-solution-review-20261023/check_pdf.py": "574d259369ba7818936d8f7cb8e88b50c054d0f6b33e1a94cb93e22a905cd352",
+    "reviews/ch20-24-figure-solution-review-20261023/check_figure_coverage.py": "7688fe185c81bb8f83c34820679bd6cbc8c082abac5dcd25b3d1f839bed7550b",
+    "reviews/ch20-24-figure-solution-review-20261023/package_and_check.py": "88145af919e6b19289c8dde659277e29c5a9d410fbc3c36f2312f054f342e558",
+    "reviews/ch20-24-figure-solution-review-20261023/record_delivery.py": "70672669620fee1bcbdff74043db7201aa5667d624d9b9f4c4e615baac196da6",
+    "reviews/ch20-24-figure-solution-review-20261023/initial_state.json": "6d19af207e818dc811d1f1b897d453cc715bb544dfa40b2b6a6fc2a8bef0c067",
+    "reviews/ch20-24-figure-solution-review-20261023/before_inventory.json": "a8f7fc0c7e418094008bbe24aec880b097de6cf484422a61ab823c6d80b3e27f",
+    "reviews/ch20-24-figure-solution-review-20261023/source_changes.json": "98b5ea5233aafbb0d1afa533bbe1ffbe4ad8c75f937097ac8482a25ab18ba12f",
+    "reviews/ch20-24-figure-solution-review-20261023/changes.diff": "e4d53f8d5fab47c799ba3d2894161b4c815e2a8138fb3995151de0905ad7db56",
+    "reviews/ch20-24-figure-solution-review-20261023/physics_summary.json": "3f060729ac767d5998a49148e25ea4494b3c474b5ae2b760401daa0f29aad71f",
+    "reviews/ch20-24-figure-solution-review-20261023/new_geometry_checks.json": "55ffb28b86b10b352e10eef1e295e7efa721f97f8c9f69bd21d0a93f5900a04a",
+    "reviews/ch20-24-figure-solution-review-20261023/content_checks.json": "7cf0d2b20283feb16ac5b1e8bce9a9f8129c623a248b4f56d7783c11e56aad26",
+    "reviews/ch20-24-figure-solution-review-20261023/figure_coverage.json": "c0f44b1cf240a77d0142a776caeed2f95ff963d9f6b20b4a5959f70c761f6548",
+    "reviews/ch20-24-figure-solution-review-20261023/pdf_checks.json": "adcd0dba98545c55c7a67feb2ae226d58c885b5e53236c7428a9dbbd8be9ff30",
+    "reviews/ch20-24-figure-solution-review-20261023/visual_review.json": "db16fba0dce15c3ab96b1da17b5a8bfa756aca29f4040d6c1b1a07540d5d0314",
+    "reviews/ch20-24-figure-solution-review-20261023/visual_evidence_sha256.json": "d49025cf1c0b1a830380e8391308432454370f18a7f7692d0b826ebf4dd7d5cd",
+    "reviews/ch20-24-figure-solution-review-20261023/previous_chapters_check.json": "097a6099700327d64456de68cb48ab9740f1a76d369c017b6a3e6693839edf36",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter20_physics_checks.json": "09fdc116d65ea3800cab70eff6a831345bd80f72421a9eca58c3c7e05be528f0",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter21_physics_checks.json": "d09b56796e9e333b411e4b7864a05a8fe4897190c6ca3232f334c0fb3dd71c28",
+    "reviews/ch20-24-figure-solution-review-20261023/additional_physics_checks.json": "ba2388c81f74b147f0101663111812ab2f15aa112ade0dda4888d6e88e18db1b",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter22_physics_checks.json": "c67978877af4210e52cf93f6b6a9b954b143e51860c7b59a2f7c84055f01c5e1",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter23_physics_checks.json": "b39236380915847ecae1277f2bcb136e2735af2baaf44442f0f673cf3d00888c",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter24_physics_checks.json": "0ec79f19380d67fd4c766668b92e9c33c2677d80dd201914902cbc3fc680007f",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter20_package_checks.json": "9686c7a679c2eb5ba095b24ba225798b44a94bd510ecac11dd28a8328ceb58ae",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter21_package_checks.json": "f3eb637e8184b56db42fab17d6ee2bb8b36f841adb2218acbae3425bce8d53cd",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter22_package_checks.json": "f8384ed145baa6c828c299e7ba870b9e873ff4f42a3e71684005c6e31abb6ff0",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter23_package_checks.json": "d1ed37f8961f2f5ac76a29716cfb90ab6002e860c61dd772f6da14d1408b2e9a",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter24_package_checks.json": "3ff8d08de71b5ceab8b830052f8e663bca9bec8bda0f759305492d882ca99593",
+    "reviews/ch20-21-quality-review-20261021/check_physics.py": "d82f7cb975073e5aebbb87ed8459d9c0c38a3a2660094e181ee2393c10dd3e28",
+    "reviews/ch20-expanded-20261013/check_physics.py": "bbb135a1748a177baf4457b768938fa6adb3eb16f6831ead4c6665fc4ac3ad80",
+    "reviews/ch21-expanded-20261021/check_physics.py": "aa18407ab419182bac23620f101b4ff09123663e6dba205948957189aba7fbc0",
+    "reviews/ch22-expanded-20261023/check_physics.py": "b19b0eb4296ffdf4a738182cce85ef5ceb83ab5f486ca9e8f986b3bf109b86a0",
+    "reviews/ch23-expanded-20261023/check_physics.py": "1923b32e7e4ec4aca97a7802bf1f376a948d4e312560ad3977ff72335c042038",
+    "reviews/ch24-expanded-20261023/check_physics.py": "f8fed4e28c3b1be2176c0f5db55f2b76e0988c701a3440339e869934794e42d6"
+  },
+  "checked_links": [
+    "sample/xes-second-round/reviews/ch20-24-figure-solution-review-20261023/physics_summary.json",
+    "sample/xes-second-round/reviews/ch20-24-figure-solution-review-20261023/figure_coverage.json",
+    "sample/xes-second-round/reviews/ch20-24-figure-solution-review-20261023/content_checks.json",
+    "sample/xes-second-round/reviews/ch20-24-figure-solution-review-20261023/pdf_checks.json",
+    "sample/xes-second-round/reviews/ch20-24-figure-solution-review-20261023/visual_review.json",
+    "sample/xes-second-round/reviews/ch20-24-figure-solution-review-20261023/initial_state.json",
+    "sample/xes-second-round/reviews/ch20-24-figure-solution-review-20261023/final_delivery_checks.json",
+    "output/pdf/二轮/审阅样章/第20—24章图文与解答检查清单.md",
+    "output/pdf/二轮/审阅样章/第20—24章_图文与解答修订合集.zip",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第20章_交流电_含详解.pdf",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第20章_交流电_无解答.pdf",
+    "output/pdf/二轮/审阅样章/第20章_可编辑TeX与TikZ源码.zip",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第21章_光波与光线_含详解.pdf",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第21章_光波与光线_无解答.pdf",
+    "output/pdf/二轮/审阅样章/第21章_可编辑TeX与TikZ源码.zip",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第22章_光学成像_含详解.pdf",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第22章_光学成像_无解答.pdf",
+    "output/pdf/二轮/审阅样章/第22章_可编辑TeX与TikZ源码.zip",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第23章_光学仪器_含详解.pdf",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第23章_光学仪器_无解答.pdf",
+    "output/pdf/二轮/审阅样章/第23章_可编辑TeX与TikZ源码.zip",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第24章_光的干涉与偏振_含详解.pdf",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第24章_光的干涉与偏振_无解答.pdf",
+    "output/pdf/二轮/审阅样章/第24章_可编辑TeX与TikZ源码.zip",
+    "sample/xes-second-round/reviews/ch20-24-figure-solution-review-20261023/README.md",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第20章_交流电_含详解.pdf",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第20章_交流电_无解答.pdf",
+    "output/pdf/二轮/审阅样章/第20章_可编辑TeX与TikZ源码.zip",
+    "output/pdf/二轮/审阅样章/第20—24章图文与解答检查清单.md",
+    "sample/xes-second-round/reviews/ch20-24-figure-solution-review-20261023/README.md",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第21章_光波与光线_含详解.pdf",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第21章_光波与光线_无解答.pdf",
+    "output/pdf/二轮/审阅样章/第21章_可编辑TeX与TikZ源码.zip",
+    "output/pdf/二轮/审阅样章/第20—24章图文与解答检查清单.md",
+    "sample/xes-second-round/reviews/ch20-24-figure-solution-review-20261023/README.md",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第22章_光学成像_含详解.pdf",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第22章_光学成像_无解答.pdf",
+    "output/pdf/二轮/审阅样章/第22章_可编辑TeX与TikZ源码.zip",
+    "output/pdf/二轮/审阅样章/第20—24章图文与解答检查清单.md",
+    "sample/xes-second-round/reviews/ch20-24-figure-solution-review-20261023/README.md",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第23章_光学仪器_含详解.pdf",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第23章_光学仪器_无解答.pdf",
+    "output/pdf/二轮/审阅样章/第23章_可编辑TeX与TikZ源码.zip",
+    "output/pdf/二轮/审阅样章/第20—24章图文与解答检查清单.md",
+    "sample/xes-second-round/reviews/ch20-24-figure-solution-review-20261023/README.md",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第24章_光的干涉与偏振_含详解.pdf",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第24章_光的干涉与偏振_无解答.pdf",
+    "output/pdf/二轮/审阅样章/第24章_可编辑TeX与TikZ源码.zip",
+    "output/pdf/二轮/审阅样章/第20—24章图文与解答检查清单.md",
+    "sample/xes-second-round/reviews/ch20-24-figure-solution-review-20261023/README.md"
+  ],
+  "chapter_status_sha256": "6e31b4b3f816dcd4f0917d8f2e65b4d466227a6f341021c5dfb65b2cdcad97bc",
+  "unresolved_findings": [],
+  "release_status": "not_ready"
+}

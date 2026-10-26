@@ -1,0 +1,34 @@
+\Ospace{14\baselineskip}
+\begin{examplebox}{费马原理与光线方程的双向联系}
+在光滑、正折射率$n(r)$的各向同性介质中，证明固定端点的$\delta\int n\,\dd s=0$
+与$\dd(nt)/\dd s=\nabla n$等价；解释界面上怎样恢复Snell定律。
+\Ofig{e01q}{
+\draw[DeepBlue,thick]plot[domain=0:4,samples=40](\x,{.2*\x*(4-\x)});
+\draw[dashed]plot[domain=0:4,samples=40](\x,{.3*\x*(4-\x)});
+\fill(0,0)circle(1.5pt)node[left]{$A$};\fill(4,0)circle(1.5pt)node[right]{$B$};
+\draw[->](2,.8)--(2,1.2)node[above]{$\delta r$};
+}{固定端点，只在内部扰动路径；虚线不是另一条已知真实光线。}
+\end{examplebox}
+\begin{solution}
+图\ref{h5:fig:e01q}用任意参数$u$写$\mathcal S=\int n(r)|r_u|\,\dd u$。
+对路径求变分，有$\delta n=\nabla n\cdot\delta r$，
+$\delta|r_u|=t\cdot\partial_u\delta r$。
+分部积分后边界项$[nt\cdot\delta r]_A^B$因固定端点为零，
+余项为$\int[|r_u|\nabla n-\partial_u(nt)]\cdot\delta r\,\dd u$。
+扰动任意，基本引理给$\partial_u(nt)=|r_u|\nabla n$；
+除以$\dd s/\dd u=|r_u|$得到光线方程。
+反过来若光线方程成立，代回同一变分式，体积分和端点项都为零，
+故驻光程成立。这里证明的是驻值等价，不含二阶变分正定的结论。
+
+\Ofig{e01s}{
+\draw[thick](-1.7,0)--(3,0); \draw[dashed](.5,-1.2)--(.5,1.3)node[above]{$n_{\rm face}$};
+\draw[->,DeepBlue](-1,1)--(.5,0)--(1.5,-1);
+\draw[<->](.3,.15)--(1,.15)node[right]{$\delta r_\parallel$};
+\node at(-.9,.35){$n_1$};\node at(2,-.5){$n_2$};
+}{解图：交点沿界面变化时，两个分段光程的端点项必须相抵。}
+图\ref{h5:fig:e01s}界面交点可沿切向自由移动，
+两段变分边界项之和为$(n_1t_1-n_2t_2)\cdot\delta r_\parallel$。
+所以切向分量连续，$n_1\sin\theta_1=n_2\sin\theta_2$。
+法向分量一般有跳变，不能在折射率不连续处把普通导数形式直接当光滑方程使用。
+若只变分反射路径，同侧两段的切向条件给入射角等于反射角。
+\end{solution}

@@ -1,0 +1,51 @@
+\Mspace{12\baselineskip}
+\begin{examplebox}{整条直线上的热核}
+设$\kappa>0$，$u_t=\kappa u_{xx}$，$x\in\mathbb R$，
+$u(x,0)=f(x)$。推导热核解，验证方程、初值及总量守恒。
+先假定$f$为施瓦茨函数。
+\Mfig{e12q}{
+\Maxes{x}{u(x,0)}
+\draw[DeepBlue,thick,domain=-1.2:1.2,samples=70]plot({\x+2},{1.5*exp(-2*\x*\x)});
+\node at(3.6,1.6){$f(x)$};
+}{初始分布通过整条直线上的空间频率展开。}
+\end{examplebox}
+\begin{solution}
+按图\ref{h3:fig:e12q}对$x$变换，
+$\partial_t\widehat u=-\kappa k^2\widehat u$，
+故$\widehat u=e^{-\kappa k^2t}\widehat f$。
+插入$\widehat f$的积分式并完成高斯积分，得$t>0$时
+\[
+ u(x,t)=\int_{\mathbb R}K_t(x-x')f(x')\dd x',\qquad
+ K_t(z)=\frac{e^{-z^2/(4\kappa t)}}{\sqrt{4\pi\kappa t}}.
+\]
+具体地，核来自
+$(2\pi)^{-1}\int e^{-\kappa tk^2+ikz}\dd k$；
+可先对$z$求导、对$k$分部积分，求得
+$I'(z)=-zI(z)/(2\kappa t)$，再由$I(0)=\sqrt{\pi/(\kappa t)}$
+确定常数，不必未经说明地平移到复积分路径。
+\Mfig{e12s}{
+\draw[->](-3,0)--(3,0)node[right]{$z$};
+\draw[->](0,-.1)--(0,2)node[above]{$K_t$};
+\draw[DeepBlue,thick,domain=-2.7:2.7,samples=80]plot({\x},{sqrt(3/pi)*exp(-3*\x*\x)});
+\draw[TextGray,thick,domain=-2.7:2.7,samples=80]plot({\x},{sqrt(.75/pi)*exp(-.75*\x*\x)});
+\node[above left]at(-.65,.55){$t_1$};\node[right]at(1.1,.6){$t_2=4t_1$};
+\node[below]at(0,-.3){两曲线面积均为$1$};
+}{解图：热核随时间展宽、峰值降低，同时保留单位总量。}
+先求$\partial_zK_t=-zK_t/(2\kappa t)$，
+再得$\partial_z^2K_t=[-1/(2\kappa t)+z^2/(4\kappa^2t^2)]K_t$；
+时间导数由$\ln K_t=-\frac12\ln(4\pi\kappa t)-z^2/(4\kappa t)$给出
+\[
+ \partial_tK_t=\left(-\frac1{2t}+\frac{z^2}{4\kappa t^2}\right)K_t
+ =\kappa\partial_z^2K_t.
+\]
+高斯积分又给$\int K_t=1$，
+$\int zK_t=0,\ \int z^2K_t=2\kappa t$，与图\ref{h3:fig:e12s}一致。
+在连续点$x$，把$u-f(x)=\int K_t(z)[f(x-z)-f(x)]\dd z$
+拆成$|z|<\delta$和其外两部分：内侧用连续性控制，外侧高斯尾随$t\to0$趋零，
+故$u(x,t)\to f(x)$。这也解释了热核为何是近似恒等核。
+再交换积分，有$\int u(x,t)\dd x=\int f$。
+对$L^1$或$L^2$初值，卷积仍可定义，并分别在相应范数下恢复初值。
+核在任意$t>0$处处为正，故这个扩散模型没有有限传播前沿；
+$\sqrt{2\kappa t}$给出脉冲扩散的空间尺度。
+\end{solution}
+

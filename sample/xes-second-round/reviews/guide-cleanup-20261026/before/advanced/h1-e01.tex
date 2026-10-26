@@ -1,0 +1,35 @@
+\Hspace{10\baselineskip}
+\begin{examplebox}{六个顶点的十二个独立约束}
+六个质点固定在同一刚性椭球的六个轴端点，分别记为$A,A'$、$B,B'$、$C,C'$。
+三条轴长分别为$2a,2b,2c>0$。
+椭球可整体平移、转动。用六个位矢写出十二个独立标量约束，并解释自由度。
+\Hfig{e01q}{
+ \draw(0,0)ellipse(1.6 and .8);\draw[thick](-1.6,0)--(1.6,0);
+ \draw[thick](-.6,-.6)--(.6,.6);\draw[dashed](0,-1.2)--(0,1.2);
+ \foreach \x/\y/\s in{1.6/0/A,-1.6/0/{A'},.6/.6/B,-.6/-.6/{B'},0/1.2/C,0/-1.2/{C'}}{\fill(\x,\y)circle(2pt)node[above right]{$\s$};}
+ \node at(3,0){$\vect u\perp\vect v\perp\vect w$};
+}{三对端点的中点相同，半轴相互垂直。}
+\end{examplebox}
+\begin{solution}
+图\ref{h1:fig:e01q}的轴长与正交关系应保持，但中心不应固定在实验室原点。
+先要求三个中点相同：
+\[
+ \vect r_A+\vect r_{A'}=\vect r_B+\vect r_{B'},\qquad
+ \vect r_A+\vect r_{A'}=\vect r_C+\vect r_{C'}.
+\]
+这是六个标量方程。再定义$\vect u=(\vect r_A-\vect r_{A'})/2$，
+$\vect v=(\vect r_B-\vect r_{B'})/2$，$\vect w=(\vect r_C-\vect r_{C'})/2$，
+增加六个方程
+\[
+ u^2=a^2,\quad v^2=b^2,\quad w^2=c^2,\qquad
+ \vect u\cdot\vect v=\vect v\cdot\vect w=\vect w\cdot\vect u=0.
+\]
+\Hfig{e01s}{
+ \draw[->](0,0)--(1.6,.5)node[right]{$\vect u$};\draw[->](0,0)--(-.6,1.2)node[above]{$\vect v$};
+ \draw[->](0,0)--(.3,-1)node[below]{$\vect w$};\fill(0,0)circle(2pt)node[left]{$O$};
+ \node[align=left]at(3.8,.3){中心：3个坐标\\正交标架：3个转角};
+}{解图：中心与正交标架构成六个局部独立参数。}
+图\ref{h1:fig:e01s}给出局部参数化，说明约束的秩是$18-6=12$。
+即使$a=b$，带有标签的六点仍定义一个刚性标架；不能把几何轴对称误当作质点标记的自由度减少。
+若另外把椭球固定在空间，需再补六个约束，那是不同模型。
+\end{solution}

@@ -1,0 +1,70 @@
+\subsection{电荷的功、广义势与正则动量}
+对点电荷，磁力与瞬时速度垂直，动能变化率只由电场给出：
+$\dot T=q\vect E\cdot\vect v$。代入势表示，
+\[
+ \dot T=-q\vect v\cdot\nabla\varphi
+ -q\vect v\cdot\partial_t\vect A.
+\]
+沿粒子轨道的全导数为
+$\dd\varphi/\dd t=\partial_t\varphi+\vect v\cdot\nabla\varphi$。
+整理得到
+\[
+ \frac{\dd(T+q\varphi)}{\dd t}
+ =q(\partial_t\varphi-\vect v\cdot\partial_t\vect A).
+\]
+偏导数中的速度视为独立参量固定，不能把$\partial_t(\vect v\cdot\vect A)$与沿轨道的全导数混为一谈；全导数还会含粒子加速度以及空间随体变化。
+
+力的分量也可逐项整理。令机械动量$\vect p=m\vect v$，使用
+$(\vect v\times\nabla\times\vect A)_i
+=\sum_jv_j\partial_iA_j-\sum_jv_j\partial_jA_i$，则
+\[
+ \dot p_i=-q\partial_i\varphi-q\partial_tA_i
+ +q\sum_jv_j\partial_iA_j-q\sum_jv_j\partial_jA_i.
+\]
+加上$q\dd A_i/\dd t=q\partial_tA_i+q\sum_jv_j\partial_jA_i$，恰好消去后一组项，得到
+\[
+ \frac{\dd P_i}{\dd t}=-\partial_i\mathcal V,\qquad
+ P_i=p_i+qA_i,\qquad
+ \mathcal V=q(\varphi-\vect v\cdot\vect A).
+\]
+$\mathcal V$是依赖速度的广义势，$\vect P$为正则动量，$T+q\varphi$为非相对论哈密顿量的值。广义势本身不是全部真实储能，而是组织运动方程的一种函数。
+
+拉格朗日量
+$\mathcal L=T+q\vect v\cdot\vect A-q\varphi=T-\mathcal V$，
+其欧拉--拉格朗日方程直接给出上述洛伦兹运动方程。勒让德变换时，
+$\vect P\cdot\vect v-\mathcal L=T+q\varphi$，速度耦合项相消。若使用正则变量作为独立变量，真正的哈密顿函数应写成
+\[
+ H(\vect r,\vect P,t)=\frac{|\vect P-q\vect A|^2}{2m}+q\varphi.
+\]
+把这个函数对$\vect P$求偏导恢复$\vect v$，对位置求偏导恢复$\dot{\vect P}$，是检验其正确性的另一条路径。不能一边把$\vect P$当独立变量，一边又把机械动量$m\vect v$误当成不依赖位置的同一个变量。
+
+相对论情况下，机械动量$\vect p=\gamma m\vect v$，机械总能量$W_{\rm mech}=\gamma mc^2$。带电粒子的拉格朗日量为
+$-mc^2\sqrt{1-v^2/c^2}+q\vect v\cdot\vect A-q\varphi$，
+而
+\[
+ \vect P=\vect p+q\vect A,\qquad
+ H=\sqrt{m^2c^4+c^2|\vect P-q\vect A|^2}+q\varphi.
+\]
+静质量能是常量，减去它后可与动能形式比较。功率关系$\dot W_{\rm mech}=q\vect E\cdot\vect v$仍成立，正则分量的守恒也仍来自所选规范下的空间对称性。
+
+若势不显含时间，$H$守恒；若不显含某个位置坐标，相应正则动量守恒。静电场可以在合适规范中使用机械能与电势能之和；纯静磁场则连动能本身都不变。某些静磁场中$mv_x+qA_x$守恒、$mv_x$却变化，正是机械动量与势项之间的补偿。
+
+规范变换会让拉格朗日量增加$q\dd\chi/\dd t$，不改变运动方程，却改变正则量：
+$\vect P'=\vect P+q\nabla\chi$，
+$H'=H-q\partial_t\chi$。因此$q\vect A$不能单独当成一份可测量、与规范无关的场动量。电磁场真正的动量密度将在后续用$\vect E,\vect B$给出；粒子正则动量中的势项与整个场体系的动量不能直接画等号。
+
+解题时，守恒量的选择不是一种形式偏好，而是具体降低未知数的工具。例如$\vect A=f(y)\uvec x$只随$y$变化时，$P_x$固定，动能固定，速度分量由两条代数关系约束，二维轨道便能化为一维转向问题。若再有均匀电场，可以选择仍不显含$x$的规范，继续使用轴向正则动量；相对论能量与机械动量的关系又决定哪些转向点在速度小于$c$的限制下真正可达。
+
+必须同时检查守恒量和初始值。只给一个“常量”而不由初始位置、速度和势值确定它，无法选出具体轨道。若更换原点或规范，常量的表达式可能改变，但代入初始值以后还原出的机械速度应相同。粒子沿闭合轨道一周的可测量净功、磁通和周期，同样应与表示方式无关。
+
+最后，外场给定的粒子问题与场荷完全自洽的体系不同。若忽略粒子自身辐射，外场能量由外部装置维持，粒子能量增长不意味着系统凭空生能。若把粒子辐射也计入，入射场做功还须补偿向外的能流；守恒应扩展到粒子、场与维持场源的装置。保持研究对象范围一致，才能用正则形式与直接力学形式得到同一个能量判断。
+\subsection{角向对称性与感应角动量}
+空间对称性不限于直角坐标的平移。轴对称磁场中，可选$\vect A=A_\varphi(r,t)\uvec\varphi$且各势不显含角坐标$\varphi_{\rm az}$。柱坐标拉格朗日量对角速度求导给
+\[
+ P_{\varphi_{\rm az}}=mr^2\dot\varphi_{\rm az}+qrA_\varphi.
+\]
+这个量是正则角动量，保留的是绕轴旋转对称性。径向运动时$r$也变化，不能把它误写成$m\dot\varphi_{\rm az}+qA_\varphi$；角动量的量纲和坐标中的半径因子都需要同时检查。相对论时第一项改为$\gamma mr^2\dot\varphi_{\rm az}$，结论仍成立。
+
+例如粒子被无摩擦地约束在半径$r$的圆环上，初始静止，轴向磁场从零缓慢增加到$B$。对称规范$A_\varphi=Br/2$给守恒量初值零，故$mrv_\varphi+qBr^2/2=0$，非相对论末速度为$-qBr/(2m)$。直接由法拉第定律，环上的感生场$E_\varphi=-r\dot B/2$，沿切向积分运动方程$m\dot v_\varphi=qE_\varphi$得到同一个结果。
+
+末动能为$q^2B^2r^2/(8m)$，它来自建立磁场时的感生电场做功，磁场本身始终不给单电荷做功。约束力只限制径向，不沿运动方向做功。这个例子同时核对了正则角动量、感应方向与能量来源，也说明“磁场增长后粒子开始运动”必须把建立过程的电场一起纳入。

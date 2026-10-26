@@ -1,0 +1,157 @@
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<10\baselineskip\newpage\fi
+\section{分层训练}
+\begin{definitionbox}{训练顺序与图文要求}
+A类练25.1—25.7检查孔径、零点、单位和波带；B类练25.8—25.20连接有限宽度、斜入射、采样及成像模型；C类练25.21—25.24要求建立复透射率并核对连续相量。解答须引用题图，标出所用边界、路径、坐标与相位正方向，再用解图检验结论。
+\end{definitionbox}
+\begin{practicebox}{A｜平屏上暗纹的精确几何}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:01}
+\label{r2ch25:pr:01}
+均匀单缝宽 $a=10.0\,\mu$m，波长 $500\,$nm，平屏距缝 $L=2.00\,$m。确认远场条件，求第一暗纹的精确屏坐标及近轴近似值，比较相对偏差。屏垂直缝的法线。
+\DFfig{p01q}{\DFslit{$10.0\,\mu$m}{平屏 $x=L\tan\theta$\\第一零点 $a\sin\theta=\lambda$}}{练25.1：角坐标与平屏长度之间还需一次几何换算。}
+\end{practicebox}
+\begin{practicebox}{A｜矩孔与中央亮区方向}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:02}
+\label{r2ch25:pr:02}
+矩孔宽 $a=.300\,$mm、高 $b=.100\,$mm，$\lambda=600\,$nm，焦距 $.200\,$m。求焦面中央亮区沿 $x,y$ 方向的第一零点间全宽，指出哪个方向较长，并写出归一化强度函数。
+\DFfig{p02q}{\DFrect}{练25.2：孔面 $\xi,\eta$ 分别对应焦面 $x,y$。}
+\end{practicebox}
+\begin{practicebox}{A｜传播条件与缺级条件分开检查}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:03}
+\label{r2ch25:pr:03}
+法向照明光栅，$d=2.00\,\mu$m，$a=.500\,\mu$m，$\lambda=600\,$nm。列出 $|\theta|<90^\circ$ 内非零阵列主极大的级次，求二级方向及其包络强度因子，判断是否发生缺级。
+\DFfig{p03q}{\DFgrating{$2.00\,\mu$m}{$a/d=1/4$\\$\lambda=600\,$nm}}{练25.3：先列可传播级次，再检查包络零点。}
+\end{practicebox}
+\begin{practicebox}{A｜受光缝数加倍}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:04}
+\label{r2ch25:pr:04}
+同一光栅周期、缝宽和单缝入射强度保持不变，使等振幅受光缝数由10增至20。在远离缺级且包络慢变的同一级，峰值、第一零点全宽、理想分辨本领和该窄主峰附近积分功率的量级分别如何变化？
+\DFfig{p04q}{\DFpeak{$\Delta\theta\propto1/N$}{每缝入射强度固定\\新增缝同时新增功率}}{练25.4：固定的是每缝照明，不能误作固定全部入射功率。}
+\end{practicebox}
+\begin{practicebox}{A｜艾里斑半径与直径}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:05}
+\label{r2ch25:pr:05}
+圆孔直径 $5.00\,$cm，理想焦距 $.500\,$m，波长 $650\,$nm。求第一暗环的焦面半径和直径，并写出第一暗环的角半径。
+\DFfig{p05q}{\DFpupil{$5.00\,$cm}{$r_1$}}{练25.5：按圆孔公式求半径，再确定题目要求的长度定义。}
+\end{practicebox}
+\begin{practicebox}{A｜连续相位倾斜}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:06}
+\label{r2ch25:pr:06}
+宽 $a$ 的全透单缝乘以相位因子 $\e^{\ii K\xi}$，其中 $|K|<k$。在方向变量 $q=k\sin\theta$ 下求远场强度函数、中心方向及相邻第一零点方向，比较其与原单缝在 $q$ 坐标中的宽度。
+\DFfig{p06q}{\DFtilt}{练25.6：孔面上每一点都遵循连续相位斜坡。}
+\end{practicebox}
+\begin{practicebox}{A｜开三带与开四带}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:07}
+\label{r2ch25:pr:07}
+平面波照明圆孔，在轴上点 $P$ 观察。孔先恰好开放前三个半波带，再扩大至开放前四带。采用常权重菲涅耳模型，求两次轴上强度与无遮挡自由场之比，说明孔扩大是否一定使该点更亮。
+\DFfig{p07q}{\DFdisk{$\rho_3\to\rho_4$}{观察点 $P$ 固定}}{练25.7：改变的是孔边界，波带划分与观察点均保持不变。}
+\end{practicebox}
+
+\begin{practicebox}{B｜双缝包络内的主级计数}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:08}
+\label{r2ch25:pr:08}
+两个相同矩形缝，缝宽 $a$、中心距 $d=5a$，均匀同相照明。求单缝中央包络内部 $|a\sin\theta/\lambda|<1$ 的非零干涉主级数，解释包络边界处的 $m=\pm5$，并说明主级方向与完整强度实际极值是否必然严格相同。
+\DFfig{p08q}{\DFdouble}{练25.8：按阵列主级计数；包络乘积可能使实际峰位偏移。}
+\end{practicebox}
+\begin{practicebox}{B｜有向角下的斜入射级次}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:09}
+\label{r2ch25:pr:09}
+光栅周期 $2.00\,\mu$m，波长 $500\,$nm，入射有向角 $i=20.0^\circ$。以 $+z$ 法线为共同参考，入射孔面相位为 $k\xi\sin i$。列出 $-90^\circ<\theta<90^\circ$ 的全部阵列主级，写出零级方向；假定缝足够窄，不考虑缺级。
+\DFfig{p09q}{\DFgrating{$d$}{入射相位 $k\xi\sin i$\\出射相位 $-k\xi\sin\theta$}}{练25.9：同一有向角约定决定光栅方程中的减号。}
+\end{practicebox}
+\begin{practicebox}{B｜有理缝宽比的缺级规律}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:10}
+\label{r2ch25:pr:10}
+光栅 $d=8.00\,\mu$m，$a/d=3/8$，波长 $500\,$nm，法向入射。求第一个正缺级及 $|\theta|<90^\circ$ 内非零阵列主级总数。说明为何不能把 $m=0$ 也视为缺级。
+\DFfig{p10q}{\DFgrating{$8.00\,\mu$m}{$a/d=3/8$\\端点 $\pm90^\circ$ 不计}}{练25.10：缺级需要 $3m/8$ 为非零整数。}
+\end{practicebox}
+\begin{practicebox}{B｜异级谱线重叠与包络}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:11}
+\label{r2ch25:pr:11}
+法向入射光栅周期 $2.00\,\mu$m，先取 $a=d/4$。波长 $400\,$nm 的三级与 $600\,$nm 的二级是否同方向？求各自相对于对应单缝中央强度的包络因子。若改为 $a=d/2$，原来同方向的两条谱线是否都仍有阵列主峰？
+\DFfig{p11q}{\DFgrating{$d$}{$3\lambda_1=2\lambda_2$\\分别检查两种波长的单缝因子}}{练25.11：同方向并不保证两谱线均有非零强度。}
+\end{practicebox}
+\begin{practicebox}{B｜有效受光宽度与理想光谱分辨}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:12}
+\label{r2ch25:pr:12}
+每毫米600条缝的光栅，实际相干受光宽 $12.0\,$mm，法向入射 $500\,$nm 光。在二级且无缺级时，求最小可分波长差和一侧第一零点角半宽。若继续增大入射狭缝宽度而光栅不变，实际分辨是否必然改善？
+\DFfig{p12q}{\DFpeak{$2\lambda/(Nd\cos\theta_2)$}{$W=12.0\,$mm\\实际被照亮部分参与求和}}{练25.12：图示全宽；本题要求其一半。}
+\end{practicebox}
+\begin{practicebox}{B｜有限照明下的互补不透明条}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:13}
+\label{r2ch25:pr:13}
+均匀平面波只照亮宽 $B=10a$ 的区域，中央放一宽 $a$ 的不透明条。忽略另一方向，求远场振幅。以同一单位面振幅和传播常数比较，正前方强度与互补狭缝是否相等？在什么区域可以近似相等？
+\DFfig{p13q}{\DFcomplement}{练25.13：自由场是有限宽 $B$ 的光束衍射场，正前方不能略去。}
+\end{practicebox}
+\begin{practicebox}{B｜圆盘阴影中心的亮斑}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:14}
+\label{r2ch25:pr:14}
+无限均匀平面波照明不透明圆盘，盘半径 $\rho_0$，轴上观察点距盘 $z$。采用常权重菲涅耳模型，求阴影轴心的复振幅与强度相对于无遮挡自由场的比。解释结果为何不意味着整个阴影都同样明亮。
+\DFfig{p14q}{\DFopaque}{练25.14：不透明盘内遮光、盘外透光，与圆孔互补。}
+\end{practicebox}
+\begin{practicebox}{B｜波带片的有限共轭}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:15}
+\label{r2ch25:pr:15}
+某波带片在指定波长下一级焦距 $.200\,$m，轴上点源物距 $.800\,$m，求一级实像距。再分别讨论物距等于焦距和小于焦距时该级出射波的曲率；其他级仍存在。
+\DFfig{p15q}{\DFzones{$a_s=.800\,$m}{$b$}}{练25.15：入射球面相位与波带片主级二次相位共同决定出射曲率。}
+\end{practicebox}
+\begin{practicebox}{B｜从瞳径推导像素采样条件}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:16}
+\label{r2ch25:pr:16}
+理想非相干成像镜头圆孔直径 $D=8.00\,$mm，焦距 $80.0\,$mm，波长 $500\,$nm。已知强度空间频率来自瞳面任意两点的横向波矢之差，推导其截止频率及均匀采样最大间距。$p=4.00\,\mu$m 是否足够？若不足，需要何种焦距才能满足采样条件，$D$ 不变？
+\DFfig{p16q}{\DFpixels}{练25.16：先找光学强度频带，再与采样频率的一半比较。}
+\end{practicebox}
+\begin{practicebox}{B｜波带片的色差容限}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:17}
+\label{r2ch25:pr:17}
+波带片设计波长 $\lambda_0=500\,$nm，焦距 $f_0$，共 $M=100$ 个半波带。固定观察面在 $f_0$，把最外缘相对于中心的失配相位限为 $|\Delta\Phi|\le\pi/4$。用二次相位模型求允许的精确波长区间和一阶相对容差。
+\DFfig{p17q}{\DFplanezones{$f_0$ 固定}}{练25.17：本题固定观察面，不能随波长重新移动到新焦点。}
+\end{practicebox}
+\begin{practicebox}{B｜孔径平移、转动与图样}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:18}
+\label{r2ch25:pr:18}
+均匀平面波照明任意有限孔径，完整孔径未被光束或透镜截断。在透镜后焦面观察。分别证明：孔径平移只改变傅里叶振幅的相位，孔径绕轴转动使强度图样同角转动。说明若照明不均匀，第一结论为何可能失效。
+\DFfig{p18q}{\DFrect}{练25.18：跟踪孔面坐标变换，焦面坐标由对应波矢确定。}
+\end{practicebox}
+\begin{practicebox}{B｜由散射角反求晶面间距}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:19}
+\label{r2ch25:pr:19}
+X射线波长 $.154\,$nm，探测器测得某晶面族一级散射角为 $50.0^\circ$。求晶面间距，并判断二级、三级是否满足布拉格传播条件；给出二级的散射角。暂不考虑结构因子消光。
+\DFfig{p19q}{\DFbragg{$d$ 待求}}{练25.19：探测器给的 $50.0^\circ$ 是 $2\theta_B$。}
+\end{practicebox}
+\begin{practicebox}{B｜望远镜与两星系的轨道位移}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:20}
+\label{r2ch25:pr:20}
+直径 $6.00\,$m 的理想天文望远镜每隔一段时间拍照，欲比较照片察觉银河系与仙女座星系绕公共质心的转动。给定距离 $r=1.42\times10^{11}\,$AU，质量分别 $M_1=2.5\times10^{11}M_\odot$、$M_2=3.6\times10^{11}M_\odot$，波长 $500\,$nm。
+(a) 补充模型：两星系作半径间距为 $r$ 的圆周相对运动，地球随银河系中心运动，观测瞬时相对速度完全横向；以角位移达到瑞利角为“察觉”标准。求时间间隔。
+(b) 若不补充这些条件，原给数据能否确定实际最短间隔？说明单点定位精度与两点分辨判据的区别。取 $G=6.67430\times10^{-11}$ SI，$M_\odot=1.98847\times10^{30}\,$kg，$1\,$AU$=1.495978707\times10^{11}\,$m，一年 $365.25\,$d。
+\DFfig{p20q}{\DFgalaxy}{练25.20：距离取相对圆轨道间距，观测基点随银河系运动；这是题设模型。}
+\end{practicebox}
+
+\begin{practicebox}{C｜折射率逐格变化的相位光栅}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:21}
+\label{r2ch25:pr:21}
+平行光法向通过厚 $d$ 的透明薄片，横向由 $2N$ 个相邻格组成，$N\ge1$ 为整数，每格宽 $a$。第 $j$ 格为 $ja\le y<(j+1)a$，折射率 $n_j=n_0+j\alpha a$，$j=0,\ldots,2N-1$。格内折射率恒定，忽略反射、吸收和界面振幅差。后置理想薄透镜焦距 $F$，在焦面坐标 $Y$ 观察。
+(a) 以 $u=kaY/F$、$\delta=k\alpha ad$ 写出强度函数，按 $\delta=0,Y=0$ 的强度归一化；
+(b) 求强度关于光轴 $Y=0$ 对称的充要条件；
+(c) 解释图样是否是无梯度图样的整体平移，指出包络与阵列各怎样改变。
+\DFfig{p21q}{\DFphasecells\par\DFlens[Y]{阶梯薄片}{$F$}}{练25.21：上图为折射率的逐格结构，下图为照明、透镜和焦面；横向坐标为 $y,Y$。}
+\end{practicebox}
+\begin{practicebox}{C｜六种半波带遮挡屏}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:22}
+\label{r2ch25:pr:22}
+平面波照明六种屏，在共同的轴上点 $P$ 观察，屏到 $P$ 距 $b$。白色透光、灰色不透光。以中心路程 $b$ 为基准，定义 $s=(r-b)/\lambda\simeq\rho^2/(2\lambda b)$；采用常权重菲涅耳模型。
+A开放整圆 $0\le s\le1/2$ 与整环 $3/4\le s\le1$；B只开整环 $1\le s\le5/4$；C开放右半平面；D开放中心整圆 $0\le s\le1/2$ 和右半环 $1/2\le s\le1$；E只遮整环 $1/2\le s\le3/4$；F的左下象限只开放 $1/2\le s\le1$ 的四分之一环，内圆部分与外侧部分均遮光，其余三象限全透。求六屏轴上复振幅和强度，相对于无遮挡自由场归一化。图上虚圆只帮助定位边界，不额外遮光。
+\DFfig{p22q}{\DFmasks}{练25.22：六种透光区逐一对应题干；所有边界半径均按 $\rho\propto\sqrt{s}$ 绘制。}
+\end{practicebox}
+\begin{practicebox}{C｜二值相位波带片的功率分配}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:23}
+\label{r2ch25:pr:23}
+二值相位波带片每周期的两类带各占一半“平方半径”区间，振幅透射率分别为 $1$ 和 $\e^{\ii\delta}$，均不吸收。忽略有限带数的边缘展宽，用周期傅里叶展开求零级与正负一级效率，求正一级效率最大的相位差。与开闭型振幅波带片比较，并核查所有级的总功率。
+\DFfig{p23q}{\DFPhasePlate}{练25.23：深浅带均透明，深带只附加相位；级次由平方半径上的周期展开确定。}
+\end{practicebox}
+\begin{practicebox}{C｜直边衍射的复振幅与过冲}
+\FullTwentyFiveBindNextFigure{full:c25:q:pr:24}
+\label{r2ch25:pr:24}
+平面波通过仅开放 $\xi>0$ 的直边屏，观察坐标及 $v=X\sqrt{2/(\lambda z)}$ 如图。利用菲涅耳积分 $C,S$，推导轴向截线的 $U/U_{\rm free}$ 和 $I/I_{\rm free}$。计算 $v=-1,0,1,2$ 的强度，并说明几何边界强度及亮侧过冲。可用 $C(1)=.7798934,S(1)=.4382591,C(2)=.4882534,S(2)=.3434157$。
+\DFfig{p24q}{\DFedge}{练25.24：$X>0$ 为几何亮侧，$X<0$ 为几何阴影侧，符号不能颠倒。}
+\end{practicebox}

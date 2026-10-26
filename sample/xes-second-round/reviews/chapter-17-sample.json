@@ -1,0 +1,80 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "guide-cleanup-20261026",
+  "chapter": 17,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 8,
+    "practices": 14,
+    "solutions": 22,
+    "figures": 54,
+    "training_figures": 14
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch17-currents.tex": "0067ba4c4ae2b3a1cc9f0951c319a5d109f54cf6cbd0fd4e302b8e33d8c7bc99",
+    "chapters/ch17-diagrams.tex": "b6b84a2c23f2fca1939ad5f858f3ee14744f099bdd8a757340dd7de3756f7195",
+    "chapters/ch17-examples.tex": "0d4e25d82f1023adc7783918e81d84f875d99da629761287d8a9649ea23af9e3",
+    "chapters/ch17-fields.tex": "e1029555699c57320ac44941f52abdd74c802be037877a0a78f297332939e2c2",
+    "chapters/ch17-guide.tex": "8d711f7f54abb96c9ffa785f021d52e83ccc6f77ad3c831188e277901f1171c0",
+    "chapters/ch17-media.tex": "4d9bfedf05d60222023a50639469c24f595b15d9fd056ff6359002d355577613",
+    "chapters/ch17-mobius-diagram.tex": "54f292a1b1c309d1b52a3bc28a7323dc7bc7a9737e147c5f37542d28c43a8278",
+    "chapters/ch17-practice.tex": "33512681b980567e85fef66a186f37586b59c11f3dea106d91ce08f160d5954a",
+    "chapters/ch17-problem-diagrams.tex": "a6c95fd4562d94953258c070ae2438f94c76b49bdf4b95c18f27b9a1a10295f5",
+    "chapters/ch17-review-figures.tex": "050cf7ddd76221aefd6915afb99c91f6820f2addedea1f3fadf10e168d25c5ee",
+    "chapters/ch17-solutions.tex": "88d262007e4aa4ab849acbf2c488359880b4ea5fd6b5130c5a7184fcf7534394",
+    "chapters/ch17-systems.tex": "5b33ee1134aee065edf68b71493416551f42c08e8c73ed3696c57fa284d091ed",
+    "chapters/ch17.tex": "8ee6f77892e4050d4dabfafe04e1a78449e7a461b4aa08060e8a8531446bc0bf",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第17章_静磁场_含详解.pdf",
+      "sha256": "13cffcaeb80dd7d253f141b66d39b60e4aaad9006b3585341f1dd71568735218",
+      "pages": 38,
+      "figures": 54,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第17章_静磁场_无解答.pdf",
+      "sha256": "fec1768427e6968ce310f369f88a1fbfa861710240987aa807334f4f4b027828",
+      "pages": 7,
+      "figures": 14,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第17章_可编辑TeX与TikZ源码.zip",
+    "sha256": "d6daf4d0639c53df9c069583d0ca250421ff28f776eee18b047fe354c093318d",
+    "files": 18,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "题目、解答和配图源逐题一致，沿用前一版独立物理检查；本轮不记作重跑。",
+    "report": "reviews/guide-cleanup-20261026/source_audit.json"
+  },
+  "prior_review": "reviews/guide-cleanup-20261026/before/review-records/chapter-17-sample.json",
+  "evidence_sha256": {
+    "reviews/guide-cleanup-20261026/source_audit.json": "ad78d3843fe60de56e924e0ecdcf963bc7e877a04a01b575dd33811854283a83",
+    "reviews/guide-cleanup-20261026/17/pdf_checks.json": "9e316be4cb335d999910d48dac44e33b1b022cd2c42f5015310f26161119e407",
+    "reviews/guide-cleanup-20261026/17/layout_continuity.json": "eadcd6cafeee942dc2f5e5568d498cd42f13c1edff2d935953207f0e1718e476",
+    "reviews/guide-cleanup-20261026/visual_review.md": "50b06f037bf7c84f06656bc487d067473c1b8811604d8b3eae4f320ac84a1b90",
+    "reviews/guide-cleanup-20261026/packages/17-package.json": "3e08d6a51c8a499a369877b009d1860458be8cefcbb4e05bb88e084988f43342"
+  },
+  "visual_review": "reviews/guide-cleanup-20261026/visual_review.md",
+  "unresolved_findings": [],
+  "release_status": "published",
+  "review_scope": "删除导学、自检与训练安排，具体物理条件并入正文；题目、解答和TikZ图源保持完整，复核当前分页与独立源码编译。",
+  "editorial_review": "reviews/guide-cleanup-20261026/REVISION.md"
+}

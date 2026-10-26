@@ -1,0 +1,46 @@
+\Qspace{16\baselineskip}
+\begin{practicebox}{B｜连续Stern--Gerlach测量与相干复合}
+已制备$|z+\rangle$，再用沿$n=(\sin\theta,0,\cos\theta)$的装置分束。
+(1)只保留$n+$，求它被选中的概率及之后测得$z+$的条件、总概率。
+(2)若两束都保留但测量记录被舍弃，求最后$z+$概率。
+(3)若两路径保持相干并精确逆转分束过程，结果如何？
+\Qfig{p13q}{
+\node[draw](z)at(0,0){$z+$};\node[draw](n)at(2,0){SG$_n$};
+\draw[->](z)--(n);\draw[->](n)--(4,.8)node[right]{$n+$};
+\draw[->](n)--(4,-.8)node[right]{$n-$};
+\node at(5.8,0){再测$z$};
+}{是否筛选、记录或相干复合，决定同样的两条路径怎样参与计算。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+图\ref{h6:fig:p13q}有
+$|\langle n+|z+\rangle|^2=\cos^2(\theta/2)$。
+选择$n+$后输出为$|n+\rangle$，
+再得$z+$的条件概率仍为$\cos^2(\theta/2)$，
+两次均成功的总概率为$\cos^4(\theta/2)$。
+\Qfig{p13s}{
+\node[draw](a)at(0,0){$z+$};\node[draw](b)at(2,0){分束};
+\node[draw](c)at(5,0){逆过程};
+\draw[->](a)--(b);\draw[DeepBlue](b)--(3.5,.8)--(c);
+\draw[DeepBlue](b)--(3.5,-.8)--(c);
+\draw[->](c)--(6.4,0)node[right]{$z+$};
+}{解图：保持相对相位并施加逆幺正过程，两个振幅恢复初态。}
+若测量已使两路径去相干而不筛选，必须相加概率：
+$p(z+)=\cos^4(\theta/2)+\sin^4(\theta/2)=(1+\cos^2\theta)/2$。
+这可由$\rho'=\sum_{\pm}P_{n\pm}|z+\rangle\langle z+|P_{n\pm}$计算。
+进一步令$c=\cos(\theta/2),s=\sin(\theta/2)$，取
+$|n-\rangle=(-s,c)^{\rm T}$，则输入态为$c|n+\rangle-s|n-\rangle$。
+装置记录使联合态变成$c|n+\rangle|M_+\rangle-s|n-\rangle|M_-\rangle$。
+若两记录正交，忽略装置便消去交叉项，这正是上面的概率相加。
+若记录仅部分可分辨，令$q=\langle M_-|M_+\rangle$，直接投影到$z+$得到
+\[
+ p(z+)=c^4+s^4+2c^2s^2\Re q
+ =\frac{1+\cos^2\theta+\sin^2\theta\Re q}{2}.
+\]
+因此“未读出记录”并不等于“从未留下记录”；相干性由分支间可比较的振幅决定。
+图\ref{h6:fig:p13s}则没有不可逆的哪条路径记录，
+总演化$U^{-1}U=I$，最后$z+$概率为1。
+$\theta=\pi/2$时三个答案分别为：筛选概率1/2、条件概率1/2、
+总概率1/4；去相干后1/2；理想相干复合后1。
+后者还要求补偿两路径相位，不能只把两束在空间上重合就假定已完成逆过程。
+\end{solution}\fi
+

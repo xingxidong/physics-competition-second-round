@@ -1,0 +1,33 @@
+\Ospace{13\baselineskip}
+\begin{practicebox}{B｜两薄透镜的主面与无焦极限}
+空气中两薄透镜焦距$f_1,f_2$，间距$d$。
+求系统矩阵、等效光焦度和两主面位置；
+说明$d=f_1+f_2$时应怎样计算角放大率，而不能直接使用发散焦距。
+\Ofig{p02q}{
+\draw[->](-.6,0)--(6.8,0);\Olens{1}{1}\Olens{5}{1}
+\node[above]at(1,1.2){$f_1$};\node[above]at(5,1.2){$f_2$};
+\draw[<->](1,-1.3)--(5,-1.3)node[midway,below]{$d$};
+}{从第一镜前到第二镜后的矩阵包含中间的自由传播。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+按图\ref{h5:fig:p02q}的顺序，$M=R(1/f_2)T(d)R(1/f_1)$，故
+$A=1-d/f_1,\ B=d,\ C=-1/f_1-1/f_2+d/(f_1f_2),D=1-d/f_2$。
+记$\Phi=-C$，当$\Phi\ne0$，
+先乘出$T(b)R(\Phi)T(a)$，其四个元为
+$A=1-b\Phi,\ B=a+b-ab\Phi,\ C=-\Phi,\ D=1-a\Phi$。
+因此$a=(1-D)/\Phi,\ b=(1-A)/\Phi$，再代两镜矩阵得
+$a=d/(f_2\Phi),b=d/(f_1\Phi)$。
+物方主面在第一镜右$a$，像方主面在第二镜左$b$；有符号距离可以为负。
+\Ofig{p02s}{
+\draw[->](0,0)--(7,0);
+\foreach \x/\lab in {1/O_1,2/H,4.2/H',6/O_2}{\draw[RuleGray](\x,-.7)--(\x,.7);\node[above]at(\x,.8){$\lab$};}
+\draw[<->](1,-1)--(2,-1)node[midway,below]{$a$};
+\draw[<->](4.2,-1)--(6,-1)node[midway,below]{$b$};
+}{解图：主面位置按代数距离求，图示仅代表$a,b$均为正的一类情况。}
+图\ref{h5:fig:p02s}的分解直接验证主面之间等效焦距为$1/\Phi$。
+若$d=f_1+f_2$，则$C=0$，
+$A=-f_2/f_1,D=-f_1/f_2,B=f_1+f_2$。
+平行入射光束的出射倾角不依赖入射高度，角放大率即$D=-f_1/f_2$；
+轴向束宽则乘$|A|$。主面分解此时不适用，但原矩阵有限，
+所以无焦不是数学或光学系统坏掉，而是没有有限的等效焦点。
+\end{solution}\fi

@@ -1,0 +1,94 @@
+{
+  "status": "sample_reviewed",
+  "completed_on": "2026-10-23",
+  "counts": {
+    "examples": 10,
+    "practices": 24,
+    "solutions": 34,
+    "figures": 82,
+    "training_figures": 24
+  },
+  "independent_physics_checks": 192,
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch22-diagrams.tex": "a9f39bfb0b2dc979a46a4f54e1525e5236f52fd6f8b7c8e72f18c3bd08ace9b5",
+    "chapters/ch22-examples.tex": "6e745bf1b4fb7c1adcf251e57da5f4f474f06e89516d29c32d7b95bcef3ffe1c",
+    "chapters/ch22-foundations.tex": "e0234a6187896f7fc5cb21f624cf312b42f13c6cf9ce91196fbeb931d8664766",
+    "chapters/ch22-matrix.tex": "34f573175177b795b805236722bea6985bb25f5408147ebd1281e53ed51c3976",
+    "chapters/ch22-practice.tex": "80bf069be9aa21b1668248a51c4a117a45634f06ecf3a03e481fcb074a4989e4",
+    "chapters/ch22-solutions.tex": "45c21e096b4fe6ea863eb5956a7a4794646982fc41ab00ea0f0afcd1a5ea503d",
+    "chapters/ch22-systems.tex": "d68762a213bf9286e1919cd17c95fc94ee4e15916f68ca30b342ade42326b9c4",
+    "chapters/ch22.tex": "dad18720f5ab1229e9b10ca1100d034ffec42417cb0724a9cf8214d42746f0a6",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "artifacts": {
+    "chapter-22-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第22章_光学成像_含详解.pdf",
+      "sha256": "2eae034cae28baccd2998b987fb409299d81e7691d8980b0adbafee24e69a04b",
+      "pages": 46,
+      "figures": 82,
+      "status": "sample_reviewed"
+    },
+    "chapter-22-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第22章_光学成像_无解答.pdf",
+      "sha256": "def705534ddbb721ca8624b41bbe68d75f026ad900265bb3416e6ab5a0e56919",
+      "pages": 11,
+      "figures": 24,
+      "status": "sample_reviewed"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/审阅样章/第22章_可编辑TeX与TikZ源码.zip",
+    "sha256": "aece9f9236eeb82748bfc52855b7831820f240186efb87de312622a620bbbacc"
+  },
+  "evidence_sha256": {
+    "reviews/ch20-24-figure-solution-review-20261023/README.md": "9dad7a8bc4e7c2c1cdb9fa5f33cc66c1ace9c3d1b9eb9d3ded95738d43d68d56",
+    "reviews/ch20-24-figure-solution-review-20261023/prepare.py": "896439dd85ed620c5d9a7329dba83eea8639854e51a9b1c54669df190e6713ef",
+    "reviews/ch20-24-figure-solution-review-20261023/run_checks.py": "b99d7345d2531fdf13d789cedf14bd69c298fffbc56d13df3b0a392092874650",
+    "reviews/ch20-24-figure-solution-review-20261023/check_pdf.py": "574d259369ba7818936d8f7cb8e88b50c054d0f6b33e1a94cb93e22a905cd352",
+    "reviews/ch20-24-figure-solution-review-20261023/check_figure_coverage.py": "7688fe185c81bb8f83c34820679bd6cbc8c082abac5dcd25b3d1f839bed7550b",
+    "reviews/ch20-24-figure-solution-review-20261023/package_and_check.py": "88145af919e6b19289c8dde659277e29c5a9d410fbc3c36f2312f054f342e558",
+    "reviews/ch20-24-figure-solution-review-20261023/record_delivery.py": "70672669620fee1bcbdff74043db7201aa5667d624d9b9f4c4e615baac196da6",
+    "reviews/ch20-24-figure-solution-review-20261023/initial_state.json": "6d19af207e818dc811d1f1b897d453cc715bb544dfa40b2b6a6fc2a8bef0c067",
+    "reviews/ch20-24-figure-solution-review-20261023/before_inventory.json": "a8f7fc0c7e418094008bbe24aec880b097de6cf484422a61ab823c6d80b3e27f",
+    "reviews/ch20-24-figure-solution-review-20261023/source_changes.json": "98b5ea5233aafbb0d1afa533bbe1ffbe4ad8c75f937097ac8482a25ab18ba12f",
+    "reviews/ch20-24-figure-solution-review-20261023/changes.diff": "e4d53f8d5fab47c799ba3d2894161b4c815e2a8138fb3995151de0905ad7db56",
+    "reviews/ch20-24-figure-solution-review-20261023/physics_summary.json": "3f060729ac767d5998a49148e25ea4494b3c474b5ae2b760401daa0f29aad71f",
+    "reviews/ch20-24-figure-solution-review-20261023/new_geometry_checks.json": "55ffb28b86b10b352e10eef1e295e7efa721f97f8c9f69bd21d0a93f5900a04a",
+    "reviews/ch20-24-figure-solution-review-20261023/content_checks.json": "7cf0d2b20283feb16ac5b1e8bce9a9f8129c623a248b4f56d7783c11e56aad26",
+    "reviews/ch20-24-figure-solution-review-20261023/figure_coverage.json": "c0f44b1cf240a77d0142a776caeed2f95ff963d9f6b20b4a5959f70c761f6548",
+    "reviews/ch20-24-figure-solution-review-20261023/pdf_checks.json": "adcd0dba98545c55c7a67feb2ae226d58c885b5e53236c7428a9dbbd8be9ff30",
+    "reviews/ch20-24-figure-solution-review-20261023/visual_review.json": "db16fba0dce15c3ab96b1da17b5a8bfa756aca29f4040d6c1b1a07540d5d0314",
+    "reviews/ch20-24-figure-solution-review-20261023/visual_evidence_sha256.json": "d49025cf1c0b1a830380e8391308432454370f18a7f7692d0b826ebf4dd7d5cd",
+    "reviews/ch20-24-figure-solution-review-20261023/previous_chapters_check.json": "097a6099700327d64456de68cb48ab9740f1a76d369c017b6a3e6693839edf36",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter20_physics_checks.json": "09fdc116d65ea3800cab70eff6a831345bd80f72421a9eca58c3c7e05be528f0",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter21_physics_checks.json": "d09b56796e9e333b411e4b7864a05a8fe4897190c6ca3232f334c0fb3dd71c28",
+    "reviews/ch20-24-figure-solution-review-20261023/additional_physics_checks.json": "ba2388c81f74b147f0101663111812ab2f15aa112ade0dda4888d6e88e18db1b",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter22_physics_checks.json": "c67978877af4210e52cf93f6b6a9b954b143e51860c7b59a2f7c84055f01c5e1",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter23_physics_checks.json": "b39236380915847ecae1277f2bcb136e2735af2baaf44442f0f673cf3d00888c",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter24_physics_checks.json": "0ec79f19380d67fd4c766668b92e9c33c2677d80dd201914902cbc3fc680007f",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter20_package_checks.json": "9686c7a679c2eb5ba095b24ba225798b44a94bd510ecac11dd28a8328ceb58ae",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter21_package_checks.json": "f3eb637e8184b56db42fab17d6ee2bb8b36f841adb2218acbae3425bce8d53cd",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter22_package_checks.json": "f8384ed145baa6c828c299e7ba870b9e873ff4f42a3e71684005c6e31abb6ff0",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter23_package_checks.json": "d1ed37f8961f2f5ac76a29716cfb90ab6002e860c61dd772f6da14d1408b2e9a",
+    "reviews/ch20-24-figure-solution-review-20261023/chapter24_package_checks.json": "3ff8d08de71b5ceab8b830052f8e663bca9bec8bda0f759305492d882ca99593",
+    "reviews/ch20-21-quality-review-20261021/check_physics.py": "d82f7cb975073e5aebbb87ed8459d9c0c38a3a2660094e181ee2393c10dd3e28",
+    "reviews/ch20-expanded-20261013/check_physics.py": "bbb135a1748a177baf4457b768938fa6adb3eb16f6831ead4c6665fc4ac3ad80",
+    "reviews/ch21-expanded-20261021/check_physics.py": "aa18407ab419182bac23620f101b4ff09123663e6dba205948957189aba7fbc0",
+    "reviews/ch22-expanded-20261023/check_physics.py": "b19b0eb4296ffdf4a738182cce85ef5ceb83ab5f486ca9e8f986b3bf109b86a0",
+    "reviews/ch23-expanded-20261023/check_physics.py": "1923b32e7e4ec4aca97a7802bf1f376a948d4e312560ad3977ff72335c042038",
+    "reviews/ch24-expanded-20261023/check_physics.py": "f8fed4e28c3b1be2176c0f5db55f2b76e0988c701a3440339e869934794e42d6"
+  },
+  "historical_source_mapping": "reviews/ch22-expanded-20261023/source_audit.json",
+  "previous_review_manifest": "reviews/ch20-24-figure-solution-review-20261023/previous/sample/xes-second-round/reviews/chapter-22-sample.json",
+  "review_validation": {
+    "scope": "chapters20–24",
+    "total_formula_geometry_retention_checks": 869,
+    "new_geometry_retention_checks": 130,
+    "question_solution_figure_coverage": 170,
+    "reviewed_pdf_pages": 272
+  },
+  "unresolved_findings": [],
+  "release_status": "not_ready"
+}

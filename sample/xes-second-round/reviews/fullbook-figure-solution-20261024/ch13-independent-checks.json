@@ -1,0 +1,567 @@
+{
+  "chapter": "13",
+  "passed": 140,
+  "total": 140,
+  "checks": [
+    {
+      "name": "all thirty original questions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:ex:01 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:ex:02 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:ex:03 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:ex:04 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:ex:05 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:ex:06 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:ex:07 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:ex:08 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:ex:09 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:ex:10 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:01 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:02 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:03 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:04 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:05 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:06 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:07 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:08 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:09 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:10 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:11 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:12 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:13 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:14 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:15 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:16 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:17 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:18 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:19 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch13:pr:20 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "lecture all q/s labels bind unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "lecture references resolve",
+      "passed": true
+    },
+    {
+      "name": "training all q/s labels bind unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "training references resolve",
+      "passed": true
+    },
+    {
+      "name": "example one conditional probability",
+      "passed": true
+    },
+    {
+      "name": "example one marginal second red",
+      "passed": true
+    },
+    {
+      "name": "example one colors dependent",
+      "passed": true
+    },
+    {
+      "name": "Gaussian normalized",
+      "passed": true
+    },
+    {
+      "name": "Gaussian direct moment 2",
+      "passed": true
+    },
+    {
+      "name": "Gaussian direct moment 4",
+      "passed": true
+    },
+    {
+      "name": "squared Gaussian direct energy moment 0",
+      "passed": true
+    },
+    {
+      "name": "squared Gaussian direct energy moment 1",
+      "passed": true
+    },
+    {
+      "name": "squared Gaussian direct energy moment 2",
+      "passed": true
+    },
+    {
+      "name": "dice entropy direct",
+      "passed": true
+    },
+    {
+      "name": "dice weighted conditional chain",
+      "passed": true
+    },
+    {
+      "name": "bulk dimensionless speed normalization",
+      "passed": true
+    },
+    {
+      "name": "effusion dimensionless speed normalization",
+      "passed": true
+    },
+    {
+      "name": "oxygen most probable speed",
+      "passed": true
+    },
+    {
+      "name": "oxygen average speed",
+      "passed": true
+    },
+    {
+      "name": "oxygen rms speed",
+      "passed": true
+    },
+    {
+      "name": "oxygen interval shaded area",
+      "passed": true
+    },
+    {
+      "name": "oxygen count",
+      "passed": true
+    },
+    {
+      "name": "effusion particle flux",
+      "passed": true
+    },
+    {
+      "name": "effusion particle rate",
+      "passed": true
+    },
+    {
+      "name": "effusion collisionless ratio",
+      "passed": true
+    },
+    {
+      "name": "effusion scaled second moment",
+      "passed": true
+    },
+    {
+      "name": "bulk scaled second moment",
+      "passed": true
+    },
+    {
+      "name": "effusion mean speed",
+      "passed": true
+    },
+    {
+      "name": "effusion energy molar",
+      "passed": true
+    },
+    {
+      "name": "gravity scale height km",
+      "passed": true
+    },
+    {
+      "name": "gravity height density ratio",
+      "passed": true
+    },
+    {
+      "name": "gravity scaled mean height",
+      "passed": true
+    },
+    {
+      "name": "degenerate excitation fraction",
+      "passed": true
+    },
+    {
+      "name": "degenerate heat capacity",
+      "passed": true
+    },
+    {
+      "name": "degenerate entropy",
+      "passed": true
+    },
+    {
+      "name": "degeneracy entropy contribution",
+      "passed": true
+    },
+    {
+      "name": "degenerate heat capacity root",
+      "passed": true
+    },
+    {
+      "name": "heat capacity explicit first Newton step",
+      "passed": true
+    },
+    {
+      "name": "heat capacity peak temperature",
+      "passed": true
+    },
+    {
+      "name": "heat capacity local maximum",
+      "passed": true
+    },
+    {
+      "name": "classical oscillator adiabatic temperature",
+      "passed": true
+    },
+    {
+      "name": "classical oscillator adiabatic molar work",
+      "passed": true
+    },
+    {
+      "name": "classical oscillator isothermal molar work",
+      "passed": true
+    },
+    {
+      "name": "classical oscillator adiabatic phase ellipse area ratio",
+      "passed": true
+    },
+    {
+      "name": "three state mean energy",
+      "passed": true
+    },
+    {
+      "name": "three state probability 0",
+      "passed": true
+    },
+    {
+      "name": "three state probability 1",
+      "passed": true
+    },
+    {
+      "name": "three state probability 2",
+      "passed": true
+    },
+    {
+      "name": "three state maximum entropy",
+      "passed": true
+    },
+    {
+      "name": "three state entropy relative divergence",
+      "passed": true
+    },
+    {
+      "name": "photon hemisphere energy angle",
+      "passed": true
+    },
+    {
+      "name": "photon reflection angular pressure",
+      "passed": true
+    },
+    {
+      "name": "photon aperture power",
+      "passed": true
+    },
+    {
+      "name": "photon absorption force",
+      "passed": true
+    },
+    {
+      "name": "drawn photon reflection equal angles",
+      "passed": true
+    },
+    {
+      "name": "work heat population conserved",
+      "passed": true
+    },
+    {
+      "name": "practice draw matrix normalization",
+      "passed": true
+    },
+    {
+      "name": "practice reverse conditional red",
+      "passed": true
+    },
+    {
+      "name": "direction cosine normalized",
+      "passed": true
+    },
+    {
+      "name": "direction cosine second moment",
+      "passed": true
+    },
+    {
+      "name": "direction cone probability both coordinates",
+      "passed": true
+    },
+    {
+      "name": "uniform velocity energy normalized",
+      "passed": true
+    },
+    {
+      "name": "uniform velocity mean energy scaled",
+      "passed": true
+    },
+    {
+      "name": "correlated mean variance full matrix",
+      "passed": true
+    },
+    {
+      "name": "correlation matrix physically nonnegative",
+      "passed": true
+    },
+    {
+      "name": "correlated asymptotic standard deviation",
+      "passed": true
+    },
+    {
+      "name": "binomial indicator count variance",
+      "passed": true
+    },
+    {
+      "name": "binomial relative rms fluctuation",
+      "passed": true
+    },
+    {
+      "name": "joint mutual information",
+      "passed": true
+    },
+    {
+      "name": "joint entropy chain",
+      "passed": true
+    },
+    {
+      "name": "refinement conditional entropy",
+      "passed": true
+    },
+    {
+      "name": "five state entropy upper bound",
+      "passed": true
+    },
+    {
+      "name": "four state bound strictly smaller",
+      "passed": true
+    },
+    {
+      "name": "canonical relative rms N=10000.0",
+      "passed": true
+    },
+    {
+      "name": "canonical relative rms N=1e+23",
+      "passed": true
+    },
+    {
+      "name": "Maxwell tail independent quadrature",
+      "passed": true
+    },
+    {
+      "name": "Maxwell tail integration by parts",
+      "passed": true
+    },
+    {
+      "name": "two dimensional speed moment 0",
+      "passed": true
+    },
+    {
+      "name": "two dimensional speed moment 1",
+      "passed": true
+    },
+    {
+      "name": "two dimensional speed moment 2",
+      "passed": true
+    },
+    {
+      "name": "mixture common coordinate normalization",
+      "passed": true
+    },
+    {
+      "name": "mixture scaled second moment",
+      "passed": true
+    },
+    {
+      "name": "two-way net mass rate",
+      "passed": true
+    },
+    {
+      "name": "fixed energy oscillator normalization",
+      "passed": true
+    },
+    {
+      "name": "fixed energy oscillator second moment",
+      "passed": true
+    },
+    {
+      "name": "fixed energy oscillator shaded probability",
+      "passed": true
+    },
+    {
+      "name": "walk mean drift",
+      "passed": true
+    },
+    {
+      "name": "walk rms fluctuation",
+      "passed": true
+    },
+    {
+      "name": "walk figure standard deviation on common scale",
+      "passed": true
+    },
+    {
+      "name": "finite column mean direct integral L/H=0.001",
+      "passed": true
+    },
+    {
+      "name": "finite column mean direct integral L/H=0.1",
+      "passed": true
+    },
+    {
+      "name": "finite column mean direct integral L/H=2",
+      "passed": true
+    },
+    {
+      "name": "finite column mean direct integral L/H=10",
+      "passed": true
+    },
+    {
+      "name": "finite column L=2H mean",
+      "passed": true
+    },
+    {
+      "name": "cubic potential density normalization",
+      "passed": true
+    },
+    {
+      "name": "cubic potential third moment",
+      "passed": true
+    },
+    {
+      "name": "cubic plotted gamma constant",
+      "passed": true
+    },
+    {
+      "name": "nondegenerate two level excitation",
+      "passed": true
+    },
+    {
+      "name": "nondegenerate heat capacity",
+      "passed": true
+    },
+    {
+      "name": "nondegenerate entropy",
+      "passed": true
+    },
+    {
+      "name": "isolated inverted temperature",
+      "passed": true
+    },
+    {
+      "name": "inverted population releases heat to positive bath",
+      "passed": true
+    },
+    {
+      "name": "zipper partition finite sum",
+      "passed": true
+    },
+    {
+      "name": "zipper mean",
+      "passed": true
+    },
+    {
+      "name": "zipper high temperature finite mean",
+      "passed": true
+    },
+    {
+      "name": "gap internal energy change",
+      "passed": true
+    },
+    {
+      "name": "gap work",
+      "passed": true
+    },
+    {
+      "name": "gap heat",
+      "passed": true
+    },
+    {
+      "name": "gap reversible heat entropy",
+      "passed": true
+    }
+  ]
+}

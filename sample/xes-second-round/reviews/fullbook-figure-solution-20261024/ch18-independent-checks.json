@@ -1,0 +1,1035 @@
+{
+  "chapter": "18",
+  "total": 257,
+  "passed": 257,
+  "checks": [
+    {
+      "name": "all original twenty-two questions",
+      "passed": true
+    },
+    {
+      "name": "ex:01 original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "ex:02 original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "ex:03 original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "ex:04 original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "ex:05 original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "ex:06 original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "ex:07 original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "ex:08 original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:rolling original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:cube original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:frozen original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:accelerator original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:shunt original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:parallel original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:transfer original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:rc original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:rod original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:disk original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:dipole original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:variable original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:series original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:pulse original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "lecture unique actual q/s anchors",
+      "passed": true
+    },
+    {
+      "name": "lecture resolved references",
+      "passed": true
+    },
+    {
+      "name": "training unique actual q/s anchors",
+      "passed": true
+    },
+    {
+      "name": "training resolved references",
+      "passed": true
+    },
+    {
+      "name": "rod mechanical and Joule power 0.2",
+      "passed": true
+    },
+    {
+      "name": "rod mechanical and Joule power 1",
+      "passed": true
+    },
+    {
+      "name": "rod mechanical and Joule power 3",
+      "passed": true
+    },
+    {
+      "name": "expanding decaying field product derivative",
+      "passed": true
+    },
+    {
+      "name": "changing loop zero allowed 1",
+      "passed": true
+    },
+    {
+      "name": "changing loop zero value 1",
+      "passed": true
+    },
+    {
+      "name": "changing loop zero allowed 2",
+      "passed": true
+    },
+    {
+      "name": "changing loop zero value 2",
+      "passed": true
+    },
+    {
+      "name": "changing loop zero allowed 3",
+      "passed": true
+    },
+    {
+      "name": "solenoid circulation 0.3",
+      "passed": true
+    },
+    {
+      "name": "solenoid circulation 1",
+      "passed": true
+    },
+    {
+      "name": "solenoid circulation 2",
+      "passed": true
+    },
+    {
+      "name": "open disk potential integral",
+      "passed": true
+    },
+    {
+      "name": "RL source integral 0.2",
+      "passed": true
+    },
+    {
+      "name": "RL heat integral 0.2",
+      "passed": true
+    },
+    {
+      "name": "RL energy all times 0.2",
+      "passed": true
+    },
+    {
+      "name": "pulse heat after off 0.2",
+      "passed": true
+    },
+    {
+      "name": "pulse total heat source 0.2",
+      "passed": true
+    },
+    {
+      "name": "RL source integral 1",
+      "passed": true
+    },
+    {
+      "name": "RL heat integral 1",
+      "passed": true
+    },
+    {
+      "name": "RL energy all times 1",
+      "passed": true
+    },
+    {
+      "name": "pulse heat after off 1",
+      "passed": true
+    },
+    {
+      "name": "pulse total heat source 1",
+      "passed": true
+    },
+    {
+      "name": "RL source integral 3",
+      "passed": true
+    },
+    {
+      "name": "RL heat integral 3",
+      "passed": true
+    },
+    {
+      "name": "RL energy all times 3",
+      "passed": true
+    },
+    {
+      "name": "pulse heat after off 3",
+      "passed": true
+    },
+    {
+      "name": "pulse total heat source 3",
+      "passed": true
+    },
+    {
+      "name": "mutual motion derivative 3",
+      "passed": true
+    },
+    {
+      "name": "mutual motion derivative 7",
+      "passed": true
+    },
+    {
+      "name": "Thevenin capacitor equation (1, 0)",
+      "passed": true
+    },
+    {
+      "name": "Thevenin capacitor equation (1, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "Thevenin capacitor equation (1, 2)",
+      "passed": true
+    },
+    {
+      "name": "Thevenin capacitor equation (0.4, 0)",
+      "passed": true
+    },
+    {
+      "name": "Thevenin capacitor equation (0.4, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "Thevenin capacitor equation (0.4, 2)",
+      "passed": true
+    },
+    {
+      "name": "accelerated cylinder electric radial integral",
+      "passed": true
+    },
+    {
+      "name": "accelerated cylinder magnetic radial integral",
+      "passed": true
+    },
+    {
+      "name": "accelerated cylinder field energy ratio",
+      "passed": true
+    },
+    {
+      "name": "polarization constraint elimination",
+      "passed": true
+    },
+    {
+      "name": "disk area moment x squared",
+      "passed": true
+    },
+    {
+      "name": "rolling tangential momentum (1, 0)",
+      "passed": true
+    },
+    {
+      "name": "rolling normal momentum (1, 0)",
+      "passed": true
+    },
+    {
+      "name": "rolling minimum friction (1, 0)",
+      "passed": true
+    },
+    {
+      "name": "rolling positive normal (1, 0)",
+      "passed": true
+    },
+    {
+      "name": "rolling ordinary disk (1, 0)",
+      "passed": true
+    },
+    {
+      "name": "rolling tangential momentum (1, 10)",
+      "passed": true
+    },
+    {
+      "name": "rolling normal momentum (1, 10)",
+      "passed": true
+    },
+    {
+      "name": "rolling minimum friction (1, 10)",
+      "passed": true
+    },
+    {
+      "name": "rolling positive normal (1, 10)",
+      "passed": true
+    },
+    {
+      "name": "rolling ordinary disk (1, 10)",
+      "passed": true
+    },
+    {
+      "name": "rolling tangential momentum (2, 0)",
+      "passed": true
+    },
+    {
+      "name": "rolling normal momentum (2, 0)",
+      "passed": true
+    },
+    {
+      "name": "rolling minimum friction (2, 0)",
+      "passed": true
+    },
+    {
+      "name": "rolling positive normal (2, 0)",
+      "passed": true
+    },
+    {
+      "name": "rolling ordinary disk (2, 0)",
+      "passed": true
+    },
+    {
+      "name": "rolling tangential momentum (2, 3)",
+      "passed": true
+    },
+    {
+      "name": "rolling normal momentum (2, 3)",
+      "passed": true
+    },
+    {
+      "name": "rolling minimum friction (2, 3)",
+      "passed": true
+    },
+    {
+      "name": "rolling positive normal (2, 3)",
+      "passed": true
+    },
+    {
+      "name": "rolling tangential momentum (5, 100)",
+      "passed": true
+    },
+    {
+      "name": "rolling normal momentum (5, 100)",
+      "passed": true
+    },
+    {
+      "name": "rolling minimum friction (5, 100)",
+      "passed": true
+    },
+    {
+      "name": "rolling positive normal (5, 100)",
+      "passed": true
+    },
+    {
+      "name": "rolling tangential momentum (1.01, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "rolling normal momentum (1.01, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "rolling minimum friction (1.01, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "rolling positive normal (1.01, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "cube actual twelve edges",
+      "passed": true
+    },
+    {
+      "name": "cube rod length stretch0",
+      "passed": true
+    },
+    {
+      "name": "cube rod length stretch1",
+      "passed": true
+    },
+    {
+      "name": "cube rod length stretch2",
+      "passed": true
+    },
+    {
+      "name": "cube rod length stretch3",
+      "passed": true
+    },
+    {
+      "name": "cube rod length stretch4",
+      "passed": true
+    },
+    {
+      "name": "cube rod length stretch5",
+      "passed": true
+    },
+    {
+      "name": "cube rod length stretch6",
+      "passed": true
+    },
+    {
+      "name": "cube rod length stretch7",
+      "passed": true
+    },
+    {
+      "name": "cube rod length stretch8",
+      "passed": true
+    },
+    {
+      "name": "cube rod length stretch9",
+      "passed": true
+    },
+    {
+      "name": "cube rod length stretch10",
+      "passed": true
+    },
+    {
+      "name": "cube rod length stretch11",
+      "passed": true
+    },
+    {
+      "name": "cube integrated KCL stretch",
+      "passed": true
+    },
+    {
+      "name": "cube effective drives divergence free stretch",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint stretch0",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint stretch1",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint stretch2",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint stretch3",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint stretch4",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint stretch5",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint stretch6",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint stretch7",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint stretch8",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint stretch9",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint stretch10",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint stretch11",
+      "passed": true
+    },
+    {
+      "name": "cube requested charge stretchAE",
+      "passed": true
+    },
+    {
+      "name": "cube requested charge stretchEF",
+      "passed": true
+    },
+    {
+      "name": "cube requested charge stretchFG",
+      "passed": true
+    },
+    {
+      "name": "cube rod length compress0",
+      "passed": true
+    },
+    {
+      "name": "cube rod length compress1",
+      "passed": true
+    },
+    {
+      "name": "cube rod length compress2",
+      "passed": true
+    },
+    {
+      "name": "cube rod length compress3",
+      "passed": true
+    },
+    {
+      "name": "cube rod length compress4",
+      "passed": true
+    },
+    {
+      "name": "cube rod length compress5",
+      "passed": true
+    },
+    {
+      "name": "cube rod length compress6",
+      "passed": true
+    },
+    {
+      "name": "cube rod length compress7",
+      "passed": true
+    },
+    {
+      "name": "cube rod length compress8",
+      "passed": true
+    },
+    {
+      "name": "cube rod length compress9",
+      "passed": true
+    },
+    {
+      "name": "cube rod length compress10",
+      "passed": true
+    },
+    {
+      "name": "cube rod length compress11",
+      "passed": true
+    },
+    {
+      "name": "cube integrated KCL compress",
+      "passed": true
+    },
+    {
+      "name": "cube effective drives divergence free compress",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint compress0",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint compress1",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint compress2",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint compress3",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint compress4",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint compress5",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint compress6",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint compress7",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint compress8",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint compress9",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint compress10",
+      "passed": true
+    },
+    {
+      "name": "cube direct network vs endpoint compress11",
+      "passed": true
+    },
+    {
+      "name": "cube requested charge compressAE",
+      "passed": true
+    },
+    {
+      "name": "cube requested charge compressEF",
+      "passed": true
+    },
+    {
+      "name": "cube requested charge compressFG",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 0A",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 0B",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 0C",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 0D",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 0E",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 0F",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 0G",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 0H",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 1A",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 1B",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 1C",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 1D",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 1E",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 1F",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 1G",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 1H",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 2A",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 2B",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 2C",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 2D",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 2E",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 2F",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 2G",
+      "passed": true
+    },
+    {
+      "name": "drawn cube stage 2H",
+      "passed": true
+    },
+    {
+      "name": "frozen plane normal boundary 0",
+      "passed": true
+    },
+    {
+      "name": "frozen plane normal boundary 0.4",
+      "passed": true
+    },
+    {
+      "name": "frozen plane normal boundary 1.3",
+      "passed": true
+    },
+    {
+      "name": "frozen plane normal boundary 3",
+      "passed": true
+    },
+    {
+      "name": "frozen fixed-image force derivative 0.5",
+      "passed": true
+    },
+    {
+      "name": "frozen stable vertical oscillation 0.5",
+      "passed": true
+    },
+    {
+      "name": "frozen fixed-image force derivative 1",
+      "passed": true
+    },
+    {
+      "name": "frozen stable vertical oscillation 1",
+      "passed": true
+    },
+    {
+      "name": "frozen fixed-image force derivative 1.5",
+      "passed": true
+    },
+    {
+      "name": "frozen stable vertical oscillation 1.5",
+      "passed": true
+    },
+    {
+      "name": "coax acceleration field profile 0.4",
+      "passed": true
+    },
+    {
+      "name": "coax acceleration field profile 1",
+      "passed": true
+    },
+    {
+      "name": "coax acceleration field profile 1.5",
+      "passed": true
+    },
+    {
+      "name": "coax acceleration field profile 2",
+      "passed": true
+    },
+    {
+      "name": "parallel inductance matrix 0.4",
+      "passed": true
+    },
+    {
+      "name": "parallel fractions 0.4",
+      "passed": true
+    },
+    {
+      "name": "parallel magnetic energy 0.4",
+      "passed": true
+    },
+    {
+      "name": "parallel matrix positive 0.4",
+      "passed": true
+    },
+    {
+      "name": "parallel inductance matrix 1.5",
+      "passed": true
+    },
+    {
+      "name": "parallel fractions 1.5",
+      "passed": true
+    },
+    {
+      "name": "parallel magnetic energy 1.5",
+      "passed": true
+    },
+    {
+      "name": "parallel matrix positive 1.5",
+      "passed": true
+    },
+    {
+      "name": "parallel inductance matrix -0.5",
+      "passed": true
+    },
+    {
+      "name": "parallel fractions -0.5",
+      "passed": true
+    },
+    {
+      "name": "parallel magnetic energy -0.5",
+      "passed": true
+    },
+    {
+      "name": "parallel matrix positive -0.5",
+      "passed": true
+    },
+    {
+      "name": "same direction coax current inner",
+      "passed": true
+    },
+    {
+      "name": "transfer vanished q1 (1, 2)",
+      "passed": true
+    },
+    {
+      "name": "transfer signed q2 (1, 2)",
+      "passed": true
+    },
+    {
+      "name": "transfer current one (1, 2)",
+      "passed": true
+    },
+    {
+      "name": "LC full conserved energy (1, 2, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "LC full conserved energy (1, 2, 1.3246117687728136)",
+      "passed": true
+    },
+    {
+      "name": "LC full conserved energy (1, 2, 3.9738353063184406)",
+      "passed": true
+    },
+    {
+      "name": "transfer vanished q1 (2, 3)",
+      "passed": true
+    },
+    {
+      "name": "transfer signed q2 (2, 3)",
+      "passed": true
+    },
+    {
+      "name": "transfer current one (2, 3)",
+      "passed": true
+    },
+    {
+      "name": "LC full conserved energy (2, 3, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "LC full conserved energy (2, 3, 2.464468037602168)",
+      "passed": true
+    },
+    {
+      "name": "LC full conserved energy (2, 3, 7.393404112806505)",
+      "passed": true
+    },
+    {
+      "name": "transfer vanished q1 (1, 4)",
+      "passed": true
+    },
+    {
+      "name": "transfer signed q2 (1, 4)",
+      "passed": true
+    },
+    {
+      "name": "transfer current one (1, 4)",
+      "passed": true
+    },
+    {
+      "name": "LC full conserved energy (1, 4, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "LC full conserved energy (1, 4, 1.4367431871593317)",
+      "passed": true
+    },
+    {
+      "name": "LC full conserved energy (1, 4, 4.310229561477995)",
+      "passed": true
+    },
+    {
+      "name": "transfer vanished q1 (3, 4)",
+      "passed": true
+    },
+    {
+      "name": "transfer signed q2 (3, 4)",
+      "passed": true
+    },
+    {
+      "name": "transfer current one (3, 4)",
+      "passed": true
+    },
+    {
+      "name": "LC full conserved energy (3, 4, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "LC full conserved energy (3, 4, 3.5543063505266925)",
+      "passed": true
+    },
+    {
+      "name": "LC full conserved energy (3, 4, 10.662919051580078)",
+      "passed": true
+    },
+    {
+      "name": "transfer vanished q1 (4, 5)",
+      "passed": true
+    },
+    {
+      "name": "transfer signed q2 (4, 5)",
+      "passed": true
+    },
+    {
+      "name": "transfer current one (4, 5)",
+      "passed": true
+    },
+    {
+      "name": "LC full conserved energy (4, 5, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "LC full conserved energy (4, 5, 4.6257449472193)",
+      "passed": true
+    },
+    {
+      "name": "LC full conserved energy (4, 5, 13.877234841657902)",
+      "passed": true
+    },
+    {
+      "name": "RC instantaneous KCL ((1, 1, 1), 0)",
+      "passed": true
+    },
+    {
+      "name": "RC instantaneous KCL ((1, 1, 1), 0.4)",
+      "passed": true
+    },
+    {
+      "name": "RC instantaneous KCL ((1, 1, 1), 3)",
+      "passed": true
+    },
+    {
+      "name": "RC instantaneous KCL ((0.7, 2, 3), 0)",
+      "passed": true
+    },
+    {
+      "name": "RC instantaneous KCL ((0.7, 2, 3), 0.4)",
+      "passed": true
+    },
+    {
+      "name": "RC instantaneous KCL ((0.7, 2, 3), 3)",
+      "passed": true
+    },
+    {
+      "name": "rod full transient vs direct ODE 0.6",
+      "passed": true
+    },
+    {
+      "name": "rod energy balance (0.6, 2)",
+      "passed": true
+    },
+    {
+      "name": "rod energy balance (0.6, 10)",
+      "passed": true
+    },
+    {
+      "name": "rod energy balance (0.6, 30)",
+      "passed": true
+    },
+    {
+      "name": "rod full transient vs direct ODE 2.0",
+      "passed": true
+    },
+    {
+      "name": "rod energy balance (2.0, 2)",
+      "passed": true
+    },
+    {
+      "name": "rod energy balance (2.0, 10)",
+      "passed": true
+    },
+    {
+      "name": "rod energy balance (2.0, 30)",
+      "passed": true
+    },
+    {
+      "name": "rod full transient vs direct ODE 3.0",
+      "passed": true
+    },
+    {
+      "name": "rod energy balance (3.0, 2)",
+      "passed": true
+    },
+    {
+      "name": "rod energy balance (3.0, 10)",
+      "passed": true
+    },
+    {
+      "name": "rod energy balance (3.0, 30)",
+      "passed": true
+    },
+    {
+      "name": "series same direction energy (1, 2, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "series opposite energy (1, 2, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "series same direction energy (1, 1, 1)",
+      "passed": true
+    },
+    {
+      "name": "series opposite energy (1, 1, 1)",
+      "passed": true
+    }
+  ]
+}

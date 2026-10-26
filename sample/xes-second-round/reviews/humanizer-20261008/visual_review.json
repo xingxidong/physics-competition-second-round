@@ -1,0 +1,197 @@
+{
+  "completed_on": "2026-10-08",
+  "scope": "37张联系表覆盖全部15份PDF的363页；8章开篇、每章一处修改后的详解页及第3章分页处放大检查。联系表用于版面检查，不替代逐字物理复算。",
+  "findings": [
+    "第3章例3.5结尾曾单独占页，取消后续练习前的一处强制换页后解决。",
+    "所查看页面未见新增图文重叠、裁切或题号断裂。练习部分沿用原有作答留白。"
+  ],
+  "enlarged_solution_pages": [
+    {
+      "chapter": 1,
+      "pdf_page": 64,
+      "file": "reviews/humanizer-20261008/render/chapter-01-sample-revised-solution-page-64.png",
+      "source_file": "chapters/ch01-solutions.tex",
+      "paragraph": "对机构的速度式逐项求导；各基矢也随机构转动，其时间导数一并保留："
+    },
+    {
+      "chapter": 2,
+      "pdf_page": 49,
+      "file": "reviews/humanizer-20261008/render/chapter-02-sample-revised-solution-page-49.png",
+      "source_file": "chapters/ch02-solutions.tex",
+      "paragraph": "各级采用同一个质量比，所以最优中间质量构成几何级数；这一选择对应上面等号成立的条件。"
+    },
+    {
+      "chapter": 3,
+      "pdf_page": 40,
+      "file": "reviews/humanizer-20261008/render/chapter-03-sample-revised-solution-page-40.png",
+      "source_file": "chapters/ch03-solutions.tex",
+      "paragraph": "增大摩擦因数仍不能补足这个方向的反力矩，所以不存在满足全部力矩平衡方程的静止解。"
+    },
+    {
+      "chapter": 4,
+      "pdf_page": 45,
+      "file": "reviews/humanizer-20261008/render/chapter-04-sample-revised-solution-page-45.png",
+      "source_file": "chapters/ch04-solutions.tex",
+      "paragraph": "斜劈可沿水平方向移动，质点的高度还取决于它相对斜面的位移。因此要分别写出这两种位移，再由几何关系将它们与杆长联系起来。"
+    },
+    {
+      "chapter": 5,
+      "pdf_page": 16,
+      "file": "reviews/humanizer-20261008/render/chapter-05-sample-revised-solution-page-16.png",
+      "source_file": "chapters/ch05-solutions.tex",
+      "paragraph": "这个数值关系采用了上述长度和时间单位；改用其他单位时，要保留相应的比例系数。"
+    },
+    {
+      "chapter": 6,
+      "pdf_page": 23,
+      "file": "reviews/humanizer-20261008/render/chapter-06-sample-revised-solution-page-23.png",
+      "source_file": "chapters/ch06-solutions.tex",
+      "paragraph": "当前接触处的材料点在下一瞬间会离开地面，其加速度不受零值条件约束。这里应对持续成立的几何约束求导，不能只看接触瞬间的速度。"
+    },
+    {
+      "chapter": 7,
+      "pdf_page": 28,
+      "file": "reviews/humanizer-20261008/render/chapter-07-sample-revised-solution-page-28.png",
+      "source_file": "chapters/ch07-solutions.tex",
+      "paragraph": "两组数分别来自整数谱和奇数谱，对应不同的驱动端边界条件。它们的差别需要从端点响应解释，单位换算不会改变谱的类型。"
+    },
+    {
+      "chapter": 8,
+      "pdf_page": 8,
+      "file": "reviews/humanizer-20261008/render/chapter-08-humanized-draft-revised-solution-page-8.png",
+      "source_file": "chapters/ch08-practice.tex",
+      "paragraph": "由这个抵消可见，黏性应力取决于形变率。整体刚体转动虽有角速度，质元间距离和夹角却不变，所以这里的黏性应力为零。"
+    }
+  ],
+  "artifacts": {
+    "chapter-01-sample": {
+      "pdf_sha256": "49c899c47fa11ed1be36902920e5991e9cf8cee84a9ccdc143b475a2063f9a12",
+      "evidence_sha256": {
+        "reviews/humanizer-20261008/render/chapter-01-sample-contact-01.jpg": "60c043f7e16830b1ea36b4bf740052dc0c77afa2dc46d97a730e731735048a06",
+        "reviews/humanizer-20261008/render/chapter-01-sample-contact-02.jpg": "fec84ffd38dec9fcbb44924db077b5a95081849512d6b573577ad8ce55ad7d1d",
+        "reviews/humanizer-20261008/render/chapter-01-sample-contact-03.jpg": "7f3b93e96a40c6ada277f03bbabcb556c4c6e70193515b5dfa48f5304a86923a",
+        "reviews/humanizer-20261008/render/chapter-01-sample-contact-04.jpg": "5a2c746a50ec9967b87896b6f5c31a92f3e2b5e0996eac55c14ef37046628f00",
+        "reviews/humanizer-20261008/render/chapter-01-sample-contact-05.jpg": "f46c9e911e92b3cf1bb4bfcb1593fe2d817d6782da201db9950079abe78a56c7",
+        "reviews/humanizer-20261008/render/chapter-01-sample-contact-06.jpg": "9cdb18f4cc6965214a9b8d56fbb9850490b09e6f78c88eda4bdd36cc8ec61011",
+        "reviews/humanizer-20261008/render/chapter-01-sample-opening.png": "f9f1fe4277b2c45d9e64fcf3f46b6d2b5b8292feedbfd62446a7950659a019ce",
+        "reviews/humanizer-20261008/render/chapter-01-sample-revised-solution-page-64.png": "cde060885611d1d99190ffb1196810884bb7618408fc8758de945d3b87c514f2"
+      }
+    },
+    "chapter-01-training-sample": {
+      "pdf_sha256": "ceb7abc2a0034575c4965291d29cd82f21037de7a5572e466059628757407e4d",
+      "evidence_sha256": {
+        "reviews/humanizer-20261008/render/chapter-01-training-sample-contact-01.jpg": "2634eb41c28d46384eae215aee7c61460e7a241544470648b330b60dc57ff91e"
+      }
+    },
+    "chapter-02-sample": {
+      "pdf_sha256": "e7e615b38dab84273b5161bbaa8b3be2a7b740f8b2d09518feb06cfbf07b6172",
+      "evidence_sha256": {
+        "reviews/humanizer-20261008/render/chapter-02-sample-contact-01.jpg": "6571ca40650a75b5d72e4da36145e274be5d9008267e097ae0f446a89b053898",
+        "reviews/humanizer-20261008/render/chapter-02-sample-contact-02.jpg": "d601b19ab7032164562633d5cb7af1ae56d63d43475ed718d1a9907e3e14dbe1",
+        "reviews/humanizer-20261008/render/chapter-02-sample-contact-03.jpg": "92a69d8dc8946a7b9bf54ed12207c45b10f29e24b29848ec685e0b4996fa4436",
+        "reviews/humanizer-20261008/render/chapter-02-sample-contact-04.jpg": "45e424e8754fda0e87b1fbe0225b1e7451f58685aaca39e0512bde7d26d7f411",
+        "reviews/humanizer-20261008/render/chapter-02-sample-contact-05.jpg": "18caa93112ed419df5cba296414b9f5647987796df2c08fb7c1b1362b4bf7a72",
+        "reviews/humanizer-20261008/render/chapter-02-sample-opening.png": "30db4f0eecc9ed3c24e045405a5b2e496ff9877f3f3607b23dc4754bc1711ac7",
+        "reviews/humanizer-20261008/render/chapter-02-sample-revised-solution-page-49.png": "880cf7a38820df040cb921262da81e94448c8ddd50dcd406c4d96b5dee39ac1e"
+      }
+    },
+    "chapter-02-training-sample": {
+      "pdf_sha256": "67a95b793a498af4519b3e9d7d8f6b94d65ecb9170875d04381a156ffcb7c4b1",
+      "evidence_sha256": {
+        "reviews/humanizer-20261008/render/chapter-02-training-sample-contact-01.jpg": "427121e8c2d75ef8df6ff0b371d4e629f07794155d03c3b10ceb3d1465c8615a"
+      }
+    },
+    "chapter-03-sample": {
+      "pdf_sha256": "6b1da5ae6d495f75747e6f075d400178ea60ef42e513e71e69512654faf3738f",
+      "evidence_sha256": {
+        "reviews/humanizer-20261008/render/chapter-03-sample-contact-01.jpg": "0da7b34eca2ee02d1207fcee990059a368ead1b4170b2225eecc4dd87db9cfde",
+        "reviews/humanizer-20261008/render/chapter-03-sample-contact-02.jpg": "7113f4377565c2111c689c899af19d817fd4dbfce6b30b383bfb88f120f6ba54",
+        "reviews/humanizer-20261008/render/chapter-03-sample-contact-03.jpg": "c13f40268855955f380879ad976f46006cd0e343581f71a970e9d3458dc22d8b",
+        "reviews/humanizer-20261008/render/chapter-03-sample-contact-04.jpg": "88e8ef9d7fa30a14d5f5f02995c878a0dcb569b607f4ac376ab873be6eac1520",
+        "reviews/humanizer-20261008/render/chapter-03-sample-contact-05.jpg": "2a4fa9856a60a1fc7866d04e9755a9bdfc6218874299c3c26baf63fdd5b36170",
+        "reviews/humanizer-20261008/render/chapter-03-sample-opening.png": "0777ca8b67e2781e0616bba3fc674112a6420403d22d6167df0f91f33d52ea1b",
+        "reviews/humanizer-20261008/render/chapter-03-sample-revised-solution-page-40.png": "c2248c52ba1442684768607eafa647556a9f421903389dac1aa31be058c1fc78",
+        "reviews/humanizer-20261008/render/ch03-after-page-32.png": "a9a18841b4e22f0a02f8cfbf77922d1e6a2d76e2c88f0b89e5ebd4a743a05740"
+      }
+    },
+    "chapter-03-training-sample": {
+      "pdf_sha256": "e46077f962a25a83a76bc97670b4a938424936b3c5c6f42d208cf83901d0cad3",
+      "evidence_sha256": {
+        "reviews/humanizer-20261008/render/chapter-03-training-sample-contact-01.jpg": "b532260279932d116610fc2d3c534da28c0b755a226179ba69bef284d90ce30b"
+      }
+    },
+    "chapter-04-sample": {
+      "pdf_sha256": "7977e91c4ea40a74d510b049c000b4ea09d41a68b1d7368b51c7c1e9937742fe",
+      "evidence_sha256": {
+        "reviews/humanizer-20261008/render/chapter-04-sample-contact-01.jpg": "c68fbe97c9e97a6f75e6957253be6d35cd3e65066ef3d29d07269fa8e60cdefd",
+        "reviews/humanizer-20261008/render/chapter-04-sample-contact-02.jpg": "fb3aa07be953918a9f9856f2a12c6c8b80f3e076f5a4414fce9225e81fcd071c",
+        "reviews/humanizer-20261008/render/chapter-04-sample-contact-03.jpg": "3a892e53e843c0bcb901399b8d3ebfd334f09eaf60a78e2d2d5903a809022e33",
+        "reviews/humanizer-20261008/render/chapter-04-sample-contact-04.jpg": "9cbd6065ed690c3a95d93183507ea7e0329d35c14bc0369eef4c4a1545a379dc",
+        "reviews/humanizer-20261008/render/chapter-04-sample-contact-05.jpg": "f4dbe2e9b982f3dd1b86d480b5966ccb22b676215d58ac2cb3b521c859b2335f",
+        "reviews/humanizer-20261008/render/chapter-04-sample-opening.png": "96796c7bd33fda3b627a39c2cf51713e2eef88aac6f399563bbb0f881023b236",
+        "reviews/humanizer-20261008/render/chapter-04-sample-revised-solution-page-45.png": "32b98ac93f29aa37b03dd198534c5070239ab39ee51b03ee18a1e1ae4f3b2b4d"
+      }
+    },
+    "chapter-04-training-sample": {
+      "pdf_sha256": "acd2ae0ae211ad36fa1f3001b4bd10841dd79948226d80b4dc701509c72b54e4",
+      "evidence_sha256": {
+        "reviews/humanizer-20261008/render/chapter-04-training-sample-contact-01.jpg": "f32504c3b52d95dfd453046d4b0e3964c97d62bb05ce202f70dad916a6e61dca"
+      }
+    },
+    "chapter-05-sample": {
+      "pdf_sha256": "914fbeef79aace71956b4c50920cddf02fec9bd3e870a07b8d508fe0f1ec65c2",
+      "evidence_sha256": {
+        "reviews/humanizer-20261008/render/chapter-05-sample-contact-01.jpg": "3a203ab5204c8583979bc5ec917155e7bbf76b5dcd636774a172a6e5d6a0331d",
+        "reviews/humanizer-20261008/render/chapter-05-sample-contact-02.jpg": "3a03171f320ebc9358cae5fc4a041b4281859f2ad98ad5e3da977435b7b1b2d4",
+        "reviews/humanizer-20261008/render/chapter-05-sample-opening.png": "f931aefcbc4e8a74bfe853207e292ef6fca220c69213a176dbd22a081d4ecf52",
+        "reviews/humanizer-20261008/render/chapter-05-sample-revised-solution-page-16.png": "2110e4a3d669d09eecaf152da38ff17dfa6ec497caa74ffba23d89d674d6b605"
+      }
+    },
+    "chapter-05-training-sample": {
+      "pdf_sha256": "d3ec30a1063f23e0593500a8e0a7fdc37e7e9c2e3f25c62f1b1b8243e7c72f62",
+      "evidence_sha256": {
+        "reviews/humanizer-20261008/render/chapter-05-training-sample-contact-01.jpg": "920f047ae565466a716a66b0856572f0d7c8aecb1c7be506497fef9fe48af421"
+      }
+    },
+    "chapter-06-sample": {
+      "pdf_sha256": "4e3cd041056192e9c52fdf697a27d80492463e16e552d69f035d5c91e9fbddde",
+      "evidence_sha256": {
+        "reviews/humanizer-20261008/render/chapter-06-sample-contact-01.jpg": "a01b662626beda561a7e912ee656b2c70e9c8ec73ad62be233b4b8a98e3376ab",
+        "reviews/humanizer-20261008/render/chapter-06-sample-contact-02.jpg": "582f7bda18b210b821ba784a25c394d36676b145fc7685c1f1a558bd24ea36d6",
+        "reviews/humanizer-20261008/render/chapter-06-sample-contact-03.jpg": "a314f4d41ce0e4dfcb15bec8c10935a04a1c7a68697d8fdfd4ccaef904c2d0cc",
+        "reviews/humanizer-20261008/render/chapter-06-sample-opening.png": "4dcf7713ae00e08621856bbb00a000c706793591931feca6983b04fa27699d02",
+        "reviews/humanizer-20261008/render/chapter-06-sample-revised-solution-page-23.png": "844ee8e296b2e6741a41760a66e82fb39b1d2e288b21496f4ea964f68c31af6d"
+      }
+    },
+    "chapter-06-training-sample": {
+      "pdf_sha256": "4fd748d43b9cf9e15a66c038db84bf9832e798a16fed4cd68481683ffcc9e3dc",
+      "evidence_sha256": {
+        "reviews/humanizer-20261008/render/chapter-06-training-sample-contact-01.jpg": "c494fda1c7a5a8d37f7555d7e190aec5ddedb2a191aabe91ea2b31779bbef71e"
+      }
+    },
+    "chapter-07-sample": {
+      "pdf_sha256": "07b45aa10d535a198f32a1f68b9c08f4dd6f88e91d118556e17713e6ead9affd",
+      "evidence_sha256": {
+        "reviews/humanizer-20261008/render/chapter-07-sample-contact-01.jpg": "8cbddd78d15e035cc48fb07ff02f0dce6839797aba577bd1441f9c3b7f2b99aa",
+        "reviews/humanizer-20261008/render/chapter-07-sample-contact-02.jpg": "1b8037bac5aa3332a18f137f4bbbbd134782297a165cfcdf039ecf9799d53fb7",
+        "reviews/humanizer-20261008/render/chapter-07-sample-contact-03.jpg": "123ffea38c0f3101afe332037d1ceb8546b7a7b1af2ca3e2a8a95f43ca23acdc",
+        "reviews/humanizer-20261008/render/chapter-07-sample-opening.png": "551ee8baa5d52a2f5ff83780e6e4801ff8c2f8cb4b87c93e27a2e761a369d98d",
+        "reviews/humanizer-20261008/render/chapter-07-sample-revised-solution-page-28.png": "b2da2fdd80147ba31f9eb372670ad5087b77a4bcfb5a3c51104f60f9964fd2cc"
+      }
+    },
+    "chapter-07-training-sample": {
+      "pdf_sha256": "10c19aa91dada06b6d8fc30620f272cf628439e9bbfdd984794ae3dc31659011",
+      "evidence_sha256": {
+        "reviews/humanizer-20261008/render/chapter-07-training-sample-contact-01.jpg": "596af6e350bd11ca73db55429c967945ac5f89d8cb31bccdce56c01834844a54"
+      }
+    },
+    "chapter-08-humanized-draft": {
+      "pdf_sha256": "f818aa279b074c3aeacfe07cfb1a9ec1d8d4d9068f163308a78e4d64d85d06e4",
+      "evidence_sha256": {
+        "reviews/humanizer-20261008/render/chapter-08-humanized-draft-contact-01.jpg": "64d8107fdb7c475ffd696c33117d85e5242c346838f9a71e8c9cede9e945b18d",
+        "reviews/humanizer-20261008/render/chapter-08-humanized-draft-opening.png": "c959ce4631bc814aad10c04fec75f6a527de344936d51ef2570c4561974293fa",
+        "reviews/humanizer-20261008/render/chapter-08-humanized-draft-revised-solution-page-8.png": "f843ba7563113e15d0dcbefd2ea52b7ba24b4389501dec013f87ff36f7e68524"
+      }
+    }
+  }
+}

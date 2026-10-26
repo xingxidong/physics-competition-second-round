@@ -1,0 +1,1210 @@
+{
+  "passed": 301,
+  "total": 301,
+  "checks": [
+    {
+      "name": "ch20-examples.tex original question count",
+      "passed": true
+    },
+    {
+      "name": "ch20-examples.tex question and subparts 1",
+      "passed": true
+    },
+    {
+      "name": "ch20-examples.tex question and subparts 2",
+      "passed": true
+    },
+    {
+      "name": "ch20-examples.tex question and subparts 3",
+      "passed": true
+    },
+    {
+      "name": "ch20-examples.tex question and subparts 4",
+      "passed": true
+    },
+    {
+      "name": "ch20-examples.tex question and subparts 5",
+      "passed": true
+    },
+    {
+      "name": "ch20-examples.tex question and subparts 6",
+      "passed": true
+    },
+    {
+      "name": "ch20-examples.tex question and subparts 7",
+      "passed": true
+    },
+    {
+      "name": "ch20-examples.tex question and subparts 8",
+      "passed": true
+    },
+    {
+      "name": "ch20-examples.tex question and subparts 9",
+      "passed": true
+    },
+    {
+      "name": "ch20-examples.tex question and subparts 10",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex original question count",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 1",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 2",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 3",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 4",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 5",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 6",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 7",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 8",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 9",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 10",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 11",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 12",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 13",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 14",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 15",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 16",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 17",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 18",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 19",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 20",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 21",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 22",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 23",
+      "passed": true
+    },
+    {
+      "name": "ch20-practice.tex question and subparts 24",
+      "passed": true
+    },
+    {
+      "name": "lecture completed build",
+      "passed": true
+    },
+    {
+      "name": "lecture real distinct q/s figure anchors",
+      "passed": true
+    },
+    {
+      "name": "lecture resolved references",
+      "passed": true
+    },
+    {
+      "name": "training completed build",
+      "passed": true
+    },
+    {
+      "name": "training real distinct q/s figure anchors",
+      "passed": true
+    },
+    {
+      "name": "training resolved references",
+      "passed": true
+    },
+    {
+      "name": "multi-frequency voltage mean square",
+      "passed": true
+    },
+    {
+      "name": "multi-frequency actual instantaneous power",
+      "passed": true
+    },
+    {
+      "name": "RL actual differential equation 0.0",
+      "passed": true
+    },
+    {
+      "name": "RL actual differential equation 0.6283185307179586",
+      "passed": true
+    },
+    {
+      "name": "RL actual differential equation 1.2566370614359172",
+      "passed": true
+    },
+    {
+      "name": "RL actual differential equation 1.8849555921538759",
+      "passed": true
+    },
+    {
+      "name": "RL actual differential equation 2.5132741228718345",
+      "passed": true
+    },
+    {
+      "name": "RL actual differential equation 3.141592653589793",
+      "passed": true
+    },
+    {
+      "name": "RL actual differential equation 3.7699111843077517",
+      "passed": true
+    },
+    {
+      "name": "RL actual differential equation 4.39822971502571",
+      "passed": true
+    },
+    {
+      "name": "RL actual differential equation 5.026548245743669",
+      "passed": true
+    },
+    {
+      "name": "RL actual differential equation 5.654866776461628",
+      "passed": true
+    },
+    {
+      "name": "RL actual differential equation 6.283185307179586",
+      "passed": true
+    },
+    {
+      "name": "same-RMS single frequency power",
+      "passed": true
+    },
+    {
+      "name": "lossy-capacitor complex port 0.02",
+      "passed": true
+    },
+    {
+      "name": "loss angle 0.02",
+      "passed": true
+    },
+    {
+      "name": "lossy-capacitor complex port 0.3",
+      "passed": true
+    },
+    {
+      "name": "loss angle 0.3",
+      "passed": true
+    },
+    {
+      "name": "lossy-capacitor complex port 0.001",
+      "passed": true
+    },
+    {
+      "name": "loss angle 0.001",
+      "passed": true
+    },
+    {
+      "name": "lossy-capacitor complex port 0.1",
+      "passed": true
+    },
+    {
+      "name": "loss angle 0.1",
+      "passed": true
+    },
+    {
+      "name": "phasor current",
+      "passed": true
+    },
+    {
+      "name": "power sum current",
+      "passed": true
+    },
+    {
+      "name": "parallel branch current",
+      "passed": true
+    },
+    {
+      "name": "parallel reactive power",
+      "passed": true
+    },
+    {
+      "name": "loaded-lowpass divider 0.1",
+      "passed": true
+    },
+    {
+      "name": "highpass divider 0.1",
+      "passed": true
+    },
+    {
+      "name": "loaded-lowpass divider 1",
+      "passed": true
+    },
+    {
+      "name": "highpass divider 1",
+      "passed": true
+    },
+    {
+      "name": "loaded-lowpass divider 2",
+      "passed": true
+    },
+    {
+      "name": "highpass divider 2",
+      "passed": true
+    },
+    {
+      "name": "loaded-lowpass divider 10",
+      "passed": true
+    },
+    {
+      "name": "highpass divider 10",
+      "passed": true
+    },
+    {
+      "name": "loaded-lowpass divider 30",
+      "passed": true
+    },
+    {
+      "name": "highpass divider 30",
+      "passed": true
+    },
+    {
+      "name": "example loaded time constant",
+      "passed": true
+    },
+    {
+      "name": "example loaded output",
+      "passed": true
+    },
+    {
+      "name": "L plus parallel RC port 0.2",
+      "passed": true
+    },
+    {
+      "name": "L plus parallel RC resistor current 0.2",
+      "passed": true
+    },
+    {
+      "name": "L plus parallel RC port 0.7",
+      "passed": true
+    },
+    {
+      "name": "L plus parallel RC resistor current 0.7",
+      "passed": true
+    },
+    {
+      "name": "L plus parallel RC port 1",
+      "passed": true
+    },
+    {
+      "name": "L plus parallel RC resistor current 1",
+      "passed": true
+    },
+    {
+      "name": "L plus parallel RC port 2",
+      "passed": true
+    },
+    {
+      "name": "L plus parallel RC resistor current 2",
+      "passed": true
+    },
+    {
+      "name": "L plus parallel RC port 5",
+      "passed": true
+    },
+    {
+      "name": "L plus parallel RC resistor current 5",
+      "passed": true
+    },
+    {
+      "name": "conjugate maximum 3",
+      "passed": true
+    },
+    {
+      "name": "real-constrained maximum 3",
+      "passed": true
+    },
+    {
+      "name": "real-constrained derivative sign 3",
+      "passed": true
+    },
+    {
+      "name": "matching ratio 3",
+      "passed": true
+    },
+    {
+      "name": "conjugate maximum 0",
+      "passed": true
+    },
+    {
+      "name": "real-constrained maximum 0",
+      "passed": true
+    },
+    {
+      "name": "real-constrained derivative sign 0",
+      "passed": true
+    },
+    {
+      "name": "matching ratio 0",
+      "passed": true
+    },
+    {
+      "name": "conjugate maximum -3",
+      "passed": true
+    },
+    {
+      "name": "real-constrained maximum -3",
+      "passed": true
+    },
+    {
+      "name": "real-constrained derivative sign -3",
+      "passed": true
+    },
+    {
+      "name": "matching ratio -3",
+      "passed": true
+    },
+    {
+      "name": "conjugate maximum 20",
+      "passed": true
+    },
+    {
+      "name": "real-constrained maximum 20",
+      "passed": true
+    },
+    {
+      "name": "real-constrained derivative sign 20",
+      "passed": true
+    },
+    {
+      "name": "matching ratio 20",
+      "passed": true
+    },
+    {
+      "name": "exact bandwidth 0.5",
+      "passed": true
+    },
+    {
+      "name": "halfpower lower 0.5",
+      "passed": true
+    },
+    {
+      "name": "halfpower upper 0.5",
+      "passed": true
+    },
+    {
+      "name": "exact bandwidth 0.8",
+      "passed": true
+    },
+    {
+      "name": "halfpower lower 0.8",
+      "passed": true
+    },
+    {
+      "name": "halfpower upper 0.8",
+      "passed": true
+    },
+    {
+      "name": "capacitor peak gain 0.8",
+      "passed": true
+    },
+    {
+      "name": "capacitor local peak 0.8",
+      "passed": true
+    },
+    {
+      "name": "exact bandwidth 1",
+      "passed": true
+    },
+    {
+      "name": "halfpower lower 1",
+      "passed": true
+    },
+    {
+      "name": "halfpower upper 1",
+      "passed": true
+    },
+    {
+      "name": "capacitor peak gain 1",
+      "passed": true
+    },
+    {
+      "name": "capacitor local peak 1",
+      "passed": true
+    },
+    {
+      "name": "exact bandwidth 3",
+      "passed": true
+    },
+    {
+      "name": "halfpower lower 3",
+      "passed": true
+    },
+    {
+      "name": "halfpower upper 3",
+      "passed": true
+    },
+    {
+      "name": "capacitor peak gain 3",
+      "passed": true
+    },
+    {
+      "name": "capacitor local peak 3",
+      "passed": true
+    },
+    {
+      "name": "exact bandwidth 5",
+      "passed": true
+    },
+    {
+      "name": "halfpower lower 5",
+      "passed": true
+    },
+    {
+      "name": "halfpower upper 5",
+      "passed": true
+    },
+    {
+      "name": "capacitor peak gain 5",
+      "passed": true
+    },
+    {
+      "name": "capacitor local peak 5",
+      "passed": true
+    },
+    {
+      "name": "exact bandwidth 10",
+      "passed": true
+    },
+    {
+      "name": "halfpower lower 10",
+      "passed": true
+    },
+    {
+      "name": "halfpower upper 10",
+      "passed": true
+    },
+    {
+      "name": "capacitor peak gain 10",
+      "passed": true
+    },
+    {
+      "name": "capacitor local peak 10",
+      "passed": true
+    },
+    {
+      "name": "actual stored energy 0.0",
+      "passed": true
+    },
+    {
+      "name": "actual stored energy 0.7853981633974483",
+      "passed": true
+    },
+    {
+      "name": "actual stored energy 1.5707963267948966",
+      "passed": true
+    },
+    {
+      "name": "actual stored energy 2.356194490192345",
+      "passed": true
+    },
+    {
+      "name": "actual stored energy 3.141592653589793",
+      "passed": true
+    },
+    {
+      "name": "actual stored energy 3.9269908169872414",
+      "passed": true
+    },
+    {
+      "name": "actual stored energy 4.71238898038469",
+      "passed": true
+    },
+    {
+      "name": "actual stored energy 5.497787143782138",
+      "passed": true
+    },
+    {
+      "name": "actual stored energy 6.283185307179586",
+      "passed": true
+    },
+    {
+      "name": "resonance cycle loss",
+      "passed": true
+    },
+    {
+      "name": "lossy parallel modulus peak 0.05",
+      "passed": true
+    },
+    {
+      "name": "parallel phase zero 0.05",
+      "passed": true
+    },
+    {
+      "name": "parallel phase impedance 0.05",
+      "passed": true
+    },
+    {
+      "name": "lossy parallel modulus peak 0.2",
+      "passed": true
+    },
+    {
+      "name": "parallel phase zero 0.2",
+      "passed": true
+    },
+    {
+      "name": "parallel phase impedance 0.2",
+      "passed": true
+    },
+    {
+      "name": "lossy parallel modulus peak 0.8",
+      "passed": true
+    },
+    {
+      "name": "parallel phase zero 0.8",
+      "passed": true
+    },
+    {
+      "name": "parallel phase impedance 0.8",
+      "passed": true
+    },
+    {
+      "name": "lossy parallel modulus peak 1.2",
+      "passed": true
+    },
+    {
+      "name": "transformer complex load power",
+      "passed": true
+    },
+    {
+      "name": "transformer full real power",
+      "passed": true
+    },
+    {
+      "name": "square RL halfperiod endpoint 0.2",
+      "passed": true
+    },
+    {
+      "name": "square RL Fourier vs time-domain RMS 0.2",
+      "passed": true
+    },
+    {
+      "name": "square RL halfperiod endpoint 1",
+      "passed": true
+    },
+    {
+      "name": "square RL Fourier vs time-domain RMS 1",
+      "passed": true
+    },
+    {
+      "name": "square RL halfperiod endpoint 4",
+      "passed": true
+    },
+    {
+      "name": "square RL Fourier vs time-domain RMS 4",
+      "passed": true
+    },
+    {
+      "name": "square RL halfperiod endpoint 12",
+      "passed": true
+    },
+    {
+      "name": "square RL Fourier vs time-domain RMS 12",
+      "passed": true
+    },
+    {
+      "name": "RL switch initial current 0",
+      "passed": true
+    },
+    {
+      "name": "RL switch initial slope 0",
+      "passed": true
+    },
+    {
+      "name": "RL switch initial current 0.4",
+      "passed": true
+    },
+    {
+      "name": "RL switch initial slope 0.4",
+      "passed": true
+    },
+    {
+      "name": "RL switch initial current 1",
+      "passed": true
+    },
+    {
+      "name": "RL switch initial slope 1",
+      "passed": true
+    },
+    {
+      "name": "RL switch initial current 2",
+      "passed": true
+    },
+    {
+      "name": "RL switch initial slope 2",
+      "passed": true
+    },
+    {
+      "name": "RL switch initial current 3.141592653589793",
+      "passed": true
+    },
+    {
+      "name": "RL switch initial slope 3.141592653589793",
+      "passed": true
+    },
+    {
+      "name": "coupled actual loop primary",
+      "passed": true
+    },
+    {
+      "name": "coupled actual loop secondary",
+      "passed": true
+    },
+    {
+      "name": "coupled realizable maximum",
+      "passed": true
+    },
+    {
+      "name": "mutual bound",
+      "passed": true
+    },
+    {
+      "name": "two-RC exact nodal elimination",
+      "passed": true
+    },
+    {
+      "name": "twin-T exact nodal elimination",
+      "passed": true
+    },
+    {
+      "name": "twin-T internal nonzero node",
+      "passed": true
+    },
+    {
+      "name": "LC loaded actual node 0.2",
+      "passed": true
+    },
+    {
+      "name": "LC loaded actual node 0.6",
+      "passed": true
+    },
+    {
+      "name": "LC loaded actual node 1",
+      "passed": true
+    },
+    {
+      "name": "LC loaded actual node 3",
+      "passed": true
+    },
+    {
+      "name": "port identification resistance",
+      "passed": true
+    },
+    {
+      "name": "port actual 60Hz admittance",
+      "passed": true
+    },
+    {
+      "name": "RC transfer magnitude",
+      "passed": true
+    },
+    {
+      "name": "RC transfer phase error",
+      "passed": true
+    },
+    {
+      "name": "RLC zero initial charge 0.4",
+      "passed": true
+    },
+    {
+      "name": "RLC zero initial current 0.4",
+      "passed": true
+    },
+    {
+      "name": "RLC zero initial charge 2",
+      "passed": true
+    },
+    {
+      "name": "RLC zero initial current 2",
+      "passed": true
+    },
+    {
+      "name": "RLC zero initial charge -0.5",
+      "passed": true
+    },
+    {
+      "name": "RLC zero initial current -0.5",
+      "passed": true
+    },
+    {
+      "name": "two-frequency fundamental transfer",
+      "passed": true
+    },
+    {
+      "name": "two-frequency third transfer",
+      "passed": true
+    },
+    {
+      "name": "parallel PF endpoint 0.0001918738688810895",
+      "passed": true
+    },
+    {
+      "name": "parallel PF endpoint 0.00031742194901297554",
+      "passed": true
+    },
+    {
+      "name": "series PF endpoint 0.00031920030721692774",
+      "passed": true
+    },
+    {
+      "name": "series PF endpoint 0.0005280613990492358",
+      "passed": true
+    },
+    {
+      "name": "series new load voltage",
+      "passed": true
+    },
+    {
+      "name": "all and only feasible winding integers",
+      "passed": true
+    },
+    {
+      "name": "actual neighboring-frequency current ratio",
+      "passed": true
+    },
+    {
+      "name": "resolved narrow-peak point -7.398",
+      "passed": true
+    },
+    {
+      "name": "resolved narrow-peak point -6.358499999999999",
+      "passed": true
+    },
+    {
+      "name": "resolved narrow-peak point -5.319",
+      "passed": true
+    },
+    {
+      "name": "resolved narrow-peak point -4.2795000000000005",
+      "passed": true
+    },
+    {
+      "name": "resolved narrow-peak point -3.24",
+      "passed": true
+    },
+    {
+      "name": "resolved narrow-peak point -2.2005",
+      "passed": true
+    },
+    {
+      "name": "resolved narrow-peak point -1.1610000000000005",
+      "passed": true
+    },
+    {
+      "name": "resolved narrow-peak point -0.12150000000000105",
+      "passed": true
+    },
+    {
+      "name": "resolved narrow-peak point 0.9179999999999993",
+      "passed": true
+    },
+    {
+      "name": "resolved narrow-peak point 1.9574999999999996",
+      "passed": true
+    },
+    {
+      "name": "resolved narrow-peak point 2.997",
+      "passed": true
+    },
+    {
+      "name": "resolved narrow-peak point 4.036499999999998",
+      "passed": true
+    },
+    {
+      "name": "resolved narrow-peak point 5.075999999999999",
+      "passed": true
+    },
+    {
+      "name": "resolved narrow-peak point 6.115499999999999",
+      "passed": true
+    },
+    {
+      "name": "resolved narrow-peak point 7.154999999999998",
+      "passed": true
+    },
+    {
+      "name": "resolved narrow-peak point 8.194499999999998",
+      "passed": true
+    },
+    {
+      "name": "resolved narrow-peak point 9.234",
+      "passed": true
+    },
+    {
+      "name": "resolved narrow-peak point 0",
+      "passed": true
+    },
+    {
+      "name": "LC ladder self-consistency 0.1",
+      "passed": true
+    },
+    {
+      "name": "LC ladder spatial boundary 0.1",
+      "passed": true
+    },
+    {
+      "name": "LC propagation node relation 0.1",
+      "passed": true
+    },
+    {
+      "name": "LC ladder self-consistency 0.5",
+      "passed": true
+    },
+    {
+      "name": "LC ladder spatial boundary 0.5",
+      "passed": true
+    },
+    {
+      "name": "LC propagation node relation 0.5",
+      "passed": true
+    },
+    {
+      "name": "LC ladder self-consistency 1",
+      "passed": true
+    },
+    {
+      "name": "LC ladder spatial boundary 1",
+      "passed": true
+    },
+    {
+      "name": "LC propagation node relation 1",
+      "passed": true
+    },
+    {
+      "name": "LC ladder self-consistency 1.9",
+      "passed": true
+    },
+    {
+      "name": "LC ladder spatial boundary 1.9",
+      "passed": true
+    },
+    {
+      "name": "LC propagation node relation 1.9",
+      "passed": true
+    },
+    {
+      "name": "LC ladder self-consistency 2.1",
+      "passed": true
+    },
+    {
+      "name": "LC ladder spatial boundary 2.1",
+      "passed": true
+    },
+    {
+      "name": "LC ladder self-consistency 3",
+      "passed": true
+    },
+    {
+      "name": "LC ladder spatial boundary 3",
+      "passed": true
+    },
+    {
+      "name": "LC ladder self-consistency 10",
+      "passed": true
+    },
+    {
+      "name": "LC ladder spatial boundary 10",
+      "passed": true
+    },
+    {
+      "name": "tripler clamp at negative peak",
+      "passed": true
+    },
+    {
+      "name": "tripler output at positive peak",
+      "passed": true
+    },
+    {
+      "name": "coupled conserved full magnetic energy (0.05, 0)",
+      "passed": true
+    },
+    {
+      "name": "coupled conserved full magnetic energy (0.05, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "coupled conserved full magnetic energy (0.05, 3)",
+      "passed": true
+    },
+    {
+      "name": "coupled conserved full magnetic energy (0.05, 11)",
+      "passed": true
+    },
+    {
+      "name": "coupled conserved full magnetic energy (0.2, 0)",
+      "passed": true
+    },
+    {
+      "name": "coupled conserved full magnetic energy (0.2, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "coupled conserved full magnetic energy (0.2, 3)",
+      "passed": true
+    },
+    {
+      "name": "coupled conserved full magnetic energy (0.2, 11)",
+      "passed": true
+    },
+    {
+      "name": "coupled conserved full magnetic energy (0.6, 0)",
+      "passed": true
+    },
+    {
+      "name": "coupled conserved full magnetic energy (0.6, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "coupled conserved full magnetic energy (0.6, 3)",
+      "passed": true
+    },
+    {
+      "name": "coupled conserved full magnetic energy (0.6, 11)",
+      "passed": true
+    },
+    {
+      "name": "slit RC periodic boundary 0.03",
+      "passed": true
+    },
+    {
+      "name": "slit RC zero average 0.03",
+      "passed": true
+    },
+    {
+      "name": "slit RC direct ODE (0.03, 0.1)",
+      "passed": true
+    },
+    {
+      "name": "slit RC direct ODE (0.03, 0.4)",
+      "passed": true
+    },
+    {
+      "name": "slit RC direct ODE (0.03, 0.8)",
+      "passed": true
+    },
+    {
+      "name": "slit RC periodic boundary 0.3",
+      "passed": true
+    },
+    {
+      "name": "slit RC zero average 0.3",
+      "passed": true
+    },
+    {
+      "name": "slit RC direct ODE (0.3, 0.1)",
+      "passed": true
+    },
+    {
+      "name": "slit RC direct ODE (0.3, 0.4)",
+      "passed": true
+    },
+    {
+      "name": "slit RC direct ODE (0.3, 0.8)",
+      "passed": true
+    },
+    {
+      "name": "slit RC periodic boundary 1",
+      "passed": true
+    },
+    {
+      "name": "slit RC zero average 1",
+      "passed": true
+    },
+    {
+      "name": "slit RC direct ODE (1, 0.1)",
+      "passed": true
+    },
+    {
+      "name": "slit RC direct ODE (1, 0.4)",
+      "passed": true
+    },
+    {
+      "name": "slit RC direct ODE (1, 0.8)",
+      "passed": true
+    },
+    {
+      "name": "slit RC periodic boundary 4",
+      "passed": true
+    },
+    {
+      "name": "slit RC zero average 4",
+      "passed": true
+    },
+    {
+      "name": "slit RC direct ODE (4, 0.1)",
+      "passed": true
+    },
+    {
+      "name": "slit RC direct ODE (4, 0.4)",
+      "passed": true
+    },
+    {
+      "name": "slit RC direct ODE (4, 0.8)",
+      "passed": true
+    },
+    {
+      "name": "slit IR independent of H 1",
+      "passed": true
+    },
+    {
+      "name": "slit LC independent of H 1",
+      "passed": true
+    },
+    {
+      "name": "slit RC independent of H 1",
+      "passed": true
+    },
+    {
+      "name": "slit IR independent of H 3",
+      "passed": true
+    },
+    {
+      "name": "slit LC independent of H 3",
+      "passed": true
+    },
+    {
+      "name": "slit RC independent of H 3",
+      "passed": true
+    },
+    {
+      "name": "slit IR independent of H 7",
+      "passed": true
+    },
+    {
+      "name": "slit LC independent of H 7",
+      "passed": true
+    },
+    {
+      "name": "slit RC independent of H 7",
+      "passed": true
+    },
+    {
+      "name": "slit actual distributed-current integral 0.2",
+      "passed": true
+    },
+    {
+      "name": "slit actual distributed-current integral 0.35",
+      "passed": true
+    },
+    {
+      "name": "slit actual distributed-current integral 0.8",
+      "passed": true
+    },
+    {
+      "name": "slit finite-L periodic voltage 0.5",
+      "passed": true
+    },
+    {
+      "name": "slit finite-L periodic circulation 0.5",
+      "passed": true
+    },
+    {
+      "name": "slit Fourier versus actual two-state ODE (0.5, 0.17)",
+      "passed": true
+    },
+    {
+      "name": "slit Fourier versus actual two-state ODE (0.5, 0.43)",
+      "passed": true
+    },
+    {
+      "name": "slit Fourier versus actual two-state ODE (0.5, 0.79)",
+      "passed": true
+    },
+    {
+      "name": "slit finite-L periodic voltage 1",
+      "passed": true
+    },
+    {
+      "name": "slit finite-L periodic circulation 1",
+      "passed": true
+    },
+    {
+      "name": "slit Fourier versus actual two-state ODE (1, 0.17)",
+      "passed": true
+    },
+    {
+      "name": "slit Fourier versus actual two-state ODE (1, 0.43)",
+      "passed": true
+    },
+    {
+      "name": "slit Fourier versus actual two-state ODE (1, 0.79)",
+      "passed": true
+    },
+    {
+      "name": "slit finite-L periodic voltage 2",
+      "passed": true
+    },
+    {
+      "name": "slit finite-L periodic circulation 2",
+      "passed": true
+    },
+    {
+      "name": "slit Fourier versus actual two-state ODE (2, 0.17)",
+      "passed": true
+    },
+    {
+      "name": "slit Fourier versus actual two-state ODE (2, 0.43)",
+      "passed": true
+    },
+    {
+      "name": "slit Fourier versus actual two-state ODE (2, 0.79)",
+      "passed": true
+    }
+  ]
+}

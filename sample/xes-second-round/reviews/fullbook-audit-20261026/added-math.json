@@ -1,0 +1,86 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "Euler linearization axis 1",
+      "passed": true
+    },
+    {
+      "name": "Euler linearization axis 3",
+      "passed": true
+    },
+    {
+      "name": "Euler linearization axis 2",
+      "passed": true
+    },
+    {
+      "name": "Conserved momentum gives precession speed",
+      "passed": true
+    },
+    {
+      "name": "Conserved momentum gives spin speed",
+      "passed": true
+    },
+    {
+      "name": "Routh transform agrees with reduced dynamics",
+      "passed": true
+    },
+    {
+      "name": "Full energy agrees with one dimensional integral",
+      "passed": true
+    },
+    {
+      "name": "Upright centrifugal term has finite limit",
+      "passed": true
+    },
+    {
+      "name": "Upright quadratic coefficient",
+      "passed": true
+    },
+    {
+      "name": "Rayleigh degree has one squared cosine root",
+      "passed": true
+    },
+    {
+      "name": "Rayleigh polarization at pi/4",
+      "passed": true
+    },
+    {
+      "name": "Rayleigh angular intensity at pi/4",
+      "passed": true
+    },
+    {
+      "name": "Rayleigh polarization at 3*pi/4",
+      "passed": true
+    },
+    {
+      "name": "Rayleigh angular intensity at 3*pi/4",
+      "passed": true
+    },
+    {
+      "name": "Step reflection amplitude",
+      "passed": true
+    },
+    {
+      "name": "Step transmission amplitude",
+      "passed": true
+    },
+    {
+      "name": "Incident-reflected interference cancels in current",
+      "passed": true
+    },
+    {
+      "name": "Left current equals transmitted current",
+      "passed": true
+    },
+    {
+      "name": "Vanishing right group velocity gives zero transmission",
+      "passed": true
+    }
+  ],
+  "source_sha256": {
+    "advanced/h1-rigid.tex": "a116845ac2b8f7e2529e04c573ce4d604c30120d34f99a4bb80e1e285e89106f",
+    "chapters/ch26-solutions.tex": "20ca1afc631c9c600ccc357cb2eda1dcaa487c77c52a0ea1fc7a604c9d4caf3f",
+    "chapters/ch28-solutions.tex": "fc470c895c8632cc1b77309d6709fc8287ff631cdb590870aa45951e466fcab8"
+  }
+}

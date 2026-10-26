@@ -1,0 +1,59 @@
+\section{从波面叠加到衍射积分}
+\begin{definitionbox}{孔径内的相位怎样形成明暗}
+孔内每一点都可向观察点贡献波，观察方向变化会改变这些贡献的相对相位。孔形决定积分的边界，孔面照明决定权重，传播距离则决定相位中哪些项能够略去。近场、远场和透镜焦面因而可以从同一个复振幅积分理解：明处来自许多面元的相长，暗处来自整个有效孔径内的相消。周期孔径还要把单元内部的积分与单元之间的相干求和结合。
+
+本章时间因子取$\e^{-\ii\omega t}$，向外传播的空间因子为$\e^{\ii kr}$，$k=2\pi/\lambda$；同一介质中以$|U|^2$表示相应强度。孔径尺寸均指实际受光的有效尺寸，未被照亮的部分不参加相干求和。
+\end{definitionbox}
+\subsection{惠更斯—菲涅耳叠加与倾斜因子}
+几何光学给出光线方向，却不能独立给出孔边缘附近的强度。对尺寸远大于波长、偏振耦合可忽略的孔，采用标量衍射模型。图~\ref{r2ch25:fig:prop} 中孔面点 $Q$ 的出射场为 $U_\Sigma(Q)=t(Q)U_{\rm in}(Q)$。孔内各面元传播到同一 $P$，先相加复振幅，再取模平方：
+\begin{equation}\label{r2ch25:eq:kirchhoff}
+ U(P)\simeq\frac1{\ii\lambda}\iint_\Sigma U_\Sigma(Q)F(Q,P)\frac{\e^{\ii kR}}R\dd S,
+ \qquad F=\frac{\cos\theta_{\rm in}+\cos\theta_{\rm out}}2 .
+\end{equation}
+这里两角均相对于指向传播一侧的孔面法线 $\vect n$，近轴时 $F\simeq1$。式中振幅的 $1/R$ 变化和相位的 $kR$ 变化须分别估计；距离相对变化很小时，相位仍可能变化许多周。该式使用基尔霍夫近似边界条件，并非任意金属微孔和强偏振边界的精确电磁解。
+\DFfig{prop}{\DFprop}{积分中的 $Q$、$P$、距离 $R$ 和孔面法线。孔外透射率为零。}
+若孔面受到有限距离点源照明，$U_{\rm in}$ 本身含球面相位，不能在积分前丢掉。这是有限共轭波带片与平面波照明得到不同像距的原因。
+\subsection{菲涅耳近似与夫琅和费近似}
+孔面为 $z=0$，观察面为常数 $z>0$。令 $\rho_\perp^2=(x-\xi)^2+(y-\eta)^2$，则
+\[
+ R=z+\frac{\rho_\perp^2}{2z}-\frac{\rho_\perp^4}{8z^3}+\cdots .
+\]
+在 $\rho_\perp/z\ll1$ 且 $k\rho_\perp^4/(8z^3)\ll1$ 的观察区域内，可把振幅分母取 $z$，相位保留二次项，得到菲涅耳积分
+\begin{equation}\label{r2ch25:eq:fresnel}
+ U(x,y;z)\simeq\frac{\e^{\ii kz}}{\ii\lambda z}
+ \iint U_\Sigma(\xi,\eta)
+ \exp\!\left[\frac{\ii k}{2z}\big((x-\xi)^2+(y-\eta)^2\big)\right]\dd\xi\dd\eta .
+\end{equation}
+展开平方后，$x^2+y^2$ 是所有面元共有的相位；$\xi^2+\eta^2$ 是孔面二次相位。设孔径最大半尺寸为 $A$，若再有 $\pi A^2/(\lambda z)\ll1$，就可略掉后者，得到夫琅和费积分
+\begin{equation}\label{r2ch25:eq:far}
+ U(x,y;z)\simeq\frac{\e^{\ii kz+\ii k(x^2+y^2)/(2z)}}{\ii\lambda z}
+ \iint U_\Sigma(\xi,\eta)\e^{-\ii k(x\xi+y\eta)/z}\dd\xi\dd\eta .
+\end{equation}
+常把 $N_F=A^2/(\lambda z)$ 称为菲涅耳数；必须同时说明 $A$ 是半宽还是全宽。$N_F\ll1$ 是这里的充分远场条件，$z\gg A$ 单独并不充分。有限点源距孔 $a_s$ 时，孔面二次相位的系数正比于 $1/a_s+1/z$，相应判据为 $\pi A^2(1/a_s+1/z)/\lambda\ll1$。
+\DFfig{approx}{\DFslit{$a=2A$}{$N_F\ll1$：孔面二次相位可略\\$N_F\sim1$：保留二次相位}}{判据针对整个有效孔径和指定观察范围，不能只由光路看起来近似平行来判断。}
+\subsection{透镜后焦面的傅里叶变换}
+图~\ref{r2ch25:fig:lens} 中薄透镜紧靠孔后，理想透镜引入 $\exp[-\ii k(\xi^2+\eta^2)/(2f)]$，恰抵消传播到后焦面的孔面二次相位。于是
+\begin{equation}\label{r2ch25:eq:fourier}
+ U_f(x,y)=\frac{\e^{\ii kf+\ii k(x^2+y^2)/(2f)}}{\ii\lambda f}
+ \iint U_\Sigma(\xi,\eta)\e^{-\ii(q_x\xi+q_y\eta)}\dd\xi\dd\eta,
+ \quad q_x=\frac{kx}f,\quad q_y=\frac{ky}f.
+\end{equation}
+这仍要求薄透镜、近轴和足够透镜口径，但不要求自由传播满足 $f\gg A^2/\lambda$。计算强度时可删去前面的单位模相位；讨论与另一束相干叠加时须保留。自由远场也可按方向写 $q_x=k\sin\theta_x$；焦面关系 $x\simeq f\theta_x$ 属近轴关系，不能推广到任意大角。
+
+抵消过程可直接在指数中检查。在菲涅耳传播式中令 $z=f$，其二次相位拆成
+\[
+ \frac{k}{2f}\bigl[(x-\xi)^2+(y-\eta)^2\bigr]
+ =\frac{k(x^2+y^2)}{2f}
+  +\frac{k(\xi^2+\eta^2)}{2f}
+  -\frac{k(x\xi+y\eta)}f.
+\]
+透镜正好提供第二项的负值，剩下的孔面坐标只出现在交叉项中，因此积分成为傅里叶变换。观察面若偏离后焦面，传播二次项的系数不再等于 $1/(2f)$，相消不完整，图样便出现离焦变化。图~\ref{r2ch25:fig:lens} 中的焦面位置由这种相位抵消确定，不能仅凭观察距离较远来认定。
+\DFfig{lens}{\DFlens{孔径 $t(\xi,\eta)$}{$f$}}{透镜把不同出射角对应到后焦面不同位置。孔径、透镜和观察面的作用分别进入积分。}
+\subsection{变换性质怎样帮助判断图样}
+在均匀平面波照明、孔径未被截断时，平移孔径 $t(\xi-\xi_0,\eta-\eta_0)$ 只使傅里叶振幅乘 $\e^{-\ii(q_x\xi_0+q_y\eta_0)}$，强度不变；旋转孔径则使图样同角度旋转。若乘连续相位斜坡 $\e^{\ii K\xi}$，积分中的 $q_x$ 被 $q_x-K$ 替代，图样移动。孔径平移与相位倾斜有不同结果。
+\DFfig{tilt}{\DFtilt}{线性相位梯度给出横向波矢；均匀相位只改变整体相位。}
+傅里叶变换的能量关系可由不同横向波矢的正交性得到。在式~\eqref{r2ch25:eq:fourier} 的标度下，理想无限大焦平面上有
+\[
+ \iint |U_f|^2\dd x\dd y=\iint|U_\Sigma|^2\dd\xi\dd\eta .
+\]
+因此无吸收的相位板可以改变某处的明暗，却不改变总透射功率。判断“中央变暗是否损失全部能量”，应把整个图样的积分与局部峰值分开。

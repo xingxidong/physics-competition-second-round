@@ -1,0 +1,22 @@
+\chapter{光的衍射}\label{r2ch25:chapter}
+\input{chapters/ch25-diagrams.tex}
+\input{chapters/ch25-review-figures.tex}
+\begingroup
+\clubpenalty=10000\widowpenalty=10000
+\tcbset{lines before break=4}
+\RenewDocumentEnvironment{examplebox}{m}{\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<8\baselineskip\newpage\fi\refstepcounter{workedexample}\begin{tcolorbox}[enhanced,breakable,colback=white,colframe=RuleGray,boxrule=.5pt,arc=0mm,title={例~\theworkedexample\quad #1},fonttitle=\bfseries,coltitle=Ink,colbacktitle=PaleBlue,borderline west={1.4pt}{0pt}{DeepBlue}]}{\end{tcolorbox}}
+\RenewDocumentEnvironment{practicebox}{m}{\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<8\baselineskip\newpage\fi\refstepcounter{practice}\begin{tcolorbox}[enhanced,breakable,colback=white,colframe=RuleGray,boxrule=.5pt,arc=0mm,title={练~\thepractice\quad #1},fonttitle=\bfseries,coltitle=Ink,colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]}{\end{tcolorbox}}
+\RenewDocumentEnvironment{solution}{+b}{\par\nobreak\smallskip\begingroup\small\color{Ink}\noindent{\bfseries\color{DeepBlue}解答}\quad #1\par\endgroup\smallskip}{}
+\ifdefined\rTwoExercisesOnly
+\input{chapters/ch25-practice.tex}
+\else
+\input{chapters/ch25-integral.tex}
+\input{chapters/ch25-apertures.tex}
+\input{chapters/ch25-grating.tex}
+\input{chapters/ch25-zones.tex}
+\input{chapters/ch25-examples.tex}
+\input{chapters/ch25-practice.tex}
+\input{chapters/ch25-solutions.tex}
+\fi
+\endgroup
+\let\bookcaption\FullTwentyFiveOriginalCaption

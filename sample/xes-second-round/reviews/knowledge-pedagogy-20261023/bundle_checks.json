@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "zip_sha256": "78a0e18eff6454b63e2f5f9866e1e007974c09648f4920bfdbc3cdfa298da45e",
+  "extracted_source_root": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/reviews/knowledge-pedagogy-20261023/bundle-compile/78a0e18eff64",
+  "entry_points": {
+    "training-ch01": {
+      "status": "passed",
+      "pages": 9,
+      "same_text_as_checked_pdf": true,
+      "pdf_sha256": "ba6b208e3e837deec45adb4c93b22d161235d256b10ca8493dba670638781c13",
+      "project_pdf_sha256": "5bc29b4ca3ce489a45f0957f9de9b500440f3a9c0d918c9c76dd38bffb7c5f56"
+    },
+    "main-ch03": {
+      "status": "passed",
+      "pages": 54,
+      "same_text_as_checked_pdf": true,
+      "pdf_sha256": "f479b94dd7585dd654fb897c55d14f5d9ab4aa165f125607512bf92e01a1ae93",
+      "project_pdf_sha256": "1b1772a579fe64474d96d362c9b4b3ddd51a381295fe74a544f22450a8a8c93c"
+    },
+    "training-ch06": {
+      "status": "passed",
+      "pages": 4,
+      "same_text_as_checked_pdf": true,
+      "pdf_sha256": "b7827560bfe4d01ac72a5970338cb56391101aa08e21be2e82db2c9fcb04ae3b",
+      "project_pdf_sha256": "ff8fa86b39737bd7b04de789a19a46495690eda250a8b6ec8df22380fbedd21f"
+    },
+    "main-ch18": {
+      "status": "passed",
+      "pages": 24,
+      "same_text_as_checked_pdf": true,
+      "pdf_sha256": "08f1fded62b0aa52ded7d8a2aeb0a431ac30bc4f3307e8b00be60eb4af3b9c1f",
+      "project_pdf_sha256": "7fdc4a9e16ae86d3da13b2e6d14e436d0bc100fea0fd0ca7b7280e4b48dc17e7"
+    },
+    "main-ch25": {
+      "status": "passed",
+      "pages": 41,
+      "same_text_as_checked_pdf": true,
+      "pdf_sha256": "05b6ef5689e2cc2d7ae71f451b25647037d48791a2e188408852a329c9f25b05",
+      "project_pdf_sha256": "106b07f5a744938102b45f309ec3c54fcad0ed05f85183749827beb5d2b7cf65"
+    },
+    "main-ch26": {
+      "status": "passed",
+      "pages": 37,
+      "same_text_as_checked_pdf": true,
+      "pdf_sha256": "6affd723a8b5df49da139d101aba1366da3b2581669918baaa0cf3458a8e42be",
+      "project_pdf_sha256": "eb47c4b756e7eb112756ff58130788f2b7cebd802ddccec263e1747def5a9192"
+    }
+  }
+}

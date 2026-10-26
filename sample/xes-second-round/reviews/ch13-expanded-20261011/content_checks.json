@@ -1,0 +1,758 @@
+{
+  "status": "passed",
+  "counts": {
+    "examples": 10,
+    "practices": 20,
+    "solutions": 30
+  },
+  "source_objects": [
+    {
+      "id": "winter:ch13:p068:o01",
+      "physical_page": 68,
+      "printed_page": 67,
+      "description": "样本空间的不同、互斥、完备结果",
+      "target": "chapters/ch13-probability.tex",
+      "marker": "样本空间",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p068:o02",
+      "physical_page": 68,
+      "printed_page": 67,
+      "description": "事件是结果的子集",
+      "target": "chapters/ch13-probability.tex",
+      "marker": "A\\subset",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p068:o03",
+      "physical_page": 68,
+      "printed_page": 67,
+      "description": "有限古典概型及等概率条件",
+      "target": "chapters/ch13-probability.tex",
+      "marker": "各点确实等可能",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p068:o04",
+      "physical_page": 68,
+      "printed_page": 67,
+      "description": "几何概型及可测集合",
+      "target": "chapters/ch13-probability.tex",
+      "marker": "可测事件",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p068:o05",
+      "physical_page": 68,
+      "printed_page": 67,
+      "description": "联合空间是直积",
+      "target": "chapters/ch13-probability.tex",
+      "marker": "直积",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p068:o06",
+      "physical_page": 68,
+      "printed_page": 67,
+      "description": "概率作为模型权重",
+      "target": "chapters/ch13-probability.tex",
+      "marker": "指定每个点的概率",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p068:o07",
+      "physical_page": 68,
+      "printed_page": 67,
+      "description": "事件的点概率相加",
+      "target": "chapters/ch13-probability.tex",
+      "marker": "事件概率",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p069:o01",
+      "physical_page": 69,
+      "printed_page": 68,
+      "description": "互斥加法与概率公理",
+      "target": "chapters/ch13-probability.tex",
+      "marker": "可数可加",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p069:o02",
+      "physical_page": 69,
+      "printed_page": 68,
+      "description": "连续密度及归一性",
+      "target": "chapters/ch13-probability.tex",
+      "marker": "密度可以",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p069:o03",
+      "physical_page": 69,
+      "printed_page": 68,
+      "description": "条件概率",
+      "target": "chapters/ch13-probability.tex",
+      "marker": "P(B\\mid A)",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p069:o04",
+      "physical_page": 69,
+      "printed_page": 68,
+      "description": "独立及对称性",
+      "target": "chapters/ch13-probability.tex",
+      "marker": "独立性是对称",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p069:o05",
+      "physical_page": 69,
+      "printed_page": 68,
+      "description": "连续联合密度乘积",
+      "target": "chapters/ch13-probability.tex",
+      "marker": "f_{X,Y}",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p069:o06",
+      "physical_page": 69,
+      "printed_page": 68,
+      "description": "变量变换雅可比",
+      "target": "chapters/ch13-moments.tex",
+      "marker": "绝对值不能省略",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p069:o07",
+      "physical_page": 69,
+      "printed_page": 68,
+      "description": "高斯速度平方的正负分支",
+      "target": "chapters/ch13-moments.tex",
+      "marker": "x_\\pm",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p070:o01",
+      "physical_page": 70,
+      "printed_page": 69,
+      "description": "能量变换须合并分支",
+      "target": "chapters/ch13-moments.tex",
+      "marker": "少一半",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p070:o02",
+      "physical_page": 70,
+      "printed_page": 69,
+      "description": "样本平均",
+      "target": "chapters/ch13-moments.tex",
+      "marker": "样本平均",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p070:o03",
+      "physical_page": 70,
+      "printed_page": 69,
+      "description": "期望与大数律",
+      "target": "chapters/ch13-moments.tex",
+      "marker": "大数律",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p070:o04",
+      "physical_page": 70,
+      "printed_page": 69,
+      "description": "方差及相对涨落",
+      "target": "chapters/ch13-moments.tex",
+      "marker": "相对方差",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p070:o05",
+      "physical_page": 70,
+      "printed_page": 69,
+      "description": "平均方差缩减",
+      "target": "chapters/ch13-moments.tex",
+      "marker": "切比雪夫",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p070:o06",
+      "physical_page": 70,
+      "printed_page": 69,
+      "description": "一般函数的期望",
+      "target": "chapters/ch13-moments.tex",
+      "marker": "g(X)",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p070:o07",
+      "physical_page": 70,
+      "printed_page": 69,
+      "description": "信息熵及信息可加性",
+      "target": "chapters/ch13-entropy.tex",
+      "marker": "I(ab)",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p070:o08",
+      "physical_page": 70,
+      "printed_page": 69,
+      "description": "柯西分布平均不存在",
+      "target": "chapters/ch13-moments.tex",
+      "marker": "柯西分布",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p071:o01",
+      "physical_page": 71,
+      "printed_page": 70,
+      "description": "对数信息量推导",
+      "target": "chapters/ch13-entropy.tex",
+      "marker": "aI'(a)",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p071:o02",
+      "physical_page": 71,
+      "printed_page": 70,
+      "description": "确定事件的信息为零",
+      "target": "chapters/ch13-entropy.tex",
+      "marker": "I(1)=0",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p071:o03",
+      "physical_page": 71,
+      "printed_page": 70,
+      "description": "细分事件熵增",
+      "target": "chapters/ch13-entropy.tex",
+      "marker": "pq_j",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p071:o04",
+      "physical_page": 71,
+      "printed_page": 70,
+      "description": "条件熵加权",
+      "target": "chapters/ch13-entropy.tex",
+      "marker": "组内熵必须乘",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p071:o05",
+      "physical_page": 71,
+      "printed_page": 70,
+      "description": "分组熵链式法则",
+      "target": "chapters/ch13-entropy.tex",
+      "marker": "链式法则",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p072:o01",
+      "physical_page": 72,
+      "printed_page": 71,
+      "description": "独立变量的熵相加",
+      "target": "chapters/ch13-entropy.tex",
+      "marker": "p_iq_j",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p072:o02",
+      "physical_page": 72,
+      "printed_page": 71,
+      "description": "联合熵不超过边缘熵之和",
+      "target": "chapters/ch13-entropy.tex",
+      "marker": "H(X,Y)\\leq",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p072:o03",
+      "physical_page": 72,
+      "printed_page": 71,
+      "description": "Jensen不等式方向",
+      "target": "chapters/ch13-entropy.tex",
+      "marker": "凹函数",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p072:o04",
+      "physical_page": 72,
+      "printed_page": 71,
+      "description": "互信息",
+      "target": "chapters/ch13-entropy.tex",
+      "marker": "互信息",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p072:o05",
+      "physical_page": 72,
+      "printed_page": 71,
+      "description": "振动方向投影的相关信息",
+      "target": "chapters/ch13-entropy.tex",
+      "marker": "平面振动",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p073:o01",
+      "physical_page": 73,
+      "printed_page": 72,
+      "description": "有限概率模型与几何模型",
+      "target": "chapters/ch13-probability.tex",
+      "marker": "几何概率",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p073:o02",
+      "physical_page": 73,
+      "printed_page": 72,
+      "description": "球面几何分布",
+      "target": "chapters/ch13-probability.tex",
+      "marker": "球面方向",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p073:o03",
+      "physical_page": 73,
+      "printed_page": 72,
+      "description": "独立的四种补事件组合",
+      "target": "chapters/ch13-probability.tex",
+      "marker": "四种组合",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p073:o04",
+      "physical_page": 73,
+      "printed_page": 72,
+      "description": "随机变量与均值方差",
+      "target": "chapters/ch13-moments.tex",
+      "marker": "期望是分布加权",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p073:o05",
+      "physical_page": 73,
+      "printed_page": 72,
+      "description": "连续信息熵",
+      "target": "chapters/ch13-entropy.tex",
+      "marker": "参考分辨率",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p073:o06",
+      "physical_page": 73,
+      "printed_page": 72,
+      "description": "固定方差高斯最大熵及速度方差",
+      "target": "chapters/ch13-entropy.tex",
+      "marker": "最大微分熵",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p074:o01",
+      "physical_page": 74,
+      "printed_page": 73,
+      "description": "边缘密度及独立最大联合熵",
+      "target": "chapters/ch13-entropy.tex",
+      "marker": "边缘密度",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p074:o02",
+      "physical_page": 74,
+      "printed_page": 73,
+      "description": "经典确定性与宏观无序",
+      "target": "chapters/ch13-ensemble.tex",
+      "marker": "经典孤立体系",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p074:o03",
+      "physical_page": 74,
+      "printed_page": 73,
+      "description": "时间反演和有限精度",
+      "target": "chapters/ch13-ensemble.tex",
+      "marker": "速度精确反向",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p074:o04",
+      "physical_page": 74,
+      "printed_page": 73,
+      "description": "系综与单状态",
+      "target": "chapters/ch13-ensemble.tex",
+      "marker": "系综是",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p074:o05",
+      "physical_page": 74,
+      "printed_page": 73,
+      "description": "外在随机性及混沌边界",
+      "target": "chapters/ch13-ensemble.tex",
+      "marker": "自由度多不自动等于混沌",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p074:o06",
+      "physical_page": 74,
+      "printed_page": 73,
+      "description": "内在随机性及衰变涨落",
+      "target": "chapters/ch13-ensemble.tex",
+      "marker": "生存概率",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p074:o07",
+      "physical_page": 74,
+      "printed_page": 73,
+      "description": "等概率原理",
+      "target": "chapters/ch13-ensemble.tex",
+      "marker": "微正则",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p074:o08",
+      "physical_page": 74,
+      "printed_page": 73,
+      "description": "振子位置停留及相空间测度",
+      "target": "chapters/ch13-ensemble.tex",
+      "marker": "时间均匀对应相角均匀",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p074:o09",
+      "physical_page": 74,
+      "printed_page": 73,
+      "description": "Liouville定理及其限度",
+      "target": "chapters/ch13-ensemble.tex",
+      "marker": "Liouville",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p075:o01",
+      "physical_page": 75,
+      "printed_page": 74,
+      "description": "最概然分布",
+      "target": "chapters/ch13-ensemble.tex",
+      "marker": "Stirling",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p075:o02",
+      "physical_page": 75,
+      "printed_page": 74,
+      "description": "分子混沌及H定理",
+      "target": "chapters/ch13-ensemble.tex",
+      "marker": "分子混沌",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p075:o03",
+      "physical_page": 75,
+      "printed_page": 74,
+      "description": "三维Maxwell速度密度",
+      "target": "chapters/ch13-maxwell.tex",
+      "marker": "三维速度密度",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p075:o04",
+      "physical_page": 75,
+      "printed_page": 74,
+      "description": "独立高斯速度分量",
+      "target": "chapters/ch13-maxwell.tex",
+      "marker": "三个独立高斯",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p075:o05",
+      "physical_page": 75,
+      "printed_page": 74,
+      "description": "球壳速率密度",
+      "target": "chapters/ch13-maxwell.tex",
+      "marker": "4\\pi v^2",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p075:o06",
+      "physical_page": 75,
+      "printed_page": 74,
+      "description": "平均与方均根速率",
+      "target": "chapters/ch13-maxwell.tex",
+      "marker": "v_{\\rm rms}",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p075:o07",
+      "physical_page": 75,
+      "printed_page": 74,
+      "description": "粒子通量及动量压强",
+      "target": "chapters/ch13-maxwell.tex",
+      "marker": "单向粒子数通量",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p075:o08",
+      "physical_page": 75,
+      "printed_page": 74,
+      "description": "光子气通量与压强",
+      "target": "chapters/ch13-maxwell.tex",
+      "marker": "光子气体",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p076:o01",
+      "physical_page": 76,
+      "printed_page": 75,
+      "description": "近独立子系统及平均场",
+      "target": "chapters/ch13-equipartition.tex",
+      "marker": "平均场",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p076:o02",
+      "physical_page": 76,
+      "printed_page": 75,
+      "description": "玻尔兹曼分布",
+      "target": "chapters/ch13-equipartition.tex",
+      "marker": "正则密度",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p076:o03",
+      "physical_page": 76,
+      "printed_page": 75,
+      "description": "平均能量归一积分",
+      "target": "chapters/ch13-equipartition.tex",
+      "marker": "平均能量就是",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p076:o04",
+      "physical_page": 76,
+      "printed_page": 75,
+      "description": "每个二次项均分",
+      "target": "chapters/ch13-equipartition.tex",
+      "marker": "分部积分",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p076:o05",
+      "physical_page": 76,
+      "printed_page": 75,
+      "description": "重力、离散能级及偶极非均分",
+      "target": "chapters/ch13-equipartition.tex",
+      "marker": "三维定长电偶极子",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p076:o06",
+      "physical_page": 76,
+      "printed_page": 75,
+      "description": "内能是温度及外参量的函数",
+      "target": "chapters/ch13-workheat.tex",
+      "marker": "外参量",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p076:o07",
+      "physical_page": 76,
+      "printed_page": 75,
+      "description": "绝热功及分布不变的适用条件",
+      "target": "chapters/ch13-workheat.tex",
+      "marker": "充分条件",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p076:o08",
+      "physical_page": 76,
+      "printed_page": 75,
+      "description": "热是占据重排",
+      "target": "chapters/ch13-workheat.tex",
+      "marker": "重新分配概率",
+      "source_scan_viewed": true
+    },
+    {
+      "id": "winter:ch13:p076:o09",
+      "physical_page": 76,
+      "printed_page": 75,
+      "description": "熵与可逆热关系",
+      "target": "chapters/ch13-workheat.tex",
+      "marker": "\\delta Q_{\\rm rev}",
+      "source_scan_viewed": true
+    }
+  ],
+  "source_figures": [],
+  "secondary_references": [
+    {
+      "book": "程书热光近代篇",
+      "number": "1.7.2",
+      "physical_pages": [
+        37
+      ],
+      "target": "chapters/ch13-maxwell.tex",
+      "scope": "速率分布、升温曲线与区间面积"
+    },
+    {
+      "book": "程书热光近代篇",
+      "number": "1.7.3、例1.21",
+      "physical_pages": [
+        38,
+        39,
+        40
+      ],
+      "target": "r2ch13:ex:05",
+      "scope": "碰壁柱体及粒子通量；用完整Maxwell积分，避免将平均分量与方均根混用"
+    },
+    {
+      "book": "物理学大题典5",
+      "number": "6.3",
+      "physical_pages": [
+        227
+      ],
+      "target": "r2ch13:pr:14",
+      "scope": "固定能量振子的随机时刻位置分布"
+    },
+    {
+      "book": "物理学大题典5",
+      "number": "6.5",
+      "physical_pages": [
+        227,
+        228
+      ],
+      "target": "r2ch13:pr:15",
+      "scope": "有偏晶格随机游走的平均位置和涨落"
+    },
+    {
+      "book": "物理学大题典5",
+      "number": "6.12",
+      "physical_pages": [
+        231,
+        232
+      ],
+      "target": "r2ch13:pr:18",
+      "scope": "两能级态计数、负温度条件和热流方向"
+    },
+    {
+      "book": "物理学大题典5",
+      "number": "7.5",
+      "physical_pages": [
+        247,
+        248
+      ],
+      "target": "r2ch13:pr:09",
+      "scope": "正则能量涨落和热容，宏观相对涨落"
+    },
+    {
+      "book": "物理学大题典5",
+      "number": "7.9",
+      "physical_pages": [
+        251
+      ],
+      "target": "r2ch13:pr:19",
+      "scope": "单端拉链的有限几何级数，保留有限节数高温极限"
+    },
+    {
+      "book": "物理学大题典5",
+      "number": "7.1",
+      "physical_pages": [
+        244
+      ],
+      "target": "r2ch13:ex:09",
+      "scope": "有限三能级模型；明确每粒子非简并状态及约束，采用正确有限单粒子配分函数，不沿用原解无界几何级数"
+    }
+  ],
+  "module_text_counts": {
+    "数学基础": {
+      "source_ocr_han": 2746,
+      "target_exposition_han": 3092,
+      "target_modules": [
+        "probability",
+        "moments",
+        "entropy"
+      ],
+      "status": "not_reduced"
+    },
+    "统计假设": {
+      "source_ocr_han": 1211,
+      "target_exposition_han": 1356,
+      "target_modules": [
+        "ensemble"
+      ],
+      "status": "not_reduced"
+    },
+    "麦克斯韦分布": {
+      "source_ocr_han": 132,
+      "target_exposition_han": 792,
+      "target_modules": [
+        "maxwell"
+      ],
+      "status": "not_reduced"
+    },
+    "能均分": {
+      "source_ocr_han": 195,
+      "target_exposition_han": 559,
+      "target_modules": [
+        "equipartition"
+      ],
+      "status": "not_reduced"
+    },
+    "功热熵": {
+      "source_ocr_han": 104,
+      "target_exposition_han": 623,
+      "target_modules": [
+        "workheat"
+      ],
+      "status": "not_reduced"
+    }
+  },
+  "corrections": [
+    "概率密度允许零，变换含绝对雅可比及全部分支",
+    "连续熵采用参考尺度，原高斯熵符号更正",
+    "ln是凹函数，互信息证明保留零概率支撑",
+    "多自由度不必然混沌，Liouville不自动证明遍历或弛豫",
+    "区分细粒化熵与碰撞H定理的粗粒化描述",
+    "绝热不意味着原坐标下的密度形状不变",
+    "平均速度分量不得用方均根代替",
+    "有限三能级的配分函数与无界振子区分"
+  ],
+  "excluded_pages": [
+    {
+      "physical_page": 77,
+      "reason": "空白页，仅保留页眉页脚"
+    },
+    {
+      "physical_page": 78,
+      "reason": "光波与光线新章起始"
+    }
+  ],
+  "source_tex_sha256": {
+    "ch13-diagrams.tex": "20324fc00d84c3365a87f76c49dd2ea9d015c2770772eb4a26201ed53c108c85",
+    "ch13-ensemble.tex": "c2fe1a6a8b3a4ecedcd3ec2a0ca0308b74d62a623840f5e42f699ed2dcb473bf",
+    "ch13-entropy.tex": "8b69a091be6ebc7ba3ac5e610b2c6d4dd47368c36fc7ef79f1f15ceb67e6d5b4",
+    "ch13-equipartition.tex": "5e7e6ff5f4a1d8ef0436887e85c5e042ad8f7bd2c0ec34e34b260f2691a2fbac",
+    "ch13-examples.tex": "6b0782c140a8d5c41c8bf886408d3740ac79b3cf9b75b540210013e9612d4ed5",
+    "ch13-maxwell.tex": "30aa273c46a70b1c99b25d776acfd0830690764cd75b40bd0d921f73cecd9015",
+    "ch13-moments.tex": "7ddcaa5572ed6b320667b038fe58c3f4821d1387e8195822a3b20ef5afe71fa6",
+    "ch13-practice.tex": "0a4d8c6a1ec525acf2d074920d03182903ff935778f5f3c175ac57120b94bcbc",
+    "ch13-probability.tex": "050fd2ee16292a8034be498411b2d73d603a352fca339ee2330e4cdc9c40b70e",
+    "ch13-solutions.tex": "7be7bd13ec48ca53e0e21993f697ac5a87a9a198f20f65334c8a692afc0e3b8d",
+    "ch13-workheat.tex": "40e547db1595371654aa50a83ca4bb1656d5e9b7722af2fed57e567edb88a415",
+    "ch13.tex": "deb24ffa29d4f3c034d4ac076cbf669abb6d58f540c4d1a645ef0840819ef8c1"
+  },
+  "source_scan_sha256": {
+    "source/original-068.png": "71bd964dd65b81d610bb78611b0a9c1d4d57b16b3eb5f6771faa82ae3ad39611",
+    "source/original-069.png": "dc93b44711864f77c5ec3d97762a7e913670e75aba587b31dcff881c73db774c",
+    "source/original-070.png": "eb1669695c3d3372d1fe05a27027ac825932a260fe7dc891a956198def7a79b6",
+    "source/original-071.png": "fe7bfd21ba0a48aeba90d679ff2c2964d65256561477fcecf7b12efd535528b7",
+    "source/original-072.png": "f7c9febe5a6ff80c9c9441454465b7c55b90be307cfaad0de65e98308dad281f",
+    "source/original-073.png": "dfe8f1badc558ba866b4d287552b0e989af7c2506df41e220e0063b0f8e20900",
+    "source/original-074.png": "b5ea616c6fdb84752041d9fe864957a5d0c5e70e94ee1451af67c3dccf4d0af5",
+    "source/original-075.png": "94f6bd5f112f625552e0abe384bc08a4265cc4a06a3818eabc3abd14e8f73f5b",
+    "source/original-076.png": "d7189aefbceb462f80bf4f7c125cc4bd34f80b06c225e92d46ea2bbcfdbd976a",
+    "source/original-077.png": "37065ed7b0f86c9c42d1b0ed4684c9942f629d529542c92f657c5ded7ebfe6c9",
+    "source/original-078.png": "5c9cd653a1f6082cda7a91408467b3469b79a33249c5d999f92d0ed86c976c58"
+  },
+  "limits": "中文OCR计数仅辅助；原9教学页全部目视核对。原章没有插图，所有本章图均为新增矢量分析图；分布曲线按明确方程绘制，示意图不冒充定量数据。"
+}

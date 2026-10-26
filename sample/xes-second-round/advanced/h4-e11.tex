@@ -1,0 +1,61 @@
+\Espace{13\baselineskip}
+\begin{examplebox}{反向平行电流与超导圆柱孔}
+两条沿$z$轴的无限长平行导线位于$(x,y)=(\pm d/2,0)$，
+分别载$+I,-I$。求真空中的磁标势，并取$p=Id$固定、$d\to0$的线偶极极限。
+再把它放在半径$a$的无限长圆柱孔内，孔外为无俘获磁通的理想迈斯纳材料，
+求孔内场。磁标势统一定义为$H=-\nabla\psi$。
+\Efig{e11q}{
+\draw[fill=PaleBlue](0,0)circle(1.6);
+\fill[white](0,0)circle(1.45);\draw(0,0)circle(1.45);
+\draw(.45,0)circle(.13);\fill(.45,0)circle(1pt);
+\draw(-.45,0)circle(.13);\draw(-.54,-.09)--(-.36,.09);\draw(-.54,.09)--(-.36,-.09);
+\node[above]at(.45,.2){$+I$};\node[above]at(-.45,.2){$-I$};
+\draw[<->](-.45,-.5)--(.45,-.5)node[midway,below]{$d$};
+\node[right]at(2,.3){孔壁$B_\varrho(a)=0$};
+}{圆柱必须解释为有真空孔的超导边界，电流位于孔内轴线附近。}
+\end{examplebox}
+\begin{solution}
+图\ref{h4:fig:e11q}中令复坐标$w=x+\ii y$，$\arg$在选定割面后取连续分支。
+单根正向电流有$H=I\nabla\arg(w-w_0)/(2\pi)$，
+故
+\[
+ \psi_0=-\frac I{2\pi}
+ [\arg(w-d/2)-\arg(w+d/2)].
+\]
+绕任一导线一周的环量非零，因此这只是分片标势。
+远离两线再取偶极极限，有
+\[
+ \psi_{\rm dip}=-\frac{p}{2\pi}\frac y{x^2+y^2}
+ =-\frac p{2\pi\varrho}\sin\varphi.
+\]
+$\varphi$从$x$轴量起，故等效横向线磁矩朝$-y$而不是$x$。
+
+圆孔边界可对每根导线加反号的圆反演像。
+当$d/2<a$，像坐标为$\pm b$、$b=2a^2/d$，在孔外。
+因此有限$d$时孔内标势为
+\[
+ \psi=-\frac I{2\pi}
+ [\arg(w-d/2)-\arg(w+d/2)-\arg(w-b)+\arg(w+b)].
+\]
+它使矢势的轴向分量在圆周上为常数，从而$B_\varrho=0$；
+也可直接求径向导数检验。
+\Efig{e11s}{
+\draw[thick](0,0)circle(1.1);
+\draw[->](0,-1.5)--(0,1.5)node[above]{$y$};
+\draw[->,DeepBlue](-.4,-.55)--(-.4,.65)node[left]{$H_c$};
+\node[anchor=west,align=left]at(1.8,.4){$H_c=\dfrac{p}{2\pi a^2}\hat y$\\
+$\psi=-\dfrac p{2\pi}(\varrho^{-1}+\varrho/a^2)\sin\varphi$\\孔壁法向场为零};
+}{解图：轴心线偶极的孔壁修正是一个均匀场，其系数由边界确定。}
+在偶极极限，图\ref{h4:fig:e11s}给
+\[
+ H_\varrho=-\frac p{2\pi}\left(\frac1{\varrho^2}-\frac1{a^2}\right)\sin\varphi,\qquad
+ H_\varphi=\frac p{2\pi}\left(\frac1{\varrho^2}+\frac1{a^2}\right)\cos\varphi,
+ \quad B=\mu_0H.
+\]
+壁上$H_\varrho=0$，材料内$B=0$；
+从材料指向孔内的$n=-e_\varrho$给
+$K_z=-H_\varphi(a)=-p\cos\varphi/(\pi a^2)$。
+当$a\to\infty$时均匀修正消失，恢复自由线偶极。
+原点的源奇性仍存在，不能要求全孔包括轴线都无源或标势单值。
+\end{solution}
+

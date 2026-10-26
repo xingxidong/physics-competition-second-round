@@ -1,0 +1,27 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{C｜三阶张量的旋转分解}
+已知在$SO(3)$下$3\otimes3=5\oplus3\oplus1$。
+用角动量表示或旋转权谱证明
+$3\otimes3\otimes3=7\oplus2\cdot5\oplus3\cdot3\oplus1$，
+并说明总分量数。
+\Hfig{p18q}{\node[draw]at(0,0){$3\otimes3$};\draw[->](.9,0)--(2,0);
+\node[draw]at(3.2,0){$5\oplus3\oplus1$};\node at(3.2,1){再与$3$作直积};}{三阶张量的旋转分解的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h1:fig:p18q}的三维矢量是$l=1$表示。
+在固定轴转动下，其复化权为$-1,0,1$。
+三重直积的权多项式为$(x^{-1}+1+x)^3$，
+权$m=3,2,1,0$的重数依次为$1,3,6,7$，负权对称。
+$l$表示的权为$-l,-l+1,\ldots,l$各一次，故逐层减去最高权：
+$l=3$有1份，$l=2$有$3-1=2$份，
+$l=1$有$6-3=3$份，$l=0$有$7-6=1$份。
+\Hfig{p18s}{\foreach \x/\n in{0/7,1.8/5,3.6/3,5.4/1}{\node[draw]at(\x,0){$\n$};}
+\node at(2.7,1){$1\times7+2\times5+3\times3+1\times1=27$};}{三阶张量的旋转分解的解图。}
+由于旋转群的有限维正交表示可完全约化，图\ref{h1:fig:p18s}的权计数便确定直和分解。
+也可按$(5\otimes3)\oplus(3\otimes3)\oplus(1\otimes3)$展开为
+$(7\oplus5\oplus3)\oplus(5\oplus3\oplus1)\oplus3$。
+七维部分可取完全对称无迹三阶张量，标量部分可由$\epsilon_{ijk}T_{ijk}$给出。
+三阶张量共有$3^3=27$个实分量，重数计数与此一致；出现两个五维空间不意味着它们是同一个子空间。
+\end{solution}
+\fi

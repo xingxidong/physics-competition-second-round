@@ -1,0 +1,59 @@
+\section{变量变换、平均值与涨落}
+\subsection{先数清一个新取值对应几条分支}
+若 $Y=g(X)$ 在所考察区间单调、可微且导数不为零，由同一批结果的概率不变，有
+\[
+ f_Y(y)\dd y=f_X(x)|\dd x|,\qquad
+ f_Y(y)=f_X(x(y))\left|\frac{\dd x}{\dd y}\right|.
+\]
+绝对值不能省略：密度非负，即使 $g$ 递减也不应得到负概率。若同一个 $y$ 对应多个原取值，要把所有分支相加：
+\begin{equation}\label{r2ch13:eq:transform}
+ f_Y(y)=\sum_{x_j:g(x_j)=y}\frac{f_X(x_j)}{|g'(x_j)|}.
+\end{equation}
+端点处导数为零时，可先在内部计算，再用积分验证归一性；密度发散不一定使概率积分发散。
+
+取标准高斯变量 $X$，$f_X(x)=\e^{-x^2/2}/\sqrt{2\pi}$，定义 $E=X^2/2$。对 $E>0$，有 $x_\pm=\pm\sqrt{2E}$，每个分支的 $|\dd x/\dd E|=1/\sqrt{2E}$，因此
+\[
+ f_E(E)=\frac{\e^{-E}}{\sqrt{\pi E}},\qquad E>0.
+\]
+积分中令 $E=t^2$，得到 $\int_0^\infty f_E(E)\dd E=(2/\sqrt\pi)\int_0^\infty\e^{-t^2}\dd t=1$。正、负两种速度都对应同一动能，只算一支会少一半。若恢复单粒子质量和速度标准差 $\sigma$，有 $\varepsilon=mv_x^2/2=m\sigma^2E$，还要再除以能量尺度 $m\sigma^2$。
+\chThirteenBranches
+
+\subsection{期望、方差与协方差}
+期望是分布加权平均。离散和连续情形分别为
+\[
+ \langle X\rangle=\sum_i p_ix_i,\qquad
+ \langle X\rangle=\int xf_X(x)\dd x.
+\]
+更一般的 $\langle g(X)\rangle$，直接对 $g(x)$ 加权即可，不必总是先求新密度。方差定义为
+\[
+ \sigma_X^2=\langle(X-\mu_X)^2\rangle
+ =\langle X^2\rangle-\mu_X^2,\qquad\mu_X=\langle X\rangle.
+\]
+方差的单位是 $X$ 单位的平方，标准差 $\sigma_X$ 才与 $X$ 同单位。物理中“涨落”可能指偏离量、方差或均方根涨落，必须看题目定义。相对均方根涨落常记为 $\sigma_X/|\mu_X|$；若采用相对方差，则是 $\sigma_X^2/\mu_X^2$。平均值为零时，这些相对量不适用。
+
+协方差为 $\operatorname{Cov}(X,Y)=\langle(X-\mu_X)(Y-\mu_Y)\rangle$。对多个变量的和，展开平方可得
+\[
+ \operatorname{Var}\Bigl(\sum_{i=1}^nX_i\Bigr)
+ =\sum_i\operatorname{Var}(X_i)+2\sum_{i<j}\operatorname{Cov}(X_i,X_j).
+\]
+独立使交叉项为零，但零协方差一般不能反推出独立。例如对关于零对称的 $X$，$X$ 与 $X^2$ 可有零协方差，却显然由同一次取样决定。
+
+\subsection{样本平均的精度为何随次数变化}
+对 $n$ 次独立同分布测量，定义 $\bar X=n^{-1}\sum_iX_i$。只要均值和方差存在，就有
+\[
+ \langle\bar X\rangle=\mu,\qquad
+ \operatorname{Var}(\bar X)=\frac{\sigma^2}{n},\qquad
+ \sigma_{\bar X}=\frac{\sigma}{\sqrt n}.
+\]
+切比雪夫不等式给出
+\[
+ P(|\bar X-\mu|>\epsilon)\leq\frac{\sigma^2}{n\epsilon^2}
+ \longrightarrow0\qquad(n\to\infty).
+\]
+这说明样本平均依概率趋近总体期望；有限次平均仍是随机变量。独立同分布且有有限一阶绝对矩时，也有大数律，但上述 $1/n$ 方差证明需要有限二阶矩。柯西分布的平均值不存在，不能把大数律写成对所有分布都成立的口号。实际物理量有限也不自动保证一个用来近似的数学分布具有所有矩。
+
+若测量有相关性，平均的方差应保留协方差。等方差、任意两次相关系数均为 $\rho$ 的模型中
+\[
+ \operatorname{Var}(\bar X)=\frac{\sigma^2}{n}[1+(n-1)\rho].
+\]
+正相关使误差降低更慢，系统偏差则不会由多次平均消除。把宏观粒子数增大时的涨落变小与仪器重复测量联系起来，可以理解它们共同的统计结构，也要核对各自是否满足独立近似。

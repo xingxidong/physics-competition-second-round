@@ -1,0 +1,46 @@
+\Kspace{10\baselineskip}
+\begin{examplebox}{由萨克尔--特特罗德熵恢复全部状态量}
+单原子稀薄理想气体的熵为
+\[
+ S=Nk\left\{\ln\left[\frac VN
+ \left(\frac{4\pi mU}{3Nh^2}\right)^{3/2}\right]+\frac52\right\}.
+\]
+以$V,N,T$为自变量，求$U,S,p,\mu$，并检验广延性。
+\Kfig{e01q}{
+\Kbox \foreach \x/\y in{.4/.5,1.1/1.2,1.8/.4,2.5/1.1}{\fill(\x,\y)circle(2pt);}
+\node at(1.5,2){$U,V,N$};\draw[->,DeepBlue](3.5,.85)--(5,.85);
+\node[align=left]at(6.2,.85){$T,\ p,\ \mu$\\由熵的偏导确定};
+}{给定气体的熵基本关系，不预先假设物态方程。}
+\end{examplebox}
+\begin{solution}
+图\ref{h2:fig:e01q}的三种导数分别固定另外两个广延量。
+先对$U$求导，$T^{-1}=(\partial S/\partial U)_{V,N}=3Nk/(2U)$，
+故$U=3NkT/2$。再由$p/T=(\partial S/\partial V)_{U,N}=Nk/V$，
+得$p=NkT/V$。定义$\lambda_T=h/\sqrt{2\pi mkT}$，熵化为
+\[
+ S=Nk\left[\ln\frac{V}{N\lambda_T^3}+\frac52\right].
+\]
+求$\mu$时不能把$T$当作在$(U,V,N)$表示下固定的独立量。
+把对数内的$N$次幂先展开，有
+\[
+ \left(\frac{\partial S}{\partial N}\right)_{U,V}
+ =k\ln\left[\frac VN
+ \left(\frac{4\pi mU}{3Nh^2}\right)^{3/2}\right],
+ \qquad \mu=kT\ln(n\lambda_T^3).
+\]
+图\ref{h2:fig:e01s}给出结果的一致性检验：
+$TS-pV+\mu N=(5/2-1)NkT=3NkT/2$。
+\Kfig{e01s}{
+\draw[->](0,0)--(3.6,0)node[right]{$\lambda$};
+\draw[->](0,0)--(0,2)node[above]{$S(\lambda U,\lambda V,\lambda N)$};
+\draw[thick,DeepBlue](0,0)--(3.1,1.7);
+\draw[dashed](1.4,0)--(1.4,.77)--(0,.77);
+\node[below]at(1.4,0){$1$};\node[left]at(0,.77){$S$};
+\node[align=left]at(5.8,1){$U/N,\ V/N$不变\\$S\mapsto\lambda S$};
+}{解图：复制体系保持每粒子状态不变，熵沿复制方向线性增长。}
+将$U,V,N$同时乘$\lambda$，对数不变而前面的$N$乘$\lambda$，
+这才是广延性的直接检验。所有对数的自变量均无量纲。
+公式要求$n\lambda_T^3\ll1$，此时$\mu<0$；
+继续降温导致这一条件失效，不能据此外推负无穷的低温熵。
+\end{solution}
+

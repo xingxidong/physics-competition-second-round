@@ -1,0 +1,127 @@
+{
+  "status": "reviewed",
+  "source_tex_sha256": {
+    "ch28-atom.tex": "4bcf8a116d37a465f652e819ee5b5fcb0089723d47e8be3530ebc4a066ce9e43",
+    "ch28-diagrams.tex": "49fa6a0e51dd56c3667ebba0d1b3f057a33600a809d22709e69c64c63b28a7fd",
+    "ch28-examples.tex": "59816a46b18cc0c0f307e9778ae2b356bb4e42f447e325f55902ffc398eea6e0",
+    "ch28-nuclear-examples.tex": "60c28093207c2b7dc6f062997cb0195b44502b0963339436c92eb3e2af8e0a00",
+    "ch28-nuclear-practice.tex": "c9cf92517343eea215ab26782247d74d78ef601c3963824f56584834162c0335",
+    "ch28-nuclear-solutions.tex": "1da9efeca13e775cf049b4a41d39f11fbe128129ec280643e82e35a80062419d",
+    "ch28-nuclear.tex": "a2569363791ea38aa4066e69bddd101eacd1d806ec9edda8d2c6e4086fd49051",
+    "ch28-practice.tex": "4e6541cb5c82ba847da0eb052d8ed017da4b11a24f798a7309560c923900b33b",
+    "ch28-radiation.tex": "fcc94260c1af0d0fe8d1829a660fd2bcc9ca5e743296c6bd6cdb30bdb7783e91",
+    "ch28-semiclassical.tex": "c790f97f44059ecb20aaf4b5595dd7331c66255044e9d33ebd7e7f5a07e137f2",
+    "ch28-solutions.tex": "f6d32f58a1dd1402940f80f36cc93f3f86d738f2f11b2545357a816ce9090537",
+    "ch28-waves.tex": "4a73911be0383f798596cb5050dc8e8da1ccfb81554160265bf9c87ed8911ed8",
+    "ch28.tex": "8962a3e3221130f5ed186d775d1fa139a8b542d661f305d85d4c52696117ca90"
+  },
+  "inherited_source_review": {
+    "path": "reviews/ch28-expanded-20261024/source_audit.json",
+    "sha256": "dfec63564a3e96346ab84d84d3c706307874276456958e4fc96b4fea1621f8d1",
+    "retention": "原2页理论、7题全部小问、2组原图的八份模块原字节保留；只在入口追加28.9节。",
+    "unchanged_module_sha256": {
+      "ch28-atom.tex": "4bcf8a116d37a465f652e819ee5b5fcb0089723d47e8be3530ebc4a066ce9e43",
+      "ch28-diagrams.tex": "49fa6a0e51dd56c3667ebba0d1b3f057a33600a809d22709e69c64c63b28a7fd",
+      "ch28-examples.tex": "59816a46b18cc0c0f307e9778ae2b356bb4e42f447e325f55902ffc398eea6e0",
+      "ch28-practice.tex": "4e6541cb5c82ba847da0eb052d8ed017da4b11a24f798a7309560c923900b33b",
+      "ch28-radiation.tex": "fcc94260c1af0d0fe8d1829a660fd2bcc9ca5e743296c6bd6cdb30bdb7783e91",
+      "ch28-semiclassical.tex": "c790f97f44059ecb20aaf4b5595dd7331c66255044e9d33ebd7e7f5a07e137f2",
+      "ch28-solutions.tex": "f6d32f58a1dd1402940f80f36cc93f3f86d738f2f11b2545357a816ce9090537",
+      "ch28-waves.tex": "4a73911be0383f798596cb5050dc8e8da1ccfb81554160265bf9c87ed8911ed8"
+    }
+  },
+  "plan": {
+    "path": "planning/01_全书目录与编写任务.md",
+    "sha256": "9bc154bcbaa7ac120d344f683952c8032c7bd76b087678be4761dcd0c4733301",
+    "implemented_topic": "28.5 核反应、衰变与计数；排入现稿第28.9节，保留既有节号和图题编号。",
+    "remaining_coverage_note": "有28章审阅样章不等于151个规划专题全部验收。本次未另扩写规划28.2的完整康普顿散射专题，后续须单独对照。"
+  },
+  "first_round": {
+    "path": "sample/xes-original/restructured-complete/generated/chapters/ch32.tex",
+    "sha256": "37745afbe3785b49e58df989c32c0d8a96bac41c859e5f2d66f8d492003836b4",
+    "scope": "核结合能、Q值、衰变方式、指数衰变及两级链；作为先修和符号对照。",
+    "teaching_increment": "二轮重新由不变量、源项方程和概率模型展开，增加分支、精确阈能、有限计数窗、本底时间分配、死时间、有限核数及混合核素；不直接复印一轮例题。"
+  },
+  "local_reference": {
+    "path": "参考资料/物理学大题典/物理学大题典 4 分子 原子与亚原子物理学 第二版_14501774.pdf",
+    "sha256": "2d3f4bf3aa5251777473e10b311148cb28afb4e2cff0519c3f0ff58d4f3399b2",
+    "viewed_physical_pages": [
+      360,
+      361,
+      554,
+      555
+    ],
+    "printed_pages": [
+      331,
+      332,
+      525,
+      526
+    ],
+    "decisions": [
+      {
+        "candidate": "10.1—10.2",
+        "decision": "屏蔽散射和形状因子超出本节计数主题，未选用；此前Rutherford散射保留。"
+      },
+      {
+        "candidate": "16.4—16.6",
+        "decision": "核对探测涨落与泊松计数的区别；以有限N记录问题自编练28.31，明确二项到泊松的条件。"
+      },
+      {
+        "candidate": "16.7",
+        "decision": "对照有限数据和计数误差的区分；本节采用独立本底与最优测时自编例28.14，不照抄吸收片题。"
+      }
+    ],
+    "image_sha256": {
+      "source/atlas4-physical-360.png": "1dbf53a2079f74dbbeec0baeaf9576356c8372e743be44cbdfc15ca7677e8556",
+      "source/atlas4-physical-361.png": "c44e832005de0a7151772e2850b5d4b7929dad7fc51da9422af116787e044db2",
+      "source/atlas4-physical-554.png": "11de4f6541ddd21cab6462beb7f8f12db4378146b7e681b46318e86c5c1f697f",
+      "source/atlas4-physical-555.png": "f4357f9eea4b2fefcd39a890dd784c4d5b77df245909d651e3eb3e262e6b5e17"
+    }
+  },
+  "external_primary_sources": [
+    {
+      "url": "https://ocw.mit.edu/courses/22-02-introduction-to-applied-nuclear-physics-spring-2012/8cd6e1d623eef63986356cb30c2a0387_MIT22_02S12_lec_ch3.pdf",
+      "use": "衰变能量、反冲、衰变定律和分支概念交叉核对；本节公式另作独立推导。"
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/8744a97aa9529f1e7f2bab7b8e0c3cc9_MIT22_01F16_ProblemSet4.pdf",
+      "use": "衰变链用产生与损失方程、测量须含统计不确定度的教学要求；不采用其原题数据或实验任务。"
+    },
+    {
+      "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=917522",
+      "use": "不可延长死时间的平均率关系和高率下输出不再服从泊松统计的限制。"
+    },
+    {
+      "url": "https://web.mit.edu/22.02/www/classnotes/NucPhys-lect-1.pdf",
+      "use": "核素记号和核质量/能量的单位；不采用历史核素数目等易变数据。"
+    }
+  ],
+  "newly_authored_questions": {
+    "examples": [
+      "e11",
+      "e12",
+      "e13",
+      "e14"
+    ],
+    "practices": [
+      "p25",
+      "p26",
+      "p27",
+      "p28",
+      "p29",
+      "p30",
+      "p31",
+      "p32"
+    ],
+    "originality": "按本节教学目标自编的理想模型和数据；物理关系经独立核验，不冒充原二轮资料的原题。"
+  },
+  "corrections_and_limits": [
+    "核质量、原子质量和电子结合能修正分开；beta通道按相应子核取质量差。",
+    "阈值处末态在实验室系共同运动；放能反应不使用负运动学阈能。",
+    "分支链母核消失率用总常数，子核源项才乘分支比。",
+    "有限窗先积分，独立本底误差传播用方差相加。",
+    "死时间修正先分别恢复两次总率，再减本底；不把修正输出自动当泊松样本。",
+    "固定有限N严格为二项分布，Poisson是有条件近似。"
+  ],
+  "unresolved_findings": []
+}

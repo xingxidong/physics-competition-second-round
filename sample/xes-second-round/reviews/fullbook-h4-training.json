@@ -1,0 +1,180 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "scope": "上轮已完成全章知识、题目、解答及全部图页的深审。本轮重跑独立检查，当前PDF与上轮已审PDF逐页像素及文字比较，图注位置变化和全部实际变动页分别复核。第26章38页最终分页25—38及更新目录已另行目视。",
+  "pdf_sha256": "ca74f4c865237664cd32b53f70039101c869ae20fc2af6fd570fa95a998e43c8",
+  "inputs": {
+    "advanced/h4-boundaries.tex": "4516e60ac1459c8fb30d1310387b1bb223be475c54be63bfd835f6440a29b046",
+    "advanced/h4-diagrams.tex": "37f1e41676c55c37deacec7ed165d79ae9e67bf7115f8ea7814efd6d27ad2383",
+    "advanced/h4-dielectrics.tex": "f23f8e87c3b7762581fd98948bb45a8262a11292218273ee0b063301710fffff",
+    "advanced/h4-e01.tex": "0dbfba9bedfd006ed61b43b9e294b1d974e5634ec24ff1318255da1c59960119",
+    "advanced/h4-e02.tex": "bd1dbafa13dde576f6bbeef2dec627143865828431996ec6e1229e9c84a06620",
+    "advanced/h4-e03.tex": "645ccca499df3815ee5ff0e4b265ecd91b71a6cecf45321ce5ed34ab794cc86e",
+    "advanced/h4-e04.tex": "3f6347974f448e0ef9ac9a01edb3336693d700285488a6a901cba93c6b6fa7ed",
+    "advanced/h4-e05.tex": "2276c06c105068fd5171e8e7379c2a95a874857966b38a83d85c342b622bafea",
+    "advanced/h4-e06.tex": "72e880e2ce142a0e96281549f472da858e02965709163ee974ea34409a644ff3",
+    "advanced/h4-e07.tex": "1b8a42d79c45d711127c74a84249392730d398a71560361503f46055fc12b448",
+    "advanced/h4-e08.tex": "15152428f48fd57b05cbb5f2a16612cdfbc2c15a4748ec0207bd962b6892e0a8",
+    "advanced/h4-e09.tex": "84a0b9ced595a68b5c44094c2a0b156dc044ce154744f6410f474d40e1e680e5",
+    "advanced/h4-e10.tex": "106af8d25ddc0b2fcfac9036c3a95eebea50824bfba53d7dc63511f5c7d45311",
+    "advanced/h4-e11.tex": "68a96f9d451a922b8284bf215361b587df4bb90870bc504512a6489e232a57eb",
+    "advanced/h4-e12.tex": "342ce9fab8bb6cd82a4fb9c2c69ade2dfd18bee3d1c3a8a021df738e092fe39d",
+    "advanced/h4-e13.tex": "c1996fb08f0e6dfaa4e630e095f51e982f683e7071a6bd94f106a78e1410e595",
+    "advanced/h4-e14.tex": "f72ab72e2b476583043dc59b02fec7f62c2534098aae06485b05ea61dd2a86a1",
+    "advanced/h4-e15.tex": "cedf0f39864fa83404cc0fdce650265a311f7b99c3e962feb7ef3e04fd152cea",
+    "advanced/h4-electrostatics.tex": "ca3ffbe030f075dc448d4a4b276daa8976ac5f8ec7a1c09dc3597ae3b28b0e9e",
+    "advanced/h4-gauge.tex": "a00af4ce70f039165086ead2576c4705f87cd86f5cdb9c6ae89bccea66230800",
+    "advanced/h4-guides.tex": "51b12d45c864fc43119bd35ca6807eaff22849d48d2354ecae50d87003af0caf",
+    "advanced/h4-magneticmatter.tex": "d41aaa41f563263b1942701102d300b68fcc350b8767c6f57ae2ab60a5bc3653",
+    "advanced/h4-magnetostatics.tex": "7cc5a6ad84b34fe89a5f2dec729e8e38102481e60c4a3a09dc0bae88249c4dbc",
+    "advanced/h4-multipoles.tex": "ea7429248d018e87d69409e46ab4bd0cb2ad860ffe7aa6b2795c42a5fcc4627e",
+    "advanced/h4-p01.tex": "29e2877935cfbcea1368c7f1a6e45e6a95363fc16a3c789aa23daacc8bca3e13",
+    "advanced/h4-p02.tex": "eb51f2876f8b194210d7dd53a79bf9bea8d56c2bccc8eeaaaa3e2b5b1b3e1942",
+    "advanced/h4-p03.tex": "794ce2954c0d26742930befae4bed91ee7e260fd7844a56c394e2bfced5b1a36",
+    "advanced/h4-p04.tex": "82ea95bfec42c0401d19f83bf9d649fa7a454c9a71d8abcd1467a41c03caf1d0",
+    "advanced/h4-p05.tex": "376c3f58e57162b29324c51af5662d126489cd33446a97078f150ac9cc73ce3a",
+    "advanced/h4-p06.tex": "8f20a7a0aa64ffb0dbd57d8d151ffe0e3adcd69c2bf041f5ef960e6f408f036e",
+    "advanced/h4-p07.tex": "08369a213407a0fd636a043d56f3a9fedbd36897bd6dd10db7eaf85b70e6223b",
+    "advanced/h4-p08.tex": "d393e80de172da727603582f1427d7673860b47feeb9915986382bfa5cd1ea93",
+    "advanced/h4-p09.tex": "6b0a3d70f116dc74ac15e56b5493da7957b6d887dd4336ad25224044730f96b1",
+    "advanced/h4-p10.tex": "e218df8b3bfd258738579c83b17a5d03661af988279d206d2f0aa20ee4c69584",
+    "advanced/h4-p11.tex": "d0f13ea758992f0c199b79d1fdcd4eef63ba88b14f33aa4192e737c014addb08",
+    "advanced/h4-p12.tex": "0ee65d5f6c86d0edde2f35b1ba896a6dffb65d7fdda241edb1b88c179750e3b4",
+    "advanced/h4-practice.tex": "707e6e1f803ae1c3546d888acccdb89173e0816f282b7cc1a689c371863a5648",
+    "advanced/h4-radiation.tex": "532b61470412365cb1e2bb818f8b8409c612478390526a19c27c12d84818c9fb",
+    "advanced/h4-waves.tex": "5b49ec590841568ab0a10c0ffb9607efecd3b33d636248dfcbae36f402cfa741",
+    "advanced/h4.tex": "e39c2adb16b3da0de30b53d0242d10584c4cc2dab2b3776f633b56c3685f6d3f",
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "checks": {
+    "page_layout": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-figure-solution-20261024/H4/pdf_checks.json",
+        "reviews/fullbook-figure-solution-20261024/H4/physics_checks.json",
+        "reviews/fullbook-figure-solution-20261024/inventory.json",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md",
+        "reviews/ch26-h6-deepreview-20261024/H4/visual_review.json",
+        "reviews/ch26-h6-deepreview-20261024/H4/editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/26-h6-visual-continuity.json",
+        "reviews/fullbook-figure-solution-20261024/closing-26-h6-checks.json",
+        "reviews/fullbook-figure-solution-20261024/H4/visual_editorial_review.json"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-figure-solution-20261024/H4/pdf_checks.json": "228b447ea1559dd7c7519f5903f6b9f24df6a602f836eb9869b022f0f73e5b91",
+        "reviews/fullbook-figure-solution-20261024/H4/physics_checks.json": "59d0742ce36dc0c4f92196df57c7c3e8edbe403809bd97de6bc9649bc7512103",
+        "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+        "reviews/ch26-h6-deepreview-20261024/H4/visual_review.json": "be4465c7451f2caff16671416c23c1a9499a8127c787c6e21ff6e4851aaaca84",
+        "reviews/ch26-h6-deepreview-20261024/H4/editorial_review.json": "47c257d64afbe0b113f004fa8b06951d146a6e704738248086891ba7dcd73403",
+        "reviews/fullbook-figure-solution-20261024/26-h6-visual-continuity.json": "4bae65a96e62e3ce4920ab2e83e12adba909ba57e6d190f6624f0fcc253e1560",
+        "reviews/fullbook-figure-solution-20261024/closing-26-h6-checks.json": "e1f2fe36004a2972fab5b48e1fa06b8431b54eaa818ca8073d50916805e33697",
+        "reviews/fullbook-figure-solution-20261024/H4/visual_editorial_review.json": "d4a33584badbbf7c4c3516936bd0121be13645c822a7bfeae4b207462475b10e"
+      }
+    },
+    "figures": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-figure-solution-20261024/H4/pdf_checks.json",
+        "reviews/fullbook-figure-solution-20261024/H4/physics_checks.json",
+        "reviews/fullbook-figure-solution-20261024/inventory.json",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md",
+        "reviews/ch26-h6-deepreview-20261024/H4/visual_review.json",
+        "reviews/ch26-h6-deepreview-20261024/H4/editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/26-h6-visual-continuity.json",
+        "reviews/fullbook-figure-solution-20261024/closing-26-h6-checks.json",
+        "reviews/fullbook-figure-solution-20261024/H4/visual_editorial_review.json"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-figure-solution-20261024/H4/pdf_checks.json": "228b447ea1559dd7c7519f5903f6b9f24df6a602f836eb9869b022f0f73e5b91",
+        "reviews/fullbook-figure-solution-20261024/H4/physics_checks.json": "59d0742ce36dc0c4f92196df57c7c3e8edbe403809bd97de6bc9649bc7512103",
+        "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+        "reviews/ch26-h6-deepreview-20261024/H4/visual_review.json": "be4465c7451f2caff16671416c23c1a9499a8127c787c6e21ff6e4851aaaca84",
+        "reviews/ch26-h6-deepreview-20261024/H4/editorial_review.json": "47c257d64afbe0b113f004fa8b06951d146a6e704738248086891ba7dcd73403",
+        "reviews/fullbook-figure-solution-20261024/26-h6-visual-continuity.json": "4bae65a96e62e3ce4920ab2e83e12adba909ba57e6d190f6624f0fcc253e1560",
+        "reviews/fullbook-figure-solution-20261024/closing-26-h6-checks.json": "e1f2fe36004a2972fab5b48e1fa06b8431b54eaa818ca8073d50916805e33697",
+        "reviews/fullbook-figure-solution-20261024/H4/visual_editorial_review.json": "d4a33584badbbf7c4c3516936bd0121be13645c822a7bfeae4b207462475b10e"
+      }
+    },
+    "physics": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-figure-solution-20261024/H4/pdf_checks.json",
+        "reviews/fullbook-figure-solution-20261024/H4/physics_checks.json",
+        "reviews/fullbook-figure-solution-20261024/inventory.json",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md",
+        "reviews/ch26-h6-deepreview-20261024/H4/visual_review.json",
+        "reviews/ch26-h6-deepreview-20261024/H4/editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/26-h6-visual-continuity.json",
+        "reviews/fullbook-figure-solution-20261024/closing-26-h6-checks.json",
+        "reviews/fullbook-figure-solution-20261024/H4/visual_editorial_review.json"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-figure-solution-20261024/H4/pdf_checks.json": "228b447ea1559dd7c7519f5903f6b9f24df6a602f836eb9869b022f0f73e5b91",
+        "reviews/fullbook-figure-solution-20261024/H4/physics_checks.json": "59d0742ce36dc0c4f92196df57c7c3e8edbe403809bd97de6bc9649bc7512103",
+        "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+        "reviews/ch26-h6-deepreview-20261024/H4/visual_review.json": "be4465c7451f2caff16671416c23c1a9499a8127c787c6e21ff6e4851aaaca84",
+        "reviews/ch26-h6-deepreview-20261024/H4/editorial_review.json": "47c257d64afbe0b113f004fa8b06951d146a6e704738248086891ba7dcd73403",
+        "reviews/fullbook-figure-solution-20261024/26-h6-visual-continuity.json": "4bae65a96e62e3ce4920ab2e83e12adba909ba57e6d190f6624f0fcc253e1560",
+        "reviews/fullbook-figure-solution-20261024/closing-26-h6-checks.json": "e1f2fe36004a2972fab5b48e1fa06b8431b54eaa818ca8073d50916805e33697",
+        "reviews/fullbook-figure-solution-20261024/H4/visual_editorial_review.json": "d4a33584badbbf7c4c3516936bd0121be13645c822a7bfeae4b207462475b10e"
+      }
+    },
+    "source_completeness": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-figure-solution-20261024/H4/pdf_checks.json",
+        "reviews/fullbook-figure-solution-20261024/H4/physics_checks.json",
+        "reviews/fullbook-figure-solution-20261024/inventory.json",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md",
+        "reviews/ch26-h6-deepreview-20261024/H4/visual_review.json",
+        "reviews/ch26-h6-deepreview-20261024/H4/editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/26-h6-visual-continuity.json",
+        "reviews/fullbook-figure-solution-20261024/closing-26-h6-checks.json",
+        "reviews/fullbook-figure-solution-20261024/H4/visual_editorial_review.json"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-figure-solution-20261024/H4/pdf_checks.json": "228b447ea1559dd7c7519f5903f6b9f24df6a602f836eb9869b022f0f73e5b91",
+        "reviews/fullbook-figure-solution-20261024/H4/physics_checks.json": "59d0742ce36dc0c4f92196df57c7c3e8edbe403809bd97de6bc9649bc7512103",
+        "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+        "reviews/ch26-h6-deepreview-20261024/H4/visual_review.json": "be4465c7451f2caff16671416c23c1a9499a8127c787c6e21ff6e4851aaaca84",
+        "reviews/ch26-h6-deepreview-20261024/H4/editorial_review.json": "47c257d64afbe0b113f004fa8b06951d146a6e704738248086891ba7dcd73403",
+        "reviews/fullbook-figure-solution-20261024/26-h6-visual-continuity.json": "4bae65a96e62e3ce4920ab2e83e12adba909ba57e6d190f6624f0fcc253e1560",
+        "reviews/fullbook-figure-solution-20261024/closing-26-h6-checks.json": "e1f2fe36004a2972fab5b48e1fa06b8431b54eaa818ca8073d50916805e33697",
+        "reviews/fullbook-figure-solution-20261024/H4/visual_editorial_review.json": "d4a33584badbbf7c4c3516936bd0121be13645c822a7bfeae4b207462475b10e"
+      }
+    },
+    "pdf_structure": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-figure-solution-20261024/H4/pdf_checks.json",
+        "reviews/fullbook-figure-solution-20261024/H4/physics_checks.json",
+        "reviews/fullbook-figure-solution-20261024/inventory.json",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md",
+        "reviews/ch26-h6-deepreview-20261024/H4/visual_review.json",
+        "reviews/ch26-h6-deepreview-20261024/H4/editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/26-h6-visual-continuity.json",
+        "reviews/fullbook-figure-solution-20261024/closing-26-h6-checks.json",
+        "reviews/fullbook-figure-solution-20261024/H4/visual_editorial_review.json"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-figure-solution-20261024/H4/pdf_checks.json": "228b447ea1559dd7c7519f5903f6b9f24df6a602f836eb9869b022f0f73e5b91",
+        "reviews/fullbook-figure-solution-20261024/H4/physics_checks.json": "59d0742ce36dc0c4f92196df57c7c3e8edbe403809bd97de6bc9649bc7512103",
+        "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+        "reviews/ch26-h6-deepreview-20261024/H4/visual_review.json": "be4465c7451f2caff16671416c23c1a9499a8127c787c6e21ff6e4851aaaca84",
+        "reviews/ch26-h6-deepreview-20261024/H4/editorial_review.json": "47c257d64afbe0b113f004fa8b06951d146a6e704738248086891ba7dcd73403",
+        "reviews/fullbook-figure-solution-20261024/26-h6-visual-continuity.json": "4bae65a96e62e3ce4920ab2e83e12adba909ba57e6d190f6624f0fcc253e1560",
+        "reviews/fullbook-figure-solution-20261024/closing-26-h6-checks.json": "e1f2fe36004a2972fab5b48e1fa06b8431b54eaa818ca8073d50916805e33697",
+        "reviews/fullbook-figure-solution-20261024/H4/visual_editorial_review.json": "d4a33584badbbf7c4c3516936bd0121be13645c822a7bfeae4b207462475b10e"
+      }
+    }
+  },
+  "unresolved_findings": []
+}

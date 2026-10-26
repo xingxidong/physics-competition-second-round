@@ -1,0 +1,71 @@
+\begingroup
+% 在调用者的局部分组内使用，保证每道训练题的题干与题图不拆页。
+\RenewDocumentEnvironment{practicebox}{m}{%
+  \refstepcounter{practice}%
+  \begin{tcolorbox}[enhanced,unbreakable,colback=white,colframe=RuleGray,
+    boxrule=0.5pt,arc=0mm,title={练~\thepractice\quad #1},fonttitle=\bfseries,
+    coltitle=Ink,colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]
+}{\end{tcolorbox}}
+\section{配套训练：综合应用}
+\label{r2ch04:sec:practice}
+
+\begin{practicebox}{弹性绳连接的两物块}
+\FullFourBindNextFigure{full:c04:q:pr:001}
+
+质量分别为 $M=\SI{3.6}{kg}$ 和 $m=\SI{1.8}{kg}$ 的两物块置于水平粗糙地面上，由原长 $l_0=\SI{0.30}{m}$、劲度系数 $k=\SI{24}{N/m}$ 的弹性轻绳连接。两物块按质点处理，地面最大静摩擦因数与动摩擦因数均为 $\mu=0.30$，取 $g=\SI{10}{m/s^2}$。把两物块拉开到间距 $l=\SI{1.20}{m}$ 后由静止释放。求两物块第一次相碰时的相对速度和所需时间。
+\label{r2ch04:pr:001}
+\figElasticRopeBlocks
+
+\end{practicebox}
+
+\begin{practicebox}{瓦特飞球调速器}
+\FullFourBindNextFigure{full:c04:q:pr:002}
+
+两个质量均为 $m$ 的球通过四根长均为 $l$ 的无质量铰臂，与竖直轴上的上、下套筒相连。上套筒固定，下套筒质量为 $M$，可沿轴无摩擦滑动。装置先以恒定角速度 $\omega_0$ 转动，忽略下套筒的转动惯量。求：(a) 平衡时两套筒间距；(b) 保持 $\omega_0$ 恒定时的竖直小振动角频率；(c) 转轴自由转动、角动量守恒时的小振动角频率。
+\label{r2ch04:pr:002}
+\figFlyballGovernor
+
+\end{practicebox}
+
+\begin{practicebox}{弹簧悬挂软链的衰减振动}
+\FullFourBindNextFigure{full:c04:q:pr:003}
+
+原长为零、劲度系数为 $k$ 的弹簧悬挂一条总长为 $L$、线密度为 $\lambda$ 的软链。链的一部分竖直悬垂，余下部分静置于地板；链环在地面处完全非弹性地接合或停止，忽略弯曲段长度与弹跳；天花板到地板的高度为 $H$。求：(a) 平衡时弹簧长度与悬垂链长；(b) 将悬垂长度偏离平衡值 $\delta_0$ 后释放时的小振动角频率；(c) 计及链环落地和被提起时的非弹性能量损失，求慢变振幅。
+\label{r2ch04:pr:003}
+\figHangingChain
+
+\end{practicebox}
+
+\begin{practicebox}{可分离斜劈上的弹性轻杆}
+\FullFourBindNextFigure{full:c04:q:pr:004}
+
+光滑水平地面上放置两个可分离的相同斜劈，斜劈质量均为 $m$、斜角均为 $45^\circ$。两质量均为 $m$ 的质点从两斜劈最高点由静止释放，质点间由劲度系数为 $k$ 的水平轻弹性杆连接，杆的初始长度等于自由长度。已知释放后（不计释放瞬间）斜面对质点的支持力第二次达到极小时，杆恰好落地。求支持力第二次达到极大时的杆长。
+\label{r2ch04:pr:004}
+\figSeparatingWedges
+
+\end{practicebox}
+
+\begin{practicebox}{球面上的三个等电荷}
+\FullFourBindNextFigure{full:c04:q:pr:005}
+
+半径为 $R$ 的光滑绝缘球面上约束着三个相同点粒子，每个粒子的电荷量为 $Q$、惯性质量为 $m$；粒子只可沿球面切向运动，库仑力大小为 $kQ^2/r^2$。求：(a) 稳定平衡构型；(b) 整体转动与内部振动各有多少自由度；(c) 不同的小振动频率。
+\label{r2ch04:pr:005}
+\figChargesOnSphere
+
+\end{practicebox}
+
+\begin{practicebox}{弹簧摆势能的三阶展开与内共振}
+\FullFourBindNextFigure{full:c04:q:pr:006}
+
+原长为 $l_0$、劲度系数为 $k$ 的轻弹簧下端悬挂质量为 $m$ 的小球。重力加速度为 $g$。以平衡位置为原点，取横向位移为 $x$、竖直向下位移为 $y$，把势能展开为
+\[
+ V=\frac12m(\omega_1^2x^2+\omega_2^2y^2)+ax^3+bx^2y+cxy^2+dy^3+\order{4}.
+\]
+求各系数并讨论低阶内共振条件。
+\label{r2ch04:pr:006}
+\figSpringPendulumExpansion
+
+\end{practicebox}
+
+\input{chapters/ch04-extra-practice.tex}
+\endgroup

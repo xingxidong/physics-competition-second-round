@@ -1,0 +1,320 @@
+{
+  "unit": "H2",
+  "original": "参考资料/学而思资料/二轮/讲义 .pdf",
+  "physical_pages": [
+    67,
+    86
+  ],
+  "source_page_count": 20,
+  "numbered_problems": 27,
+  "all_numbered_problems_mapped": true,
+  "mapping": [
+    {
+      "number": "2.1.1",
+      "page": 69,
+      "target": "advanced/h2-p01.tex",
+      "coverage": "温度压强不等时的体积变化；区分熵增允许与具体动力学"
+    },
+    {
+      "number": "2.1.2",
+      "page": 69,
+      "target": "advanced/h2-p02.tex",
+      "coverage": "欧拉齐次函数定理，增加零次齐次边界说明"
+    },
+    {
+      "number": "2.1.3",
+      "page": 69,
+      "target": "advanced/h2-e01.tex",
+      "coverage": "萨克尔—特特罗德熵给U,S,p,mu及广延检验"
+    },
+    {
+      "number": "2.1.4",
+      "page": 70,
+      "target": "advanced/h2-p03.tex",
+      "coverage": "欧拉关系和吉布斯—杜亥姆关系，化学势两偏导"
+    },
+    {
+      "number": "2.1.5",
+      "page": 71,
+      "target": "advanced/h2-p04.tex",
+      "coverage": "alpha与相对压强温度系数、等温压缩系数关系"
+    },
+    {
+      "number": "2.1.6",
+      "page": 71,
+      "target": "advanced/h2-p05.tex",
+      "coverage": "热容比与压缩率比"
+    },
+    {
+      "number": "2.1.7",
+      "page": 71,
+      "target": "advanced/h2-p06.tex",
+      "coverage": "两个热容之差"
+    },
+    {
+      "number": "2.1.8",
+      "page": 73,
+      "target": "advanced/h2-p07.tex",
+      "coverage": "吉布斯—亥姆霍兹关系"
+    },
+    {
+      "number": "2.1.9",
+      "page": 73,
+      "target": "advanced/h2-e02.tex",
+      "coverage": "全部三问：表面内能、等温拉伸的功与热、固定面积过剩热容"
+    },
+    {
+      "number": "2.1.10",
+      "page": 73,
+      "target": "advanced/h2-e03.tex",
+      "coverage": "续页74；全部五问：气体能量热容、重力响应及双极限、反证循环、质心曲率定理、气体检验和金属球条件结论"
+    },
+    {
+      "number": "2.1.11",
+      "page": 75,
+      "target": "advanced/h2-e04.tex",
+      "coverage": "正常—超导转变潜热、零场临界热容跳变"
+    },
+    {
+      "number": "2.1.12",
+      "page": 76,
+      "target": "advanced/h2-e05.tex",
+      "coverage": "平均场临界温度，明确自旋±1与±1/2规范"
+    },
+    {
+      "number": "2.1.13",
+      "page": 76,
+      "target": "advanced/h2-p08.tex",
+      "coverage": "自发磁化曲线、饱和值、临界指数"
+    },
+    {
+      "number": "2.1.14",
+      "page": 76,
+      "target": "advanced/h2-p09.tex",
+      "coverage": "居里—外斯定律系数及B/H、总量/密度规范"
+    },
+    {
+      "number": "2.1.15",
+      "page": 77,
+      "target": "advanced/h2-e06.tex",
+      "coverage": "六次朗道式一级相变可能性，求共存与亚稳界限"
+    },
+    {
+      "number": "2.2.1",
+      "page": 79,
+      "target": "advanced/h2-e07.tex",
+      "coverage": "微正则等概率为全局最大熵，明确约束"
+    },
+    {
+      "number": "2.2.2",
+      "page": 82,
+      "target": "advanced/h2-p10.tex",
+      "coverage": "巨配分函数给N,p,S及U，固定量明确"
+    },
+    {
+      "number": "2.2.3",
+      "page": 83,
+      "target": "advanced/h2-e08.tex",
+      "coverage": "1/2/3维非相对论与超相对论全部六种态密度"
+    },
+    {
+      "number": "2.2.4",
+      "page": 83,
+      "target": "advanced/h2-p11.tex",
+      "coverage": "子系及总配分函数、两类气体总能量和压强"
+    },
+    {
+      "number": "2.2.5",
+      "page": 83,
+      "target": "advanced/h2-p12.tex",
+      "coverage": "经典理想气体熵及常数，N!与广延性"
+    },
+    {
+      "number": "2.2.6",
+      "page": 83,
+      "target": "advanced/h2-e09.tex",
+      "coverage": "独立一维谐振子的量子配分函数、经典积分和热容；明确固定中心模型"
+    },
+    {
+      "number": "2.2.7",
+      "page": 84,
+      "target": "advanced/h2-p13.tex",
+      "coverage": "三转动自由度刚性转子；固定中心与可平动气体两种计数"
+    },
+    {
+      "number": "2.2.8",
+      "page": 84,
+      "target": "advanced/h2-p14.tex",
+      "coverage": "无动能经典电偶极的配分函数和弱场极化"
+    },
+    {
+      "number": "2.2.9",
+      "page": 85,
+      "target": "advanced/h2-e10.tex",
+      "coverage": "费米/玻色分布及巨势，全态求和及收敛条件"
+    },
+    {
+      "number": "2.2.10",
+      "page": 85,
+      "target": "advanced/h2-e11.tex",
+      "coverage": "固定N的低温费米热容，补充化学势的T平方修正"
+    },
+    {
+      "number": "2.2.11",
+      "page": 86,
+      "target": "advanced/h2-p15.tex",
+      "coverage": "BEC热容两侧公式与定性曲线，均匀三维模型"
+    },
+    {
+      "number": "2.2.12",
+      "page": 86,
+      "target": "advanced/h2-e12.tex",
+      "coverage": "全部四问：MB基准、弱简并条件、mu/U/p修正、有效vdW参数及解释"
+    }
+  ],
+  "theory": [
+    {
+      "pages": [
+        67,
+        69
+      ],
+      "target": "h2-foundations.tex",
+      "coverage": "平衡态、状态变量、第一至第三定律、准静态与可逆条件、广延强度、基本关系、零点能积分、欧拉与杜亥姆"
+    },
+    {
+      "pages": [
+        70,
+        72
+      ],
+      "target": "h2-functions.tex",
+      "coverage": "焓、两自由能、巨势与其相反数、四个麦克斯韦关系、能态方程完整证明、热容及四响应定义"
+    },
+    {
+      "pages": [
+        73,
+        74
+      ],
+      "target": "h2-special.tex; h2-e02.tex; h2-e03.tex",
+      "coverage": "表面功与重力广义力，原题所有分问"
+    },
+    {
+      "pages": [
+        75,
+        77
+      ],
+      "target": "h2-phase.tex",
+      "coverage": "vdW临界常数及对比态方程的证明、相平衡、Clapeyron与Ehrenfest条件、平均场、朗道连续相变熵及热容、GL空间泛函及规范意义"
+    },
+    {
+      "pages": [
+        78,
+        82
+      ],
+      "target": "h2-ensembles.tex",
+      "coverage": "正则坐标、辛矩阵、哈密顿流、Liouville证明、H定理的额外假设、细粒化熵、微正则/正则/巨正则权重及偏导"
+    },
+    {
+      "pages": [
+        83,
+        84
+      ],
+      "target": "h2-classical.tex",
+      "coverage": "态密度、经典配分函数、全同性、熵、能量均分及其量子失效"
+    },
+    {
+      "pages": [
+        85,
+        86
+      ],
+      "target": "h2-quantum.tex",
+      "coverage": "占据计数、Fermi能与简并压、Sommerfeld、BEC激发容量及基态、弱简并"
+    }
+  ],
+  "source_figures": [
+    {
+      "page": 72,
+      "description": "未编号热力学函数记忆图",
+      "target": "t02",
+      "treatment": "改为自然变量及勒让德变换图，四个Maxwell符号由二阶偏导推导，不保留易混淆的颜色记忆规则"
+    },
+    {
+      "page": 74,
+      "description": "未编号悬挂球与地板球",
+      "target": "e03q/e03s2/e03s3",
+      "treatment": "保留A悬挂、B地板，补支点有向坐标、反证循环及曲率图"
+    }
+  ],
+  "corrections": [
+    "准静态不自动可逆；补摩擦与有限驱动力条件。",
+    "基本关系不是任意实际过程的deltaQ=TdS；开放物质交换需保留mu dN。",
+    "第三定律与基态熵、基态能量分别陈述，保留残余熵和经典低温失效条件。",
+    "化学势压强偏导为+v；一级相变时化学势连续而一阶导数可跳变。",
+    "原表巨势定义、符号及微分混用；统一Omega=U-TS-muN=-pV=-kTlnXi，同时明确Gamma=-Omega。",
+    "原统计熵密度式缺k及概率归一化；fine-grained熵守恒不与碰撞H定理混为一谈。",
+    "原微正则有限能壳平均能量等于下界并非严格事实，改为窄壳近似。",
+    "Weiss交换计数及自旋规范明确，避免能量重复计数和临界系数混用；T=Tc非零磁化尚未出现。",
+    "二维超相对论态密度分母是2pi而非2pi平方。",
+    "表面A按两面总面积；经验系数c取常数，实际密度温变则对完整gamma(T)求导；表面过剩热容与总热容区分。",
+    "重力题采用包含外场势能的E和固定g热容；球的比较由alpha平方+alpha温导决定，不给任意材料无条件结论。",
+    "超导题补SI制、热力学H场和每单位体积规范。",
+    "振子、转子及无动能偶极原题简述模型不充分；明确独立固定中心模型，并给转子自由气体版本，不声称恢复未知口述条件。",
+    "原BEC激发态被误称经典气体，改为玻色分布；三维均匀理想气体热容有限连续，不能画成发散或套陷阱热容。",
+    "自然单位制热波长按标准相元为sqrt(2pi/(mT))；原sqrt(pi/(mT))缺sqrt2。",
+    "弱简并有效a随温度变，区分交换统计修正与真实势能，固定N低温费米气体必须移动mu。"
+  ],
+  "primary_cross_checks": [
+    "https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S1.html",
+    "https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S3.html",
+    "https://arxiv.org/pdf/1502.01337"
+  ],
+  "omitted_teaching_objects": [],
+  "unresolved_findings": [],
+  "status": "passed",
+  "source_sha256": "7fc1fe760505033b0dfbd434d206188f66849af0c1ffaafa446dabb237b1c95b",
+  "source_tex_sha256": {
+    "h2-classical.tex": "ca39d8db4685aaf9291786e08246c1b5aec1d564c58691868b6f6de5a0dec6a0",
+    "h2-diagrams.tex": "b3bf825505a5bc81c2439a06b1b38f14ad8de7efb3afa6557dfe1707dbece6dd",
+    "h2-e01.tex": "42f870f422938df9c2d16d7e1d31ddea3b145eba997f7832c8d37c86280941a3",
+    "h2-e02.tex": "146040a70a95c0fa6a03b902bc3c54cbf1111dab499b4c2faddcdc18b41c49f5",
+    "h2-e03.tex": "50cbfdca9f27e09076469f0d1bd733cc9fc3f8ca40d89e8c94c08b1c7480b96b",
+    "h2-e04.tex": "01543a265d7cc3704df9573a1ca4d79eb06c002c7e2fd170fd9fb234618e4423",
+    "h2-e05.tex": "34211f3fbb0f220427a3ba3aef9210bffc78c7aac86be96f86a469eff4e46bef",
+    "h2-e06.tex": "e258b2a65333528fe6ab67d98f754618e304cd89b856cb388a50fc1b67640242",
+    "h2-e07.tex": "e0c96b282a1c8e1309b36f549d856e05ef22f70486b96e0c5605baa898e3045c",
+    "h2-e08.tex": "8e8facfab5482af1f42c60714c8b52ba2df29a236cbf5861885ccc96818b1e95",
+    "h2-e09.tex": "ac8438433b7c9f147a5661f1698c4e42df433fc9787b924ad6469df46a3ad2fc",
+    "h2-e10.tex": "ba1e1965b20640437edf2d79e6f10b627a31e9ef7f50bbc74dd2b7f04124840c",
+    "h2-e11.tex": "d64dbde7cc4779dd1d34fd9838e9862e1aea30d0f38cd1068bd6cce0118bccf1",
+    "h2-e12.tex": "554bb83eb2763ec7132f1874323ac1f4cd01a864b6b3d931937eace159b6c97c",
+    "h2-ensembles.tex": "3567cb8f17aa662f1f758ee17d35016eaf4a10e00d5970d2ade38452fe5f64e3",
+    "h2-foundations.tex": "4371e85d2d26d4c3885c1a80a78d3b2bdff25d8b9190370900893bd0ec4bfe6b",
+    "h2-functions.tex": "9dc9c0f6749778f316ad507bc8546ce3254a93605d9cea68939a11942bb62675",
+    "h2-p01.tex": "446cbc620b2e64f96cbf54b4eb1d837b3cb30b9a2b852d91f62d005015c63432",
+    "h2-p02.tex": "0036097ad3734366cdbf3d955d586be6362c078a1efe6ab14e2716dfaa234630",
+    "h2-p03.tex": "350c8aa2c620cbeb5d3bea2198012ed57db8a75b30b402629238e2e6acb2f0d9",
+    "h2-p04.tex": "531d0e79eedc0992d5b55c91642768906de25e0251be15fbbba65bf3848ccd0c",
+    "h2-p05.tex": "7812a09a8c7a50890b5abf2cdbec7697a54293bbcf0791e87033fb19a2795845",
+    "h2-p06.tex": "19bc60cf9a62a8f29140e199852e6c0e93f73777691ce447200b820a373c99af",
+    "h2-p07.tex": "e05b1e30c543ee41f1ac946223e1001da2b5a387eebd659cefe04f2de9959ef5",
+    "h2-p08.tex": "2ef0bfb2b5385f419385ababc18f58154650179818af707587122e29afb07e97",
+    "h2-p09.tex": "287fb0be4587c02e0f7aeb704803fe641d205098ef24bc83abe1bed205780e20",
+    "h2-p10.tex": "eff6e09a3c23c5f9d9fd2d9636a40cbd4d350e97678e20ae2b2078bcffecd1ac",
+    "h2-p11.tex": "a7789537f4a53a5a488eb7458e4bc7406ded4f8ea8a560006c6fd5026fd857f2",
+    "h2-p12.tex": "88a0fecaee4bf201747a4c2bebf8cce8f3504a271b070d5d6914aaaf83617600",
+    "h2-p13.tex": "dc8a82fa3abbd0292f0147c9f511f8885c43227c83242c9a7f5e281a19595d5d",
+    "h2-p14.tex": "0bc669fc7541e16d32fb0f0b61ce08cb5da095e38aaf646f1b9919e1b842110d",
+    "h2-p15.tex": "c6a33f61d894539d455fdc2bda7b7f387d87588111b79eb3762adfb1cb65c2c3",
+    "h2-phase.tex": "b58cc41cb3dae383bd524447e5da622a24a118a0ca5e08108b7f16c8d999ceaf",
+    "h2-practice.tex": "34916b838f2214927d605146024690ef9505ba08c433abd21df8c01ae845d79e",
+    "h2-quantum.tex": "bac2b537574c59ed15bf25004ac65293f04e235032aebf246e13d055adc8a601",
+    "h2-special.tex": "35b4e256768ee1dcf1e1064ad13c13c5cbc5157a6e3a553a467ffc6edddc3cdf",
+    "h2.tex": "5d6118fcfe79b3bee51f15c8e6dafdc0e9e614c59c13a56fec2db710fe45d718"
+  },
+  "source_page_atlas_sha256": {
+    "atlas-01.jpg": "c5cafa946189ba827d2330f8a22856ed045befb36764658b735b3fef59a7014c",
+    "atlas-02.jpg": "7da238bf9f1f0247d899918ace512e21ff40aed967fafc05c168da4c1a143bc8",
+    "atlas-03.jpg": "a3893c14508981e6b688718105507d9feb7ef16b0718591c6bf815b54e86ccb0",
+    "atlas-04.jpg": "409a90c25defc907fe13cb7bc5f55f05fb05804af1150964c5decb28f6fddccc",
+    "atlas-05.jpg": "97736d5a3993659152f0fad31f21ca233673572e20fd165ff5e9d6953cc1ffc5"
+  }
+}

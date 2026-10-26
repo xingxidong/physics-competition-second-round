@@ -1,0 +1,303 @@
+\section{例题与详细解答}
+\begin{examplebox}{空腔、接地与断开导线}
+\FullFifteenBindNextFigure{full:c15:q:ex:01}
+\label{r2ch15:ex:01}
+一个内半径$a$、外半径$b$的同心导体球壳初始中性，腔心固定点电荷$q$。先将球壳接地，达到平衡后断开地线，再把点电荷经很小的孔移至无穷远。忽略小孔对场的影响。求各阶段内外表面电荷、球壳电势及最后移出过程的外力功。
+\FullFifteenExOneQ
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:ex:01}
+\ChFifteenCavityProcess
+结合题设图~\ref{full:c15:q:ex:01}与解答图~\ref{full:c15:s:ex:01}，题设图分清三次操作，解答图再填写各表面电荷。接地时外表面电荷可交换，断线后球壳净电荷固定；计算搬运功须比较这个固定约束下的初末能量。
+
+
+点电荷在腔内时，无论是否接地，金属内高斯面都要求内表面电荷为$-q$。初始中性球壳外表面因此带$+q$，金属处电势$V=k_{\rm e}q/b$；接地后$V=0$，外表面电荷降为零，球壳净电荷变成$-q$。地线断开以后，守恒的是这个$-q$，不是接地之前的零。
+
+点电荷移走到无穷远后，空腔中没有电荷，内表面电荷为零，净电荷$-q$全部分布在外表面，故$V_f=-k_{\rm e}q/b$。断线前后初态相同：内表面均匀带$-q$，在腔心产生感应势$-k_{\rm e}q/a$，外表面不带电。对点源和等势球壳，扣除点电荷在整个过程中不变的自能后，体系能量为$W=\tfrac12q\varphi_{\rm ind}+\tfrac12Q_{\rm shell}V$。因此初态$W_i=-k_{\rm e}q^2/(2a)$，末态远处分离的点电荷不贡献有限交叉能，球壳储能为$W_f=\tfrac12(-q)(-k_{\rm e}q/b)=k_{\rm e}q^2/(2b)$。相减得
+\[
+ W_{\rm ext}=W_f-W_i=\frac{k_{\rm e}q^2}{2}\left(\frac1a+\frac1b\right).
+\]
+此过程已断地线，无电源功；外力功为正。小孔模型允许改变点电荷所在的连通区域，但不能用移出途中仍保持球对称的假场来积分。比较严格满足初末条件的能量，避开了中间偏心场的复杂计算。若整个过程一直接地，末态球壳不带电，外力功会少去最后的球壳自能项；边界约束确实改变答案。
+\end{solution}\end{examplebox}
+
+\begin{examplebox}{中间导体带电的三极板系统}
+\FullFifteenBindNextFigure{full:c15:q:ex:02}
+\label{r2ch15:ex:02}
+三块大平行薄导体板$A,M,B$正对面积$S$，间距分别为$d_1,d_2$，忽略边缘。$A,B$由理想电源保持$V_A=U,V_B=0$，中板孤立带电$Q_0$。求$V_M$、两间隙场及中板受力，向$B$为正。
+\FullFifteenExTwoQ
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:ex:02}
+\ChFifteenThreePlates
+结合题设图~\ref{full:c15:q:ex:02}与解答图~\ref{full:c15:s:ex:02}，题设图给两个间隙和中板净电荷，解答图按左右外法线分别计算表面压力。两面电荷之和固定为$Q_0$，而两个间隙电容的端口电荷一般不相等。
+
+
+设$C_1=\varepsilon_0S/d_1,C_2=\varepsilon_0S/d_2$。中板左右两面的电荷分别为$C_1(V_M-U)$和$C_2V_M$，总电荷条件给出
+\[
+ C_1(V_M-U)+C_2V_M=Q_0,
+ \qquad V_M=\frac{Q_0+C_1U}{C_1+C_2}.
+\]
+这个方程来自中板净电荷守恒，$Q_0\ne0$时不能先把两个间隙当成等电荷串联。两间隙的有向场为$E_1=(U-V_M)/d_1$和$E_2=V_M/d_2$；它们可同号也可反号，负号只表示实际方向向左。
+
+金属表面电压力总朝离开金属的一侧，故左面贡献$-\varepsilon_0SE_1^2/2$，右面贡献$+\varepsilon_0SE_2^2/2$，总力
+\[
+ F=\frac{\varepsilon_0S}{2}(E_2^2-E_1^2).
+\]
+当$Q_0=0$时，$V_M=Ud_2/(d_1+d_2)$，两个间隙的场相等，中板净受力为零；当$U=0$且$d_1<d_2$时，中板更接近左板，对应较强的左侧场，受力向左。用能量法也能得到相同结论，但中板移动时两端电源持续供电，必须使用场能减电源交换的机械势，不能只对两支路场能求负导数。
+\end{solution}\end{examplebox}
+
+\begin{examplebox}{接地球与中性孤立球的远场吸引}
+\FullFifteenBindNextFigure{full:c15:q:ex:03}
+\label{r2ch15:ex:03}
+电荷$q$位于半径$a$的导体球外，距离球心$d>a$。分别求球接地及球孤立中性时电荷的力，并比较$d\gg a$的主导项。
+
+\FullFifteenExThreeQ
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:ex:03}
+\FullFifteenExThreeS
+结合题设图~\ref{full:c15:q:ex:03}与解答图~\ref{full:c15:s:ex:03}，解答图的反演像与球心像各有不同作用。先用源与反演像的实际间距计算吸引，再按接地或中性条件决定是否增加球心像，远场抵消发生在相加之后。
+
+
+取向外的径向为正。接地球的反演像位于$a^2/d$处，电量$-qa/d$，与真实电荷距离$d-a^2/d=(d^2-a^2)/d$，故
+\[
+ F_g=-k_{\rm e}\frac{q^2ad}{(d^2-a^2)^2}.
+\]
+孤立中性球还须在球心增加像电荷$+qa/d$，使所有像电荷之和为零。其排斥力为$k_{\rm e}q^2a/d^3$，所以
+\[
+ F_0=k_{\rm e}q^2a\left[\frac1{d^3}-\frac d{(d^2-a^2)^2}\right]<0.
+\]
+不等式由$d^4>(d^2-a^2)^2$得到，中性球仍被吸引。令$x=a^2/d^2\ll1$，用$(1-x)^{-2}=1+2x+3x^2+\cdots$，有
+\[
+ F_g=-\frac{k_{\rm e}q^2a}{d^3}[1+2x+\cdots],\qquad
+ F_0=-\frac{2k_{\rm e}q^2a^3}{d^5}+\order{d^{-7}}.
+\]
+孤立球的球心像恰好抵消$d^{-3}$项，因此不能用接地球的远场力代替。独立检验：小中性导体球的极化率为$4\pi\varepsilon_0a^3$，电荷在球心产生的场为$k_{\rm e}q/d^2$，感应能$W=-\alpha E^2/2=-k_{\rm e}q^2a^3/(2d^4)$，对$d$求负导数即得$d^{-5}$的主导力。
+\end{solution}\end{examplebox}
+
+\begin{examplebox}{两块互相垂直的接地平面}
+\FullFifteenBindNextFigure{full:c15:q:ex:04}
+\label{r2ch15:ex:04}
+在$x>0,y>0$区域，点电荷$q$位于$(a,b,0)$，两平面$x=0,y=0$均接地，无其他场源。求该区域电势、点电荷受力和感应能。
+\FullFifteenCornerQ
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:ex:04}
+\ChFifteenCorner
+结合题设图~\ref{full:c15:q:ex:04}与解答图~\ref{full:c15:s:ex:04}，题设图只含第一象限的真实源；解答图的三个辅助像在域外，分别用于成对消去两平面上的势。求力时将三个源到真实电荷的矢径分别投影。
+
+
+先关于$x=0$反射，得到$-q$位于$(-a,b,0)$；再关于$y=0$反射，得到$-q$位于$(a,-b,0)$。这两个像还会彼此破坏另一平面的零势，需要补上$+q$位于$(-a,-b,0)$。记观察点到四点的距离分别为$r_{++},r_{-+},r_{+-},r_{--}$，则
+\[
+ \varphi=k_{\rm e}q(r_{++}^{-1}-r_{-+}^{-1}-r_{+-}^{-1}+r_{--}^{-1}).
+\]
+在$x=0$上第一、二项抵消，第三、四项抵消；在$y=0$上同理。所有像点都在求解域之外，且电势远处趋零，唯一性定理保证构造成立。
+
+三个像对真实电荷的力相加，得
+\[
+ F_x=\frac{k_{\rm e}q^2}{4}\left[-\frac1{a^2}+\frac a{(a^2+b^2)^{3/2}}\right],\quad
+ F_y=\frac{k_{\rm e}q^2}{4}\left[-\frac1{b^2}+\frac b{(a^2+b^2)^{3/2}}\right],\quad F_z=0.
+\]
+像势在真实位置为$k_{\rm e}q[-1/(2a)-1/(2b)+1/(2\sqrt{a^2+b^2})]$，故感应能是
+\[
+ W=\frac{k_{\rm e}q^2}{4}\left[-\frac1a-\frac1b+\frac1{\sqrt{a^2+b^2}}\right].
+\]
+分别求$-\partial_aW,-\partial_bW$可恢复力。当$b\to\infty$，只留下距$x=0$平面为$a$的单平面结果；当$a=b$，两个分量相等，合力沿角平分线指向角点。
+\end{solution}\end{examplebox}
+
+\begin{examplebox}{四极外场中的导体球}
+\FullFifteenBindNextFigure{full:c15:q:ex:05}
+\label{r2ch15:ex:05}
+半径$a$的球接地，其周围给定轴对称外势$\varphi_{\rm ext}=A(2z^2-x^2-y^2)/2$，场源在研究区域之外。求球外总势、表面电荷密度及总感应电荷。
+
+\FullFifteenQuadQ
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:ex:05}
+\FullFifteenQuadS
+结合题设图~\ref{full:c15:q:ex:05}与解答图~\ref{full:c15:s:ex:05}，题设外场的四极角结构要求感应势也含$P_2$。解答图所示两极与赤道的异号区域由同一法向导数得到，总量相消不代表局部感应消失。
+
+
+用$r^2=x^2+y^2+z^2$，外势等于$Ar^2P_2(\cos\theta)$。因此只需要$l=2$的非正规项去消掉球面势：
+\[
+ \varphi=A\left(r^2-\frac{a^5}{r^3}\right)P_2(\cos\theta),\qquad r>a.
+\]
+在$r=a$两项相等，球面处势为零；远离球但仍在外场展开有效区内，感应项按$r^{-3}$衰减。球面法向场为
+\[
+ E_r(a)=-\left.\partial_r\varphi\right|_{a}
+ =-5AaP_2(\cos\theta),\qquad
+ \sigma=-5\varepsilon_0AaP_2(\cos\theta).
+\]
+总电荷为$-10\pi\varepsilon_0Aa^3\int_{-1}^1P_2(u)\dd u$。由于$\int_{-1}^1(3u^2-1)\dd u/2=[(u^3-u)/2]_{-1}^1=0$，故$Q_{\rm ind}=0$。接地并不意味着每一种外场都会使导体带非零净电荷；这里两极区域和赤道区域的感应电荷恰好抵消。若误只加一个球心点电荷，它只能提供$l=0$项，无法消掉球面上的$P_2$角分布。
+\end{solution}\end{examplebox}
+
+\begin{examplebox}{介质界面两侧的点电荷场}
+\FullFifteenBindNextFigure{full:c15:q:ex:06}
+\label{r2ch15:ex:06}
+介质1占据$z>0$、介质2占据$z<0$，介电常数分别为$\varepsilon_1,\varepsilon_2$。电荷$q$在$(0,0,h)$，界面无自由面电荷。写出两侧电势，求界面的总束缚面电荷密度和点电荷受力。
+\FullFifteenExSixQ
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:ex:06}
+结合题设图~\ref{full:c15:q:ex:06}与解答图~\ref{full:c15:s:ex:06}，题设图区分上下两种介质；解答图中的反射像仅用于源所在半空间。两侧场必须使用同一个$z$方向求导，再由真空高斯定律辨认真实束缚电荷。
+
+
+定义$R_+=\sqrt{s^2+(z-h)^2},R_-=\sqrt{s^2+(z+h)^2}$。取
+\[
+ \varphi_1=\frac1{4\pi\varepsilon_1}\left(\frac q{R_+}+\frac{q'}{R_-}\right),\qquad
+ \varphi_2=\frac1{4\pi\varepsilon_2}\frac{q''}{R_+}.
+\]
+在 $z=0$ 处两个距离都等于 $\sqrt{s^2+h^2}$，势连续给 $(q+q')/\varepsilon_1=q''/\varepsilon_2$。法向场须由电势求导：
+\[
+ E_{1z}(0^+)=\frac{h(q'-q)}{4\pi\varepsilon_1(s^2+h^2)^{3/2}},\qquad
+ E_{2z}(0^-)=-\frac{hq''}{4\pi\varepsilon_2(s^2+h^2)^{3/2}}.
+\]
+没有自由面电荷，故 $\varepsilon_1E_{1z}=\varepsilon_2E_{2z}$，化为 $q-q'=q''$。用此式消去 $q''$，再与势连续联立，得到
+\[
+ q'=\frac{\varepsilon_1-\varepsilon_2}{\varepsilon_1+\varepsilon_2}q,
+ \qquad q''=\frac{2\varepsilon_2}{\varepsilon_1+\varepsilon_2}q.
+\]
+\ChFifteenSolutionDraw{r2ch15:fig:dielectric-image-solution}{\ChFifteenDielectricImage}{介质界面像法的解图：真实源和反射像距界面均为 $h$，反射像只用于上半空间；法向场由同一坐标 $z$ 求导。}
+取统一法向 $+\uvec z$ 从介质2指向1。跨过图~\ref{r2ch15:fig:dielectric-image-solution} 的界面作薄高斯柱，真空高斯定律给总面电荷 $\sigma_{\rm total}=\varepsilon_0(E_{1z}-E_{2z})$；自由面电荷为零，所以它全部是束缚面电荷。代入 $E_{1z}=-qh\varepsilon_2/[2\pi\varepsilon_1(\varepsilon_1+\varepsilon_2)(s^2+h^2)^{3/2}]$ 和 $E_{2z}=-qh/[2\pi(\varepsilon_1+\varepsilon_2)(s^2+h^2)^{3/2}]$，得
+\[
+ \sigma_b(s)=\frac{\varepsilon_0 qh(\varepsilon_1-\varepsilon_2)}{2\pi\varepsilon_1(\varepsilon_1+\varepsilon_2)(s^2+h^2)^{3/2}}.
+\]
+力只取上侧反射像在真实电荷处产生的场，像与源相距 $2h$，所以 $F_z=qq'/[4\pi\varepsilon_1(2h)^2]=qq'/(16\pi\varepsilon_1h^2)$；不能把真实电荷自身的奇异场计入力。对界面密度积分，利用 $\int_0^\infty s\dd s/(s^2+h^2)^{3/2}=1/h$，得到 $Q_b=\int_0^\infty\sigma_b2\pi s\dd s=\varepsilon_0q'/\varepsilon_1$，一般不等于 $q'$。像电量是以介质1的库仑系数定义的辅助量，真实束缚电荷要用真空高斯定律辨认。$\varepsilon_1=\varepsilon_2$ 时界面密度与力同时归零，提供检查。
+\end{solution}\end{examplebox}
+
+\begin{examplebox}{嵌入另一种介质的球}
+\FullFifteenBindNextFigure{full:c15:q:ex:07}
+\label{r2ch15:ex:07}
+半径$a$、介电常数$\varepsilon_s$的球置于无限介质$\varepsilon_m$中，远处场为$E_0\uvec z$。界面无自由面电荷。求内外电势、球内场和外部的等效偶极矩，并说明球内场能否比远场大。
+
+\FullFifteenExSevenQ
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:ex:07}
+\FullFifteenExSevenS
+结合题设图~\ref{full:c15:q:ex:07}与解答图~\ref{full:c15:s:ex:07}，题设图固定远场与两种介电常数，解答图把球面的内外法向场系数对应起来。球内场的增强或减弱取决于球与背景的介电常数之比。
+
+
+轴对称远场只有$l=1$，内势需在原点有限，外部附加势需衰减，设$\varphi_{\rm in}=-Ar\cos\theta$和$\varphi_{\rm out}=-E_0r\cos\theta+B\cos\theta/r^2$。球面势连续给$A=E_0-B/a^3$；法向电位移连续给$\varepsilon_sA=\varepsilon_m(E_0+2B/a^3)$。联立得到
+\[
+ A=\frac{3\varepsilon_m}{\varepsilon_s+2\varepsilon_m}E_0,
+ \quad B=\frac{\varepsilon_s-\varepsilon_m}{\varepsilon_s+2\varepsilon_m}E_0a^3,
+ \quad p_{\rm eff}=4\pi\varepsilon_m B.
+\]
+电势如假设式代入这些系数，球内场为$A\uvec z$。如果$\varepsilon_s<\varepsilon_m$，系数$3\varepsilon_m/(\varepsilon_s+2\varepsilon_m)>1$，球内场比远处强，等效偶极矩反向；介质并非在任意几何下都使每一点场减小。$\varepsilon_s=\varepsilon_m$时$A=E_0,B=0$，球界面完全不可见；$\varepsilon_s\to\infty$时内场为零，外部回复中性导体球型的解。这个极限是场边界的比较，不能由此忽略导体真正的自由电荷分类。
+\end{solution}\end{examplebox}
+
+\begin{examplebox}{两层介质与真空旁路}
+\FullFifteenBindNextFigure{full:c15:q:ex:08}
+\label{r2ch15:ex:08}
+板间距$d$，一半面积$S/2$由两层介质填满，厚度均为$d/2$，介电常数分别为$2\varepsilon_0,4\varepsilon_0$；另一半面积是真空。电压固定为$U$。求电容、各区场、两类区域对应的极板面电荷密度，并核对储能。
+
+\FullFifteenExEightQ
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:ex:08}
+\FullFifteenExEightS
+结合题设图~\ref{full:c15:q:ex:08}与解答图~\ref{full:c15:s:ex:08}，两图都把沿厚度串联的介质区与真空旁路分开。层间连续的是位移通量，各支路的端口电压相同；由同一$D_s$再求局部场与板面自由电荷。
+
+
+分层支路中$D$连续，电压约束为$Dd/(4\varepsilon_0)+Dd/(8\varepsilon_0)=U$，因此$D=8\varepsilon_0U/(3d)$。两层场分别为$E_1=4U/(3d)$和$E_2=2U/(3d)$，真空支路场为$E_v=U/d$。上极板在分层区的密度为$\sigma_s=D$，在真空区为$\sigma_v=\varepsilon_0U/d$；同一等势金属表面上的面密度确实可以不同。
+
+分层支路电容$C_s=(S/2)/[d/(4\varepsilon_0)+d/(8\varepsilon_0)]=4\varepsilon_0S/(3d)$，真空支路$C_v=\varepsilon_0S/(2d)$，并联得$C=11\varepsilon_0S/(6d)$。场能分区积分为
+\[
+ W_s=\frac12D^2\left(\frac1{2\varepsilon_0}+\frac1{4\varepsilon_0}\right)\frac{Sd}{4}
+ =\frac{2\varepsilon_0SU^2}{3d},\quad
+ W_v=\frac{\varepsilon_0SU^2}{4d}.
+\]
+总量$W=11\varepsilon_0SU^2/(12d)=CU^2/2$。在介质层界面，$D$连续而$E$不连续；在并排支路边缘，各区匀强近似过渡为弯曲场，不能把支路中央值强行代入边缘切向条件。题目的面积和间距应足够大比例分离，才能忽略这部分边缘修正。
+\end{solution}\end{examplebox}
+
+\begin{examplebox}{插入介质时电源去哪里做功}
+\FullFifteenBindNextFigure{full:c15:q:ex:09}
+\label{r2ch15:ex:09}
+宽$b$、长$L$、间距$d$的平板电容器中，厚度恰为$d$、相对介电常数$\varepsilon_r$的介质片沿长边插入$x$，$0<x<L$。忽略边缘修正、摩擦及形变。分别求固定电荷$Q$和固定电压$U$时的吸入力。恒压时再求从$x_1$移到$x_2>x_1$的源功、场能增量和机械功。
+\ChFifteenInsertion
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:ex:09}
+\FullFifteenInsertS
+结合题设图~\ref{full:c15:q:ex:09}与解答图~\ref{full:c15:s:ex:09}，题图以$x$标出介质占据的长度，面积变化决定$C^{\prime}(x)$；解答图把恒压源功分流为储能增量和机械功。固定电荷时则没有这条源功支路。
+
+
+介质区和真空区共享电压，对应并联，故$C(x)=\varepsilon_0b[L+(\varepsilon_r-1)x]/d$，记$C'=\varepsilon_0b(\varepsilon_r-1)/d$。孤立时总电荷守恒，$W=Q^2/(2C)$，电场沿插入方向的力为
+\[
+ F_Q=-\frac{\dd W}{\dd x}=\frac{Q^2C'}{2C(x)^2}.
+\]
+恒压时，源输送$\dd Q=U\dd C$，做功$\delta W_s=U\dd Q=U^2\dd C$，场能只增加$\dd W_f=U^2\dd C/2$。余下部分为电场的机械功，故$F_U\dd x=\delta W_s-\dd W_f=U^2C'\dd x/2$，即$F_U=U^2C'/2$。若$\varepsilon_r>1$，两者均吸向电容增大的方向；但孤立时电压随插入降低，力逐渐减小，恒压时理想模型中的力为常数。
+
+记$\Delta C=C'(x_2-x_1)$，有$W_s=U\Delta Q=U^2\Delta C$、$\Delta W_f=U^2\Delta C/2$、$W_{\rm mech}=U^2\Delta C/2$。若外力准静态阻止加速，外力对体系做负功$-W_{\rm mech}$。插片所受合力实际上与边缘非均匀场有关；用电容的能量变化可在忽略边缘对总电容的小修正时仍得到主导力，这不意味着板中央匀强场处处提供同向切向力。
+\end{solution}\end{examplebox}
+
+\begin{examplebox}{带初始电荷的电容桥节点}
+\FullFifteenBindNextFigure{full:c15:q:ex:10}
+\label{r2ch15:ex:10}
+两个孤立节点$X,Y$与固定电势端$A,B$组成电容网络。$V_A=U,V_B=0$，有$c_{AX}=C$、$c_{XB}=2C$、$c_{AY}=2C$、$c_{YB}=C$、$c_{XY}=C$。节点$X$净电荷为$Q_0$，$Y$中性。求两个节点电势及桥电容所带电荷。
+\FullFifteenBridgeQ
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:ex:10}
+\FullFifteenBridgeS
+结合题设图~\ref{full:c15:q:ex:10}与解答图~\ref{full:c15:s:ex:10}，题图中的每个符号都是独立电容，解答图把五条支路对$X,Y$的贡献合成两个节点方程。桥电荷按$X$一侧取号，因此由$V_X-V_Y$确定。
+
+
+写节点电荷时，对连接到节点$i$的每条电容支路都用正支路电容$c_{ij}(V_i-V_j)$，求和等于该节点的净电荷。于是
+\[
+ C(V_X-U)+2CV_X+C(V_X-V_Y)=Q_0,
+ \quad 2C(V_Y-U)+CV_Y+C(V_Y-V_X)=0.
+\]
+整理为$4V_X-V_Y=U+Q_0/C$和$-V_X+4V_Y=2U$。第二式给$V_X=4V_Y-2U$，代入第一式，得
+\[
+ V_Y=\frac35U+\frac{Q_0}{15C},\qquad
+ V_X=\frac25U+\frac{4Q_0}{15C}.
+\]
+桥支路在$X$一侧的电荷为$q_{XY}=C(V_X-V_Y)=(Q_0-CU)/5$，另一侧相反。$Q_0=CU$时桥上无电荷，但这个平衡来自预置节点电荷，不是单靠四条臂电容比相等；$Q_0=0$时电路左右几何对称性并不保证$X,Y$等势，因为四臂的参数配对使它们分别靠近不同端电势。最后将电势代回两条节点方程，可同时检查连接和符号。
+\end{solution}\end{examplebox}
+
+\begin{examplebox}{互易定理与导体电容系数}
+\FullFifteenBindNextFigure{full:c15:q:ex:11}
+\label{r2ch15:ex:11}
+两个有限导体相对于无穷远的电容系数关系为$Q_1=C_{11}V_1+C_{12}V_2$、$Q_2=C_{21}V_1+C_{22}V_2$。证明$C_{12}=C_{21}$，解释交叉系数的符号；若$C_{11}=C_{22}=C_0$、$C_{12}=C_{21}=-c$，$0<c<C_0$，求两导体间作为两端电容器的电容。
+
+\FullFifteenExElevenQ
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:ex:11}
+\FullFifteenExElevenS
+结合题设图~\ref{full:c15:q:ex:11}与解答图~\ref{full:c15:s:ex:11}，两图比较同一几何的两组单位电势边界。交叉场积分在交换甲、乙时不变，因而在不同导体上读取的交叉电荷响应相等。
+
+
+取两个电荷状态：状态甲使$(V_1,V_2)=(1,0)$，状态乙使$(V_1',V_2')=(0,1)$，电势单位暂取一伏。在金属之外的区域$D$，两场都满足拉普拉斯方程。把$\nabla\cdot(\varphi'\nabla\varphi)=\nabla\varphi'\cdot\nabla\varphi$积分，区域外法线在导体边界指入金属，满足$\varepsilon_0\int_{\Sigma_i}\partial_{n_D}\varphi\,\dd A=Q_i$；远处边界项消失。因此
+\[
+ \varepsilon_0\int_D\nabla\varphi\cdot\nabla\varphi'\dd V
+ =\sum_iV_i'Q_i.
+\]
+交换两状态不改变左侧，便得$\sum_iQ_iV_i'=\sum_iQ_i'V_i$。在所选甲、乙状态中，左边为$Q_2=C_{21}$，右边为$Q_1'=C_{12}$，故交叉系数相等。
+
+若导体1接地而导体2提高正电势，其场线在导体1上终止，导体1获得非正感应电荷，因此交叉系数通常为负；自系数为正。这个符号约定与把“互电容”写成一个正值的电路习惯不同，使用时要先看定义。
+
+对称两端体系取$Q_1=Q,Q_2=-Q$。两式相加得$(C_0-c)(V_1+V_2)=0$，故$V_2=-V_1$，电压$U=V_1-V_2=2V_1$。由$Q=(C_0+c)V_1$，有
+\[
+ C_{\rm two}=\frac QU=\frac{C_0+c}{2}.
+\]
+不能把$C_0$直接当成两端电容，因为$C_0$定义的是另一导体接地时的单导体电荷响应。能量$W=\tfrac12\sum_iQ_iV_i=QU/2$与两端电容表达式一致。
+\end{solution}\end{examplebox}
+
+
+\begin{examplebox}{弱取向极化的温度依赖}
+\FullFifteenBindNextFigure{full:c15:q:ex:12}
+\label{r2ch15:ex:12}
+稀薄极性气体的分子数密度$n$固定，固有偶极矩$p_0$，忽略位移极化及分子间关联。它填满平板电容器，面积$S$、间距$d$。在弱场范围求$C(T)$；若电容器孤立且电荷$Q$固定，缓慢升温后电压如何变化？给出相对于同温度无场状态的电熵贡献。
+
+\FullFifteenOrientQ
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:ex:12}
+\FullFifteenOrientS
+结合题设图~\ref{full:c15:q:ex:12}与解答图~\ref{full:c15:s:ex:12}，题图的偶极矩在外场中改变取向权重，解答图显示升温使电容降低而孤立电压绝对值升高。熵的温度偏导必须保持题设的电荷与几何约束。
+
+
+由角向玻尔兹曼平均，$\alpha=p_0^2/(3k_{\rm B}T)$。稀薄条件下$\chi_e=n\alpha/\varepsilon_0$，定义常数$A=np_0^2/(3\varepsilon_0k_{\rm B})$及真空电容$C_v=\varepsilon_0S/d$，则
+\[
+ C(T)=C_v(1+A/T),\qquad U(T)=\frac{Q}{C_v}\frac{T}{T+A}.
+\]
+升温使取向偏好减弱，介电常数下降，固定电荷时电压升高。其导数为$\dd U/\dd T=(Q/C_v)A/(T+A)^2$；对于$Q>0$为正，而电压绝对值在任一电荷符号下都增大。
+
+可逆电自由能在固定$Q$下为$F_{e}=Q^2/[2C(T)]=Q^2T/[2C_v(T+A)]$。电熵是相对于无场材料的增量，需在固定$Q$及固定几何下求温度偏导：
+\[
+ S_e=-\left(\frac{\partial F_e}{\partial T}\right)_Q
+ =-\frac{Q^2A}{2C_v(T+A)^2}<0.
+\]
+负号表示外场造成取向有序，从而减少熵。相应电内能增量为$U_e=F_e+TS_e$，一般不等于$F_e$。这说明当介电参数依赖温度时，把$Q^2/(2C)$无条件称为全部内能会漏掉热效应。所用模型要求$p_0E_{\rm loc}\ll k_{\rm B}T$且$n\alpha/\varepsilon_0\ll1$，不能把公式延伸到$T\to0$来讨论饱和或量子转动。
+\end{solution}\end{examplebox}

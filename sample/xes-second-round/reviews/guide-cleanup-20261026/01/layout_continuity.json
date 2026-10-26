@@ -1,0 +1,330 @@
+{
+  "lecture": {
+    "before_pages": 76,
+    "pages": 76,
+    "unchanged_body_pages": [
+      {
+        "page": 1,
+        "prior_page": 1
+      },
+      {
+        "page": 2,
+        "prior_page": 2
+      },
+      {
+        "page": 13,
+        "prior_page": 13
+      },
+      {
+        "page": 14,
+        "prior_page": 14
+      },
+      {
+        "page": 15,
+        "prior_page": 15
+      },
+      {
+        "page": 16,
+        "prior_page": 16
+      },
+      {
+        "page": 17,
+        "prior_page": 17
+      },
+      {
+        "page": 18,
+        "prior_page": 18
+      },
+      {
+        "page": 19,
+        "prior_page": 19
+      },
+      {
+        "page": 20,
+        "prior_page": 20
+      },
+      {
+        "page": 21,
+        "prior_page": 21
+      },
+      {
+        "page": 22,
+        "prior_page": 22
+      },
+      {
+        "page": 23,
+        "prior_page": 23
+      },
+      {
+        "page": 24,
+        "prior_page": 24
+      },
+      {
+        "page": 25,
+        "prior_page": 25
+      },
+      {
+        "page": 26,
+        "prior_page": 26
+      },
+      {
+        "page": 27,
+        "prior_page": 27
+      },
+      {
+        "page": 28,
+        "prior_page": 28
+      },
+      {
+        "page": 29,
+        "prior_page": 29
+      },
+      {
+        "page": 30,
+        "prior_page": 30
+      },
+      {
+        "page": 31,
+        "prior_page": 31
+      },
+      {
+        "page": 32,
+        "prior_page": 32
+      },
+      {
+        "page": 33,
+        "prior_page": 33
+      },
+      {
+        "page": 34,
+        "prior_page": 34
+      },
+      {
+        "page": 35,
+        "prior_page": 35
+      },
+      {
+        "page": 36,
+        "prior_page": 36
+      },
+      {
+        "page": 37,
+        "prior_page": 37
+      },
+      {
+        "page": 38,
+        "prior_page": 38
+      },
+      {
+        "page": 39,
+        "prior_page": 39
+      },
+      {
+        "page": 40,
+        "prior_page": 40
+      },
+      {
+        "page": 41,
+        "prior_page": 41
+      },
+      {
+        "page": 42,
+        "prior_page": 42
+      },
+      {
+        "page": 43,
+        "prior_page": 43
+      },
+      {
+        "page": 44,
+        "prior_page": 44
+      },
+      {
+        "page": 45,
+        "prior_page": 45
+      },
+      {
+        "page": 47,
+        "prior_page": 47
+      },
+      {
+        "page": 48,
+        "prior_page": 48
+      },
+      {
+        "page": 49,
+        "prior_page": 49
+      },
+      {
+        "page": 50,
+        "prior_page": 50
+      },
+      {
+        "page": 51,
+        "prior_page": 51
+      },
+      {
+        "page": 52,
+        "prior_page": 52
+      },
+      {
+        "page": 53,
+        "prior_page": 53
+      },
+      {
+        "page": 54,
+        "prior_page": 54
+      },
+      {
+        "page": 55,
+        "prior_page": 55
+      },
+      {
+        "page": 56,
+        "prior_page": 56
+      },
+      {
+        "page": 57,
+        "prior_page": 57
+      },
+      {
+        "page": 58,
+        "prior_page": 58
+      },
+      {
+        "page": 59,
+        "prior_page": 59
+      },
+      {
+        "page": 60,
+        "prior_page": 60
+      },
+      {
+        "page": 61,
+        "prior_page": 61
+      },
+      {
+        "page": 62,
+        "prior_page": 62
+      },
+      {
+        "page": 63,
+        "prior_page": 63
+      },
+      {
+        "page": 64,
+        "prior_page": 64
+      },
+      {
+        "page": 65,
+        "prior_page": 65
+      },
+      {
+        "page": 66,
+        "prior_page": 66
+      },
+      {
+        "page": 67,
+        "prior_page": 67
+      },
+      {
+        "page": 68,
+        "prior_page": 68
+      },
+      {
+        "page": 69,
+        "prior_page": 69
+      },
+      {
+        "page": 70,
+        "prior_page": 70
+      },
+      {
+        "page": 71,
+        "prior_page": 71
+      },
+      {
+        "page": 72,
+        "prior_page": 72
+      },
+      {
+        "page": 73,
+        "prior_page": 73
+      },
+      {
+        "page": 74,
+        "prior_page": 74
+      },
+      {
+        "page": 75,
+        "prior_page": 75
+      },
+      {
+        "page": 76,
+        "prior_page": 76
+      }
+    ],
+    "changed_pages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      46
+    ]
+  },
+  "training": {
+    "before_pages": 11,
+    "pages": 11,
+    "unchanged_body_pages": [
+      {
+        "page": 1,
+        "prior_page": 1
+      },
+      {
+        "page": 3,
+        "prior_page": 3
+      },
+      {
+        "page": 4,
+        "prior_page": 4
+      },
+      {
+        "page": 5,
+        "prior_page": 5
+      },
+      {
+        "page": 6,
+        "prior_page": 6
+      },
+      {
+        "page": 7,
+        "prior_page": 7
+      },
+      {
+        "page": 8,
+        "prior_page": 8
+      },
+      {
+        "page": 9,
+        "prior_page": 9
+      },
+      {
+        "page": 10,
+        "prior_page": 10
+      },
+      {
+        "page": 11,
+        "prior_page": 11
+      }
+    ],
+    "changed_pages": [
+      2
+    ]
+  }
+}

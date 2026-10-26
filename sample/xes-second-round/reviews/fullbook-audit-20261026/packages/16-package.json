@@ -1,0 +1,76 @@
+{
+  "status": "passed",
+  "tag": "16",
+  "filename": "第16章_可编辑TeX与TikZ源码.zip",
+  "sha256": "724cb32276d0e8b54e68744e1871debe7f63345a1abddfe64f7ae9790a573e92",
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch16-diagrams.tex": "675f44ff0079d0a2213081b020e0dfb68e623bee31700c6d51b5c46e99a9b17f",
+    "chapters/ch16-elements-diagram.tex": "aedcc3b42bd34e4f13b34a6d6fa58b9a6f4227aeed0ec7b7a9f781b6d27976ab",
+    "chapters/ch16-examples.tex": "4538e0d1561dbe381d76745130e4914f3d7ed3d0eff22506fccfd8ad1c2ca499",
+    "chapters/ch16-fractal-diagram.tex": "801b8eb824f1394f840c68ee57690ebae0a680a2f0bdec79cd41c863fd3a7649",
+    "chapters/ch16-guide.tex": "d735379b6f4d7476edfe3ab80ddc52b5ca726d523b193cedf94a96a1004a8756",
+    "chapters/ch16-laws.tex": "be26c6139991a6fc60b9757a5c609bdba87d9a3d5d3901b1734618ae4a8baa2b",
+    "chapters/ch16-microscopic.tex": "153c961ae8ef06be86d446d297f26773ffb58118336a2744ec51f03d7d536d9f",
+    "chapters/ch16-practice.tex": "2524d27e6dc1ec9a3b46c8ead464b9b33e2d79f648a24e2da1aac63668ecbd70",
+    "chapters/ch16-problem-diagrams.tex": "123989f3406fb88a101eda1c0f1de0ac043a8c96e5fd6c4c983f329bac2a0f00",
+    "chapters/ch16-review-figures.tex": "0e2a09ecf03957bdac3e1499ec6619c9bb7bd27efeb2f1b73e3ea398712d9c6d",
+    "chapters/ch16-rhombic-diagram.tex": "af4032afd2ceb27f3ffbcef118c5db0bc3c060df6971af8a4152b0d7e1b77d7a",
+    "chapters/ch16-solutions.tex": "4a763d3a70eba375bd6e68db84d8dfb95ae4da10a8b7dca31a450c691850467e",
+    "chapters/ch16-surface-diagram.tex": "75202dbdaa8256c265b597971b468f7d77e512fa5dd452a36fc78f49ef021794",
+    "chapters/ch16-theorems.tex": "7d52db806a4cccf71970b727f91eb90a7af4484471a90abec23eb30f25cb1fcc",
+    "chapters/ch16-topology.tex": "1faea874744783abae4ed3cae5b789ae1df84fa10ef491e8f6b200881465c820",
+    "chapters/ch16.tex": "f36cf120ba16e50e171b361a329992c20376a865a4f5f4f54d9eb7444e7229ca",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "source_manifest": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch16-diagrams.tex": "675f44ff0079d0a2213081b020e0dfb68e623bee31700c6d51b5c46e99a9b17f",
+    "chapters/ch16-elements-diagram.tex": "aedcc3b42bd34e4f13b34a6d6fa58b9a6f4227aeed0ec7b7a9f781b6d27976ab",
+    "chapters/ch16-examples.tex": "4538e0d1561dbe381d76745130e4914f3d7ed3d0eff22506fccfd8ad1c2ca499",
+    "chapters/ch16-fractal-diagram.tex": "801b8eb824f1394f840c68ee57690ebae0a680a2f0bdec79cd41c863fd3a7649",
+    "chapters/ch16-guide.tex": "d735379b6f4d7476edfe3ab80ddc52b5ca726d523b193cedf94a96a1004a8756",
+    "chapters/ch16-laws.tex": "be26c6139991a6fc60b9757a5c609bdba87d9a3d5d3901b1734618ae4a8baa2b",
+    "chapters/ch16-microscopic.tex": "153c961ae8ef06be86d446d297f26773ffb58118336a2744ec51f03d7d536d9f",
+    "chapters/ch16-practice.tex": "2524d27e6dc1ec9a3b46c8ead464b9b33e2d79f648a24e2da1aac63668ecbd70",
+    "chapters/ch16-problem-diagrams.tex": "123989f3406fb88a101eda1c0f1de0ac043a8c96e5fd6c4c983f329bac2a0f00",
+    "chapters/ch16-review-figures.tex": "0e2a09ecf03957bdac3e1499ec6619c9bb7bd27efeb2f1b73e3ea398712d9c6d",
+    "chapters/ch16-rhombic-diagram.tex": "af4032afd2ceb27f3ffbcef118c5db0bc3c060df6971af8a4152b0d7e1b77d7a",
+    "chapters/ch16-solutions.tex": "4a763d3a70eba375bd6e68db84d8dfb95ae4da10a8b7dca31a450c691850467e",
+    "chapters/ch16-surface-diagram.tex": "75202dbdaa8256c265b597971b468f7d77e512fa5dd452a36fc78f49ef021794",
+    "chapters/ch16-theorems.tex": "7d52db806a4cccf71970b727f91eb90a7af4484471a90abec23eb30f25cb1fcc",
+    "chapters/ch16-topology.tex": "1faea874744783abae4ed3cae5b789ae1df84fa10ef491e8f6b200881465c820",
+    "chapters/ch16.tex": "f36cf120ba16e50e171b361a329992c20376a865a4f5f4f54d9eb7444e7229ca",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "main.tex": "d9a357c9e53084eba6ab370affac6e96ca285e23285c9d78a0fb159cd2afd194",
+    "training.tex": "61e72d22042e7f812b2a5dcf9456d11d3aef21c2e216845f6495a931c97936cb",
+    "README.md": "4d57caaa5bc7c6de4ef31c12d87867ac67383bbe67df284b5ff52d8849c97eaf"
+  },
+  "entry_points": [
+    "main.tex",
+    "training.tex"
+  ],
+  "compile_checks": {
+    "main.tex": {
+      "status": "passed",
+      "pages": 49,
+      "pdf_sha256": "dfc23adf88bab40cee7500f5600f98365a8475f9b19631acaf95cfe3b58ca0b5",
+      "project_pdf_sha256": "ea00819ea1ee949471c2ee614e55cf2acf77cab206899090fa93fba49d6d3d38",
+      "same_text": true,
+      "identical_rendered_pages": 49,
+      "compiler_receipt": "16-724cb32276d0-main-compiler.json",
+      "compiler_receipt_sha256": "e29f4ed849e294f4b4396ef08f192e59e5aca26c88b4bc3fe6975df8087fa6a1"
+    },
+    "training.tex": {
+      "status": "passed",
+      "pages": 9,
+      "pdf_sha256": "e0099ba211f90b885bfada7f7cf1387074f3e0e7ac1787bef821ede22e77c733",
+      "project_pdf_sha256": "e0190f2e0efc4ae96174789264d2949bcf64ed6fa0897a86238cfd37ac330242",
+      "same_text": true,
+      "identical_rendered_pages": 9,
+      "compiler_receipt": "16-724cb32276d0-training-compiler.json",
+      "compiler_receipt_sha256": "740f7f90ac6bcf7e5cfd8eda39146015479850b243d337f9ce1f6238a2daa4cd"
+    }
+  }
+}

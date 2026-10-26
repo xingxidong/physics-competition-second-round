@@ -1,0 +1,185 @@
+{
+  "status": "passed",
+  "findings": [
+    {
+      "id": "F01",
+      "chapter": 11,
+      "subject": "练11.17速度求导符号",
+      "status": "closed",
+      "pdf_pages": [
+        31
+      ]
+    },
+    {
+      "id": "F02",
+      "chapter": 13,
+      "subject": "Γ/erfc背景与非二次积分过程",
+      "status": "closed",
+      "pdf_pages": [
+        12,
+        13,
+        15,
+        25,
+        29,
+        31
+      ]
+    },
+    {
+      "id": "F03",
+      "chapter": 14,
+      "subject": "场能积分及Hessian主轴推导",
+      "status": "closed",
+      "pdf_pages": [
+        45,
+        48,
+        49
+      ]
+    },
+    {
+      "id": "F04",
+      "chapter": 14,
+      "subject": "散度/旋度与极化复合图信息",
+      "status": "closed",
+      "pdf_pages": [
+        7,
+        23
+      ]
+    },
+    {
+      "id": "F05",
+      "chapter": 12,
+      "subject": "潜热温度趋势文字",
+      "status": "closed",
+      "pdf_pages": [
+        10
+      ]
+    }
+  ],
+  "changed_files": [
+    {
+      "file": "ch11-solutions.tex",
+      "before_sha256": "78cb2c3eb3ca65d31c7f08b006b22a2cc2b9b434591abb0f5719e0e46a7fe223",
+      "after_sha256": "ba6a947af1b82a852aaab79d5b64aad194b216e96d4a5227242f910a9d25840f"
+    },
+    {
+      "file": "ch12-clapeyron.tex",
+      "before_sha256": "4a104ac1b16509fe746c0c3e148e9bfc90b6c45217380a2128db224e6c9d8698",
+      "after_sha256": "9842eed38f16d98075068ad39c9f9309ffa41b21f5b6af5f12435115f73bc1c0"
+    },
+    {
+      "file": "ch13-solutions.tex",
+      "before_sha256": "7be7bd13ec48ca53e0e21993f697ac5a87a9a198f20f65334c8a692afc0e3b8d",
+      "after_sha256": "c2ddb7ccdf4d2a387197ad0d53ddf0571a98281ba23df2c9590d90bcf87f55ae"
+    },
+    {
+      "file": "ch13-maxwell.tex",
+      "before_sha256": "30aa273c46a70b1c99b25d776acfd0830690764cd75b40bd0d921f73cecd9015",
+      "after_sha256": "82fb4988f065e1ec4b912bb58297317c3adbae22c4d0cb8d1d3098ada12bafeb"
+    },
+    {
+      "file": "ch13-practice.tex",
+      "before_sha256": "0a4d8c6a1ec525acf2d074920d03182903ff935778f5f3c175ac57120b94bcbc",
+      "after_sha256": "fdeb6fbd1bc4d2a163ff27cecad5c2de8385b81d00d37c2c4bbfd92ab7fcdb9a"
+    },
+    {
+      "file": "ch13-equipartition.tex",
+      "before_sha256": "5e7e6ff5f4a1d8ef0436887e85c5e042ad8f7bd2c0ec34e34b260f2691a2fbac",
+      "after_sha256": "d4087f07030ccac1803835c6c7b296fe1522a7047a55ec814b9ae74a6b5cf074"
+    },
+    {
+      "file": "ch14-solutions.tex",
+      "before_sha256": "60d9499fd2287266d6d3033a4b5f9008699bbd24c0a8f9d88a08198ed0ecc5dc",
+      "after_sha256": "cac47441f643775359e98c1c88b61e63161f7e722da32ad980310807751ef786"
+    },
+    {
+      "file": "ch14-fieldmath.tex",
+      "before_sha256": "a24621aa7ad15b9bbcea7f2f6b6f7686632922e625e566ca7e6e0eaec84efed4",
+      "after_sha256": "d1ca1f47e95460a1479fc2013d1e9a9c1a7f468af693644b6016f52427c6ca43"
+    },
+    {
+      "file": "ch14-polarization.tex",
+      "before_sha256": "370b3337773e4b515a048eeb7526f3e6b547afebe2912dee531e456dab224e05",
+      "after_sha256": "c0a11d36e656caa07a2bad45e3c37e8c029007685e9b9505cd4244b28b904a88"
+    },
+    {
+      "file": "ch14-diagrams.tex",
+      "before_sha256": "f8e1004d8d29c3397ef7e13f3b7645b65f98953b71ea17e381c7b0f2b9b7776c",
+      "after_sha256": "fa294fe95a3bf2ddf6e90573161cdf8d5c3eb4c860ea3693ff685eec76929e98"
+    }
+  ],
+  "source_tex_sha256": {
+    "ch11-extreme.tex": "a1d6815a95650b5100b12f849df490de17ff0a4fdc53eb966b8022d632028c36",
+    "ch11-diagrams.tex": "cb87527599b1e5c7afb4f3860bf585a2dfa80adf7151ca97691b68c01f201a5e",
+    "ch11-practice.tex": "dea20ba1024287b0a5335355562bf9e96f4168459a24961b701eb0134ff0361c",
+    "ch11-classical.tex": "8493fbf92901f872a5d44904354bdecc8981b768bc41ad1d55e334f10961e709",
+    "ch11-liquids.tex": "4d9e6b4dd9210614d35d5ae4cc843f2f447ebc1a2db183d2531508a995c8c6a6",
+    "ch11-examples.tex": "b7661bbb7a95c1fb8494c5ac302f185b1bf100692dbf6ed74698e7687ad2b1e4",
+    "ch11-quantum.tex": "e13b0b0947f56153fff2fabeaf4c0d5d9414f61ed4a8340e7157b3d364d62d80",
+    "ch11-solutions.tex": "ba6a947af1b82a852aaab79d5b64aad194b216e96d4a5227242f910a9d25840f",
+    "ch11.tex": "521805bc981decfa928c7f9b11e5467b7a87d282d6fc77200d3d0a3052ba701d",
+    "ch11-electrons.tex": "a84f9d8ca45f1d357acc791a74b04ecf4021f7aeafd044d5f5c059c2ba09907d",
+    "ch11-surface.tex": "4d6760a80f2313c1ba1acb1a9f12d6010ec644aa9d2f618727b54a2822bc8b26",
+    "ch12-energy.tex": "b11d6c52e8d0f0d509fd0586b091d30d522fd2313563f8921a7602c6445e8a16",
+    "ch12-solutions.tex": "a5b4334e28a9daa661a36bdf616805445858b3ed19da71eea02f37c0d1a017eb",
+    "ch12-examples.tex": "9dbfcb1b103d70112913179307230e9b491c1b20419f31ffd6ea79923274802d",
+    "ch12-clapeyron.tex": "9842eed38f16d98075068ad39c9f9309ffa41b21f5b6af5f12435115f73bc1c0",
+    "ch12-equilibrium.tex": "d064275398849703c98cd8c640a24d2dfdf16b7933ceac9123e67ad5e0ec1cda",
+    "ch12.tex": "48e98abe3f27038e7751f4158332d2ee56b2b5ba48b58cf959d7b2d1dea9cde0",
+    "ch12-diagrams.tex": "13d2e086dbb7b0ca5f8dbec4378612da758cfc4591fb5f469d14ea2ff785b12d",
+    "ch12-real.tex": "27d1a61432a19a94249a510d5e1d1619277709af513661c46ff4d7b688b21433",
+    "ch12-vapor.tex": "2e81c2922282686f33f726a326c0c587aff7123c62f71f7a492efedd506a7923",
+    "ch12-practice.tex": "51b79b1e27a3f9ded69234dcd09c2c282ec937521c7baecfdbfd87eb8bab9291",
+    "ch13-workheat.tex": "40e547db1595371654aa50a83ca4bb1656d5e9b7722af2fed57e567edb88a415",
+    "ch13-solutions.tex": "c2ddb7ccdf4d2a387197ad0d53ddf0571a98281ba23df2c9590d90bcf87f55ae",
+    "ch13-moments.tex": "7ddcaa5572ed6b320667b038fe58c3f4821d1387e8195822a3b20ef5afe71fa6",
+    "ch13-maxwell.tex": "82fb4988f065e1ec4b912bb58297317c3adbae22c4d0cb8d1d3098ada12bafeb",
+    "ch13-ensemble.tex": "c2fe1a6a8b3a4ecedcd3ec2a0ca0308b74d62a623840f5e42f699ed2dcb473bf",
+    "ch13-examples.tex": "6b0782c140a8d5c41c8bf886408d3740ac79b3cf9b75b540210013e9612d4ed5",
+    "ch13-practice.tex": "fdeb6fbd1bc4d2a163ff27cecad5c2de8385b81d00d37c2c4bbfd92ab7fcdb9a",
+    "ch13.tex": "deb24ffa29d4f3c034d4ac076cbf669abb6d58f540c4d1a645ef0840819ef8c1",
+    "ch13-entropy.tex": "8b69a091be6ebc7ba3ac5e610b2c6d4dd47368c36fc7ef79f1f15ceb67e6d5b4",
+    "ch13-diagrams.tex": "20324fc00d84c3365a87f76c49dd2ea9d015c2770772eb4a26201ed53c108c85",
+    "ch13-probability.tex": "050fd2ee16292a8034be498411b2d73d603a352fca339ee2330e4cdc9c40b70e",
+    "ch13-equipartition.tex": "d4087f07030ccac1803835c6c7b296fe1522a7047a55ec814b9ae74a6b5cf074",
+    "ch14-symmetric.tex": "f7f9427a1891b5b36e48f97a54bb4764715eee0ebe4e8e3c717a295bccdaf1d0",
+    "ch14-solutions.tex": "cac47441f643775359e98c1c88b61e63161f7e722da32ad980310807751ef786",
+    "ch14-fieldmath.tex": "d1ca1f47e95460a1479fc2013d1e9a9c1a7f468af693644b6016f52427c6ca43",
+    "ch14-polarization.tex": "c0a11d36e656caa07a2bad45e3c37e8c029007685e9b9505cd4244b28b904a88",
+    "ch14-energy.tex": "628a2f9685e90edadddbbaebe8a368a3aac5e051422de5d6d748a1c12cc67af2",
+    "ch14-dipoles.tex": "045bee28c41e533854dbb85548659a2368c9319dfe4a4f43626d5f9c08e98615",
+    "ch14-examples.tex": "ef481340de613022c07e89a896ec3908516f7c06ca0ef945301ab4dc05ceabbb",
+    "ch14-practice.tex": "bca663be8ba1dde6c6c6b575b944badaa9f82111bd8dfe846c13f453bc49a5bb",
+    "ch14-gausspotential.tex": "9cf760386cbe02d5a4cedc673587fbc2c5e352f08b0ab31b55878b829fea0dbf",
+    "ch14-diagrams.tex": "fa294fe95a3bf2ddf6e90573161cdf8d5c3eb4c860ea3693ff685eec76929e98",
+    "ch14-charge.tex": "2b0cf6f4f89f6b0c402fb966cc4d148117156248ecf59d945a9a3c4b5b9d0b6e",
+    "ch14.tex": "5bf94061610521971b53edd017ef0061e302903dc26788437637056e398a933f"
+  },
+  "original_figure_rechecked": [
+    {
+      "source": "reviews/ch14-expanded-20261011/source/original-012.png",
+      "sha256": "b5042a4e69513633c70bbec73f58a5629a7e971253b57f76400e423832d6fb9d",
+      "groups": [
+        "1.4",
+        "1.5"
+      ],
+      "current_figure": "14.4",
+      "elements": "球心r、半径R、场F、有向面积元dA、法线n、线元dl及回路方向"
+    },
+    {
+      "source": "reviews/ch14-expanded-20261011/source/original-026.png",
+      "sha256": "6c8daf303ee24873e1ee49da3727f41da3ad923ca00a8ca5a54e2b85368c4b13",
+      "groups": [
+        "1.15"
+      ],
+      "current_figure": "14.13",
+      "elements": "偶极排列、内部抵消、等效分布、极化方向、斜表面及法线投影"
+    }
+  ],
+  "counts_preserved": {
+    "examples": 36,
+    "practices": 81,
+    "solutions": 117,
+    "lecture_figures": 122
+  },
+  "limits": "关闭复查报告五组问题，另补相邻的简略推导；不重新声称全面还原所有原资料。"
+}

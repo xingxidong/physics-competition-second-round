@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "reviewed_on": "2026-10-24",
+  "reviewer": "Codex 逐页与逐图视觉复核",
+  "method": "先查看两版全部页面和图形的拼版，再对变更后的17张拼版逐一复看；其余8张拼版与已查看版本的SHA-256一致。另放大检查轨道及密集能级标签。自动边界与留白检测作为补充，不替代目视审查。",
+  "source_tex_sha256": {
+    "ch28-atom.tex": "4bcf8a116d37a465f652e819ee5b5fcb0089723d47e8be3530ebc4a066ce9e43",
+    "ch28-diagrams.tex": "49fa6a0e51dd56c3667ebba0d1b3f057a33600a809d22709e69c64c63b28a7fd",
+    "ch28-examples.tex": "59816a46b18cc0c0f307e9778ae2b356bb4e42f447e325f55902ffc398eea6e0",
+    "ch28-practice.tex": "4e6541cb5c82ba847da0eb052d8ed017da4b11a24f798a7309560c923900b33b",
+    "ch28-radiation.tex": "fcc94260c1af0d0fe8d1829a660fd2bcc9ca5e743296c6bd6cdb30bdb7783e91",
+    "ch28-semiclassical.tex": "c790f97f44059ecb20aaf4b5595dd7331c66255044e9d33ebd7e7f5a07e137f2",
+    "ch28-solutions.tex": "f6d32f58a1dd1402940f80f36cc93f3f86d738f2f11b2545357a816ce9090537",
+    "ch28-waves.tex": "4a73911be0383f798596cb5050dc8e8da1ccfb81554160265bf9c87ed8911ed8",
+    "ch28.tex": "3eaa61b0f94bd62b4539ca7e6bae0c0822f2fe5d92ff0c82365c8415759c316b"
+  },
+  "pdf_sha256": {
+    "chapter-28-sample": "1803703184115b9dd3b0f63590e50d359f6852abb8e4ffdbaf820ef6ecaa7023",
+    "chapter-28-training-sample": "9e814e1acc321d81e718fe309549d3391047dc6c8ca6abbe63e3c52951a7c45b"
+  },
+  "counts": {
+    "lecture_pages": 32,
+    "training_pages": 9,
+    "lecture_figures": 75,
+    "training_figures": 24,
+    "page_atlases": 8,
+    "figure_atlases": 17
+  },
+  "reviewed_image_sha256": {
+    "render/chapter-28-training-sample-atlas-01.jpg": "1764751e7880e43d5f492bb5194612c3647a9f0af506c288dfc977ae38cb4a4f",
+    "render/chapter-28-training-sample-atlas-03.jpg": "243c89542024f5d51c8785f18f01445d1602c1640d62f20c9807f5f454440e24",
+    "render/chapter-28-training-sample-atlas-02.jpg": "4e964bc17828502bbaaa7dac08ddd965ee1697ff8e3dd0d32d73fab8683f6262",
+    "render/chapter-28-training-sample-atlas-04.jpg": "eb7271e9587caf40d2d6e3776f98f6c889d7c1546ca7b0945da906d608bb1fd8",
+    "render/chapter-28-sample-atlas-13.jpg": "e829c79d4c07cdcdd0095fea66f634b859160c1d55759ffa4b056e2a8f4ade43",
+    "render/chapter-28-sample-atlas-07.jpg": "69e053bd50ec7a1df9e2d1119b944c4494b2e3574b7091f6a0d327622b011859",
+    "render/chapter-28-sample-atlas-06.jpg": "342e8c91e15fbde4f67064e549e0d894d73b8dfda85429c39724b44316f50f85",
+    "render/chapter-28-sample-atlas-12.jpg": "781969a2772f0180ba2d36e2cace3964522109425adeb2b150dc64788099fd35",
+    "render/chapter-28-sample-atlas-04.jpg": "5ab8c0fc25c9a299e884df64d1a329098971352f9de70f5978c4c7bea8a1e608",
+    "render/chapter-28-sample-atlas-10.jpg": "5b60e212a809f5b066d7522318a61c89350a0227108096e80157b3fe28e8f270",
+    "render/chapter-28-sample-atlas-11.jpg": "1552a8ba63ea6039b2f215ae6eb2b379add226fa67013122e51071c442d3e67f",
+    "render/chapter-28-sample-atlas-05.jpg": "05fcbe825cfe5f8108b97776164f7f70c6c295f29b372df034685fcf8359151e",
+    "render/chapter-28-sample-atlas-01.jpg": "a30e7e6fa0fdcb70ed8ea0ad19befd1b638036f2e41abd99d4c7cd2afe0fd078",
+    "render/chapter-28-sample-atlas-02.jpg": "d03a908988dbdd47798257f9960c2f40266bea9e8ffe72d327eef6672bcb1119",
+    "render/chapter-28-sample-atlas-03.jpg": "f7822f63fed7b396f81b888b5ddd6b15b6f1962927ee2bfc58c826ff98b8e761",
+    "render/chapter-28-training-sample-pages-01.jpg": "eef8e1323bc7ef3098cd8c0d997b21e496a99b87507683d161a98d025fab77dd",
+    "render/chapter-28-training-sample-pages-02.jpg": "fdb14fa1b033e05153bb6224b71ce31f29ea8a5607261c1f1a0a360dd73a83ea",
+    "render/chapter-28-sample-atlas-08.jpg": "514cf045765f843855d3b13eb479f117a92f9f638897fa880096ae8ef1c78627",
+    "render/chapter-28-sample-atlas-09.jpg": "57db9f244455552f79a3858853645882aafccf3184bc9308a22fac41efd1a42d",
+    "render/chapter-28-sample-pages-06.jpg": "858ccf09bd3aa81b30143e128e3aa234636543682ebc8e7b0aff3b37205cb2d3",
+    "render/chapter-28-sample-pages-04.jpg": "ab09e69b38506b7b58e852e9f9dc399b09ee73615135dae197b57b6cdea544e7",
+    "render/chapter-28-sample-pages-05.jpg": "bfd6693a078d4f370e3fab7eae03e95d6317768c69fc331f1773f8b84b7de78c",
+    "render/chapter-28-sample-pages-01.jpg": "f2c8d672ecad26d9b139b266b9706581cf8ce2dd878c49b339093327a9a80b89",
+    "render/chapter-28-sample-pages-02.jpg": "c8827a777ac8c1e751676503066bb60f747dd3658576721d33d44ee21405d505",
+    "render/chapter-28-sample-pages-03.jpg": "2e71776dc02829343e93ef2ed9f98ecb49aa6e65075edf76af441fa36dfb7f23",
+    "render/chapter-28-sample-figure-014.png": "d37123403161eab05cdab2ca3fb48e9dce0e53e510185d8a74cd02f4db71944b",
+    "render/chapter-28-sample-figure-003.png": "43f5a8942088f8beab2efae8de6c8a3ffe8946131b06a7999fdc3eadbc80eaf9"
+  },
+  "final_changed_atlases_reviewed": [
+    "chapter-28-sample-atlas-03.jpg",
+    "chapter-28-sample-atlas-05.jpg",
+    "chapter-28-sample-atlas-08.jpg",
+    "chapter-28-sample-atlas-09.jpg",
+    "chapter-28-sample-atlas-10.jpg",
+    "chapter-28-sample-atlas-11.jpg",
+    "chapter-28-sample-atlas-12.jpg",
+    "chapter-28-sample-atlas-13.jpg",
+    "chapter-28-sample-pages-02.jpg",
+    "chapter-28-sample-pages-03.jpg",
+    "chapter-28-sample-pages-04.jpg",
+    "chapter-28-sample-pages-05.jpg",
+    "chapter-28-sample-pages-06.jpg",
+    "chapter-28-training-sample-atlas-03.jpg",
+    "chapter-28-training-sample-atlas-04.jpg",
+    "chapter-28-training-sample-pages-01.jpg",
+    "chapter-28-training-sample-pages-02.jpg"
+  ],
+  "resolved_findings": [
+    "将末题题干与题图一起排入训练册末页，消除孤立图页。",
+    "为解答标题预留正文空间，消除练28.2标题孤悬页底。",
+    "调整光压动量图、谐振子势曲线、反冲图、穿环磁通及奇数费米填充图的标签位置。",
+    "五粒子示意图保持五粒子，最低空间激发由第二层进入第三层未占自旋态。",
+    "穿环能谱只显示有限能量窗口，避免曲线和说明文字相交。"
+  ],
+  "page_findings": {
+    "blank_pages": [],
+    "internal_sparse_candidates": [],
+    "last_training_page": "末页完整保留练28.24及其题图，题后为正常末页留白。"
+  },
+  "unresolved_findings": []
+}

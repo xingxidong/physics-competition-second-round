@@ -1,0 +1,371 @@
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<10\baselineskip\newpage\fi
+\section{训练提示与详细解答}
+\FullTwentyThreeSolutionHeading{练23.1}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:pr:01}
+题设图~\ref{full:c23:q:pr:01}中，辐射功率与电输入功率不同，两个光效分母需要分别保留。
+
+图\ref{r2ch23:fig:p01s}分别给出两谱线的视觉贡献。先加权再求和：
+\[
+\Phi_v=683[.038(.004)+1(.001)]=.786816\,\mathrm{lm}.
+\]
+因此$\eta_{v,e}=.786816/.005=157.3632\,\mathrm{lm/W}$；以电输入为分母则为$.786816/.020=39.3408\,\mathrm{lm/W}$。电到辐射的功率效率为$.005/.020=25.0\%$，是无量纲比值。
+\OIfig{p01s}{\OISpectrum{光通量/lm}{2/.312/0.103816 lm,5/2.049/0.683 lm}{450 nm的较大辐射功率，经视觉加权后仍小于555 nm的贡献。}}{练23.1的光度谱解图。}
+两种lm/W指标之比为25\%，恰等于本题电到辐射的效率；这来自分子相同、分母不同。不能把39.34 lm/W写成39.34\%的能量效率。
+\end{solution}
+
+\FullTwentyThreeSolutionHeading{练23.2}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:pr:02}
+题设图~\ref{full:c23:q:pr:02}中，圆盘是扩展光源，接收点所见角锥决定近场照度。
+
+按图\ref{r2ch23:fig:p02s}从接收点看圆盘，$\tan\alpha=a/z=.5$，所以$\sin^2\alpha=1/5$。圆锥内各方向亮度相同，
+\[
+E_v=2\pi L_v\int_0^\alpha\cos\theta\sin\theta\dd\theta
+=40\pi\,\mathrm{lx}\simeq125.664\,\mathrm{lx}.
+\]
+\OIfig{p02s}{\OIDisk{1}{$\sin^2\alpha=1/5$，接收照度$40\pi$ lx。}}{练23.2对圆盘所张立体角积分，余弦取接收面的投影。}
+单面光出射度$M_v=\pi L_v=200\pi\,\mathrm{lm/m^2}$。盘面积$A=\pi a^2=.01\pi\,\mathrm{m^2}$，故向该侧半球的通量为$\Phi_v=M_vA=2\pi^2\,\mathrm{lm}\simeq19.7392$ lm。
+
+当$z\gg a$，$E_v\simeq\pi L_va^2/z^2$，与盘在轴向的发光强度$L_v\pi a^2$相符；当$z\to0^+$，$\alpha\to\pi/2$，$E_v\to\pi L_v$。受照小面元不能穿入发光面，后一结论是从同一侧逼近的极限。
+\end{solution}
+
+\FullTwentyThreeSolutionHeading{练23.3}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:pr:03}
+题设图~\ref{full:c23:q:pr:03}中，虚像到眼的距离已固定，须先减去眼与镜的间隔才能得到镜的像距。
+
+(a) 最终像在无穷远，物放于前焦面，$s=f=5.00$ cm，$M_\infty=D/f=5.00$。这里眼距$b$不改变已形成平行束的方向，但会影响眼瞳是否能接到它。
+
+(b) 图\ref{r2ch23:fig:p03s}中眼在$x=b=2$ cm，距眼25 cm的虚像在$x=b-D=-23$ cm，即镜的有向像距$v=-23$ cm。按$1/v+1/s=1/f$，
+\[
+s=\frac{5\times23}{5+23}=\frac{115}{28}\,\mathrm{cm}\simeq4.10714\,\mathrm{cm}.
+\]
+\OIfig{p03s}{\OIMagnify{1}{$v=-23$ cm，$s=115/28$ cm，虚像高为物高的5.6倍。}}{练23.3的有限眼距解图。虚像距离必须从眼与镜分别换算。}
+镜的横向倍率为$-v/s=5.60$。虚像距眼恰为$D$，因此它在眼中视角相对于裸眼明视视角的倍率也为$M_D=5.60$。若无视$b$而用$1+D/f=6$，相当于改变了观察位置。
+\end{solution}
+
+\FullTwentyThreeSolutionHeading{练23.4}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:pr:04}
+题设图~\ref{full:c23:q:pr:04}中，两束光的$Y$相同而色度不同，恢复$X,Z$后才能相加。
+
+由$X=Yx/y$、$Z=Y(1-x-y)/y$分别恢复三刺激值：$A=(1,1,3)$，$B=(2,1,1/3)$。因此总量为
+\[
+(X,Y,Z)=(3,2,10/3),\qquad T=25/3,
+\qquad (x,y)=(9/25,6/25)=(.36,.24).
+\]
+\OIfig{p04s}{\OIMix{1}{.36}{.24}{$T_A=5$，$T_B=10/3$；混色点更靠近$A$。}}{练23.4的混色解图。与例23.2相同的色度端点，在不同强度条件下给出不同分点。}
+图\ref{r2ch23:fig:p04s}中$C$较靠近$A$，因为本题$A$的$T$更大。色度及$Y$只确定标准观察者的三刺激值，不唯一决定光谱；不同光谱还可能同色异谱，故不能由题给信息直接比较总辐射功率。
+\end{solution}
+
+\FullTwentyThreeSolutionHeading{练23.5}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:pr:05}
+题设图~\ref{full:c23:q:pr:05}中，视网膜像面固定，调节改变的是焦距，而不是像面位置。
+
+图\ref{r2ch23:fig:p05s}中像距固定为$\ell$。远物时$f_\infty=\ell=17.0$ mm；近物时
+\[
+\frac1{f_D}=\frac1{250}+\frac1{17},\qquad
+f_D=\frac{4250}{267}\,\mathrm{mm}\simeq15.9176\,\mathrm{mm}.
+\]
+换成米的倒数，所需光焦度增加$1/.250=4.00\,\mathrm{m^{-1}}$。这只是题给理想模型的调节量，不是个人眼参数的测量结论。
+\OIfig{p05s}{\OIEye{1}{远物焦距17.0 mm；近物焦距15.9176 mm；视网膜位置不变。}}{练23.5的调焦解图。物距改变由光焦度变化补偿，不能让像面任意前后移动。}
+一角分$\varepsilon=\pi/10800\simeq2.90888\times10^{-4}$ rad，对应视网膜线间距$\ell\varepsilon\simeq4.9451\,\mu$m。理想5 mm圆瞳的Rayleigh角为
+\[
+1.22\frac{550\times10^{-9}}{.005}=1.342\times10^{-4}\,\mathrm{rad}
+\simeq.46135'.
+\]
+它小于给定的$1'$，说明本题参考分辨能力并非只由理想圆孔衍射决定。真实眼的像差、感光与神经处理等因素也可能限制分辨。
+\end{solution}
+
+\FullTwentyThreeSolutionHeading{练23.6}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:pr:06}
+题设图~\ref{full:c23:q:pr:06}中，光阑删去一部分方向，亮度传递与角度积分分别决定通过光线和像面照度。
+
+对图\ref{r2ch23:fig:p06s}中实际通过系统的一小束光，光扩展量守恒且无损时通量守恒，故
+\[
+n^2\dd A\cos\theta\dd\Omega=n'^2\dd A'\cos\theta'\dd\Omega',\qquad
+L_v\dd A\cos\theta\dd\Omega=L_v'\dd A'\cos\theta'\dd\Omega'.
+\]
+相除得$L_v'/n'^2=L_v/n^2$；相同介质才有$L_v'=L_v$。光阑删掉某些方向，并未把留下光线的亮度增大；对这些仍通过的方向，上述传递关系依然成立。
+\OIfig{p06s}{\OIRadiance{1}{同介质无损时$L_v'=L_v$；像面照度还要对被接纳的方向积分。}}{练23.6的解图。守恒的是通过光线的亮度关系，不是所有像点的照度。}
+像面照度为$E_v'=\int L_v'\cos\theta'\dd\Omega'$。缩小出瞳使积分域减小，因此照度降低。若用薄透镜、空气中、轴上近轴锥角和单位瞳倍率，
+\[
+E_v'\simeq\frac{\pi L_vD^2}{4v^2}
+=\frac{\pi L_v}{4(f/D)^2(1+|m|)^2}.
+\]
+只有$|m|\ll1$、透过率固定等条件下，才近似只由相对孔径$D/f$决定；$s=2f$时$|m|=1$，近轴照度就比远物少四倍。因此原说法必须保留远物近似，不能作为任意物距的精确结论。人眼还要检查眼瞳是否截取光束、出瞳位置和调节状态；并且物理照度不直接等于主观明亮感。
+\end{solution}
+
+\FullTwentyThreeSolutionHeading{练23.7}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:pr:07}
+题设图~\ref{full:c23:q:pr:07}中，两条波长轴代表两种独立刺激，混合不等于产生新的谱线。
+
+图\ref{r2ch23:fig:p07s}把两个情况分别画在两条波长轴上。红光与蓝光叠加时，在线性、无频率转换介质中仍保留原有两个频率，不会自动产生一个新的中间或更高频率的单色光。“紫”或“紫红”是色彩名称，不能充当一条唯一波长的标签。
+\OIfig{p07s}{\OIPurple{1}}{练23.7的光谱解图。颜色名称与物理谱线数目属于不同层次的描述。}
+三刺激值按光谱积分相加，因此两个频率成分的组合可以使视觉系统产生紫红色感觉。色度图中相应混合点落在两端色度的连线上；长波红与短波光的混合构成紫色边界的一部分，通常不在单色光谱轨迹上。白光经棱镜或光栅分光后选出的窄带紫光则位于光谱轨迹的短波端。二者可以使用接近的颜色名称，却不能据此认定它们具有相同光谱，或必然具有完全相同的三刺激值。
+\end{solution}
+
+\FullTwentyThreeSolutionHeading{练23.8}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:pr:08}
+题设图~\ref{full:c23:q:pr:08}中，后负镜在前组焦点之前截获会聚束，后顶点焦距须从后镜量起。
+
+(a) 薄镜对远物有$v=fs/(s-f)\simeq f$，横向倍率$m=-v/s\simeq-f/s$；保持$s$不变时，$|m|$近似正比于$f$。
+
+(b) 图\ref{r2ch23:fig:p08s}中前正镜已经使光线会聚，后负镜减小会聚程度，使最终焦点比前组单独成像时更远。等效主平面不必位于镜筒内，因而有效焦距与机械长度可以明显不同。必须在正的总光焦度和合适的主平面位置下分析，不能只要“正加负”就保证长焦结构。
+\OIfig{p08s}{\OITelephoto{1}{前组实焦点$F_1'$在$x=76$ mm；后负组将远物焦点移至$x=940/9$ mm。}}{练23.8的实际近轴轴向光路。后组使会聚减弱，而不是先产生一个任意指定的实像。}
+(c) 从第一镜到第二镜后的矩阵为
+\[
+M=L(f_2)T(d)L(f_1)
+=\begin{pmatrix}4/19&60\,\mathrm{mm}\\-9/(1900\,\mathrm{mm})&17/5\end{pmatrix}.
+\]
+因此$f=-1/C=1900/9\simeq211.111$ mm；后顶点到焦点距离$\mathrm{BFL}=-A/C=400/9\simeq44.4444$ mm；前镜至像面总长为$60+400/9=940/9\simeq104.444$ mm。图中的后顶点焦距短于有效焦距，正是主平面移动的结果。
+\end{solution}
+
+\FullTwentyThreeSolutionHeading{练23.9}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:pr:09}
+题设图~\ref{full:c23:q:pr:09}中，场镜正好位于中间像面，该面高度与入口孔径位置无关。
+
+取入射平行束的物方倾角为$\omega$，在$L_1$上的高度为$h$。第一镜后斜率为$\omega-h/10$，传播10 cm到$L_2$得$y_2=10\omega$，与$h$无关；这是中间像面。通过场镜再传播2 cm，有
+\[
+\theta_2=\omega-\frac h{10}-\frac{10\omega}{2}
+=-\frac h{10}-4\omega,\qquad
+y_3=-\frac h5+2\omega,\qquad
+\theta_{\rm out}=-5\omega.
+\]
+\OIfig{p09s}{\OIField{1}{轴上边缘光线到$L_2$共点；场镜改变其后续位置，角倍率仍为$-5$。}}{练23.9的边缘光线与离轴主光线。场镜平面上的像位置不变，后方的光束分布发生变化。}
+图\ref{r2ch23:fig:p09s}的轴上束在$L_2$处收为一点，在$L_3$处半径为$.4$ cm，小于其孔半径$.6$ cm，所以轴向孔径光阑是$L_1$。
+
+从物镜平面经后两镜到$L_3$后的瞳成像矩阵为
+\[
+M_p=L(2)T(2)L(2)T(10)
+=\begin{pmatrix}0&2\,\mathrm{cm}\\-1/(2\,\mathrm{cm})&-5\end{pmatrix}.
+\]
+再传播$q$使$B+qD=0$，得到$q=.400$ cm，瞳倍率$1/D=-.200$，故出瞳位于$x=12.4$ cm，直径$.800$ cm。若去掉场镜，仅由$L_3$对$L_1$成像，出瞳位于目镜后2.4 cm，直径仍为.800 cm。
+
+有场镜时完整照明要求$|10\omega|\le.6$且$.4+|2\omega|\le.6$，得到$|\omega|\le.0600$ rad；无场镜时$y_3=-h/5+12\omega$，要求$.4+12|\omega|\le.6$，得到$|\omega|\le1/60$ rad。场镜将此半视场扩大3.6倍，同时将出瞳向目镜拉近。它不增加角倍率，也不凭空提高光线亮度；增加的通光来自原来会被目镜挡掉的离轴光线。
+\end{solution}
+
+\FullTwentyThreeSolutionHeading{练23.10}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:pr:10}
+题设图~\ref{full:c23:q:pr:10}中，近点观察使中间像偏离目镜前焦面，物镜倍率也须随之重新计算。
+
+机械镜距$d=2+153+20=175$ mm。眼贴目镜，近点虚像相对目镜的像距为$-250$ mm，因此中间像的物距
+\[
+s_E=\frac{20\times250}{250+20}=\frac{500}{27}\,\mathrm{mm}.
+\]
+图\ref{r2ch23:fig:p10s}的$I$位于目镜前焦点之后，物镜像距变为$v_O=d-s_E=4225/27$ mm。物镜物距与倍率分别为
+\[
+s_O=\frac{f_Ov_O}{v_O-f_O}=\frac{8450}{4171}\,\mathrm{mm},\qquad
+m_O=-\frac{v_O-f_O}{f_O}=-\frac{4171}{54}.
+\]
+\OIfig{p10s}{\OIMicroNear{1}{近点时$I\ne F_E$；从$I$发散的实际光线经目镜后，其反向延长交于$P'$。}}{练23.10的近点解图。虚像延长线与实际传输线分开。}
+目镜角倍率$1+D/f_E=27/2$，总视角倍率
+\[
+M_D=-\frac{4171}{54}\frac{27}{2}=-\frac{4171}{4}=-1042.75.
+\]
+放松观察时$m_O=-153/2=-76.5$，总倍率$M_\infty=-(153/2)(250/20)=-956.25$。若把近点目镜因子乘以未修正的$-153/2$，得到$-1032.75$，是忽略物镜共轭变化后的近似值，不是本题完整旁轴结果。
+
+通常的衍射焦深还需要NA、波长及判据，几何弥散容限也需给出允许模糊大小，所以原给定量不足以求唯一焦深。若采用本题特别说明的调节定义，则物镜像距从$155$ mm变化到$4225/27$ mm，物距在
+\[
+\frac{8450}{4171}\le s_O\le\frac{310}{153}\quad(\mathrm{mm})
+\]
+之间，即约2.0258931—2.0261438 mm。区间宽度为$160/638163$ mm，约$0.250720\,\mu$m。这是调节范围对应的物方可视深度，不是由衍射或像素决定的焦深。
+\end{solution}
+
+\FullTwentyThreeSolutionHeading{练23.11}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:pr:11}
+题设图~\ref{full:c23:q:pr:11}中，离焦孔板截到有限圆束，后焦面边框则直接截取离轴像点。
+
+取入口光线在透镜上的高度$h\in[-2,2]$ cm，远物视角为$\omega$。通过薄镜后斜率$\omega-h/10$，故
+\[
+y_S=h+6(\omega-h/10)=.4h+6\omega,\qquad
+y_{S_f}=h+10(\omega-h/10)=10\omega.
+\]
+轴上$\omega=0$时，孔板$S$允许$|h|\le2.5$ cm，透镜只允许$|h|\le2$ cm；焦面边框对轴上束不再限制，所以孔径光阑是镜片边缘。
+\OIfig{p11s}{\OIApertures{1}{示例$\omega=.0300$ rad：$S$上的束心.18 cm、半径.8 cm，尚能全通过。}}{练23.11的离轴边缘光线。它们在焦面交于同一点，但在离焦孔板上仍有有限束宽。}
+图\ref{r2ch23:fig:p11s}中的整个光束通过$S$，要求$.8+6|\omega|\le1$，即$|\omega|\le1/30$ rad；焦面边框要求$|10\omega|\le.5$，即$|\omega|\le.05$ rad。因此完整照明半视场为$1/30\simeq.0333333$ rad。
+
+\OIfig{p11cross}{\OIVignetting}{练23.11在孔板$S$处的横截面。$O_S$是孔口中心，$C_b$是离轴束心；完整圆束内切孔口时达到全照明视场的边界。}
+图\ref{r2ch23:fig:p11cross}把轴向追迹得到的范围转换为真实圆截面：透镜半径2cm经传播变成束半径$.4\times2=.8$cm，束心偏移为$c=6|\omega|$。整束圆盘包含在孔口内要求$c+.8\le1$；只要求两圆有正面积交集则为$c<1+.8$。两种不等式分别对应完整照明与部分通光，等号外切时只剩零面积的几何接触，不计为有限通量。
+
+只要求非零通光时，$S$处重叠条件为$6|\omega|<1+.8$，允许到.3 rad；在本题实际范围内它并不限制几何视场。焦面边框先在$|\omega|=.05$ rad截去像点，所以几何半视场为.05 rad。二者之间出现部分渐晕。此处所有小角公式仅在给定范围内使用，不能把.3 rad继续当作高精度旁轴结论。
+\end{solution}
+
+\FullTwentyThreeSolutionHeading{练23.12}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:pr:12}
+题设图~\ref{full:c23:q:pr:12}中，眼瞳在虚出瞳之外的真实平面，要在该处检查离轴束的偏移。
+
+无焦系统角倍率为$M_\theta=-f_O/f_E=+6$，正像。物镜经发散目镜的像为出瞳：
+\[
+q=\frac{f_Ed}{d-f_E}=\frac{-5\times25}{30}=-\frac{25}{6}\,\mathrm{cm},
+\qquad
+D_{\rm exit}=4\frac{|f_E|}{f_O}=\frac23\,\mathrm{cm}.
+\]
+出瞳在目镜左侧，为虚像，原坐标$x=25-25/6=125/6$ cm。图\ref{r2ch23:fig:p12s}中的眼只能放在真实眼平面，不能把该虚出瞳当作可放置眼睛的空间孔口。
+\OIfig{p12s}{\OIGalileoEye{1}{虚出瞳$x=125/6$ cm；眼在27 cm。离轴时出射束在眼平面偏移。}}{练23.12的轴向边缘光线与一条离轴主光线。图中上、下边界对应原物镜的完整口径。}
+轴向输出是半径$1/3$ cm的均匀平行束，眼瞳半径.200 cm，同心截取的比例为$(.200/(1/3))^2=.36$，即36\%。
+
+总无焦矩阵为$M=\bigl(\begin{smallmatrix}1/6&25\\0&6\end{smallmatrix}\bigr)$，单位长度用cm。再传播眼距2 cm，眼平面高度为
+\[
+y_{\rm eye}=\frac h6+(25+2\times6)\omega=\frac h6+37\omega.
+\]
+光束半径仍为$1/3$ cm，束心偏移$37\omega$ cm。题目要求眼瞳整个处于光束内，因此
+\[
+37|\omega|+.200\le\frac13,
+\qquad |\omega|\le\frac2{555}\,\mathrm{rad}\simeq.00360360\,\mathrm{rad}.
+\]
+这对应约$.2065^\circ$的半视场。它不表示整个物镜束均进入眼内；后者在轴上已被眼瞳截去64\%。必须分清“眼瞳被光充满”与“原物镜光束全部通过眼瞳”。
+\end{solution}
+
+\FullTwentyThreeSolutionHeading{练23.13}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:pr:13}
+题设图~\ref{full:c23:q:pr:13}中，同一物体重新对焦后像面积改变，不能把总通量比直接作为照度比。
+
+两次都重新对焦，像距为$v_1=fs_1/(s_1-f)=200/39$ cm和$v_2=400/79$ cm。图\ref{r2ch23:fig:p13s}中孔径$D$相同，像方锥角近似与$1/v$成正比，故
+\[
+\frac{E_{v,2}}{E_{v,1}}=\left(\frac{v_1}{v_2}\right)^2
+=\left(\frac{79}{78}\right)^2\simeq1.02581.
+\]
+物体移远反而使像距略缩小，轴上照度略有增加，远物极限才趋于不变。
+\OIfig{p13s}{\OICamera{1}{物距加倍，像面积约缩为$1/4$，像面照度近似保持；总通量仍减少。}}{练23.13分别观察出射锥和像面积，避免把总光通量误当照度。}
+横向倍率绝对值分别为$1/39$和$1/79$，因此像面积比为$(39/79)^2\simeq.24371$。两次像亮度分布均匀，通量为照度乘像面积，故
+\[
+\frac{\Phi_{v,2}}{\Phi_{v,1}}
+=\left(\frac{79}{78}\right)^2\left(\frac{39}{79}\right)^2=\frac14.
+\]
+独立未分辨点源在同样固定入口面积下，总收集通量也按距离平方反比减为$1/4$。区别在于：扩展物的像面积同时变化，使每单位像面积的照度可近乎不变；不能据此说点源的总信号不随距离变化。上述面积比较使用小视场、近轴、均匀亮度条件。
+\end{solution}
+
+\FullTwentyThreeSolutionHeading{练23.14}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:pr:14}
+题设图~\ref{full:c23:q:pr:14}中，光圈数决定像方锥角，照度对其相对误差的灵敏度为$-2$。
+
+先写相对微分$\dd E_v/E_v=\dd\tau/\tau+\dd L_v/L_v-2\dd N/N$。独立标准不确定度按平方相加，图\ref{r2ch23:fig:p14s}所对应结果为
+\[
+\frac{\sigma_E}{E_v}=\sqrt{(.01)^2+(.05)^2+4(.02)^2}
+=\sqrt{.0042}\simeq.0648074.
+\]
+所以相对标准不确定度约6.48\%。负的灵敏度系数在方差中平方，不能用不同误差项的正负号人为抵消。
+\OIfig{p14s}{\OICamera{1}{$E_v\propto N^{-2}$；光圈数加倍，锥角近似减半，照度为原来的$1/4$。}}{练23.14的曝光解图。倍率与光圈数的变化必须按各自对应的几何量处理。}
+若$N:5\to10$而$\tau,L_v$不变，照度变为原来的$1/4$。要求同一像素的$E_vt$不变，应取$t_2=4t_1$。这没有计入物体运动、噪声和其他曝光限制；题中未要求的因素不应额外并入给定不确定度。
+\end{solution}
+
+\FullTwentyThreeSolutionHeading{练23.15}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:pr:15}
+题设图~\ref{full:c23:q:pr:15}中，所有入口方向都必须被接纳，出口半球限制可用的角度空间。
+
+图\ref{r2ch23:fig:p15s}的光束完整充满角锥，可积分得$G=\pi n^2A\sin^2\alpha$。全部光都通过时，输出半球给出$\sin^2\beta\le1$，于是
+\[
+\frac A{A'}=\frac{n'^2\sin^2\beta}{n^2\sin^2\alpha}
+\le\frac{2.25}{\sin^210^\circ}\simeq74.6177.
+\]
+\OIfig{p15s}{\OICone{1}{极限出口取$\beta=90^\circ$；这时方向空间已充满一个半球。}}{练23.15的光扩展量解图。面积不能独立于折射率和方向范围任意缩小。}
+最小出口面积为$A'_{\min}=10\sin^210^\circ/2.25\simeq.134016\,\mathrm{cm^2}$。同频无损传递满足$L_v'/n'^2=L_v/n^2$，所以在规定的介质、谱和定标条件下$L_v'=2.25L_v$，不能直接写成$L_v'=L_v$。增加的是不同折射率之间的亮度数值，约化亮度没有增加。该结果是理想相空间限制，不保证某个简单透镜能无像差地恰好达到上限。
+\end{solution}
+
+\FullTwentyThreeSolutionHeading{练23.16}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:pr:16}
+题设图~\ref{full:c23:q:pr:16}中，力心与光源都在$O$，但径向方向一般不同于墙面法线。
+
+(a) 只取$r>0$的光滑轨迹弧，并令$u=1/r$。轨迹给出$u=a^{-1}(\cos2\varphi)^{-1/2}$，因此
+\[
+u'=u\tan2\varphi,\qquad
+u''=u\tan^22\varphi+2u\sec^22\varphi.
+\]
+因此$u''+u=3u\sec^22\varphi$；又由$u^2=1/(a^2\cos2\varphi)$，有$\sec^22\varphi=a^4u^4$，故$u''+u=3a^4u^5$。
+有心力的Binet公式为$F_r=-mh^2u^2(u''+u)$，故
+\[
+\boxed{F_r=-\frac{3mh^2a^4}{r^7}}.
+\]
+负号表示指向$O$的吸引力。这里$h$为单位质量角动量，若改用角动量$\ell=mh$，系数应为$3\ell^2a^4/m$。轨迹在$O$的自交点对应奇异力，本推导不允许把质点平滑穿过该点继续解释为普通有限力运动。
+\OIfig{p16s}{\OICassini{1}{$r^2=a^2\cos2\varphi$；法线在$r\mathbf e_r-r'\mathbf e_\varphi$方向。}}{练23.16的局部几何解图。到力心的径向线与墙面法线不同，照度必须取二者夹角的余弦。}
+(b) 对图\ref{r2ch23:fig:p16s}的$Q$，截面曲线的切向量与$r'\mathbf e_r+r\mathbf e_\varphi$平行，故法线与径向的夹角$i$满足
+\[
+\cos i=\frac{r}{\sqrt{r^2+r'^2}}.
+\]
+对$r^2=a^2\cos2\varphi$求导，有$r'/r=-\tan2\varphi$。在$r>0$弧上$\cos2\varphi>0$，所以
+\[
+\cos i=\cos2\varphi=\frac{r^2}{a^2},\qquad
+\boxed{E_v(Q)=\frac{I_v\cos i}{r^2}=\frac{I_v}{a^2}}.
+\]
+距离越远，法线朝向来光的投影因子越大，恰好抵消$r^{-2}$。结论只适用于过点源的所述截面、受光且无遮挡的光滑点；沿墙面离开该截面的点具有不同的三维斜距，不能无条件声称整面立体墙处处恒照度。
+\end{solution}
+
+\FullTwentyThreeSolutionHeading{练23.17}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:pr:17}
+题设图~\ref{full:c23:q:pr:17}中，分辨细节和完整米尺分别约束口径与视场，有限物距还改变调焦位置。
+
+刻线的物方角间隔为$\alpha\simeq1.00\times10^{-3}/100=10^{-5}$ rad。按圆孔Rayleigh判据，
+\[
+D_{O,\min}=\frac{1.22\lambda}{10^{-5}}.
+\]
+原条件若不指定波长，就只能先给这条关系；取$\lambda=550$ nm时，$D_{O,\min}=.0671$ m，即6.71 cm。
+
+眼的$1'=\pi/10800$ rad，最小角倍率绝对值为
+\[
+M=\frac{\pi/10800}{10^{-5}}\simeq29.0888209.
+\]
+图\ref{r2ch23:fig:p17s}的中间实像距离物镜为$v_O$，它位于目镜前焦面，故$v_O+f_E=d$。对于有限远物，像高为$-v_O$乘物方小视角，因而角倍率绝对值为$v_O/f_E$，不是未经修正的$f_O/f_E$。所以
+\[
+f_E=\frac d{M+1}=.02060566\,\mathrm m,\qquad
+v_O=\frac{dM}{M+1}=.59939434\,\mathrm m,
+\]
+\[
+f_O=\frac{sv_O}{s+v_O}=.59582301\,\mathrm m.
+\]
+两焦距约为59.5823 cm与2.06057 cm，镜距仍为62.0 cm；它们的和不等于镜距，因为物体不在无穷远。
+\OIfig{p17s}{\OIDesign{1}{图示550 nm设计及米尺一端$\omega=.005$ rad的两条边缘光线。}}{练23.17的联合设计解图。上、下边缘光线在$I$相交，目镜将其变成同方向的出射束。}
+令物镜平面光线高度为$h\in[-D_O/2,D_O/2]$，米尺半角$\omega=0.5/100=.005$ rad。物镜后斜率可写为$\omega-h/v_O$，到目镜时
+\[
+y_E=h+d(\omega-h/v_O)=-\frac hM+d\omega.
+\]
+所以光束在目镜上的半径是$D_O/(2M)$，束心偏移是$d\omega$。整个米尺两端均无目镜渐晕的最小直径为
+\[
+D_{E,\min}=\frac{D_O}{M}+2d\omega
+=.00230673+.00620000=.00850673\,\mathrm m,
+\]
+即8.50673 mm。仅令主光线通过会漏掉前一项；仅配出瞳束径又会漏掉米尺边缘的束心偏移。
+
+物镜经目镜所成出瞳位于目镜后$q=f_Ed/(d-f_E)=.02131403$ m，直径$D_{\rm exit}=D_O/M=2.30673$ mm。眼放在该平面、同轴且瞳孔直径至少2.30673 mm时，理想模型中才能接纳所设计的完整物镜束。物镜和目镜尺寸分别满足衍射与视场，不能只满足其中一个条件就认为整套设计完成。
+\end{solution}
+
+\FullTwentyThreeSolutionHeading{练23.18}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:pr:18}
+题设图~\ref{full:c23:q:pr:18}中，像素在像面计量，物方分辨尺度须先经横向倍率换算。
+
+(a) 物方分辨尺度为
+\[
+\delta x=.61\frac{.550}{.250}\,\mu\mathrm m=1.342\,\mu\mathrm m.
+\]
+题定采样要求给出$|m|\ge2p/\delta x=6.90/1.342\simeq5.14158$。10倍和20倍均满足；它们不会因像素数增加而改变物镜原有的1.342微米分辨尺度。
+
+图\ref{r2ch23:fig:p18s}中的物像光锥满足$\mathrm{NA}'=\mathrm{NA}/|m|$。同介质且透过率固定，$L_v'=.8L_v$，于是
+\[
+E_v'=\pi L_v'\sin^2\alpha'
+=.8\pi(1000)\left(\frac{.25}{|m|}\right)^2.
+\]
+10倍时物方视场宽$6.90/10=.690$ mm，照度$\pi/2\simeq1.57080$ lx；20倍时视场宽$.345$ mm，照度$\pi/8\simeq.392699$ lx。倍率加倍后，像素照度降至原来的四分之一；相同曝光量要求曝光时间增至四倍。
+\OIfig{p18s}{\OIImageCones}{练23.18的像方局部光锥。两格使用相同显示尺度，像面积增大而角锥减小；光线画出最佳像面附近的实际会聚段。}
+(b) 10倍时$\sin\alpha'=.025$，允许弥散圆直径$c=2p=6.90\,\mu$m。离焦面距最佳像面的单侧距离$|\Delta z'|$满足$c=2|\Delta z'|\tan\alpha'$，因此
+\[
+|\Delta z'|\le\frac{6.90}{2\tan(\arcsin .025)}\,\mu\mathrm m
+\simeq137.957\,\mu\mathrm m.
+\]
+\OIfig{p18defocus}{\OIDefocus}{练23.18的离焦局部解图。图中弥散圆的直径来自两条锥边缘光线在同一接收面上的高度差。}
+图\ref{r2ch23:fig:p18defocus}只画最佳像面右侧的一个接收面；在左侧同样距离处截锥，直径相同，所以所得137.957微米是单侧容限。同介质旁轴纵向倍率约为$|m|^2=100$，对应物方单侧容限约$1.37957\,\mu$m；全宽约$2.75914\,\mu$m。该结果是给定像素弥散圆判据下的几何估算，不能直接称为衍射焦深，也不代表在该离焦量内仍严格保持最佳焦面上的Rayleigh分辨。
+\end{solution}

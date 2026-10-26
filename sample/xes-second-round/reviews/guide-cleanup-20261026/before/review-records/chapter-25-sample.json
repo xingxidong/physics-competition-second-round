@@ -1,0 +1,84 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "chapter": 25,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 10,
+    "practices": 24,
+    "solutions": 34,
+    "figures": 91,
+    "training_figures": 24
+  },
+  "inputs": {
+    "assets/ch25/airy.dat": "740095c77aa58f8635ede3ce93799af618a2dc9f503e439ac86537ae50798eab",
+    "assets/ch25/edge.dat": "25c77365574b17fc475ab2f91f73b70aa53f48e5b60eaf76aae107ff74ddfec1",
+    "assets/ch25/generate_data.py": "04e2e584b690e97c2b92345e1d041d0f78e37f6506f21b2b0d2ef6d9e88f1161",
+    "assets/ch25/phase-grating.dat": "860337132d9bdfe1b4610890a72d608755bf1a2591f1be68af093e0372a37f29",
+    "assets/ch25/rayleigh.dat": "3a340537d97cce829b37deeb6d38c2e361416c8f481b29063b8980e2459551b0",
+    "assets/ch25/slit.dat": "7f483dbeeb5a41ae9d830b57bfec39cc072d6e8d42b89cb44d1f73c0e87753c6",
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch25-apertures.tex": "d303ee44e5454addfe9486dffa748e6a9f8581acfb54137c480096d4d4a2f05d",
+    "chapters/ch25-diagrams.tex": "9002d51766888a7f54012c9196752814cbdd8e3c3829e27ee445a9581da58eb9",
+    "chapters/ch25-examples.tex": "67bb9c630f42c03cc8bff89b4e1788288f85fba85903d45fe364d618b94c3236",
+    "chapters/ch25-grating.tex": "755518e2dedfd4208010d3626defbfc9b705f3db231bb3ad280a4ab236e4efc6",
+    "chapters/ch25-integral.tex": "eda623d42e5eca0e6157d7b9f9ae7cd35544ed0f460d8eb8f44da3ded76e9d5a",
+    "chapters/ch25-practice.tex": "8468cdbbb3c63fd08a3a96282b76f7b2d211845ce5fa90f6fa1d711ad3f84333",
+    "chapters/ch25-review-figures.tex": "c472d47612bda238bb159f1205bc2bca9090854834089e465d06a7e465684608",
+    "chapters/ch25-solutions.tex": "d866faea05f8805704686a7b08c44b1bd0aefca854a2bbcc358ba1197817d89e",
+    "chapters/ch25-zones.tex": "c3cbebf8d6d93b4f558260967604caa35240c12dda49d6959f0e2066d5cdfc94",
+    "chapters/ch25.tex": "b17f8ec10acc5666ebb763ef75cefeb98d6750130d224ae061f1bb9f80e34b5a",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第25章_光的衍射_含详解.pdf",
+      "sha256": "7025a78f8d67e46519a9f97053a5505b7194fce7030a5bc175dfefa9b6c0b4c5",
+      "pages": 45,
+      "figures": 91,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第25章_光的衍射_无解答.pdf",
+      "sha256": "2bbd07ebe0cba655aebafc7ffb99b93f21af5655da68328dc9ec6064882072c5",
+      "pages": 11,
+      "figures": 24,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第25章_可编辑TeX与TikZ源码.zip",
+    "sha256": "9365c3f0b422ac9ba43dca0b9a7faadc485ab766897096acdfb11c02f989dfb9",
+    "files": 21,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/25/independent_checks.json"
+  },
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/chapter-25-sample.json",
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/25/visual_editorial_review.json": "da3066f5c6c8bb93021bdbe82a9b2f6a9be1c4f39ae6a352ddeed0d9099c1eb3",
+    "reviews/fullbook-figure-solution-20261024/25/pdf_checks.json": "8d70199e90428a38bb61539903475868b9d7d883a6d5e509411d326791ceb0d7",
+    "reviews/fullbook-figure-solution-20261024/25/independent_checks.json": "f868ab7c228731f3ae31ecaf7783e7cdc44c4fb46152a2455541635677a21ebc",
+    "reviews/fullbook-figure-solution-20261024/packages/25-package.json": "da9edd0067d8877f107bff9fdb1025d438d5fa2f61f48af07eb4d706cdd8f72b"
+  },
+  "visual_review": "reviews/fullbook-figure-solution-20261024/25/visual_editorial_review.json",
+  "unresolved_findings": [],
+  "release_status": "ready",
+  "source_mapping": "reviews/ch25-expanded-20261023/source_audit.json",
+  "source_mapping_scope": "保留历史原件映射，本轮以知识教学审查和正文保留验证为范围。",
+  "review_scope": "展开二元相位傅里叶积分；重画真实光栅、缺级、采样、有限照明、Bragg和环带图，核46个编译器实际缺级标记。",
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/25/visual_editorial_review.json"
+}

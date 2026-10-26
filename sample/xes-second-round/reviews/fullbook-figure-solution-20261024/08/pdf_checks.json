@@ -1,0 +1,329 @@
+{
+  "lecture": {
+    "status": "passed",
+    "pages": 33,
+    "figure_count": 43,
+    "figures": [
+      {
+        "number": 1,
+        "page": 4,
+        "caption": "图8.1：流线围成流管；虚线追踪同一质元在不同时刻的位置。"
+      },
+      {
+        "number": 2,
+        "page": 5,
+        "caption": "图8.2：两种体积不变的局部运动：左侧不改变形状，右侧有形变率。"
+      },
+      {
+        "number": 3,
+        "page": 6,
+        "caption": "图8.3：矩形浸没体的面压力均指向体内，底面压力较大，合力向上。"
+      },
+      {
+        "number": 4,
+        "page": 7,
+        "caption": "图8.4：流管的两截面和高度；截面上的速度和密度均匀时，质量流率为𝜌𝑣𝐴。"
+      },
+      {
+        "number": 5,
+        "page": 9,
+        "caption": "图8.5：平板间的简单剪切；无压强梯度时，速度由下板的零增至上板的𝑉。"
+      },
+      {
+        "number": 6,
+        "page": 9,
+        "caption": "图8.6：微元互相垂直面上的剪应力共同保持力矩平衡。"
+      },
+      {
+        "number": 7,
+        "page": 10,
+        "caption": "图8.7：充分发展圆管层流：压强沿轴向降低，轴向速度在管壁为零。"
+      },
+      {
+        "number": 8,
+        "page": 12,
+        "caption": "图8.8：箭头定义一个时刻的速度场；随后追踪质元时，箭头的竖直分量随时间增加。"
+      },
+      {
+        "number": 9,
+        "page": 12,
+        "caption": "图8.9：示意非定常均匀流：当前流线是直线，质元迹线是抛物线。"
+      },
+      {
+        "number": 10,
+        "page": 13,
+        "caption": "图8.10：初始水平面只用于确定液体体积；旋转后的自由面须由径向和竖直压强梯度求出。"
+      },
+      {
+        "number": 11,
+        "page": 13,
+        "caption": "图8.11：旋转自由面为抛物面，体积守恒确定中轴高度；虚线表示平均深度。"
+      },
+      {
+        "number": 12,
+        "page": 14,
+        "caption": "图8.12：管轴取压孔等高；上方单独示意迎流皮托口，以区别静压与停滞压。"
+      },
+      {
+        "number": 13,
+        "page": 14,
+        "caption": "图8.13：同高的管轴静压孔接U 形压差计，引压管穿过管壁的投影示意；高压侧重液界面较低。"
+      },
+      {
+        "number": 14,
+        "page": 15,
+        "caption": "图8.14：上下板规定两个无滑移边界；压差项的方向须由所求速度剖面判断。"
+      },
+      {
+        "number": 15,
+        "page": 15,
+        "caption": "图8.15：逆压差与上板拖曳共存时，平均流量可为零而局部速度不为零。"
+      },
+      {
+        "number": 16,
+        "page": 16,
+        "caption": "图8.16：小球从静止释放；向下坐标只规定运动方向，受力分解放在解答图中。"
+      },
+      {
+        "number": 17,
+        "page": 16,
+        "caption": "图8.17：缓慢沉降小球的三力图；阻力取决于球相对液体的速度。"
+      },
+      {
+        "number": 18,
+        "page": 17,
+        "caption": "图8.18：弯管将水平流向转过直角；图面上的竖向为水平的𝑦方向。"
+      },
+      {
+        "number": 19,
+        "page": 17,
+        "caption": "图8.19：弯管控制体；入口压力和壁面力共同改变水流动量。"
+      },
+      {
+        "number": 20,
+        "page": 18,
+        "caption": "图8.20：等截面双水银柱的平衡构形；尺寸示意不按比例，76 cm 为大气压的等效水银高度。"
+      },
+      {
+        "number": 21,
+        "page": 18,
+        "caption": "图8.21：同轴圆筒横截面，内筒转动、外筒静止；图示不含轴向流动。"
+      },
+      {
+        "number": 22,
+        "page": 19,
+        "caption": "图8.22：半圆棚与外部势流；给定速度势的远处来流向左，门口𝐴位于左端。"
+      },
+      {
+        "number": 23,
+        "page": 19,
+        "caption": "图8.23：圆锥漏斗与小孔；水面降到一半高度时，自由面半径也为原来的一半。"
+      },
+      {
+        "number": 24,
+        "page": 19,
+        "caption": "图8.24：左侧为水深剖面；右侧为波包在水平面内折向浅水区的摆线。"
+      },
+      {
+        "number": 25,
+        "page": 20,
+        "caption": "图8.25：直角软管与水流方向；偏转角从竖直向下沿顺时针量取。"
+      },
+      {
+        "number": 26,
+        "page": 20,
+        "caption": "图8.26：一阶局部映射示例：𝑎Δ𝑡= 0.10, ΩΔ𝑡= 0.08，实线顶点由同一速度梯度计算。"
+      },
+      {
+        "number": 27,
+        "page": 21,
+        "caption": "图8.27：向右加速水箱的有效重力向左下，自由面向右降低。"
+      },
+      {
+        "number": 28,
+        "page": 21,
+        "caption": "图8.28：水槽通过竖直长毛细管排液，液面高于管道入口，出口向大气开放。"
+      },
+      {
+        "number": 29,
+        "page": 21,
+        "caption": "图8.29：沿射流方向运动的平板；水在撞击后沿板面向两侧流走。"
+      },
+      {
+        "number": 30,
+        "page": 22,
+        "caption": "图8.30：俯视双臂喷水器；箭头𝑤表示相对喷口的水速，弧箭头表示喷管转向。"
+      },
+      {
+        "number": 31,
+        "page": 22,
+        "caption": "图8.31：轴对称容器的轮廓待求；自由面截面积应与深度相配合。"
+      },
+      {
+        "number": 32,
+        "page": 23,
+        "caption": "图8.32：把两内端向气柱内侧的位移取为正；不可压缩水银使对应自由面同步下降。"
+      },
+      {
+        "number": 33,
+        "page": 24,
+        "caption": "图8.33：同轴圆筒层流的横截面与角速度分布，曲线满足两侧无滑移条件。"
+      },
+      {
+        "number": 34,
+        "page": 25,
+        "caption": "图8.34：内外压差沿屋面外法线作用；对称面元的水平分力相消。"
+      },
+      {
+        "number": 35,
+        "page": 26,
+        "caption": "图8.35：漏斗越排越快地降液面；曲线只画本题的𝐻到𝐻/2 区间。"
+      },
+      {
+        "number": 36,
+        "page": 27,
+        "caption": "图8.36：在𝜃= 𝜋/2 的点𝑃，波矢与射线相切且指向浅水侧；𝑘𝑥保持初值。"
+      },
+      {
+        "number": 37,
+        "page": 28,
+        "caption": "图8.37：软管和管内水具有同一个质心位置；合成重力矩应与射流反力矩一同计入。"
+      },
+      {
+        "number": 38,
+        "page": 29,
+        "caption": "图8.38：两部分各自保持面积；旋转改变方向，伸缩改变形状，二者对耗散的贡献不同。"
+      },
+      {
+        "number": 39,
+        "page": 30,
+        "caption": "图8.39：外侧三角形表示各端壁表压随深度线性增加；左右端壁受水推力方向相反。"
+      },
+      {
+        "number": 40,
+        "page": 30,
+        "caption": "图8.40：竖直长管的抛物线流速由有效压差决定；图中𝑧= 0 取管道入口。"
+      },
+      {
+        "number": 41,
+        "page": 31,
+        "caption": "图8.41：穿过移动边界用相对速度𝑈−𝑉；进出水的动量变化仍使用绝对速度。"
+      },
+      {
+        "number": 42,
+        "page": 32,
+        "caption": "图8.42：速度首尾相加得到绝对出口速度；两个对称喷口的角动量通量同号。"
+      },
+      {
+        "number": 43,
+        "page": 33,
+        "caption": "图8.43：保留自由面速度后的轮廓在底部趋于有限出口面积；未把小孔近似外推到零半径。"
+      }
+    ],
+    "pdf_sha256": "a37f777298e12944f278129a712333d55689f3b954dd255f99f2fa0f27b2b161",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch08-diagrams.tex": "bde9a1ac6593b63e5a354539faa9b776b3b6c3d01051072676fa9714485afdcb",
+      "chapters/ch08-examples.tex": "bfe5096d8463c643a5337b02402d1afe733d91ab72028e2c38218f271d2b28e2",
+      "chapters/ch08-extra-diagrams.tex": "e16daaecad96bbc6f992a91e2dbc0ab802a490c9b1b182146645d9c5d01387d4",
+      "chapters/ch08-extra-practice.tex": "4df7bf859a64d83d785fc608508b08faf62b1c8978202572474d0bd21dc5f39c",
+      "chapters/ch08-extra-solutions.tex": "b372492036ae9252b942a8dc4e611e75c3cdb80bb8b88a316b4f469f2ee1ea25",
+      "chapters/ch08-practice.tex": "ac6a0b362bafdb04802ad379f5f7deea56e2610c46a4be17bb89edbabee61033",
+      "chapters/ch08-review-figures.tex": "76ae74bca7162b48dc1b20f7958ff7c595eaac898685989ca420e5715541d292",
+      "chapters/ch08-solutions.tex": "eec3771522c2d3fe84a7e563c8bfa0225a8a6fee56acb6715ce989dba6360371",
+      "chapters/ch08-theory.tex": "b4f197140b3cb2376c6c6e353f44a6fe33217304490f30ce77b5f7b472da7a61",
+      "chapters/ch08.tex": "059fb5c760bb05c4063cf90572149744e7f8d5567f6d751ac5e811ee17f1eb6b",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  },
+  "training": {
+    "status": "passed",
+    "pages": 7,
+    "figure_count": 12,
+    "figures": [
+      {
+        "number": 1,
+        "page": 2,
+        "caption": "图8.1：等截面双水银柱的平衡构形；尺寸示意不按比例，76 cm 为大气压的等效水银高度。"
+      },
+      {
+        "number": 2,
+        "page": 2,
+        "caption": "图8.2：同轴圆筒横截面，内筒转动、外筒静止；图示不含轴向流动。"
+      },
+      {
+        "number": 3,
+        "page": 3,
+        "caption": "图8.3：半圆棚与外部势流；给定速度势的远处来流向左，门口𝐴位于左端。"
+      },
+      {
+        "number": 4,
+        "page": 3,
+        "caption": "图8.4：圆锥漏斗与小孔；水面降到一半高度时，自由面半径也为原来的一半。"
+      },
+      {
+        "number": 5,
+        "page": 4,
+        "caption": "图8.5：左侧为水深剖面；右侧为波包在水平面内折向浅水区的摆线。"
+      },
+      {
+        "number": 6,
+        "page": 4,
+        "caption": "图8.6：直角软管与水流方向；偏转角从竖直向下沿顺时针量取。"
+      },
+      {
+        "number": 7,
+        "page": 5,
+        "caption": "图8.7：一阶局部映射示例：𝑎Δ𝑡= 0.10, ΩΔ𝑡= 0.08，实线顶点由同一速度梯度计算。"
+      },
+      {
+        "number": 8,
+        "page": 5,
+        "caption": "图8.8：向右加速水箱的有效重力向左下，自由面向右降低。"
+      },
+      {
+        "number": 9,
+        "page": 6,
+        "caption": "图8.9：水槽通过竖直长毛细管排液，液面高于管道入口，出口向大气开放。"
+      },
+      {
+        "number": 10,
+        "page": 6,
+        "caption": "图8.10：沿射流方向运动的平板；水在撞击后沿板面向两侧流走。"
+      },
+      {
+        "number": 11,
+        "page": 6,
+        "caption": "图8.11：俯视双臂喷水器；箭头𝑤表示相对喷口的水速，弧箭头表示喷管转向。"
+      },
+      {
+        "number": 12,
+        "page": 7,
+        "caption": "图8.12：轴对称容器的轮廓待求；自由面截面积应与深度相配合。"
+      }
+    ],
+    "pdf_sha256": "6900340340b78e6ecedd5c6a63a2ca58faed4f082c0818e4953d0bc202b8f0a1",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch08-diagrams.tex": "bde9a1ac6593b63e5a354539faa9b776b3b6c3d01051072676fa9714485afdcb",
+      "chapters/ch08-examples.tex": "bfe5096d8463c643a5337b02402d1afe733d91ab72028e2c38218f271d2b28e2",
+      "chapters/ch08-extra-diagrams.tex": "e16daaecad96bbc6f992a91e2dbc0ab802a490c9b1b182146645d9c5d01387d4",
+      "chapters/ch08-extra-practice.tex": "4df7bf859a64d83d785fc608508b08faf62b1c8978202572474d0bd21dc5f39c",
+      "chapters/ch08-extra-solutions.tex": "b372492036ae9252b942a8dc4e611e75c3cdb80bb8b88a316b4f469f2ee1ea25",
+      "chapters/ch08-practice.tex": "ac6a0b362bafdb04802ad379f5f7deea56e2610c46a4be17bb89edbabee61033",
+      "chapters/ch08-review-figures.tex": "76ae74bca7162b48dc1b20f7958ff7c595eaac898685989ca420e5715541d292",
+      "chapters/ch08-solutions.tex": "eec3771522c2d3fe84a7e563c8bfa0225a8a6fee56acb6715ce989dba6360371",
+      "chapters/ch08-theory.tex": "b4f197140b3cb2376c6c6e353f44a6fe33217304490f30ce77b5f7b472da7a61",
+      "chapters/ch08.tex": "059fb5c760bb05c4063cf90572149744e7f8d5567f6d751ac5e811ee17f1eb6b",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  }
+}

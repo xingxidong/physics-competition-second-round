@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。",
+  "editorial_decision": "展开喷管变化、热接触消元、辐射面积与停滞压强系数，校正活塞和节流状态，知识检查段并回对应推导。",
+  "pdfs": {
+    "lecture": {
+      "pages": 44,
+      "figures": 64,
+      "sha256": "7940addaff7ed8644fff8ea9830df5074da4bfec92d7c3f27f4aeeeb15183fd0"
+    },
+    "training": {
+      "pages": 7,
+      "figures": 16,
+      "sha256": "c11aa72789d04222c90a80b6f0799e0422bdbb3c90d0c55e23e999323022e680"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/09/pdf_checks.json": "ab2485a9ccc50e2b544a5e63f922def7323a1eebf4750b1eb87a29e9c7003b12",
+    "reviews/fullbook-figure-solution-20261024/ch09-independent-checks.json": "8c6dd8ffdf3ee5e433ab6b7bc2ecc7d5b2c6b0d9fcfa7590af665e76ea82b31c",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/09/render/lecture-figures-01.jpg": "541b35e5179a9834b994a34f51f49bca8ef5f3a38d4f7f954e210c3e08488854",
+    "reviews/fullbook-figure-solution-20261024/09/render/lecture-figures-02.jpg": "d6b30e91a091c9040fb650bbf9e845d3d32c042996060acb44d8d9cc24b0751e",
+    "reviews/fullbook-figure-solution-20261024/09/render/lecture-figures-03.jpg": "320da6429637cc7df8a3d9759d1abe66e1294db5ef8cd6e04c02f4db488345ff",
+    "reviews/fullbook-figure-solution-20261024/09/render/lecture-figures-04.jpg": "5977cfb8c376ea1a74ff01e1b02d89cf0e1a13ef153b646b2a80af048b9e07ad",
+    "reviews/fullbook-figure-solution-20261024/09/render/lecture-figures-05.jpg": "219963523bbd0a88825bce06ba797b645d70fe27195a58a68fde57f294bfbb8f",
+    "reviews/fullbook-figure-solution-20261024/09/render/lecture-figures-06.jpg": "105c8c9bc9c1cfa4a15511fdd6f5ba78ae6ab670fdea0c19a208e2251c71ed65",
+    "reviews/fullbook-figure-solution-20261024/09/render/lecture-pages-01.jpg": "03dd44d6bbe9c926540b2c5111cd6ea9d21865cadc30ff0675f38b20a96cf728",
+    "reviews/fullbook-figure-solution-20261024/09/render/lecture-pages-02.jpg": "79b8ce578ee2f7ed25076ea00efd76a613fc63afa933b1f0a8438da8c7ef493d",
+    "reviews/fullbook-figure-solution-20261024/09/render/lecture-pages-03.jpg": "1c80f457311fe45e937d8761cdd8064e6d237148ccf447d5d1330c1455c48c12",
+    "reviews/fullbook-figure-solution-20261024/09/render/lecture-pages-04.jpg": "f05864ec6b47d57d64f8368706d7d9e0aed55230453b8747f6c5b097cdcab885",
+    "reviews/fullbook-figure-solution-20261024/09/render/lecture-pages-05.jpg": "e9ca03b0a4e486036ece57e9c1c4bf021d8aa4298b5f05fea366d777d6142df9",
+    "reviews/fullbook-figure-solution-20261024/09/render/lecture-pages-06.jpg": "bb8616ca47b46510abfb2f0efd8d792175c2efb1775ecf4e9318b8dbc9890ccf",
+    "reviews/fullbook-figure-solution-20261024/09/render/training-pages-01.jpg": "eac7ea754e66ffd63d8ad163279b999e0930ab4d8b003c9ca3b90fe6cf10049c"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

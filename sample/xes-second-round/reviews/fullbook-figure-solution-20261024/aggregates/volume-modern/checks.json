@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "tag": "volume-modern",
+  "pages": 92,
+  "figure_count": 199,
+  "pdf_sha256": "e8f85525f403c3da857a8adf29f353545d4270cad9b82e757735fc05207d13c1",
+  "chapters": [
+    {
+      "chapter": "27",
+      "first_page": 3,
+      "body_pages": 38,
+      "identical_reviewed_body_pages": 38,
+      "changed_pages": []
+    },
+    {
+      "chapter": "28",
+      "first_page": 41,
+      "body_pages": 52,
+      "identical_reviewed_body_pages": 52,
+      "changed_pages": []
+    }
+  ],
+  "errors": [],
+  "changed_body_pages": [],
+  "blank_pages": []
+}

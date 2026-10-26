@@ -1,0 +1,12 @@
+\newcommand{\Hspace}[1]{\par\begingroup\dimen0=\pagegoal\advance\dimen0 by-\pagetotal\ifdim\dimen0<#1\penalty-9999\fi\endgroup}
+\newcommand{\Hfig}[3]{\par\smallskip\noindent\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[>=Stealth,line width=.7pt,every node/.append style={font=\small},x=1cm,y=1cm]
+#2
+\end{tikzpicture}
+\bookcaption{#3\label{h1:fig:#1}}\end{minipage}\par\smallskip}
+\newcommand{\Haxes}{\draw[->,TextGray](-.2,0)--(4.2,0)node[right]{$x$};\draw[->,TextGray](0,-.2)--(0,2.3)node[above]{$y$};}
+\newcommand{\Hpend}[1]{\draw[dashed](0,.3)--(0,-2.2);\draw[thick](0,0)--(1.15,-1.8)node[midway,right]{$#1$};\fill(0,0)circle(2pt)node[above]{$O$};\fill(1.15,-1.8)circle(3pt)node[right]{$m$};\draw(0,-.6)arc(-90:-57.4:.6)node[midway,below]{$\theta$};}
+\newcommand{\Hchain}{\foreach \i in{0,...,4}{\fill(\i,0)circle(2pt);\node[below]at(\i,-.12){$\i$};}\foreach \i in{0,...,3}{\draw[decorate,decoration={zigzag,segment length=4pt,amplitude=2pt}](\i+.08,0)--(\i+.92,0);}}
+\newcommand{\Htop}{\draw[->,TextGray](0,-.6)--(0,2.6)node[above]{$Z$};\draw[thick](0,0)--(1.15,1.8)node[above]{$e_3$};\draw[rotate=-33,fill=PaleBlue](0,.9)ellipse(.65 and .16);\fill(0,0)circle(2pt)node[below]{$O$};\fill(.65,1.02)circle(2pt)node[above left]{$G$};\draw[->](.65,1.02)--(.65,-.15)node[below right]{$mg$};\draw(0,.55)arc(90:57.4:.55);\node at(.16,.78){$\theta$};}
+\newcommand{\Hstrain}{\draw[TextGray,dashed](0,0)rectangle(2,1.5);\draw[thick,DeepBlue](0,0)--(2,0)--(2.5,1.5)--(.5,1.5)--cycle;\draw[->](.25,1.8)--(.85,1.8)node[right]{$u_x$};\node at(1,-.4){$u_x=\gamma y$};}
+\newcommand{\Hflow}{\draw[thick](0,0)--(4,0);\draw[thick](0,2)--(4,2);\foreach \y in{.4,.8,1.2,1.6}{\draw[->,DeepBlue](.5,\y)--({.5+\y},\y);}\node[below]at(2,0){固定壁};\node[above]at(2,2){运动壁};\draw[->](3,2.3)--(4,2.3)node[right]{$U$};}

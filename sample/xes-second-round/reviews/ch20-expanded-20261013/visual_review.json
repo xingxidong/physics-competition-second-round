@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "reviewed_on": "2026-10-14",
+  "method": "查看两版全页缩略总览；放大检查全部20幅讲义编号图，另检查训练版图题分页；最后三处标注调整后重查对应图。",
+  "artifacts": {
+    "chapter-20-sample": {
+      "pdf_sha256": "1652834b90bcd386389905c38398b2e7cea14a7d9c86c4931ffd1ef5b7be102e",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "figures_reviewed": 20
+    },
+    "chapter-20-training-sample": {
+      "pdf_sha256": "d268f6bb8f16751d66e7c281f0bd249d0889c6d611a49df2453a48b5b4da2d7a",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "figures_reviewed": 8
+    }
+  },
+  "resolved_findings": [
+    "微法与千欧单位字体缺字已修正",
+    "低通及互感模拟图中元件与端口文字分离",
+    "耦合线圈电流箭头与电感标注分离",
+    "图与图注作为整体分页",
+    "无限LC题移至新页使题图相邻",
+    "开缝圆柱电刷绝缘及回流关系明确，角速度与电位标注分离",
+    "变压器N1移开铁芯"
+  ],
+  "render_evidence": {
+    "reviews/ch20-expanded-20261013/render/sample-overview-04.jpg": "3b18940fa8bc5ba18e3d683a78ec8a4414a7b4274042ae819cbdbe4f10b3823c",
+    "reviews/ch20-expanded-20261013/render/sample-overview-05.jpg": "f7fec507975d87980d48faf911d5798cb82a872bbe080bce7db893b249836822",
+    "reviews/ch20-expanded-20261013/render/sample-overview-01.jpg": "4332217fc18e319b6c268ca46fd7bbd1c88b8282337747d74c652df0c69bee67",
+    "reviews/ch20-expanded-20261013/render/sample-overview-02.jpg": "362de9030cc6bba2bf9a133416e9274c1bf2bb0a1416f25233cbfc09fbe8e289",
+    "reviews/ch20-expanded-20261013/render/sample-overview-03.jpg": "8abfe4e112f8b6a44ad95467bf0c25750a08deaea9d47e38dc7ce041495d2064",
+    "reviews/ch20-expanded-20261013/render/training-sample-overview-01.jpg": "a7396bf294742370ef6dda4bf1653c06a38380c2f74444a25c1dd22f24552163",
+    "reviews/ch20-expanded-20261013/render/training-sample-overview-02.jpg": "8549a2ad6003135bc7f3d91c762734ec5d2b17907b11a72d6ad45c177a189936"
+  },
+  "figure_evidence": {
+    "reviews/ch20-expanded-20261013/render/final-figure-09.png": "3c894a0b7f4f52d6dad29daed67aa9ca6bbd5b236ae92bddec5364b64bd232e1",
+    "reviews/ch20-expanded-20261013/render/final-figure-08.png": "8934f593d7b795cb87f0c585549f171e05792b8adc25e3e69608226936931a61",
+    "reviews/ch20-expanded-20261013/render/final-figure-20.png": "5d3f6524486b9c385da3e2cf8121632f27d9f67b2ee24e5b7082b9de72585256",
+    "reviews/ch20-expanded-20261013/render/final-figure-18.png": "a90bfd6ed68bfac85633af1d7968798e27f8a1c70624ed40a482668941f07536",
+    "reviews/ch20-expanded-20261013/render/final-figure-19.png": "fbff9a841cf2b8197d609cd66e429dfff2bf68b3ce4a2457ed31e3bca37f26a9",
+    "reviews/ch20-expanded-20261013/render/final-figure-14.png": "15263dcd3a21d09d5977a6974174a52fd15092bf938816666bee0996985d3d90",
+    "reviews/ch20-expanded-20261013/render/final-figure-01.png": "e9ba1728768bb9eeccccbdd8b7257237d53cca7b64ab590906b4ed889e60a025",
+    "reviews/ch20-expanded-20261013/render/final-figure-15.png": "f424fb4f1cd8455e863a438dca1bbe29516101ef3d498e45f32c17fbacd0e7f9",
+    "reviews/ch20-expanded-20261013/render/final-figure-03.png": "fac93e496a35672297d9f435a775de0858e540d5c6d4f78458dcbb1b13f24ffc",
+    "reviews/ch20-expanded-20261013/render/final-figure-17.png": "d08b309cb6beaba085e686176d20b6d10ca45cd49ce58f81fbd2c284b7920bf3",
+    "reviews/ch20-expanded-20261013/render/final-figure-16.png": "9ba0a30a786d0b59d03c59aabb13b9520f45bb9846b14c93b2d7e8ca7226c749",
+    "reviews/ch20-expanded-20261013/render/final-figure-02.png": "489d44a8e8d5cc425ff9e2dbde4bbf29f5ced5769012430d5a5c1b2ac5ae4cab",
+    "reviews/ch20-expanded-20261013/render/final-figure-06.png": "73a344797d477cbbac54161a84725a8bf8deb2449c6b2c31c4ab9512e4402a2b",
+    "reviews/ch20-expanded-20261013/render/final-figure-12.png": "68bc61a20cafd0220191223355ad712babb53543e49fe8e84141696cd7655f7f",
+    "reviews/ch20-expanded-20261013/render/final-figure-13.png": "0b6fb84a15a9eae9e7159cb326ab4515701539e44edaad04386ef50e4eaab39d",
+    "reviews/ch20-expanded-20261013/render/final-figure-07.png": "f30681ce83753c20bae4d6ee513888caedd2bfb7426f8b61eaf5d64fea3d1503",
+    "reviews/ch20-expanded-20261013/render/final-figure-11.png": "d441673b5db2716bdfeb7990df84e998070fedeef1a5b551e14778926f7b89a0",
+    "reviews/ch20-expanded-20261013/render/final-figure-05.png": "9d06738c1200d9e350d62106bdaa05d49d5c16f76f6c1919001fff02f5d0b1b1",
+    "reviews/ch20-expanded-20261013/render/final-figure-04.png": "e142df1ead8d35eec1ef08ad6d80306e9a6ad290c5acfb3bd2d67f9ebad0ceec",
+    "reviews/ch20-expanded-20261013/render/final-figure-10.png": "4a2d0b151e54866b31dd0abd5cb9419a03bc25802e29bfa9bbfc84a584c67b4b"
+  },
+  "unresolved_findings": []
+}

@@ -1,0 +1,14 @@
+{
+  "status": "repairs_pending",
+  "findings": [
+    {"chapter": 15, "location": "r2ch15:fig:radial-dielectric-solution", "issue": "内法线公式挤在内球附近，改用短标记并把公式移到旁注。", "status": "pending"},
+    {"chapter": 17, "location": "r2ch17:fig:cavity-solution", "issue": "腔内场长标签接近半径标记，改用h并明确角度。", "status": "pending"},
+    {"chapter": 17, "location": "r2ch17:fig:coax-solution", "issue": "解图重复使用的双图含无关粒子轨道，换成专门的电磁场横截面图。", "status": "pending"},
+    {"chapter": 18, "location": "r2ch18:fig:voltage-pulse-solution", "issue": "图注应写明确练习编号，使用题目交叉引用。", "status": "pending"}
+  ],
+  "verified_intentional_white_labels": {
+    "chapter": 16,
+    "pdf_page": 7,
+    "reason": "旧版相同的周期表深色类金属单元使用白字；已查看实际页面，文字清晰，不是解答正文白字。"
+  }
+}

@@ -1,0 +1,40 @@
+\Mspace{11\baselineskip}
+\begin{practicebox}{B｜标准正态密度的傅里叶变换}
+按本章单位归一化约定，计算
+$f(x)=(2\pi)^{-1/2}e^{-x^2/2}$的傅里叶变换，并与概率特征函数比较。
+\Mfig{p10q}{
+\draw[->](-2.5,0)--(2.5,0)node[right]{$x$};
+\draw[DeepBlue,thick,domain=-2.3:2.3,samples=70]plot({\x},{1.2*exp(-\x*\x/2)});
+\node[above]at(0,1.3){$f(x)$（纵轴比例示意）};
+}{标准正态密度的面积为一，变换常数仍由所用约定决定。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+令$I(k)=\int e^{-x^2/2}e^{-ikx}\dd x$。
+图\ref{h3:fig:p10q}的高斯尾允许微分并分部积分：
+\[
+ I'(k)=-i\int xe^{-x^2/2}e^{-ikx}\dd x=-kI(k).
+\]
+这里$x e^{-x^2/2}=-\partial_xe^{-x^2/2}$，故
+\[
+ I'=i\int(\partial_xe^{-x^2/2})e^{-ikx}\,\dd x
+ =i[e^{-x^2/2}e^{-ikx}]_{-\infty}^{\infty}
+ -i\int e^{-x^2/2}(-ik)e^{-ikx}\,\dd x=-kI.
+\]
+边界项因高斯衰减为零，且$I(0)=\sqrt{2\pi}$，
+故$I(k)=\sqrt{2\pi}e^{-k^2/2}$。
+变换定义另含$1/\sqrt{2\pi}$，密度本身也含此因子，所以
+$\widehat f(k)=(2\pi)^{-1/2}e^{-k^2/2}=f(k)$。
+\Mfig{p10s}{
+\draw[->](-2.5,0)--(2.5,0)node[right]{$k$};
+\draw[DeepBlue,thick,domain=-2.3:2.3,samples=70]plot({\x},{1.2*exp(-\x*\x/2)});
+\node[above]at(0,1.3){$\widehat f(0)=1/\sqrt{2\pi}$};
+\node[below]at(0,-.4){同形来自单位归一化约定};
+}{解图：自傅里叶形状成立，零频值却不是概率特征函数的零点值。}
+图\ref{h3:fig:p10s}给出零频检查：
+$\widehat f(0)=(2\pi)^{-1/2}\int f=1/\sqrt{2\pi}$。
+概率特征函数$\varphi(k)=\int f(x)e^{ikx}\dd x=e^{-k^2/2}$在零处等于$1$；
+由于本题$f$为实偶函数，正负号不影响结果，但归一化因子不可混用。
+\end{solution}
+\fi
+

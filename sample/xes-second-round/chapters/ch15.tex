@@ -1,0 +1,25 @@
+\chapter{导体与介质}\label{r2ch15:chapter}
+\input{chapters/ch15-diagrams.tex}
+\input{chapters/ch15-review-figures.tex}
+\begingroup
+\RenewDocumentEnvironment{practicebox}{m}{\refstepcounter{practice}\begin{tcolorbox}[enhanced,breakable,colback=white,colframe=RuleGray,boxrule=.5pt,arc=0mm,title={练~\thepractice\quad #1},fonttitle=\bfseries,coltitle=Ink,colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]}{\end{tcolorbox}}
+\RenewDocumentEnvironment{solution}{+b}{\par\nobreak\smallskip\begingroup\small\noindent{\bfseries\color{DeepBlue}解答}\quad #1\par\endgroup\smallskip}{}
+\ifdefined\rTwoExercisesOnly
+\input{chapters/ch15-practice.tex}
+\else
+\input{chapters/ch15-guide.tex}
+\begin{definitionbox}{先区分电荷约束和电势约束}
+本章采用SI单位，$k_{\rm e}=1/(4\pi\varepsilon_0)$。以$\varphi$表示电势、$V_i$表示导体电势、$U$表示两端电压、$W$表示能量。理想导体处于静电平衡；电介质若无另行说明，均为线性、各向同性、无损耗介质。接地约束电势，孤立约束总电荷，导线连接约束等势；三者须先译成方程。无限平面、无限柱面模型须另给远处的场条件。
+\end{definitionbox}
+\input{chapters/ch15-equilibrium.tex}
+\input{chapters/ch15-images.tex}
+\input{chapters/ch15-harmonics.tex}
+\input{chapters/ch15-microscopic.tex}
+\input{chapters/ch15-dielectric.tex}
+\input{chapters/ch15-energy.tex}
+\input{chapters/ch15-examples.tex}
+\input{chapters/ch15-practice.tex}
+\input{chapters/ch15-solutions.tex}
+\fi
+\endgroup
+\let\bookcaption\FullFifteenOriginalCaption

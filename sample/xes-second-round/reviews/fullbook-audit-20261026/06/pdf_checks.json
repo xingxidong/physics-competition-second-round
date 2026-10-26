@@ -1,0 +1,272 @@
+{
+  "lecture": {
+    "status": "passed",
+    "pages": 30,
+    "figure_count": 34,
+    "figures": [
+      {
+        "number": 1,
+        "page": 3,
+        "caption": "图6.1：同一轮廓与质元经平移、转动后的对应；两构形全等，质元也随物体转动。"
+      },
+      {
+        "number": 2,
+        "page": 4,
+        "caption": "图6.2：基点法保留左上缩小示意的参考构形与当前构形；速度箭头使用同一逆时针角速度。"
+      },
+      {
+        "number": 3,
+        "page": 10,
+        "caption": "图6.3：竖直平衡位置的悬点偏置与打击位置；𝑏待由零铰链水平冲量条件确定。"
+      },
+      {
+        "number": 4,
+        "page": 11,
+        "caption": "图6.4：同一根杆的悬点、质心与打击点；冲量分析和小振动分析分阶段进行。"
+      },
+      {
+        "number": 5,
+        "page": 11,
+        "caption": "图6.5：同一斜面上的两个位置用虚实圆区分；高度差ℎ决定重力势能变化。"
+      },
+      {
+        "number": 6,
+        "page": 12,
+        "caption": "图6.6：沿斜面下滚的受力图；摩擦向上产生滚动所需力矩，重力始终竖直向下。"
+      },
+      {
+        "number": 7,
+        "page": 12,
+        "caption": "图6.7：下侧出线的切点由拉力方向确定，切点半径与细线垂直。"
+      },
+      {
+        "number": 8,
+        "page": 13,
+        "caption": "图6.8：下侧出线的线轴；切点半径与拉力严格垂直。"
+      },
+      {
+        "number": 9,
+        "page": 13,
+        "caption": "图6.9：球在𝐵处嵌入；碰撞期间铰链可以提供水平冲量。"
+      },
+      {
+        "number": 10,
+        "page": 14,
+        "caption": "图6.10：先处理嵌入碰撞，再处理绕铰链的无耗散摆动；两阶段使用不同守恒关系。"
+      },
+      {
+        "number": 11,
+        "page": 14,
+        "caption": "图6.11：三幅图表示分别考察的初态，每次只给一条主轴上的大角速度。"
+      },
+      {
+        "number": 12,
+        "page": 15,
+        "caption": "图6.12：主轴系中的中间轴转动及两个横向扰动分量。"
+      },
+      {
+        "number": 13,
+        "page": 15,
+        "caption": "图6.13：定倾角运动中轴向总投影为𝜔3，绕竖直方向的进动速度待求。"
+      },
+      {
+        "number": 14,
+        "page": 16,
+        "caption": "图6.14：固定支点陀螺的进动圆锥；精确角动量包含竖直分量与轴向分量。"
+      },
+      {
+        "number": 15,
+        "page": 17,
+        "caption": "图6.15：同一正方向下的地球自转与月球圆轨道；忽略地球绕质心的轨道运动。"
+      },
+      {
+        "number": 16,
+        "page": 17,
+        "caption": "图6.16：实线轮廓只画当前构形；两个瞬心标记说明取矩位置随时间改变。"
+      },
+      {
+        "number": 17,
+        "page": 18,
+        "caption": "图6.17：铰接刚体的原机构与右手主轴；𝑦沿𝑂𝐶，𝑧在图面内且与𝑦垂直。"
+      },
+      {
+        "number": 18,
+        "page": 18,
+        "caption": "图6.18：硬币顶部向圆心内倾；左图硬币半径𝑟= 𝐶𝑃，右图𝑅是质心轨道半径。"
+      },
+      {
+        "number": 19,
+        "page": 18,
+        "caption": "图6.19：侧向投影中的球、接触点及初始速度；竖直自转分量与接触滑移的关系需由速度场判断。"
+      },
+      {
+        "number": 20,
+        "page": 19,
+        "caption": "图6.20：同一椭圆𝐴= 2, 𝐵= 1.6, 𝐶= 1.2 的焦点、极角和滚动状态；不同状态分别展示，未按滚动"
+      },
+      {
+        "number": 21,
+        "page": 20,
+        "caption": "图6.21：定滑轮有转动惯量，绳两侧的共同运动由无滑动约束联系。"
+      },
+      {
+        "number": 22,
+        "page": 20,
+        "caption": "图6.22：细线沿内轴左侧竖直解绕；内轴半径𝑟决定平动与转动的约束。"
+      },
+      {
+        "number": 23,
+        "page": 20,
+        "caption": "图6.23：实心球初始仅向斜面下方平动，是否能转为纯滚动取决于接触滑动速度的变化。"
+      },
+      {
+        "number": 24,
+        "page": 21,
+        "caption": "图6.24：新轴由板边主轴旋转45∘得到，𝜉, 𝜂, 𝜁保持右手次序。"
+      },
+      {
+        "number": 25,
+        "page": 22,
+        "caption": "图6.25：地月角动量交换；轨道以透视示意，𝜔𝑒> 𝜔𝑚时取𝜏> 0。"
+      },
+      {
+        "number": 26,
+        "page": 22,
+        "caption": "图6.26：实验室中瞬心轨迹与刚体速度场；两根速度箭头均垂直于对应的瞬心连线。"
+      },
+      {
+        "number": 27,
+        "page": 23,
+        "caption": "图6.27：竖直角速度在随体主轴上的有符号分解；𝑥指向纸面外，重力矩的𝑥分量为负。"
+      },
+      {
+        "number": 28,
+        "page": 24,
+        "caption": "图6.28：从𝑃到𝐶的灰箭头为𝑟̂𝒅。侧视图向外径向取右，运动切向入纸面；箭长只表示方向。"
+      },
+      {
+        "number": 29,
+        "page": 25,
+        "caption": "图6.29：左：滑动接触的摩擦；右：俯视的接触速度合成，摩擦与𝒖反向。"
+      },
+      {
+        "number": 30,
+        "page": 26,
+        "caption": "图6.30：同一椭圆的三种接触几何；水平时𝑄𝐹2 = 𝐵2 + 𝐶2 = 𝐴2，不能把瞬心距离当作质心高度。"
+      },
+      {
+        "number": 31,
+        "page": 28,
+        "caption": "图6.31：两重物的张力及滑轮惯量；绳两侧张力差产生转动力矩。"
+      },
+      {
+        "number": 32,
+        "page": 28,
+        "caption": "图6.32：固定轻线解绕，张力同时改变平动和转动而不作总功。"
+      },
+      {
+        "number": 33,
+        "page": 29,
+        "caption": "图6.33：三种摩擦条件下的滑动速度；有限时间转入纯滚动只发生于实线分支。"
+      },
+      {
+        "number": 34,
+        "page": 30,
+        "caption": "图6.34：非主轴角速度与角动量：图取𝑎/𝑏= 2，由同一惯量矩阵生成两个方向。"
+      }
+    ],
+    "pdf_sha256": "1a400cdb2de4a0108a1750cdfd3dccef19115ee25dc9a4aaf5af2a08030f934c",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch06-diagrams.tex": "1aa49acf18d7bb0744187bd6bcbb6fbf55b5b4a6f98e8e6e923ec89d6abb7c16",
+      "chapters/ch06-examples.tex": "65d45f113ee7a0e5305889afa3e1ef86326f9f7d3251f723c2a4ac2afca240e7",
+      "chapters/ch06-extra-practice.tex": "1c47b6973cf20a7dd0aaf694a65cdaa0efda71c348bb0f4b37cfce41a84fa26c",
+      "chapters/ch06-extra-solutions.tex": "25ba440419651bfd5d6daeea9a763f262d54c81da9ce1a97e65ab188777ef3b5",
+      "chapters/ch06-practice.tex": "61b2c3327f60d450e04e14cf7d438bf3a65cec8f47363a7e6717ca8e053e3ea3",
+      "chapters/ch06-review-figures.tex": "7fa2b069786211cf7d652ecf41412567c48d79cc317f051d62ebd4f00b215f4a",
+      "chapters/ch06-solutions.tex": "c9e2484404389ebfe635bc52534b3c1b6de36aa639b98b6a0eb05e36c2682e3c",
+      "chapters/ch06-theory.tex": "20947635b0b9c0b9a6525826252b00a7c5102e55cb4f97470c5ed74994cf9723",
+      "chapters/ch06.tex": "1583fbc6cb7bfb2801fd5c8be86e5ec6fb6653952f6d98280b3e0c65d7a99799",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  },
+  "training": {
+    "status": "passed",
+    "pages": 6,
+    "figure_count": 10,
+    "figures": [
+      {
+        "number": 1,
+        "page": 2,
+        "caption": "图6.1：同一正方向下的地球自转与月球圆轨道；忽略地球绕质心的轨道运动。"
+      },
+      {
+        "number": 2,
+        "page": 2,
+        "caption": "图6.2：实线轮廓只画当前构形；两个瞬心标记说明取矩位置随时间改变。"
+      },
+      {
+        "number": 3,
+        "page": 3,
+        "caption": "图6.3：铰接刚体的原机构与右手主轴；𝑦沿𝑂𝐶，𝑧在图面内且与𝑦垂直。"
+      },
+      {
+        "number": 4,
+        "page": 3,
+        "caption": "图6.4：硬币顶部向圆心内倾；左图硬币半径𝑟= 𝐶𝑃，右图𝑅是质心轨道半径。"
+      },
+      {
+        "number": 5,
+        "page": 4,
+        "caption": "图6.5：侧向投影中的球、接触点及初始速度；竖直自转分量与接触滑移的关系需由速度场判断。"
+      },
+      {
+        "number": 6,
+        "page": 4,
+        "caption": "图6.6：同一椭圆𝐴= 2, 𝐵= 1.6, 𝐶= 1.2 的焦点、极角和滚动状态；不同状态分别展示，未按滚动"
+      },
+      {
+        "number": 7,
+        "page": 5,
+        "caption": "图6.7：定滑轮有转动惯量，绳两侧的共同运动由无滑动约束联系。"
+      },
+      {
+        "number": 8,
+        "page": 5,
+        "caption": "图6.8：细线沿内轴左侧竖直解绕；内轴半径𝑟决定平动与转动的约束。"
+      },
+      {
+        "number": 9,
+        "page": 6,
+        "caption": "图6.9：实心球初始仅向斜面下方平动，是否能转为纯滚动取决于接触滑动速度的变化。"
+      },
+      {
+        "number": 10,
+        "page": 6,
+        "caption": "图6.10：新轴由板边主轴旋转45∘得到，𝜉, 𝜂, 𝜁保持右手次序。"
+      }
+    ],
+    "pdf_sha256": "6c414591b77b5dd40f6bc420009f63a32d730dc42f40e26903174fc332b9a9f4",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch06-diagrams.tex": "1aa49acf18d7bb0744187bd6bcbb6fbf55b5b4a6f98e8e6e923ec89d6abb7c16",
+      "chapters/ch06-examples.tex": "65d45f113ee7a0e5305889afa3e1ef86326f9f7d3251f723c2a4ac2afca240e7",
+      "chapters/ch06-extra-practice.tex": "1c47b6973cf20a7dd0aaf694a65cdaa0efda71c348bb0f4b37cfce41a84fa26c",
+      "chapters/ch06-extra-solutions.tex": "25ba440419651bfd5d6daeea9a763f262d54c81da9ce1a97e65ab188777ef3b5",
+      "chapters/ch06-practice.tex": "61b2c3327f60d450e04e14cf7d438bf3a65cec8f47363a7e6717ca8e053e3ea3",
+      "chapters/ch06-review-figures.tex": "7fa2b069786211cf7d652ecf41412567c48d79cc317f051d62ebd4f00b215f4a",
+      "chapters/ch06-solutions.tex": "c9e2484404389ebfe635bc52534b3c1b6de36aa639b98b6a0eb05e36c2682e3c",
+      "chapters/ch06-theory.tex": "20947635b0b9c0b9a6525826252b00a7c5102e55cb4f97470c5ed74994cf9723",
+      "chapters/ch06.tex": "1583fbc6cb7bfb2801fd5c8be86e5ec6fb6653952f6d98280b3e0c65d7a99799",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  }
+}

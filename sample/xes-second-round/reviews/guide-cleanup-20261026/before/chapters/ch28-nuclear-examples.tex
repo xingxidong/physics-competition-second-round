@@ -1,0 +1,137 @@
+\subsection{例题：先建立系统，再建立计数模型}
+\begin{examplebox}{吸能反应的固定靶阈能}
+一理想两体反应 $a+A\to b+B$，所有给定质量均为裸粒子静质量。$m_ac^2=1000\,\mathrm{MeV}$，$M_Ac^2=4000\,\mathrm{MeV}$，$(m_b+M_B)c^2=5003\,\mathrm{MeV}$。靶 $A$ 初静止，只考虑运动学允许条件。求反应 $Q$ 值、入射阈动能及阈值时末态总动能；说明此时产物的运动状态。
+\QUfig{e11q}{\begin{tikzpicture}[font=\footnotesize]
+\draw[vector](-2,0)--(-.5,0)node[midway,above]{$a$};\node[draw,circle]at(0,0){$A$};
+\draw[component](.6,0)--(2,0);\node[draw,align=center]at(4,0){$b+B$\\总静能 $5003\,\mathrm{MeV}$};
+\node[below]at(-1,-.7){入射总静能 $5000\,\mathrm{MeV}$};
+\end{tikzpicture}}{例28.11：两侧静能差为3 MeV，产物还须携带实验室总动量。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch28:fig:e11q} 的静能差给 $Q=5000-5003=-3.000\,\mathrm{MeV}$。代入式~\eqref{r2ch28:threshold}，
+\[
+ K_{\rm th}=\frac{5003^2-5000^2}{2(4000)}
+ =3.751125\,\mathrm{MeV}.
+\]
+常用近似给 $3(1+1000/4000)=3.750\,\mathrm{MeV}$，比精确值少 $0.001125\,\mathrm{MeV}$。由总能量守恒，阈值末态总动能为
+\[
+ K_{f,\rm th}=K_{\rm th}+Q=0.751125\,\mathrm{MeV}.
+\]
+\QUfig{e11s}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw](a)at(0,0){$3.751125\,\mathrm{MeV}$};
+\node[draw](b)at(6,.6){增加静能 $3.000\,\mathrm{MeV}$};
+\node[draw](c)at(6,-.6){共同运动 $0.751125\,\mathrm{MeV}$};
+\draw[component](a.east)--(b.west);\draw[component](a.east)--(c.west);
+\end{tikzpicture}}{例28.11的解图：入射动能同时提供静能增加和末态整体运动。}
+图~\ref{r2ch28:fig:e11s} 的第二支不能省略。入射动量满足
+$p_ac=\sqrt{K_{\rm th}(K_{\rm th}+2m_ac^2)}$，系统质心速度为
+\[
+ \frac{v_{\rm cm}}c=\frac{p_ac}{(m_a+M_A)c^2+K_{\rm th}}
+ \simeq0.01733.
+\]
+阈值时 $b,B$ 在质心系相对静止，在实验室系均以此速度前进。若把 $K_{\rm th}$ 设为 $|Q|$，末态总动能为零却总动量不为零，与守恒矛盾。靶质量趋于无穷时，额外整体动能相对减小，阈能才趋近 $|Q|$。
+\end{solution}
+
+\begin{examplebox}{两个有限时间窗反推半衰期和活度}
+单一核素每次衰变发出一个可计数粒子，总探测效率 $\varepsilon=0.250$。分别在 $[0,300\,\mathrm s]$ 与 $[600\,\mathrm s,900\,\mathrm s]$ 计数，得总计数1800与1050；恒定本底率由充分长的独立测量确定为 $1.00\,\mathrm{s^{-1}}$，其不确定度忽略。死时间忽略，无子核贡献。以计数代替期望值作参数估计，求半衰期和 $t=0$ 活度，比较把第一窗计数除以窗宽和效率的结果。
+\QUfig{e12q}{\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](0,0)--(9.8,0)node[right]{$t/\mathrm s$};
+\fill[PaleBlue](0,.3)rectangle(3,.75);\fill[PaleBlue](6,.3)rectangle(9,.75);
+\foreach \x/\t in {0/0,3/300,6/600,9/900}{\draw(\x,0)--(\x,-.12)node[below]{\t};}
+\node[above]at(1.5,.75){1800次};\node[above]at(7.5,.75){1050次};
+\node at(4.5,-.9){等宽窗口，起点相差600 s};
+\end{tikzpicture}}{例28.12：比较窗口起点间隔，两个窗内都须扣除300次期望本底。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch28:fig:e12q} 的净计数为 $S_0=1800-300=1500$、$S_1=1050-300=750$。两窗相同的积分因子 $1-\e^{-300\lambda}$ 和效率在比值中抵消：
+\[
+ \frac{S_1}{S_0}=\e^{-600\lambda}=\frac12,\qquad
+ \hat\lambda=\frac{\ln2}{600\,\mathrm s},\qquad
+ \widehat T_{1/2}=600\,\mathrm s.
+\]
+再用第一窗的积分结果，
+\[
+ S_0=\frac{\varepsilon\mathcal A(0)}{\lambda}(1-\e^{-300\lambda}),
+ \qquad
+ \widehat{\mathcal A(0)}
+ =\frac{1500(\ln2/600)}{0.250(1-2^{-1/2})}
+ =23.67\,\mathrm{Bq}.
+\]
+\QUfig{e12s}{\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](0,0)--(5.3,0)node[right]{$t$};\draw[axis](0,0)--(0,2.4)node[above]{$r_s$};
+\fill[PaleBlue,domain=0:2.2,samples=70](0,0)--plot(\x,{2*exp(-.3*\x)})--(2.2,0)--cycle;
+\draw[DeepBlue,thick,domain=0:4.7,samples=70]plot(\x,{2*exp(-.3*\x)});
+\draw[guide](2.2,0)--(2.2,2); \node[below]at(2.2,0){$\Delta$};
+\node[align=left,anchor=west]at(5.8,1.2){面积 $S_0$\\端点高度 $\varepsilon\mathcal A(0)$};
+\end{tikzpicture}}{例28.12的解图：有限窗计数给出衰减曲线下的面积，不等于初始高度乘窗宽。}
+直接相除得到 $S_0/(\varepsilon\Delta)=20.00\,\mathrm{Bq}$，对应第一窗平均活度。图~\ref{r2ch28:fig:e12s} 中平均高度低于起点高度，故这一算法低估初始活度约15.5\%。本题 $\lambda\Delta=\ln2/2$，不足以采用短窗近似。若用总计数比 $1050/1800$，还会把不衰变的本底混入衰变率。计数具有涨落，所得数值是参数估计，不是单个样品绝对无误的真实常数。
+\end{solution}
+
+\begin{examplebox}{有分支的子核积累和总计数}
+母核1初始有 $N_0$ 个，子核2初始为零。母核总衰变常数为 $\lambda$，其中分支比 $b=0.600$ 生成子核2，其余分支不再被探测。子核2的常数为 $3\lambda$，每次衰变发出一个选定粒子，探测效率为 $\varepsilon$。求 $N_2(t)$、峰值时刻和峰值核数，以及从0到无限长时间的期望子核计数。忽略本底和死时间。
+\QUfig{e13q}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw](a)at(0,0){母核1};\node[draw](b)at(4,0){子核2};\node[draw](c)at(8,0){稳定末态};
+\draw[component](a)--(b)node[midway,above]{$0.600\lambda$};
+\draw[component](b)--(c)node[midway,above]{$3\lambda$};
+\draw[component](a.south)--(0,-1.2)node[below]{其他分支 $0.400\lambda$};
+\end{tikzpicture}}{例28.13：母核消失的常数是总 $\lambda$，子核的源项只含其中0.600。}
+\end{examplebox}
+\begin{solution}
+按图~\ref{r2ch28:fig:e13q}，$N_1=N_0\e^{-\lambda t}$，子核方程为
+$\dot N_2+3\lambda N_2=b\lambda N_0\e^{-\lambda t}$。乘 $\e^{3\lambda t}$ 积分得
+\[
+ N_2(t)=\frac b2N_0(\e^{-\lambda t}-\e^{-3\lambda t}).
+\]
+令导数为零，$-\e^{-\lambda t}+3\e^{-3\lambda t}=0$，所以
+\[
+ t_*=\frac{\ln3}{2\lambda},\qquad
+ N_2(t_*)=\frac{bN_0}{3\sqrt3}=0.11547N_0.
+\]
+\QUfig{e13s}{\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](0,0)--(5.5,0)node[right]{$\lambda t$};\draw[axis](0,0)--(0,2.5)node[above]{$N_2/N_0$};
+\draw[DeepBlue,thick,domain=0:4.7,samples=100]plot(\x,{6*(.3*(exp(-\x)-exp(-3*\x)))});
+\draw[guide](.549306,0)--(.549306,.69282); \fill(.549306,.69282)circle(1.7pt);
+\node[above right]at(.549306,.69282){$\bigl(\ln3/2,\ b/(3\sqrt3)\bigr)$};
+\node at(3,1.7){峰值时 $3\lambda N_2=b\lambda N_1$};
+\end{tikzpicture}}{例28.13的解图：子核由零开始积累，峰值处产生率等于衰变损失率；纵轴作比例示意。}
+在图~\ref{r2ch28:fig:e13s} 的峰值处，$\mathcal A_2=b\mathcal A_1$，不是 $\mathcal A_2=\mathcal A_1$。对子核方程从0积到无穷，两端 $N_2$ 均为零：
+\[
+ \int_0^\infty3\lambda N_2\dd t
+ =b\int_0^\infty\lambda N_1\dd t=bN_0,
+ \qquad \mu_{\rm det}=\varepsilon bN_0.
+\]
+这同时检查了粒子数的转移：每个进入该分支的母核最终产生一次子核衰变。初始斜率为 $b\lambda N_0$，长时间 $N_2\to0$，均与方程一致。用 $b\lambda$ 作为母核的总衰变常数会错误地延长母核寿命。
+\end{solution}
+
+\begin{examplebox}{独立本底测量和最优时间分配}
+在源加本底条件下测100 s得2500次；移去源后独立测100 s得900次。两次测量中计数率稳定、事件服从泊松近似，死时间忽略。源每次衰变产生一个可计粒子，效率0.200。求净率、活度及统计标准差。若总测量时间仍为200 s，以先前数据估计的总率25与本底率9（单位 $\mathrm{s^{-1}}$）规划时间，怎样分配可使净率方差最小？
+\QUfig{e14q}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw,align=center](a)at(0,0){源加本底\\2500次 / 100 s};
+\node[draw,align=center](b)at(6,0){独立本底\\900次 / 100 s};
+\node at(3,-1){相减求源平均率，方差由两次测量共同贡献};
+\end{tikzpicture}}{例28.14：本底率由独立有限计数估计，其统计误差不能忽略。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch28:fig:e14q} 的两次计数相互独立，故
+\[
+ \hat r_s=25-9=16.00\,\mathrm{s^{-1}},\qquad
+ \hat\sigma_{r_s}=\sqrt{\frac{2500}{100^2}+\frac{900}{100^2}}
+ =0.5831\,\mathrm{s^{-1}}.
+\]
+将效率视为精确常数，活度为 $(80.00\pm2.92)\,\mathrm{Bq}$，其中 $\pm$ 表示一倍统计标准差；相对标准差3.64\%。直接计算 $\sqrt{2500-900}/100$ 会低估涨落，因为本底不是已知无误的常数。
+
+设源加本底测时 $T_s$，本底测时 $T_b=T-T_s$，规划方差为
+\[
+ V(T_s)=\frac{r_s+r_b}{T_s}+\frac{r_b}{T-T_s}.
+\]
+令 $V'=0$，得到 $T_s/T_b=\sqrt{(r_s+r_b)/r_b}=5/3$；且
+$V''=2(r_s+r_b)/T_s^3+2r_b/(T-T_s)^3>0$，确为最小值。
+\QUfig{e14s}{\begin{tikzpicture}[font=\footnotesize]
+\draw[DeepBlue,thick](0,0)rectangle(8,.55);\fill[PaleBlue](0,0)rectangle(5,.55);
+\draw[DeepBlue](5,0)--(5,.55);
+\node[above]at(2.5,.55){源加本底：125 s};\node[above]at(6.5,.55){本底：75 s};
+\node[below]at(4,-.2){$V_{\min}=(\sqrt{25}+\sqrt9)^2/200=0.320\,\mathrm{s^{-2}}$};
+\end{tikzpicture}}{例28.14的解图：最优时长按总率和本底率的平方根分配。}
+图~\ref{r2ch28:fig:e14s} 给出 $T_s=125$ s、$T_b=75$ s，规划标准差降至
+$\sqrt{0.320}=0.5657\,\mathrm{s^{-1}}$。最优分配是测量前的规划，不会改变已经取得的两组数据及其误差。$r_b\to0$ 时，可把几乎全部时间分给源；两率接近时，时长趋近均分，符合极限判断。
+\end{solution}

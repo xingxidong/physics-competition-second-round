@@ -1,0 +1,527 @@
+{
+  "chapter": "08",
+  "passed": 130,
+  "total": 130,
+  "checks": [
+    {
+      "name": "all eighteen original questions retained",
+      "passed": true
+    },
+    {
+      "name": "{非定常速度场中的流线与迹线} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{旋转液体的自由面与伯努利常数} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{文丘里管与压差计} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{平板间的压差流与拖曳流} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{小球沉降的终速与接近终速的过程} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{直角弯管的支承反力} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{拉伸与转动叠加的二维流场} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{匀加速水箱的液面与端壁压力} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{水槽经竖直毛细管排液} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{单块运动平板承受射流} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{双臂喷水器的角动量通量} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{设计水面匀速下降的容器} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{双水银柱与封闭空气的耦合振动} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{同轴圆筒之间的旋转层流} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{半圆形飞机棚所受的风力} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{圆锥形漏斗排水} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{浅水波靠岸的摆线轨迹} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{可绕入口转动的直角软管} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "lecture all labels bind unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "lecture references resolve",
+      "passed": true
+    },
+    {
+      "name": "training all labels bind unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "training references resolve",
+      "passed": true
+    },
+    {
+      "name": "unsteady material path independently integrated",
+      "passed": true
+    },
+    {
+      "name": "current streamline tangent agrees at material point",
+      "passed": true
+    },
+    {
+      "name": "actual bucket plot volume weighted mean is 1.625",
+      "passed": true
+    },
+    {
+      "name": "rotating bucket omega=0.2 volume",
+      "passed": true
+    },
+    {
+      "name": "rotating bucket omega=0.2 radial Euler and surface pressure",
+      "passed": true
+    },
+    {
+      "name": "rotating bucket omega=0.2 Bernoulli across radii changes",
+      "passed": true
+    },
+    {
+      "name": "rotating bucket omega=0.8 volume",
+      "passed": true
+    },
+    {
+      "name": "rotating bucket omega=0.8 radial Euler and surface pressure",
+      "passed": true
+    },
+    {
+      "name": "rotating bucket omega=0.8 Bernoulli across radii changes",
+      "passed": true
+    },
+    {
+      "name": "rotating bucket omega=1.3 volume",
+      "passed": true
+    },
+    {
+      "name": "rotating bucket omega=1.3 radial Euler and surface pressure",
+      "passed": true
+    },
+    {
+      "name": "rotating bucket omega=1.3 Bernoulli across radii changes",
+      "passed": true
+    },
+    {
+      "name": "venturi areas 0.2,0.1 independent Bernoulli residual",
+      "passed": true
+    },
+    {
+      "name": "manometer same-height taps 0.2,0.1 pressure loop",
+      "passed": true
+    },
+    {
+      "name": "venturi areas 0.3,0.27 independent Bernoulli residual",
+      "passed": true
+    },
+    {
+      "name": "manometer same-height taps 0.3,0.27 pressure loop",
+      "passed": true
+    },
+    {
+      "name": "venturi areas 0.4,0.02 independent Bernoulli residual",
+      "passed": true
+    },
+    {
+      "name": "manometer same-height taps 0.4,0.02 pressure loop",
+      "passed": true
+    },
+    {
+      "name": "plate G=0 both no-slip boundaries",
+      "passed": true
+    },
+    {
+      "name": "plate G=0 independent flux integration",
+      "passed": true
+    },
+    {
+      "name": "plate G=0 local reverse-flow threshold",
+      "passed": true
+    },
+    {
+      "name": "plate G=20 both no-slip boundaries",
+      "passed": true
+    },
+    {
+      "name": "plate G=20 independent flux integration",
+      "passed": true
+    },
+    {
+      "name": "plate G=20 local reverse-flow threshold",
+      "passed": true
+    },
+    {
+      "name": "plate G=-10.5 both no-slip boundaries",
+      "passed": true
+    },
+    {
+      "name": "plate G=-10.5 independent flux integration",
+      "passed": true
+    },
+    {
+      "name": "plate G=-10.5 local reverse-flow threshold",
+      "passed": true
+    },
+    {
+      "name": "plate G=-31.5 both no-slip boundaries",
+      "passed": true
+    },
+    {
+      "name": "plate G=-31.5 independent flux integration",
+      "passed": true
+    },
+    {
+      "name": "plate G=-31.5 local reverse-flow threshold",
+      "passed": true
+    },
+    {
+      "name": "plate G=-60 both no-slip boundaries",
+      "passed": true
+    },
+    {
+      "name": "plate G=-60 independent flux integration",
+      "passed": true
+    },
+    {
+      "name": "plate G=-60 local reverse-flow threshold",
+      "passed": true
+    },
+    {
+      "name": "sedimenting sphere force ODE versus exponential solution",
+      "passed": true
+    },
+    {
+      "name": "Stokes settling consistent small Reynolds number",
+      "passed": true
+    },
+    {
+      "name": "elbow 0.2,0.1 fluid control volume momentum",
+      "passed": true
+    },
+    {
+      "name": "elbow 0.2,0.1 pressure sign",
+      "passed": true
+    },
+    {
+      "name": "elbow 0.2,0.2 fluid control volume momentum",
+      "passed": true
+    },
+    {
+      "name": "elbow 0.2,0.2 pressure sign",
+      "passed": true
+    },
+    {
+      "name": "elbow 0.1,0.2 fluid control volume momentum",
+      "passed": true
+    },
+    {
+      "name": "elbow 0.1,0.2 pressure sign",
+      "passed": true
+    },
+    {
+      "name": "mercury column eigenvalues from independent matrix",
+      "passed": true
+    },
+    {
+      "name": "mercury coupled mode q=2.08333",
+      "passed": true
+    },
+    {
+      "name": "mercury coupled mode q=7.5",
+      "passed": true
+    },
+    {
+      "name": "Couette 0.85,1.8 wall speeds",
+      "passed": true
+    },
+    {
+      "name": "Couette 0.85,1.8 pressure quadrature",
+      "passed": true
+    },
+    {
+      "name": "Couette 0.85,1.8 cylindrical torque",
+      "passed": true
+    },
+    {
+      "name": "Couette 0.5,2 wall speeds",
+      "passed": true
+    },
+    {
+      "name": "Couette 0.5,2 pressure quadrature",
+      "passed": true
+    },
+    {
+      "name": "Couette 0.5,2 cylindrical torque",
+      "passed": true
+    },
+    {
+      "name": "Couette 0.9,1.0 wall speeds",
+      "passed": true
+    },
+    {
+      "name": "Couette 0.9,1.0 pressure quadrature",
+      "passed": true
+    },
+    {
+      "name": "Couette 0.9,1.0 cylindrical torque",
+      "passed": true
+    },
+    {
+      "name": "Couette actual cross section and graph same radius ratio",
+      "passed": true
+    },
+    {
+      "name": "hangar surface force two components",
+      "passed": true
+    },
+    {
+      "name": "hangar prescribed opening is a stagnation point",
+      "passed": true
+    },
+    {
+      "name": "cone drainage time from independent volume-over-flux quadrature",
+      "passed": true
+    },
+    {
+      "name": "cycloid theta=0.2 shallow wave speed",
+      "passed": true
+    },
+    {
+      "name": "cycloid theta=0.2 Snell invariant",
+      "passed": true
+    },
+    {
+      "name": "cycloid theta=0.8 shallow wave speed",
+      "passed": true
+    },
+    {
+      "name": "cycloid theta=0.8 Snell invariant",
+      "passed": true
+    },
+    {
+      "name": "cycloid theta=1.5708 shallow wave speed",
+      "passed": true
+    },
+    {
+      "name": "cycloid theta=1.5708 Snell invariant",
+      "passed": true
+    },
+    {
+      "name": "cycloid theta=2.5 shallow wave speed",
+      "passed": true
+    },
+    {
+      "name": "cycloid theta=2.5 Snell invariant",
+      "passed": true
+    },
+    {
+      "name": "cycloid transit time and landfall",
+      "passed": true
+    },
+    {
+      "name": "hose combined mass equilibrium independent root",
+      "passed": true
+    },
+    {
+      "name": "hose restoring torque derivative",
+      "passed": true
+    },
+    {
+      "name": "hose exit angular momentum independent cross product",
+      "passed": true
+    },
+    {
+      "name": "actual hose torque figure mass centre",
+      "passed": true
+    },
+    {
+      "name": "linear flow a=0,Omega=1 convective acceleration",
+      "passed": true
+    },
+    {
+      "name": "linear flow a=0,Omega=1 dissipation",
+      "passed": true
+    },
+    {
+      "name": "linear flow a=0.7,Omega=0 convective acceleration",
+      "passed": true
+    },
+    {
+      "name": "linear flow a=0.7,Omega=0 dissipation",
+      "passed": true
+    },
+    {
+      "name": "linear flow a=0.8,Omega=0.8 convective acceleration",
+      "passed": true
+    },
+    {
+      "name": "linear flow a=0.8,Omega=0.8 dissipation",
+      "passed": true
+    },
+    {
+      "name": "linear flow a=0.5,Omega=1.3 convective acceleration",
+      "passed": true
+    },
+    {
+      "name": "linear flow a=0.5,Omega=1.3 dissipation",
+      "passed": true
+    },
+    {
+      "name": "actual linear flow figure has correct first-order rotation sign",
+      "passed": true
+    },
+    {
+      "name": "accelerated tank a=0.1 independent wall pressure integrals",
+      "passed": true
+    },
+    {
+      "name": "accelerated tank a=0.1 volume",
+      "passed": true
+    },
+    {
+      "name": "accelerated tank a=1.0 independent wall pressure integrals",
+      "passed": true
+    },
+    {
+      "name": "accelerated tank a=1.0 volume",
+      "passed": true
+    },
+    {
+      "name": "accelerated tank a=2.0 independent wall pressure integrals",
+      "passed": true
+    },
+    {
+      "name": "accelerated tank a=2.0 volume",
+      "passed": true
+    },
+    {
+      "name": "capillary empty time from independent ODE",
+      "passed": true
+    },
+    {
+      "name": "vertical capillary h=0 effective gravity and parabolic flux",
+      "passed": true
+    },
+    {
+      "name": "vertical capillary h=0.1 effective gravity and parabolic flux",
+      "passed": true
+    },
+    {
+      "name": "vertical capillary h=0.2 effective gravity and parabolic flux",
+      "passed": true
+    },
+    {
+      "name": "moving plate power optimum independently optimized",
+      "passed": true
+    },
+    {
+      "name": "sprinkler friction=0 torque balance",
+      "passed": true
+    },
+    {
+      "name": "sprinkler friction=0 steady restoring slope",
+      "passed": true
+    },
+    {
+      "name": "sprinkler friction=0.2 torque balance",
+      "passed": true
+    },
+    {
+      "name": "sprinkler friction=0.2 steady restoring slope",
+      "passed": true
+    },
+    {
+      "name": "sprinkler friction=2 torque balance",
+      "passed": true
+    },
+    {
+      "name": "sprinkler friction=2 steady restoring slope",
+      "passed": true
+    },
+    {
+      "name": "constant lowering head=0 exact continuity and energy",
+      "passed": true
+    },
+    {
+      "name": "constant lowering head=0 area never below outlet",
+      "passed": true
+    },
+    {
+      "name": "constant lowering head=0.2 exact continuity and energy",
+      "passed": true
+    },
+    {
+      "name": "constant lowering head=0.2 area never below outlet",
+      "passed": true
+    },
+    {
+      "name": "constant lowering head=1 exact continuity and energy",
+      "passed": true
+    },
+    {
+      "name": "constant lowering head=1 area never below outlet",
+      "passed": true
+    },
+    {
+      "name": "constant lowering head=10 exact continuity and energy",
+      "passed": true
+    },
+    {
+      "name": "constant lowering head=10 area never below outlet",
+      "passed": true
+    },
+    {
+      "name": "Poiseuille velocity moment n=1",
+      "passed": true
+    },
+    {
+      "name": "Poiseuille velocity moment n=2",
+      "passed": true
+    },
+    {
+      "name": "Poiseuille velocity moment n=3",
+      "passed": true
+    }
+  ]
+}

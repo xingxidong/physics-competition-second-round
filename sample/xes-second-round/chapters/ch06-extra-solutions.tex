@@ -1,0 +1,130 @@
+\subsection*{练~\ref{r2ch06:pr:007}　有质量滑轮连接的两重物}
+\begin{solution}
+\FullSixBindNextFigure{full:c06:s:pr:007}
+结合题设图~\ref{full:c06:q:pr:007}与解答图~\ref{full:c06:s:pr:007}，题图中绳与轮无滑动，解答图的两侧张力差提供轮的角加速度；同一绳速同时决定两重物平动动能和滑轮转动动能。
+
+
+把 $m_2$ 向下、$m_1$ 向上取为各自正向，两者因轻绳不可伸长而具有相同加速度大小 $a$。写出
+\[
+ m_2g-T_2=m_2a,\quad T_1-m_1g=m_1a,\quad
+ (T_2-T_1)R=I\beta,\quad a=R\beta.
+\]
+相加消去两张力，得到
+\[
+ \boxed{a=\frac{(m_2-m_1)g}{m_1+m_2+I/R^2}},\quad
+ \boxed{T_1=m_1(g+a),\quad T_2=m_2(g-a)}.
+\]
+$T_2-T_1=Ia/R^2>0$，正是使滑轮加速所需的切向合力。轻绳的质量为零，只说明每段不受其他切向力的绳张力相同；与滑轮接触的绳段受到分布摩擦，不能越过这段直接令两侧张力相等。
+
+系统下降过程中，重力势能减少 $(m_2-m_1)gh$，转化为两重物平动及滑轮转动动能：
+\[
+ (m_2-m_1)gh=\tfrac12(m_1+m_2)v^2+\tfrac12I(v/R)^2,
+ \quad\boxed{v^2=\frac{2(m_2-m_1)gh}{m_1+m_2+I/R^2}}.
+\]
+该结果也等于 $2ah$。固定轴支承力不作功，但运动绳与轮之间的静摩擦可以传递功率；系统内这部分功率相消。最后还需实际接触摩擦足够大，才能实现题设无滑动约束。
+\chSixFigure{\begin{tikzpicture}[scale=.85]
+\draw[thick](0,0)circle(.8);\draw(-.8,0)--(-.8,-2);\draw(.8,0)--(.8,-2.5);\draw[fill=Blue!8](-1.15,-2)rectangle(-.45,-2.6);\draw[fill=Blue!8](.45,-2.5)rectangle(1.15,-3.1);\node at(-.8,-2.3){$m_1$};\node at(.8,-2.8){$m_2$};\draw[vector](-.8,-1.7)--(-.8,-.9)node[left]{$T_1$};\draw[vector](.8,-2.2)--(.8,-1.4)node[right]{$T_2$};\node at(0,.2){$I,R$};
+\end{tikzpicture}}{两重物的张力及滑轮惯量；绳两侧张力差产生转动力矩。}{r2ch06:fig:pr07}
+\end{solution}
+
+\subsection*{练~\ref{r2ch06:pr:008}　解绕下落的线轴}
+\begin{solution}
+\FullSixBindNextFigure{full:c06:s:pr:008}
+结合题设图~\ref{full:c06:q:pr:008}与解答图~\ref{full:c06:s:pr:008}，题图中的线端固定，解答图中的张力沿竖直切线作用；张力对平动和自转的功率相消，内轴半径 $r$ 才是解绕约束的半径。
+
+
+取竖直向下为平动正方向，解绕方向为角速度正方向。线固定且不滑动，接触处瞬时速度为零，所以 $v=r\omega$，对持续约束求导得 $a_C=r\dot\omega$。平动与转动方程为
+\[
+ mg-T=ma_C,\qquad Tr=I\dot\omega.
+\]
+由后两式 $T=Ia_C/r^2$，因此
+\[
+ \boxed{a_C=\frac{g}{1+I/(mr^2)}},\qquad
+ \boxed{T=\frac{mgI}{I+mr^2}}.
+\]
+张力使质心平动加速变小，同时使自转加速；它对平动的功率为 $-Tv$，对转动的功率为 $Tr\omega$，两者正好相消。忽略绳的伸长、质量及摩擦耗散后，
+\[
+ mgh=\tfrac12mv^2+\tfrac12I(v/r)^2,
+ \qquad\boxed{v=\sqrt{\frac{2gh}{1+I/(mr^2)}}}.
+\]
+不能把整个线轴都当成受向上张力的质点，用 $mgh$ 单独等于平动动能。$I\to0$ 的数学极限给 $a_C\to g,T\to0$；$r\to0$ 且 $I$ 固定时下落非常缓慢，而不是自由落体。
+\chSixFigure{\begin{tikzpicture}[scale=.9]
+\draw[ground](-2,2)--(1.2,2);\draw[thick](-.4,2)--(-.4,0);\draw[thick,DeepBlue](0,0)circle(1);\draw(0,0)circle(.4);\draw[vector](-.4,0)--(-.4,1.2)node[left]{$T$};\draw[vector](0,0)--(0,-1.4)node[right]{$mg$};\draw[vector](1.5,.6)--(1.5,-.6)node[right]{$v,a_C$};\draw[component](0,0)--(-.4,0)node[below]{$r$};
+\end{tikzpicture}}{固定轻线解绕，张力同时改变平动和转动而不作总功。}{r2ch06:fig:pr08}
+\end{solution}
+
+\subsection*{练~\ref{r2ch06:pr:009}　实心球由斜面滑动转为纯滚动}
+\begin{solution}
+\FullSixBindNextFigure{full:c06:s:pr:009}
+结合题设图~\ref{full:c06:q:pr:009}与解答图~\ref{full:c06:s:pr:009}，题图从零初转速出发，解答图画的是接触滑动速度 $u=v-a\omega$；只有实线分支在有限时间到达零，不能把质心减速等同于停止滑动。
+
+
+初始接触滑动速度 $u_0=v_0$ 向下，故在 $u>0$ 的阶段动摩擦向上、大小 $\mu mg\cos\alpha$。由 $I=2ma^2/5$，得
+\[
+ \dot v=g(\sin\alpha-\mu\cos\alpha),\qquad
+ \dot\omega=\frac{5\mu g\cos\alpha}{2a}.
+\]
+接触滑动速度 $u=v-a\omega$ 的变化率为
+\[
+ \dot u=g\sin\alpha-\frac72\mu g\cos\alpha=-D,
+ \qquad D=g\left(\frac72\mu\cos\alpha-\sin\alpha\right).
+\]
+若 $D>0$，也就是 $\mu>(2/7)\tan\alpha$，滑动会在有限时间消失：
+\[
+ \boxed{t_* =\frac{v_0}{D}},\quad
+ \boxed{v_* =v_0+g(\sin\alpha-\mu\cos\alpha)t_*},\quad
+ \omega_* =v_*/a.
+\]
+第二式整理也可写为 $v_*=[(5/2)\mu g\cos\alpha]v_0/D>0$，说明过渡时球仍向下运动。即使质心在滑动初期减速，也不能据此判定它会先停下。进入纯滚动后，$a_C=5g\sin\alpha/7$，静摩擦向上、大小 $2mg\sin\alpha/7$；题给 $\mu_s\ge\mu$ 保证此分支能维持。
+
+若 $D=0$，$u=v_0$ 始终不变，虽然平动与转动都可能加速，仍不会达到纯滚动；若 $D<0$，滑动速度持续增大。只有 $D>0$ 时有有限的滑动阶段机械能损失：
+\[
+ E_{\rm loss}=\int_0^{t_*}\mu mg\cos\alpha\,(v_0-Dt)\dd t
+ =\boxed{\frac{\mu mg\cos\alpha\,v_0^2}{2D}}.
+\]
+这里包含转动动能与重力势能的共同变化。把路程直接乘摩擦力得到的只是摩擦对质心平动的功，不能代替接触滑移造成的总耗散。水平极限 $\alpha=0$ 恢复 $t_*=2v_0/(7\mu g)$、$v_*=5v_0/7$、$E_{\rm loss}=mv_0^2/7$。
+\chSixFigure{\begin{tikzpicture}[scale=.9]
+\draw[axis](0,0)--(4.1,0)node[right]{$t$};\draw[axis](0,0)--(0,2.3)node[above]{$u$};\draw[thick,DeepBlue](0,1.5)--(3,0);\draw[thick,dashed](0,1.5)--(3.5,1.5);\draw[thick,dotted](0,1.5)--(3.5,2.1);\node[left]at(0,1.5){$v_0$};\node[below]at(3,0){$t_*$};\node[right]at(3.5,1.5){$D=0$};\node[right]at(3.5,2.1){$D<0$};\node at(2,.45){$D>0$};
+\end{tikzpicture}}{三种摩擦条件下的滑动速度；有限时间转入纯滚动只发生于实线分支。}{r2ch06:fig:pr09}
+\end{solution}
+
+\subsection*{练~\ref{r2ch06:pr:010}　矩形薄板的非主轴转动}
+\begin{solution}
+\FullSixBindNextFigure{full:c06:s:pr:010}
+结合题设图~\ref{full:c06:q:pr:010}与解答图~\ref{full:c06:s:pr:010}，题图的新轴相对板边旋转 $45^\circ$，解答图中角动量偏向 $y$ 主轴；这个偏离由新矩阵的非对角元产生，恒速转动时轴承必须提供转向力矩。
+
+
+均匀面密度为 $m/(4ab)$，故
+\[
+ I_x=\frac{m}{4ab}\int_{-a}^a\dd x\int_{-b}^b y^2\dd y=\frac{mb^2}{3},\quad
+ I_y=\frac{ma^2}{3},\quad I_z=\frac{m(a^2+b^2)}3.
+\]
+由 $x,y$ 各自反射对称，$\int xy\dd m=0$，原坐标为主轴系。令
+\[
+ A_0=\frac{m(a^2+b^2)}6,\qquad B_0=\frac{m(a^2-b^2)}6>0.
+\]
+新基的列矩阵为
+\[
+ Q=\begin{pmatrix}1/\sqrt2&-1/\sqrt2&0\\1/\sqrt2&1/\sqrt2&0\\0&0&1\end{pmatrix}.
+\]
+例如 $I_{\xi\xi}=(I_x+I_y)/2=A_0$，而
+$I_{\xi\eta}=(-I_x+I_y)/2=B_0$；$\eta$ 方向的对角元同样是 $A_0$，
+$\zeta$ 方向保持 $I_z=2A_0$。由此把 $Q^{\mathsf T}\operatorname{diag}(I_x,I_y,I_z)Q$ 写成
+\[
+ \boxed{\mathsf I'=\begin{pmatrix}A_0&B_0&0\\B_0&A_0&0\\0&0&2A_0\end{pmatrix}}.
+\]
+非对角元此时为正并不违背 $I_{\xi\eta}=-\int\xi\eta\dd m$，因为新坐标的惯量积本来为负。于是
+\[
+ \boxed{\vect L=\omega(A_0\uvec e_\xi+B_0\uvec e_\eta)},\qquad
+ \boxed{T=\tfrac12A_0\omega^2}.
+\]
+当 $a>b$ 时 $B_0\ne0$，角动量不平行于角速度。若在惯性系中固定一根 $\xi$ 轴，并让物体以恒定 $\omega$ 绕它转动，各随体角动量分量恒定，但基矢在旋转，所以
+\[
+ \boxed{\vect M=\dot{\vect L}=\vect\omega\times\vect L
+ =B_0\omega^2\uvec e_\zeta}.
+\]
+力矩沿随体法向，随物体绕固定轴转动，大小恒定。它与角速度垂直，不作功，却持续改变角动量方向；轴承约束必须提供这项力矩。正方形极限 $a=b$ 时 $B_0=0$，板面内所有过质心的轴均为主轴，所需力矩随之为零。
+\chSixFigure{\begin{tikzpicture}[scale=.85]
+\draw[thick,fill=Blue!8](-2,-1)rectangle(2,1);\draw[axis](0,0)--(2.8,0)node[right]{$x$};\draw[axis](0,0)--(0,2)node[above]{$y$};\draw[vector](0,0)--(1.6,1.6)node[above right]{$\xi,\vect\omega$};\draw[axis](0,0)--(-1.5,1.5)node[above left]{$\eta$};\draw[vector,TextGray](0,0)--(.45,1.8)node[left]{$\vect L$};\node at(0,-1.4){$2a$};\node at(-2.35,0){$2b$};
+\end{tikzpicture}}{非主轴角速度与角动量：图取 $a/b=2$，由同一惯量矩阵生成两个方向。}{r2ch06:fig:pr10}
+\end{solution}

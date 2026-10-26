@@ -1,0 +1,27 @@
+\chapter{统计物理}\label{r2ch13:chapter}
+\input{chapters/ch13-diagrams.tex}
+\input{chapters/ch13-review-figures.tex}
+\begingroup
+\RenewDocumentEnvironment{practicebox}{m}{\refstepcounter{practice}\begin{tcolorbox}[enhanced,breakable,colback=white,colframe=RuleGray,boxrule=.5pt,arc=0mm,title={练~\thepractice\quad #1},fonttitle=\bfseries,coltitle=Ink,colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]}{\end{tcolorbox}}
+\RenewDocumentEnvironment{solution}{+b}{\par\nobreak\smallskip\begingroup\small\noindent{\bfseries\color{DeepBlue}解答}\quad #1\par\endgroup\smallskip}{}
+\ifdefined\rTwoExercisesOnly
+\input{chapters/ch13-practice.tex}
+\else
+\input{chapters/ch13-guide.tex}
+\begin{definitionbox}{概率分布要连同测度一起写}
+本章 $N$ 是粒子数，$n=N/V$ 是数密度，$m$ 是单粒子质量，$M$ 是摩尔质量，$k$ 是玻尔兹曼常量，$R=N_{\rm A}k$。信息熵用无量纲 $H$，热力学熵用有单位的 $S$。$v_x$ 可正可负，速率 $v=|\vect v|\geq0$；三维速度密度与速率密度的单位不同。取吸热和外界对系统做功为正，即 $\dd U=\delta Q+\delta W_{\rm on}$。
+\end{definitionbox}
+\input{chapters/ch13-probability.tex}
+\input{chapters/ch13-moments.tex}
+\input{chapters/ch13-entropy.tex}
+\input{chapters/ch13-ensemble.tex}
+\input{chapters/ch13-maxwell.tex}
+\input{chapters/ch13-equipartition.tex}
+\input{chapters/ch13-workheat.tex}
+\input{chapters/ch13-examples.tex}
+\input{chapters/ch13-practice.tex}
+\input{chapters/ch13-solutions.tex}
+\fi
+\endgroup
+
+\let\bookcaption\FullThirteenOriginalCaption

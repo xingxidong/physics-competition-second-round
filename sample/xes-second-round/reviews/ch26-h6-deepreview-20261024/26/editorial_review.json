@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-24",
+  "scope": "26全章知识讲解、全部例题和分层训练解答",
+  "method": "逐模块阅读原文；对照题设、图示、公式、边界及物理结论，针对实际缺失步骤修订。自动检查和数值复算只作补充。",
+  "source_tex_sha256": {
+    "chapters/ch26-diagrams.tex": "7b1ffe9586b5bede1a7976003c8fb43cd0b8c0b5471bbf040f4ec1fb11b8a6f0",
+    "chapters/ch26-examples.tex": "d06856c823acc8911dc1578e04e542131593adfcb072bceddce8d9844ebce1f4",
+    "chapters/ch26-oscillator.tex": "adc4d552a005e18be7df0277037933f971501ceb8dce30d435f2b773a5d08e7d",
+    "chapters/ch26-practice.tex": "7616c8b76fb020c74a93c3d462d5feec89ae70ce73da161836c11fd6d164e860",
+    "chapters/ch26-radiation.tex": "e536f33d9c9efeadf1ecf100b5bab1290e4e19120ae53ee287f7bc5cb732b696",
+    "chapters/ch26-solutions.tex": "6af0499e6cb85f4afe4602f4f5822381dd2930819e4a8403295b8dea606a1bf3",
+    "chapters/ch26-spectrum.tex": "95498dcc6f8702800430cf9b3e1ce32cedfa19702aaff030542faa6bdd42cce1",
+    "chapters/ch26-waves.tex": "82245e6933cda1e5af32475c9580dc940ab678faafaf49d2b072086b803bd03b",
+    "chapters/ch26.tex": "aeed3b059da4fa2bcb19d9ac384b5814e2c43b877df9645da08db351b09edcc5"
+  },
+  "examples_reviewed": 8,
+  "practices_reviewed": 18,
+  "solutions_reviewed": 26,
+  "revisions": [
+    "补出局部场与Clausius–Mossotti关系的消元过程，逐一代入介质球的两个边界条件。",
+    "练26.10把两种耗散通道的功率分别展开，练26.18由电场与偶极矩的实分量直接计算平均力矩。",
+    "71幅图的方向、极角、功率分配、复振幅与强度衰减已逐图对照；保留现有可编辑TikZ。"
+  ],
+  "question_preservation": "../preservation_checks.json",
+  "language_review": "讲解按问题、建模、推导、解释和适用条件连接；未用知识点列表替代推导。正文未发现账、帐、帳及待补占位语。",
+  "unresolved_findings": []
+}
+

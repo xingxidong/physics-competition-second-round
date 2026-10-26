@@ -1,0 +1,162 @@
+% 全书复核：每题题图、解答图及真正 caption 内的独立锚点。
+\newcommand{\FullSixBindNextFigure}[1]{\gdef\FullSixPendingFigureLabel{#1}\xdef\FullSixExpectedFigureNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullSixOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullSixOriginalCaption{#1\ifdefined\FullSixPendingFigureLabel\ifnum\value{figure}=\FullSixExpectedFigureNumber\relax\label{\FullSixPendingFigureLabel}\fi\fi}}
+\newcommand{\FullSixFig}[2]{\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\small,>=Latex]#1\end{tikzpicture}
+\bookcaption{#2}\end{minipage}\end{center}}
+\newcommand{\FullSixRodQ}{\FullSixFig{
+\draw[very thick,DeepBlue](0,.6)--(0,-3.4);\node[point]at(0,0){};\node[left]at(0,0){$O$};
+\draw[ground](-.55,.15)--(.55,.15);\node[point]at(0,-1.4){};\node[left]at(0,-1.4){$C$};
+\node[point]at(0,-2.4){};\node[left]at(0,-2.4){$B$};
+\draw[<->](-1,0)--(-1,-1.4)node[midway,left]{$d$};
+\draw[<->](1.2,.6)--(1.2,-3.4)node[midway,right]{$\ell$};
+\draw[<->](.6,0)--(.6,-2.4)node[midway,right]{$b$};
+\draw[->](0,-2.4)--(1.6,-2.4)node[right]{打击方向};
+\node at(0,-4){$C$ 是均匀杆中点，$O$ 是固定悬点};
+}{竖直平衡位置的悬点偏置与打击位置；$b$ 待由零铰链水平冲量条件确定。}}
+\newcommand{\FullSixSlopeQ}[1]{\FullSixFig{
+\begin{scope}[rotate=-20]
+\draw[ground](-2,0)--(3.3,0);\draw[curve](0,1)circle(1);
+\node[point]at(0,1){};\draw[component](0,1)--(0,0)node[midway,left]{$a$};
+\draw[vector](0,1)--(1.4,1);\node at(1.8,2.1){#1};
+\draw[guide](2.5,1)circle(1);\node at(-.6,2.5){$I_C=\kappa ma^2$};
+\end{scope}
+\coordinate(K)at(3.101,-1.129);\draw[guide](K)--++(-1.4,0);
+\draw({3.101-1},-1.129)arc(180:160:1);\node at(1.9,-.94){$\alpha$};
+\draw[<->](4,.93969)--(4,.08464)node[midway,right]{$h$};
+}{同一斜面上的两个位置用虚实圆区分；高度差 $h$ 决定重力势能变化。}}
+\newcommand{\FullSixSpoolQ}{\FullSixFig{
+\draw[ground](-2,-1)--(3,-1);\draw[curve](0,0)circle(1);\draw(0,0)circle(.45);
+\coordinate(S)at(.225,-.389711);\node[point]at(S){};
+\draw[vector](S)--++(1.8,1.03923)node[right]{$F$};
+\draw[guide](S)--++(1.1,0);\draw(.875,-.389711)arc(0:30:.65);\node at(1.12,-.1){$\alpha$};
+\draw[component](0,0)--(S)node[midway,left]{$r$};
+\draw[component](0,0)--(-1,0)node[midway,above]{$R$};\node[above]at(0,.1){$C$};
+\node at(0,1.6){$I_C=\kappa mR^2$};
+}{下侧出线的切点由拉力方向确定，切点半径与细线垂直。}}
+\newcommand{\FullSixEmbeddingQ}{\FullSixFig{
+\draw[ground](-.6,2.5)--(.6,2.5);\draw[very thick,DeepBlue](0,2.5)--(0,-1.5);
+\node[point]at(0,2.5){};\node[left]at(0,2.5){$O$};\node[point]at(0,-.5){};\node[left]at(0,-.5){$B$};
+\draw[fill=PaleBlue](-2.2,-.5)circle(.14);\node[above]at(-2.2,-.3){$m$};
+\draw[vector](-2,-.5)--(-.6,-.5)node[midway,above]{$u$};
+\draw[<->](.6,2.5)--(.6,-.5)node[midway,right]{$b$};
+\draw[<->](1.3,2.5)--(1.3,-1.5)node[midway,right]{$\ell$};\node[left]at(0,-1.2){$M$};
+}{球在 $B$ 处嵌入；碰撞期间铰链可以提供水平冲量。}}
+\newcommand{\FullSixPrincipalQ}{\FullSixFig{
+\foreach \i/\dx in{1/-3.2,2/0,3/3.2}{\begin{scope}[shift={(\dx,0)}]
+\draw[axis](0,0)--(1.15,0)node[right]{$1$};\draw[axis](0,0)--(-.7,-.65)node[below]{$2$};\draw[axis](0,0)--(0,1.35)node[above]{$3$};
+\ifnum\i=1\draw[vector](0,0)--(.9,0);\node[above]at(.65,.2){$\Omega$};\fi
+\ifnum\i=2\draw[vector](0,0)--(-.6,-.557);\node[left]at(-.4,-.3){$\Omega$};\fi
+\ifnum\i=3\draw[vector](0,0)--(0,1.1);\node[right]at(0,.8){$\Omega$};\fi
+\node at(0,-1.2){绕第 $\i$ 主轴};\end{scope}}
+\node at(0,2){$I_1<I_2<I_3,\qquad\vect M=0$};
+}{三幅图表示分别考察的初态，每次只给一条主轴上的大角速度。}}
+\newcommand{\FullSixGyroQ}{\FullSixFig{
+\coordinate(O)at(0,0);\coordinate(C)at(1.2,1.5);
+\draw[axis](O)--(0,3)node[above]{$\uvec k$};\draw[curve](O)--(2,2.5);
+\node[point]at(O){};\node[below]at(O){$O$};\node[point]at(C){};\node[right]at(C){$C$};
+\draw[<->](-.65,.52)--(.55,2.02)node[midway,left]{$d$};
+\draw(0,1)arc(90:51.34:1);\node at(.4,.9){$\theta$};
+\draw[vector](2,2.5)--(2.65,3.3125)node[above]{$\omega_3\uvec n$};
+\node[align=left,right]at(3.1,1.4){$I_1$：关于 $O$ 的横轴惯量\\$I_3$：对称轴惯量};
+}{定倾角运动中轴向总投影为 $\omega_3$，绕竖直方向的进动速度待求。}}
+\newcommand{\FullSixTideQ}{\FullSixFig{
+\draw[guide](0,0)circle(2);\draw[fill=PaleBlue](0,0)circle(.3);\node[below]at(0,-.4){$M_e,I_e$};
+\draw[fill=TextGray](2,0)circle(.1);\node[right]at(2.15,0){$M_m$};
+\draw[<->](.4,0)--(1.85,0)node[midway,above]{$r$};
+\draw[->](-.5,0)arc(180:430:.5);\node at(-.9,.5){$\omega_e$};
+\draw[->](30:1.5)arc(30:80:1.5);\node at(1,1.5){$\omega_m$};
+}{同一正方向下的地球自转与月球圆轨道；忽略地球绕质心的轨道运动。}}
+\newcommand{\FullSixPoleQ}{\FullSixFig{
+\chSixShape\node[point]at(0,0){};\node[above right]at(0,0){$C$};
+\coordinate(Q)at(-1,-1);\node[point]at(Q){};\node[below left]at(Q){$Q(t)$};
+\draw[component](Q)--(0,0)node[midway,left]{$d(t)$};
+\draw[guide](-2,-.75)..controls(-1.5,-.875)and(-1.2,-.95)..(Q)..controls(-.6,-1.1)and(0,-1.15)..(.6,-1.4);
+\node[point]at(-.6,-1.1){};\node[below right]at(-.6,-1.1){$Q(t+\dd t)$};
+\draw[vector](0,0)--(-.65,.65)node[above]{$\vect v_C$};
+\node[align=left,right]at(2.1,.3){$I(t)=I_C+md(t)^2$\\瞬心位置沿空间极迹移动};
+}{实线轮廓只画当前构形；两个瞬心标记说明取矩位置随时间改变。}}
+\newcommand{\FullSixBilliardQ}{\FullSixFig{
+\draw[ground](-2,-1)--(2.8,-1);\draw[curve](0,0)circle(1);\node[point]at(0,0){};\node[above left]at(0,0){$C$};
+\draw[axis](0,0)--(0,2)node[above]{$\uvec k$};
+\draw[vector](0,0)--(1.9,0)node[right]{$\vect v_0$};
+\draw[vector,TextGray](0,0)--(-1.1,1.2)node[above left]{$\vect\omega_0$};
+\draw[component](0,0)--(0,-1)node[midway,left]{$a$};\node[point]at(0,-1){};\node[below]at(0,-1){$P$};
+\node at(0,-1.8){水平质心初速度，角速度方向任意};
+}{侧向投影中的球、接触点及初始速度；竖直自转分量与接触滑移的关系需由速度场判断。}}
+\newcommand{\FullSixPulleyQ}{\FullSixFig{
+\draw[curve](0,0)circle(.8);\node[point]at(0,0){};\node[below]at(0,0){$I$};
+\draw[thick](-.8,0)--(-.8,-1.8);\draw[thick](.8,0)--(.8,-2.4);
+\draw[fill=PaleBlue](-1.15,-1.8)rectangle(-.45,-2.4);\node at(-.8,-2.1){$m_1$};
+\draw[fill=PaleBlue](.45,-2.4)rectangle(1.15,-3);\node at(.8,-2.7){$m_2$};
+\draw[component](0,0)--(.5657,.5657)node[midway,left]{$R$};
+\draw[->](1.8,-2)--(1.8,-3)node[midway,right]{$h$};\node at(0,1.3){$m_2>m_1$，绳与轮无滑动};
+}{定滑轮有转动惯量，绳两侧的共同运动由无滑动约束联系。}}
+\newcommand{\FullSixUnwindQ}{\FullSixFig{
+\draw[ground](-2,2)--(1.3,2);\draw[thick](-.4,2)--(-.4,0);
+\draw[curve](0,0)circle(1);\draw(0,0)circle(.4);\node[point]at(0,0){};\node at(.25,.7){$m,I$};
+\draw[component](0,0)--(-.4,0)node[midway,below]{$r$};
+\draw[->](1.8,.6)--(1.8,-.7)node[midway,right]{$h$};\node at(0,-1.5){从静止释放，固定端不移动};
+}{细线沿内轴左侧竖直解绕；内轴半径 $r$ 决定平动与转动的约束。}}
+\newcommand{\FullSixSlideQ}{\FullSixFig{
+\begin{scope}[rotate=-20]\draw[ground](-2,0)--(3,0);\draw[curve](0,1)circle(1);
+\draw[vector](0,1)--(1.5,1)node[above]{$v_0$};\draw[component](0,1)--(0,0)node[midway,left]{$a$};
+\node at(-.4,2.5){$\omega_0=0$};\end{scope}
+\coordinate(K)at(2.819,-1.026);\draw[guide](K)--++(-1.4,0);\draw(1.819,-1.026)arc(180:160:1);\node at(1.55,-.8){$\alpha$};
+\node at(0,-1.8){动摩擦系数 $\mu$，静摩擦系数 $\mu_s\ge\mu$};
+}{实心球初始仅向斜面下方平动，是否能转为纯滚动取决于接触滑动速度的变化。}}
+\newcommand{\FullSixPlateQ}{\FullSixFig{
+\draw[fill=PaleBlue,thick](-2,-1)rectangle(2,1);
+\draw[axis](0,0)--(2.8,0)node[right]{$x$};\draw[axis](0,0)--(0,2)node[above]{$y$};
+\draw[axis](0,0)--(1.75,1.75)node[above right]{$\xi$};\draw[axis](0,0)--(-1.6,1.6)node[above left]{$\eta$};
+\draw(.7,0)arc(0:45:.7);\node at(.95,.32){$45^\circ$};
+\draw[<->](-2,-1.5)--(2,-1.5)node[midway,below]{$2a$};
+\draw[<->](-2.5,-1)--(-2.5,1)node[midway,left]{$2b$};
+\draw(.2,-.25)circle(.1);\fill(.2,-.25)circle(.025);\node[right]at(.4,-.25){$z,\zeta$};
+}{新轴由板边主轴旋转 $45^\circ$ 得到，$\xi,\eta,\zeta$ 保持右手次序。}}
+\newcommand{\FullSixTopS}{\FullSixFig{
+\coordinate(O)at(0,0);\coordinate(Y)at(-1.104,1.472);\coordinate(V)at(0,2.3);
+\draw[axis](O)--(.9,-1.2)node[below]{$\uvec e_y$};\draw[axis](O)--(1.2,.9)node[right]{$\uvec e_z$};
+\draw[vector](O)--(Y)node[midway,left]{$-\Omega\cos\theta\,\uvec e_y$};
+\draw[vector](Y)--(V)node[midway,above left]{$\Omega\sin\theta\,\uvec e_z$};
+\draw[vector,TextGray](O)--(V)node[right]{$\vect\Omega$};
+\draw(-1.4,-.5)circle(.1);\fill(-1.4,-.5)circle(.025);\node[left]at(-1.6,-.5){$x$};
+\node[align=left,right]at(2.3,1.2){$I_y^{(O)}=J_{yy}$\\$I_z^{(O)}=J_{zz}+mr^2$\\$M_x=-mgr\sin\theta$};
+}{竖直角速度在随体主轴上的有符号分解；$x$ 指向纸面外，重力矩的 $x$ 分量为负。}}
+\newcommand{\FullSixCoinS}{\FullSixFig{
+\begin{scope}[shift={(-2.2,0)}]
+\coordinate(C)at(0,0);\coordinate(P)at(.444626,-1.22160);
+\draw[ground](-1.8,-1.2216)--(2,-1.2216);\draw[line width=2pt,DeepBlue](P)--(-.444626,1.2216);
+\node[point]at(C){};\node[above left]at(C){$C$};\node[below]at(P){$P$};
+\draw[component](P)--(C);
+\draw[vector](P)--++(0,1)node[right]{$N$};\draw[vector](P)--++(-1.15,0)node[midway,below]{$\vect f$};
+\draw[vector](C)--(0,-.85)node[left]{$mg$};
+\draw[vector](C)--(1.3,.47316)node[right]{$\uvec n$};
+\node at(0,1.8){左侧为向心方向};\end{scope}
+\begin{scope}[shift={(2.8,0)}]
+\draw[axis](0,0)--(1.7,0)node[right]{$\uvec e_r$};\draw[axis](0,0)--(0,1.6)node[above]{$\uvec k$};
+\draw(.5,-.8)circle(.12);\draw(.42,-.88)--(.58,-.72) (.42,-.72)--(.58,-.88);\node[right]at(.8,-.8){$\uvec e_t$ 入纸面};
+\draw[vector](0,0)--(-1.4,-.365)node[left]{$\vect L_C$};
+\node[align=center]at(0,-1.9){$\dot{\vect L}_C\parallel-\uvec e_t$\\接触力矩转动角动量方向};\end{scope}
+}{从 $P$ 到 $C$ 的灰箭头为 $r\uvec d$。侧视图向外径向取右，运动切向入纸面；箭长只表示方向。}}
+\newcommand{\FullSixEllipseS}{\FullSixFig{
+\begin{scope}[scale=.65,shift={(-5,0)}]
+\draw[curve](0,0)ellipse(1.6 and 2);\draw[ground](-2,-2)--(2,-2);
+\node[point]at(0,1.2){};\node[right]at(0,1.2){$F$};\node[point]at(0,-2){};\node[below]at(0,-2){$Q$};
+\node[point]at(0,0){};\node[right]at(0,0){$O$};
+\draw[<->](-2.1,-2)--(-2.1,1.2)node[midway,left]{$A+C$};\node at(0,2.7){$\theta=\pi$};\end{scope}
+\begin{scope}[scale=.65]
+\draw[curve](0,0)ellipse(2 and 1.6);\draw[ground](-2.3,-1.6)--(2.3,-1.6);
+\node[point]at(-1.2,0){};\node[above]at(-1.2,0){$F$};\node[point]at(0,-1.6){};\node[right]at(0,-1.6){$Q$};
+\node[point]at(0,0){};\node[above]at(0,0){$O$};
+\draw[component](0,-1.6)--(-1.2,0)node[midway,above right]{$A$};
+\draw[guide](-1.2,0)--(-1.2,-1.6)node[midway,left]{$B$};\draw[guide](-1.2,-1.6)--(0,-1.6)node[midway,below]{$C$};
+\node at(0,2.7){$\theta=\pi/2$};\end{scope}
+\begin{scope}[scale=.65,shift={(5,0)}]
+\draw[curve](0,0)ellipse(1.6 and 2);\draw[ground](-2,-2)--(2,-2);
+\node[point]at(0,-1.2){};\node[right]at(0,-1.2){$F$};\node[point]at(0,-2){};\node[below]at(0,-2){$Q$};
+\node[point]at(0,0){};\node[right]at(0,0){$O$};
+\draw[<->](-.6,-2)--(-.6,-1.2);\node at(0,-2.9){$A-C$};\node at(0,2.7){$\theta=0$};\end{scope}
+\node at(0,-2.4){$\theta$ 从 $\pi$ 逐渐减小，实际向左滚动；三幅构形未按路程排列};
+}{同一椭圆的三种接触几何；水平时 $QF^2=B^2+C^2=A^2$，不能把瞬心距离当作质心高度。}}

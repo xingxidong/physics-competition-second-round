@@ -1,0 +1,27 @@
+\chapter{静电场}\label{r2ch14:chapter}
+\input{chapters/ch14-diagrams.tex}
+\input{chapters/ch14-review-figures.tex}
+\begingroup
+\RenewDocumentEnvironment{practicebox}{m}{\refstepcounter{practice}\begin{tcolorbox}[enhanced,breakable,colback=white,colframe=RuleGray,boxrule=.5pt,arc=0mm,title={练~\thepractice\quad #1},fonttitle=\bfseries,coltitle=Ink,colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]}{\end{tcolorbox}}
+\RenewDocumentEnvironment{solution}{+b}{\par\nobreak\smallskip\begingroup\small\noindent{\bfseries\color{DeepBlue}解答}\quad #1\par\endgroup\smallskip}{}
+\ifdefined\rTwoExercisesOnly
+\input{chapters/ch14-practice.tex}
+\else
+\input{chapters/ch14-guide.tex}
+\begin{definitionbox}{先说明电荷是否固定，再选择求场的方法}
+本章采用真空中的SI单位，$k_{\rm e}=1/(4\pi\varepsilon_0)$。$\vect r$ 是场点，$\vect r'$ 是源点，$\vect R=\vect r-\vect r'$。$\rho$、$\sigma$、$\lambda$ 分别为体、面、线电荷密度，$\varphi$ 为电势，$U$ 为静电能，$\vect p$ 为电偶极矩，$\vect P$ 为极化强度。电势零点须明确指定；力的方向先按矢量式判断。除特别说明外，电荷分布固定，忽略辐射，测试电荷不改变场源。
+\end{definitionbox}
+\input{chapters/ch14-charge.tex}
+\input{chapters/ch14-fieldmath.tex}
+\input{chapters/ch14-gausspotential.tex}
+\input{chapters/ch14-energy.tex}
+\input{chapters/ch14-dipoles.tex}
+\input{chapters/ch14-polarization.tex}
+\input{chapters/ch14-symmetric.tex}
+\input{chapters/ch14-examples.tex}
+\input{chapters/ch14-practice.tex}
+\input{chapters/ch14-solutions.tex}
+\fi
+\endgroup
+
+\let\bookcaption\FullFourteenOriginalCaption

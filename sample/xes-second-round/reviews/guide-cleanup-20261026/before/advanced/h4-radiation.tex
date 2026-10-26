@@ -1,0 +1,65 @@
+\section{推迟势、电偶极辐射与啁啾}
+\subsection{传播核的选择表达因果条件}
+在洛伦兹规范$\nabla\cdot A+\dot\phi/c^2=0$下，
+$\square\phi=\rho/\epsilon_0,\square A=\mu_0j$，
+$\square=c^{-2}\partial_t^2-\Delta$。
+对$\e^{-\ii\omega t}$，出射亥姆霍兹核是
+$G_\omega=\e^{\ii kR}/(4\pi R)$，满足
+$(\Delta+k^2)G_\omega=-\delta^{(3)}$。
+时域推迟核为
+\[
+ G_{\rm ret}(r,t;r',t')=\frac{\delta(t-t'-R/c)}{4\pi R},\qquad
+ \square G_{\rm ret}=\delta^{(3)}(r-r')\delta(t-t').
+\]
+因而
+$\phi=\int\rho(r',t-R/c)/(4\pi\epsilon_0R)\dd V'$、
+$A=\mu_0\int j(r',t-R/c)/(4\pi R)\dd V'$。
+超前核也是微分方程的形式解，孤立源无入射辐射的初边条件选择推迟支。
+
+\Efig{t12}{
+\draw[->](-.3,0)--(4.4,0)node[right]{空间距离};
+\draw[->](0,-.2)--(0,2.5)node[above]{$t$};
+\fill(.4,.3)circle(2pt)node[left]{源事件};
+\fill(3.2,2)circle(2pt)node[right]{观察事件};
+\draw[->,DeepBlue](.4,.3)--(3.2,2)node[midway,below right]{$R/c$};
+\draw[dashed](.4,.3)--(3.2,.3);
+}{观察时刻接收到源在较早时刻发出的变化。}
+图\ref{h4:fig:t12}中若源尺度$a$远小于波长，且观察距离$r\gg a$，
+可在振幅分母取$R\simeq r$，最低阶时间延迟取$t-r/c$。
+由连续性方程，局域源满足$\dot p=\int j$，练习将保留边界项证明它。
+因此$A\simeq\mu_0\dot p(t-r/c)/(4\pi r)$。
+谐振时$\dot p=-\ii\omega p$，这里的$\ii$不能丢失。
+要提取主导辐射项，还须进入$r\gg\lambda$的辐射区。
+在推迟电势中展开源内延迟，单极总电荷不随时间变，
+电偶极的$1/r$标势为
+$\phi_{\rm rad}=\hat r\cdot\dot p(t-r/c)/(4\pi\epsilon_0cr)$。
+求空间梯度时，$1/r$和$\hat r$的导数只产生较快衰减项；
+保留推迟时间的导数，得到
+$-\nabla\phi_{\rm rad}=
+\hat r[\hat r\cdot\ddot p]/(4\pi\epsilon_0c^2r)$。
+另一项$-\dot A=-\ddot p/(4\pi\epsilon_0c^2r)$，
+两者合起来使沿$\hat r$的分量严格抵消，于是
+\[
+ E_{\rm rad}=\frac{\hat r\times(\hat r\times\ddot p(t-r/c))}
+ {4\pi\epsilon_0c^2r},\quad B_{\rm rad}=\frac1c\hat r\times E_{\rm rad}.
+\]
+该式给出的方向与$r>0$的推迟时间微分一致。
+对$p=p_0\hat z\cos\omega t$，
+\[
+ \langle S_r\rangle=\frac{\omega^4p_0^2\sin^2\theta}
+ {32\pi^2\epsilon_0c^3r^2},\qquad
+ \langle P\rangle=\frac{\omega^4p_0^2}{12\pi\epsilon_0c^3}.
+\]
+积分用$\int\sin^2\theta\dd\Omega=8\pi/3$。
+将$p=q r_{\rm charge}$用于非相对论局域点电荷，可得瞬时拉莫尔公式
+$P=q^2a^2/(6\pi\epsilon_0c^3)$；谐运动的时间平均再产生$1/2$。
+电荷或能量守恒会使某些低阶辐射消失，不能只看粒子在加速就选定某个多极系数。
+
+\subsection{引力四极扩展使用自己的辐射系数}
+弱场、慢速、近圆双星的主要引力辐射为质量四极辐射。
+其系数来自引力理论，不能只把电磁公式中的库仑常数替换为$G$就保证数值因子正确。
+下面以明示的引力四极公式为起点，配合牛顿轨道能量守恒，
+推导功率和频率演化。适用范围止于缓慢收缩的轨道阶段，
+不涵盖强场合并及振铃。
+\input{advanced/h4-e15.tex}
+

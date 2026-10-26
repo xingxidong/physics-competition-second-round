@@ -1,0 +1,116 @@
+\section{安培环路、高斯定律与磁矢势}
+\subsection{环量、立体角与环绕数}
+对可定向曲面$S$与按右手规则定向的边界$\partial S$，静磁场的安培环路定律为
+\begin{equation}
+ \oint_{\partial S}\vect B\cdot\dd\vect l
+ =\mu_0\int_S\vect j\cdot\dd\vect S.
+\end{equation}
+右侧是有向穿过曲面的电流代数和，并不只统计画在纸面内的导线。边界方向反转时，法向与两侧积分同时变号。定律给出一个闭合积分，只有在足够的对称性使场大小和方向可从积分中提出时，它才直接给出某处的$B$。
+
+由毕奥--萨伐尔定律也能理解这个环量。设源回路为$\Gamma'$，观察回路为$\Gamma$，相互不交。先对源回路积分求场，再对观察回路求环量，得到
+\[
+ \oint_\Gamma\vect B\cdot\dd\vect l
+ =\frac{\mu_0 I}{4\pi}
+ \oint_\Gamma\oint_{\Gamma'}
+ \frac{(\dd\vect l'\times\vect R)\cdot\dd\vect l}{R^3}.
+\]
+三重积可以理解为源回路在观察点所张立体角的微小改变。把观察点移动$\dd\vect r$，等效为把源回路反向移动$-\dd\vect r$，源回路扫出的窄带面积对应$\dd\vect l'\times(-\dd\vect r)$。这个窄带的有向立体角正是上式的被积量，符号由所选面法向决定。
+\ChSeventeenLinking
+选以源回路为边界的可定向面。观察回路按正向穿过该面的次数记$n_+$，反向次数记$n_-$，差
+\[
+ L=n_+-n_-
+\]
+称为两回路的环绕数。改变辅助面，只会增加成对的正反穿越，因此不改变$L$；不让两回路相交的连续变形也不改变它。两回路的角色互换时，环绕数相同；仅反转一条回路的方向时则变号。
+
+立体角的大小可以理解为以观察点为中心的单位球上被曲面截出的有向面积。一个面从另一侧观察时法向投影改变符号，所以跨过源回路的辅助面时，使用同一局部分支描述会出现跳变。若曲面本身不动而观察点沿回路移动，累计的是立体角的连续分支改变；它不是简单地把起点、终点同一个主值相减。起点与终点的空间位置相同，连续跟踪的分支却可以相差整倍数的$4\pi$。这一点与沿复平面绕原点后相位增加$2\pi$相似，但此处计数的是两个空间回路的穿越关系。
+
+正反各穿一次的路径，其两个贡献相互抵消，即使投影图中看起来有许多交叉，环绕数也可能为零。反之，同方向穿过两次就贡献两份电流环量。可以把观察回路切分成许多小段，逐段计算其与源窄带形成的立体角，最后连续相加；闭合后只留下由穿面次数决定的整数部分。这既解释了环量与回路形状的连续细节无关，也解释了它对电流强度仍严格线性。只有在两回路不相交时，这种环绕数才定义良好；让导线直接穿越观察路径，积分就触及场的奇异位置，不能继续使用原来的拓扑变形论证。
+
+立体角在穿过辅助面时有$4\pi$的分支跳变。沿完整观察回路追踪连续分支，累计改变为$4\pi L$，与上式一致，最终得到
+\[
+ \oint_\Gamma\vect B\cdot\dd\vect l=\mu_0 I L.
+\]
+多个源回路时分别叠加为$\mu_0\sum_k I_kL_k$。将细回路求和写为穿面的电流密度积分，就还原为安培环路定律。这也说明只凭两个投影圆看起来相交，不能判断穿面电流；必须分清真实空间连接和前后穿越。
+
+利用斯托克斯定理，任意小曲面上的积分关系等价于局域关系
+\[
+ \nabla\times\vect B=\mu_0\vect j.
+\]
+对两边取散度得到$\nabla\cdot\vect j=0$，恰与稳恒条件相容。如果电荷正在积累，单独使用这条静态方程就会矛盾；时变推广需要位移电流，后续再讨论。
+\subsection{矢势、无散性与泊松方程}
+引入磁矢势
+\begin{equation}
+ \vect A(\vect r)=\frac{\mu_0}{4\pi}
+ \int\frac{\vect j(\vect r')}{|\vect r-\vect r'|}\dd V',
+ \qquad \vect B=\nabla\times\vect A.
+\end{equation}
+求旋度时，源点电流不随场点$\vect r$变化；利用$\nabla(1/R)=-\vect R/R^3$，便得
+\[
+ \nabla\times\frac{\vect j'}R
+ =\nabla(1/R)\times\vect j'
+ =\frac{\vect j'\times\vect R}{R^3}.
+\]
+这直接验证了矢势的旋度与毕奥--萨伐尔磁场一致。若以电流元方向为极轴，$A_r=C\cos\theta/r$、$A_\theta=-C\sin\theta/r$，其中$C=\mu_0j\dd V/(4\pi)$；球坐标旋度给出
+\[
+ B_\varphi=\frac1r\left[\frac{\partial(rA_\theta)}{\partial r}
+ -\frac{\partial A_r}{\partial\theta}\right]
+ =\frac{C\sin\theta}{r^2},
+\]
+与前一节同一结果。注意第一项含$rA_\theta$，漏掉$r$会改变系数。
+
+从计算上看，矢势把含叉乘的平方反比积分换成较简单的标量核乘电流密度，再通过空间求导恢复磁场。选择这个顺序并不会降低所含信息，却可能简化对称体系的计算。例如仅有$z$向电流且各量不随$z$变化时，可以选$\vect A=A_z(x,y)\uvec z$，于是$B_x=\partial_yA_z$、$B_y=-\partial_xA_z$，一个标量泊松方程就足够求出全部横向磁场。这种简化来自源的对称性，不能在一般三维电流问题中把另外两个矢势分量随意删掉。
+
+斯托克斯定理又给出磁通量的边界算法：
+\[
+ \Phi_B=\int_S\vect B\cdot\dd\vect S
+ =\oint_{\partial S}\vect A\cdot\dd\vect l.
+\]
+对闭合曲面，边界为空，于是$\oint\vect B\cdot\dd\vect S=0$，微分形式为$\nabla\cdot\vect B=0$。磁力线没有经典磁荷作为起点或终点；有些磁力线闭合，有些可延伸到无穷远，不能把“无散”误读为所有线都必须在有限区域闭合。
+
+单个电流元的矢势散度可以非零，但有界完整稳恒电流的积分矢势满足库仑规范。由于$\nabla(1/R)=-\nabla'(1/R)$，
+\[
+\begin{aligned}
+ \nabla\cdot\vect A
+ &=-\frac{\mu_0}{4\pi}\int\vect j'\cdot\nabla'(1/R)\dd V'\\
+ &=-\frac{\mu_0}{4\pi}\oint\frac{\vect j'\cdot\dd\vect S'}R
+ +\frac{\mu_0}{4\pi}\int\frac{\nabla'\cdot\vect j'}R\dd V'=0.
+\end{aligned}
+\]
+边界取在无电流处，最后一项由稳恒条件消失。无限长线等理想源须另选参考并讨论收敛，不能直接照搬有界积分的边界论证。
+
+联立$\vect B=\nabla\times\vect A$与安培定律，使用
+$\nabla\times(\nabla\times\vect A)=\nabla(\nabla\cdot\vect A)-\nabla^2\vect A$，得到
+\[
+ \nabla^2\vect A=-\mu_0\vect j.
+\]
+每个直角坐标分量都满足类似静电势$\nabla^2\varphi=-\rho_q/\varepsilon_0$的泊松方程。矢势并不唯一：$\vect A\to\vect A+\nabla\chi$不改变$\vect B$。规范可以简化计算，磁通和完整受力等可观测量不依赖这个选择。
+\subsection{磁矢势的动量意义}
+磁力满足$q(\vect v\times\vect B)\cdot\vect v=0$，所以纯磁场不改变点电荷的动能。但它依赖速度，不能写成仅依赖位置的普通势能负梯度，因此通常不称为保守力。
+
+非相对论粒子在静态场中的拉格朗日量、正则动量为
+\[
+ \mathcal L=\frac12mv^2+q\vect v\cdot\vect A-q\varphi,\qquad
+ \vect P=\frac{\partial\mathcal L}{\partial\vect v}
+ =m\vect v+q\vect A.
+\]
+$m\vect v$是机械动量，$q\vect A$具有动量量纲，但它单独随规范变化，不能视为可独立测量的一份机械动量。若只存在静磁场，
+\[
+ \frac{\dd P_i}{\dd t}
+ =q\sum_jv_j\partial_i A_j
+ =-\partial_i\mathcal V,\qquad
+ \mathcal V=-q\vect v\cdot\vect A,
+\]
+求偏导时瞬时速度作为独立变量固定。$\mathcal V$是依赖速度的广义势；它帮助组织拉格朗日方程，并不把磁力变成普通保守力。
+\ChSeventeenCanonical
+例如取$\vect A=f(y)\uvec x$，则
+\[
+ \vect B=-f'(y)\uvec z,\quad
+ \vect j=-\frac{f''(y)}{\mu_0}\uvec x,\quad
+ P_x=mv_x+qf(y),\quad P_y=mv_y.
+\]
+此例的广义势为$\mathcal V=-qv_xf(y)$，偏导数只沿$y$方向：$-\partial_y\mathcal V=qv_xf'(y)$。另一方面，$m\dot v_x=-qv_yf'(y)$，加上$q\dd f/\dd t=qv_yf'(y)$，正好证明$\dot P_x=0$。把两个方程同时检查，才能确认守恒量中的符号；只看其中一个运动分量会漏掉机械动量与矢势项的补偿。
+
+由于拉格朗日量不显含$x$，$P_x$守恒，而
+$m\dot v_y=qv_xf'(y)$。直接计算$q\vect v\times\vect B$得到同样的两个分量。把$P_x$代入恒定动能，就可将二维运动化为一维有效势问题；守恒量来自平移对称性，不是因为整个正则动量都恒定。
+
+矢势的规范变化会使正则动量增加$q\nabla\chi$，所以报告正则动量守恒时，需要同时说明所用规范及拉格朗日量的平移对称性。若换成显含$x$的规范，原来简洁的$P_x$表达可能改变，实际轨道却不会改变。机械动量、动能及洛伦兹力可以直接测量，而特定的正则分量是把对称性写进计算的一种方式。

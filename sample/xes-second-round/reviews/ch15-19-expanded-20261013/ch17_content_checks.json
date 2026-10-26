@@ -1,0 +1,165 @@
+{
+  "status": "passed",
+  "counts": {
+    "currents": {
+      "source_chinese": 2538,
+      "current_chinese": 2573
+    },
+    "fields": {
+      "source_chinese": 1762,
+      "current_chinese": 1882
+    },
+    "systems": {
+      "source_chinese": 1943,
+      "current_chinese": 1963
+    },
+    "media": {
+      "source_chinese": 1190,
+      "current_chinese": 1359
+    }
+  },
+  "original_theory_pages": [
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90
+  ],
+  "original_practice_pages": [
+    169,
+    170,
+    171,
+    172,
+    173,
+    174
+  ],
+  "source_figures": [
+    {
+      "original": "4.1",
+      "current_macro": "ChSeventeenFieldMap",
+      "format": "editable TikZ vectors"
+    },
+    {
+      "original": "4.2",
+      "current_macro": "ChSeventeenElements",
+      "format": "editable TikZ vectors"
+    },
+    {
+      "original": "4.3",
+      "current_macro": "ChSeventeenTwoLoops",
+      "format": "editable TikZ vectors"
+    },
+    {
+      "original": "4.4",
+      "current_macro": "ChSeventeenElementSphere",
+      "format": "editable TikZ vectors"
+    },
+    {
+      "original": "4.5",
+      "current_macro": "ChSeventeenContinuous",
+      "format": "editable TikZ vectors"
+    },
+    {
+      "original": "4.6",
+      "current_macro": "ChSeventeenLinking",
+      "format": "editable TikZ vectors"
+    },
+    {
+      "original": "4.7",
+      "current_macro": "ChSeventeenCanonical",
+      "format": "editable TikZ vectors"
+    },
+    {
+      "original": "4.8",
+      "current_macro": "ChSeventeenArea",
+      "format": "editable TikZ vectors"
+    },
+    {
+      "original": "4.9",
+      "current_macro": "ChSeventeenMobius",
+      "format": "editable TikZ vectors"
+    },
+    {
+      "original": "4.10",
+      "current_macro": "ChSeventeenPlaneWire",
+      "format": "editable TikZ vectors"
+    }
+  ],
+  "original_practices": {
+    "1": "17.1",
+    "2": "17.2",
+    "3": "17.3",
+    "4": "17.4",
+    "5": "17.5",
+    "6": "17.6",
+    "7": "17.7"
+  },
+  "added_references": [
+    {
+      "file": "物理学大题典 2 电磁学与电动力学 第二版__14493113.pdf",
+      "physical_pages": [
+        180,
+        181,
+        184,
+        185
+      ],
+      "items": [
+        "2.21 overlapping current cylinders used for example17.3",
+        "2.25 coax field and energy used for example17.4"
+      ]
+    },
+    {
+      "file": "中学奥林匹克竞赛物理教程 电磁学篇 第二版 程稼夫.pdf",
+      "physical_pages": [
+        300,
+        301
+      ],
+      "items": [
+        "3.2 loop axial field",
+        "练3-1→17.8",
+        "练3-2→17.9"
+      ]
+    }
+  ],
+  "corrections": [
+    "Bohr magneton 0.057884 meV/T, not 0.00579",
+    "loop radial field is a near-axis expansion",
+    "canonical-momentum sign for A=f(y) ex",
+    "Dirac theory distinguished from full QED development",
+    "steady-current force proof requires complete loops",
+    "wire question parameterized because charge distribution underdetermined",
+    "coax speed c treated as ultrarelativistic approximation",
+    "gravitomagnetic exercise solved only for its explicitly given analogy coefficients"
+  ],
+  "external_constant_sources": [
+    "https://physics.nist.gov/cgi-bin/cuu/Value?mubev",
+    "https://physics.nist.gov/cuu/pdf/all.pdf"
+  ],
+  "examples": 8,
+  "practices": 14,
+  "solutions": 22,
+  "source_tex_sha256": {
+    "ch17-fields.tex": "e1029555699c57320ac44941f52abdd74c802be037877a0a78f297332939e2c2",
+    "ch17-practice.tex": "02acf772c977ea6fa0f841de3fd127ed7101b7aaf23828312bad992de2aac285",
+    "ch17-mobius-diagram.tex": "54f292a1b1c309d1b52a3bc28a7323dc7bc7a9737e147c5f37542d28c43a8278",
+    "ch17-media.tex": "1e14bc4b4a23c840d2161530260952695523df387d803aed951436f7d44af2a5",
+    "ch17-diagrams.tex": "1c1cc70a8ff233468e0197292b051c40cbb6bbb26f53eeb45f9766117bd3dfe4",
+    "ch17-systems.tex": "521a01ec8b8e68daae1b2f82cbb6888abb269edf890a82e5f0de68cc5b46f548",
+    "ch17-examples.tex": "f4cf564d0af9130e3e0b58accd07683045f2a1e90ed026215003e078519ab846",
+    "ch17-solutions.tex": "cab89c9dd4261424b7ed0b1ebd1264327f93145bc9291e98eb3cddfedaa21b1e",
+    "ch17-problem-diagrams.tex": "170b98a8fd66fd4c2085752d653854c40266415a3342e2827db5de2d87ca3362",
+    "ch17-currents.tex": "0067ba4c4ae2b3a1cc9f0951c319a5d109f54cf6cbd0fd4e302b8e33d8c7bc99",
+    "ch17.tex": "fe50047b60f1d2c70a6b32222a3816ed6902d74f5f5f39361d5e149ce6234af9"
+  }
+}

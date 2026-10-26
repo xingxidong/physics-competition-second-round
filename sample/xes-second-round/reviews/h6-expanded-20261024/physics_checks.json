@@ -1,0 +1,750 @@
+{
+  "status": "passed",
+  "count": 141,
+  "source_tex_sha256": {
+    "h6-diagrams.tex": "bb7aa4b4ac9335c3d9ea6c87fe2875170538d53f403f525c9a4d6a4f97e92386",
+    "h6-dynamics.tex": "e68165eadbae4036ea7cb6f2c4db759cf71cff697e58f04c6b535ddc03e2d299",
+    "h6-e01.tex": "b04362b8aa841dd6b603d05bb9e531ad711d6788b85085432678659871c9be3f",
+    "h6-e02.tex": "d2f9e51c66b0b53450c3b0483a928110818032ef2a23c868d836a9cd17d55bc9",
+    "h6-e03.tex": "1559d5c343c6e4ee2d9c111606e430e347e653b5160ce03606587db4818410dc",
+    "h6-e04.tex": "2015147af45133d8b2f2179d19e1ed8567bc7f1a2397810c39f2e0432a8f4a2a",
+    "h6-e05.tex": "6bb901fe940c50a8d7edc09a91f69b8732e8973d13cfb356c7623e85d7eef6d7",
+    "h6-e06.tex": "a2ba60f858162734bccc4cbad69c7b42161559c8e1435a44a2e8e580d8c76719",
+    "h6-e07.tex": "fc61825884a084b4fcb556a00bec9b1302a62a725c369c1c2bde1ed0640732b7",
+    "h6-e08.tex": "5f9858d04f96341ee90fe108c48d85406fb51dec363093d1ba69e705a994bb59",
+    "h6-e09.tex": "8fe2b884c92c2b5f50dec79adc9cb4c2fa5a0b27d8f0f50ff9cc861cf34a6394",
+    "h6-e10.tex": "ebf6959d8edbc9224d3190114fd227147380620e9dfec96cd8198cf0dbfbe4e5",
+    "h6-e11.tex": "ff1f945fb65f5dc5bfcf1329a4c0758acf2865042d71a9ee972f80313bd0049f",
+    "h6-oned.tex": "e55ef74d20795c7136b5cd4dd6795286fe46bfcd35a6e4f3ee0f88357a8f9ec5",
+    "h6-operators.tex": "776319a14cd59ebb1e8d1337752a0681d0dbec8a4a787808d61f24afbb2c663d",
+    "h6-p01.tex": "59cfd3e0011e2898915d612a2a9148b537266843b586ef0504e7aa6ff15cc69b",
+    "h6-p02.tex": "0230772702b85546b0f187e444d943c8606c4fdab879ae803542c7ce95f7f3d6",
+    "h6-p03.tex": "357257d87efb0f0daf167f1969f0df4258c05d431e61e2db3a2eb2f3079e5772",
+    "h6-p04.tex": "34c96eeca9d87d1b5ec2d9a2c1954f86282c045758f5eee8ba0fc129393ea000",
+    "h6-p05.tex": "469a95d6bccbd7d69d02e917de99eb2fe548211a733dc9a8cca1b336e355b4a4",
+    "h6-p06.tex": "7439c319bb3364861528e3b2944d9bf95cc87e2d0a3dbaba10d0b01925c066de",
+    "h6-p07.tex": "1268c99b9f600518ed14d49c933c026d991209cca43b4c8e0ea0551757e4e0a2",
+    "h6-p08.tex": "ac7b6c50fa3dca60a7de39f71e18d7795d35735532258856d555284b5827162d",
+    "h6-p09.tex": "d04c61fdfd17a301cbb04a3f6490970ef7555827e4b8fbebb97b23fd600518cf",
+    "h6-p10.tex": "11f2ce3db3cc777d8774f2f74a3b179b946411b39b21702bb8a0118d0eccd37d",
+    "h6-p11.tex": "5246a25d82db316ec01651b2534d78d97ef8c814ff54fc56f6b327acdabdacd6",
+    "h6-p12.tex": "37a17307eee55e8f5e33380666d1ee125967d38068b9d70351624f0979e7237d",
+    "h6-p13.tex": "fabf0dd428effdc86c1593be0acfb7a476f8088d683e22be3ef5668dd923b975",
+    "h6-p14.tex": "46bdfb88d6926e249d3096381c83e62b0cdcc9c4296ebae30bf81bd20d96a5e3",
+    "h6-photons.tex": "813b2ca250313fba6e146984c0e325f7d91abe8c4dde9c20b28461b2c0b61714",
+    "h6-practice.tex": "d8b4a5e6977cae17c2e3fdda2da8d323d32d78cf53d2e9b6c6b3348c04be5122",
+    "h6-response.tex": "8a267b88b9f32b5866b34d6e1564199bc6926e4e0ad34abfd555c50cae2ca65a",
+    "h6-schrodinger.tex": "384fb4bfe158315fd1772033560da4d9c5b0f350790f148f927032621fdeee54",
+    "h6-spacetime.tex": "2136c095dd15dd0803c46f0fe713a1f18f5c58423710a0b044ab2ca25d65867c",
+    "h6-spin.tex": "f21ef9c589d9905a076b8a9c03e2b3cf779c2bfea181cb3c4afdc1d0b05cc0eb",
+    "h6-states.tex": "bb81e8bbe284a5180ca8b5ba131f6c20dce938cdb4283bfe2272aa02ece7bc9a",
+    "h6.tex": "660eed720ff77175620fdeae3c11222f922f4feb9e2ad341249b9eb967c887c8"
+  },
+  "checks": [
+    {
+      "name": "Lorentz metric beta=0.01",
+      "passed": true,
+      "detail": "2.220446049250313e-16"
+    },
+    {
+      "name": "velocity boost beta=0.01",
+      "passed": true,
+      "detail": "5.551115123125783e-17"
+    },
+    {
+      "name": "longitudinal inertia beta=0.01",
+      "passed": true,
+      "detail": "2.937650123158164e-13"
+    },
+    {
+      "name": "Born rod local contraction beta=0.01",
+      "passed": true,
+      "detail": "9.963553162790139e-14"
+    },
+    {
+      "name": "Lorentz metric beta=0.6",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "velocity boost beta=0.6",
+      "passed": true,
+      "detail": "2.220446049250313e-16"
+    },
+    {
+      "name": "longitudinal inertia beta=0.6",
+      "passed": true,
+      "detail": "6.483702463810914e-11"
+    },
+    {
+      "name": "Born rod local contraction beta=0.6",
+      "passed": true,
+      "detail": "9.059058368549939e-12"
+    },
+    {
+      "name": "Lorentz metric beta=0.96",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "velocity boost beta=0.96",
+      "passed": true,
+      "detail": "1.1102230246251565e-16"
+    },
+    {
+      "name": "longitudinal inertia beta=0.96",
+      "passed": true,
+      "detail": "1.8514512589717924e-08"
+    },
+    {
+      "name": "Born rod local contraction beta=0.96",
+      "passed": true,
+      "detail": "2.7658943782488615e-12"
+    },
+    {
+      "name": "Born frequency L=0.1",
+      "passed": true,
+      "detail": "1.1102230246251565e-16"
+    },
+    {
+      "name": "Born frequency L=1",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "Born frequency L=3",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "accelerator time E=1",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "accelerator magnetic radius E=1",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "open charge lower E=1",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "open charge upper E=1",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "accelerator time E=0.2",
+      "passed": true,
+      "detail": "4.440892098500626e-16"
+    },
+    {
+      "name": "accelerator magnetic radius E=0.2",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "open charge lower E=0.2",
+      "passed": true,
+      "detail": "4.440892098500626e-16"
+    },
+    {
+      "name": "open charge upper E=0.2",
+      "passed": true,
+      "detail": "4.440892098500626e-16"
+    },
+    {
+      "name": "accelerator time E=4",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "accelerator magnetic radius E=4",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "open charge lower E=4",
+      "passed": true,
+      "detail": "2.886579864025407e-15"
+    },
+    {
+      "name": "open charge upper E=4",
+      "passed": true,
+      "detail": "3.552713678800501e-15"
+    },
+    {
+      "name": "moving cylinder Maxwell boundaries a/b=1.1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "moving cylinder Maxwell boundaries a/b=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "moving cylinder Maxwell boundaries a/b=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "neutrino threshold numerical",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "decay endpoint E=3453.311451681566",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "decay endpoint bound E=3453.311451681566",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "decay endpoint E=4143.973742017879",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "decay endpoint bound E=4143.973742017879",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "decay endpoint E=6906.622903363132",
+      "passed": true,
+      "detail": "4.547473508864641e-13"
+    },
+    {
+      "name": "decay endpoint bound E=6906.622903363132",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "decay endpoint E=1000000.0",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "decay endpoint bound E=1000000.0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "threshold electron at 30deg",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "Planck integral s=2",
+      "passed": true,
+      "detail": "2.220446049250313e-16"
+    },
+    {
+      "name": "Planck integral s=3",
+      "passed": true,
+      "detail": "8.881784197001252e-16"
+    },
+    {
+      "name": "Planck integral s=4",
+      "passed": true,
+      "detail": "7.105427357601002e-15"
+    },
+    {
+      "name": "Planck integral s=6",
+      "passed": true,
+      "detail": "1.4210854715202004e-14"
+    },
+    {
+      "name": "mean photon energy",
+      "passed": true,
+      "detail": "3.552713678800501e-15"
+    },
+    {
+      "name": "isotropic radiation pressure factor",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "outgoing blackbody flux factor",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "balloon adiabatic stiffness a=0.4",
+      "passed": true,
+      "detail": "3.3102125485129363e-09"
+    },
+    {
+      "name": "balloon isothermal instability a=0.4",
+      "passed": true,
+      "detail": "8.0831341620069e-11"
+    },
+    {
+      "name": "balloon equilibrium heat capacity a=0.4",
+      "passed": true,
+      "detail": "1.4484693338090437e-06"
+    },
+    {
+      "name": "balloon adiabatic stiffness a=2",
+      "passed": true,
+      "detail": "4.0709551285544876e-08"
+    },
+    {
+      "name": "balloon isothermal instability a=2",
+      "passed": true,
+      "detail": "3.0637181680504e-10"
+    },
+    {
+      "name": "balloon equilibrium heat capacity a=2",
+      "passed": true,
+      "detail": "1.811297352105612e-06"
+    },
+    {
+      "name": "causal kernel ODE gamma=0.4",
+      "passed": true,
+      "detail": "1.656036419106499e-11"
+    },
+    {
+      "name": "KK static integral gamma=0.4",
+      "passed": true,
+      "detail": "1.5543122344752192e-15"
+    },
+    {
+      "name": "oscillator sum rule gamma=0.4",
+      "passed": true,
+      "detail": "1.2434497875801753e-14"
+    },
+    {
+      "name": "causal kernel ODE gamma=4.6",
+      "passed": true,
+      "detail": "1.2851941733060812e-12"
+    },
+    {
+      "name": "KK static integral gamma=4.6",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "oscillator sum rule gamma=4.6",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "causal kernel ODE gamma=7",
+      "passed": true,
+      "detail": "1.1285278267436638e-12"
+    },
+    {
+      "name": "KK static integral gamma=7",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "oscillator sum rule gamma=7",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "classical resonance RJ limit tau=0.002",
+      "passed": true,
+      "detail": "0.9999788426861373"
+    },
+    {
+      "name": "classical resonance RJ limit tau=0.01",
+      "passed": true,
+      "detail": "0.9994726738811371"
+    },
+    {
+      "name": "classical resonance RJ limit tau=0.03",
+      "passed": true,
+      "detail": "0.995371330430251"
+    },
+    {
+      "name": "AL rectangular pulse t=-0.6",
+      "passed": true,
+      "detail": "6.938893903907228e-18"
+    },
+    {
+      "name": "AL rectangular pulse t=-0.1",
+      "passed": true,
+      "detail": "1.1102230246251565e-16"
+    },
+    {
+      "name": "AL rectangular pulse t=0.1",
+      "passed": true,
+      "detail": "1.1102230246251565e-16"
+    },
+    {
+      "name": "AL rectangular pulse t=0.5",
+      "passed": true,
+      "detail": "1.1102230246251565e-16"
+    },
+    {
+      "name": "AL rectangular pulse t=0.9",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "Schott energy derivative",
+      "passed": true,
+      "detail": "2.7755575615628914e-17"
+    },
+    {
+      "name": "spherical wavefunction norm R=0.6",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "ball Coulomb mean R=0.6",
+      "passed": true,
+      "detail": "8.881784197001252e-16"
+    },
+    {
+      "name": "spherical wavefunction norm R=2",
+      "passed": true,
+      "detail": "2.220446049250313e-16"
+    },
+    {
+      "name": "ball Coulomb mean R=2",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "spherical wavefunction norm R=5",
+      "passed": true,
+      "detail": "1.1102230246251565e-16"
+    },
+    {
+      "name": "ball Coulomb mean R=5",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "ball Ci constant",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "trial radius in Bohr units",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "hydrogen variational upper bound",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Coulomb square completion beta=0.4",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "Coulomb square completion beta=1",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "Coulomb square completion beta=2.5",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "well overlap 1,1",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "well overlap 1,2",
+      "passed": true,
+      "detail": "1.3305936929692148e-17"
+    },
+    {
+      "name": "well overlap 2,3",
+      "passed": true,
+      "detail": "1.6878806020149267e-17"
+    },
+    {
+      "name": "well overlap 4,4",
+      "passed": true,
+      "detail": "2.220446049250313e-16"
+    },
+    {
+      "name": "barrier transfer T E=0.2,a=0.7",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "barrier flux E=0.2,a=0.7",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "barrier transfer T E=0.8,a=2",
+      "passed": true,
+      "detail": "2.7755575615628914e-17"
+    },
+    {
+      "name": "barrier flux E=0.8,a=2",
+      "passed": true,
+      "detail": "2.220446049250313e-16"
+    },
+    {
+      "name": "barrier transfer T E=2,a=0.6",
+      "passed": true,
+      "detail": "1.1102230246251565e-16"
+    },
+    {
+      "name": "barrier flux E=2,a=0.6",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "barrier transfer T E=3,a=1.5707963267948966",
+      "passed": true,
+      "detail": "8.881784197001252e-16"
+    },
+    {
+      "name": "barrier flux E=3,a=1.5707963267948966",
+      "passed": true,
+      "detail": "8.881784197001252e-16"
+    },
+    {
+      "name": "oscillator normalization n=0",
+      "passed": true,
+      "detail": "2.220446049250313e-16"
+    },
+    {
+      "name": "oscillator normalization n=1",
+      "passed": true,
+      "detail": "1.7763568394002505e-15"
+    },
+    {
+      "name": "oscillator normalization n=2",
+      "passed": true,
+      "detail": "5.551115123125783e-16"
+    },
+    {
+      "name": "oscillator normalization n=3",
+      "passed": true,
+      "detail": "6.661338147750939e-16"
+    },
+    {
+      "name": "oscillator normalization n=4",
+      "passed": true,
+      "detail": "6.661338147750939e-16"
+    },
+    {
+      "name": "Pauli square 0",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "Pauli eigenvalues 0",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "Pauli square 1",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "Pauli eigenvalues 1",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "Pauli square 2",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "Pauli eigenvalues 2",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "spin exponential theta=0.3",
+      "passed": true,
+      "detail": "2.7755575615628914e-17"
+    },
+    {
+      "name": "n spinor eigenstate theta=0.3",
+      "passed": true,
+      "detail": "1.1102230246251565e-16"
+    },
+    {
+      "name": "spin projector theta=0.3",
+      "passed": true,
+      "detail": "2.0816681711721685e-17"
+    },
+    {
+      "name": "spin exponential theta=1.2",
+      "passed": true,
+      "detail": "1.1102230246251565e-16"
+    },
+    {
+      "name": "n spinor eigenstate theta=1.2",
+      "passed": true,
+      "detail": "7.850462293418876e-17"
+    },
+    {
+      "name": "spin projector theta=1.2",
+      "passed": true,
+      "detail": "1.1102230246251565e-16"
+    },
+    {
+      "name": "spin exponential theta=2.4",
+      "passed": true,
+      "detail": "4.0029660424867215e-16"
+    },
+    {
+      "name": "n spinor eigenstate theta=2.4",
+      "passed": true,
+      "detail": "2.7755575615628914e-17"
+    },
+    {
+      "name": "spin projector theta=2.4",
+      "passed": true,
+      "detail": "2.7755575615628914e-17"
+    },
+    {
+      "name": "raising lowers kernel",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "lowering upper kernel",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "ladder not complete eigenbasis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unread SG theta=0.2",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "selected SG joint theta=0.2",
+      "passed": true,
+      "detail": "2.220446049250313e-16"
+    },
+    {
+      "name": "unread SG theta=1.5707963267948966",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "selected SG joint theta=1.5707963267948966",
+      "passed": true,
+      "detail": "5.551115123125783e-17"
+    },
+    {
+      "name": "unread SG theta=2.1",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "selected SG joint theta=2.1",
+      "passed": true,
+      "detail": "1.3877787807814457e-17"
+    },
+    {
+      "name": "partial which-path record q=0",
+      "passed": true,
+      "detail": "2.220446049250313e-16"
+    },
+    {
+      "name": "partial which-path record q=0.4",
+      "passed": true,
+      "detail": "2.220446049250313e-16"
+    },
+    {
+      "name": "partial which-path record q=1",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "Gaussian momentum variance s=0.4",
+      "passed": true,
+      "detail": "2.220446049250313e-16"
+    },
+    {
+      "name": "Gaussian momentum variance s=1.3",
+      "passed": true,
+      "detail": "8.326672684688674e-17"
+    },
+    {
+      "name": "quasiperiodic boundary phase=0,n=-1",
+      "passed": true,
+      "detail": "2.4492935982947064e-16"
+    },
+    {
+      "name": "quasiperiodic boundary phase=0,n=0",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "quasiperiodic boundary phase=0,n=2",
+      "passed": true,
+      "detail": "4.898587196589413e-16"
+    },
+    {
+      "name": "quasiperiodic boundary phase=0.7,n=-1",
+      "passed": true,
+      "detail": "4.710277376051326e-16"
+    },
+    {
+      "name": "quasiperiodic boundary phase=0.7,n=0",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "quasiperiodic boundary phase=0.7,n=2",
+      "passed": true,
+      "detail": "1.1102230246251565e-15"
+    },
+    {
+      "name": "quasiperiodic boundary phase=2.1,n=-1",
+      "passed": true,
+      "detail": "2.482534153247273e-16"
+    },
+    {
+      "name": "quasiperiodic boundary phase=2.1,n=0",
+      "passed": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "quasiperiodic boundary phase=2.1,n=2",
+      "passed": true,
+      "detail": "9.930136612989092e-16"
+    },
+    {
+      "name": "spin precession x probability t=0.2",
+      "passed": true,
+      "detail": "3.3306690738754696e-16"
+    },
+    {
+      "name": "spin precession x probability t=1.4",
+      "passed": true,
+      "detail": "1.1102230246251565e-16"
+    },
+    {
+      "name": "spin precession x probability t=3.5",
+      "passed": true,
+      "detail": "6.938893903907228e-18"
+    }
+  ]
+}

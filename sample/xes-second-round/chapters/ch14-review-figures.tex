@@ -1,0 +1,179 @@
+% 可编辑TikZ；每一题的条件图与解答图分别绑定真实图号。
+\newcommand{\FullFourteenBindNextFigure}[1]{\gdef\FullFourteenPendingLabel{#1}\xdef\FullFourteenExpectedNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullFourteenOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullFourteenOriginalCaption{#1\ifdefined\FullFourteenPendingLabel\ifnum\value{figure}=\FullFourteenExpectedNumber\relax\label{\FullFourteenPendingLabel}\fi\fi}}
+\newcommand{\FullFourteenRawFigure}[2]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering #1\bookcaption{#2}\end{minipage}\par\smallskip}
+\newcommand{\FullFourteenFigure}[2]{\FullFourteenRawFigure{\ifdefined\rTwoExercisesOnly\begin{tikzpicture}[font=\small,x=.85cm,y=.85cm]#1\end{tikzpicture}\else\begin{tikzpicture}[font=\small]#1\end{tikzpicture}\fi}{#2}}
+\newcommand{\FullFourteenGradedQ}{\FullFourteenFigure{
+\draw[thick,fill=PaleBlue](0,0)circle(1.5);\draw[guide](0,0)circle(.8);\draw[vector](0,0)--(1.3,.7483)node[midway,below]{$R$};\node[left]at(0,0){$O$};\node[right,align=left]at(2.3,.3){球内 $\rho(r)=\rho_0r/R$\\球外无电荷\\$\rho_0>0,\quad\varphi(\infty)=0$};
+}{球面限定电荷分布的范围；内部密度随到球心的距离线性增加}}
+\newcommand{\FullFourteenCavityQ}{\FullFourteenFigure{
+\draw[thick,fill=PaleBlue](0,0)circle(2);\draw[thick,fill=white](.8,.4)circle(.8);\fill(0,0)circle(.04)node[below left]{$O$};\fill(.8,.4)circle(.04)node[above right]{$C$};\draw[vector](0,0)--(.8,.4)node[midway,above left]{$\vect d$};\draw[guide](0,0)--(-1.414,1.414)node[midway,left]{$R$};\draw[guide](.8,.4)--(1.6,.4)node[midway,below]{$a$};\node at(-1,-.7){$\rho>0$};\node[right,align=left]at(2.5,.3){绝缘体密度固定\\$d+a<R$\\腔内测试电荷不扰动源};
+}{偏心球腔完全位于带电球内；题图只指定源分布和两球心的相对位置}}
+\newcommand{\FullFourteenRadiusChange}[3]{\FullFourteenFigure{
+\draw[thick,Blue](0,0)circle(1);\node at(0,0){$Q$};\node[below]at(0,-1.3){初态 $R$};\draw[vector](1.7,0)--(2.6,0);\draw[thick,Blue](5,0)circle(#1);\node at(5,0){$Q$};\node[below]at(5,-#1-.3){末态 #2};\node at(2.5,2.8){#3；全过程总电量固定};
+}{同一球壳的均匀径向变化；自能变化与机械功须采用固定总电量的约束}}
+\newcommand{\FullFourteenExpansionQ}{\FullFourteenRadiusChange{2}{$2R$}{准静态扩张}}
+\newcommand{\FullFourteenContractionQ}{\FullFourteenRadiusChange{.5}{$R/2$}{准静态收缩}}
+\newcommand{\FullFourteenResponseQ}{\FullFourteenFigure{
+\draw[axis](-1,0)--(6,0)node[right]{$x$};\draw[axis](0,-1)--(0,2.4)node[above]{$y$};\node[draw,fill=PaleBlue,align=center]at(3,1.2){永久偶极 $\vect p=p\uvec x$\\或各向同性诱导偶极 $\alpha>0$};\node at(2.5,-1.7){$\varphi=-E_0x-g(x^2-y^2)/2,\quad E_0,g>0$};\node at(2.5,3.2){小物体位于 $y=0$ 附近，忽略对固定外场的扰动};
+}{两类偶极面对相同的给定外势；永久偶极取向固定，诱导偶极需考虑内部极化代价}}
+\newcommand{\FullFourteenPolarizedQ}{\FullFourteenFigure{
+\draw[thick,fill=PaleBlue](0,0)circle(1.6);\draw[axis](0,-2)--(0,2.4)node[above]{$z$};\draw[vector](.7,-.7)--(.7,.8)node[right]{$\vect P=P\uvec z$};\draw[guide](0,0)--(-1.6,0)node[midway,above]{$R$};\node[right,align=left]at(2.4,.1){球内极化均匀且给定\\球外真空，无其他源\\待求等效电荷与能量};
+}{极化强度给定但净束缚电荷尚待积分；外部场也属于完整静电自能}}
+\newcommand{\FullFourteenOpposedQ}{\FullFourteenFigure{
+\draw[axis](0,-1.8)--(0,2.5)node[above]{$z$};\fill(0,0)circle(.04)node[right]{$O$};\draw[vector](0,.6)--(0,-.7)node[left]{$\vect p=-p\uvec z$};\foreach\x in{-2,2}{\draw[vector](\x,-1.2)--(\x,1.2);}\node[right]at(2,1.2){$E_0\uvec z$};\node at(0,-2.5){点偶极与外场反向；场零点和分界面待求};
+}{原点外叠加点偶极场与匀强场；题图尚未指定分界面的形状}}
+\newcommand{\FullFourteenTriangle}[1]{\FullFourteenFigure{
+\coordinate(A)at(-1.5,0);\coordinate(B)at(1.5,0);\coordinate(C)at(0,2.598076);\draw[thick](A)--(B)--(C)--cycle;\foreach\p/\q in{A/q,B/q,C/{-2q}}{\fill(\p)circle(.05);\node[above]at(\p){$\q$};}\node[below]at(0,0){$a$};\node[left]at(-.8,1.3){$a$};\node[right]at(.8,1.3){$a$};
+\ifnum#1=1\draw[vector](0,3.1)--(3.3,3.1)node[right]{移至无穷远};\node[align=left,right]at(2.8,1.2){底边：$+k_{\rm e}q^2/a$\\另两边：各 $-2k_{\rm e}q^2/a$\\移走负电荷仅去掉后两项};\fi
+}{三条边分别对应三个不重复的电荷对；缓慢移走一个电荷时其余两者保持固定}}
+\newcommand{\FullFourteenTriangleQ}{\FullFourteenTriangle{0}}
+\newcommand{\FullFourteenTriangleS}{\FullFourteenTriangle{1}}
+\newcommand{\FullFourteenCube}[1]{\FullFourteenFigure{
+\draw[thick](-1.5,-1.2)rectangle(1.5,1.2);\draw[thick](-.5,-.5)rectangle(2.5,1.9);\foreach\x/\y in{-1.5/-1.2,1.5/-1.2,-1.5/1.2,1.5/1.2}{\draw(\x,\y)--++(1,.7);}\fill(.5,.35)circle(.05)node[below]{$q$};\draw[guide](.5,.35)--(1.2,.7);\draw[Blue](1.2,.7)circle(.06);\node[align=left,right]at(3.2,.6){先置中心\\再移到内部偏心位置\\另可叠加外来场};
+\ifnum#1=1\node at(.5,2.7){中心时六面各 $q/(6\varepsilon_0)$};\node at(.5,-2){偏心后 $\Phi_i=q\Omega_i/(4\pi\varepsilon_0)$，$\sum_i\Omega_i=4\pi$};\fi
+}{高斯面始终包围同一个点电荷；各面分配是否相同由源相对于立方体的对称性决定}}
+\newcommand{\FullFourteenCubeQ}{\FullFourteenCube{0}}
+\newcommand{\FullFourteenCubeS}{\FullFourteenCube{1}}
+\newcommand{\FullFourteenScreenedQ}{\FullFourteenFigure{
+\draw[guide](0,0)circle(1.3);\draw[Blue](0,0)circle(.13);\node at(0,0){?};\foreach\a in{0,60,120,180,240,300}{\draw[vector](\a:.5)--(\a:1.1);}\node[align=left,right]at(2,.3){已知 $r>0$：\\$\vect E=A\e^{-br}\uvec r/r^2$\\$A,b>0$\\原点是否含电量待判断};
+}{给定场仅定义于原点以外；中心源需由缩小高斯面的通量另行判断}}
+\newcommand{\FullFourteenSaddleQ}{\FullFourteenFigure{
+\draw[axis](-2,0)--(2,0)node[right]{$x$};\draw[axis](0,-1.5)--(0,1.8)node[above]{$z$};\fill(0,0)circle(.05)node[below right]{$O$};\node[align=left,right]at(3,.4){$\varphi=A(x^2+y^2-2z^2)$\\$A>0$\\比较正、负测试电荷\\另限制只沿 $z$ 轴运动};
+}{原点是候选平衡点；允许移动的坐标决定需要检验的势能曲率}}
+\newcommand{\FullFourteenDecreasingQ}{\FullFourteenFigure{
+\begin{axis}[width=8cm,height=4cm,axis lines=left,xmin=0,xmax=1.5,ymin=0,ymax=1.2,xlabel={$r/R$},ylabel={$\rho/\rho_0$}]
+\addplot[Blue,thick,domain=0:1]{1-x*x};\addplot[Blue,thick,domain=1:1.5]{0};\end{axis}
+}{体密度向球面递减并在球外为零；累计电量和局部密度是不同函数}}
+\newcommand{\FullFourteenThickShellQ}{\FullFourteenFigure{
+\fill[PaleBlue](0,0)circle(1.8);\fill[white](0,0)circle(.9);\draw[thick](0,0)circle(1.8);\draw[thick](0,0)circle(.9);\draw[guide](0,0)--(.9,0)node[midway,above]{$a$};\draw[guide](0,0)--(0,1.8)node[midway,left]{$b$};\node[align=left,right]at(2.5,.3){$a<r<b$：$\rho>0$\\内腔与球外无电荷\\$\varphi(\infty)=0$};
+}{厚球壳有两条径向边界；内腔电势的参考仍由外部带电层和无穷远共同确定}}
+\newcommand{\FullFourteenSlabQ}{\FullFourteenFigure{
+\fill[PaleBlue](-1.4,-1.5)rectangle(1.4,1.5);\draw[thick](-1.4,-1.5)--(-1.4,1.5)(1.4,-1.5)--(1.4,1.5);\draw[axis](-3,0)--(3,0)node[right]{$x$};\node[below]at(-1.4,0){$-a$};\node[below]at(1.4,0){$a$};\node at(0,.8){$\rho>0$};\node at(0,2.2){沿另外两个方向无限延伸};\node at(0,-2.2){参考 $\varphi(0)=0$；场和势的分段关系待求};
+}{均匀厚板的中面为镜面对称面；带电区域在两侧边界处终止}}
+\newcommand{\FullFourteenCylinderQ}{\FullFourteenFigure{
+\draw[thick,fill=PaleBlue](0,0)circle(1.5);\draw[guide](0,0)circle(.8);\draw[vector](0,0)--(1.5,0)node[midway,above]{$R$};\draw[vector](0,0)--(-.5657,.5657)node[midway,left]{$s$};\node[align=left,right]at(2.5,.4){无限长圆柱横截面\\均匀体密度 $\rho>0$\\表面参考 $\varphi(R)=0$\\数值：$\rho=1.00\,\mu\mathrm{C/m^3}$\\$R=2.00\,\mathrm{cm}$};
+}{同轴高斯柱区分柱内与柱外包围电量；图中两圆是横截面，端盖另在轴向}}
+\newcommand{\FullFourteenPlanesQ}{\FullFourteenFigure{
+\draw[thick,Blue](-2.3,0)--(2.3,0)node[right]{$-\sigma,\ y=0$};\draw[thick,TextGray](0,-1.8)--(0,1.8)node[above]{$+\sigma,\ x=0$};\node at(1,1){I};\node at(-1,1){II};\node at(-1,-1){III};\node at(1,-1){IV};\node at(0,-2.5){两平面沿垂直纸面的方向无限延伸；交线势取零};
+}{横截面的两条线分别代表正负电荷面；各面的场须按两侧符号分别叠加}}
+\newcommand{\FullFourteenOriginQ}{\FullFourteenFigure{
+\draw[axis](-3,0)--(3.4,0)node[right]{$x$};\fill(-2,0)circle(.05)node[above]{$-q$};\fill(2,0)circle(.05)node[above]{$2q$};\node[below]at(-2,0){$-a$};\node[below]at(0,0){$O:0$};\node[below]at(2,0){$a$};\draw[vector](0,-1.2)--(2,-1.2)node[midway,below]{原点移至 $x=a$};
+}{电荷位置在物理空间中固定；改变原点只改变计算偶极矩时使用的位置矢量}}
+\newcommand{\FullFourteenRingOscQ}{\FullFourteenFigure{
+\draw[Blue,thick](0,0)ellipse(1.7 and .5);\draw[axis](0,-1.5)--(0,2.5)node[above]{$z$};\draw[guide](0,0)--(1.7,0)node[midway,below]{$R$};\fill(0,1.2)circle(.05)node[right]{$-q,m$};\node at(-2,1){$Q>0$};\node[right,align=left]at(2.7,.4){质点仅沿轴无摩擦运动\\振幅远小于环半径\\再检验去掉约束后的稳定性};
+}{机械约束固定两个横向自由度；轴向恢复力不能代替三维稳定性判定}}
+\newcommand{\FullFourteenBallEnergyQ}{\FullFourteenFigure{
+\draw[thick,fill=PaleBlue](0,0)circle(1.5);\draw[guide](0,0)circle(.8);\draw[vector](0,0)--(1.5,0)node[midway,above]{$R$};\node at(0,-.5){均匀 $Q$};\draw[guide](0,0)circle(2.1);\node[align=left,right]at(3,.3){分别积分 $0<r<R$ 与 $r>R$\\电荷只在球内，场延伸到球外\\$Q=5.00\,\mathrm{nC}$\\$R=5.00\,\mathrm{cm}$};
+}{场能的积分范围为全空间；带电区域与存在电场的区域须分别辨认}}
+\newcommand{\FullFourteenRadialPolarQ}{\FullFourteenFigure{
+\draw[thick](0,0)circle(1.6);\foreach\a in{0,60,120,180,240,300}{\draw[vector](\a:.2)--(\a:1.2);}\node[align=left,right]at(2.4,.4){球内 $\vect P=\beta\vect r$\\$\beta>0$，球外无极化\\无其他电荷\\$\varphi(\infty)=0$};\draw[guide](0,0)--(0,1.6)node[midway,left]{$R$};
+}{径向极化的大小随半径增加；箭头表示极化强度而不是待求电场}}
+\newcommand{\FullFourteenCavityFieldQ}{\FullFourteenFigure{
+\draw[thick,fill=PaleBlue](-3,-1.7)rectangle(3,1.7);\draw[guide](0,0)circle(1);\draw[vector](-2.1,-.9)--(-2.1,.9)node[above]{$\vect E_{\rm mac}$};\draw[vector](2.1,-.9)--(2.1,.9)node[above]{$\vect P$};\node at(0,0){球形平均};\node[align=center]at(0,-2.6){$\vect E_{\rm mac}=2.00\times10^4\uvec z\,\mathrm{V/m}$\\$\vect P=3.00\times10^{-7}\uvec z\,\mathrm{C/m^2}$};
+}{两给定矢量同向；虚线球表示平均区域，球腔场与近邻局域场仍须区分}}
+\newcommand{\FullFourteenCoaxialQ}{\FullFourteenFigure{
+\foreach\y/\sense/\lab in{1/1/同向,-1/-1/反向}{\node[left]at(-1,\y){\lab};\fill(0,\y)circle(.04);\fill(4,\y)circle(.04);\draw[vector](-.6,\y)--(.6,\y)node[above]{$\vect p_A$};\draw[vector]({4-.6*\sense},\y)--({4+.6*\sense},\y)node[above]{$\vect p_B$};\draw[<->](0,\y-.5)--(4,\y-.5)node[midway,below]{$d$};}
+}{两偶极矩大小相等，中心连线相同；比较取向变化而不是偶极矩大小变化}}
+\newcommand{\FullFourteenPerpendicularQ}{\FullFourteenFigure{
+\draw[axis](-2,0)--(3,0)node[right]{$x$};\draw[axis](0,-2)--(0,2.2)node[above]{$y$};\draw[vector](0,.6)--(0,-.8)node[left]{$\vect p=-p\uvec y$};\draw[vector](1.2,1.2)--(2.7,1.2)node[midway,above]{$E_0\uvec x$};\node at(.5,-2.8){在 $xy$ 平面求零点；局部展开仍保留第三方向 $z$};
+}{固定偶极与匀强场彼此垂直；零点位置、主轴与稳定性均待求}}
+\newcommand{\FullFourteenRodS}{\FullFourteenFigure{
+\draw[thick](-2.1,0)--(2.1,0);\draw[axis](-2.6,0)--(2.7,0)node[right]{$x$};\foreach\x in{-1.2,1.2}{\fill(\x,0)circle(.04);\draw[guide](\x,0)--(0,1.8);}\fill(0,1.8)circle(.04)node[left]{$P$};\draw[vector](0,1.8)--(-.72,2.88)node[left]{$\dd\vect E_+$};\draw[vector](0,1.8)--(.72,2.88)node[right]{$\dd\vect E_-$};\draw[vector](0,1.8)--(0,3.8)node[above]{$\dd E_y$之和};\node[below]at(-1.2,0){$-x$};\node[below]at(1.2,0){$x$};\node[right,align=left]at(3,1.5){两元电量均为 $\lambda\dd x$\\横向分量抵消\\纵向投影 $a/\sqrt{x^2+a^2}$};
+}{对称源元产生的电场在场点处相加；几何投影保留到垂直分量积分中}}
+\newcommand{\FullFourteenDiskS}{\FullFourteenFigure{
+\begin{axis}[width=5.7cm,height=4cm,axis lines=left,xmin=-3,xmax=3,ymin=0,ymax=1.2,xlabel={$z/R$},ylabel={$2\varepsilon_0\varphi/(\sigma R)$}]
+\addplot[Blue,thick,domain=-3:3,samples=130]{sqrt(1+x*x)-abs(x)};\end{axis}
+\begin{axis}[xshift=6.8cm,width=5.7cm,height=4cm,axis lines=left,xmin=-3,xmax=3,ymin=-1.2,ymax=1.2,xlabel={$z/R$},ylabel={$2\varepsilon_0E_z/\sigma$}]
+\addplot[Blue,thick,domain=-3:-.001,samples=60]{-1-x/sqrt(1+x*x)};\addplot[Blue,thick,domain=.001:3,samples=60]{1-x/sqrt(1+x*x)};\addplot[only marks,mark=o]coordinates{(0,-1)(0,1)};\end{axis}
+}{圆盘轴线电势为连续偶函数，电场为有跳变的奇函数；盘面左右极限与绝对值求导一致}}
+\newcommand{\FullFourteenCavityS}{\rTwoFourteenFigure{cavity}{两完整球的内场线性项相消，留下与位置无关、沿两球心连线的场}}
+\newcommand{\FullFourteenResponseS}{\FullFourteenFigure{
+\begin{axis}[width=9cm,height=4.5cm,axis lines=left,xmin=-1.5,xmax=1.5,ymin=-.8,ymax=2.8,xlabel={$u=gx/E_0$},ylabel={各自归一化的轴向力},legend style={at={(.03,.97)},anchor=north west,draw=none,font=\small}]
+\addplot[TextGray,dashed,thick,domain=-1.5:1.5]{1};\addlegendentry{$F_{p,x}/(pg)$}
+\addplot[Blue,thick,domain=-1.5:1.5]{1+x};\addlegendentry{$F_{\alpha,x}/(\alpha gE_0)$}\end{axis}
+\node[align=left]at(11,1.8){诱导偶极的横向力\\$F_y=\alpha g^2y$\\使偏离增大};
+}{固定永久偶极的轴向力不随位置改变，诱导偶极的力随局部场改变；两曲线分别用各自的力尺度归一化}}
+\newcommand{\FullFourteenTiltedS}{\FullFourteenFigure{
+\draw[axis](0,-.3)--(0,3.7)node[above]{$z$};\fill(0,0)circle(.04)node[left]{$A$};\fill(0,2)circle(.04)node[below right]{$B$};\draw[vector](0,0)--(.8,.8)node[right]{$\vect p_A$};\draw[vector](0,2)--(-.8,3.6)node[above left]{$\vect E_A$};\draw[guide](0,2)--(.25,2.125);\draw[vector](.25,2.125)--(-.25,3.125);\draw[TextGray](-.25,3.125)--(.6,3.125);\node[right,align=left]at(.6,3.125){$\vect p_B$\\稳定取向};\node[align=center]at(0,-1.1){$E_{Ax}=-k_{\rm e}p\sin\theta/z^3$\\$E_{Az}=2k_{\rm e}p\cos\theta/z^3$};
+\begin{axis}[xshift=5.3cm,width=6cm,height=4.2cm,axis lines=left,xmin=-1,xmax=1,ymin=-1.1,ymax=-.3,xlabel={偏角 $\eta$/rad},ylabel={$U/(pE_A)$}]
+\addplot[Blue,thick,domain=-1:1]{-cos(deg(x))};\addplot[TextGray,dashed,domain=-1:1]{-1+x*x/2};\end{axis}
+}{左图示例取极角四十五度，B的稳定方向沿A产生的场；右图在同一能量尺度比较精确取向势与二阶近似}}
+\newcommand{\FullFourteenPolarizedEnergyS}{\rTwoFourteenFigure{polarfield}{给定均匀极化球的内部退极化场与外部偶极场；本图的极轴取水平方向}
+\FullFourteenFigure{\fill[PaleBlue](0,0)rectangle(2,1);\fill[PaleGold](2,0)rectangle(6,1);\draw[thick](0,0)rectangle(6,1);\draw[thick](2,0)--(2,1);\node at(1,.5){球内 $1/3$};\node at(4,.5){球外 $2/3$};\node at(3,1.8){完整自能 $U=P^2V/(6\varepsilon_0)$};}{同一总能量中的空间分配；球外部分不能因那里没有电荷而删去\label{full:c14:polar-energy}}}
+\newcommand{\FullFourteenRingLineS}{\FullFourteenFigure{
+\begin{axis}[width=9cm,height=4.5cm,axis lines=left,xmin=0,xmax=5,ymin=0,ymax=1.1,xlabel={$u=z/R$},ylabel={归一化积分核},legend style={at={(.98,.98)},anchor=north east,draw=none,font=\small}]
+\addplot[Blue,thick,domain=0:5,samples=100]{x/(1+x*x)^1.5};\addlegendentry{力：$u/(1+u^2)^{3/2}$}
+\addplot[TextGray,dashed,domain=0:5,samples=100]{1/sqrt(1+x*x)};\addlegendentry{能量：$1/\sqrt{1+u^2}$}\end{axis}
+}{两积分都沿半无限线，但远端分别按平方反比和一次反比衰减，故只有合力收敛}}
+\newcommand{\FullFourteenSaddleS}{\FullFourteenFigure{
+\foreach\y/\lab/\sgn in{2/x/1,0/y/1,-2/z/-1}{\draw[axis](-2,\y)--(2,\y)node[right]{$\lab$};\fill(0,\y)circle(.04);\foreach\s in{-1,1}{\draw[vector]({\s*1.3},\y+.3)--({\s*(1.3-.8*\sgn)},\y+.3);}}\node[right,align=left]at(3,0){图示 $q>0$ 的受力\\$x,y$ 方向恢复\\$z$ 方向失稳\\$q<0$ 时全部反向};
+}{同一个零场点在不同方向具有相反的势能曲率；约束去掉失稳方向才可能留下稳定运动}}
+\newcommand{\FullFourteenArcS}{\FullFourteenFigure{
+\draw[axis](-2.3,0)--(2.8,0)node[right]{$x$};\draw[Blue,thick](2,0)arc(0:65:2);\draw[Blue,thick](2,0)arc(0:-65:2);\foreach\s in{-1,1}{\coordinate(Q)at({2*cos(45)},{\s*2*sin(45)});\fill(Q)circle(.04);\draw[guide](Q)--(0,0);\draw[vector](0,0)--({-.75*cos(45)},{-\s*.75*sin(45)});}\draw[vector](0,0)--(-1.8,0)node[above]{$\vect E$};\node[right,align=left]at(3,.4){$\dd q=\lambda R\dd\psi$\\横向源角 $\pm\psi$\\$y$ 分量抵消\\$x$ 分量均指向负侧};
+}{源点矢径与圆心处电场方向相反；垂直于角平分线的分量相消，沿负轴的分量相加}}
+\newcommand{\FullFourteenThickShellS}{\FullFourteenFigure{
+\begin{axis}[width=9cm,height=4.5cm,axis lines=left,xmin=0,xmax=2,ymin=0,ymax=.45,xlabel={$r/b$},ylabel={各自归一化的场与势},legend style={at={(.98,.98)},anchor=north east,draw=none,font=\small}]
+\addplot[Blue,thick,domain=0:.5]{0};\addlegendentry{$E_r\varepsilon_0/(\rho b)$}
+\addplot[Blue,thick,forget plot,domain=.5:1]{(x-.125/(x*x))/3};\addplot[Blue,thick,forget plot,domain=1:2]{.875/(3*x*x)};
+\addplot[TextGray,dashed,domain=0:.5]{.375};\addlegendentry{$\varphi\varepsilon_0/(\rho b^2)$}
+\addplot[TextGray,dashed,forget plot,domain=.5:1]{(1.5-x*x/2-.125/x)/3};\addplot[TextGray,dashed,forget plot,domain=1:2]{.875/(3*x)};\draw[guide](axis cs:.5,0)--(axis cs:.5,.42);\draw[guide](axis cs:1,0)--(axis cs:1,.42);\end{axis}
+}{示例取内外半径比二分之一；空腔是零场常势，两个边界的势与场均连续}}
+\newcommand{\FullFourteenQuadrupoleS}{\FullFourteenFigure{
+\begin{axis}[width=9cm,height=4.2cm,axis lines=left,xmin=0,xmax=180,ymin=-1.3,ymax=2.4,xlabel={极角 $\theta$/度},ylabel={$r^3\varphi/(k_{\rm e}qa^2)$},xtick={0,54.7356,90,125.2644,180},xticklabels={0,54.7,90,125.3,180}]
+\addplot[Blue,thick,domain=0:180,samples=120]{3*cos(x)^2-1};\addplot[only marks]coordinates{(54.7356,0)(125.2644,0)};\end{axis}
+}{远场领头项的角因子；轴向与赤道方向符号不同，两个特殊角度的四极贡献也消失}}
+\newcommand{\FullFourteenOriginS}{\FullFourteenFigure{
+\foreach\y in{1,-1}{\draw[axis](-3,\y)--(3.4,\y);\fill(-2,\y)circle(.05)node[above]{$-q$};\fill(2,\y)circle(.05)node[above]{$2q$};}\node[right]at(3.4,1){$x$};\node[below]at(-2,1){$-a$};\node[below]at(0,1){$O$};\node[below]at(2,1){$a$};\node[right]at(3.4,-1){$x'$};\node[below]at(-2,-1){$-2a$};\node[below]at(2,-1){$O':0$};\draw[guide](2,-1.5)--(2,1.5);\node at(0,2.2){物理电荷未移动，$x'=x-a$};\node at(0,-2.2){$p_x'=p_x-Q_{\rm tot}a=3qa-qa=2qa$};
+}{同一电荷分布在两套原点下的坐标；净电量使偶极矩含原点平移项}}
+\newcommand{\FullFourteenRingOscS}{\FullFourteenFigure{
+\draw[Blue,thick](0,0)ellipse(1.6 and .5);\draw[axis](0,-1.5)--(0,2.3)node[above]{$z$};\fill(0,1.1)circle(.05)node[right]{$-q$};\draw[vector](0,1.1)--(0,.35)node[left]{$F_z$};\draw[vector](.4,0)--(1.3,0)node[above]{$F_s$};\node[right,align=left]at(2.5,.5){近中心：\\$F_z=-k_{\rm e}Qqz/R^3$\\$\vect F_s=+k_{\rm e}Qq\vect s/(2R^3)$\\轴线约束阻止横向失稳};
+}{负电荷沿环轴受到恢复力，在环平面内却受到离心方向的线性力}}
+\newcommand{\FullFourteenBallEnergyS}{\FullFourteenFigure{
+\fill[PaleBlue](0,0)rectangle(1,1.2);\fill[PaleGold](1,0)rectangle(6,1.2);\draw[thick](0,0)rectangle(6,1.2);\draw[thick](1,0)--(1,1.2);\node[above]at(.5,1.3){球内};\node[above]at(3.5,1.3){球外};\node at(.5,.6){$1/6$};\node at(3.5,.6){$5/6$};\node at(3,2.5){$U=3k_{\rm e}Q^2/(5R)$};\node at(3,-.9){两段长度按实际场能比例绘制};
+}{相同球外场占去均匀体球自能的六分之五；球内能量是其余六分之一}}
+\newcommand{\FullFourteenContractionS}{\FullFourteenFigure{
+\begin{axis}[width=5.7cm,height=4cm,axis lines=left,xmin=.45,xmax=1.05,ymin=0,ymax=2.4,xlabel={$r/R$},ylabel={$U(r)/U(R)$},xtick={.5,1}]
+\addplot[Blue,thick,domain=.5:1]{1/x};\addplot[only marks]coordinates{(.5,2)(1,1)};\end{axis}
+\begin{axis}[xshift=6.8cm,width=5.7cm,height=4cm,axis lines=left,xmin=.45,xmax=1.05,ymin=0,ymax=18,xlabel={$r/R$},ylabel={$p_E(r)/p_E(R)$},xtick={.5,1},ytick={1,8,16}]
+\addplot[Blue,thick,domain=.5:1,samples=100]{1/x^4};\addplot[only marks]coordinates{(.5,16)(1,1)};\end{axis}
+}{固定电量收缩时场能与压力都上升，但分别按半径一次反比和四次反比变化}}
+\newcommand{\FullFourteenRadialPolarS}{\FullFourteenFigure{
+\draw[thick,fill=PaleBlue](0,0)circle(1.6);\foreach\a in{0,60,120,180,240,300}{\node at(\a:1.8){$+$};\draw[vector](\a:1.2)--(\a:.4);}\node at(0,0){$-3\beta$};\node[right,align=left]at(2.7,.3){面密度 $+\beta R$\\球内 $\vect E=-\beta\vect r/\varepsilon_0$\\球外 $\vect E=0$\\$\varphi(R)=0$};
+}{径向外向极化产生负体电荷与正面电荷；两者总量抵消，球内电场却不为零}}
+\newcommand{\FullFourteenCavityFieldS}{\FullFourteenFigure{
+\draw[vector](0,0)--(0,2)node[midway,left]{$E_{\rm mac}=20.000$};\draw[vector](0,2)--(0,3.12941)node[midway,left]{$P/(3\varepsilon_0)=11.2941$};\draw[vector](3,0)--(3,3.12941)node[midway,right]{$E_{\rm cavity}=31.2941$};\draw[guide](0,0)--(3,0)(0,3.12941)--(3,3.12941);\node at(1.5,-.8){数值单位kV/m，长度一单位10 kV/m};
+}{球腔修正与宏观场同向相加；图中表示同一电场单位下的矢量长度}}
+\newcommand{\FullFourteenCoaxialS}{\FullFourteenFigure{
+\foreach\y/\sg/\lab in{1.6/1/同向,-1.6/-1/反向}{\node[left]at(-1,\y){\lab};\fill(0,\y)circle(.04)node[below]{$A$};\fill(4,\y)circle(.04)node[below]{$B$};\draw[vector](-.5,\y+.5)--(.5,\y+.5);\draw[vector]({4-.5*\sg},\y+.5)--({4+.5*\sg},\y+.5);\draw[vector](0,\y)--({\sg},\y);\draw[vector](4,\y)--({4-\sg},\y);}\node[right,align=left]at(5,1.6){$U=-2k_{\rm e}p^2/d^3$\\相互吸引};\node[right,align=left]at(5,-1.6){$U=+2k_{\rm e}p^2/d^3$\\相互排斥};\node at(2,-2.8){上方小箭头为偶极矩，中心箭头为受力};
+}{间距求导保持偶极取向和大小不变；改变一个偶极的方向同时改变能量和轴向力的符号}}
+\newcommand{\FullFourteenSectorsS}{\FullFourteenFigure{
+\draw[fill=PaleBlue,Blue](0,0)--(30:2.4)arc(30:-30:2.4)--cycle;\draw[fill=PaleBlue,Blue](0,0)--(150:1.6)arc(150:210:1.6)--cycle;\fill[white](0,0)circle(.3);\draw[guide](0,0)circle(.3);\draw[axis](-2.2,0)--(3,0)node[right]{$x$};\node[above]at(1.4,.4){$b$};\node[above]at(-1,.3){$a$};\node at(0,.8){共同截去 $s<\delta$};\draw[vector](1,-1.4)--(-1,-1.4)node[midway,below]{$E_{x,+}=-2k_{\rm e}\sigma\sin(\theta/2)\ln(b/\delta)$};\draw[vector](-1,-2.7)--(1,-2.7)node[midway,below]{$E_{x,-}=+2k_{\rm e}\sigma\sin(\theta/2)\ln(a/\delta)$};
+}{两个单独发散的有符号分量采用相同圆形截断后相加；对数差只留下半径之比}}
+\newcommand{\FullFourteenTwoLinesS}{\FullFourteenFigure{
+\begin{axis}[width=8.5cm,height=4.2cm,axis lines=middle,xmin=-1.1,xmax=1.1,ymin=-4,ymax=4,xlabel={$y/h$},ylabel={$\varphi/(2k_{\rm e}\lambda)$},xtick={-1,0,1}]
+\addplot[Blue,thick,domain=-.96:.96,samples=130]{ln((1+x)/(1-x))};\end{axis}
+}{两线横截面取在上下距离各为h处，沿垂直平分线方向的势为距离比的对数；中面是指定零势参考}}
+\newcommand{\FullFourteenHemisphereS}{\FullFourteenFigure{
+\draw[Blue,thick](-1.8,0)arc(180:0:1.8);\draw[guide](-1.8,0)--(1.8,0);\draw[axis](0,-1.6)--(0,2.3)node[above]{$z$};\foreach\sg in{-1,1}{\coordinate(P)at({\sg*1.272792},1.272792);\fill(P)circle(.04);\draw[guide](P)--(0,0);\draw[vector](0,0)--({-\sg*.65},-.65);}\draw[vector](0,0)--(0,-1.4)node[right]{$\vect E$};\node[right,align=left]at(2.5,.6){环形角带 $\sin\theta\dd\theta$\\竖直投影 $-\cos\theta$\\薄壳按 $\sigma$ 积分\\体球另按 $\rho\dd r$ 分层};
+}{对称角带消去横向分量；中心场沿负极轴，体球的径向层仍有独立积分权重}}
+\newcommand{\FullFourteenScatteringS}{\rTwoFourteenFigure{scattering}{用于辐射积分的零阶保守轨道；极角零点随后选在近心点方向，不能把入射方向当成该极角零点}}
+\newcommand{\FullFourteenRadiationS}{\FullFourteenFigure{\node[draw,fill=PaleBlue](a)at(0,0){入射动能 $mv_0^2/2$};\node[draw](b)at(7,0){出射动能 $mv_{\rm out}^2/2$};\draw[vector](a)--(b);\draw[vector](3.4,0)--(3.4,-1.6)node[below]{$\Delta E_{\rm rad}>0$};\node at(3.5,1.2){两端无穷远势能均为零};}{辐射带走能量后出射速率降低；弱损失近似以零阶轨道计算流失量\label{full:c14:scattering-energy}}}
+\newcommand{\FullFourteenInducedScatterS}{\FullFourteenFigure{
+\draw[thick,fill=PaleBlue](0,0)circle(.7);\node at(0,-1.1){中性导体球};\fill(4,1.4)circle(.05)node[right]{$q<0$};\draw[guide](0,0)--(4,1.4);\node at(1.7,1.3){$r\gg R$};\draw[vector](0,0)--(.6,.21);\draw[TextGray](.3,.105)--(-1.2,.7);\node[left]at(-1.2,.7){$\vect p_{\rm ind}$};\draw[vector](4,1.4)--(2.4,.84);\node at(3.3,.65){$\vect F$};\draw[guide](-2,2.7)--(5,2.7);\draw[vector](-1.8,2.7)--(-.5,2.7)node[midway,above]{$v_0$};\draw[<->](-2,0)--(-2,2.7)node[midway,left]{$b$};\node at(1,-2){诱导能 $-k_{\rm e}q^2R^3/(2r^4)$，受力恒为吸引};
+}{中性导体仍响应带电质点；图中诱导偶极箭头按负入射电荷示例，吸引方向不随电荷正负改变}}
+\newcommand{\FullFourteenTrihedronBody}[1]{\begin{tikzpicture}[font=\small,x={(1cm,.15cm)},y={(.5cm,-.35cm)},z={(0cm,-1cm)}]
+\pgfmathsetmacro{\ta}{45}\pgfmathsetmacro{\tb}{acos((3*cos(\ta)^2-1)/2)}
+\coordinate(O)at(0,0,0);\fill(O)circle(.04)node[above left]{$O$};
+\foreach\j/\ang in{0/0,1/120,2/240}{\coordinate(U\j)at({2.2*sin(\ta)*cos(\ang)},{2.2*sin(\ta)*sin(\ang)},{2.2*cos(\ta)});\draw[Blue,thick](O)--(U\j);\node[below]at(U\j){$\vect u_{\j}$};}
+\foreach\aa/\bb in{0/120,120/240,240/360}{
+\draw[Blue,thick,postaction={decorate},decoration={markings,mark=at position .6 with{\ifnum#1=1\arrow{Latex}\fi}}]
+plot[domain=0:1,samples=40,variable=\t]
+({2.2*sin(\ta)*(sin((1-\t)*\tb)*cos(\aa)+sin(\t*\tb)*cos(\bb))/sin(\tb)},
+{2.2*sin(\ta)*(sin((1-\t)*\tb)*sin(\aa)+sin(\t*\tb)*sin(\bb))/sin(\tb)},
+{2.2*cos(\ta)*(sin((1-\t)*\tb)+sin(\t*\tb))/sin(\tb)});}
+\draw[axis](O)--(0,0,3.2)node[below]{$z$};\node[right,align=left]at(3,0,1){三棱真实极角均为 $\alpha$\\方位角间隔 $2\pi/3$\\三段边界均为大圆弧};
+\ifnum#1=1\draw[vector](O)--(0,0,-1)node[above]{$\vect E(O)$};\node[right,align=left]at(3,0,2.8){边界取向对应球面外法线\\每弧圆心角为 $\beta$};\else\node[left]at(-.8,0,.7){$R$};\node[right]at(1,0,1){$\rho>0$};\fi
+\end{tikzpicture}}
+\newcommand{\FullFourteenTrihedronS}{\FullFourteenRawFigure{\FullFourteenTrihedronBody{1}}{将三棱方向投影到单位球并沿大圆弧取边界积分；示例极角四十五度，绘图采用同一三维投影}}

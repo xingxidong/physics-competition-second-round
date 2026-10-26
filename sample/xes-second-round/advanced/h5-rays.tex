@@ -1,0 +1,38 @@
+\section{变折射率中的光线与费马原理}
+光线是短波极限中的能量传播路径。在透明、静止、各向同性介质中，固定频率下折射率为$n(r)>0$，
+光程泛函为$\mathcal S[\gamma]=\int_\gamma n\,\dd s$。费马原理要求真实路径的一阶变分为零；
+它是驻值条件，不能把经过焦散后的所有路径都说成最短路径。
+设$t=\dd r/\dd s$为单位切向量，固定端点的变分给出
+\[
+ \delta\mathcal S=\int_\gamma
+ \left[\nabla n-\frac{\dd}{\dd s}(nt)\right]\cdot\delta r\,\dd s=0,
+ \qquad \frac{\dd}{\dd s}(nt)=\nabla n .
+\]
+切向分量只是$\dd n/\dd s=t\cdot\nabla n$；法向分量
+$n\,\dd t/\dd s=(I-tt)\nabla n$才决定弯曲。
+因此光线朝折射率较大的一侧弯曲，但曲率由梯度的\emph{横向投影}决定。
+若$n=n(y)$，取$\theta$为光线与$y$轴夹角，则$p_x=nt_x=n\sin\theta$守恒；
+对于图\ref{h5:fig:t01}的$y(x)$，
+\[
+ \frac{n(y)}{\sqrt{1+y'^2}}=p_x,\qquad
+ y'^2=\frac{n(y)^2}{p_x^2}-1 .
+\]
+平方后失去上行、下行符号，转向点要按连续切向量接回。
+\Ofig{t01}{
+\foreach \y in {0,.6,1.2,1.8}{\draw[RuleGray](-.2,\y)--(4.3,\y);}
+\draw[DeepBlue,thick]plot[domain=0:4,samples=45](\x,{.12*(\x-1)^2+.25});
+\draw[->](1.8,.33)--(2.7,.55)node[right]{$t$};
+\draw[->](.4,.2)--(.4,1.5)node[above]{$\nabla n$};
+\node[right,align=left]at(5,1){$p_x=n t_x$\\水平平移对称性};
+}{分层介质中只有切向动量分量守恒，局部折射定律随光线连续延伸。}
+更一般的光力类比来自重新参数化：令$\dd s/\dd\tau=n$，于是
+$\dot r=nt,\ \ddot r=n\nabla n=-\nabla V$，其中$V=-n^2/2$、辅助质量取1。
+辅助运动能量$\dot r^2/2+V=0$。$\tau$不是物理时间，$|\dot r|=n$也不是光速；
+真正传播时间为$\int n\,\dd s/c$。静止介质中频率不变，相速度$c/n$可以随位置改变。
+球对称时$r\times nt$守恒，光线位于平面内，$nr\sin\theta=L$。
+例如$n^2=n_0^2(2a/r-1)$对应固定负能量的Kepler轨道；它只在$0<r<2a$为正。
+这种类比保留轨迹，不能把辅助粒子的动能当成光的能量。
+\input{advanced/h5-e01.tex}
+\input{advanced/h5-e02.tex}
+\input{advanced/h5-e03.tex}
+\input{advanced/h5-e04.tex}

@@ -1,0 +1,458 @@
+\section{训练提示与详细解答}\label{r2ch20:solutions}
+\subsection*{练\ref{r2ch20:pr:01}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:01}
+
+\ACPrS{1}
+从题设图~\ref{full:c20:q:pr:01}可见，负载的上端电压与流入该端的电流采用关联方向，两相量的夹角才是功率因数角。下面结合解答图~\ref{full:c20:s:pr:01}列式计算。
+
+先把阻抗化为极坐标，$|Z|=\sqrt{3^2+4^2}=5\,\Omega$、$\beta=\arctan(4/3)=53.130^\circ$。相量相除时模相除、角相减，因此
+\[
+ \underline I=\frac{10\e^{\ii30^\circ}}{5\e^{\ii53.130^\circ}}
+ =2\e^{-\ii23.130^\circ}\,\mathrm A.
+\]
+图中的两箭头各自按有效值归一，所以还原瞬时量时都应乘$\sqrt2$：$u=10\sqrt2\cos(\omega t+30^\circ)\,\mathrm V$、$i=2\sqrt2\cos(\omega t-23.130^\circ)\,\mathrm A$。导纳须对整个复数求倒数，乘分母的共轭得$Y=(3-4\ii)/25=(0.12-0.16\ii)\,\mathrm S$。电阻只取阻抗的实部，故$P=|\underline I|^2\operatorname{Re}Z=2^2\times3=12\,\mathrm W$；用$UI\cos\beta=10\times2\times(3/5)$独立核对也得12 W。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:02}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:02}
+
+\ACPrS{2}
+从题设图~\ref{full:c20:q:pr:02}可见，并联漏电导与电容的端电压相同，等效串联模型应保持整个端口阻抗相等。下面结合解答图~\ref{full:c20:s:pr:02}列式计算。
+
+并联支路的总电流为$\underline I=(G+\ii\omega C_p)\underline U$。把端口阻抗有理化，并与串联式逐项比较：
+\[
+ Z=\frac{G-\ii\omega C_p}{G^2+\omega^2C_p^2}
+ =R_s-\frac{\ii}{\omega C_s}.
+\]
+实部相等给出$R_s$，虚部相等给出$1/(\omega C_s)=\omega C_p/(G^2+\omega^2C_p^2)$，因此
+\[
+ R_s=\frac{G}{G^2+\omega^2C_p^2},\qquad
+ C_s=\frac{G^2+\omega^2C_p^2}{\omega^2C_p},\qquad
+ \tan\varepsilon=\omega C_sR_s=\frac{G}{\omega C_p}.
+\]
+当$G\to0$时$R_s\to0,C_s\to C_p$。非零漏电导下串联参数显式依赖频率，此等效只约束选定频率的端口相量；直流漏电不能由同一个有限串联电容的直流稳态再现。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:03}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:03}
+
+\ACPrS{3}
+从题设图~\ref{full:c20:q:pr:03}可见，两支路跨接同一电压，故应先相加复功率，再用该共同电压还原干路电流。下面结合解答图~\ref{full:c20:s:pr:03}列式计算。
+
+复功率相加得$\mathcal S=800+200\ii\,\mathrm{VA}$。取$\underline U=100\,\mathrm V$，由$\mathcal S=\underline U\underline I^*$得$\underline I=8-2\ii\,\mathrm A$。因此$S=\sqrt{800^2+200^2}=824.621\,\mathrm{VA}$，功率因数$800/S=0.97014$，电流滞后。两个原视在功率分别为500 VA和$\sqrt{290000}$ VA，其和并非总视在功率。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:04}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:04}
+
+\ACPrS{4}
+从题设图~\ref{full:c20:q:pr:04}可见，三条支路上的电压相同，电感与电容的正交电流可在干路相消。下面结合解答图~\ref{full:c20:s:pr:04}列式计算。
+
+以共同电压$\underline U=100\,\mathrm V$为实轴，逐支路使用$\underline I_j=\underline U/Z_j$：
+\[
+ \underline I_R=\frac{100}{50}=2,\qquad
+ \underline I_L=\frac{100}{20\ii}=-5\ii,\qquad
+ \underline I_C=\frac{100}{-25\ii}=4\ii\quad(\mathrm A).
+\]
+图中各箭头均向下只是参考正向；$-\ii$与$+\ii$表示两支路反向的正交相位。由节点电流关系，干路$\underline I=2-\ii\,\mathrm A$、$I=\sqrt5\,\mathrm A$。总复功率为$\underline U\underline I^*=100(2+\ii)=200+100\ii\,\mathrm{VA}$，所以$P=200\,\mathrm W$、$Q_{\rm r}=100\,\mathrm{var}$。也可分别算$Q_L=100^2/20=500\,\mathrm{var}$、$Q_C=-100^2/25=-400\,\mathrm{var}$后相加。只有电阻消耗有功；干路电流小于某一支路电流符合复相量的矢量相加。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:05}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:05}
+
+\ACPrS{5}
+从题设图~\ref{full:c20:q:pr:05}可见，串联电流决定磁能，电容电压决定电能；谐振时二者交替变化而总储能不变。下面结合解答图~\ref{full:c20:s:pr:05}列式计算。
+
+\[
+\omega_0=\frac1{\sqrt{LC}}=5000\,\mathrm{s^{-1}},\quad I=\frac UR=0.1\,\mathrm A,\quad
+ \mathcal Q=10,\quad U_L=U_C=10\,\mathrm V.
+\]
+其中$\mathcal Q=\omega_0L/R=10$，$U_L=I\omega_0L=10\,\mathrm V$、$U_C=I/(\omega_0C)=10\,\mathrm V$。与图中储能曲线一致，取$i=\sqrt2I\sin\omega_0t$，则$q=-(\sqrt2I/\omega_0)\cos\omega_0t$，从而
+\[
+ W_B=\tfrac12Li^2=LI^2\sin^2\omega_0t,\qquad
+ W_E=\frac{q^2}{2C}=LI^2\cos^2\omega_0t.
+\]
+两者逐时相加得$W=LI^2=2.0\times10^{-4}\,\mathrm J$。电阻有功功率$I^2R=0.1\,\mathrm W$，周期$2\pi/5000$ s，故每周期损失$\Delta W=I^2R(2\pi/\omega_0)=1.25664\times10^{-4}\,\mathrm J$，代回$2\pi W/\Delta W$得到10。受迫稳态中电源不断补充损耗，因此这个恒定总储能与每周期有正损耗相容。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:06}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:06}
+
+\ACPrS{6}
+从题设图~\ref{full:c20:q:pr:06}可见，输出跨在$R$两端，分压式的分子应是$R$，而非电容阻抗。下面结合解答图~\ref{full:c20:s:pr:06}列式计算。
+
+复分压给$H=R/[R+1/(\ii\omega C)]=\ii x/(1+\ii x)$，$x=\omega RC$。于是$|H|=x/\sqrt{1+x^2}$、$\arg H=\pi/2-\arctan x$。截止角频率$\omega_c=1/(RC)$；该处$H=(1+\ii)/2$，增益$1/\sqrt2$，超前$45^\circ$。低频时电容阻抗很大，电流及电阻端电压均趋于零；输出约为$RC\dot u_{\rm in}$，这一微分近似只适用于$\omega RC\ll1$。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:07}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:07}
+
+\ACPrS{7}
+从题设图~\ref{full:c20:q:pr:07}可见，两行都采用向右的串联电流，第二线圈点位的翻转只改变互感交叉项。下面结合解答图~\ref{full:c20:s:pr:07}列式计算。
+
+$M=k\sqrt{L_1L_2}=3\,\mathrm{mH}$。串联同向磁通对应两电流同时流入各自同名端，$L_+=L_1+L_2+2M=19\,\mathrm{mH}$；反向为$L_-=7\,\mathrm{mH}$。两者均正。一般$L_1+L_2-2|M|\ge(\sqrt{L_1}-\sqrt{L_2})^2\ge0$，这比只核对本题数值更能说明无源线圈不产生负磁能。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:08}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:08}
+
+\ACPrS{8}
+从题设图~\ref{full:c20:q:pr:08}可见，电感之后的输出节点与电容相接，添加$R_L$后必须保留新增的输出分流。下面结合解答图~\ref{full:c20:s:pr:08}列式计算。
+
+输出开路时仅电容支路，故$H=Z_C/(Z_L+Z_C)=1/(1-\omega^2LC)$。接$R_L$后，输出节点方程为
+\[
+ \frac{\underline U_{\rm in}-\underline U_o}{\ii\omega L}
+ =\left(\frac1{R_L}+\ii\omega C\right)\underline U_o,
+ \quad H=\frac1{1-\omega^2LC+\ii\omega L/R_L}.
+\]
+在$\omega_0$前式分母为零，是有界稳态不存在的信号。无负载时方程$LC\ddot u_C+u_C=U_m\cos\omega_0t$有随时间增长的特解$u_{C,p}=(U_m\omega_0t/2)\sin\omega_0t$。有限$R_L$提供耗散，消除该理想奇点；开路极限须与长时间极限区别。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:09}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:09}
+
+\ACPrS{9}
+从题设图~\ref{full:c20:q:pr:09}可见，第一节点向第二级供给的电流$I_{12}$不为零，两级之间没有理想缓冲。下面结合解答图~\ref{full:c20:s:pr:09}列式计算。
+
+在图\ref{r2ch20:fig:p09flow}中，以底线为参考电势，电流沿箭头取正。第一节点流入电流还要供给第二级，故
+\[
+ I_{01}=\frac{V_{\rm in}-V_1}{R},\quad
+ I_{12}=\frac{V_1-V_2}{R},\quad I_{Cj}=sCV_j,
+ \qquad I_{01}=I_{C1}+I_{12},\quad I_{12}=I_{C2}.
+\]
+\ACFigure{r2ch20:fig:p09flow}{\ACNodeCurrents}{练20.9的节点电流分解。连接第二级后，节点1新增电流$I_{12}$；输出开路只表示节点2没有额外负载。}
+令$x=sRC$，将图中的两条节点关系各乘$R$，得到$(2+x)V_1-V_2=V_{\rm in}$、$-V_1+(1+x)V_2=0$。第二式给$V_1=(1+x)V_2$，代入第一式得$[(2+x)(1+x)-1]V_2=V_{\rm in}$，因此
+\[
+ H(s)=\frac1{1+3sRC+(sRC)^2}.
+\]
+直接相乘单级空载传递函数会得到分母$1+2sRC+(sRC)^2$，少计了第二级对第一级的负载。只有在级间加入理想缓冲，使其输入阻抗无限大、输出阻抗为零时，空载单级传递函数才可这样相乘。两种电路的直流增益均为1，高频均为二阶下降，但中间频段不同。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:10}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:10}
+
+\ACPrS{10}
+从题设图~\ref{full:c20:q:pr:10}可见，输出只取电容电压，电流峰的频率条件不能代替电容分压函数的极值条件。下面结合解答图~\ref{full:c20:s:pr:10}列式计算。
+
+令$x=\omega/\omega_0$，分母$D=(1-x^2)^2+x^2/\mathcal Q^2$满足$D'=2x[2x^2-2+1/\mathcal Q^2]$。有正频率内部极小点须$\mathcal Q>1/\sqrt2$，此时$x_C^2=1-1/(2\mathcal Q^2)$，代回得
+\[
+ |H_C|_{\max}=\frac{\mathcal Q}{\sqrt{1-1/(4\mathcal Q^2)}}.
+\]
+当$\mathcal Q=1/2$时$D=(1+x^2)^2$，故$|H_C|=1/(1+x^2)$，从直流值1单调下降，没有正频率共振峰。品质因数小于1也可定义，并不保证放大。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:11}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:11}
+
+\ACPrS{11}
+从题设图~\ref{full:c20:q:pr:11}可见，待测二端口的直流通路与交流奇点分别提供拓扑信息，参数只能在拓扑确定后求出。下面结合解答图~\ref{full:c20:s:pr:11}列式计算。
+
+直流既非断路也非短路，且交流有一个无损串联LC支路奇点，因此拓扑为$R\parallel(L\text{串}C)$。若$R$串在全部电流的路径上，则谐振电流不会出现理想奇点；若$L,C$并联则给出反谐振。直流时LC支路被电容断开，得到$R=1.0\,\mathrm{k}\Omega$。
+
+令$\omega_1=2\pi\times60$、$\omega_0=2\pi\times1000$。60 Hz时$|Y|=0.01\,\mathrm S$，支路电抗为负，且
+\[
+ \frac1{X_1^2}=|Y|^2-\frac1{R^2},\qquad
+ X_1=\omega_1L-\frac1{\omega_1C}
+ =L\frac{\omega_1^2-\omega_0^2}{\omega_1}.
+\]
+从而$|X_1|=100.504\,\Omega$，$L=|X_1|\omega_1/(\omega_0^2-\omega_1^2)\simeq0.96321\,\mathrm{mH}$、$C=1/(\omega_0^2L)\simeq26.298\,\mu\mathrm{F}$。实际线圈电阻、源内阻和仪表负载使电流有限；理想频率处的发散不应被理解为真实元件可以承受无限电流。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:12}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:12}
+
+\ACPrS{12}
+从题设图~\ref{full:c20:q:pr:12}可见，负载被限制在实电阻轴上，电流中仍保留源电抗$X_s$。下面结合解答图~\ref{full:c20:s:pr:12}列式计算。
+
+以电源有效值电动势 $E$ 为参考，负载只有电阻，故电流模平方为 $E^2/[(R_s+R_L)^2+X_s^2]$，负载有功功率为 $P=E^2R_L/[(R_s+R_L)^2+X_s^2]$。对 $R_L$ 求导，
+\[
+ \frac{\dd P}{\dd R_L}=E^2
+ \frac{(R_s+R_L)^2+X_s^2-2R_L(R_s+R_L)}
+ {[(R_s+R_L)^2+X_s^2]^2}
+ =E^2\frac{R_s^2+X_s^2-R_L^2}{[(R_s+R_L)^2+X_s^2]^2}.
+\]
+对通常的 $R_s>0$，导数在 $R_L<z$ 时正、$R_L>z$ 时负，其中 $z=|Z_s|=\sqrt{R_s^2+X_s^2}$，所以唯一最优值为 $R_L=z$。把 $X_s^2=z^2-R_s^2$ 代入分母，$(R_s+z)^2+X_s^2=2z(R_s+z)$，得到
+\[
+ P_{R,\max}=\frac{E^2}{2(R_s+z)},\qquad
+ \frac{P_{R,\max}}{P_{\rm conj,\max}}=\frac{2R_s}{R_s+z}\le1.
+\]
+当$X_s=0$取等号；当$|X_s|\gg R_s$时，纯电阻无法消除源电抗，最大功率相对共轭匹配明显降低。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:13}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:13}
+
+\ACPrS{13}
+从题设图~\ref{full:c20:q:pr:13}可见，输入节点经左电阻及串联$C,R$两支路分流，输出取右电阻两端且没有外接负载。下面结合解答图~\ref{full:c20:s:pr:13}列式计算。
+
+输入电流分成经左侧$R$的支路及经$C,R$的支路，输出开路只表示没有\emph{外接}负载，右侧$R$仍在电路内。由分流得
+\[
+ Z_t=\frac{\underline U_o}{\underline I}
+ =\frac{R^2}{2R+1/(\ii\omega C)}
+ =\frac{\ii\omega CR^2}{1+2\ii\omega RC}.
+\]
+为看清分流过程，串联$C,R$支路的电流为$\underline I_b=\underline I\,R/[2R+1/(\ii\omega C)]$，而$\underline U_o=R\underline I_b$，这就给出上式。分子相位为$\pi/2$、分母相位为$\arctan(2\omega RC)$，所以相位差条件是$2\omega RC=\tan\vartheta$。再取模：
+\[
+ |Z_t|=\frac{\omega CR^2}{\sqrt{1+(2\omega RC)^2}}
+ =\frac R2\frac{\tan\vartheta}{\sqrt{1+\tan^2\vartheta}}
+ =\frac R2\sin\vartheta.
+\]
+由$|Z_t|=\omega M$与$\omega=2\pi\times200\,\mathrm{s^{-1}}$，依次解得
+\[
+ R=\frac{2\omega M}{\sin\vartheta}=251.332\,\Omega,\qquad
+ C=\frac{\tan\vartheta}{2\omega R}=15.8317\,\mathrm{nF}.
+\]
+只匹配了给定频率的开路转移阻抗及指定相位误差，输入阻抗、输出阻抗、负载效应与宽频响应都不一定与真实互感电路一致。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:14}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:14}
+
+\ACPrS{14}
+从题设图~\ref{full:c20:q:pr:14}可见，频谱中的三次电流分量没有同频电压与它交换平均有功，却仍增加电流的均方值。下面结合解答图~\ref{full:c20:s:pr:14}列式计算。
+
+电压只有基波，三次谐波与它相乘的周期平均为零，故$P=UI_1\cos\phi$。电流有效值是$\sqrt{I_1^2+I_3^2}$，所以真实功率因数为
+\[
+ \frac{P}{UI_{\rm rms}}=\frac{I_1}{\sqrt{I_1^2+I_3^2}}\cos\phi.
+\]
+当$\phi=0,I_3=I_1$时，其值为$1/\sqrt2$。此时基波已同相，并联理想电容在纯正弦电压下只增加基波正交电流，不能消除已有的三次谐波电流。若负载电流会随电压波形改变，则还须使用其具体非线性模型。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:15}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:15}
+
+\ACPrS{15}
+从题设图~\ref{full:c20:q:pr:15}可见，可调匝比改变源端所见的$n^2R_L$，两个绕组之间传递的平均功率相等。下面结合解答图~\ref{full:c20:s:pr:15}列式计算。
+
+原边反映电阻$n^2R_L$，按实电阻匹配要求$n^2R_L=R_s$，故$n=\sqrt{R_s/R_L}$。此时原边端电压$E/2$，副边电压$U_L=E/(2n)=(E/2)\sqrt{R_L/R_s}$，负载功率$E^2/(4R_s)$。
+
+变压器只是把固定负载变换为源端最有利的阻抗；原副边功率相等。电源内阻此时也损耗$E^2/(4R_s)$，源输出总功率为两倍负载功率。匝比再增加或减小都会偏离匹配，负载功率反而下降。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:16}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:16}
+
+\ACPrS{16}
+从题设图~\ref{full:c20:q:pr:16}可见，电容电荷和电感电流均从零开始，完整解必须同时满足两个独立初值。下面结合解答图~\ref{full:c20:s:pr:16}列式计算。
+
+记$\gamma=R/(2L)$、$\omega_d=\sqrt{1/(LC)-\gamma^2}$。由稳态电荷的峰值相量
+\[
+ \widehat q=\frac{U_m\e^{\ii\alpha}}{C^{-1}-L\omega^2+\ii R\omega}
+ =Q_s\e^{\ii\beta}
+\]
+得到$q_s(t)=Q_s\cos(\omega t+\beta)$。完整解写成
+\[
+ q=q_s+\e^{-\gamma t}(A\cos\omega_dt+B\sin\omega_dt),
+ \quad A=-Q_s\cos\beta,
+ \quad B=\frac{\omega Q_s\sin\beta+\gamma A}{\omega_d}.
+\]
+具体地，$q(0)=Q_s\cos\beta+A=0$先固定$A$；对完整解求导后在零时刻有$\dot q(0)=-\omega Q_s\sin\beta-\gamma A+\omega_dB=0$，再解出$B$。若要两个自然响应常数同时为零，$A=0$先要求$\cos\beta=0$，此时$B=0$又要求$\sin\beta=0$。因为非平凡驱动下$Q_s>0,\omega>0$，两条件不能同时成立，正如图中两组相位点没有交点。RL只有一个独立初值，故可用一个接通相位消除唯一的指数项；本题有两个独立初值。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:17}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:17}
+
+\ACPrS{17}
+从题设图~\ref{full:c20:q:pr:17}可见，外部电阻与$R\parallel L$串联，电感输出就是并联部分两端的电压。下面结合解答图~\ref{full:c20:s:pr:17}列式计算。
+
+恒等式$\cos^3x=(3\cos x+\cos3x)/4$把输入分成两频。对任意频率$\Omega$，并联阻抗为$R\ii\Omega L/(R+\ii\Omega L)$，再与外部$R$分压，得$H(\Omega)=\ii\Omega L/(R+2\ii\Omega L)$。因此
+\[
+ H(\omega)=\frac{2+\ii}{5},\qquad H(3\omega)=\frac{18+3\ii}{37},
+\]
+\[
+ u_L=E_m\left(\frac3{10}\cos\omega t-\frac3{20}\sin\omega t
+ +\frac9{74}\cos3\omega t-\frac3{148}\sin3\omega t\right).
+\]
+基波振幅为$3E_m/(4\sqrt5)=0.335410E_m$，相位超前$\arctan(1/2)$；三次谐波振幅为$3E_m/(4\sqrt{37})=0.123299E_m$，相位超前$\arctan(1/6)$。将实输出写成$A\cos+B\sin$时，相位角应为$\operatorname{atan2}(-B,A)$。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:18}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:18}
+
+\ACPrS{18}
+从题设图~\ref{full:c20:q:pr:18}可见，并联电容与负载共享恒定端电压，串联电容则与原负载共同分配源电压，两种约束须分别求解。下面结合解答图~\ref{full:c20:s:pr:18}列式计算。
+
+视在功率$S=220\times22=4840\,\mathrm{VA}$，功率因数为0.6。题设明确感性，故$Q_{\rm r}=\sqrt{S^2-P^2}=3872\,\mathrm{var}>0$。同相电流$P/U=13.2\,\mathrm A$，滞后正交分量大小$Q_{\rm r}/U=17.6\,\mathrm A$，即$\underline I=13.2-17.6\ii$ A。等效串联阻抗为$Z=6+8\ii\,\Omega$。
+
+令$k_t=\tan(\arccos0.95)=0.328684$。并联电容保持原负载电压与$P$不变，电源无功变为$Q'=3872-\omega C_pU^2$。功率因数不低于0.95等价于$|Q'|\le Pk_t$，因此
+\[
+ \frac{3872-Pk_t}{\omega U^2}\le C_p\le
+ \frac{3872+Pk_t}{\omega U^2},\qquad
+191.874\,\mu\mathrm{F}\le C_p\le317.422\,\mu\mathrm{F}.
+\]
+下端是仍滞后的0.95，上端是超前的0.95，中间的$C_p=Q_{\rm r}/(\omega U^2)$使基波功率因数为1。
+
+串联电容时总阻抗$6+\ii[8-1/(\omega C_s)]$，条件为$|8-1/(\omega C_s)|\le6k_t$，得
+\[
+ 8-6k_t\le\frac1{\omega C_s}\le8+6k_t,
+ \qquad
+ \frac1{\omega(8+6k_t)}\le C_s\le\frac1{\omega(8-6k_t)},
+\]
+\[
+319.200\,\mu\mathrm{F}\le C_s\le528.061\,\mu\mathrm{F}.
+\]
+保持滞后且恰为0.95应取上端528.061 $\mu\mathrm{F}$。此时$I=220\times0.95/6=34.8333\,\mathrm A$，原负载功率$I^2\times6=7280.17\,\mathrm W$，负载端电压$I|Z|=348.333\,\mathrm V$，均已改变。串联补偿的数学解不能被理解为保持家用负载工作状态的做法；原负载是否仍可由固定$6+8\ii\,\Omega$表示也需要重新判断。并联接法在本题的理想恒压条件下才保持原负载状态。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:19}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:19}
+
+\ACPrS{19}
+从题设图~\ref{full:c20:q:pr:19}可见，磁路长度决定电感，每匝导线长度与导线截面积决定铜阻，三者不能混作同一长度尺度。下面结合解答图~\ref{full:c20:s:pr:19}列式计算。
+
+用磁芯平均磁路近似，$L=\mu_0\mu_rN^2A/\ell_m=(8.37758\times10^{-8})N^2\,\mathrm H$。覆盖低端频率要求$C(500\,\mathrm{kHz})\le300\,\mathrm{pF}$，覆盖高端要求$C(1500\,\mathrm{kHz})\ge30\,\mathrm{pF}$，合起来是
+\[
+337.737\,\mu\mathrm{H}\le L\le375.264\,\mu\mathrm{H},
+ \qquad63.4936\le N\le66.9282.
+\]
+可选64、65或66匝，不要求电容两端点恰好对应频段两端，因为$\sqrt{300/30}>1500/500$。
+
+取65匝，$L=353.953\,\mu\mathrm{H}$。磁芯圆截面半径$\sqrt{A/\pi}$，每匝长$2\sqrt{\pi A}$，故导线直流电阻
+\[
+ R=\frac{\rho_wN\,2\sqrt{\pi A}}{\pi d_w^2/4}
+ =0.0630866\,\Omega.
+\]
+调到$f_0=1151\,\mathrm{kHz}$所需$C=54.0187\,\mathrm{pF}$，处于可调范围内。令$x=1214/1151$，等输入幅值下
+\[
+ \frac{I(1214)}{I(1151)}
+ =\frac1{\sqrt{1+\mathcal Q^2(x-1/x)^2}}
+ =2.31131\times10^{-4},\qquad
+ \mathcal Q=\frac{2\pi f_0L}{R}=4.05754\times10^4.
+\]
+幅值衰减约72.72 dB，这是题设极简损耗模型的结果。该频率下铜的趋肤深度约$61\,\mu\mathrm{m}$，已小于导线半径250 $\mu\mathrm{m}$；磁芯损耗、绕组邻近效应、寄生电容和接收负载也会显著改变带宽，故不能把这个极高品质因数当作真实收音机的预测。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:20}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:20}
+
+\ACPrS{20}
+从题设图~\ref{full:c20:q:pr:20}可见，两个T网络共用输入、输出节点，内部电压$V_a,V_b$虽不相接，仍通过共同端口相互加载。下面结合解答图~\ref{full:c20:s:pr:20}列式计算。
+
+令$s=\ii\omega$，$x=sRC$、$k=C'/C$，中点电压为$V_a,V_b$，输入归一为1，输出为$H$。节点法给
+\[
+ (2+kx)V_a-H=1,\qquad
+ (2x+2)V_b-xH=x,
+\]
+\[
+ (1+x)H-V_a-xV_b=0.
+\]
+若$H=0$，则$V_a=1/(2+kx)$、$V_b=x/[2(1+x)]$，末式要求$2(1+x)+x^2(2+kx)=0$。令$x=\ii y$、$y>0$，实部为$2-2y^2=0$，虚部为$2y-ky^3=0$，所以$y=1,k=2$。
+
+在$k=2$时，前两式可分别解为$V_a=(1+H)/[2(1+x)]$、$V_b=x(1+H)/[2(1+x)]$。将它们代入输出节点式，
+\[
+ (1+x)H=\frac{(1+x^2)(1+H)}{2(1+x)},\qquad
+ [2(1+x)^2-(1+x^2)]H=1+x^2.
+\]
+于是分母为$1+4x+x^2$，得到
+\[
+ C'=2C,\qquad \omega_0=\frac1{RC},\qquad
+ H(s)=\frac{1+(sRC)^2}{1+4sRC+(sRC)^2}.
+\]
+标准分母的$\omega_0/\mathcal Q=4/(RC)$，故$\mathcal Q=1/4$。在陷波频率输出为零，两内部节点及电阻电流并不为零。若源有内阻或输出加负载，传递函数须重新求解；元件失配也使陷波不完全。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:21}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:21}
+
+\ACPrS{21}
+从题设图~\ref{full:c20:q:pr:21}可见，输入端位于首只电感之前，必须选取能量向右传播或电压向右衰减的根。下面结合解答图~\ref{full:c20:s:pr:21}列式计算。
+
+从首节输入端看，首只电感与“电容并联余下相同网络”串联，故$Z=\ii\omega L+[\ii\omega C+1/Z]^{-1}$。两边移项并乘以$\ii\omega CZ+1$，常数项消去后得到$\ii\omega CZ^2+\omega^2LCZ-\ii\omega L=0$；除以$\ii\omega C$，即$Z^2-\ii\omega LZ-L/C=0$。在通带选择实部为正的向外传播根：
+\[
+ Z=\frac{\ii\omega L+\sqrt{4L/C-\omega^2L^2}}2,
+ \quad0<\omega<\omega_c=\frac2{\sqrt{LC}}.
+\]
+在$\omega>\omega_c$，从加入微小正损耗的解连续取极限，可得
+\[
+ Z=\frac{\ii}{2}\left(\omega L+\sqrt{\omega^2L^2-4L/C}\right).
+\]
+高频时它趋于$\ii\omega L$，符合首节电感占优势的判断；另一根不能满足该边界。
+
+由第$n$节点电流连续性，$U_{n-1}-2U_n+U_{n+1}=-\omega^2LCU_n$。代入$U_n\propto\e^{-\ii kn}$得
+\[
+ \omega^2LC=4\sin^2(k/2),\qquad
+ \frac{\dd\omega}{\dd k}=\frac{\cos(k/2)}{\sqrt{LC}}.
+\]
+实$k$对应传播带，截止处群速度趋于零；带外为衰减解。输入平均功率$I^2\operatorname{Re}Z$用于给更远处的元件建立场能，不是局部焦耳热。有限无损链的回波返回后，两方向波共同决定输入，不能继续使用单向根。正确的半无限近似需要匹配终端、回波尚未返回，或先保留损耗使远端反射被抑制；“先取无损稳态再增大节数”一般不等于“半无限且无反射”。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:22}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:22}
+
+\ACPrS{22}
+从题设图~\ref{full:c20:q:pr:22}可见，各二极管和电容起初互不相连，连接图须明确共同地与浮置副边的不同参考电势。下面结合解答图~\ref{full:c20:s:pr:22}列式计算。
+
+二极管阳极接输入、阴极接输出，电容跨接输出和地。输入升高到高于电容电压时充电，下降时二极管反偏。无负载理想极限输出保持$U_m$；有负载时电容在两次充电之间放电，近似纹波$I_L/(fC)$，输出平均值低于峰值。
+
+一种三倍压方案如图。先由$D_1,C_1$建立$b=U_m$。变压器原边接输入，副边下端接$b$、上端为$a$，极性使$V_a=V_b+u(t)$。$C_2$接$a,x$之间，$D_2$的阳极接$b$、阴极接$x$；$D_3$阳极接$x$、阴极为输出，$C_3$接输出与地。
+
+在输入负峰，$V_a=0$，$D_2$把$x$钳位在$V_b=U_m$，因此$V_x-V_a=U_m$储存在$C_2$上。随后$D_2$截止，$x$随$a$抬升：$V_x=2U_m+u(t)$。输入正峰时$x=3U_m$，$D_3$给$C_3$充电至$3U_m$；输出下降后$D_3$截止。输入和输出低端均接地，副边允许随$b$浮置，这正是隔离变压器的作用。
+
+这是充分充电后的无负载极限。启动时三个电容会有电荷再分配；有限源内阻使充电有持续时间，二极管压降、漏电和负载使输出降低。不能把理想直流输出解释为电源从接通瞬间起就严格等于$3U_m$。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:23}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:23}
+
+\ACPrS{23}
+从题设图~\ref{full:c20:q:pr:23}可见，两电流都流入点端，互感项为$+M$，这决定同相模式的有效电感为$L+M$。下面结合解答图~\ref{full:c20:s:pr:23}列式计算。
+
+取$q_+=q_1+q_2,q_-=q_1-q_2$，相加和相减运动方程得到$(L\pm M)\ddot q_\pm+q_\pm/C=0$。初始$q_\pm=Q_0,\dot q_\pm=0$，故
+\[
+ q_1=\frac{Q_0}2(\cos\omega_{\rm s}t+\cos\omega_{\rm a}t),\quad
+ q_2=\frac{Q_0}2(\cos\omega_{\rm s}t-\cos\omega_{\rm a}t).
+\]
+写成和差积，$q_1=Q_0\cos(\overline\omega t)\cos(\Delta\omega t/2)$，$q_2=Q_0\sin(\overline\omega t)\sin(\Delta\omega t/2)$，其中$\Delta\omega=\omega_{\rm a}-\omega_{\rm s}>0$。弱耦合$k=M/L\ll1$时，$\Delta\omega\simeq k\omega_0$，出现缓慢包络，首次显著转移的时间尺度为$\pi/\Delta\omega$。
+
+应保留互感磁能：
+\[
+ W=\frac{L(i_1^2+i_2^2)}2+Mi_1i_2+\frac{q_1^2+q_2^2}{2C}.
+\]
+其导数等于$i_1(L\dot i_1+M\dot i_2+q_1/C)+i_2(M\dot i_1+L\dot i_2+q_2/C)=0$，初值$W=Q_0^2/(2C)$。有限耦合时，不能任意把互感项全分给某一回路，再把包络近似解释成每个时刻严格完整的能量转移。
+\end{solution}
+\subsection*{练\ref{r2ch20:pr:24}}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:pr:24}
+
+\ACPrS{24}
+从题设图~\ref{full:c20:q:pr:24}可见，展开后电刷在$x_b=\ell\xi$抽取全部漏电流，窄缝两端的电流由缝电容充电方向确定。下面结合解答图~\ref{full:c20:s:pr:24}列式计算。
+
+先以轴向长度$H$作计算，结果中的$H$最终消去。圆柱径向欧姆场为$E_r=V/[r'\ln(a/r)]$，总漏电流
+\[
+ I=\frac{2\pi\sigma HV}{\ln(a/r)},\quad
+ R_g=\frac{\rho\,2\pi a}{hH},\quad
+ C_g=\frac{\varepsilon_0 hH}{a\theta},\quad
+ L_g=\frac{\mu_0\pi a^2}{H}.
+\]
+这里缝两面的面积为$hH$、间距约$a\theta$；环向均匀电流分量$\bar i$产生平均轴向磁场$\bar B=\mu_0\bar i/H$，由穿过圆柱截面的磁通$\Phi=L_g\bar i$得到自感。非均匀分量不改变该截面的总磁通。薄壳内部磁场能是小量，已按题设忽略。
+
+令$\xi=t/T\in(0,1)$，电刷位置为$\ell\xi$。正方向取沿展开壳从0到$\ell$，缝电容电流从0端流向$\ell$端为$C_g\dot u$，故壳的左端电流为$-C_g\dot u$。均匀注入的电流密度为$I/\ell$，电刷处抽走$I$，因而
+\[
+ i(x)=-C_g\dot u+\frac{Ix}{\ell}-I\,\Theta(x-\ell\xi),\qquad
+ \bar i=-C_g\dot u+I(\xi-1/2).
+\]
+将壳与跨缝测量路径组成闭合回路，法拉第定律给$u=R_g\bar i+L_g\dot{\bar i}$。所以
+\[
+ L_gC_g\ddot u+R_gC_g\dot u+u
+ =R_g I f(t)+L_g I\dot f(t),\qquad f(t)=t/T-1/2
+\]
+其中$f$作周期延拓，复位点的导数包含脉冲，不能漏掉。也可用两个一阶式$\dot u=[If(t)-\bar i]/C_g$、$\dot{\bar i}=(u-R_g\bar i)/L_g$求解，周期稳态下$u,\bar i$均连续。
+
+题给级数的第$n$次\emph{峰值}相量是$\widehat f_n=\ii/(\pi n)$。稳态输出为
+\[
+ \boxed{u(t)=\operatorname{Re}\sum_{n=1}^{\infty}
+ \frac{\ii I}{\pi n}
+ \frac{R_g+\ii n\omega L_g}
+ {1-n^2\omega^2L_gC_g+\ii n\omega R_gC_g}
+ \e^{\ii n\omega t}.}
+\]
+因$R_g>0$，自然响应衰减，可得到稳定周期解。$H$在$I R_g,I\omega L_g,R_gC_g,L_gC_g$中均消去；电压不依赖任取的轴向长度。
+
+在相关频率范围可忽略环向自感时，令$\tau=R_gC_g=2\pi\rho\varepsilon_0/\theta$，解$\tau\dot u+u=R_gI(t/T-1/2)$。由$u(0^+)=u(T^-)$得
+\[
+ u(t)=R_gI\left[\frac tT-\frac12-\frac\tau T
+ +\frac{\e^{-t/\tau}}{1-\e^{-T/\tau}}\right],\quad0\le t<T.
+\]
+平均电压为零，$\tau\ll T$时大部分周期接近锯齿，跨缝复位附近由电容平滑。有限$L_g$时$\bar i$连续，而$\dot u$在理想零宽电刷跨缝时可跳变；RC近似则不要求瞬时环向电流连续。电刷有宽度及真实高频效应会平滑理想模型的尖锐变化。若$IR_g$不再远小于$V$、缝电容不再占优势或电导率随放电显著变化，应重建分布场与漏电模型，不能继续使用本式。
+\end{solution}

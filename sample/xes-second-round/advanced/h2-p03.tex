@@ -1,0 +1,36 @@
+\Kspace{10\baselineskip}
+\begin{practicebox}{A｜吉布斯--杜亥姆关系的两个方向}
+由内能的一级齐次性证明
+$U=TS-pV+\mu N$与$S\dd T-V\dd p+N\dd\mu=0$。
+进一步求$(\partial\mu/\partial T)_p$与$(\partial\mu/\partial p)_T$。
+\Kfig{p03q}{\draw[->](0,0)--(3.5,0)node[right]{$T$};\draw[->](0,0)--(0,2)node[above]{$p$};
+\fill(1.4,.9)circle(2pt)node[above right]{$\mu(T,p)$};
+\draw[->](1.4,.9)--(2.4,.9);\draw[->](1.4,.9)--(1.4,1.6);
+\node[align=left]at(5.5,1){两个独立方向\\沿不同方向读取偏导};}{单组分单相中，化学势可由温度和压强确定。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h2:fig:p03q}中的单相假设允许光滑求导。
+欧拉定理直接给$U=SU_S+VU_V+NU_N=TS-pV+\mu N$。
+对其全微分：
+\[
+ \dd U=T\dd S-p\dd V+\mu\dd N+S\dd T-V\dd p+N\dd\mu.
+\]
+与基本关系比较，附加三项必须相消。
+除以$N$得到$\dd\mu=-s\dd T+v\dd p$，其中$s=S/N,v=V/N$。
+所以
+\[
+ (\partial\mu/\partial T)_p=-s,\qquad
+ (\partial\mu/\partial p)_T=+v.
+\]
+\Kfig{p03s}{\draw[->](0,0)--(3.5,0)node[right]{$p$};\draw[->](0,0)--(0,2)node[above]{$\mu$};
+\draw[DeepBlue,thick](.3,.3)..controls(1.1,.65)and(2.1,1.3)..(3,1.55);
+\draw[->](1.4,.95)--(2.4,1.4)node[midway,above]{$v>0$};
+\node[below]at(1.7,-.35){定温增加压强使$\mu$增加};}{解图：化学势对压强的偏导是正的每粒子体积。}
+图\ref{h2:fig:p03s}检验了压强偏导的正号。
+强度量之间并非都可独立变化：固定$T$时$\dd\mu=v\dd p$。
+若粒子种类超过一种，关系中还要保留各组分的$\sum_aN_a\dd\mu_a$，
+不能把全部化学势压缩成同一个$\mu$。
+\end{solution}
+\fi
+

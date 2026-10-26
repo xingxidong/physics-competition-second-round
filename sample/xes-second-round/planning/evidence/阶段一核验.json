@@ -1,0 +1,90 @@
+{
+  "date": "2026-10-03",
+  "scope": "第一阶段规划结构与路径核验；不是物理审校",
+  "checks": "passed",
+  "chapters": 28,
+  "topics": 151,
+  "topic_levels": {
+    "B": 116,
+    "C": 35
+  },
+  "question_budget": {
+    "examples": 284,
+    "practice_A": 192,
+    "practice_B": 370,
+    "practice_C": 122
+  },
+  "source_inventory_counts": {
+    "pages": 547,
+    "marked": 131,
+    "objects": 916
+  },
+  "reference_pdfs_inspected_for_metadata": 16,
+  "viewed_table_of_contents_images": [
+    "winter-toc-p002.png",
+    "winter-toc-p003.png",
+    "winter-toc-p004.png",
+    "spring-toc-p006.png",
+    "spring-toc-p007.png",
+    "atlas-1-upper-toc.png",
+    "atlas-1-lower-toc.png",
+    "atlas-2-toc.png",
+    "atlas-3-toc.png",
+    "atlas-4-toc.png",
+    "atlas-5-toc.png",
+    "atlas-6-toc.png",
+    "atlas-7-upper-toc.png",
+    "atlas-8-toc.png"
+  ],
+  "old_review_input_check": [
+    {
+      "chapter": 1,
+      "recorded_status": "verified",
+      "source_input_hashes_match": true,
+      "mismatched_inputs": [],
+      "scope": "仅检查所列输入哈希，未重新检查PDF或人工审阅证据"
+    },
+    {
+      "chapter": 2,
+      "recorded_status": "verified",
+      "source_input_hashes_match": true,
+      "mismatched_inputs": [],
+      "scope": "仅检查所列输入哈希，未重新检查PDF或人工审阅证据"
+    },
+    {
+      "chapter": 3,
+      "recorded_status": "verified",
+      "source_input_hashes_match": true,
+      "mismatched_inputs": [],
+      "scope": "仅检查所列输入哈希，未重新检查PDF或人工审阅证据"
+    }
+  ],
+  "files_sha256": {
+    "01_全书目录与编写任务.md": "9bc154bcbaa7ac120d344f683952c8032c7bd76b087678be4761dcd0c4733301",
+    "02_专题覆盖与一轮对照.md": "2b5ecf97f5550758e10fc975e62b7f56910f33b6710cd654f5571ff7150d0b3a",
+    "03_难度分层与题量安排.md": "dc4569db26e1a829c3fa18782fd440f9f89e42d427fee3a065345d88eb06cf72",
+    "04_参考资料检索与证据.md": "f173c886870b27d7ee563b93bd16a989d7342c4cd1d46cd8e205be435cb5c889",
+    "README.md": "10020061c076f1a82a78402118bcfbe137c3b457c3bc4258f6b1786adb28540d",
+    "build_plan.py": "e703dbeda9b78d5589ef100100997ece99cdfabfd5a2a7c483f2222fa0135d80",
+    "evidence/atlas-1-lower-toc.png": "4d82d294ab5347a281026d974812a8f8e141b431bbd8a64864fcdbfdac925576",
+    "evidence/atlas-1-upper-toc.png": "015c6bb44425d70318e22ce04ad2da29fbcc3ffc6bf9e89db4338e1f4b45ba0e",
+    "evidence/atlas-2-toc.png": "514975221386cbf33bfb1b89d8c277b143b6396e14b8628f20cdededc1b656c6",
+    "evidence/atlas-3-toc.png": "7d2c6149bae7adc6ecf07f2dca667d87132b1bd521f89b59c2cfa8c7850140fb",
+    "evidence/atlas-4-toc.png": "860b85810a3136d0f3870d45dd7976f2481f466544530e8b992ff666ee747d4b",
+    "evidence/atlas-5-toc.png": "7a21d8c939ba5cc0d4642be7368b4867d786ad2322dbbd043435d015fd3942ce",
+    "evidence/atlas-6-toc.png": "f257e1e8c06a05d27df86f18f34740488139aa6b5c5256f7aca681955c1ddee3",
+    "evidence/atlas-7-lower-toc.png": "ab8ac4b6c5974dd86fd9037f4566855166e821f37767bf85d869b77a10419434",
+    "evidence/atlas-7-upper-toc.png": "efb34cdbbec4a6b2f428379a97fa58f37a3e34c93d318d7c5df5245bbb83fde8",
+    "evidence/atlas-8-toc.png": "26245c0750534a77050bed02187abe1f8ef818a6253dd573b2db8f5ebdf99452",
+    "evidence/reference_pdf_inventory.json": "ad56ba19ed46721f461b1a5a27103073a733350ea194e2f73a9b960edd71ade7",
+    "evidence/spring-toc-p005.png": "120c0adaaa5b83f769712eb614e12c4ee3f5f02e32e70656881aefbf82007372",
+    "evidence/spring-toc-p006.png": "9705b485ed518e42256e715741db84fa25fe7f100efa8dd296b11f8de7b16807",
+    "evidence/spring-toc-p007.png": "5ec85c46ca0b5d91d612a17429626128a2615b250415e0cbf6b6970c926bd837",
+    "evidence/spring-toc-p008.png": "0ada09be15b088bcb1ad68ed48b2e50215b8f48a5cae8d1f4a33659c85e0ea0c",
+    "evidence/winter-toc-p002.png": "b731acb06fe35c72479d8c66d16207b7b6c7c29237f4a7d501c8965af1dabf64",
+    "evidence/winter-toc-p003.png": "095c8b4fbc219640f8183e55fcea975528db2de53ea7c1465c5ffb76794430b9",
+    "evidence/winter-toc-p004.png": "98d9d2f7d29aeabcbb2d3072343df61fe879ffbaee5effd60204341d8cb943f5",
+    "专题覆盖表.csv": "ec1f65e2bcdc0f404361ca878e13328553ec621da1b75f05c1a2bb7684795fb2",
+    "规划数据.json": "65d9a2ca90cbe2f906b4211621af2e29d540b5c3dab189c102f0c003142bb0fa"
+  }
+}

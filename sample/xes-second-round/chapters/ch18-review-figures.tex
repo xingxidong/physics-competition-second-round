@@ -1,0 +1,131 @@
+% 可编辑TikZ题图及解答过程图。
+\input{chapters/ch18-cube-stages.tex}
+\newcommand{\FullEighteenBindNextFigure}[1]{\gdef\FullEighteenPendingLabel{#1}\xdef\FullEighteenExpectedNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullEighteenOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullEighteenOriginalCaption{#1\ifdefined\FullEighteenPendingLabel\ifnum\value{figure}=\FullEighteenExpectedNumber\relax\label{\FullEighteenPendingLabel}\fi\fi}}
+\newcommand{\FullEighteenFigure}[2]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\ifdefined\rTwoExercisesOnly\begin{tikzpicture}[font=\small,x=.82cm,y=.82cm]#1\end{tikzpicture}\else\begin{tikzpicture}[font=\small]#1\end{tikzpicture}\fi\bookcaption{#2}\end{minipage}\par\smallskip}
+\newcommand{\FullEighteenRes}[3]{\pgfmathanglebetweenpoints{\pgfpointanchor{#1}{center}}{\pgfpointanchor{#2}{center}}\let\FullEighteenAngle\pgfmathresult\draw(#1)--(#2);\begin{scope}[shift={($(#1)!.5!(#2)$)},rotate=\FullEighteenAngle]\draw[fill=white](-.38,-.16)rectangle(.38,.16);\node[above,fill=white,inner sep=1pt]at(0,.2){$#3$};\end{scope}}
+\newcommand{\FullEighteenSource}[2]{\draw(#1,0)--(#1,.3)(#1,1.3)--(#1,3);\draw[fill=white](#1,.8)circle(.5);\node at(#1,1){$+$};\node at(#1,.6){$-$};\node[left]at(#1-.65,.8){$#2$};}
+\newcommand{\FullEighteenRL}[1]{\FullEighteenFigure{
+\FullEighteenSource{0}{#1}\draw(0,3)--(6,3)--(6,0)--(0,0);\coordinate(A)at(0,3);\coordinate(B)at(3,3);\FullEighteenRes{A}{B}{R}\draw[white,line width=9pt](3.5,3)--(5.3,3);\draw[thick,decorate,decoration={coil,aspect=.5,segment length=5pt,amplitude=4pt}](3.5,3)--(5.3,3);\node[above]at(4.4,3.4){$L$};\draw[vector](5.6,2.5)--(5.6,1.5)node[left]{$I$};\node at(3,-.8){接通前$I=0$；电流正向流入电感的正端};
+}{串联RL回路的给定方向，电源的时间规律由各题指定}}
+\newcommand{\FullEighteenRLQ}{\FullEighteenRL{\mathcal E_0}}
+\newcommand{\FullEighteenPulseQ}{\FullEighteenRL{\mathcal E(t)}\par\noindent\centering $\mathcal E(t)=\mathcal E_0$（$0<t<T$），随后置零且回路闭合。\par}
+\newcommand{\FullEighteenChangingQ}{\FullEighteenFigure{
+\draw[guide](0,0)circle(1);\draw[thick](0,0)circle(1.6);\draw[vector](1.6,0)--(2.5,0)node[right]{$\dot a$};\draw[guide](0,0)--(135:1.6)node[above left]{$a(t)$};\node at(0,0){$\odot\,B(t)$};\draw[component](0,1.6)arc(90:145:1.6);\node[align=left]at(5,1){$a=a_0(1+\eta t)$\\$B=B_0\e^{-\beta t}$\\正法向向纸外，回路正向逆时针};
+}{边界扩大、磁场减弱，两者同时改变穿过实际回路的磁通}}
+\newcommand{\FullEighteenSolenoidQ}{\FullEighteenFigure{
+\filldraw[fill=PaleBlue](0,0)circle(1);\draw[guide](0,0)circle(2);\draw[guide](0,0)--(140:1)node[left]{$a$};\draw[guide](0,0)--(25:2)node[right]{$2a$};\node at(0,0){$\odot\,B$};\node[align=left]at(5,.4){长螺线管：匝密度$n$、电流$I(t)$\\外部磁场忽略\\虚线为固定测试圆环};
+}{固定测试回路包围螺线管截面；场区和回路所围面积分别给出}}
+\newcommand{\FullEighteenMutualQ}{\FullEighteenFigure{
+\foreach\x/\a/\i in{0/a/1,5/b/2}{\draw[thick](\x,0)ellipse(.45 and 1.2);\draw[guide](\x,0)--(\x,-1.2)node[midway,left]{$\a$};\draw[vector](\x,0)--(\x+1.3,0)node[above]{$m_\i$};}\draw[axis](-.7,0)--(7,0)node[right]{$z$};\draw[<->](0,-1.8)--(5,-1.8)node[midway,below]{$z\gg a,b$};\draw[vector](5,1.7)--(6.5,1.7)node[right]{$\dot z$};\node at(2.5,2.5){线圈1电流$I_1$保持，线圈2离开};
+}{正电流按同向磁矩约定，线圈间距沿共同轴线量取}}
+\newcommand{\FullEighteenCapQ}{\FullEighteenFigure{
+\FullEighteenSource{0}{\mathcal E_{\rm th}}\draw(0,3)--(6,3)--(6,1.4)(6,.6)--(6,0)--(0,0);\coordinate(A)at(0,3);\coordinate(B)at(6,3);\FullEighteenRes{A}{B}{R_{\rm th}}\draw[thick](5.5,1.4)--(6.5,1.4)(5.5,.6)--(6.5,.6);\node[right]at(6.7,1){$C,\ U_C(0)=U_0$};\node at(5.4,1.7){$+$};\draw[vector](4.5,3.5)--(5.8,3.5)node[midway,above]{$I_C$};
+}{电容端口的给定初值与戴维南回路，电压正端在上极板}}
+\newcommand{\FullEighteenCylinderQ}{\FullEighteenFigure{
+\draw[thick](0,0)circle(1.5);\node at(0,2.2){$\odot\,\omega=kt$};\draw[component](1.5,0)arc(0:80:1.5);\draw[guide](0,0)--(210:1.5)node[left]{$a$};\node[align=left]at(5.1,.4){长薄壳面电荷密度$\sigma_q$\\图为横截面，轴向$+z$向纸外\\只积分壳内长度$l$的场能};
+}{带电薄圆柱壳的转动和积分区域；角速度箭头以轴向分量表示}}
+\newcommand{\FullEighteenRodS}{\FullEighteenFigure{
+\draw[thick](0,0)rectangle(4,2);\draw[very thick,DeepBlue](4,-.2)--(4,2.2);\draw[vector](4,1)--(5.3,1)node[right]{$v,F_{\rm ext}$};\draw[vector](4,.6)--(2.7,.6)node[left]{$F_B$};\draw[component](4,1.9)--(4,1.2)node[right]{$I_{\rm d}$};\node at(1.3,1){$\odot B$};\node[align=left]at(8.7,.15){电流在杆上向下\\磁力与运动方向相反\\$F_{\rm ext}v=I_{\rm d}^2R$（$L=0$）};
+}{恒速导杆的受力与实际电流；顺时针电流使磁力向左}}
+\newcommand{\FullEighteenDiskS}{\FullEighteenFigure{
+\filldraw[fill=PaleBlue](0,0)circle(1.5);\fill(0,0)circle(.04)node[below left]{$O$};\fill(1,0)circle(.04);\draw[vector](1,0)--(1,.9)node[right]{$\vect u$};\draw[vector](1,0)--(1.8,0)node[right]{$\vect u\times\vect B$};\draw[vector](1,-.15)--(.2,-.15)node[midway,below]{$\vect E$（开路）};\node at(0,2.1){$\odot B$，$\omega>0$};\node[align=left]at(5.6,.7){$E_r=-\omega Br$\\$\varphi(a)-\varphi(0)=\int_0^a\omega Br\dd r$\\接负载时径向电流给反向转矩};
+}{圆盘局部速度与磁驱动垂直，开路总驱动力为零但圆缘电势高于轴心}}
+\newcommand{\FullEighteenRLS}{\FullEighteenFigure{
+\begin{axis}[width=10cm,height=4.8cm,axis lines=left,xmin=0,xmax=4,ymin=0,ymax=3.2,xlabel={$t/\tau$},ylabel={$W/(LI_\infty^2)$},legend style={draw=none,at={(.5,1.16)},anchor=south,legend columns=3}]
+\addplot[DeepBlue,thick,domain=0:4,samples=161]{x-1+exp(-x)};\addlegendentry{$W_s$}
+\addplot[Blue,dashed,domain=0:4,samples=161]{.5*(1-exp(-x))^2};\addlegendentry{$W_B$}
+\addplot[Ink,dotted,thick,domain=0:4,samples=161]{x-2*(1-exp(-x))+.5*(1-exp(-2*x))};\addlegendentry{$Q_J$}\end{axis}
+}{同一接通过程的输入功、磁能与热；曲线在每一时刻满足$W_s=W_B+Q_J$}}
+\newcommand{\FullEighteenMutualS}{\FullEighteenFigure{
+\draw[axis](-.5,0)--(6,0)node[right]{$z$};\draw[thick](0,0)ellipse(.4 and 1);\draw[thick](4,0)ellipse(.4 and .8);\draw[vector](0,0)--(1.3,0)node[above]{$m_1$};\draw[vector](3,0)--(4.8,0)node[below]{$B_1$};\draw[vector](4,1.3)--(5.5,1.3)node[right]{$\dot z>0$};\node[align=left]at(2,-2){$\Phi_2\simeq B_1\pi b^2$\\$B_1\propto z^{-3}$，离开时正磁通减小\\$\mathcal E_2=-I_1M'(z)\dot z>0$};
+}{小线圈2截获近似均匀的轴线场；感应驱动保持原正磁通}}
+\newcommand{\FullEighteenCylinderS}{\FullEighteenFigure{
+\filldraw[fill=PaleBlue](0,0)circle(1.5);\draw[guide](0,0)circle(.9);\node at(0,0){$\odot B_z$};\draw[vector](.9,0)arc(0:-60:.9)node[below right]{$E_\varphi$};\draw[guide](0,0)--(140:.9)node[left]{$r$};\node[align=left]at(5.6,.6){$k\sigma_q>0$时感生场顺时针\\环带体积$2\pi r l\dd r$\\磁能：均匀$B_z^2$乘总体积\\电能：$E_\varphi^2\propto r^2$后再积分};
+}{壳内圆周感生场与能量积分环带，图示电场方向对应轴向场增强}}
+\newcommand{\FullEighteenRollingQ}{\FullEighteenFigure{
+\coordinate(C)at(0,0);\coordinate(P)at(-.507142,-1.087569);\draw[thick](-2,-.391)--(3,-2.723);\draw[guide](-2,-2.723)--(3,-2.723);\draw[fill=PaleBlue](C)circle(1.2);\draw[vector](0,0)--(1.5,-.699)node[right]{$v$};\draw[vector](0,0)--(0,1.2)node[midway,left]{$a$};\draw[component](.9,.79)arc(41:-15:1.2)node[right]{$\omega$};\foreach\y in{1.6,2.2}\draw[component](-2,\y)--(3,\y);\node[right]at(3,2.2){$\vect B$水平};\draw[vector](-2.5,1)--(-2.5,-.2)node[left]{$g$};\fill(P)circle(.035);\node[below left]at(P){接触点};\node at(2.2,-2.25){$\alpha$};\node[align=left]at(6.2,.3){盘面位于竖直面\\两金属面极板分别中性、绝缘\\$\kappa\ge1$，纯滚动\\水平与竖直坐标记$x,z$};
+}{圆盘与斜面按相切几何绘制，盘轴垂直纸面，磁场在盘面内}}
+\newcommand{\FullEighteenRollingS}{\FullEighteenFigure{
+\coordinate(P)at(-.507142,-1.087569);\draw[thick](-2,-.391)--(2,-2.257);\draw[fill=PaleBlue](0,0)circle(1.2);\draw[vector](0,0)--(0,-1.1)node[right]{$M_dg$};\draw[vector](P)--(.1,.214)node[right]{$N$};\draw[vector](P)--(-1.686,-.538)node[left]{$f$};\draw[vector](0,.5)--(1.3,-.106)node[right]{$a_s$};\fill(P)circle(.04);\node[align=left]at(6,.7){水平动量：$p_x=M_d\dot x$\\竖直动量：$p_z=(M_d+\delta M)\dot z$\\绕盘轴：$J_{\rm eff}=J+\delta J$\\沿切向、法向分别投影动量方程};\node at(0,-2.8){静摩擦向上，法向反力也受方向性惯性影响};
+}{滚动盘的受力及有效动量；接触力从真实接触点画出}}
+\newcommand{\FullEighteenAcceleratorS}{\FullEighteenFigure{
+\begin{axis}[width=8.5cm,height=4.4cm,axis lines=left,xmin=0,xmax=2,ymin=0,ymax=1.15,xlabel={$r/a$},ylabel={$E_z/E_z(0)$},xtick={0,1,2},xticklabels={$0$,$1$,$b/a=2$}]
+\addplot[DeepBlue,thick,domain=0:1,samples=2]{1};\addplot[DeepBlue,thick,domain=1:2,samples=121]{ln(2/x)/ln(2)};\draw[guide](axis cs:1,0)--(axis cs:1,1);\end{axis}\node[align=left]at(9.5,2){指定$E_z(b)=0$的空间剖面\\$E_z(0)=-\mu_0\dot I\ln(b/a)/(2\pi)$\\若另加均匀$E_b(t)$\\整个剖面都平移};
+}{示例$b/a=2$，内区轴向场为常量；归一化未预定实际场的正负}}
+\newcommand{\FullEighteenShuntS}{\FullEighteenFigure{
+\begin{axis}[width=10cm,height=4.6cm,axis lines=left,xmin=0,xmax=5,ymin=0,ymax=2.2,xlabel={$t/(L/R)$},ylabel={$U_{AB}/\mathcal E_0$},legend style={draw=none,at={(.5,1.16)},anchor=south,legend columns=2}]
+\addplot[DeepBlue,thick,domain=0:5,samples=121]{1-.5*exp(-x/2)};\addlegendentry{闭合旁路}
+\addplot[Ink,dashed,domain=0:5,samples=121]{1+exp(-x)};\addlegendentry{断开旁路}\draw[guide](axis cs:0,1)--(axis cs:5,1);\end{axis}\node at(4,-1.3){示例$r=R$；两次切换各从自己的旧稳态开始};
+}{电感电流连续，端口电压却可跳变；两条曲线的时间常数不同}}
+\newcommand{\FullEighteenParallelS}{\FullEighteenFigure{
+\coordinate(A)at(0,0);\coordinate(B)at(6,0);\draw[vector](-1,0)--(A)node[midway,above]{$I$};\draw[vector](A)--(2,1.3);\draw[vector](A)--(2,-1.3);\draw(2,1.3)--(6,1.3)--(B)(2,-1.3)--(6,-1.3)--(B);\fill(A)circle(.04);\fill(B)circle(.04);\node[draw,fill=white,align=center]at(3.5,1.3){$I_1=(L_2-M)I/S_L$};\node[draw,fill=white,align=center]at(3.5,-1.3){$I_2=(L_1-M)I/S_L$};\draw[vector](B)--(7,0);\node at(3,-2.6){$S_L=L_1+L_2-2M>0$，差磁链由初值保持};
+}{公共端口电压相同使差磁链守恒；图示箭头是参考方向，负系数表示实际反向}}
+\newcommand{\FullEighteenTransferS}{\FullEighteenFigure{
+\begin{axis}[width=10cm,height=4.7cm,axis lines=left,xmin=0,xmax=1.2,ymin=-1.15,ymax=1.15,xlabel={$t/T_{\min}$},ylabel={$q_i/Q$},legend style={draw=none,at={(.5,1.16)},anchor=south,legend columns=2}]
+\addplot[DeepBlue,thick,domain=0:1.2,samples=181]{.5*(cos(180*x)+cos(360*x))};\addlegendentry{$q_1/Q$}
+\addplot[Ink,dashed,domain=0:1.2,samples=181]{.5*(cos(180*x)-cos(360*x))};\addlegendentry{$q_2/Q$}\draw[guide](axis cs:1,-1.1)--(axis cs:1,1.1);\end{axis}\node at(4,-1.3){$M/L=3/5$，$\omega_-/\omega_+=2$，转移后$q_2=-Q$};
+}{严格完全转移的可实现示例，目标时刻两条电荷曲线的斜率也同时为零}}
+\newcommand{\FullEighteenRCS}{\FullEighteenFigure{
+\begin{axis}[width=10cm,height=4.8cm,axis lines=left,xmin=0,xmax=4,ymin=-.6,ymax=.8,xlabel={$t/\tau$},ylabel={$I_i/(\mathcal E_0/R)$},legend style={draw=none,at={(.5,1.16)},anchor=south,legend columns=3}]
+\addplot[DeepBlue,thick,domain=0:4,samples=121]{2/3-exp(-x)/6};\addlegendentry{$I_1$}
+\addplot[Blue,dashed,domain=0:4,samples=121]{1/3+exp(-x)/6};\addlegendentry{$I_2=I_3$}
+\addplot[Ink,dotted,thick,domain=0:4,samples=121]{-.5*exp(-x)};\addlegendentry{$I_C$}\end{axis}\node at(4,-1.3){示例$R_1=R_2=R_3=R$，$\tau=RC/3$};
+}{新增负载的初始电流由电容补给，所有时刻满足$I_1=I_2+I_3+I_C$}}
+\newcommand{\FullEighteenRodTransientS}{\FullEighteenFigure{
+\begin{axis}[width=10cm,height=4.7cm,axis lines=left,xmin=0,xmax=14,ymin=0,ymax=1.6,xlabel={$\omega_0t$},ylabel={归一化速度与电流},legend style={draw=none,at={(.5,1.16)},anchor=south,legend columns=2}]
+\addplot[DeepBlue,thick,domain=0:14,samples=241]{.6+exp(-.3*x)*(-.6*cos(deg(sqrt(.91)*x))+.82/sqrt(.91)*sin(deg(sqrt(.91)*x)))};\addlegendentry{$v/[F/(m\omega_0)]$}
+\addplot[Ink,dashed,domain=0:14,samples=241]{1-exp(-.3*x)*(cos(deg(sqrt(.91)*x))+.3/sqrt(.91)*sin(deg(sqrt(.91)*x)))};\addlegendentry{$I/[F/(Bl)]$}\end{axis}\node at(4,-1.3){$\omega_0=Bl/\sqrt{mL}$，示例$R/(2L\omega_0)=0.3$};
+}{欠阻尼导杆的速度与电流共同振荡，初始条件分别为$v=0,I=0$}}
+\newcommand{\FullEighteenDipoleQ}{\FullEighteenFigure{
+\draw[axis](-4,0)--(4.5,0)node[right]{$z$};\draw[thick](0,0)ellipse(.45 and 1.5);\draw[guide](0,0)--(0,-1.5)node[midway,left]{$a$};\foreach\x/\lab in{-2.8/z_1,2.5/z_2}{\fill(\x,0)circle(.04);\draw[vector](\x,0)--(\x+1,0)node[above]{$m_d$};\node[below]at(\x,-.2){$\lab$};}\node at(0,2.2){电阻环$R$，允许自感$L$};\node at(0,-2.3){起止电流均为零，磁矩沿正轴方向};
+}{磁偶极子沿圆环轴线运动，积分电量取与$+z$法向对应的回路正向}}
+\newcommand{\FullEighteenDipoleS}{\FullEighteenFigure{
+\begin{axis}[width=10cm,height=4.8cm,axis lines=left,xmin=-3,xmax=3,ymin=-.95,ymax=1.15,xlabel={$z/a$},ylabel={归一化磁通与电流},legend style={draw=none,at={(.5,1.16)},anchor=south,legend columns=2}]
+\addplot[DeepBlue,thick,domain=-3:3,samples=201]{(1+x^2)^(-1.5)};\addlegendentry{$\Phi/\Phi_0$}
+\addplot[Ink,dashed,domain=-3:3,samples=201]{3*x/(1+x^2)^2.5};\addlegendentry{$I/I_0$}\end{axis}\node[align=center]at(4,-1.5){$L=0$且匀速$v>0$的示例\\$\Phi_0=\mu_0m_d/(2a)$，$I_0=\Phi_0v/(aR)$};
+}{磁通为偶函数、该示例电流为奇函数；积分电量相消而热量不相消}}
+\newcommand{\FullEighteenVariableQ}{\FullEighteenFigure{
+\draw[thick,decorate,decoration={coil,aspect=.5,segment length=6pt,amplitude=6pt}](0,0)--(5,0);\draw[vector](1,1)--(3,1)node[midway,above]{$I$};\node at(2.5,-1){自感$L_1\longrightarrow L_2>L_1$};\node[align=left]at(7.2,.2){过程一：电源保持$I$\\过程二：闭合环保持$\Psi$};
+}{同一几何变化分别施加恒流和恒磁链约束}}
+\newcommand{\FullEighteenVariableS}{\FullEighteenFigure{
+\node[draw,align=center](s)at(0,0){恒流源输入\\$I^2\Delta L$};\node[draw,align=center](b)at(5,1.2){磁能增加\\$I^2\Delta L/2$};\node[draw,align=center](m)at(5,-1.2){机械输出\\$I^2\Delta L/2$};\draw[vector](s)--(b);\draw[vector](s)--(m);\node at(2.5,-2.5){恒磁链时无源输入，磁能下降转为机械输出};
+}{恒流过程中源输入分成两部分，另一个约束下须重新确定电流及磁能变化}}
+\newcommand{\FullEighteenSeriesQ}{\FullEighteenFigure{
+\foreach\x/\i in{0/1,5/2}{\draw[thick,decorate,decoration={coil,aspect=.5,segment length=5pt,amplitude=5pt}](\x,0)--(\x+2.5,0);\fill(\x-.15,.3)circle(.05);\node at(\x+1.25,-.7){$L_\i$};}\node at(3.7,.9){互感大小$|M|$};\node at(3.7,-1.7){同名端以圆点标出，串联绕向决定两电流的相对参考符号};
+}{线圈参数和同名端；分别连接为同向串联与反向串联}}
+\newcommand{\FullEighteenSeriesS}{\FullEighteenFigure{
+\foreach\y/\sign/\txt in{.8/1/{I_1=I_2=I},-.8/-1/{I_1=I,\ I_2=-I}}{\draw(-.5,\y)--(7,\y);\foreach\x in{0,4}{\draw[white,line width=9pt](\x,\y)--(\x+2.5,\y);\draw[thick,decorate,decoration={coil,aspect=.5,segment length=5pt,amplitude=5pt}](\x,\y)--(\x+2.5,\y);}\fill(-.15,\y+.35)circle(.05);\draw[vector](.2,\y+.65)--(2,\y+.65)node[midway,above]{$I_1$};\ifnum\sign=1\fill(3.85,\y+.35)circle(.05);\draw[vector](4.2,\y+.65)--(6,\y+.65);\else\fill(6.65,\y+.35)circle(.05);\draw[vector](6,\y+.65)--(4.2,\y+.65);\fi\node[above]at(5,\y+.65){$I_2$};\node[right]at(7.5,\y){$\txt$};}\node at(3,-1.6){$2W/I^2=L_1+L_2\pm2|M|$};
+}{串联连接与同名端一起给出，线圈参考电流均取流入同名端，互能符号随相对绕向改变}}
+\newcommand{\FullEighteenCoaxLayers}[1]{\FullEighteenFigure{
+\fill[PaleBlue,even odd rule](0,0)circle(1.4)(0,0)circle(.6);\fill[PaleGold,even odd rule](0,0)circle(2.2)(0,0)circle(1.4);\draw[thick](0,0)circle(.6)(0,0)circle(1.4)(0,0)circle(2.2);\node at(0,0){$\odot I_1$};\node at(1,1){$\odot I_2$};\node at(-1.8,1.4){$\otimes(I_1+I_2)$};\draw[guide](0,0)--(230:.6)node[left]{$a$};\draw[guide](0,0)--(300:1.4)node[below]{$b$};\draw[guide](0,0)--(20:2.2)node[right]{$c$};\node[align=left]at(6.1,.6){$a<r<b$：仅包围$I_1$\\$b<r<c$：包围$I_1+I_2$\\远处$c$筒提供总返回电流};
+}{#1}}
+\newcommand{\FullEighteenCoaxQ}{\FullEighteenCoaxLayers{同向同轴分流的三薄筒横截面，内外筒为待求分流，第三筒只提供返回路径\label{r2ch18:fig:coax-current-q}}}
+\newcommand{\FullEighteenCoaxS}{\FullEighteenCoaxLayers{两片环区分别进入间隙电感与公共电感；从零差磁链建立后内筒电流为零\label{r2ch18:fig:coax-current-s}}}
+\newcommand{\FullEighteenDiskQ}{\FullEighteenFigure{
+\filldraw[fill=PaleBlue](0,0)circle(1.5);\fill(0,0)circle(.04)node[below]{$O$};\draw[guide](0,0)--(210:1.5)node[left]{$a$};\draw[component](1.5,0)arc(0:80:1.5)node[above]{$\omega$};\node at(0,2.2){$\odot B$};\fill(0,-1.5)circle(.04)node[below]{圆缘};\node[align=left]at(4.7,.4){轴心与圆缘之间开路\\$\vect\omega$与$\vect B$同向\\求圆缘相对轴心电势};
+}{开路旋转圆盘的给定条件；不接入负载回路}}
+\newcommand{\FullEighteenRodQ}[1]{\FullEighteenFigure{
+\draw(0,0)--(6,0)(0,2.5)--(6,2.5)(0,0)--(0,2.5);\coordinate(A)at(0,0);\coordinate(B)at(0,2.5);\FullEighteenRes{A}{B}{R}\ifnum#1=1\draw[white,line width=9pt](1,0)--(2.8,0);\draw[thick,decorate,decoration={coil,aspect=.5,segment length=5pt,amplitude=4pt}](1,0)--(2.8,0);\node[below]at(1.9,-.4){$L$};\fi\draw[very thick,DeepBlue](4,-.2)--(4,2.7);\draw[vector](4,1.2)--(5.5,1.2)node[right]{$v$};\draw[<->](3.5,0)--(3.5,2.5)node[midway,left]{$l$};\foreach\x in{1,2,3}\foreach\y in{.6,1.8}\node at(\x,\y){$\odot$};\node at(1.5,3){$\vect B$};
+}{杆与固定导轨组成实际闭合路径，磁场指向纸面外}}
+\newcommand{\FullEighteenRodNoLQ}{\FullEighteenRodQ{0}}
+\newcommand{\FullEighteenRodWithLQ}{\FullEighteenRodQ{1}\par\noindent\centering 恒力$F$沿导杆运动正向，初始$v=I=0$。\par}
+\renewcommand{\ChEighteenRolling}{\FullEighteenRollingQ}
+\renewcommand{\ChEighteenImages}{\FullEighteenFigure{
+\draw[thick](-2.5,0)--(2.5,0);\draw[guide](0,-3.8)--(0,2.8);\draw[component](0,2.2)--(0,1.5)node[right]{实际$-m_d$，高$z$};\draw[component](0,-2.2)--(0,-1.5)node[right]{当前反向镜像$+m_d$，高$-z$};\draw[component](0,-2.8)--(0,-3.5)node[right]{冻结同向镜像$-m_d$，高$-a$};\node at(0,.5){平面法向场保持冷却前分布};\node[left]at(-.4,-3.2){三偶极子共轴};
+}{两个镜像都在实际偶极子的同一竖直轴上，固定镜像与随动镜像分别承担两部分边界}}
+\renewcommand{\ChEighteenShunt}{\FullEighteenFigure{
+\FullEighteenSource{0}{\mathcal E_0}\draw(0,3)--(7,3)--(7,0)--(0,0);\draw[white,line width=9pt](.5,3)--(2.3,3);\draw[thick,decorate,decoration={coil,aspect=.5,segment length=5pt,amplitude=4pt}](.5,3)--(2.3,3);\node[above]at(1.4,3.4){$L$};\coordinate(A)at(3,3);\coordinate(B)at(7,3);\FullEighteenRes{A}{B}{R}\draw(3,3)--(3,4.8)--(5.5,4.8)(6.5,4.8)--(7,4.8)--(7,3);\coordinate(C)at(3,4.8);\coordinate(D)at(5.5,4.8);\FullEighteenRes{C}{D}{r}\draw(5.5,4.8)--(6.3,5.2);\fill(5.5,4.8)circle(.035);\fill(6.5,4.8)circle(.035);\node[above]at(6.2,5.2){$K$};\fill(A)circle(.04)node[below]{$A$};\fill(B)circle(.04)node[below]{$B$};
+}{电感与双电阻支路串联；开关只控制$r$支路，$R$始终接通}}
+\renewcommand{\ChEighteenTransfer}{\FullEighteenFigure{
+\foreach\x/\i in{0/1,5.5/2}{\draw(\x,0)--(\x+3,0)--(\x+3,2.8)--(\x,2.8)--(\x,1.7)(\x,1)--(\x,0);\draw[thick](\x-.45,1.7)--(\x+.45,1.7)(\x-.45,1)--(\x+.45,1);\node[left]at(\x-.6,1.35){$C$};\draw[white,line width=9pt](\x+3,.5)--(\x+3,2.3);\draw[thick,decorate,decoration={coil,aspect=.5,segment length=5pt,amplitude=4pt}](\x+3,.5)--(\x+3,2.3);\node[right]at(\x+3.3,1.4){$L$};\node at(\x+1.4,.5){回路$\i$};}\node at(4.7,3.4){$0<M<L$};\node[left]at(-.5,2.1){$+Q$};\node at(6.9,2.1){$q_2=0$};\node at(4,-.9){初始两回路电流均为零};
+}{两个LC回路之间通过互感耦合，不增添导电连接}}
+\renewcommand{\ChEighteenRC}{\FullEighteenFigure{
+\FullEighteenSource{0}{\mathcal E_0}\draw(0,3)--(8,3)(0,0)--(8,0)(3,0)--(3,3);\coordinate(A)at(0,3);\coordinate(B)at(3,3);\FullEighteenRes{A}{B}{R_1}\coordinate(C)at(3,0);\FullEighteenRes{B}{C}{R_2}\draw(5.5,3)--(5.5,1.6)(5.5,.9)--(5.5,0);\draw[thick](5,1.6)--(6,1.6)(5,.9)--(6,.9);\node[right]at(6.2,1.3){$C$};\draw(8,0)--(8,1.7)(8,2.5)--(8,3)(8,1.7)--(8.4,2.3);\coordinate(D)at(8,0);\coordinate(E)at(8,1.7);\FullEighteenRes{D}{E}{R_3}\node[right]at(8.5,2.3){$K$};\fill(5.5,3)circle(.04)node[above]{$A$};\fill(5.5,0)circle(.04)node[below]{$B$};\draw[component](.6,3.6)--(1.8,3.6)node[midway,above]{$I_1$};\foreach\x/\i in{3/I_2,5.5/I_C,8/I_3}\draw[component](\x+.45,2.8)--(\x+.45,2)node[right]{$\i$};
+}{电容与$R_2$始终并联，$K$闭合只增添$R_3$负载；电源与电容极性均已给出}}
+\renewcommand{\ChEighteenParallel}{\FullEighteenFigure{
+\FullEighteenSource{0}{\mathcal E_0}\draw(0,3)--(4,3)--(4,4.3)--(8,4.3)--(8,0)--(0,0)(4,3)--(4,1.7)--(8,1.7);\coordinate(A)at(0,3);\coordinate(B)at(3,3);\FullEighteenRes{A}{B}{R}\draw[white,line width=6pt](3,3)--(3.7,3);\draw(3,3)--(3.6,3.3)(3.7,3)--(4,3);\node[above]at(3.5,3.4){$K$};\foreach\y/\i in{4.3/1,1.7/2}{\draw[white,line width=9pt](5,\y)--(7,\y);\draw[thick,decorate,decoration={coil,aspect=.5,segment length=5pt,amplitude=4pt}](5,\y)--(7,\y);\node[above]at(6,\y+.3){$L_\i$};\draw[component](4.2,\y+.8)--(5.3,\y+.8)node[above]{$I_\i$};}\node at(6,3){$M$};\node at(4,-.8){公共端口电压相同，初始两支路电流均为零};
+}{并联互感支路的真实连接；旁路间的互感不是导电支路}}
+\let\FullEighteenParallelCircuit\ChEighteenParallel
+\renewcommand{\ChEighteenParallel}{\FullEighteenParallelCircuit\FullEighteenCoaxQ}

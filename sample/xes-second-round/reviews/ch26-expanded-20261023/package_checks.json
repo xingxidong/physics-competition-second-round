@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "path": "第26章_可编辑TeX与TikZ源码.zip",
+  "files": 20,
+  "sha256": "327a7d6b7449e878ca02e2ee0859c2dea83d907ecb01493be00e176f3a2a349e",
+  "source_manifest": {
+    "chapters/ch26-diagrams.tex": "7b1ffe9586b5bede1a7976003c8fb43cd0b8c0b5471bbf040f4ec1fb11b8a6f0",
+    "chapters/ch26-examples.tex": "bfccaaf2daeeba5d723b939d5671e890428b5bb4446cf4f29365413678579cb9",
+    "chapters/ch26-oscillator.tex": "f1fd87b4fc997cfeb3658abf0145340042a75e2e1722d7bf8e0376c612378efd",
+    "chapters/ch26-practice.tex": "7616c8b76fb020c74a93c3d462d5feec89ae70ce73da161836c11fd6d164e860",
+    "chapters/ch26-radiation.tex": "a65eee67f71d523507f6fc423af531f0aa40c623368f6ad3919eb7a5db26d864",
+    "chapters/ch26-solutions.tex": "17c36cfc0f20337ae03aae492c3bae6735374d9ba65095cc5513c1470125fd69",
+    "chapters/ch26-spectrum.tex": "95498dcc6f8702800430cf9b3e1ce32cedfa19702aaff030542faa6bdd42cce1",
+    "chapters/ch26-waves.tex": "82245e6933cda1e5af32475c9580dc940ab678faafaf49d2b072086b803bd03b",
+    "chapters/ch26.tex": "853e6c0f347eadeb0b4d175e59321f7c02cf2d96316fb8db8258926ecd3c2f72",
+    "assets/ch26/angular.dat": "066279f621e45b23375d0015ff16092f6de3d7ec3901688c473286138d0684d8",
+    "assets/ch26/generate_data.py": "007111f477c022d047a43d98f6fb8533ab76338ec43b094ce714d566e763c3fc",
+    "assets/ch26/line.dat": "93c72037975f0e57f912bd5c5cf947acd9f33e7114c5e1c3d6524bb540923c3e",
+    "assets/ch26/lorentz.dat": "5bbae8849475b08524978c27ab09f1a23e39a322fc50ada9e3a435d3a6ee3ca7",
+    "assets/ch26/pulse.dat": "561a01a229b8fd262ef34206b5b79d0751206d153743350f6bf20586db6f1e88",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "main.tex": "ca9e1cf951c50e875f9e179a8f9ea018c5c233b5935f6ea28b36a5cb180f3239",
+    "training.tex": "7aac4911729345ef3fee0d8a56174e6b3c3ec8dd486d2a874b09d57ae3b84fb7",
+    "README.md": "3ab24134dd8d3f6cdc3265b169c8073a8368a179ade9ec5085c29138bc2c6e78"
+  }
+}

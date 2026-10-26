@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "chapters": {
+    "20": {
+      "examples": 10,
+      "practices": 24,
+      "solutions": 34,
+      "figures": 78,
+      "question_statements_unchanged": true
+    },
+    "21": {
+      "examples": 10,
+      "practices": 24,
+      "solutions": 34,
+      "figures": 82,
+      "question_statements_unchanged": true
+    },
+    "22": {
+      "examples": 10,
+      "practices": 24,
+      "solutions": 34,
+      "figures": 82,
+      "question_statements_unchanged": true
+    },
+    "23": {
+      "examples": 8,
+      "practices": 18,
+      "solutions": 26,
+      "figures": 70,
+      "question_statements_unchanged": true
+    },
+    "24": {
+      "examples": 12,
+      "practices": 30,
+      "solutions": 42,
+      "figures": 105,
+      "question_statements_unchanged": true
+    }
+  },
+  "totals": {
+    "examples": 50,
+    "practices": 120,
+    "solutions": 170,
+    "figures": 417
+  }
+}

@@ -1,0 +1,400 @@
+{
+  "lecture": {
+    "status": "passed",
+    "pages": 38,
+    "figure_count": 54,
+    "figures": [
+      {
+        "number": 1,
+        "page": 4,
+        "caption": "图17.1：运动电荷对应电流，电与磁的分量随参考系变化；场产生与受力两条关系同时存在。"
+      },
+      {
+        "number": 2,
+        "page": 5,
+        "caption": "图17.2：电荷元与电流元的四种对应；有多类载流子时分别求和。"
+      },
+      {
+        "number": 3,
+        "page": 5,
+        "caption": "图17.3：电流元的角向场分布；叉号表示图示场点的方位方向，极轴上磁场为零。"
+      },
+      {
+        "number": 4,
+        "page": 6,
+        "caption": "图17.4：线电流与面、体电流都以源到场点的位矢为积分核；右图阴影表示可继续细分的源区域。"
+      },
+      {
+        "number": 5,
+        "page": 7,
+        "caption": "图17.5：两个电流体系的相互作用；总力的证明须包含每一条完整闭合回路。"
+      },
+      {
+        "number": 6,
+        "page": 8,
+        "caption": "图17.6：立体角构造与环绕数；三幅非零环绕图由互不相交的三维闭曲线投影，跨越处留白区分前后，箭"
+      },
+      {
+        "number": 7,
+        "page": 10,
+        "caption": "图17.7：随𝑦变化、沿𝑥方向的矢势；图示𝑓′ > 0 时磁场垂直纸面向内，𝑚𝑣𝑥+ 𝑞𝑓(𝑦) 守恒。"
+      },
+      {
+        "number": 8,
+        "page": 11,
+        "caption": "图17.8：线圈的边界积分与面矢量；两曲面的标量面积可不同，有向面积总和相同。"
+      },
+      {
+        "number": 9,
+        "page": 12,
+        "caption": "图17.9：莫比乌斯带的可编辑矢量投影；不可定向面不能直接使用全局一致法向的面积分。"
+      },
+      {
+        "number": 10,
+        "page": 13,
+        "caption": "图17.10：无限载流平面两侧的场与无限直线周围的环向场，均需连同空间方向使用。"
+      },
+      {
+        "number": 11,
+        "page": 17,
+        "caption": "图17.11：端点角相对垂线定义；各线元对𝑃的场垂直同一平面。"
+      },
+      {
+        "number": 12,
+        "page": 17,
+        "caption": "图17.12：有限线段的解图：两端角均从过场点的垂线量起，积分上下限与实际导线端点一致。"
+      },
+      {
+        "number": 13,
+        "page": 18,
+        "caption": "图17.13：圆环的题图；径向小距离𝑟与轴向距离𝑅是两个不同坐标"
+      },
+      {
+        "number": 14,
+        "page": 18,
+        "caption": "图17.14：近轴展开的解图：轴向场随轴坐标变化，径向场提供无散条件所需的补偿。"
+      },
+      {
+        "number": 15,
+        "page": 19,
+        "caption": "图17.15：两相反均匀电流柱的叠加；公共区域的净电流为零，外部源仍可给出非零场。"
+      },
+      {
+        "number": 16,
+        "page": 19,
+        "caption": "图17.16：公共区的解图：对同一个场点分别用到两条轴线的位移，再按带符号电流叠加。"
+      },
+      {
+        "number": 17,
+        "page": 20,
+        "caption": "图17.17：同轴线的给定场源与边界；单位长度参数由环带内的场能求出"
+      },
+      {
+        "number": 18,
+        "page": 20,
+        "caption": "图17.18：同轴线的解图：电场沿径向，磁场沿环向；薄壳2𝜋𝑟d𝑟用于单位长度能量积分。"
+      },
+      {
+        "number": 19,
+        "page": 21,
+        "caption": "图17.19：磁屏障仅给定入口速度和矢势；轨道弯曲方向在解答中由旋度确定"
+      },
+      {
+        "number": 20,
+        "page": 21,
+        "caption": "图17.20：磁屏障的解图：正电荷向左弯，在四分之一周达到最大深度，半周后重新穿过边界。"
+      },
+      {
+        "number": 21,
+        "page": 21,
+        "caption": "图17.21：给定磁化圆柱的横截面；边界法线指向材料外部"
+      },
+      {
+        "number": 22,
+        "page": 22,
+        "caption": "图17.22：磁化长圆柱的解图：均匀磁化等效为侧面的环向束缚电流，图中没有自由电流。"
+      },
+      {
+        "number": 23,
+        "page": 22,
+        "caption": "图17.23：平动时采用轴线场的局部变化，转动时比较磁矩与局部磁场的夹角"
+      },
+      {
+        "number": 24,
+        "page": 22,
+        "caption": "图17.24：小线圈取向的解图：势能极小和极大分别对应平行、反平行的平衡方向。"
+      },
+      {
+        "number": 25,
+        "page": 23,
+        "caption": "图17.25：可变电感的示意几何；位移正向与广义力的正向均取+𝑥"
+      },
+      {
+        "number": 26,
+        "page": 23,
+        "caption": "图17.26：电感力的恒流过程解图，图中取d𝐿> 0 展示正向能量传递；恒磁链时改用无源能量方程。"
+      },
+      {
+        "number": 27,
+        "page": 24,
+        "caption": "图17.27：空间四边形的投影，交叉的轴线不是额外电路节点。"
+      },
+      {
+        "number": 28,
+        "page": 24,
+        "caption": "图17.28：无限柱状导线的两种给定模型；图中略去磁力导致的电荷再分布"
+      },
+      {
+        "number": 29,
+        "page": 25,
+        "caption": "图17.29：非抛物线色散与电场初始几何；磁场和电场分别研究"
+      },
+      {
+        "number": 30,
+        "page": 25,
+        "caption": "图17.30：线性磁介质球的边界问题；箭头只给远场方向，实际外场还含偶极扰动。"
+      },
+      {
+        "number": 31,
+        "page": 25,
+        "caption": "图17.31：同轴电缆的粒子题图；径向电场与环向磁场决定径向运动方程"
+      },
+      {
+        "number": 32,
+        "page": 26,
+        "caption": "图17.32：旋转球体及赤道轨道，场的系数与力的规则按题给类比模型成套使用。"
+      },
+      {
+        "number": 33,
+        "page": 26,
+        "caption": "图17.33：两个共轴同向圆线圈；间距条件应由中心场的二阶导数确定。"
+      },
+      {
+        "number": 34,
+        "page": 27,
+        "caption": "图17.34：圆心位于两引线的延长线上，只有圆弧贡献圆心磁场。"
+      },
+      {
+        "number": 35,
+        "page": 27,
+        "caption": "图17.35：均匀圆环在两点间分流，两弧电流绕圆心的方向相反。"
+      },
+      {
+        "number": 36,
+        "page": 27,
+        "caption": "图17.36：球壳的几何角由正极轴量起，纬圈的速度随纬度变化"
+      },
+      {
+        "number": 37,
+        "page": 28,
+        "caption": "图17.37：给定磁化圆柱的横截面；边界法线指向材料外部"
+      },
+      {
+        "number": 38,
+        "page": 28,
+        "caption": "图17.38：球腔题图明确远处给定的是介质中的场强𝐻0"
+      },
+      {
+        "number": 39,
+        "page": 28,
+        "caption": "图17.39：同向磁矩的几何示例；反向情形将𝑚2 取负"
+      },
+      {
+        "number": 40,
+        "page": 29,
+        "caption": "图17.40：平均磁路模型包含磁芯和空气隙两段，气隙处的边缘场在本题中忽略。"
+      },
+      {
+        "number": 41,
+        "page": 29,
+        "caption": "图17.41：左侧保持真实电流绕向，右侧另画直角分量图；合场沿−̂𝒙+"
+      },
+      {
+        "number": 42,
+        "page": 30,
+        "caption": "图17.42：两种电流的磁场分布不同；各自除以边界内侧的场尺度，虚线在侧面有跳变"
+      },
+      {
+        "number": 43,
+        "page": 31,
+        "caption": "图17.43：动量空间中恒模转动与横向平移对应圆周运动和电场曲线；左图磁场方向按电荷选定"
+      },
+      {
+        "number": 44,
+        "page": 31,
+        "caption": "图17.44：球面局部放大后的边界分量；箭头表示比较方向，未知场幅由方程决定"
+      },
+      {
+        "number": 45,
+        "page": 32,
+        "caption": "图17.45：以指定守恒量取截面的有效势具有局部极小值；不能固定螺距后单独扰动半径"
+      },
+      {
+        "number": 46,
+        "page": 33,
+        "caption": "图17.46：按题定类比模型作赤道受力图，角速度的正负保留到径向方程中"
+      },
+      {
+        "number": 47,
+        "page": 34,
+        "caption": "图17.47：使用完整轴线公式比较两种间距；四阶修正只在中心附近展开"
+      },
+      {
+        "number": 48,
+        "page": 35,
+        "caption": "图17.48：只给圆弧着色以标明非零贡献；电流沿图示顺时针方向"
+      },
+      {
+        "number": 49,
+        "page": 35,
+        "caption": "图17.49：电流乘以各自圆心角后相等；即使两支电流不同，圆心场也恰好抵消"
+      },
+      {
+        "number": 50,
+        "page": 36,
+        "caption": "图17.50：纬带电流与面积分别贡献一个和两个正弦因子，磁矩积分因而含sin3 𝜃"
+      },
+      {
+        "number": 51,
+        "page": 36,
+        "caption": "图17.51：体束缚电流与侧面电流方向相反；蓝线在边界由1 跳到0"
+      },
+      {
+        "number": 52,
+        "page": 37,
+        "caption": "图17.52：球形真空腔的解图：介质中的远场为𝐻0，腔内的均匀场由两种边界条件联立确定。"
+      },
+      {
+        "number": 53,
+        "page": 37,
+        "caption": "图17.53：对每个完整回路求合力，同向磁矩时两力相向且大小相等"
+      },
+      {
+        "number": 54,
+        "page": 38,
+        "caption": "图17.54：磁阻示意图的方块表示磁路段；气隙很窄仍可能承担主要磁势降和能量"
+      }
+    ],
+    "pdf_sha256": "ee81f11728098712d59242f4a5455634af8416920d128330e8fd95136c255e8c",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch17-currents.tex": "0067ba4c4ae2b3a1cc9f0951c319a5d109f54cf6cbd0fd4e302b8e33d8c7bc99",
+      "chapters/ch17-diagrams.tex": "b6b84a2c23f2fca1939ad5f858f3ee14744f099bdd8a757340dd7de3756f7195",
+      "chapters/ch17-examples.tex": "0d4e25d82f1023adc7783918e81d84f875d99da629761287d8a9649ea23af9e3",
+      "chapters/ch17-fields.tex": "e1029555699c57320ac44941f52abdd74c802be037877a0a78f297332939e2c2",
+      "chapters/ch17-guide.tex": "7db2b1a7dfd868f7ea8ec4f78de2c1e8e6746ae790a33077435470d7d0cd4cd0",
+      "chapters/ch17-media.tex": "4d9bfedf05d60222023a50639469c24f595b15d9fd056ff6359002d355577613",
+      "chapters/ch17-mobius-diagram.tex": "54f292a1b1c309d1b52a3bc28a7323dc7bc7a9737e147c5f37542d28c43a8278",
+      "chapters/ch17-practice.tex": "33512681b980567e85fef66a186f37586b59c11f3dea106d91ce08f160d5954a",
+      "chapters/ch17-problem-diagrams.tex": "a6c95fd4562d94953258c070ae2438f94c76b49bdf4b95c18f27b9a1a10295f5",
+      "chapters/ch17-review-figures.tex": "050cf7ddd76221aefd6915afb99c91f6820f2addedea1f3fadf10e168d25c5ee",
+      "chapters/ch17-solutions.tex": "88d262007e4aa4ab849acbf2c488359880b4ea5fd6b5130c5a7184fcf7534394",
+      "chapters/ch17-systems.tex": "5b33ee1134aee065edf68b71493416551f42c08e8c73ed3696c57fa284d091ed",
+      "chapters/ch17.tex": "8ee6f77892e4050d4dabfafe04e1a78449e7a461b4aa08060e8a8531446bc0bf",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  },
+  "training": {
+    "status": "passed",
+    "pages": 7,
+    "figure_count": 14,
+    "figures": [
+      {
+        "number": 1,
+        "page": 2,
+        "caption": "图17.1：空间四边形的投影，交叉的轴线不是额外电路节点。"
+      },
+      {
+        "number": 2,
+        "page": 3,
+        "caption": "图17.2：无限柱状导线的两种给定模型；图中略去磁力导致的电荷再分布"
+      },
+      {
+        "number": 3,
+        "page": 3,
+        "caption": "图17.3：非抛物线色散与电场初始几何；磁场和电场分别研究"
+      },
+      {
+        "number": 4,
+        "page": 3,
+        "caption": "图17.4：线性磁介质球的边界问题；箭头只给远场方向，实际外场还含偶极扰动。"
+      },
+      {
+        "number": 5,
+        "page": 4,
+        "caption": "图17.5：同轴电缆的粒子题图；径向电场与环向磁场决定径向运动方程"
+      },
+      {
+        "number": 6,
+        "page": 4,
+        "caption": "图17.6：旋转球体及赤道轨道，场的系数与力的规则按题给类比模型成套使用。"
+      },
+      {
+        "number": 7,
+        "page": 5,
+        "caption": "图17.7：两个共轴同向圆线圈；间距条件应由中心场的二阶导数确定。"
+      },
+      {
+        "number": 8,
+        "page": 5,
+        "caption": "图17.8：圆心位于两引线的延长线上，只有圆弧贡献圆心磁场。"
+      },
+      {
+        "number": 9,
+        "page": 5,
+        "caption": "图17.9：均匀圆环在两点间分流，两弧电流绕圆心的方向相反。"
+      },
+      {
+        "number": 10,
+        "page": 6,
+        "caption": "图17.10：球壳的几何角由正极轴量起，纬圈的速度随纬度变化"
+      },
+      {
+        "number": 11,
+        "page": 6,
+        "caption": "图17.11：给定磁化圆柱的横截面；边界法线指向材料外部"
+      },
+      {
+        "number": 12,
+        "page": 6,
+        "caption": "图17.12：球腔题图明确远处给定的是介质中的场强𝐻0"
+      },
+      {
+        "number": 13,
+        "page": 7,
+        "caption": "图17.13：同向磁矩的几何示例；反向情形将𝑚2 取负"
+      },
+      {
+        "number": 14,
+        "page": 7,
+        "caption": "图17.14：平均磁路模型包含磁芯和空气隙两段，气隙处的边缘场在本题中忽略。"
+      }
+    ],
+    "pdf_sha256": "c738849cdee7b0d388950675e2637d6b38bdd8dfa533318cce040553d470c0b4",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch17-currents.tex": "0067ba4c4ae2b3a1cc9f0951c319a5d109f54cf6cbd0fd4e302b8e33d8c7bc99",
+      "chapters/ch17-diagrams.tex": "b6b84a2c23f2fca1939ad5f858f3ee14744f099bdd8a757340dd7de3756f7195",
+      "chapters/ch17-examples.tex": "0d4e25d82f1023adc7783918e81d84f875d99da629761287d8a9649ea23af9e3",
+      "chapters/ch17-fields.tex": "e1029555699c57320ac44941f52abdd74c802be037877a0a78f297332939e2c2",
+      "chapters/ch17-guide.tex": "7db2b1a7dfd868f7ea8ec4f78de2c1e8e6746ae790a33077435470d7d0cd4cd0",
+      "chapters/ch17-media.tex": "4d9bfedf05d60222023a50639469c24f595b15d9fd056ff6359002d355577613",
+      "chapters/ch17-mobius-diagram.tex": "54f292a1b1c309d1b52a3bc28a7323dc7bc7a9737e147c5f37542d28c43a8278",
+      "chapters/ch17-practice.tex": "33512681b980567e85fef66a186f37586b59c11f3dea106d91ce08f160d5954a",
+      "chapters/ch17-problem-diagrams.tex": "a6c95fd4562d94953258c070ae2438f94c76b49bdf4b95c18f27b9a1a10295f5",
+      "chapters/ch17-review-figures.tex": "050cf7ddd76221aefd6915afb99c91f6820f2addedea1f3fadf10e168d25c5ee",
+      "chapters/ch17-solutions.tex": "88d262007e4aa4ab849acbf2c488359880b4ea5fd6b5130c5a7184fcf7534394",
+      "chapters/ch17-systems.tex": "5b33ee1134aee065edf68b71493416551f42c08e8c73ed3696c57fa284d091ed",
+      "chapters/ch17.tex": "8ee6f77892e4050d4dabfafe04e1a78449e7a461b4aa08060e8a8531446bc0bf",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  }
+}

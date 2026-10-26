@@ -1,0 +1,418 @@
+{
+  "status": "passed",
+  "count": 71,
+  "checks": [
+    {
+      "name": "NaCl sample heat",
+      "value": 1247.1693927000001,
+      "expected": 1247.17,
+      "passed": true
+    },
+    {
+      "name": "series force",
+      "value": -10666.66666666667,
+      "expected": -10666.6667,
+      "passed": true
+    },
+    {
+      "name": "series first actual length",
+      "value": 3.3333333333333294e-05,
+      "expected": 3.3333333e-05,
+      "passed": true
+    },
+    {
+      "name": "series total actual length",
+      "value": -1.6263032587282567e-19,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "parallel strain",
+      "value": 0.0007333333333333333,
+      "expected": 0.000733333333,
+      "passed": true
+    },
+    {
+      "name": "parallel stress",
+      "value": 26666666.666666657,
+      "expected": 26666666.7,
+      "passed": true
+    },
+    {
+      "name": "parallel force balance",
+      "value": -1.1175870895385742e-08,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "gap contact temperature",
+      "value": 24.999999999999996,
+      "expected": 25,
+      "passed": true
+    },
+    {
+      "name": "gap final stress",
+      "value": -180000000.00000003,
+      "expected": -180000000.0,
+      "passed": true
+    },
+    {
+      "name": "alumina heat",
+      "value": 997.7355141600001,
+      "expected": 997.74,
+      "passed": true
+    },
+    {
+      "name": "ruler correction",
+      "value": 100.03599999999999,
+      "expected": 100.036,
+      "passed": true
+    },
+    {
+      "name": "hole area growth",
+      "value": 0.003001999999999949,
+      "expected": 0.003002,
+      "passed": true
+    },
+    {
+      "name": "U tube expansion coefficient",
+      "value": 0.0008130081300813006,
+      "expected": 0.00081300813,
+      "passed": true
+    },
+    {
+      "name": "U tube pressure balance",
+      "value": -2.7755575615628914e-17,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "LJ second derivative",
+      "value": 72.00002227758517,
+      "expected": 72,
+      "passed": true
+    },
+    {
+      "name": "LJ third derivative",
+      "value": -1512.0009688729394,
+      "expected": -1512,
+      "passed": true
+    },
+    {
+      "name": "LJ expansion coefficient",
+      "value": 0.14583333333333334,
+      "expected": 0.14583333333333334,
+      "passed": true
+    },
+    {
+      "name": "film input work",
+      "value": 6e-05,
+      "expected": 6e-05,
+      "passed": true
+    },
+    {
+      "name": "film heat",
+      "value": 6.000000000000001e-05,
+      "expected": 6e-05,
+      "passed": true
+    },
+    {
+      "name": "film energy balance",
+      "value": 0.00012,
+      "expected": 0.00012000000000000002,
+      "passed": true
+    },
+    {
+      "name": "vacuum bubble radius",
+      "value": 0.03163858403911275,
+      "expected": 0.031638584,
+      "passed": true
+    },
+    {
+      "name": "bubble gas invariant",
+      "value": 0.00010010000000000002,
+      "expected": 0.00010010000000000001,
+      "passed": true
+    },
+    {
+      "name": "vacuum bubble second derivative positive",
+      "passed": true
+    },
+    {
+      "name": "inclined tube vertical rise",
+      "value": 0.014693877551020406,
+      "expected": 0.014693878,
+      "passed": true
+    },
+    {
+      "name": "inclined tube axial length",
+      "value": 0.02938775510204081,
+      "expected": 0.029387755,
+      "passed": true
+    },
+    {
+      "name": "droplet split area work",
+      "value": 9.047786842338603e-07,
+      "expected": 9.04778684e-07,
+      "passed": true
+    },
+    {
+      "name": "connected bubbles pressure difference",
+      "value": 50.0,
+      "expected": 50,
+      "passed": true
+    },
+    {
+      "name": "smaller bubble pressure increases on shrink",
+      "passed": true
+    },
+    {
+      "name": "ring force",
+      "value": 0.009047786842338604,
+      "expected": 0.00904778684,
+      "passed": true
+    },
+    {
+      "name": "cylindrical pressure",
+      "value": 50.0,
+      "expected": 50,
+      "passed": true
+    },
+    {
+      "name": "saddle pressure",
+      "value": 0.0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "contact angle",
+      "value": 59.99999999999999,
+      "expected": 60,
+      "passed": true
+    },
+    {
+      "name": "adhesion work",
+      "value": 0.10799999999999998,
+      "expected": 0.108,
+      "passed": true
+    },
+    {
+      "name": "spreading coefficient",
+      "value": -0.036,
+      "expected": -0.036,
+      "passed": true
+    },
+    {
+      "name": "plate rise",
+      "value": 0.01836734693877551,
+      "expected": 0.0183673469,
+      "passed": true
+    },
+    {
+      "name": "bridge contact force",
+      "value": 0.0007238229473870883,
+      "expected": 0.00072382295,
+      "passed": true
+    },
+    {
+      "name": "bridge pressure force",
+      "value": 0.006283185307179586,
+      "expected": 0.00628318531,
+      "passed": true
+    },
+    {
+      "name": "bridge total attraction",
+      "value": 0.007007008254566674,
+      "expected": 0.00700700826,
+      "passed": true
+    },
+    {
+      "name": "Washburn time",
+      "value": 1.0666666666666667,
+      "expected": 1.066666667,
+      "passed": true
+    },
+    {
+      "name": "Washburn volume balance",
+      "value": 5.890486225480861e-10,
+      "expected": 5.890486225480863e-10,
+      "passed": true
+    },
+    {
+      "name": "coalescence area",
+      "value": -5.0265482457436686e-05,
+      "expected": -5.02654825e-05,
+      "passed": true
+    },
+    {
+      "name": "coalescence recovered work",
+      "value": 1.5079644737231006e-06,
+      "expected": 1.50796447e-06,
+      "passed": true
+    },
+    {
+      "name": "coalescence heat",
+      "value": -1.5079644737231008e-06,
+      "expected": -1.50796447e-06,
+      "passed": true
+    },
+    {
+      "name": "coalescence energy",
+      "value": -3.015928947446201e-06,
+      "expected": -3.01592895e-06,
+      "passed": true
+    },
+    {
+      "name": "four-mode DFT inversion",
+      "passed": true
+    },
+    {
+      "name": "nonzero Fourier mode coefficient",
+      "value": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "four-atom real-space energy",
+      "value": 2.0,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "four-atom mode energy equals real-space",
+      "value": 2.0,
+      "expected": 2.0,
+      "passed": true
+    },
+    {
+      "name": "optical zero-q squared frequency",
+      "value": 22.0,
+      "expected": 22,
+      "passed": true
+    },
+    {
+      "name": "acoustic zone-edge squared frequency",
+      "value": 2.0,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "optical zone-edge squared frequency",
+      "value": 20.0,
+      "expected": 20,
+      "passed": true
+    },
+    {
+      "name": "acoustic long-wave speed squared",
+      "value": 0.45454542529910213,
+      "expected": 0.45454545454545453,
+      "passed": true
+    },
+    {
+      "name": "alternating dynamical determinant at 0.1",
+      "passed": true
+    },
+    {
+      "name": "alternating dynamical determinant at 0.8",
+      "passed": true
+    },
+    {
+      "name": "alternating dynamical determinant at 1.5",
+      "passed": true
+    },
+    {
+      "name": "alternating dynamical determinant at 2.9",
+      "passed": true
+    },
+    {
+      "name": "electronic gamma",
+      "value": 0.0030000000000000005,
+      "expected": 0.003,
+      "passed": true
+    },
+    {
+      "name": "Debye beta",
+      "value": 0.00019999999999999998,
+      "expected": 0.0002,
+      "passed": true
+    },
+    {
+      "name": "Debye temperature",
+      "value": 213.405188393219,
+      "expected": 213.4,
+      "passed": true
+    },
+    {
+      "name": "heat contributions crossover",
+      "value": 3.8729833462074175,
+      "expected": 3.872983346,
+      "passed": true
+    },
+    {
+      "name": "heat at 3 K",
+      "value": 0.0144,
+      "expected": 0.0144,
+      "passed": true
+    },
+    {
+      "name": "Einstein C at 100 K",
+      "value": 12.378631382076824,
+      "expected": 12.38,
+      "passed": true
+    },
+    {
+      "name": "Einstein C at 300 K",
+      "value": 22.964718547261175,
+      "expected": 22.97,
+      "passed": true
+    },
+    {
+      "name": "Einstein heat ratio",
+      "value": 0.5390282209033704,
+      "expected": 0.53903,
+      "passed": true
+    },
+    {
+      "name": "Debye low-T normalized coefficient",
+      "value": 0.0006234181826176156,
+      "expected": 0.0006234181826176155,
+      "passed": true
+    },
+    {
+      "name": "Debye high-T classical limit",
+      "value": 0.9999950000178575,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "representative-wave temperature",
+      "value": 1303.7346928871857,
+      "expected": 1303.7,
+      "passed": true
+    },
+    {
+      "name": "vacancy attenuation ratio",
+      "value": 6.917725881323424,
+      "expected": 6.918,
+      "passed": true
+    },
+    {
+      "name": "vacancy low-temperature velocity",
+      "value": 0.99498743710662,
+      "expected": 0.99499,
+      "passed": true
+    },
+    {
+      "name": "vacancy high-temperature velocity",
+      "value": 0.9647915532314562,
+      "expected": 0.96479,
+      "passed": true
+    },
+    {
+      "name": "ultrarelativistic effective degrees",
+      "value": 37.0,
+      "expected": 37,
+      "passed": true
+    }
+  ]
+}

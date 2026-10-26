@@ -1,0 +1,129 @@
+\section{场的微分、区域与边界}
+\subsection{梯度、雅可比、散度和旋度各保留什么信息}
+在固定直角基下，$\dd f=(\partial_i f)\dd x_i=\nabla f\cdot\dd\vect r$。
+梯度由方向导数定义，指向标量增加最快的方向。
+本章将矢量场的一阶梯度记为$(\nabla F)_{ij}=\partial_iF_j$，
+这样$\dd F_j=\dd x_i(\nabla F)_{ij}$；
+若使用“输出分量在行”的雅可比矩阵，它是这里的转置。
+二阶梯度$\partial_i\partial_j f$是海森矩阵，不应随意改写成标量拉普拉斯量。
+
+散度$\nabla\cdot\vect F=\partial_iF_i$是梯度的迹，
+旋度$(\nabla\times\vect F)_i=\epsilon_{ijk}\partial_jF_k$只读取反对称部分。
+对足够光滑的场，混合偏导可交换，故
+$\nabla\times\nabla f=0$、$\nabla\cdot(\nabla\times\vect F)=0$。
+用外微分描述时，$d^2=0$给出同一组局部恒等式。
+具体地，把$F$对应为一形式$F^\flat=F_i\dd x^i$，
+则三种算符在本章度量与定向下对应
+\[
+ (\nabla f)^\flat=df,\qquad
+ (\nabla\times F)^\flat=*dF^\flat,\qquad
+ \nabla\cdot F=*d*F^\flat.
+\]
+例如$dF^\flat=\partial_iF_j\,\dd x^i\wedge\dd x^j$，
+交换$i,j$后会自动留下反对称导数，
+再作对偶才得到通常的旋度矢量。
+这样既保留了梯度、旋度、散度之间的联系，也没有把二形式误当作矢量。
+它只说明全微分一定闭；反过来“闭必为恰当”是局部结论，
+在星形区域成立，在有孔区域不能直接作全局判断。
+
+\Mfig{t04}{
+\begin{scope}
+\draw(0,0)circle(.8);
+\foreach \a in{0,60,...,300}{\draw[->,DeepBlue](\a:.35)--(\a:1.1);}
+\node[below]at(0,-1.3){通量与散度};
+\end{scope}
+\begin{scope}[shift={(3.1,0)}]
+\draw[->,DeepBlue](.8,0)arc(0:300:.8);
+\draw(0,0)circle(.12);\fill(0,0)circle(1pt);
+\node[above]at(0,1.15){$\vect n$朝纸外};
+\node[below]at(0,-1.3){环量与旋度};
+\end{scope}
+\begin{scope}[shift={(6.2,0)}]
+\draw(0,0)circle(.25);\draw[->,DeepBlue](.8,0)arc(0:310:.8);
+\node at(0,.5){孔};\node[below]at(0,-1.3){闭场未必有全局势};
+\end{scope}
+}{体积、曲面和有孔区域提供不同的积分约束，定向必须先确定。}
+例如图\ref{h3:fig:t04}右侧去掉$z$轴后的区域中，
+$\vect F=(-y,x,0)/(x^2+y^2)$处处无旋，但绕轴一圈的线积分为$2\pi$，
+不可能存在单值全局势。若区域为包含原点的星形区域且$\nabla\times F=0$，
+可取$f(\vect x)=\int_0^1\vect F(t\vect x)\cdot\vect x\,\dd t$，
+求导并利用无旋关系即得$\nabla f=\vect F$。
+这说明区域条件怎样进入“势存在”的证明。
+
+\input{advanced/h3-e04.tex}
+\subsection{乘积公式应由分量证明，不能把算符当普通矢量}
+例如对$\nabla\cdot(\vect F\times\vect G)$用乘法求导：
+\[
+ \partial_i(\epsilon_{ijk}F_jG_k)
+ =\epsilon_{ijk}(\partial_iF_j)G_k+
+ \epsilon_{ijk}F_j\partial_iG_k
+ =\vect G\cdot(\nabla\times\vect F)
+ -\vect F\cdot(\nabla\times\vect G).
+\]
+负号来自交换指标，不是把$\nabla$移动到另一个因子后任意补上。
+标量乘积先按普通乘法求导：
+$\partial_i(fF_i)=(\partial_if)F_i+f\partial_iF_i$；
+将$\partial_j(fF_k)$与$\epsilon_{ijk}$缩并，又得到旋度式。
+二重旋度须再缩并一次：
+\[
+ [\nabla\times(\nabla\times F)]_i
+ =(\delta_{il}\delta_{jm}-\delta_{im}\delta_{jl})\partial_j\partial_lF_m
+ =\partial_i\partial_jF_j-\partial_j\partial_jF_i.
+\]
+第一项在混合偏导可交换时才写成$\partial_i(\nabla\cdot F)$。
+合起来便有
+\[
+\begin{aligned}
+ \nabla\cdot(fF)&=\nabla f\cdot F+f\nabla\cdot F,\\
+ \nabla\times(fF)&=\nabla f\times F+f\nabla\times F,\\
+ \nabla\times(\nabla\times F)&=\nabla(\nabla\cdot F)-\Delta F,\\
+ \nabla\times(F\times G)&=F(\nabla\cdot G)-G(\nabla\cdot F)
+ +(G\cdot\nabla)F-(F\cdot\nabla)G.
+\end{aligned}
+\]
+最后一式先写成
+$\epsilon_{ijk}\partial_j(\epsilon_{klm}F_lG_m)$，
+缩并为$\partial_j(F_iG_j-F_jG_i)$再展开，即能检查每一项。
+标量链式法则$\nabla\Phi(f)=\Phi'(f)\nabla f$和
+$\nabla(fg)=f\nabla g+g\nabla f$仍是普通微分的推广。
+对张量乘积则有
+$\partial_i(F_jG_k)=(\partial_iF_j)G_k+F_j\partial_iG_k$；
+缩并$i,j$后得到
+$\nabla\cdot(F\otimes G)=(\nabla\cdot F)G+(F\cdot\nabla)G$。
+另一个常用组合为
+\[
+ \nabla(F\cdot G)=(\nabla F)G+(\nabla G)F
+ =(F\cdot\nabla)G+(G\cdot\nabla)F+
+ F\times(\nabla\times G)+G\times(\nabla\times F).
+\]
+将右侧逐个写出第$i$分量便可验证：
+方向导数中的$F_j\partial_jG_i$与叉乘产生的负项抵消，
+最后只剩$\partial_i(F_jG_j)$。
+
+\subsection{积分定理把局部导数变为边界数据}
+设$V$边界分片光滑，$\vect n$为外法向；
+可定向曲面$S$的边界$C$依右手规则取向。
+散度与旋度定理分别为
+\[
+ \int_V\nabla\cdot F\,\dd V=\oint_{\partial V}F\cdot n\,\dd S,\qquad
+ \int_S(\nabla\times F)\cdot n\,\dd S=\oint_C F\cdot\dd l.
+\]
+它们均是$\int_M d\omega=\int_{\partial M}\omega$的具体形式。
+把$F$逐个换成$f e_i$或$T_{ij}e_i$，便可得到矢量、张量版本：
+\[
+ \oint_{\partial V}f n\,\dd S=\int_V\nabla f\,\dd V,\quad
+ \oint_{\partial V}n\times F\,\dd S=\int_V\nabla\times F\,\dd V,
+ \quad
+ \oint_{\partial V}n_iT_{ij}\dd S=\int_V\partial_iT_{ij}\dd V.
+\]
+在曲面上同理有
+\[
+ \oint_C f\,\dd l=\int_S n\times\nabla f\,\dd S,\qquad
+ \oint_C\dd l\times F=\int_S[(\nabla F)n-n(\nabla\cdot F)]\dd S,
+\]
+以及$\oint_C\dd l_iT_{ij}=\int_S n_k\epsilon_{kli}\partial_lT_{ij}\dd S$。
+这些式子通过各分量的标量定理逐项成立，不需要另外假定一种新的“张量积分定理”。
+若场在区域内部奇异，应先挖去奇点附近的小体积，
+把新增内边界也计入，再取极限。
+\input{advanced/h3-e05.tex}
+

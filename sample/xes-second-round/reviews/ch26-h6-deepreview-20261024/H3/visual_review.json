@@ -1,0 +1,72 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-24",
+  "scope": "H3",
+  "method": "人工查看全部最新整页缩略图与编号图局部放大图；对较密标签与修订图单独核对。",
+  "pdfs": {
+    "unit-h3-sample": {
+      "pdf_sha256": "fb239f2beed77a319d4e98cd7fe5e074e8cc7b4cc97cd15c92db7b5283512ba3",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "figures_reviewed": 62,
+      "blank_pages": [],
+      "unresolved_overlaps_or_clipping": []
+    },
+    "unit-h3-training-sample": {
+      "pdf_sha256": "500ecf04e10a1e6882a94d69979fe6012be71c251a626342f35c20bff3c3fdd5",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "figures_reviewed": 10,
+      "blank_pages": [],
+      "unresolved_overlaps_or_clipping": []
+    }
+  },
+  "checked": [
+    "题干、解答与图内的点、变量、角度、方向和边界一致",
+    "每题均有TikZ题图与解答内图，解答引用图号",
+    "文字、公式、标签未出框或重叠",
+    "封面、目录和末页自然留白；无空白页、答题预留页或人为填充页"
+  ],
+  "revisions": [
+    "热核图按单位面积重画并核对宽度与峰高，62幅图与全部36页复查通过。"
+  ],
+  "render_manifest": "render_manifest.json",
+  "unresolved_findings": []
+}
+

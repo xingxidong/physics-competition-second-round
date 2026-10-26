@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "reviewed_on": "2026-10-24",
+  "source_tex_sha256": {
+    "ch28-atom.tex": "4bcf8a116d37a465f652e819ee5b5fcb0089723d47e8be3530ebc4a066ce9e43",
+    "ch28-compton-examples.tex": "6a09c51b15a68da338522f8b8cfd6e1dba19c492b836cecea37892ea1ae1feac",
+    "ch28-compton-practice.tex": "63a033c0dbdf8d45fa7ffdc9d40bf40c121c9acbaf212a8ca2faed18afe1d9e9",
+    "ch28-compton-solutions.tex": "904047ad1a793b13fd7c255fd529bead371436e7fca2685894f3cac4b7d610cf",
+    "ch28-compton.tex": "191607abfd83e0c826cc5ef69a1024134f0db9649aba792fa1e7e16ab8cfc1ca",
+    "ch28-diagrams.tex": "49fa6a0e51dd56c3667ebba0d1b3f057a33600a809d22709e69c64c63b28a7fd",
+    "ch28-examples.tex": "59816a46b18cc0c0f307e9778ae2b356bb4e42f447e325f55902ffc398eea6e0",
+    "ch28-nuclear-examples.tex": "60c28093207c2b7dc6f062997cb0195b44502b0963339436c92eb3e2af8e0a00",
+    "ch28-nuclear-practice.tex": "c9cf92517343eea215ab26782247d74d78ef601c3963824f56584834162c0335",
+    "ch28-nuclear-solutions.tex": "1da9efeca13e775cf049b4a41d39f11fbe128129ec280643e82e35a80062419d",
+    "ch28-nuclear.tex": "a2569363791ea38aa4066e69bddd101eacd1d806ec9edda8d2c6e4086fd49051",
+    "ch28-practice.tex": "4e6541cb5c82ba847da0eb052d8ed017da4b11a24f798a7309560c923900b33b",
+    "ch28-radiation.tex": "fcc94260c1af0d0fe8d1829a660fd2bcc9ca5e743296c6bd6cdb30bdb7783e91",
+    "ch28-semiclassical.tex": "c790f97f44059ecb20aaf4b5595dd7331c66255044e9d33ebd7e7f5a07e137f2",
+    "ch28-solutions.tex": "f6d32f58a1dd1402940f80f36cc93f3f86d738f2f11b2545357a816ce9090537",
+    "ch28-waves.tex": "4a73911be0383f798596cb5050dc8e8da1ccfb81554160265bf9c87ed8911ed8",
+    "ch28.tex": "cc26b9aeca2fbb3cb068f17417202acd603fd1a676eb0690cd2c72874dccc079"
+  },
+  "pdf_sha256": {
+    "chapter-28-sample": "fb6bc74036c41c2e955951e1647a6303a39061cd588e0a76d2c7b45e2f802183",
+    "chapter-28-training-sample": "c2f829ff076e33d6feda07c5c2897e53ad77704657496af6e6b410107ec9f14c"
+  },
+  "method": "目视复核两版全部67页的12张页面拼版，另看新增20图所在讲义图形拼版01、18—21及训练06—07。既有102图形结构由12份未改源码与前次视觉记录继承；图号由交叉引用自动更新。",
+  "inherited_visual_review": "reviews/ch28-nuclear-20261024/visual_review.json",
+  "reviewed_image_sha256": {
+    "render/chapter-28-sample-pages-08.jpg": "61d17e3ed882c2dee2af42749314ade948fcf606e3367e4d3814a7e6e767a128",
+    "render/chapter-28-training-sample-atlas-06.jpg": "2e8df00fcb7d5acf1e6f6dfc3cb2f1fc5399c0778a3ee5e9ac871acc771c16b8",
+    "render/chapter-28-training-sample-atlas-07.jpg": "3a8936d1d6e670671b40754abf859b5014b8a3ac9f62a1a3da12370e46984428",
+    "render/chapter-28-sample-pages-09.jpg": "a023f9c3a945a2112954e8664a8849b6f3443cc336acae1896bf42d571a4cfd2",
+    "render/chapter-28-sample-atlas-01.jpg": "69846bffd16dc9927aaedc0a4667b9bea926ab960210a27358a3f911f07eec49",
+    "render/chapter-28-training-sample-pages-01.jpg": "eef8e1323bc7ef3098cd8c0d997b21e496a99b87507683d161a98d025fab77dd",
+    "render/chapter-28-sample-atlas-19.jpg": "3b998fbe00a2b627b2073a905bf9d76761b585486b669b171a094e17ba416a61",
+    "render/chapter-28-training-sample-pages-03.jpg": "5aa96f68483d280df7d18ec29b52b665b692b041e63dd06438a7b8c84869cca6",
+    "render/chapter-28-training-sample-pages-02.jpg": "2535c1c0bdaa2dfebdba7d7ca3c9d2bd78ed67d337fdb1f65dd2a0b5626d0084",
+    "render/chapter-28-sample-atlas-18.jpg": "5698f2a5fb09183ac8fa7a227b56e04c98f71e43d8162892896d53c3190af35f",
+    "render/chapter-28-sample-atlas-20.jpg": "b7eec048e8fbd95a8dcf18922a37135d5310a17e7dee7cffb8bce64cc5291f0d",
+    "render/chapter-28-sample-atlas-21.jpg": "c855a3eb9e6d50c769b740fed04db05aa918206f8c083e7a691845d180286ce9",
+    "render/chapter-28-sample-pages-07.jpg": "378d7a604510e6ea5fd2558fd553fc25768a2da5380e246485107a26f17ce498",
+    "render/chapter-28-sample-pages-06.jpg": "d70340bb6d29c89ccb8e588d8aebfdb5ae1f14caf6cba42f32f0ef3cba5e5951",
+    "render/chapter-28-sample-pages-04.jpg": "8c080e2f449a8fb1bf70fa7e187e04f44a8f81b7e3ebe1b758f07a1341747e02",
+    "render/chapter-28-sample-pages-05.jpg": "5f04193b2eb934bb6f3b43ad7ce1e89633fbbd16883b40dc1a151518498ac9ff",
+    "render/chapter-28-sample-pages-01.jpg": "69f09b60bf524bb6d4d9090d0af9ceb83be4d117b9dbb6436e869e8998fbb0e8",
+    "render/chapter-28-sample-pages-02.jpg": "38926225aa0e3cd50d1db289b5b1c3298ebd9872e844bf4d3b8eee9781c9157a",
+    "render/chapter-28-sample-pages-03.jpg": "226cdba2ecdcddfb7b16995e2d89f5ac3542cffa6b74b35c469d9abe406588e4"
+  },
+  "counts": {
+    "lecture_pages": 54,
+    "training_pages": 13,
+    "lecture_figures": 122,
+    "training_figures": 38,
+    "new_figures": 20
+  },
+  "page_findings": {
+    "blank_pages": [],
+    "internal_sparse_candidates": [],
+    "overflows": [],
+    "unresolved_references": []
+  },
+  "unresolved_findings": []
+}

@@ -1,0 +1,286 @@
+{
+  "chapter-20-sample": {
+    "pages": 28,
+    "pdf_sha256": "1652834b90bcd386389905c38398b2e7cea14a7d9c86c4931ffd1ef5b7be102e",
+    "errors": [],
+    "figures": [
+      {
+        "page": 4,
+        "caption": "图20.1：三种零平均值、相同峰值的周期波形，其有效值分别为峰值的1/"
+      },
+      {
+        "page": 4,
+        "caption": "图20.2：相量首尾相接构成复数和；斜边的长度不能用两个幅值直接相加得到。"
+      },
+      {
+        "page": 6,
+        "caption": "图20.3：带测量负载的低通。右图为𝑅𝐿→∞时的幅频曲线；有限负载须使用正文中的修正公式。"
+      },
+      {
+        "page": 6,
+        "caption": "图20.4：复功率三角形。图示感性负载；容性负载的虚部箭头向下。"
+      },
+      {
+        "page": 7,
+        "caption": "图20.5：两电压正端取同名端，负载电流流出副边同名端；在这些方向下𝑈1 = 𝑛𝑈2、𝐼1 = 𝐼𝐿/𝑛。"
+      },
+      {
+        "page": 8,
+        "caption": "图20.6：串联与带支路损耗的并联谐振电路。并联图保留电容和线圈两种串联损耗；不能无条件把两种谐"
+      },
+      {
+        "page": 9,
+        "caption": "图20.7：串联回路𝒬= 3 时的响应与阻抗相位。电容电压峰在电流峰左侧；低频呈容性，高频呈感性。"
+      },
+      {
+        "page": 10,
+        "caption": "图20.8：无损耦合回路；两电流均流入标点端。正文模式公式取𝐿1 = 𝐿2 = 𝐿、𝐶1 = 𝐶2 = 𝐶。"
+      },
+      {
+        "page": 11,
+        "caption": "图20.9：每节先串联电感、再并联电容的半无限梯形链；端口定义决定输入阻抗的虚部。"
+      },
+      {
+        "page": 12,
+        "caption": "图20.10：电感与𝑅∥𝐶串联，电阻支路电流与输入电流不同。"
+      },
+      {
+        "page": 14,
+        "caption": "图20.11：原边串联电容可补偿总电抗，互感决定反映到原边的有功负载；两者须同时优化。"
+      },
+      {
+        "page": 17,
+        "caption": "图20.12：单节LC 电路。输出端并联负载会改变传递函数及谐振峰。"
+      },
+      {
+        "page": 17,
+        "caption": "图20.13：两级RC 直接级联。第二级经串联电阻从节点1 吸取电流，改变第一级的响应。"
+      },
+      {
+        "page": 18,
+        "caption": "图20.14：RC 网络用于模拟给定频率下的开路转移阻抗，不意味着全部端口性质相同。"
+      },
+      {
+        "page": 18,
+        "caption": "图20.15：一个电阻串联𝑅∥𝐿，输出取并联支路两端的电压；不同谐波须分别分析。"
+      },
+      {
+        "page": 19,
+        "caption": "图20.16：无源双T 网络，两中点分别经𝐶′ 和𝑅/2 接共同参考地；两中点之间没有导线。"
+      },
+      {
+        "page": 20,
+        "caption": "图20.17：每节先串联电感、再并联电容的半无限梯形链；端口定义决定输入阻抗的虚部。"
+      },
+      {
+        "page": 20,
+        "caption": "图20.18：倍压题的元件接口与共地要求。每组内二极管和电容互不相连，由外部连线决定拓扑。"
+      },
+      {
+        "page": 21,
+        "caption": "图20.19：旋转电刷与开缝圆柱的截面、环向等效参数。电刷与轴线细线绝缘，分别接电源低势端与"
+      },
+      {
+        "page": 27,
+        "caption": "图20.20：一种三倍压连接。𝐷2 从𝑏指向𝑥，把𝑥的最低值钳位到𝑏；副边下端接𝑏，上端𝑎满足"
+      }
+    ],
+    "figure_count": 20,
+    "font_report": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nFJDCDM+STSongti-SC-Bold              CID TrueType      Identity-H       yes yes yes     54  0\nWBJYPQ+STSongti-SC-Light             CID TrueType      Identity-H       yes yes yes     56  0\nEUEVKR+LMRoman17-Regular-Identity-H  CID Type 0C       Identity-H       yes yes yes     58  0\nFCTYLP+LMRoman12-Bold-Identity-H     CID Type 0C       Identity-H       yes yes yes     64  0\nYOKWSD+LMRoman12-Regular-Identity-H  CID Type 0C       Identity-H       yes yes yes     66  0\nMVWWOE+LatinModernMath-Regular-Identity-H CID Type 0C       Identity-H       yes yes yes     80  0\nZEGDJW+LMRoman8-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes     82  0\nIUWIPU+LMRoman10-Regular-Identity-H  CID Type 0C       Identity-H       yes yes yes     87  0\nPTZDQZ+LMRoman6-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes    104  0\nTVNQML+LMRoman7-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes    112  0\nCPHDBT+STKaitiSC-Regular             CID TrueType      Identity-H       yes yes yes    117  0\n",
+    "bookmarks": [
+      [
+        1,
+        "交流电",
+        3
+      ],
+      [
+        2,
+        "有效值与信号分解",
+        3
+      ],
+      [
+        3,
+        "集中参数模型与拟稳条件",
+        3
+      ],
+      [
+        3,
+        "瞬时值、平均值与有效值",
+        3
+      ],
+      [
+        3,
+        "本章的相量约定",
+        4
+      ],
+      [
+        3,
+        "傅里叶方法所需的数学背景",
+        4
+      ],
+      [
+        2,
+        "相量、阻抗与网络",
+        5
+      ],
+      [
+        3,
+        "阻抗、导纳及三类元件",
+        5
+      ],
+      [
+        3,
+        "网络求解与测量负载",
+        5
+      ],
+      [
+        3,
+        "幅频、相频和分贝",
+        6
+      ],
+      [
+        2,
+        "功率、匹配与变压器",
+        6
+      ],
+      [
+        3,
+        "瞬时功率与复功率",
+        6
+      ],
+      [
+        3,
+        "功率因数补偿及其条件",
+        7
+      ],
+      [
+        3,
+        "共轭匹配与受限负载",
+        7
+      ],
+      [
+        3,
+        "理想变压器与互感的区别",
+        7
+      ],
+      [
+        2,
+        "谐振、品质因数与带宽",
+        8
+      ],
+      [
+        3,
+        "串联回路的电流谐振",
+        8
+      ],
+      [
+        3,
+        "半功率点与响应峰值",
+        8
+      ],
+      [
+        3,
+        "并联谐振与线圈损耗",
+        9
+      ],
+      [
+        3,
+        "滤波中的零点与极点",
+        9
+      ],
+      [
+        2,
+        "暂态叠加与耦合回路",
+        10
+      ],
+      [
+        3,
+        "何时可以只保留稳态",
+        10
+      ],
+      [
+        3,
+        "耦合模式与反映阻抗",
+        10
+      ],
+      [
+        3,
+        "整流与储能元件",
+        11
+      ],
+      [
+        3,
+        "无限网络中的传播条件",
+        11
+      ],
+      [
+        2,
+        "例题与方法",
+        11
+      ],
+      [
+        2,
+        "分层训练",
+        16
+      ],
+      [
+        2,
+        "训练提示与详细解答",
+        22
+      ]
+    ]
+  },
+  "chapter-20-training-sample": {
+    "pages": 7,
+    "pdf_sha256": "d268f6bb8f16751d66e7c281f0bd249d0889c6d611a49df2453a48b5b4da2d7a",
+    "errors": [],
+    "figures": [
+      {
+        "page": 3,
+        "caption": "图20.1：单节LC 电路。输出端并联负载会改变传递函数及谐振峰。"
+      },
+      {
+        "page": 3,
+        "caption": "图20.2：两级RC 直接级联。第二级经串联电阻从节点1 吸取电流，改变第一级的响应。"
+      },
+      {
+        "page": 4,
+        "caption": "图20.3：RC 网络用于模拟给定频率下的开路转移阻抗，不意味着全部端口性质相同。"
+      },
+      {
+        "page": 5,
+        "caption": "图20.4：一个电阻串联𝑅∥𝐿，输出取并联支路两端的电压；不同谐波须分别分析。"
+      },
+      {
+        "page": 5,
+        "caption": "图20.5：无源双T 网络，两中点分别经𝐶′ 和𝑅/2 接共同参考地；两中点之间没有导线。"
+      },
+      {
+        "page": 6,
+        "caption": "图20.6：每节先串联电感、再并联电容的半无限梯形链；端口定义决定输入阻抗的虚部。"
+      },
+      {
+        "page": 6,
+        "caption": "图20.7：倍压题的元件接口与共地要求。每组内二极管和电容互不相连，由外部连线决定拓扑。"
+      },
+      {
+        "page": 7,
+        "caption": "图20.8：旋转电刷与开缝圆柱的截面、环向等效参数。电刷与轴线细线绝缘，分别接电源低势端与"
+      }
+    ],
+    "figure_count": 8,
+    "font_report": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nPXDCAQ+STSongti-SC-Bold              CID TrueType      Identity-H       yes yes yes     54  0\nRKBMCS+STSongti-SC-Light             CID TrueType      Identity-H       yes yes yes     56  0\nAFIIZI+LMRoman17-Regular-Identity-H  CID Type 0C       Identity-H       yes yes yes     58  0\nTGTYPB+LMRoman12-Bold-Identity-H     CID Type 0C       Identity-H       yes yes yes     64  0\nFGHLVQ+LMRoman12-Regular-Identity-H  CID Type 0C       Identity-H       yes yes yes     66  0\nUDCRVF+LatinModernMath-Regular-Identity-H CID Type 0C       Identity-H       yes yes yes     68  0\nZKUSYS+LMRoman8-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes     70  0\nATRLWM+LMRoman10-Regular-Identity-H  CID Type 0C       Identity-H       yes yes yes     75  0\nIYKNXL+STKaitiSC-Regular             CID TrueType      Identity-H       yes yes yes     83  0\n",
+    "bookmarks": [
+      [
+        1,
+        "交流电",
+        2
+      ],
+      [
+        2,
+        "分层训练",
+        2
+      ]
+    ]
+  }
+}

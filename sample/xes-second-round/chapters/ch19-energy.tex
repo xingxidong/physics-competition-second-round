@@ -1,0 +1,25 @@
+\section{电磁场的能量、能流与动量}
+真空能量密度为$u=\varepsilon_0E^2/2+B^2/(2\mu_0)$。用电场点乘安培--麦克斯韦方程、磁场点乘法拉第方程，并用
+$\nabla\cdot(\vect E\times\vect B)
+=\vect B\cdot\nabla\times\vect E-\vect E\cdot\nabla\times\vect B$，得到
+\begin{equation}
+ \frac{\partial u}{\partial t}+\nabla\cdot\vect S
+ =-\vect j\cdot\vect E,\qquad
+ \vect S=\frac1{\mu_0}\vect E\times\vect B=\vect E\times\vect H.
+\end{equation}
+这就是坡印廷定理。积分后，区域内场能的增量等于流入的能量减去场对电荷所做的功。$\vect S$的单位是$\mathrm{W/m^2}$，是局域能流密度；$\vect j\cdot\vect E>0$表示电荷或材料得到能量，场能相应减少。
+\ChNineteenEnergyBox
+能流不必沿电流导线的轴线。直流同轴输电中，电场径向、磁场环向，$\vect S$沿轴向流过两导体之间的空间；电阻附近则从周围空间流入材料。电路的$UI$功率关系与场的能流积分相容，后面的例题直接核对这一点。
+
+在真空中，场动量密度为
+\[
+ \vect g_{\rm em}=\varepsilon_0\vect E\times\vect B
+ =\frac{\vect S}{c^2}.
+\]
+平面波的磁、电能相等，瞬时$\vect S=cu\,\uvec k$，所以每份能量对应沿传播方向的动量$U/c$。完全吸收产生压力$\langle S\rangle/c$，正入射完全反射改变两倍法向动量，压力为$2\langle S\rangle/c$。瞬时力需用实际入射与反射场或应力张量计算，不能把平均强度直接当成任意时刻的量。
+
+真空麦克斯韦应力张量为
+$T_{ij}=\varepsilon_0(E_iE_j-\delta_{ij}E^2/2)
++\mu_0^{-1}(B_iB_j-\delta_{ij}B^2/2)$。它与场动量的时间变化共同给出物质所受总力。边界积分时法向从被包围区域向外，方向与压强的符号须一致。
+
+线性、无色散、可逆介质常用$u=(\vect E\cdot\vect D+\vect B\cdot\vect H)/2$、$\vect S=\vect E\times\vect H$组织能量关系。色散与吸收材料还包含内部响应能和耗散。介质中$\vect D\times\vect B$与$\vect S/c^2$一般不同，材料的动量也参与总守恒；本章不把真空的两个相等式无条件延伸到任意介质。

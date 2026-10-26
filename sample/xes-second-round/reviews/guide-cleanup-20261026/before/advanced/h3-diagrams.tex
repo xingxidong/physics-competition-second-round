@@ -1,0 +1,15 @@
+\newcommand{\Mspace}[1]{\par\begingroup\dimen0=\pagegoal\advance\dimen0 by-\pagetotal\ifdim\dimen0<#1\penalty-9999\fi\endgroup}
+\newcommand{\Mfig}[3]{\par\smallskip\noindent\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[>=Stealth,line width=.7pt,every node/.append style={font=\small},x=1cm,y=1cm]
+#2
+\end{tikzpicture}
+\bookcaption{#3\label{h3:fig:#1}}\end{minipage}\par\smallskip}
+\newcommand{\Maxes}[2]{\draw[->,TextGray](-.15,0)--(4.3,0)node[right]{$#1$};
+\draw[->,TextGray](0,-.15)--(0,2.2)node[above]{$#2$};}
+\newcommand{\Mstring}{\draw[thick](0,-.4)--(0,.7);\draw[thick](4,-.4)--(4,.7);
+\draw[DeepBlue,thick,domain=0:4,samples=60]plot({\x},{.6*sin(45*\x)});
+\node[below]at(0,-.4){$0$};\node[below]at(4,-.4){$L$};}
+\newcommand{\Mnormal}{\draw[fill=PaleBlue](0,0)ellipse(1.6 and .85);
+\draw[->,DeepBlue](1.1,.6)--(1.9,1.15)node[right]{$\vect n$};
+\node at(0,0){$V$};}
+

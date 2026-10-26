@@ -1,0 +1,161 @@
+\section{分层训练}\label{r2ch20:practice}
+\begin{definitionbox}{训练顺序与自检}
+A层练20.1—20.7检查相量、功率与元件模型；B层练20.8—20.20训练负载、测量、频率响应及不同近似的比较；C层练20.21—20.24讨论传播、整流、耦合和分布模型。先完成A层，再按“单频网络—谐振—非正弦—综合模型”的顺序练习。
+
+每题写清有效值或峰值约定、正方向、稳态条件及负载。答案除数值外，应至少完成一种低频、高频、零耦合或功率平衡检查；C层先列物理假设，再计算。
+\end{definitionbox}
+
+\begin{practicebox}{A｜相量、时域与导纳}
+\FullTwentyBindNextFigure{full:c20:q:pr:01}
+\label{r2ch20:pr:01}
+$\underline U=10\e^{\ii\pi/6}\,\mathrm V$为有效值相量，负载$Z=3+4\ii\,\Omega$。求电流相量、$u(t),i(t)$、导纳及平均有功功率。
+\ACPrQ{1}
+\end{practicebox}
+\begin{practicebox}{A｜有损电容的两种模型}
+\FullTwentyBindNextFigure{full:c20:q:pr:02}
+\label{r2ch20:pr:02}
+电容的并联模型为$G\parallel C_p$，$G>0$。在固定角频率$\omega$下，求等效串联$R_s,C_s$及损耗角正切；说明为何不能在所有频率用同一组$R_s,C_s$替代。
+\ACPrQ{2}
+\end{practicebox}
+\begin{practicebox}{A｜功率相加}
+\FullTwentyBindNextFigure{full:c20:q:pr:03}
+\label{r2ch20:pr:03}
+两个并联负载在100 V有效值下分别吸收复功率$300+400\ii\,\mathrm{VA}$和$500-200\ii\,\mathrm{VA}$。求总电流相量、视在功率和功率因数，判断超前或滞后。
+\ACPrQ{3}
+\end{practicebox}
+\begin{practicebox}{A｜支路电流与干路电流}
+\FullTwentyBindNextFigure{full:c20:q:pr:04}
+\label{r2ch20:pr:04}
+$R,L,C$理想并联在$\underline U=100\,\mathrm V$上，给定$R=50\,\Omega$、$\omega L=20\,\Omega$、$1/(\omega C)=25\,\Omega$。求各支路电流、干路电流及总有功、无功功率。
+\ACPrQ{4}
+\end{practicebox}
+\begin{practicebox}{A｜谐振时的储能}
+\FullTwentyBindNextFigure{full:c20:q:pr:05}
+\label{r2ch20:pr:05}
+串联回路$R=10\,\Omega$、$L=20\,\mathrm{mH}$、$C=2\,\mu\mathrm{F}$。谐振时电源有效值1 V。求$I,\mathcal Q,U_L,U_C$、总储能及每周期损失。
+\ACPrQ{5}
+\end{practicebox}
+\begin{practicebox}{A｜高通的幅值与相位}
+\FullTwentyBindNextFigure{full:c20:q:pr:06}
+\label{r2ch20:pr:06}
+理想电压源驱动串联$C,R$，输出取电阻两端，输出无其他负载。求传递函数、截止角频率以及在$\omega RC=1$时的幅值和相位；解释低频极限。
+\ACPrQ{6}
+\end{practicebox}
+\begin{practicebox}{A｜同名端与串联电感}
+\FullTwentyBindNextFigure{full:c20:q:pr:07}
+\label{r2ch20:pr:07}
+两线圈$L_1=4\,\mathrm{mH}$、$L_2=9\,\mathrm{mH}$，耦合系数$k=0.5$。求互感，并分别求串联增磁、串联减磁时的等效电感，验证磁能非负。
+\ACPrQ{7}
+\end{practicebox}
+
+\begin{practicebox}{B｜单节LC的传递函数}
+\FullTwentyBindNextFigure{full:c20:q:pr:08}
+\label{r2ch20:pr:08}
+如图，理想电压源驱动串联$L$、并联$C$，输出取电容两端。先求输出开路时的传递函数；再将电阻$R_L$并接输出，重新求传递函数。讨论无负载且$\omega=1/\sqrt{LC}$时，相量方法为何不能给出有界稳态。
+\ACPrQ{8}
+\end{practicebox}
+\begin{practicebox}{B｜两级低通的负载效应}
+\FullTwentyBindNextFigure{full:c20:q:pr:09}
+\label{r2ch20:pr:09}
+两级相同RC低通直接级联：输入经$R$到节点1，节点1经$R$到输出节点2；两个节点各用$C$接地，输出开路，电源理想。用节点法求$H(s)$，并比较它与$[1+sRC]^{-2}$。解释两者差别。
+\ACPrQ{9}
+\end{practicebox}
+\begin{practicebox}{B｜电容电压峰的存在条件}
+\FullTwentyBindNextFigure{full:c20:q:pr:10}
+\label{r2ch20:pr:10}
+串联$RLC$由固定幅值电压源驱动。推导电容电压在正频率有峰的条件及峰值增益。若$\mathcal Q=1/2$，输出电容电压随频率怎样变化？
+\ACPrQ{10}
+\end{practicebox}
+\begin{practicebox}{B｜由端口测量辨认网络}
+\FullTwentyBindNextFigure{full:c20:q:pr:11}
+\label{r2ch20:pr:11}
+一个端口内有且仅有一只理想$R$、一只理想$L$及一只理想$C$，采用串并联连接，三者均参与交流响应。接1.5 V直流稳态时电流1.5 mA；接1.0 V有效值、60 Hz交流时电流10 mA；理想频率扫描表明1000 Hz处存在无损LC支路的串联谐振奇点。判断连接方式并求参数；说明奇点附近实际电流为何有限。
+\ACPrQ{11}
+\end{practicebox}
+\begin{practicebox}{B｜只能接纯电阻的匹配}
+\FullTwentyBindNextFigure{full:c20:q:pr:12}
+\label{r2ch20:pr:12}
+端口$Z_s=R_s+\ii X_s$，$R_s>0$，有效值电动势$E$固定。负载只能为纯电阻。推导最优负载、最大功率，并与可共轭匹配的最大功率相比，给出两者比值。
+\ACPrQ{12}
+\end{practicebox}
+\begin{practicebox}{B｜RC网络模拟开路互感输出}
+\FullTwentyBindNextFigure{full:c20:q:pr:13}
+\label{r2ch20:pr:13}
+图示网络的输入电流为$\underline I$、开路输出为$\underline U_o$。在频率$f=200\,\mathrm{Hz}$下，要使转移阻抗$\underline U_o/\underline I$与$\ii\omega M$模相同，且相位仅比后者小$\vartheta=0.01\,\mathrm{rad}$，其中$M=1.0\,\mathrm{mH}$。求$R,C$，并说明这种等效的范围。
+\ACPrQ{13}
+\end{practicebox}
+\begin{practicebox}{B｜位移功率因数与真实功率因数}
+\FullTwentyBindNextFigure{full:c20:q:pr:14}
+\label{r2ch20:pr:14}
+端电压为$u=\sqrt2 U\cos\omega t$，负载电流为$i=\sqrt2 I_1\cos(\omega t-\phi)+\sqrt2 I_3\cos(3\omega t+\alpha)$。求有功功率与真实功率因数。若$\phi=0$、$I_3=I_1$，是否还可通过补偿基波无功使功率因数达到1？
+\ACPrQ{14}
+\end{practicebox}
+\begin{practicebox}{B｜匝比匹配与有限内阻}
+\FullTwentyBindNextFigure{full:c20:q:pr:15}
+\label{r2ch20:pr:15}
+交流电源有效值电动势$E$、实内阻$R_s$，通过理想变压器驱动固定电阻$R_L$。匝数比$n=N_1/N_2$可调。求使负载功率最大的匝比、此时负载电压和功率；说明变压器为什么不产生额外能量。
+\ACPrQ{15}
+\end{practicebox}
+\begin{practicebox}{B｜接通正弦电源的RLC初值}
+\FullTwentyBindNextFigure{full:c20:q:pr:16}
+\label{r2ch20:pr:16}
+串联$RLC$欠阻尼且初始电荷、电流均为零。$t=0$接通$u=U_m\cos(\omega t+\alpha)$。写出电荷的完整解，并证明一般不存在同时消除两个自然响应常数的接通相位。
+\ACPrQ{16}
+\end{practicebox}
+\begin{practicebox}{B｜三次余弦的两频响应}
+\FullTwentyBindNextFigure{full:c20:q:pr:17}
+\label{r2ch20:pr:17}
+图示电路的电源$e(t)=E_m\cos^3\omega t$，恰有$\omega L=R$。求电感两端的稳态电压$u_L(t)$，给出各谐波的振幅与相位。
+\ACPrQ{17}
+\end{practicebox}
+\begin{practicebox}{B｜串联与并联功率因数补偿}
+\FullTwentyBindNextFigure{full:c20:q:pr:18}
+\label{r2ch20:pr:18}
+理想50 Hz、220 V有效值电源驱动一个线性\emph{感性}负载，干路电流22 A、有功功率2904 W。求视在功率、无功功率、同相与正交电流、等效串联阻抗及功率因数。分别并联或串联一只电容，使电源侧功率因数不低于0.95，求允许电容范围，并给出保持滞后且恰为0.95的值。比较两种接法对原负载功率和端电压的影响。仅按给定等效模型计算。
+\ACPrQ{18}
+\end{practicebox}
+\begin{practicebox}{B｜调谐范围与邻频响应}
+\FullTwentyBindNextFigure{full:c20:q:pr:19}
+\label{r2ch20:pr:19}
+可变电容$30$—$300\,\mathrm{pF}$与环形线圈串联。磁芯平均磁路长$3.0\,\mathrm{cm}$、横截面为面积$0.10\,\mathrm{cm^2}$的圆，$\mu_r=200$；绕线直径0.50 mm，电阻率$1.7\times10^{-8}\,\Omega\!\cdot\!\mathrm m$。忽略漏磁、磁芯损耗、趋肤效应与其他串联损耗，每匝导线长近似为磁芯圆截面的周长。
+
+求覆盖500—1500 kHz所允许的整数匝数，任选其中一值。调到1151 kHz后，若输入的1151 kHz和1214 kHz电动势有效值相同，求两个频率的电流幅值比，并评价该简化模型下的选择性。说明哪些忽略会影响实际结果。
+\ACPrQ{19}
+\end{practicebox}
+\begin{practicebox}{B｜无源双T陷波网络}
+\FullTwentyBindNextFigure{full:c20:q:pr:20}
+\label{r2ch20:pr:20}
+图示网络由理想零内阻电压源驱动，输出开路。求能使某个正频率处输出为零的$C'$，并求该频率、传递函数以及按标准二阶分母定义的品质因数。不能把两个T网络当成独立分压器后直接相加。
+\ACPrQ{20}
+\end{practicebox}
+
+
+\begin{practicebox}{C｜无损半无限LC链}
+\FullTwentyBindNextFigure{full:c20:q:pr:21}
+\label{r2ch20:pr:21}
+每节先串联电感$L$、再并联电容$C$，无限向右延伸。求输入阻抗的物理解与截止频率，并由节点电压$U_n\propto\e^{-\ii kn}$推导色散关系。说明在通带输入有功功率的去向，以及何时不能把有限无损链的输入阻抗用此结果代替。
+\ACPrQ{21}
+\end{practicebox}
+\begin{practicebox}{C｜共地三倍压整流}
+\FullTwentyBindNextFigure{full:c20:q:pr:22}
+\label{r2ch20:pr:22}
+输入$u=U_m\sin\omega t$。先说明一只理想二极管与电容如何在无负载时产生峰值为$U_m$的直流输出，以及接负载后的变化。现有三组互相独立的二极管、电容和一只匝数比$1:1$的理想隔离变压器，接口如图。设计输出$3U_m$的整流网络，要求输入低端0与输出低端$0'$共地，画出连接及极性，解释充电过程。忽略漏电，求充分充电后的无负载极限。
+\ACPrQ{22}
+\end{practicebox}
+\begin{practicebox}{C｜耦合振荡的能量交换}
+\FullTwentyBindNextFigure{full:c20:q:pr:23}
+\label{r2ch20:pr:23}
+两相同无损串联LC回路以互感$0<M<L$耦合，两电流均流入同名端。初始$q_1=Q_0,q_2=0$、两电流均为零。求两电荷随时间的关系，解释弱耦合时的拍与能量交换；并证明含互感项的总能量守恒。相同方向的电荷定义满足$i_j=\dot q_j$。
+\ACPrQ{23}
+\end{practicebox}
+
+\begin{practicebox}{C｜旋转电刷与开缝圆柱}
+\FullTwentyBindNextFigure{full:c20:q:pr:24}
+\label{r2ch20:pr:24}
+无限长导电圆柱薄壳外径$D$、内径$d=D-\delta$，沿母线开角宽$\theta$的窄缝，$\theta\ll\delta/D\ll1$。轴线上半径$r$的细导线相对壳体保持高电压$V$，空气的均匀小电导率为$\sigma$，介电常数$\varepsilon_0$、磁导率$\mu_0$；壳体电阻率为$\rho$。沿轴向均匀的理想窄电刷接电源低势端，细导线接电源高势端，两者经恒压电源闭合，使注入壳体的电流经电刷返回；电刷以角速度$\omega$转动，跨缝电压由高输入阻抗表测量。
+
+采用薄壳拟稳模型：壳上电势差远小于$V$，径向漏电流近似均匀，窄缝电容占优势，保留环向电阻和磁场自感，忽略电刷宽度、接触电阻、辐射及高频趋肤修正。令$a\simeq D/2$、$h=\delta/2$，取任意轴向长度$H$，将壳沿缝展开为$0<x<\ell=2\pi a$。电刷刚经过$x=0$的时刻取$t=0$，随后$x_b=\ell t/T$，$T=2\pi/\omega$；定义$u=V(0)-V(\ell)$。
+
+求径向总电流$I$、缝电容$C_g$、环向电阻$R_g$与自感$L_g$，建立周期稳态方程并给出$u(t)$的傅里叶表达式。再求可忽略$L_g$时的闭式解，说明周期连接条件。可使用$t/T-1/2=-\sum_{n\ge1}\sin(n\omega t)/(\pi n)$（$0<t<T$）。
+\ACPrQ{24}
+\end{practicebox}

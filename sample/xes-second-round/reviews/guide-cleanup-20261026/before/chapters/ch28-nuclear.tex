@@ -1,0 +1,150 @@
+\section{核反应、衰变与计数}\label{r2ch28:nuclear}
+核过程同时涉及单次事件和大量事件的统计。一次衰变仍严格满足能量、动量、电荷等守恒；一段时间内何时发生多少次衰变，则由概率模型决定。探测器还会漏掉部分事件，并叠加本底。解题时先明确所给质量和所求能量属于哪个系统，再把核数变化转换为可观测的计数。下面沿用第27章的四动量方法；低能核反冲才采用非相对论近似。
+
+\subsection{质量的对象决定能量差怎样计算}
+用 $ {}^A_ZX$ 表示核素，$Z$ 是质子数，$A$ 是核子总数；中子数为 $A-Z$。普通低能核反应中，核子总数和电荷分别守恒，但静质量的和一般不守恒。对裸核质量 $M_N$，结合能定义为把核完全拆成相互远离的自由核子所需的能量：
+\[
+ B=[Zm_p+(A-Z)m_n-M_N]c^2.
+\]
+因此束缚越深，核的静质量越小。$B/A$ 可用于比较平均束缚程度；精确判断某一衰变或反应是否放能，仍须计算指定初末态的总质量差，不能只比较两个平均值。
+
+实验题常给中性原子质量 $M_{\rm at}$。设原子的电子总结合能为正数 $B_e$，则
+\[
+ M_{\rm at}c^2=M_Nc^2+Zm_ec^2-B_e.
+\]
+若用氢原子质量 $m_H$ 代替裸质子质量，电子静质量可自动配平：
+\[
+ B\simeq[Zm_H+(A-Z)m_n-M_{\rm at}]c^2.
+\]
+这个近似忽略了 $B_e-ZB_H$；当所求质量差接近电子结合能尺度时，必须恢复该修正。把 $m_p$ 与 $M_{\rm at}$ 混用却不补电子质量，会产生约 $Zm_ec^2$ 的错误。
+
+\QUfig{t08}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw,align=center](a)at(0,0){自由核子\\$Zm_p+(A-Z)m_n$};
+\node[draw,align=center](b)at(6,0){束缚原子核\\$M_N$};
+\draw[component](a.east)--(b.west)node[midway,above]{$B/c^2$：质量减少};
+\node[align=center]at(3,-1.15){中性原子另含 $Z$ 个电子\\$M_{\rm at}=M_N+Zm_e-B_e/c^2$};
+\end{tikzpicture}}{质量比较先固定对象；核结合能和原子电子结合能是不同的能量。}
+图~\ref{r2ch28:fig:t08} 上方的质量差转化为形成束缚态时可释放的能量。对一般反应 $a+A\to b+B$，定义
+\[
+ Q=(m_a+M_A-m_b-M_B)c^2,\qquad K_f-K_i=Q.
+\]
+若初末总电子数相同，可在忽略电子结合能差的精度下使用原子质量。$Q>0$ 只说明指定末态的总静能较低，并不保证反应几率大；库仑势垒、选择定则和相互作用强弱还会影响反应率。
+
+$\alpha$ 衰变使 $(A,Z)\to(A-4,Z-2)$；$\beta^-$ 衰变产生电子和反中微子，使 $(A,Z)\to(A,Z+1)$；$\beta^+$ 产生正电子和中微子，使 $(A,Z)\to(A,Z-1)$；电子俘获也使 $Z\to Z-1$。$\gamma$ 跃迁只改变核的内部能级。这里的电子、正电子并不是原来藏在核内的经典粒子。用中性原子质量并忽略电子结合能差和中微子静质量，
+\[
+ \begin{aligned}
+ Q_{\beta^-}&\simeq(M_X-M_Y)c^2,\\
+ Q_{\beta^+}&\simeq(M_X-M_Y)c^2-2m_ec^2,\\
+ Q_{\rm EC}&\simeq(M_X-M_Y)c^2 .
+ \end{aligned}
+\]
+每一式的 $Y$ 都应是相应电荷数的子核原子，不能把不同通道的子核混成同一个对象。例如$\beta^+$的裸核质量差先给
+$Q=(M_{N,X}-M_{N,Y}-m_e)c^2$。
+将$M_{N,X}\simeq M_X-Zm_e$、
+$M_{N,Y}\simeq M_Y-(Z-1)m_e$代入，电子项合计$-2m_ec^2$；
+$\beta^-$的子核多一个电子，其原子质量差则恰好抵消发射电子的静质量。
+电子俘获把母原子的一个电子并入反应，电子总数同样配平。
+因此正电子通道比电子俘获多一个 $2m_ec^2$ 门槛；俘获特定壳层后，中微子能量还须扣除核反冲、核激发和原子空穴激发能。三体 $\beta$ 衰变中，轻子和反冲核分配动能，电子能谱连续；连续谱不表示总能量有损失。
+
+\subsection{阈能要同时满足能量和动量守恒}
+固定靶 $A$ 初静止，入射粒子 $a$ 的动能为 $K_a$。把质量均取为相应粒子的静质量，定义量纲为能量平方的不变量
+\[
+ s_E=(E_a+M_Ac^2)^2-c^2p_a^2
+ =(m_a+M_A)^2c^4+2M_Ac^2K_a.
+\]
+末态两粒子的质心系相对动能非负，阈值处恰为零，所以 $\sqrt{s_E}=(m_b+M_B)c^2$。对吸能反应 $Q<0$，
+\begin{equation}
+ K_{\rm th}=\frac{(m_b+M_B)^2-(m_a+M_A)^2}{2M_A}c^2
+ =-Q\left(1+\frac{m_a}{M_A}\right)+\frac{Q^2}{2M_Ac^2}.
+ \label{r2ch28:threshold}
+\end{equation}
+$|Q|\ll M_Ac^2$ 时可略去最后一项。反应阈值处的产物在实验室系并不静止：它们具有共同速度，仍携带入射总动量。对于放能两体反应，单由这些运动学条件给出的最小入射动能为零；式~\eqref{r2ch28:threshold} 的负值不能叫作“负阈能”。实验上还可能有势垒和反应率限制。
+
+\QUfig{t09}{\begin{tikzpicture}[font=\footnotesize]
+\draw[vector](-2,0)--(-.7,0)node[midway,above]{$a,\ K_a$};
+\node[draw,circle,minimum size=7mm]at(0,0){$A$};
+\draw[component](.7,0)--(2,0);
+\node[draw](b)at(3, .5){$b$};\node[draw](c)at(3,-.5){$B$};
+\draw[vector](3.6,.5)--(4.8,.5)node[right]{$v_{\rm cm}$};
+\draw[vector](3.6,-.5)--(4.8,-.5)node[right]{$v_{\rm cm}$};
+\node[below]at(0,-.6){初静止};\node at(2,-1.3){阈值：质心系相对动量为零};
+\end{tikzpicture}}{阈值末态在实验室系共同运动，不能把入射能量全部用于补静质量差。}
+图~\ref{r2ch28:fig:t09} 的两支速度相等，动量一般不相等。反过来，静止母核的两体衰变产物动量等大反向。若均非相对论，
+\[
+ K_1=Q\,\frac{m_2}{m_1+m_2},\qquad
+ K_2=Q\,\frac{m_1}{m_1+m_2}.
+\]
+较轻粒子带走较多动能，而不是两者各取 $Q/2$。若有光子，则应使用第27章的相对论关系；静止母体质量 $M_i$ 向质量 $M_f$ 的子体辐射时，
+$E_\gamma=(M_i^2-M_f^2)c^2/(2M_i)$，其与 $Q$ 的差用于反冲。
+
+\subsection{从单核生存概率推导衰变链}
+假定各核相互独立，同一核素的单位时间衰变概率恒为 $\lambda$，不依赖已存活多久。生存概率 $P_s$ 满足
+$P_s(t+\dd t)=P_s(t)(1-\lambda\dd t)$，故
+\[
+ P_s(t)=\e^{-\lambda t},\quad
+ \overline N(t)=N_0\e^{-\lambda t},\quad
+ T_{1/2}=\frac{\ln2}{\lambda},\quad
+ \tau_{\rm mean}=\int_0^\infty P_s(t)\dd t=\frac1\lambda.
+\]
+宏观计算通常把平均核数 $\overline N$ 简写为 $N$。半衰期约束大量核的比例，并不规定单个核的确定寿命。活度 $\mathcal A=\lambda N$ 是每秒期望衰变次数，单位 $\mathrm{Bq}=\mathrm{s^{-1}}$，与核子数 $A$ 分开记号。
+
+若同一母核有多个相互竞争的衰变通道，总常数为 $\lambda=\sum_j\lambda_j$，分支比 $b_j=\lambda_j/\lambda$；半衰期用总常数，某分支的产生率才用 $b_j\lambda N$。对两级链 $1\to2\to$ 稳定核，母核只有比例 $b$ 生成子核2，有
+\[
+ \dot N_1=-\lambda_1N_1,\qquad
+ \dot N_2=b\lambda_1N_1-\lambda_2N_2 .
+\]
+将第二式乘 $\e^{\lambda_2t}$ 后积分，对 $\lambda_2\ne\lambda_1$ 得
+\begin{equation}
+ N_2(t)=N_{20}\e^{-\lambda_2t}
+ +\frac{b\lambda_1N_{10}}{\lambda_2-\lambda_1}
+ \left(\e^{-\lambda_1t}-\e^{-\lambda_2t}\right).
+ \label{r2ch28:chain}
+\end{equation}
+两常数相等时，上式的分母虽趋零，物理量并不发散。直接积分给
+$N_2=(N_{20}+b\lambda N_{10}t)\e^{-\lambda t}$。
+无初始子核时，峰值由 $b\mathcal A_1=\mathcal A_2$ 决定，是生产率和损失率相等；它通常既不是两核数相等，也不是两活度相等。若 $\lambda_2\gg\lambda_1$ 且经过数个子核寿命，才近似有 $\mathcal A_2\simeq b\mathcal A_1$。初始斜率、相等常数极限与长时间行为都可检查式~\eqref{r2ch28:chain}。
+
+恒速产生核素也用同一思路。若产生率为 $P$，靶量不显著消耗，且只有一种衰变损失，
+$\dot N=P-\lambda N$，无初始该核素时
+$N(t)=P(1-\e^{-\lambda t})/\lambda$。停止产生后再按纯衰变演化。饱和的是活度 $\lambda N\to P$；不能在长时间仍令 $N=Pt$。
+
+\subsection{有限计数窗口和本底必须进入测量模型}
+设某核素每次衰变产生所选辐射的分支概率为 $b_\gamma$，探测与选能窗的总效率为 $\varepsilon$，则无死时间损失的期望源计数率为
+$r_s(t)=\varepsilon b_\gamma\mathcal A(t)$。几何接受度、材料吸收和探测效率都应只计入一次。若本底率为常量 $r_b$，从 $t$ 测到 $t+\Delta$，
+\begin{equation}
+ \mu_{\rm gross}
+ =\varepsilon b_\gamma N(t)(1-\e^{-\lambda\Delta})+r_b\Delta .
+ \label{r2ch28:counts}
+\end{equation}
+$\mathcal A(t)\Delta$ 近似只在 $\lambda\Delta\ll1$ 时适用。计数是无量纲事件数，活度是每秒衰变次数；测得120次不是120 Bq。
+
+\QUfig{t10}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw,align=center](a)at(0,0){核数 $N(t)$\\活度 $\lambda N$};
+\node[draw,align=center](b)at(4,0){所选辐射\\$\varepsilon b_\gamma\lambda N$};
+\node[draw,align=center](c)at(8,0){时间窗积分\\期望计数 $\mu$};
+\draw[component](a)--(b);\draw[component](b)--(c);
+\draw[axis](1,-1.4)--(7.4,-1.4)node[right]{时间};
+\draw[DeepBlue,thick](2,-1.65)--(2,-1.15)(6,-1.65)--(6,-1.15);
+\node[below]at(2,-1.65){$t$};\node[below]at(6,-1.65){$t+\Delta$};
+\end{tikzpicture}}{核数、活度与计数逐步转换；本底另行加入，时间窗内的衰变不能漏掉。}
+图~\ref{r2ch28:fig:t10} 的窗口若平移 $T$ 且宽度、效率和本底都不变，扣本底后的期望源计数之比为 $\e^{-\lambda T}$。因此可用计数比求半衰期，不必先求绝对效率；但不能对含本底的总计数直接取比值。
+
+对固定初始核数 $N_0$，每核最多贡献一次计数，区间内被记录的概率为
+$p=\varepsilon b_\gamma P_s(t)(1-\e^{-\lambda\Delta})$，严格计数模型是二项分布：
+\[
+ \overline C=N_0p,\qquad \operatorname{Var}C=N_0p(1-p).
+\]
+当 $N_0$ 大、$p\ll1$ 且测量不显著耗尽样品时，可用泊松近似，
+$P(C=k)=\e^{-\mu}\mu^k/k!$，$\operatorname{Var}C=\mu$。这也是通常使用 $\sqrt C$ 估计计数标准差的条件。若本底单独测量，独立样品与本底计数分别为 $C_s,C_b$，用时 $T_s,T_b$，在泊松近似下净率估计和方差估计为
+\[
+ \hat r=\frac{C_s}{T_s}-\frac{C_b}{T_b},\qquad
+ \widehat{\sigma_r^2}=\frac{C_s}{T_s^2}+\frac{C_b}{T_b^2}.
+\]
+相减的是均值，独立随机量的方差仍相加；不能给“净计数”直接开平方。若多次扣除同一个本底估计，还应保留由共享本底产生的协方差。
+
+最后区分计数器本身的时间响应。不可延长死时间模型规定：每个被接收的脉冲使系统失效 $\tau_d$，此间到来的事件不再延长失效。在稳恒泊松入射率 $r$ 下，接收两次脉冲之间的平均间隔为 $\tau_d+1/r$，故
+\[
+ r_{\rm obs}=\frac r{1+r\tau_d},\qquad
+ r=\frac{r_{\rm obs}}{1-r_{\rm obs}\tau_d}.
+\]
+这一关系先作用于源与本底的总输入；独立本底测量也要单独修正，之后才能相减。要求 $r_{\rm obs}\tau_d<1$，且率在多个死时间尺度内近似稳定。若每次到达都能延长失效，模型与公式均改变。死时间还使输出事件相互关联，修正平均率后不能自动恢复泊松方差。

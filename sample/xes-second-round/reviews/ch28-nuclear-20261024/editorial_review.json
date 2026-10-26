@@ -1,0 +1,66 @@
+{
+  "status": "reviewed",
+  "reviewed_on": "2026-10-24",
+  "source_tex_sha256": {
+    "ch28-atom.tex": "4bcf8a116d37a465f652e819ee5b5fcb0089723d47e8be3530ebc4a066ce9e43",
+    "ch28-diagrams.tex": "49fa6a0e51dd56c3667ebba0d1b3f057a33600a809d22709e69c64c63b28a7fd",
+    "ch28-examples.tex": "59816a46b18cc0c0f307e9778ae2b356bb4e42f447e325f55902ffc398eea6e0",
+    "ch28-nuclear-examples.tex": "60c28093207c2b7dc6f062997cb0195b44502b0963339436c92eb3e2af8e0a00",
+    "ch28-nuclear-practice.tex": "c9cf92517343eea215ab26782247d74d78ef601c3963824f56584834162c0335",
+    "ch28-nuclear-solutions.tex": "1da9efeca13e775cf049b4a41d39f11fbe128129ec280643e82e35a80062419d",
+    "ch28-nuclear.tex": "a2569363791ea38aa4066e69bddd101eacd1d806ec9edda8d2c6e4086fd49051",
+    "ch28-practice.tex": "4e6541cb5c82ba847da0eb052d8ed017da4b11a24f798a7309560c923900b33b",
+    "ch28-radiation.tex": "fcc94260c1af0d0fe8d1829a660fd2bcc9ca5e743296c6bd6cdb30bdb7783e91",
+    "ch28-semiclassical.tex": "c790f97f44059ecb20aaf4b5595dd7331c66255044e9d33ebd7e7f5a07e137f2",
+    "ch28-solutions.tex": "f6d32f58a1dd1402940f80f36cc93f3f86d738f2f11b2545357a816ce9090537",
+    "ch28-waves.tex": "4a73911be0383f798596cb5050dc8e8da1ccfb81554160265bf9c87ed8911ed8",
+    "ch28.tex": "8962a3e3221130f5ed186d775d1fa139a8b542d661f305d85d4c52696117ca90"
+  },
+  "inherited_editorial_review": {
+    "path": "reviews/ch28-expanded-20261024/editorial_review.json",
+    "sha256": "664a1c26c53066e87c18c5e8e87dbaaf9f24abc6a3e26aeb53df064db7439471"
+  },
+  "scope": "新增第28.9节四个知识模块及4例8练的12份详解；原八份模块字节保留，并重跑全章题图、解图和引用检查。",
+  "modules": [
+    {
+      "topic": "质量、结合能及衰变方式",
+      "review": "由裸核到原子质量逐步配平电子静质量；说明电子结合能修正和不同beta通道的质量对象。",
+      "status": "passed"
+    },
+    {
+      "topic": "反应阈能与反冲",
+      "review": "由四动量不变量推导精确阈能，给出小Q近似；区分阈值共同速度与静止母核的相反动量。",
+      "status": "passed"
+    },
+    {
+      "topic": "概率与衰变链",
+      "review": "从单核生存概率导出平均核数，源项含分支比；积分因子、相等常数极限、峰值及产生/冷却分段均展开。",
+      "status": "passed"
+    },
+    {
+      "topic": "计数和测量",
+      "review": "先积分有限窗口，再讨论二项/泊松条件、独立本底误差、最优时间分配及不可延长死时间模型。",
+      "status": "passed"
+    }
+  ],
+  "new_questions": {
+    "examples": 4,
+    "practices": 8,
+    "solutions": 12,
+    "new_figures": 27,
+    "criteria": [
+      "建模与条件先于代数计算。",
+      "给出实质推导，并使用图号和图中量。",
+      "解答中另配TikZ解图，保留可编辑源。",
+      "适当地用守恒、单位、极限、概率归一化或直接积分核对。"
+    ]
+  },
+  "language_review": {
+    "forbidden_metaphors": [],
+    "student_editorial_chatter": [],
+    "formula_only_outline": false
+  },
+  "verification_scope": "新增99项独立核验，原132项重跑，共231项；检查用例数不等于独立定理数。",
+  "coverage_limit": "本节完成原规划的核过程主题；不把第1—28章已有样章等同全部151个规划专题均已逐项验收。康普顿散射另列待对照。",
+  "unresolved_findings": []
+}

@@ -1,0 +1,48 @@
+% 全章首图绑定与经物理坐标复核的过程图。
+\newcommand{\FullTwentyOneBindNextFigure}[1]{\gdef\FullTwentyOnePendingLabel{#1}\xdef\FullTwentyOneExpectedNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullTwentyOneOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullTwentyOneOriginalCaption{#1\ifdefined\FullTwentyOnePendingLabel\ifnum\value{figure}=\FullTwentyOneExpectedNumber\relax\label{\FullTwentyOnePendingLabel}\fi\fi}}
+\renewcommand{\OCVariation}{\begin{tikzpicture}[font=\small]
+\draw[ocray,domain=0:5,samples=101]plot(\x,{.08*\x*\x});
+\draw[TextGray,dashed,domain=0:5,samples=101]plot(\x,{.08*\x*\x+.35*sin(36*\x)});
+\foreach\x in{1,2,3,4}\draw[component](\x,{.08*\x*\x})--(\x,{.08*\x*\x+.35*sin(36*\x)});
+\fill(0,0)circle(1.5pt)(5,2)circle(1.5pt);\node[below]at(0,0){$A$};\node[above]at(5,2){$B$};\node at(2.8,.35){$\Gamma$};\node at(2.5,1.2){$\Gamma_\varepsilon$};
+\node[align=left]at(8.7,1){$\delta\vect r=\varepsilon\vect\eta$\\端点位移为零\\每支辅助箭头连接相同参数的两点};
+\end{tikzpicture}}
+\newcommand{\FullTwentyOneLayersQ}{\begin{tikzpicture}[font=\small,scale=.87]
+\fill[ocmedium](-.3,0)rectangle(5.2,1);\draw[thick](-.3,1)--(5.2,1)(-.3,0)--(5.2,0);
+\coordinate(P)at(1.2,1);\draw[ocray](0,2.2)--(P);\draw[guide](1.2,.3)--(1.2,2.1);\draw[TextGray,dashed](P)--(2,.2);
+\node[above left]at(0,2.2){$A$};\node[above right]at(P){$P_1$};\node at(.6,1.7){$45^\circ$};\node at(2.4,.3){$\theta_2$待求};
+\node at(4.2,1.7){$n_1=1.5$};\node at(4.2,.5){$n_2=4/3$};\node at(4.2,-.6){$n_3=1$};
+\node[align=left,anchor=west]at(6.2,.7){每一界面分别检查传播条件\\$P_1$以下的实光路待定\\图按顺传播方向排列介质};
+\end{tikzpicture}}
+\newcommand{\FullTwentyOneNormalSlabQ}{\begin{tikzpicture}[font=\small]
+\fill[ocmedium](0,-1.2)rectangle(3,1.2);\draw[thick](0,-1.2)--(0,1.2)(3,-1.2)--(3,1.2);\draw[ocray](-2,0)--(5,0);
+\node at(-1,1){空气};\node at(1.5,1){$n=1.5$};\node at(4,1){空气};\draw[<->](0,-1.5)--(3,-1.5)node[midway,below]{$d$};
+\node[align=left,anchor=west]at(6,0){两个表面均会分束\\正入射各次返回共线\\往返光程$2nd$大于相干长度};
+\end{tikzpicture}}
+\renewcommand{\OCSlab}[2]{\begin{tikzpicture}[font=\small,scale=.9]
+\fill[ocmedium](-.3,0)rectangle(3.4,1.2);\draw[thick](-.3,0)--(3.4,0)(-.3,1.2)--(3.4,1.2);
+\draw[ocray](-1.2,2)--(0,1.2);\draw[ocray](0,1.2)--(1.2,2);
+\draw[ocray](0,1.2)--(.8,0)--(1.6,1.2)--(2.4,0);
+\draw[ocray](.8,0)--(2,-.8);\draw[ocray](1.6,1.2)--(2.8,2);\draw[ocray](2.4,0)--(3.6,-.8);
+\node at(3,1){$n$};\node at(-1.2,1){$n_a$};\node at(.1,-.6){$n_a$};\draw[<->](-.1,0)--(-.1,1.2)node[midway,left]{$d$};
+\node[align=left,text width=5.7cm,anchor=west]at(5,.6){#1};
+\node[align=left]at(1.4,-1.5){图取$n/n_a=1.5$的布儒斯特几何\\每次接触表面均画出分出的$s$光};
+\ifnum#2>0\node at(7,-1.2){相邻透射束功率比$R_s^2$};\fi
+\end{tikzpicture}}
+\renewcommand{\OCFiber}[2]{\begin{tikzpicture}[x=.75cm,y=.75cm,font=\small]
+\fill[ocmedium](0,0)rectangle(10.5,.8);\draw[thick](0,0)--(10.5,0)(0,.8)--(10.5,.8)(0,0)--(0,.8);
+\draw[ocray](-2,{.35-2*tan(asin(1.5*sin(9)))})--(0,.35)--({.45/tan(9)},.8)--({1.25/tan(9)},0)--(10.5,{(10.5-1.25/tan(9))*tan(9)});
+\draw[guide](-2,.35)--(1.8,.35);\node at(-1.1,1.1){$n_a$};\node at(6.4,1.45){包层$n_c$};\node at(9,.6){芯$n_f$};
+\node[align=center]at(4.5,-.9){图取芯内$r=9^\circ$，端面外角$\theta_a\simeq13.57^\circ$\\同一长度比例绘制；两个角分别从各自法线量起};
+\node[align=left,text width=5cm,anchor=west]at(11.3,.4){#1};
+\ifnum#2>0\draw[guide](2.841188,.05)--(2.841188,1.7);\draw(2.841188,.5)arc(270:189:.3);\node at(2.3,.35){$i$};\node at(1.4,.16){$r$};\fi
+\end{tikzpicture}}
+\renewcommand{\OCWavefronts}{\begin{tikzpicture}[scale=.8,font=\small]
+\begin{scope}\foreach\x in{0,.55,1.1}\draw[thick,Blue](\x,-1)--(\x,1);\foreach\y in{-.7,0,.7}\draw[ocray](-.2,\y)--(2,\y);\node at(.8,-1.85){平面：$I$恒定};\end{scope}
+\begin{scope}[shift={(4.8,0)}]
+\draw[guide](0,-1.5)--(0,1.6);\foreach\r in{.55,.95,1.35}{\draw[Blue](0,1)ellipse({\r} and {.22*\r});\draw[Blue](-\r,-1)--(-\r,1)(\r,-1)--(\r,1);\draw[Blue,dashed](\r,-1)arc(0:180:{\r} and {.22*\r});\draw[Blue](-\r,-1)arc(180:360:{\r} and {.22*\r});}
+\draw[ocray](0,.35)--(1.8,.35);\draw[ocray](0,-.35)--(-1.8,-.35);\node at(0,-1.85){柱面：$I\propto1/r$};\end{scope}
+\begin{scope}[shift={(10.1,0)}]\foreach\r in{.65,1.05,1.45}{\draw[Blue](0,0)circle(\r);\draw[Blue,dashed](0,0)ellipse({\r} and {.25*\r});}\foreach\a in{0,60,120,180,240,300}\draw[ocray](0,0)--(\a:1.8);\node at(0,-1.85){球面：$I\propto1/r^2$};\end{scope}
+\end{tikzpicture}}

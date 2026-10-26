@@ -1,0 +1,5 @@
+{
+  "status": "passed",
+  "new_numerical_tests": 8,
+  "scope": "六道新增例题及碰撞矩阵、磁稳定特征方程；不以这些数值检查替代全部理论证明。"
+}

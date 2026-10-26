@@ -1,0 +1,34 @@
+\Kspace{10\baselineskip}
+\begin{practicebox}{B｜居里--外斯磁化率及单位约定}
+外斯模型中$M=n\mu_s m$。在$T>T_c$、$B\to0$时
+求$\chi_B=(\partial M/\partial B)_T$，
+写出$1/\chi_B$与温度的关系。
+若使用外加$H$并取$B_{\rm ext}=\mu_0H$，结果怎样改变？
+\Kfig{p09q}{\draw[->](-1.6,0)--(1.9,0)node[right]{$B$};\draw[->](0,-1.2)--(0,1.6)node[above]{$M$};
+\draw[DeepBlue,thick](-1.3,-.9)--(1.5,1.05);
+\draw[TextGray,thick](-1.3,-.4)--(1.5,.46);
+\node[right]at(1.3,1.35){较接近$T_c$};}{临界点上方弱场斜率随温度降低而增大。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h2:fig:p09q}的弱场区域有$m\ll1$，展开双曲正切为
+$m\simeq(\mu_sB+qJm)/(kT)$。
+移项并用$qJ=kT_c$，得到
+\[
+ M=\frac{n\mu_s^2}{k(T-T_c)}B,\qquad
+ \chi_B=\frac{n\mu_s^2}{k(T-T_c)},\qquad
+ \frac1{\chi_B}=\frac{k}{n\mu_s^2}(T-T_c).
+\]
+如果将关系写成$1/\chi=K(T-T_c)$，
+系数是$K=k/(n\mu_s^2)$，不能与玻尔兹曼常数$k$直接等同。
+\Kfig{p09s}{\draw[->](0,0)--(3.9,0)node[right]{$T$};\draw[->](0,0)--(0,2.1)node[above]{$1/\chi_B$};
+\draw[DeepBlue,thick](1,0)--(3.3,1.8);\node[below]at(1,0){$T_c$};
+\node[above,rotate=35]at(2.5,1.3){$k/(n\mu_s^2)$};}{解图：逆磁化率的直线外推截距为平均场临界温度。}
+图\ref{h2:fig:p09s}只适用于顺磁一侧。
+采用$H$响应时$\chi_H=(\partial M/\partial H)_T=\mu_0\chi_B$，
+故逆磁化率斜率改为$k/(\mu_0n\mu_s^2)$。
+这里$B$指外加场参数；退磁场和自洽内部磁场若不可忽略，须另外说明样品几何。
+不能混用总磁矩与单位体积磁化，二者相差体积因子。
+\end{solution}
+\fi
+

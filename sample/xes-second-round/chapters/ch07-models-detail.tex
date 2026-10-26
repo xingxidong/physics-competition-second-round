@@ -1,0 +1,151 @@
+\section{弹性棒、张紧弦、膜与三维介质}
+\label{r2ch07:sec:models}
+
+建立棒、弦或膜的方程时，先写材料点的位移函数，对空间坐标求导得到形变。再用相应本构关系计算内力，取微元列牛顿第二定律，便可得到位移随时间演化的方程。几何维数决定需要几个空间变量；振动方向决定需要几个位移分量，两者不要混淆。还要检查能量能否写成局域密度的积分。在这里的无耗散弹性模型中，弹性势能由当前形变确定；无需另用加载历史记录已经耗散的能量。
+
+\subsection{细棒纵振动：从伸长到波动方程}
+\label{r2ch07:subsec:rod}
+
+设均匀细棒的参考截面积为 $S$、密度为 $\rho$、杨氏模量为 $E$。用未形变坐标 $x$ 编号，纵向位移为 $\xi(x,t)$。图~\ref{r2ch07:fig:004} 的材料微元两端位移分别为 $\xi(x,t)$ 和 $\xi(x+\dd x,t)$，二者之差为 $\xi_x\dd x$。原长 $\dd x$ 因而变成 $(1+\xi_x)\dd x$，不是整段都增加同一个位移。
+\begin{equation}
+ \varepsilon=\xi_x,\qquad \sigma=E\xi_x,\qquad
+ F(x)=ES\xi_x,\qquad F(x+\dd x)-F(x)=ES\xi_{xx}\dd x.
+ \label{r2ch07:eq:010}
+\end{equation}
+左侧对微元的力沿负 $x$，右侧沿正 $x$；若两端拉应力相同，对微元的合力为零；两端应力之差才给出沿棒的净力，并决定微元的加速度。微元质量为 $\rho S\dd x$，加速度为 $\xi_{tt}$，故
+\begin{equation}
+ \boxed{\xi_{tt}=\frac E\rho\xi_{xx}},\qquad c_{\rm rod}=\sqrt{\frac E\rho}.
+ \label{r2ch07:eq:011}
+\end{equation}
+这是常系数一维波动方程。$x$ 是材料坐标，$\xi_t$ 是材料点速度，$c_{\rm rod}$ 是扰动沿棒传播的速度，两者一般不同。式中横向表面可自由收缩，波长远大于棒径，忽略截面翘曲和横向惯性。如果横向形变被约束，或研究无界固体中的体纵波，就不能仍用 $E$ 作纵向刚度。
+
+微元的动能可以直接求和：$\dd K=\tfrac12\rho S\dd x\,\xi_t^2$。势能需先由做功定义。某微元的应变从零增加到 $\varepsilon$，每单位参考体积的外力功是 $\int_0^\varepsilon \sigma(s)\dd s=\tfrac12E\varepsilon^2$。这也适用于非均匀伸长，因为每个微元可有自己的应变。
+\begin{equation}
+ \mathcal T=\frac12\rho\xi_t^2,\qquad \mathcal V=\frac12E\xi_x^2,
+ \qquad \mathcal E=\mathcal T+\mathcal V,\qquad
+ K=\int_0^L\mathcal T S\dd x,\quad U=\int_0^L\mathcal V S\dd x.
+ \label{r2ch07:eq:012}
+\end{equation}
+“局域化”指把总能量写为逐点密度的积分，并不意味着各点能量分别不变；应力会做功，把能量从一处送到另一处。若 $E,S$ 随 $x$ 变，受力项应为 $\partial_x(ES\xi_x)$，不能把系数未经求导就移到外面。
+\figRodModel
+
+\subsection{张紧弦：一维传播与两个偏振分量}
+\label{r2ch07:subsec:string}
+
+设弦的质量线密度为 $\mu$，预张力为 $T$，参考方向是 $x$。两个横向位移记为 $\xi(x,t),\eta(x,t)$。沿弦切向的短矢量为 $\dd\vect r=(1,\xi_x,\eta_x)\dd x$，所以单位切矢量为
+\[
+ \uvec e=\frac{(1,\xi_x,\eta_x)}{\sqrt{1+\xi_x^2+\eta_x^2}}
+ \simeq(1,\xi_x,\eta_x).
+\]
+近似的条件是两个斜率都小。弦的附加伸长是斜率的二阶量，因此在没有强烈非线性耦合时，求一阶横振动可把张力大小近似为常数；张力方向仍随切线变化。微元左端力是 $-T\uvec e(x)$，右端力是 $T\uvec e(x+\dd x)$，两个横向分量各自满足
+\begin{equation}
+ \xi_{tt}=\frac T\mu\xi_{xx},\qquad \eta_{tt}=\frac T\mu\eta_{xx},
+ \qquad c_{\rm string}=\sqrt{\frac T\mu}.
+ \label{r2ch07:eq:013}
+\end{equation}
+传播的空间变量只有 $x$，但材料点可以在垂直 $x$ 的平面内沿任意方向振动。两个分量同相时是线偏振；振幅相等而相差四分之一周期时是圆偏振；一般情况下是椭圆偏振。没有第二个振动分量的纵向棒波不存在这种横向偏振自由度。
+
+单位长度的动能密度为 $\tfrac12\mu(\xi_t^2+\eta_t^2)$。恒张力下外力拉长弦所做的增量功等于 $T$ 乘额外弧长，因此
+\begin{equation}
+ \begin{aligned}
+ \mathcal T&=\frac\mu2(\xi_t^2+\eta_t^2),&
+ \mathcal V&=\frac T2(\xi_x^2+\eta_x^2),\\
+ U-U_0&=T\int\bigl[\sqrt{1+\xi_x^2+\eta_x^2}-1\bigr]\dd x
+ & &\simeq\int\mathcal V\dd x.
+ \end{aligned}
+ \label{r2ch07:eq:014}
+\end{equation}
+常量 $U_0$ 不影响动力学。这个表达式是维持预张力的体系在小横振动下的有效势能，不代表任意弹性绳的总势能都等于 $T$ 乘绳长。若张力随伸长明显变化，应回到材料的纵向弹性规律。图~\ref{r2ch07:fig:005} 同时给出微元受力和两个振动方向。
+\figStringModel
+
+\subsection{张紧膜：边界线力怎样合成恢复力}
+\label{r2ch07:subsec:membrane}
+
+膜的质量面密度记为 $\mu_s$，各向同性预张力系数记为 $\Sigma$，单位是 $\mathrm{N/m}$。它表示长度为 $\dd s$ 的边界所传递的面内力大小约为 $\Sigma\dd s$，与单位面积上的应力不同。位移 $\zeta(x,y,t)$ 垂直参考平面，只有一个位移分量，却有两个空间自变量。
+
+在参考平面取逆时针边界 $\partial D$。边界切矢量及膜法向量的一阶形式为
+\[
+ \dd\vect r=(\dd x,\dd y,\zeta_x\dd x+\zeta_y\dd y),\qquad
+ \uvec n\simeq(-\zeta_x,-\zeta_y,1).
+\]
+外侧膜对内侧膜的力朝边界外方，其矢量为 $\Sigma\dd\vect r\times\uvec n$。保留一阶斜率，这个叉积可以逐分量写成
+\[
+ \dd\vect F=\Sigma(\dd y,-\dd x,\zeta_x\dd y-\zeta_y\dd x).
+\]
+对闭合边界积分，前两个分量分别为零，竖直合力利用格林公式得到
+\[
+ F_z=\Sigma\oint_{\partial D}(\zeta_x\dd y-\zeta_y\dd x)
+ =\Sigma\iint_D(\zeta_{xx}+\zeta_{yy})\dd x\dd y.
+\]
+这里格林公式的方向约定是：从正 $z$ 方向看边界逆时针。换边界方向时也要同时改变外法向相关的符号。按任意区域的质量乘加速度积分，逐点比较得
+\begin{equation}
+ \boxed{\zeta_{tt}=\frac\Sigma{\mu_s}(\zeta_{xx}+\zeta_{yy})},\qquad
+ c_{\rm membrane}=\sqrt{\frac\Sigma{\mu_s}}.
+ \label{r2ch07:eq:015}
+\end{equation}
+也可以取矩形微元，从四条边的竖直张力逐对相减得到同一式子。两种做法分别适合任意形状区域和局部计算。图~\ref{r2ch07:fig:006} 中闭合曲线、曲面法向和边界线力的方向必须共同符合这个约定。
+
+膜面积元为 $\sqrt{1+\zeta_x^2+\zeta_y^2}\dd x\dd y$。与弦的弧长展开类似，附加面积乘恒定张力系数，给出
+\begin{equation}
+ \mathcal T=\frac{\mu_s}{2}\zeta_t^2,\qquad
+ \mathcal V=\frac\Sigma2(\zeta_x^2+\zeta_y^2),\qquad
+ U-U_0\simeq\iint\mathcal V\dd x\dd y.
+ \label{r2ch07:eq:016}
+\end{equation}
+动能、势能都是单位面积的密度。这里仍要求小斜率、均匀预张力且膜的弯曲刚度可以忽略；若是有明显厚度的板，恢复力可能含四阶空间导数，不能直接使用膜方程。
+\figMembraneModel
+
+\subsection{三维弹性体及其能量密度}
+\label{r2ch07:subsec:body}
+
+三维材料的位移有三个分量。对体积区域 $D$，内部相邻微元的力相互抵消，边界合力为 $\oint_{\partial D}\boldsymbol\sigma\uvec n\dd S$。高斯定理把它化成 $\int_D\nabla\cdot\boldsymbol\sigma\dd V$，其中 $(\nabla\cdot\boldsymbol\sigma)_i=\partial_j\sigma_{ij}$。与牛顿第二定律比较得 $\rho\vect u_{tt}=\nabla\cdot\boldsymbol\sigma+\vect f$，$\vect f$ 是单位体积的外力。
+
+把均匀各向同性本构关系代入，有 $\nabla\cdot\boldsymbol\sigma=G\nabla^2\vect u+(\lambda+G)\nabla(\nabla\cdot\vect u)$。再用矢量恒等式化为
+\begin{equation}
+ \boxed{\rho\vect u_{tt}=(\lambda+2G)\nabla(\nabla\cdot\vect u)
+ -G\nabla\times(\nabla\times\vect u)+\vect f}.
+ \label{r2ch07:eq:017}
+\end{equation}
+这是纳维—柯西方程。若令 $\vect u=(u_x,u_y,u_z)$，其 $x$ 分量含 $(\lambda+2G)u_{x,xx}+G(u_{x,yy}+u_{x,zz})+(\lambda+G)(u_{y,xy}+u_{z,xz})$，其余两分量循环更换指标。纯纵向形变与横向变化的系数不同，这是后面两类体波速度不同的原因。
+
+弹性势能的增量是 $\sigma_{ij}\dd\varepsilon_{ij}$，从无应变态线性加载，积分得
+\begin{equation}
+ \mathcal T=\frac12\rho|\vect u_t|^2,\qquad
+ \mathcal V=\frac12\boldsymbol\sigma:\boldsymbol\varepsilon
+ =\frac\lambda2(\nabla\cdot\vect u)^2+G\boldsymbol\varepsilon:\boldsymbol\varepsilon.
+ \label{r2ch07:eq:018}
+\end{equation}
+本章定义 $\mathsf A:\mathsf B=\sum_{ij}A_{ij}B_{ij}=\operatorname{tr}(\mathsf A^{\mathsf T}\mathsf B)$。因应力、应变对称，剪切项成对出现，故也可写成 $\mathcal V=\tfrac12(\sigma_x\varepsilon_x+\sigma_y\varepsilon_y+\sigma_z\varepsilon_z+\tau_{xy}\gamma_{xy}+\tau_{yz}\gamma_{yz}+\tau_{zx}\gamma_{zx})$。这说明工程剪应变中的因子二恰好与两项相配。把应变分成体积部分和无迹部分，还可得到 $\mathcal V=\tfrac12K(\operatorname{tr}\boldsymbol\varepsilon)^2+G\boldsymbol\varepsilon_{\rm dev}:\boldsymbol\varepsilon_{\rm dev}$，从而明确看出稳定性条件 $K>0,G>0$。
+\subsection{各模型的量纲、边界与能量通量}
+局部方程相似，但积分对象不同。棒的质量密度是每单位体积的 $\rho$，截面乘上去后才是每单位长度质量 $\rho S$；弦直接使用线密度 $\mu$；膜直接使用面密度 $\mu_s$。在棒中恢复系数是 $ES$，在弦中是 $T$，在膜中是 $\Sigma$。各自除以相应线密度或面密度以后都得到速度平方。若所得波动方程量纲不符，应先查密度与张力的定义，以及截面积是否已经包含在系数中。不同模型中相似的符号，可能代表不同单位的物理量。
+
+棒端位移已知是位移边界，端力已知则是应力边界。例如左端固定为 $\xi(0,t)=0$，右端自由为 $ES\xi_x(L,t)=0$。若右端外力是 $F(t)$，则 $ES\xi_x(L,t)=F(t)$；若右端连接质量或弹簧，应与该端装置的运动方程联立。求出波速以后，仍需将端点条件代入才能确定有限系统的允许频率；同一种介质配上不同的端点装置，可以得到不同的频率谱。弦端同样如此，约束横向位移与规定张力的横向分量属于不同条件。
+
+一维棒的每单位长度能量为 $e=\tfrac12\rho S\xi_t^2+\tfrac12ES\xi_x^2$。对时间求导，并用运动方程替换加速度，得到
+\[
+ e_t=\rho S\xi_t\xi_{tt}+ES\xi_x\xi_{xt}
+ =\partial_x(ES\xi_x\xi_t),\qquad
+ e_t+\partial_x P=0,\quad P=-ES\xi_x\xi_t.
+\]
+非均匀且系数不随时间变的棒，使用 $\rho S\xi_{tt}=\partial_x(ES\xi_x)$ 仍可得到同一守恒形式。把局部式在一段上积分，能量增量等于左端流入减右端流出。这也说明，某个微元能量变化不能当作“整个系统不守恒”的证据。弦把 $ES$ 换为 $T$，膜的能流则是平面矢量 $-\Sigma\zeta_t\nabla\zeta$。
+
+三维体系也有相应守恒式。定义 $\vect P=-\boldsymbol\sigma\vect u_t$，由应力对称性与本构关系，可得
+\[
+ \partial_t(\mathcal T+\mathcal V)+\nabla\cdot\vect P
+ =\vect f\cdot\vect u_t.
+\]
+右端是外部体力功率密度。边界上外部对内部的功率为 $(\boldsymbol\sigma\uvec n)\cdot\vect u_t$，与向外能流的负号相配。这里能流是能量每单位时间穿过单位面积的量，不能与单位体积的能量密度混用。
+
+为看清三维耦合，把其余两个运动方程也写出：
+\[
+ \begin{aligned}
+ \rho u_{y,tt}&=(\lambda+2G)u_{y,yy}
+ +G(u_{y,xx}+u_{y,zz})+(\lambda+G)(u_{x,xy}+u_{z,yz}),\\
+ \rho u_{z,tt}&=(\lambda+2G)u_{z,zz}
+ +G(u_{z,xx}+u_{z,yy})+(\lambda+G)(u_{x,xz}+u_{y,yz}).
+ \end{aligned}
+\]
+即便只观察一个位移分量，它也可能由另外两个分量的交叉导数驱动。将所有横向空间导数删掉，相当于选择了特殊平面波，而不是完整三维方程的普遍化简。
+
+势能的几种写法还可用简单加载互相验证。纯轴向应变且横向受约束时，密度为 $(\lambda+2G)\varepsilon_x^2/2$；自由单轴受力时，横向应变同时存在，总密度为 $\sigma_x\varepsilon_x/2$；纯工程剪应变 $\gamma$ 时，密度为 $G\gamma^2/2$。若把张量剪切项 $\varepsilon_{xy}=\gamma/2$ 只计算一次，就会少一半能量。这里的检查同时检验加载边界、因子二与体积密度定义。
+若模型有重力或初始拉力，应先建立静态平衡，再以该平衡构形为参考讨论小振动。一个不随振动变化的外力可在静态方程中抵消；预张力却仍参与横向恢复力，不能因平衡合力为零而删去。弦和膜就是这种情况。质量微元也随材料点保存，参考密度乘参考体积给出同一份质量；用当前密度时须同时乘形变后的体积。在线性近似中两种写法的差异只进入高阶量，但混合使用密度和体积，会人为制造质量变化。若伸长、转角或预应力效应很大，需使用有限形变方程，以上线性模型不能靠增大振幅无限延用。

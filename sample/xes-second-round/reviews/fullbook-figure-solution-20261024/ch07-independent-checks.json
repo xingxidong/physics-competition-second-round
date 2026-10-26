@@ -1,0 +1,463 @@
+{
+  "status": "passed",
+  "checks": 114,
+  "failed": [],
+  "results": [
+    {
+      "name": "all eighteen original questions retained",
+      "passed": true
+    },
+    {
+      "name": "{截面线性变化的受拉杆} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{静止鼓包为什么分裂成两个波包} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{两段弦的振幅比与能量比} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{细棒的末端质量怎样改变共振频率} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{闭口声管中的两种波节} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{移动反射面的回声频率} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{自由细棒与受侧向约束的固体} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{半无限弦的质量—弹簧端点} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{一个初态激发两个弦的振型} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{声管截面突变处的反射} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{离散弹簧链的相速度与群速度} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{由两次频移反求声源速度} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{绕端点旋转的均匀弹性绳} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{弦上点质量的反射与透射} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{张紧鼓膜上的轴对称行波} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{音叉驱动弦线的共振配重} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{悬绳上的杂技演员} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{门轴承的粘滑自激振动} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "lecture all labels bind unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "lecture references resolve",
+      "passed": true
+    },
+    {
+      "name": "training all labels bind unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "training references resolve",
+      "passed": true
+    },
+    {
+      "name": "taper exact compliance integral",
+      "passed": true
+    },
+    {
+      "name": "taper integrated energy equals loading work",
+      "passed": true
+    },
+    {
+      "name": "Gaussian total energy t=0",
+      "passed": true
+    },
+    {
+      "name": "Gaussian total energy t=0.4",
+      "passed": true
+    },
+    {
+      "name": "Gaussian total energy t=2",
+      "passed": true
+    },
+    {
+      "name": "Gaussian full one-way wave requires twice initial energy",
+      "passed": true
+    },
+    {
+      "name": "interface Z1=2 Z2=3 both conditions",
+      "passed": true
+    },
+    {
+      "name": "interface Z1=2 Z2=3 energy",
+      "passed": true
+    },
+    {
+      "name": "interface Z1=1 Z2=1 both conditions",
+      "passed": true
+    },
+    {
+      "name": "interface Z1=1 Z2=1 energy",
+      "passed": true
+    },
+    {
+      "name": "interface Z1=3 Z2=0.5 both conditions",
+      "passed": true
+    },
+    {
+      "name": "interface Z1=3 Z2=0.5 energy",
+      "passed": true
+    },
+    {
+      "name": "theory interface snapshot displacement",
+      "passed": true
+    },
+    {
+      "name": "theory interface snapshot slope and force",
+      "passed": true
+    },
+    {
+      "name": "rod mass beta=0 dynamic endpoint residual",
+      "passed": true
+    },
+    {
+      "name": "rod mass beta=0.1 dynamic endpoint residual",
+      "passed": true
+    },
+    {
+      "name": "rod mass beta=1 dynamic endpoint residual",
+      "passed": true
+    },
+    {
+      "name": "rod mass beta=10000 dynamic endpoint residual",
+      "passed": true
+    },
+    {
+      "name": "large end mass converges to static spring frequency",
+      "passed": true
+    },
+    {
+      "name": "closed open pipe first three frequencies",
+      "passed": true
+    },
+    {
+      "name": "moving mirror reception and re-emission",
+      "passed": true
+    },
+    {
+      "name": "echo figure distances use actual V to c ratio",
+      "passed": true
+    },
+    {
+      "name": "rotating rope a=0.2 end radius and free force",
+      "passed": true
+    },
+    {
+      "name": "rotating rope a=0.2 independent U and K integrals",
+      "passed": true
+    },
+    {
+      "name": "rotating rope a=0.2 monotone tensile branch",
+      "passed": true
+    },
+    {
+      "name": "rotating rope a=0.8 end radius and free force",
+      "passed": true
+    },
+    {
+      "name": "rotating rope a=0.8 independent U and K integrals",
+      "passed": true
+    },
+    {
+      "name": "rotating rope a=0.8 monotone tensile branch",
+      "passed": true
+    },
+    {
+      "name": "rotating rope a=1.3 end radius and free force",
+      "passed": true
+    },
+    {
+      "name": "rotating rope a=1.3 independent U and K integrals",
+      "passed": true
+    },
+    {
+      "name": "rotating rope a=1.3 monotone tensile branch",
+      "passed": true
+    },
+    {
+      "name": "point mass alpha=0.01 complex matching",
+      "passed": true
+    },
+    {
+      "name": "point mass alpha=0.01 mean energy flux",
+      "passed": true
+    },
+    {
+      "name": "point mass alpha=0.4 complex matching",
+      "passed": true
+    },
+    {
+      "name": "point mass alpha=0.4 mean energy flux",
+      "passed": true
+    },
+    {
+      "name": "point mass alpha=1 complex matching",
+      "passed": true
+    },
+    {
+      "name": "point mass alpha=1 mean energy flux",
+      "passed": true
+    },
+    {
+      "name": "point mass alpha=10 complex matching",
+      "passed": true
+    },
+    {
+      "name": "point mass alpha=10 mean energy flux",
+      "passed": true
+    },
+    {
+      "name": "point-mass solution snapshot has correct slope jump acceleration",
+      "passed": true
+    },
+    {
+      "name": "far field ansatz residual is exactly 1/(4u^2)",
+      "passed": true
+    },
+    {
+      "name": "Hankel outgoing solution kr=8 exact radial ODE",
+      "passed": true
+    },
+    {
+      "name": "far field plot kr=8 amplitude envelope",
+      "passed": true
+    },
+    {
+      "name": "Hankel outgoing solution kr=20 exact radial ODE",
+      "passed": true
+    },
+    {
+      "name": "far field plot kr=20 amplitude envelope",
+      "passed": true
+    },
+    {
+      "name": "Hankel outgoing solution kr=32 exact radial ODE",
+      "passed": true
+    },
+    {
+      "name": "far field plot kr=32 amplitude envelope",
+      "passed": true
+    },
+    {
+      "name": "sonometer mode 1 both tension wave relations",
+      "passed": true
+    },
+    {
+      "name": "sonometer mode 2 both tension wave relations",
+      "passed": true
+    },
+    {
+      "name": "sonometer mode 3 both tension wave relations",
+      "passed": true
+    },
+    {
+      "name": "acrobat inextensible endpoint and no extra roots",
+      "passed": true
+    },
+    {
+      "name": "acrobat elastic numerical endpoint and work",
+      "passed": true
+    },
+    {
+      "name": "acrobat inextensible force integral equals gravitational work",
+      "passed": true
+    },
+    {
+      "name": "acrobat elastic force integral equals total potential work",
+      "passed": true
+    },
+    {
+      "name": "acrobat final elastic vertical equilibrium stable",
+      "passed": true
+    },
+    {
+      "name": "acrobat actual equal-tension arrow lengths",
+      "passed": true
+    },
+    {
+      "name": "acrobat actual force polygon closes",
+      "passed": true
+    },
+    {
+      "name": "acrobat actual force directions follow ropes",
+      "passed": true
+    },
+    {
+      "name": "bearing distributed limiting torque",
+      "passed": true
+    },
+    {
+      "name": "bearing actual threshold and cycle angular frequency",
+      "passed": true
+    },
+    {
+      "name": "material given moduli",
+      "passed": true
+    },
+    {
+      "name": "material two wave speeds",
+      "passed": true
+    },
+    {
+      "name": "mass spring reflection u=0.05 modulus and phase",
+      "passed": true
+    },
+    {
+      "name": "mass spring reflection u=0.4 modulus and phase",
+      "passed": true
+    },
+    {
+      "name": "mass spring reflection u=1 modulus and phase",
+      "passed": true
+    },
+    {
+      "name": "mass spring reflection u=2 modulus and phase",
+      "passed": true
+    },
+    {
+      "name": "mass spring reflection u=10 modulus and phase",
+      "passed": true
+    },
+    {
+      "name": "two modes orthogonality",
+      "passed": true
+    },
+    {
+      "name": "two modes total energy t=0",
+      "passed": true
+    },
+    {
+      "name": "two modes total energy t=0.2",
+      "passed": true
+    },
+    {
+      "name": "two modes total energy t=1",
+      "passed": true
+    },
+    {
+      "name": "second mode zero displacement still has velocity",
+      "passed": true
+    },
+    {
+      "name": "tube pressure and volume flow continuity",
+      "passed": true
+    },
+    {
+      "name": "tube energy reflection plus transmission",
+      "passed": true
+    },
+    {
+      "name": "tube particle velocity differs from volume flux",
+      "passed": true
+    },
+    {
+      "name": "chain ka=0.01 direct discrete equation",
+      "passed": true
+    },
+    {
+      "name": "chain ka=1.5708 direct discrete equation",
+      "passed": true
+    },
+    {
+      "name": "chain ka=3.13159 direct discrete equation",
+      "passed": true
+    },
+    {
+      "name": "chain wavelength 4a two speeds",
+      "passed": true
+    },
+    {
+      "name": "Doppler inverse pair reproduces both frequencies",
+      "passed": true
+    },
+    {
+      "name": "Doppler reciprocal frequency symmetry",
+      "passed": true
+    },
+    {
+      "name": "string microelement actual tensions are equal and tangent",
+      "passed": true
+    },
+    {
+      "name": "membrane boundary force is tangent and outward",
+      "passed": true
+    },
+    {
+      "name": "membrane normal is gradient of actual surface at P",
+      "passed": true
+    },
+    {
+      "name": "P-wave drawn compression really decreases particle spacing",
+      "passed": true
+    },
+    {
+      "name": "tube figure diameter and area ratios agree",
+      "passed": true
+    },
+    {
+      "name": "taper figure end widths match area ratio",
+      "passed": true
+    },
+    {
+      "name": "inclined stretched element really has nonright angles",
+      "passed": true
+    },
+    {
+      "name": "torsion surface line fraction 0 stays on mantle",
+      "passed": true
+    },
+    {
+      "name": "torsion surface line fraction 0.4 stays on mantle",
+      "passed": true
+    },
+    {
+      "name": "torsion surface line fraction 1 stays on mantle",
+      "passed": true
+    }
+  ]
+}

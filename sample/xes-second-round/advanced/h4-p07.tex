@@ -1,0 +1,33 @@
+\Espace{12\baselineskip}
+\begin{practicebox}{B｜六面分区电势的立方体中心}
+立方体两个面保持$+V$，另四面保持$-V$，
+边缘以可忽略宽度绝缘缝隔开。无论两正面相邻或相对，求中心电势。
+\Efig{p07q}{
+\foreach \x/\y/\t in {0/0/{+V},1/0/{-V},2/0/{-V},3/0/{-V},1/1/{+V},1/-1/{-V}}{
+\draw[fill=PaleBlue](\x,\y)rectangle++(1,1);\node at(\x+.5,\y+.5){$\t$};}
+\node[right]at(4.6,.5){六面展开图（一种排列）};
+}{中心值由六个面的相同几何权重决定。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+对图\ref{h4:fig:p07q}的每个面定义辅助调和函数$u_i$：
+该面为$1$，其他五面为$0$，边缘跳跃按有界解理解。
+立方体旋转把任一面换到任一面而中心固定，
+故$u_i(O)$全相等。
+又$\sum_i u_i$在全部面内部为$1$，由唯一性在立方体内部等于$1$，
+所以$u_i(O)=1/6$。
+\Efig{p07s}{
+\node[draw,circle,fill=PaleBlue](o)at(0,0){$O$};
+\foreach \a in {0,60,...,300}{
+\node[draw](p\a)at(\a:1.5){$1/6$};\draw[->](p\a)--(o);}
+\node[right]at(2.6,.5){$\phi(O)=\sum_iV_i/6$};
+}{解图：中心对每一面的调和测度均为六分之一。}
+因此图\ref{h4:fig:p07s}给
+$\phi(O)=[2V+4(-V)]/6=-V/3$。
+这不是一般调和函数在任意曲面上的无权面积平均公式，
+而是中心处的立方对称使六个面权重相同。
+相邻或相对的两面会改变内部其他位置的势，中心仍取同一值；
+理想边缘跳跃的零面积集合不改变这个有界内部解。
+\end{solution}
+\fi
+

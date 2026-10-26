@@ -1,0 +1,37 @@
+\Espace{12\baselineskip}
+\begin{practicebox}{A｜偶极子的力与力矩}
+由两点电荷$+\!q,-q$的外场受力极限，证明静电光滑外场中
+$F=(p\cdot\nabla)E$、$\tau=p\times E$。偶极矩固定，力矩取偶极子中心。
+\Efig{p04q}{
+\fill(-.7,0)circle(2pt)node[below]{$-q$};\fill(.7,0)circle(2pt)node[below]{$+q$};
+\draw[->,DeepBlue](-.7,.4)--(.7,.4)node[midway,above]{$a,\ p=qa$};
+\draw[->](.7,0)--(1.5,.5)node[right]{$qE_+$};
+\draw[->](-.7,0)--(-1.2,-.3)node[left]{$-qE_-$};
+}{非均匀场中两端受力不完全抵消，匀强场中仍可有力偶。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+按图\ref{h4:fig:p04q}，电荷位于$r_0\pm a/2$。
+泰勒展开给
+$F=q[E(r_0+a/2)-E(r_0-a/2)]
+=q(a\cdot\nabla)E(r_0)+O(qa^3)$。
+取$a\to0,q a=p$固定，得$F=(p\cdot\nabla)E$。
+中心力矩为
+$\tau=(a/2)\times qE_++(-a/2)\times(-qE_-)$，
+最低阶等于$qa\times E=p\times E$。
+\Efig{p04s}{
+\draw[->,DeepBlue](0,0)--(1.2,.6)node[above]{$p$};
+\draw[->](0,0)--(2.2,0)node[right]{$E$};
+\draw[->](.6,0)arc(0:25:.6);
+\node[right,align=left]at(3,.5){$U=-p\cdot E$\\静电无旋使两种力公式相同};
+
+}{解图：力矩趋向降低夹角能量，平移力来自外场的空间变化。}
+图\ref{h4:fig:p04s}再用能量给$F=\nabla(p\cdot E)$。
+恒定$p$时恒等式
+$\nabla(p\cdot E)=(p\cdot\nabla)E+p\times(\nabla\times E)$，
+静电条件使最后一项为零。
+匀强场中$F=0$但$\tau$一般非零；
+若外场变化尺度与偶极长度相近，不能丢掉有限尺寸高阶项。
+\end{solution}
+\fi
+

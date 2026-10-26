@@ -1,0 +1,57 @@
+\section{频谱响应与经典热平衡的边界}
+\subsection{单频能量与任意外场}
+线性方程的位移可以逐频相加，\textbf{能量不能在任意瞬时直接逐频相加}。对单频实位移 $x(t)=\operatorname{Re}(x_0\e^{-\ii\omega t})$，一个周期平均的机械能为
+\begin{equation}
+ \overline K_x=\frac14m(\omega^2+\omega_0^2)|x_0|^2
+ =\frac{e^2}{4m}\frac{\omega^2+\omega_0^2}{(\omega_0^2-\omega^2)^2+\tau^2\omega^6}|E_0|^2.
+\end{equation}
+此处 $K_x$ 表示该方向的动能加势能，不只是动能。若写 $E=A\cos\omega t+B\sin\omega t$，复幅为 $A+\ii B$，故 $|E_0|^2=A^2+B^2$，不是 $(A+B)^2$。这是正交相位分量的模平方。
+
+为避免连续谱归一化不清，对有限能量信号先规定
+\[
+ \widehat E(\omega)=\int_{-\infty}^{\infty}E(t)\e^{\ii\omega t}\dd t,\quad
+ E(t)=\frac1{2\pi}\int_{-\infty}^{\infty}\widehat E(\omega)\e^{-\ii\omega t}\dd\omega.
+\]
+帕塞瓦尔关系为 $\int E^2(t)\dd t=(2\pi)^{-1}\int|\widehat E|^2\dd\omega$。它连接时间积分与频率积分；若信号持续无限长，应改用单位时间的功率谱密度，不能把有限能量傅里叶幅直接当成平稳热辐射的谱幅。
+
+对足够长时间平均、平稳且不同频率分量不相干的场，定义正角频率的单边谱 $S_{E_x}(\omega)$：
+\[
+ \langle E_x^2\rangle=\int_0^\infty S_{E_x}(\omega)\dd\omega.
+\]
+例如对长观测时间 $\mathcal T$，可先构造 $|\widehat E_{\mathcal T}(\omega)|^2/(\pi\mathcal T)$，再作适当频率平滑及统计平均，得到这一单边谱。离散频率展开中长时间平均使不同频率交叉项消失；连续谱需要同样的统计或极限过程。线性响应给出
+\begin{equation}\label{r2ch26:eq:spectralK}
+ \langle K_x\rangle=\frac{e^2}{2m}\int_0^\infty
+ \frac{\omega^2+\omega_0^2}{(\omega_0^2-\omega^2)^2+\tau^2\omega^6}
+ S_{E_x}(\omega)\dd\omega.
+\end{equation}
+图~\ref{r2ch26:fig:spectral} 的窄频带能量取决于带宽，谱密度本身并不是该频带的总能量；当线宽远小于谱变化尺度，积分主要取样 $\omega_0$ 附近。
+\POfig{spectral}{\POspectrum{$\dd u=u_\omega\dd\omega$\\窄线振子取样共振附近}}{横坐标为角频率；阴影窄条表示一个频带的能量密度。}
+
+\subsection{各向同性辐射与共振积分}
+真空平稳辐射中电、磁能平均相等，故总能量密度 $u=\varepsilon_0\langle\vect E^2\rangle$。各向同性使三个笛卡尔分量平均相等，因此若
+\[
+ u=\int_0^\infty u_\omega\dd\omega,\qquad
+ S_{E_x}(\omega)=\frac{u_\omega}{3\varepsilon_0}.
+\]
+电能只占总能量的一半，这里已经包含磁能，不能再多乘一次2。代入式~\eqref{r2ch26:eq:spectralK}，在 $\omega_0\tau\ll1$、$u_\omega$ 跨线宽近似不变时，取 $\Gamma=\tau\omega_0^2$，
+\begin{align}
+ \langle K_x\rangle
+ &\simeq\frac{e^2u_{\omega_0}}{12m\varepsilon_0}
+ \int_{-\infty}^{\infty}\frac{\dd\Delta}{\Delta^2+(\Gamma/2)^2}\\
+ &=\frac{\pi e^2u_{\omega_0}}{6m\varepsilon_0\Gamma}
+ =\frac{\pi^2c^3}{\omega_0^2}u_{\omega_0}.
+\end{align}
+积分下限能延伸至负无穷，是因峰位 $\omega_0$ 远大于线宽，保留的是峰附近的主导贡献。恒等式 $\int_{-\infty}^\infty\dd x/(x^2+a^2)=\pi/a$ 只在 $a>0$ 时使用；应先积分再取窄线极限，不能预先把阻尼置零。
+
+若再作经典热平衡假设，一个方向的谐振子含两个二次项，平均总能量 $k_BT$，便得到
+\begin{equation}\label{r2ch26:eq:rj}
+ u_\omega(T)=\frac{k_BT\omega^2}{\pi^2c^3},\qquad
+ u_\nu(T)=\frac{8\pi k_BT\nu^2}{c^3},\quad \omega=2\pi\nu.
+\end{equation}
+两谱密度满足 $u_\omega\dd\omega=u_\nu\dd\nu$，转换时还要有雅可比 $\dd\omega/\dd\nu=2\pi$。式~\eqref{r2ch26:eq:rj} 的角频率幂次为2，可由量纲和腔模计数独立检查：单位体积、单位角频率的电磁模数为 $\omega^2/(\pi^2c^3)$，乘每模 $k_BT$ 即得同一结果。
+
+瑞利—金斯式在低频成立，若把它外推至无限高频，则 $\int u_\omega\dd\omega$ 发散，这就是经典紫外灾难。问题来自对所有频率都使用经典能量均分，不能通过随意修改积分归一化来消除。量子理论改变高频模式的平均能量；本章只用这一边界说明经典振子模型的适用范围，不把热辐射完整理论压缩成一个无条件公式。
+
+\begin{definitionbox}{解题时保留的条件}
+先写清复数时间约定与衰减分支；分清振幅、强度和功率；由边界判定传播模式；用受迫运动求极化率，再确定宏观模型是否允许直接乘数密度。计算散射时必须指定偏振和量角方向；计算谱积分时必须先说明谱密度的定义。每一次近似都应指出所比较的两个尺度。
+\end{definitionbox}

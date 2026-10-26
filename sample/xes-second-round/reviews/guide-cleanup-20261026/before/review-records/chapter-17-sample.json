@@ -1,0 +1,79 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "chapter": 17,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 8,
+    "practices": 14,
+    "solutions": 22,
+    "figures": 54,
+    "training_figures": 14
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch17-currents.tex": "0067ba4c4ae2b3a1cc9f0951c319a5d109f54cf6cbd0fd4e302b8e33d8c7bc99",
+    "chapters/ch17-diagrams.tex": "b6b84a2c23f2fca1939ad5f858f3ee14744f099bdd8a757340dd7de3756f7195",
+    "chapters/ch17-examples.tex": "0d4e25d82f1023adc7783918e81d84f875d99da629761287d8a9649ea23af9e3",
+    "chapters/ch17-fields.tex": "e1029555699c57320ac44941f52abdd74c802be037877a0a78f297332939e2c2",
+    "chapters/ch17-guide.tex": "7db2b1a7dfd868f7ea8ec4f78de2c1e8e6746ae790a33077435470d7d0cd4cd0",
+    "chapters/ch17-media.tex": "4d9bfedf05d60222023a50639469c24f595b15d9fd056ff6359002d355577613",
+    "chapters/ch17-mobius-diagram.tex": "54f292a1b1c309d1b52a3bc28a7323dc7bc7a9737e147c5f37542d28c43a8278",
+    "chapters/ch17-practice.tex": "33512681b980567e85fef66a186f37586b59c11f3dea106d91ce08f160d5954a",
+    "chapters/ch17-problem-diagrams.tex": "a6c95fd4562d94953258c070ae2438f94c76b49bdf4b95c18f27b9a1a10295f5",
+    "chapters/ch17-review-figures.tex": "050cf7ddd76221aefd6915afb99c91f6820f2addedea1f3fadf10e168d25c5ee",
+    "chapters/ch17-solutions.tex": "88d262007e4aa4ab849acbf2c488359880b4ea5fd6b5130c5a7184fcf7534394",
+    "chapters/ch17-systems.tex": "5b33ee1134aee065edf68b71493416551f42c08e8c73ed3696c57fa284d091ed",
+    "chapters/ch17.tex": "8ee6f77892e4050d4dabfafe04e1a78449e7a461b4aa08060e8a8531446bc0bf",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第17章_静磁场_含详解.pdf",
+      "sha256": "ee81f11728098712d59242f4a5455634af8416920d128330e8fd95136c255e8c",
+      "pages": 38,
+      "figures": 54,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第17章_静磁场_无解答.pdf",
+      "sha256": "c738849cdee7b0d388950675e2637d6b38bdd8dfa533318cce040553d470c0b4",
+      "pages": 7,
+      "figures": 14,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第17章_可编辑TeX与TikZ源码.zip",
+    "sha256": "c901ac1d1aa15e7c2b96fd32e40bd8e25b3a9e794e59248f3ddbf37d4ca6b2ac",
+    "files": 18,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/ch17-independent-checks.json"
+  },
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/chapter-17-sample.json",
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/17/visual_editorial_review.json": "12f0fb325ed76f9d1be0fa11bc27f3aa72a79a618c5037028ef70940970a6b10",
+    "reviews/fullbook-figure-solution-20261024/17/pdf_checks.json": "3befccef3b42ee775038dc6e5b91df6103ec56b734181b40f4a3cbc2fde3c832",
+    "reviews/fullbook-figure-solution-20261024/ch17-independent-checks.json": "abed4f253839c9ef6be33cd5dac05b37c313b941127d892dad899155ebc20a59",
+    "reviews/fullbook-figure-solution-20261024/packages/17-package.json": "940f61d1d0f66ad0086f1244fe166b43a62d962aaa723ddc3a9fb27694bd6c75"
+  },
+  "visual_review": "reviews/fullbook-figure-solution-20261024/17/visual_editorial_review.json",
+  "unresolved_findings": [],
+  "release_status": "ready",
+  "review_scope": "展开空间积分、磁介质边界、螺旋稳定性、亥姆霍兹系数与场能恒等式；重建三维链环并独立核绕数。",
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/17/visual_editorial_review.json"
+}

@@ -1,0 +1,183 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "scope": "封面和目录已目视；所有正文页已与完成图文审阅的单章逐页比对，像素一致。每章图号连续、无空白页。",
+  "pdf_sha256": "dd4c5aced9debceca71fe947173fab521c26362dd38911a281f3cdb14a9f7d48",
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch09-applications.tex": "637c4f16328bd6757234d85a930663ab3c42c532c5e383a21170a50278131bf6",
+    "chapters/ch09-diagrams.tex": "4dbc7ea16b72a4c417f83abc8802e27bb84d0a91ba42fde1db223ee40c7d8db2",
+    "chapters/ch09-equilibrium.tex": "102c242d628b8ac56da4a6aa1350b7ac42261b1e0192027d4cef3a1b0aa2007a",
+    "chapters/ch09-examples.tex": "6d49e5fe222bf16429fbb3cb1c33887e349304a8f216fb4c105137b8fea7786c",
+    "chapters/ch09-first-law.tex": "acb8dc3745bc92d51fd1c7ee569a34ed7527e107513a364417af93c478f504cb",
+    "chapters/ch09-ideal-gas.tex": "6f5064d1727ce10c93caef5ff7b6819bb5a50d2456eb7fb57515c57ea2925396",
+    "chapters/ch09-open-system.tex": "729c6f61debcd43e6ac59c97abbe231438b53f373ba8e879e671648b22c19402",
+    "chapters/ch09-practice.tex": "5a28bce7f2e11f698c1a3feb17ffe978af48c53861aa60940b3831045696ddb5",
+    "chapters/ch09-review-figures.tex": "f226251d7b41568d9b72f0febf62470d311da72eaabbc06d63fd4c560211556c",
+    "chapters/ch09-solutions.tex": "76e5adcdd57f941fbbc6646a0b08b213bd6808c5d6801da33a62df49754ac062",
+    "chapters/ch09.tex": "1e33f2571e7563d0005eb7c9847eed03b9240fc1f2c2b11e5260309356960cfa",
+    "chapters/ch10-cycles.tex": "3aec1cbd59c9f347b765702ee8d9f69afb9f5a5c58571c0bca806f54113e95c7",
+    "chapters/ch10-diagrams.tex": "3f1f9baac0831ea03a753d87c1bd585a328a86cbb03d745bf3b180d2928ca67d",
+    "chapters/ch10-entropy-calculation.tex": "84b243998764fb83b4c966de364b3ccfc7fc243f67eacc3a8428e2a5bc4b59f3",
+    "chapters/ch10-entropy.tex": "e9ac55c1a1b1eae2852ba2d90faeeac8d4de48effbe2c0ece556aaa098532ed8",
+    "chapters/ch10-examples.tex": "e5889bc969da332124a76f8b14ccf90b743010823b4579e80adaddd7b6dc0492",
+    "chapters/ch10-guide.tex": "1404a993bc7dbf19f4f9beb5b7db96f594e007462f5984d77f707abe5a8a8861",
+    "chapters/ch10-potentials.tex": "5043e0898c223f35dcb9bb5f38727bce6c582eb1bef0828c9c668f7d0f7e1f0c",
+    "chapters/ch10-practice.tex": "06ce987d88857c149d6a547c6e017752c72ab4ef48b68a1f95dda49970ee3d38",
+    "chapters/ch10-review-figures.tex": "9352fd54f76ae331c72ef034dba2241705222247ebf1ebab6bce9df89879beeb",
+    "chapters/ch10-second-law.tex": "b40c895c2aa62f7865db4e0d9b2a01e698ffc4ed3d6e2d4be61eff023a14b291",
+    "chapters/ch10-solutions.tex": "b65234c8f0c89dc31141c67683ce5f1bc3886f7915a9f9eb8abb05966cf15b54",
+    "chapters/ch10-transport.tex": "bc8a19d2c42abce99b97cdf857e359f876daf18c05a9559e3e9aed82183c401a",
+    "chapters/ch10.tex": "8d9977ca8cf323233be23a8771b40f90b8368eaa159862c894fdf81cd9806016",
+    "chapters/ch11-classical.tex": "a245456124fcc5c47ca709c799ec5f0103b8b6aa895e84ffdcf491678f592cae",
+    "chapters/ch11-diagrams.tex": "650e4669675ad1631ad98b06a86bb7d940f2b072391950d76f2ddcd63a69eeba",
+    "chapters/ch11-electrons.tex": "a84f9d8ca45f1d357acc791a74b04ecf4021f7aeafd044d5f5c059c2ba09907d",
+    "chapters/ch11-examples.tex": "b79d15720f5932cf2c67df8ba1f3263bdabf8d51059c8635c7cf601273909b70",
+    "chapters/ch11-extreme.tex": "a1d6815a95650b5100b12f849df490de17ff0a4fdc53eb966b8022d632028c36",
+    "chapters/ch11-guide.tex": "7b8b3657eec11ac71a7dd61fd7b7fb3deefdb974c36915604c9ae0eb381e90bc",
+    "chapters/ch11-liquids.tex": "4d9e6b4dd9210614d35d5ae4cc843f2f447ebc1a2db183d2531508a995c8c6a6",
+    "chapters/ch11-practice.tex": "bee737b8ea698c24a1ed6a9c6f7a8f1cab9207eb6dda09c508e9cf2a9ab08b6d",
+    "chapters/ch11-quantum.tex": "37c004e1543d698b35f4255c5e687b5a0adf036923c8d222c1ee0719a9031554",
+    "chapters/ch11-review-figures.tex": "4fdbd591a37ed33d9dc22cd398ea64da702afc2dfabbb5f462e0b2126a726a04",
+    "chapters/ch11-solutions.tex": "d1999f38240539aef966d6f5e3d6a1dea0d4ba62b0db63045ebdb325d321a556",
+    "chapters/ch11-surface.tex": "4d6760a80f2313c1ba1acb1a9f12d6010ec644aa9d2f618727b54a2822bc8b26",
+    "chapters/ch11.tex": "88f48fec7f09bb4a07b4003bbaf415da7e0fd966faf993afce0767f190c92251",
+    "chapters/ch12-clapeyron.tex": "9842eed38f16d98075068ad39c9f9309ffa41b21f5b6af5f12435115f73bc1c0",
+    "chapters/ch12-diagrams.tex": "eeb036109e8f05be6007ccebe4e73ad4936ce4fe6a4febf043cf30136e05033f",
+    "chapters/ch12-energy.tex": "b11d6c52e8d0f0d509fd0586b091d30d522fd2313563f8921a7602c6445e8a16",
+    "chapters/ch12-equilibrium.tex": "d064275398849703c98cd8c640a24d2dfdf16b7933ceac9123e67ad5e0ec1cda",
+    "chapters/ch12-examples.tex": "60249b0f69b91de654ce3bcef92e3afc25bf10fc13873359512b4ddf3879feb5",
+    "chapters/ch12-guide.tex": "39c93110b76738d56449a864832e2ed9900f9b972d89611e63baf4bb48cee3ff",
+    "chapters/ch12-practice.tex": "dd41229d594e2b1266d00faf92c4d442d78da40f87f51500eb37ae097ff5dd6a",
+    "chapters/ch12-real.tex": "27d1a61432a19a94249a510d5e1d1619277709af513661c46ff4d7b688b21433",
+    "chapters/ch12-review-figures.tex": "4a5c844de030f2e863859532b5e917e9c61d21b4e50eb5b021564a2f02dce4fe",
+    "chapters/ch12-solutions.tex": "f957a8f5fbe52c7a61716edc9186ad7a75a146a06d6f0d20e0a0313bc8fb0326",
+    "chapters/ch12-vapor.tex": "a83a2835def6e1149d52aedf63aeaffd4d84d3e588938d904054964be4c6e83f",
+    "chapters/ch12.tex": "d9dd33d5dd12a14ad6651026868f85bbbf24ef0a2fadeb957d9b59aa8606d7cf",
+    "chapters/ch13-diagrams.tex": "e3f22739b20f23152f57debb9cd8a30e13b5283de61696c94122f677a69cc6ea",
+    "chapters/ch13-ensemble.tex": "5678866d114433b6b5d5b8379866eae9d24128c8df90fa651cb4457a8144e14a",
+    "chapters/ch13-entropy.tex": "8b69a091be6ebc7ba3ac5e610b2c6d4dd47368c36fc7ef79f1f15ceb67e6d5b4",
+    "chapters/ch13-equipartition.tex": "d4087f07030ccac1803835c6c7b296fe1522a7047a55ec814b9ae74a6b5cf074",
+    "chapters/ch13-examples.tex": "ba74fd6d371f3e23c2ba89d1015f6db89cd9ba8ed4beeb062997c7130b41c2c8",
+    "chapters/ch13-guide.tex": "91291bfc9f76f66c19f7767519b22ce2a459f7a730647fb2e6e4b6e5681a4b26",
+    "chapters/ch13-maxwell.tex": "3403b376acfb48814b82f9e0b6209fe4e657cb745a5d8d2c9d800bef8d51e64d",
+    "chapters/ch13-moments.tex": "7ddcaa5572ed6b320667b038fe58c3f4821d1387e8195822a3b20ef5afe71fa6",
+    "chapters/ch13-practice.tex": "5102d2261c868fed516e293358a253854af0eb9125882674c54fa73fe58cb4cb",
+    "chapters/ch13-probability.tex": "050fd2ee16292a8034be498411b2d73d603a352fca339ee2330e4cdc9c40b70e",
+    "chapters/ch13-review-figures.tex": "f29a170b13740231434551b695748bdf547f2072b5a2b77ce85df19edef5e9de",
+    "chapters/ch13-solutions.tex": "5147aa10bf5d3b303a8b65e357388a6597d2357e4a798fb9c21c416b49237c71",
+    "chapters/ch13-workheat.tex": "f9222d0931c91f19e91f1a8dc134133d117f74b0627d7c3d5cbee82fbf704bca",
+    "chapters/ch13.tex": "924ca5e6abe2e66381b38c851aaa673e0ea18e1ddf58a39b1fddcd14035e32fb",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "checks": {
+    "page_layout": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/checks.json",
+        "reviews/fullbook-figure-solution-20261024/09/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/10/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/11/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/12/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/13/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/render/front-01.jpg"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/checks.json": "c3a12ae57a083ec0b611fa11fc321f99340f9dcc68eb48b3e6bbce2c8bcd3b8d",
+        "reviews/fullbook-figure-solution-20261024/09/visual_editorial_review.json": "4cfc2746691eeadad5399babb7794d5e78ef6ee0c452f6b1853ab685d24a233b",
+        "reviews/fullbook-figure-solution-20261024/10/visual_editorial_review.json": "e298e7abe1fef92f097040ea2e2b306d56c56c3c5051a1f1a2fbcb5194e1e33f",
+        "reviews/fullbook-figure-solution-20261024/11/visual_editorial_review.json": "1d8941c5f6ac2af6db94e0be0045484d3327fe44583c2eb8227d8792c21ca9e1",
+        "reviews/fullbook-figure-solution-20261024/12/visual_editorial_review.json": "d4ee171d88902e9724e4e1a76d082fbff3509d705f128c505011fa592979372d",
+        "reviews/fullbook-figure-solution-20261024/13/visual_editorial_review.json": "ce52c7ca6f1c9887b71b2ef3d5b91d9d50c1982daab369b55f0eba71da24e912",
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/render/front-01.jpg": "37809541ccc045cfd13f28c4dbc6f7a93c065a950f0b07c9b7e21d073a2a3f9c"
+      }
+    },
+    "figures": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/checks.json",
+        "reviews/fullbook-figure-solution-20261024/09/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/10/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/11/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/12/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/13/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/render/front-01.jpg"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/checks.json": "c3a12ae57a083ec0b611fa11fc321f99340f9dcc68eb48b3e6bbce2c8bcd3b8d",
+        "reviews/fullbook-figure-solution-20261024/09/visual_editorial_review.json": "4cfc2746691eeadad5399babb7794d5e78ef6ee0c452f6b1853ab685d24a233b",
+        "reviews/fullbook-figure-solution-20261024/10/visual_editorial_review.json": "e298e7abe1fef92f097040ea2e2b306d56c56c3c5051a1f1a2fbcb5194e1e33f",
+        "reviews/fullbook-figure-solution-20261024/11/visual_editorial_review.json": "1d8941c5f6ac2af6db94e0be0045484d3327fe44583c2eb8227d8792c21ca9e1",
+        "reviews/fullbook-figure-solution-20261024/12/visual_editorial_review.json": "d4ee171d88902e9724e4e1a76d082fbff3509d705f128c505011fa592979372d",
+        "reviews/fullbook-figure-solution-20261024/13/visual_editorial_review.json": "ce52c7ca6f1c9887b71b2ef3d5b91d9d50c1982daab369b55f0eba71da24e912",
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/render/front-01.jpg": "37809541ccc045cfd13f28c4dbc6f7a93c065a950f0b07c9b7e21d073a2a3f9c"
+      }
+    },
+    "physics": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/checks.json",
+        "reviews/fullbook-figure-solution-20261024/09/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/10/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/11/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/12/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/13/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/render/front-01.jpg"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/checks.json": "c3a12ae57a083ec0b611fa11fc321f99340f9dcc68eb48b3e6bbce2c8bcd3b8d",
+        "reviews/fullbook-figure-solution-20261024/09/visual_editorial_review.json": "4cfc2746691eeadad5399babb7794d5e78ef6ee0c452f6b1853ab685d24a233b",
+        "reviews/fullbook-figure-solution-20261024/10/visual_editorial_review.json": "e298e7abe1fef92f097040ea2e2b306d56c56c3c5051a1f1a2fbcb5194e1e33f",
+        "reviews/fullbook-figure-solution-20261024/11/visual_editorial_review.json": "1d8941c5f6ac2af6db94e0be0045484d3327fe44583c2eb8227d8792c21ca9e1",
+        "reviews/fullbook-figure-solution-20261024/12/visual_editorial_review.json": "d4ee171d88902e9724e4e1a76d082fbff3509d705f128c505011fa592979372d",
+        "reviews/fullbook-figure-solution-20261024/13/visual_editorial_review.json": "ce52c7ca6f1c9887b71b2ef3d5b91d9d50c1982daab369b55f0eba71da24e912",
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/render/front-01.jpg": "37809541ccc045cfd13f28c4dbc6f7a93c065a950f0b07c9b7e21d073a2a3f9c"
+      }
+    },
+    "source_completeness": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/checks.json",
+        "reviews/fullbook-figure-solution-20261024/09/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/10/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/11/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/12/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/13/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/render/front-01.jpg"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/checks.json": "c3a12ae57a083ec0b611fa11fc321f99340f9dcc68eb48b3e6bbce2c8bcd3b8d",
+        "reviews/fullbook-figure-solution-20261024/09/visual_editorial_review.json": "4cfc2746691eeadad5399babb7794d5e78ef6ee0c452f6b1853ab685d24a233b",
+        "reviews/fullbook-figure-solution-20261024/10/visual_editorial_review.json": "e298e7abe1fef92f097040ea2e2b306d56c56c3c5051a1f1a2fbcb5194e1e33f",
+        "reviews/fullbook-figure-solution-20261024/11/visual_editorial_review.json": "1d8941c5f6ac2af6db94e0be0045484d3327fe44583c2eb8227d8792c21ca9e1",
+        "reviews/fullbook-figure-solution-20261024/12/visual_editorial_review.json": "d4ee171d88902e9724e4e1a76d082fbff3509d705f128c505011fa592979372d",
+        "reviews/fullbook-figure-solution-20261024/13/visual_editorial_review.json": "ce52c7ca6f1c9887b71b2ef3d5b91d9d50c1982daab369b55f0eba71da24e912",
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/render/front-01.jpg": "37809541ccc045cfd13f28c4dbc6f7a93c065a950f0b07c9b7e21d073a2a3f9c"
+      }
+    },
+    "pdf_structure": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/checks.json",
+        "reviews/fullbook-figure-solution-20261024/09/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/10/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/11/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/12/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/13/visual_editorial_review.json",
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/render/front-01.jpg"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/checks.json": "c3a12ae57a083ec0b611fa11fc321f99340f9dcc68eb48b3e6bbce2c8bcd3b8d",
+        "reviews/fullbook-figure-solution-20261024/09/visual_editorial_review.json": "4cfc2746691eeadad5399babb7794d5e78ef6ee0c452f6b1853ab685d24a233b",
+        "reviews/fullbook-figure-solution-20261024/10/visual_editorial_review.json": "e298e7abe1fef92f097040ea2e2b306d56c56c3c5051a1f1a2fbcb5194e1e33f",
+        "reviews/fullbook-figure-solution-20261024/11/visual_editorial_review.json": "1d8941c5f6ac2af6db94e0be0045484d3327fe44583c2eb8227d8792c21ca9e1",
+        "reviews/fullbook-figure-solution-20261024/12/visual_editorial_review.json": "d4ee171d88902e9724e4e1a76d082fbff3509d705f128c505011fa592979372d",
+        "reviews/fullbook-figure-solution-20261024/13/visual_editorial_review.json": "ce52c7ca6f1c9887b71b2ef3d5b91d9d50c1982daab369b55f0eba71da24e912",
+        "reviews/fullbook-figure-solution-20261024/aggregates/volume-thermal/render/front-01.jpg": "37809541ccc045cfd13f28c4dbc6f7a93c065a950f0b07c9b7e21d073a2a3f9c"
+      }
+    }
+  },
+  "unresolved_findings": []
+}

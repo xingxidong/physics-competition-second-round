@@ -1,0 +1,163 @@
+\section{宏观电介质、界面和电容网络}\label{r2ch15:dielectric}
+\subsection{极化场必须与总场自洽}
+在宏观上足够小、微观上包含许多分子的体积内，把偶极矩求和除以体积，得到极化强度$\vect P$。它的单位是$\mathrm{C/m^2}$。对由相同分子组成且可用平均描述的材料，有$\vect P=n\langle\vect p\rangle$。均匀极化材料内部正负束缚电荷抵消，边界处留下$\sigma_b=\vect P\cdot\uvec n$；不均匀极化时还有$\rho_b=-\nabla\cdot\vect P$。这些是由偶极矩密度推得的电荷关系，无论后面是否使用线性本构都成立。
+
+均匀、各向同性、弱场且达到静态平衡时，常用
+\begin{equation}
+ \vect P=\varepsilon_0\chi_e\vect E
+\end{equation}
+描述宏观响应。右边的$\vect E$是材料处的总宏观场，已经包含极化电荷造成的场，通常不等于“撤掉材料之后”的外加场$\vect E_0$。例如刚放入介质时极化尚未建立，随后极化电流$\vect J_b=\partial\vect P/\partial t$使束缚电荷重新分布，产生退极化场，最终$\vect P$与新的总场同时满足本构。把右边一直写成未受扰动的外场，会跳过这个自洽过程。
+
+$\chi_e$是无量纲电极化率，依赖材料与温度等环境条件。真实材料可能存在各向异性、非线性、滞后或色散，此时需用张量、非线性函数或带时间记忆的响应。普通被动介质在本章的静态模型下取$\chi_e\ge0$；不要把这个静态实数条件直接套在任意频率的复介电函数上。讨论形变时还须说明介电参数是否随密度和应变变化，否则仅由一个静态$\varepsilon$未必足以计算所有机械作用。
+
+定义电位移矢量
+\begin{equation}
+ \vect D=\varepsilon_0\vect E+\vect P,
+ \qquad \vect D=\varepsilon\vect E,
+ \qquad \varepsilon=\varepsilon_0\varepsilon_r,\quad\varepsilon_r=1+\chi_e.
+\end{equation}
+把总电荷拆成自由电荷与束缚电荷，$\rho=\rho_f+\rho_b$，代入高斯定律，便有
+\begin{equation}
+ \nabla\cdot\vect D=\rho_f,\qquad
+ \oint\vect D\cdot\dd\vect A=Q_f.
+\end{equation}
+引入$\vect D$的好处是把已用极化描述的束缚电荷从右边移走，让求场方程只含外加自由电荷。本章按通常的宏观划分，把导体上可重新分布的传导电荷也归入自由电荷。这里的“自由”是与“已计入$\vect P$的束缚部分”相对，不意味着每一处自由电荷都能任意运动；题设固定在绝缘体中的外加电荷仍可作为$\rho_f$。若为了数学比较把导体写成$\varepsilon\to\infty$的极限，电荷分类会随模型改变，不能同时沿用两种约定而重复计数或漏计。
+
+\subsection{平板与球体的退极化场}
+先取一块横向无限大的均匀介质板，外场沿板法线。在均匀极化的候选解中，两侧束缚电荷为$\pm P$，它们在介质内部产生$-P/\varepsilon_0$的场，在板外相互抵消。所以内部总场为$E=E_0-P/\varepsilon_0$，代入本构可解得
+\begin{equation}
+ P=\varepsilon_0\chi_e\left(E_0-\frac P{\varepsilon_0}\right)
+ =\frac{\varepsilon_0(\varepsilon_r-1)}{\varepsilon_r}E_0,
+ \quad E=\frac{E_0}{\varepsilon_r},\quad D=\varepsilon_0E_0.
+\end{equation}
+最后一个等式依赖这里的平板几何和外场方向。若外场平行板面，则没有这两面上的束缚电荷，退极化因子不同；若外场由固定电压的极板产生，介质插入后极板自由电荷还会随电源调节，不能把$E_0$自动当作固定自由电荷时的量。
+\ChFifteenDepolarization
+
+真空中半径$a$的均匀极化球，表面电荷为$P\cos\theta$。上一章通过电势积分得到内部退极化场$\vect E_b=-\vect P/(3\varepsilon_0)$，外部是偶极矩$\vect p=(4\pi a^3/3)\vect P$的场。由此在均匀外场中得到
+\begin{equation}
+ P=\varepsilon_0(\varepsilon_r-1)\left(E_0-\frac P{3\varepsilon_0}\right),
+ \quad P=\frac{3\varepsilon_0(\varepsilon_r-1)}{\varepsilon_r+2}E_0,
+ \quad E_{\rm in}=\frac3{\varepsilon_r+2}E_0.
+\end{equation}
+球内削弱倍数是$(\varepsilon_r+2)/3$，不是$\varepsilon_r$。同时$D_{\rm in}=3\varepsilon_0\varepsilon_r E_0/(\varepsilon_r+2)$，也不等于撤去介质时的$\varepsilon_0E_0$。由此可见，$\vect D$虽简化自由电荷的高斯定律，其方向与空间分布仍受介质形状影响，不能解释成“不受介质影响的场”乘常数。
+
+球的结果也可不用预先知道退极化场，而直接解边界条件。取$\varphi_{\rm in}=-Ar\cos\theta$，$\varphi_{\rm out}=-E_0r\cos\theta+B\cos\theta/r^2$。球面势连续给出$A=E_0-B/a^3$，法向电位移连续给出$\varepsilon A=\varepsilon_0(E_0+2B/a^3)$。消去$B$就得到上述$A=3E_0/(\varepsilon_r+2)$，而$B=E_0a^3(\varepsilon_r-1)/(\varepsilon_r+2)$确定外部偶极矩。两种推导相互核对，也说明“内部均匀极化”的猜测为何确实满足完整边界问题。
+
+\subsection{介质界面的两个条件}
+空间分成若干均匀介质区域$D_i$，每块区域中$\varepsilon_i$为常数，则
+\begin{equation}
+ \vect E_i=-\nabla\varphi_i,
+ \qquad \nabla^2\varphi_i=-\frac{\rho_{f,i}}{\varepsilon_i}.
+\end{equation}
+若$\varepsilon$随位置变化，一般形式应写为$\nabla\cdot(\varepsilon\nabla\varphi)=-\rho_f$，不能直接把$\varepsilon(\vect r)$塞进常系数泊松方程的分母。求解域现在也包括电介质内部，因为其中的总场一般不为零。方程还要配合导体边界、介质界面和无穷远条件，才能完整确定电势。
+
+取法向$\uvec n$从介质1指向介质2。跨界面的小高斯柱给出$(\vect D_2-\vect D_1)\cdot\uvec n=\sigma_f$；跨界面的扁平矩形环路由静电环量为零给出切向场连续：
+\begin{equation}
+ D_{2n}-D_{1n}=\sigma_f,\qquad
+ \vect E_{2t}=\vect E_{1t}.
+ \label{r2ch15:interface}
+\end{equation}
+\ChFifteenInterface
+这里两侧法向分量均按同一个$\uvec n$取号，不能各取各自的外法向后仍相减。若界面无自由面电荷，连续的是$D_n$，不是一般的$E_n$；连续的是$E_t$，不是一般的$D_t$。普通有限电荷层下电势连续，法向导数可以跳变。理想化偶极层能够造成势的跳变，是另一个边界模型，本节不包含这种额外层。
+
+在$\sigma_f=0$时，若场线与法线夹角为$\theta_1,\theta_2$，同向法向分量非零，有$\tan\theta_i=E_t/E_{in}$，故$\tan\theta_2/\tan\theta_1=\varepsilon_2/\varepsilon_1$。这一“折线”关系描述静电场方向的变化，与光的折射定律不是同一个方程。若某分量为零，应直接回到分量边界条件，避免对零作比。
+
+自由面电荷和束缚面电荷也要分开。界面两侧均有极化时，按上述法向约定，界面总束缚面电荷为$\sigma_b=(\vect P_1-\vect P_2)\cdot\uvec n$。将本构代入，便能检查$\varepsilon_0(E_{2n}-E_{1n})=\sigma_f+\sigma_b$，它与原始的总电荷高斯定律一致。只有在介质外是真空、$\vect P_2=0$时，这个界面表达式才退化成常用的单面公式$\sigma_b=\vect P_1\cdot\uvec n$。
+
+\subsection{分层电容与混合几何}
+面积$S$的平板间沿法向叠放厚度$d_i$、介电常数$\varepsilon_i$的若干层，无自由界面电荷。由$D_n$连续，$D=Q/S$在各层相同，故$E_i=Q/(S\varepsilon_i)$。把各层电势降相加，得
+\begin{equation}
+ U=\sum_iE_id_i=\frac QS\sum_i\frac{d_i}{\varepsilon_i},
+ \qquad C=\frac S{\sum_i d_i/\varepsilon_i}.
+\end{equation}
+各层电荷相同、电压相加，正对应串联。若不同介质并排占据面积$S_i$并各自贯穿同样间距$d$，则每部分电压相同、电荷相加，对应并联：$C=\sum_i\varepsilon_iS_i/d$。因此一般规则是
+\begin{equation}
+ C_{\parallel}=C_1+C_2,\qquad
+ \frac1{C_{\rm series}}=\frac1{C_1}+\frac1{C_2}.
+\end{equation}
+串联中间的孤立节点若有预置净电荷，各个电容的电荷未必相等，应直接写节点电荷守恒；电容的定义仍成立，但简单的无源串联等效须相应解释。
+\ChFifteenLayered
+
+图中面积$S$的一侧叠放三层，旁边面积$S'$是真空，全间距$d=d_1+d_2+d_3$。三层支路先串联，再与真空支路并联：
+\begin{equation}
+ C=\frac S{d_1/\varepsilon_1+d_2/\varepsilon_2+d_3/\varepsilon_3}
+ +\frac{\varepsilon_0S'}d.
+\end{equation}
+三层支路有$D_1=D_2=D_3$，但它与旁边真空区的$D'$通常不同；同一块导体板不同区域的面电荷密度也无需相同。两条路径必须满足$E_1d_1+E_2d_2+E_3d_3=E'd=U$。在支路交界附近，真实场会弯曲；用各区匀强场分块计算是在横向尺寸很大、边缘区域贡献较小的近似下成立，并不允许拿分块近似去否定局部的切向连续条件。
+
+分层球电容或柱电容也遵循同样思路。先用球面或柱面高斯定律求$D_r$，再各层用$E_r=D_r/\varepsilon_i$，最后沿半径分段积分电压。只有当每一部分确实共享同一个电荷通量，才可以按串联处理；分区若沿角向且共享等势球面，又可在合适几何下按并联处理。先判断场的方向与界面方向，能避免把任何“分成两块”的题都机械画成串联电容。
+
+\subsection{介质平面的电像与方法的边界}
+两个半无限介质由$z=0$分开，上侧介电常数$\varepsilon_1$，下侧$\varepsilon_2$，上侧$z=h$处有电荷$q$，界面没有自由面电荷。上侧设镜像$q'$位于$z=-h$，下侧用位于真实源点的等效电荷$q''$表示电势，分别以本侧介电常数作为库仑系数。势连续及法向电位移连续给出
+\[
+ \frac{q+q'}{\varepsilon_1}=\frac{q''}{\varepsilon_2},\qquad
+ q-q'=q''.
+\]
+解得$q'=q(\varepsilon_1-\varepsilon_2)/(\varepsilon_1+\varepsilon_2)$和$q''=2\varepsilon_2q/(\varepsilon_1+\varepsilon_2)$。分别代入两侧的势后，可再对界面切向坐标及法向坐标求导，核查两个条件。真实电荷受力来自$q'$的场；若$\varepsilon_2>\varepsilon_1$则吸向界面，反之排斥。$\varepsilon_1=\varepsilon_2$时像电荷消失，$\varepsilon_2\to\infty$时恢复接地平面型的场解。
+
+球形介质界面通常不能靠单个反演点电荷满足所有角阶的两个边界条件，因为每一阶的响应系数依赖$l$，不再具有同一个几何等比形式。此时可用立体谐函数逐阶匹配，或者用数值边值求解。均匀外场只激发$l=1$，才特别简单。认识到某种几何不再具有单点电像，比强行猜一个像电荷更重要；方法的适用条件本身就是解题的一部分。
+
+\subsection{局部场与克劳修斯--莫索蒂关系}
+微观规律$\langle\vect p\rangle=\alpha\vect E_{\rm loc}$与宏观规律$\vect P=\varepsilon_0\chi_e\vect E$之间，还差一个局部场问题。前者必须去掉分子自身的电场，后者是在包含许多分子的体积上作平滑平均的场。稀薄气体中邻近分子影响较小，取$\vect E_{\rm loc}\simeq\vect E$可得$\chi_e\simeq n\alpha/\varepsilon_0$；材料变稠密后，两种场的区别不能随意忽略。
+
+在各向同性或适当立方对称的局部结构中，围着目标分子取一个微观上大、宏观上小的球形洛伦兹虚空腔。均匀极化连续体被挖去的球本来产生$-\vect P/(3\varepsilon_0)$，把它去掉，相当于在宏观场上加$\vect P/(3\varepsilon_0)$。若球内离散邻居的额外局部贡献在对称平均下抵消，便有
+\begin{equation}
+ \vect E_{\rm loc}=\vect E+\frac{\vect P}{3\varepsilon_0}.
+\end{equation}
+这是具有局部结构假设的近似，不是所有液体、晶体与强关联极性材料都必须满足的精确关系。尤其不能把一个真实挖空的大球腔内的宏观场，直接等同于这里用于去掉自场的微观局部场。
+
+联立$P=n\alpha(E+P/(3\varepsilon_0))$，将含$P$的项移到一侧，得到
+\begin{equation}
+ \chi_e=\frac{n\alpha}{\varepsilon_0-n\alpha/3},\qquad
+ \varepsilon_r=\frac{\varepsilon_0+2n\alpha/3}{\varepsilon_0-n\alpha/3},\qquad
+ \frac{\varepsilon_r-1}{\varepsilon_r+2}=\frac{n\alpha}{3\varepsilon_0}.
+\end{equation}
+这就是克劳修斯--莫索蒂关系。对于同一种非极性分子，若分子极化率近似不变，右边随数密度变化，因而适合比较稀气体和稠密状态的介电响应。若材料发生相变时分子结构、关联或温度相关的取向项显著变化，就应重新核查假设，而不是只按密度比例换算。
+
+当$n\alpha/\varepsilon_0\ll1$，分母近似为$\varepsilon_0$，恢复稀薄公式；对氢原子量级的位移极化，$\alpha\sim\varepsilon_0a_0^3$，这相当于$n a_0^3\ll1$，即原子尺度的占据体积比很小。若有较大的取向极化率，满足同样稀薄条件所需的数密度还要更低。当$n\alpha/(3\varepsilon_0)$接近一时，公式出现大响应甚至发散，这表示独立分子和线性局部场近似可能失效，不能把数学极点当作可无限放大的稳定普通介电常数。
+
+\subsection{从极化电荷复核边值解}
+使用电位移求出场以后，仍可回到自由电荷与束缚电荷的原始图像检查答案。先算每块材料中的$\vect P=(\varepsilon-\varepsilon_0)\vect E$，然后计算体内的负散度与各面的外法向分量。分块均匀的本构系数只意味着材料参数在每一块中相同，并不意味着极化强度在空间中均匀。例如有点电荷的介质内，场随距离变化；只有在没有自由体电荷、介电常数恒定的光滑区域，才可由$\nabla\cdot\vect E=0$推出$\rho_b=0$。介质内有自由体电荷时，
+\[
+ \rho_b=-(\varepsilon-\varepsilon_0)\nabla\cdot\vect E
+ =-\frac{\varepsilon-\varepsilon_0}{\varepsilon}\rho_f.
+\]
+这个式子还说明，自由电荷存在于材料内部时，束缚体电荷可能集中在同一位置。计算材料某一表面的总束缚电荷时不能把这份体电荷也加进面积分。若本构在源点附近失效，则集中项是宏观连续模型的表达，真实微观分布需要另行描述。
+
+作为有限材料的总量检查，取一块极化介质的体积$V_m$及其全部外边界，有
+\[
+ Q_b=\int_{V_m}(-\nabla\cdot\vect P)\dd V+
+ \oint_{\partial V_m}\vect P\cdot\uvec n\,\dd A=0.
+\]
+这是散度定理给出的恒等式，反映极化移动正负电荷中心而不创造净电荷。若只积一个表面，例如球壳的内表面，结果当然可以非零，必须与其他表面及体内电荷共同核算。若材料无限延伸，远处的边界贡献未必消失，此时不能省略远边界后照搬有限物体的零总量结论。液面电荷题和无限半空间的电像题尤其需要区分这两种情况。
+
+以同心球电容的径向分层为例，各层$D_r=Q/(4\pi r^2)$，所以在均匀第$i$层内
+$P_{ir}=(1-\varepsilon_0/\varepsilon_i)Q/(4\pi r^2)$。其径向散度为零，每层束缚电荷只存在于内外两个表面。两层交界处的总面密度是$P_{1r}-P_{2r}$；若用同一径向坐标把每层自己的两界面密度都写成$+P_r$，就会破坏全部束缚电荷之和为零的检查。内界面法向向球心、外界面法向背离球心，这个方向差正是符号的来源。
+
+若介电常数平滑地随半径变化，$\vect D$仍由自由电荷的球对称高斯定律确定，但$\vect P$的散度不再为零。一般地
+\[
+ P_r=\frac{Q}{4\pi r^2}\left(1-\frac{\varepsilon_0}{\varepsilon(r)}\right),\qquad
+ \rho_b=-\frac{Q}{4\pi r^2}\frac{\dd}{\dd r}
+ \left(1-\frac{\varepsilon_0}{\varepsilon(r)}\right).
+\]
+不要把“没有自由体电荷”误读为“没有任何体电荷”。原始高斯定律中的源是自由与束缚电荷之和，电位移形式则只保留自由源；两种写法并不矛盾。求完体电荷后，再补材料内外两面的束缚电荷，才能完成总量核对。
+
+\subsection{线性近似、取向熵与实验参数}
+取向极化的经典平均可以从小场分布直接理解。无场时立体角概率为$\dd\Omega/(4\pi)$，弱场时权重$\e^{x\cos\theta}\simeq1+x\cos\theta$。由于球面上$\langle\cos\theta\rangle_0=0$、$\langle\cos^2\theta\rangle_0=1/3$，便有$\langle\cos\theta\rangle=x/3+\cdots$。因此弱场响应并非所有偶极子都小角度转向，而是原本各方向的概率略有改变。单分子的取向仍可以远离外场，只是顺场方向稍多、逆场方向稍少。这个统计图像也解释了为什么升温使相同场下的宏观取向减弱。
+
+当$x$增大，线性概率近似会在某些方向给出负权重，此时应回到正定的指数分布。郎之万函数在正$x$下介于零和一之间，表示平均投影从零连续趋于$p_0$。在大$x$下，偏离极轴的角度虽然变小，却还有热涨落，故饱和修正为$1/x$而不是突然变成一。低温极限中经典刚性转子的连续角分布未必仍然适用，应核查分子转动能级间隔与$k_{\rm B}T$；同样，过强的场可能先引起材料击穿，使静态平衡的理想假设失效。
+
+用实验宏观介电常数反推分子极化率时，先固定单位约定。SI中单分子$\alpha$满足$p=\alpha E_{\rm loc}$，单位为$\mathrm{F\,m^2}$；有时资料用“极化体积”$\alpha/(4\pi\varepsilon_0)$表示，单位是体积。将这两种数值直接相加会产生常数因子的错误。宏观$\chi_e$无量纲，数密度$n$用每立方米的分子数，不是每摩尔的分子数。若给出摩尔质量$M$和质量密度$\rho_m$，应先换成$n=\rho_mN_{\rm A}/M$，再代入局部场公式。
+
+假设分子结构在温度区间内近似不变、取向关联较弱，则可写
+$\alpha(T)=\alpha_{\rm dis}+p_0^2/(3k_{\rm B}T)$。
+把测得的$\varepsilon_r$代入克劳修斯--莫索蒂关系，得到
+\[
+ \frac{3\varepsilon_0}{n}\frac{\varepsilon_r-1}{\varepsilon_r+2}
+ =\alpha_{\rm dis}+\frac{p_0^2}{3k_{\rm B}T}.
+\]
+在满足上述条件的范围内，左边对$1/T$可近似呈直线，截距估计位移贡献，斜率估计永久偶极矩平方。密度若随温度变化，必须同时测量或修正$n(T)$，不能把它当作恒定因子。材料发生相变或分子间关联明显时，曲线偏离也可能来自模型假设变化，不能一概解释为实验误差。
+
+介质中的场、电位移和局部场各有用途。电场用于电荷受力、电势差及宏观能量；电位移用于以自由电荷为源的通量与边界条件；局部场用于单个原子或分子的响应。先由宏观边值问题求出$\vect E$，再在适用结构假设下求$\vect E_{\rm loc}$，由微观响应反过来决定宏观本构参数，这两层描述才衔接完整。若题目已经给出实验确定的$\varepsilon$，通常直接使用宏观本构即可，无需再把局部场修正重复加到每一个电容公式里。
+
+比较真空与填入介质后的测量时，应说明仪器控制的是电荷还是电压。孤立电容器插入介质，极板自由电荷保持不变，电压降低；连着电压源的电容器插入介质，电压维持不变，自由电荷增加。同一块介质因此可以出现在不同的场强和极化强度下，但本构参数在相同温度与弱场范围内仍是同一个数。测量电容时用$Q/U$反推参数，可避开把外加场与总场混用的问题；如果读出的电容随激励幅度或频率明显改变，便应进一步检查非线性、色散和损耗，而非继续用单一静态常数描述全部数据。

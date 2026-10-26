@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "上轮已完成全章知识、题目、解答及全部图页的深审。本轮重跑独立检查，当前PDF与上轮已审PDF逐页像素及文字比较，图注位置变化和全部实际变动页分别复核。第26章38页最终分页25—38及更新目录已另行目视。",
+  "editorial_decision": "沿用上轮高阶电磁学全章深审；当前图文逐页核对并目视变动页，独立检查重跑。",
+  "pdfs": {
+    "lecture": {
+      "pages": 35,
+      "figures": 74,
+      "sha256": "5937fbc723242b0a6d19d118ef195149a5f5d28706bd5e372a8f95b7da79ddff"
+    },
+    "training": {
+      "pages": 5,
+      "figures": 12,
+      "sha256": "ca74f4c865237664cd32b53f70039101c869ae20fc2af6fd570fa95a998e43c8"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/H4/pdf_checks.json": "228b447ea1559dd7c7519f5903f6b9f24df6a602f836eb9869b022f0f73e5b91",
+    "reviews/fullbook-figure-solution-20261024/H4/physics_checks.json": "59d0742ce36dc0c4f92196df57c7c3e8edbe403809bd97de6bc9649bc7512103",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/ch26-h6-deepreview-20261024/H4/visual_review.json": "be4465c7451f2caff16671416c23c1a9499a8127c787c6e21ff6e4851aaaca84",
+    "reviews/ch26-h6-deepreview-20261024/H4/editorial_review.json": "47c257d64afbe0b113f004fa8b06951d146a6e704738248086891ba7dcd73403",
+    "reviews/fullbook-figure-solution-20261024/26-h6-visual-continuity.json": "4bae65a96e62e3ce4920ab2e83e12adba909ba57e6d190f6624f0fcc253e1560",
+    "reviews/fullbook-figure-solution-20261024/closing-26-h6-checks.json": "e1f2fe36004a2972fab5b48e1fa06b8431b54eaa818ca8073d50916805e33697"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

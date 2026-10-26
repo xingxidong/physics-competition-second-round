@@ -1,0 +1,96 @@
+\Espace{19\baselineskip}
+\begin{examplebox}{黄昆方程、纵横光学模与介电常数}
+离子晶体每单元体积$\Omega$，正负离子电荷$\pm q$、质量$M,m$，
+相对位移为$x=u_+-u_-$。质心静止，短程恢复势为$Kx^2/2$。
+电子极化密度满足$P_e=\alpha(E+P/3\epsilon_0)$；
+两类离子也受同一局域场$E_{\rm loc}=E+P/(3\epsilon_0)$。
+（1）定义$W$使动能密度为$|\dot W|^2/2$；
+（2）求$P=a_{21}W+a_{22}E$；
+（3）推导$\ddot W=-a_{11}W+a_{12}E$并判断$a_{12}=a_{21}$；
+（4）求$\epsilon_{\rm st},\epsilon_\infty$；
+（5）求长波极限$\omega_{\rm LO},\omega_{\rm TO}$；
+（6）验证Lyddane--Sachs--Teller关系。
+假设$\alpha<3\epsilon_0$且平衡稳定。
+\Efig{e13q}{
+\foreach \x in {0,1.7,3.4}{\draw[fill=PaleBlue](\x,0)circle(.23)node{$+$};
+\draw[fill=PaleGold](\x+.7,0)circle(.18)node{$-$};}
+\draw[->,DeepBlue](1.7,.6)--(2.2,.6)node[right]{$u_+$};
+\draw[->,TextGray](2.4,-.6)--(1.9,-.6)node[left]{$u_-$};
+\node[below]at(2,-1){相对位移激发极化，质心平移另属声学模};
+}{光学模中正负离子反向运动，位移变量与速度变量必须区分。}
+\end{examplebox}
+\begin{solution}
+（1）图\ref{h4:fig:e13q}中质心静止给
+$u_+=m x/(M+m),u_-=-M x/(M+m)$。
+令约化质量$\mu=Mm/(M+m)$，则
+$T=\mu|\dot x|^2/(2\Omega)$。
+因此应取$W=\sqrt{\mu/\Omega}\,x$，
+使$T=|\dot W|^2/2$。$W$是缩放的位移；
+若把$T$误写成$W^2/2$再要求$P\propto W$，量纲和振动方程将不相容。
+
+（2）设$b=1-\alpha/(3\epsilon_0)>0$、$g_0=q/\sqrt{\mu\Omega}$。
+总极化$P=q x/\Omega+P_e=g_0W+\alpha(E+P/3\epsilon_0)$，
+所以
+$a_{21}=g_0/b,\ a_{22}=\alpha/b$。
+
+（3）相对坐标受力为
+$\mu\ddot x=-Kx+qE_{\rm loc}$。
+代入$P$与$W$，注意$1+\alpha/(3\epsilon_0b)=1/b$，
+先把局域场写成
+$E_{\rm loc}=E+(g_0W+\alpha E)/(3\epsilon_0b)
+=E/b+g_0W/(3\epsilon_0b)$。
+将相对运动方程乘$1/\sqrt{\mu\Omega}$，
+即$\ddot W=-(K/\mu)W+g_0E_{\rm loc}$，分组得到
+\[
+ a_{11}=\frac K\mu-\frac{g_0^2}{3\epsilon_0b},\qquad
+ a_{12}=\frac{g_0}{b}=a_{21}\equiv a .
+\]
+这里$K$是未包含已明列局域场效应的短程恢复系数；
+若使用另一种已把该效应吸收进$K$的规范，必须同步改$a_{11}$。
+稳定性要求$a_{11}>0$。
+\Efig{e13s1}{
+\node[draw](a)at(0,0){$W$：离子位移};
+\node[draw,fill=PaleBlue](b)at(5,0){$E$：宏观场};
+\draw[<->,DeepBlue](a)--node[above]{$a_{12}=a_{21}$}(b);
+\node[below]at(2.5,-.7){同一耦合能$-a\,W\cdot E$决定两个方程};
+}{解图一：在相同坐标与场规范下，响应系数的对称性有能量依据。}
+图\ref{h4:fig:e13s1}的$a$也由有效能量的混合二阶导数相等检验。
+若只给离子$qE$而电子用$E_{\rm loc}$，就改变了本题模型，不能仍用上述系数。
+
+（4）谐场中$W=aE/(a_{11}-\omega^2)$，故
+\[
+ \epsilon(\omega)=\epsilon_\infty+\frac{a^2}{a_{11}-\omega^2},\qquad
+ \epsilon_\infty=\epsilon_0+a_{22},\quad
+ \epsilon_{\rm st}=\epsilon_\infty+\frac{a^2}{a_{11}}.
+\]
+“高频”指离子来不及响应、电子仍可近似瞬时响应的频段；
+不是把频率无限增加后仍把电子$\alpha$当常数。
+
+（5）无自由源的纵向长波有$D_L=0$，因此
+$\omega_{\rm LO}^2=a_{11}+a^2/\epsilon_\infty$。
+准静态横向极化不产生长程退极化电场，$E_T\simeq0$，
+故机械横光学频率$\omega_{\rm TO}^2=a_{11}$。
+若保留光速有限的横向电磁传播，实际混合模还需解
+$c^2k^2/\omega^2=\epsilon(\omega)/\epsilon_0$，
+不能把全部横向极化激元支都称为恒定$\omega_{\rm TO}$。
+\Efig{e13s2}{
+\begin{axis}[width=9cm,height=4.5cm,xmin=0,xmax=2.3,ymin=-4,ymax=4.5,
+xlabel={$\omega/\omega_{\rm TO}$},ylabel={$\epsilon/\epsilon_\infty$},
+samples=90,axis lines=left]
+\addplot[DeepBlue,domain=0:.92]{1+1/(1-x^2)};
+\addplot[DeepBlue,domain=1.08:2.3]{1+1/(1-x^2)};
+\draw[dashed](axis cs:1,-4)--(axis cs:1,4.5);
+\draw[dashed,RuleGray](axis cs:0,0)--(axis cs:2.3,0);
+\node[anchor=west]at(axis cs:1.15,3.4){TO极点};
+\draw[->,TextGray](axis cs:1.8,-1.2)--(axis cs:1.414,0);
+\node[anchor=west]at(axis cs:1.8,-1.2){LO零点};
+\end{axis}
+}{解图二：示意参数$\omega_{\rm LO}/\omega_{\rm TO}=\sqrt2$时，介电函数的极点与零点。}
+（6）图\ref{h4:fig:e13s2}对应
+$\epsilon(\omega)=\epsilon_\infty
+(\omega_{\rm LO}^2-\omega^2)/(\omega_{\rm TO}^2-\omega^2)$，
+在$\omega=0$即得
+$\epsilon_{\rm st}/\epsilon_\infty=\omega_{\rm LO}^2/\omega_{\rm TO}^2$。
+它以单一、无阻尼光学振子模型为前提；更多红外活性模时需使用多模推广。
+\end{solution}
+

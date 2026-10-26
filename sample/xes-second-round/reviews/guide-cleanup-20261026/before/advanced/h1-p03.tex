@@ -1,0 +1,30 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{B｜匀速收绳的球面摆}
+均匀重力场中，轻绳球面摆从长度$l_0$开始由悬点以速度$v$收短，
+$l=l_0-vt>0$。倾角$\theta$从向下竖直量起，方位角$\phi$。
+求两角的微分方程、竖直角动量与能量变化关系。
+\Hfig{p03q}{\Hpend{l_0-vt}\draw[->](-.7,-.4)--(-.7,.5)node[above]{收绳$v$};}{匀速收绳的球面摆的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h1:fig:p03q}中
+$L=m[v^2+l^2(\dot\theta^2+\sin^2\theta\dot\phi^2)]/2+mgl\cos\theta$。
+求导得到
+\[
+ \ddot\theta-\frac{2v}{l}\dot\theta-\sin\theta\cos\theta\dot\phi^2
+       +\frac gl\sin\theta=0,\qquad
+ \frac{\dd}{\dd t}(ml^2\sin^2\theta\dot\phi)=0.
+\]
+第二式给出竖直角动量守恒；收绳不提供竖直轴力矩。
+第一式中速度项的系数为负，体现收绳可增大角振幅，不能误当成摩擦阻尼。
+\Hfig{p03s}{\draw[thick](0,0)--(1,-1.5);\fill(1,-1.5)circle(3pt);
+\draw[->,DeepBlue](1,-1.5)--(.5,-.75)node[left]{$S$};
+\draw[->](1,-1.5)--(1,-2.3)node[right]{$mg$};
+\node at(3,-.7){张力方向与径向速度同向};}{匀速收绳的球面摆的解图。}
+图\ref{h1:fig:p03s}中张力$S=m[l(\dot\theta^2+\sin^2\theta\dot\phi^2)+g\cos\theta]$，
+因$\ddot l=0$。实验室机械能
+$E=m[v^2+l^2(\dot\theta^2+\sin^2\theta\dot\phi^2)]/2-mgl\cos\theta$
+满足$\dot E=Sv$。
+这是外界拉绳做功，故角动量守恒不蕴含能量守恒；若计算出$S<0$，绳会松弛，该约束模型失效。
+\end{solution}
+\fi

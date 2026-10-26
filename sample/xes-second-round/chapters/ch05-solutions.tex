@@ -1,0 +1,293 @@
+
+\section{配套训练详解}
+\subsection*{练~\ref{r2ch05:pr:001}\quad 哈雷彗星的轨道状态}
+\begin{solution}
+\FullFiveBindNextFigure{full:c05:s:pr:001}
+\FullFiveHalleyS
+结合题设图~\ref{full:c05:q:pr:001}与解答图~\ref{full:c05:s:pr:001}，题图以 $SP_0$ 为固定极轴，解答速度三角形则把径向分量和切向分量首尾相接；$\alpha$ 从当前径向量起，$\psi$ 从近日点方向量起。
+
+
+
+先用地球轨道作为标定：对同一个中心太阳，$T^2/a^3=T_\oplus^2/a_\oplus^3$。以 AU 和年为数值单位，代入 $T_\oplus=1$、$a_\oplus=1$ 才得到数值关系 $T^2=a^3$；这个数值关系采用了上述长度和时间单位；改用其他单位时，要保留相应的比例系数。图~\ref{r2ch05:fig:003} 以近日点方向为极轴，因此题给角就是轨道真近点角 $\theta$。轨道参数为
+\begin{equation}
+ a=T^{2/3}=17.958\,\mathrm{AU},\qquad
+ e=1-\frac{r_p}{a}=0.96715,\qquad
+ p=a(1-e^2)=1.1606\,\mathrm{AU}.
+ \label{r2ch05:eq:015}
+\end{equation}
+于是
+\[
+ \boxed{r=\frac{p}{1+e\cos72^\circ}=0.8936\,\mathrm{AU}
+ =1.34\times10^{11}\,\mathrm m}.
+\]
+
+在这一标定中，$\mathcal G=4\pi^2\,\mathrm{AU^3/yr^2}$。一 AU 每年等于 $1.5\times10^{11}/(365.25\times86400)\,\mathrm{m/s}=4.7532\,\mathrm{km/s}$，应在完成轨道计算后统一换算。对式~\eqref{r2ch05:eq:012} 求导，并把面积速度关系代入时间导数：
+\[
+ \frac{\dd r}{\dd\theta}=\frac{pe\sin\theta}{(1+e\cos\theta)^2},\qquad
+ \dot\theta=\frac{h}{r^2}=\frac{h(1+e\cos\theta)^2}{p^2},\qquad
+ h=\sqrt{\mathcal Gp}.
+\]
+因此 $v_r=(\dd r/\dd\theta)\dot\theta=(h/p)e\sin\theta$，而 $v_\theta=r\dot\theta=h/r$，得到
+\begin{equation}
+ v_r=\sqrt{\frac{\mathcal G}{p}}e\sin\theta,\qquad
+ v_\theta=\sqrt{\frac{\mathcal G}{p}}(1+e\cos\theta).
+ \label{r2ch05:eq:016}
+\end{equation}
+代入 $\theta=72^\circ$，
+\[
+ v_r=5.365\,\mathrm{AU/yr},\qquad
+ v_\theta=7.575\,\mathrm{AU/yr}.
+\]
+所以
+\[
+ \boxed{v=9.282\,\mathrm{AU/yr}=\SI{44.1}{km/s}},\qquad
+ \boxed{\alpha=\arctan\frac{v_\theta}{v_r}=54.7^\circ}.
+\]
+$P$ 位于离开近日点的一侧，故 $v_r>0$；速度由射线 $SP$ 朝逆时针切向转过 $54.7^\circ$。相对固定的近日点方向 $SP_0$，所求方向角为 $\boxed{\psi=72^\circ+\alpha=126.7^\circ}$。
+也可在图中的固定坐标轴上直接核对象限。记 $U=\sqrt{\mathcal G/p}$，由局部基矢的投影，
+\[
+ \begin{aligned}
+ v_x&=v_r\cos\theta-v_\theta\sin\theta
+ =U[e\sin\theta\cos\theta-(1+e\cos\theta)\sin\theta]=-U\sin\theta<0,\\
+ v_y&=v_r\sin\theta+v_\theta\cos\theta
+ =U[e\sin^2\theta+(1+e\cos\theta)\cos\theta]=U(e+\cos\theta)>0.
+ \end{aligned}
+\]
+速度确实位于第二象限，故其与固定正轴的夹角大于 $90^\circ$。若只用活力公式求 $v$，会丢失这一方向信息。
+
+\end{solution}
+
+\subsection*{练~\ref{r2ch05:pr:002}\quad 超新星爆炸后的双星束缚条件}
+\begin{solution}
+\FullFiveBindNextFigure{full:c05:s:pr:002}
+结合题设图~\ref{full:c05:q:pr:002}与解答图~\ref{full:c05:s:pr:002}，题图中相同的速度箭头表示爆炸前后速度连续，解答图只示意 $M=2m$ 的一个质量比；束缚判断使用两星的相对速度，不含剩余质心的平动能。
+
+
+
+爆炸前相对坐标满足圆周运动条件
+\[
+ v_{\rm rel}^2=\frac{G(M+m)}r.
+\]
+图~\ref{r2ch05:fig:004} 中爆炸球对称，故剩余星核在自身瞬时静止系中不获净反冲；爆炸瞬间两颗余留星的位置、速度连续，因而相对速度仍为上式的值。爆炸后单位约化质量的轨道能为
+\begin{equation}
+ \varepsilon'=\frac{v_{\rm rel}^2}{2}-\frac{G(M-\Delta M+m)}r
+ =\frac{G}{2r}\,[\,2\Delta M-(M+m)\,].
+ \label{r2ch05:eq:017}
+\end{equation}
+余下两星保持束缚必须 $\varepsilon'<0$，所以
+\[
+ \boxed{\Delta M<\frac{M+m}{2}}.
+\]
+等号对应抛物线临界逃逸；超过该值则是双曲线分离。物理上还须 $0\le\Delta M<M$，保证剩余星核质量为正。可以进一步检查束缚分支的轨道：
+爆炸后比角动量仍为 $h=\sqrt{G(M+m)r}$，而新的引力参数为
+$\mathcal G'=G(M+m-\Delta M)$。于是
+\[
+ p'=\frac{(M+m)r}{M+m-\Delta M},\qquad
+ e'=\frac{\Delta M}{M+m-\Delta M},\qquad
+ a'=\frac{(M+m-\Delta M)r}{M+m-2\Delta M}.
+\]
+爆炸瞬间径向速度为零，原速度却大于新引力所需的圆速，所以这个位置变成新轨道的近心点；
+代入 $a'(1-e')=r$ 正好检验几何关系。若 $\Delta M=0$，退回原圆轨道；接近临界失质量时 $a'\to\infty$。
+剩余两星的质心一般会相对原质心漂移，因为碎片带走了原恒星在原参考系中的平动动量。
+判定两星是否相互束缚应使用相对能量，不能把质心平动能也算入束缚判据。
+
+结论的前提是爆炸瞬时、球对称且碎片不向余留星体传递额外冲量。若爆炸具有“踢速度”，必须把该速度矢量加入 $v_{\rm rel}$ 后重新判断。
+\figBinaryMassLoss
+\end{solution}
+
+\subsection*{练~\ref{r2ch05:pr:003}\quad 拉普拉斯—龙格—楞次矢量}
+\begin{solution}
+\FullFiveBindNextFigure{full:c05:s:pr:003}
+结合题设图~\ref{full:c05:q:pr:003}与解答图~\ref{full:c05:s:pr:003}，题图的 $\uvec e_r,\uvec e_\theta$ 随质点转动，$\vect L$ 垂直纸面；解答图中固定的 $\vect e$ 与转动径向之间的夹角才是轨道公式中的 $\theta$。
+
+
+
+记 $\uvec e_r=\vect r/r$。角动量守恒，且
+\[
+ \dot{\vect p}=-\frac{GMm}{r^2}\uvec e_r,\qquad
+ \dot{\uvec e}_r=\dot\theta\uvec e_\theta,\qquad
+ L=mr^2\dot\theta.
+\]
+利用 $\uvec e_r\times\vect L=-mr^2\dot\theta\uvec e_\theta=-L\uvec e_\theta$，有
+\begin{equation}
+ \frac{\dd}{\dd t}\left(\frac{\vect p\times\vect L}{GMm^2}\right)
+ =-\frac{\uvec e_r\times\vect L}{mr^2}
+ =\dot\theta\uvec e_\theta
+ =\dot{\uvec e}_r,\qquad \boxed{\dot{\vect e}=0}.
+ \label{r2ch05:eq:018}
+\end{equation}
+图~\ref{r2ch05:fig:005} 中 $\vect e$ 固定在轨道面内并指向近日点。取 $\theta$ 为 $\vect e$ 与 $\vect r$ 的夹角，对 $\vect e$ 点乘 $\uvec e_r$：
+\[
+ e\cos\theta
+ =\frac{(\vect p\times\vect L)\cdot\uvec e_r}{GMm^2}-1.
+\]
+用循环置换与 $\uvec e_r\times\vect p=\vect L/r$，第一项化为 $L^2/(GMm^2r)$，故
+\begin{equation}
+ 1+e\cos\theta=\frac{L^2}{GMm^2r},\qquad
+ \boxed{r=\frac{p_0}{1+e\cos\theta}},\qquad
+ p_0=\frac{L^2}{GMm^2}.
+ \label{r2ch05:eq:019}
+\end{equation}
+$p_0$ 的量纲为长度。这里 $\vect p$ 是动量，$p_0$ 是半通径，两者的量纲与含义不同。
+还可验证 $\vect e$ 的模确实等于能量公式中的离心率。由 $\vect p\cdot\vect L=0$，
+有 $|\vect p\times\vect L|^2=p^2L^2$；再由前面的点乘关系，
+\[
+ e^2=1+\frac{p^2L^2}{G^2M^2m^4}-\frac{2L^2}{GMm^2r}
+ =1+\frac{2EL^2}{G^2M^2m^3}.
+\]
+最后一步用了 $E=p^2/(2m)-GMm/r$。当 $e>0$ 时，沿 $\vect e$ 的方向使轨道分母最大，
+所以半径最小，这才证明它指向近心点；$e=0$ 时该矢量为零，圆轨道没有唯一近心方向。
+若 $L=0$，矢量守恒仍可在不穿过奇点的径向分支讨论，但不能用 $p_0=0$ 的极坐标式当作非退化圆锥轨道。
+\figLRLGeometry
+\end{solution}
+
+\subsection*{练~\ref{r2ch05:pr:004}\quad 星际尘埃造成的两类阻力}
+\begin{solution}
+\FullFiveBindNextFigure{full:c05:s:pr:004}
+结合题设图~\ref{full:c05:q:pr:004}与解答图~\ref{full:c05:s:pr:004}，题图右侧环带给出质量流率，解答图左侧轨迹给出偏折角；轴对称环带中横向动量抵消，累积成阻力的是沿来流的动量变化。
+
+
+
+先求离心率与远处方向的关系。令 $a_g=GM/v^2$ 为引力长度，
+由 $\varepsilon=v^2/2$、$h=bv$ 得
+\[
+ e=\sqrt{1+\frac{b^2}{a_g^2}}.
+\]
+轨道的无穷远分母为零，故 $\cos\theta_\infty=-1/e$。
+吸引散射的位矢累计转角为 $2\theta_\infty>\pi$，但速度偏转角大小为
+$\chi=2\theta_\infty-\pi$，于是 $\sin(\chi/2)=1/e$。
+将离心率式平方再整理，得到
+\[
+ b=\frac{GM}{v^2}\cot\frac\chi2.
+\]
+由轴对称面积元关系 $\dd\sigma=2\pi b|\dd b|$、$\dd\Omega=2\pi\sin\chi|\dd\chi|$，其中绝对值不可省略，因为 $b$ 随 $\chi$ 增大而减小。
+具体有 $|\dd b/\dd\chi|=(a_g/2)\csc^2(\chi/2)$，
+再用 $\sin\chi=2\sin(\chi/2)\cos(\chi/2)$ 消去余弦，得到卢瑟福型结果
+\begin{equation}
+ \boxed{\frac{\dd\sigma}{\dd\Omega}
+ =\frac{b}{\sin\chi}\left|\frac{\dd b}{\dd\chi}\right|
+ =\left(\frac{GM}{2v^2}\right)^2\csc^4\frac\chi2}
+ =\left(\frac{GMm_d}{4E_d}\right)^2\csc^4\frac\chi2.
+ \label{r2ch05:eq:020}
+\end{equation}
+其中单个尘粒质量为 $m_d$、$E_d=m_dv^2/2$；最终截面与 $m_d$ 无关，符合等效原理。
+
+图~\ref{r2ch05:fig:006} 中，若迎面撞上几何截面 $\pi r_s^2$ 的尘埃在飞船参考系内被完全停止，则单位时间截获质量为 $\rho v\pi r_s^2$，直接撞击阻力为 $F_{\rm hit}=\pi r_s^2\rho v^2$。
+
+小角散射满足 $\chi\simeq2GM/(bv^2)$。瞄准距离环带中的质量流率为 $\dd\dot m=2\pi\rho vb\,\dd b$，每单位质量沿来流方向损失的动量为 $v(1-\cos\chi)\simeq v\chi^2/2$。环带传给飞船的纵向动量每单位时间为
+\[
+ \dd F_{\rm grav}=(2\pi\rho vb\,\dd b)\,
+ v\frac12\left(\frac{2GM}{bv^2}\right)^2
+ =\frac{4\pi\rho G^2M^2}{v^2}\frac{\dd b}{b}.
+\]
+图中的几何撞击区域已计入 $F_{\rm hit}$，外部散射按题设从 $b=r_s$ 积分至 $b=R$。
+由于 $\int_{r_s}^{R}\dd b/b=\ln(R/r_s)$，两类阻力的大小分别为
+\begin{equation}
+ \boxed{F_{\rm hit}=\pi r_s^2\rho v^2},\qquad
+ \boxed{F_{\rm grav}=\frac{4\pi G^2M^2\rho}{v^2}
+ \ln\frac{R}{r_s}}.
+ \label{r2ch05:eq:021}
+\end{equation}
+$\ln(R/r_s)$ 是经典的库仑对数。实际下限还可能由引力捕获半径或软化尺度决定，上限则由尘埃分布有限尺度决定；本题按给定的 $r_s,R$ 截断。两式量纲均为力。对撞击项，完全吸收使每单位质量尘埃损失来流动量 $v$；
+若改成镜面反弹，动量变化可能接近两倍，不能沿用吸收结果。
+对散射项，来自不同方位的横向动量彼此抵消，只有沿来流的分量累积，
+因而必须使用 $1-\cos\chi$，不能直接把横向偏折 $v\chi$ 当作阻力贡献。
+
+还可不作小角近似，仅保留题给瞄准距离截断，对外部散射得到
+\[
+ 1-\cos\chi=\frac{2a_g^2}{b^2+a_g^2},\qquad
+ F_{\rm grav}=4\pi\rho v^2a_g^2\int_{r_s}^{R}\frac{b\,\dd b}{b^2+a_g^2}
+ =2\pi\rho v^2a_g^2\ln\frac{R^2+a_g^2}{r_s^2+a_g^2}.
+\]
+在 $a_g\ll r_s<R$ 时，这才化为题目要求的库仑对数形式。
+这个有限角度积分本身并不自动处理真实飞船的碰撞截面；若引力聚焦明显，
+下限应改为能够擦过物体的临界瞄准距离，并与直接撞击部分重新分开。
+\figGravityScattering
+\end{solution}
+
+\subsection*{练~\ref{r2ch05:pr:005}\quad 附加线性径向力造成的水星近日点进动}
+\begin{solution}
+\FullFiveBindNextFigure{full:c05:s:pr:005}
+结合题设图~\ref{full:c05:q:pr:005}与解答图~\ref{full:c05:s:pr:005}，题图的外向线性力削弱圆轨道所需的向心力，解答图的两条近心方向则相隔一径向周期的进动角；进动来自径向与角向频率之差。
+
+
+
+单位质量势能为
+\[
+ \Phi(r)=-\frac{GM}{r}-\frac12kr^2,\qquad
+ -\Phi'(r)=-\frac{GM}{r^2}+kr.
+\]
+圆轨道角频率由 $R\Omega^2=GM/R^2-kR$ 得
+\[
+ \Omega^2=\frac{GM}{R^3}-k.
+\]
+令 $r=R+x$。单位质量有效势能为 $\Phi_{\rm eff}=\Phi+h^2/(2r^2)$，
+圆轨道满足 $h=R^2\Omega$。对同一个守恒 $h$ 求两次导数，得到
+\[
+ \Phi_{\rm eff}''(R)=\Phi''(R)+\frac{3h^2}{R^4}
+ =\left(-\frac{2GM}{R^3}-k\right)+3\left(\frac{GM}{R^3}-k\right).
+\]
+因此径向小振动频率为
+\[
+ \kappa_r^2=\Phi''(R)+3\Omega^2
+ =\frac{GM}{R^3}-4k.
+\]
+图~\ref{r2ch05:fig:007} 中一个径向周期后角向相位多走 $2\pi(\Omega/\kappa_r-1)$，故近日点进动角速度为 $\Omega-\kappa_r$。取 $k\ll GM/R^3$ 的一阶展开：
+\begin{equation}
+ \boxed{\dot\varpi=\Omega-\kappa_r
+ \simeq\frac{3k}{2}\sqrt{\frac{R^3}{GM}}}.
+ \label{r2ch05:eq:022}
+\end{equation}
+圆轨道存在要求 $k<GM/R^3$，而径向稳定性提出更强条件 $k<GM/(4R^3)$；
+本题的微弱扰动假设满足后一条件。令 $\Omega_K=\sqrt{GM/R^3}$，
+分别展开 $\Omega=\Omega_K-k/(2\Omega_K)+O(k^2/\Omega_K^3)$ 与
+$\kappa_r=\Omega_K-2k/\Omega_K+O(k^2/\Omega_K^3)$，相减才给系数 $3/2$。
+$k>0$ 时 $\kappa_r<\Omega$，故为顺行进动。每个径向周期的进动角则为
+$\Delta\varpi\simeq3\pi kR^3/(GM)$，它是角度，不是进动角速度。$k$ 的量纲是 $\mathrm{s}^{-2}$，右式量纲为角速度。
+\figApsidalAdvance
+\end{solution}
+
+\subsection*{练~\ref{r2ch05:pr:006}\quad 弱线性阻力下椭圆轨道的长期演化}
+\begin{solution}
+\FullFiveBindNextFigure{full:c05:s:pr:006}
+结合题设图~\ref{full:c05:q:pr:006}与解答图~\ref{full:c05:s:pr:006}，题图中阻力与切向速度严格反向；解答图的三条相似椭圆代表缓慢演化的密切轨道，不代表质点沿某条闭合椭圆走完所有阶段。
+
+
+
+阻力对角动量的瞬时变化无需平均：
+\[
+ \dot{\vect L}=\vect r\times(-\gamma\vect v)
+ =-\frac\gamma m\vect L.
+\]
+能量变化率为 $\dot E=-\gamma v^2$。周期平均的合法时间尺度是 $T\ll\Delta t\ll m/\gamma$。
+可以从 $\dd(\vect r\cdot\vect p)/\dd t=2T+\vect r\cdot\vect F$ 推出所需平均关系。
+在无阻力的一个开普勒周期内左边积分为零，而 $\vect r\cdot\vect F=V=-GMm/r$，
+所以 $2\langle T\rangle+\langle V\rangle=0$。弱阻力下一周期内参数变化很小，
+将这个未扰动轨道平均用于阻力的一阶效应，从而给 $\langle T\rangle=-E$，即 $\langle v^2\rangle=-2E/m$。因此
+\begin{equation}
+ \boxed{\Delta E=\frac{2\gamma E}{m}\Delta t},\qquad
+ \boxed{\Delta L=-\frac{\gamma L}{m}\Delta t},\qquad(E<0).
+ \label{r2ch05:eq:023}
+\end{equation}
+第一式为负，说明机械能继续降低。利用
+\[
+ e^2=1+\frac{2EL^2}{G^2M^2m^3},
+\]
+可见
+\[
+ \frac{\Delta(EL^2)}{EL^2}
+ =\frac{\Delta E}{E}+2\frac{\Delta L}{L}=0,
+\]
+故 $\boxed{\Delta(e^2)=0}$，对 $e>0$ 得 $\boxed{\Delta e=0}$ 到一阶平均近似成立。
+圆轨道附近应先用 $e^2$ 或离心率矢量讨论，不能通过除以 $e$ 得结论。
+这里忽略了 $\gamma^2$ 阶的效应以及单周期内的小幅振荡；“离心率不变”并不是带阻力精确轨道的逐时恒等式。又因 $a=-GMm/(2E)$，$E$ 变得更负，所以 $a$ 缩小。图~\ref{r2ch05:fig:008} 表示轨道保持相似椭圆而缓慢内缩；这是周期平均结论，单个周期内仍存在微小的瞬时形状扰动。
+
+在同一慢变近似下还可把平均微分方程直接积分：
+\[
+ E(t)=E_0\exp\!\left(\frac{2\gamma t}{m}\right),\qquad
+ L(t)=L_0\exp\!\left(-\frac{\gamma t}{m}\right),\qquad
+ a(t)=a_0\exp\!\left(-\frac{2\gamma t}{m}\right).
+\]
+因为 $E_0<0$，第一式表示 $|E|$ 指数增大而不是能量上升；三个式子同时保证 $E(t)L^2(t)$ 为常量。适用条件是一个周期内的相对改变量 $\gamma T/m\ll1$，否则不能把瞬时椭圆视为缓慢变化的开普勒轨道。
+\figDampedOrbit
+\end{solution}

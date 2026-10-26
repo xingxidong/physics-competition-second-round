@@ -1,0 +1,44 @@
+\Hspace{10\baselineskip}
+\begin{examplebox}{自由转盘上的径向小振动}
+无外力矩的水平转盘绕固定轴转动，转动惯量$I_0$。质量$m$的滑块沿径向槽运动，
+与轴心间接原长$a$、劲度$k$的弹簧。求固定总角动量$J$时的平衡半径$r_0$与小振动频率，
+并与外部电机保持角速度$\Omega$恒定的情形比较。
+\Hfig{e06q}{
+ \draw(0,0)ellipse(1.7 and .65);\draw[thick](0,0)--(2.6,0);
+ \draw[decorate,decoration={zigzag,segment length=4pt,amplitude=2pt}](0,0)--(1.2,0);
+ \draw[fill=PaleBlue](1.2,-.2)rectangle(1.6,.2);\node[above]at(1.4,.25){$m,r$};
+ \draw[->](.4,.8)arc(20:140:.6 and .25)node[left]{$\theta$};
+}{题图：滑块改变体系的转动惯量，转速因此响应径向位移。}
+\end{examplebox}
+\begin{solution}
+图\ref{h1:fig:e06q}的动能
+$T=m\dot r^2/2+(I_0+mr^2)\dot\theta^2/2$。
+由$J=(I_0+mr^2)\dot\theta$，罗斯函数是
+\[
+ \mathcal R=\frac m2\dot r^2-U_{\rm eff}(r),\qquad
+ U_{\rm eff}=\frac k2(r-a)^2+\frac{J^2}{2(I_0+mr^2)} .
+\]
+所以平衡半径的方程为
+\[
+ k(r_0-a)=\frac{J^2mr_0}{(I_0+mr_0^2)^2},
+\quad
+ \omega_r^2=\frac{k}{m}
+ -\frac{J^2(I_0-3mr_0^2)}{(I_0+mr_0^2)^3}.
+\]
+计算中
+$U_{\rm eff}'=k(r-a)-J^2mr/(I_0+mr^2)^2$，
+而
+$U_{\rm eff}''=k-J^2m(I_0-3mr^2)/(I_0+mr^2)^3$。
+令$r=r_0+\eta$，线性项为$m\ddot\eta+U_{\rm eff}''(r_0)\eta=0$，
+便得到上式频率。只有$\omega_r^2>0$的根才是稳定的小振动中心。
+\Hfig{e06s}{
+ \draw[->](0,0)--(4,0)node[right]{$r$};\draw[->](0,0)--(0,2)node[above]{$U_{\rm eff}$};
+ \draw[DeepBlue,domain=.6:3.4,samples=60]plot(\x,{.5*(\x-1.9)^2+.5});
+ \draw[dashed](1.9,0)--(1.9,.5)node[below right]{$r_0$};
+ \node at(3,1.9){曲率$=m\omega_r^2$};
+}{解图：在固定$J$的有效势上检查曲率。}
+图\ref{h1:fig:e06s}中的势不能换成固定转速的有效势。
+电机恒定$\Omega$时，径向方程是$m\ddot r=-k(r-a)+m\Omega^2r$，
+所以$r_0=ka/(k-m\Omega^2)$、$\omega_r^2=k/m-\Omega^2$，要求$k>m\Omega^2$。
+电机此时提供角动量和能量，说明选错守恒条件会改变频率，而不只是改变解法。
+\end{solution}

@@ -1,0 +1,1040 @@
+
+\section{提示与详解}
+
+\subsection*{练~\ref{r2ch03:pr:001}\quad 两圆柱靠墙平衡}
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:pr:001}
+\FullThreeCylindersS
+结合题设图~\ref{full:c03:q:pr:001}，解答图~\ref{full:c03:s:pr:001}中，墙在圆柱右侧，故墙对 $B$ 的法向力向左、摩擦向上；柱间切向力对 $B$ 斜向左上，对 $A$ 则反向，使地面摩擦必须向右。两柱的转动平衡与这些方向须同时满足。
+
+
+题设已规定 $A$ 与墙面光滑，墙面对 $A$ 只有水平支持力。
+本题先在这个明确约束下求平衡的可行条件；末尾再讨论把该接触改为粗糙时，模型为什么改变。
+
+图~\ref{r2ch03:fig:017} 把四个接触关系同时画出：$A$ 与地面、墙面都相切，$B$ 与墙面相切且与 $A$ 外切。特别地，两圆心的水平距离是 $R-r$，竖直距离由勾股关系确定为 $2\sqrt{Rr}$。
+
+
+令
+\[
+ q=\sqrt{\frac rR},\qquad
+ \cos\alpha=\frac{R-r}{R+r}=\frac{1-q^2}{1+q^2},\qquad
+ \sin\alpha=\frac{2\sqrt{Rr}}{R+r}=\frac{2q}{1+q^2}.
+\]
+设 $B$ 在墙面处的摩擦力向上，大小为 $t$。$B$ 的转动平衡要求圆柱间切向力也为 $t$；$A$ 的转动平衡又要求地面摩擦力为 $t$。这里共有三处非零切向力，并没有把光滑的 $A$—墙接触算入。设 $A$—墙的支持力为 $n_A\ge0$，地面对 $A$ 的水平摩擦由转动平衡为 $t$，故整体水平平衡为 $t=N_{B{\rm w}}+n_A$。又由 $B$ 的平动平衡，
+\[
+ N_{B{\rm w}}=N_{AB}\cos\alpha-t\sin\alpha,
+ \qquad N_{AB}\sin\alpha+t(1+\cos\alpha)=mg.
+\]
+先将这两个方程解成以 $t$ 为参数的形式：
+\[
+ N_{AB}=\frac{mg-(1+\cos\alpha)t}{\sin\alpha},\qquad
+ N_{B{\rm w}}=\frac{mg\cos\alpha-(1+\cos\alpha)t}{\sin\alpha}.
+\]
+在 $0<r<R$ 下，$\sin\alpha,\cos\alpha$ 均为正，两个支持力都随 $t$ 增大而减小。
+整体竖直平衡还给出 $N_{\rm floor}=2mg-t$，它也随 $t$ 增大而减小。
+因此在各支持力非负的可行区间内，三个所需摩擦比
+$t/N_{AB}$、$t/N_{B{\rm w}}$ 和 $t/N_{\rm floor}$ 均随 $t$ 增大而增大。
+而 $n_A=t-N_{B{\rm w}}\ge0$ 又给出 $t$ 的下界，故应取这个下界，
+即 $n_A=0$、$N_{B{\rm w}}=t$。由此得到
+\[
+ \frac{t}{N_{AB}}=\frac{\cos\alpha}{1+\sin\alpha}
+ =\frac{1-q}{1+q}.
+\]
+由 $B$ 的竖直、水平平衡及 $A$ 的竖直平衡，
+\[
+ N_{AB}=\frac{mg(1+q)}2,\quad
+ t=\frac{mg(1-q)}2,\quad
+ N_{B{\rm w}}=t,\quad
+ N_{\rm floor}=\frac{mg(3+q)}2.
+\]
+在使各处所需摩擦最小的平衡分支中，$A$—墙支持力为零；这与接触的单边条件相容。三处粗糙接触的摩擦条件依次为
+\[
+ \frac{1-q}{3+q}\le0.2,\qquad
+ \frac{1-q}{1+q}\le0.3,\qquad
+ \mu_{B{\rm w}}\ge\frac{t}{N_{B{\rm w}}}=1.
+\]
+第一式给 $q\ge1/3$，第二式更强，给 $q\ge7/13$。结合“较细圆柱” $0<r<R$，
+\[
+ \boxed{\frac{49}{169}\le\frac rR<1,\qquad \mu_{B{\rm w}}\ge1}.
+\]
+等号对应圆柱间摩擦达到极限；各式的力学量纲均为力或无量纲比值。
+
+作为参数推广，如果 $A$—墙接触改为粗糙，就需要给定它的摩擦因数 $\mu_{A{\rm w}}$，上面的光滑接触数值结论也随之改变。为使这点可计算，令 $n_A$ 为该处水平支持力、$w_A$ 为该处向上的有符号摩擦力，并把所有力除以 $mg$。任取满足接触单边条件的 $t,n_A$，其余反力由
+\[
+ \begin{aligned}
+ n&=\frac{1-(1+\cos\alpha)t}{\sin\alpha},&
+ n_B&=n\cos\alpha-t\sin\alpha,& f&=n_B+n_A,\\
+ w_A&=t-n_B-n_A,& n_g&=2-t-w_A.&&
+ \end{aligned}
+\]
+确定。完整可行条件为
+\[
+ \begin{gathered}
+ n,n_B,n_A,n_g\ge0,\qquad |t|\le0.3n,\qquad |f|\le0.2n_g,\\
+ |t|\le\mu_{B{\rm w}}n_B,\qquad |w_A|\le\mu_{A{\rm w}}n_A .
+ \end{gathered}
+\]
+给定 $\mu_{A{\rm w}}$ 后，在这个二维可行域中求 $\mu_{B{\rm w}}$ 的下确界即可；若令 $\mu_{A{\rm w}}=0$，便还原上面的光滑分支和答案。题设已规定该接触光滑，因此本题应取 $\mu_{A{\rm w}}=0$；粗糙情形仅用于理解模型变化。
+\end{solution}
+
+\subsection*{练~\ref{r2ch03:pr:002}\quad 桁架中杆 $3$—$4$ 的内力}
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:pr:002}
+\FullThreeTrussS
+结合题设图~\ref{full:c03:q:pr:002}，解答图~\ref{full:c03:s:pr:002}中，节点4的两条向下斜杆和竖杆决定 $N_{34}=\sqrt2c$；节点3还受到外载 $P/2$，解得负杆力时要反向解释。
+
+
+图~\ref{r2ch03:fig:018} 中共有9个节点、15根杆和3个支座反力；未画铰点的杆件交叉处不相连。特别注意，$1$—$4$、$4$—$6$、$4$—$5$ 之间没有杆。取所有杆力以受拉为正，外载竖直向下。
+
+整体水平平衡给 $R_{8x}=0$。绕节点8取矩，四段底边均长 $l$，故
+\[
+ 4lR_{9y}=Pl+\frac P2(2l),\qquad
+ R_{9y}=\frac P2,\qquad R_{8y}=P.
+\]
+从节点8的两方向平衡得到
+\[
+ N_{81}=-\sqrt2P,\qquad N_{82}=P.
+\]
+两侧斜杆均与水平成 $45^\circ$。令 $a=N_{13}$、$b=N_{15}$、$c=N_{24}$。节点4没有外载，其水平平衡给 $N_{47}=c$，竖直平衡给 $N_{34}=\sqrt2c$。节点2的竖直平衡又给
+\[
+ N_{12}=-\frac c{\sqrt2}.
+\]
+在节点1，杆81的压力贡献向右、向上各 $P$，另有向下载荷 $P$，因此水平与竖直平衡依次为
+\[
+ P+\frac{a+b}{\sqrt2}=0,
+ \qquad P+\frac{a-b}{\sqrt2}-N_{12}-P=0.
+\]
+化简为 $a+b=-\sqrt2P$、$a-b+c=0$，消去 $b$ 得
+$2a+c=-\sqrt2P$。
+节点3的水平平衡要求 $N_{36}=a$，竖直平衡为
+\[
+ -\sqrt2a-N_{34}-\frac P2=0
+ \quad\Longrightarrow\quad a+c=-\frac{P}{2\sqrt2}.
+\]
+两式相减、回代，得到
+\[
+ a=-\frac{3P}{2\sqrt2},\qquad c=\frac P{\sqrt2},
+ \qquad \boxed{N_{34}=P\quad\text{（拉力）}}.
+\]
+这里杆件数计数只能作为初检；逐节点方程给出唯一结果才完成判定。完整节点平衡矩阵在图示非退化几何下秩为18，和18个未知量相同，不存在可叠加而改变 $N_{34}$ 的自应力自由参数。
+\end{solution}
+
+\subsection*{练~\ref{r2ch03:pr:003}\quad 圆环与空间斜杆的最小摩擦}
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:pr:003}
+结合题设图~\ref{full:c03:q:pr:003}，解答图~\ref{full:c03:s:pr:003}中，法向分量 $N$ 由接触几何固定；可调的是沿杆分量，而最短的允许合力对应最小切向摩擦比。
+
+
+\textbf{(a) 自由圆环不能保持所给静止位形。}
+取 $P=(0,0,0)$、$O=(0,0,R)$、$A=(3R/2,0,0)$，圆环位于 $yz$ 平面。由几何关系，
+\[
+ B=(0,\sqrt3R/2,R/2),\qquad
+ \vect d=\frac{B-A}{R}=\left(-\frac32,\frac{\sqrt3}{2},\frac12\right).
+\]
+以 $\vect C$ 表示圆环对杆的作用力。圆环重力的作用线经过 $P$，地面接触不传力矩，所以圆环绕 $P$ 平衡要求
+$\vect B\times(-\vect C)=0$，即 $\vect C\parallel PB$。
+于是接触力对杆绕 $A$ 的力矩 $(B-A)\times\vect C$ 的 $x$ 分量为零：$A$ 在 $x$ 轴上，且 $\vect B\times\vect C=0$。
+但是杆的中点就是 $B$，重力的该分量为
+\[
+ [(B-A)\times(-mg\vect e_z)]_x=-\frac{\sqrt3}{2}mgR\ne0.
+\]
+球铰不能补充力矩，故力矩平衡无解。结论是\textbf{不存在可使这一模型静止的有限摩擦因数}。增大摩擦因数仍不能补足这个方向的反力矩，所以不存在满足全部力矩平衡方程的静止解。
+
+\textbf{(b) 固定圆环后，先求接触力的允许形式。}
+支架可为圆环提供反力矩，接触力不再必须平行 $PB$。杆绕 $A$ 的力矩方程成为
+\[
+ R\vect d\times(\vect C-mg\vect e_z)=0,
+ \quad\Longrightarrow\quad
+ \vect C=mg\vect e_z+\lambda\vect d.
+\]
+$\lambda$ 是力的量纲；沿杆方向增加接触力，只改变球铰反力而不改变绕 $A$ 的力矩。圆环在 $B$ 点的单位切线可取
+\[
+ \vect t=\left(0,\frac12,\frac{\sqrt3}{2}\right).
+\]
+法向同时垂直于 $\vect d,\vect t$。选取使接触法向力为正的一支：
+\[
+ \vect n=-\frac{\vect d\times\vect t}{|\vect d\times\vect t|}
+ =\frac1{2\sqrt{10}}(-2,-3\sqrt3,3).
+\]
+直接点乘可检验 $\vect n\cdot\vect d=\vect n\cdot\vect t=0$ 且 $|\vect n|=1$。于是法向力为
+\[
+ N=\vect C\cdot\vect n=\frac{3mg}{2\sqrt{10}}>0,
+\]
+不随 $\lambda$ 改变。切向力 $\vect f=\vect C-N\vect n$，故
+$|\vect f|^2=|\vect C|^2-N^2$。为使 $|\vect f|/N$ 最小，只需使 $|\vect C|^2$ 最小。
+由于 $|\vect d|^2=13/4$、$\vect e_z\cdot\vect d=1/2$，
+\[
+ |\vect C|^2=m^2g^2+mg\lambda+\frac{13}{4}\lambda^2.
+\]
+配方或求导得 $\lambda_*=-2mg/13$，从而
+\[
+ \boxed{\vect C_*=\frac{mg}{13}(3,-\sqrt3,12)},\qquad
+ |\vect C_*|^2=\frac{12}{13}m^2g^2.
+\]
+所以
+\[
+ \boxed{\mu_{\min}=\sqrt{\frac{|\vect C_*|^2}{N^2}-1}
+ =\sqrt{\frac{12/13}{9/40}-1}=\frac{11}{\sqrt{39}}\approx1.7614}.
+\]
+在该值处 $|\vect f_*|=\mu_{\min}N$，确实达到而非仅逼近下界；球铰反力由 $\vect A=mg\vect e_z-\vect C_*$ 给出，代回合力与力矩方程均为零。
+\chThreeFig{
+\draw[axis](0,0)--(4,0)node[right]{$N$};\draw[axis](0,0)--(0,3.2)node[above]{$|\vect f|$};
+\draw[guide](1.5,0)--(1.5,3);\fill(1.5,2.6421)circle(2pt);
+\draw[vector](0,0)--(1.5,2.6421)node[midway,above left]{$\vect C_*$};
+\draw[thick](0,0)--(1.75,3.0825);\node[right]at(1.6,2.6421){$|\vect f_*|=\mu_{\min}N$};
+\node[below]at(1.5,0){$3mg/(2\sqrt{10})$};
+}{接触法向分量固定；在所有满足杆平衡的接触力中，最短者给出最小摩擦比。}
+两小问的区别在于圆环能否获得支架反力矩。固定圆环改变了允许接触力的方向，因此不能将(b)的摩擦数值套回(a)。
+
+\end{solution}
+
+\subsection*{练~\ref{r2ch03:pr:004}\quad 带内部小球的方箱倾覆}
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:pr:004}
+结合题设图~\ref{full:c03:q:pr:004}，解答图~\ref{full:c03:s:pr:004}中，光滑地面分支中两球随箱的有效重力重新定位；合支持力移到右下角 $C$ 时才发生倾覆。
+
+
+题目要求分别讨论光滑地面与静摩擦锁住两种水平约束，以下依次求解。图~\ref{r2ch03:fig:020} 先表示箱底光滑、箱可自由平移的模型；“缓慢增大”表示箱的加速度在内部振动的一个周期内变化很小，因而两个小球在箱参考系中始终近似处于瞬时平衡。
+\figBoxTip
+
+设箱向右的加速度为 $a$。摆球的悬线沿有效重力 $(-a,-g)$ 的反方向，故
+\[
+ \tan\theta=\frac ag,\qquad
+ x_p=-\frac{la}{\sqrt{g^2+a^2}},\qquad
+ y_p=2l-\frac{lg}{\sqrt{g^2+a^2}}.
+\]
+这里 $(x_p,y_p)$ 以箱底中心为原点。地板球在弹性绳拉力与惯性力之间平衡；在尚未碰到左壁时
+\[
+ k(-x_s)=ma,\qquad x_s=-\frac{ma}{k}.
+\]
+对“箱和两球”整体列水平方向动力学方程，地面光滑给 $F=3ma$。临界时地面合支持力移到右下角 $C$。在随箱平动的参考系中，对三个质量分别附加向左的惯性力 $ma$，绕 $C$ 取矩：
+\[
+ 2lF=m l(g+a)+mg(l-x_s)
+ +m\bigl[g(l-x_p)+ay_p\bigr].
+\]
+括号中的摆球项可直接化成 $ml(g+2a)$；这也可由摆球所受重力与惯性力的合力沿悬线通过悬点看出。引入无量纲参数
+\[
+ \kappa=\frac{kl}{mg}.
+\]
+在地板球尚未碰左壁的分支，代入 $F=3ma$ 和 $x_s=-ma/k$，得到
+\[
+ 6a=3g+3a+\frac{mg}{kl}a,\qquad
+ \frac{a_c}{g}=\frac{3\kappa}{3\kappa-1}.
+\]
+这个解必须同时满足 $x_s\ge-l$，即 $a_c/g\le\kappa$；化简得 $\kappa\ge4/3$。因此本分支的临界力为
+\[
+ \boxed{F_c=\frac{9\kappa}{3\kappa-1}mg},
+ \qquad \kappa\ge\frac43.
+\]
+
+若 $0\le\kappa<4/3$，地板球先在 $a=\kappa g$ 时到达左壁。此后 $x_s=-l$，左壁补足使小球随箱加速所需的水平作用力。重新取矩得
+\[
+ 6mal=ml(g+a)+2mgl+ml(g+2a),
+\]
+所以 $a_c=4g/3$，
+\[
+ \boxed{F_c=4mg},\qquad 0\le\kappa\le\frac43.
+\]
+两式在 $\kappa=4/3$ 连续；$F_c$ 的量纲都是力。刚度很大时第一式趋于 $3mg$，而不是静止箱模型的 $3mg/2$，因为自由平移时还必须计入三个质量的惯性力矩。
+
+若箱底有足够大的静摩擦使箱在倾覆前完全不平移，则 $a=0$，两球都在中心线上。此时绕 $C$ 取矩为
+\[
+ 2lF_c=3mgl,\qquad \boxed{F_c=\frac32mg}.
+\]
+还需有 $F_c\le3\mu_smg$，即 $\mu_s\ge1/2$；否则应使用含地面摩擦力和箱加速度的过渡模型。这样，$k$ 是否进入答案以及临界力的不同，来自明确的水平约束条件，而不是计算矛盾。
+\end{solution}
+
+\subsection*{练~\ref{r2ch03:pr:005}\quad 圆孔中的倒置圆锥}
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:pr:005}
+结合题设图~\ref{full:c03:q:pr:005}，解答图~\ref{full:c03:s:pr:005}中，倾斜后锥顶 $A$ 既横移又升降，孔缘接触点也改变；质心高度必须沿这些允许位形求出，不能绕一个孔缘点当作定轴转动。
+
+
+不能把圆锥当作绕孔缘固定点转动的刚杆。倾斜时锥顶会同时升降和横移，支持接触也由一整圈变为对径附近的两点。须先求允许位形的最低质心高度，再判断稳定性。
+
+令 $c=3h/4$ 为质心到锥顶的轴向距离，$\beta$ 为锥轴偏离向上竖直的角度。孔平面取 $z=0$，孔心为原点。在倾斜方向的轴截面内，两个孔缘点取 $P_\pm=(\pm r,0)$，锥顶为 $A=(x_A,-d)$。两条母线与竖直方向的有符号夹角为 $\beta\pm\alpha$，所以
+\[
+ r=x_A+d\tan(\beta+\alpha),\qquad
+ -r=x_A+d\tan(\beta-\alpha).
+\]
+相减再相加，得到
+\[
+ d=\frac{r(\cos^2\alpha-\sin^2\beta)}{\sin\alpha\cos\alpha},
+ \qquad x_A=-\frac{r\sin\beta\cos\beta}{\sin\alpha\cos\alpha}.
+\]
+这个位形确实满足整个圆孔限制，而不只是两个截面点：圆锥与孔平面的交线是中心位于孔心的椭圆，其长半轴为 $r$，短半轴为
+$r\sqrt{\cos^2\alpha-\sin^2\beta}/\cos\alpha\le r$，所以截面全部位于孔内。对于固定 $\beta$，再让锥顶下降会使长轴大于孔径，因而这是该倾角下最低的允许位置。
+\figConeInHole
+
+质心高度及相对竖直位形的变化为
+\[
+ z_C(\beta)=-d+c\cos\beta,\qquad
+ z_C(\beta)-z_C(0)
+ =\frac{r}{\sin\alpha\cos\alpha}\sin^2\beta+c(\cos\beta-1).
+\]
+小角展开得
+\[
+ \Delta V=mg\left[
+ \left(\frac{r}{\sin\alpha\cos\alpha}-\frac c2\right)\beta^2
+ +\left(-\frac{r}{3\sin\alpha\cos\alpha}+\frac c{24}\right)\beta^4
+ +O(\beta^6)\right].
+\]
+因而竖直平衡对倾斜扰动的判据为
+\[
+ \boxed{r>\frac{3h}{8}\sin\alpha\cos\alpha\quad\text{稳定}},
+ \qquad
+ \boxed{r<\frac{3h}{8}\sin\alpha\cos\alpha\quad\text{不稳定}}.
+\]
+在等号处，二阶项消失，但四阶系数为 $-c/8<0$，所以它仍是不稳定的临界位置，不能称为中性平衡。这里的稳定针对轴线倾斜和质心位移；均匀圆锥绕自身对称轴的转角不改变势能，是对称性带来的无关自由方向。
+
+还应讨论可能的倾斜驻值。令 $A_0=r/(\sin\alpha\cos\alpha)$，则
+\[
+ \frac{\dd z_C}{\dd\beta}=\sin\beta(2A_0\cos\beta-c).
+\]
+除 $\beta=0$ 外，若存在 $\cos\beta_*=c/(2A_0)$，该驻值的二阶导数为 $-2A_0\sin^2\beta_*<0$，是倾斜方向的不稳定平衡。在绕竖直方向旋转对称的方位上，其方向可以任取。
+这些结论限于孔缘接触圆锥侧面、底面尚未触桌的分支，须满足
+\[
+ 0<r<h\tan\alpha,\qquad
+ 0\le\beta<\frac\pi2-\alpha,\qquad
+ \frac{r\cos(\alpha-\beta)}{\sin\alpha}<h.
+\]
+最后一式保证较高一侧的孔缘接触仍落在有限圆锥的侧面内；不满足它时，应改用包含底缘接触的模型。稳定阈值来自实际允许倾斜的势能曲率，不能仅凭竖直时质心在孔面上方或下方判断。
+\end{solution}
+
+\subsection*{练~\ref{r2ch03:pr:006}\quad 农用平板车的释放、碰撞与滑停}
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:pr:006}
+\FullThreeCartImpactS
+结合题设图~\ref{full:c03:q:pr:006}，解答图~\ref{full:c03:s:pr:006}中，轮轴在碰撞阶段锁死，两处法向冲量均向上；图中的左向摩擦冲量属于碰后仍向右滑动的分支，随后须另检验粘着分支。
+
+
+设触地时车架相对水平转过 $\varphi$。因把手前端位于车轴前方 $l/2$，把手末端位于车轴后方 $3l/2$，图~\ref{r2ch03:fig:022} 给出
+\[
+ \sin\varphi=\frac{2r}{3l},\qquad
+ \overline{OH}=\frac{3l}{2}.
+\]
+平板对车轴的转动惯量为 $ml^2/6$；每根把手的质心距车轴 $l/2$，故
+\[
+ I_h=\frac1{12}m(2l)^2+m\left(\frac l2\right)^2
+ =\frac7{12}ml^2,\qquad
+ I_f=\frac16ml^2+2I_h=\frac43ml^2.
+\]
+把手质心各下降 $(l/2)\sin\varphi=r/3$。释放阶段车轮未和车架锁死，不参与 $I_f$，能量守恒给
+\[
+ \frac12I_f\omega_-^2=2mg\frac r3,\qquad
+ \boxed{\omega_-=\frac{\sqrt{gr}}{l}}.
+\]
+
+碰前锁死轮轴时，两轮可视为薄环，总转动惯量为 $2mr^2$。题目规定先保持车轴位置固定完成锁止，卡具支承冲量的作用线经过车轴，轮地冲量在这一步忽略。故关于该固定轴的外角冲量为零，锁止后的共同角速度为
+\[
+ \Omega=\frac{I_f}{I_f+2mr^2}\,\omega_-
+ =\frac{2l^2}{2l^2+3r^2}\frac{\sqrt{gr}}{l}.
+\]
+碰撞不能使用机械能守恒。把手末端和轮—地接触点碰前均向前滑；在两处都保持滑动的分支中，总竖直冲量由质心竖直动量变化给出
+\[
+ J_y=ml\Omega\cos\varphi,\qquad J_x=-\mu J_y.
+\]
+末端竖直速度碰后为零，而车轴高度受轮面约束不变，因此车架碰后角速度为零。总质量为 $6m$，其质心相对车轴的竖直坐标为 $-r/9$。水平方向冲量定理于是给出车轴初速
+\[
+ \boxed{V_0=\Omega\left(\frac r9-\frac{\mu l\cos\varphi}{6}\right)
+ =\frac{\Omega r}{9}\bigl(1-\mu\cot\varphi\bigr)}.
+\]
+若 $\mu\ge\tan\varphi$，制止水平运动所需切向总冲量 $2mr\Omega/3$ 不超过 $\mu J_y$，因而 $V_0=0$，车轴此后位移为零。两个法向冲量的非负性将在下文用题给几何范围证明。以下先求 $0<\mu<\tan\varphi$ 的运动距离。
+
+\FullThreeBindNextFigure{full:c03:s:pr:006:stages}
+\FullThreeCartStagesS
+图~\ref{full:c03:s:pr:006:stages}把解锁后的两段运动分开：先由滑动摩擦建立车轮自转，再转入轮纯滚而把手仍滑动的状态。
+
+解锁后车架不再转动。对竖直力和车轴矩取平衡，把手末端与两轮处的总支持力分别为
+\[
+ N_H=\frac23mg,\qquad N_W=\frac{16}{3}mg.
+\]
+第一阶段把手和车轮都向前滑，故车轴减速度为 $\mu g$；两薄环受轮地摩擦而加速自转，满足
+\[
+ \dot V=-\mu g,\qquad r\dot\omega_w=\frac83\mu g.
+\]
+由 $V=r\omega_w$ 得开始纯滚的时刻、速度与位移
+\[
+ t_1=\frac{3V_0}{11\mu g},\qquad
+ V_1=\frac8{11}V_0,\qquad
+ X_1=\frac{57}{242}\frac{V_0^2}{\mu g}.
+\]
+此后把手仍向前滑，而轮地静摩擦改向前以减小车轮角速度。第二阶段不能继续沿用第一阶段的载荷分配，因为减速度已经改变。
+令 $a=\dot V<0$，把手处支持力为 $N_H$，两轮静摩擦合力为 $F_W$。两薄环纯滚给
+\[
+ 2mr^2\dot\omega_w=-F_Wr,\qquad a=r\dot\omega_w,
+ \qquad F_W=-2ma.
+\]
+全车平动方程是 $6ma=F_W-\mu N_H$，因此 $a=-\mu N_H/(8m)$。
+车架由平板和两把手构成，质量为 $4m$；其质心相对车轴的水平、竖直坐标为
+$(-l\cos\varphi/4,-r/6)$。车架保持姿态不变，在随车轴平动的参考系中补惯性力，绕车轴取矩得
+\[
+ mgl\cos\varphi-\frac23mra
+ -\left(\frac32l\cos\varphi+\mu r\right)N_H=0.
+\]
+代入 $a=-\mu N_H/(8m)$，得到
+\[
+ N_H=\frac{mg}{\frac32+\frac{11}{12}\mu r/(l\cos\varphi)},
+ \qquad
+ a=-\frac{\mu g}{12+\frac{22}{3}\mu r/(l\cos\varphi)}.
+\]
+此阶段各系数恒定，位移为
+\[
+ X_2=\frac{V_1^2}{2|a|}
+ =\frac{32}{121}\left(12+\frac{22}{3}\frac{\mu r}{l\cos\varphi}\right)
+ \frac{V_0^2}{\mu g}.
+\]
+和第一阶段相加，得到
+\[
+ \boxed{X=\left(\frac{825}{242}
+ +\frac{704}{363}\frac{\mu r}{l\cos\varphi}\right)
+ \frac{V_0^2}{\mu g}},\qquad 0<\mu<\tan\varphi.
+\]
+两轮的法向合力为 $6mg-N_H$，所需静摩擦为 $\mu N_H/4$，小于摩擦上限，纯滚分支自洽。若进一步忽略 $\mu r/(l\cos\varphi)$，才恢复系数 $825/242$ 的近似。
+当 $\mu=0$ 时没有耗散，车轴不会在有限距离内停下；$\mu\to\tan\varphi^-$ 时初速和随后位移均趋于零。以上同时滑动的碰撞分支还要求两个法向冲量非负。碰撞期间轮轴锁死，应对全车绕轴写角冲量式；把平动产生的角动量也计入，可求
+\[
+ J_H=\frac{(I_f+2mr^2)\Omega-\frac23mrV_0-\mu rJ_y}
+ {\frac32l\cos\varphi},\qquad J_W=J_y-J_H.
+\]
+下面验证题给 $0<r\le l/4$ 保证了所用分支的接触条件。令
+$s=\sin\varphi=2r/(3l)$、$c=\cos\varphi$，则 $0<s\le1/6$。
+在 $0\le\mu<s/c$ 的滑动碰撞分支，将 $V_0$ 代入冲量式并化简，得到
+\[
+ \frac{J_W}{J_y}=\frac{1-35s^2+8\mu sc}{9c^2},\qquad
+ \frac{J_H}{J_y}=1-\frac{J_W}{J_y}.
+\]
+第一个分子的最小值不小于 $1-35/36=1/36>0$；随 $\mu$ 增加它单调增大，
+而在上端 $\mu=s/c$ 处变为 $1-27s^2<9c^2$。因此两处法向冲量都严格为正。
+对于 $\mu\ge s/c$ 的粘着分支，令 $V_0=0$，并将 $\mu J_y$ 换成实际制动冲量
+$2mr\Omega/3$，得到
+\[
+ \frac{J_W}{J_y}=\frac{1-27s^2}{9c^2}>0,\qquad
+ \frac{J_H}{J_y}=\frac{8+18s^2}{9c^2}>0.
+\]
+所需水平冲量与 $J_y$ 的比为 $s/c$；按法向冲量的比例分配到两接触处，
+各处均不超过 $\mu J_H$ 或 $\mu J_W$，所以粘着条件也成立。
+这便闭合了题给几何范围内的全部摩擦参数：$0<\mu<\tan\varphi$ 用上述两阶段距离，
+$\mu\ge\tan\varphi$ 碰后即停，$\mu=0$ 则没有有限滑停距离。
+不能把这一结论直接推广到任意大的 $r/l$；题中的几何上界正是保证上述接触检验成立的一项条件。
+\end{solution}
+
+\subsection*{练~\ref{r2ch03:pr:007}\quad 双螺旋线螺丝下落}
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:pr:007}
+\FullThreeHelixS
+结合题设图~\ref{full:c03:q:pr:007}，解答图~\ref{full:c03:s:pr:007}中，柱面展开后，重力向下，法向力垂直螺旋切线，滑动摩擦沿切线向上；轴向和转动方程使用的是同一组分量。
+
+
+题目已规定全长均匀导向与接触力方向。先求整体的轴向运动和转动，再根据均匀分配条件求力密度。此处 $L$ 是两条螺旋线的总材料长度，不能只用其中一条的长度。
+
+令 $b=H/(2\pi)$，螺旋升角满足 $\tan\alpha=b/R$。以向下平移 $z$ 为坐标，几何关系为 $z=b\phi$。细线质量均位于距轴 $R$ 处，故 $I=MR^2$，总动能为
+\[
+ T=\frac12M\dot z^2+\frac12MR^2\dot\phi^2
+ =\frac M2\left(1+\frac{R^2}{b^2}\right)\dot z^2.
+\]
+光滑约束不做功，由 $\dd T/\dd z=Mg$ 得
+\[
+ \boxed{\ddot z=g\sin^2\alpha},\qquad
+ \boxed{N_z=Mg-M\ddot z=Mg\cos^2\alpha}.
+\]
+导轨对机构的轴向总力向上，绕轴总力矩的大小为
+\[
+ \tau=I\ddot\phi=MgR\sin\alpha\cos\alpha.
+\]
+对称双螺旋的横向合力相消；但这一对称性不等于各处接触压力已唯一确定。刚性螺丝各质元的向心加速度可部分由内部应力提供，题设中径向约束由内部应力维持，不能再另加一份独立珠子模型的径向导轨压力。
+
+由题给均匀导向模型，总法向大小为 $N=Mg\cos\alpha$。以题给总材料长度 $L$ 计，平均法向力密度为
+\[
+ \boxed{\bar n=\frac{Mg}{L}\cos\alpha}.
+\]
+在相同模型下，把沿螺旋的路程 $s$ 作坐标，$\dot z=\dot s\sin\alpha$、$R\dot\phi=\dot s\cos\alpha$，所以 $T=M\dot s^2/2$。若处处下滑、动摩擦因数为 $\mu$，有
+\[
+ M\ddot s=Mg\sin\alpha-\mu Mg\cos\alpha,
+ \qquad \boxed{\ddot z=g\sin\alpha(\sin\alpha-\mu\cos\alpha)}.
+\]
+还可直接从两个动力学方程检验摩擦存在时的法向力，而不把光滑结论未经证明沿用：
+\[
+ M\ddot z=Mg-N\cos\alpha-\mu N\sin\alpha,
+ \qquad MR^2\ddot\phi=R(N\sin\alpha-\mu N\cos\alpha).
+\]
+利用 $\ddot z=R\tan\alpha\,\ddot\phi$ 消去加速度，仍得 $N=Mg\cos\alpha$。
+故前面的摩擦加速度与法向力密度在所规定的下滑分支确实相容。
+
+(b) 题中静、动摩擦因数相等。从静止释放时，若 $\mu<\tan\alpha$，
+重力沿螺旋的分量大于最大静摩擦，立即按上式加速下滑；若 $\mu\ge\tan\alpha$，
+静摩擦可取 $Mg\sin\alpha$，机构可以保持静止，等号是起滑边界。
+此时沿导轨的摩擦只取平衡所需值，不必等于 $\mu N$。
+
+(c) 若已有向下速度 $v_0$，则即使处于能自锁的参数区，也要先用滑动方程。
+当 $\mu>\tan\alpha$，向上减速度的大小为
+\[
+ a_b=g\sin\alpha(\mu\cos\alpha-\sin\alpha)>0.
+\]
+在停下以前，$v_z=v_0-a_bt$；令末速度为零，再对速度积分，得
+\[
+ \boxed{t_{\mathrm{stop}}=\frac{v_0}{a_b}},\qquad
+ \boxed{\Delta z=\frac{v_0^2}{2a_b}}.
+\]
+停下后最大静摩擦足够维持平衡，因此不会再自行反向加速。
+当 $\mu=\tan\alpha$ 且 $v_0>0$ 时，动摩擦恰好平衡沿导轨的重力分量，
+机构保持匀速下滑，不存在有限停止时间；当 $\mu<\tan\alpha$ 时则继续加速。
+这里给出的均匀力密度依赖题设的全长导向假设，不能解释为任意短螺母的实际局部接触压强。
+\end{solution}
+
+\subsection*{练~\ref{r2ch03:pr:008}\quad 薄壁筒放绳与对称小球}
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:pr:008}
+\FullThreeUnwindingS
+结合题设图~\ref{full:c03:q:pr:008}，解答图~\ref{full:c03:s:pr:008}中，左侧自由绳段沿 $\uvec e_t$，打开的长度为 $xR$；右侧离筒后绳长固定为 $XR$，角度 $\theta$ 才成为新的相对坐标。
+
+
+运动在垂直于筒轴的平面内，重力不参与；两支完全对称，只需写一支的几何，再把小球总质量记为 $m$。图~\ref{r2ch03:fig:024}(a) 中，$x$ 是无量纲打开长度，$q$ 是筒的转角。取初始筒角速度 $\dot q(0)=-\Omega_0$，使 $x$ 随时间增加。绳与筒相切，切点的极角为 $q+q_0+X-x$，所以球的位置可写成
+\[
+ \frac{\vect r}{R}=\uvec e_r+x\uvec e_t,\qquad
+ \frac{\dot{\vect r}}{R}=\dot q\,\uvec e_t
+      +x(\dot x-\dot q)\uvec e_r.
+\]
+第二式同时检验了相切条件：自由绳段沿 $\uvec e_t$，而打开造成的瞬时速度沿 $\uvec e_r$。
+
+
+令 $A=\gamma+1$。两球与薄壁筒的总动能、关于筒轴的角动量分别为
+\[
+ \frac{2T}{mR^2}=A\dot q^{\,2}+x^2(\dot x-\dot q)^2,
+\qquad
+ \frac{L_z}{mR^2}=(A+x^2)\dot q-x^2\dot x.
+\]
+初态有 $T_0=mR^2A\Omega_0^2/2$、$L_z=-mR^2A\Omega_0$。
+先由角动量式解出
+\[
+ \dot q=\frac{x^2\dot x-A\Omega_0}{A+x^2}.
+\]
+再将它代入总动能，配方后的能量方程为
+\[
+ \frac{A x^2}{A+x^2}\dot x^2+
+ \frac{A^2}{A+x^2}\Omega_0^2=A\Omega_0^2.
+\]
+两边乘 $(A+x^2)/A$ 并消去常量项，得到
+$x^2\dot x^2=x^2\Omega_0^2$。
+已开始打开时 $x>0$，所以 $\dot x=\pm\Omega_0$；选长度增加的分支取正号，再回代求出筒的转率：
+\[
+ \boxed{\dot x=\Omega_0},\qquad
+ \boxed{\dot q=-\Omega_0\frac{A-x^2}{A+x^2}},\qquad 0\le x\le X.
+\]
+因此实际绳长 $s=xR$ 的变化率恒为
+\[
+ \boxed{\dot s=R\Omega_0},\qquad t_1=\frac{X}{\Omega_0}.
+\]
+
+绳完全离开筒面后，图~\ref{r2ch03:fig:024}(b) 中每个小球的位置为
+$\vect r/R=\uvec e_r(q)+X\uvec e_r(q+\theta)$；刚离开时 $\theta=\pi/2$，随后减小。记
+\[
+ D=A+X^2+2X\cos\theta,\qquad
+ B=X^2+X\cos\theta .
+\]
+此阶段
+\[
+ \frac{2T}{mR^2}=D\dot q^{\,2}+2B\dot q\dot\theta+X^2\dot\theta^2,
+ \qquad D\dot q+B\dot\theta=-A\Omega_0.
+\]
+为消去 $\dot q$，先对动能配方：
+\[
+ D\dot q^2+2B\dot q\dot\theta+X^2\dot\theta^2
+ =\frac{(D\dot q+B\dot\theta)^2}{D}
+  +\frac{X^2D-B^2}{D}\dot\theta^2.
+\]
+角动量使第一个平方等于 $A^2\Omega_0^2$；再用
+$X^2D-B^2=X^2(A-\cos^2\theta)$、$D-A=X(X+2\cos\theta)$，能量方程就化为
+\[
+ X^2(A-\cos^2\theta)\dot\theta^2
+ =A\Omega_0^2X(X+2\cos\theta).
+\]
+取题设 $\dot\theta<0$ 的分支，得到
+\[
+ \boxed{\dot\theta=-\Omega_0
+ \sqrt{\frac{A(X+2\cos\theta)}{X(A-\cos^2\theta)}}},
+ \qquad
+ \dot q=\frac{-A\Omega_0-B\dot\theta}{D}.
+\]
+在 $\theta=\pi/2$ 时有 $\dot\theta=-\Omega_0$，并与第一阶段的端点速度连续。
+
+“$\theta=0$ 时筒停转”指 $\left.\dot q\right|_{\theta=0}=0$，并非初始时刻的角速度为零。
+在这一末态，$B=X(X+1)$，角动量与能量两式分别简化为
+\[
+ X(X+1)\dot\theta_f=-A\Omega_0,\qquad
+ X^2\dot\theta_f^2=A\Omega_0^2.
+\]
+将第一式平方后代入第二式，因 $A,X,\Omega_0$ 都为正，可以约去公共因子，得到
+\[
+ \boxed{A=(X+1)^2},\qquad \boxed{\gamma=X^2+2X}.
+\]
+第二阶段时间以及总时间为
+\[
+ t_2=\frac{\sqrt X}{\Omega_0(X+1)}
+ \int_0^{\pi/2}\sqrt{\frac{(X+1)^2-\cos^2\theta}
+ {X+2\cos\theta}}\,\dd\theta,
+ \qquad \boxed{t=t_1+t_2}.
+\]
+当 $X=1$ 时，数值积分为 $\Omega_0t_2=1.01494743$，所以
+\[
+ \boxed{\gamma=3},\qquad
+ \boxed{t\approx\frac{2.01494743}{\Omega_0}}.
+\]
+积分根号内无量纲，故时间量纲由 $1/\Omega_0$ 给出。
+\end{solution}
+
+\subsection*{练~\ref{r2ch03:pr:009}\quad 卷盘水龙带展开}
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:pr:009}
+\FullThreeHoseS
+结合题设图~\ref{full:c03:q:pr:009}，解答图~\ref{full:c03:s:pr:009}中，以 $u=r^2/R^2$ 表示剩余比例，运动从右端 $u=1$ 向左进行；固定端只能拉，所以张力曲线不得落到零以下。
+
+
+设线密度 $\lambda=M/L$，水带厚度均匀，则卷内剩余长度
+$\ell(r)=Lr^2/R^2$。令 $x$ 为已展开并静止在地面上的长度，定义
+\[
+ u=1-\frac{x}{L}=\frac{\ell}{L}=\frac{r^2}{R^2}.
+\]
+图~\ref{r2ch03:fig:025} 中固定端在左，卷盘向右运动。由于 $L\gg R$，卷心水平位移与展开长度之差是 $R/L$ 阶小量，因而可取 $v=\dot x$。接地处瞬时静止，故 $v=r\omega$。把静止直段与运动卷盘分开，卷盘质量和转动惯量为
+\[
+ M_r=Mu,\qquad I(r)=\frac12M_r r^2.
+\]
+运动部分的动能为
+\[
+ K=\frac12M_rv^2+\frac12I\omega^2=\frac34Muv^2.
+\]
+卷盘质心高度为 $r=R\sqrt u$，所以 $U=M_rgr=MgR u^{3/2}$。忽略卷心缓慢下降的竖直动能（它相对水平动能为 $(R/L)^2$ 阶），能量守恒给出
+\[
+ \frac34Muv^2+MgR u^{3/2}=\frac34Mv_0^2+MgR,
+\]
+因而
+\[
+ \boxed{v^2(u)=\frac{v_0^2+\frac43gR(1-u^{3/2})}{u}}.
+\]
+以 $F>0$ 表示固定端对水带施向左的力。已展开水带静止，全体的水平动量是 $P_x=Muv$，故 $\dot P_x=-F$。利用 $\dot u=-v/L$ 并对 $v^2(u)$ 求导，
+\[
+ F=-\frac{\dd(Muv)}{\dd t}
+ =\frac ML\left(v^2+\frac u2\frac{\dd v^2}{\dd u}\right).
+\]
+代入速度式并用 $u=r^2/R^2$，得
+\[
+ \boxed{F(r)=\frac{M}{L}\left[
+ \frac{v_0^2+\frac43gR}{2(r/R)^2}-\frac53gr
+ \right]}.
+\]
+真实柔软水带只能承受拉力，不能把负值仅解释成“反向拉力”。$F(u)$ 随 $u$ 减小而增大，起始值为 $M(v_0^2/2-gR)/L$，所以绷紧分支从一开始成立要求
+\[
+ \boxed{v_0^2\ge2gR}.
+\]
+这就是(b)所求的初速度范围。边界 $v_0^2=2gR$ 时初始张力恰好为零，此后随 $u$ 减小立即变为正，因此仍属于允许范围。若 $v_0^2<2gR$，初始时计算出的负值说明绷紧模型与初态不相容；不能用它预测松弛段的时间。(c)已明确限定在(b)的范围内，以下积分覆盖该范围中的整个连续展开过程。
+
+由 $\dd x=-L\,\dd u$，再令 $\Lambda=v_0/\sqrt{gR}$，完全展开的时间为
+\begin{align*}
+ t&=\int_0^L\frac{\dd x}{v}
+ =\frac{L}{\sqrt{gR}}\int_0^1
+ \frac{\sqrt u\,\dd u}{\sqrt{\Lambda^2+\frac43(1-u^{3/2})}}\\
+ &=\boxed{\frac{L}{\sqrt{gR}}
+ \left(\sqrt{\Lambda^2+\frac43}-\Lambda\right)}.
+\end{align*}
+具体令 $y=u^{3/2}$，则 $\sqrt u\,\dd u=2\dd y/3$，积分化为
+\[
+ \frac23\int_0^1\frac{\dd y}{\sqrt{\Lambda^2+4/3-4y/3}}
+ =\sqrt{\Lambda^2+4/3}-\Lambda.
+\]
+在最后极少量水带尚未展开时，剩余长度与半径的比值变小，连续薄层近似最终失效；上式是 $L/R\to\infty$ 模型中的主导展开时间，而不是末端奇异速度的真实预测。当 $v_0\gg\sqrt{gR}$ 时，根式展开给出 $t\sim2L/(3v_0)$，回到忽略重力的极限。固定端不动，约束力的功率为零，但它仍改变总动量；因此不能把变质量卷盘当成单一定质量质点套用 $F=Ma$。
+
+\end{solution}
+
+\subsection*{练~\ref{r2ch03:pr:010}\quad 三体衰变的运动学允许区}
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:pr:010}
+结合题设图~\ref{full:c03:q:pr:010}，解答图~\ref{full:c03:s:pr:010}中，圆盘与倒三角形分别来自 $p_i\propto\sqrt{T_i}$ 和 $p_i\propto E_i$；同样的动量三角形条件因此给出不同的能量边界。
+
+
+设总释放动能为 $Q$。经典等质量情形有
+\[
+ T_1+T_2+T_3=Q,\qquad
+ \vect p_1+\vect p_2+\vect p_3=0,\qquad
+ p_i=\sqrt{2mT_i}.
+\]
+三个动量必须能组成三角形，所以
+\[
+ p_i\le p_j+p_k\quad(i=1,2,3).
+\]
+边界对应三动量共线。固定其中一边 $p_i$ 后，三条三角形不等式也可合并成
+$|p_j-p_k|\le p_i\le p_j+p_k$。各边长非负，平方后有
+\[
+ -2p_jp_k\le p_i^2-p_j^2-p_k^2\le2p_jp_k.
+\]
+代入 $p_i^2=2mT_i$ 并除以 $2m$，再将绝对值不等式平方，得到
+\[
+ (T_j+T_k-T_i)^2\le4T_jT_k .
+\]
+把左边展开后移项，每个不等式都等价于
+\[
+ 2(T_1^2+T_2^2+T_3^2)\le (T_1+T_2+T_3)^2=Q^2.
+\]
+再以中心点 $T_i=Q/3$ 为原点，得到
+\[
+ \sum_{i=1}^3(T_i-Q/3)^2\le Q^2/6.
+\]
+在平面 $\sum T_i=Q$ 上这是一个圆盘，其圆周通过 $(Q/2,Q/2,0)$ 的三个循环置换。到等边三角形三边的距离与 $T_i$ 成正比，因此图~\ref{r2ch03:fig:026}(a) 的允许区正好是内切圆盘；各边界共线条件描述的是同一圆周，而非三条不同曲线。
+
+三个光子满足 $E_1+E_2+E_3=E_0$ 且 $p_i=E_i/c$，三角形条件简化为
+\[
+ \boxed{0\le E_i\le\frac{E_0}{2},\qquad \sum_iE_i=E_0}.
+\]
+在固定 $E_1+E_2+E_3=E_0$ 的三元能量图中，三条 $E_i=E_0/2$ 各连接原三角形的两个边中点，所以允许区是图~\ref{r2ch03:fig:026}(b) 的中心倒三角形，不是六边形。其三个顶点为 $(E_0/2,E_0/2,0)$ 及其循环置换；边界对应三光子方向退化为共线。
+图中画的是允许区的闭包。实际三个光子的能量均应为正；顶点上某个 $E_i=0$ 只能理解为该光子能量趋零的边界极限。
+\figThreeBodyRegion
+\end{solution}
+
+\subsection*{练~\ref{r2ch03:pr:011}\quad 小圆柱从大圆柱顶端滚下并开始滑动}
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:pr:011}
+\FullThreeCylinderS
+结合题设图~\ref{full:c03:q:pr:011}，解答图~\ref{full:c03:s:pr:011}中，接触法向沿 $OC$ 向外，摩擦沿坡向上；先在纯滚阶段求所需摩擦，再在滑动阶段改用 $f=\mu N$。
+
+
+把从顶端滚下理解为极小扰动后的下滑极限；若没有任何扰动，精确顶端也是一个不稳定的静止解。
+记 $d=R+r$。纯滚阶段由能量和 $I=mr^2/2$，
+\[
+ v^2=\frac{4gd}{3}(1-\cos\theta),\qquad
+ \boxed{\omega(\theta)=\frac1r
+ \sqrt{\frac{4gd}{3}(1-\cos\theta)}}.
+\]
+切向摩擦和法向力为
+\[
+ f=\frac13mg\sin\theta,\qquad
+ N=\frac13mg(7\cos\theta-4).
+\]
+因此 $\theta_1$ 满足
+\[
+ \boxed{\sin\theta_1=\mu(7\cos\theta_1-4)}
+\]
+（按实际摩擦方向取正），且接触要求 $N\ge0$。图~\ref{r2ch03:fig:027} 中 $OC=R+r$，因此切向和法向方程均应沿 $OC$ 所确定的局部基底列写。
+
+滑动后令 $y(\theta)=v^2$。题设规定静、动摩擦因数相同，故 $\mu=\sin\theta_1/(7\cos\theta_1-4)$ 已由起滑角确定，不再是额外未知量。平动方程化为
+\[
+ y'-2\mu y=2gd(\sin\theta-\mu\cos\theta),\qquad
+ y(\theta_1)=\frac{4gd}{3}(1-\cos\theta_1).
+\]
+乘积分因子 $e^{-2\mu\theta}$ 并从 $\theta_1$ 积分，得
+\[
+ y(\theta)=e^{2\mu(\theta-\theta_1)}y(\theta_1)
+ +2gd\,e^{2\mu\theta}\int_{\theta_1}^{\theta}
+ e^{-2\mu u}(\sin u-\mu\cos u)\,\dd u.
+\]
+积分的一个原函数是
+$e^{-2\mu u}[-3\mu\sin u+(2\mu^2-1)\cos u]/(1+4\mu^2)$，
+所以此式可以直接写成端点差而不必数值求解微分方程。
+法向仍有 $N=m[g\cos\theta-y(\theta)/d]$，摩擦力向坡上，对自转产生正向力矩。
+由 $I\dot\omega=\mu Nr$、$\dot\theta=\sqrt y/d$，转动方程给
+\[
+ \boxed{\omega(\theta)=\omega(\theta_1)
+ +\frac{2\mu d}{r}\int_{\theta_1}^{\theta}
+ \frac{g\cos u-y(u)/d}{\sqrt{y(u)}}\,\dd u}.
+\]
+积分上限不能越过 $N=0$ 的脱离点。该表达连续接上纯滚结果，并同时检查了摩擦方向与接触条件。
+
+\end{solution}
+
+\subsection*{练~\ref{r2ch03:pr:012}\quad 两铰杆连接三等质量小球}
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:pr:012}
+\FullThreeLinkS
+结合题设图~\ref{full:c03:q:pr:012}，解答图~\ref{full:c03:s:pr:012}中，左图的 $G$ 是质心，$AC$ 由夹角 $\phi$ 决定；右图交点处 $\dot\phi=0$，但整体方向角 $\psi$ 仍可转动。
+
+
+先写位置以免省略动能系数的来源。取夹角平分线及其垂线为随体单位矢量 $\vect e,\vect n$，令 $c=\cos(\phi/2)$、$s=\sin(\phi/2)$。相对中间球 $B$，两个端点的位置为 $l(c\vect e\pm s\vect n)$，质心相对 $B$ 的位置为 $2lc\vect e/3$。因此相对质心有
+\[
+ \vect r_A=l(c\vect e/3+s\vect n),\quad
+ \vect r_C=l(c\vect e/3-s\vect n),\quad
+ \vect r_B=-2lc\vect e/3.
+\]
+使用 $\dot{\vect e}=\dot\psi\vect n$、$\dot{\vect n}=-\dot\psi\vect e$ 逐项求导并求 $m\sum_i\dot{\vect r}_i^2/2$，交叉项在 $A,C$ 两球间抵消。
+图~\ref{r2ch03:fig:028} 中以两杆夹角 $\phi$ 和夹角平分线方向 $\psi$ 为广义坐标，去掉质心平动后
+\[
+ T=\frac{ml^2}{12}(2+\cos\phi)\dot\phi^2
+ +\frac{ml^2}{3}(2-\cos\phi)\dot\psi^2,
+\]
+\[
+ L=\frac{2ml^2}{3}(2-\cos\phi)\dot\psi=\text{常量}.
+\]
+初始总动量为 $mv$，质心速度为 $v/3$，所以质心动能为 $mv^2/6$，内能为 $mv^2/2-mv^2/6=mv^2/3$。初始质心位于 $B$，$A$ 到质心距离 $l$，速度垂直于杆，故质心角动量大小为 $mlv$。选择对应的角度正向，初态 $\phi=\pi$，由速度约束得
+$\dot\phi_0=-v/l,\ \dot\psi_0=-v/(2l)$，所以内能
+$E=mv^2/3$、$|L|=mlv$。消去循环坐标 $\psi$，转折点 $\dot\phi=0$ 满足
+\[
+ E=\frac{L^2}{2I(\phi)},\qquad
+ I(\phi)=\frac{2ml^2}{3}(2-\cos\phi),
+\]
+故 $\cos\phi_{\min}=-1/4$。端点距离
+$d_{AC}=2l\sin(\phi/2)$，于是
+\[
+ \boxed{d_{\min}=l\sqrt{\frac52}}.
+\]
+结果小于初始 $2l$ 而大于零，符合两杆不可伸缩的几何极限。
+
+\end{solution}
+
+\subsection*{练~\ref{r2ch03:pr:013}\quad 三脚架的地面作用力}
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:pr:013}
+\FullThreeTripodS
+结合题设图~\ref{full:c03:q:pr:013}，解答图~\ref{full:c03:s:pr:013}中，重力作用于杆中点，端点反力分担它的力矩；因此顶铰力一般不沿杆，不能直接套用二力杆结论。
+
+
+令 $\rho=\sqrt{L^2-h^2}$，从顶点水平投影指向第 $i$ 个脚点的单位矢量
+$\vect e_i=(\cos\alpha_i,\sin\alpha_i,0)$。设顶铰对第 $i$ 根杆的力为
+\[
+ \vect T_i=\frac{P_i}{2}\uvec e_z+\lambda_i(-\rho\vect e_i+h\uvec e_z).
+\]
+此形式正是杆绕脚点的力矩平衡；每根杆的重力作用在中点。顶节点平衡给
+\begin{equation*}
+ \sum_i\lambda_i\cos\alpha_i=0,\quad
+ \sum_i\lambda_i\sin\alpha_i=0,\quad
+ \sum_i\lambda_i=-\frac{G+\frac12(P_1+P_2+P_3)}h .
+\end{equation*}
+令
+\[
+ \Delta=\sin(\alpha_3-\alpha_2)+\sin(\alpha_1-\alpha_3)
+       +\sin(\alpha_2-\alpha_1),\qquad
+ W=G+\frac12(P_1+P_2+P_3).
+\]
+当 $\Delta\ne0$ 时，用克拉默法则解上面的 $3\times3$ 线性方程组，得到
+\[
+ \lambda_1=-\frac Wh\frac{\sin(\alpha_3-\alpha_2)}{\Delta},\quad
+ \lambda_2=-\frac Wh\frac{\sin(\alpha_1-\alpha_3)}{\Delta},\quad
+ \lambda_3=-\frac Wh\frac{\sin(\alpha_2-\alpha_1)}{\Delta}.
+\]
+地面对第 $i$ 根杆的作用力为
+\[
+ \boxed{\vect R_i=\lambda_i\rho\vect e_i+
+ \left(\frac{P_i}{2}-\lambda_i h\right)\uvec e_z}.
+\]
+图~\ref{r2ch03:fig:029}(a) 中 $YO=h$，每根杆长均为 $L$；因此在图~\ref{r2ch03:fig:029}(b) 的水平投影中，$OA=OB=OC=\rho$，三条射线相对 $x$ 轴的方向角分别是 $\alpha_i$。若这三方向使系数矩阵行列式为零，说明几何退化，须重新判断载荷是否可平衡以及反力是否唯一。代数解还应满足各脚点的单边接触条件
+\[
+ N_i=P_i/2-\lambda_i h\ge0.
+\]
+如果地面为普通粗糙平面，水平方向需由静摩擦承担，故还要求
+$\mu_{s,i}N_i\ge|\lambda_i|\rho$。若某一脚点不满足，应进入失稳或滑移分支，不能把负支持力当成地面拉力。
+
+\end{solution}
+
+\subsection*{练~\ref{r2ch03:pr:014}\quad 小圆环在大圆环内纯滚}
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:pr:014}
+结合题设图~\ref{full:c03:q:pr:014}，解答图~\ref{full:c03:s:pr:014}中，图取最低点，质心速度、自转贡献和大环接触点速度都投到同一水平切线；有向速度相等给出纯滚约束。
+
+
+图~\ref{r2ch03:fig:030} 中小环半径 $r=R/3$，其质心绕大环中心运动的半径为 $R-r=2R/3$。沿接触点切线、以两环逆时针转动为正，小环接触点速度由质心平动和绕质心自转相加；大环同一点的速度为 $R\dot\phi$。纯滚要求两者相同：
+\[
+ (R-r)\dot\theta+r\omega_s=R\dot\phi.
+\]
+代入两个半径，得到
+\[
+ \omega_s=3\dot\phi-2\dot\theta.
+\]
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[scale=.65,font=\footnotesize]
+\draw[DeepBlue](0,0)circle(3);\draw[TextGray](0,-2)circle(1);
+\fill(0,0)circle(2pt)node[above]{$O$};\fill(0,-2)circle(2pt)node[left]{$C$};
+\fill(0,-3)circle(2pt)node[below left]{$P$};
+\draw[guide](0,0)--(0,-3);\draw[<->](-.4,0)--(-.4,-2)node[midway,left]{$2R/3$};
+\draw[vector](0,-2)--(2,-2)node[right]{$v_C=(2R/3)\dot\theta$};
+\draw[vector](0,-3)--(2,-3)node[right]{$v_P=R\dot\phi$};
+\node[align=left]at(5,.2){最低点局部方向\\$v_P=v_C+(R/3)\omega_s$};
+\end{tikzpicture}
+\bookcaption{练3.14的速度分解：图画在最低点，同一个切向约束在任意位置都成立。}
+\label{r2ch03:fig:rolling-velocity-solution}\end{minipage}\end{center}
+图~\ref{r2ch03:fig:rolling-velocity-solution} 把三个速度放在同一切线方向。约束消去 $\omega_s$ 后，小环质心动能、自转动能、大环转动动能及重力势能分别进入拉格朗日量：
+\[
+ L=\frac{2mR^2}{9}\dot\theta^2
+ +\frac{mR^2}{18}(3\dot\phi-2\dot\theta)^2
+ +\frac{mR^2}{6}\dot\phi^2
+ +\frac{2mgR}{3}\cos\theta .
+\]
+取从小环初始位置到最低点的运动方向为 $\theta$ 的正向，初值为 $\theta_0=-\pi/2$，最低点为 $\theta=0$；两环自转采用相同正向。对 $\theta,\phi$ 分别求偏导得
+\[
+ \frac{\partial L}{\partial\dot\theta}=mR^2(8\dot\theta/9-2\dot\phi/3),
+ \qquad
+ \frac{\partial L}{\partial\dot\phi}=mR^2(4\dot\phi/3-2\dot\theta/3).
+\]
+故两条拉格朗日方程为
+\[
+ \boxed{8\ddot\theta-6\ddot\phi+\frac{6g}{R}\sin\theta=0},
+ \qquad \boxed{4\ddot\phi-2\ddot\theta=0}.
+\]
+消去 $\ddot\phi$ 得 $\ddot\theta=-6g\sin\theta/(5R)$，在 $\theta<0$ 的下降阶段确有 $\ddot\theta>0$。
+$\phi$ 是循环坐标，初态静止使
+\[
+ p_\phi=0\quad\Longrightarrow\quad
+ \dot\phi=\frac12\dot\theta .
+\]
+又因 $L$ 不显含时间，总能量守恒。小环质心下降 $2R/3$，在底端
+\[
+ \frac{5}{18}mR^2\dot\theta^2=\frac23mgR,
+\]
+所以
+\[
+ \boxed{\dot\theta=\sqrt{\frac{12g}{5R}},\qquad
+ \dot\phi=\sqrt{\frac{3g}{5R}},\qquad
+ \omega_s=-\sqrt{\frac{3g}{5R}}}.
+\]
+负号表示小环自转方向与 $\theta$ 的正向相反。
+
+\end{solution}
+
+\subsection*{练~\ref{r2ch03:pr:015}\quad 缓慢移动陡壁势阱的绝热不变量}
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:pr:015}
+结合题设图~\ref{full:c03:q:pr:015}，解答图~\ref{full:c03:s:pr:015}中，封闭相轨道由两条定动量直线和陡壁处的连接组成；其面积随宽度和动量相乘，缓变时才作为绝热不变量。
+
+
+哈密顿量 $H=p^2/(2m)+V(x,t)$。沿正则方程，
+\[
+ \frac{\dd H}{\dd t}
+ =\frac{\partial H}{\partial x}\dot x+
+ \frac{\partial H}{\partial p}\dot p+
+ \frac{\partial H}{\partial t}
+ =\frac{\partial H}{\partial t}.
+\]
+把陡壁极限视为宽度 $L(t)$ 的方阱，图~\ref{r2ch03:fig:031} 中定能轨道由
+$p=\pm\sqrt{2mE}$ 两条线组成，故
+\[
+ S=\oint p\,\dd x=2L\sqrt{2mE}.
+\]
+往返周期 $T=2L/\sqrt{2E/m}$，所以
+\[
+ \boxed{S=2ET,\qquad \lambda=2}.
+\]
+令 $L(t)=l+ut$，并设粒子速率 $v\gg u$。粒子向右以速度 $v$ 撞向以速度 $u$ 右移的壁，在壁系中反弹后对地速度为 $2u-v$，其速率减少 $2u$。相邻两次撞移动壁的间隔近似为 $2L/v$，故慢变量平均方程为
+\[
+ \frac{\dd v}{\dd t}\simeq-\frac{2u}{2L/v}=-\frac{uv}{L},
+ \qquad \frac{\dd L}{\dd t}=u,
+ \qquad \frac{\dd(vL)}{\dd t}\simeq0.
+\]
+因为 $S=2mLv$，这直接给出作用量的绝热不变性。上述连续平均只保留壁速与粒子速率之比的一阶效应，不能把 $S$ 在有限壁速下说成逐次碰撞后严格不变。因此在绝热极限
+\[
+ \boxed{S=\oint p\,\dd x=\text{常量}},\qquad
+ E\,L^2=\text{常量}.
+\]
+\figMovingWell
+\end{solution}
+
+\subsection*{练~\ref{r2ch03:pr:016}\quad 小虫沿悬挂杆缓慢爬行}
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:pr:016}
+\FullThreeActionS
+结合题设图~\ref{full:c03:q:pr:016}，解答图~\ref{full:c03:s:pr:016}中，两条冻结参数的椭圆面积相同，末态角振幅缩小而动量半轴增大；保持的是作用量，不能把机械能另设为不变。
+
+
+图~\ref{r2ch03:fig:032} 中小角振动的转动惯量和恢复系数为
+\[
+ I(s)=\frac13ML^2+ms^2,\qquad
+ K(s)=Mg\frac L2+mgs .
+\]
+故瞬时角频率
+\[
+ \boxed{\omega(s)=
+ \sqrt{\frac{MgL/2+mgs}{ML^2/3+ms^2}}}.
+\]
+“缓慢”意味着参数在一个周期内变化很小，振动作用量
+$J=E/\omega=\frac12I\omega A^2$ 绝热不变。初态
+$I_0=ML^2/3,\ \omega_0^2=3g/(2L)$；末态
+$I_1=2ML^2/3,\ \omega_1^2=5g/(4L)$。于是
+\[
+ \boxed{A_1=\theta_0
+ \sqrt{\frac{I_0\omega_0}{I_1\omega_1}}
+ =\frac{\theta_0}{\sqrt2}\left(\frac65\right)^{1/4}}.
+\]
+这里守恒的是缓变过程中的作用量，机械能本身会因小虫改变转动惯量和重力矩而变化。由 $L=I(s)\dot\theta^2/2-K(s)\theta^2/2$ 得到完整线性方程
+\[
+ \frac{\dd}{\dd t}(I\dot\theta)+K\theta=0,
+ \qquad I\ddot\theta+2msv\dot\theta+K\theta=0.
+\]
+冻结参数后，相平面轨道是椭圆，半轴为 $A$ 和 $I\omega A$，所以
+$\oint p_\theta\,\dd\theta=\pi I\omega A^2=2\pi E/\omega$；这解释了所用作用量与振幅的关系。定量条件为
+$|\dot I|/(I\omega)\ll1$、$|\dot\omega|/\omega^2\ll1$，并要求摆角始终很小；本题可用 $v\ll L\omega$ 保证参数变化足够慢。条件不满足时，应直接求解上述变系数方程。
+
+\end{solution}
+
+\subsection*{练~\ref{r2ch03:pr:017}\quad 两个可极化原子的范德瓦尔斯作用}
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:pr:017}
+\FullThreeAtomsS
+结合题设图~\ref{full:c03:q:pr:017}，解答图~\ref{full:c03:s:pr:017}中，同向和反向位移分别对应软、硬两个简正模式；比较两频率之和与两个孤立振子的频率和，才得到相互作用能。
+
+
+以向右为两个电子位移的共同正向，两个核的位置为 $0,R$，电子位置为 $x_1,R+x_2$。不同原子之间的库仑势能为
+\[
+ U_{12}=\frac{q^2}{4\pi\varepsilon_0}
+ \left[\frac1R+\frac1{R+x_2-x_1}
+ -\frac1{R+x_2}-\frac1{R-x_1}\right].
+\]
+使用 $1/(R+\delta)=R^{-1}-\delta R^{-2}+\delta^2R^{-3}+\cdots$，常数项和一次项分别抵消，二次项中的 $x_1^2,x_2^2$ 也抵消，只剩 $-2x_1x_2/R^3$。
+图~\ref{r2ch03:fig:033} 中把四对库仑作用展开到 $x_i/R$ 的二阶，除去与位移无关的常量，得到
+\[
+ V=\frac k2(x_1^2+x_2^2)-\lambda x_1x_2,\qquad
+ \lambda=\frac{2q^2}{4\pi\varepsilon_0R^3}.
+\]
+取简正坐标 $x_\pm=(x_1\pm x_2)/\sqrt2$，两频率为
+\[
+ \omega_\pm=\sqrt{\frac{k\mp\lambda}{m}}
+ =\omega_0\sqrt{1\mp\frac{\lambda}{k}},
+ \qquad \omega_0=\sqrt{\frac km}.
+\]
+零点能差
+\[
+ \Delta E=\frac{\hbar}{2}(\omega_++\omega_-)-\hbar\omega_0.
+\]
+用 $\sqrt{1\pm\epsilon}=1\pm\epsilon/2-\epsilon^2/8+\cdots$，
+\[
+ \boxed{\Delta E=
+ -\frac{\hbar\omega_0}{8}\left(\frac{\lambda}{k}\right)^2
++O(R^{-12})
+=-\frac{\hbar\omega_0q^4}
+{2(4\pi\varepsilon_0)^2k^2R^6}+O(R^{-12})}.
+\]
+上述余项是对既定二次耦合谐振子模型展开的余项，奇次的 $\lambda/k$ 项在两频率相加时抵消；真实原子的高阶多极修正不包括在这个模型内。还需 $|\lambda|<k$ 才有两个实频率，远距近似要求 $|\lambda|/k\ll1$。能量随 $R$ 减小而降低，所以 $F_R=-\dd(\Delta E)/\dd R<0$，为吸引作用。
+
+\end{solution}
+
+\subsection*{练~\ref{r2ch03:pr:018}\quad 二维材料中的准粒子}
+\begin{solution}
+\FullThreeBindNextFigure{full:c03:s:pr:018}
+\FullThreeFieldsS
+由题设图~\ref{full:c03:q:pr:018}的色散关系求速度后，再按解答图~\ref{full:c03:s:pr:018}分别处理保持 $p$ 大小的磁场运动和保持 $p_y$ 的电场运动。
+
+
+动能定理 $\dd K=\vect v\cdot\dd\vect p$ 对任意 $\dd\vect p$ 成立，故
+\[
+ \boxed{\vect v=\nabla_{\vect p}K=
+ \left(\frac pm+c\right)\hat{\vect p}},\qquad v>c\quad(p>0).
+\]
+$p=0$ 处的 $cp$ 项不可微且动量方向未定义，故 $c$ 仅是 $p>0$ 分支的速率下确界，不能用速率极限指定零动量速度。由物质波关系 $E=\hbar\omega,\ \vect p=\hbar\vect k$，
+$\vect v_g=\nabla_{\vect k}\omega=\nabla_{\vect p}E=\vect v$。
+
+磁场中 $\dot{\vect p}=q\vect v\times\vect B$，其功率为零，故 $p$ 和 $v$ 均恒定；$\vect p$ 只转向。
+在 $p>0$、$|qB|>0$ 时，圆周运动的角速度
+$\Omega=|q|Bv/p$，因此
+\[
+ \boxed{T_B=\frac{2\pi p}{|q|B(p/m+c)}},\qquad
+ p=m\left(\sqrt{c^2+\frac{2K}{m}}-c\right).
+\]
+
+沿 $x$ 的电场取势能 $-qEx$。$p_y$ 与总能量 $H=K(p)-qEx$ 均守恒。
+将动量大小写成位置的函数，速度方向与动量方向一致，故
+\[
+ \begin{aligned}
+ P(x)&=m\left[\sqrt{c^2+\frac{2(H+qEx)}m}-c\right],
+ &p_x&=\pm\sqrt{P(x)^2-p_y^2},\\
+ \frac{\dd y}{\dd x}&=\frac{v_y}{v_x}
+ =\boxed{\frac{p_y}{\pm\sqrt{P(x)^2-p_y^2}}}.
+ \end{aligned}
+\]
+因此普通点的允许运动区须满足 $P(x)\ge|p_y|$。
+若 $p_y\ne0$，根号为零时 $p_x=0$ 而总动量仍非零，是 $x$ 方向的普通转折点，
+越过它后须更换 $p_x$ 的符号分支。
+若 $p_y=0$，边界同时是 $p=0$，此处色散不可微，不能用上述光滑分支直接规定后续速度。
+同样，$qB=0$ 时不存在所求的磁场圆周运动周期，原有非零动量保持不变而作直线运动。
+\end{solution}

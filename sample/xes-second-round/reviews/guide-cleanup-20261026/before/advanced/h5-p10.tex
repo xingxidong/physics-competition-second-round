@@ -1,0 +1,36 @@
+\Ospace{14\baselineskip}
+\begin{practicebox}{B｜旋转波片与偏振转向}
+线偏振入射方向与$x$轴成$\theta$。
+求轴向与$x$成$\beta$的半波片后偏振方向；
+再取$\theta=45^\circ,\beta=0$，让$x$相对$y$增加$\pi/2$相位，
+求Jones矢量并按$\e^{-\ii\omega t}$说明固定点的电场转向。
+\Ofig{p10q}{
+\draw[->](-1.5,0)--(1.7,0)node[right]{$x$};\draw[->](0,-1)--(0,1.7)node[above]{$y$};
+\draw[DeepBlue,->](0,0)--(1.2,.9)node[right]{$\theta$};
+\draw[dashed,TextGray](-.8,-.3)--(1.4,.525)node[right]{$\beta$};
+}{偏振方向角与波片轴角分别定义，不能只把轴角写进相位。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+图\ref{h5:fig:p10q}先把输入旋转到波片主轴。
+定义$R(\beta)=\begin{psmallmatrix}\cos\beta&-\sin\beta\\\sin\beta&\cos\beta\end{psmallmatrix}$，
+波片为$M=R(\beta)\operatorname{diag}(-1,1)R(-\beta)$。
+第一步$R(-\beta)e=(\cos(\theta-\beta),\sin(\theta-\beta))$，
+第二步变成$(-\cos(\theta-\beta),\sin(\theta-\beta))$；
+最后左乘$R(\beta)$并用和差角公式，得到
+$e'=(-\cos(2\beta-\theta),-\sin(2\beta-\theta))$，
+故忽略整体负号后仍是线偏振，方向$\theta'=2\beta-\theta\pmod\pi$。
+\Ofig{p10s}{
+\draw[->](-1.3,0)--(1.5,0)node[right]{$E_x$};
+\draw[->](0,-1.3)--(0,1.5)node[above]{$E_y$};
+\draw[DeepBlue](0,0)circle(.9);
+\draw[->,DeepBlue](0,.9)arc(90:35:.9);
+\node[right]at(2,.2){固定点：从$+y$朝$+x$转动};
+}{解图：用实际时间演化说明转向，可避免左右旋名称的观察方向歧义。}
+四分之一波片时$e'=(\ii,1)/\sqrt2$，
+实电场为$(\sin\omega t,\cos\omega t)/\sqrt2$。
+图\ref{h5:fig:p10s}在$t=0$指向$+y$，稍后向$+x$转动；
+等价地从$+x$朝$-y$转动。
+若改变时间因子或把增加相位改成减少相位，转向将反过来。
+圆偏振的光强不变，线偏振通过理想无损波片也不会损失一半；
+损失一半是不偏振光通过理想偏振片时的结果。
+\end{solution}\fi

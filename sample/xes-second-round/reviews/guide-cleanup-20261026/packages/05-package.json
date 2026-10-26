@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "tag": "05",
+  "filename": "第05章_可编辑TeX与TikZ源码.zip",
+  "sha256": "96ca9f0fad226a62b048c54a4ed0bcc1263d2b98343f52cdcd6193a37df53406",
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch05-diagrams.tex": "dbd8cab4e2ca9279ef6ad239e2683a81fd62466c9d9c141a2aefc551fb2d9407",
+    "chapters/ch05-examples.tex": "ad3d14a8780b80a899fb0d65084629357c9103e901088edb90d7a18ddbadbcba",
+    "chapters/ch05-practice.tex": "734660567d018a453cb51f5cbca0920352a2c6a90c5ea66a21b6383e85acc7f3",
+    "chapters/ch05-review-figures.tex": "6d898b6c471dfd5c580a648c28d7ef178092f278f00b62b564f0e07465158fcb",
+    "chapters/ch05-solutions.tex": "235583330d8aa1c15224ac8de7749b3eced2ca462e016b5e4e63c7b5b02eb83f",
+    "chapters/ch05-theory.tex": "e37719c86cd2681f51083774a30e00fbc1e4bd5b8438879310a6cb7f7e8076ac",
+    "chapters/ch05.tex": "0e7f0bb3028adad4f8fc9d072d58940df5dec1dc99ebe329dbab2fee17bf7084",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "source_manifest": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch05-diagrams.tex": "dbd8cab4e2ca9279ef6ad239e2683a81fd62466c9d9c141a2aefc551fb2d9407",
+    "chapters/ch05-examples.tex": "ad3d14a8780b80a899fb0d65084629357c9103e901088edb90d7a18ddbadbcba",
+    "chapters/ch05-practice.tex": "734660567d018a453cb51f5cbca0920352a2c6a90c5ea66a21b6383e85acc7f3",
+    "chapters/ch05-review-figures.tex": "6d898b6c471dfd5c580a648c28d7ef178092f278f00b62b564f0e07465158fcb",
+    "chapters/ch05-solutions.tex": "235583330d8aa1c15224ac8de7749b3eced2ca462e016b5e4e63c7b5b02eb83f",
+    "chapters/ch05-theory.tex": "e37719c86cd2681f51083774a30e00fbc1e4bd5b8438879310a6cb7f7e8076ac",
+    "chapters/ch05.tex": "0e7f0bb3028adad4f8fc9d072d58940df5dec1dc99ebe329dbab2fee17bf7084",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "main.tex": "dd7b92914fcb12967ac8b7e98b0431b27ce698da027024bc732bc4380e3efc7f",
+    "training.tex": "8feebef90c8c75d7b515b73662b2132cd25adc63b46ac2d071776770e3573bd8",
+    "README.md": "4d57caaa5bc7c6de4ef31c12d87867ac67383bbe67df284b5ff52d8849c97eaf"
+  },
+  "entry_points": [
+    "main.tex",
+    "training.tex"
+  ],
+  "compile_checks": {
+    "main.tex": {
+      "status": "passed",
+      "pages": 23,
+      "pdf_sha256": "9c949c676f52884df8e318260d1e8b4bbc08e573004f4ba0d2cebe4bfe254fba",
+      "project_pdf_sha256": "d001aa0d2a35802674d6f597ac11d4ebef6c1db44d92067abe4063d9c517a32e",
+      "same_text": true,
+      "identical_rendered_pages": 23,
+      "compiler_receipt": "05-96ca9f0fad22-main-compiler.json",
+      "compiler_receipt_sha256": "9a3c2aafd2716cf08ce7944c8e8528274b45e02f34b6c413252ddddf19122e31"
+    },
+    "training.tex": {
+      "status": "passed",
+      "pages": 4,
+      "pdf_sha256": "fc78fd94c79d270b4e3bc4ee0f5d53d32d557816497f73589a3a6bb6882a779e",
+      "project_pdf_sha256": "111f20d8903119acebebe3974a2e98780fa4e7a7e43bb0026b9c2d13652ad6fd",
+      "same_text": true,
+      "identical_rendered_pages": 4,
+      "compiler_receipt": "05-96ca9f0fad22-training-compiler.json",
+      "compiler_receipt_sha256": "99b460083afae206d5709653d5bd86b80b43248ca7bc896c0cfb539d9a7ef34c"
+    }
+  }
+}

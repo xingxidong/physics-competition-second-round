@@ -1,0 +1,415 @@
+{
+  "status": "passed",
+  "count": 93,
+  "checks": [
+    {
+      "name": "Cycloid satisfies conserved tangential slowness",
+      "passed": true
+    },
+    {
+      "name": "Cycloid becomes shore normal",
+      "passed": true
+    },
+    {
+      "name": "Fish-eye equal optical half-circle cy=-1.4",
+      "passed": true
+    },
+    {
+      "name": "Fish-eye equal optical half-circle cy=-0.6",
+      "passed": true
+    },
+    {
+      "name": "Fish-eye equal optical half-circle cy=0",
+      "passed": true
+    },
+    {
+      "name": "Fish-eye equal optical half-circle cy=0.9",
+      "passed": true
+    },
+    {
+      "name": "Fish-eye equal optical half-circle cy=1.8",
+      "passed": true
+    },
+    {
+      "name": "Helical beam waist stationarity",
+      "passed": true
+    },
+    {
+      "name": "Helical beam waist radius",
+      "passed": true
+    },
+    {
+      "name": "Helix curvature from parametric derivatives",
+      "passed": true
+    },
+    {
+      "name": "Spherical-interface OPD quadratic",
+      "passed": true
+    },
+    {
+      "name": "Two-lens power from product",
+      "passed": true
+    },
+    {
+      "name": "Two-lens determinant",
+      "passed": true
+    },
+    {
+      "name": "Principal-plane factorization",
+      "passed": true
+    },
+    {
+      "name": "Afocal angular magnification",
+      "passed": true
+    },
+    {
+      "name": "Eyepiece pupil conjugacy B=0",
+      "passed": true
+    },
+    {
+      "name": "Eyepiece total afocal C=0",
+      "passed": true
+    },
+    {
+      "name": "Eyepiece angular M=-5 and pupil -1/5",
+      "passed": true
+    },
+    {
+      "name": "Eyepiece curvature and total length",
+      "passed": true
+    },
+    {
+      "name": "Periscope first field height",
+      "passed": true
+    },
+    {
+      "name": "Periscope relay pupil height",
+      "passed": true
+    },
+    {
+      "name": "Periscope second field height",
+      "passed": true
+    },
+    {
+      "name": "Periscope final pupil height",
+      "passed": true
+    },
+    {
+      "name": "Periscope total angular magnification",
+      "passed": true
+    },
+    {
+      "name": "Projective determinant correct nondegeneracy",
+      "passed": true
+    },
+    {
+      "name": "CIE authoritative CSV checksum",
+      "passed": true
+    },
+    {
+      "name": "CIE grid and peak",
+      "passed": true
+    },
+    {
+      "name": "Lambert hemisphere integral",
+      "passed": true
+    },
+    {
+      "name": "Three-line luminous flux and electrical efficacy",
+      "passed": true
+    },
+    {
+      "name": "Normal illuminance from isotropic source",
+      "passed": true
+    },
+    {
+      "name": "Spherical wave radial equation",
+      "passed": true
+    },
+    {
+      "name": "Cylindrical approximate residual explicitly nonzero",
+      "passed": true
+    },
+    {
+      "name": "Exact Hankel radial equation x=1.3",
+      "passed": true
+    },
+    {
+      "name": "Exact Hankel radial equation x=4.6",
+      "passed": true
+    },
+    {
+      "name": "Exact Hankel radial equation x=12",
+      "passed": true
+    },
+    {
+      "name": "Gaussian spectral coherence delay=0",
+      "passed": true
+    },
+    {
+      "name": "Gaussian spectral coherence delay=0.7",
+      "passed": true
+    },
+    {
+      "name": "Gaussian spectral coherence delay=1.4",
+      "passed": true
+    },
+    {
+      "name": "Unequal-beam visibility and half condition",
+      "passed": true
+    },
+    {
+      "name": "Film direct field continuity (1, 1.5, 2.25, 0.4)",
+      "passed": true
+    },
+    {
+      "name": "Film flux conservation (1, 1.5, 2.25, 0.4)",
+      "passed": true
+    },
+    {
+      "name": "Film direct field continuity (1.2, 2.1, 1.4, 1.1)",
+      "passed": true
+    },
+    {
+      "name": "Film flux conservation (1.2, 2.1, 1.4, 1.1)",
+      "passed": true
+    },
+    {
+      "name": "Film direct field continuity (1, 1.5, 1, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "Film flux conservation (1, 1.5, 1, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "Film direct field continuity (1.3, 1.3, 1.7, 0.9)",
+      "passed": true
+    },
+    {
+      "name": "Film flux conservation (1.3, 1.3, 1.7, 0.9)",
+      "passed": true
+    },
+    {
+      "name": "Bloch trace 1.2",
+      "passed": true
+    },
+    {
+      "name": "Quarter-wave band edge 1.2",
+      "passed": true
+    },
+    {
+      "name": "Bloch trace 1.8",
+      "passed": true
+    },
+    {
+      "name": "Quarter-wave band edge 1.8",
+      "passed": true
+    },
+    {
+      "name": "Bloch trace 2.7",
+      "passed": true
+    },
+    {
+      "name": "Quarter-wave band edge 2.7",
+      "passed": true
+    },
+    {
+      "name": "AR index and quarter-wave zero",
+      "passed": true
+    },
+    {
+      "name": "Double-slit explicit paths N=1 phase=0.17",
+      "passed": true
+    },
+    {
+      "name": "Double-slit explicit paths N=1 phase=1.2",
+      "passed": true
+    },
+    {
+      "name": "Double-slit explicit paths N=1 phase=2.7",
+      "passed": true
+    },
+    {
+      "name": "Double-slit explicit paths N=2 phase=0.17",
+      "passed": true
+    },
+    {
+      "name": "Double-slit explicit paths N=2 phase=1.2",
+      "passed": true
+    },
+    {
+      "name": "Double-slit explicit paths N=2 phase=2.7",
+      "passed": true
+    },
+    {
+      "name": "Double-slit explicit paths N=5 phase=0.17",
+      "passed": true
+    },
+    {
+      "name": "Double-slit explicit paths N=5 phase=1.2",
+      "passed": true
+    },
+    {
+      "name": "Double-slit explicit paths N=5 phase=2.7",
+      "passed": true
+    },
+    {
+      "name": "Double-slit explicit paths N=9 phase=0.17",
+      "passed": true
+    },
+    {
+      "name": "Double-slit explicit paths N=9 phase=1.2",
+      "passed": true
+    },
+    {
+      "name": "Double-slit explicit paths N=9 phase=2.7",
+      "passed": true
+    },
+    {
+      "name": "2020-layer half-height exponent",
+      "passed": true
+    },
+    {
+      "name": "Visible half-height interval m=3",
+      "passed": true
+    },
+    {
+      "name": "Visible half-height interval m=4",
+      "passed": true
+    },
+    {
+      "name": "Repeated-slit visible maxima complete",
+      "passed": true
+    },
+    {
+      "name": "Triangular phase-cell Fourier coefficient",
+      "passed": true
+    },
+    {
+      "name": "Conditional phase-grating period and cell count",
+      "passed": true
+    },
+    {
+      "name": "Conditional first-order weak efficiency",
+      "passed": true
+    },
+    {
+      "name": "Staircase direct Fourier quadrature (2, 0.4, 0.8)",
+      "passed": true
+    },
+    {
+      "name": "Staircase direct Fourier quadrature (6, 0.7, 1.4)",
+      "passed": true
+    },
+    {
+      "name": "Staircase direct Fourier quadrature (8, 3.141592653589793, 0.9)",
+      "passed": true
+    },
+    {
+      "name": "Staircase direct Fourier quadrature (10, 0, 2.3)",
+      "passed": true
+    },
+    {
+      "name": "Staircase even intensity Delta=0",
+      "passed": true
+    },
+    {
+      "name": "Staircase even intensity Delta=3.141592653589793",
+      "passed": true
+    },
+    {
+      "name": "Staircase even intensity Delta=6.283185307179586",
+      "passed": true
+    },
+    {
+      "name": "Generic staircase breaks even intensity",
+      "passed": true
+    },
+    {
+      "name": "Half-wave axis reflection (0.2, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "Half-wave axis reflection (0.9, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "Half-wave axis reflection (1.2, 2)",
+      "passed": true
+    },
+    {
+      "name": "Coherency eigenvalues and polarization",
+      "passed": true
+    },
+    {
+      "name": "Linear-analyzer range excludes circular component",
+      "passed": true
+    },
+    {
+      "name": "Extraordinary Maxwell determinant theta=0.2",
+      "passed": true
+    },
+    {
+      "name": "Ordinary branch retained theta=0.2",
+      "passed": true
+    },
+    {
+      "name": "Extraordinary Maxwell determinant theta=0.6",
+      "passed": true
+    },
+    {
+      "name": "Ordinary branch retained theta=0.6",
+      "passed": true
+    },
+    {
+      "name": "Extraordinary Maxwell determinant theta=1.1",
+      "passed": true
+    },
+    {
+      "name": "Ordinary branch retained theta=1.1",
+      "passed": true
+    },
+    {
+      "name": "Walk-off effective index and lateral shift",
+      "passed": true
+    }
+  ],
+  "source_tex_sha256": {
+    "h5-crystals.tex": "8c1031ac481766cecb63fc0fc4025c77d29937a486f7566fd88046f8e938c9f3",
+    "h5-diagrams.tex": "c0e5e9388a9b2d5a67ecc19a88674532f8c9d30767de5f34c8c3e10643571d95",
+    "h5-diffraction.tex": "ee37d761607ef662d110b965903602444c06e17dc8aeeff9e24fd58cd9a03cc3",
+    "h5-e01.tex": "a630ee8a01dad72947d5ccc74e3a45041659bfeb7459f5daf70c89260cbc973b",
+    "h5-e02.tex": "ed506ca2e4b1a5668b255ec52272e4cd4e722d13b41e04f0e6b4b2a708f58912",
+    "h5-e03.tex": "8139829237fd852d5446762d7c9b2f90b14232b5842cdc7685e88504de272679",
+    "h5-e04.tex": "61e74e3328c16d75f3bea50bcc4a80f6f3179d13acdd61cf290632623f05655a",
+    "h5-e05.tex": "99cc9c3b947148ff4af7f0b92e75faa187e08b9f5d9a1fc5bfae6b37e77db474",
+    "h5-e06.tex": "8c6eb9c0ce18712833b4e41267b0217656f5a0080302ec5b0ff3326ef2496b92",
+    "h5-e07.tex": "5e75601348560f4b955fc7e512101b0e116e79d15448fbe884acb3322419ea26",
+    "h5-e08.tex": "290bddda86bb11cbdb95b7f6889e0eb0a0b8b290fc9acbcab4e84de9262f9d1b",
+    "h5-e09.tex": "a37d6fa1eae4f4860f1edd0ab6bf7a4ea2eed1ee33781d3e7d0e907b66e82c28",
+    "h5-e10.tex": "7284bc7da2038553861edf535320389e6f41102345ca4cd13e10abbf479c32f6",
+    "h5-e11.tex": "bec890d4320a96e64d2d8b0583211ec4a38a5e19b1c9195c6d748b904e36d2dd",
+    "h5-imaging.tex": "819e89509ddf431ae720a5be078eb136c5b49b09886588a7db225a060fa1011d",
+    "h5-interference.tex": "07433622db7cb44286bcddee5a515218fb116374cb7aeb020e36966c3b1206c8",
+    "h5-p01.tex": "def0b45115bc415fa2bc846350011a8ef4d89b0b13b186e3f5a7f62b68e6172f",
+    "h5-p02.tex": "5a9123030411cdea98a2db2e4a0954be7a5d1172a8956e27da4b9ce5974a9fd5",
+    "h5-p03.tex": "9e200df829c024c0e5ac1d891d772f1626736905a44bf8cc9aab8038ad8aaa7d",
+    "h5-p04.tex": "c4cac5622fb08490897aa38fcbd45e32f68cb02d1bec8b796cb2a24d2830bc59",
+    "h5-p05.tex": "654bd6b06066494184718f5bee7d30e498136712e1951c28769e630c7fb6f5c4",
+    "h5-p06.tex": "f2be81a5a2b8da8e658be5857d66596f75c209d57e7334ba91942494e3cc6432",
+    "h5-p07.tex": "e1a72fd20c6dea9cd540d7a90d02e3eb92acbed5df7a6a8f2625d000bd5e8ae1",
+    "h5-p08.tex": "e853df848e728450ef2ae53593c7d35ef05cf49a0af71b1dc40232437d018730",
+    "h5-p09.tex": "353a8629130eb1d2b95456ddd2c233f9abc93a9716a127fa9190d60990b3803d",
+    "h5-p10.tex": "99a3fe47632035eb9960a85fe7632fb5e8d4aa503353c970ff93da1bbee2e243",
+    "h5-p11.tex": "8b991ddaf002daef1cf746e0ebab3facaabb8da56e6ff452919ec18fc6200f87",
+    "h5-p12.tex": "8386534c0225948aa1c15a772be39037bd97d23e5d0218352cb95e4e014c976a",
+    "h5-photometry.tex": "5d643ea4e8a39f7a586178ad385b1a2f4cd54d0db54f1443795ec2fc258828c3",
+    "h5-polarization.tex": "a700039350ffba40485a05ff0063c909c7481e40e593d4e6186e35b7e7a8d3ba",
+    "h5-practice.tex": "bfe1a804501a4a592e40b9c859bfefe622be2617ec7fb944b42c7d798bf512d0",
+    "h5-rays.tex": "98db1c2d565c0f72971dcb55fcd8a14226f30723f906f0304d0b56447e7b26ce",
+    "h5-systems.tex": "cd9f792a7acf5e771ef34c934906804daa317a548ceb5fb0878e54ba62990fed",
+    "h5-waves.tex": "632555ece6f582803d9131a7cd10e3ca8fb8575e5628ebcec7edf59f1807c6f0",
+    "h5.tex": "877caff814a0b886fc432d1cbddfaca3d00cbf7829f5e6d7008395e6fdf3297b"
+  }
+}

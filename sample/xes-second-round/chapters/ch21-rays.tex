@@ -1,0 +1,101 @@
+\section{费马原理与光线方程}\label{r2ch21:fermat}
+\subsection{光程取平稳值}
+给定两端点$A,B$，一条试探路径$\Gamma$的光程为$\mathcal L[\Gamma]=\int_\Gamma n\dd s$。费马原理要求实际光路对端点固定的小变化满足$\delta\mathcal L=0$。均匀介质中的直线常使光程最小，但一般介质中只要求一阶变化为零。在本章$n>0$且允许任意光滑横向小变形的路径空间中，可出现局部极小或鞍型；不能把某个受限路径族中的极大直接当成完整路径空间的极大。图\ref{r2ch21:fig:variation}把路径上的位移与端点约束分别标出；任意试探路径不必满足光线方程。
+\OCfigure{r2ch21:fig:variation}{\OCVariation}{固定端点的光程变分。$\Gamma_\varepsilon=\Gamma+\varepsilon\vect\eta$，$\vect\eta(A)=\vect\eta(B)=0$；中间各点的变化才是需要检验的自由度。}
+
+用任意单调参数$u$描述$\vect r(u)$，有$\dd s=|\dot{\vect r}|\dd u$。改变路径后，折射率的变化是$\delta n=\nabla n\cdot\delta\vect r$，线元的变化是$\delta|\dot{\vect r}|=\vect t\cdot\delta\dot{\vect r}$。因此
+\begin{align*}
+ \delta\mathcal L
+ &=\int\big(|\dot{\vect r}|\nabla n\cdot\delta\vect r
+      +n\vect t\cdot\delta\dot{\vect r}\big)\dd u\\
+ &=[n\vect t\cdot\delta\vect r]_A^B
+ +\int\left[\nabla n-\frac{\dd(n\vect t)}{\dd s}\right]
+        \cdot\delta\vect r\,\dd s.
+\end{align*}
+端点项为零，内部变化任意，于是得到光线方程
+\begin{equation}
+ \boxed{\frac{\dd}{\dd s}(n\vect t)=\nabla n.}\label{r2ch21:eq:ray}
+\end{equation}
+在折射率跳变的界面上，不能把光路当作处处光滑曲线；分别对两段变分，在界面交点沿切向移动，边界项给出$n_1(\vect t_1)_\parallel=n_2(\vect t_2)_\parallel$，正是Snell定律。反射问题则把交点约束在同一表面，由两段长度的变化得到入射角等于反射角。自由交点、固定端点以及不准穿越的边界必须同时写清，不能只对一条无约束折线求导。
+
+对静止、各向同性的透明介质，把一条允许光路的传播方向全部反向，光程积分不变，驻值条件也不变，因此得到反向的允许光路。这个可逆性不等于任意两点之间只有一条光线；例如两端点之间若有多条反射或折射支路，每一支都可分别满足驻值条件。只有在另加唯一性或凸性条件后，才能从一个驻值方程认定全局唯一解。
+
+还须区分端点固定的光程变化与改变端点后的光程差。前者比较相邻试探路径并要求一阶变化为零；后者可用于比较不同发射点或不同接收点的相位，本来就可能非零。成像问题中某一波面到同一像点的等光程，是一族实际光线共有的特殊性质，不能由费马原理直接推出所有任意端点、任意路径都等光程。
+
+\subsection{切向与法向分量}
+令$\vect t$为单位切向量，式\eqref{r2ch21:eq:ray}的切向分量为$\dd n/\dd s=\vect t\cdot\nabla n$；法向分量为
+\[
+ n\frac{\dd\vect t}{\dd s}
+ =\nabla n-\vect t(\vect t\cdot\nabla n)
+ \equiv\nabla_\perp n.
+\]
+所以曲率$1/\mathcal R=|\nabla_\perp n|/n$，光线朝折射率较大的一侧弯曲。图\ref{r2ch21:fig:curvature}中沿切向的梯度改变$n$，垂直切向的梯度改变方向；只有后者进入曲率。若入射方向本来沿梯度，初始曲率可以为零，不能仅看到$\nabla n\ne0$就断言光线立即弯曲。
+\OCfigure{r2ch21:fig:curvature}{\OCCurvature}{$\nabla n$的切向和法向分解。图中的$\vect n_\perp$是几何主法线，不是折射率；曲率方向与$\nabla_\perp n$一致。}
+
+程函给出另一种检验。设$\vect p=\nabla S=n\vect t$，由于$\nabla\times\vect p=0$，向量恒等式给出
+\[
+ (\vect p\cdot\nabla)\vect p
+ =\nabla\frac{p^2}{2}=\nabla\frac{n^2}{2}.
+\]
+除以$n$便得到$\dd(n\vect t)/\dd s=\nabla n$。这里用到了$\vect p$是梯度场，不能把随位置变化的方向导数与$\nabla$任意交换。沿真实光线$\dd S=\nabla S\cdot\dd\vect r=n\dd s$；任意偏离该方向的试探路径并不都满足这个等式。因此“端点固定使所有路径的光程相同”是错误的，正确结论仍是\emph{实际路径的一阶光程变化为零}。
+
+\subsection{一维分层介质的守恒量}
+若$n=n(y)$，介质沿$x$平移不变，则$n t_x$守恒。设$\beta$从水平线量起、$\theta=\pi/2-\beta$从竖直法线量起，得到
+\[
+ p=n\cos\beta=n\sin\theta
+ =\frac{n(y)}{\sqrt{1+y'^2}},\qquad y'=\frac{\dd y}{\dd x}.
+\]
+这与多个平行界面中的切向量守恒连续衔接。对于向右传播、$p>0$的光线，有
+\begin{equation}
+ y'^2=\frac{n^2(y)}{p^2}-1,
+ \quad y''=\frac{n(y)n'(y)}{p^2},
+ \quad x-x_0=\pm\int_{y_0}^{y}\frac{p\,\dd y}{\sqrt{n^2(y)-p^2}}.
+ \label{r2ch21:eq:stratified}
+\end{equation}
+积分式的正负由升高或降低分支决定。$n(y)=p$对应水平切线，是可能的转向点；$n(y)<p$的区域没有对应实光线。用平方形式求出轨迹后，仍须恢复传播方向和转向分支；不能让光线穿过不允许的区间。
+
+水平入射时若$y'(0)=0$、$y(0)=y_0$，直接用$y'^2$分离变量容易漏掉离开转向点的解。可改用二阶方程并保留初值，再用第一积分核对。例如$n^2=n_0^2(1+a y)$、$y_0=0$时$p=n_0$，所以$y''=a/2$而$y=a x^2/4$；它确实朝较大的$n$弯曲。传播时间与光程还可由
+\[
+ \mathcal L=\int n\dd s=\int\frac{n^2}{p}\dd x,
+ \qquad t=\frac{\mathcal L}{c}
+\]
+计算，最后一个等式采用无色散模型。图\ref{r2ch21:fig:stratified}把水平不变量、局部方向和转向点放在同一坐标系中。
+\OCfigure{r2ch21:fig:stratified}{\OCGraded{0.25*\x*\x}{2.6}{2.2}{$n^2=n_0^2(1+a y)$，$X=ax,Y=ay$\\$p=n_0$，$Y=X^2/4$}{1}}{平方折射率线性变化时的精确抛物光线。图中水平轴、竖直轴分别用无量纲坐标$X,Y$；原点是水平切线处。}
+
+\section{光力类比、中心对称场与存在条件}\label{r2ch21:mechanics}
+\subsection{辅助参数不是真实时间}
+引入辅助参数$\tau$，使$\dd s/\dd\tau=n$，则$\dd\vect r/\dd\tau=n\vect t=\vect p$。光线方程成为
+\[
+ \frac{\dd^2\vect r}{\dd\tau^2}=\frac12\nabla n^2
+ =-\nabla V,\qquad V=-\frac{n^2}{2},
+\]
+\[
+ \mathcal E=\frac12\left|\frac{\dd\vect r}{\dd\tau}\right|^2+V=0.
+\]
+它在形式上是单位质量粒子的牛顿方程，且只能取辅助能量为零的轨道。图\ref{r2ch21:fig:mechanics}把$n$较大的区域对应到较低的$V$，光线向那里弯曲。这里的“速度”模是$n$，真实相速度却是$c/n$；两者不可混用。辅助参数改变轨道上的走点快慢，不改变空间曲线；在无色散模型中，真实传播时间满足$\dd t/\dd\tau=n^2/c$。
+\OCfigure{r2ch21:fig:mechanics}{\OCMechanics}{光线与辅助粒子问题的对应。初值必须取$\vect p_0=n(\vect r_0)\vect t_0$，不能另选任意能量的力学轨道充作光线。}
+
+辅助轨道的初值来自真实光线：在给定初始位置，方向$\vect t_0$和当地$n$共同固定$\dot{\vect r}_0=n\vect t_0$，零能量条件随之满足。若随意再指定辅助速率，就会改变这项约束，所得力学轨道不再对应原介质中的光路。求出的曲线还必须留在$n(\vect r)$的定义域内；碰到介质边界时，应由当地Snell条件重新固定下一段的方向和辅助初速。轨道允许以后，才可沿它积分光程或真实时间，二者的积分测度由前面的关系决定。
+
+\subsection{中心对称介质中的角动量型不变量}
+当$n=n(r)$时，辅助力沿径向，故$\vect J=\vect r\times\vect p$守恒。轨道位于固定平面，记$\psi$为光线与\emph{径向}的夹角，则
+\[
+ J=nr\sin\psi,
+ \qquad p_r^2=n^2-\frac{J^2}{r^2}\ge0.
+\]
+这里的$J$是辅助变量，不是直接宣称介质中的单光子动量为$n\hbar k_0$。它约束光路可达区间，径向转向点满足$nr=|J|$。这与分层介质的$p$有相似作用，但一个来自转动对称，一个来自平移对称，角度的参考方向也不同。
+
+一个有用模型是$n=n_0\sqrt{2a/r-1}$，定义在$0<r<2a$。其辅助势为$V=-n_0^2a/r+n_0^2/2$，等价于负能量的Kepler问题。非径向轨道是以中心为一焦点、半长轴为$a$的椭圆，偏心率由$J$确定；径向极限会到达$r=0$的模型奇点，不能与普通光滑闭合椭圆混为一谈。图\ref{r2ch21:fig:kepler}保留球域、焦点、近远点和初始方向，使类比所得轨道还接受原光学区域的检验。
+\OCfigure{r2ch21:fig:kepler}{\OCRadial{1}{$n=n_0\sqrt{2a/r-1}$\\$0<r<2a$；$O$为一焦点}{1}}{Kepler型折射率场的一条非径向光线。外虚圆是模型的$r=2a$边界，椭圆的两个径向极值均在该边界内。}
+
+\subsection{平稳条件还须配合边界与二阶检验}
+求光程极值时，先确定允许变化的路径集合。例如光线必须经过一面有限镜子，反射点既要满足角度条件，也要落在镜面范围；某条代数解若穿过挡板、临界禁区或折射率未定义的区域，就不属于物理解。在焦点附近，不同发射方向可到达同一点，光路可能不唯一，几何光强也可能失效。
+
+用两个变化参数$u,v$描述路径族时，$\mathcal L=\mathcal L_0+\alpha u^2-\beta v^2+\cdots$、$\alpha,\beta>0$，其一阶变化为零但为鞍型。图\ref{r2ch21:fig:saddle}只是有限维示意，真实路径变化有无限多个自由度。判断极小不能只求一阶导数；本章例题将通过一族具体扰动计算二阶变化，并给出由极小变为非极小的长度条件。
+\OCfigure{r2ch21:fig:saddle}{\OCSaddle}{平稳点与最小值的区别。原点附近沿两个方向的二阶变化符号相反，不能由“斜率为零”推出最短光程。}
+
+\begin{definitionbox}{对称性怎样减少未知量}
+平界面上任意位置的边界条件共享同一切向相位，这使Snell关系先确定传播方向；振幅还要由电磁边界条件求出，所以一张光路图不能独自给出透射功率。连续分层介质把这种平移对称性保留下来，形成$p=nt_x$；中心对称介质保留转动对称性，形成$J=nr\sin\psi$。它们把二维方向的变化压缩为一个守恒量，使轨迹方程可以降阶。
+
+守恒量给出的轨道仍须符合原来的端点与边界。有限镜面的反射点可能落在镜外，分层介质的代数支路可能要求$n<p$，中心场轨道也可能到达$n$未定义的区域；这些都要在解出方程后排除。若多条允许光线在焦散处聚集，几何强度的发散意味着振幅近似失效，须回到波动计算，不能继续把光路的存在等同于有限探测信号已经确定。
+\end{definitionbox}

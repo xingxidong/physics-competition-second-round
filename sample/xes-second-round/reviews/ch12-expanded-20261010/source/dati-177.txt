@@ -1,0 +1,52 @@
+第四章”相变与相平生                 137
+
+M=M, RT,
+M = 9, V—V2) = p,(V—  =  aa)
+最后得
+p.v—MRTo    ee =
+M, = ——-* = M+ = 0. 84kg
+bs _RTy      HPs)
+ew       eRT»
+
+即等温压缩后有 0. 84kg 毛里昂液化,其余 1. 16kg 为侈和车气.
+
+4.31 ”两个体积均为 1L 的容器 A AB SCAT LE !一
+20YC的干室气,它们由一个装有活门 r 的细管相连,如图
+4 .5 RA. 细管的体积可以忽略不计,现进行如下操作，
+
+1) 关闭 ro 50mg 的水引入 A,并将 B的温度降到
+zt=5C;
+
+(2) B保持在Y不变,缓慢地打开活门 r,等两边气体达       ‘            .
+BPE AGHA rs
+
+(3) FE B RSL BROKE ¢.
+
+在整个操作过程中,A 的温度 ! 保持不变,计算在实验           Lb
+终了时A 和电容器中蒸汽压和液态水的质量各为多少?
+
+设水在 20°C RY HY HL ALIRPCR, py =2. 3 10° Pa, ZE 5. O°C AHL ALAR CHE py =8. 7X
+10?Pa. PERC EIEN FESR F «AAC RE AR CAR. AV-E RMEAR ASF A AR BE
+Pp) =0. 804kg/m*.
+
+解 在本题中,我们只需考虑容器 A.B 内的蒸汽压及其平衡问题.
+
+(1) 和的温度 :一20C ,引入 50mg水后,如果 Af AAR LATA EE
+汽压为 or ,设水莱气的密度为 w',则水蒸气的质量
+
+m, = Voy                               (GD
+按题意,水闵气可看作理想气体,其状态方程为
+p= CS                                 @
+所以,与标准状态相比,可得
+w= bs i                                 @)
+将式(3)代人式(1 ,得
+eT.
+
+im = Vou Bo ap = 17. 2m
+
+HEF mi <50mg, A 中尚有 32. 8mg 水,所以 A RA AEN HLA
+
+(2) 打开活门*后,由于 B 923 SE’ =5. 0°C ,小于 A 的温度 0B PK AYA
+YUE 加 小于A 中水的伯和药汽压 各,因此,A 中的水蒸气流入了中,为了保持 A 中的水
+和水蒸气的相平衡,A 中的水不断蒸发,不断地流入 B,并在 B 中凝结成水,直到 A 中的
+水全部妾发,A AL BEEBE TP AARP I ov 为止. 关闭活门 "后,A PO ARO A

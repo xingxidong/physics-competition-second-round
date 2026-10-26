@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "上轮已完成全章知识、题目、解答及全部图页的深审。本轮重跑独立检查，当前PDF与上轮已审PDF逐页像素及文字比较，图注位置变化和全部实际变动页分别复核。第26章38页最终分页25—38及更新目录已另行目视。",
+  "editorial_decision": "沿用上轮量子论全章深审结果，本轮复核当前题解图锚点、图文引用及图注更新造成的变动页。",
+  "pdfs": {
+    "lecture": {
+      "pages": 54,
+      "figures": 122,
+      "sha256": "d61e70310492600d47187b88ed3bda6c158c34a8f06f8c6b61d1a74ff651b4db"
+    },
+    "training": {
+      "pages": 13,
+      "figures": 38,
+      "sha256": "0bac4d6e150558c35ba5b61a7b47e2729bc2581f80f7dc478db0fbec93ff1771"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/28/pdf_checks.json": "d36b5e91e57dce758143ce54ab5c91c6585b02b0052d0b594aa6553330b12034",
+    "reviews/fullbook-figure-solution-20261024/28/physics_checks.json": "56b77b262f33fc3c114d83ce712e3ba51edb07046426c009ceac7d0513dd7ad4",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/ch26-h6-deepreview-20261024/28/visual_review.json": "c9fc0f833c654249b183c94015d4ac28af2fa6103d87beaa67cd7ed279c7f97e",
+    "reviews/ch26-h6-deepreview-20261024/28/editorial_review.json": "084cd6545c3242f31b8baba38f31fc77ccb5da9de6c76e3ecd9da55eb7db224d",
+    "reviews/fullbook-figure-solution-20261024/26-h6-visual-continuity.json": "4bae65a96e62e3ce4920ab2e83e12adba909ba57e6d190f6624f0fcc253e1560",
+    "reviews/fullbook-figure-solution-20261024/closing-26-h6-checks.json": "e1f2fe36004a2972fab5b48e1fa06b8431b54eaa818ca8073d50916805e33697"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-24",
+  "scope": "H2",
+  "method": "人工查看全部最新整页缩略图与编号图局部放大图；对较密标签与修订图单独核对。",
+  "pdfs": {
+    "unit-h2-sample": {
+      "pdf_sha256": "daf69f4621eed2537a002613ffd2a02f2c861a27e9876de998644794ea7be824",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "figures_reviewed": 62,
+      "blank_pages": [],
+      "unresolved_overlaps_or_clipping": []
+    },
+    "unit-h2-training-sample": {
+      "pdf_sha256": "1c660ddd374030cd251651535ef175a442ce164dc87cdb2e1ac87cec960b3a85",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "figures_reviewed": 15,
+      "blank_pages": [],
+      "unresolved_overlaps_or_clipping": []
+    }
+  },
+  "checked": [
+    "题干、解答与图内的点、变量、角度、方向和边界一致",
+    "每题均有TikZ题图与解答内图，解答引用图号",
+    "文字、公式、标签未出框或重叠",
+    "封面、目录和末页自然留白；无空白页、答题预留页或人为填充页"
+  ],
+  "revisions": [
+    "长积分独立排版，移除练H2.14前不必要的强制换页；62幅图和两版37页完成复查。"
+  ],
+  "render_manifest": "render_manifest.json",
+  "unresolved_findings": []
+}
+

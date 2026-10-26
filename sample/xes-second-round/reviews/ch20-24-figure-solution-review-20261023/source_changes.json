@@ -1,0 +1,56 @@
+{
+  "status": "reviewed",
+  "changed_files": [
+    {
+      "path": "sample/xes-second-round/chapters/ch20-figures.tex",
+      "before_sha256": "d8ade5ae4104d788409a318a7da00d7cd021ea7a267d27de39ed89d144177824",
+      "after_sha256": "4a7a0deba5b838017c4d8d07858d032b8a7bcf632fdbe2d5021401b89beea969"
+    },
+    {
+      "path": "sample/xes-second-round/chapters/ch20-solutions.tex",
+      "before_sha256": "908ed17241a663884789e900bc25c736304219bba68c3b5ead791044d9f7d09f",
+      "after_sha256": "1b6a46d271024ca79f927b1092ef1b9a0e801a980837048dcec404261c0a66c4"
+    },
+    {
+      "path": "sample/xes-second-round/chapters/ch21-diagrams.tex",
+      "before_sha256": "ed2fcbdf18c0ea6b95d53cb4c2768a2138e144005212a195753262356d9e192a",
+      "after_sha256": "a25cd53c81a21c3d0e18673a9ffae6fa0d7f70134e6d2e3133027c281bd9a3e8"
+    },
+    {
+      "path": "sample/xes-second-round/chapters/ch21-examples.tex",
+      "before_sha256": "550b0aa45cedc39c4d0d7abd52347fa9dfbe66ea365c94b995c103b54532a11c",
+      "after_sha256": "9c5c1b661192be36b2cec297bc68a7a8d62747acc4a575a2d3441ce0df13b60e"
+    },
+    {
+      "path": "sample/xes-second-round/chapters/ch22-diagrams.tex",
+      "before_sha256": "a3ff176197d97b9213492ea541e85386930737592ea196823a43fbb622af115f",
+      "after_sha256": "a9f39bfb0b2dc979a46a4f54e1525e5236f52fd6f8b7c8e72f18c3bd08ace9b5"
+    },
+    {
+      "path": "sample/xes-second-round/chapters/ch22-examples.tex",
+      "before_sha256": "2582c0478871c44b912610e1ee7cd387ae923cbea392708ddc529e3f310a7fb4",
+      "after_sha256": "6e745bf1b4fb7c1adcf251e57da5f4f474f06e89516d29c32d7b95bcef3ffe1c"
+    },
+    {
+      "path": "sample/xes-second-round/chapters/ch23-diagrams.tex",
+      "before_sha256": "8ae11a638fa971ecee194777e6c5b34ea117a6a63c807c83d01e6b3fc3fe93cf",
+      "after_sha256": "d4982cf9db199cea7f7c30c1df4fbb534ca0876fa7247dd700188964392f70d2"
+    },
+    {
+      "path": "sample/xes-second-round/chapters/ch23-solutions.tex",
+      "before_sha256": "0f6b22604f079ddc3911e7de87445d9ef12d153dfff3cdedd4f3604be990996b",
+      "after_sha256": "8964a22fe2d72ab95a48fb6a574ce65b269ea83a0db4ee0ff777522a29159c0c"
+    },
+    {
+      "path": "sample/xes-second-round/chapters/ch24-diagrams.tex",
+      "before_sha256": "0fb5b93391120892c790ec7564cfb29bf7242614c95371fcb1b48e961adee8e9",
+      "after_sha256": "c622e0ac952d518e84fdaef5ed955635e423ec08b2ab772eb486d5320e90290b"
+    },
+    {
+      "path": "sample/xes-second-round/chapters/ch24-solutions.tex",
+      "before_sha256": "f593a7e3e19162f46921503f8fae7aa13df3f0151c3b58b23ba0b5c7b38d7022",
+      "after_sha256": "9485f8a828da8b652f6e2a3f5568e47be14f25637538ead035db92b420560c7f"
+    }
+  ],
+  "all_question_statements_retained": true
+}

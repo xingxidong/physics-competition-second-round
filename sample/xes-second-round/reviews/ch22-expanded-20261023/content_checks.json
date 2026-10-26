@@ -1,0 +1,249 @@
+{
+  "status": "passed",
+  "examples": 10,
+  "practices": 24,
+  "solutions": 34,
+  "figures": 82,
+  "practice_levels": {
+    "A": 7,
+    "B": 13,
+    "C": 4
+  },
+  "coverage": [
+    {
+      "item": "e01",
+      "question_figure": "r2ch22:fig:e01q",
+      "solution_figure": "r2ch22:fig:e01s",
+      "solution_reference": true
+    },
+    {
+      "item": "e02",
+      "question_figure": "r2ch22:fig:e02q",
+      "solution_figure": "r2ch22:fig:e02s",
+      "solution_reference": true
+    },
+    {
+      "item": "e03",
+      "question_figure": "r2ch22:fig:e03q",
+      "solution_figure": "r2ch22:fig:e03s",
+      "solution_reference": true
+    },
+    {
+      "item": "e04",
+      "question_figure": "r2ch22:fig:e04q",
+      "solution_figure": "r2ch22:fig:e04s",
+      "solution_reference": true
+    },
+    {
+      "item": "e05",
+      "question_figure": "r2ch22:fig:e05q",
+      "solution_figure": "r2ch22:fig:e05s",
+      "solution_reference": true
+    },
+    {
+      "item": "e06",
+      "question_figure": "r2ch22:fig:e06q",
+      "solution_figure": "r2ch22:fig:e06s",
+      "solution_reference": true
+    },
+    {
+      "item": "e07",
+      "question_figure": "r2ch22:fig:e07q",
+      "solution_figure": "r2ch22:fig:e07s",
+      "solution_reference": true
+    },
+    {
+      "item": "e08",
+      "question_figure": "r2ch22:fig:e08q",
+      "solution_figure": "r2ch22:fig:e08s",
+      "solution_reference": true
+    },
+    {
+      "item": "e09",
+      "question_figure": "r2ch22:fig:e09q",
+      "solution_figure": "r2ch22:fig:e09s",
+      "solution_reference": true
+    },
+    {
+      "item": "e10",
+      "question_figure": "r2ch22:fig:e10q",
+      "solution_figure": "r2ch22:fig:e10s",
+      "solution_reference": true
+    },
+    {
+      "item": "p01",
+      "question_figure": "r2ch22:fig:p01q",
+      "solution_figure": "r2ch22:fig:p01s",
+      "solution_reference": true
+    },
+    {
+      "item": "p02",
+      "question_figure": "r2ch22:fig:p02q",
+      "solution_figure": "r2ch22:fig:p02s",
+      "solution_reference": true
+    },
+    {
+      "item": "p03",
+      "question_figure": "r2ch22:fig:p03q",
+      "solution_figure": "r2ch22:fig:p03s",
+      "solution_reference": true
+    },
+    {
+      "item": "p04",
+      "question_figure": "r2ch22:fig:p04q",
+      "solution_figure": "r2ch22:fig:p04s",
+      "solution_reference": true
+    },
+    {
+      "item": "p05",
+      "question_figure": "r2ch22:fig:p05q",
+      "solution_figure": "r2ch22:fig:p05s",
+      "solution_reference": true
+    },
+    {
+      "item": "p06",
+      "question_figure": "r2ch22:fig:p06q",
+      "solution_figure": "r2ch22:fig:p06s",
+      "solution_reference": true
+    },
+    {
+      "item": "p07",
+      "question_figure": "r2ch22:fig:p07q",
+      "solution_figure": "r2ch22:fig:p07s",
+      "solution_reference": true
+    },
+    {
+      "item": "p08",
+      "question_figure": "r2ch22:fig:p08q",
+      "solution_figure": "r2ch22:fig:p08s",
+      "solution_reference": true
+    },
+    {
+      "item": "p09",
+      "question_figure": "r2ch22:fig:p09q",
+      "solution_figure": "r2ch22:fig:p09s",
+      "solution_reference": true
+    },
+    {
+      "item": "p10",
+      "question_figure": "r2ch22:fig:p10q",
+      "solution_figure": "r2ch22:fig:p10s",
+      "solution_reference": true
+    },
+    {
+      "item": "p11",
+      "question_figure": "r2ch22:fig:p11q",
+      "solution_figure": "r2ch22:fig:p11s",
+      "solution_reference": true
+    },
+    {
+      "item": "p12",
+      "question_figure": "r2ch22:fig:p12q",
+      "solution_figure": "r2ch22:fig:p12s",
+      "solution_reference": true
+    },
+    {
+      "item": "p13",
+      "question_figure": "r2ch22:fig:p13q",
+      "solution_figure": "r2ch22:fig:p13s",
+      "solution_reference": true
+    },
+    {
+      "item": "p14",
+      "question_figure": "r2ch22:fig:p14q",
+      "solution_figure": "r2ch22:fig:p14s",
+      "solution_reference": true
+    },
+    {
+      "item": "p15",
+      "question_figure": "r2ch22:fig:p15q",
+      "solution_figure": "r2ch22:fig:p15s",
+      "solution_reference": true
+    },
+    {
+      "item": "p16",
+      "question_figure": "r2ch22:fig:p16q",
+      "solution_figure": "r2ch22:fig:p16s",
+      "solution_reference": true
+    },
+    {
+      "item": "p17",
+      "question_figure": "r2ch22:fig:p17q",
+      "solution_figure": "r2ch22:fig:p17s",
+      "solution_reference": true
+    },
+    {
+      "item": "p18",
+      "question_figure": "r2ch22:fig:p18q",
+      "solution_figure": "r2ch22:fig:p18s",
+      "solution_reference": true
+    },
+    {
+      "item": "p19",
+      "question_figure": "r2ch22:fig:p19q",
+      "solution_figure": "r2ch22:fig:p19s",
+      "solution_reference": true
+    },
+    {
+      "item": "p20",
+      "question_figure": "r2ch22:fig:p20q",
+      "solution_figure": "r2ch22:fig:p20s",
+      "solution_reference": true
+    },
+    {
+      "item": "p21",
+      "question_figure": "r2ch22:fig:p21q",
+      "solution_figure": "r2ch22:fig:p21s",
+      "solution_reference": true
+    },
+    {
+      "item": "p22",
+      "question_figure": "r2ch22:fig:p22q",
+      "solution_figure": "r2ch22:fig:p22s",
+      "solution_reference": true
+    },
+    {
+      "item": "p23",
+      "question_figure": "r2ch22:fig:p23q",
+      "solution_figure": "r2ch22:fig:p23s",
+      "solution_reference": true
+    },
+    {
+      "item": "p24",
+      "question_figure": "r2ch22:fig:p24q",
+      "solution_figure": "r2ch22:fig:p24s",
+      "solution_reference": true
+    }
+  ],
+  "source_tex_sha256": {
+    "ch22-matrix.tex": "34f573175177b795b805236722bea6985bb25f5408147ebd1281e53ed51c3976",
+    "ch22.tex": "dad18720f5ab1229e9b10ca1100d034ffec42417cb0724a9cf8214d42746f0a6",
+    "ch22-foundations.tex": "e0234a6187896f7fc5cb21f624cf312b42f13c6cf9ce91196fbeb931d8664766",
+    "ch22-examples.tex": "2582c0478871c44b912610e1ee7cd387ae923cbea392708ddc529e3f310a7fb4",
+    "ch22-systems.tex": "d68762a213bf9286e1919cd17c95fc94ee4e15916f68ca30b342ade42326b9c4",
+    "ch22-solutions.tex": "45c21e096b4fe6ea863eb5956a7a4794646982fc41ab00ea0f0afcd1a5ea503d",
+    "ch22-practice.tex": "80bf069be9aa21b1668248a51c4a117a45634f06ecf3a03e481fcb074a4989e4",
+    "ch22-diagrams.tex": "a3ff176197d97b9213492ea541e85386930737592ea196823a43fbb622af115f"
+  },
+  "forbidden_terms": 0,
+  "theory_chinese_characters": {
+    "ch22-foundations.tex": 2042,
+    "ch22-systems.tex": 2576,
+    "ch22-matrix.tex": 2071
+  },
+  "original_theory_ocr_chinese_characters": {
+    "88": 625,
+    "89": 457,
+    "90": 829,
+    "91": 723,
+    "92": 459,
+    "93": 706,
+    "94": 509,
+    "95": 699,
+    "96": 391,
+    "97": 545,
+    "98": 437,
+    "99": 78
+  },
+  "quantity_limit": "字数只作辅助下限，公式、条件和图形依据逐页对象映射核对。"
+}

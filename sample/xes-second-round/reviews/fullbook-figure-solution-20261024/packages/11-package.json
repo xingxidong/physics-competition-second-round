@@ -1,0 +1,70 @@
+{
+  "status": "passed",
+  "tag": "11",
+  "filename": "第11章_可编辑TeX与TikZ源码.zip",
+  "sha256": "7ff2bf60984c404c63084f332691eb42bfa1e24aea99a7e56388b05fe0eae3ba",
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch11-classical.tex": "a245456124fcc5c47ca709c799ec5f0103b8b6aa895e84ffdcf491678f592cae",
+    "chapters/ch11-diagrams.tex": "650e4669675ad1631ad98b06a86bb7d940f2b072391950d76f2ddcd63a69eeba",
+    "chapters/ch11-electrons.tex": "a84f9d8ca45f1d357acc791a74b04ecf4021f7aeafd044d5f5c059c2ba09907d",
+    "chapters/ch11-examples.tex": "b79d15720f5932cf2c67df8ba1f3263bdabf8d51059c8635c7cf601273909b70",
+    "chapters/ch11-extreme.tex": "a1d6815a95650b5100b12f849df490de17ff0a4fdc53eb966b8022d632028c36",
+    "chapters/ch11-guide.tex": "7b8b3657eec11ac71a7dd61fd7b7fb3deefdb974c36915604c9ae0eb381e90bc",
+    "chapters/ch11-liquids.tex": "4d9e6b4dd9210614d35d5ae4cc843f2f447ebc1a2db183d2531508a995c8c6a6",
+    "chapters/ch11-practice.tex": "bee737b8ea698c24a1ed6a9c6f7a8f1cab9207eb6dda09c508e9cf2a9ab08b6d",
+    "chapters/ch11-quantum.tex": "37c004e1543d698b35f4255c5e687b5a0adf036923c8d222c1ee0719a9031554",
+    "chapters/ch11-review-figures.tex": "4fdbd591a37ed33d9dc22cd398ea64da702afc2dfabbb5f462e0b2126a726a04",
+    "chapters/ch11-solutions.tex": "d1999f38240539aef966d6f5e3d6a1dea0d4ba62b0db63045ebdb325d321a556",
+    "chapters/ch11-surface.tex": "4d6760a80f2313c1ba1acb1a9f12d6010ec644aa9d2f618727b54a2822bc8b26",
+    "chapters/ch11.tex": "88f48fec7f09bb4a07b4003bbaf415da7e0fd966faf993afce0767f190c92251",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "source_manifest": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch11-classical.tex": "a245456124fcc5c47ca709c799ec5f0103b8b6aa895e84ffdcf491678f592cae",
+    "chapters/ch11-diagrams.tex": "650e4669675ad1631ad98b06a86bb7d940f2b072391950d76f2ddcd63a69eeba",
+    "chapters/ch11-electrons.tex": "a84f9d8ca45f1d357acc791a74b04ecf4021f7aeafd044d5f5c059c2ba09907d",
+    "chapters/ch11-examples.tex": "b79d15720f5932cf2c67df8ba1f3263bdabf8d51059c8635c7cf601273909b70",
+    "chapters/ch11-extreme.tex": "a1d6815a95650b5100b12f849df490de17ff0a4fdc53eb966b8022d632028c36",
+    "chapters/ch11-guide.tex": "7b8b3657eec11ac71a7dd61fd7b7fb3deefdb974c36915604c9ae0eb381e90bc",
+    "chapters/ch11-liquids.tex": "4d9e6b4dd9210614d35d5ae4cc843f2f447ebc1a2db183d2531508a995c8c6a6",
+    "chapters/ch11-practice.tex": "bee737b8ea698c24a1ed6a9c6f7a8f1cab9207eb6dda09c508e9cf2a9ab08b6d",
+    "chapters/ch11-quantum.tex": "37c004e1543d698b35f4255c5e687b5a0adf036923c8d222c1ee0719a9031554",
+    "chapters/ch11-review-figures.tex": "4fdbd591a37ed33d9dc22cd398ea64da702afc2dfabbb5f462e0b2126a726a04",
+    "chapters/ch11-solutions.tex": "d1999f38240539aef966d6f5e3d6a1dea0d4ba62b0db63045ebdb325d321a556",
+    "chapters/ch11-surface.tex": "4d6760a80f2313c1ba1acb1a9f12d6010ec644aa9d2f618727b54a2822bc8b26",
+    "chapters/ch11.tex": "88f48fec7f09bb4a07b4003bbaf415da7e0fd966faf993afce0767f190c92251",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "main.tex": "1b41cc89030aa87f03689a856bb56d1d7831b365aa0b911dd2d27b42faa39759",
+    "training.tex": "3abcc2a16f7e496132df8af09fa14afcdd7fa3c70710402c07b1c0a9e8c3939d",
+    "README.md": "4d57caaa5bc7c6de4ef31c12d87867ac67383bbe67df284b5ff52d8849c97eaf"
+  },
+  "entry_points": [
+    "main.tex",
+    "training.tex"
+  ],
+  "compile_checks": {
+    "main.tex": {
+      "status": "passed",
+      "pages": 43,
+      "pdf_sha256": "5a132c9e49a3ffacf3a4d34ae2d20420fe23d594936a4bb29dfb2bfb862f1079",
+      "project_pdf_sha256": "981b2869f2fae559abd8ca8adde179cfb86a3e294a0800fb0dd211e82729d668",
+      "same_text": true,
+      "identical_rendered_pages": 43,
+      "compiler_receipt": "11-7ff2bf60984c-main-compiler.json",
+      "compiler_receipt_sha256": "56f740b5edb0cce51bfe5426a3ae05b2c63e0dd373933b083e262fe6756ffdf7"
+    },
+    "training.tex": {
+      "status": "passed",
+      "pages": 7,
+      "pdf_sha256": "f29486023add31e2bed1142a21982b8d6beae201b5fd490f9cb842205ab9d804",
+      "project_pdf_sha256": "09546083f7caef21630dbc53210f1992a123e2c2f939f3cb96ef80283bc6c9d2",
+      "same_text": true,
+      "identical_rendered_pages": 7,
+      "compiler_receipt": "11-7ff2bf60984c-training-compiler.json",
+      "compiler_receipt_sha256": "f467117e520636b5dee8861102a148712d65155b69462bf27836a2adc0f380c8"
+    }
+  }
+}

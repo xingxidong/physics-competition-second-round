@@ -1,0 +1,54 @@
+\section{功、热、熵的微观表达}
+\subsection{改变能级与改变占据}
+设外参量为 $\lambda$，状态 $i$ 的能量为 $E_i(\lambda)$，概率为 $P_i$，内能 $U=\sum_iP_iE_i$。全微分直接给出
+\begin{equation}\label{r2ch13:eq:workheat}
+ \dd U=\sum_iP_i\dd E_i+\sum_iE_i\dd P_i,
+ \qquad\delta W_{\rm on}=\sum_iP_i\dd E_i,\quad
+ \delta Q=\sum_iE_i\dd P_i.
+\end{equation}
+第一项是在占据固定时移动能级，第二项是在能级固定时重新分配概率。多个外参量时，$\delta W_{\rm on}=\sum_\alpha Y_\alpha\dd\lambda_\alpha$，$Y_\alpha=\langle\partial E/\partial\lambda_\alpha\rangle$。体积作为参量时 $Y_V=-p$，外界做功为 $-p\dd V$，与宏观第一定律一致。
+
+这个分解适合已明确微观状态和外参量的模型。对经典相空间，积分区域若随参数变化，需要同时计入测度或边界变化；不能只对指数求导。量子态基底随参数变化或存在相干效应时，更完整的描述使用密度算符，本章的能级占据模型限于相应的平衡或准静态过程。
+\chThirteenWorkHeat
+
+\subsection{由正则概率得到熵和可逆热量}
+固定微观态计数时，热力学熵为 $S=-k\sum_iP_i\ln P_i$。对正则分布 $\ln P_i=-\beta E_i-\ln Z$，有
+\[
+ S=k\ln Z+\frac{U}{T},\qquad F=U-TS=-kT\ln Z.
+\]
+利用归一性 $\sum_i\dd P_i=0$，熵微分为
+\[
+ \dd S=-k\sum_i\ln P_i\dd P_i
+ =k\beta\sum_iE_i\dd P_i=\frac{\delta Q_{\rm rev}}{T}.
+\]
+这里相邻状态均保持正则平衡，因而给出可逆热。实际不可逆过程有熵产生，不能普遍写成 $\delta Q=T\dd S$。经典式 $S=k\ln z+u/T$ 也是同一结构，但 $z$ 必须采用固定的无量纲相空间测度；单粒子熵加总与全体系熵还要注意不可分辨粒子的计数。
+
+求微分时，$-k\sum_i(\ln P_i+1)\dd P_i$ 中的常数项因概率总和固定而消失；再代入 $\ln P_i=-\beta E_i-\ln Z$，$\ln Z$ 对所有态相同，对应项也消失。最终只留下能量按概率重新分配的部分，所以与前一小节的热量项衔接。若仅移动能级而各态占据概率保持不变，这个模型中 $\dd S=0$，能量变化全部由功承担；若能级固定而与热库交换能量，占据变化同时改变内能与熵。用这两种极限核对，可以判断计算中究竟对能级还是概率求了导数。
+
+\subsection{绝热过程中的分布并非总在原坐标下不变}
+绝热首先指 $\delta Q=0$，可逆绝热进一步满足 $\dd S=0$。若一个特殊模型的全部能级都按同一倍率变化，且温度按同一倍率变化，则 $E_i/(kT)$ 不变，正则概率 $P_i$ 不变，这是得到无热交换的一种充分条件。原坐标下“归一化密度不变”却不是任意经典绝热过程的必要条件。
+
+例如一维谐振子 $h=p^2/(2m)+m\omega^2q^2/2$，慢变频率时作用量 $J=E/\omega$ 近似守恒。每个轨道能量随 $\omega$ 变，系综温度也随 $\omega$ 变，故 $T/\omega$ 不变，熵不变。位置方差 $kT/(m\omega^2)$ 与动量方差 $mkT$ 都会改变，原 $q,p$ 坐标下的密度形状也变。应在随参量适当映射的作用量变量中理解占据不变，并检查相空间雅可比；不能以原密度变化推断有热交换。
+
+\subsection{配分函数、能量涨落与热容}
+外参量固定、能级不显含温度时，对 $Z=\sum_i\e^{-\beta E_i}$ 求导：
+\[
+ U=-\frac{\partial\ln Z}{\partial\beta},\qquad
+ \frac{\partial U}{\partial\beta}
+ =-\bigl(\langle E^2\rangle-\langle E\rangle^2\bigr).
+\]
+再用 $\dd\beta/\dd T=-1/(kT^2)$，得到
+\begin{equation}\label{r2ch13:eq:fluctuation}
+ \operatorname{Var}(E)=kT^2C_\lambda,\qquad
+ C_\lambda=\left(\frac{\partial U}{\partial T}\right)_\lambda.
+\end{equation}
+两次求导的内容可以展开核对：$Z_\beta=-\sum_iE_i\e^{-\beta E_i}$，而
+\[
+ \frac{\partial^2\ln Z}{\partial\beta^2}
+ =\frac{\sum_iE_i^2\e^{-\beta E_i}}Z
+  -\left(\frac{\sum_iE_i\e^{-\beta E_i}}Z\right)^2
+ =\langle E^2\rangle-\langle E\rangle^2.
+\]
+归一化分母也随温度改变，它的导数产生第二项；漏掉这一项会把二阶矩误当成方差。方差非负还给出这个正则模型的 $C_\lambda\ge0$，可用于检查求出的配分函数和热容。
+
+若内能和热容都正比于 $N$，则能量的均方根涨落正比于 $\sqrt N$，相对涨落通常按 $N^{-1/2}$ 减小。涨落的绝对量仍可随粒子数增加，减小的是它相对于平均能量的比例。这解释了宏观内能为何可当成稳定值。此式谈的是与热库交换能量的正则体系；严格孤立、总能量被约束的微正则体系，不能又赋予它同样的总能量涨落。

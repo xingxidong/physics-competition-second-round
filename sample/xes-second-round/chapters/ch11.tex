@@ -1,0 +1,27 @@
+\chapter{液体与固体的性质}\label{r2ch11:chapter}
+\input{chapters/ch11-diagrams.tex}
+\input{chapters/ch11-review-figures.tex}
+\begingroup
+\RenewDocumentEnvironment{practicebox}{m}{\refstepcounter{practice}\begin{tcolorbox}[enhanced,breakable,colback=white,colframe=RuleGray,boxrule=.5pt,arc=0mm,title={练~\thepractice\quad #1},fonttitle=\bfseries,coltitle=Ink,colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]}{\end{tcolorbox}}
+\RenewDocumentEnvironment{solution}{+b}{\par\nobreak\smallskip\begingroup\small\noindent{\bfseries\color{DeepBlue}解答}\quad #1\par\endgroup\smallskip}{}
+\ifdefined\rTwoExercisesOnly
+\tikzset{every picture/.append style={scale=.9}}
+\input{chapters/ch11-practice.tex}
+\else
+\input{chapters/ch11-guide.tex}
+\begin{definitionbox}{物性与约束共同决定响应}
+同样升温，晶格可能因振动占据增加而储能，杆也可能因支座阻止自由膨胀而产生内力。表面问题中，液滴只有一个液气界面，肥皂膜却有两个，这个几何差别直接改变功和附加压强。因而宏观响应既取决于材料参数，也取决于边界允许的变化；经典均分与量子热占据又分别对应不同温度范围。本章沿着这些具体过程建立物性关系，热量 $Q>0$ 表示系统吸热，$W_{\rm in}>0$ 表示外界输入功，采用 $\Delta U=Q+W_{\rm in}$。
+\end{definitionbox}
+\input{chapters/ch11-classical.tex}
+\input{chapters/ch11-quantum.tex}
+\input{chapters/ch11-electrons.tex}
+\input{chapters/ch11-liquids.tex}
+\input{chapters/ch11-surface.tex}
+\input{chapters/ch11-extreme.tex}
+\input{chapters/ch11-examples.tex}
+\input{chapters/ch11-practice.tex}
+\input{chapters/ch11-solutions.tex}
+\fi
+\endgroup
+
+\let\bookcaption\FullElevenOriginalCaption

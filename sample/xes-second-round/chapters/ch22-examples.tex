@@ -1,0 +1,227 @@
+\section{例题与方法}\label{r2ch22:examples}
+\begin{examplebox}{球面折射的长像距}
+\FullTwentyTwoBindNextFigure{full:c22:q:ex:01}
+\label{r2ch22:ex:01}
+空气到玻璃的球面折射，$n=1,n'=1.5,R=10\,\mathrm{cm}$。物点在顶点左方$30\,\mathrm{cm}$，小物高$y$。求像的位置、实虚、像高及两侧焦距。
+\IMfig{r2ch22:fig:e01q}{\IMSpherical{1}{1.5}{10}{-30}{1}{0}{$R=10\,\mathrm{cm},\ u=-30\,\mathrm{cm}$}}{例\ref{r2ch22:ex:01}的物、顶点与两侧介质。像坐标从同一顶点量起。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyTwoBindNextFigure{full:c22:s:ex:01}
+题设图~\ref{full:c22:q:ex:01}中，球心位于顶点右侧，因此$R>0$，物点在左侧给$u<0$。
+
+图\ref{r2ch22:fig:e01s}中折射面把入射束变为会聚束，仍须由光焦度判断具体交点：
+\[
+ \Phi=\frac{1.5-1}{10}=0.05\,\mathrm{cm^{-1}},\qquad
+ \frac{1.5}{v}+\frac1{30}=0.05.
+\]
+故$v=90\,\mathrm{cm}>0$，为玻璃中的实像，$m=90/[1.5(-30)]=-2$，像高$y'=-2y$。物方焦距$f_o=20\,\mathrm{cm}$、像方$f_i=30\,\mathrm{cm}$；两侧焦点分别在$x=-20$和$x=30\,\mathrm{cm}$。
+\IMfig{r2ch22:fig:e01s}{\IMSpherical{1}{1.5}{10}{-30}{1}{1}{$v=90\,\mathrm{cm},\quad m=-2$\\过顶点的光线仍因$n\ne n'$改变斜率}}{球面折射的解图。过顶点的光线按$n\theta=n'\theta'$折射，不能画成薄透镜的无偏折中心光线。}
+将物移到无穷远，公式给出$v=30\,\mathrm{cm}$；把像移到无穷远则$u=-20\,\mathrm{cm}$，与图中的两种焦点定义一致。
+\end{solution}
+
+\begin{examplebox}{会聚入射束对应虚物}
+\FullTwentyTwoBindNextFigure{full:c22:q:ex:02}
+\label{r2ch22:ex:02}
+空气中$f=12\,\mathrm{cm}$的薄凸透镜位于$x=0$。若移去它，入射束会聚到$(18\,\mathrm{cm},y)$。插入透镜后求像的位置与相对该虚物的横向放大率，说明是否能在屏上得到像。
+\IMfig{r2ch22:fig:e02q}{\IMSingle{12}{18}{1}{0}{$u=+18\,\mathrm{cm}$，$P$是入射束原来的会聚点}}{例\ref{r2ch22:ex:02}的虚物坐标。$P$不是透镜左方的发光源。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyTwoBindNextFigure{full:c22:s:ex:02}
+题设图~\ref{full:c22:q:ex:02}中，输入束原会聚点位于透镜右侧，必须按虚物取$u>0$。
+
+图\ref{r2ch22:fig:e02s}的入射光在透镜之前实际向右传播，其前向延长线经过$P$，所以应保留$u=+18$：
+\[
+ \frac1v-\frac1{18}=\frac1{12},\qquad
+ v=\frac{36}5=7.2\,\mathrm{cm},\qquad m=\frac v{u}=\frac25.
+\]
+像在透镜右方，为实像，可在$x=7.2\,\mathrm{cm}$用屏接收；相对于题中虚物的有向横向坐标为正立、缩小。
+\IMfig{r2ch22:fig:e02s}{\IMSingle{12}{18}{1}{1}{插镜前会聚于$P$；插镜后提前会聚于$P'$\\$m>0$只描述本级虚物到像的横向关系}}{虚物的解图。透镜右方指向$P$的虚线属于原入射线的延拓，实际出射束在$P'$交会。}
+若误把18改成正的实物距代入$1/s+1/s'=1/f$，会得到完全不同的像；错误发生在入射束的定义，而非计算末尾的实虚判定。
+\end{solution}
+
+\begin{examplebox}{同一透镜进入水中}
+\FullTwentyTwoBindNextFigure{full:c22:q:ex:03}
+\label{r2ch22:ex:03}
+玻璃薄透镜$n_L=1.5,R_1=20\,\mathrm{cm},R_2=-20\,\mathrm{cm}$，先后置于空气和$n_0=4/3$的水中。求两种焦距；浸水后物在透镜左方$120\,\mathrm{cm}$，求像的位置与放大率。
+\IMfig{r2ch22:fig:e03q}{\IMThick{0}{本题采用薄透镜极限$d\to0$\\$n_0$由1变为$4/3$，两面曲率不变}}{例\ref{r2ch22:ex:03}的曲率与介质变化。图中的厚度仅用于区分两面，计算取薄极限。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyTwoBindNextFigure{full:c22:s:ex:03}
+题设图~\ref{full:c22:q:ex:03}中，同一镜片两面曲率固定，改变的是两侧外介质的折射率。
+
+图\ref{r2ch22:fig:e03s}的焦点应按水中的相对折射率重新求。空气中$1/f_a=(1.5-1)(1/20+1/20)=1/20$，所以$f_a=20\,\mathrm{cm}$。水中
+\[
+ \frac1{f_w}=\left(\frac{1.5}{4/3}-1\right)\frac1{10}
+ =\frac1{80}\,\mathrm{cm^{-1}},\qquad f_w=80\,\mathrm{cm}.
+\]
+取$u=-120\,\mathrm{cm}$得$v=240\,\mathrm{cm}$，$m=-2$，为倒立实像。
+\IMfig{r2ch22:fig:e03s}{\IMSingle{80}{-120}{1}{1}{$f_w=80\,\mathrm{cm},\ u=-120\,\mathrm{cm},\ v=240\,\mathrm{cm}$}}{水中的成像解图。透镜两侧同为水，所以可以使用同介质的薄透镜特殊光线。}
+$n_L\to n_0$时$f$趋于无穷，系统退化为近轴同介质传播，说明此处不能只凭“双凸外形”决定成像能力。
+\end{solution}
+
+\begin{examplebox}{逐次成像与主平面给出同一个像}
+\FullTwentyTwoBindNextFigure{full:c22:q:ex:04}
+\label{r2ch22:ex:04}
+空气中两薄凸透镜$f_1=20\,\mathrm{cm},f_2=10\,\mathrm{cm}$，分别在$x=0,5\,\mathrm{cm}$。物在$x=-30\,\mathrm{cm}$。分别用逐次成像和等效主平面求最终像及放大率，并求组合焦点。
+\IMfig{r2ch22:fig:e04q}{\IMTwo{20}{10}{5}{-30}{1}{0}{$f_1=20,\ f_2=10,\ d=5$，长度统一用cm}}{例\ref{r2ch22:ex:04}的两个不同顶点。第一镜中间像可能越过第二镜。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyTwoBindNextFigure{full:c22:s:ex:04}
+题设图~\ref{full:c22:q:ex:04}中，第二镜位于第一镜原会聚点之前，截获的是会聚入射束。
+
+全程沿光传播方向取 $+x$，物像距都以各自透镜为原点的有符号坐标表示，薄透镜方程为 $1/v-1/u=1/f$、横向倍率为 $m=v/u$。图\ref{r2ch22:fig:e04s} 中第一镜的物距为 $u_1=-30\,$cm，因此
+\[
+ \frac1{v_1}-\frac1{-30}=\frac1{20}
+ \quad\Longrightarrow\quad v_1=60\ \mathrm{cm},\qquad m_1=\frac{60}{-30}=-2.
+\]
+第一镜原会使光线在全局 $x=60\,$cm 会聚，但第二镜位于 $x=5\,$cm，提前截获会聚束。对第二镜而言，虚物位于其右侧，所以 $u_2=60-5=+55\,$cm，不能误写成实物的负号。再次成像，
+\[
+ \frac1{v_2}-\frac1{55}=\frac1{10}
+ \quad\Longrightarrow\quad v_2=\frac{110}{13}\ \mathrm{cm},\qquad
+ m_2=\frac{v_2}{55}=\frac2{13}.
+\]
+末像坐标须加回第二镜的全局位置，倍率须把两个阶段相乘，因此
+\[
+ x_{P'}=5+\frac{110}{13}=\frac{175}{13}=13.4615\,\mathrm{cm},
+ \qquad m=-\frac4{13}.
+\]
+\IMfig{r2ch22:fig:e04s}{\IMTwo{20}{10}{5}{-30}{1}{1}{$x_H=4,\quad x_{H'}=3,\quad f_{\rm eq}=8\,\mathrm{cm}$\\最终倒立实像：$x_{P'}=175/13\,\mathrm{cm}$}}{两条独立近轴光线的解图。第二镜在第一镜原会聚点之前截获光束，随后提前成像。}
+再用主平面方法独立计算。取光线列矢量为 $(y,\theta)^{\mathsf T}$，空气中 $L(f)=\bigl(\begin{smallmatrix}1&0\\-1/f&1\end{smallmatrix}\bigr)$、$T(d)=\bigl(\begin{smallmatrix}1&d\\0&1\end{smallmatrix}\bigr)$。按先第一镜、再传播、最后第二镜的顺序右乘到左，
+\[
+ M=L_2T(5)L_1=
+ \begin{pmatrix}3/4&5\\-1/8&1/2\end{pmatrix}.
+\]
+其中中间乘积为 $T(5)L_1=\bigl(\begin{smallmatrix}3/4&5\\-1/20&1\end{smallmatrix}\bigr)$，再左乘 $L_2$ 得上式。设主平面分解为 $M=T(h')L(f)T(h)$，比较矩阵元有 $\Phi=-C=1/8\,\mathrm{cm^{-1}}$、$f=8\,$cm，$h=(1-D)/\Phi=4\,$cm、$h'=(1-A)/\Phi=2\,$cm。注意 $h=V_1H$，而 $h'=H'V_2$，所以主点的全局坐标分别为 $x_H=0+4=4$、$x_{H'}=5-2=3\,$cm。
+
+物距改从 $H$ 量起，$u_H=-30-4=-34\,$cm；像距从 $H'$ 量起，由 $1/v_{H'}-1/(-34)=1/8$ 得 $v_{H'}=136/13\,$cm。加回 $x_{H'}=3$ 仍得 $x_{P'}=175/13\,$cm，且 $m=v_{H'}/u_H=-4/13$，与逐次成像一致。前、后焦点分别距各自主点一个有效焦距，故 $x_F=4-8=-4$、$x_{F'}=3+8=11\,$cm。这里三个参考面——第一镜、第二镜、主平面——不能混用。
+\end{solution}
+
+\begin{examplebox}{厚度修正与后顶点焦距}
+\FullTwentyTwoBindNextFigure{full:c22:q:ex:05}
+\label{r2ch22:ex:05}
+空气中厚玻璃透镜$n=1.5,R_1=10\,\mathrm{cm},R_2=-10\,\mathrm{cm},d=3\,\mathrm{cm}$。求有效焦距、两个主点相对顶点的位置及后顶点焦距。比较忽略厚度的结果。
+\IMfig{r2ch22:fig:e05q}{\IMThick{0}{$R_1=10,\ R_2=-10,\ d=3$；长度单位cm\\前、后顶点分别为$x=0,3$}}{例\ref{r2ch22:ex:05}的厚度必须在玻璃中传播。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyTwoBindNextFigure{full:c22:s:ex:05}
+题设图~\ref{full:c22:q:ex:05}中，两个顶点间的厚度必须在玻璃中传播，不能当作空气间隔。
+
+按图\ref{r2ch22:fig:e05s}的先后顺序，$\Phi_1=\Phi_2=1/20\,\mathrm{cm^{-1}}$，约化厚度$d/n=2\,\mathrm{cm}$，故
+\[
+ M=S(1/20)T(3,1.5)S(1/20)
+  =\begin{pmatrix}9/10&2\\-19/200&9/10\end{pmatrix}.
+\]
+于是$f=200/19=10.5263\,\mathrm{cm}$，$V_1H=H'V_2=20/19\,\mathrm{cm}$。全局$x_H=20/19$、$x_{H'}=37/19\,\mathrm{cm}$，后顶点焦距
+\[
+ V_2F'=\frac A\Phi=\frac{180}{19}=9.47368\,\mathrm{cm}.
+\]
+\IMfig{r2ch22:fig:e05s}{\IMThickMeasured}{厚透镜的定量解图。用两个顶点参考面表示近轴计算，主平面另以虚线标出；有效焦距和后顶点焦距终点相同、起点不同。}
+沿图中的平行入射光线再验算一次：若前顶点高度为$h$，第一面后约化倾角为$-.05h$，在玻璃中传播3cm后高度变为$.9h$；第二面后倾角为$-.05h-.05(.9h)=-.095h$。因此从$V_2$到过轴点的距离为$-.9h/(-.095h)=180/19$cm，与后顶点焦距相符。图中$H'V_2=20/19$cm，故再加此段才得到有效焦距$200/19$cm。
+忽略厚度会给出$f_{\rm thin}=10\,\mathrm{cm}$，但这既不是本题的有效焦距，也不是后顶点焦距。把两个近似量混在同一实验拟合中，会产生方向不同的误差。
+\end{solution}
+
+\begin{examplebox}{两次清晰成像反求焦距}
+\FullTwentyTwoBindNextFigure{full:c22:q:ex:06}
+\label{r2ch22:ex:06}
+物和屏固定相距$D=100\,\mathrm{cm}$。同一薄凸透镜在两位置均可使屏上成清晰实像，两位置相距$\Delta=60\,\mathrm{cm}$。求$f$、两位置及各放大率，并说明存在两位置的条件。
+\IMfig{r2ch22:fig:e06q}{\IMChain{可移动薄透镜}{0}{$P$与$P'$固定，$s+s'=D$\\两镜位置差$\Delta=60\,\mathrm{cm}$}}{例\ref{r2ch22:ex:06}中的$s$是正的实物距，物坐标为$u=-s$。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyTwoBindNextFigure{full:c22:s:ex:06}
+题设图~\ref{full:c22:q:ex:06}中，物与屏固定，镜片位置改变同时改变正物距和正像距。
+
+图\ref{r2ch22:fig:e06s}所选一支路是$s=20$、$s'=80$。一般由$s(D-s)=fD$，得两个根
+\[
+ s_\pm=\frac{D\pm\sqrt{D^2-4Df}}2,\qquad
+ \Delta^2=D^2-4Df .
+\]
+所以$f=(10000-3600)/400=16\,\mathrm{cm}$，两镜位置距物20、80cm，对应$m=-4,-1/4$。
+\IMfig{r2ch22:fig:e06s}{\IMSingle{16}{-20}{1}{1}{一位置：$s=20,s'=80$；交换$s,s'$得到另一位置\\$D>4f$时有两个不同位置，$D=4f$时重合}}{一支Bessel成像光路。第二支将正物距、正像距互换，两次横向放大率的乘积为1。}
+$D<4f$时判别式为负，固定物屏之间没有这样的透镜位置；不能将其解释为透镜无法成虚像，而是本题要求的屏上实像不存在。
+\end{solution}
+
+\begin{examplebox}{透镜和物同时沿轴移动}
+\FullTwentyTwoBindNextFigure{full:c22:q:ex:07}
+\label{r2ch22:ex:07}
+某时刻薄凸透镜$f=10\,\mathrm{cm}$，物在透镜左方$30\,\mathrm{cm}$。物与透镜相对实验室分别以$3\,\mathrm{cm/s}$和$1\,\mathrm{cm/s}$向右运动。求该时刻像的位置、像相对透镜的速度和相对实验室的速度。
+\IMfig{r2ch22:fig:e07q}{\IMSingle{10}{-30}{1}{0}{$\dot x_P=3,\ \dot x_L=1\,\mathrm{cm/s}$\\物和镜的正方向均为实验室向右}}{例\ref{r2ch22:ex:07}的瞬时物距。速度必须区分参考系。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyTwoBindNextFigure{full:c22:s:ex:07}
+题设图~\ref{full:c22:q:ex:07}中，实验室物、镜坐标同时变化，相对物距应先作两速度之差。
+
+图\ref{r2ch22:fig:e07s}给出$v=15\,\mathrm{cm}$、$m=-1/2$。相对物坐标变化率$\dot u=3-1=2\,\mathrm{cm/s}$。因此$\dot v=m^2\dot u=0.5\,\mathrm{cm/s}$，这只是像相对透镜的向右速度。实验室像速度为
+\[
+ \dot x_{P'}=\dot x_L+\dot v=1.5\,\mathrm{cm/s}.
+\]
+\IMfig{r2ch22:fig:e07s}{\IMSingle{10}{-30}{1}{1}{$u=-30,\ v=15\,\mathrm{cm}$\\$\dot v=0.5$，$\dot x_{P'}=1.5\,\mathrm{cm/s}$}}{瞬时成像的解图。对图中的$v$求导后，还要加上镜顶点自身的速度。}
+若把物镜的共同平移速度同时加上任意常数，$\dot u$不变，$\dot v$不变，而像的实验室速度增加同一个常数，符合整体平移的检验。
+\end{solution}
+
+\begin{examplebox}{无焦系统仍能对有限点成像}
+\FullTwentyTwoBindNextFigure{full:c22:q:ex:08}
+\label{r2ch22:ex:08}
+空气中$f_1=30\,\mathrm{cm}$、$f_2=-10\,\mathrm{cm}$，间隔$d=20\,\mathrm{cm}$。证明系统无焦，求轴向平行束的直径比及角放大率；物在第一镜左方$60\,\mathrm{cm}$时，求有限像的位置与$m$。
+\IMfig{r2ch22:fig:e08q}{\IMTwo{30}{-10}{20}{-60}{1}{0}{$d=f_1+f_2=20\,\mathrm{cm}$}}{例\ref{r2ch22:ex:08}的前汇聚、后发散系统。两镜之间尚未到第一镜焦点。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyTwoBindNextFigure{full:c22:s:ex:08}
+题设图~\ref{full:c22:q:ex:08}中，后面的发散镜在第一镜原焦点之前截获光束，无焦还须检查矩阵$C$。
+
+由图\ref{r2ch22:fig:e08s}的两段外部光线，用
+\[
+ M=\begin{pmatrix}1/3&20\\0&3\end{pmatrix}
+\]
+可见$C=0$，故无焦。轴向平行束$p=0$时$y'=y/3$，直径缩小为$1/3$；小入射角变成3倍。外界相同使二者乘积为1。有限物$u=-60$时
+\[
+ v=\frac{u/3-20}{3}=-\frac{40}3\,\mathrm{cm},
+ \qquad x_{P'}=20+v=\frac{20}3\,\mathrm{cm},\qquad m=\frac13.
+\]
+\IMfig{r2ch22:fig:e08s}{\IMTwo{30}{-10}{20}{-60}{1}{1}{有限物的虚像：$v=-40/3\,\mathrm{cm}$，$m=1/3$\\无焦只指平行束仍为平行束，不排除有限共轭}}{无焦系统对有限点的解图。最终出射线的反向延长线相交于两镜之间，那里并非实际出射光已经会聚。}
+不同物距下$m$保持$1/3$，轴向位置却满足$v=u/9-20/3$；这与“系统等于单位阵”具有不同含义。
+\end{solution}
+
+\begin{examplebox}{由实测矩阵恢复光学参数}
+\FullTwentyTwoBindNextFigure{full:c22:q:ex:09}
+\label{r2ch22:ex:09}
+某空气中系统两参考面相距$20\,\mathrm{cm}$，按$(y,\theta)$写出的矩阵为
+$M=\left(\begin{smallmatrix}0.8&12\,\mathrm{cm}\\-0.03\,\mathrm{cm^{-1}}&0.8\end{smallmatrix}\right)$。
+求光焦度、主点、焦点；物在前参考面左方$40\,\mathrm{cm}$时，求像面位置与$m$，并检验该矩阵的基本可逆条件。
+\IMfig{r2ch22:fig:e09q}{\IMChain{$M=\left(\begin{smallmatrix}.8&12\\-.03&.8\end{smallmatrix}\right)$}{0}{$V_1:x=0,\ V_2:x=20\,\mathrm{cm}$\\高度示意，不预设像平面在图上所画的位置}}{例\ref{r2ch22:ex:09}固定了矩阵的两个参考面。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyTwoBindNextFigure{full:c22:s:ex:09}
+题设图~\ref{full:c22:q:ex:09}中，矩阵的前、后参考面相隔20cm，像距应从后参考面起量。
+
+图\ref{r2ch22:fig:e09s}的高度对应关系由总矩阵而非内部图形决定。$AD-BC=0.64+0.36=1$，满足基本可逆及近轴不变量要求。$\Phi=-C=0.03\,\mathrm{cm^{-1}}$，$f=100/3\,\mathrm{cm}$，
+\[
+ a=b=\frac{1-0.8}{0.03}=\frac{20}3\,\mathrm{cm}.
+\]
+故$x_H=20/3$、$x_{H'}=40/3$、$x_F=-80/3$、$x_{F'}=140/3\,\mathrm{cm}$。$u=-40$时$D-Cu=-0.4$，所以
+\[
+ m=-2.5,\qquad v=\frac{0.8(-40)-12}{-0.4}=110\,\mathrm{cm}.
+\]
+\IMfig{r2ch22:fig:e09s}{\IMChain{$B_{\rm total}=0,\quad A_{\rm total}=m$}{1}{$x_{P'}=20+110=130\,\mathrm{cm}$；倒立实像\\图只标参考面和共轭束，纵横尺寸不按比例}}{矩阵反演的解图。$v$从后参考面量，不能从第一参考面或未经计算的系统中心量。}
+在$H,H'$坐标下再代$u_H=-140/3$、$v_H=350/3$，有$1/v_H-1/u_H=3/100$，构成独立的共轭公式核对。行列式为1只是必要结构条件，不能单凭它断言任意给定曲面都能实现该矩阵。
+\end{solution}
+
+\begin{examplebox}{精确追迹怎样偏离高斯像}
+\FullTwentyTwoBindNextFigure{full:c22:q:ex:10}
+\label{r2ch22:ex:10}
+沿用例\ref{r2ch22:ex:01}的球面与轴上物点$P=(-30,0)\,\mathrm{cm}$。对孔径高度$h=1,2\,\mathrm{cm}$，用真实球面交点及矢量Snell定律求折射线与轴的交点。比较高斯像$90\,\mathrm{cm}$，并解释孔径趋于零的极限。
+\IMfig{r2ch22:fig:e10q}{\IMExactSphere{0}{$Q=(10-\sqrt{100-h^2},h)\,\mathrm{cm}$\\法线必须在真实交点处求}}{例\ref{r2ch22:ex:10}两条不同孔径高度的实际入射线。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyTwoBindNextFigure{full:c22:s:ex:10}
+题设图~\ref{full:c22:q:ex:10}中，每条孔径光线先与真实球面相交，局部法线再由交点与球心确定。
+
+图\ref{r2ch22:fig:e10s}中的两个$Q$并不在同一顶点平面。令$\vect k_i=(Q-P)/|Q-P|$，选指向玻璃内球心的单位法线$\vect N=(10-x_Q,-h)/10$，切向分量$\vect t=\vect k_i-(\vect k_i\cdot\vect N)\vect N$。满足向玻璃内传播的折射根是
+\[
+ \vect k_t=\frac{\vect t}{1.5}
+ +\sqrt{1-\frac{|\vect t|^2}{1.5^2}}\ \vect N,\qquad
+ v_{\rm exact}=x_Q-h\frac{k_{t,x}}{k_{t,y}} .
+\]
+得到$h=1$时$v_{\rm exact}=88.0806\,\mathrm{cm}$，$h=2$时为$82.7262\,\mathrm{cm}$，分别比高斯值提前约2.13\%和8.08\%。
+\IMfig{r2ch22:fig:e10s}{\IMExactSphere{1}{较高孔径的光线更早过轴，形成纵向球差\\$h=0.01\,\mathrm{cm}$时$v=89.9998\,\mathrm{cm}$}}{精确追迹的解图。实线的轴向交点不同，虚线标的是近轴极限位置，不能再把整束光称为严格点像。}
+当$h\to0$，Snell的线性项回到高斯公式，数值交点趋于90cm。单个面在某一孔径的误差不是整本理论的失效，而是模型超出线性精度；把真实交点先强置于$x_Q=0$会混入另一种近似，不能用于检验球差。
+\end{solution}

@@ -1,0 +1,203 @@
+% 可编辑TikZ：题设图保留已知条件，解答图显示实际使用的场区与过程。
+\newcommand{\FullFifteenBindNextFigure}[1]{\gdef\FullFifteenPendingLabel{#1}\xdef\FullFifteenExpectedNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullFifteenOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullFifteenOriginalCaption{#1\ifdefined\FullFifteenPendingLabel\ifnum\value{figure}=\FullFifteenExpectedNumber\relax\label{\FullFifteenPendingLabel}\fi\fi}}
+\newcommand{\FullFifteenFigure}[2]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\ifdefined\rTwoExercisesOnly\begin{tikzpicture}[font=\small,x=.82cm,y=.82cm]#1\end{tikzpicture}\else\begin{tikzpicture}[font=\small]#1\end{tikzpicture}\fi\bookcaption{#2}\end{minipage}\par\smallskip}
+\newcommand{\FullFifteenCap}[3]{\pgfmathanglebetweenpoints{\pgfpointanchor{#1}{center}}{\pgfpointanchor{#2}{center}}\let\FullFifteenCapAngle\pgfmathresult\draw(#1)--(#2);\begin{scope}[shift={($(#1)!.5!(#2)$)},rotate=\FullFifteenCapAngle]\fill[white](-.18,-.32)rectangle(.18,.32);\draw[thick](-.13,-.26)--(-.13,.26)(.13,-.26)--(.13,.26);\node[above,fill=white,inner sep=1pt]at(0,.3){$#3$};\end{scope}}
+\newcommand{\FullFifteenShell}[2]{\FullFifteenFigure{
+\fill[RuleGray,even odd rule](0,0)circle(1.8)(0,0)circle(1);\draw[thick](0,0)circle(1)(0,0)circle(1.8);\fill(0,0)circle(.04)node[above right]{$q$};\draw[guide](0,0)--(140:1)node[midway,above]{$a$};\draw[guide](0,0)--(-30:1.8)node[midway,below]{$b$};\node[right,align=left]at(2.5,.5){#1};\node at(2,-2.5){#2};
+}{中心源与同心金属壳的几何；金属部分涂灰，腔内与壳外分别求场}}
+\newcommand{\FullFifteenExOneQ}{\FullFifteenShell{初始中性\\接地后断线\\再经小孔移走$q$}{小孔只作为搬运通道，忽略其场修正}}
+\newcommand{\FullFifteenPrOneQ}{\FullFifteenShell{初始净电荷$Q$\\随后接地\\$\varphi(\infty)=0$}{内外表面电荷及球壳电势待求}}
+\newcommand{\FullFifteenPrOneS}{\FullFifteenShell{内表面$-q$\\外表面$Q+q$\\接地后外表面为零}{$Q_{\rm shell}:Q\longrightarrow -q$，$\Delta Q=-q-Q$}}
+\newcommand{\FullFifteenThreeGiven}[3]{\FullFifteenFigure{
+\foreach\x/\lab in{0/A,3/M,7/B}{\draw[line width=2pt](\x,0)--(\x,2);\node[above]at(\x,2.2){$\lab$};}\draw[<->](0,-.5)--(3,-.5)node[midway,below]{$d_1$};\draw[<->](3,-.5)--(7,-.5)node[midway,below]{$d_2$};\node at(0,3){#1};\node at(3,3){#2};\node at(7,3){#3};\draw[axis](.5,1)--(2.5,1)node[midway,above]{$+x$};
+}{三块板与两个非金属间隙；图中坐标向右，板面电荷须按各板约束分配}}
+\newcommand{\FullFifteenExTwoQ}{\FullFifteenThreeGiven{$V_A=U$}{$Q_M=Q_0$}{$V_B=0$}}
+\newcommand{\FullFifteenPrTwoQ}{\FullFifteenFigure{\foreach\x/\lab/\q in{0/A/\sigma,3/B/0,7/C/{-\sigma}}{\draw[line width=2pt](\x,0)--(\x,2);\node[above]at(\x,2.3){$\lab:\ \q$};}\draw[<->](0,-.5)--(3,-.5)node[midway,below]{$d$};\draw[<->](3,-.5)--(7,-.5)node[midway,below]{$2d$};\node at(3.5,3.2){所标为整块板的净面电荷密度，无背景场};}{三块板的名称、面密度与间距均按题设；各板两面分配尚未求出}}
+\newcommand{\FullFifteenPrTwoS}{\FullFifteenFigure{
+\foreach\x/\lab/\ql/\qr in{0/A/0/\sigma,3/B/{-\sigma}/\sigma,7/C/{-\sigma}/0}{\fill[RuleGray](\x-.14,0)rectangle(\x+.14,2);\node[above]at(\x,2.6){$\lab$};\node[left]at(\x-.22,1){$\ql$};\node[right]at(\x+.22,1){$\qr$};}\draw[vector](.9,.3)--(2.1,.3);\draw[vector](4.2,.3)--(5.8,.3);\node at(3.5,-.7){两个间隙$E_x=\sigma/\varepsilon_0$；外侧为零};
+}{六个面依次分配电荷；中板的两面相抵，但两个间隙都有电场}}
+\newcommand{\FullFifteenSphereQ}[1]{\FullFifteenFigure{
+\filldraw[fill=RuleGray](0,0)circle(1.2);\fill(0,0)circle(.04)node[below]{$O$};\draw[guide](0,0)--(4.3,0);\fill(4,0)circle(.05)node[above]{$q$};\draw[<->](0,-.55)--(4,-.55)node[midway,below]{$d>a$};\draw[guide](0,0)--(130:1.2)node[midway,left]{$a$};\node[right,align=left]at(5,.3){#1};
+}{点电荷位于球外；真实金属的电势或总电荷条件决定辅助球心像}}
+\newcommand{\FullFifteenExThreeQ}{\FullFifteenSphereQ{情形一：接地\\情形二：孤立中性}}
+\newcommand{\FullFifteenPrTenQ}{\FullFifteenSphereQ{恒定电势$V$\\$d_1\longrightarrow d_2$}}
+\newcommand{\FullFifteenSphereImageS}[1]{\FullFifteenFigure{
+\draw[thick](0,0)circle(1.4);\fill(0,0)circle(.04)node[below]{$q_c$};\fill(.7,0)circle(.04)node[above]{$-qa/d$};\fill(2.8,0)circle(.04)node[above]{$q$};\draw[guide](0,0)--(3.9,0);\draw[<->](.7,-.6)--(2.8,-.6)node[midway,below]{$d-a^2/d$};\node[right,align=left]at(4.5,.4){反演像位置$a^2/d$\\#1};\node at(1.5,-2.2){球外场由真实电荷和两个辅助像给出};
+}{反演像负责消去球面角向变化；球心像用来满足真实球的附加约束}}
+\newcommand{\FullFifteenExThreeS}{\FullFifteenSphereImageS{接地$q_c=0$\\中性$q_c=qa/d$}}
+\newcommand{\FullFifteenPrTenS}{\FullFifteenSphereImageS{恒压$q_c=aV/k_{\rm e}$\\真实球总量$Q_s=q_c-qa/d$}}
+\newcommand{\FullFifteenCornerQ}{\FullFifteenFigure{
+\fill[RuleGray](-.25,-.25)rectangle(5,0);\fill[RuleGray](-.25,0)rectangle(0,3.5);\draw[axis](0,0)--(5,0)node[right]{$x$};\draw[axis](0,0)--(0,3.5)node[above]{$y$};\fill(3,2)circle(.05)node[above right]{$q:(a,b,0)$};\draw[guide](3,0)--(3,2)--(0,2);\node[below]at(3,0){$a$};\node[left]at(0,2){$b$};\node[right,align=left]at(5.5,1.5){两边界均接地\\求解域$x>0,y>0$};
+}{真实电荷只在第一象限；域外辅助像的位置和电量由零势边界推定}}
+\newcommand{\FullFifteenQuadQ}{\FullFifteenFigure{
+\filldraw[fill=RuleGray](0,0)circle(1.4);\draw[axis](-2,0)--(2.3,0)node[right]{$s$};\draw[axis](0,-1.8)--(0,2.2)node[above]{$z$};\draw[guide](0,0)--(140:1.4)node[left]{$a$};\node[right,align=left]at(3.2,.4){球接地\\$\varphi_{\rm ext}=Ar^2P_2(\cos\theta)$\\场源在研究区域外};
+}{给定外场具有四极角结构；球面感应项必须保留相同的角函数}}
+\newcommand{\FullFifteenQuadS}{\FullFifteenFigure{
+\draw[thick](0,0)circle(1.4);\foreach\a in{45,65,90,115,135,225,245,270,295,315}{\node at(\a:1.63){$-$};}\foreach\a in{-25,0,25,155,180,205}{\node at(\a:1.63){$+$};}\draw[axis](0,-2)--(0,2.2)node[above]{$z$};\node[right,align=left]at(3,.4){以$A>0$为例\\$\sigma=-5\varepsilon_0AaP_2(\cos\theta)$\\两极与赤道符号相反};\node at(2,-2.7){$\int_{-1}^{1}P_2(u)\,\dd u=0$，故总感应电荷为零};
+}{四极表面电荷的正负区域；分界由$P_2=0$决定，符号图不表示等密度}}
+\newcommand{\FullFifteenInterfaceGiven}[3]{\FullFifteenFigure{
+\fill[PaleBlue](-3,-1.5)rectangle(3,0);\draw[thick](-3,0)--(3,0);\draw[axis](-2.5,-1)--(-2.5,2)node[above]{$z$};\node[right]at(3,.8){#1};\node[right]at(3,-.8){#2};#3
+}{同一竖直坐标跨越界面；介电常数和自由面电荷分别参与两类边界条件}}
+\newcommand{\FullFifteenExSixQ}{\FullFifteenInterfaceGiven{$\varepsilon_1$}{$\varepsilon_2$}{\fill(0,1.5)circle(.05)node[right]{$q$};\draw[<->](-.5,0)--(-.5,1.5)node[midway,left]{$h$};\node at(0,-2){$\sigma_f=0$};}}
+\newcommand{\FullFifteenPrFiveQ}{\FullFifteenInterfaceGiven{$\varepsilon_2$}{$\varepsilon_1$}{\node at(.2,-.7){$\vect E_1=E_t\uvec x+E_n\uvec z$};\node at(.2,.35){$\sigma_f$给定};}}
+\newcommand{\FullFifteenPrFiveS}{\FullFifteenInterfaceGiven{$\varepsilon_2$}{$\varepsilon_1$}{\draw[vector](0,-1.1)--(1.4,-1.1)node[right]{$E_t$};\draw[vector](0,1)--(1.4,1)node[right]{$E_t$};\draw[vector](0,-.9)--(0,-.2)node[left]{$\vect n_1$};\draw[vector](0,.9)--(0,.2)node[left]{$\vect n_2$};\node at(0,-2.2){$\sigma_b=P_{1z}-P_{2z}$；$D_{2z}-D_{1z}=\sigma_f$};}}
+\newcommand{\FullFifteenMediaSphere}[1]{\FullFifteenFigure{
+\fill[PaleBlue](-2.5,-1.8)rectangle(2.5,1.8);\filldraw[fill=PaleGold](0,0)circle(1.2);\node at(0,0){$\varepsilon_s$};\node at(-1.8,-1.4){$\varepsilon_m$};\foreach\x in{-2,0,2}{\draw[vector](\x,2.2)--(\x,3.1);}\node[right]at(2.3,2.5){$E_0\uvec z$};\draw[guide](0,0)--(-45:1.2)node[right]{$a$};\node[right,align=left]at(3.4,.3){#1};
+}{球体与背景介质各自均匀；极轴沿远处电场，界面没有自由面电荷}}
+\newcommand{\FullFifteenExSevenQ}{\FullFifteenMediaSphere{求球内场\\与等效偶极矩}}
+\newcommand{\FullFifteenExSevenS}{\FullFifteenMediaSphere{$E_{\rm in}=A$\\$E_{{\rm out},r}(a)=(E_0+2B/a^3)\cos\theta$\\$\varepsilon_s A=\varepsilon_m(E_0+2B/a^3)$}}
+\newcommand{\FullFifteenTwoLayers}[1]{\FullFifteenFigure{
+\fill[PaleBlue](0,1.5)rectangle(3,3);\fill[PaleGold](0,0)rectangle(3,1.5);\draw[line width=2pt](-.2,0)--(6.2,0)(-.2,3)--(6.2,3);\draw[guide](3,0)--(3,3);\node at(1.5,2.2){$2\varepsilon_0,d/2$};\node at(1.5,.7){$4\varepsilon_0,d/2$};\node at(4.5,1.5){真空};\node[above]at(3,3.5){两支路各占面积$S/2$，电压$U$};#1
+}{厚度方向的两层串联，面积方向的两支路并联；两支路共享电压}}
+\newcommand{\FullFifteenExEightQ}{\FullFifteenTwoLayers{}}
+\newcommand{\FullFifteenExEightS}{\FullFifteenTwoLayers{\draw[vector](2.7,2.8)--(2.7,1.8);\draw[vector](2.7,1.2)--(2.7,.7);\node[right,align=left]at(7,1.5){$D_s=8\varepsilon_0U/(3d)$\\$D_v=\varepsilon_0U/d$};}}
+\newcommand{\FullFifteenInsertS}{\FullFifteenFigure{
+\node[draw,align=center](a)at(0,0){恒压源\\$U^2\Delta C$};\node[draw,align=center](b)at(5,1.1){场能增加\\$U^2\Delta C/2$};\node[draw,align=center](c)at(5,-1.1){机械功\\$U^2\Delta C/2$};\draw[vector](a)--(b);\draw[vector](a)--(c);\node at(2.5,-2.4){$\Delta C=C'(x_2-x_1)>0$，介质沿$+x$插入};
+}{恒压插入过程的功与能量；源功的一半增加储能，另一半转为机械功}}
+\newcommand{\FullFifteenBridgeBody}{\coordinate(A)at(0,0);\coordinate(X)at(3,1.8);\coordinate(Y)at(3,-1.8);\coordinate(B)at(6,0);\FullFifteenCap{A}{X}{C}\FullFifteenCap{X}{B}{2C}\FullFifteenCap{A}{Y}{2C}\FullFifteenCap{Y}{B}{C}\FullFifteenCap{X}{Y}{C}\foreach\p in{A,X,Y,B}{\fill(\p)circle(.04)node[above right]{$\p$};}\node[left]at(A){$U$};\node[right]at(B){$0$};}
+\newcommand{\FullFifteenBridgeQ}{\FullFifteenFigure{\FullFifteenBridgeBody\node at(3,2.9){$Q_X=Q_0$};\node at(3,-2.8){$Q_Y=0$};}{五个电容分别画出两片极板；交叉支路连接两个独立的孤立节点}}
+\newcommand{\FullFifteenBridgeS}{\FullFifteenFigure{\FullFifteenBridgeBody\node[align=center]at(3,3){$4V_X-V_Y=U+Q_0/C$};\node at(3,-3){$-V_X+4V_Y=2U$};}{每条支路在节点一侧贡献$c_{ij}(V_i-V_j)$；两孤立节点分别保留净电荷}}
+\newcommand{\FullFifteenReciprocal}[1]{\FullFifteenFigure{
+\foreach\x/\vone/\vtwo/\lab in{0/1/0/甲,6/0/1/乙}{\begin{scope}[xshift=\x cm]\filldraw[fill=RuleGray](0,0)ellipse(.7 and 1);\filldraw[fill=RuleGray](2.3,0)ellipse(.7 and 1);\node at(0,0){$V_1=\vone$};\node at(2.3,0){$V_2=\vtwo$};\node at(1.1,-1.6){状态\lab};\end{scope}}\node at(4.1,2){#1};
+}{同一几何取两组独立的单位电势状态；交换源和观察势得到互易关系}}
+\newcommand{\FullFifteenExElevenQ}{\FullFifteenReciprocal{$Q_i=\sum_j C_{ij}V_j$，几何相同}}
+\newcommand{\FullFifteenExElevenS}{\FullFifteenReciprocal{$Q_2^{\text{甲}}=C_{21}$，$Q_1^{\text{乙}}=C_{12}$}}
+\newcommand{\FullFifteenOrientQ}{\FullFifteenFigure{
+\draw[line width=2pt](-2,-1)--(2,-1)(-2,2.5)--(2,2.5);\draw[vector](0,.4)--(.7,1.5)node[right]{$\vect p_0$};\draw[vector](0,0)--(0,1.7)node[left]{$\vect E$};\draw(0,.8)arc(90:57:.8)node[above right]{$\theta$};\node[right,align=left]at(3,.7){稀薄极性气体\\数密度$n$固定\\温度$T$，板间距$d$};\node at(0,-1.8){弱场$p_0E\ll k_{\rm B}T$};
+}{电场偏好与场同向的分子取向，升温改变角向玻尔兹曼权重}}
+\newcommand{\FullFifteenOrientS}{\FullFifteenFigure{
+\begin{axis}[width=10cm,height=4.5cm,axis lines=left,xmin=20,xmax=100,ymin=.94,ymax=1.065,xlabel={$T/A$},ylabel={归一化电容或电压},legend style={draw=none,at={(.5,1.3)},anchor=south}]
+\addplot[Blue,thick,domain=20:100]{1+1/x};\addlegendentry{$C/C_v=1+A/T$}
+\addplot[Ink,thick,dashed,domain=20:100]{x/(x+1)};\addlegendentry{$U/(Q/C_v)=T/(T+A)$}
+\end{axis}
+}{弱场稀薄模型中的温度响应；曲线只比较模型趋势，低温延伸须满足适用条件}}
+\newcommand{\FullFifteenRadialLayers}[2]{\FullFifteenFigure{
+\fill[PaleBlue,even odd rule](0,0)circle(2)(0,0)circle(.7);\fill[PaleGold,even odd rule](0,0)circle(1.3)(0,0)circle(.7);\draw[thick](0,0)circle(.7)(0,0)circle(1.3)(0,0)circle(2);\node at(0,0){$Q$};\draw[guide](0,0)--(140:.7)node[left]{$a$};\draw[guide](0,0)--(45:1.3)node[above right]{$c$};\draw[guide](0,0)--(-30:2)node[right]{$b$};\node[right,align=left]at(3,.4){#1};#2
+}{球形高斯面穿过介质；导体半径与材料界面须分别标记}}
+\newcommand{\FullFifteenPrThreeQ}{\FullFifteenRadialLayers{内层$\varepsilon_1$\\外层$\varepsilon_2$\\界面无自由电荷}{}}
+\newcommand{\FullFifteenPrThreeS}{\FullFifteenRadialLayers{$4\pi r^2D_r=Q$\\$\sigma_b(c)=P_{1r}-P_{2r}$}{\draw[vector](1.3,0)--(1.8,0)node[above]{$\vect n_1$};\draw[vector](0,1.3)--(0,.8)node[left]{$\vect n_2$};}}
+\newcommand{\FullFifteenMetalSlab}[1]{\FullFifteenFigure{
+\draw[line width=2pt](0,0)--(6,0)(0,3)--(6,3);\filldraw[fill=RuleGray](0,.9)rectangle(6,2);\node at(3,1.45){中性金属片};\draw[<->](6.5,0)--(6.5,.9)node[midway,right]{$d_2$};\draw[<->](6.5,.9)--(6.5,2)node[midway,right]{$t$};\draw[<->](6.5,2)--(6.5,3)node[midway,right]{$d_1$};#1
+}{电势降只发生在金属片两侧的真空间隙；片内静电场为零}}
+\newcommand{\FullFifteenPrFourQ}{\FullFifteenMetalSlab{\node at(3,3.8){$d_1+d_2=d-t$，正对面积$S$};}}
+\newcommand{\FullFifteenPrFourS}{\FullFifteenMetalSlab{\draw[vector](2,2.8)--(2,2.15)node[right]{$E$};\draw[vector](2,.75)--(2,.1)node[right]{$E$};\draw[vector](4,2)--(4,2.65)node[right]{$p_s$};\draw[vector](4,.9)--(4,.25)node[right]{$p_s$};\node at(3,-.7){同强度间隙场产生大小相等、方向相反的电压力};}}
+\newcommand{\FullFifteenNonlinearQ}{\FullFifteenFigure{
+\begin{axis}[width=9cm,height=4.5cm,axis lines=left,xmin=0,xmax=1.35,ymin=0,ymax=3.7,xlabel={$E/\sqrt{\varepsilon/\beta}$},ylabel={$D/[\varepsilon\sqrt{\varepsilon/\beta}]$}]
+\addplot[Blue,thick,domain=0:1.3]{x+x^3};\node at(axis cs:.55,2.7){$D=\varepsilon E+\beta E^3$};\end{axis}
+}{给定的非线性本构曲线；平板中$E=U/d$、$Q=SD$，充电路径需按曲线积分}}
+\newcommand{\FullFifteenNonlinearS}{\FullFifteenFigure{
+\draw[axis](0,0)--(5,0)node[right]{$D$};\draw[axis](0,0)--(0,3)node[above]{$E$};\fill[PaleBlue](0,0)--plot[domain=0:1,samples=70]({2*(\x+\x^3)},{2.3*\x})--(4,0)--cycle;\draw[Blue,thick,domain=0:1,samples=70]plot({2*(\x+\x^3)},{2.3*\x});\draw[guide](4,0)--(4,2.3)--(0,2.3);\node[below]at(4,0){$D_f$};\node[left]at(0,2.3){$E_f$};\node at(2.4,.65){$w=\int_0^{D_f}E\,\dd D$};\node at(2.4,3.5){曲线下面积为可逆能量密度};
+}{能量积分以$D$为横坐标；非直线充电曲线不能直接用三角形面积$E_fD_f/2$代替}}
+\newcommand{\FullFifteenLangevinQ}{\FullFifteenFigure{
+\foreach\x/\a in{0/20,2/55,4/105,6/155}{\draw[vector](\x,0)--++(\a:1.2);}\draw[vector](8,0)--(8,1.5)node[above]{$\vect E$};\node at(3.7,-.8){各分子$|\vect p|=p_0$，取向按$\e^{x\cos\theta}$加权};\node at(3.7,2.2){$x=p_0E/(k_{\rm B}T)$，比较小$x$与$x=3$};
+}{刚性偶极只改变取向；平均轴向投影受$p_0$限制}}
+\newcommand{\FullFifteenLangevinS}{\FullFifteenFigure{
+\begin{axis}[width=10cm,height=4.5cm,axis lines=left,xmin=0,xmax=5,ymin=0,ymax=1.7,xlabel={$x$},ylabel={$\langle p_z\rangle/p_0$}]
+\addplot[Blue,thick]coordinates{(0.0000000,0.0000000)(0.0500000,0.0166639)(0.1000000,0.0333111)(0.1500000,0.0499252)(0.2000000,0.0664896)(0.2500000,0.0829882)(0.3000000,0.0994051)(0.3500000,0.1157249)(0.4000000,0.1319324)(0.4500000,0.1480133)(0.5000000,0.1639534)(0.5500000,0.1797395)(0.6000000,0.1953589)(0.6500000,0.2107995)(0.7000000,0.2260502)(0.7500000,0.2411005)(0.8000000,0.2559407)(0.8500000,0.2705619)(0.9000000,0.2849561)(0.9500000,0.2991161)(1.0000000,0.3130353)(1.0500000,0.3267082)(1.1000000,0.3401299)(1.1500000,0.3532963)(1.2000000,0.3662042)(1.2500000,0.3788510)(1.3000000,0.3912347)(1.3500000,0.4033543)(1.4000000,0.4152090)(1.4500000,0.4267989)(1.5000000,0.4381247)(1.5500000,0.4491874)(1.6000000,0.4599887)(1.6500000,0.4705307)(1.7000000,0.4808157)(1.7500000,0.4908467)(1.8000000,0.5006270)(1.8500000,0.5101600)(1.9000000,0.5194496)(1.9500000,0.5284997)(2.0000000,0.5373147)(2.0500000,0.5458990)(2.1000000,0.5542573)(2.1500000,0.5623941)(2.2000000,0.5703144)(2.2500000,0.5780231)(2.3000000,0.5855252)(2.3500000,0.5928256)(2.4000000,0.5999294)(2.4500000,0.6068416)(2.5000000,0.6135673)(2.5500000,0.6201114)(2.6000000,0.6264789)(2.6500000,0.6326748)(2.7000000,0.6387038)(2.7500000,0.6445707)(2.8000000,0.6502803)(2.8500000,0.6558372)(2.9000000,0.6612459)(2.9500000,0.6665109)(3.0000000,0.6716365)(3.0500000,0.6766270)(3.1000000,0.6814865)(3.1500000,0.6862190)(3.2000000,0.6908286)(3.2500000,0.6953191)(3.3000000,0.6996941)(3.3500000,0.7039574)(3.4000000,0.7081124)(3.4500000,0.7121625)(3.5000000,0.7161111)(3.5500000,0.7199614)(3.6000000,0.7237165)(3.6500000,0.7273794)(3.7000000,0.7309530)(3.7500000,0.7344401)(3.8000000,0.7378435)(3.8500000,0.7411658)(3.9000000,0.7444095)(3.9500000,0.7475772)(4.0000000,0.7506712)(4.0500000,0.7536937)(4.1000000,0.7566470)(4.1500000,0.7595333)(4.2000000,0.7623546)(4.2500000,0.7651129)(4.3000000,0.7678101)(4.3500000,0.7704482)(4.4000000,0.7730288)(4.4500000,0.7755537)(4.5000000,0.7780246)(4.5500000,0.7804431)(4.6000000,0.7828108)(4.6500000,0.7851291)(4.7000000,0.7873995)(4.7500000,0.7896234)(4.8000000,0.7918021)(4.8500000,0.7939370)(4.9000000,0.7960293)(4.9500000,0.7980802)(5.0000000,0.8000908)};\addplot[Ink,dashed,domain=0:5]{x/3};\addplot[only marks,mark=*]coordinates{(3,.671636)(3,1)};\draw[dotted](axis cs:3,0)--(axis cs:3,1.1);\draw[thin](axis cs:3,1)--(axis cs:3.55,1.25);\node[anchor=west]at(axis cs:3.55,1.25){线性$1$};\draw[thin](axis cs:3,.671636)--(axis cs:3.4,.32);\node[anchor=west]at(axis cs:3.4,.32){精确$0.671636$};\end{axis}
+}{在相同$x=3$处比较两条曲线；弱场切线在此已明显高估平均投影}}
+\newcommand{\FullFifteenBalls}[2]{\FullFifteenFigure{
+\draw[thick](0,0)circle(.9);\draw[thick](5,0)circle(1.3);\node at(0,0){#1};\node at(5,0){#2};\draw[guide](0,0)--(130:.9)node[left]{$a$};\draw[guide](5,0)--++(45:1.3)node[right]{$b$};\draw[guide](.9,0)--(3,.8)--(3.7,0);\node at(2.5,1.4){细导线};\node at(2.5,-2){两球距离远大于$a,b$，忽略相互感应};
+}{远隔两球共享连通后的电势，总电荷在两球与导线的组合中守恒}}
+\newcommand{\FullFifteenPrEightQ}{\FullFifteenBalls{$Q$}{$0$}}
+\newcommand{\FullFifteenPrEightS}{\FullFifteenBalls{$\dfrac{aQ}{a+b}$}{$\dfrac{bQ}{a+b}$}}
+\newcommand{\FullFifteenPlaneGiven}{\FullFifteenFigure{
+\fill[RuleGray](-3,-.35)rectangle(3,0);\draw[thick](-3,0)--(3,0);\fill(0,1.5)circle(.05)node[right]{$q>0,m$};\draw[<->](-.6,0)--(-.6,1.5)node[midway,left]{$h$};\draw[vector](3.5,.6)--(3.5,2)node[above]{$E_0\uvec z$};\node at(0,-1){导体接地，忽略重力};
+}{上半空间的匀强外场与点电荷场叠加；平面电势始终为零}}
+\newcommand{\FullFifteenPlaneForceS}{\FullFifteenFigure{
+\draw[thick](-2,0)--(2,0);\fill(0,1.4)circle(.05)node[left]{$q$};\fill(0,-1.4)circle(.05)node[left]{$-q$};\draw[guide](0,-1.4)--(0,1.4);\draw[vector](.4,1.4)--(.4,2.3)node[right]{$qE_0$};\draw[vector](1,1.4)--(1,.45)node[right]{$k_{\rm e}q^2/(4h^2)$};\node[right,align=left]at(3,.4){$h=h_0+\xi$\\$F_z'(h_0)>0$\\上偏后净力向上};
+}{在同一高度叠加外场力与镜像吸引；吸引随高度减弱，导致不稳定平衡}}
+\newcommand{\FullFifteenTwoCavities}[1]{\FullFifteenFigure{
+\filldraw[fill=RuleGray](0,0)circle(2);\filldraw[fill=white](-.8,.3)circle(.65);\filldraw[fill=white](.8,-.4)circle(.55);\fill(-.8,.3)circle(.04)node[right]{$q_1$};\fill(.8,-.4)circle(.04)node[right]{$q_2$};\fill(4.8,0)circle(.04)node[above]{$q_3$};\draw[<->](0,-2.6)--(4.8,-2.6)node[midway,below]{$d$};\draw[guide](0,0)--(125:2)node[left]{$R$};\node[right,align=left]at(5.5,.1){#1};
+}{两个腔心各有点电荷；外球面与两个内腔属于同一块连通金属}}
+\newcommand{\FullFifteenPrElevenQ}{\FullFifteenTwoCavities{导体整体中性\\各源固定}}
+\newcommand{\FullFifteenPrElevenS}{\FullFifteenTwoCavities{腔壁分别$-q_1,-q_2$\\外表面$Q_o=q_1+q_2$\\两腔心受力均为零}}
+\newcommand{\FullFifteenGroundRadius}[1]{\FullFifteenFigure{
+\filldraw[fill=RuleGray](0,0)circle(.7);\node at(0,0){$Q$};\draw[thick](0,0)circle(2.2);\draw[guide](0,0)circle(1.7);\draw[guide](0,0)--(140:.7)node[left]{$a$};\draw[guide](0,0)--(40:2.2)node[right]{$b_1$};\draw[guide](0,0)--(-30:1.7)node[right]{$b_2$};\node[right,align=left]at(3.5,.5){外壳始终接地\\内球电荷固定\\#1};
+}{外壳内边界由$b_1$收缩到$b_2$；阴影内球电荷固定，外侧场为零}}
+\newcommand{\FullFifteenPrTwelveQ}{\FullFifteenGroundRadius{外力功与场功须取反号}}
+\newcommand{\FullFifteenPrTwelveS}{\FullFifteenGroundRadius{内壁压力指向球心}\par\nobreak\smallskip\FullFifteenFigure{\draw[thick](0,0)circle(1.2);\foreach\a in{0,60,120,180,240,300}{\draw[vector](\a:1.2)--(\a:.7);}\node[right]at(2,0){$F_b=-k_{\rm e}Q^2/(2b^2)$};}{积分用广义半径力；各处向内压力随半径减小做正功}}
+\newcommand{\FullFifteenAntiParallelQ}{\FullFifteenFigure{
+\foreach\x/\c/\u in{0/C_1/U_1,5/C_2/U_2}{\coordinate(a)at(\x,0);\coordinate(b)at(\x+2,0);\FullFifteenCap{a}{b}{\c}\node[above]at(\x,.4){$+$};\node[above]at(\x+2,.4){$-$};\node at(\x+1,-.8){$\u>0$};}\draw[guide](0,0)--(0,1.6)--(7,1.6)--(7,0);\draw[guide](2,0)--(2,-1.7)--(5,-1.7)--(5,0);\node[above]at(3.5,1.6){将这两端接成$A$};\node[below]at(3.5,-1.7){另两端接成$B$};
+}{断源后将两只电容反向连接；相接的是原来正负不同的两个端点}}
+\newcommand{\FullFifteenAntiParallelS}{\FullFifteenFigure{
+\node[draw,align=center](a)at(0,0){节点$A$\\$C_1U_1-C_2U_2$};\node[draw,align=center](b)at(6,0){末态同电压$U_f$\\$(C_1+C_2)U_f$};\draw[vector](a)--(b)node[midway,above]{净电荷守恒};\node at(3,-1.6){放热$H=\dfrac{C_1C_2}{2(C_1+C_2)}(U_1+U_2)^2$};
+}{合并节点的有向电荷决定末电压；两个初始电压相加决定充放电损失}}
+\newcommand{\FullFifteenSpringQ}{\FullFifteenFigure{
+\draw[line width=2pt](0,0)--(0,2.5)(3,0)--(3,2.5);\draw[guide](4.5,0)--(4.5,2.5);\draw[ground](7,0)--(7,2.5);\draw[decorate,decoration={coil,aspect=.5,segment length=5pt}](3,1.3)--(7,1.3);\draw[<->](0,-.5)--(4.5,-.5)node[midway,below]{$d_0$};\draw[vector](4.5,3)--(3,3)node[midway,above]{$x$};\node at(1.5,1.2){$U$固定};\node at(5,2.5){$k$};\node at(3.5,-1.3){右板向左位移$x$，剩余间距$d_0-x$};
+}{电压源始终连接；弹簧由右侧支架拉住可动极板，内移使电容增大}}
+\newcommand{\FullFifteenSpringS}{\FullFifteenFigure{
+\begin{axis}[width=9cm,height=4.5cm,axis lines=left,xmin=0,xmax=1,ymin=0,ymax=.17,xlabel={$x/d_0$},ylabel={$\varepsilon_0SU^2/(2kd_0^3)$}]
+\addplot[Blue,thick,domain=0:1]{x*(1-x)^2};\addplot[only marks]coordinates{(.333333,.148148)};\draw[guide](axis cs:.333333,0)--(axis cs:.333333,.148148);\node at(axis cs:.19,.07){稳定};\node at(axis cs:.72,.09){不稳定};\end{axis}
+}{平衡电压平方随位移先增后减；极大值处两根合并，稳定区止于$x=d_0/3$}}
+\newcommand{\FullFifteenSeries}[1]{\FullFifteenFigure{
+\coordinate(A)at(0,0);\coordinate(M)at(3.5,0);\coordinate(B)at(7,0);\FullFifteenCap{A}{M}{C_1}\FullFifteenCap{M}{B}{C_2}\fill(M)circle(.05)node[above]{$M,Q_0$};\node[left]at(A){$U$};\node[right]at(B){$0$};\node at(3.5,-1.2){#1};
+}{中间金属节点的两面属于同一导体，净电荷是两份支路电荷之和}}
+\newcommand{\FullFifteenPrFifteenQ}{\FullFifteenSeries{中节点孤立，两外端电势固定}}
+\newcommand{\FullFifteenPrFifteenS}{\FullFifteenSeries{$C_1(V_M-U)+C_2V_M=Q_0$}}
+\newcommand{\FullFifteenRadialQ}{\FullFifteenFigure{\fill[PaleBlue,even odd rule](0,0)circle(2)(0,0)circle(.8);\draw[thick](0,0)circle(.8)(0,0)circle(2);\draw[guide](0,0)--(140:.8)node[left]{$a$};\draw[guide](0,0)--(-30:2)node[right]{$b$};\node at(0,0){$Q$};\node[right,align=left]at(3,.4){整个介质层$a<r<b$\\$\varepsilon(r)=\varepsilon_0b/r$\\内球$Q$，外球$-Q$};}{介电常数在球层内连续变化，没有额外的中间材料分界}}
+\newcommand{\FullFifteenElectret}[1]{\FullFifteenFigure{
+\fill[PaleBlue](-2,0)rectangle(2,2.5);\draw[line width=2pt](-2.2,0)--(2.2,0)(-2.2,2.5)--(2.2,2.5);\draw[vector](0,.6)--(0,1.8)node[right]{$P_0\uvec z$};\draw[<->](2.7,0)--(2.7,2.5)node[midway,right]{$d$};\node[left]at(-2.2,0){$z=0$};\node[left]at(-2.2,2.5){$z=d$};\node[right,align=left]at(4,1.2){#1};
+}{固定永久极化与线性诱导极化共存；电极是否短接决定自由电荷约束}}
+\newcommand{\FullFifteenPrSeventeenQ}{\FullFifteenElectret{比较短接与开路\\$P=P_0+\varepsilon_0\chi_eE$}}
+\newcommand{\FullFifteenPrSeventeenS}{\FullFifteenElectret{短接：$E_z=0,D_z=P_0$\\开路中性：$D_z=0$\\$E_z=-P_0/\varepsilon$}}
+\newcommand{\FullFifteenBipolarQ}{\FullFifteenFigure{
+\begin{scope}\fill(1,0)circle(.05)node[above]{$+\lambda$};\fill(-1,0)circle(.05)node[above]{$-\lambda$};\draw[axis](-1.8,-.4)--(2,-.4)node[right]{$x$};\node[below]at(-1,-.4){$-c$};\node[below]at(1,-.4){$c$};\node at(0,-2){辅助线电荷截面};\end{scope}
+\begin{scope}[xshift=5.8cm]\draw[thick](-1.3,0)circle(.7)(1.4,0)circle(1);\draw[guide](-1.3,0)--(1.4,0);\node at(0,-1.5){$d>a+b$};\node at(0,1.8){外离};\end{scope}
+\begin{scope}[xshift=11.3cm]\draw[thick](0,0)circle(1.5)(.6,0)circle(.6);\draw[guide](0,0)--(.6,0);\node at(0,-2){$b>a+d$};\node at(0,1.8){内含};\end{scope}
+}{辅助源间距为$2c$；真实导体的半径$a,b$和圆心距$d$在两种几何下分别满足约束}}
+\newcommand{\FullFifteenBipolarS}{\ChFifteenBipolar}
+\newcommand{\FullFifteenBipolarForceS}{\FullFifteenFigure{
+\draw[thick](-2,0)circle(.7)(1,0)circle(.9);\draw[vector](-2,0)--(-.9,0);\draw[vector](1,0)--(-.1,0);\node at(-.5,-1.5){外离：$F_d<0$，间距缩小};\begin{scope}[xshift=6.5cm]\draw[thick](0,0)circle(1.5)(.5,0)circle(.6);\draw[vector](.5,0)--(1.35,0);\node at(0,-2){内含：$F_d>0$，偏心增大};\end{scope}
+}{固定相反线电荷时均趋向较近异号表面；两种几何的广义坐标$d$变化方向不同}}
+\newcommand{\FullFifteenBubble}[1]{\FullFifteenFigure{
+\draw[thick](0,0)circle(1.3);\draw[guide](0,0)circle(1.65);\draw[guide](0,0)--(135:1.3)node[left]{$R$};\draw[vector](1.3,0)--(1.65,0)node[right]{$\xi$};\node[right,align=left]at(3,1){膜总质量$4\pi R^2\mu$固定\\$p_gV^\nu$恒定\\#1};\node at(0,-2.2){内外两个界面，各有张力系数$\gamma_s$};
+}{虚线为径向微扰后的球面；气体压强、表面张力和电压力共同决定恢复力}}
+\newcommand{\FullFifteenBubbleQ}{\FullFifteenBubble{平衡时内外压强均为$p$}}
+\newcommand{\FullFifteenBubbleS}{\FullFifteenBubble{$p_g=p(R/r)^{3\nu}$\\向内张力压强$4\gamma_s/r$\\向外电压力$Q^2/(32\pi^2\varepsilon_0r^4)$}}
+\newcommand{\FullFifteenDipoleSphereS}{\FullFifteenFigure{
+\draw[thick](0,0)circle(1.1);\draw[guide](0,0)--(4,0);\fill(3.5,0)circle(.04);\draw[vector](3.5,0)--(4.5,1.1)node[right]{$\vect p$};\draw[component](3.5,0)--(5,0)node[right]{$\uvec n$};\draw[component](3.5,0)--(3.5,1.5)node[above]{$\uvec t$};\draw[vector](3.5,-.4)--(2.5,-.4)node[midway,below]{$F_r<0$};\draw[vector](3.1,0)--(3.1,.9)node[left]{$F_t$};\node[right,align=left]at(6,.3){$\uvec u=\uvec n\times\uvec t$出纸面\\$\tau_u=-dF_t$\\位置向$+\uvec t$移动时$\theta$减小};
+}{示例$0<\theta<\pi/2$：径向吸引、横向力与自身力矩的符号需分别计算}}
+\newcommand{\FullFifteenGateS}{\FullFifteenFigure{\coordinate(A)at(0,0);\coordinate(C)at(4,0);\coordinate(B)at(8,0);\FullFifteenCap{A}{C}{C_1}\FullFifteenCap{C}{B}{C_2}\fill(C)circle(.05)node[above]{$C,Q_C$};\node[left]at(A){$\mathcal E$};\node[right]at(B){$0$};\node at(4,-1.2){$V_C=\mathcal E'$；$C_1=\varepsilon_0S/(l-x)$，$C_2=\varepsilon_0S/x$};}{栅极两侧场区对应两个支路；栅极净电荷为两份支路面电荷之和}}
+\newcommand{\FullFifteenInsulatingShellQ}{\FullFifteenFigure{
+\fill[PaleGold,even odd rule](0,0)circle(1.8)(0,0)circle(.9);\draw[thick](0,0)circle(.9)(0,0)circle(1.8);\draw[guide](0,0)--(140:.9)node[left]{$a$};\draw[guide](0,0)--(-30:1.8)node[right]{$b$};\node[right,align=left]at(3,.4){固定均匀体密度\\总电量$Q$\\绝缘体，非金属壳};
+}{电荷分布在整个球层体积中；空腔、带电材料和外部真空分段求场}}
+\newcommand{\FullFifteenInsulatingShellS}{\FullFifteenFigure{
+\begin{axis}[width=10cm,height=4.5cm,axis lines=left,xmin=0,xmax=2.5,ymin=0,ymax=1.15,xlabel={$r/b$},ylabel={$E_r/(k_{\rm e}Q/b^2)$}]
+\addplot[Blue,thick,domain=0:.5]{0};\addplot[Blue,thick,domain=.5:1]{(x^3-.125)/(.875*x^2)};\addplot[Blue,thick,domain=1:2.5]{1/x^2};\draw[guide](axis cs:.5,0)--(axis cs:.5,1);\node at(axis cs:.5,1.08){$a/b=1/2$};\end{axis}
+}{以$a/b=1/2$示例画分段场；总自能还要积分材料外侧的平方反比场}}
+\newcommand{\FullFifteenHemisphereS}{\FullFifteenFigure{
+\draw[thick](-2,0)arc(180:0:2)--cycle;\draw[ground](-3,0)--(3,0);\coordinate(P)at(50:2);\draw[guide](0,0)--(P);\draw[vector](P)--++(50:1)node[right]{$p_s\dd A$};\draw[vector](P)--++(0,.766)node[left]{$p_s\cos\theta\dd A$};\draw[guide](P)--++(.643,.766);\node[right,align=left]at(4,1){$p_s=\varepsilon_0E_n^2/2$\\$E_n=3E_0\cos\theta$\\$\dd A=2\pi R^2\sin\theta\dd\theta$};
+}{环形面元受法向电压力；再取一次竖直投影，才能与半球重量比较}}
+\newcommand{\FullFifteenReciprocityQ}{\FullFifteenFigure{
+\draw[thick](0,0)circle(.8)(0,0)circle(2);\fill(1.25,.55)circle(.05)node[above]{$q$};\draw[vector](0,0)--(1.25,.55)node[midway,below]{$r_0$};\draw[guide](0,0)--(140:.8)node[left]{$a$};\draw[guide](0,0)--(-30:2)node[right]{$b$};\node[right,align=left]at(3,.3){两球面均接地\\$a<r_0<b$\\点电荷偏离球心};
+}{偏心源破坏局部分布的球对称性，但感应总量可由球对称辅助状态确定}}
+\newcommand{\FullFifteenReciprocityS}{\FullFifteenFigure{
+\foreach\x/\va/\vb/\f in{0/1/0/{f(r)},6/0/1/{1-f(r)}}{\begin{scope}[xshift=\x cm]\draw[thick](0,0)circle(.7)(0,0)circle(1.7);\node at(0,0){$\va$};\node[right]at(1.7,0){$\vb$};\fill(1,.4)circle(.04)node[above]{$r_0$};\node at(0,-2.2){辅助势$\f$};\end{scope}}\node at(3,2.5){辅助状态无点电荷；单位电势按同一参考规定};
+}{两个辅助解分别选择内球和外球；在真实源位置读取辅助势即可求各面总感应电荷}}
+\newcommand{\FullFifteenElectronQ}{\FullFifteenFigure{
+\fill[PaleBlue](0,0)circle(1.7);\foreach\r in{.5,1,1.5}{\draw[guide](0,0)circle(\r);}\fill(0,0)circle(.05)node[above right]{$+e$};\draw[vector](0,0)--(2.2,0)node[right]{$r$};\node[right,align=left]at(3,.3){$\rho_e(r)=-\dfrac{e\e^{-2r/a_0}}{\pi a_0^3}$\\球云没有严格外边界\\先取质子与云心重合};
+}{电子云同心薄层用于求包围电量；底色仅示意分布，不表示硬边界}}
+\newcommand{\FullFifteenElectronS}{\FullFifteenFigure{
+\fill[PaleBlue](0,0)circle(1.3);\fill(0,0)circle(.035)node[below]{$O$};\fill(.6,0)circle(.05)node[above]{$+e$};\draw[vector](0,-.5)--(.6,-.5)node[midway,below]{$\vect\delta$};\draw[vector](.6,0)--(1.7,0)node[right]{$e\vect E_{\rm ext}$};\draw[vector](.6,.4)--(-.5,.4)node[left]{$\vect F_e$};\node[right,align=left]at(3,1){$\vect E_e\simeq-4k_{\rm e}e\vect r/(3a_0^3)$\\$\vect p=e\vect\delta$};
+}{弱场下质子与刚性云心相对位移；云内近中心场提供线性恢复力}}
+\newcommand{\FullFifteenDensityQ}{\FullFifteenFigure{
+\foreach\x/\lab in{0/{气态$\rho_1,\chi_1$},6/{液态$\rho_2,\chi_2$}}{\draw[thick](\x,0)rectangle++(3,2);\node at(\x+1.5,-.7){\lab};}\foreach\x/\y in{.5/.5,2/1.5}{\fill(\x,\y)circle(.05);}\foreach\x in{6.4,7.1,7.8,8.5}{\foreach\y in{.4,1,1.6}{\fill(\x,\y)circle(.05);}}\draw[vector](3.3,1)--(5.7,1)node[midway,above]{液化};\node at(4.5,3){分子位移极化率$\alpha$不变};
+}{用相同观察体积比较两态数密度；图中点数只表示密度增加的示意}}
+\newcommand{\FullFifteenDensityS}{\FullFifteenFigure{
+\node[draw,align=center](a)at(0,0){气态\\$\chi_1/(\chi_1+3)$};\node[draw,align=center](b)at(6,0){液态\\$\chi_2/(\chi_2+3)$};\draw[vector](a)--(b)node[midway,above]{乘$\eta=\rho_2/\rho_1$};\node at(3,-1.5){不变量为分子$\alpha$；宏观$\chi$一般不直接按密度线性增加};
+}{局部场修正作用于$\chi/(\chi+3)$；先乘密度比，再反解液态极化率}}
+\newcommand{\FullFifteenCavityS}{\FullFifteenFigure{
+\fill[PaleBlue,even odd rule](0,0)circle(2)(0,0)circle(.9);\draw[thick](0,0)circle(.9)(0,0)circle(2);\draw[vector](0,-.3)--(0,.4)node[right]{$p$};\draw[vector](.9,0)--(.3,0)node[below]{$\vect n_a$};\draw[vector](2,0)--(2.7,0)node[below]{$\vect n_b$};\node[right,align=left]at(3.5,1){腔内：$(h/r^2+Ar)\cos\theta$\\介质：$(Br+C/r^2)\cos\theta$\\球外：$D\cos\theta/r^2$};\node at(1,-2.8){内面法线向腔心，外面法线向外；两处分别匹配$\varphi$与$D_r$};
+}{分区选取允许的径向项；材料两面的法线相反，束缚电荷须按各自法线求出}}
+\newcommand{\FullFifteenLiquidQ}{\FullFifteenInterfaceGiven{真空$\varepsilon_0$}{液体$\kappa\varepsilon_0$}{\fill(0,-1)circle(.05)node[right]{$q$};\draw[<->](-.6,-1)--(-.6,0)node[midway,left]{$h$};\node at(0,1){液面平直，忽略形变};}}
+\newcommand{\FullFifteenLiquidS}{\FullFifteenInterfaceGiven{真空}{液体$\kappa>1$}{\fill(0,-1)circle(.05)node[right]{$q>0$};\draw[guide](0,1)circle(.05)node[right]{$q'>0$（下域辅助像）};\draw[vector](0,-1)--(0,-2)node[left]{$F_z<0$};\node at(1.3,.35){$\sigma_b>0$};\node at(1.2,-2.7){液面总束缚电荷与源点集中束缚电荷分别计量};}}
+\newcommand{\FullFifteenSwitchBody}{\coordinate(L)at(0,0);\coordinate(R)at(8,0);\coordinate(T)at(4,2.3);\coordinate(M)at(4,0);\coordinate(U)at(0,2.3);\FullFifteenCap{U}{T}{C}\FullFifteenCap{L}{M}{C}\FullFifteenCap{M}{R}{C}\draw(L)--(U);\draw(T)--(5,2.3)(5.5,2.3)--(8,2.3)--(R);\draw(5,2.3)--(5.45,2.65);\node[above]at(5.2,2.8){$S_1$};\draw(T)--(4,1.65)(4,1.15)--(M);\draw(4,1.65)--(4.35,1.2);\node[right]at(4.4,1.4){$S_2$};\draw(L)--(0,-1.2)--(2,-1.2)(2.5,-1.2)--(4,-1.2);\draw(2,-1.2)--(2.45,-.85);\node[above]at(2.2,-.75){$S_3$};\draw[thick](4,-1.55)--(4,-.85)(4.25,-1.4)--(4.25,-1);\node[below]at(4,-1.6){$\mathcal E$};\draw(4.25,-1.2)--(8,-1.2)--(R);\draw(L)--(0,-2.5)--(5,-2.5)(5.5,-2.5)--(8,-2.5)--(R);\draw(5,-2.5)--(5.45,-2.15);\node[above]at(5.2,-2.05){$S_4$};\foreach\p in{L,R,T,M}{\fill(\p)circle(.04)node[above right]{$\p$};}}
+\newcommand{\FullFifteenSwitchQ}{\FullFifteenFigure{\FullFifteenSwitchBody\node at(4,4){开关均画为符号示意；各阶段状态按题设改变};}{实际画出三只电容、电源与四个开关；相交或靠近的支路以节点连接关系为准}}
+\newcommand{\FullFifteenSwitchS}{\FullFifteenFigure{
+\foreach\x/\lab/\ut/\ul/\ur/\w in{0/0/{1/3}/{1/3}/{2/3}/{1/3},3.5/1/1/{1/3}/{2/3}/{7/9},7/2/1/{1/3}/{2/3}/{7/9},10.5/3/0/{-1/6}/{1/6}/{1/36}}{\node[draw,align=center]at(\x,0){状态$\lab$\\$U_t/\mathcal E=\ut$\\$U_l/\mathcal E=\ul$\\$U_r/\mathcal E=\ur$\\$W/(C\mathcal E^2)=\w$};}\foreach\x in{1.45,4.95,8.45}{\draw[vector](\x,0)--(\x+.6,0);}\node at(5.2,-2.5){下支路按$L\to M$、$M\to R$取有向电压；$M$在断开$S_2$后始终孤立};
+}{四个稳态的电压与能量沿时间连接；每次放热还要扣除相应电源功}}
+\newcommand{\FullFifteenSlabS}{\FullFifteenFigure{
+\draw[line width=2pt](0,0)--(6,0)(0,3)--(6,3);\fill[PaleBlue](0,.8)rectangle(6,2.1);\foreach\x in{1,5}{\draw[vector](\x,2.8)--(\x,.2);}\node[left]at(0,3){$+D$};\node[left]at(0,0){$-D$};\node[right]at(6,2.1){$\sigma_b=-P$};\node[right]at(6,.8){$\sigma_b=+P$};\node at(3,1.45){$\vect D,\vect E,\vect P$向下};\node at(3,-.8){$U=\dfrac D{\varepsilon_0}\bigl(d-t+t/\varepsilon_r\bigr)$};
+}{同一位移通量穿过三层；上下材料表面法线相反，束缚电荷随之反号}}

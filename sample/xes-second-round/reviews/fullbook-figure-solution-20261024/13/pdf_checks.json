@@ -1,0 +1,517 @@
+{
+  "lecture": {
+    "status": "passed",
+    "pages": 44,
+    "figure_count": 71,
+    "figures": [
+      {
+        "number": 1,
+        "page": 4,
+        "caption": "图13.1：均匀方向按球面面积取样，极角本身并非均匀分布"
+      },
+      {
+        "number": 2,
+        "page": 6,
+        "caption": "图13.2：平方变换将正负两个取值映射到同一非负取值"
+      },
+      {
+        "number": 3,
+        "page": 7,
+        "caption": "图13.3：二元信息熵在等概率处最大；确定结果的熵为零"
+      },
+      {
+        "number": 4,
+        "page": 8,
+        "caption": "图13.4：联合分布包含相关信息，仅给边缘分布还不能确定每个格点"
+      },
+      {
+        "number": 5,
+        "page": 10,
+        "caption": "图13.5：固定能量的振子轨道；均匀相角投影到位置轴后密度不均匀"
+      },
+      {
+        "number": 6,
+        "page": 11,
+        "caption": "图13.6：总体能量固定，小系统的能量可随热库交换而涨落"
+      },
+      {
+        "number": 7,
+        "page": 12,
+        "caption": "图13.7：从速度矢量分布求速率分布时必须计入球壳测度"
+      },
+      {
+        "number": 8,
+        "page": 13,
+        "caption": "图13.8：同一质量的气体升温后速率曲线展宽、右移；各曲线面积仍为1"
+      },
+      {
+        "number": 9,
+        "page": 14,
+        "caption": "图13.9：到达壁面的粒子来自法向厚度为𝑣𝑥d𝑡的柱体；反射还传递两倍法向动量"
+      },
+      {
+        "number": 10,
+        "page": 16,
+        "caption": "图13.10：功项移动能级，热项重新分配占据；两项分别对应内能微分中的能级变化与占据概率变化"
+      },
+      {
+        "number": 11,
+        "page": 18,
+        "caption": "图13.11：颜色事件按取出顺序区分；第一次取出的球不再参与第二次取样"
+      },
+      {
+        "number": 12,
+        "page": 18,
+        "caption": "图13.12：不放回抽样使第二次概率依赖第一次结果"
+      },
+      {
+        "number": 13,
+        "page": 19,
+        "caption": "图13.13：有符号速度服从标准高斯分布；能量变换把正负取值映射到同一结果"
+      },
+      {
+        "number": 14,
+        "page": 19,
+        "caption": "图13.14：单分量高斯速度对应的平方能量密度；靠近零的奇点可积"
+      },
+      {
+        "number": 15,
+        "page": 19,
+        "caption": "图13.15：六个可分辨结果的已知权重；按奇偶观察是将其中若干结果合并"
+      },
+      {
+        "number": 16,
+        "page": 20,
+        "caption": "图13.16：先分组再识别组内点，组内熵按所在组概率加权"
+      },
+      {
+        "number": 17,
+        "page": 20,
+        "caption": "图13.17：题设只指定速率区间；所求比例必须由平衡速率密度积分得到"
+      },
+      {
+        "number": 18,
+        "page": 21,
+        "caption": "图13.18：阴影面积给出𝑣mp 到2𝑣mp 的粒子比例"
+      },
+      {
+        "number": 19,
+        "page": 21,
+        "caption": "图13.19：小孔两侧的宏观条件给定；穿孔样本由指向孔口的法向速度加权"
+      },
+      {
+        "number": 20,
+        "page": 22,
+        "caption": "图13.20：逸出样本按穿孔频率加权，快粒子所占比例更大"
+      },
+      {
+        "number": 21,
+        "page": 22,
+        "caption": "图13.21：高度零点取底部；等温条件和重力势能共同决定位置的统计权重"
+      },
+      {
+        "number": 22,
+        "page": 23,
+        "caption": "图13.22：等温重力场中数密度随高度指数降低，图不表示绝热大气"
+      },
+      {
+        "number": 23,
+        "page": 23,
+        "caption": "图13.23：同一激发能级的简并度影响整个能级的占据概率"
+      },
+      {
+        "number": 24,
+        "page": 23,
+        "caption": "图13.24：同一激发能级的简并度影响整个能级的占据概率"
+      },
+      {
+        "number": 25,
+        "page": 24,
+        "caption": "图13.25：两能级热容低温和高温都趋零，简并度同时改变峰高和峰位"
+      },
+      {
+        "number": 26,
+        "page": 24,
+        "caption": "图13.26：频率的同一变化可沿不同热学路径完成；题图只指定两个频率端点"
+      },
+      {
+        "number": 27,
+        "page": 25,
+        "caption": "图13.27：频率加倍时，经典振子可逆绝热温度加倍；等温过程需向热库放热"
+      },
+      {
+        "number": 28,
+        "page": 25,
+        "caption": "图13.28：能级确定允许结果，平均能量提供附加约束；概率本身尚未给定"
+      },
+      {
+        "number": 29,
+        "page": 26,
+        "caption": "图13.29：固定平均能量的三状态最大熵分布；状态数不是能量上限的倍数"
+      },
+      {
+        "number": 30,
+        "page": 26,
+        "caption": "图13.30：能量密度描述整个方向分布；孔口能流和壁面动量流需分别作角积分"
+      },
+      {
+        "number": 31,
+        "page": 27,
+        "caption": "图13.31：光子的能流和法向动量流具有不同角权重；图示为截面"
+      },
+      {
+        "number": 32,
+        "page": 27,
+        "caption": "图13.32：颜色事件按取出顺序区分；第一次取出的球不再参与第二次取样"
+      },
+      {
+        "number": 33,
+        "page": 28,
+        "caption": "图13.33：球面方向与正轴的夹角是极角；目标锥体的边界取极角六十度"
+      },
+      {
+        "number": 34,
+        "page": 28,
+        "caption": "图13.34：速度在有限对称区间均匀；能量的允许范围由两个速度端点共同决定"
+      },
+      {
+        "number": 35,
+        "page": 28,
+        "caption": "图13.35：样本平均汇集一百次测量；两次之间共有的波动进入交叉项"
+      },
+      {
+        "number": 36,
+        "page": 29,
+        "caption": "图13.36：图中分组表示是否落入区间，不把瞬时计数预先等同于平均数量"
+      },
+      {
+        "number": 37,
+        "page": 29,
+        "caption": "图13.37：给定联合概率矩阵按行列对应两个变量；边缘概率须对另一变量求和"
+      },
+      {
+        "number": 38,
+        "page": 29,
+        "caption": "图13.38：只细分一个原结果；新增信息以进入该组的概率加权"
+      },
+      {
+        "number": 39,
+        "page": 30,
+        "caption": "图13.39：五个可分辨状态定义允许空间；仅给状态数尚未指定各自概率"
+      },
+      {
+        "number": 40,
+        "page": 30,
+        "caption": "图13.40：封闭小系统保持粒子数和容积，但可通过热接触交换能量"
+      },
+      {
+        "number": 41,
+        "page": 30,
+        "caption": "图13.41：题设阈值规定积分下限，未规定一个有限宽度的小区间"
+      },
+      {
+        "number": 42,
+        "page": 31,
+        "caption": "图13.42：平面速度矢量的模为速率；积分测度由二维速度空间决定"
+      },
+      {
+        "number": 43,
+        "page": 31,
+        "caption": "图13.43：两组分共享温度和容积；圆点大小只区分类别，不表示真实分子半径"
+      },
+      {
+        "number": 44,
+        "page": 31,
+        "caption": "图13.44：小孔两侧的宏观条件给定；穿孔样本由指向孔口的法向速度加权"
+      },
+      {
+        "number": 45,
+        "page": 32,
+        "caption": "图13.45：振幅固定而时间均匀；位置分布需由轨道运动速度导出"
+      },
+      {
+        "number": 46,
+        "page": 32,
+        "caption": "图13.46：每一步位移为+𝑎或−𝑎；有偏行走同时具有漂移与扩散"
+      },
+      {
+        "number": 47,
+        "page": 32,
+        "caption": "图13.47：有限顶面截断位置积分；半无限气柱的归一因子不能直接沿用"
+      },
+      {
+        "number": 48,
+        "page": 33,
+        "caption": "图13.48：坐标只在半轴取值；任意正长度尺度用于显示三次势能的形状"
+      },
+      {
+        "number": 49,
+        "page": 33,
+        "caption": "图13.49：定域粒子的能量上下界固定；正则态与指定激发比例的孤立态分别求温度"
+      },
+      {
+        "number": 50,
+        "page": 33,
+        "caption": "图13.50：拉链模型的允许状态按连续打开节数计；不是五个独立二能级开关"
+      },
+      {
+        "number": 51,
+        "page": 34,
+        "caption": "图13.51：基态固定而能隙增加；不能只根据能隙变化判断内能和热量"
+      },
+      {
+        "number": 52,
+        "page": 34,
+        "caption": "图13.52：已知第二次为红时只保留蓝框一列；联合格点除以该列总概率得到条件概率"
+      },
+      {
+        "number": 53,
+        "page": 34,
+        "caption": "图13.53：方向余弦在负一至一上均匀；锥体成为右端的一个区间"
+      },
+      {
+        "number": 54,
+        "page": 35,
+        "caption": "图13.54：两支相加后得到有限能区上的反平方根密度；零端奇点可积，区间外密度为零"
+      },
+      {
+        "number": 55,
+        "page": 35,
+        "caption": "图13.55：平均值的方差包含全部协方差；非对角的有序项数为一百乘九十九"
+      },
+      {
+        "number": 56,
+        "page": 36,
+        "caption": "图13.56：每个粒子贡献一个零一指示变量；求和把单次伯努利模型连接到总计数"
+      },
+      {
+        "number": 57,
+        "page": 36,
+        "caption": "图13.57：给定联合概率矩阵按行列对应两个变量；边缘概率须对另一变量求和"
+      },
+      {
+        "number": 58,
+        "page": 37,
+        "caption": "图13.58：只细分一个原结果；新增信息以进入该组的概率加权"
+      },
+      {
+        "number": 59,
+        "page": 37,
+        "caption": "图13.59：只有归一性约束时，五状态等概率达到全局熵上限"
+      },
+      {
+        "number": 60,
+        "page": 38,
+        "caption": "图13.60：正则相对能量涨落按粒子数平方根反比减小；双对数图斜率为负二分之一"
+      },
+      {
+        "number": 61,
+        "page": 38,
+        "caption": "图13.61：超过两倍最概然速率的粒子来自尾部面积；密度在端点的值不是概率"
+      },
+      {
+        "number": 62,
+        "page": 39,
+        "caption": "图13.62：二维密度乘圆环面积得到速率密度；不能替换为三维球壳因子"
+      },
+      {
+        "number": 63,
+        "page": 39,
+        "caption": "图13.63：混合密度以粒子数分数加权；同一速率坐标下轻组分的曲线更宽"
+      },
+      {
+        "number": 64,
+        "page": 40,
+        "caption": "图13.64：双向逸出的解图：两束分子流同时存在，等温同种气体的净流只由压力差决定。"
+      },
+      {
+        "number": 65,
+        "page": 40,
+        "caption": "图13.65：固定能量振子的时间取样偏重转折点；中央阴影概率须对密度积分"
+      },
+      {
+        "number": 66,
+        "page": 41,
+        "caption": "图13.66：漂移相对于初始位置计算，涨落相对于平均位置计算；图中双向线段长为两倍标准差"
+      },
+      {
+        "number": 67,
+        "page": 41,
+        "caption": "图13.67：截断后的指数分布重新归一化；虚线标平均高度约为零点六八七倍尺度高度"
+      },
+      {
+        "number": 68,
+        "page": 42,
+        "caption": "图13.68：缩放坐标使密度正比于三次指数；平均势能由三阶矩而非二次均分确定"
+      },
+      {
+        "number": 69,
+        "page": 43,
+        "caption": "图13.69：有界两能级体系在激发过半时熵随能量增加而降低；切线斜率给负温度"
+      },
+      {
+        "number": 70,
+        "page": 43,
+        "caption": "图13.70：给定温度下六个允许状态的权重归一化；图中相邻概率比均为二分之一"
+      },
+      {
+        "number": 71,
+        "page": 44,
+        "caption": "图13.71：增加能隙时激发概率下降；移动能级做正功，重新分配占据向热库放热"
+      }
+    ],
+    "pdf_sha256": "e2a4595a805e70cf8b48f68abc33379b5fa13f595379777bb4db598f41f7494d",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch13-diagrams.tex": "e3f22739b20f23152f57debb9cd8a30e13b5283de61696c94122f677a69cc6ea",
+      "chapters/ch13-ensemble.tex": "5678866d114433b6b5d5b8379866eae9d24128c8df90fa651cb4457a8144e14a",
+      "chapters/ch13-entropy.tex": "8b69a091be6ebc7ba3ac5e610b2c6d4dd47368c36fc7ef79f1f15ceb67e6d5b4",
+      "chapters/ch13-equipartition.tex": "d4087f07030ccac1803835c6c7b296fe1522a7047a55ec814b9ae74a6b5cf074",
+      "chapters/ch13-examples.tex": "ba74fd6d371f3e23c2ba89d1015f6db89cd9ba8ed4beeb062997c7130b41c2c8",
+      "chapters/ch13-guide.tex": "91291bfc9f76f66c19f7767519b22ce2a459f7a730647fb2e6e4b6e5681a4b26",
+      "chapters/ch13-maxwell.tex": "3403b376acfb48814b82f9e0b6209fe4e657cb745a5d8d2c9d800bef8d51e64d",
+      "chapters/ch13-moments.tex": "7ddcaa5572ed6b320667b038fe58c3f4821d1387e8195822a3b20ef5afe71fa6",
+      "chapters/ch13-practice.tex": "5102d2261c868fed516e293358a253854af0eb9125882674c54fa73fe58cb4cb",
+      "chapters/ch13-probability.tex": "050fd2ee16292a8034be498411b2d73d603a352fca339ee2330e4cdc9c40b70e",
+      "chapters/ch13-review-figures.tex": "f29a170b13740231434551b695748bdf547f2072b5a2b77ce85df19edef5e9de",
+      "chapters/ch13-solutions.tex": "5147aa10bf5d3b303a8b65e357388a6597d2357e4a798fb9c21c416b49237c71",
+      "chapters/ch13-workheat.tex": "f9222d0931c91f19e91f1a8dc134133d117f74b0627d7c3d5cbee82fbf704bca",
+      "chapters/ch13.tex": "924ca5e6abe2e66381b38c851aaa673e0ea18e1ddf58a39b1fddcd14035e32fb",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  },
+  "training": {
+    "status": "passed",
+    "pages": 8,
+    "figure_count": 20,
+    "figures": [
+      {
+        "number": 1,
+        "page": 2,
+        "caption": "图13.1：颜色事件按取出顺序区分；第一次取出的球不再参与第二次取样"
+      },
+      {
+        "number": 2,
+        "page": 2,
+        "caption": "图13.2：球面方向与正轴的夹角是极角；目标锥体的边界取极角六十度"
+      },
+      {
+        "number": 3,
+        "page": 3,
+        "caption": "图13.3：速度在有限对称区间均匀；能量的允许范围由两个速度端点共同决定"
+      },
+      {
+        "number": 4,
+        "page": 3,
+        "caption": "图13.4：样本平均汇集一百次测量；两次之间共有的波动进入交叉项"
+      },
+      {
+        "number": 5,
+        "page": 3,
+        "caption": "图13.5：图中分组表示是否落入区间，不把瞬时计数预先等同于平均数量"
+      },
+      {
+        "number": 6,
+        "page": 3,
+        "caption": "图13.6：给定联合概率矩阵按行列对应两个变量；边缘概率须对另一变量求和"
+      },
+      {
+        "number": 7,
+        "page": 4,
+        "caption": "图13.7：只细分一个原结果；新增信息以进入该组的概率加权"
+      },
+      {
+        "number": 8,
+        "page": 4,
+        "caption": "图13.8：五个可分辨状态定义允许空间；仅给状态数尚未指定各自概率"
+      },
+      {
+        "number": 9,
+        "page": 4,
+        "caption": "图13.9：封闭小系统保持粒子数和容积，但可通过热接触交换能量"
+      },
+      {
+        "number": 10,
+        "page": 5,
+        "caption": "图13.10：题设阈值规定积分下限，未规定一个有限宽度的小区间"
+      },
+      {
+        "number": 11,
+        "page": 5,
+        "caption": "图13.11：平面速度矢量的模为速率；积分测度由二维速度空间决定"
+      },
+      {
+        "number": 12,
+        "page": 5,
+        "caption": "图13.12：两组分共享温度和容积；圆点大小只区分类别，不表示真实分子半径"
+      },
+      {
+        "number": 13,
+        "page": 6,
+        "caption": "图13.13：小孔两侧的宏观条件给定；穿孔样本由指向孔口的法向速度加权"
+      },
+      {
+        "number": 14,
+        "page": 6,
+        "caption": "图13.14：振幅固定而时间均匀；位置分布需由轨道运动速度导出"
+      },
+      {
+        "number": 15,
+        "page": 6,
+        "caption": "图13.15：每一步位移为+𝑎或−𝑎；有偏行走同时具有漂移与扩散"
+      },
+      {
+        "number": 16,
+        "page": 7,
+        "caption": "图13.16：有限顶面截断位置积分；半无限气柱的归一因子不能直接沿用"
+      },
+      {
+        "number": 17,
+        "page": 7,
+        "caption": "图13.17：坐标只在半轴取值；任意正长度尺度用于显示三次势能的形状"
+      },
+      {
+        "number": 18,
+        "page": 7,
+        "caption": "图13.18：定域粒子的能量上下界固定；正则态与指定激发比例的孤立态分别求温度"
+      },
+      {
+        "number": 19,
+        "page": 8,
+        "caption": "图13.19：拉链模型的允许状态按连续打开节数计；不是五个独立二能级开关"
+      },
+      {
+        "number": 20,
+        "page": 8,
+        "caption": "图13.20：基态固定而能隙增加；不能只根据能隙变化判断内能和热量"
+      }
+    ],
+    "pdf_sha256": "c72e596da93b427b6221fed5253fdeb2ef5b5e14c7cfc4d03ececb36d1fb6729",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch13-diagrams.tex": "e3f22739b20f23152f57debb9cd8a30e13b5283de61696c94122f677a69cc6ea",
+      "chapters/ch13-ensemble.tex": "5678866d114433b6b5d5b8379866eae9d24128c8df90fa651cb4457a8144e14a",
+      "chapters/ch13-entropy.tex": "8b69a091be6ebc7ba3ac5e610b2c6d4dd47368c36fc7ef79f1f15ceb67e6d5b4",
+      "chapters/ch13-equipartition.tex": "d4087f07030ccac1803835c6c7b296fe1522a7047a55ec814b9ae74a6b5cf074",
+      "chapters/ch13-examples.tex": "ba74fd6d371f3e23c2ba89d1015f6db89cd9ba8ed4beeb062997c7130b41c2c8",
+      "chapters/ch13-guide.tex": "91291bfc9f76f66c19f7767519b22ce2a459f7a730647fb2e6e4b6e5681a4b26",
+      "chapters/ch13-maxwell.tex": "3403b376acfb48814b82f9e0b6209fe4e657cb745a5d8d2c9d800bef8d51e64d",
+      "chapters/ch13-moments.tex": "7ddcaa5572ed6b320667b038fe58c3f4821d1387e8195822a3b20ef5afe71fa6",
+      "chapters/ch13-practice.tex": "5102d2261c868fed516e293358a253854af0eb9125882674c54fa73fe58cb4cb",
+      "chapters/ch13-probability.tex": "050fd2ee16292a8034be498411b2d73d603a352fca339ee2330e4cdc9c40b70e",
+      "chapters/ch13-review-figures.tex": "f29a170b13740231434551b695748bdf547f2072b5a2b77ce85df19edef5e9de",
+      "chapters/ch13-solutions.tex": "5147aa10bf5d3b303a8b65e357388a6597d2357e4a798fb9c21c416b49237c71",
+      "chapters/ch13-workheat.tex": "f9222d0931c91f19e91f1a8dc134133d117f74b0627d7c3d5cbee82fbf704bca",
+      "chapters/ch13.tex": "924ca5e6abe2e66381b38c851aaa673e0ea18e1ddf58a39b1fddcd14035e32fb",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  }
+}

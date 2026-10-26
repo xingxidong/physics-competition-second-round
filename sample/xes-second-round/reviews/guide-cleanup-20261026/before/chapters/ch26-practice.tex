@@ -1,0 +1,78 @@
+\section{分层训练}
+除特别说明外，采用时间因子 $\e^{-\ii\omega t}$；波长指真空波长。可取 $c=3.00\times10^8\,$m/s，$\varepsilon_0=8.854\times10^{-12}\,$F/m，$e=1.602\times10^{-19}\,$C。A层核对基本量与约定，B层组合模型和近似，C层要求完整建模与推导。
+\begin{practicebox}{A｜无耗区域中的指数衰减}\label{r2ch26:pr:01}
+真空中一项场的复波矢为 $\vect k=\sqrt2k_0\uvec x+\ii k_0\uvec z$，$k_0=\omega/c$。验证它满足真空色散关系；求沿 $x$ 的相位波长和沿 $+z$ 的振幅衰减长度。它能否证明真空存在吸收？
+\POfig{p01q}{\POwave}{练26.1：将图中相位方向记为 $x$，衰减方向记为 $z$。}
+\end{practicebox}
+\begin{practicebox}{A｜两类粒子的直射光消光}\label{r2ch26:pr:02}
+两类独立粒子的数密度为 $N_1=N_2=10^{20}\,\mathrm{m^{-3}}$，消光截面分别为 $1.00\times10^{-21},\ 2.00\times10^{-21}\,\mathrm{m^2}$。求直射光强降至一半的厚度。若第一类只散射、第二类只吸收，能否说损失的直射光全部转化为热？
+\POfig{p02q}{\POslab{$L$}{$N_1\sigma_1+N_2\sigma_2$}}{练26.2：探测器只接收原方向窄光束。}
+\end{practicebox}
+\begin{practicebox}{A｜复折射率的精确值与弱损耗近似}\label{r2ch26:pr:03}
+非磁性介质有 $\widetilde\varepsilon_r=4+.400\ii$。求 $n,\kappa$ 的精确值，并与小损耗近似比较；求真空波长 $500\,$nm 时强度的 $1/\e$ 长度，忽略端面反射。
+\POfig{p03q}{\POslab{$L_I$}{$\varepsilon_r'=4,\ \varepsilon_r''=.400$}}{练26.3：取向内传播且衰减的平方根分支。}
+\end{practicebox}
+\begin{practicebox}{A｜低频电子位移与偶极矩}\label{r2ch26:pr:04}
+一个电子满足 $m\ddot x+m\omega_0^2x=-eE_c\cos\omega t$。忽略阻尼并取稳态，$\omega=\omega_0/2$。求位移、偶极矩及其相对于静态响应的幅度比，说明方向。
+\POfig{p04q}{\POosc{$\omega=\omega_0/2$\\忽略阻尼}}{练26.4：电子带负电，机械位移与偶极矩方向相反。}
+\end{practicebox}
+\begin{practicebox}{A｜单个偶极子的角功率}\label{r2ch26:pr:05}
+电子沿 $z$ 作 $z=z_c\cos\omega t$ 的非相对论运动。求 $\psi=30^\circ$ 和 $90^\circ$ 的平均单位立体角辐射功率之比，并对立体角积分求总平均辐射功率。$\psi$ 从 $+z$ 轴量起。
+\POfig{p05q}{\POdipole{$\psi$ 从振动轴量起\\$z=z_c\cos\omega t$}}{练26.5：不要把偶极轴角误作入射光轴角。}
+\end{practicebox}
+\begin{practicebox}{B｜从塞尔迈耶式展开柯西式}\label{r2ch26:pr:06}
+透明波段满足 $n^2=1+a\lambda_0^2/(\lambda_0^2-\lambda_r^2)$，$a>0$，$\lambda_0\gg\lambda_r$。展开 $n$ 到 $\lambda_0^{-4}$，给出三个系数并求同阶群折射率。说明何时不能使用此展开。
+\POfig{p06q}{\POcauchy[A-1]{长波区逐项展开\\$A=\sqrt{1+a}$}}{练26.6：图示仅表示保留到二阶时的直线近似。}
+\end{practicebox}
+\begin{practicebox}{B｜线宽、品质因数和自由衰减}\label{r2ch26:pr:07}
+窄共振的 $\omega_0=4.00\times10^{15}\,\mathrm{s^{-1}}$，阻尼率 $\Gamma=4.00\times10^{13}\,\mathrm{s^{-1}}$。求角频率与普通频率的半高全宽、$Q$，以及撤去驱动后自由振动振幅与周期平均能量各自的 $1/\e$ 时间。
+\POfig{p07q}{\POline{$\Gamma/\omega_0=.0100$}}{练26.7：线宽、振幅衰减率和能量衰减率的二倍关系。}
+\end{practicebox}
+\begin{practicebox}{B｜波导中的可传播模式}\label{r2ch26:pr:08}
+理想真空矩形波导 $a=3.00\,$cm，$b=1.00\,$cm。求 TE$_{10}$、TE$_{20}$、TE$_{01}$、TM$_{11}$ 的截止频率，并列出频率 $12.0\,$GHz 时全部可传播模式，不计偏振简并的重复名称。
+\POfig{p08q}{\POguide{$a=3.00\,$cm\\$b=1.00\,$cm\\$\nu=12.0\,$GHz}}{练26.8：检查允许的模式编号，再比较截止频率。}
+\end{practicebox}
+\begin{practicebox}{B｜无碰撞等离子体的传播与截止}\label{r2ch26:pr:09}
+令束缚振子模型的 $\omega_0=0$，阻尼趋零，得到 $\varepsilon_r=1-\omega_p^2/\omega^2$。讨论 $\omega<\omega_p$ 和 $\omega>\omega_p$ 两区；求低频场的振幅穿透深度，以及高频区的 $v_p,v_g$。能否把低频指数衰减解释为焦耳热？
+\POfig{p09q}{\POslab{$z$}{$\omega_0=0,\ \Gamma\to0^+$}}{练26.9：介质无碰撞，但仍可不支持体传播波。}
+\end{practicebox}
+\begin{practicebox}{B｜辐射阻尼的频率依赖}\label{r2ch26:pr:10}
+同一电子振子的非辐射阻尼率为常数 $\Gamma_a$，辐射阻尼率为 $\tau\omega^2$。在 $\omega=\omega_1$ 时吸收功率与散射功率相等。若改为 $2\omega_1$，求 $P_r/P_a$ 和散射占总消光功率的比例。还要考虑位移幅改变吗？
+\POfig{p10q}{\POosc{$\Gamma_a=\text{常数}$\\$\Gamma_r=\tau\omega^2$}}{练26.10：求比值时比较两个通道的公共因子。}
+\end{practicebox}
+\begin{practicebox}{B｜固定材料总体积时的粒径效应}\label{r2ch26:pr:11}
+一份稀薄悬浮液由半径 $R$ 的同种无耗小球组成，总体积保持不变。若小球半径变为 $2R$，数密度相应改变，求单位光程散射系数的倍数。两种粒径均满足瑞利近似，颗粒间散射不相干。指出结论失效的条件。
+\POfig{p11q}{\POsphere{$N\,(4\pi R^3/3)=\text{固定}$}}{练26.11：保持的是颗粒材料总体积，而非颗粒数。}
+\end{practicebox}
+\begin{practicebox}{B｜由偏振度反求散射角}\label{r2ch26:pr:12}
+自然光发生一次瑞利散射，观测到线偏振度 $\Pi=1/3$，较强偏振垂直散射平面。求全部可能的散射角，并求每个方向相对于前向的单位立体角强度。
+\POfig{p12q}{\POsphere{$\Pi=1/3$\\求 $0\le\theta\le\pi$}}{练26.12：角分布关于前后方向对称。}
+\end{practicebox}
+\begin{practicebox}{B｜无耗粒子的极化率为何仍须有虚部}\label{r2ch26:pr:13}
+真空中电偶极粒子的极化率为 $\alpha$，给定 $\sigma_{\rm ext}=k\operatorname{Im}\alpha/\varepsilon_0$、$\sigma_r=k^4|\alpha|^2/(6\pi\varepsilon_0^2)$。由被动性推出对 $\operatorname{Im}\alpha$ 的约束。若静态极化率 $\alpha_0$ 为实数，验证 $\alpha=\alpha_0/[1-\ii k^3\alpha_0/(6\pi\varepsilon_0)]$ 恰使吸收截面为零。
+\POfig{p13q}{\POdipole{外场供能 $P_{\rm ext}$\\散射功率 $P_r$}}{练26.13：无内耗不等于无散射，也不等于动态极化率严格为实数。}
+\end{practicebox}
+\begin{practicebox}{B｜二阶色散下的高斯脉冲}\label{r2ch26:pr:14}
+输入脉冲复包络为 $A(0,t)=A_c\exp[-t^2/(2T_0^2)]$。透明介质中 $k(\omega)\simeq k_c+k_1\Omega+k_2\Omega^2/2$，$\Omega=\omega-\omega_c$。给出传播到 $L$ 的包络强度形状、中心到达时刻和宽度参数，若 $|k_2|L=T_0^2$，宽度变为原来的几倍？
+\POfig{p14q}{\POpacket{$k_2\ne0$}}{练26.14：输入包络为高斯，载波与包络须分开。}
+\end{practicebox}
+\begin{practicebox}{B｜谱密度换元与有限频带积分}\label{r2ch26:pr:15}
+在 $0<\omega<\Omega$ 内形式上使用经典谱 $u_\omega=k_BT\omega^2/(\pi^2c^3)$。求此频带的总能量密度，并变换为 $u_\nu$ 后再积分核对。若上限翻倍，结果增大几倍？为何不能把上限取无穷大来得到真实黑体总能量？
+\POfig{p15q}{\POrj}{练26.15：平方规律的谱只积分至 $\Omega$，阴影面积对应有限频带能量。}
+\end{practicebox}
+\begin{practicebox}{C｜由氢气的色散反推电子振子}\label{r2ch26:pr:16}
+氢原子的电子吸收谱位于远紫外波段。标准状态氢气密度为 $\rho=8.93\times10^{-2}\,\mathrm{kg/m^3}$，在 $.4\,\mu$m 至 $9\,\mu$m 内测得经验式
+\[
+ n=1+1.36\times10^{-4}+\frac{1.06\times10^{-18}\ \mathrm{m^2}}{\lambda_0^2}.
+\]
+忽略分子振子贡献，按每个氢原子一个同类电子振子、稀薄气体模型，求特征角频率及电子荷质比的绝对值 $e/m$。取每个氢原子的质量 $m_H=1.6735\times10^{-27}\,$kg；说明单共振反演的意义。
+\POfig{p16q}{\POcauchy{$A=1.36\times10^{-4}$\\$B=1.06\times10^{-18}\,\mathrm{m^2}$}}{练26.16：横坐标波长必须使用米，纵坐标为 $n-1$。}
+\end{practicebox}
+\begin{practicebox}{C｜自然光照射均匀小介质球}\label{r2ch26:pr:17}
+平面平行单色自然光照射半径 $R\ll\lambda_0$ 的均匀、各向同性、无耗非磁性球，折射率为实数 $n$，周围是真空，入射能流为 $S$。假定球内也可作准静态近似，忽略磁偶极及更高多极项。由球面边界条件求诱导偶极矩，再求散射角分布、总散射截面、总散射功率和偏振度。
+\POfig{p17q}{\POsphere{$kR\ll1,\quad |n|kR\ll1$\\$\varepsilon_r=n^2$}}{练26.17：入射沿 $+z$，散射平面取 $xz$，自然光分解为 $x,y$ 两偏振。}
+\end{practicebox}
+\begin{practicebox}{C｜圆偏振光照射黑球的螺旋轨迹}\label{r2ch26:pr:18}
+黑色均匀刚性球质量 $M$、半径 $R$，在无重力环境中初始静止，受沿 $+z$ 的宽而均匀平行光束持续照射。光完全圆偏振，真空波长 $\lambda_0$，强度 $I$。作经典近似并明确需要哪些近似，求质心和球上任一材料点的运动；指出哪一种轨迹为螺旋线，求其螺距，并说明圆偏振旋向的影响。
+\POfig{p18q}{\POblack{初始平移速度、角速度均为零\\光束覆盖整个投影圆面}}{练26.18：完整保留入射光束、黑球、质量和半径信息。}
+\end{practicebox}

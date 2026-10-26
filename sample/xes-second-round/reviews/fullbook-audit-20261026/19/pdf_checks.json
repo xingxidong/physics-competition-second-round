@@ -1,0 +1,380 @@
+{
+  "lecture": {
+    "status": "passed",
+    "pages": 38,
+    "figure_count": 50,
+    "figures": [
+      {
+        "number": 1,
+        "page": 3,
+        "caption": "图19.1：充电电容的两种跨接面；有效电流无散使同边界面的安培环量一致。"
+      },
+      {
+        "number": 2,
+        "page": 10,
+        "caption": "图19.2：真空横波的空间投影，两条曲线分别按各自振幅归一，场方向与传播方向成右手关系。"
+      },
+      {
+        "number": 3,
+        "page": 12,
+        "caption": "图19.3：良导体中场的一个瞬时截面，幅度与强度的衰减指数相差二倍。"
+      },
+      {
+        "number": 4,
+        "page": 13,
+        "caption": "图19.4：局域能量收支，流入减去流出与对物质做功共同决定区域中的场能变化。"
+      },
+      {
+        "number": 5,
+        "page": 14,
+        "caption": "图19.5：双球电荷变化须由连接电流补偿，两个迟滞势共同形成远处横向辐射。"
+      },
+      {
+        "number": 6,
+        "page": 15,
+        "caption": "图19.6：偶极辐射的角功率极图，曲线表示方向分布，不表示电场线。"
+      },
+      {
+        "number": 7,
+        "page": 16,
+        "caption": "图19.7：充电圆板与板间测试圆周，电流及场的正轴方向向上"
+      },
+      {
+        "number": 8,
+        "page": 17,
+        "caption": "图19.8：圆形电容的解图：电场变化的有限截面决定安培回路截获的位移电流。"
+      },
+      {
+        "number": 9,
+        "page": 17,
+        "caption": "图19.9：同一均匀电场下比较势的表示，机械初始条件保持相同"
+      },
+      {
+        "number": 10,
+        "page": 17,
+        "caption": "图19.10：均匀电场的规范变换解图，动量箭头以𝑞𝐸0 > 0 示意；正则动量的表示改变，机械动量不"
+      },
+      {
+        "number": 11,
+        "page": 18,
+        "caption": "图19.11：满足波动方程的规范函数不直接等于可测电磁波"
+      },
+      {
+        "number": 12,
+        "page": 18,
+        "caption": "图19.12：两个电场贡献在同一相位下逐点抵消，纵向势不产生横向波"
+      },
+      {
+        "number": 13,
+        "page": 18,
+        "caption": "图19.13：箭头𝒌只表示传播方向，入射电场和磁场分别沿两个横向方向"
+      },
+      {
+        "number": 14,
+        "page": 19,
+        "caption": "图19.14：正入射反射的解图：反射波传播方向反转，磁场相对电场的符号随之反转，形成边界方程"
+      },
+      {
+        "number": 15,
+        "page": 19,
+        "caption": "图19.15：导体半空间的给定场方向，电场、磁场均横向"
+      },
+      {
+        "number": 16,
+        "page": 19,
+        "caption": "图19.16：趋肤效应的数值解图：每深入一个𝛿，振幅乘e−1，场强平方乘e−2。"
+      },
+      {
+        "number": 17,
+        "page": 20,
+        "caption": "图19.17：直流同轴输电的给定电流、电压与场区，能流方向在解答中求出"
+      },
+      {
+        "number": 18,
+        "page": 20,
+        "caption": "图19.18：同轴输电的解图：径向电场与环向磁场叉乘，得到沿导体间隙轴向输送的能流。"
+      },
+      {
+        "number": 19,
+        "page": 21,
+        "caption": "图19.19：偶极轴与观测方向，角功率和极锥份额均须以立体角积分"
+      },
+      {
+        "number": 20,
+        "page": 21,
+        "caption": "图19.20：偶极角功率的解图：极图半径表示角功率，求锥内份额仍须乘球面立体角微元。"
+      },
+      {
+        "number": 21,
+        "page": 22,
+        "caption": "图19.21：入射波的传播方向与电场偏振垂直，电子的加速度沿电场轴"
+      },
+      {
+        "number": 22,
+        "page": 22,
+        "caption": "图19.22：汤姆孙散射的解图：电场驱动电子沿偏振方向振动，散射按偶极方向分布，截面由积分功"
+      },
+      {
+        "number": 23,
+        "page": 23,
+        "caption": "图19.23：轴对称电容的板间场，保留径向变化才能计算有限传播的场能修正。"
+      },
+      {
+        "number": 24,
+        "page": 23,
+        "caption": "图19.24：均匀带电长圆柱壳，静电场、旋转电流磁场与感生场共同参与能量收支。"
+      },
+      {
+        "number": 25,
+        "page": 24,
+        "caption": "图19.25：金属占据𝑧> 0，界面外法向指向真空，图中横向场仅标出入射波。"
+      },
+      {
+        "number": 26,
+        "page": 24,
+        "caption": "图19.26：明确的右手坐标与交叉场，电荷符号决定竖直偏转方向。"
+      },
+      {
+        "number": 27,
+        "page": 25,
+        "caption": "图19.27：质心系的双星圆轨道，两质量四极矩先相干相加，轨道频率与波频率分别定义。"
+      },
+      {
+        "number": 28,
+        "page": 25,
+        "caption": "图19.28：两个小角转动电偶极子，同相与反相组合具有不同频率与辐射强度。"
+      },
+      {
+        "number": 29,
+        "page": 26,
+        "caption": "图19.29：三能级泵浦与双向光束谐振腔，粒子数由泵浦、寿命与受激过程共同决定。"
+      },
+      {
+        "number": 30,
+        "page": 26,
+        "caption": "图19.30：同一静磁场的两种候选规范变换；图示取𝑧= 0 截面"
+      },
+      {
+        "number": 31,
+        "page": 26,
+        "caption": "图19.31：两个横向电场分量相差四分之一周期，波沿+𝑧传播"
+      },
+      {
+        "number": 32,
+        "page": 27,
+        "caption": "图19.32：导体半空间的给定场方向，电场、磁场均横向"
+      },
+      {
+        "number": 33,
+        "page": 27,
+        "caption": "图19.33：脉冲全部截获时的入射几何，平均力由总冲量和作用时间决定"
+      },
+      {
+        "number": 34,
+        "page": 27,
+        "caption": "图19.34：束缚电荷的弱辐射近似，恢复力由给定固有频率确定"
+      },
+      {
+        "number": 35,
+        "page": 28,
+        "caption": "图19.35：入射角从平板法线量起，强度按垂直光束的面积定义"
+      },
+      {
+        "number": 36,
+        "page": 28,
+        "caption": "图19.36：受迫束缚电荷的恢复与阻尼模型，材料响应由同一相位约定求出"
+      },
+      {
+        "number": 37,
+        "page": 28,
+        "caption": "图19.37：同一环带测度分别乘电场与磁场平方，场的径向分布决定有效参数"
+      },
+      {
+        "number": 38,
+        "page": 29,
+        "caption": "图19.38：壳内径向能流指向轴线，表面输入功率恰好补充增长的磁能"
+      },
+      {
+        "number": 39,
+        "page": 30,
+        "caption": "图19.39：完美导体表面电场相消、磁场相加，压力沿入射传播方向"
+      },
+      {
+        "number": 40,
+        "page": 31,
+        "caption": "图19.40：左侧直接轨迹展示𝑣𝑥穿零，右侧每条临界曲线下方满足严格反号条件"
+      },
+      {
+        "number": 41,
+        "page": 32,
+        "caption": "图19.41：质心约束给出相干四极幅度，辐射损失再决定轨道演化"
+      },
+      {
+        "number": 42,
+        "page": 32,
+        "caption": "图19.42：比较两模态的横向偶极变化，有限间距的相位差使反相高阶辐射仍不为零"
+      },
+      {
+        "number": 43,
+        "page": 34,
+        "caption": "图19.43：泵浦与衰变决定可用反转，双束共同饱和后输出只按超过阈值的长度增长"
+      },
+      {
+        "number": 44,
+        "page": 35,
+        "caption": "图19.44：两种新增矢势的方向场，第二幅的纸外分量在所画截面恰为零"
+      },
+      {
+        "number": 45,
+        "page": 35,
+        "caption": "图19.45：端点轨迹与同相位的磁场方向，𝑐𝑩按电场单位绘制"
+      },
+      {
+        "number": 46,
+        "page": 36,
+        "caption": "图19.46：良导体半空间的解图：场振幅按e−𝑧/𝛿衰减，局部焦耳热按其平方衰减。"
+      },
+      {
+        "number": 47,
+        "page": 36,
+        "caption": "图19.47：比较入射与出射的有符号场动量，反射使法向动量改变两倍"
+      },
+      {
+        "number": 48,
+        "page": 37,
+        "caption": "图19.48：机械能正比振幅平方，因此能量的衰减率是振幅的两倍"
+      },
+      {
+        "number": 49,
+        "page": 37,
+        "caption": "图19.49：截获功率与法向动量各给一个投影因子，切向动量保持不变"
+      },
+      {
+        "number": 50,
+        "page": 38,
+        "caption": "图19.50：振子介质的相位解图，以低于共振的情况示意。复极化的正相角在e−i𝜔𝑡约定下表示时间响应滞"
+      }
+    ],
+    "pdf_sha256": "f1b25b06d2a3f31476e0025912ae9829edb4ae3439447e89dc7ccd502c74a14d",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch19-diagrams.tex": "54396210eefb4237cd7561d352be79e4df6dc35a0250b93aa3515cad9e66a9bb",
+      "chapters/ch19-dynamics.tex": "6f9af9333187b16c3ab462e650019e8b3ecdf1a2118dc4b432ba2947eaadbfb1",
+      "chapters/ch19-energy.tex": "18cf12ba02a8140befe5090aca90b25dd834fdda7c37a04c73e30b9618671197",
+      "chapters/ch19-equations.tex": "88c17f0c88b48bb045af25a34b857ef56a38f46e7ec202681117e1ac5bf6d88c",
+      "chapters/ch19-examples.tex": "8c2a76a0750297ef3675ba91b9a01f7f3488c50683064542f3f716f53e4effd0",
+      "chapters/ch19-guide.tex": "691bef3ce2a4ddefa9afca4b1fd21cb007a953eebd34acd6f152e6f7846810d3",
+      "chapters/ch19-potentials.tex": "5ed82b2c1ac8dbe4596b24e655150c580133ffccfd35b6132e368f7ef20b3bac",
+      "chapters/ch19-practice.tex": "fc9f32645f79fd1c3e18c07abe62c38ef3ae8dc980badff8915650346f396615",
+      "chapters/ch19-radiation.tex": "4472aa0fdd90d4df16af4a0034483d5f39ec26e4490e28caaf26dddf6c1f9b29",
+      "chapters/ch19-review-figures.tex": "542dd63c7af0c349e15fa460f3b9f22f4a4fd8d2bcb0477da2922f4b5c22b50e",
+      "chapters/ch19-solutions.tex": "2a7bcfa8d5beb7fa1bf1957e2a135c8e9c5b3494e01736b7532d2b2c9fd3bd4b",
+      "chapters/ch19-waves.tex": "6b49ed00d432750b72122714d1dd6adbda057f4f631977d75c798cde622a16f4",
+      "chapters/ch19.tex": "e99499c8aef4c1674a07ef98325b6b3eaea5c40768be0e29306bd6ecd6a36f15",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  },
+  "training": {
+    "status": "passed",
+    "pages": 7,
+    "figure_count": 14,
+    "figures": [
+      {
+        "number": 1,
+        "page": 2,
+        "caption": "图19.1：轴对称电容的板间场，保留径向变化才能计算有限传播的场能修正。"
+      },
+      {
+        "number": 2,
+        "page": 3,
+        "caption": "图19.2：均匀带电长圆柱壳，静电场、旋转电流磁场与感生场共同参与能量收支。"
+      },
+      {
+        "number": 3,
+        "page": 3,
+        "caption": "图19.3：金属占据𝑧> 0，界面外法向指向真空，图中横向场仅标出入射波。"
+      },
+      {
+        "number": 4,
+        "page": 3,
+        "caption": "图19.4：明确的右手坐标与交叉场，电荷符号决定竖直偏转方向。"
+      },
+      {
+        "number": 5,
+        "page": 4,
+        "caption": "图19.5：质心系的双星圆轨道，两质量四极矩先相干相加，轨道频率与波频率分别定义。"
+      },
+      {
+        "number": 6,
+        "page": 4,
+        "caption": "图19.6：两个小角转动电偶极子，同相与反相组合具有不同频率与辐射强度。"
+      },
+      {
+        "number": 7,
+        "page": 5,
+        "caption": "图19.7：三能级泵浦与双向光束谐振腔，粒子数由泵浦、寿命与受激过程共同决定。"
+      },
+      {
+        "number": 8,
+        "page": 5,
+        "caption": "图19.8：同一静磁场的两种候选规范变换；图示取𝑧= 0 截面"
+      },
+      {
+        "number": 9,
+        "page": 6,
+        "caption": "图19.9：两个横向电场分量相差四分之一周期，波沿+𝑧传播"
+      },
+      {
+        "number": 10,
+        "page": 6,
+        "caption": "图19.10：导体半空间的给定场方向，电场、磁场均横向"
+      },
+      {
+        "number": 11,
+        "page": 6,
+        "caption": "图19.11：脉冲全部截获时的入射几何，平均力由总冲量和作用时间决定"
+      },
+      {
+        "number": 12,
+        "page": 7,
+        "caption": "图19.12：束缚电荷的弱辐射近似，恢复力由给定固有频率确定"
+      },
+      {
+        "number": 13,
+        "page": 7,
+        "caption": "图19.13：入射角从平板法线量起，强度按垂直光束的面积定义"
+      },
+      {
+        "number": 14,
+        "page": 7,
+        "caption": "图19.14：受迫束缚电荷的恢复与阻尼模型，材料响应由同一相位约定求出"
+      }
+    ],
+    "pdf_sha256": "31979461b27aa690ae3494a061a605d1979928df24799e835ab4dd68d33f8d66",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch19-diagrams.tex": "54396210eefb4237cd7561d352be79e4df6dc35a0250b93aa3515cad9e66a9bb",
+      "chapters/ch19-dynamics.tex": "6f9af9333187b16c3ab462e650019e8b3ecdf1a2118dc4b432ba2947eaadbfb1",
+      "chapters/ch19-energy.tex": "18cf12ba02a8140befe5090aca90b25dd834fdda7c37a04c73e30b9618671197",
+      "chapters/ch19-equations.tex": "88c17f0c88b48bb045af25a34b857ef56a38f46e7ec202681117e1ac5bf6d88c",
+      "chapters/ch19-examples.tex": "8c2a76a0750297ef3675ba91b9a01f7f3488c50683064542f3f716f53e4effd0",
+      "chapters/ch19-guide.tex": "691bef3ce2a4ddefa9afca4b1fd21cb007a953eebd34acd6f152e6f7846810d3",
+      "chapters/ch19-potentials.tex": "5ed82b2c1ac8dbe4596b24e655150c580133ffccfd35b6132e368f7ef20b3bac",
+      "chapters/ch19-practice.tex": "fc9f32645f79fd1c3e18c07abe62c38ef3ae8dc980badff8915650346f396615",
+      "chapters/ch19-radiation.tex": "4472aa0fdd90d4df16af4a0034483d5f39ec26e4490e28caaf26dddf6c1f9b29",
+      "chapters/ch19-review-figures.tex": "542dd63c7af0c349e15fa460f3b9f22f4a4fd8d2bcb0477da2922f4b5c22b50e",
+      "chapters/ch19-solutions.tex": "2a7bcfa8d5beb7fa1bf1957e2a135c8e9c5b3494e01736b7532d2b2c9fd3bd4b",
+      "chapters/ch19-waves.tex": "6b49ed00d432750b72122714d1dd6adbda057f4f631977d75c798cde622a16f4",
+      "chapters/ch19.tex": "e99499c8aef4c1674a07ef98325b6b3eaea5c40768be0e29306bd6ecd6a36f15",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "status": "sample_reviewed",
+  "completed_on": "2026-10-13",
+  "counts": {
+    "examples": 8,
+    "practices": 14,
+    "solutions": 22,
+    "figures": 16
+  },
+  "independent_physics_checks": 45,
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch18-diagrams.tex": "5859fb13dec56c142670696ebe761550f5647738c3bd96dea84e0f932bb090b6",
+    "chapters/ch18-examples.tex": "baccce88a5e9a7ace688c3529f773f0715bca5ae2c2730e575c2bd7d1964451b",
+    "chapters/ch18-guide.tex": "c91d2717f75d968233694c1a41f5d1144876f8411be24d4fd96ec97192d1298a",
+    "chapters/ch18-inductance.tex": "bf640cc2f5dc2df4fc738e476e6ddf37e8ce803c0a2e2a0f604f3397f5daeb05",
+    "chapters/ch18-induction.tex": "71e65bbe26cd346cbd079b9988cca0fcdab30b964725c59b4ff7ef311072d696",
+    "chapters/ch18-practice.tex": "224d8e240c93da3a28fc813efbcd30c928843ad2dcc2afe628b6ccc5cd0401d1",
+    "chapters/ch18-solutions.tex": "f772cdb6f7c81a87685c62fa132d314b7e0b0c254fce94e97d1573916a21e003",
+    "chapters/ch18.tex": "4dffe01b70eed16a22c28fcfd5ebf8af1dfefaa78a9f64f1b643aca7d90e961b",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "artifacts": {
+    "chapter-18-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第18章_电磁感应_含详解.pdf",
+      "sha256": "98552e89e8a2b4e5c79a6d0e18594ccd26aadc35c1b6f739df8a3c2e14399454",
+      "pages": 21,
+      "figures": 16,
+      "status": "sample_reviewed"
+    },
+    "chapter-18-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第18章_电磁感应_无解答.pdf",
+      "sha256": "5bda2c3ddfc5da172af980255bbca1fb557ad9e5f5d2885d6c7e0c78480ff0e1",
+      "pages": 7,
+      "figures": 10,
+      "status": "sample_reviewed"
+    }
+  },
+  "source_review_scope": {
+    "historical_review": {
+      "path": "reviews/ch10-19-quality-review-20261013/previous/ch18/review.json",
+      "sha256": "a79b6eb16217ca66057295f379782aecb562d9c9d596e231d49c29114fad52e7",
+      "role": "本轮修订前的源资料审查范围、原文落点与历史证据"
+    },
+    "current_revision": {
+      "record": "reviews/ch10-19-quality-review-20261013/content_checks.json",
+      "source_tex_sha256": {
+        "ch18-diagrams.tex": "5859fb13dec56c142670696ebe761550f5647738c3bd96dea84e0f932bb090b6",
+        "ch18-examples.tex": "baccce88a5e9a7ace688c3529f773f0715bca5ae2c2730e575c2bd7d1964451b",
+        "ch18-guide.tex": "c91d2717f75d968233694c1a41f5d1144876f8411be24d4fd96ec97192d1298a",
+        "ch18-inductance.tex": "bf640cc2f5dc2df4fc738e476e6ddf37e8ce803c0a2e2a0f604f3397f5daeb05",
+        "ch18-induction.tex": "71e65bbe26cd346cbd079b9988cca0fcdab30b964725c59b4ff7ef311072d696",
+        "ch18-practice.tex": "224d8e240c93da3a28fc813efbcd30c928843ad2dcc2afe628b6ccc5cd0401d1",
+        "ch18-solutions.tex": "f772cdb6f7c81a87685c62fa132d314b7e0b0c254fce94e97d1573916a21e003",
+        "ch18.tex": "4dffe01b70eed16a22c28fcfd5ebf8af1dfefaa78a9f64f1b643aca7d90e961b"
+      }
+    },
+    "limits": "当前十章源稿全部审读；原始扫描资料完整性范围详见历史审阅，未宣称本轮逐页重审全部原件。"
+  },
+  "visual_review": {
+    "status": "passed",
+    "reviewed_on": "2026-10-13",
+    "artifact_sha256": {
+      "chapter-18-sample": "98552e89e8a2b4e5c79a6d0e18594ccd26aadc35c1b6f739df8a3c2e14399454",
+      "chapter-18-training-sample": "5bda2c3ddfc5da172af980255bbca1fb557ad9e5f5d2885d6c7e0c78480ff0e1"
+    },
+    "pages_checked": {
+      "lecture": 21,
+      "training": 7
+    },
+    "figures_checked": 16,
+    "method": "两版全部页面图集目视检查；含详解版全部编号图的图示图集检查；关键公式和修改图放大检查。最后文字、分页调整引起变化的80页再次检查，第16章最终p_F标签调整另行复核。",
+    "high_resolution_pages": [
+      19,
+      21
+    ],
+    "high_resolution_figures": [],
+    "evidence_sha256": {
+      "reviews/ch10-19-quality-review-20261013/ch18/render/chapter-18-sample-contact-01.jpg": "9a397021018ce64cc3df16a77a7a651a018c06339d582f7c48285bd4015f466a",
+      "reviews/ch10-19-quality-review-20261013/ch18/render/chapter-18-sample-contact-02.jpg": "f70b222ada2309c4646f9fada6f9b32425356c5ce852634400faf8582608b64c",
+      "reviews/ch10-19-quality-review-20261013/ch18/render/chapter-18-sample-contact-03.jpg": "796d65c9645d3fb50de7e17d94d60b9720296cad059f1ce263ac08aa92d389e1",
+      "reviews/ch10-19-quality-review-20261013/ch18/render/chapter-18-training-sample-contact-01.jpg": "fb689db292dcf61641de86e400a057a39490e3843066d21cda9ab73e9b55452e",
+      "reviews/ch10-19-quality-review-20261013/ch18/render/figures-contact-01.jpg": "8019c33e792ebc81167604e316dacc9e8f699b04e8524c177e7214e82c0fe744",
+      "reviews/ch10-19-quality-review-20261013/ch18/render/figures-contact-02.jpg": "eb37f08e427621632bf5e0c343edccfa5d635f501ed59c78ab7d00700e098590",
+      "reviews/ch10-19-quality-review-20261013/ch18/render/chapter-18-sample-detail-19.png": "36c56fc307d778563c56bfd8af35b76049565015abd33d9017cefb980cf468a5",
+      "reviews/ch10-19-quality-review-20261013/ch18/render/chapter-18-sample-detail-21.png": "e004af76524558fe428289e321cec435f0ec5fffdbb74782ab1d7d030700a0f1"
+    },
+    "unresolved_findings": []
+  },
+  "unresolved_findings": [],
+  "evidence_sha256": {
+    "reviews/ch10-19-quality-review-20261013/README.md": "d70c1da88d4e5415c0ea9cbdef1dbd51d7ab9ce085f9333182f34d302dc49a49",
+    "reviews/ch10-19-quality-review-20261013/before.json": "1b18665305ef75073d277898bf9066ec55d6244ebef259c07415784f8645ffe9",
+    "reviews/ch10-19-quality-review-20261013/findings.md": "2aeea0dd191cfc627cc2f9c4dbb1c9b966ebc2e954a097655200a7a55880447e",
+    "reviews/ch10-19-quality-review-20261013/content_checks.json": "e8e9fb18c6f76ad77d2e37fcb8fc90d9959afd70f81f4ca98b5fc20ff754ac8a",
+    "reviews/ch10-19-quality-review-20261013/math_checks.json": "65c45053aed2b6cdabe4681f5fe91a71af72defc96abd52be9b3fc3bcea62ccc",
+    "reviews/ch10-19-quality-review-20261013/pdf_checks.json": "76f679ba5c7b4e13c5b4e7d596ff295bc915a3b9c5f471ec39c99c69a2c4fa7b",
+    "reviews/ch10-19-quality-review-20261013/visual_review.json": "32825d238268ce90d34cbe9e39af9fecc04efecf9ca2c7bbff1583d0b4a46d63",
+    "reviews/ch10-19-quality-review-20261013/language_edits.json": "ee9f15f5eeae1e23cb3cf05e06918fea97260bf2f7ec514b6ca8544d73bdc74c",
+    "reviews/ch10-19-quality-review-20261013/learning_routes.json": "5969515f84a33edcae985ece4094294b44c5b3d703a65e412c5808137f1d4a39",
+    "reviews/ch10-19-quality-review-20261013/check_math.py": "4e5e9b56aa0d32519aa7ddba9f0dd53bbe1d3e0f86837756358be526a4a04cf9",
+    "reviews/ch10-19-quality-review-20261013/check_content.py": "8ef5484b1ebc46e78f0869b05507cfbdedb4f096970b36ce6091fb37ce0101bb",
+    "reviews/ch10-19-quality-review-20261013/inspect_pdfs.py": "ad0a35a05197762c7f2da5899f9d8faf31cd7135ee8957719d98102ea853a3b0",
+    "reviews/ch10-19-quality-review-20261013/prepare_delivery_records.py": "eda3d90db3eea24a55e7398cc4aaaf56621d2e2653d9a5bd0e485d875222b4f3",
+    "reviews/ch10-19-quality-review-20261013/finalize_revision.py": "67f08ce5d1561662af7f056f4f31ec129b4758aa8fc64b6e3c389ac838dc75e1"
+  },
+  "compiler": "Existing multi-file XeLaTeX project; two successful passes per edition.",
+  "limits": "Chapter 18 samples only; full-book release remains not_ready.",
+  "revision": "quality-review-20261013",
+  "scope": "第10—19章当前源稿通读、定点修正、复算及两版版面复核；原始资料范围沿用前次记录，非全书正式发布。",
+  "previous_review": {
+    "path": "reviews/ch10-19-quality-review-20261013/previous/ch18/review.json",
+    "sha256": "a79b6eb16217ca66057295f379782aecb562d9c9d596e231d49c29114fad52e7",
+    "role": "本轮修订前的源资料审查范围、原文落点与历史证据"
+  },
+  "notes": "补感应加速的实际电场边界，展开阻尼暂态实解。 补学习和训练路线，按用户要求统一使用规范物理术语。"
+}

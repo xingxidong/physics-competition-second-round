@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。",
+  "editorial_decision": "展开圆盘四极矩、极化外能量与三段散射；修三维投影、大圆弧及图例，完整保留过程与边界。",
+  "pdfs": {
+    "lecture": {
+      "pages": 62,
+      "figures": 91,
+      "sha256": "a6e7bddc46ed7d8eaea9fa2e335c27b2c79822a9dac34808659e75817b272431"
+    },
+    "training": {
+      "pages": 10,
+      "figures": 25,
+      "sha256": "511737b7e1495d4ec2bf5dc72d124517795a7a9675725294c61f51b0dc199227"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/14/pdf_checks.json": "c978b20c14f403076d96c1a38164e9f72217b2e9a729fead4ce907a8d6a90a22",
+    "reviews/fullbook-figure-solution-20261024/ch14-independent-checks.json": "72c50e791f21a5ea5ba5d78e7efd737c7bae7ed5c8825ee9e15c55c8a52ae821",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/14/render/lecture-figures-01.jpg": "489f6c7654f7898782969a870df33dce06bb1a820f922497bf580c5da80f9680",
+    "reviews/fullbook-figure-solution-20261024/14/render/lecture-figures-02.jpg": "6645e057c3b068944bf77e8b0ef0c57beb0fe42bdbcb68d68ce6bd9e8e837779",
+    "reviews/fullbook-figure-solution-20261024/14/render/lecture-figures-03.jpg": "df69926c01428d1718482d35d94fd17b2870ce97eef9cdfc749ed8c66070d047",
+    "reviews/fullbook-figure-solution-20261024/14/render/lecture-figures-04.jpg": "e87002aac180bb1b623fefd50c18ce81dbb654466230c6acdab89dc261e54607",
+    "reviews/fullbook-figure-solution-20261024/14/render/lecture-figures-05.jpg": "cbb5712b3d7048b31de3d3ff9f27799abaa87f3a5dd06faf668b499f61025a4d",
+    "reviews/fullbook-figure-solution-20261024/14/render/lecture-figures-06.jpg": "ec5fa07a6440ae91676328de82a9f87c62f52168084068a7b0122c4d3c881d95",
+    "reviews/fullbook-figure-solution-20261024/14/render/lecture-figures-07.jpg": "d3df3b5a7c71801c533b6b05c2418ce54cce973f6392b61cebda0d9ed5136667",
+    "reviews/fullbook-figure-solution-20261024/14/render/lecture-figures-08.jpg": "297644a82511756abcd088df4be8550f3f138466ea065e1ebf4f7e1d179aca49",
+    "reviews/fullbook-figure-solution-20261024/14/render/lecture-pages-01.jpg": "71907c5b79d6165b73a1c4ade9d8d8966ee4affdc564d8389811f0a0d397dd39",
+    "reviews/fullbook-figure-solution-20261024/14/render/lecture-pages-02.jpg": "6d5a82f930a76623a7b4c5b3971b19c928b2b47662cb22734d8ba4cef6d0326a",
+    "reviews/fullbook-figure-solution-20261024/14/render/lecture-pages-03.jpg": "633ba9a71efc2bfe700a4f1fc36b0951dddef0c2488b3e870839472e62fa5c87",
+    "reviews/fullbook-figure-solution-20261024/14/render/lecture-pages-04.jpg": "23a8f76c208f9b9b9c68d93b983f781071f6ddf90b5be550bebbd72c58790a1b",
+    "reviews/fullbook-figure-solution-20261024/14/render/lecture-pages-05.jpg": "da551ed00aa6596b2a3f4796c8345f19280caa3d8a5f0e9a0bf3a3f8fad0cb9d",
+    "reviews/fullbook-figure-solution-20261024/14/render/lecture-pages-06.jpg": "77a53e751d16545e71222739d06b1f306603803a68378eaca46a4d3886f28015",
+    "reviews/fullbook-figure-solution-20261024/14/render/lecture-pages-07.jpg": "ad149eddb6519e4c52fdeed8f408ab946e8ac1ed4ec64977895c70fa216d03e7",
+    "reviews/fullbook-figure-solution-20261024/14/render/lecture-pages-08.jpg": "526de6d79a7f1d7ae6c126a8211e274167dce56d932454aace37ac20e1196aa7",
+    "reviews/fullbook-figure-solution-20261024/14/render/training-pages-01.jpg": "5d783b60e0c81b85d06ec10742301eb380f3daa3434381c4c594207eabcce10a",
+    "reviews/fullbook-figure-solution-20261024/14/render/training-pages-02.jpg": "7ba0efd60cf994336dbf7edf32231c8f3a83c887aeb95cb7b6378b780af4297b"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

@@ -1,0 +1,432 @@
+{
+  "status": "passed",
+  "reviewed_on": "2026-10-12",
+  "source_id": "spring_second_stage",
+  "counts": {
+    "examples": 10,
+    "practices": 25,
+    "solutions": 35
+  },
+  "page_checks": [
+    {
+      "physical_page": 9,
+      "topics": "电荷量子化、正负粒子、守恒、产生湮灭、连续密度",
+      "destination": "chapters/ch14-charge.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 10,
+      "topics": "库仑矢量式、平方反比、叠加、两体系双重力积分",
+      "destination": "chapters/ch14-charge.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 11,
+      "topics": "标量与矢量、梯度、方向导数、矢量微分",
+      "destination": "chapters/ch14-fieldmath.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 12,
+      "topics": "九分量张量、散度与旋度的局部定义",
+      "destination": "chapters/ch14-fieldmath.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 13,
+      "topics": "散度和Stokes定理、测试电荷、静电场叠加",
+      "destination": "chapters/ch14-fieldmath.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 14,
+      "topics": "有向面和体积、高斯定律及内部点源证明",
+      "destination": "chapters/ch14-gausspotential.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 15,
+      "topics": "外部源通量相消、微分式、电势、球坐标梯度、规范",
+      "destination": "chapters/ch14-gausspotential.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 16,
+      "topics": "静电功、势能、环路定律、三种场描述",
+      "destination": "chapters/ch14-gausspotential.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 17,
+      "topics": "匀速运动场的适用边界、固定外场、虚位移",
+      "destination": "chapters/ch14-energy.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 18,
+      "topics": "点电荷及连续分布的组装能、二分之一、排除自势",
+      "destination": "chapters/ch14-energy.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 19,
+      "topics": "状态间能量差、机械功、自能和交叉能",
+      "destination": "chapters/ch14-energy.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 20,
+      "topics": "球壳自能、经典电子尺度、经典与量子模型边界",
+      "destination": "chapters/ch14-energy.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 21,
+      "topics": "Green恒等式、边界项、全空间场能",
+      "destination": "chapters/ch14-energy.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 22,
+      "topics": "净电量远场、中性分布、电荷中心、偶极矩、Debye",
+      "destination": "chapters/ch14-dipoles.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 23,
+      "topics": "多极展开、点偶极势与场、接触项、力矩和诱导偶极",
+      "destination": "chapters/ch14-dipoles.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 24,
+      "topics": "连续密度与微观离散、局部场尺度及通量管",
+      "destination": "chapters/ch14-polarization.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 25,
+      "topics": "连续源积分、极化强度、积分分部变换",
+      "destination": "chapters/ch14-polarization.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 26,
+      "topics": "束缚体面电荷、球内平均场、交换作用力",
+      "destination": "chapters/ch14-polarization.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 27,
+      "topics": "内偶极矩与外源球心场、Lorentz修正、球壳",
+      "destination": "chapters/ch14-polarization.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 28,
+      "topics": "面源奇异、主值与平均场、球壳和体球的势曲线",
+      "destination": "chapters/ch14-symmetric.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 29,
+      "topics": "无限面线、圆柱、圆环积分和中心展开",
+      "destination": "chapters/ch14-symmetric.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    },
+    {
+      "physical_page": 30,
+      "topics": "圆环二阶势、错位极化球、内外场与势",
+      "destination": "chapters/ch14-symmetric.tex",
+      "method": "原页图集目视与现稿公式、前提、边界和文字核对"
+    }
+  ],
+  "module_word_counts": [
+    {
+      "name": "电荷与电场及场的微分",
+      "physical_pages": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "original_ocr_chinese": 3601,
+      "current_chinese": 3925
+    },
+    {
+      "name": "两定律与电势",
+      "physical_pages": [
+        14,
+        15,
+        16
+      ],
+      "original_ocr_chinese": 1898,
+      "current_chinese": 2109
+    },
+    {
+      "name": "静电能",
+      "physical_pages": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "original_ocr_chinese": 4028,
+      "current_chinese": 4298
+    },
+    {
+      "name": "电荷体系",
+      "physical_pages": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "original_ocr_chinese": 4910,
+      "current_chinese": 5479
+    }
+  ],
+  "source_figures": [
+    {
+      "source_figure": "1.1",
+      "physical_page": 9,
+      "destination": "pair"
+    },
+    {
+      "source_figure": "1.2",
+      "physical_page": 10,
+      "destination": "twobodies"
+    },
+    {
+      "source_figure": "1.3",
+      "physical_page": 11,
+      "destination": "gradient"
+    },
+    {
+      "source_figure": "1.4",
+      "physical_page": 12,
+      "destination": "divcurl"
+    },
+    {
+      "source_figure": "1.5",
+      "physical_page": 12,
+      "destination": "divcurl"
+    },
+    {
+      "source_figure": "1.6",
+      "physical_page": 14,
+      "destination": "solidangle"
+    },
+    {
+      "source_figure": "1.7",
+      "physical_page": 16,
+      "destination": "descriptions"
+    },
+    {
+      "source_figure": "1.8",
+      "physical_page": 17,
+      "destination": "induction"
+    },
+    {
+      "source_figure": "1.9",
+      "physical_page": 19,
+      "destination": "selfcross"
+    },
+    {
+      "source_figure": "1.10",
+      "physical_page": 21,
+      "destination": "farwater"
+    },
+    {
+      "source_figure": "1.11",
+      "physical_page": 22,
+      "destination": "farwater"
+    },
+    {
+      "source_figure": "1.12",
+      "physical_page": 22,
+      "destination": "expansion"
+    },
+    {
+      "source_figure": "1.13",
+      "physical_page": 23,
+      "destination": "dipole"
+    },
+    {
+      "source_figure": "1.14",
+      "physical_page": 24,
+      "destination": "discrete"
+    },
+    {
+      "source_figure": "1.15",
+      "physical_page": 26,
+      "destination": "boundcharges"
+    },
+    {
+      "source_figure": "1.16",
+      "physical_page": 27,
+      "destination": "average"
+    },
+    {
+      "source_figure": "1.17",
+      "physical_page": 28,
+      "destination": "spherecurves"
+    },
+    {
+      "source_figure": "1.18",
+      "physical_page": 29,
+      "destination": "planeline"
+    },
+    {
+      "source_figure": "1.19",
+      "physical_page": 29,
+      "destination": "ring"
+    },
+    {
+      "source_figure": "1.20",
+      "physical_page": 30,
+      "destination": "polarballs"
+    },
+    {
+      "source_figure": "1.21",
+      "physical_page": 30,
+      "destination": "polarfield"
+    }
+  ],
+  "source_exercises": [
+    {
+      "source_question": 1,
+      "destinations": [
+        "练14.22"
+      ]
+    },
+    {
+      "source_question": 2,
+      "destinations": [
+        "练14.19",
+        "练14.20"
+      ]
+    },
+    {
+      "source_question": 3,
+      "destinations": [
+        "例14.7"
+      ]
+    },
+    {
+      "source_question": 4,
+      "destinations": [
+        "例14.10",
+        "练14.23"
+      ]
+    },
+    {
+      "source_question": 5,
+      "destinations": [
+        "练14.21"
+      ]
+    },
+    {
+      "source_question": 6,
+      "destinations": [
+        "例14.9"
+      ]
+    },
+    {
+      "source_question": 7,
+      "destinations": [
+        "练14.25"
+      ]
+    }
+  ],
+  "secondary_references": [
+    {
+      "scan": "source/dati-022.png",
+      "use": "练14.3 屏蔽径向场与中心点电荷"
+    },
+    {
+      "scan": "source/dati-032.png",
+      "use": "练14.15 球壳缩小的能量"
+    },
+    {
+      "scan": "source/dati-033.png",
+      "use": "例14.2及练14.6—7 径向密度求场、势和能量"
+    },
+    {
+      "scan": "source/cheng-011.png",
+      "use": "电荷守恒与库仑矢量形式"
+    },
+    {
+      "scan": "source/cheng-023.png",
+      "use": "练14.5 圆弧的分量积分"
+    },
+    {
+      "scan": "source/cheng-031.png",
+      "use": "练14.13 圆环轴线的约束小振动"
+    }
+  ],
+  "corrections": [
+    "练14.23：负y偶极的势取负号；修正零点势值、Hessian、z稳定方向及场线指数。",
+    "练14.25：补回源配套题7的保守散射、Larmor辐射损失与中性导体球诱导作用，列出非相对论及弱扰动条件。",
+    "梯度箭头按解析等值线的法向绘制；球外正点源在球心的场箭头指离该源。",
+    "接地感应球示意采用负诱导电荷；极化球外场线按偶极方程并连接对应球面交点。",
+    "修正TikZ颜色参数覆盖填充色的问题；原图的物理内容以统一矢量图表示。"
+  ],
+  "limits": "中文OCR计数仅辅助表述量核查，不作为零遗漏证据。原22理论页和源配套题1—7目视核对；原黑板照片改为三种场描述的公式关系图。若干复合图合并为同一编号图，原图21组与现图41幅不作数量等同。此记录只验收第14章样章，不升级全书正式发布。",
+  "source_tex_sha256": {
+    "ch14-charge.tex": "2b0cf6f4f89f6b0c402fb966cc4d148117156248ecf59d945a9a3c4b5b9d0b6e",
+    "ch14-diagrams.tex": "f8e1004d8d29c3397ef7e13f3b7645b65f98953b71ea17e381c7b0f2b9b7776c",
+    "ch14-dipoles.tex": "045bee28c41e533854dbb85548659a2368c9319dfe4a4f43626d5f9c08e98615",
+    "ch14-energy.tex": "628a2f9685e90edadddbbaebe8a368a3aac5e051422de5d6d748a1c12cc67af2",
+    "ch14-examples.tex": "ef481340de613022c07e89a896ec3908516f7c06ca0ef945301ab4dc05ceabbb",
+    "ch14-fieldmath.tex": "a24621aa7ad15b9bbcea7f2f6b6f7686632922e625e566ca7e6e0eaec84efed4",
+    "ch14-gausspotential.tex": "9cf760386cbe02d5a4cedc673587fbc2c5e352f08b0ab31b55878b829fea0dbf",
+    "ch14-polarization.tex": "370b3337773e4b515a048eeb7526f3e6b547afebe2912dee531e456dab224e05",
+    "ch14-practice.tex": "bca663be8ba1dde6c6c6b575b944badaa9f82111bd8dfe846c13f453bc49a5bb",
+    "ch14-solutions.tex": "60d9499fd2287266d6d3033a4b5f9008699bbd24c0a8f9d88a08198ed0ecc5dc",
+    "ch14-symmetric.tex": "f7f9427a1891b5b36e48f97a54bb4764715eee0ebe4e8e3c717a295bccdaf1d0",
+    "ch14.tex": "5bf94061610521971b53edd017ef0061e302903dc26788437637056e398a933f"
+  },
+  "source_scan_sha256": {
+    "source/cheng-011.png": "7f8897e5f95d46baf593f502d4e174eb6f7e570464561a24189598ff6b0bbf84",
+    "source/cheng-023.png": "536234e6349f07785861060c43cb6cc34178743b83bfeb1b7a391004041b2485",
+    "source/cheng-031.png": "0c8012a4ecbcacbeb0d75d72c4864b0253a896a6e97e20a77633b9f28df35c93",
+    "source/dati-022.png": "a90de2334b46098df7f6fe32b0ec73c9f6a19de31f7845a7bf1f18d48c960b65",
+    "source/dati-032.png": "8fad25f356dccdc840b3137a1a55ee5a66711f1dabffdaaca2202d4e2f570a18",
+    "source/dati-033.png": "e6e9dd037c534778d603bf0d3c2287cf6f780a1758185e2d2f42775c856d98f1",
+    "source/original-009.png": "420e4671117bc83805728e767182f97fc155eb12ad51e4fe8322be8bc8f85cfe",
+    "source/original-010.png": "053af049cc4fb0f2fcc857f72b75457d6095fb46bd4296f00f050c514c822fde",
+    "source/original-011.png": "7db402e7b733a3bfb41dff204c1d1842b97aec1e89e4eb9fb1843cc8c01a938b",
+    "source/original-012.png": "b5042a4e69513633c70bbec73f58a5629a7e971253b57f76400e423832d6fb9d",
+    "source/original-013.png": "f8bb14fe48b0ac888b85183365c9b3c4933e4aaed9991bab164d9edb8e51993f",
+    "source/original-014.png": "9a96355d91dfe2c6296438e091d0160cf62e31cc7d4abc084119e3fc644092a8",
+    "source/original-015.png": "2ebee157483d106e09773a7d284506a02d2af557cd4faa5a2719cadf243f7d64",
+    "source/original-016.png": "7163b7ba743cc9bf60250a6fecc860b2d6347b0d5084b9b0c0050a737d550e94",
+    "source/original-017.png": "10b1347e0cc78ccc797bf3cce2c53189e4f91e28c0b2a01c94a59fc2e1769884",
+    "source/original-018.png": "1c9909b139ddef3313e42fb54e89ec9819b0efe6acb91c6725e1993eba301d69",
+    "source/original-019.png": "0c68298860d2e3cda9c8ba2820f3cc8a99beab4a1b94c33e19a89c063ebfc4f8",
+    "source/original-020.png": "d3f75444d5e9f24a359c427ecc2d245c503837d23297b3c1c8919f64bf517f18",
+    "source/original-021.png": "186ec1adec30584499b3bcd77d03ca497cdc7571acfe4d2460cd95af9c96fcdb",
+    "source/original-022.png": "941b2891e125bf90643e64006051a2e954481c33783e8268de5acf95e54d2d02",
+    "source/original-023.png": "12954bc3c1255855129c92edcdaa840b8b3600020b60cede6b2efa0a1a19f4f4",
+    "source/original-024.png": "3f0609a75bccbfb6c2c06243894d0ceb35f48d3e70921a6cb60d1f3b271de511",
+    "source/original-025.png": "d3da63700c67680ce45a319f84fdf5f0e90421a7de3a1b85605cc0ca23f2e64d",
+    "source/original-026.png": "6c8daf303ee24873e1ee49da3727f41da3ad923ca00a8ca5a54e2b85368c4b13",
+    "source/original-027.png": "64a117ef6ba380317e96a3b6c90a08affcbe84c5837a389501dc3cfea9dc4593",
+    "source/original-028.png": "f65e12cefabe2c224d3bee951eecadd6da9e232a50fc6d3c6cfba2110cf7ae4d",
+    "source/original-029.png": "d86588b4c90af7e2ce9a0c07636ae28e17e8a01707be6a93f8e5097c68923ff1",
+    "source/original-030.png": "a48aa34b0cbd87c728b408ef75af2d6576782db75f901a4cda3f47d0a2a6aad0",
+    "source/original-145.png": "b5e0e1a8c10d066f260c7eea504ecbcaca5312f49202e0563578ddb121cb20f0",
+    "source/original-146.png": "8a52a471f4973635aee359c45d47a9cddc1bd0ead6a6ded00978806668236f2b",
+    "source/original-147.png": "3bcc139d6291d63f59ef2d677fccec99ef34200b82d6e36030d8aa825b9584f8",
+    "source/original-148.png": "11e6993c9253a78ea48849ebe10f6f304b5935d02848f7708d2b8f8c253906a5",
+    "source/original-149.png": "ca30dd4c0f35eea6df3179e4cefc16185112fb29c5d174eb60424d9f922912a8"
+  }
+}

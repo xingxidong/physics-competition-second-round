@@ -1,0 +1,41 @@
+\Mspace{11\baselineskip}
+\begin{practicebox}{A｜带权复内积的柯西—施瓦茨不等式}
+设$w>0$，
+$\langle f,g\rangle_w=\int w\bar f g$。证明
+$|\langle f,g\rangle_w|^2\le\|f\|_w^2\|g\|_w^2$，并给出等号条件。
+\Mfig{p04q}{
+\draw[->,thick](0,0)--(3,0)node[right]{$f$方向};
+\draw[->,DeepBlue](0,0)--(2,1.4)node[above]{$g$};
+\draw[dashed](2,1.4)--(2,0)node[below]{$\lambda f$};
+}{投影示意：将$g$分解为沿$f$的分量与正交余项。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+若$\|f\|_w=0$，则$f=0$几乎处处，不等式显然成立。
+否则按图\ref{h3:fig:p04q}取$\lambda=\langle f,g\rangle_w/\|f\|_w^2$，
+$r=g-\lambda f$，有$\langle f,r\rangle_w=0$。
+完整展开四项：
+\[
+ \|g-\lambda f\|_w^2=\|g\|_w^2-\lambda\langle g,f\rangle_w
+ -\lambda^*\langle f,g\rangle_w+|\lambda|^2\|f\|_w^2.
+\]
+代入$\lambda$，两个交叉项各减去一份
+$|\langle f,g\rangle_w|^2/\|f\|_w^2$，最后一项补回一份，故
+\[
+ 0\le\|r\|_w^2
+ =\|g\|_w^2-\frac{|\langle f,g\rangle_w|^2}{\|f\|_w^2}.
+\]
+乘以正数$\|f\|_w^2$即得。
+\Mfig{p04s}{
+\draw[thick](0,0)--(3,0)--(3,1.5)--cycle;
+\node[below]at(1.5,0){$\|\lambda f\|_w$};
+\node[right]at(3,.75){$\|r\|_w$};
+\node[above left]at(1.6,.9){$\|g\|_w$};
+\draw(2.8,0)--(2.8,.2)--(3,.2);
+}{解图：正交分解的勾股关系直接给出不等式。}
+图\ref{h3:fig:p04s}的垂直边为零时取等号，
+即$r=0$几乎处处、$g=\lambda f$。把$f=0$的情况一并写入，
+等号条件是$f,g$在带权$L^2$空间中线性相关；对复函数，比例常数允许为复数。
+\end{solution}
+\fi
+

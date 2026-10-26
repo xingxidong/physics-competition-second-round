@@ -1,0 +1,128 @@
+\section{辐射阻尼与散射截面}
+\subsection{偶极辐射与能量去向}
+非相对论电荷的加速度为 $\vect a$，远区观察方向为 $\hat{\vect n}$，两者夹角为 $\psi$。迟滞时间处的辐射场给出
+\begin{equation}
+ \frac{\dd P}{\dd\Omega}=\frac{e^2a^2}{16\pi^2\varepsilon_0c^3}\sin^2\psi,
+ \qquad P_{\rm rad}=\frac{e^2a^2}{6\pi\varepsilon_0c^3}.
+\end{equation}
+图~\ref{r2ch26:fig:dipole} 的双叶截面显示沿加速度方向不辐射，垂直方向最强。对立体角积分需用 $\dd\Omega=\sin\psi\dd\psi\dd\varphi$，$\int\sin^2\psi\dd\Omega=8\pi/3$。远处能流密度再除以距离平方。最低阶电偶极图样关于中心反向对称，故积分后的远区动量通量为零；这不表示没有能量辐射，也不表示自场对电荷无影响。
+\POfig{dipole}{\POdipole{$\dd P/\dd\Omega\propto\sin^2\psi$\\$\psi$ 从加速度方向量起}}{电偶极辐射方向图的一个截面；曲线半径表示相对角功率。}
+电子与自身近场、远场构成联合系统。消去场的自由度后得到的粒子方程是有效方程，不能只靠粒子的机械能描述全部能量交换。早期电子带电小球模型把部分自场效应并入惯性，其余部分表现为辐射反作用；这不是用“内部作用必相互抵消”就能排除的过程。
+
+\subsection{亚伯拉罕—洛伦兹方程及其限度}
+记
+\begin{equation}
+ \tau=\frac{e^2}{6\pi\varepsilon_0mc^3},\qquad
+ \vect F_{\rm rr}=m\tau\dddot{\vect r},\qquad
+ m\vect a=\vect F_{\rm ext}+m\tau\dot{\vect a}.
+\end{equation}
+对自由电子 $\tau\simeq6.27\times10^{-24}\,$s。三阶导数并非普通黏滞阻力：它的瞬时方向未必与速度相反。把方程当作任意时间尺度都精确成立的基本动力学会遇到困难。无外力时 $a=C\e^{t/\tau}$，除 $C=0$ 外均出现指数增长的失控解。
+
+用有限矩形脉冲检验这一点。设外力 $F_0$ 在 $0<t<T$ 内恒定，其余时刻为零。逐段通解为 $a=A_1\e^{t/\tau}$、$F_0/m+A_2\e^{t/\tau}$、$A_3\e^{t/\tau}$；有限阶跃力不含冲量，加速度必须连续。若强制脉冲前始终 $a=0$，由连续性得到脉冲后
+\[
+ a(t)=-\frac{F_0}{m}(1-\e^{-T/\tau})\e^{t/\tau},\qquad t>T,
+\]
+即失控解。若改为要求未来不失控，$A_3=0$，反向匹配得
+\begin{equation}\label{r2ch26:eq:preacc}
+ a(t)=\frac{F_0}m\begin{cases}
+ (1-\e^{-T/\tau})\e^{t/\tau},&t<0,\\
+ 1-\e^{(t-T)/\tau},&0\le t\le T,\\
+ 0,&t>T.
+ \end{cases}
+\end{equation}
+图~\ref{r2ch26:fig:preacc} 中外力到来前已有加速度，称为提前加速。图中人为放大了 $\tau/T$，只用于显示数学结构，不能把它解释成可用电子实验方案。矩形脉冲的突变本来就含任意高频分量，会触及有效方程不适用的时间尺度。
+\POfig{preacc}{\POpulse}{虚线为 $F/F_0$，实线为排除未来失控后得到的 $ma/F_0$；注意它在 $t<0$ 不为零。}
+正确使用条件是外力与加速度的特征变化时间 $T_{\rm var}\gg\tau$，并且 $v\ll c$。在 $\tau$ 的一阶精度内先用 $m\vect a\simeq\vect F_{\rm ext}$ 计算右侧小量，得到降阶式
+\[
+ m\vect a\simeq\vect F_{\rm ext}+\tau\frac{\dd\vect F_{\rm ext}}{\dd t}.
+\]
+这避免把截断近似额外产生的快速解当成物理预测；只适用于平滑慢变外力。粒子—场系统的更完整处理仍须保留因果性，不能用失控或提前加速来宣称电子确实如此运动。
+
+能量关系可由恒等式检查：
+\[
+ \vect F_{\rm rr}\cdot\vect v=m\tau\dot{\vect a}\cdot\vect v
+ =\frac{\dd}{\dd t}(m\tau\vect a\cdot\vect v)-m\tau a^2.
+\]
+第二项是 $-P_{\rm rad}$，第一项为近场能量的全导数。定义 $E_S=-m\tau\vect a\cdot\vect v$，就有
+\[
+ \frac{\dd}{\dd t}(K+E_S)=\vect F_{\rm ext}\cdot\vect v-P_{\rm rad}.
+\]
+周期稳态中全导数的周期平均为零，因此平均外场功率等于平均辐射功率。任意瞬时把 $\vect F_{\rm rr}\cdot\vect v$ 写成 $-P_{\rm rad}$，会漏掉这一项。
+
+\subsection{单频响应、汤姆孙极限与瑞利极限}
+把回复力加入辐射反作用方程，沿一个方向有
+\[
+ \ddot x-\tau\dddot x+\omega_0^2x=-\frac em E.
+\]
+在约定的 $\e^{-\ii\omega t}$ 下，$\dddot x=\ii\omega^3x$，故
+\begin{equation}\label{r2ch26:eq:radresponse}
+ x_0=-\frac{eE_0/m}{\omega_0^2-\omega^2-\ii\tau\omega^3},\qquad
+ \Gamma_{\rm rad}(\omega)=\tau\omega^2.
+\end{equation}
+近共振才可近似为常数 $\Gamma_{\rm rad}=\tau\omega_0^2$。由 $\overline{a^2}=\omega^4|x_0|^2/2$ 得
+\[
+ \overline P_{\rm sca}=\frac{e^2\omega^4|x_0|^2}{12\pi\varepsilon_0c^3},\qquad
+ S=\frac12\varepsilon_0c|E_0|^2.
+\]
+定义散射截面 $\sigma_{\rm sca}=\overline P_{\rm sca}/S$，它是功率除以能流所得的有效面积，不是电子的几何面积。令
+\[
+ r_e=\frac{e^2}{4\pi\varepsilon_0mc^2}\simeq2.82\times10^{-15}\ \mathrm m,
+ \qquad\sigma_T=\frac{8\pi}3r_e^2\simeq6.65\times10^{-29}\ \mathrm{m^2},
+\]
+则
+\begin{equation}\label{r2ch26:eq:sigma}
+ \sigma_{\rm sca}=\sigma_T\frac{\omega^4}{(\omega_0^2-\omega^2)^2+\tau^2\omega^6}
+ =\frac{\sigma_T}{(1-\omega_0^2/\omega^2)^2+\tau^2\omega^2}.
+\end{equation}
+当 $\omega\gg\omega_0$ 且 $\tau\omega\ll1$，电子接近自由响应，$\sigma\simeq\sigma_T$；还需光子能量远小于电子静能及非相对论弱场条件，经典汤姆孙结果才适用。当 $\omega\ll\omega_0$，
+\[
+ \sigma\simeq\sigma_T(\omega/\omega_0)^4\propto\lambda_0^{-4},
+\]
+即瑞利极限。共振附近散射大幅增强，线宽阻止其发散。若另有非辐射阻尼 $\Gamma_{\rm nr}$，分母中的阻尼为 $\omega(\Gamma_{\rm nr}+\tau\omega^2)$，散射功率仍由加速度计算，而耗散功率还包括 $m\Gamma_{\rm nr}\overline{v^2}$。
+
+对 $\omega\tau\sim1$ 的形式外推，$\lambda_0=2\pi c\tau\sim12\,$fm、$\hbar\omega\sim105\,$MeV；此时经典电子模型已经失效。不能用式~\eqref{r2ch26:eq:sigma} 在该能区预测准确截面。
+
+在只有辐射阻尼的单振子模型中，共振截面还有一个有用的核对。将 $\omega=\omega_0$ 代入式~\eqref{r2ch26:eq:sigma}，再用 $\tau=2r_e/(3c)$，得到 $\sigma(\omega_0)=6\pi c^2/\omega_0^2=6\pi/k_0^2$。虽然它可以远大于原子的几何截面，却没有凭空产生能量：截面衡量的是维持共振后从入射波取走的功率，散射场还与入射场相干叠加，外场供能恰等于辐射输出。若加入非辐射阻尼，共振位移和散射峰均降低，取走的能量则同时流向内耗通道。
+
+阻尼很小时，共振附近的响应建立需要较长时间。题目若只给一段极短光脉冲，尚未建立稳态，不能直接把无限长单频照射的峰值截面乘瞬时光强使用；应由初始条件求受迫过渡过程，或对给定频谱计算响应。相反，在远离共振的瑞利区域，低频电荷位移近似跟随外电场，辐射仍取决于位移的二阶导数。正是加速度带来的两个频率因子，在功率平方后形成四次方定律。它并不要求粒子真的先把光转化为热，再以相同频率发射出来。
+
+\subsection{小介质球与自然光的角分布}
+对半径 $R$ 的均匀介质球，外部真空，$kR\ll1$，内部也近似准静态（非磁性高折射率材料还需 $|n|kR\ll1$）。施加沿 $x$ 的场 $E_0$，内外电势可取
+\[
+ \Phi_{\rm in}=-C E_0r\cos\vartheta,\quad
+ \Phi_{\rm out}=-E_0r\cos\vartheta+\frac{p\cos\vartheta}{4\pi\varepsilon_0r^2}.
+\]
+在 $r=R$ 令电势连续，得 $C=1-b$，
+其中 $b=p/(4\pi\varepsilon_0R^3E_0)$。
+对电势作 $-\partial_r$ 后，法向 $D$ 连续给 $\varepsilon_r C=1+2b$。
+将 $C=1-b$ 代入，解得 $b=(\varepsilon_r-1)/(\varepsilon_r+2)$，
+因而 $E_{\rm in}=3E_0/(\varepsilon_r+2)$，以及
+\begin{equation}\label{r2ch26:eq:sphere}
+ p=\alpha_sE_0,\quad
+ \alpha_s=4\pi\varepsilon_0R^3\frac{\varepsilon_r-1}{\varepsilon_r+2},\qquad
+ \sigma_s=\frac{8\pi}3 k^4R^6\left|\frac{\varepsilon_r-1}{\varepsilon_r+2}\right|^2.
+\end{equation}
+这里 $k=2\pi/\lambda_0$。无耗非磁性球取 $\varepsilon_r=n^2$。球内电场不能直接取入射场，否则缺少分母中的局域场修正。无耗球静态极化率为实数，但仍有散射；在要求更高精度的消光计算中，必须保留辐射反作用对极化率的虚部修正。
+\POfig{sphere}{\POsphere{散射平面为 $xz$ 平面\\$\theta$ 从入射方向 $+z$ 量起}}{球体准静态极化后相当于振荡偶极子；散射角 $\theta$ 不等于偶极辐射角 $\psi$。}
+图~\ref{r2ch26:fig:sphere} 中自然光可分成沿 $x$、$y$ 的两等强、不相干线偏振。朝散射平面内的观察方向，$x$ 偶极贡献 $\cos^2\theta$，$y$ 偶极贡献1。相加强度而非振幅，得
+\begin{equation}\label{r2ch26:eq:natural}
+ \frac{\dd\sigma_s}{\dd\Omega}=k^4R^6\left(\frac{n^2-1}{n^2+2}\right)^2\frac{1+\cos^2\theta}{2},\qquad
+ \Pi=\frac{I_\perp-I_\parallel}{I_\perp+I_\parallel}=\frac{\sin^2\theta}{1+\cos^2\theta}.
+\end{equation}
+图~\ref{r2ch26:fig:natural} 中前后方向最强，$90^\circ$ 方向强度为前向一半且完全线偏振。两种角都用 $\sin^2$ 会造成错误：单偶极角从偶极轴量起，自然光散射角从传播轴量起。
+\POfig{natural}{\POangular}{自然光瑞利散射的归一化角功率；零度在入射光的前向。}
+
+\subsection{吸收光束的力与力矩}
+光束对物体还可传递线动量和角动量。正入射完全吸收面积 $A$，功率 $Q=IA$，近似静止时 $F=Q/c$；理想镜面反射时法向力变为 $2Q/c$。截面和方向必须按实际照射几何计算。
+
+圆偏振的力矩可用经典偶极响应直接求出。取
+\[
+ \vect E(t)=E_c(\uvec x\cos\omega t+\sigma\uvec y\sin\omega t),\quad\sigma=\pm1,
+ \quad\vect p_0=\alpha E_c(\uvec x+\ii\sigma\uvec y).
+\]
+时间平均给出 $\overline{(\vect p\times\vect E)_z}=\sigma\operatorname{Im}\alpha E_c^2$，$\overline{\dot{\vect p}\cdot\vect E}=\omega\operatorname{Im}\alpha E_c^2$，所以完全吸收的圆偏振光满足
+\[
+ \mathcal N_z=\sigma Q/\omega.
+\]
+若存在显著再散射，应把散射携带的角动量也计入；对理想黑球完全吸收模型可直接使用上式。图~\ref{r2ch26:fig:torque} 的 $F$ 驱动质心平移，$\mathcal N$ 驱动绕光束轴转动，两者对应不同运动方程。材料点轨迹将在综合题中求出。
+\POfig{torque}{\POblack{$F=Q/c$\\$\mathcal N_z=\sigma Q/\omega$}}{完全吸收圆偏振光时，平移与转动同时发生。}

@@ -1,0 +1,42 @@
+\section{库仑束缚：玻尔模型的结果与限度}
+\subsection{先分离质心，再量子化相对运动}
+核电荷为 $Ze$、核质量为 $M$，电子质量为 $m_e$。质心自由运动不贡献内部束缚能。相对坐标 $\vect r=\vect r_e-\vect r_N$ 的动能用约化质量 $\mu=m_eM/(m_e+M)$ 表示，势能为 $-\kappa/r$，$\kappa=Ze^2/(4\pi\varepsilon_0)$。圆轨道条件与玻尔量子化假设分别是
+\[
+ \frac{\mu v_{\rm rel}^2}{r}=\frac{\kappa}{r^2},
+ \qquad \mu v_{\rm rel}r=n\hbar,\quad n=1,2,\ldots.
+\]
+消去速度得
+\begin{equation}
+ r_n=\frac{n^2\hbar^2}{\mu\kappa},\qquad
+ v_{{\rm rel},n}=\frac{\kappa}{n\hbar},\qquad
+ E_n=-\frac{\mu\kappa^2}{2n^2\hbar^2}.
+ \label{r2ch28:bohr}
+\end{equation}
+$r_n$ 是电子与核的间距，不是任一粒子到质心的距离。总能量为负，因为圆周条件给 $K=\kappa/(2r)$，而 $V=-\kappa/r=-2K$；以相隔无穷远、相对静止为能量零点后，束缚必有 $E<0$。
+
+\QUfig{t03}{\QUorbit{相对坐标：$r$\\约化质量：$\mu$\\$K=-E,\quad V=2E$}}{库仑圆轨道只用于玻尔模型的半经典计算；有限核质量须换成两体相对运动。}
+图~\ref{r2ch28:fig:t03} 中的向心力与切向速度垂直，但这并不意味着经典带电粒子不辐射。玻尔模型另行假设定态不连续辐射，跃迁时满足能量差关系。在忽略原子整体反冲时，下跃迁 $n_i>n_f$ 的光子能量为
+\[
+ h\nu=E_{n_i}-E_{n_f}
+ =R_\mu hcZ^2\left(\frac1{n_f^2}-\frac1{n_i^2}\right),\qquad
+ R_\mu=\frac{\mu}{m_e}R_\infty.
+\]
+吸收则需要恰当的正能级差，电离连续谱的阈值为 $-E_n$。有能级差并不保证一次电偶极跃迁一定发生，选择定则和相互作用决定其概率。精确量子力学也不把电子视为具有可测圆轨迹的质点；其角动量满足 $L^2=l(l+1)\hbar^2$、$L_z=m_l\hbar$，与玻尔圆轨道条件的角色不同。式~\eqref{r2ch28:bohr} 的氢样能谱具有特殊的正确性，不能据此把所有轨道图都当成真实概率分布。
+
+\subsection{三个长度和一个无量纲参数}
+定义 $\alpha=e^2/(4\pi\varepsilon_0\hbar c)\simeq1/137$。在无限重核的氢模型中，
+\[
+ a_0=\frac{\hbar}{m_ec\alpha},\quad
+ \bar\lambda_C=\frac{\hbar}{m_ec},\quad
+ \lambda_C=2\pi\bar\lambda_C,\quad
+ r_e=\frac{e^2}{4\pi\varepsilon_0m_ec^2}.
+\]
+因此正确的比值是
+\[
+ \frac{\bar\lambda_C}{a_0}=\alpha,\qquad
+ \frac{r_e}{\bar\lambda_C}=\alpha,\qquad
+ \frac{r_e}{a_0}=\alpha^2.
+\]
+这些量都具有长度单位，不能只凭量纲判断哪个比值等于 $\alpha$。它们分别对应束缚尺度、相对论量子尺度和经典电磁自能尺度，也不都表示电子的几何大小。氢基态束缚能约为 $13.6\,\mathrm{eV}$，半径约为 $0.0529\,\mathrm{nm}$；对大 $Z$，$v_{\rm rel}/c=Z\alpha/n$ 不再远小于1，非相对论玻尔模型须修正。
+
+原子跃迁若要求更高精度，还要把核质量修正与整体反冲分开。约化质量改变内部能级；发射光子后原子质心运动又消耗一部分能级差。二者来源不同，不能只在某一处把 $m_e$ 换成原子质量。

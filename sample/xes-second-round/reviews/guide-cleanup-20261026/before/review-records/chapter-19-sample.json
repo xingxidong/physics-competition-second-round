@@ -1,0 +1,79 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "chapter": 19,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 8,
+    "practices": 14,
+    "solutions": 22,
+    "figures": 50,
+    "training_figures": 14
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch19-diagrams.tex": "54396210eefb4237cd7561d352be79e4df6dc35a0250b93aa3515cad9e66a9bb",
+    "chapters/ch19-dynamics.tex": "6f9af9333187b16c3ab462e650019e8b3ecdf1a2118dc4b432ba2947eaadbfb1",
+    "chapters/ch19-energy.tex": "18cf12ba02a8140befe5090aca90b25dd834fdda7c37a04c73e30b9618671197",
+    "chapters/ch19-equations.tex": "88c17f0c88b48bb045af25a34b857ef56a38f46e7ec202681117e1ac5bf6d88c",
+    "chapters/ch19-examples.tex": "8c2a76a0750297ef3675ba91b9a01f7f3488c50683064542f3f716f53e4effd0",
+    "chapters/ch19-guide.tex": "25cd2555b37c7efeb3ff586ca4ceb573101fdb453ff79f7cb2237e47cd2c3fb0",
+    "chapters/ch19-potentials.tex": "5ed82b2c1ac8dbe4596b24e655150c580133ffccfd35b6132e368f7ef20b3bac",
+    "chapters/ch19-practice.tex": "fc9f32645f79fd1c3e18c07abe62c38ef3ae8dc980badff8915650346f396615",
+    "chapters/ch19-radiation.tex": "4472aa0fdd90d4df16af4a0034483d5f39ec26e4490e28caaf26dddf6c1f9b29",
+    "chapters/ch19-review-figures.tex": "542dd63c7af0c349e15fa460f3b9f22f4a4fd8d2bcb0477da2922f4b5c22b50e",
+    "chapters/ch19-solutions.tex": "2a7bcfa8d5beb7fa1bf1957e2a135c8e9c5b3494e01736b7532d2b2c9fd3bd4b",
+    "chapters/ch19-waves.tex": "6b49ed00d432750b72122714d1dd6adbda057f4f631977d75c798cde622a16f4",
+    "chapters/ch19.tex": "e99499c8aef4c1674a07ef98325b6b3eaea5c40768be0e29306bd6ecd6a36f15",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第19章_麦克斯韦方程与电磁波_含详解.pdf",
+      "sha256": "a7e61bc1d2258823bd0c59331f11224d6758793bdd53a374c02181b074403b4b",
+      "pages": 38,
+      "figures": 50,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第19章_麦克斯韦方程与电磁波_无解答.pdf",
+      "sha256": "121a25757974f34eb12355a44977e9196087ef9537c72d8d8a56feee421df243",
+      "pages": 7,
+      "figures": 14,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第19章_可编辑TeX与TikZ源码.zip",
+    "sha256": "90913929fe9307e8596d39957d37174ffaecb71206515a4d7cf54b9677aa9dac",
+    "files": 18,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/ch19-independent-checks.json"
+  },
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/chapter-19-sample.json",
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/19/visual_editorial_review.json": "46a944bafb3d2b9a0b70f9fca2c438a426ab12cf17b5b13401cb77716994c866",
+    "reviews/fullbook-figure-solution-20261024/19/pdf_checks.json": "cc57e67c659891d301a64e7c2bd2c3603f0e78bc91460ebd33b73df94d8d5ac4",
+    "reviews/fullbook-figure-solution-20261024/ch19-independent-checks.json": "5376d28a09dd3ea8de9bebdf5c9a55c702159465b5e593bfff6174a435e7cf00",
+    "reviews/fullbook-figure-solution-20261024/packages/19-package.json": "541fc7db48728c91ccb0c6066086b1abf02d0702f92a9cb492d697561ab6a631"
+  },
+  "visual_review": "reviews/fullbook-figure-solution-20261024/19/visual_editorial_review.json",
+  "unresolved_findings": [],
+  "release_status": "ready",
+  "review_scope": "展开贝塞尔储能、反相辐射积分、激光饱和传播和光压投影；修界面、反射及横波方向。",
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/19/visual_editorial_review.json"
+}

@@ -1,0 +1,57 @@
+{
+  "snapshot_sha256": {
+    "sample/xes-second-round/chapter_status.json": "d85d9b3a00e52849ebb2d672b5983fafda400dab113dbffc5370dea2f39ec4d3",
+    "sample/xes-second-round/README.md": "1a8f996f0bc271fb52b9384b976278d8402da9264f264ace5bf039e508fb16a1",
+    "README.md": "4c62753d380c512691ca7c3ba44eeb4c620bc7c96549c626338b3ed70eaa9997",
+    "output/pdf/二轮/审阅样章/README.md": "860d2c6b65b13bfbda1e4bde3e764bc88ffb5a95589177cf1b612cf36b9c54bd",
+    "sample/xes-second-round/chapters/ch20-diagrams.tex": "71f66cb78d3f6339b05b964d348feec31fd0766cfcb46c7c4a408b12880239b4",
+    "sample/xes-second-round/chapters/ch20-solutions.tex": "fcbc3de04a0ac6d07bcf7804c5ff6ea9263e207ec76cab60952e925faca661b0",
+    "sample/xes-second-round/chapters/ch20-power.tex": "b846ab897ce677665f5d6ac9a1c02d65d11ff6b760ec9f2445b6c5f06439cc47",
+    "sample/xes-second-round/chapters/ch20-guide.tex": "d1ea9e0308b5007e266704faa50b6dfb6221c6a4c522be15941b65d0b75d3a92",
+    "sample/xes-second-round/chapters/ch20.tex": "6ee33cf69621b18c8951a88282792207fb26ff17b76c91db637bb7e01b272ddf",
+    "sample/xes-second-round/chapters/ch20-practice.tex": "3d67f511094f10eee1f8f00b9f1703a60e0c95eea6df6110a9cb32545055699b",
+    "sample/xes-second-round/chapters/ch20-examples.tex": "3e536782d00b4562f1f6db3f2799e8e79fea94a23d572a0e1754bf0f98a5d8a6",
+    "sample/xes-second-round/chapters/ch20-signals.tex": "b65a271f0992586c5caae95353895b12b786636eb5f0e5ba40262faaf9327b17",
+    "sample/xes-second-round/chapters/ch20-networks.tex": "de802e9d3403aef8823d0abc0b0c87c37e339924d21dd4bf17a2dbcaa4334398",
+    "sample/xes-second-round/chapters/ch20-transients.tex": "6d3ee5960f75dbabd40b7274c81d23801f7700c3ec14fbd3c79d21cffa165238",
+    "sample/xes-second-round/chapters/ch20-resonance.tex": "5762f75f807f6c5fef286f37662fb90fbf3867ef4555ee922917f97abe277cc5",
+    "sample/xes-second-round/reviews/chapter-20-sample.json": "3468d499a8ce3d396c5a07d60adbea9c0b433668bdf711c1730521c168e65402",
+    "output/pdf/二轮/审阅样章/第20章交付清单.md": "f22f88395f2af19dc67fa884ada593a14c218d729d2dcb994b37e6f792df3baf",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第20章_交流电_含详解.pdf": "1652834b90bcd386389905c38398b2e7cea14a7d9c86c4931ffd1ef5b7be102e",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第20章_交流电_无解答.pdf": "d268f6bb8f16751d66e7c281f0bd249d0889c6d611a49df2453a48b5b4da2d7a",
+    "sample/xes-second-round/chapters/ch21-interpretation.tex": "b48a8aac8e72b47572d873e35b2426a60c77235cc30e0d1733244a4778381fa9",
+    "sample/xes-second-round/chapters/ch21-practice.tex": "c9abc30cf8eab994a8dc5fdbba895df949a6a80ba928b48f0b2a9506e5310ecf",
+    "sample/xes-second-round/chapters/ch21-diagrams.tex": "ed2fcbdf18c0ea6b95d53cb4c2768a2138e144005212a195753262356d9e192a",
+    "sample/xes-second-round/chapters/ch21.tex": "654b95d5dd2d0ea3d6030f48e6a236093ab78165868a6dd47af59972b13bf37c",
+    "sample/xes-second-round/chapters/ch21-interface.tex": "b0939172e580b6729caf88af0d7cff530d49132593c5c4db2d114500ab4c62d5",
+    "sample/xes-second-round/chapters/ch21-rays.tex": "94e2e8ef68c281816163e73f42cd80e31335ce938dcce3b76e4c95f9db3baaf6",
+    "sample/xes-second-round/chapters/ch21-examples.tex": "e897077d575b64c4cbf4bfa05d07f1b8068961c4699b932d79f50dd534c6993b",
+    "sample/xes-second-round/chapters/ch21-waves.tex": "d0de27d32b9022ce2d9da392117f530786c86f2d532a6bee746471a1f2e7b8cb",
+    "sample/xes-second-round/chapters/ch21-solutions.tex": "55dad32e316a08fa7b7a9a68fe6e0a3dd273b1e6b55d7012d134c3081ec3bb51",
+    "sample/xes-second-round/reviews/chapter-21-sample.json": "0dcadef3ccc40aed98e6c329ea0b9ea0b6842ad00f5c4a304a43bdabc66eebe4",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第21章_光波与光线_含详解.pdf": "2a1b948fd821a1eca5d49c0c19d5f5a3c64069f6d41c6e6394e5254f933c25d3",
+    "output/pdf/二轮/审阅样章/第21章交付清单.md": "ec44446173b905c223e491b442b9be0bc350898d7bed665ca983a8cf1cf29e27",
+    "output/pdf/二轮/审阅样章/第21章_可编辑TeX与TikZ源码.zip": "d0768ed52e7863809d451e52114d64bc60fefa4541bd27db7218eb92460ffe2a",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第21章_光波与光线_无解答.pdf": "13ef286aa5bd08dec9d3e8a2d128630d6db2e9cffe6331dae0e2935aa9cca53a"
+  },
+  "coverage": [
+    {
+      "chapter": 20,
+      "examples": 10,
+      "practices": 24,
+      "solutions": 34,
+      "question_blocks_with_figure": 10,
+      "solution_blocks_with_figure": 1,
+      "solutions_with_explicit_figure_ref": 0
+    },
+    {
+      "chapter": 21,
+      "examples": 10,
+      "practices": 24,
+      "solutions": 34,
+      "question_blocks_with_figure": 34,
+      "solution_blocks_with_figure": 34,
+      "solutions_with_explicit_figure_ref": 34
+    }
+  ]
+}

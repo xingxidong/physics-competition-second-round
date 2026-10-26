@@ -1,0 +1,113 @@
+% 全书复核补图；图号在真正的 caption 内绑定。
+\newcommand{\FullFiveBindNextFigure}[1]{\gdef\FullFivePendingFigureLabel{#1}\xdef\FullFiveExpectedFigureNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullFiveOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullFiveOriginalCaption{#1\ifdefined\FullFivePendingFigureLabel\ifnum\value{figure}=\FullFiveExpectedFigureNumber\relax\label{\FullFivePendingFigureLabel}\fi\fi}}
+\newcommand{\FullFiveFig}[2]{\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\small,>=Latex]#1\end{tikzpicture}
+\bookcaption{#2}\end{minipage}\end{center}}
+\newcommand{\FullFiveLaunchQ}{\FullFiveFig{
+\draw[guide](0,0)circle(1.6);\node[point]at(0,0){};\node[below left]at(0,0){$O$};
+\node[point]at(1.6,0){};\node[below right]at(1.6,0){$P$};
+\draw[<->](0,-.6)--(1.6,-.6)node[midway,below]{$R$};
+\draw[vector](1.6,0)--(1.6,1.4)node[above]{$v_0=\lambda\sqrt{\mathcal G/R}$};
+\draw[vector](1.6,0)--(.65,0)node[midway,above]{$\vect F_g$};
+\node[right,align=left]at(2.7,-.7){初始径向速度为零\\虚圆仅标记初始半径};
+}{从同一半径沿切向发射；圆形虚线不预先代表真实轨道。}}
+\newcommand{\FullFiveHookeQ}{\FullFiveFig{
+\draw[axis](-1,0)--(4,0)node[right]{$x$};\draw[axis](0,-.8)--(0,2)node[above]{$y$};
+\node[below left]at(0,0){$O$};\node[point]at(2.7,0){};\node[below right]at(2.7,0){$(A,0)$};
+\draw[vector](2.7,0)--(2.7,1.6)node[above]{$\vect v_0=\omega B\uvec e_y$};
+\draw[vector](2.7,0)--(1.2,0);\node at(1.05,.5){$\vect F=-kA\uvec e_x$};
+\node at(1.5,-1){$\omega=\sqrt{k/m},\qquad A>B>0$};
+}{线性有心力的初态：位置和速度分别沿两条互相垂直的坐标轴。}}
+\newcommand{\FullFiveRadialQ}{\FullFiveFig{
+\draw[fill=PaleBlue](0,0)circle(.6);\node at(0,0){$O$};
+\draw[<->](0,-.9)--(.6,-.9)node[midway,below]{$R_*$};
+\draw[guide](.6,0)--(4.6,0);\node[point]at(4.6,0){};
+\node[above]at(4.6,0){$r_0,\ v_0=0$};
+\draw[vector](4.6,0)--(3.4,0)node[midway,below]{$\vect F_g$};
+\draw[<->](0,1)--(4.6,1)node[midway,above]{$r_0$};
+}{从星体外部静止释放，运动沿同一径向，积分终点在星体表面。}}
+\newcommand{\FullFiveTransferQ}{\FullFiveFig{
+\draw[guide](0,0)circle(1);\draw[guide](0,0)circle(2);
+\draw[curve,domain=0:180,samples=90]plot({-.5+1.5*cos(\x)},{sqrt(2)*sin(\x)});
+\node[point]at(0,0){};\node[below]at(0,0){$O$};
+\node[point]at(1,0){};\node[point]at(-2,0){};
+\node[below right]at(1,0){$P_1$};\node[below left]at(-2,0){$P_2$};
+\draw[->](0,0)--(-.6,-.8)node[midway,right]{$R_1$};
+\draw[->](0,0)--(1.2,-1.6)node[midway,right]{$R_2$};
+\draw[vector](1,0)--(1,.75);\draw[vector](-2,.4)--(-2,0);
+\node at(0,2.5){两次切向变速之间沿半个椭圆运行};
+}{同一焦点下的两条圆轨道与转移椭圆；$P_1,P_2$ 是两个变速位置。}}
+\newcommand{\FullFiveCaptureQ}{\FullFiveFig{
+\draw[fill=PaleBlue](0,0)circle(.7);\node at(0,0){$M$};
+\draw[axis](-4,0)--(2,0)node[right]{$x$};
+\draw[guide](-4,1.7)--(1.7,1.7);
+\draw[vector](-3.5,1.7)--(-2,1.7)node[midway,above]{$v_\infty$};
+\draw[<->](1.3,0)--(1.3,1.7)node[midway,right]{$b$};
+\draw[->](0,0)--(-.495,-.495)node[below left]{$R_*$};
+\node at(-.8,-1.2){触及星体表面即被吸收};
+}{瞄准距离在远处按来流直线量取，实际轨迹受引力弯曲。}}
+\newcommand{\FullFiveExplosionQ}{\FullFiveFig{
+\foreach \dx/\lab in{0/爆炸前,5/爆炸瞬间后}{\begin{scope}[shift={(\dx,0)}]
+\node at(0,1.9){\lab};\node[point]at(-1,0){};\node[point]at(1,0){};
+\draw[guide](-1,0)--(1,0)node[midway,below]{$r$};
+\draw[vector](-1,0)--(-1,-.8)node[below]{$\vect v_M$};
+\draw[vector](1,0)--(1,1.1)node[above]{$\vect v_m$};
+\node[right]at(1,0){$m$};\end{scope}}
+\node[left]at(-1,0){$M$};\node[left]at(4,0){$M-\Delta M$};
+\foreach \ang in{30,70,110,150}{\draw[->,orange!70!black](4,0)++(\ang:.25)--++(\ang:.55);}
+\node[align=center]at(2.5,-1.9){球对称失质量不产生额外反冲\\两幅图中的位置和速度逐一连续};
+}{示意同一惯性系中的爆炸瞬间；箭长仅区分两颗星，不指定质量比。}}
+\newcommand{\FullFiveLRLQ}{\FullFiveFig{
+\node[point]at(0,0){};\node[below left]at(0,0){$O,M$};
+\node[point]at(2,1){};\node[right]at(2,1){$P,m$};
+\draw[vector](0,0)--(2,1)node[midway,above]{$\vect r$};
+\draw[vector](2,1)--(1.8,2.1)node[above]{$\vect p=m\vect v$};
+\draw[->](2,1)--(2.9,1.45)node[right]{$\uvec e_r$};
+\draw[->](2,1)--(1.55,1.9)node[left]{$\uvec e_\theta$};
+\draw[vector](2,1)--(1.25,.625)node[below]{$\vect F_g$};
+\draw(.3,1.5)circle(.12);\fill(.3,1.5)circle(.035);\node[left]at(.1,1.5){$\vect L$ 出纸面};
+}{以当前径向与切向为局部基矢，近心点方向需由所证守恒矢量确定。}}
+\newcommand{\FullFiveDustQ}{\FullFiveFig{
+\begin{scope}[shift={(-2.5,0)}]
+\draw[fill=PaleBlue](0,0)circle(.5);\node at(0,0){$M$};\draw[guide](0,0)circle(1.8);
+\draw[guide](-2.7,1)--(1.9,1);\draw[guide](-2.7,1.2)--(1.9,1.2);
+\draw[vector](-2.5,1)--(-1.3,1)node[midway,above]{$v$};
+\draw[<->](1,0)--(1,1)node[midway,right]{$b$};
+\draw[->](0,0)--(.35,-.35)node[below right]{$r_s$};
+\node[below]at(0,-1.9){有限外尺度 $R$};\end{scope}
+\begin{scope}[shift={(2.4,0)}]
+\fill[PaleBlue,even odd rule](0,0)circle(1.2)(0,0)circle(1);
+\draw(0,0)circle(1);\draw(0,0)circle(1.2);
+\draw[->](0,0)--(0,1)node[midway,left]{$b$};
+\draw[<->](1,0)--(1.2,0);\node[right]at(1.3,0){$\dd b$};
+\node[align=center]at(0,-1.9){垂直来流的环带\\$\dd A=2\pi b\,\dd b$};\end{scope}
+}{飞船静止系中尘埃从左方入射；环带按瞄准距离分组，并与直接撞击部分分开。}}
+\newcommand{\FullFivePerturbQ}{\FullFiveFig{
+\draw[guide](0,0)circle(1.7);\node[point]at(0,0){};\node[below left]at(0,0){$O,M$};
+\node[point]at(1.7,0){};\node[above]at(1.7,0){$P,m$};
+\draw[vector](1.7,0)--(.6,0);\draw[guide](1.1,-.1)--(.6,-.5);\node[below]at(.6,-.5){$GMm/R^2$};
+\draw[vector](1.7,0)--(2.35,0);\draw[guide](2.05,-.1)--(2.8,-.5);\node[below]at(2.8,-.5){$mkR$};
+\draw[<->](0,.7)--(1.7,.7)node[midway,above]{$R$};
+\node[align=left,right]at(3.3,1){引力向内\\微弱线性力向外};
+}{以半径 $R$ 的圆轨道作微扰参考，两个径向力方向相反。}}
+\newcommand{\FullFiveDragQ}{\FullFiveFig{
+\draw[curve,domain=0:360,samples=120]plot({2.4*cos(\x)/(1+.42*cos(\x))},{2.4*sin(\x)/(1+.42*cos(\x))});
+\node[point]at(0,0){};\node[below right]at(0,0){$O,M$};
+\node[point]at(0,2.4){};\node[right]at(0,2.4){$P,m$};
+\draw[vector](0,2.4)--(-1.35,2.967)node[above]{$\vect v$};
+\draw[vector,orange!70!black](0,2.4)--(.9,2.022)node[right]{$-\gamma\vect v$};
+\draw[guide](0,0)--(0,2.4)node[midway,right]{$r$};
+}{画出某一时刻的密切开普勒椭圆；弱阻力沿速度反向，实际长时轨迹并不闭合。}}
+\newcommand{\FullFiveHalleyS}{\FullFiveFig{
+\coordinate(O)at(0,0);\coordinate(R)at(.49737,1.53082);\coordinate(V)at(-1.66393,2.23307);
+\draw[axis](-2.6,0)--(2,0)node[right]{近日点方向 $+x$};
+\draw[guide](O)--(.660,2.031)node[above right]{$\uvec e_r$};
+\draw[vector](O)--(R);\node[right]at(R){$v_r\uvec e_r$};
+\draw[vector](R)--(V)node[midway,above]{$v_\theta\uvec e_\theta$};
+\draw[vector,orange!70!black](O)--(V)node[midway,left]{$\vect v$};
+\draw(.6,0)arc(0:72:.6);\node at(1,.3){$\theta=72^\circ$};
+\draw({.8*cos(72)},{.8*sin(72)})arc(72:126.695:.8);\node at(-.12,1.08){$\alpha$};
+\node[below]at(0,-.35){$\psi=\theta+\alpha=126.7^\circ$};
+}{速度三角形采用同一速度缩尺；径向、切向和近日点方向分别标示。}}

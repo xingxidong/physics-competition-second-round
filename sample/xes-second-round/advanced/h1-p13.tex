@@ -1,0 +1,35 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{C｜等周不等式的全局证明}
+平面光滑闭曲线长度为$C$，有向面积
+$A=\left|\frac12\oint(x\dd y-y\dd x)\right|$。
+证明$A\le C^2/(4\pi)$并确定等号条件。
+\Hfig{p13q}{\draw[DeepBlue](0,0)..controls(-1,1)and(.3,2)..(1.5,1.7)..controls(3,1.3)and(2.5,-.8)..(0,0);
+\node at(1.2,.8){$A$};\node at(4,1){周长固定为$C$};}{等周不等式的全局证明的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+用弧长$s\in[0,C]$参数化，平移坐标使$\int_0^C\vect r\,\dd s=0$，
+且$|\vect r'|=1$。
+周期均值零函数的傅里叶最低非零波数为$2\pi/C$，逐模比较得到Wirtinger不等式
+$\int r^2\dd s\le(C/2\pi)^2\int|\vect r'|^2\dd s$。
+具体地，写$\vect r=\sum_{n\ne0}\vect c_n\e^{2\pi ins/C}$，
+Parseval分别给$C\sum|\vect c_n|^2$和
+$C\sum(2\pi n/C)^2|\vect c_n|^2$；
+每个$n^2\ge1$，逐项即得该界。
+再由柯西不等式，
+\[
+ 2A=\left|\int\vect r\cdot J\vect r'\dd s\right|
+ \le\sqrt{\int r^2\dd s\int|\vect r'|^2\dd s}
+ \le\frac C{2\pi}\int|\vect r'|^2\dd s=\frac{C^2}{2\pi},
+\]
+其中$J$为平面转动$90^\circ$的正交矩阵。
+\Hfig{p13s}{\draw[thick,DeepBlue](0,0)circle(1.2);
+\draw[->](0,0)--(1.2,0)node[midway,above]{$C/(2\pi)$};
+\draw[->](1.2,0)--(1.2,.8)node[right]{$\vect r'$};
+\node at(3.6,1){$\vect r\parallel J\vect r'$};}{等周不等式的全局证明的解图。}
+图\ref{h1:fig:p13q}中的任意曲线都服从上述整体界。
+等号要求仅保留第一谐波且$\vect r$处处平行$J\vect r'$，
+再用单位弧长速度可知轨道是图\ref{h1:fig:p13s}的圆，半径$C/(2\pi)$，恰有面积$C^2/(4\pi)$。
+这一步证明全局最大性；单用面积加周长乘子的欧拉方程找圆，只能说明圆是驻值候选。
+\end{solution}
+\fi

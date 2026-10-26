@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "old_label_count": 92,
+  "new_label_count": 111,
+  "lost_labels": [],
+  "note": "两个原训练分节标签作为合并后的分层训练节入口保留；原14题按A/B/C重排。标签保留检查不替代逐条正文内容审核。"
+}

@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。",
+  "editorial_decision": "展开热应力、U管、泡自由能稳定性、链行列式和接触线双解；校正液面、拟合点、微元与弯月面。",
+  "pdfs": {
+    "lecture": {
+      "pages": 43,
+      "figures": 68,
+      "sha256": "981b2869f2fae559abd8ca8adde179cfb86a3e294a0800fb0dd211e82729d668"
+    },
+    "training": {
+      "pages": 7,
+      "figures": 18,
+      "sha256": "09546083f7caef21630dbc53210f1992a123e2c2f939f3cb96ef80283bc6c9d2"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/11/pdf_checks.json": "f335aa6bfd113c1242e55b310aafd9554e770b47d299cd097ce9bef79d7b19a5",
+    "reviews/fullbook-figure-solution-20261024/ch11-independent-checks.json": "b71b57147aeae322d2bbbefa312b84265c40ffdf78d66ac20b329cbd2f089244",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/11/render/lecture-figures-01.jpg": "c290a71564891283116b26ce6d7409b92456dc5b5c6af96904a511f1268f1c64",
+    "reviews/fullbook-figure-solution-20261024/11/render/lecture-figures-02.jpg": "2fd72f71f30c597b23be7c73711b90fbfe35a53d832c78625189449d486762b2",
+    "reviews/fullbook-figure-solution-20261024/11/render/lecture-figures-03.jpg": "cf05ea100367a305c07244f94004111acb163f651e4bf0559fd2c898bae6f110",
+    "reviews/fullbook-figure-solution-20261024/11/render/lecture-figures-04.jpg": "133755c60c911bf5cc28872427ca5faa9e83b0a9fe98bdb1b68fd1cf9e8a738e",
+    "reviews/fullbook-figure-solution-20261024/11/render/lecture-figures-05.jpg": "57fbb8e9c620987ccda141526f73409f22c0d0fabd4af4e3789607d53ec967df",
+    "reviews/fullbook-figure-solution-20261024/11/render/lecture-figures-06.jpg": "2630964c94b57467b38b74468044eb71267629d2118dff5211788b86993cae35",
+    "reviews/fullbook-figure-solution-20261024/11/render/lecture-pages-01.jpg": "54c2436c94c6633d3dc3c23403d2b84d6672c66a50f355ba699017cdfd104d2d",
+    "reviews/fullbook-figure-solution-20261024/11/render/lecture-pages-02.jpg": "74211e662fa243f56049148d67242c7ca08796340f57efcb050b43649bae5d56",
+    "reviews/fullbook-figure-solution-20261024/11/render/lecture-pages-03.jpg": "64423273c95c131d1c64b99b9e9c7d029e11ebea9d12263ba8e3bd75d72eb112",
+    "reviews/fullbook-figure-solution-20261024/11/render/lecture-pages-04.jpg": "084fbc71e27b83d759f2cd4b9db01ede8256577178b7c397609eaa070562892c",
+    "reviews/fullbook-figure-solution-20261024/11/render/lecture-pages-05.jpg": "0d601ca5eeb73947716f5075b50cac67e7a5ea8f84fb1928c42593ae66d1ef00",
+    "reviews/fullbook-figure-solution-20261024/11/render/lecture-pages-06.jpg": "8736005fa09a2462f9c1493a18355a91567726e0e3f609e6bb8ddd6cd1e2f2ea",
+    "reviews/fullbook-figure-solution-20261024/11/render/training-pages-01.jpg": "afda2f2d39816385de519a8703a204facbb0ef8ce982a8770c28714b87a5c449"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

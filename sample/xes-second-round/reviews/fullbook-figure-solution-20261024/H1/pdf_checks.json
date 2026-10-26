@@ -1,0 +1,714 @@
+{
+  "lecture": {
+    "status": "passed",
+    "pages": 41,
+    "figure_count": 92,
+    "figures": [
+      {
+        "number": 1,
+        "page": 3,
+        "caption": "图H1.1：虚位移沿同一时刻的约束面；实际位移还包含约束面的运动。"
+      },
+      {
+        "number": 2,
+        "page": 4,
+        "caption": "图H1.2：三对端点的中点相同，半轴相互垂直。"
+      },
+      {
+        "number": 3,
+        "page": 4,
+        "caption": "图H1.3：解图：中心与正交标架构成六个局部独立参数。"
+      },
+      {
+        "number": 4,
+        "page": 4,
+        "caption": "图H1.4：题图：角坐标描述球面内运动，半径由外界规定。"
+      },
+      {
+        "number": 5,
+        "page": 5,
+        "caption": "图H1.5：解图：实际位移含额外的径向分量。"
+      },
+      {
+        "number": 6,
+        "page": 6,
+        "caption": "图H1.6：题图：̄𝑥, ̄𝑦的原点平移，基矢相对惯性系转动。"
+      },
+      {
+        "number": 7,
+        "page": 6,
+        "caption": "图H1.7：解图：向上相对运动时，科里奥利惯性力为蓝色向右的箭头。"
+      },
+      {
+        "number": 8,
+        "page": 7,
+        "caption": "图H1.8：题图：原坐标的衰减轨道示意，纵轴平移仅为画图。"
+      },
+      {
+        "number": 9,
+        "page": 7,
+        "caption": "图H1.9：解图：新变量的相轨道为椭圆，提供统一的长时间界。"
+      },
+      {
+        "number": 10,
+        "page": 8,
+        "caption": "图H1.10：题图：两个小球的初速度分别沿两个相反的切向。"
+      },
+      {
+        "number": 11,
+        "page": 8,
+        "caption": "图H1.11：解图：展开后的独立变量是筒角𝛼与相对绳角𝛿。"
+      },
+      {
+        "number": 12,
+        "page": 9,
+        "caption": "图H1.12：题图：滑块改变体系的转动惯量，转速因此响应径向位移。"
+      },
+      {
+        "number": 13,
+        "page": 9,
+        "caption": "图H1.13：解图：在固定𝐽的有效势上检查曲率。"
+      },
+      {
+        "number": 14,
+        "page": 10,
+        "caption": "图H1.14：题图：力为+𝑚Ω𝒆𝑧× 𝒗，符号决定进动方向。"
+      },
+      {
+        "number": 15,
+        "page": 10,
+        "caption": "图H1.15：解图：复变换的相位就是平面内的转角。"
+      },
+      {
+        "number": 16,
+        "page": 11,
+        "caption": "图H1.16：链的空间平移决定模态相位差，不是把各质点速度设成相同。"
+      },
+      {
+        "number": 17,
+        "page": 12,
+        "caption": "图H1.17：题图：位矢与原点平移的符号约定。"
+      },
+      {
+        "number": 18,
+        "page": 12,
+        "caption": "图H1.18：解图：平行轴定理仅使用垂直于轴的位移分量。"
+      },
+      {
+        "number": 19,
+        "page": 12,
+        "caption": "图H1.19：题图：转动次序是物理操作的一部分。"
+      },
+      {
+        "number": 20,
+        "page": 13,
+        "caption": "图H1.20：解图：同一初向量在两种次序下到达不同方向。"
+      },
+      {
+        "number": 21,
+        "page": 13,
+        "caption": "图H1.21：欧拉角的节线、空间轴和体轴；箭头表示所规定的正转方向。"
+      },
+      {
+        "number": 22,
+        "page": 14,
+        "caption": "图H1.22：角动量空间中能量椭球与角动量球的交线示意。"
+      },
+      {
+        "number": 23,
+        "page": 15,
+        "caption": "图H1.23：题图：倾角从竖直向上量起，势能为𝑚𝑔𝑑cos 𝜃。"
+      },
+      {
+        "number": 24,
+        "page": 15,
+        "caption": "图H1.24：解图：章动是在固定𝑗, 𝑠的有效势极小值附近往复。"
+      },
+      {
+        "number": 25,
+        "page": 16,
+        "caption": "图H1.25：题图：固定顶点、水平底边和向下的倾角定义。"
+      },
+      {
+        "number": 26,
+        "page": 16,
+        "caption": "图H1.26：解图：同一匀速状态在不同控制条件下有不同的扰动方程。"
+      },
+      {
+        "number": 27,
+        "page": 17,
+        "caption": "图H1.27：同端点函数族的比较；变分参数𝜀不是时间。"
+      },
+      {
+        "number": 28,
+        "page": 17,
+        "caption": "图H1.28：题图：约束固定方差，不固定密度的具体形状。"
+      },
+      {
+        "number": 29,
+        "page": 18,
+        "caption": "图H1.29：解图：最大熵密度为给定方差的高斯分布。"
+      },
+      {
+        "number": 30,
+        "page": 18,
+        "caption": "图H1.30：题图：时间同时取决于路程与从起点下降获得的速度。"
+      },
+      {
+        "number": 31,
+        "page": 18,
+        "caption": "图H1.31：解图：一拱摆线，超过最低点后仍可向右上升。"
+      },
+      {
+        "number": 32,
+        "page": 19,
+        "caption": "图H1.32：题图：固定边界通量与内部连续性共同限制可比较的电流。"
+      },
+      {
+        "number": 33,
+        "page": 19,
+        "caption": "图H1.33：解图：全局极小性由一个正定差值给出。"
+      },
+      {
+        "number": 34,
+        "page": 19,
+        "caption": "图H1.34：题图：先由势能差确定速度，再求变折射率形式的路径。"
+      },
+      {
+        "number": 35,
+        "page": 20,
+        "caption": "图H1.35：解图：小圆在大圆内滚动产生的内摆线分支。"
+      },
+      {
+        "number": 36,
+        "page": 21,
+        "caption": "图H1.36：棒的波动与边界能流；局部能量守恒须包含通量。"
+      },
+      {
+        "number": 37,
+        "page": 23,
+        "caption": "图H1.37：题图：重力是沿梁长均匀的横向分布载荷。"
+      },
+      {
+        "number": 38,
+        "page": 23,
+        "caption": "图H1.38：解图：曲率在固端最大，自由端弯矩与剪力均为零。"
+      },
+      {
+        "number": 39,
+        "page": 25,
+        "caption": "图H1.39：伯努利积分沿流线使用；其常数的范围有明确条件。"
+      },
+      {
+        "number": 40,
+        "page": 25,
+        "caption": "图H1.40：题图：外压必须与内压共同进入机棚的合力。"
+      },
+      {
+        "number": 41,
+        "page": 25,
+        "caption": "图H1.41：解图：以𝑝𝑖= 𝑝∞为例，近端部压差向内，主要区域向外；按竖直投影积分。"
+      },
+      {
+        "number": 42,
+        "page": 26,
+        "caption": "图H1.42：两平板间的线性剪切；速度梯度进入切应力。"
+      },
+      {
+        "number": 43,
+        "page": 26,
+        "caption": "图H1.43：题图：无滑移给出两壁上的周向速度。"
+      },
+      {
+        "number": 44,
+        "page": 27,
+        "caption": "图H1.44：解图：力矩通量与半径无关；图示内筒转得较快时的负切应力。"
+      },
+      {
+        "number": 45,
+        "page": 27,
+        "caption": "图H1.45：二维极坐标的方程的题设与符号。"
+      },
+      {
+        "number": 46,
+        "page": 27,
+        "caption": "图H1.46：二维极坐标的方程的解图。"
+      },
+      {
+        "number": 47,
+        "page": 28,
+        "caption": "图H1.47：三维球坐标的三个分量的题设与符号。"
+      },
+      {
+        "number": 48,
+        "page": 28,
+        "caption": "图H1.48：三维球坐标的三个分量的解图。"
+      },
+      {
+        "number": 49,
+        "page": 28,
+        "caption": "图H1.49：匀速收绳的球面摆的题设与符号。"
+      },
+      {
+        "number": 50,
+        "page": 29,
+        "caption": "图H1.50：匀速收绳的球面摆的解图。"
+      },
+      {
+        "number": 51,
+        "page": 29,
+        "caption": "图H1.51：引力参数随时间改变的题设与符号。"
+      },
+      {
+        "number": 52,
+        "page": 29,
+        "caption": "图H1.52：引力参数随时间改变的解图。"
+      },
+      {
+        "number": 53,
+        "page": 29,
+        "caption": "图H1.53：刚体摆的周期及最优悬点的题设与符号。"
+      },
+      {
+        "number": 54,
+        "page": 30,
+        "caption": "图H1.54：刚体摆的周期及最优悬点的解图。"
+      },
+      {
+        "number": 55,
+        "page": 30,
+        "caption": "图H1.55：一维无限电阻梯形链的题设与符号。"
+      },
+      {
+        "number": 56,
+        "page": 30,
+        "caption": "图H1.56：一维无限电阻梯形链的解图。"
+      },
+      {
+        "number": 57,
+        "page": 30,
+        "caption": "图H1.57：六点环的全部简正模的题设与符号。"
+      },
+      {
+        "number": 58,
+        "page": 31,
+        "caption": "图H1.58：六点环的全部简正模的解图。"
+      },
+      {
+        "number": 59,
+        "page": 31,
+        "caption": "图H1.59：正方形薄片的零至四阶质量矩的题设与符号。"
+      },
+      {
+        "number": 60,
+        "page": 31,
+        "caption": "图H1.60：正方形薄片的零至四阶质量矩的解图。"
+      },
+      {
+        "number": 61,
+        "page": 32,
+        "caption": "图H1.61：卷积与矩生成函数的题设与符号。"
+      },
+      {
+        "number": 62,
+        "page": 32,
+        "caption": "图H1.62：卷积与矩生成函数的解图。"
+      },
+      {
+        "number": 63,
+        "page": 32,
+        "caption": "图H1.63：矩阵指数生成有限转动的题设与符号。"
+      },
+      {
+        "number": 64,
+        "page": 33,
+        "caption": "图H1.64：矩阵指数生成有限转动的解图。"
+      },
+      {
+        "number": 65,
+        "page": 33,
+        "caption": "图H1.65：角速度是轴矢量的题设与符号。"
+      },
+      {
+        "number": 66,
+        "page": 33,
+        "caption": "图H1.66：角速度是轴矢量的解图。"
+      },
+      {
+        "number": 67,
+        "page": 33,
+        "caption": "图H1.67：任意轴的惯量与角动量投影的题设与符号。"
+      },
+      {
+        "number": 68,
+        "page": 34,
+        "caption": "图H1.68：任意轴的惯量与角动量投影的解图。"
+      },
+      {
+        "number": 69,
+        "page": 34,
+        "caption": "图H1.69：等周不等式的全局证明的题设与符号。"
+      },
+      {
+        "number": 70,
+        "page": 34,
+        "caption": "图H1.70：等周不等式的全局证明的解图。"
+      },
+      {
+        "number": 71,
+        "page": 35,
+        "caption": "图H1.71：曲面测地线与参数选择的题设与符号。"
+      },
+      {
+        "number": 72,
+        "page": 35,
+        "caption": "图H1.72：曲面测地线与参数选择的解图。"
+      },
+      {
+        "number": 73,
+        "page": 35,
+        "caption": "图H1.73：极小曲面的条件与充分性的题设与符号。"
+      },
+      {
+        "number": 74,
+        "page": 36,
+        "caption": "图H1.74：极小曲面的条件与充分性的解图。"
+      },
+      {
+        "number": 75,
+        "page": 36,
+        "caption": "图H1.75：弹性棒的机械动量守恒的题设与符号。"
+      },
+      {
+        "number": 76,
+        "page": 36,
+        "caption": "图H1.76：弹性棒的机械动量守恒的解图。"
+      },
+      {
+        "number": 77,
+        "page": 37,
+        "caption": "图H1.77：剪切应变与单位圆的题设与符号。"
+      },
+      {
+        "number": 78,
+        "page": 37,
+        "caption": "图H1.78：剪切应变与单位圆的解图。"
+      },
+      {
+        "number": 79,
+        "page": 37,
+        "caption": "图H1.79：三阶张量的旋转分解的题设与符号。"
+      },
+      {
+        "number": 80,
+        "page": 37,
+        "caption": "图H1.80：三阶张量的旋转分解的解图。"
+      },
+      {
+        "number": 81,
+        "page": 38,
+        "caption": "图H1.81：从应力散度到弹性动力学的题设与符号。"
+      },
+      {
+        "number": 82,
+        "page": 38,
+        "caption": "图H1.82：从应力散度到弹性动力学的解图。"
+      },
+      {
+        "number": 83,
+        "page": 38,
+        "caption": "图H1.83：圆柱的扭转与拉梅参数的题设与符号。"
+      },
+      {
+        "number": 84,
+        "page": 39,
+        "caption": "图H1.84：圆柱的扭转与拉梅参数的解图。"
+      },
+      {
+        "number": 85,
+        "page": 39,
+        "caption": "图H1.85：涡量方程的源项与拉伸的题设与符号。"
+      },
+      {
+        "number": 86,
+        "page": 39,
+        "caption": "图H1.86：涡量方程的源项与拉伸的解图。"
+      },
+      {
+        "number": 87,
+        "page": 40,
+        "caption": "图H1.87：应变率的随体导数的题设与符号。"
+      },
+      {
+        "number": 88,
+        "page": 40,
+        "caption": "图H1.88：应变率的随体导数的解图。"
+      },
+      {
+        "number": 89,
+        "page": 40,
+        "caption": "图H1.89：两种伯努利积分的条件的题设与符号。"
+      },
+      {
+        "number": 90,
+        "page": 40,
+        "caption": "图H1.90：两种伯努利积分的条件的解图。"
+      },
+      {
+        "number": 91,
+        "page": 41,
+        "caption": "图H1.91：共轴下落圆柱的黏度测量的题设与符号。"
+      },
+      {
+        "number": 92,
+        "page": 41,
+        "caption": "图H1.92：共轴下落圆柱的黏度测量的解图。"
+      }
+    ],
+    "pdf_sha256": "8240a8e13263bc032d9d4d0220d81654c6fa5eb520f5bbd196c6cd2068087a17",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "advanced/h1-analytical.tex": "77b650996271b2b0626ea5da375f1905cd7e7882bf35f6af28f332be527b5533",
+      "advanced/h1-diagrams.tex": "3973a16f5e54df3f43ddff72c62e320c0469fc4091682d1168894bdf6a20489c",
+      "advanced/h1-e01.tex": "85465a3c16a4e583478545a2489857b51eba0c9eb3bd908e5045eafe1f7af9d2",
+      "advanced/h1-e02.tex": "e27fac730c5b10e042a9211398d2377a7864839b7af3d4a1519b7e143a4a0e75",
+      "advanced/h1-e03.tex": "fa0bbdf859b1648bef3b769489ba6c724b900ae9fed34efd83dbf4902eba5287",
+      "advanced/h1-e04.tex": "e39326c9c8e08b757ed4bb4a1beb05b93e7839acb56fe4532ee737b7e3eb0779",
+      "advanced/h1-e05.tex": "0eece46882874990afc5296e798683364243de36298dad4d47d36c06e52c15eb",
+      "advanced/h1-e06.tex": "c8035d7c4c755048c6b32b5238ffdb8b1036a90e19c7125bb4e4e9d1c82ceb9b",
+      "advanced/h1-e07.tex": "26ee882c1a67103400856889add0a25be1f68f60d4efaca1bdefe8cf8f7c2d09",
+      "advanced/h1-e08.tex": "1861d743c592694bf6d21da2228df0177ab84bf5d217369b7b2b4bf6c5c70f4d",
+      "advanced/h1-e09.tex": "b786cffeecf64262eca7b1eba21923b5b2a68006cbc2ad439853c34c58fc46ae",
+      "advanced/h1-e10.tex": "abbe2a8b7f8fe9a0f76447286435cbd0ebb8d1642ddaec8f37300818807d6281",
+      "advanced/h1-e11.tex": "e06b6079eec2fb6cb601c2dcb948833a041b70c84c7fb501e03fd0b386c2cee1",
+      "advanced/h1-e12.tex": "6a7cdaeb5b61e73b0d41882a24a9b9b964716d04694c4b2d97e3ad97c769c130",
+      "advanced/h1-e13.tex": "7f917a29e21f3e73a3b50555476fbeecb12954cde9d14e8ff26a9bdf123da19b",
+      "advanced/h1-e14.tex": "b5338de970148d7e080cd5fb2ea5fc460bf286ec760296be5bfe426ea0a4d01a",
+      "advanced/h1-e15.tex": "a7d434bd656086dadbb846c530104e7bc0c7ea1110909aa415fa3ea45c55a757",
+      "advanced/h1-e16.tex": "6378b359306d7f59436c5b02cb503eb7efd06c8f9242187a249f2ebd54abf050",
+      "advanced/h1-e17.tex": "7b39d2b5d06f2d9882d00a66c1c24db7e0f8cbd1423c944ca293bf35c5c42ae2",
+      "advanced/h1-e18.tex": "0c29558d4ca60acb328a70551791efe479b8135b2126febdbb8dd7682e3917f3",
+      "advanced/h1-elastic.tex": "41f3bf81395c81a9e99e564e63568b41f3339684afe68484d5aca1a113ff0e31",
+      "advanced/h1-fluid.tex": "9b7bd76e4f6482b1c00bc50c6af27d7443a43bd0bc882b88a41342277497cba1",
+      "advanced/h1-p01.tex": "d20bad8e3df5e10be13bdf86d0f2707719d65bffa9d662fd29fbaccf52adb621",
+      "advanced/h1-p02.tex": "a1726ab5c6785b30b4c06489d82e261822f397f24769a00c96a15f981d37b4a3",
+      "advanced/h1-p03.tex": "b0c351d6e2aa76a14458542fda1b74801780ec430c529f4849246b10bb54dd47",
+      "advanced/h1-p04.tex": "996f81d6f368c96bfd42c1c9b0f829a664b267cab69b87159fafcb8cbf576c4d",
+      "advanced/h1-p05.tex": "6da289bb53af4ddb23a7bdecdd8012a1050ea8d84728b80ab53694f30005a7c7",
+      "advanced/h1-p06.tex": "763ea6a6d72107ddbfcb91ff3597dea2f12e4337fd763d81c658a9181d589f53",
+      "advanced/h1-p07.tex": "5e5e750c3203c40bbd5ac2d69005cabf4eb3db1800c487539bbf3345ef0b747b",
+      "advanced/h1-p08.tex": "3e134b6f666f07461a112bcdfbf1c65b46cbd8eb12027a27b2f632193c2a3487",
+      "advanced/h1-p09.tex": "d3688ca5fe9ab894228e9dc3e8eb45d803947d94c13509c39d74c8c9c090d195",
+      "advanced/h1-p10.tex": "b42332e9ed66eb3b89da726e4453e1b8eb851aba88ac81ba280335ed524fa25d",
+      "advanced/h1-p11.tex": "a6bfeafad7e48e052356d856c0a52a96f37fa66eb54e453a90b5d5ec80534b3a",
+      "advanced/h1-p12.tex": "39a78a8900aa31adf08c8e5448e4ecccbf9a60723264e23635a450892910d216",
+      "advanced/h1-p13.tex": "20fb47c498cce1142b8ef1e70e39920beb28e08115d5caa953d3d6f716f6b708",
+      "advanced/h1-p14.tex": "2bb52b830897cc292e74e4e2e7278a9cea22601aa949640086ca9677ceec8cf8",
+      "advanced/h1-p15.tex": "8f557abdf65473691e6989623db4bb2820b98447bdcbbcfa5bc5091f1aba7847",
+      "advanced/h1-p16.tex": "f6821b5384556e41a903dcb755056bfb9604da5bd6be07b5f9470df4f3052ff1",
+      "advanced/h1-p17.tex": "ecd8c19265559a7a71dbe8926f361344923fa3046a3cba379b9478b171d6e52f",
+      "advanced/h1-p18.tex": "726c38313321d7dce1e2445ab1e01b86d915069ef167e8336760f1bb7d0f0bab",
+      "advanced/h1-p19.tex": "0e77145050bac37a01dd7e4f6d65fedc4c6763f23ec2ae6e5b8f53f89a8ec0c1",
+      "advanced/h1-p20.tex": "21f3b1f1600b5c34b14df215b71904150c5bfaa08d3e0f8afd475b1c36c554fe",
+      "advanced/h1-p21.tex": "329c319d22e42e71cf578d5a4939a48c4f10ad8440ff638d3354eed7d2fb931b",
+      "advanced/h1-p22.tex": "9d330fc59da777cd6b8f262ecdf3c90bdec17c500b37d4c9abf033609c5993e6",
+      "advanced/h1-p23.tex": "9505e637c6f885100477ab6303779f97f5801ac02a647c2db61269006799956f",
+      "advanced/h1-p24.tex": "d405805bfb65c97a48334f515011c51e1ae95ea96440325ba2e75cd134a2621e",
+      "advanced/h1-practice.tex": "f5ad5182b1b90b7e7a08e4f66e89db6294e29b4b9400c79ace6435c5d3e2e00b",
+      "advanced/h1-rigid.tex": "1bfc43ed3bd89a37fe268adbc83ef2156e317495d50ddd00e075f06c06391643",
+      "advanced/h1-variation.tex": "911dd06a53e80bf6c1d8c0d46879755a4420cb5c791e51e524c975a0dc6e3cdd",
+      "advanced/h1.tex": "904381295817ce0274441638cc86005d6330e5cd27d3fdb1a19bc17180331e66",
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  },
+  "training": {
+    "status": "passed",
+    "pages": 9,
+    "figure_count": 24,
+    "figures": [
+      {
+        "number": 1,
+        "page": 2,
+        "caption": "图H1.1：二维极坐标的方程的题设与符号。"
+      },
+      {
+        "number": 2,
+        "page": 2,
+        "caption": "图H1.2：三维球坐标的三个分量的题设与符号。"
+      },
+      {
+        "number": 3,
+        "page": 3,
+        "caption": "图H1.3：匀速收绳的球面摆的题设与符号。"
+      },
+      {
+        "number": 4,
+        "page": 3,
+        "caption": "图H1.4：引力参数随时间改变的题设与符号。"
+      },
+      {
+        "number": 5,
+        "page": 3,
+        "caption": "图H1.5：刚体摆的周期及最优悬点的题设与符号。"
+      },
+      {
+        "number": 6,
+        "page": 3,
+        "caption": "图H1.6：一维无限电阻梯形链的题设与符号。"
+      },
+      {
+        "number": 7,
+        "page": 4,
+        "caption": "图H1.7：六点环的全部简正模的题设与符号。"
+      },
+      {
+        "number": 8,
+        "page": 4,
+        "caption": "图H1.8：正方形薄片的零至四阶质量矩的题设与符号。"
+      },
+      {
+        "number": 9,
+        "page": 4,
+        "caption": "图H1.9：卷积与矩生成函数的题设与符号。"
+      },
+      {
+        "number": 10,
+        "page": 4,
+        "caption": "图H1.10：矩阵指数生成有限转动的题设与符号。"
+      },
+      {
+        "number": 11,
+        "page": 5,
+        "caption": "图H1.11：角速度是轴矢量的题设与符号。"
+      },
+      {
+        "number": 12,
+        "page": 5,
+        "caption": "图H1.12：任意轴的惯量与角动量投影的题设与符号。"
+      },
+      {
+        "number": 13,
+        "page": 5,
+        "caption": "图H1.13：等周不等式的全局证明的题设与符号。"
+      },
+      {
+        "number": 14,
+        "page": 6,
+        "caption": "图H1.14：曲面测地线与参数选择的题设与符号。"
+      },
+      {
+        "number": 15,
+        "page": 6,
+        "caption": "图H1.15：极小曲面的条件与充分性的题设与符号。"
+      },
+      {
+        "number": 16,
+        "page": 6,
+        "caption": "图H1.16：弹性棒的机械动量守恒的题设与符号。"
+      },
+      {
+        "number": 17,
+        "page": 7,
+        "caption": "图H1.17：剪切应变与单位圆的题设与符号。"
+      },
+      {
+        "number": 18,
+        "page": 7,
+        "caption": "图H1.18：三阶张量的旋转分解的题设与符号。"
+      },
+      {
+        "number": 19,
+        "page": 7,
+        "caption": "图H1.19：从应力散度到弹性动力学的题设与符号。"
+      },
+      {
+        "number": 20,
+        "page": 7,
+        "caption": "图H1.20：圆柱的扭转与拉梅参数的题设与符号。"
+      },
+      {
+        "number": 21,
+        "page": 8,
+        "caption": "图H1.21：涡量方程的源项与拉伸的题设与符号。"
+      },
+      {
+        "number": 22,
+        "page": 8,
+        "caption": "图H1.22：应变率的随体导数的题设与符号。"
+      },
+      {
+        "number": 23,
+        "page": 8,
+        "caption": "图H1.23：两种伯努利积分的条件的题设与符号。"
+      },
+      {
+        "number": 24,
+        "page": 9,
+        "caption": "图H1.24：共轴下落圆柱的黏度测量的题设与符号。"
+      }
+    ],
+    "pdf_sha256": "38673cd8ec05b0368e4817292b59b2596bba609313a444871c65ec21099d8660",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "advanced/h1-analytical.tex": "77b650996271b2b0626ea5da375f1905cd7e7882bf35f6af28f332be527b5533",
+      "advanced/h1-diagrams.tex": "3973a16f5e54df3f43ddff72c62e320c0469fc4091682d1168894bdf6a20489c",
+      "advanced/h1-e01.tex": "85465a3c16a4e583478545a2489857b51eba0c9eb3bd908e5045eafe1f7af9d2",
+      "advanced/h1-e02.tex": "e27fac730c5b10e042a9211398d2377a7864839b7af3d4a1519b7e143a4a0e75",
+      "advanced/h1-e03.tex": "fa0bbdf859b1648bef3b769489ba6c724b900ae9fed34efd83dbf4902eba5287",
+      "advanced/h1-e04.tex": "e39326c9c8e08b757ed4bb4a1beb05b93e7839acb56fe4532ee737b7e3eb0779",
+      "advanced/h1-e05.tex": "0eece46882874990afc5296e798683364243de36298dad4d47d36c06e52c15eb",
+      "advanced/h1-e06.tex": "c8035d7c4c755048c6b32b5238ffdb8b1036a90e19c7125bb4e4e9d1c82ceb9b",
+      "advanced/h1-e07.tex": "26ee882c1a67103400856889add0a25be1f68f60d4efaca1bdefe8cf8f7c2d09",
+      "advanced/h1-e08.tex": "1861d743c592694bf6d21da2228df0177ab84bf5d217369b7b2b4bf6c5c70f4d",
+      "advanced/h1-e09.tex": "b786cffeecf64262eca7b1eba21923b5b2a68006cbc2ad439853c34c58fc46ae",
+      "advanced/h1-e10.tex": "abbe2a8b7f8fe9a0f76447286435cbd0ebb8d1642ddaec8f37300818807d6281",
+      "advanced/h1-e11.tex": "e06b6079eec2fb6cb601c2dcb948833a041b70c84c7fb501e03fd0b386c2cee1",
+      "advanced/h1-e12.tex": "6a7cdaeb5b61e73b0d41882a24a9b9b964716d04694c4b2d97e3ad97c769c130",
+      "advanced/h1-e13.tex": "7f917a29e21f3e73a3b50555476fbeecb12954cde9d14e8ff26a9bdf123da19b",
+      "advanced/h1-e14.tex": "b5338de970148d7e080cd5fb2ea5fc460bf286ec760296be5bfe426ea0a4d01a",
+      "advanced/h1-e15.tex": "a7d434bd656086dadbb846c530104e7bc0c7ea1110909aa415fa3ea45c55a757",
+      "advanced/h1-e16.tex": "6378b359306d7f59436c5b02cb503eb7efd06c8f9242187a249f2ebd54abf050",
+      "advanced/h1-e17.tex": "7b39d2b5d06f2d9882d00a66c1c24db7e0f8cbd1423c944ca293bf35c5c42ae2",
+      "advanced/h1-e18.tex": "0c29558d4ca60acb328a70551791efe479b8135b2126febdbb8dd7682e3917f3",
+      "advanced/h1-elastic.tex": "41f3bf81395c81a9e99e564e63568b41f3339684afe68484d5aca1a113ff0e31",
+      "advanced/h1-fluid.tex": "9b7bd76e4f6482b1c00bc50c6af27d7443a43bd0bc882b88a41342277497cba1",
+      "advanced/h1-p01.tex": "d20bad8e3df5e10be13bdf86d0f2707719d65bffa9d662fd29fbaccf52adb621",
+      "advanced/h1-p02.tex": "a1726ab5c6785b30b4c06489d82e261822f397f24769a00c96a15f981d37b4a3",
+      "advanced/h1-p03.tex": "b0c351d6e2aa76a14458542fda1b74801780ec430c529f4849246b10bb54dd47",
+      "advanced/h1-p04.tex": "996f81d6f368c96bfd42c1c9b0f829a664b267cab69b87159fafcb8cbf576c4d",
+      "advanced/h1-p05.tex": "6da289bb53af4ddb23a7bdecdd8012a1050ea8d84728b80ab53694f30005a7c7",
+      "advanced/h1-p06.tex": "763ea6a6d72107ddbfcb91ff3597dea2f12e4337fd763d81c658a9181d589f53",
+      "advanced/h1-p07.tex": "5e5e750c3203c40bbd5ac2d69005cabf4eb3db1800c487539bbf3345ef0b747b",
+      "advanced/h1-p08.tex": "3e134b6f666f07461a112bcdfbf1c65b46cbd8eb12027a27b2f632193c2a3487",
+      "advanced/h1-p09.tex": "d3688ca5fe9ab894228e9dc3e8eb45d803947d94c13509c39d74c8c9c090d195",
+      "advanced/h1-p10.tex": "b42332e9ed66eb3b89da726e4453e1b8eb851aba88ac81ba280335ed524fa25d",
+      "advanced/h1-p11.tex": "a6bfeafad7e48e052356d856c0a52a96f37fa66eb54e453a90b5d5ec80534b3a",
+      "advanced/h1-p12.tex": "39a78a8900aa31adf08c8e5448e4ecccbf9a60723264e23635a450892910d216",
+      "advanced/h1-p13.tex": "20fb47c498cce1142b8ef1e70e39920beb28e08115d5caa953d3d6f716f6b708",
+      "advanced/h1-p14.tex": "2bb52b830897cc292e74e4e2e7278a9cea22601aa949640086ca9677ceec8cf8",
+      "advanced/h1-p15.tex": "8f557abdf65473691e6989623db4bb2820b98447bdcbbcfa5bc5091f1aba7847",
+      "advanced/h1-p16.tex": "f6821b5384556e41a903dcb755056bfb9604da5bd6be07b5f9470df4f3052ff1",
+      "advanced/h1-p17.tex": "ecd8c19265559a7a71dbe8926f361344923fa3046a3cba379b9478b171d6e52f",
+      "advanced/h1-p18.tex": "726c38313321d7dce1e2445ab1e01b86d915069ef167e8336760f1bb7d0f0bab",
+      "advanced/h1-p19.tex": "0e77145050bac37a01dd7e4f6d65fedc4c6763f23ec2ae6e5b8f53f89a8ec0c1",
+      "advanced/h1-p20.tex": "21f3b1f1600b5c34b14df215b71904150c5bfaa08d3e0f8afd475b1c36c554fe",
+      "advanced/h1-p21.tex": "329c319d22e42e71cf578d5a4939a48c4f10ad8440ff638d3354eed7d2fb931b",
+      "advanced/h1-p22.tex": "9d330fc59da777cd6b8f262ecdf3c90bdec17c500b37d4c9abf033609c5993e6",
+      "advanced/h1-p23.tex": "9505e637c6f885100477ab6303779f97f5801ac02a647c2db61269006799956f",
+      "advanced/h1-p24.tex": "d405805bfb65c97a48334f515011c51e1ae95ea96440325ba2e75cd134a2621e",
+      "advanced/h1-practice.tex": "f5ad5182b1b90b7e7a08e4f66e89db6294e29b4b9400c79ace6435c5d3e2e00b",
+      "advanced/h1-rigid.tex": "1bfc43ed3bd89a37fe268adbc83ef2156e317495d50ddd00e075f06c06391643",
+      "advanced/h1-variation.tex": "911dd06a53e80bf6c1d8c0d46879755a4420cb5c791e51e524c975a0dc6e3cdd",
+      "advanced/h1.tex": "904381295817ce0274441638cc86005d6330e5cd27d3fdb1a19bc17180331e66",
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  }
+}

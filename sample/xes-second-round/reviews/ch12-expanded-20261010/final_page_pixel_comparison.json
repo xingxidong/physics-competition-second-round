@@ -1,0 +1,66 @@
+{
+  "status": "changed_pages_visually_checked",
+  "artifacts": {
+    "chapter-12-sample": {
+      "pages": 28,
+      "changed_pages": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        14,
+        21
+      ],
+      "unchanged_pages": 20,
+      "final_page_pixel_sha256": [
+        "c7f748270a4036e92e24b529c628c60e208ef42fbc8365f7b3d690469b76f8ea",
+        "2e22e79e9adfce1b8ef5d563ac836dfb82034b06694d4aa4b3c5103fbffaf0cb",
+        "5137050ee9a4f93028be95adc69697b2701834482b6d755c7371a8ce4fc327b3",
+        "ff68ab3988be1bbddf81d2b29e33204682f8da23db2282a1fa559369f6b5d702",
+        "be606f5d615da48f3abfcc97140895511af83c78dace9a162f59d904c768e0ac",
+        "c0291a8dffbac930a66044da9893353b9ac31e7645f3e1e40261eb4d7558e2cf",
+        "96941d4e929a834e1ccc945e05724d853929e521596e52c110efb83f406d3c9c",
+        "91799fd3606180b4f1ae34a4b4734611e291d4110ba7795cf5cd7327045c82dd",
+        "011a5acdff4e36c6aaf642b683f4a62dd9c4d4e78cc4e6ba2c3e118f194182f3",
+        "4ea4c05e5a8d86fb7c8a5d07cb2b327b728eca57b281ad63c12822105cc730c7",
+        "5cd09564b2dd2e46847091d7530e087f405a084311c0905b8d1bf90e40c3d57e",
+        "405f06be2f0744d647ae69b288a73aad318e99672d0641627e774f7b214bfb5b",
+        "f5a6cc9ecc3009c72d4814f47f6c8fe294294b763f120cd5adf2999e0258ec34",
+        "84f2593e5013e3b8c99303668ad313ba0c0c7c353363e510aa5e53f7c938b6cf",
+        "28d0164b38a838e29f338efb244f90c50f812f1d9688e3ebb6cc6799e155e58d",
+        "05b43e8f57be705efdccd57a727eee6b63478895cea2482dca711b4482113d9e",
+        "cd479be0137f8a3fa6a2ba26dc715a5bda604b60d9b4e9aae517081748e7083f",
+        "877e0e6a2e4afab4097ad24480b93238578509a7a77cc643d347a6885fdae466",
+        "a1c7fa026cb3db4fd7a1b46c26cd1dbc2051a1cf99fce7863c5cf66de7569c9e",
+        "5044efe9a8480cfac7276556ce37ed64d6f27cc2a789a7aac1e9dac938dfcdbc",
+        "4f367b1ebb4ceb48c7f31264dcb7400e40953f7205663904d2566557e3b797ba",
+        "a0cecfeceb8b61d9a059818370e1fe17573d07222c63e38fde4653c544ff3d98",
+        "78287cbcb434b9ec3b02242689460a8b05ae618ca0a0ef216f3344204cfd7227",
+        "633530771c735d2e92097ec5f06d9fa6646a0c4cd359e5a0bc371e256124cc25",
+        "d3799e2097b55aa79a5ed419a1439f45ed521bf4bf1749b62b2d91f5436bfb81",
+        "aeceb45c906cb316d8495237f8922184a0736d9d7bce2ba4a37cea9e9a8e7f7a",
+        "9d39b46af45c5a1ae754ebd2baab3cd42c984f3918cd7bba972a5031c7c89359",
+        "2fba6f1ba55ab24a8d00d5f48acf10314adc32908b722c0faab155cd97f611dd"
+      ],
+      "pdf_sha256": "4bb6d5946661320eb89100fd609de8ab128407b3b2578a66ed1736ca3d3e0782"
+    },
+    "chapter-12-training-sample": {
+      "pages": 5,
+      "changed_pages": [
+        4
+      ],
+      "unchanged_pages": 4,
+      "final_page_pixel_sha256": [
+        "81a257e66e79a5d5a98bb29e69c148e51e05ad56e7e964d148d7d9417aa5272f",
+        "f52fe17a4bbb9828fb82fd34428830a958e4abe4cca4427c4ad619fe16526897",
+        "0840f694fc048e813b3240b308d09c6090b62c882a0e7e29672fba4ef3081a42",
+        "fbf08e00746eeabb3290b4264cb59fac92a5915c20c00f2a99aec72622304b76",
+        "5a8426527d15fc5467bc170b2efb46d369e1a2610cd1d81a12987e08e213b52f"
+      ],
+      "pdf_sha256": "c6f9805d3edf256d5b531cd5a9444caa024e154102bc7c698d2385acf8e832c5"
+    }
+  },
+  "review_note": "2026-10-10：讲义第3、5、6、7、8、9、14、21页与训练第4页全部重新目视查看，调整后的标注清楚，无遮挡或溢出；其余24页像素与已审查版本一致。"
+}

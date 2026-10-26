@@ -1,0 +1,28 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{A｜任意轴的惯量与角动量投影}
+刚体绕过同一点的单位方向$\vect n$以$\vect\omega=\omega\vect n$转动。
+证明$T=I_n\omega^2/2$、$\vect L\cdot\vect n=I_n\omega$和
+$I_n=\vect n^{\mathsf T}I\vect n$。判断$\vect L$是否必然平行该轴。
+\Hfig{p12q}{\draw[->](0,-.5)--(0,2)node[above]{$\vect n$};
+\draw[dashed](0,.7)--(1.5,.7)node[midway,above]{$r_\perp$};
+\node at(1.5,.7){$\otimes$};\node[below right]at(1.5,.7){$\dd m$};
+\node[anchor=west]at(2.1,1.2){$\vect v$指向纸内};}{任意轴的惯量与角动量投影的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h1:fig:p12q}中质元速率为$|\omega|r_\perp$，所以
+$I_n=\int r_\perp^2\dd m=\int[r^2-(\vect r\cdot\vect n)^2]\dd m$。
+代入$I=\int(r^2\,1-\vect r\vect r^{\mathsf T})\dd m$便得
+$I_n=\vect n^{\mathsf T}I\vect n$，再由$T=\vect\omega\cdot I\vect\omega/2$
+得到动能式。角动量为$\vect L=\omega I\vect n$，投影给另一个结论。
+\Hfig{p12s}{\draw[->](0,0)--(0,1.8)node[above]{$\vect\omega$};
+\draw[->,DeepBlue](0,0)--(1.2,1.5)node[right]{$\vect L$};
+\draw[dashed](1.2,1.5)--(0,1.5)node[left]{$L_\parallel$};
+\node at(3.4,.5){只有主轴方向才同向};}{任意轴的惯量与角动量投影的解图。}
+图\ref{h1:fig:p12s}说明通常还有横向角动量。
+只有$I\vect n=I_n\vect n$即$\vect n$为主轴时，$\vect L$与$\vect\omega$才平行。
+例如$I=\operatorname{diag}(1,2,3)$，$\vect n=(1,1,0)/\sqrt2$，
+$I_n=3/2$但$I\vect n=(1,2,0)/\sqrt2$不平行。
+投影恒等式始终成立，不能把它升级为整条矢量等式。
+\end{solution}
+\fi

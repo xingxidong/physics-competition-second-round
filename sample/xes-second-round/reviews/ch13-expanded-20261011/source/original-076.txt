@@ -1,0 +1,57 @@
+第五章“统计物理基础                                                                 4 能均分定理
+
+5.4 ”能均分定理
+
+。 近独立子系(nearly independent system): 体系的内能可以写出各个粒子内能的和, 即忽略粒子之间
+的相互作用或者做平均场(mean field theory) 处理:
+
+v=Su = Sra. pd)
+
+。 玻尔兹曼分布律(Boltzmann distribution law): 若粒子在某一自由度上的能量为 hl9, p), 那么概率即
+
+dp = Ce~“r" dpdg
+
+其中了为该自由度上的广义动量, C 为归一化常数, 可积分计算. 或者直接我们写出最关心的平均能
+量:
+Sf RUG, pe“ dpag
+
+[fe dpdg
+© 每一个平方项形式的能量在麦克斯韦分布律下都具有如下相同的平均能量:
+
+us
+
+T      T      1
+{agg = 二Kg2 = 1K
+gMe = 5 Ka = 5k
+
+。 非平方项故不符合能均分的例子: 重力场, 离散线性能级, 二能级系统, 三维电偶极子…
+
+5.5 Uh, 热, Hi
+
+。 通过以上近独立子系的分析可以发现, 体系的内能为温度和哈密顿量中参数 (比如系统的体积等整体
+广义坐标) 的函数:
+
+U=Nu=U(T, Qa)
+w= ff nav. Qa)ola, v. Qo. Tada
+Ad: P. Qa T) = ete | ff apay
+
+。 绝热功: 在一个过程中, 哈密顿量中参数改变, 温度改变, 导致分布不变
+
+AGG, Ps Qa)
+a (Meee)
+
+)=0  = dela. p. Qa. T) =0
+dl /amount mm gu Titra
+AU laivaric = > yodQ。
+othe 内能改变的其他部分:
+
+dq = du一duluo-o= I  Mg. Qa)dpla. P. Qa» T)dpag
+
+ot: 容易证明, 如果定义:
+
+s   Ft kin [fe apg
+
+则有:
+dq = Tas
+
+高二物理竞赛                                                            75

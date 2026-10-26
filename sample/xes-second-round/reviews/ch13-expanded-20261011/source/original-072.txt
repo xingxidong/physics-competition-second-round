@@ -1,0 +1,51 @@
+第五章“统计物理基础                                                                   51 数学基础
+
+最后让我们来看看作为以上炳的定义所符合的一个十分重要的性质.为了方便起见我们把样本空间记
+做 m.并在样本空间的每个元事件引入两个随机变量 ze X., yy CY. 还要求两个随机变量独立:
+
+Pa. yj) = P(ai)P( yy), Yiv7
+那么对于整个样本空间按照随机变量 X eS Y aH:
+
+Sx =SO-P(w)mP(@) : sy=和-P)mPn)
+7                              7
+
+TO:
+S= 到 =P(a;.y))In P(xi. yy)
+可
+计算其关系, 容易发现:
+S=》 -Po un)mnPlz)P(n)
+
+0
+
+= Yo =Plai ys) In P(x) + YO - Pai. ys) In Ply)
+
+= 工 Y= Pi.) In Pla) 1 SY -Pei.y) m Ply;)
+=> -Po P(x) +> —Ply))in Ply)
+BD Sr AL SE ME I AR] UA BHR Ae. TA BR ATE aT Be A PS
+
+Sx + Sy = $ =O =Pla,y))In Plas) + YO Pla. ys) Im Plys) — YO Plas. y)) In Pos. y))
+加                            加                            可
+
+xi)P(ys)
+
+ray, EE
+Fmd Pen) Pun)
+
+=-In} Pla.) Ply)
+=-hh .
+=0
+其中用到了 ln PLEURA OAR AO RE EAT HE
+(pw) > Vane, : Sp =l
+
+AE SEH EF BATT AR A a SE TA RA — BB ES, AT SN
+机变量精的和.小的这一部分叫做两个变量之间的互信息(mutual information):
+
+M=Sx +Sy-S
+
+互信息代表着已知一个随机变量的结果以后对另一个随机变量条件概率分布的影响. 例如考虑自然光
+在某个方向的分振幅,以 z 方向的振幅作为第一个随机变量,如果另一个方向也是>,那么互信息恰好等于
+了 方向振幅概率分布的精;如果另一个方向为 ! 方向,那么两个随机变量独立, 从而互信息为 0; 如果选取一
+个与 > 方向来锐角的方向,则 z 方向的振幅在一定程度上也会影响该方向的振幅的概率分布,从而两个随
+机变量之间具有一定的互信息量, 并随着夹角增大到 90 度而消失，
+
+高二物理竞赛                                                            71

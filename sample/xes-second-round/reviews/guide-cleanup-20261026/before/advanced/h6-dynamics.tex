@@ -1,0 +1,46 @@
+\section{四动量、四电流与加速体系}
+四速度$U^\mu=\gamma_v(c,v)$满足$U\cdot U=c^2$。
+不变质量$m$固定时，
+\[
+ P^\mu=mU^\mu=(E/c,p),\qquad
+ E^2-p^2c^2=m^2c^4,\qquad v=pc^2/E .
+\]
+四加速度$A^\mu=\dd U^\mu/\dd\tau$与$U$正交。
+四力$K^\mu=\dd P^\mu/\dd\tau=mA^\mu$，
+而不是漏掉质量的$K=A$；其分量是
+$K^\mu=\gamma_v(F\cdot v/c,F)$。
+由$K\cdot U=0$得到$\dd E=F\cdot\dd r$，
+同时$F=\dd p/\dd t$。
+具体地，对$p=m\gamma_v v$微分，
+$F=m\gamma_v a+m\gamma_v^3(v\cdot a)v/c^2$。
+第二项沿$v$；投影到垂直方向只剩$m\gamma_v a_\perp$，
+平行方向则用$1+\gamma_v^2v^2/c^2=\gamma_v^2$，
+得到$F_\parallel=m\gamma_v^3a_\parallel,\ F_\perp=m\gamma_va_\perp$。
+瞬时静止系的加速度满足
+$a_{0\parallel}=\gamma_v^3a_\parallel,\ 
+a_{0\perp}=\gamma_v^2a_\perp$；
+对应$F_\parallel=F_{0\parallel},F_\perp=F_{0\perp}/\gamma_v$。
+这些分解以瞬时速度为参考，不能对任意坐标分量机械套同一幂次。
+
+\Qfig{t02}{
+\draw[->](0,0)--(3.5,0)node[right]{$v$};
+\draw[->,DeepBlue](0,0)--(2,1.4)node[above]{$F$};
+\draw[dashed](2,0)--(2,1.4);
+\node[below]at(1,0){$m\gamma^3a_\parallel$};
+\node[right]at(2,1){$m\gamma a_\perp$};
+}{同一三维力在两个方向表现不同，四维式$K=mA$保持统一。}
+四电流$J^\mu=(c\rho,j)$满足$\partial_\mu J^\mu=0$。
+局部电荷密度变换与所选同时面共同决定一个区域内的总电荷。
+只有封闭体系的总电荷在换系时直接不变；对有束流进出的设备子区域，
+“同一时刻里面有多少电子”需要重新积分。
+四波矢$k^\mu=(\omega/c,k)$由相位不变确定，
+因此多普勒、像差和介质边界上的相位连续均可与四动量放在同一框架中。
+
+反应阈值则先求总四动量不变量$s$。
+下面涉及MeV数值的反应中采用$c=1$，把质量以静能单位写出；
+恢复SI时必须将质量乘$c^2$，不能混用MeV与MeV/$c^2$。
+阈值是末态在质心系相对静止的极限，通常并不是所有末态粒子在实验室静止。
+\input{advanced/h6-e01.tex}
+\input{advanced/h6-e02.tex}
+\input{advanced/h6-e03.tex}
+\input{advanced/h6-e04.tex}

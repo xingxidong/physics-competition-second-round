@@ -1,0 +1,50 @@
++ 128+                           热学 热力学 统计物理
+
+L_ ,T=h
+
+UK — Ve To
+
+Pr = Pot            ~ 7.7 10'mmHg
+
+ste, T WK 272. 15K, T, =273. 16K, py =4. 6mmHg 因 ofa 为水分子质量,故
+
+K ds, =FdT ayn dp JEP as =
+
+en) — Care, ~ av. dT SB
+
+1
+
+| dee ace ea) — (nm, —a)
+
+59 用1.2 下标分别代表水和汽,由 00 MERE + Con —
+
+LT得ALw(cn一oa)AT取cnsleal/(g + 0) sen yRRCeal/(g + CC)](其中计及了3
+个转动自由度,3 个平动自由度) ,AT一10C ,计算得 AL~6. Tcal/g.
+4.17 CD) 推导物质的平衡攻气压对总压强的依
+
+WR:
+《2)用此结果定性讨论水的三相点与冰点之差别.
+解 〈1) 设深剂(物质)中溶质的摩尔浓度 X<cl，
+则溶液的摩尔化学势为ki (P,T)一上 (by T) ART,
+46|----双         其中大 (pyT7为纯深剂的摩尔化学势. 若气相的摩尔
+      TK ”化学势为/1 (p,T),则溶剂物质的平衡蒸气压 po 由
+Hi Dos To)= pth (Po + To) HAE. 当外界压强(总压强)
+Hp iS CREE BTR AEM yh (p67) ART =p (ps
+
+Phe
+
+图4.2
+
+T). 因此,利用泰勒展开得
+2h ep poy + LT T.) —¥RT
+= Gp P— bod + F(T Te)
+将热力学关系
+
+经=
+ap”
+
+Si
+
+=-s
+
+代入得

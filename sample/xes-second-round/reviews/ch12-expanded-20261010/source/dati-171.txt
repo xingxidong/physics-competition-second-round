@@ -1,0 +1,49 @@
+第四章”相变与相平和                 + 13+
+
+得
+Te Toe pli 2)~ pe
+4.22 RHR UR PARA:
+Inp = 23. 03 — 3754/T
+液体氨的蒸气压为
+
+Inp = 19. 49 — 3063/T
+
+SU p Uk mmHg 为单位,T 为绝对温度.
+
+(CD 求三相点温度;
+
+(2) 求三相点的汽化热,用 cal/mol 作单位(可以把燕气近似看成理想气体,并忽略液
+的体积);
+(3) 三相点的升华热为 7508cal/mol,求三相点的熔化热.
+解 〈1) 三相点温度 Ti 满足 23. 03一3754/T一19. 49一3063/T,得 T一195K.
+(2) 由液体氨的燕气压方程 np一C一3063/T,得
+
+dp _ 3063p
+qr oT
+而克拉珀龙方程
+dp _ Le
+dT TV
+所以,汽化热
+
+L = 3063 x = 3063R = 2.547 X 10'J/mol = 6083cal/mol
+
+ate .R=8. 3145J/(mol + K),1eal=4. 1868).
+(3) BE Sp oS pS APHASIA FELLA BS ABT PAE HA To (S, — Si), FEE
+热为Ti(Ss一S,) ,熔化热为
+TS一S) = T(S, —S,) — T(S, = S,) = 7508一6083 = 1425(cal/mol)
+4.23 液氨 He! 通常沸点为4. 2K,但在 ImmHg 的压力下沸点变成 1. 2K. 估计在此
+，液氨的平均汽化潜热.
+解 按克拉珀龙方程
+
+温度
+
+dg___ ib ~
+dT Tv一VD ~ TV,
+
+i Wma MET HA
+
+dp_ 工
+p | NereaT
+
+上式积分得
+

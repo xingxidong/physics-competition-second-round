@@ -1,0 +1,108 @@
+{
+  "status": "sample_reviewed",
+  "completed_on": "2026-10-24",
+  "revision": "h4-complete-20261024",
+  "advanced_unit": "H4",
+  "title": "电磁学",
+  "scope": "原高阶讲义物理页131–160，共30页（29页内容、1页仅页眉页脚），全部27道编号题与分问。",
+  "counts": {
+    "examples": 15,
+    "practices": 12,
+    "solutions": 27,
+    "figures": 74,
+    "training_figures": 12,
+    "levels": {
+      "A": 2,
+      "B": 9,
+      "C": 1
+    }
+  },
+  "inputs": {
+    "advanced/h4-boundaries.tex": "4516e60ac1459c8fb30d1310387b1bb223be475c54be63bfd835f6440a29b046",
+    "advanced/h4-diagrams.tex": "c327578e8dbcd5b7339c917c4c346aa79d7c22ef546d75cc33fe255e6cbd0910",
+    "advanced/h4-dielectrics.tex": "09f991c591aaa887cccdda97c6cb5d9ea7241f8b6248e022be7f2853fb73650d",
+    "advanced/h4-e01.tex": "e855a730c62ef0ebfb3878273fc5e2207e6766ea2e812b3a7a614ae7a58b75e9",
+    "advanced/h4-e02.tex": "bd1dbafa13dde576f6bbeef2dec627143865828431996ec6e1229e9c84a06620",
+    "advanced/h4-e03.tex": "fefbebb6e95de4fa9b9412aa5e1fe7d32687543d7edf4d687d6d34c425cd066a",
+    "advanced/h4-e04.tex": "f155fe332155f7e310439b88c9ec9f4476c5d82e89485d6725d26f3bf24d8d09",
+    "advanced/h4-e05.tex": "a56fb4e001ae5d2cfec3818ed9d80a799a2723bf2c2620a40a446d3bb731258d",
+    "advanced/h4-e06.tex": "2895d695c2e172db704d5533e26716bdadb941c50eb6bb882a4767142a43ca19",
+    "advanced/h4-e07.tex": "1b8a42d79c45d711127c74a84249392730d398a71560361503f46055fc12b448",
+    "advanced/h4-e08.tex": "9d214741047bbd3e9d33fe3bbb6b8bbd03fc4fed290c77d6e29e8b7449892bf9",
+    "advanced/h4-e09.tex": "84a0b9ced595a68b5c44094c2a0b156dc044ce154744f6410f474d40e1e680e5",
+    "advanced/h4-e10.tex": "106af8d25ddc0b2fcfac9036c3a95eebea50824bfba53d7dc63511f5c7d45311",
+    "advanced/h4-e11.tex": "68a96f9d451a922b8284bf215361b587df4bb90870bc504512a6489e232a57eb",
+    "advanced/h4-e12.tex": "342ce9fab8bb6cd82a4fb9c2c69ade2dfd18bee3d1c3a8a021df738e092fe39d",
+    "advanced/h4-e13.tex": "a083e8628146c9dd5d3e3261fde811598b44d1747da81f2d449ba8d299acf78c",
+    "advanced/h4-e14.tex": "0b3628ccd4dd763a3e7549f1953153d4cf92b5ee36362c042834181065373af0",
+    "advanced/h4-e15.tex": "d528f97692e7fd215d219f6a6965a6c4c28bcac8df77e29afddff9f8a0779b88",
+    "advanced/h4-electrostatics.tex": "08aa42904f1f10907393e56511c790b08794094e10c3d62402d39734f2b18f26",
+    "advanced/h4-gauge.tex": "264a87b0de3698f3c3b5599115aac1fb2436721c3fdbf5246f2c3644341e3753",
+    "advanced/h4-guides.tex": "eaf4ad834a67d45403a9d40e8ad2f196da2d81971e9076064adc9b07e5d6fe25",
+    "advanced/h4-magneticmatter.tex": "fd2289505101f8ad5a9ed96551721868ef1e753c3c03fd9ed17c54668687e867",
+    "advanced/h4-magnetostatics.tex": "7cc5a6ad84b34fe89a5f2dec729e8e38102481e60c4a3a09dc0bae88249c4dbc",
+    "advanced/h4-multipoles.tex": "ea7429248d018e87d69409e46ab4bd0cb2ad860ffe7aa6b2795c42a5fcc4627e",
+    "advanced/h4-p01.tex": "123ad44e4075da70b5be233f911a22491bc61b527fff3425cb1354355cbc7bd4",
+    "advanced/h4-p02.tex": "eb51f2876f8b194210d7dd53a79bf9bea8d56c2bccc8eeaaaa3e2b5b1b3e1942",
+    "advanced/h4-p03.tex": "39229ec09b74adfc528540862b644f5c583855890ed3691b3043dd0a400040e1",
+    "advanced/h4-p04.tex": "82ea95bfec42c0401d19f83bf9d649fa7a454c9a71d8abcd1467a41c03caf1d0",
+    "advanced/h4-p05.tex": "376c3f58e57162b29324c51af5662d126489cd33446a97078f150ac9cc73ce3a",
+    "advanced/h4-p06.tex": "8f8708124bf050ecfaac67716cb90d13f6bbf5eb73cb02a93bac7df60796c2ed",
+    "advanced/h4-p07.tex": "08369a213407a0fd636a043d56f3a9fedbd36897bd6dd10db7eaf85b70e6223b",
+    "advanced/h4-p08.tex": "d393e80de172da727603582f1427d7673860b47feeb9915986382bfa5cd1ea93",
+    "advanced/h4-p09.tex": "86fe968c5309f6c286495125112983a6bc49e356183af9ea906cda2170e9777b",
+    "advanced/h4-p10.tex": "e218df8b3bfd258738579c83b17a5d03661af988279d206d2f0aa20ee4c69584",
+    "advanced/h4-p11.tex": "d0f13ea758992f0c199b79d1fdcd4eef63ba88b14f33aa4192e737c014addb08",
+    "advanced/h4-p12.tex": "0ee65d5f6c86d0edde2f35b1ba896a6dffb65d7fdda241edb1b88c179750e3b4",
+    "advanced/h4-practice.tex": "707e6e1f803ae1c3546d888acccdb89173e0816f282b7cc1a689c371863a5648",
+    "advanced/h4-radiation.tex": "dcec9db95e288efe7f372f786b28a0845f6a7e8b7037222f981062585c90e571",
+    "advanced/h4-waves.tex": "5b49ec590841568ab0a10c0ffb9607efecd3b33d636248dfcbae36f402cfa741",
+    "advanced/h4.tex": "e39c2adb16b3da0de30b53d0242d10584c4cc2dab2b3776f633b56c3685f6d3f",
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "artifacts": {
+    "unit-h4-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_H4_电磁学_含详解.pdf",
+      "sha256": "5fb6efdb3045080626a22673c5d71858da7a90b70cc99877b486cf7dd5ae11d1",
+      "pages": 33,
+      "figures": 74,
+      "status": "sample_reviewed"
+    },
+    "unit-h4-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_H4_电磁学_无解答.pdf",
+      "sha256": "c98fe0500e54ecbfcf4c6b4d4112e2a8f5a531a4394ca53a676faa7590ea2fcb",
+      "pages": 5,
+      "figures": 12,
+      "status": "sample_reviewed"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/审阅样章/H4_电磁学_可编辑TeX与TikZ源码.zip",
+    "sha256": "ab6864868c064ab91f2f85b2a048b599b8ab943c31151e2fb2d550e11d968ff2",
+    "files": 45,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ]
+  },
+  "physics_checks": 85,
+  "source_mapping": {
+    "path": "reviews/h4-expanded-20261024/source_audit.json",
+    "problems": 27,
+    "source_pages": 30
+  },
+  "evidence_sha256": {
+    "reviews/h4-expanded-20261024/content_checks.json": "5e1b7dc8f03e7c48d530782bafde88fce937699c17e11c6adba8b6bc2bfa9b07",
+    "reviews/h4-expanded-20261024/physics_checks.json": "32d0fbd42922aa95af769c96106986efd65cb24370e46f0ffddd9b63ea8cb7a7",
+    "reviews/h4-expanded-20261024/source_audit.json": "e2f97cad101a2daba79716bf1ade50f0c0cda438361648d3958d3d246cd57842",
+    "reviews/h4-expanded-20261024/package_checks.json": "56d74e6a93826baae25b2b1f0a9f8fc31d087fecf892691a5764cda8c3091a39",
+    "reviews/h4-expanded-20261024/editorial_review.json": "ff8e7c388bff5f7f20f39c57f90624e8da2cfb132a1105eb7c7aea69cdf3ed3c",
+    "reviews/h4-expanded-20261024/visual_review.json": "5e914603f6c78d1de8ab18ebac8bebdcbc4851e363dfecb146090d2f6a55f88b",
+    "reviews/h4-expanded-20261024/pdf_checks.json": "be8e1c6172e5d697a2d2efcb89fd4325c43c4532a612b3cb3c56ecb93ef44597",
+    "reviews/h4-expanded-20261024/bundle_compile_checks.json": "4a8ea0f904df1dd7b92bb7d20e82079825d797b3b95689073c0701bd160abf5d"
+  },
+  "unresolved_findings": [],
+  "release_status": "not_ready"
+}

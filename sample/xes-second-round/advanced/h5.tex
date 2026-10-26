@@ -1,0 +1,25 @@
+\begingroup
+\pdfstringdefDisableCommands{\def\quad{ }}
+\advancedunit{H5}{光学}
+\renewcommand{\thesection}{H5.\arabic{section}}
+\input{advanced/h5-diagrams.tex}
+\newenvironment{psmallmatrix}{\left(\begin{smallmatrix}}{\end{smallmatrix}\right)}
+\tcbset{h5question/.style={enhanced,colback=white,colframe=RuleGray,boxrule=.5pt,arc=0mm,fonttitle=\bfseries,coltitle=Ink}}
+\RenewDocumentEnvironment{examplebox}{m}{\refstepcounter{workedexample}\begin{tcolorbox}[h5question,title={例~\theworkedexample\quad #1},colbacktitle=PaleBlue,borderline west={1.4pt}{0pt}{DeepBlue}]}{\end{tcolorbox}}
+\RenewDocumentEnvironment{practicebox}{m}{\refstepcounter{practice}\begin{tcolorbox}[h5question,title={练~\thepractice\quad #1},colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]}{\end{tcolorbox}}
+\ifdefined\rTwoExercisesOnly
+\section{分层训练}\input{advanced/h5-practice.tex}
+\else
+\input{advanced/h5-rays.tex}
+\input{advanced/h5-imaging.tex}
+\input{advanced/h5-systems.tex}
+\input{advanced/h5-photometry.tex}
+\input{advanced/h5-waves.tex}
+\input{advanced/h5-interference.tex}
+\input{advanced/h5-diffraction.tex}
+\input{advanced/h5-polarization.tex}
+\input{advanced/h5-crystals.tex}
+\Ospace{16\baselineskip}\section{分层训练与图文详解}
+\input{advanced/h5-practice.tex}
+\fi
+\endgroup

@@ -1,0 +1,173 @@
+\newcommand{\ChSixteenBridgeDraw}[7]{%
+\begin{tikzpicture}
+\coordinate(A)at(0,0);\coordinate(B)at(6,0);\coordinate(X)at(3,1.5);\coordinate(Y)at(3,-1.5);
+\foreach\p in {A,B,X,Y}\fill(\p)circle(2pt);
+\draw(A)--(X)node[midway,draw,fill=white,inner sep=3pt]{$#1$};
+\draw(X)--(B)node[midway,draw,fill=white,inner sep=3pt]{$#2$};
+\draw(A)--(Y)node[midway,draw,fill=white,inner sep=3pt]{$#3$};
+\draw(Y)--(B)node[midway,draw,fill=white,inner sep=3pt]{$#4$};
+\draw(Y)--(X)node[midway,draw,fill=white,inner sep=3pt]{$#5$};
+\ifnum#7=1
+\node[left]at(A){$A$};\node[right]at(B){$B$};\node[above]at(X){$X$};\node[below]at(Y){$Y$};
+\draw(A)--(0,-3)--(2.5,-3)(3.5,-3)--(6,-3)--(B);
+\draw(3,-3)circle(.5);\node at(2.8,-3){$+$};\node at(3.2,-3){$-$};\node[below]at(3,-3.6){$#6$};
+\draw[vector](3.6,-1)--(3.6,1)node[right]{$I_g$};
+\else
+\node[left]at(A){$A_1$};\node[right]at(B){$B_1$};
+\node[above]at(X){$A_2$};\node[below]at(Y){$B_2$};
+\fi
+\end{tikzpicture}}
+\newcommand{\ChSixteenBridgeSymbolic}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\ChSixteenBridgeDraw{R}{R}{R}{2R}{R}{\mathcal E}{1}
+\bookcaption{断开中间桥臂后，两个分压点构成桥口的开路电压；关闭主电压源时两外端短接。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenBridgeNumerical}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\ChSixteenBridgeDraw{10\,\Omega}{100\,\Omega}{20\,\Omega}{300\,\Omega}{100\,\Omega}{1.5\,\mathrm V}{1}
+\bookcaption{源左端为正，桥电流预设向上。数字表示相应支路的实际电阻。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenBridgeGeneral}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\ChSixteenBridgeDraw{R_1}{R_2}{R_3}{R_4}{R_5}{}{0}
+\bookcaption{主端口$A_1,B_1$与桥口$A_2,B_2$是两对不同端口；求每对端口参数须保留正确的另一端约束。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenRotatingCoil}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\foreach\r in {1.3,1.4,1.5,1.6}\draw(0,0)circle(\r);
+\draw[axis](0,0)--(0,2.3)node[above]{转轴};\fill(0,0)circle(1.5pt);
+\draw[component](0,0)--(30:1.6)node[midway,above]{$r$};
+\draw[vector](1.6,0)--(1.6,1)node[right]{$v=r\omega$};
+\draw(0,-1.6)--(0,-2.4)--(4,-2.4)--(4,.2)--(1.6,.2);
+\draw(2,-2.4)circle(.35);\node at(2,-2.4){$G$};
+\node at(4.8,-1){总电阻 $R_c$};
+\end{tikzpicture}\bookcaption{切向减速引起惯性电动势；电流初末为零时，自感不改变总通过电量。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenMHD}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\filldraw[fill=PaleBlue](0,0)rectangle(5,2);
+\draw[ground](0,0)--(5,0)(0,2)--(5,2);
+\draw[vector](-1,1)--(.6,1)node[midway,above]{$v$};
+\foreach\x in {1,2,3,4}\node at(\x,1){$\odot B$};
+\draw[<->](5.5,0)--(5.5,2)node[midway,right]{$d$};
+\draw[<->](0,2.6)--(5,2.6)node[midway,above]{$\ell$};
+\draw(5,0)--(7,0)--(7,2)--(5,2);
+\node[draw,fill=white,inner sep=3pt]at(7,1){$R_L$};
+\draw[component](4.7,1.7)--(4.7,.3)node[midway,right]{$J_y$};
+\end{tikzpicture}\bookcaption{流动方向与磁场垂直，电流跨越板间距；载流子电流造成的磁力反向阻碍流动。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenRelaxationSphere}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\filldraw[fill=PaleBlue](-2.4,-2.2)rectangle(2.4,2.2);
+\filldraw[fill=RuleGray](0,0)circle(1.3);
+\node at(0,.3){$\varepsilon_2,\sigma_2$};\node at(0,-.3){$Q_v(t)$};
+\node at(0,1.8){$\varepsilon_1,\sigma_1$};
+\draw[component](0,0)--(-35:1.3)node[midway,below]{$a$};
+\node[right]at(3,.3){$Q_s=Q_T-Q_v$};\node[right]at(3,-.5){两种弛豫时间};
+\end{tikzpicture}\bookcaption{内球体电荷与界面电荷共同决定外场；内外传导参数分别控制不同的电荷量。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenStarMesh}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\foreach\a/\i in {90/1,210/2,330/3}{
+\draw(0,0)--(\a:1.6)node[midway,draw,fill=white,inner sep=2pt]{$R_\i$};
+\fill(\a:1.6)circle(2pt)node[above]{$\i$};}
+\fill(0,0)circle(2pt);
+\draw[vector](2.3,0)--(3.4,0);
+\begin{scope}[xshift=5.7cm]
+\coordinate(P1)at(90:1.6);\coordinate(P2)at(210:1.6);\coordinate(P3)at(330:1.6);
+\draw(P1)--(P2)node[midway,draw,fill=white,inner sep=2pt]{$R_{12}$};
+\draw(P2)--(P3)node[midway,draw,fill=white,inner sep=2pt]{$R_{23}$};
+\draw(P3)--(P1)node[midway,draw,fill=white,inner sep=2pt]{$R_{13}$};
+\foreach\i in {1,2,3}\fill(P\i)circle(2pt)node[above]{$\i$};\end{scope}
+\end{tikzpicture}\bookcaption{删除无外部注入的中心节点，保留全部三个外端的电流--电势关系。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenCubeNetwork}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\foreach\x/\y/\lab in {0/0/{000},2/0/{100},0/2/{010},2/2/{110},.8/.8/{001},2.8/.8/{101},.8/2.8/{011},2.8/2.8/{111}}{
+\fill(\x,\y)circle(2pt)node[above left]{$\lab$};}
+\draw[thick](0,0)rectangle(2,2)(.8,.8)rectangle(2.8,2.8);
+\foreach\x/\y in {0/0,2/0,0/2,2/2}\draw[thick](\x,\y)--(\x+.8,\y+.8);
+\draw[vector](-1,0)--(-.1,0);\draw[vector](2.9,2.8)--(3.8,2.8);
+\node at(7,1.3){$R/3\quad+\quad R/6\quad+\quad R/3$};
+\end{tikzpicture}\bookcaption{体对角线激励下，另外六节点按非零坐标个数分成两组；每条实际棱均为电阻$R$。}
+\end{minipage}\end{center}}
+\input{chapters/ch16-fractal-diagram.tex}
+\newcommand{\ChSixteenFractalReduction}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\coordinate(O)at(0,0);\coordinate(L)at(0,2);\coordinate(T)at(2,0);\coordinate(Z)at(2,2);
+\draw(O)--(L)--(Z)--(T)--cycle;\draw(O)--(Z)(L)--(T);
+\foreach\p in {O,L,T,Z}\fill(\p)circle(2pt);
+\node[left]at(O){外角};\node[above]at(Z){开路内角};
+\node at(1,3.1){边 $G$，对角 $H$};
+\draw[vector](3,1)--(4,1);
+\begin{scope}[xshift=5.5cm]
+\draw(0,0)--(0,2)node[midway,fill=white]{$p$};
+\draw(0,0)--(2,0)node[midway,fill=white]{$p$};
+\draw(0,2)--(2,0)node[midway,fill=white]{$q$};
+\foreach\x/\y in {0/0,0/2,2/0}\fill(\x,\y)circle(2pt);
+\node[left]at(0,0){外角};\node[above]at(0,2){$L_j$};\node[right]at(2,0){$R_j$};\end{scope}
+\end{tikzpicture}\bookcaption{角块删除不接外部的内角后成为三端三角。尺寸缩小三倍时电阻缩小三倍，图中电导须乘三。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenCircularLadder}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[scale=1.15]
+\foreach\j in {0,...,15}{
+\pgfmathsetmacro{\a}{270+22.5*\j}\pgfmathsetmacro{\b}{\a+22.5}
+\draw(\a:1.35)arc(\a:\b:1.35);
+\draw(\a:1.85)arc(\a:\b:1.85);\draw(\a:1.35)--(\a:1.85);
+}
+\fill(270:1.85)circle(2pt);
+\draw(270:1.85)--(0,-2.35)--(-1,-2.35)node[left]{$A=O_0$};
+\fill(292.5:1.35)circle(2pt);
+\draw(292.5:1.35)--(.25,-.75)--(0,-.25)node[above]{$B=I_1$};
+\fill(292.5:1.85)circle(2pt);
+\draw(292.5:1.85)--(1.3,-2.1)node[right]{$C=O_1$};
+\node at(258.75:1.6){$1$};\node at(236.25:1.6){$2$};\node at(213.75:1.6){$3$};
+\node[font=\scriptsize] at(281.25:1.6){$N$};
+\node[font=\scriptsize] at(303.75:1.6){$N-1$};
+\node[font=\scriptsize] at(326.25:1.6){$N-2$};
+\node at(0,2.5){每段及每根径向支路均为$r$};
+\end{tikzpicture}\bookcaption{图示若干格表示周期双圈网；激励的内外端相差一格，不能按同一径向支路计算。}
+\end{minipage}\end{center}}
+\input{chapters/ch16-rhombic-diagram.tex}
+\input{chapters/ch16-surface-diagram.tex}
+\newcommand{\ChSixteenSurfaceReduction}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tabular}{cccccccc}\toprule
+代表&$000$&$001$&$002$&$003$&$011$&$012$&$013$\\\midrule
+电势&$1$&$a$&$b$&$c$&$d$&$e$&$f$\\\bottomrule
+\end{tabular}\par\smallskip
+$022$的电势为$g$；坐标置换保持电势，反演后的电势为$1-V$。
+\bookcaption{56节点网络按坐标置换与反演降为七个未知电势，节点分类仍保留实际邻边数。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenInfiniteLadder}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\foreach\j in {0,1,2}{
+\draw(3*\j,1.5)--(3*\j+3,1.5)node[midway,draw,fill=white,inner sep=3pt]{$R$};
+\draw(3*\j+3,1.5)--(3*\j+3,0)node[midway,draw,fill=white,inner sep=3pt]{$R$};}
+\draw(0,0)--(10.5,0);\draw(9,1.5)--(10.5,1.5);
+\fill(0,0)circle(2pt);\fill(0,1.5)circle(2pt);
+\node at(11,1){$\cdots$};\node[left]at(0,.75){输入};
+\end{tikzpicture}\bookcaption{每段先串联后分流，剩余无限网络与输入网络具有同型端口关系。}
+\end{minipage}\end{center}}
+\newcommand{\ChSixteenWeightedOutput}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}
+\draw(3,-1)--(3,4);
+\foreach\y/\lab in {3/{x},1.5/{y},0/{z}}{
+\fill(3,\y)circle(2pt)node[right]{$\lab$};
+\draw(0,\y)--(3,\y)node[midway,draw,fill=white,inner sep=3pt]{$2R$};}
+\node[left]at(0,3){$V_1$};\node[left]at(0,1.5){$V_2$};\node[left]at(0,0){$V_3$};
+\foreach\y/\lab in {3.7/{2R},2.25/{R},.75/{R},-.7/{2R}}\node[draw,fill=white,inner sep=3pt]at(3,\y){$\lab$};
+\draw(2.7,4)--(3.3,4)(2.8,4.15)--(3.2,4.15);
+\draw(2.7,-1)--(3.3,-1)(2.8,-1.15)--(3.2,-1.15);
+\draw[vector](3,3)--(4.5,3)node[right]{$V_{\rm out}$};
+\end{tikzpicture}\bookcaption{三输入通过电阻网络形成不同权重的开路输出；上下参考地属于同一节点。}
+\end{minipage}\end{center}}

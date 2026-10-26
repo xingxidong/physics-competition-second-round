@@ -1,0 +1,202 @@
+\section{正交多项式的生成与归一化}
+\subsection{权函数、微分方程与罗德里格斯公式}
+设$n$次多项式$P_n$与所有低于$n$次的多项式正交，且权函数在区间内为正。
+若它在区间内只有$m<n$个变号零点，令$Q_m$为这些不同零点的线性因子乘积，
+则$P_nQ_m$在区间内不变号且不恒零，
+$\int wP_nQ_m\dd x\ne0$，与正交性矛盾。
+因此恰有$n$个互异的内部实零点，均为单根。
+这段证明依靠正权与积分存在，不能用于任意形式的多项式序列。
+
+经典情形具有$\deg\sigma\le2,\deg\tau\le1$及皮尔逊关系
+$(w\sigma)'=w\tau$。
+令$p=w\sigma$，则
+\[
+ \sigma y''+\tau y'+\lambda y=0
+ \quad\Longleftrightarrow\quad -(py')'=\lambda wy.
+\]
+构造
+\[
+ Q_n(x)=\frac1{w(x)}\frac{\dd^n}{\dd x^n}[w(x)\sigma^n(x)].
+\]
+若$w\sigma^n$及所需前$n-1$阶导数在积分端点给出零边界项，
+对任意$\deg r<n$的$r$分部积分$n$次即得
+$\int wQ_n r\,\dd x=(-1)^n\int w\sigma^n r^{(n)}\dd x=0$。
+
+它为何仍是多项式？记
+$R_{n,k}=(w\sigma^n)^{(k)}/(w\sigma^{n-k})$，
+皮尔逊关系给
+$R_{n,k+1}=\sigma R'_{n,k}+[\tau+(n-k-1)\sigma']R_{n,k}$。
+从$R_{n,0}=1$逐次可知$\deg R_{n,k}\le k$。
+当最高系数非零，$Q_n=R_{n,n}$就是$n$次正交多项式。
+算符$\mathcal L=-\sigma D^2-\tau D$保持多项式次数，
+对低次多项式的正交性又由分部积分保持，
+因此$\mathcal LQ_n$只能是$Q_n$的倍数。
+比较最高次项，若$\sigma=\sigma_2x^2+\cdots,\tau=\tau_1x+\cdots$，便得
+\[
+ \lambda_n=-n[(n-1)\sigma_2+\tau_1].
+\]
+一般二阶方程可以形式自伴化，却不一定具有这些多项式与端点条件。
+弦模态和贝塞尔函数正说明二者不能等同。
+
+若$w,\sigma$在$x$附近解析且$w(x)\ne0$，
+上述未经标准化的$Q_n$还具有局部母函数。
+取围住$x$的小正向复圆周，利用柯西微分公式求和：
+\[
+ \sum_{n\ge0}\frac{Q_n(x)}{n!}t^n
+ =\frac1{2\pi\ii w(x)}
+ \oint\frac{w(z)}{z-x-t\sigma(z)}\dd z
+ =\frac{w(\zeta)}{w(x)[1-t\sigma'(\zeta)]},
+ \quad \zeta=x+t\sigma(\zeta).
+\]
+这里选$\zeta\to x$的分支；$t$足够小，使圆周上
+$|t\sigma(z)|<|z-x|$，几何级数与留数运算才合法。
+其他根在圆周外。这是局部收敛或形式级数的生成法，
+不是对任意实$t$都成立的无条件等式。
+
+\subsection{勒让德族：从母函数到三对角耦合}
+在$[-1,1]$取$w=1,\sigma=1-x^2,\tau=-2x$，
+得到$\lambda_n=n(n+1)$。
+标准化取$P_n(1)=1$，罗德里格斯公式成为
+\[
+ P_n(x)=\frac1{2^n n!}D^n(x^2-1)^n,\qquad
+ (1-2xt+t^2)^{-1/2}=\sum_{n=0}^\infty P_n(x)t^n.
+\]
+母函数对$t$求导，整理
+$(1-2xt+t^2)F_t=(x-t)F$后比较系数，得到
+$(2n+1)xP_n=(n+1)P_{n+1}+nP_{n-1}$。
+另由$x\mapsto-x,t\mapsto-t$可知
+$P_n(-x)=(-1)^nP_n(x)$，故$P_n(-1)=(-1)^n$。
+
+范数也可以从罗德里格斯式求出。
+$P_n$的最高系数为$c_n=(2n)!/[2^n(n!)^2]$，于是
+\[
+ \int_{-1}^1P_n^2\dd x
+ =\frac{c_n}{2^n}\int_{-1}^1(1-x^2)^n\dd x
+ =\frac2{2n+1}.
+\]
+为计算$I_n=\int_{-1}^1(1-x^2)^n\,\dd x$，
+对$x(1-x^2)^n$积分求导：端点项为零，故
+$0=I_n-2n\int x^2(1-x^2)^{n-1}\,\dd x$。
+又有$I_{n-1}=I_n+\int x^2(1-x^2)^{n-1}\,\dd x$，
+消去后得到$I_n=2nI_{n-1}/(2n+1)$，从$I_0=2$逐阶求出上式。
+这里范数前的$c_n/2^n$来自把Rodrigues式分部积分$n$次，
+用$P_n^{(n)}=n!c_n$，并以$(x^2-1)^n=(-1)^n(1-x^2)^n$抵消符号。
+因此归一基为$\sqrt{(2n+1)/2}P_n$。
+前六个标准多项式是
+\[
+ 1,\ x,\ \frac{3x^2-1}{2},\ \frac{5x^3-3x}{2},\
+ \frac{35x^4-30x^2+3}{8},\
+ \frac{63x^5-70x^3+15x}{8}.
+\]
+\Mfig{t07}{
+\begin{axis}[width=10cm,height=5cm,xmin=-1,xmax=1,ymin=-1.1,ymax=1.1,
+ xlabel={$x$},ylabel={$P_n(x)$},legend style={at={(1.02,1)},anchor=north west,font=\small},samples=80,domain=-1:1]
+\addplot[TextGray]{1};\addlegendentry{$n=0$}
+\addplot[DeepBlue,dashed]{x};\addlegendentry{$n=1$}
+\addplot[DeepBlue]{(3*x^2-1)/2};\addlegendentry{$n=2$}
+\addplot[TextGray,densely dotted]{(5*x^3-3*x)/2};\addlegendentry{$n=3$}
+\addplot[DeepBlue,dashdotted]{(35*x^4-30*x^2+3)/8};\addlegendentry{$n=4$}
+\addplot[TextGray,dashed]{(63*x^5-70*x^3+15*x)/8};\addlegendentry{$n=5$}
+\end{axis}
+}{前六个勒让德多项式，共同满足$P_n(1)=1$。}
+图\ref{h3:fig:t07}中的内部零点和奇偶性与前面的证明一致。
+乘$x$只把$n$阶耦合到$n\pm1$阶，
+这在偶极矩和线性坐标算符的矩阵元中非常重要。
+\input{advanced/h3-e08.tex}
+
+\subsection{厄米族：高斯权与升降阶}
+取$w=\e^{-x^2},\sigma=1,\tau=-2x$，得到$\lambda_n=2n$。
+采用物理学家规范
+\[
+ H_n=(-1)^n\e^{x^2}D^n\e^{-x^2},\qquad
+ \e^{2xt-t^2}=\sum_{n\ge0}\frac{H_n(x)}{n!}t^n.
+\]
+母函数分别对$x,t$求导可得
+$H_n'=2nH_{n-1}$、$H_{n+1}=2xH_n-2nH_{n-1}$，
+因此$H_{n+1}=(2x-D)H_n$。
+最高系数为$2^n$，对范数分部积分$n$次，边界项被高斯衰减消去：
+$\int H_n^2\e^{-x^2}\dd x=2^n n!\sqrt\pi$。
+前六个是
+\[
+ 1,\quad2x,\quad4x^2-2,\quad8x^3-12x,\quad
+ 16x^4-48x^2+12,\quad32x^5-160x^3+120x.
+\]
+\Mfig{t08}{
+\begin{axis}[width=10cm,height=5cm,xmin=-1.6,xmax=1.6,ymin=-2.5,ymax=2.5,
+ xlabel={$x$},ylabel={$\widetilde H_n$},legend style={at={(1.02,1)},anchor=north west,font=\small},samples=80,domain=-1.6:1.6]
+\addplot[TextGray]{1/sqrt(sqrt(pi))};\addlegendentry{$n=0$}
+\addplot[DeepBlue,dashed]{2*x/sqrt(2*sqrt(pi))};\addlegendentry{$n=1$}
+\addplot[DeepBlue]{(4*x^2-2)/sqrt(8*sqrt(pi))};\addlegendentry{$n=2$}
+\addplot[TextGray,densely dotted]{(8*x^3-12*x)/sqrt(48*sqrt(pi))};\addlegendentry{$n=3$}
+\addplot[DeepBlue,dashdotted]{(16*x^4-48*x^2+12)/sqrt(384*sqrt(pi))};\addlegendentry{$n=4$}
+\addplot[TextGray,dashed]{(32*x^5-160*x^3+120*x)/sqrt(3840*sqrt(pi))};\addlegendentry{$n=5$}
+\end{axis}
+}{前六个厄米多项式按加权范数归一：$\widetilde H_n=H_n/\sqrt{2^n n!\sqrt\pi}$。}
+图\ref{h3:fig:t08}改变的是各条曲线的纵向尺度，未乘高斯因子；
+它们在权$\e^{-x^2}$下归一，而不是在普通无权$L^2(\mathbb R)$中归一。
+量子谐振子的可归一波函数还要乘$\e^{-x^2/2}$，
+这一区别不能只靠“厄米函数”这一名称判断。
+
+\subsection{广义拉盖尔族：半轴上的正交结构}
+对$x>0$取$w=x^\alpha\e^{-x},\ \alpha>-1$，
+$\sigma=x,\tau=\alpha+1-x$，得到$\lambda_n=n$。
+标准规范及母函数为
+\[
+ L_n^\alpha(x)=\frac{x^{-\alpha}\e^x}{n!}
+ D^n(\e^{-x}x^{n+\alpha}),\qquad
+ \frac{\exp[-xt/(1-t)]}{(1-t)^{\alpha+1}}
+ =\sum_{n\ge0}L_n^\alpha(x)t^n.
+\]
+其最高项为$(-1)^nx^n/n!$，用同样的$n$次分部积分得到
+$h_n=\int_0^\infty(L_n^\alpha)^2x^\alpha\e^{-x}\dd x
+=\Gamma(n+\alpha+1)/n!$。
+直接展开罗德里格斯式也给出有限和
+\[
+ L_n^\alpha(x)=\sum_{j=0}^n
+ \frac{(-1)^j}{j!}\binom{n+\alpha}{n-j}x^j.
+\]
+因此前四个为
+\[
+\begin{aligned}
+ L_0^\alpha&=1,\qquad L_1^\alpha=\alpha+1-x,\\
+ L_2^\alpha&=\tfrac12[x^2-2(\alpha+2)x+(\alpha+1)(\alpha+2)],\\
+ L_3^\alpha&=-\tfrac16x^3+\tfrac12(\alpha+3)x^2
+ -\tfrac12(\alpha+2)(\alpha+3)x+\tfrac16(\alpha+1)(\alpha+2)(\alpha+3).
+\end{aligned}
+\]
+$\alpha=0$时还有
+$L_4=(x^4-16x^3+72x^2-96x+24)/24$，且所有$h_n=1$。
+对母函数求导、比较系数，得到
+\[
+ xL_n^\alpha=(2n+\alpha+1)L_n^\alpha
+ -(n+1)L_{n+1}^\alpha-(n+\alpha)L_{n-1}^\alpha,\qquad
+ D^jL_n^\alpha=(-1)^j L_{n-j}^{\alpha+j}\quad(j\le n).
+\]
+$j>n$时导数为零。倒写升阶也可用
+$L_n^\alpha=(-1)^jD^jL_{n+j}^{\alpha-j}$；
+若$\alpha-j\le-1$，这是多项式恒等式的延拓，
+不再表示同一个正权正交问题。
+
+\Mfig{t09}{
+\foreach \a/\xx/\yy in{0/0/0,1/5/0,2/0/-3.8,3/5/-3.8}{
+\begin{scope}[shift={(\xx,\yy)}]
+\begin{axis}[width=4.7cm,height=3.4cm,xmin=0,xmax=5,ymin=-3,ymax=11,
+ title={$\alpha=\a$},xlabel={$x$},ylabel={$L_n^\alpha$},samples=60,domain=0:5]
+\addplot[TextGray]{1};
+\addplot[DeepBlue,dashed]{\a+1-x};
+\addplot[DeepBlue]{(x^2-2*(\a+2)*x+(\a+1)*(\a+2))/2};
+\end{axis}
+\end{scope}}
+}{广义拉盖尔多项式的四个参数切片：灰线$n=0$，蓝虚线$n=1$，蓝实线$n=2$。}
+图\ref{h3:fig:t09}用分面保留参数变化，避免九条以上曲线与图例相互遮挡。
+坐标算符矩阵同样只连接相邻阶：
+\[
+ \int_0^\infty wL_i^\alpha\,xL_j^\alpha\dd x
+ =(2j+\alpha+1)h_j\delta_{ij}
+ -(j+1)h_{j+1}\delta_{i,j+1}
+ -(j+\alpha)h_{j-1}\delta_{i,j-1}.
+\]
+$j=0$时最后一项按零处理。这一表达式在交换$i,j$后不变，
+因为$(j+1)h_{j+1}=(j+\alpha+1)h_j$，
+可用来检查递推系数及归一化是否一致。
+

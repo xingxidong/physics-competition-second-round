@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "artifacts": {
+    "chapter-14-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第14章_静电场_含详解.pdf",
+      "sha256": "d8e8518f4959d8a751b72f872659dd3b2395002811befb0facf08a656b59373d",
+      "pages": 48,
+      "figures": 41,
+      "status": "sample_reviewed"
+    },
+    "chapter-14-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第14章_静电场_无解答.pdf",
+      "sha256": "48d7ebb4563d2c4efa104fa370d2f5742118a5a12fc1a6467d90b73d6e716dc3",
+      "pages": 6,
+      "figures": 8,
+      "status": "sample_reviewed"
+    }
+  },
+  "review_sha256": "a305c99854663deaffd7c40274c9b945cd48da541df483f495986e5eea6d2692",
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch14-charge.tex": "2b0cf6f4f89f6b0c402fb966cc4d148117156248ecf59d945a9a3c4b5b9d0b6e",
+    "chapters/ch14-diagrams.tex": "f8e1004d8d29c3397ef7e13f3b7645b65f98953b71ea17e381c7b0f2b9b7776c",
+    "chapters/ch14-dipoles.tex": "045bee28c41e533854dbb85548659a2368c9319dfe4a4f43626d5f9c08e98615",
+    "chapters/ch14-energy.tex": "628a2f9685e90edadddbbaebe8a368a3aac5e051422de5d6d748a1c12cc67af2",
+    "chapters/ch14-examples.tex": "ef481340de613022c07e89a896ec3908516f7c06ca0ef945301ab4dc05ceabbb",
+    "chapters/ch14-fieldmath.tex": "a24621aa7ad15b9bbcea7f2f6b6f7686632922e625e566ca7e6e0eaec84efed4",
+    "chapters/ch14-gausspotential.tex": "9cf760386cbe02d5a4cedc673587fbc2c5e352f08b0ab31b55878b829fea0dbf",
+    "chapters/ch14-polarization.tex": "370b3337773e4b515a048eeb7526f3e6b547afebe2912dee531e456dab224e05",
+    "chapters/ch14-practice.tex": "bca663be8ba1dde6c6c6b575b944badaa9f82111bd8dfe846c13f453bc49a5bb",
+    "chapters/ch14-solutions.tex": "60d9499fd2287266d6d3033a4b5f9008699bbd24c0a8f9d88a08198ed0ecc5dc",
+    "chapters/ch14-symmetric.tex": "f7f9427a1891b5b36e48f97a54bb4764715eee0ebe4e8e3c717a295bccdaf1d0",
+    "chapters/ch14.tex": "5bf94061610521971b53edd017ef0061e302903dc26788437637056e398a933f",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "previous_chapter_review_sha256": "cf1ae920d020da67674a8b4f014f60c249577677b0ece05117eaf77687203135",
+  "previous_chapter_inputs_and_deliveries_still_match": true,
+  "other_chapter_states_unchanged": true,
+  "formal_release_status": "not_ready"
+}

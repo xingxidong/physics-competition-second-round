@@ -1,0 +1,33 @@
+BoB RTH                                                                                        7.2 常见电路
+
+7.2 ”常见电路
+7.2.1 ”谐振电路
+Minimum impedance              Maximum impedance
+at resonant frequency             at resonant frequency
+o,- 4             u
+= Te       av
+AAA           Wie
+ath FL
+Vv
+©       1
+Series Resonance                         Parallel Resonance
+图 7.1: 串联谐振与并联谐振
+。 串联谐振:
+
+六    .     1
+Z=R+j(u- 4)
+
+谐振条件: 电流作为响应与电压无相位差:
+
+此时恰也有最小阻抗, 电流最大.
+品质因数 Q:
+
+UL _wol _ wo
+
+Te R ~ Bo
+。 并联谐振: 谐振一般定义为相位谐振点,即电流作为响应与电压无相位差. 此时阻抗一般接近最大值,故
+干路电流反而较小.支路电路往往远大于二路电流. 振幅达最小值的振幅谐振点一般不与相位谐振点
+
+重合.
+
+高二物理竞赛                                                                 109

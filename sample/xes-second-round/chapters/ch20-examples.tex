@@ -1,0 +1,258 @@
+\section{例题与方法}\label{r2ch20:examples}
+\begin{examplebox}{多频有效值与频率相关负载}
+\FullTwentyBindNextFigure{full:c20:q:ex:01}
+\label{r2ch20:ex:rms}
+电源电压$u(t)=2+6\cos\omega t+8\sin\omega t+3\cos3\omega t$，各项单位为V，驱动串联$RL$，其中$R=5\,\Omega$、$\omega L=5\,\Omega$。求电压有效值、稳态电流和平均功率。若换成有效值相同、频率为$\omega$的纯正弦电源，平均功率是否相同？
+\ACExQ{1}
+\end{examplebox}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:ex:01}
+
+\ACExS{1}
+从题设图~\ref{full:c20:q:ex:01}可见，串联电感在直流、基波和三次谐波下分别呈现不同阻抗；图中同一个$i(t)$是这三种响应的时域和。下面结合解答图~\ref{full:c20:s:ex:01}列式计算。
+
+先把同频的$6\cos\omega t+8\sin\omega t$合成为峰值10 V的正弦量，再对不同频率作均方相加：
+\[
+ U^2=2^2+\frac{6^2+8^2}{2}+\frac{3^2}{2}=58.5\,\mathrm{V^2}.
+\]
+直流稳态时电感相当于短路，$i_{\rm dc}=0.4\,\mathrm A$。为简化还原时域，暂用\emph{峰值}相量：基波电流为$(6-8\ii)/(5+5\ii)=-0.2-1.4\ii$ A，三次谐波为$3/(5+15\ii)=0.06-0.18\ii$ A。所以
+\[
+ i(t)=0.4-0.2\cos\omega t+1.4\sin\omega t
+ +0.06\cos3\omega t+0.18\sin3\omega t\quad(\mathrm A).
+\]
+电流均方值为$0.4^2+(0.2^2+1.4^2)/2+(0.06^2+0.18^2)/2=1.178\,\mathrm{A^2}$，故平均功率$P=RI_{\rm rms}^2=5.89\,\mathrm W$。同有效值的基波正弦电源则给$P'=U^2R/[R^2+(\omega L)^2]=5.85\,\mathrm W$。频率相关负载对不同频率的阻抗不同，因此只知道总电压有效值不能确定其平均功率；电流有效值才直接决定电阻发热。
+\end{solution}
+
+\begin{examplebox}{测量负载改变低通响应}
+\FullTwentyBindNextFigure{full:c20:q:ex:02}
+\label{r2ch20:ex:loaded}
+低通电路中$R=1.0\,\mathrm{k}\Omega$、$C=0.10\,\mu\mathrm{F}$，输出接$R_L=1.0\,\mathrm{k}\Omega$。理想输入源的有效值为2.0 V。求相对于低频输出的半功率频率，以及该频率的输出相量。
+\ACExQ{2}
+\end{examplebox}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:ex:02}
+
+\ACExS{2}
+从题设图~\ref{full:c20:q:ex:02}可见，输出节点同时向$C$与$R_L$分流，因此时间常数中的电阻是从电容端看进去的$R\parallel R_L$。下面结合解答图~\ref{full:c20:s:ex:02}列式计算。
+
+由输出节点电流关系$(U_{in}-U_o)/R=U_o/R_L+\ii\omega CU_o$，有
+\[
+ H=\frac{1/2}{1+\ii\omega\tau},\qquad
+ \tau=(R\parallel R_L)C=50\,\mu\mathrm{s}.
+\]
+相对于低频值$|H(0)|=1/2$下降$1/\sqrt2$，对应$\omega_c=1/\tau=2.0\times10^4\,\mathrm{s^{-1}}$，$f_c=3.183\,\mathrm{kHz}$。取输入相量为$2\,\mathrm V$，输出为$\underline U_o=1/(1+\ii)=(0.5-0.5\ii)\,\mathrm V$，有效值$0.7071\,\mathrm V$，相位滞后$45^\circ$。若误用空载公式，会同时算错低频增益和转折频率。
+\end{solution}
+
+\begin{examplebox}{同一LC尺度不保证端口谐振}
+\FullTwentyBindNextFigure{full:c20:q:ex:03}
+\label{r2ch20:ex:lrc}
+理想电感$L$与$R\parallel C$串联，如图。输入电压有效值为$U$，频率恰为$\omega_0=1/\sqrt{LC}$。求输入阻抗及电阻支路电流，判断端口是否同相。
+\ACExQ{3}
+\end{examplebox}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:ex:03}
+
+\ACExS{3}
+从题设图~\ref{full:c20:q:ex:03}可见，电感后的节点才是电阻与电容的共同电压，输入电压还包含串联电感压降。下面结合解答图~\ref{full:c20:s:ex:03}列式计算。
+
+令$x=\omega_0CR$，则$\omega_0L=R/x$。并联部分$Z_p=R/(1+\ii x)$，故
+\[
+ Z=\frac{R}{1+x^2}+\ii\frac{R}{x(1+x^2)}.
+\]
+其虚部大于零，端口仍呈感性。支路分流关系为$\underline I_R=\underline I/(1+\ii x)$，所以
+\[
+ \frac{\underline I_R}{\underline U}
+ =\frac1{Z(1+\ii x)}=\frac1{\ii\omega_0L},\qquad
+ I_R=\frac{U}{\omega_0L},\quad \arg\underline I_R=-\pi/2.
+\]
+输入电流为$\underline I=(1+\ii x)\underline I_R$，于是输入有功功率$P=U^2x/(\omega_0L)=I_R^2R$。负载耗散为正，而电阻支路电流相对\emph{输入电压}滞后$90^\circ$并不矛盾：电阻的局部电压与该支路电流仍同相。
+\end{solution}
+
+\begin{examplebox}{两种负载约束下的功率最大值}
+\FullTwentyBindNextFigure{full:c20:q:ex:04}
+\label{r2ch20:ex:matching}
+交流端口的戴维南有效值电动势为10 V，内阻抗为$4+3\ii\,\Omega$。分别在负载可任意选取无源复阻抗、以及负载只能是纯电阻时，求最大负载功率。
+\ACExQ{4}
+\end{examplebox}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:ex:04}
+
+\ACExS{4}
+从题设图~\ref{full:c20:q:ex:04}可见，源端$Z_s$与负载$Z_L$串联共用电流，负载的实部单独决定其有功功率。下面结合解答图~\ref{full:c20:s:ex:04}列式计算。
+
+为比较图~\ref{r2ch20:fig:e4s} 的两条功率曲线，把负载写成 $Z_L=R_L+\ii X_L$，无源条件为 $R_L\ge0$。相量电流为 $\underline I=10/[4+R_L+\ii(3+X_L)]$，只有 $R_L$ 消耗有功功率，故
+\[
+ P_L=|\underline I|^2R_L
+ =\frac{100R_L}{(4+R_L)^2+(3+X_L)^2}.
+\]
+固定 $R_L>0$ 时，使 $X_L=-3\,\Omega$ 可令分母最小。剩下的一元函数 $100R_L/(4+R_L)^2$ 的导数为 $100(4-R_L)/(4+R_L)^3$，先正后负，最大值在 $R_L=4\,\Omega$。于是最优 $Z_L=4-3\ii\,\Omega$，总阻抗为8 Ω，电流1.25 A，$P_{\max}=1.25^2\times4=6.25\,\mathrm W$。
+
+纯电阻限制使 $X_L=0$，不能消除源电抗。此时
+\[
+ P(R_L)=\frac{100R_L}{(4+R_L)^2+9},\qquad
+ \frac{\dd P}{\dd R_L}=
+ \frac{100(25-R_L^2)}{[(4+R_L)^2+9]^2}.
+\]
+导数在 $0<R_L<5$ 为正、$R_L>5$ 为负，故唯一正极大点为 $R_L=5\,\Omega$，功率 $500/90=5.556\,\mathrm W$。令 $R_L\to0$ 或 $\infty$，功率均趋于零，可独立核对其极大值性质。两种负载约束得到不同最优电阻，差别来自能否抵消图中的源电抗。
+\end{solution}
+
+\begin{examplebox}{串联谐振的带宽与元件电压}
+\FullTwentyBindNextFigure{full:c20:q:ex:05}
+\label{r2ch20:ex:series}
+串联回路$L=10\,\mathrm{mH}$、$C=1.0\,\mu\mathrm{F}$、总电阻$R=20\,\Omega$，电源有效值$U=2.0\,\mathrm V$不随频率改变。求电流谐振频率、品质因数、半功率角频率、谐振元件电压和电容电压峰的位置。
+\ACExQ{5}
+\end{examplebox}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:ex:05}
+
+\ACExS{5}
+从题设图~\ref{full:c20:q:ex:05}可见，同一串联电流经过三个元件，电流最大只要求总电抗相消，电容电压还要乘自己的容抗。下面结合解答图~\ref{full:c20:s:ex:05}列式计算。
+
+串联阻抗为 $Z=R+\ii[\omega L-1/(\omega C)]$，故有效值电流 $I=U/\sqrt{R^2+[\omega L-1/(\omega C)]^2}$。图~\ref{r2ch20:fig:e5s} 的电流峰由电抗相消确定，$\omega_0L=1/(\omega_0C)$。定义 $\mathcal Q=\omega_0L/R$，谐振电流为 $I_0=U/R$，代入参数得
+\[
+ \omega_0=10^4\,\mathrm{s^{-1}},\quad f_0=1591.55\,\mathrm{Hz},\quad
+ \mathcal Q=5,\quad I_0=0.10\,\mathrm A.
+\]
+电阻平均功率为 $I^2R$，半功率意味着 $I=I_0/\sqrt2$，所以 $|\omega L-1/(\omega C)|=R$。分别解两个二次方程，正根为
+\[
+ \omega_\pm=\frac{\sqrt{R^2+4L/C}\pm R}{2L}.
+\]
+得到 $\omega_-=9049.88\,\mathrm{s^{-1}}$、$\omega_+=11049.88\,\mathrm{s^{-1}}$，差为 $R/L=2000\,\mathrm{s^{-1}}$，积为 $1/(LC)=10^8\,\mathrm{s^{-2}}$。谐振时 $U_L=I_0\omega_0L=\mathcal Q U=10\,$V、$U_C=I_0/(\omega_0C)=10\,$V；二者相位相反，相量相消后总端电压仍为2 V。
+
+电容电压还多一个 $1/\omega C$ 因子，峰值不能直接套电流谐振频率。令 $x=\omega/\omega_0$，
+\[
+ \left|\frac{U_C}{U}\right|^2=
+ \frac1{(1-x^2)^2+x^2/\mathcal Q^2}.
+\]
+令分母的导数 $2x[2x^2-2+1/\mathcal Q^2]=0$，在 $\mathcal Q>1/\sqrt2$ 时得到非零峰 $x_C^2=1-1/(2\mathcal Q^2)$。本题 $\omega_C=10^4\sqrt{.98}=9899.49\,\mathrm{s^{-1}}$，代回增益得 $\mathcal Q/\sqrt{1-1/(4\mathcal Q^2)}=5.02519$，略高于谐振处的5。图中电流峰与电容电压峰分别由自己的函数确定。
+\end{solution}
+
+\begin{examplebox}{有损线圈的并联相位谐振}
+\FullTwentyBindNextFigure{full:c20:q:ex:06}
+\label{r2ch20:ex:parallel}
+$r=20\,\Omega$、$L=10\,\mathrm{mH}$的线圈与$C=1.0\,\mu\mathrm{F}$并联。求非零相位谐振频率、该处阻抗，以及阻抗模峰值所在频率。
+\ACExQ{6}
+\end{examplebox}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:ex:06}
+
+\ACExS{6}
+从题设图~\ref{full:c20:q:ex:06}可见，电阻$r$与线圈$L$处在同一支路，其实导纳也随频率变化，不能只凭虚部消失寻找幅值峰。下面结合解答图~\ref{full:c20:s:ex:06}列式计算。
+
+先将两支路导纳相加：
+\[
+ Y=\frac1{r+\ii\omega L}+\ii\omega C
+ =\frac r{r^2+\omega^2L^2}
+ +\ii\left(\omega C-\frac{\omega L}{r^2+\omega^2L^2}\right).
+\]
+非零相位谐振要求虚部为零，消去 $\omega$ 得 $r^2+\omega_\phi^2L^2=L/C$，所以 $\omega_\phi=\sqrt{1/(LC)-r^2/L^2}=9797.96\,\mathrm{s^{-1}}$。此时实导纳为 $rC/L$，故 $Z=L/(rC)=500\,\Omega$。
+
+求图~\ref{r2ch20:fig:e6s} 的阻抗模峰值，还须考虑电导也随频率变化。令 $s=r^2C/L=.04$、$y=\omega^2LC$，由 $Z=(r+\ii\omega L)/(1-\omega^2LC+\ii\omega rC)$ 得
+\[
+ |Z|^2=\frac LC\frac{s+y}{(1-y)^2+sy},\qquad
+ \frac{\dd|Z|^2}{\dd y}=\frac LC
+ \frac{1+2s-(y+s)^2}{[(1-y)^2+sy]^2}.
+\]
+导数变号点为 $y_Z=\sqrt{1+2s}-s=\sqrt{1.08}-.04=.9992305$，因此 $\omega_Z=\sqrt{y_Z/(LC)}=9996.15\,\mathrm{s^{-1}}$。两值并不相同。极限 $r\to0$ 时它们均趋于 $1/\sqrt{LC}$，但峰值阻抗也趋于无穷，支路电流仍可彼此抵消而使端口净电流趋于零。
+\end{solution}
+
+\begin{examplebox}{变压器反映的复负载}
+\FullTwentyBindNextFigure{full:c20:q:ex:07}
+\label{r2ch20:ex:transformer}
+理想变压器匝数比$n=2$，副边负载$Z_L=8+6\ii\,\Omega$。原边由有效值电动势100 V、串联实内阻8 Ω的电源供电。求两边电流、负载有功功率和内阻损耗。
+\ACExQ{7}
+\end{examplebox}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:ex:07}
+
+\ACExS{7}
+从题设图~\ref{full:c20:q:ex:07}可见，原边实内阻位于变压器之前，副边电压应由扣除该内阻压降后的$U_1$再按匝比换算。下面结合解答图~\ref{full:c20:s:ex:07}列式计算。
+
+图~\ref{r2ch20:fig:e7s} 的原边电流由源内阻和反映负载共同决定。理想变压器的端电压比为 $\underline U_1/\underline U_2=n$；把副边负载电流取为流向负载，功率守恒和理想匝比关系给 $\underline I_L=n\underline I_1$，因此 $Z_{\rm in}=\underline U_1/\underline I_1=n^2Z_L=32+24\ii\,\Omega$。加上原边实内阻后总阻抗为 $40+24\ii\,\Omega$，故
+\[
+ \underline I_1=\frac{100}{40+24\ii}
+ =(1.83824-1.10294\ii)\,\mathrm A,\qquad
+ \underline I_L=2\underline I_1.
+\]
+$I_1^2=10000/2176$，因而$P_L=32I_1^2=147.059\,\mathrm W$，内阻损耗$P_s=8I_1^2=36.765\,\mathrm W$。电源有功输出$100\operatorname{Re}\underline I_1=183.824\,\mathrm W$，恰为两者之和。$U_1$应先扣除内阻压降，不能直接将100 V除以匝比作为副边端电压。
+\end{solution}
+
+\begin{examplebox}{方波通过RL回路}
+\FullTwentyBindNextFigure{full:c20:q:ex:08}
+\label{r2ch20:ex:square}
+串联$RL$两端施加对称方波$u=U_m\operatorname{sgn}(\sin\omega t)$。求稳态电流的傅里叶表达式、有效值级数，以及每半周期末的电流幅值。
+\ACExQ{8}
+\end{examplebox}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:ex:08}
+
+\ACExS{8}
+从题设图~\ref{full:c20:q:ex:08}可见，方波在每半周期保持恒压，跨越电压跳变时应连续的是电感电流。下面结合解答图~\ref{full:c20:s:ex:08}列式计算。
+
+方波的奇次正弦系数为$4U_m/(\pi n)$，偶次为零。逐谐波响应得
+\[
+ i(t)=\sum_{\substack{n\ge1\\n\text{奇}}}
+ \frac{4U_m}{\pi n\sqrt{R^2+n^2\omega^2L^2}}
+ \sin\left(n\omega t-\arctan\frac{n\omega L}{R}\right),
+\]
+\[
+ I_{\rm rms}^2=\frac{8U_m^2}{\pi^2}
+ \sum_{n\text{奇}}\frac1{n^2(R^2+n^2\omega^2L^2)}.
+\]
+也可用时域交叉验证。令$\tau=L/R$、$a=\e^{-T/(2\tau)}$，对正半周期有$i(t)=U_m/R+[i(0)-U_m/R]\e^{-t/\tau}$。稳态反对称要求$i(T/2)=-i(0)=I_p$，解得
+\[
+ I_p=\frac{U_m}{R}\frac{1-a}{1+a}
+ =\frac{U_m}{R}\tanh\frac{T}{4\tau}.
+\]
+当$T\gg\tau$，电流大部分时间接近$\pm U_m/R$；当$T\ll\tau$，电流近似三角波且$I_p\simeq U_mT/(4L)$。方波电压的有效值虽为$U_m$，仍不能简单除以某个单频阻抗来求电流有效值。
+\end{solution}
+
+\begin{examplebox}{接通相位决定RL暂态}
+\FullTwentyBindNextFigure{full:c20:q:ex:09}
+\label{r2ch20:ex:switch}
+电感初始电流为零。$t=0$接通电源$u=U_m\cos(\omega t+\alpha)$，驱动串联$RL$。选择什么接通相位可以没有指数暂态？哪种相位使指数项的绝对系数最大？
+\ACExQ{9}
+\end{examplebox}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:ex:09}
+
+\ACExS{9}
+从题设图~\ref{full:c20:q:ex:09}可见，开关使初始电流固定为零，接通相位只改变稳态电流在这一时刻的取值。下面结合解答图~\ref{full:c20:s:ex:09}列式计算。
+
+先解 $L\dot i+Ri=U_m\cos(\omega t+\alpha)$。稳态特解为 $i_s=I_m\cos(\omega t+\alpha-\phi)$，其中 $I_m=U_m/\sqrt{R^2+\omega^2L^2}$、$\phi=\arctan(\omega L/R)$。齐次解为 $K\e^{-t/\tau}$、$\tau=L/R$；用电感初值 $i(0)=0$ 得 $K=-I_m\cos(\alpha-\phi)$，所以图~\ref{r2ch20:fig:e9s} 的完整电流为
+\[
+ i=I_m\big[\cos(\omega t+\alpha-\phi)
+ -\cos(\alpha-\phi)\e^{-t/\tau}\big].
+\]
+无指数项要求$\cos(\alpha-\phi)=0$，即$\alpha=\phi+\pi/2+k\pi$；指数项幅值最大要求$\alpha=\phi+k\pi$，其绝对系数为$I_m$。这个条件比较的是暂态项，若求某时段\emph{总电流}的最大值，还须连同余弦项一起优化。将$t=0$代回可得$i=0$；再代入微分方程，$L\dot i(0)=U_m\cos\alpha$，两个初值关系一致。
+\end{solution}
+
+\begin{examplebox}{联立优化互感与电容}
+\FullTwentyBindNextFigure{full:c20:q:ex:10}
+\label{r2ch20:ex:coupledmatch}
+原边由有效值电动势$U$串联$R_1,C,L$组成，副边为闭合的$L,R_2$串联回路，互感$0\le M\le L$，同名端方向按正文。频率固定，只有$M,C>0$可调。取$U=10\,\mathrm V$、$R_1=10\,\Omega$、$R_2=100\,\Omega$、$L=10\,\mathrm{mH}$、$\omega=10^4\,\mathrm{s^{-1}}$。求副边电阻功率最大时的$M,C$。
+\ACExQ{10}
+\end{examplebox}
+\begin{solution}
+\FullTwentyBindNextFigure{full:c20:s:ex:10}
+
+\ACExS{10}
+从题设图~\ref{full:c20:q:ex:10}可见，副边闭合支路的损耗经互感反映到原边，原边电容只能补偿总电抗，不能单独完成有功匹配。下面结合解答图~\ref{full:c20:s:ex:10}列式计算。
+
+副边阻抗 $Z_2=R_2+\ii\omega L$，原边不含互感的阻抗为 $Z_1=R_1+\ii[\omega L-1/(\omega C)]$。按两电流流入同名端的约定列回路方程：$\underline U=Z_1\underline I_1+\ii\omega M\underline I_2$、$0=Z_2\underline I_2+\ii\omega M\underline I_1$。由第二式消去 $\underline I_2$，原边得到 $\underline U=(Z_1+\omega^2M^2/Z_2)\underline I_1$。记反映阻抗的实部及总阻抗的虚部分别为
+\[
+ A=\frac{\omega^2M^2R_2}{R_2^2+\omega^2L^2},
+ \qquad B=\omega L-\frac1{\omega C}-A\frac{\omega L}{R_2}.
+\]
+由 $\underline I_2=-\ii\omega M\underline I_1/Z_2$，副边电阻功率为 $R_2|\underline I_2|^2=A|\underline I_1|^2$。原边电流为 $U/(R_1+A+\ii B)$，故
+\[
+ P_2=\frac{U^2A}{(R_1+A)^2+B^2}
+ \le\frac{U^2A}{(R_1+A)^2}\le\frac{U^2}{4R_1}.
+\]
+第一个不等式来自 $B^2\ge0$，第二个来自 $(R_1+A)^2-4R_1A=(R_1-A)^2\ge0$。两个等号必须同时成立，即 $A=R_1$ 和 $B=0$，因此
+\[
+ M^2=\frac{R_1(R_2^2+\omega^2L^2)}{\omega^2R_2},
+ \qquad C=\frac1{\omega^2L(1-R_1/R_2)}.
+\]
+代入得$M=4.47214\,\mathrm{mH}<L$、$C=1.11111\,\mu\mathrm{F}>0$，满足可实现条件，最大功率2.5 W。此时$Z_{\rm in}=20\,\Omega$、$I_1=0.5\,\mathrm A$，$I_2=\omega MI_1/|Z_2|=0.158114\,\mathrm A$，于是$I_2^2R_2=2.5\,\mathrm W$。若算出的$M>L$或$C\le0$，这个上界不能达到，须在实际参数边界上重新优化。
+\end{solution}

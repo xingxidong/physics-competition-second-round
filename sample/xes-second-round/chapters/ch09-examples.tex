@@ -1,0 +1,224 @@
+\section{方法例题}
+\label{r2ch09:sec:examples}
+\begin{examplebox}{弹簧活塞的过程方程与吸热}
+\FullNineBindNextFigure{full:c09:q:ex:001}
+
+\label{r2ch09:ex:001}
+水平气缸内有 $\nu$ 摩尔恒热容理想气体，初态为 $p_0,V_0,T_0$。活塞无摩擦，外侧恒压为 $p_0$，弹簧初始不受力，劲度系数为 $k$，活塞面积为 $S$。缓慢加热至体积 $2V_0$，求末温、对外功和吸热量。
+
+\figHeatSpring
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:ex:001}
+结合题设图~\ref{full:c09:q:ex:001}与解答图~\ref{full:c09:s:ex:001}，题图的弹簧力随活塞位移增加，解答图将同一约束变为 $p$--$V$ 直线；曲线下的功已包含外压功与弹簧储能，不能再重复相加。
+
+
+令活塞向外位移为 $x$，气体体积 $V=V_0+Sx$。缓慢运动使活塞每一时刻近似受力平衡：$pS=p_0S+kx$。消去 $x$，得 $p=p_0+k(V-V_0)/S^2$。末态位移 $x_f=V_0/S$，故 $p_f=p_0+kV_0/S^2$，物态方程给
+\[
+ \boxed{T_f=2T_0\left(1+\frac{kV_0}{p_0S^2}\right)}.
+\]
+\figHeatSpringPath
+气体所做功等于外界气体获得的压力功和弹簧势能增加之和，也等于直线过程下的面积：
+\[
+ W=\int_{V_0}^{2V_0}\left[p_0+\frac{k(V-V_0)}{S^2}\right]\dd V
+ =\boxed{p_0V_0+\frac{kV_0^2}{2S^2}}.
+\]
+内能增加为 $\Delta U=\nu C_{V,m}(T_f-T_0)$，从而 $\boxed{Q=\nu C_{V,m}(T_f-T_0)+p_0V_0+kV_0^2/(2S^2)}$。这里气体是系统，弹簧在系统之外，所以弹簧能已包括在 $W$ 内；不能再给 $Q$ 另加同一份弹簧能。令 $k=0$，便恢复等压加热至两倍体积：$T_f=2T_0,W=p_0V_0,Q=\nu C_{p,m}T_0$，说明公式与极限相符。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{只加热一室的绝热隔板}
+\FullNineBindNextFigure{full:c09:q:ex:002}
+
+\label{r2ch09:ex:002}
+刚性绝热容器总容积 $2V_0$，被无摩擦、绝热的轻隔板分成两室。初始各室均装有等量单原子理想气体，状态均为 $p_0,V_0,T_0$。只给 $A$ 室缓慢供热，至两室压强均达到 $3p_0$。求两室的末体积、末温度以及输入热量。
+
+\figHeatPartition
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:ex:002}
+结合题设图~\ref{full:c09:q:ex:002}与解答图~\ref{full:c09:s:ex:002}，题图只向 $A$ 室输入热，解答图中的 $B$ 室体积按绝热压缩结果缩小；隔板两侧等压，但不传热，所以两室末温不必相等。
+
+
+隔板缓慢运动，两侧压力相等；$B$ 室没有热量输入，且过程无耗散，故 $\gamma=5/3$ 的绝热关系适用。由 $p_BV_B^{5/3}=p_0V_0^{5/3}$ 得 $V_B=3^{-3/5}V_0$。外容积不变，所以 $V_A=(2-3^{-3/5})V_0$。初态每室 $\nu R T_0=p_0V_0$，分别对末态写物态方程：
+\[
+ \boxed{\frac{T_B}{T_0}=3^{2/5}},\qquad
+ \boxed{\frac{T_A}{T_0}=6-3^{2/5}}.
+\]
+\figHeatPartitionFinal
+把两室合在一起，容器外壁不移动，整体对外功为零，输入热量全部增加两室内能。因此
+\[
+ Q=\frac32\nu R(T_A+T_B-2T_0)
+ =\frac32\nu R(4T_0)=\boxed{6p_0V_0}.
+\]
+这并不意味着 $A$ 室不做功。$B$ 的内能增加为 $\Delta U_B=(3/2)p_0V_0(3^{2/5}-1)$，$B$ 的对外功 $W_B=-\Delta U_B$，$A$ 经隔板做功 $W_A=-W_B=\Delta U_B$，故 $Q_A=\Delta U_A+W_A$ 也得到同样的 $6p_0V_0$。两室末温不同，是绝热隔板不允许它们直接传热的结果；只由轻隔板不能推出热平衡。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{恒力突然压缩气体}
+\FullNineBindNextFigure{full:c09:q:ex:003}
+
+\label{r2ch09:ex:003}
+绝热气缸内有双原子理想气体，初态 $p_0=10^5\,\mathrm{Pa},V_0=10\,\mathrm L,T_0=300\,\mathrm K$，$\gamma=7/5$。活塞面积 $S=4\,\mathrm{cm^2}$，初始外压为 $p_0$。突然增加一个始终向内的恒力 $F=50\,\mathrm N$。气体内部的黏性最终使活塞静止，活塞无干摩擦，气缸、活塞热容忽略，耗散能留在气体内。求末态及内能、焓的变化。
+
+\FullNineLoadQ
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:ex:003}
+\FullNineLoadS
+结合题设图~\ref{full:c09:q:ex:003}与解答图~\ref{full:c09:s:ex:003}，题图的恒力与大气压力共同作用于活塞，解答阴影计算它们输入的总功；横向外载线不代表过程中气体处处具有同一个平衡压强。
+
+
+恒外载等效为 $P=p_0+F/S=2.25\times10^5\,\mathrm{Pa}$。中间过程活塞加速，不能把 $pV^\gamma$ 当作过程方程。把气体和活塞合取为绝热系统，初末活塞动能都为零，外界输入功为 $P(V_0-V_f)$，故
+\[
+ \nu C_{V,m}(T_f-T_0)=P(V_0-V_f),\quad
+ PV_f=\nu RT_f,\quad \nu RT_0=p_0V_0.
+\]
+用 $C_{V,m}=R/(\gamma-1)$ 消去物质量和温度，得
+\[
+ \frac{V_f}{V_0}=\frac{p_0+(\gamma-1)P}{\gamma P}=\frac{38}{63},\quad
+ \frac{T_f}{T_0}=\frac{P V_f}{p_0V_0}=\frac{19}{14}.
+\]
+所以 $\boxed{V_f=6.032\,\mathrm L,T_f=407.14\,\mathrm K,p_f=P}$。气体对外做负功，$W=P(V_f-V_0)=-892.86\,\mathrm J$，因此
+\[
+ \boxed{\Delta U=892.86\,\mathrm J},\qquad
+ \Delta H=\gamma\Delta U=\boxed{1250\,\mathrm J}.
+\]
+压缩中给气体输入能量，温度和内能均升高。若另算外界恒力做功 $F(V_0-V_f)/S$，还必须同时计入外气压做功 $p_0(V_0-V_f)$；只记恒力会漏掉后一项。能量计算已经包含内部耗散，不能再加一份“振动损失”。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{不同温度气体的混合与绝热指数}
+\FullNineBindNextFigure{full:c09:q:ex:004}
+
+\label{r2ch09:ex:004}
+绝热刚性容器总容积 $10\,\mathrm L$，隔板两侧分别有 $1\,\mathrm{mol}$ 氦气和 $2\,\mathrm{mol}$ 氮气，初温为 $300\,\mathrm K$ 和 $500\,\mathrm K$。氦取 $C_{V,m}=3R/2$，氮取 $5R/2$，摩尔质量分别取 $4$ 和 $28\,\mathrm{g/mol}$。撤去隔板充分混合，求终温、总压强、各分压、平均摩尔质量和混合物绝热指数。
+
+\figHeatMixture
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:ex:004}
+结合题设图~\ref{full:c09:q:ex:004}与解答图~\ref{full:c09:s:ex:004}，题图中两气体原来分别占据一室，解答图表示撤板后的共同体积；末态各分压都用总体积，终温由两组分的总定容热容加权求出。
+
+
+气体总量不变，外壁不移动且绝热。初末气体整体动能均为零，所以整体内能守恒。各组分最终温度相等，写成
+\[
+ \frac32R(T_f-300)+2\frac52R(T_f-500)=0,
+ \qquad \boxed{T_f=\frac{5900}{13}\,\mathrm K\simeq453.85\,\mathrm K}.
+\]
+\FullNineMixtureFinalS
+用共同的总体积求末态压强：$p_f=3RT_f/(0.010\,\mathrm{m^3})\simeq1.132\times10^6\,\mathrm{Pa}$。摩尔分数分别为 $1/3$ 和 $2/3$，故氦分压为 $p_f/3$，氮分压为 $2p_f/3$。它们最终都占据完整的 $10\,\mathrm L$ 空间，不是各占其中一部分。
+
+平均摩尔质量为 $\bar\mu=(4+2\times28)/3=20\,\mathrm{g/mol}$。总定容热容为 $13R/2$，而每摩尔混合物的热容为 $\bar C_{V,m}=13R/6$，于是 $\bar C_{p,m}=19R/6$，$\boxed{\gamma_{\rm mix}=19/13}$。不能直接平均 $5/3$ 和 $7/5$。若随后缓慢绝热压缩，应在各组分保持公共温度的条件下使用这一整体指数；每个组分单独并非绝热系统。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{降温却吸热的多方膨胀}
+\FullNineBindNextFigure{full:c09:q:ex:005}
+
+\label{r2ch09:ex:005}
+$1\,\mathrm{mol}$ 双原子理想气体由 $T_0=300\,\mathrm K$ 开始，按 $pV^{6/5}=\text{常量}$ 准静态膨胀至两倍体积。取 $\gamma=7/5$，求末温、功和热量，并解释热量与温度变化的符号。
+
+\FullNinePolyQ
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:ex:005}
+结合题设图~\ref{full:c09:q:ex:005}与解答图~\ref{full:c09:s:ex:005}，题图只给实际多方路径，解答图另加可逆绝热线作比较；实线膨胀的面积较大，内能减少仍不足以供给全部外功，差额由吸热补足。
+
+
+物态关系 $pV=RT$ 与过程约束 $pV^{6/5}=p_0V_0^{6/5}$ 联立，得到 $TV^{1/5}=T_0V_0^{1/5}$，因此 $T_f=300\times2^{-1/5}\,\mathrm K\simeq261.17\,\mathrm K$。令 $\Delta T=T_f-T_0<0$。准静态过程中的气体压强可用于计算边界功，且气体对外做功取正，故沿实际路径积分：
+\[
+ W=\int_{V_0}^{2V_0}p_0\left(\frac{V_0}{V}\right)^{6/5}\dd V
+ =\frac{p_0V_0^{6/5}}{1-6/5}
+ \left[(2V_0)^{1-6/5}-V_0^{1-6/5}\right]
+ =\frac{p_fV_f-p_0V_0}{1-6/5}.
+\]
+在两端分别用 $pV=RT$，并用 $C_{V,m}=R/(\gamma-1)=5R/2$ 计算内能变化，得到
+\[
+ W=\frac{R(T_f-T_0)}{1-6/5}=-5R\Delta T,
+ \qquad\Delta U=\frac52R\Delta T.
+\]
+于是 $Q=\Delta U+W=-(5/2)R\Delta T$。代入 $R=8.314\,\mathrm{J\,mol^{-1}K^{-1}}$，得
+\[
+ \boxed{W\simeq1614.4\,\mathrm J},\quad
+ \boxed{\Delta U\simeq-807.2\,\mathrm J},\quad
+ \boxed{Q\simeq807.2\,\mathrm J}.
+\]
+\figHeatPolytrope
+图~\ref{r2ch09:fig:019} 中本题沿实线从 $V/V_0=1$ 积分到2，曲线下的面积就是上式的正功。气体做功 $1614.4\,\mathrm J$，外界只补进约一半，其余由气体内能减少提供。因此气体一面吸热一面降温，路径热容 $C_{n,m}=-5R/2$ 为负，定容热容 $5R/2$ 仍为正。同体积处，多方曲线高于可逆绝热线，做功更大，也与额外吸热相符。结果中 $Q-\Delta U=W$，且 $n$ 位于 $1$ 与 $\gamma$ 之间，两个检查一致。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{向真空绝热罐充气为何会升温}
+\FullNineBindNextFigure{full:c09:q:ex:006}
+
+\label{r2ch09:ex:006}
+一个 $10\,\mathrm L$ 的刚性绝热罐最初抽成真空，通过阀门接到维持 $p_s=10^5\,\mathrm{Pa},T_s=300\,\mathrm K$ 的大型理想气体源。气体 $\gamma=7/5$。罐内压强达到 $p_s$ 时关阀，随后气体达到均匀静止状态，壁和阀的热容忽略。求终温和气体物质量。
+
+\figHeatFillTank
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:ex:006}
+结合题设图~\ref{full:c09:q:ex:006}与解答图~\ref{full:c09:s:ex:006}，题图中物质经阀流入刚性罐，解答图仍以同一个固定罐为控制体；输入能量按气源焓计算，罐内最后的储能按内能计算。
+
+
+罐作为控制体，外壁不移动、没有轴功、没有热量输入，但物质不断流入。气源近静止，每摩尔流入物质提供的能量是摩尔焓 $C_{p,m}T_s$，入口推动功已包含在内。初始罐内没有气体，最终有 $\nu_f$ 摩尔，积分储能式得到
+\[
+ \nu_f C_{V,m}T_f=\nu_f C_{p,m}T_s,
+ \qquad \boxed{T_f=\gamma T_s=420\,\mathrm K}.
+\]
+\figHeatFillTank
+关阀后的最终状态还满足 $p_sV_c=\nu_fRT_f$，所以
+\[
+ \boxed{\nu_f=\frac{10^5\times0.010}{8.314\times420}\,\mathrm{mol}
+ \simeq0.2864\,\mathrm{mol}}.
+\]
+若误用每摩尔入口内能 $C_{V,m}T_s$，会漏掉气源压力将气体推进罐内的功，错误地得到 $T_f=T_s$。这也不是封闭绝热系统向真空自由膨胀：气源持续向控制体供给物质和能量。关阀后等待罐内射流停止，其动能转为内能；上述终温针对这一最终均匀状态。若罐壁热容不可忽略，需在左侧加入罐壁升温储能，终温将改变。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{由气源状态求喷管出口状态}
+\FullNineBindNextFigure{full:c09:q:ex:007}
+
+\label{r2ch09:ex:007}
+大型气源近静止，空气状态 $T_s=500\,\mathrm K,p_s=0.60\,\mathrm{MPa}$。经过水平光滑、绝热、无轴功喷管后，出口马赫数为 $0.80$，出口面积 $S_e=1.0\,\mathrm{cm^2}$。取 $\gamma=1.4,\mu=0.029\,\mathrm{kg/mol}$，局部平衡、无激波。求出口静温、静压、流速和质量流率。
+
+\FullNineNozzleQ
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:ex:007}
+\FullNineNozzleS
+结合题设图~\ref{full:c09:q:ex:007}与解答图~\ref{full:c09:s:ex:007}，题图以近静止气源定义停滞状态，解答直线把同一总焓分为静焓与动能；出口马赫数给两份能量的比例，再由等熵条件求静压。
+
+
+气源速度可忽略，所以 $T_s,p_s$ 也是本无耗散流动的停滞状态。由停滞温度关系，
+\[
+ T_e=\frac{T_s}{1+(\gamma-1)\mathrm{Ma}_e^2/2}
+ =\frac{500}{1.128}\,\mathrm K\simeq443.26\,\mathrm K.
+\]
+等熵压温关系给 $p_e=p_s(T_e/T_s)^{\gamma/(\gamma-1)}\simeq0.394\,\mathrm{MPa}$。当地声速 $a_e=\sqrt{\gamma RT_e/\mu}$，流速 $u_e=0.80a_e\simeq337.4\,\mathrm{m/s}$；当地密度由物态方程得 $\rho_e=\mu p_e/(RT_e)\simeq3.10\,\mathrm{kg/m^3}$。因此
+\[
+ \boxed{\dot m=\rho_eu_eS_e\simeq0.105\,\mathrm{kg/s}}.
+\]
+最后一式把 $1.0\,\mathrm{cm^2}$ 换成了 $10^{-4}\,\mathrm{m^2}$。能量复核为 $c_p(T_s-T_e)=u_e^2/2$，其中 $c_p=\gamma R/[\mu(\gamma-1)]\simeq1003\,\mathrm{J\,kg^{-1}K^{-1}}$。喷管出口静温降低来自焓向流动动能转化；若在出口下游把气体无热损失地停住，温度会回到停滞温度，不能把静温下降直接当作全部能量被排除。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{两层黑体辐射屏的稳态温度}
+\FullNineBindNextFigure{full:c09:q:ex:008}
+
+\label{r2ch09:ex:008}
+两块足够大的平行黑体板分别维持 $T_h=400\,\mathrm K$ 和 $T_c=300\,\mathrm K$。中间放两层不透光的薄黑体板，两面均为黑体，各板内部均温。各间隙为真空，忽略边缘辐射和固体连接导热。求热流密度及两层屏的稳态温度。
+
+\figHeatShield
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:ex:008}
+结合题设图~\ref{full:c09:q:ex:008}与解答图~\ref{full:c09:s:ex:008}，题图有三个真空间隙，解答图的四次方温度逐段下降同一个量；每层屏的两个净功率相等，使各间隙通过相同热流。
+
+
+两相对黑面之间的净辐射热流密度为 $j=\sigma(T_L^4-T_R^4)$。每层屏稳态时不储能，因此三段间隙通过相同的净热流：
+\[
+ j=\sigma(T_h^4-T_1^4)=\sigma(T_1^4-T_2^4)=\sigma(T_2^4-T_c^4).
+\]
+\FullNineShieldS
+把三式相加，各屏温度项消去，得 $\boxed{j=\sigma(T_h^4-T_c^4)/3}$，相对于没有屏的净热流减为三分之一。再分别反代，得到
+\[
+ \boxed{T_1^4=\frac{2T_h^4+T_c^4}{3}},\qquad
+ \boxed{T_2^4=\frac{T_h^4+2T_c^4}{3}}.
+\]
+取 $\sigma=5.6704\times10^{-8}\,\mathrm{W\,m^{-2}K^{-4}}$，$j\simeq330.8\,\mathrm{W/m^2}$，$T_1\simeq375.0\,\mathrm K,T_2\simeq343.6\,\mathrm K$。均分的是四次方温度差，实际温度不是简单等差排列。每段的净热流方向都从高温向低温，各屏吸收和发出的能量平衡，说明结果与稳态条件一致。
+\end{solution}
+\end{examplebox}

@@ -1,0 +1,98 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "guide-cleanup-20261026",
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第08章_流体_含详解.pdf",
+      "sha256": "36577410ba6a24e02e2bb0b3dd4976a6a4c85bac94ce02f0f56c150585bd533b",
+      "pages": 33,
+      "figures": 43,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第08章_流体_无解答.pdf",
+      "sha256": "a1d823c6eb9ee1ff902948cc794cd096674faaaf507ab514a4ef6782c68142ed",
+      "pages": 7,
+      "figures": 12,
+      "status": "verified"
+    }
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch08-diagrams.tex": "bde9a1ac6593b63e5a354539faa9b776b3b6c3d01051072676fa9714485afdcb",
+    "chapters/ch08-examples.tex": "bfe5096d8463c643a5337b02402d1afe733d91ab72028e2c38218f271d2b28e2",
+    "chapters/ch08-extra-diagrams.tex": "e16daaecad96bbc6f992a91e2dbc0ab802a490c9b1b182146645d9c5d01387d4",
+    "chapters/ch08-extra-practice.tex": "4df7bf859a64d83d785fc608508b08faf62b1c8978202572474d0bd21dc5f39c",
+    "chapters/ch08-extra-solutions.tex": "b372492036ae9252b942a8dc4e611e75c3cdb80bb8b88a316b4f469f2ee1ea25",
+    "chapters/ch08-practice.tex": "ac6a0b362bafdb04802ad379f5f7deea56e2610c46a4be17bb89edbabee61033",
+    "chapters/ch08-review-figures.tex": "76ae74bca7162b48dc1b20f7958ff7c595eaac898685989ca420e5715541d292",
+    "chapters/ch08-solutions.tex": "eec3771522c2d3fe84a7e563c8bfa0225a8a6fee56acb6715ce989dba6360371",
+    "chapters/ch08-theory.tex": "b4f197140b3cb2376c6c6e353f44a6fe33217304490f30ce77b5f7b472da7a61",
+    "chapters/ch08.tex": "6e70b0ca82dbee5a19a9235d1034d0a93dd95ed0193c398d79209fe5a37caff8",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "counts": {
+    "examples": 6,
+    "practices": 12,
+    "solutions": 18,
+    "figures": 43,
+    "training_figures": 12
+  },
+  "source_review_scope": {
+    "student_physical_pages": [
+      123,
+      124,
+      125,
+      126,
+      127,
+      128
+    ],
+    "practice_physical_pages": [
+      53,
+      54,
+      55,
+      56
+    ],
+    "excluded_pages": [],
+    "record": "reviews/ch08-expanded-20261008/content_checks.json",
+    "limits": "字数和自动落点仅为辅助证据，语义及图形另以原页目视比对。"
+  },
+  "independent_physics_checks": 45,
+  "visual_review": "reviews/guide-cleanup-20261026/visual_review.md",
+  "unresolved_findings": [],
+  "native_editor_limit": "内置编译器无法读取多文件工程，实际XeLaTeX输出已验证。",
+  "notes": "训练版排除例题、解答和圆筒角速度答案图；两版题干来自同一源。",
+  "evidence_sha256": {
+    "reviews/guide-cleanup-20261026/source_audit.json": "ad78d3843fe60de56e924e0ecdcf963bc7e877a04a01b575dd33811854283a83",
+    "reviews/guide-cleanup-20261026/08/pdf_checks.json": "d4c01d06a6f267cd68ef135ccf4ca2dca683a9528091234abf75b85d0b772e18",
+    "reviews/guide-cleanup-20261026/08/layout_continuity.json": "537e5125fc5ff10961f938af2d2ea3523ffa9e05b3f8c90dd40ab241316eb726",
+    "reviews/guide-cleanup-20261026/visual_review.md": "50b06f037bf7c84f06656bc487d067473c1b8811604d8b3eae4f320ac84a1b90",
+    "reviews/guide-cleanup-20261026/packages/08-package.json": "bfbf2951ca3b2348f053d33fd8d19414337a37f64abed92180313a66e3911715"
+  },
+  "review_scope": "删除导学、自检与训练安排，具体物理条件并入正文；题目、解答和TikZ图源保持完整，复核当前分页与独立源码编译。",
+  "knowledge_revised": true,
+  "release_status": "published",
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第08章_可编辑TeX与TikZ源码.zip",
+    "sha256": "ab746192cbcd18f3d06a27a2470c1717af5ff881103ed2831c4dd625987ef5c9",
+    "files": 15,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "editorial_review": "reviews/guide-cleanup-20261026/REVISION.md",
+  "physics_checks_this_revision": {
+    "scope": "题目、解答和配图源逐题一致，沿用前一版独立物理检查；本轮不记作重跑。",
+    "report": "reviews/guide-cleanup-20261026/source_audit.json"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "prior_review": "reviews/guide-cleanup-20261026/before/review-records/chapter-08-sample.json"
+}

@@ -1,0 +1,105 @@
+\section{光子散射的综合例题与训练}
+\subsection{例题与方法}
+\begin{examplebox}{九十度散射中反冲电子的方向}
+能量 $E=511.0\,\mathrm{keV}$ 的光子沿 $+x$ 碰到一个初静止自由电子，散射光子沿 $+y$。取 $m_ec^2=511.0\,\mathrm{keV}$，求散射光子能量、电子动能和动量大小，以及电子在 $x$ 轴下方的反冲角 $\varphi$。核对两种求电子动量的方法。
+\QUfig{e15q}{\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](-2,0)--(3.7,0)node[right]{$x$};\draw[axis](0,-1.7)--(0,2.3)node[above]{$y$};
+\draw[vector](-1.8,.12)--(-.2,.12)node[midway,above]{$511.0\,\mathrm{keV}$};
+\draw[vector](0,0)--(0,1.9)node[right]{$E'$};
+\draw[vector](0,0)--(2.8,-1.4)node[right]{电子};
+\node[above right]at(.4,.45){$\theta=90^\circ$};
+\node[align=left,anchor=west]at(4.3,.6){电子初静止\\$\varphi$ 从 $+x$ 向下量};
+\end{tikzpicture}}{例28.15：光子散射方向固定，电子方向由动量差确定。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch28:fig:e15q} 中 $\xi=1$、$\cos\theta=0$，故
+\[
+ E'=\frac E{1+\xi}=255.5\,\mathrm{keV},\qquad
+ K_e=E-E'=255.5\,\mathrm{keV}.
+\]
+动量守恒分量给 $p_{ex}c=511.0\,\mathrm{keV}$、
+$p_{ey}c=-255.5\,\mathrm{keV}$，所以
+\[
+ p_ec=\sqrt{511.0^2+255.5^2}=571.3\,\mathrm{keV},\qquad
+ \varphi=\arctan(255.5/511.0)=26.565^\circ.
+\]
+\QUfig{e15s}{\begin{tikzpicture}[font=\footnotesize]
+\coordinate(O)at(0,0);\coordinate(A)at(4,0);\coordinate(B)at(4,-2);
+\draw[vector](O)--(A)node[midway,above]{$p_{ex}=E/c$};
+\draw[component](A)--(B)node[midway,right]{$-E'/c$};
+\draw[vector](O)--(B)node[midway,below left]{$\vect p_e$};
+\node[below]at(2,-2.8){$p_e^2c^2=K_e(K_e+2m_ec^2)$};
+\end{tikzpicture}}{例28.15的解图：直角三角形的横、纵边是电子动量分量。}
+从图~\ref{r2ch28:fig:e15s} 的相对论能量关系独立检查，
+$p_ec=\sqrt{255.5(255.5+1022.0)}=571.3\,\mathrm{keV}$，与矢量合成一致。动量单位应为 $\mathrm{keV}/c$，$p_ec$ 才具有能量单位。电子动能已达静能的一半，采用非相对论公式会给偏小的动量；也不能把光子散射角90度当作电子反冲角。
+\end{solution}
+
+\begin{examplebox}{由同时记录的两种能量重建事件}
+一次散射中记录到末态光子能量 $E'=200.0\,\mathrm{keV}$、电子动能 $K_e=100.0\,\mathrm{keV}$。假设电子初静止、自由，且无其他末态粒子，取 $m_ec^2=511.0\,\mathrm{keV}$。求入射光子能量、光子散射角和电子反冲角。检验这些数据是否在单次康普顿模型的运动学范围内。
+\QUfig{e16q}{\begin{tikzpicture}[font=\footnotesize]
+\draw[vector](-2,0)--(-.2,0)node[midway,above]{$E$};\fill(0,0)circle(2pt);
+\draw[vector](0,0)--(.36,2.4)node[above]{$E'=200.0\,\mathrm{keV}$};
+\draw[vector](0,0)--(2.8,-2.049)node[right]{$K_e=100.0\,\mathrm{keV}$};
+\draw[guide](0,0)--(3.3,0);\node at(.9,.7){$\theta$};\node at(1.2,-.35){$\varphi$};
+\end{tikzpicture}}{例28.16：两个读数分别是光子能量与电子动能，不包括电子静能。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch28:fig:e16q} 的电子初末静能相同，能量守恒给
+$E=E'+K_e=300.0\,\mathrm{keV}$。反求散射角，
+\[
+ \cos\theta
+ =1-m_ec^2\left(\frac1{E'}-\frac1E\right)
+ =1-511\left(\frac1{200}-\frac1{300}\right)
+ =0.148333,
+ \qquad\theta=81.470^\circ.
+\]
+因余弦位于 $[-1,1]$，角度存在。再用电子动量分量，
+\[
+ \tan\varphi=\frac{200\sin\theta}{300-200\cos\theta},
+ \qquad\varphi=36.191^\circ.
+\]
+\QUfig{e16s}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw,align=center](a)at(0,0){$E'+K_e=300.0$\\先恢复入射能量};
+\node[draw,align=center](b)at(5.8,0){$\cos\theta=0.148333$\\再检查角度存在};
+\draw[component](a.east)--(b.west);
+\node[align=center]at(2.9,-1.1){最后用 $p_{ex},p_{ey}$ 求 $\varphi$\\所有能量以keV计};
+\end{tikzpicture}}{例28.16的解图：能量、角度存在条件和反冲方向依次确定，数据还能相互核验。}
+图~\ref{r2ch28:fig:e16s} 中，$E'_{\min}=300/[1+600/511]=137.98\,\mathrm{keV}$，故200 keV在允许区间内。电子动量一方面为
+$p_ec=\sqrt{100(100+1022)}=334.96\,\mathrm{keV}$，另一方面满足
+$p_e^2c^2=300^2+200^2-2(300)(200)\cos\theta$；两者相同。若记录的两种能量因漏收粒子能量而有偏差，即使形式上能算出一个角度，也应再检查装置条件及其测量误差。
+\end{solution}
+
+\begin{examplebox}{选读：迎面碰撞的逆康普顿过程}
+实验室系中电子沿 $+x$ 运动，洛伦兹因子 $\gamma=10.00$；一能量 $\epsilon=1.000\,\mathrm{eV}$ 的光子沿 $-x$ 迎面入射。考虑散射光子最终严格沿 $+x$ 的事件。取 $m_ec^2=511.0\,\mathrm{keV}$，忽略束缚及其他粒子。用电子初始静止系求出射光子的实验室能量，并判断 $4\gamma^2\epsilon$ 近似是否合适。能量从何而来？
+\QUfig{e17q}{\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](-3,0)--(4.8,0)node[right]{$x$};
+\draw[vector](-2.7,.45)--(-.5,.45)node[midway,above]{电子 $\gamma=10$};
+\draw[vector](3,.45)--(.7,.45)node[midway,above]{入射光子 $\epsilon$};
+\fill(0,0)circle(2pt);\draw[vector](0,-.6)--(3,-.6)node[midway,below]{出射光子 $E_{\rm out}$};
+\end{tikzpicture}}{例28.17：迎面入射后光子反向，电子的一部分动能转移给光子。}
+\end{examplebox}
+\begin{solution}
+图~\ref{r2ch28:fig:e17q} 中 $\beta=\sqrt{1-\gamma^{-2}}=0.994987$。以星号表示电子初始静止系。入射光子动量沿 $-x$，洛伦兹变换给
+$\epsilon_*=\gamma\epsilon(1+\beta)$。出射严格沿 $+x$ 的光子在两系均沿该轴，因此静止系散射角为 $\pi$，有
+\[
+ E'_*=\frac{\epsilon_*}{1+2\epsilon_*/(m_ec^2)}.
+\]
+再变回实验室系，$E_{\rm out}=\gamma(1+\beta)E'_*$，从而
+\[
+ E_{\rm out}
+ =\frac{\gamma^2(1+\beta)^2\epsilon}
+ {1+2\gamma(1+\beta)\epsilon/(m_ec^2)}
+ =397.97\,\mathrm{eV}.
+\]
+\QUfig{e17s}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw,align=center](a)at(0,0){实验室入射\\$\epsilon$};
+\node[draw,align=center](b)at(4,0){电子静止系\\$\epsilon_*\to E'_*$};
+\node[draw,align=center](c)at(8,0){实验室出射\\$E_{\rm out}$};
+\draw[component](a)--(b)node[midway,above]{$\gamma(1+\beta)$};
+\draw[component](b)--(c)node[midway,above]{$\gamma(1+\beta)$};
+\node at(4,-1.1){中间一步仍须保留 $1+2\epsilon_*/(m_ec^2)$};
+\end{tikzpicture}}{例28.17的解图：两次变换给蓝移，静止系内的反冲又降低出射能量。}
+图~\ref{r2ch28:fig:e17s} 中 $2\epsilon_*/(m_ec^2)=7.81\times10^{-5}\ll1$，反冲修正很小；又 $\beta$ 接近1，故 $4\gamma^2\epsilon=400.0\,\mathrm{eV}$ 是约0.51\%精度的估算。实验室系电子损失的动能为
+$E_{\rm out}-\epsilon\simeq396.97\,\mathrm{eV}$，占初始动能
+$(\gamma-1)m_ec^2$ 的约 $8.63\times10^{-5}$。光子增能来自电子，未违反守恒；但“小损失”只说明本题近似可用，不能在能量方程里把电子末能量强行保持完全不变。
+\end{solution}

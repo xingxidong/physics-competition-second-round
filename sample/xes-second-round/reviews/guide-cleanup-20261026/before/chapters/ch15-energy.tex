@@ -1,0 +1,85 @@
+\section{静电能、电源功与机械力}\label{r2ch15:energy}
+\subsection{导体体系的能量和像电荷的二分之一}
+在真空中，连续电荷分布的静电能可以写成$W=\tfrac12\int\rho\varphi\,\dd V$，也可写成$\tfrac12\int\varepsilon_0E^2\dd V$。含理想面电荷时相应增加面积分；对第$i$块等势导体，其贡献简化为$Q_iV_i/2$。因此，导体之外还有给定体电荷分布的体系有
+\begin{equation}
+ W=\frac12\int_D\rho\varphi\dd V+\frac12\sum_iQ_iV_i.
+\end{equation}
+若真实电荷是理想点电荷，需减去不随研究过程改变的发散自能，只保留有限的相互作用和感应贡献。积分中的电势包含真实场，导体的表面电荷也是真实电荷；像电荷仅在指定区域替代感应场，不能被当作新增物体放进全空间电荷积分。
+
+以接地平面上方的电荷为例，先保持位置$h$不变，将真实电荷从零准静态增加到$q$。当电荷为$q'$时，感应电荷也按$q'$同比例增加，真实位置的感应势为$\varphi_{\rm ind}(q')=-q'/(8\pi\varepsilon_0h)$。因此装配能为
+\begin{equation}
+ W_{\rm ind}=\int_0^q\varphi_{\rm ind}(q')\dd q'
+ =-\frac{q^2}{16\pi\varepsilon_0h}
+ =\frac12q\varphi_{\rm ind}(q).
+\end{equation}
+再对$h$求负导数，得到$F_h=-q^2/(16\pi\varepsilon_0h^2)$，与像电荷的库仑力一致。两个自由点电荷$q,-q$间距$2h$的相互作用能是这里的两倍，因为那个问题把两者都当作独立的真实物体；本题的感应电荷会随真实电荷位置和大小改变，装配过程不同。
+
+对线性响应的接地导体，固定永久电荷之间的相互作用能照常计入，而它们与所诱导电荷的能量用$\tfrac12\sum_iq_i\varphi_{\rm ind}(\vect r_i)$。若导体保持非零给定电势，机械运动时电源可能输送电荷，直接对场能取负导数未必给出实际力。需要先明确所求的是场加物质系统的能量，还是已经把电源交换计入的机械势；二分之一并不是可以对任意一项凭形式套用的系数。
+
+\subsection{介质极化为何带来额外能量}
+当介质发生位移极化，原子或分子内部的电荷分布改变，恢复作用所储存的能量也改变。若发生取向极化，分子偶极矩大小可以不变，但取向分布更有序，熵随之改变。因而仅计算宏观电场的$\varepsilon_0E^2/2$通常不能表示整个可逆电过程的功。可以把所需能量分成四部分：形成极化状态的物质部分、极化电荷自身的宏观场能、外加自由电荷自身的场能，以及两种电荷分布之间的相互作用能。后三项合起来是用总宏观场计算的真空形式场能，第一项仍须补上。
+
+在等温可逆过程中，热交换满足$Q_{\rm heat}=T\Delta S$。若体系没有其他非电功，外界的电功为$W_{\rm ext}=\Delta U_{\rm int}-Q_{\rm heat}=\Delta F$，其中$F=U_{\rm int}-TS$是亥姆霍兹自由能。于是本节在温度固定、介质机械结构给定的条件下所称的储能，可理解成相对于无场状态的可逆电自由能。对介电参数基本不随温度变化的理想模型，它也常用作通常意义的储能；若要分辨真实内能和热量，必须保留温度依赖并使用热力学关系，不能把这些量一概混同。
+
+各向同性、未自发极化的材料在$P=0$附近可将物质自由能密度展开为$w_p=aP^2/2+\order{P^4}$。方向反转不改变无场物质性质，因此没有一次项；保留二次项对应弱场线性响应。为求出$a$，用固定自由电荷的平板体系，此时$D=Q/S$固定，而总场$E=(D-P)/\varepsilon_0$随极化改变。完整的局部电自由能写成
+\begin{equation}
+ w(P,D)=\frac a2P^2+\frac{(D-P)^2}{2\varepsilon_0}.
+\end{equation}
+对$P$求导并令其为零，得$aP=(D-P)/\varepsilon_0=E$。与$P=\varepsilon_0\chi_eE$比较，便有
+\begin{equation}
+ a=\frac1{\varepsilon_0\chi_e},\qquad
+ w_p=\frac{P^2}{2\varepsilon_0\chi_e}.
+\end{equation}
+这里固定的是自由电荷通量$D$；若电容器连接恒压电源，则边界约束不同，变分前必须计入电源，不能仍在一个固定$D$的表达式上偷偷把$D$当常数。
+
+弹簧分子模型提供独立核对。每个分子相对位移$x$储能$kx^2/2$，数密度$n$给出$w_p=nkx^2/2$。由$P=nex$消去$x$，得$w_p=kP^2/(2ne^2)$。再用$\alpha=e^2/k$及稀薄极限$\chi_e=n\alpha/\varepsilon_0$，恰好得到$P^2/(2\varepsilon_0\chi_e)$。对于取向极化，二次自由能则由偏离各向同性取向分布造成的熵变化提供，不能寻找一根并不存在的机械弹簧来解释。
+
+在线性平衡状态下代入$P=\varepsilon_0\chi_eE$，有
+\begin{equation}
+ w=\frac{P^2}{2\varepsilon_0\chi_e}+\frac12\varepsilon_0E^2
+ =\frac12\varepsilon_0(1+\chi_e)E^2
+ =\frac12\varepsilon E^2=\frac12\vect E\cdot\vect D.
+\end{equation}
+在相同$E$下加入介质会使这个密度乘$\varepsilon_r$；在相同$D$下则为$D^2/(2\varepsilon)$，会随$\varepsilon$增加而减小。两个比较条件不同，所得趋势当然可以相反。做机械力题尤其要先确定电荷固定还是电压固定，不能只说“加介质后能量增加”或“能量减少”。
+
+\subsection{从场积分回到自由电荷积分}
+对各块均匀介质，利用$\nabla\cdot\vect D=\rho_f$和$\nabla\varphi=-\vect E$，乘积法则给出
+\[
+ \nabla\cdot(\varphi\vect D)=\varphi\rho_f-\vect E\cdot\vect D.
+\]
+于是每块区域都有
+\begin{equation}
+ \frac12\int_{D_i}\vect E\cdot\vect D\dd V
+ =\frac12\int_{D_i}\rho_f\varphi\dd V
+ -\frac12\int_{\partial D_i}\varphi\vect D\cdot\dd\vect A.
+\end{equation}
+把各区相加，同一界面上两侧的外法向相反。取从1到2的法向$\uvec n$，两项合成$-\tfrac12\int\varphi(D_{1n}-D_{2n})\dd A$，再用$D_{2n}-D_{1n}=\sigma_f$，变成$+\tfrac12\int\sigma_f\varphi\dd A$。无自由界面电荷的界面自动抵消；导体表面则给出$Q_iV_i/2$。在无穷远边界项消失的条件下，最终有
+\begin{equation}
+ W=\frac12\int\vect E\cdot\vect D\dd V
+ =\frac12\int\rho_f\varphi\dd V+\frac12\int\sigma_f\varphi\dd A.
+\end{equation}
+右侧不再把束缚电荷单独重复计入，因为材料极化的贡献已经包含在$\vect D$及相应自由能中。对于给定外场不在远处衰减的问题，应比较有限的能量差并保留远场供能条件，不能直接对无限大的背景场能作两个发散数的减法。
+
+线性两端电容器仍满足$W=CU^2/2=Q^2/(2C)=QU/2$。也可从可逆充电功$\int_0^Q U(q)\dd q$直接推出。若电介质非线性，但无滞后且过程可逆，能量应由$\int\vect E\cdot\dd\vect D$或端口积分确定，通常不能保留二分之一的二次式。有滞后或损耗时，充电、放电路径不重合，回线面积反映耗散；本章使用的无损线性电容模型已经排除了这类过程。
+
+\subsection{电源功、耗散与虚功}
+连接恒压源$U$给初始不带电的电容充电，源输送电荷$Q=CU$，源做功$W_s=UQ=CU^2$，末态储能$W_f=CU^2/2$。若由电阻耗散且初末无机械能变化，则放热为$CU^2/2$。理想化地令电阻很小，初末状态给出的能量差仍存在；过程中还可能通过电感振荡、辐射等方式转移，不能因为图中没有画电阻就断言能量自动守恒在静电场一项中。
+
+若几何坐标为$x$，孤立电容器的$Q$固定，准静态电场力沿$x$为
+\begin{equation}
+ F_x=-\left(\frac{\partial W}{\partial x}\right)_Q
+ =\frac{Q^2}{2C^2}\frac{\dd C}{\dd x}.
+\end{equation}
+恒压时，变化$\dd C$使电源输送$\dd Q=U\dd C$，源做功$U^2\dd C$，场能增加$U^2\dd C/2$，余下部分为机械功$F_x\dd x$，所以
+\begin{equation}
+ F_x=\frac12U^2\frac{\dd C}{\dd x}.
+\end{equation}
+也可定义包含电源交换的机械势$\mathcal G=W-UQ=-CU^2/2$，在固定$U$下取$-\partial_x\mathcal G$。两种约束得到的力在相同瞬时$Q=CU$下相同，但随几何变化的电荷和电压路径不同。将恒压情况下的$+CU^2/2$直接求负导数，会得到错误方向。
+
+多电容开关过程也可按上述能量关系分析。先依据每次开关后的导体连通关系找出守恒电荷，解出末态各节点电势，再分别计算初末储能和各电源的$\int U_s\dd Q_s$。没有机械运动时，放热等于源功减去场能增量。若孤立的两个电容同极性并联，末态电压$U_f=(C_1U_1+C_2U_2)/(C_1+C_2)$，代入两端储能相减可化为
+\begin{equation}
+ Q_{\rm heat}=\frac12\frac{C_1C_2}{C_1+C_2}(U_1-U_2)^2\ge0.
+\end{equation}
+平方形式给出符号检验：初始电压相等时不需要电荷重分布，耗散为零；电压不同则释放能量。反向连接时可给某个初始电压加负号，统一按节点电势处理，避免背诵多套互相矛盾的结论。
+
+使用这些能量式之前，还应区分过程的时间尺度。准静态搬动导体时，电荷分布可近似不断跟随新的静电平衡，机械功可由相邻平衡态比较；突然闭合开关时，过程中存在电流、磁场和可能的振荡。后者仍能比较最终静电储能，但必须等到暂态衰减，并把电阻热或其他能量去向计入。仅凭初末电容值，不能给出暂态电流的时间函数；这类函数需要下一部分的动力学电路方程。

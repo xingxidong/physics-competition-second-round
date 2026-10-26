@@ -1,0 +1,185 @@
+% 全书逐题复核补图；实际 caption 内绑定独立图锚点。
+\newcommand{\FullSevenBindNextFigure}[1]{\gdef\FullSevenPendingFigureLabel{#1}\xdef\FullSevenExpectedFigureNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullSevenOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullSevenOriginalCaption{#1\ifdefined\FullSevenPendingFigureLabel\ifnum\value{figure}=\FullSevenExpectedFigureNumber\relax\label{\FullSevenPendingFigureLabel}\fi\fi}}
+\newcommand{\FullSevenFig}[2]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\small,>=Latex]#1\end{tikzpicture}
+\bookcaption{#2}\end{minipage}\par\smallskip}
+\newcommand{\FullSevenTaperQ}{\FullSevenFig{
+\draw[very thick,DeepBlue](0,3.2)--(4,3.2);\draw[vector](0,3.2)--(-1.2,3.2)node[above]{$F$};\draw[vector](4,3.2)--(5.2,3.2)node[above]{$F$};
+\draw[<->](0,2.7)--(4,2.7)node[midway,above]{$L$};
+\draw[axis](-.3,0)--(4.6,0)node[right]{$x/L$};\draw[axis](0,0)--(0,2.3)node[above]{$S/S_0$};
+\draw[curve](0,1)--(4,2);\draw[guide](4,0)--(4,2)--(0,2);\node[below]at(0,0){$0$};\node[below]at(4,0){$1$};
+\node[left]at(0,1){$1$};\node[left]at(0,2){$2$};
+}{上方定义轴向加载，下面直接给出截面积函数，避免用外形宽度代替题给面积。}}
+\newcommand{\FullSevenPulseQ}{\FullSevenFig{
+\draw[axis](-3.4,0)--(3.6,0)node[right]{$x/b$};\draw[axis](0,-.1)--(0,1.4)node[above]{$y/a$};
+\draw[curve,domain=-3:3,samples=100]plot(\x,{exp(-(\x)^2)});\node[above right]at(0,1){$t=0$};
+\node at(0,-.7){初速度 $y_t(x,0)=0$};
+}{给定的是静止初始鼓包；它并未预先选择向哪一侧传播。}}
+\newcommand{\FullSevenInterfaceQ}{\FullSevenFig{
+\draw[line width=1pt,DeepBlue](-4,0)--(0,0);\draw[line width=2.5pt,DeepBlue](0,0)--(4,0);\node[point]at(0,0){};
+\node[below]at(0,0){无质量接头};\node[above]at(-2.2,.2){$\mu_1=0.040\,\mathrm{kg/m}$};\node[above]at(2.2,.2){$\mu_2=0.090\,\mathrm{kg/m}$};
+\draw[vector](-3.5,1.1)--(-1.7,1.1)node[midway,above]{入射 $A$};\node at(0,-1){两段张力均为 $100\,\mathrm N$};
+}{入射波由轻弦进入重弦，接头同时满足位移与横向力的连接条件。}}
+\newcommand{\FullSevenRodQ}{\FullSevenFig{
+\draw[ground](-3.5,-.8)--(-3.5,.8);\draw[fill=PaleBlue,thick](-3.5,-.3)rectangle(2.4,.3);
+\draw[fill=Blue!15,thick](2.4,-.6)rectangle(3.4,.6);\node at(2.9,0){$m$};\node at(-.5,0){$E,\rho,S$};
+\draw[<->](-3.5,-1)--(2.4,-1)node[midway,below]{$L$};
+\draw[axis](-3.5,1.2)--(3.7,1.2)node[right]{$x$};\node[above]at(-3.5,1.2){$0$};\node[above]at(2.4,1.2){$L$};
+}{左端位移固定，右端连接可沿棒轴运动的质量；右端并非固定端。}}
+\newcommand{\FullSevenPipeQ}{\FullSevenFig{
+\draw[curve](0,.45)--(5,.45) (0,-.45)--(5,-.45);\draw[ground](0,-.6)--(0,.6);
+\draw[<->](0,-1)--(5,-1)node[midway,below]{$L=0.850\,\mathrm m$};
+\node[above]at(0,.7){刚性闭口};\node[above]at(5,.7){理想开口};\node at(2.5,1.5){$c=343\,\mathrm{m/s}$};
+}{共振变量必须区分质点位移与声压；端点名称本身不替代各自的数学条件。}}
+\newcommand{\FullSevenEchoQ}{\FullSevenFig{
+\draw[fill=DeepBlue](-3.2,0)circle(.1);\node[below]at(-3.2,-.2){静止发射器兼接收器};\draw[ground](3,-.7)--(3,.7);
+\draw[vector](-1.8,.4)--(1.8,.4)node[midway,above]{$f_s=1000\,\mathrm{Hz}$};
+\draw[vector,TextGray](1.8,-.4)--(-1.8,-.4)node[midway,below]{回声};
+\draw[vector](3,1.1)--(4.4,1.1)node[above]{$V=17.0\,\mathrm{m/s}$};\node at(0,1.8){静止介质，声速 $c=340\,\mathrm{m/s}$};
+}{反射面沿入射方向远离，返回波的传播方向与反射面速度相反。}}
+\newcommand{\FullSevenRadialQ}{\FullSevenFig{
+\fill[PaleBlue,even odd rule](0,0)circle(2.2)(0,0)circle(2);\draw[curve](0,0)circle(2);\draw[curve](0,0)circle(2.2);
+\draw[fill=TextGray!25](0,0)circle(.25);\node[above right]at(.25,.25){波源区};
+\draw[->](0,0)--(-1.414,-1.414)node[midway,below right]{$r$};\draw[<->](2,0)--(2.2,0);\node[right]at(2.4,0){$\dd r$};
+\draw[vector](0,1.1)--(0,1.8);\node[left]at(-.2,1.35){向外};\node[align=left,right]at(3,1.2){张力系数 $\Sigma$\\面密度 $\mu_s$};
+}{在波源外取完整圆环微元；其内、外边界的周长不同，不能把它当成等宽直条。}}
+\newcommand{\FullSevenMaterialQ}{\FullSevenFig{
+\foreach \dx/\name in{-2.8/侧面自由,2.8/侧向受约束}{\begin{scope}[shift={(\dx,0)}]
+\draw[guide](-1.3,-.6)rectangle(1.3,.6);\node at(0,1.5){\name};
+\draw[vector](-2,0)--(-1.1,0);\draw[vector](2,0)--(1.1,0);\end{scope}}
+\draw[fill=PaleBlue,thick](-3.9,-.7)rectangle(-1.7,.7);\node at(-2.8,-1.2){$\sigma_y=\sigma_z=0$};
+\draw[fill=PaleBlue,thick](1.7,-.6)rectangle(3.9,.6);\draw[ground](1.4,.65)--(4.2,.65) (1.4,-.65)--(4.2,-.65);\node at(2.8,-1.2){$\varepsilon_y=\varepsilon_z=0$};
+}{同一材料在轴向受压时，侧面自由者允许横向膨胀，夹具约束者产生横向反力。}}
+\newcommand{\FullSevenModesQ}{\FullSevenFig{
+\foreach \dy/\name in{1.8/初位移,0/初速度}{\begin{scope}[shift={(0,\dy)}]\draw[axis](0,0)--(5.3,0)node[right]{$x/L$};\draw[ground](0,-.6)--(0,.6) (5,-.6)--(5,.6);\node[left]at(-.2,0){\name};\end{scope}}
+\draw[curve,domain=0:5,samples=100]plot(\x,{1.8+.6*sin(180*\x/5)});\node[above]at(2.5,2.5){$a\sin(\pi x/L)$};
+\draw[curve,domain=0:5,samples=100]plot(\x,{.6*sin(360*\x/5)});\node[below]at(2.5,-.7){$b\sin(2\pi x/L)$};
+}{两行采用各自的纵向单位；$a$ 是长度，$b$ 是速度，不能把两条初值曲线直接相加。}}
+\newcommand{\FullSevenChainQ}{\FullSevenFig{
+\foreach \p/\lab in{-2/{j-1},0/j,2/{j+1}}{\draw[fill=PaleBlue](\p,0)circle(.14);\node[below]at(\p,-.25){$\lab$};\draw[vector](\p,.7)--(\p+.8,.7)node[above]{$u_{\lab}$};}
+\draw[spring](-3.8,0)--(-2.2,0);\draw[spring](-1.8,0)--(-.2,0);\draw[spring](.2,0)--(1.8,0);\draw[spring](2.2,0)--(3.8,0);
+\draw[<->](0,-.9)--(2,-.9)node[midway,below]{$a$};\node at(0,1.7){所有质点质量 $m$，相邻弹簧劲度 $\kappa$};
+}{质点画在平衡位置，箭头只定义位移正向；弹簧增量伸长由相邻两个位移之差决定。}}
+\newcommand{\FullSevenFrequencyQ}{\FullSevenFig{
+\foreach \dy/\label in{1.4/接近,0/远离}{\begin{scope}[shift={(0,\dy)}]
+\node[point]at(-2.5,0){};\node[point]at(2.5,0){};\node[below]at(-2.5,-.1){声源 $f_s$};\node[below]at(2.5,-.1){固定观察者};\node[left]at(-3.2,0){\label};
+\draw[vector,TextGray](-1,.1)--(1,.1)node[midway,above]{$c$};\end{scope}}
+\draw[vector](-2.7,2.1)--(-1.7,2.1)node[above]{$u$};\draw[vector](-2.3,.7)--(-3.3,.7)node[above]{$u$};
+\node at(2.5,1.95){$f_+=600\,\mathrm{Hz}$};\node at(2.5,.55){$f_-=480\,\mathrm{Hz}$};
+}{两次声源速率及自身频率相同，向观察者传播的波都沿右方前进。}}
+\newcommand{\FullSevenPulseS}{\FullSevenFig{
+\begin{scope}[yshift=2.5cm]
+\draw[axis](-4,0)--(4.3,0)node[right]{$x/b$};\draw[curve,domain=-4:4,samples=180]plot(\x,{.5*exp(-(\x-2)^2)+.5*exp(-(\x+2)^2)});
+\draw[vector](-2,.8)--(-3,.8)node[above]{$c$};\draw[vector](2,.8)--(3,.8)node[above]{$c$};
+\node at(0,1.3){静止释放后，$ct=2b$；每包振幅约 $a/2$};\end{scope}
+\draw[axis](-3.2,0)--(3.3,0)node[right]{$x/b$};\draw[curve,domain=-3:3,samples=120]plot(\x,{2*\x*exp(-(\x)^2)});
+\node at(0,-1.2){仅有右行原幅波时，须另给 $w/(ac/b)=2(x/b)\e^{-x^2/b^2}$};
+}{上图为零初速度鼓包的演化，下图为另一种单向波初态的速度分布；两种初态的能量不同。}}
+\newcommand{\FullSevenInterfaceS}{\FullSevenFig{
+\draw[axis](-4.3,0)--(4.4,0)node[right]{$k_1x$};\draw[guide](0,-1.1)--(0,1.5);
+\draw[curve,domain=-4:0,samples=100]plot(\x,{.7*(cos(45-deg(\x))-.2*cos(45+deg(\x)))});
+\draw[curve,domain=0:4,samples=130]plot(\x,{.7*.8*cos(45-deg(1.5*\x))});
+\node[point]at(0,{.7*.8*cos(45)}){};
+\node at(-2,1.5){$B/A=-1/5$};\node at(2,1.5){$C/A=4/5$};
+\node at(-2,-1.2){$\mathcal R=0.04$};\node at(2,-1.2){$\mathcal T=0.96$};
+}{取共同时间相位 $\pi/4$ 的总弦形；右侧波长为左侧的 $2/3$，接点处位移及张力的横向分量连续。}}
+\newcommand{\FullSevenPipeS}{\FullSevenFig{
+\begin{scope}[yshift=1.8cm]
+\draw[axis](0,0)--(4.6,0)node[right]{$x/L$};\draw[axis](0,0)--(0,1.25)node[above]{$\xi/A$};
+\draw[curve,domain=0:4,samples=80]plot(\x,{sin(90*\x/4)});\node[point]at(0,0){};\node[right]at(4,1){位移波腹};\end{scope}
+\draw[axis](0,0)--(4.6,0)node[right]{$x/L$};\draw[axis](0,-1.3)--(0,.3)node[above]{$p'/(KAk_1)$};
+\draw[curve,domain=0:4,samples=80]plot(\x,{-cos(90*\x/4)});\node[left]at(0,-1){$-1$};\node[point]at(4,0){};
+\node[below]at(0,-1.5){闭口};\node[below]at(4,-1.5){开口，$x/L=1$};
+}{基模在同一时相的位移与声压；声压由位移空间导数取负得到，基频为 $100.88\,\mathrm{Hz}$。}}
+\newcommand{\FullSevenEchoS}{\FullSevenFig{
+\draw[guide](0,-.4)--(0,2.4);\draw[ground](0,1.2)--(0,1.9);\node[point]at(0,1.5){};
+\node[left]at(-.3,1.5){第一次发射，$t=0$};
+\draw[ground](.25,-.35)--(.25,.35);\node[point]at(.25,0){};\node[right]at(.6,0){第二次发射，$t=1/f_1$};
+\draw[thick](-5,-.3)--(-5,.3);\node[above]at(-5,.4){第一波前};
+\draw[vector](-3.5,0)--(-4.6,0)node[midway,above]{$c$};
+\draw[guide](.125,-.1)--(1.4,-.6);\node[right]at(1.4,-.6){反射面前进 $V/f_1$};
+\draw[<->](-5,-1)--(.25,-1)node[midway,below]{$\lambda_{\rm ret}=(c+V)/f_1$};
+\node at(-2.2,2.4){$f_1=950\,\mathrm{Hz},\qquad f_2=c/\lambda_{\rm ret}=904.76\,\mathrm{Hz}$};
+}{画第二次发射时的返回波前间距；两次发射之间旧波前向左、反射面向右，位移共同增大间距。}}
+\newcommand{\FullSevenRopeS}{\FullSevenFig{
+\foreach \dy/\lab in{2.4/{r/L_0},0/{T/(kL_0)}}{\begin{scope}[yshift=\dy cm]
+\draw[axis](0,0)--(3.6,0);\node[below]at(1.8,-.35){$X/L_0$};\draw[axis](0,0)--(0,1.9)node[above]{$\lab$};\node[below]at(3,0){$1$};\end{scope}}
+\draw[curve,domain=0:1,samples=80]plot({3*\x},{2.4+sin(deg(\x))/cos(deg(1))});
+\draw[curve,domain=0:1,samples=80]plot({3*\x},{cos(deg(\x))/cos(deg(1))-1});\node[point]at(3,0){};
+\node[align=left,right]at(4.2,2.8){示例取 $a=1$\\外端 $r'(L_0)=1$\\$r(L_0)=L$};
+\node[align=left,right]at(4.2,.7){张力向外递减\\外端 $T(L_0)=0$};
+}{同一材料坐标下的实际半径与张力；自由端没有张力，并不表示其半径或长度为零。}}
+\newcommand{\FullSevenPointS}{\FullSevenFig{
+\draw[axis](-3.5,0)--(3.6,0)node[right]{$kx$};\draw[guide](0,-1.1)--(0,1.4);
+\draw[curve,domain=-3.2:0,samples=100]plot(\x,{.4*(cos(deg(\x))+sin(deg(\x)))});
+\draw[curve,domain=0:3.2,samples=100]plot(\x,{.4*(cos(deg(\x))-sin(deg(\x)))});
+\draw[fill=Blue!20](0,.4)circle(.12);\node[above right]at(.1,.55){$m$};
+\draw[vector](0,.4)--(0,-.95)node[right]{$T[y_x(0^+)-y_x(0^-)]=my_{tt}$};
+\node at(-1.7,1.25){左斜率为正};\node at(1.7,1.25){右斜率为负};
+}{取 $\alpha=1$、$\omega t=0$ 的同一快照；位移连续，斜率跃变使质量获得向下加速度，箭头只画横向合力。}}
+\newcommand{\FullSevenSonometerS}{\FullSevenFig{
+\foreach \n in{1,2,3}{\pgfmathsetmacro{\yy}{-1.4*(\n-1)}
+\begin{scope}[shift={(-4,\yy)}]
+\draw[ground](0,-.45)--(0,.45) (3.2,-.45)--(3.2,.45);\draw[guide](0,0)--(3.2,0);
+\draw[curve,domain=0:3.2,samples=100]plot(\x,{.45*sin(\n*180*\x/3.2)});\node[left]at(-.2,0){$n=\n$};\end{scope}
+\begin{scope}[shift={(1.2,\yy)}]
+\draw[guide](0,0)--(3.2,0);\draw[ground](3.2,-.45)--(3.2,.45);
+\draw[curve,domain=0:3.2,samples=100]plot(\x,{.45*cos((2*\n-1)*90*\x/3.2)});\node[left]at(-.2,0){$n=\n$};\end{scope}}
+\node at(-2.4,1){小位移驱动：近似两端波节};\node at(2.8,1){低阻抗：左波腹、右波节};
+}{每行的波腹数同为 $n$；边界不同使允许波数分别为 $n\pi/l$ 和 $(2n-1)\pi/(2l)$，配重谱随之改变。}}
+\newcommand{\FullSevenDoorS}{\FullSevenFig{
+\draw[axis](0,0)--(4.9,0)node[right]{$t/\Delta t$};\draw[axis](0,0)--(0,1.7)node[above]{$\varphi/\varphi_c$};
+\foreach \j in{0,1,2}{\draw[curve]({1.5*\j},0)--({1.5*(\j+1)},1.3);\draw[dashed,orange!80!black]({1.5*(\j+1)},1.3)--({1.5*(\j+1)},0);}
+\draw[guide](0,1.3)--(4.5,1.3);\node[left]at(0,1.3){$1$};\foreach \j in{1,2,3}{\node[below]at({1.5*\j},0){$\j$};}
+\begin{scope}[shift={(7.5,0)}]
+\draw(0,0)circle(1.6);\fill[PaleBlue,even odd rule](0,0)circle(1.2)(0,0)circle(1.05);\draw(0,0)circle(1.2);\draw(0,0)circle(1.05);
+\draw[component](0,0)--(1.1,0)node[midway,above]{$r$};\draw[vector](1.1,0)--(1.1,-.9)node[right]{$\mu p\,\dd S$};
+\draw[->](.7,0)arc(0:80:.7);\node[above]at(.7,.7){$\omega$};\node at(0,-2){$\dd S=2\pi r\,\dd r$};\end{scope}
+}{粘着阶段扭角匀速积累，阈值后按题设瞬时重置；右图圆环的摩擦力还须乘力臂 $r$ 才成为力矩。}}
+\newcommand{\FullSevenMaterialS}{\FullSevenFig{
+\draw[axis](0,0)--(3.7,0)node[right]{$\varepsilon_x/\varepsilon_0$};\draw[axis](0,0)--(0,2.6)node[above]{$\sigma_x/(50\varepsilon_0\,\mathrm{GPa})$};
+\draw[curve](0,0)--(3,1.542858);\draw[curve,TextGray](0,0)--(3,2);\node[below]at(3,0){$1$};
+\node[align=left,right]at(3.9,2.2){侧向约束：$100\,\mathrm{GPa}$\\$c_P=6324.6\,\mathrm{m/s}$};
+\node[align=left,right]at(3.9,1){侧面自由：$77.1429\,\mathrm{GPa}$\\$c_{\rm rod}=5554.9\,\mathrm{m/s}$};
+}{用小正参考应变 $\varepsilon_0$ 归一，比较同一轴向应变下的正应力；直线斜率不同源于侧向约束，也可向受压一侧延拓。}}
+\newcommand{\FullSevenReflectionS}{\FullSevenFig{
+\draw[axis](0,0)--(3.7,0)node[right]{$\omega/\omega_0$};\draw[axis](0,-1.2)--(0,1.4)node[above]{$\arg r/\pi$};
+\draw[curve,domain=.02:3.3,samples=180]plot(\x,{2*atan((1-\x*\x)/\x)/180});
+\draw[guide](0,1)--(3.3,1);\node[left]at(0,1){$1$};\node[left]at(0,-1){$-1$};\node[point]at(1,0){};\node[below]at(1,0){$1$};
+\node[align=left,right]at(4.2,1.3){图取 $Z/(m\omega_0)=1$\\$\omega_0=\sqrt{\kappa/m}$\\所有频率均有 $|r|^2=1$};
+}{反射率为一仍允许反射相位变化；在端点动态刚度为零处 $r=+1$，端位移为入射振幅两倍。}}
+\newcommand{\FullSevenModesS}{\FullSevenFig{
+\draw[axis](0,0)--(7,0)node[right]{$\tau=\omega_1t$};\draw[axis](0,-1.3)--(0,1.4);
+\draw[curve,domain=0:6.283185,samples=180]plot(\x,{cos(deg(\x))});\draw[curve,TextGray,dashed,domain=0:6.283185,samples=200]plot(\x,{sin(deg(2*\x))});
+\foreach \j in{0,1,2,3,4}{\node[point]at({\j*pi/2},0){};}
+\node[below]at(1.570796,0){$\pi/2$};\node[below]at(3.141593,0){$\pi$};\node[below]at(6.283185,0){$2\pi$};
+\node[align=left,right]at(7.4,.6){实线 $q_1/a=\cos\tau$\\虚线 $q_2/(b/\omega_2)=\sin2\tau$\\图示 $a,b\ne0$};
+}{两振型采用题设的有符号位移系数归一；黑点标出第二模式位移为零的时刻，其速度一般仍不为零。}}
+\newcommand{\FullSevenTubeS}{\FullSevenFig{
+\draw[vector](-3.6,2)--(-2.4,2);\node[above]at(-3,2.3){$p_i/p_i=1$};
+\draw[vector](.6,2)--(-.6,2);\node[above]at(0,2.3){$p_r/p_i=-0.6$};
+\draw[vector](2.6,2)--(3.8,2);\node[above]at(3.2,2.3){$p_t/p_i=0.4$};
+\node at(0,1.3){上方箭头表示波传播方向};
+\draw[vector](0,0)--(2.5,0)node[midway,above]{$Q_i$};\draw[vector](2.5,0)--(4,0)node[midway,above]{$Q_r=0.6Q_i$};
+\draw[vector,TextGray](0,-.7)--(4,-.7)node[midway,below]{$Q_t=1.6Q_i$};\node[align=left,left]at(-.5,-.2){有向流率振幅\\向右为正};
+\node at(1,-1.7){$\mathcal R=0.36,\qquad\mathcal T=0.64$};
+}{反射声压变号，使有向流率系数为正；流率振幅首尾相加满足连续条件，能流仍沿反射波向左。}}
+\newcommand{\FullSevenChainS}{\FullSevenFig{
+\begin{scope}[x=1.8cm,y=1cm]
+\draw[axis](0,0)--(3.5,0)node[right]{$ka$};\draw[axis](0,0)--(0,2.4)node[above]{$\omega/\sqrt{\kappa/m}$};
+\draw[curve,domain=0:pi,samples=100]plot(\x,{2*sin(deg(\x/2))});
+\draw[component](0,0)--({pi/2},{sqrt(2)});\draw[TextGray,domain=.5:2.7]plot(\x,{sqrt(2)+(\x-pi/2)/sqrt(2)});
+\draw[guide]({pi/2},0)--({pi/2},{sqrt(2)});\node[point]at({pi/2},{sqrt(2)}){};\node[below]at({pi/2},0){$\pi/2$};\node[below]at(pi,0){$\pi$};
+\end{scope}
+\node[align=left,right]at(6.7,1.4){$\lambda=4a$\\割线：$v_p/(a\sqrt{\kappa/m})=2\sqrt2/\pi$\\切线：$v_g/(a\sqrt{\kappa/m})=1/\sqrt2$};
+}{在题给波长处分别作原点连线与曲线切线；二者的斜率从同一个色散关系计算。}}
+\newcommand{\FullSevenFrequencyS}{\FullSevenFig{
+\draw[axis](-3,0)--(3.5,0)node[right]{$1/f$};
+\foreach \p in{-2,0,2}{\draw(\p,-.1)--(\p,.1);}
+\node[below]at(-2,-.2){$1/600$};\node[below]at(0,-.2){$1/f_s$};\node[below]at(2,-.2){$1/480$};
+\draw[<->](-2,.7)--(0,.7)node[midway,above]{$u/(cf_s)$};\draw[<->](0,.7)--(2,.7)node[midway,above]{$u/(cf_s)$};
+\node at(0,-1){$f_s=533.333\,\mathrm{Hz},\qquad u/c=1/9$};
+}{两观测频率的倒数关于 $1/f_s$ 等距，因而自身频率由调和平均给出。}
+}

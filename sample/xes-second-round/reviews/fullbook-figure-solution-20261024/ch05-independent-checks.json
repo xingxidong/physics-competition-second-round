@@ -1,0 +1,331 @@
+{
+  "status": "passed",
+  "checks": 81,
+  "failed": [],
+  "results": [
+    {
+      "name": "all eleven original questions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch05:pr:001 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch05:pr:002 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch05:pr:003 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch05:pr:004 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch05:pr:005 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch05:pr:006 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch05:ex:001 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch05:ex:002 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch05:ex:003 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch05:ex:004 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch05:ex:005 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "lecture all labels bind unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "lecture references resolve",
+      "passed": true
+    },
+    {
+      "name": "training all labels bind unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "training references resolve",
+      "passed": true
+    },
+    {
+      "name": "tangential launch 0.6 energy and momentum",
+      "passed": true
+    },
+    {
+      "name": "tangential launch 0.6 Runge Lenz vector",
+      "passed": true
+    },
+    {
+      "name": "tangential launch 1 energy and momentum",
+      "passed": true
+    },
+    {
+      "name": "tangential launch 1 Runge Lenz vector",
+      "passed": true
+    },
+    {
+      "name": "tangential launch 1.22474 energy and momentum",
+      "passed": true
+    },
+    {
+      "name": "tangential launch 1.22474 Runge Lenz vector",
+      "passed": true
+    },
+    {
+      "name": "tangential launch 1.41421 energy and momentum",
+      "passed": true
+    },
+    {
+      "name": "tangential launch 1.41421 Runge Lenz vector",
+      "passed": true
+    },
+    {
+      "name": "tangential launch 1.7 energy and momentum",
+      "passed": true
+    },
+    {
+      "name": "tangential launch 1.7 Runge Lenz vector",
+      "passed": true
+    },
+    {
+      "name": "Hooke orbit energy and angular momentum",
+      "passed": true
+    },
+    {
+      "name": "Hooke radius repeats after half revolution",
+      "passed": true
+    },
+    {
+      "name": "radial fall time to 0.01",
+      "passed": true
+    },
+    {
+      "name": "radial fall time to 0.2",
+      "passed": true
+    },
+    {
+      "name": "radial fall time to 0.9",
+      "passed": true
+    },
+    {
+      "name": "radial fall time to 0.999",
+      "passed": true
+    },
+    {
+      "name": "radial fall centre time",
+      "passed": true
+    },
+    {
+      "name": "transfer R2=1.01 same ellipse invariants",
+      "passed": true
+    },
+    {
+      "name": "transfer R2=1.01 both impulses prograde",
+      "passed": true
+    },
+    {
+      "name": "transfer R2=2 same ellipse invariants",
+      "passed": true
+    },
+    {
+      "name": "transfer R2=2 both impulses prograde",
+      "passed": true
+    },
+    {
+      "name": "transfer R2=20 same ellipse invariants",
+      "passed": true
+    },
+    {
+      "name": "transfer R2=20 both impulses prograde",
+      "passed": true
+    },
+    {
+      "name": "Halley rounded radius and speed",
+      "passed": true
+    },
+    {
+      "name": "Halley angle reference and quadrant",
+      "passed": true
+    },
+    {
+      "name": "Halley velocity triangle actual scale",
+      "passed": true
+    },
+    {
+      "name": "mass loss 0 eccentricity",
+      "passed": true
+    },
+    {
+      "name": "mass loss 0 bound threshold",
+      "passed": true
+    },
+    {
+      "name": "mass loss 0 explosion remains pericentre",
+      "passed": true
+    },
+    {
+      "name": "mass loss 0.3 eccentricity",
+      "passed": true
+    },
+    {
+      "name": "mass loss 0.3 bound threshold",
+      "passed": true
+    },
+    {
+      "name": "mass loss 0.3 explosion remains pericentre",
+      "passed": true
+    },
+    {
+      "name": "mass loss 1.4 eccentricity",
+      "passed": true
+    },
+    {
+      "name": "mass loss 1.4 bound threshold",
+      "passed": true
+    },
+    {
+      "name": "mass loss 1.4 explosion remains pericentre",
+      "passed": true
+    },
+    {
+      "name": "mass loss 1.5 eccentricity",
+      "passed": true
+    },
+    {
+      "name": "mass loss 1.5 bound threshold",
+      "passed": true
+    },
+    {
+      "name": "mass loss 1.8 eccentricity",
+      "passed": true
+    },
+    {
+      "name": "mass loss 1.8 bound threshold",
+      "passed": true
+    },
+    {
+      "name": "cross section Jacobian chi 0.2",
+      "passed": true
+    },
+    {
+      "name": "cross section Jacobian chi 0.7",
+      "passed": true
+    },
+    {
+      "name": "cross section Jacobian chi 2.4",
+      "passed": true
+    },
+    {
+      "name": "exact longitudinal momentum integral ag=0.0001",
+      "passed": true
+    },
+    {
+      "name": "exact longitudinal momentum integral ag=0.05",
+      "passed": true
+    },
+    {
+      "name": "exact longitudinal momentum integral ag=2",
+      "passed": true
+    },
+    {
+      "name": "small angle integral logarithmic limit",
+      "passed": true
+    },
+    {
+      "name": "perturbed circular radial frequency from full trajectory",
+      "passed": true
+    },
+    {
+      "name": "precession first order coefficient",
+      "passed": true
+    },
+    {
+      "name": "weak drag orbit average energy",
+      "passed": true
+    },
+    {
+      "name": "weak drag exact angular momentum decay",
+      "passed": true
+    },
+    {
+      "name": "weak drag eccentricity has no secular first order change",
+      "passed": true
+    },
+    {
+      "name": "figCentralStates actual coordinate array 0",
+      "passed": true
+    },
+    {
+      "name": "figGravityScattering actual coordinate array 0",
+      "passed": true
+    },
+    {
+      "name": "figHalleyOrbit actual coordinate array 0",
+      "passed": true
+    },
+    {
+      "name": "figLRLGeometry actual coordinate array 0",
+      "passed": true
+    },
+    {
+      "name": "figApsidalAdvance actual coordinate array 0",
+      "passed": true
+    },
+    {
+      "name": "figApsidalAdvance actual coordinate array 1",
+      "passed": true
+    },
+    {
+      "name": "figDampedOrbit actual coordinate array 0",
+      "passed": true
+    },
+    {
+      "name": "figDampedOrbit actual coordinate array 1",
+      "passed": true
+    },
+    {
+      "name": "figDampedOrbit actual coordinate array 2",
+      "passed": true
+    },
+    {
+      "name": "power-law effective potential points 0",
+      "passed": true
+    },
+    {
+      "name": "power-law effective potential points 1",
+      "passed": true
+    },
+    {
+      "name": "power-law effective potential points 2",
+      "passed": true
+    },
+    {
+      "name": "grazing hyperbola all coordinates",
+      "passed": true
+    },
+    {
+      "name": "grazing endpoint is surface tangent",
+      "passed": true
+    }
+  ]
+}

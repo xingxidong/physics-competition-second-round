@@ -1,0 +1,39 @@
+\Espace{12\baselineskip}
+\begin{practicebox}{B｜热取向极化与朗之万函数}
+独立永久偶极子大小$p$，数密度$n$，在恒温$T$外场中可自由转动。
+忽略局域场，求极化强度及弱场极化率$\alpha_{\rm mol}$、$\chi_e$。
+\Efig{p06q}{
+\draw[->](0,-.5)--(0,1.8)node[above]{$E$};
+\draw[->,DeepBlue,thick](0,0)--(1.1,1.1)node[right]{$p$};
+\draw(0,.7)arc(90:45:.7); \node at(.4,.8){$\theta$};
+\node[right]at(2.2,.6){热运动与取向能$-pE\cos\theta$竞争};
+}{角度概率含球面面积元，不能给每个极角同样权重。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+令$\xi=pE/(k_BT)$。图\ref{h4:fig:p06q}中角配分函数
+$Z_\Omega=2\pi\int_0^\pi e^{\xi\cos\theta}\sin\theta\dd\theta
+=4\pi\sinh\xi/\xi$。
+归一化概率密度为$e^{\xi\cos\theta}/Z_\Omega$。
+因$\partial_\xi Z_\Omega=\int\cos\theta e^{\xi\cos\theta}\,\dd\Omega$，
+平均值是该导数除以$Z_\Omega$，于是
+$\langle\cos\theta\rangle=\partial_\xi\log Z_\Omega
+=\coth\xi-1/\xi\equiv L(\xi)$，
+$P=np L(\xi)\hat E$。
+这是非线性全场结果，$\xi=0$按连续极限取零。
+\Efig{p06s}{
+\begin{axis}[width=8cm,height=4cm,xmin=0,xmax=3.5,ymin=0,ymax=1.05,
+xlabel={$\xi=pE/(k_BT)$},ylabel={$P/(np)$},samples=70,domain=.03:3.5]
+\addplot[DeepBlue,thick]{(exp(2*x)+1)/(exp(2*x)-1)-1/x};
+\addplot[TextGray,dashed,domain=0:3.5]{1};
+\end{axis}
+}{解图：强场极化趋于饱和值，弱场区才可使用常数极化率。}
+图\ref{h4:fig:p06s}的小$\xi$展开为
+$L(\xi)=\xi/3-\xi^3/45+\cdots$，故
+$\alpha_{\rm mol}=p^2/(3k_BT)$、
+$\chi_e=np^2/(3\epsilon_0k_BT)$。
+$1/3$来自三维取向统计，不能遗漏$\sin\theta$后仍期待相同结果。
+强场$L\to1$给$P\to np$，所以将弱场公式无限外推会错误地超过饱和极化。
+\end{solution}
+\fi
+

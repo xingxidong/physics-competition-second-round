@@ -1,0 +1,299 @@
+\section{训练题详解}
+\label{r2ch11:solutions}
+\subsection*{练\ref{r2ch11:pr:01}}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:pr:01}
+\FullElevenOxideS
+结合题设图~\ref{full:c11:q:pr:01}与解答图~\ref{full:c11:s:pr:01}，题图逐个标出两个铝原子与三个氧原子，解答图按五个原子实的振动计热容；低温时变化的是各模式的热占据，化学计量数本身不变。
+
+
+每化学式单位有2个铝原子和3个氧原子，共5个原子实，故 $\nu_a=5\times0.20=1.00\,\mathrm{mol}$。每个原子的三个动能平方项与三个势能平方项合计给 $3k_BT$，样品的温度增量因而满足
+\[
+\Delta U=3\nu_aR\Delta T,\qquad C_V=3\nu_aR=24.943\,\mathrm{J/K}.
+\]
+忽略热膨胀和机械功时，输入热量等于内能增加，$Q=C_V\times40\,\mathrm K=997.7\,\mathrm J$。若温度远小于特征振动温度，大部分高频模式的能级间隔远大于 $k_BT$，热占据减少，不能用经典能均分。三维声学模式使晶格热容在低温按 $T^3$ 降低；若反而把常数 $C_V$ 延伸至零度，熵积分 $\int C_V\dd T/T$ 将呈对数发散，这也暴露了外推失效。
+
+
+\end{solution}
+
+\subsection*{练\ref{r2ch11:pr:02}}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:pr:02}
+\FullElevenRulerS
+结合题设图~\ref{full:c11:q:pr:02}与解答图~\ref{full:c11:s:pr:02}，题图的两行刻度对应同一把钢尺的不同温度，解答图把读到的格数乘以升温后的格长；修正的是尺的单位长度，物体自身的热膨胀仍需额外物性条件。
+
+
+一段初始为 $1\,\mathrm{cm}$ 的尺刻度，升温后实际间距为 $[1+\alpha(50-20)]\,\mathrm{cm}$。读数代表刻度段数，因而物体实际长度
+\[
+ L=100.000(1+12\times10^{-6}\times30)=100.036\,\mathrm{cm}.
+\]
+尺变长后同样的实际长度占较少刻度，读数偏小，方向与结果一致。题目没有给物体的热膨胀系数和初始温度，不能倒推出物体升温前的长度；钢尺的系数只修正尺自身。
+
+
+\end{solution}
+
+\subsection*{练\ref{r2ch11:pr:03}}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:pr:03}
+\FullElevenParallelS
+结合题设图~\ref{full:c11:q:pr:03}与解答图~\ref{full:c11:s:pr:03}，题图允许端板轴向平移并约束其保持平行，解答图把同一端板施于两杆的相反轴向力画出；共同应变与总轴力为零必须同时满足。
+
+
+导向约束保持端板平行，使两杆总应变同为 $\varepsilon$，但自由热应变不同。每杆 $s_i=E_i(\varepsilon-\alpha_i\Delta T)$。导向只约束转动而不提供轴向力，且两杆截面相同，$s_1+s_2=0$，所以
+\[
+ \varepsilon=\frac{E_1\alpha_1+E_2\alpha_2}{E_1+E_2}\Delta T
+ =7.333\times10^{-4}.
+\]
+消元的原式为 $E_1\varepsilon-E_1\alpha_1\Delta T+E_2\varepsilon-E_2\alpha_2\Delta T=0$，将共同应变移到一侧就得到上述加权平均。两杆的自由热应变分别为 $6.00\times10^{-4}$ 与 $1.00\times10^{-3}$，所以
+\[
+s_1=200\times10^9(7.333\times10^{-4}-6.00\times10^{-4})\simeq+26.67\,\mathrm{MPa},
+\]
+\[
+s_2=100\times10^9(7.333\times10^{-4}-1.00\times10^{-3})\simeq-26.67\,\mathrm{MPa}.
+\]
+杆2本想伸得更长，被端板压缩；杆1被它拉长，因而两者实际长度都增加，而内力相反。与串联固定端问题相比，这里用同伸长和总力为零；若错写成两杆各自固定，便得不到整体平衡。
+
+
+\end{solution}
+
+\subsection*{练\ref{r2ch11:pr:04}}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:pr:04}
+\FullElevenGapS
+结合题设图~\ref{full:c11:q:pr:04}与解答图~\ref{full:c11:s:pr:04}，题图的间隙容纳最初的自由伸长，解答图的应力在接触前保持零；闭合间隙后，额外热应变才由弹性压缩抵消。
+
+
+接触前无轴向力，自由伸长 $\alpha L\Delta T$。令其等于间隙 $g_0$，得 $\Delta T_c=g_0/(\alpha L)=25.0\,\mathrm K$。接触后杆的总伸长锁定为 $g_0$，兼容式为 $g_0/L=s/E+\alpha\Delta T$。最终
+\[
+ s=E(g_0/L-\alpha\times100)=-180\,\mathrm{MPa}.
+\]
+也可从接触后的额外温升 $75\,\mathrm K$ 得 $s=-E\alpha\times75$。不能把全部100开尔文都算成压缩温升，因为前25开尔文只用于关闭间隙。若算出的应力超过屈服或失稳阈值，则线弹性答案仅是形式结果；本题明确保持该模型。
+
+
+\end{solution}
+
+\subsection*{练\ref{r2ch11:pr:05}}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:pr:05}
+结合题设图~\ref{full:c11:q:pr:05}与解答图~\ref{full:c11:s:pr:05}，题图给出晶体的两个主方向，解答图只将两方向的长度增量以相同倍率放大；圆孔边界也随材料映射，真实半轴由各自主膨胀系数决定。
+
+
+自由均匀热应变对材料点作映射 $x'=(1+\alpha_x\Delta T)x$、$y'=(1+\alpha_y\Delta T)y$。孔边同样随周围材料映射，圆变为椭圆，两个半轴为 $a_x=1.001\,\mathrm{cm}$、$a_y=1.002\,\mathrm{cm}$。面积比为 $a_xa_y/a_0^2=1.001\times1.002=1.003002$，增加 $0.3002\%$。只保留温差的一阶项则为 $0.3000\%$。图形变化来自自由膨胀的仿射映射，不是额外施加的孔内压强；若孔边有约束，才需重新解热应力场。
+
+\rTwoElevenEllipse
+
+
+\end{solution}
+
+\subsection*{练\ref{r2ch11:pr:06}}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:pr:06}
+\FullElevenSplitS
+结合题设图~\ref{full:c11:q:pr:06}与解答图~\ref{full:c11:s:pr:06}，两图的大滴与八个小滴具有相同总体积；半径缩至一半使每滴面积变为四分之一，乘上八滴后才得到总面积增加。
+
+
+体积守恒给 $8r^3=R^3$，故 $r=R/2=0.500\,\mathrm{mm}$。原面积 $A_0=4\pi R^2$，新面积 $A_f=8\times4\pi(R/2)^2=2A_0$，最小恒温机械输入功
+\[
+ W_{\rm in}=\sigma(A_f-A_0)=4\pi\sigma R^2=9.048\times10^{-7}\,\mathrm J.
+\]
+单位 $\mathrm{N/m}\times\mathrm{m^2}$ 为焦耳。由于缺少 $\sigma'(T)$，这里只能确定机械功，不能额外宣称它就是表面内能增量或全部吸热。
+
+
+\end{solution}
+
+\subsection*{练\ref{r2ch11:pr:07}}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:pr:07}
+\FullElevenTwoBubbleS
+结合题设图~\ref{full:c11:q:pr:07}与解答图~\ref{full:c11:s:pr:07}，题图先给阀门开启前的两个半径，解答图在相同外压下比较薄膜压差；小泡失气会使半径差进一步扩大，因而等半径状态受到正反馈扰动。
+
+
+两面薄膜给出 $p_i=p_0+4\sigma/R_i$。两泡附加压强分别为100和50帕，故 $p_1-p_2=50\,\mathrm{Pa}$，气体从小泡向大泡流动。这个方向使小泡半径进一步减小、压强进一步升高，而大泡半径增大、压强降低，差异继续扩大。对等半径状态，微小扰动形成同样的正反馈，故该表面张力模型下不稳定。外压相同不等于泡内压强相同；壁的弹性、可变张力或额外约束可能改变稳定性，但不在本题条件中。
+
+
+\end{solution}
+
+\subsection*{练\ref{r2ch11:pr:08}}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:pr:08}
+\FullElevenRingPullS
+结合题设图~\ref{full:c11:q:pr:08}与解答图~\ref{full:c11:s:pr:08}，两图从略倾斜的上方分开显示环的内缘、外缘；两条接触线各贡献一个周长的向下张力，合计后才与扣除环重的附加拉力平衡。
+
+
+环的内缘和外缘各有一条接触线。若分别记为 $r_i,r_o$，两条线长为 $2\pi r_i$ 与 $2\pi r_o$；细环极限下 $r_i\simeq r_o\simeq r$。在题设竖直投影为一的状态，两条线都向下拉环，故扣除环重后的平衡式为
+\[
+F-\sigma(2\pi r_i+2\pi r_o)=0,\qquad
+F\simeq4\pi r\sigma=9.048\times10^{-3}\,\mathrm N.
+\]
+此处的两倍来自两条接触线，不是任意液面都必有两面。实际拉环法还需要液体重量、浮力、接触角和曲面形状的修正；题设已经明确扣除这些项，不能把该理想数值当成通用仪器校准式。
+
+
+\end{solution}
+
+\subsection*{练\ref{r2ch11:pr:09}}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:pr:09}
+\FullElevenSignedS
+结合题设图~\ref{full:c11:q:pr:09}与解答图~\ref{full:c11:s:pr:09}，两图把柱面的直母线方向与鞍面的两个正交弯曲方向区分；压差使用带符号的曲率和，零和并不要求每一个曲率为零。
+
+
+杨—拉普拉斯式按有符号曲率求和。柱面一个主曲率为 $10^3\,\mathrm{m^{-1}}$，另一个为零，$\Delta p=50.0\,\mathrm{Pa}$。鞍面两个曲率为 $+500$ 和 $-500\,\mathrm{m^{-1}}$，总和为零，$\Delta p=0$。零压差要求平均曲率为零，不要求每个方向的曲率都为零；两方向一上一下弯曲便可互相抵消。
+
+
+\end{solution}
+
+\subsection*{练\ref{r2ch11:pr:10}}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:pr:10}
+结合题设图~\ref{full:c11:q:pr:10}与解答图~\ref{full:c11:s:pr:10}，题图与解答局部图都从液体内部量角，三种界面沿各自方向施力；求角度用水平分量平衡，求黏附功则改按单位面积界面的替换计算。
+
+
+在图~\ref{r2ch11:fig:young-work-solution} 中从液体内部量接触角。沿固体表面取向右为正，接触线的水平平衡为 $\sigma_{sl}+\sigma\cos\theta-\sigma_{sg}=0$，所以 $\cos\theta=(\sigma_{sg}-\sigma_{sl})/\sigma=0.5$，得 $\theta=60^\circ$。
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\footnotesize]
+\fill[RuleGray](-2.5,-.3)rectangle(4,0);\fill[PaleBlue](0,0)..controls(1,1.73)and(2.5,2)..(4,1.4)--(4,0)--cycle;
+\draw[thick](-2.5,0)--(4,0);\draw[DeepBlue](0,0)..controls(1,1.73)and(2.5,2)..(4,1.4);
+\fill(0,0)circle(2pt);\draw[vector](0,0)--(-1.7,0)node[above]{$\sigma_{sg}$};
+\draw[vector](0,0)--(1.7,0)node[below]{$\sigma_{sl}$};
+\draw[vector](0,0)--(60:1.8)node[above left]{$\sigma$};\draw(.65,0)arc(0:60:.65)node[midway,right]{$\theta$};
+\node at(3,.55){液};\node at(-1,1.3){气};\node at(2,-.6){固};
+\end{tikzpicture}
+\bookcaption{练11.10的接触线局部图：表面张力的水平分量给Young关系，分离界面则计算黏附功。\ifcsname FullElevenLegacyr2ch11:fig:young-work-solution\endcsname\else\label{r2ch11:fig:young-work-solution}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:young-work-solution\endcsname{1}\fi}\end{minipage}\end{center}
+再设单位面积的固液界面被可逆分离成固气和液气界面。自由能变化为 $W_{\rm ad}=\sigma_{sg}+\sigma-\sigma_{sl}=\sigma(1+\cos\theta)=0.108\,\mathrm{J\,m^{-2}}$。反之，液体在干燥固面上铺展单位面积时，自由能变化为 $\Delta F=\sigma_{sl}+\sigma-\sigma_{sg}=-S$，故 $S=\sigma_{sg}-\sigma_{sl}-\sigma=-0.036\,\mathrm{N\,m^{-1}}<0$。铺展会增加自由能，所以形成有限接触角；液体属于浸润，但不属于完全铺展。“浸润”和“完全浸润”应分开使用。
+
+
+\end{solution}
+
+\subsection*{练\ref{r2ch11:pr:11}}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:pr:11}
+结合题设图~\ref{full:c11:q:pr:11}与解答图~\ref{full:c11:s:pr:11}，两图以板间距 $d$ 和板宽 $w$ 定义液柱，弯月面沿板宽的曲率为零；上拉来自两条板边接触线，重力来自截面 $dw$，所以不能引入圆管截面。
+
+
+完全浸润时，弯月面在垂直板面的截面上与两壁相切，半径为 $d/2$；沿板宽方向曲率近似为零。因此液面下方压强为 $p_a-2\sigma/d$，向下走竖直高度 $h$ 到大液槽参考液面，压强应恢复为 $p_a$，所以
+\[
+p_a-\frac{2\sigma}d+\rho gh=p_a,\qquad
+h=\frac{2\times.072}{1000\times9.8\times.00080}=1.837\,\mathrm{cm}.
+\]
+再截取任意板宽 $w$ 的液柱。两板接触线各长 $w$，总上拉力为 $2\sigma w$，重力为 $\rho gdwh$。平衡给 $2\sigma w-\rho gdwh=0$，约去 $w$ 得同一高度。两种方法都忽略弯月面小液量。不能用圆管的面积 $\pi r^2$ 计算这段液柱，虽然最终公式在用 $d$ 代替 $r$ 后恰好形式相似。
+
+\rTwoElevenPlates
+
+
+\end{solution}
+
+\subsection*{练\ref{r2ch11:pr:12}}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:pr:12}
+\FullElevenBridgeS
+结合题设图~\ref{full:c11:q:pr:12}与解答图~\ref{full:c11:s:pr:12}，两图的切向箭头都具有0.80的竖直投影，解答图另把上板所受压差作用画出；接触线张力与接触圆盘压力属于不同边界贡献，方向相同后相加。
+
+
+接触线长度 $2\pi a$，张力的竖直分量 $F_s=0.80\times2\pi a\sigma=7.238\times10^{-4}\,\mathrm N$。液内压力比外界低，板的外侧压力形成向内的净作用，$F_p=-\Delta p\pi a^2=6.283\times10^{-3}\,\mathrm N$。两项方向均为吸引，总力 $F=7.007\times10^{-3}\,\mathrm N$。压力项的符号来自 $\Delta p=p_l-p_e$，若把负号遗漏会错成排斥；若只算接触线会少算本题的主要贡献。图\ref{r2ch11:fig:bridge}所示一般曲线只用于标识边界，具体投影取本题给定的0.80。
+
+
+\end{solution}
+
+\subsection*{练\ref{r2ch11:pr:13}}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:pr:13}
+\FullElevenWashburnS
+结合题设图~\ref{full:c11:q:pr:13}与解答图~\ref{full:c11:s:pr:13}，题图沿管轴定义增长的液柱长，解答图改画同一长度的平方；恒毛细压差与随液柱长增加的阻力相平衡，给出直线斜率而非匀速前进。
+
+
+完全浸润的毛细压差为 $\Delta p=2\sigma/r$，随液柱增长，黏性阻力与 $x$ 成正比。体积流量又等于 $Q_v=\pi r^2\dot x$，故
+\[
+ \dot x=\frac{r^2}{8\eta x}\frac{2\sigma}{r}
+ =\frac{r\sigma}{4\eta x}.
+\]
+乘以 $2x$ 后积分，得到 $x^2-x_0^2=r\sigma(t-t_0)/(2\eta)$。在忽略初始瞬态、把有效起点近似取零时，$x=\sqrt{r\sigma t/(2\eta)}$，到 $0.040\,\mathrm m$ 所需 $t=2\eta x^2/(r\sigma)=1.067\,\mathrm s$。形式上的 $\dot x\propto1/x$ 在起点发散，是忽略惯性的信号，不是实际液面有无限速度；该关系用于进入黏性主导阶段以后。
+
+
+\end{solution}
+
+\subsection*{练\ref{r2ch11:pr:14}}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:pr:14}
+\FullElevenMergeS
+结合题设图~\ref{full:c11:q:pr:14}与解答图~\ref{full:c11:s:pr:14}，两图的箭头都从八滴指向一滴，面积减少在输入功与表面熵变化中保持同一负号；机械功可回收，热量同时从液滴流向恒温热源。
+
+
+体积守恒给最终半径 $R=2r=2.00\,\mathrm{mm}$。面积差
+\[
+ \Delta A=4\pi(2r)^2-8\times4\pi r^2=-16\pi r^2=-5.027\times10^{-5}\,\mathrm{m^2}.
+\]
+可逆恒温外界输入功为 $W_{\rm in}=\sigma\Delta A=-1.508\times10^{-6}\,\mathrm J$，所以可回收正功为 $1.508\times10^{-6}\,\mathrm J$。表面熵变化 $\Delta S_s=-\sigma'\Delta A<0$，吸热 $Q=-T\sigma'\Delta A=-1.508\times10^{-6}\,\mathrm J$，即向热源放热。内能变化 $\Delta U_s=Q+W_{\rm in}=-3.016\times10^{-6}\,\mathrm J$。自然快速合并一般把自由能释放转成流动并耗散，不能自动回收这一最大功；题设的理想可逆控制规定了所计算的上限。
+
+
+\end{solution}
+
+\subsection*{练\ref{r2ch11:pr:15}}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:pr:15}
+结合题设图~\ref{full:c11:q:pr:15}与解答图~\ref{full:c11:s:pr:15}，题图的环只表示四个一维位移的周期连接，解答图改画实际的正负初位移；两支共轭波数合成实驻波，能量仍按四根键各计一次。
+
+
+周期条件给 $q_ja=j\pi/2$，取代表 $q=(0,\pi/(2a),\pi/a,-\pi/(2a))$；区边 $\pi/a$ 与 $-\pi/a$ 只取一个。由色散得频率 $(0,\sqrt{2K/m},2\sqrt{K/m},\sqrt{2K/m})$。两个相反非边界波数有同频，但不应删除它们对应的两个独立实振型。
+
+模式系数为 $Q_j=(d/4)[1-\e^{-\ii\pi j}]$，所以 $Q_0=Q_2=0$，$Q_1=Q_3=d/2$。初速度为零，可将模式乘 $\cos(\sqrt{2K/m}\,t)$ 后逆变换，原位移组合整体按该频率振动。初始四根弹簧的相对位移分别为 $-d,-d,d,d$，总势能 $K(4d^2)/2=2Kd^2$，动能为零。用模式能量 $\frac{4m}{2}\sum_j\omega_j^2|Q_j|^2$ 得同样结果，验证变换的归一化。
+
+\rTwoElevenMode
+
+
+\end{solution}
+
+\subsection*{练\ref{r2ch11:pr:16}}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:pr:16}
+\FullElevenEinsteinS
+结合题设图~\ref{full:c11:q:pr:16}与解答图~\ref{full:c11:s:pr:16}，题图给同一特征温度下的热容函数，解答图标出 $T/\Theta_E=1/3$ 与1两点；每个点都使用完整占据因子，不能在这些温度先取低温极限。
+
+
+令 $z=\Theta_E/T$，摩尔热容为 $3Rz^2\e^z/(\e^z-1)^2$。$100\,\mathrm K$ 时 $z=3$，括号因子为0.49627，得 $12.38\,\mathrm{J\,mol^{-1}\,K^{-1}}$；$300\,\mathrm K$ 时 $z=1$，因子为0.92067，得 $22.97$，单位相同。比值为0.53903。爱因斯坦模型只有单一非零特征频率，极低温预测指数冻结；德拜的 $T^3$ 来自连续低频声学态密度。对一个不同模型的两个中等温度数值计算，既不能验证该低温幂律，也不能证明真实晶体没有低频声学模式。
+
+
+\end{solution}
+
+\subsection*{练\ref{r2ch11:pr:17}}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:pr:17}
+\FullElevenAmplitudeS
+结合题设图~\ref{full:c11:q:pr:17}与解答图~\ref{full:c11:s:pr:17}，题图选区边相位使相邻原子位移反向，解答图把峰值 $A$ 带入每根键的相对伸长；周期平均之后再以每原子总能量等于 $k_BT$ 定义特征温度。
+
+
+固定原子编号n，对位移的时间变量求导。相位 $qna-\omega t$ 的导数为 $-\omega$，与余弦求导产生的负号相消，所以
+\[
+ \dot u_n=\frac{\partial}{\partial t}[A\cos(qna-\omega t)]
+ =A\omega\sin(qna-\omega t).
+\]
+周期平均 $\langle\sin^2(qna-\omega t)\rangle=1/2$，故每原子平均动能为 $mA^2\omega^2/4$。相邻位移之差为 $u_{n+1}-u_n=-2A\sin(qa/2)\sin[q(n+1/2)a-\omega t]$。把每根键只分配一次，平均势能为
+\[
+ \frac K2\left\langle(u_{n+1}-u_n)^2\right\rangle
+ =KA^2\sin^2(qa/2)=\frac{mA^2\omega^2}{4}.
+\]
+最后一步使用 $\omega^2=4K\sin^2(qa/2)/m$，因此动能与势能平均相等，平均总能为 $mA^2\omega^2/2$。用题设的代表波估计，$\omega=\sqrt{2k_BT/m}/A$。区边 $\omega^2=4K/m$，取峰值 $A=0.10a$，得 $k_BT_*=0.02Ka^2$，$T_*=1.304\times10^3\,\mathrm K$。这里使用峰值而非均方根振幅；若混用会差一个二倍因子。真实晶体的多模振动、相对位移、非谐性和结构改变不能由一条代表波精确替代，因此此结果只反映特征尺度。
+
+
+\end{solution}
+
+\subsection*{练\ref{r2ch11:pr:18}}
+\begin{solution}
+\FullElevenBindNextFigure{full:c11:s:pr:18}
+\FullElevenVacancyS
+结合题设图~\ref{full:c11:q:pr:18}与解答图~\ref{full:c11:s:pr:18}，题图的空位将入射声波散射，解答图在同一传播距离上比较两温度的声强；升温增加散射中心，使指数衰减更快，其长度与振幅衰减长度的定义须分开。
+
+
+声波穿过长度 $\dd x$，散射损失比例为 $n(C_s/\lambda^2)\dd x$。声强满足 $\dd I/\dd x=-nC_sI/\lambda^2$，积分得到 $I=I_0\e^{-x/l}$，其中
+\[
+ l=\frac{\lambda^2}{C_sn_0}\e^{\epsilon/k_BT}.
+\]
+这是声强降至 $1/\e$ 的长度，若定义振幅衰减长度，则多一个二倍。固定波长下
+\[
+ \frac{l(300)}{l(600)}=
+ \exp\left[\frac{0.10}{8.61733\times10^{-5}}
+ \left(\frac1{300}-\frac1{600}\right)\right]=6.918.
+\]
+$n(600)/n(300)$ 同样为6.918，故 $Bn(600)=0.06918$。两温度的 $v_g/v_{g0}$ 分别为 $\sqrt{0.99}=0.99499$ 与 $\sqrt{0.93082}=0.96479$。温度较高空位较多，衰减更快且声速降低；根号内仍为正。若缺陷浓度大到独立散射或弱改性近似失效，不能再把此式外推。
+
+\end{solution}
+

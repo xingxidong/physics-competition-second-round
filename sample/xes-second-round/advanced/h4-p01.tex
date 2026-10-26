@@ -1,0 +1,38 @@
+\Espace{12\baselineskip}
+\begin{practicebox}{B｜四种$\delta$表示及周期梳状分布}
+在测试函数意义下证明
+$\delta=\lim_{\varepsilon\downarrow0}\e^{-x^2/(2\varepsilon^2)}/(\sqrt{2\pi}\varepsilon)
+=\lim_{K\to\infty}\sin(Kx)/(\pi x)
+=(2\pi)^{-1}\int\e^{ikx}\dd k$。
+并说明$(2\pi)^{-1}\sum_{n\in\mathbb Z}\e^{inx}$在整条直线与周期区间上的含义。
+\Efig{p01q}{
+\draw[->](-2,0)--(2,0)node[right]{$x$};
+\draw[DeepBlue,thick,domain=-1.7:1.7,samples=70]plot({\x},{sqrt(4/pi)*exp(-4*\x*\x)});
+\node[above]at(0,1.7){面积$1$，宽度$\varepsilon$};
+}{高斯窄峰的积分保持不变，收缩的是宽度。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+对图\ref{h4:fig:p01q}作$x=\varepsilon u$，
+与$f$的积分为$\int e^{-u^2/2}f(\varepsilon u)\dd u/\sqrt{2\pi}\to f(0)$，
+由支配收敛得第一式；因此分母应是$\sqrt{2\pi}\varepsilon$，不能写成$\sqrt{2\pi\varepsilon}$而保持同一指数。
+对施瓦茨测试函数，令$F(k)=\int f(x)e^{-ikx}\dd x$，则
+\[
+ \int f(x)\frac{\sin Kx}{\pi x}\dd x
+ =\frac1{2\pi}\int_{-K}^KF(k)\dd k\longrightarrow f(0).
+\]
+这同时定义了全频率积分的分布含义；并不声称每个$x$处都有普通函数极限。
+\Efig{p01s}{
+\draw[->](-3,0)--(3,0)node[right]{$x$};
+\foreach \x/\s in {-2/{-2\pi},0/{0},2/{2\pi}}{
+\draw[->,DeepBlue,thick](\x,0)--(\x,1.2);\node[below]at(\x,-.15){$\s$};}
+\node[above]at(0,1.5){周期延拓重复全部点源};
+}{解图：整数傅里叶和给周期$\delta$梳，整条直线上并非只有原点一个峰。}
+对周期光滑$f$，傅里叶级数在零点给
+$\int_{-\pi}^{\pi}f(x)\sum_n e^{inx}\dd x/(2\pi)=f(0)$。
+因此在圆周上该和是周期$\delta$；
+在整条直线上是$\sum_{m\in\mathbb Z}\delta(x-2\pi m)$，
+如图\ref{h4:fig:p01s}。核的使用域与测试函数类别是这些等式的一部分。
+\end{solution}
+\fi
+

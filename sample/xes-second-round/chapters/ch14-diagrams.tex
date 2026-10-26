@@ -1,0 +1,191 @@
+\newcommand{\rTwoFourteenFigure}[2]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\csname rTwoFourteenDraw#1\endcsname\bookcaption{#2}\end{minipage}\par\smallskip}
+\expandafter\def\csname rTwoFourteenDrawscattering\endcsname{\begin{tikzpicture}[scale=.43]
+\pgfmathsetmacro{\ecc}{sqrt(1+1/.36)}\pgfmathsetmacro{\nuinf}{acos(-1/\ecc)}\pgfmathsetmacro{\rot}{180-\nuinf}
+\draw[axis](-7.5,0)--(4.5,0)node[right]{$x$};\draw[axis](0,-7.5)--(0,2.1)node[above]{$y$};
+\draw[guide](-7,1)--(-1.5,1);\draw[vector](-5.8,1)--(-3.8,1)node[midway,above]{$v_0$};
+\draw[Blue,thick,postaction={decorate},decoration={markings,mark=at position .64 with{\arrow{Latex}}}]plot[domain=113:-113,samples=120,variable=\t]({(1/.6)*cos(\t+\rot)/(1+\ecc*cos(\t))},{(1/.6)*sin(\t+\rot)/(1+\ecc*cos(\t))});
+\fill(0,0)circle(4pt)node[below left]{$Q$};\draw[<->](-1.2,0)--(-1.2,1)node[midway,left]{$b$};
+\draw[guide](0,0)--(3.5,-6.5625)node[below right]{出射方向};\draw[TextGray](1.3,0)arc(0:-61.927513:1.3);\node at(1.8,-.8){$\Theta$};
+\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawpair\endcsname{\begin{tikzpicture}[scale=.85]
+\draw[axis] (0,0)--(0,3) node[above]{$t$};\draw[axis] (0,0)--(4,0) node[right]{$x$};
+\draw[vector] (1,.3)--(2,1.6);\draw[vector] (3,.3)--(2,1.6);\node at (.7,.45){$e^-$};\node at (3.3,.45){$e^+$};
+\draw[decorate,decoration={snake,amplitude=1mm,segment length=4mm},Blue,thick] (2,1.6)--(.9,2.7) node[above]{$\gamma$};
+\draw[decorate,decoration={snake,amplitude=1mm,segment length=4mm},Blue,thick] (2,1.6)--(3.4,2.7) node[above]{$\gamma$};
+\begin{scope}[xshift=6cm]\draw[decorate,decoration={snake,amplitude=1mm,segment length=4mm},Blue,thick](-1,1.5)--(1,1.5) node[midway,above]{$\gamma$};
+\fill[Blue] (1,1.3) circle(.16);\node[below] at (1,1){核};\draw[vector] (1,1.5)..controls(2,1.5)..(3,2.5) node[right]{$e^+$};\draw[vector] (1,1.5)..controls(2,1.5)..(3,.5) node[right]{$e^-$};\end{scope}
+\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawtwobodies\endcsname{\begin{tikzpicture}
+\draw[fill=PaleBlue,draw=Blue] (0,0) ellipse(1.2 and .8);\draw[fill=PaleGold,draw=Blue] (5,1) ellipse(1.3 and .9);
+\fill (0,0) circle(2pt) node[below]{$\vect r_1,\rho_1\dd V_1$};\fill(5,1)circle(2pt)node[above]{$\vect r_2,\rho_2\dd V_2$};\draw[vector](.2,.04)--(3.3,.66) node[midway,above]{$\vect R_{12}$};\node at (0,1.1){I};\node at (5,-.2){II};\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawgradient\endcsname{\begin{tikzpicture}
+
+\foreach \k/\lab in {0/T_1,1.2/T_2,2.4/T_3}{\draw[Blue,thick] plot[domain=-1:2,samples=40,variable=\t] ({\k-.15*\t*\t},{\t});\node[above]at(\k-.6,2){$\lab$};}
+\fill(0,0)circle(2pt);\draw[vector](0,0)--(1.8,0)node[below]{$\nabla T$};\draw[component](0,0)--(.7,.8)node[above right]{$\dd\vect r$};\node[right]at(3,1){$T_1<T_2<T_3$};\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawdivcurl\endcsname{\begin{tikzpicture}
+\draw[draw=Blue,fill=PaleBlue](0,0)circle(1.2);
+\draw[guide](-1.2,0)arc(180:360:1.2 and .35);\draw[Blue](-1.2,0)arc(180:0:1.2 and .35);
+\coordinate(S)at(.72,.96);\fill(0,0)circle(2pt)node[below left]{$\vect r$};
+\draw[guide](0,0)--(S)node[midway,left]{$R$};
+\draw[Blue,fill=white,rotate around={-37:(S)}](S)ellipse(.23 and .10);
+\fill(S)circle(1.5pt);\draw[vector](S)--(.85,2.20)node[above]{$\vect F$};
+\draw[component](S)--(1.45,1.93)node[right]{$\dd\vect A=\uvec n\dd A$};
+\node at(0,-1.65){$\partial B(\vect r,R)$};
+\begin{scope}[xshift=6cm]
+\draw[draw=Blue,fill=PaleBlue](0,0)ellipse(1.4 and .6);
+\fill(0,0)circle(2pt)node[below left]{$\vect r$};
+\draw[guide](0,0)--(-1.4,0)node[midway,above]{$R$};
+\draw[axis](0,0)--(0,2)node[above]{$\uvec n$};
+\draw[vector](1.4,0)--(1.80,1.45)node[above]{$\vect F$};
+\draw[vector](1.4,0)arc(0:65:1.4 and .6);\node[right]at(1.15,.66){$\dd\vect l$};
+\draw[vector](-1.32,.20)arc(160:220:1.4 and .6);
+\node at(0,-1.65){$\partial C(\vect r,R,\uvec n)$};
+\end{scope}\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawsolidangle\endcsname{\begin{tikzpicture}[scale=.85]
+\draw[Blue,thick](0,0)ellipse(1.5 and 1.15);\fill(0,0)circle(2pt)node[below]{$Q$};\draw[guide](0,0)--(1.7,.7);\draw[guide](0,0)--(1.1,1.2);\draw[vector](1.3,.7)--(2.4,1.3)node[right]{$\dd\vect A$};\node at(.6,.2){$\dd\Omega$};
+\begin{scope}[xshift=6.5cm]\draw[Blue,thick](0,0)ellipse(1.5 and 1.15);\fill(-3,0)circle(2pt)node[below]{$Q$};\draw[vector](-3,0)--(2,.4);\node at(-1.4,-.4){入};\node at(1.4,-.3){出};\node at(0,-1.55){立体角相消};\end{scope}\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawdescriptions\endcsname{\begin{tikzpicture}[node distance=8mm]
+\node[draw=Blue,rounded corners,minimum width=10cm,minimum height=9mm] (a) {库仑叠加：$\vect E=k_{\rm e}\int\rho'\vect R/R^3\dd V'$};
+\node[draw=Blue,minimum width=10cm,minimum height=9mm,below=of a](b){场方程：$\nabla\cdot\vect E=\rho/\varepsilon_0$，$\nabla\times\vect E=0$};
+\node[draw=Blue,minimum width=10cm,minimum height=9mm,below=of b](c){势方程：$\nabla^2\varphi=-\rho/\varepsilon_0$，$\vect E=-\nabla\varphi$};
+\draw[<->,Blue](a)--(b);\draw[<->,Blue](b)--(c);\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawinduction\endcsname{\begin{tikzpicture}
+\draw[Blue,fill=PaleBlue](0,0)circle(1);\foreach\y in {-.6,0,.6}{\node at(.65,\y){$-$};}\node at(-.65,0){$-$};
+\draw[ground](-.75,-.7)--(-1.7,-1.4);\draw[ground](-2,-1.4)--(-1.4,-1.4);\draw[ground](-1.9,-1.55)--(-1.5,-1.55);
+\fill(3,0)circle(2pt)node[above]{$q>0$};\draw[vector](2.8,0)--(1.6,0)node[midway,above]{$\vect F$};\node at(0,1.4){可响应的源};\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawselfcross\endcsname{\begin{tikzpicture}
+\draw[draw=Blue,fill=PaleBlue](-2,0)ellipse(1 and .7);\draw[draw=Blue,fill=PaleBlue](2,0)ellipse(1 and .7);
+\node at(-2,0){$\rho_1,\varphi_1$};\node at(2,0){$\rho_2,\varphi_2$};\draw[<->,Blue,thick](-.9,0)--(.9,0)node[midway,above]{$U_{12}$};\node at(-2,-1.1){$U_1$};\node at(2,-1.1){$U_2$};\node at(0,-1.8){$U=U_1+U_2+U_{12}$};\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawfarwater\endcsname{\begin{tikzpicture}[scale=.9]
+\fill(0,0)circle(3pt);\node at(0,1.8){$Q>0$};\foreach\a in {0,45,90,135,180,225,270,315}{\draw[vector](\a:.3)--(\a:1.4);}
+\node at(0,-1.9){净电量领头项};
+\begin{scope}[xshift=6cm]\draw[thick](-1,-.9)--(0,.2)--(1,-.9);\draw[draw=Blue,fill=PaleBlue](0,.2)circle(.4);\draw[draw=Blue,fill=PaleGold](-1,-.9)circle(.27);\draw[draw=Blue,fill=PaleGold](1,-.9)circle(.27);\node at(0,.2){$\delta-$};\node at(-1,-.9){$\delta+$};\node at(1,-.9){$\delta+$};\draw[vector](2,.2)--(2,-1)node[below]{$\vect p$};\node at(0,-1.9){中性极性结构};\end{scope}\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawexpansion\endcsname{\begin{tikzpicture}
+\draw[Blue](-.6,-.4)..controls(-1,1)and(1,1.4)..(1.4,.5)..controls(1,-.5)..cycle;
+\fill(0,0)circle(2pt)node[below]{$O$};\fill(.9,.85)circle(2pt)node[below right]{$q_i$};\fill(4.3,2.1)circle(2pt)node[above]{$P$};\draw[vector](0,0)--(.9,.85)node[midway,left]{$\vect r_i$};\draw[vector](0,0)--(4.3,2.1)node[midway,below]{$\vect r$};\draw[component](.9,.85)--(4.3,2.1)node[midway,above]{$\vect r-\vect r_i$};\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawdipole\endcsname{\begin{tikzpicture}[scale=.85]
+\foreach\c in {1.1,2,3.1}{\draw[Blue,thick,postaction={decorate},decoration={markings,mark=at position .55 with{\arrow{Latex}}}] plot[domain=5:175,samples=70] ({\c*sin(\x)^3},{\c*sin(\x)^2*cos(\x)});\draw[Blue,thick,postaction={decorate},decoration={markings,mark=at position .55 with{\arrow{Latex}}}] plot[domain=5:175,samples=70] ({-\c*sin(\x)^3},{\c*sin(\x)^2*cos(\x)});}
+\draw[axis](0,-1.5)--(0,2.3);\draw[vector](0,-.15)--(0,.55)node[left]{$\vect p$};\draw[guide](0,0)--(1.2,1);\draw[component](1.2,1)--(1.8,1.5)node[right]{$E_r$};\draw[component](1.2,1)--(1.65,.46)node[right]{$E_\theta$};\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawdiscrete\endcsname{\begin{tikzpicture}
+\foreach\x in {0,.6,1.2,1.8,2.4}\foreach\y in {0,.6,1.2}{\fill[Blue](\x,\y)circle(1.7pt);}
+\draw[guide](-.3,-.3)rectangle(2.7,1.5);\draw[vector](3.1,.6)--(4.4,.6)node[midway,above]{平均};\draw[draw=Blue,fill=PaleBlue](5,-.3)rectangle(7.5,1.5);\foreach\x in {5.4,6.2,7}{\draw[vector](\x,0)--(\x,1.2);}\node at(1.2,-.8){离散单元};\node at(6.2,-.8){宏观场};\end{tikzpicture}
+\par\smallskip\begin{tikzpicture}[scale=.8]
+\foreach\x in {-2,-1.4,1.4,2}{\draw[component](\x,-1.1)--(\x,1.1);}
+\fill(0,0)circle(2pt);\node at(.85,.95){$q>0$};\draw[guide](0,0)circle(.5);
+\foreach\a in {0,45,90,135,180,225,270,315}{\draw[vector](\a:.16)--(\a:.78);}
+\draw[<->](0,-1.5)--(1,-1.5)node[midway,below]{$b=2s$};\draw[<->](0,1.3)--(.5,1.3)node[midway,above]{$s$};
+\node[right]at(2.3,.4){$E_{\rm mac}=|q|/(4\pi\varepsilon_0s^2)$};\node[right]at(2.3,-.4){$E_{\rm mac}\pi b^2=|q|/\varepsilon_0$};
+\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawboundcharges\endcsname{\begin{tikzpicture}[scale=.8]
+\foreach\j in {0,1,2}\foreach\i in {0,1,2}{
+ \pgfmathsetmacro{\xx}{.72*\i+.18*\j}\pgfmathsetmacro{\yy}{.52*\j}
+ \draw[Blue](\xx,\yy)--(\xx+.54,\yy);
+ \draw[guide](\xx-.08,\yy-.18)--(\xx+.60,\yy-.18)--(\xx+.76,\yy+.18)--(\xx+.08,\yy+.18)--cycle;
+ \fill[Blue](\xx,\yy)circle(2pt);\fill[TextGray](\xx+.54,\yy)circle(2pt);
+ \node[font=\scriptsize,below]at(\xx,\yy){$-$};\node[font=\scriptsize,above]at(\xx+.54,\yy){$+$};}
+\draw[vector](.4,1.75)--(2.15,1.75)node[right]{$\vect P$};\node at(1.2,-.65){偶极排列};
+\begin{scope}[xshift=3.6cm]
+ \foreach\j in {0,1,2}{\pgfmathsetmacro{\xx}{.18*\j}\pgfmathsetmacro{\yy}{.52*\j}
+  \draw[TextGray](\xx,\yy)--(\xx+1.98,\yy);
+  \fill[Blue](\xx,\yy)circle(2pt);\node[font=\scriptsize,left]at(\xx,\yy){$-$};
+  \fill[TextGray](\xx+1.98,\yy)circle(2pt);\node[font=\scriptsize,right]at(\xx+1.98,\yy){$+$};
+  \foreach\i in {1,2}{\fill[RuleGray](\xx+.72*\i-.12,\yy)circle(2pt);\fill[RuleGray](\xx+.72*\i,\yy)circle(2pt);
+   \draw[RuleGray](\xx+.72*\i-.10,\yy-.10)--(\xx+.72*\i-.02,\yy+.10);}}
+ \draw[vector](.4,1.75)--(2.15,1.75)node[right]{$\vect P$};\node at(1.2,-.65){体内抵消};
+\end{scope}
+\begin{scope}[xshift=7.2cm]
+ \draw[draw=Blue,fill=PaleBlue](0,0)--(1.98,0)--(2.34,1.04)--(.36,1.04)--cycle;
+ \foreach\j in {0,1,2}{\pgfmathsetmacro{\yy}{.16+.36*\j}\pgfmathsetmacro{\xx}{.36*\yy/1.04}
+  \node[font=\small]at(\xx,\yy){$-$};\node[font=\small]at(1.98+\xx,\yy){$+$};}
+ \node at(1.18,.52){$\rho_b=0$};
+ \draw[component](2.16,.52)--(2.94,.25)node[right]{$\uvec n$};
+ \draw[vector](.4,1.75)--(2.15,1.75)node[right]{$\vect P$};
+ \node at(1.2,-.65){$\sigma_b=\vect P\cdot\uvec n$};
+\end{scope}\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawaverage\endcsname{\begin{tikzpicture}
+\draw[draw=Blue,fill=PaleBlue](0,0)circle(1.25);\draw[vector](0,-.5)--(0,.6)node[left]{$\vect p_a$};\draw[guide](0,0)--(1.25,0)node[midway,above]{$a$};\node at(0,-1.7){$-\vect p_a/(3\varepsilon_0V_a)$};
+\begin{scope}[xshift=5cm]\draw[Blue](0,0)circle(1.25);\fill(2,.6)circle(2pt)node[above]{$q>0$};\draw[guide](0,0)--(2,.6)node[midway,above]{$\vect r'$};\draw[vector](0,0)--(-.95,-.285)node[below left]{$\vect E_{\rm out}(0)$};\node at(0,-1.7){球外源的球心场};\end{scope}\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawspherecurves\endcsname{\begin{tikzpicture}\begin{axis}[width=9cm,height=4.8cm,axis lines=left,xlabel={$r/R$},ylabel={$\varphi R/(k_{\rm e}Q)$},xmin=0,xmax=3,ymin=0,ymax=1.65,legend style={draw=none,font=\small},legend pos=north east]
+\addplot[Blue,thick,domain=0:1]{1};\addlegendentry{球壳}
+\addplot[Blue,thick,forget plot,domain=1:3]{1/x};
+\addplot[TextGray,thick,dashed,domain=0:1]{(3-x*x)/2};\addlegendentry{体球}
+\addplot[TextGray,dashed,forget plot,domain=1:3]{1/x};\draw[densely dashed](axis cs:1,0)--(axis cs:1,1.5);\end{axis}\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawplaneline\endcsname{\begin{tikzpicture}[scale=.8]
+\draw[draw=Blue,fill=PaleBlue](-2,-.4)--(1,-.4)--(2,.4)--(-1,.4)--cycle;\node at(-1,-.1){$\sigma$};\foreach\x in {-.5,.3,1.1}{\draw[vector](\x,.5)--(\x,1.7);\draw[vector](\x,-.5)--(\x,-1.7);}
+\begin{scope}[xshift=6cm]\draw[ground](0,-1.7)--(0,1.7)node[above]{$\lambda$};\foreach\a in {0,45,135,180,225,315}{\draw[vector](0,0)--({1.6*cos(\a)},{.9*sin(\a)});}\draw[guide](0,0)ellipse(1.6 and .9);\end{scope}\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawring\endcsname{\begin{tikzpicture}
+\draw[Blue,thick](0,0)ellipse(1.9 and .55);\draw[axis](0,-1)--(0,2.8)node[above]{$z$};\fill(0,1.8)circle(2pt)node[right]{$P$};\fill(1.9,0)circle(2pt)node[right]{$\dd q$};\draw[guide](1.9,0)--(0,1.8)node[midway,above right]{$\sqrt{R^2+z^2}$};\draw[component](0,0)--(1.9,0)node[midway,below]{$R$};\node at(-2,.9){$Q$};
+\begin{scope}[xshift=5.5cm]\draw[Blue,thick](0,0)ellipse(1.7 and .5);\draw[axis](0,-.8)--(0,2.4)node[above]{$z$};
+\coordinate(S)at(1.202,.354);\coordinate(P)at(.6,1.5);\fill(S)circle(2pt)node[right]{$\lambda R\dd\psi$};\fill(P)circle(2pt)node[right]{$P(s,z)$};
+\draw[guide](0,0)--(S);\draw[guide](S)--(P)node[midway,right]{$|\vect r-\vect r'|$};\draw[guide](.6,0)--(P);
+\draw[<->](0,-.7)--(.6,-.7)node[midway,below]{$s$};\draw[TextGray](.7,0)arc(0:45:.7 and .206);\node at(.95,-.22){$\psi$};\node[below left]at(0,0){$O$};\end{scope}\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawpolarballs\endcsname{\begin{tikzpicture}
+\draw[draw=Blue,fill=PaleBlue](-.4,0)circle(1);\draw[Blue](.4,0)circle(1);\node at(-1.3,0){$-\rho$};\node at(1.3,0){$+\rho$};\draw[<->]( -.4,-1.3)--(.4,-1.3)node[midway,below]{$l$};\draw[vector](2,0)--(3,0);
+\begin{scope}[xshift=5cm]\draw[Blue](0,0)circle(1);\foreach\a in {-60,-30,0,30,60}{\node at(\a:1.15){$+$};}\foreach\a in {120,150,180,210,240}{\node at(\a:1.15){$-$};}\draw[vector](-.6,0)--(.6,0)node[above]{$\vect P$};\node at(0,-1.6){$\sigma_b=P\cos\theta$};\end{scope}\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawpolarfield\endcsname{\begin{tikzpicture}
+\draw[Blue,fill=PaleBlue](0,0)circle(1);\draw[vector](.95,0)--(-.95,0);
+\foreach\h in {.75,.9}{\pgfmathsetmacro{\a}{asin(\h)}\pgfmathsetmacro{\c}{1/(\h*\h)}\pgfmathsetmacro{\b}{sqrt(1-\h*\h)}
+\draw[vector](\b,\h)--(-\b,\h);\draw[vector](\b,-\h)--(-\b,-\h);
+\draw[Blue,thick,postaction={decorate},decoration={markings,mark=at position .55 with{\arrow{Latex}}}]plot[domain=\a:180-\a,samples=70,variable=\t]({\c*sin(\t)^2*cos(\t)},{\c*sin(\t)^3});
+\draw[Blue,thick,postaction={decorate},decoration={markings,mark=at position .55 with{\arrow{Latex}}}]plot[domain=\a:180-\a,samples=70,variable=\t]({\c*sin(\t)^2*cos(\t)},{-\c*sin(\t)^3});}
+\draw[vector](2.5,0)--(3.6,0)node[right]{$\vect P$};\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawrod\endcsname{\begin{tikzpicture}
+\draw[ground](-2,0)--(2,0);\draw[axis](-2.6,0)--(2.7,0)node[right]{$x$};\node[below]at(-2,0){$-L$};\node[below]at(2,0){$L$};\fill(0,1.8)circle(2pt)node[above]{$P(0,a)$};\draw[guide](0,0)--(0,1.8);\node[left]at(0,.9){$a$};\fill(1.2,0)circle(2pt)node[below]{$\dd q$};\draw[vector](1.2,0)--(0,1.8);\draw[guide](-1.2,0)--(0,1.8);\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawgraded\endcsname{\begin{tikzpicture}\begin{axis}[width=8.5cm,height=4.2cm,axis lines=left,xlabel={$r/R$},ylabel={$E_rR^2/(k_{\rm e}Q)$},xmin=0,xmax=3,ymin=0,ymax=1.2]
+\addplot[Blue,thick,domain=0:1]{x*x};\addplot[Blue,thick,domain=1:3]{1/x^2};\draw[guide](axis cs:1,0)--(axis cs:1,1);\end{axis}\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawdisk\endcsname{\begin{tikzpicture}
+\draw[draw=Blue,fill=PaleBlue](0,0)ellipse(2 and .7);\draw[Blue](0,0)ellipse(1.1 and .39);\draw[Blue](0,0)ellipse(1.25 and .44);\draw[axis](0,-1)--(0,2.6)node[above]{$z$};\fill(0,1.8)circle(2pt)node[right]{$P$};\draw[guide](0,1.8)--(1.1,0);\draw[<->](0,-.85)--(2,-.85)node[midway,below]{$R$};\node at(-2.7,.3){$\sigma$};\node[right]at(1.3,.3){$s,\dd s$};\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawcavity\endcsname{\begin{tikzpicture}
+\draw[draw=Blue,fill=PaleBlue](0,0)circle(1.6);\draw[draw=Blue,fill=white](.65,.3)circle(.62);\fill(0,0)circle(1.5pt)node[below]{$O$};\fill(.65,.3)circle(1.5pt)node[right]{$C$};\draw[vector](0,0)--(.65,.3)node[midway,above]{$\vect d$};\node at(-.8,.8){$+\rho$};\node at(.6,-.7){空腔};\draw[vector](2.2,0)--(3.6,.6)node[right]{$\vect E=\rho\vect d/(3\varepsilon_0)$};\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawpressure\endcsname{\begin{tikzpicture}
+\draw[Blue](0,0)circle(1);\foreach\a in {0,60,120,180,240,300}{\draw[vector](\a:1.05)--(\a:1.55);}\node at(0,0){$Q$};\node at(0,-2){向外压力};\draw[<->,TextGray](2,-.4)--(3,-.4)node[midway,below]{$\dd R$};\node at(2.5,.6){$\delta W=p_E4\pi R^2\dd R$};\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawdipolepair\endcsname{\begin{tikzpicture}
+\draw[axis](0,-.5)--(0,4)node[above]{$z$};\fill(0,0)circle(2pt)node[left]{$A$};\fill(0,2.4)circle(2pt)node[left]{$B$};\draw[vector](0,0)--(.98995,.98995)node[right]{$\vect p_A$};\draw[vector](0,2.4)--(.63633,3.38995)node[right]{$\mathrm{proj}_{xz}\vect p_B$};\draw[<->](-.7,0)--(-.7,2.4)node[midway,left]{$z$};\draw[thin](0,.55)arc(90:45:.55);\node at(.23,.7){$\theta$};\node at(.3,-1.2){$xz$ 投影};
+\begin{scope}[xshift=6.5cm,yshift=1cm]\draw[axis](-.4,0)--(2.4,0)node[right]{$x$};\draw[axis](0,-.4)--(0,2.3)node[above]{$y$};\draw[vector](0,0)--(1.8,0)node[below]{$\vect p_{A\perp}$};\draw[vector](0,0)--({1.8*cos(50)},{1.8*sin(50)})node[above right]{$\vect p_{B\perp}$};\draw[thin](.6,0)arc(0:50:.6);\node at(.8,.3){$\phi$};\node at(.8,-1.2){横向投影模均为 $p\sin\theta$};\end{scope}\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawringline\endcsname{\begin{tikzpicture}
+\draw[Blue,thick](0,0)ellipse(.5 and 1.4);\draw[axis](-1,0)--(4.5,0)node[right]{$z$};\draw[ground](0,0)--(4.2,0);\node[above]at(3.5,0){$\lambda$};\node at(-1.1,.9){$Q$};\draw[component](0,0)--(0,1.4)node[midway,left]{$R$};\fill(2.2,0)circle(2pt)node[below]{$\lambda\dd z$};\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawseparatrix\endcsname{\begin{tikzpicture}
+\draw[Blue,very thick](0,0)circle(1.35);\draw[axis](0,-1.9)--(0,1.9)node[above]{$z$};\draw[vector](0,.1)--(0,-.65)node[left]{$\vect p$};\fill(0,1.35)circle(2pt);\fill(0,-1.35)circle(2pt);\draw[vector](1.35,0)arc(0:55:1.35);\draw[vector](-1.35,0)arc(180:125:1.35);\draw[guide](0,0)--(1.35,0)node[midway,above]{$r_0$};\foreach\x in {-2.5,2.5}{\draw[vector](\x,-1.2)--(\x,1.2);}\node[right]at(2.5,0){$E_0$};\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawarc\endcsname{\begin{tikzpicture}
+\draw[axis](-1.6,0)--(2.7,0)node[right]{$x$};\draw[Blue,very thick](2,0)arc(0:65:2);\draw[Blue,very thick](2,0)arc(0:-65:2);\draw[guide](0,0)--(65:2);\draw[guide](0,0)--(-65:2);\node[below left]at(0,0){$O$};\node at(.9,.4){$\theta$};\node[right]at(65:1.8){$R$};\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawquadrupole\endcsname{\begin{tikzpicture}
+\draw[axis](-2.5,0)--(2.8,0)node[right]{$z$};\foreach\x/\q/\p in {-1.8/q/-a,0/{-2q}/0,1.8/q/a}{\fill[Blue](\x,0)circle(2pt);\node[above]at(\x,0){$\q$};\node[below]at(\x,0){$\p$};}\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawsectors\endcsname{\begin{tikzpicture}
+\draw[draw=Blue,fill=PaleBlue](0,0)--(30:2.2)arc(30:-30:2.2)--cycle;\draw[draw=Blue,fill=PaleBlue](0,0)--(150:1.5)arc(150:210:1.5)--cycle;\draw[axis](-2.2,0)--(3,0)node[right]{$x$};\draw[guide](0,0)circle(.22);\node[below]at(0,-.25){$O,\delta$};\node at(1.4,.35){$b,\sigma$};\node at(-1,.3){$a,\sigma$};\draw[TextGray](30:.65)arc(30:-30:.65);\node[right]at(.67,0){$\theta$};\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawtwolines\endcsname{\begin{tikzpicture}
+\draw[ground](-2,1.4)--(2,1.4)node[right]{$+\lambda$};\draw[ground](-2,-1.4)--(2,-1.4)node[right]{$-\lambda$};\fill(0,.3)circle(2pt)node[right]{$O$};\draw[<->](-.4,.3)--(-.4,1.4)node[midway,left]{$a$};\draw[<->](-.4,.3)--(-.4,-1.4)node[midway,left]{$b$};\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawtrihedral\endcsname{\FullFourteenTrihedronBody{0}}
+\expandafter\def\csname rTwoFourteenDrawmovingring\endcsname{\begin{tikzpicture}
+\draw[Blue,very thick](0,0)circle(1.6);\fill(0,0)circle(2pt)node[above left]{$C$};\fill(.6,0)circle(2pt)node[below right]{$q=Q,m$};\draw[vector](.6,0)--(.6,1)node[right]{$v$};\draw[<->](0,-.55)--(.6,-.55)node[midway,below]{$r_0$};\node at(-1.5,1.1){$Q,m,R$};\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawhemisphere\endcsname{\begin{tikzpicture}
+\draw[draw=Blue,fill=PaleBlue](-1.7,0)arc(180:0:1.7);\draw[Blue](-1.7,0)--(1.7,0);\draw[axis](0,-1)--(0,2.1)node[above]{$z$};\draw[guide](0,0)--(55:1.7)node[midway,right]{$R$};\fill(0,0)circle(2pt)node[below left]{$O$};\node at(-1.2,.9){$\sigma\text{或}\rho$};\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawscreened\endcsname{\begin{tikzpicture}\begin{axis}[width=8cm,height=4cm,axis lines=left,xlabel={$br$},ylabel={$Q(r)/(4\pi\varepsilon_0A)$},xmin=0,xmax=5,ymin=0,ymax=1.15]
+\addplot[Blue,thick,domain=0:5]{exp(-x)};\addplot[only marks,Blue]coordinates{(0,1)};\end{axis}\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawdecreasing\endcsname{\begin{tikzpicture}\begin{axis}[width=8cm,height=4cm,axis lines=left,xlabel={$r/R$},ylabel={$E_r\varepsilon_0/(\rho_0R)$},xmin=0,xmax=2.5,ymin=0,ymax=.19]
+\addplot[Blue,thick,domain=0:1]{x/3-x^3/5};\addplot[Blue,thick,domain=1:2.5]{2/(15*x^2)};\draw[guide](axis cs:.745356,0)--(axis cs:.745356,.165635);\end{axis}\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawslab\endcsname{\begin{tikzpicture}\begin{axis}[width=10cm,height=4.5cm,axis lines=middle,xlabel={$x/a$},xmin=-2.3,xmax=2.3,ymin=-2,ymax=1.4,legend style={draw=none,font=\small},legend pos=north west]
+\addplot[Blue,thick,domain=-2.2:-1]{-1};\addlegendentry{$E_x\varepsilon_0/(\rho a)$}
+\addplot[Blue,thick,forget plot,domain=-1:1]{x};\addplot[Blue,thick,forget plot,domain=1:2.2]{1};
+\addplot[TextGray,dashed,thick,domain=-2.2:2.2,samples=120]{abs(x)<1 ? -x*x/2 : -abs(x)+.5};\addlegendentry{$\varphi\varepsilon_0/(\rho a^2)$}\end{axis}\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawcrossplanes\endcsname{\begin{tikzpicture}
+\draw[ground](-2,0)--(2,0)node[right]{$-\sigma$};\draw[ground](0,-1.8)--(0,1.8)node[above]{$+\sigma$};
+\foreach\x in {-1,1}\foreach\y in {-1,1}{\draw[vector](\x,\y)--({\x+.65*\x},{\y-.65*\y});\draw[guide]({\x-.35},{\y-.35*\x*\y})--({\x+.35},{\y+.35*\x*\y});}\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawrecoil\endcsname{\begin{tikzpicture}
+\begin{axis}[width=5.7cm,height=4.5cm,axis lines=middle,xlabel={$s_x/r_0$},ylabel={$\omega s_y/v$},xmin=-1.25,xmax=1.25,ymin=-1.25,ymax=1.25]
+\addplot[Blue,thick,domain=0:360,samples=100]({cos(x)},{sin(x)});\end{axis}
+\begin{axis}[xshift=6.5cm,width=5.7cm,height=4.5cm,axis lines=left,xlabel={$x_q/r_0$},ylabel={$y_q/r_0$},xmin=-.1,xmax=1.2,ymin=0,ymax=6.5]
+\addplot[Blue,thick,domain=0:720,samples=150]({(1+cos(x))/2},{(rad(x)+sin(x))/2});\end{axis}\end{tikzpicture}}
+\expandafter\def\csname rTwoFourteenDrawsaddle\endcsname{\begin{tikzpicture}
+\pgfmathsetmacro{\saddlealpha}{atan((3*sqrt(17)-11)/(4*sqrt(2)))}
+\draw[axis](-2.1,0)--(2.1,0)node[right]{$\xi$};\draw[axis](0,-2.1)--(0,2.1)node[above]{$\eta$};
+\draw[guide]({-1.8*sin(\saddlealpha)},{1.8*cos(\saddlealpha)})--({1.8*sin(\saddlealpha)},{-1.8*cos(\saddlealpha)})node[below]{$u$};
+\draw[guide]({-1.8*cos(\saddlealpha)},{-1.8*sin(\saddlealpha)})--({1.8*cos(\saddlealpha)},{1.8*sin(\saddlealpha)})node[above right]{$v$};
+\foreach\sg in {-1,1}{
+ \draw[vector]({\sg*1.4*sin(\saddlealpha)},{-\sg*1.4*cos(\saddlealpha)})--({\sg*.35*sin(\saddlealpha)},{-\sg*.35*cos(\saddlealpha)});
+ \draw[vector]({\sg*.35*cos(\saddlealpha)},{\sg*.35*sin(\saddlealpha)})--({\sg*1.4*cos(\saddlealpha)},{\sg*1.4*sin(\saddlealpha)});}
+\draw[TextGray](.72,0)arc(0:\saddlealpha:.72);\node at(.85,-.30){$\alpha$};\fill(0,0)circle(2pt);
+\begin{scope}[xshift=6.2cm]
+\draw[axis](-2,0)--(2,0)node[right]{$u$};\draw[axis](0,-2)--(0,2)node[above]{$v$};
+\foreach\sg in {-1,1}\foreach\sv in {-1,1}{\draw[Blue,thick,postaction={decorate},decoration={markings,mark=at position .6 with{\arrow{Latex}}}]plot[domain=1.8:.65,samples=40]({\sg*\x},{\sv*.55*\x^(-(sqrt(17)+1)/(sqrt(17)-1))});}
+\draw[vector](1.4,0)--(.35,0);\draw[vector](-1.4,0)--(-.35,0);\draw[vector](0,.35)--(0,1.5);\draw[vector](0,-.35)--(0,-1.5);\fill(0,0)circle(2pt);
+\end{scope}\end{tikzpicture}}

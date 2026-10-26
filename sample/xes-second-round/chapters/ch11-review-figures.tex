@@ -1,0 +1,110 @@
+% 图号在 caption 的文字段落中绑定；所有图均为可编辑 TikZ。
+\newcommand{\FullElevenBindNextFigure}[1]{\gdef\FullElevenPendingLabel{#1}\xdef\FullElevenExpectedNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullElevenOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullElevenOriginalCaption{#1\ifdefined\FullElevenPendingLabel\ifnum\value{figure}=\FullElevenExpectedNumber\relax\label{\FullElevenPendingLabel}\fi\fi}}
+\newcommand{\FullElevenFigure}[2]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[font=\small]#1\end{tikzpicture}\bookcaption{#2}\end{minipage}\par\smallskip}
+\newcommand{\FullElevenAtoms}[2]{\FullElevenFigure{
+\draw[thick,fill=PaleBlue](-.6,-.6)rectangle(5.7,1.2);
+\ifnum#1=2\node[draw,circle,fill=white]at(1.3,.3){Na};\node[draw,circle,fill=white]at(3.8,.3){Cl};\node at(2.55,1.8){NaCl的化学式单位};\else
+\foreach\x/\lab in{0/Al,1.3/Al,2.6/O,3.9/O,5.2/O}{\node[draw,circle,fill=white]at(\x,.3){\lab};}\node at(2.55,1.8){$\mathrm{Al_2O_3}$ 的化学式单位};\fi
+\draw[vector](2.55,-1.8)--(2.55,-.7)node[pos=0,below]{加热：晶格振动能增加};
+\ifnum#2=1\node at(2.55,-2.8){$\nu_a=#1\nu_{\rm formula},\quad C_V=3\nu_aR$};\fi
+}{化学式单位中的原子实逐个计入晶格振动；方框表示计量单元，不把它当成气体分子}}
+\newcommand{\FullElevenAtomsQ}{\FullElevenAtoms{2}{0}}
+\newcommand{\FullElevenAtomsS}{\FullElevenAtoms{2}{1}}
+\newcommand{\FullElevenOxideQ}{\FullElevenAtoms{5}{0}}
+\newcommand{\FullElevenOxideS}{\FullElevenAtoms{5}{1}}
+\newcommand{\FullElevenSeriesQ}{\FullElevenFigure{
+\draw[ground](0,-.5)--(0,.5);\draw[ground](6,-.5)--(6,.5);\draw[fill=PaleBlue](0,-.2)rectangle(3,.2);\draw[fill=PaleGold](3,-.2)rectangle(6,.2);\node[above,align=center]at(1.5,.5){杆1：$E_1,\alpha_1$\\$L_1=.50\,\mathrm m$};\node[above,align=center]at(4.5,.5){杆2：$E_2,\alpha_2$\\$L_2=.50\,\mathrm m$};\node at(3,-1){两端固定；$A_1=A_2=1.0\,\mathrm{cm^2}$};\draw[vector](3,2.4)--(3,1.7)node[pos=0,above]{$\Delta T=50\,\mathrm K$};
+}{等长双杆串联；中间接头可移动，支座间总长度固定}}
+\newcommand{\FullElevenSeriesS}{\FullElevenFigure{
+\foreach\y/\th/\el/\no in{1/1.2/-.133333/1,-1/2/.133333/2}{\begin{scope}[yshift=\y cm]\draw[guide](-.4,0)--(2.5,0);\draw[vector,Blue](0,.3)--(\th,.3);\draw[vector,DeepBlue](\th,-.05)--(-\el,-.05);\fill(-\el,0)circle(.04);\node[left]at(-.5,0){杆\no};\end{scope}}
+\node[above]at(.6,1.35){$+0.300\,\mathrm{mm}$};\node[below]at(.6,.95){$-0.2667\,\mathrm{mm}$};\node[above]at(1,-.65){$+0.500\,\mathrm{mm}$};\node[below]at(1,-1.05){$-0.5333\,\mathrm{mm}$};\node at(1,-2.05){实际：$\Delta L_1=+.0333\,\mathrm{mm},\quad\Delta L_2=-.0333\,\mathrm{mm}$};
+}{每杆先叠加自由热伸长与共同压缩力引起的弹性缩短；横向一绘图单位为0.25 mm，两个实际变化相消}}
+\newcommand{\FullElevenUTubeS}{\FullElevenFigure{
+\draw[thick](0,0)rectangle(.8,2);\draw[thick](4,0)rectangle(4.8,2.096);\fill[PaleBlue](.02,.02)rectangle(.78,1.98);\fill[PaleGold](4.02,.02)rectangle(4.78,2.076);\draw[guide](-.5,0)--(5.2,0);\draw[vector](.4,2.8)--(.4,2.15)node[pos=0,above]{$p_a$};\draw[vector](4.4,2.8)--(4.4,2.25)node[pos=0,above]{$p_a$};\node[left]at(0,1){$\rho_1,h_1$};\node[right]at(4.8,1){$\rho_2,h_2$};\node at(2.4,-.7){$p_*=p_a+\rho_1gh_1=p_a+\rho_2gh_2$};\node at(2.4,-1.4){$\rho_2<\rho_1,\quad h_2/h_1=1.048$};
+}{将两臂从共同水平面截出比较；开口压强相同，较热一臂要用较高液柱补偿较低密度}}
+\newcommand{\FullElevenBubbleS}{\FullElevenFigure{
+\draw[axis](0,0)--(4.8,0)node[right]{$p_e/p_0$};\draw[axis](0,0)--(0,4.6)node[above]{$R/R_0$};\draw[->,Blue,thick,domain=1:31.638584,samples=150]plot({4*(1.001/\x/\x/\x-.001/\x)},{\x/8});\fill(4,.125)circle(.045)node[above right]{$1$};\fill(0,{sqrt(1001)/8})circle(.045)node[right]{$\sqrt{1001}$};\node[below]at(4,0){$1$};\node at(2.8,3.3){$n,T$ 不变};\node at(2.8,2.6){$p_g=p_e+4\sigma/R$};
+}{沿箭头降低外压；纵轴一绘图单位为 $8R_0$，末态外压为零而气体压强仍为正}}
+\newcommand{\FullElevenInclined}[1]{\FullElevenFigure{
+\fill[PaleBlue](-1,-.5)rectangle(1,0);\draw[thick](-1,.4)--(-1,-.5)--(1,-.5)--(1,.4);
+\begin{scope}[rotate=30]\fill[PaleBlue](0,-.16)--(0,.16)--(4,.16)arc(150:210:.32)--cycle;\draw[thick](0,-.16)--(5,-.16);\draw[thick](0,.16)--(5,.16);\draw[DeepBlue](4,.16)arc(150:210:.32);\draw[<->](0,-.65)--(4,-.65)node[midway,below]{$\ell$};\end{scope}
+\draw[guide](0,0)--(5,0);\draw[guide](0,2)--(4.3,2);\draw[<->](4.2,0)--(4.2,2)node[midway,right]{$h$};\draw(1.1,0)arc(0:30:1.1)node[midway,right]{$30^\circ$};\node at(2.1,3.2){$r=.50\,\mathrm{mm},\quad\theta=60^\circ$};
+\ifnum#1=1\node at(2.2,-1.6){$h=1.469\,\mathrm{cm},\quad\ell=2h=2.939\,\mathrm{cm}$};\fi
+}{例6的30度倾斜几何；管径作放大示意，弯月面接触角为60度；$h,\ell$ 忽略弯月面尺寸，满足 $h=\ell\sin30^\circ$}}
+\newcommand{\FullElevenInclinedQ}{\FullElevenInclined{0}}
+\newcommand{\FullElevenInclinedS}{\FullElevenInclined{1}}
+\newcommand{\FullElevenFitQ}{\FullElevenFigure{
+\draw[axis](0,0)--(5.5,0)node[right]{$T^2/\mathrm{K^2}$};\draw[axis](0,0)--(0,3.4)node[above]{$C_m/T$};\foreach\x/\y/\tx/\ty in{1/1.52/4/3.8,4/2.48/16/6.2}{\fill(\x,\y)circle(.055);\draw[guide](\x,0)--(\x,\y)--(0,\y);\node[below]at(\x,0){$\tx$};\node[left]at(0,\y){$\ty$};}\node at(2.5,-1){纵轴单位：$10^{-3}\,\mathrm{J\,mol^{-1}K^{-2}}$};
+}{仅标出两项已测数据；连线的斜率和外推截距留待解答计算}}
+\newcommand{\FullElevenRuler}[1]{\FullElevenFigure{
+\draw[thick](0,.7)--(6,.7);\foreach\x in{0,...,5}{\draw(\x,.7)--(\x,1);\draw[Blue](\x*1.00036,0)--(\x*1.00036,.3);}\draw[Blue,thick](0,0)--(6.00216,0);\node[right]at(6.3,.8){20摄氏度校准};\node[right]at(6.3,.1){50摄氏度测量};\draw[<->](0,-.5)--(5.0018,-.5)node[midway,below]{读到的刻度段数保持100.000 cm};
+\ifnum#1=1\node at(3,-1.5){实际长度 $=100.000\times1.00036=100.036\,\mathrm{cm}$};\fi
+}{钢尺升温后每格变长；图中只标明尺度关系，微小膨胀不另作夸大}}
+\newcommand{\FullElevenRulerQ}{\FullElevenRuler{0}}
+\newcommand{\FullElevenRulerS}{\FullElevenRuler{1}}
+\newcommand{\FullElevenParallelS}{\FullElevenFigure{
+\draw[very thick](0,-1)--(0,1);\draw[very thick](5,-1)--(5,1);\draw[fill=PaleBlue](0,.35)rectangle(5,.65);\draw[fill=PaleGold](0,-.65)rectangle(5,-.35);\draw[vector](4,.5)--(5,.5);\draw[vector](1,.5)--(0,.5);\draw[vector](5,-.5)--(4,-.5);\draw[vector](0,-.5)--(1,-.5);\node at(2.5,1.3){杆1受拉：$+26.67\,\mathrm{MPa}$};\node at(2.5,-1.3){杆2受压：$-26.67\,\mathrm{MPa}$};\node at(2.5,-2.1){$s_1A+s_2A=0,\quad\varepsilon_1=\varepsilon_2$};
+}{箭头表示端板施加于各杆的轴向力；端板受力反向，两杆作用互相抵消}}
+\newcommand{\FullElevenGap}[1]{\FullElevenFigure{
+\draw[ground](0,-.5)--(0,.5);\draw[ground](6,-.5)--(6,.5);\draw[fill=PaleBlue](0,-.2)rectangle(5.3,.2);\draw[<->](5.3,.8)--(6,.8)node[midway,above]{$g_0=.30\,\mathrm{mm}$};\node at(2.7,.8){$L=1.00\,\mathrm m$};\draw[vector](2.5,2)--(2.5,1.3)node[pos=0,above]{升温};
+\ifnum#1=1\draw[axis](.5,-3)--(.5,-1.1)node[above]{$s$};\draw[axis](.5,-1.7)--(6,-1.7)node[right]{$\Delta T$};\draw[Blue,thick](.5,-1.7)--(1.75,-1.7)--(5.5,-2.8);\node[above]at(1.75,-1.7){25 K};\node[right]at(5.5,-2.8){$s=-180\,\mathrm{MPa}$};\node at(2.8,-3.5){接触前自由伸长；接触后压应力随温升增加};\fi
+}{杆端先关闭间隙再承受挡板反力；间隙为便于观察而放大}}
+\newcommand{\FullElevenGapQ}{\FullElevenGap{0}}
+\newcommand{\FullElevenGapS}{\FullElevenGap{1}}
+\newcommand{\FullElevenHoleQ}{\FullElevenFigure{
+\fill[PaleGold](-2,-1.5)rectangle(2,1.5);\fill[white](0,0)circle(.8);\draw[thick](0,0)circle(.8);\draw[axis](-2.5,0)--(3.4,0)node[right]{$x,\alpha_x$};\draw[axis](0,-1.9)--(0,2.3)node[above]{$y,\alpha_y$};\draw[<->](0,-.3)--(.8,-.3)node[midway,below]{$a_0$};\node[right,align=left]at(3.8,.7){自由均匀升温\\$\Delta T=100\,\mathrm K$};
+}{原圆孔与晶体主方向；孔边与周围材料共同作自由热应变映射}}
+\newcommand{\FullElevenDrops}[2]{\FullElevenFigure{
+\draw[fill=PaleBlue](-1,0)circle(1);\draw[<->](-1,0)--(0,0)node[midway,above]{$R$};\foreach\x in{3,4.4,5.8,7.2}{\foreach\y in{-.65,.65}{\draw[fill=PaleBlue](\x,\y)circle(.5);}}
+\ifnum#1=1\draw[vector](.5,0)--(2,0);\else\draw[vector](2,0)--(.5,0);\fi
+\node at(3,-1.8){$\frac43\pi R^3=8\frac43\pi r^3$};\ifnum#2=1\node at(3,-2.5){$A_{8}=2A_{1}$；面积变化带符号进入功与热};\fi
+}{一个大液滴与八个小液滴的体积相等；小滴半径按大滴一半绘制，单个液滴只有一个液气界面}}
+\newcommand{\FullElevenSplitQ}{\FullElevenDrops{1}{0}}
+\newcommand{\FullElevenSplitS}{\FullElevenDrops{1}{1}}
+\newcommand{\FullElevenMergeQ}{\FullElevenDrops{0}{0}}
+\newcommand{\FullElevenMergeS}{\FullElevenDrops{0}{1}}
+\newcommand{\FullElevenTwoBubbleS}{\FullElevenFigure{
+\draw(-2,0)circle(.65);\draw(-2,0)circle(.60);\draw(2,0)circle(1.3);\draw(2,0)circle(1.25);\draw[thick](-1.35,.08)--(.7,.08);\draw[thick](-1.35,-.08)--(.7,-.08);\draw[vector](-.9,.7)--(.5,.7)node[midway,above]{气体};\node at(-2,-1.8){$p_1-p_0=100\,\mathrm{Pa}$};\node at(2,-1.8){$p_2-p_0=50\,\mathrm{Pa}$};\node at(0,-2.5){小泡失气后更小，压强差继续增大};
+}{两条薄膜各有两面；初始压差驱动气体从小泡流向大泡，扰动形成正反馈}}
+\newcommand{\FullElevenRingPull}[1]{\FullElevenFigure{
+\draw[thick](0,0)ellipse(1.8 and .55);\draw[thick](0,0)ellipse(1.5 and .43);\draw[<->](0,0)--(1.65,0)node[midway,above]{$r$};\draw[vector](0,1)--(0,2)node[above]{$F$};\draw[vector](-1.8,-.1)--(-1.8,-1.1);\draw[vector](1.5,-.1)--(1.5,-1.1);\node at(-2.5,-1.5){外接触线};\node at(2,-1.5){内接触线};
+\ifnum#1=1\node at(0,-2.4){$F=\sigma(2\pi r+2\pi r)=4\pi r\sigma$};\fi
+}{从上方略倾斜观察细环；内外接触线的向下张力共同由附加上拉力平衡}}
+\newcommand{\FullElevenRingPullQ}{\FullElevenRingPull{0}}
+\newcommand{\FullElevenRingPullS}{\FullElevenRingPull{1}}
+\newcommand{\FullElevenSigned}[1]{\FullElevenFigure{
+\draw[Blue,thick](-3,-.8)--(-3,.8);\draw[Blue,thick](-1.8,-.8)--(-1.8,.8);\draw[Blue](-2.4,.8)ellipse(.6 and .2);\node at(-2.4,-1.4){柱面};\draw[Blue,thick](.5,0)..controls(1.5,1.4)and(2.5,1.4)..(3.5,0);\draw[DeepBlue,thick](1,-.1)..controls(1.6,-1.1)and(2.4,-1.1)..(3,-.1);\node at(2,-1.5){鞍面两正交截线};
+\ifnum#1=1\node at(-2.4,1.7){$1000+0\,\mathrm{m^{-1}}$};\node at(2,1.7){$500-500=0\,\mathrm{m^{-1}}$};\node at(-2.4,-2.3){$\Delta p=50\,\mathrm{Pa}$};\node at(2,-2.3){$\Delta p=0$};\else\node at(-2.4,1.7){$R_1=1\,\mathrm{mm},R_2=\infty$};\node at(2,1.7){$R_1=2\,\mathrm{mm},R_2=-2\,\mathrm{mm}$};\fi
+}{主曲率的符号与同一法向约定配套；平均曲率为零的曲面可以有非零的两个主曲率}}
+\newcommand{\FullElevenSignedQ}{\FullElevenSigned{0}}
+\newcommand{\FullElevenSignedS}{\FullElevenSigned{1}}
+\newcommand{\FullElevenYoungQ}{\FullElevenFigure{
+\fill[RuleGray](-2,-.3)rectangle(4,0);\fill[PaleBlue](0,0)..controls(1,1.73)and(2.7,1.8)..(4,.8)--(4,0)--cycle;\draw[thick](-2,0)--(4,0);\draw[vector](0,0)--(-1.6,0)node[above]{$\sigma_{sg}$};\draw[vector](0,0)--(1.5,0)node[below]{$\sigma_{sl}$};\draw[vector](0,0)--(60:1.5)node[above]{$\sigma$};\draw(.6,0)arc(0:60:.6)node[midway,right]{$\theta$};\node at(2.7,.5){液体内部};\node at(1,-1){$\sigma_{sg}-\sigma_{sl}=.036,\quad\sigma=.072\,\mathrm{N/m}$};
+}{接触线局部三界面；角从液体内部量起，三种张力各沿相应界面}}
+\newcommand{\FullElevenPlatesQ}{\rTwoElevenPlates}
+\newcommand{\FullElevenBridge}[1]{\FullElevenFigure{
+\draw[very thick](-2,1)--(2,1);\draw[very thick](-2,-1)--(2,-1);\fill[PaleBlue](-1,1)..controls(-.4,.2)and(-.4,-.2)..(-1,-1)--(1,-1)..controls(.4,-.2)and(.4,.2)..(1,1)--cycle;\draw[<->](0,1.6)--(1,1.6)node[midway,above]{$a=2\,\mathrm{mm}$};\draw[vector](1,1)--(.4,.2)node[right]{$\sigma$};\draw[guide](1,.2)--(1,1);\node at(0,-1.8){$\Delta p=p_l-p_e=-500\,\mathrm{Pa}$};
+\ifnum#1=1\draw[vector](-1.6,2)--(-1.6,1.1);\draw[vector](1.6,2)--(1.6,1.1);\node at(0,2.7){压力与张力对上板均向下};\node at(0,-2.5){$F_s=.80(2\pi a\sigma),\quad F_p=-\Delta p\pi a^2$};\else\node at(0,2.7){接触线张力的竖直投影为0.80};\fi
+}{上板的受力从接触线与接触圆盘分别计算；图中切向箭头的竖直分量是其长度的0.80倍}}
+\newcommand{\FullElevenBridgeQ}{\FullElevenBridge{0}}
+\newcommand{\FullElevenBridgeS}{\FullElevenBridge{1}}
+\newcommand{\FullElevenWashburnS}{\FullElevenFigure{
+\draw[axis](0,0)--(5,0)node[right]{$t/\mathrm s$};\draw[axis](0,0)--(0,3.6)node[above]{$x^2/\mathrm{cm^2}$};\draw[->,Blue,thick](0,0)--(4.5,3.375);\fill({2*16/15},{16/10})circle(.05);\draw[guide]({2*16/15},0)--({2*16/15},{16/10})--(0,{16/10});\node[below]at({2*16/15},0){$1.067$};\node[left]at(0,{16/10}){$16$};\node at(2.8,3.6){$x^2=15\,\mathrm{cm^2/s}\times t$};
+}{液柱长度的平方随时间线性增长；横轴一绘图单位为0.5 s，纵轴一绘图单位为10平方厘米}}
+\newcommand{\FullElevenEinstein}[1]{\FullElevenFigure{
+\draw[axis](0,0)--(5,0)node[right]{$T/\Theta_E$};\draw[axis](0,0)--(0,3.4)node[above]{$C_m/(3R)$};\draw[Blue,thick,domain=.12:1.2,samples=100]plot({4*\x},{3*(1/\x)^2*exp(-1/\x)/(1-exp(-1/\x))^2});\draw[guide](0,3)--(4.8,3);\node[left]at(0,3){$1$};\node[below]at({4/3},0){$1/3$};\node[below]at(4,0){$1$};
+\ifnum#1=1\fill({4/3},{3*.496269})circle(.05);\fill(4,{3*.920674})circle(.05);\node at(2.8,-.8){$C_{100}/C_{300}=.53903$};\fi
+}{爱因斯坦模型的完整热容曲线；两个指定温度都在过渡区，不能据此推出低温的德拜幂律}}
+\newcommand{\FullElevenEinsteinQ}{\FullElevenEinstein{0}}
+\newcommand{\FullElevenEinsteinS}{\FullElevenEinstein{1}}
+\newcommand{\FullElevenAmplitude}[1]{\FullElevenFigure{
+\draw[axis](0,0)--(6.8,0)node[right]{$n$};\draw[axis](0,-1.4)--(0,1.7)node[above]{$u_n$};\draw[Blue,domain=0:6.3,samples=100]plot(\x,{cos(180*\x)});\foreach\n in{0,...,6}{\fill(\n,{cos(180*\n)})circle(.055);}\node at(3,2.2){区边：$qa=\pi$，相邻原子反向};\draw[<->](5.5,0)--(5.5,1)node[midway,right]{$A$};
+\ifnum#1=1\node at(3,-2.2){$\langle E\rangle=2KA^2=k_BT_*,\quad A=.10a$};\fi
+}{区边模态在某一相位的离散位移；细曲线只连接采样点，能量计算仍按实际相邻原子位移差}}
+\newcommand{\FullElevenAmplitudeQ}{\FullElevenAmplitude{0}}
+\newcommand{\FullElevenAmplitudeS}{\FullElevenAmplitude{1}}
+\newcommand{\FullElevenVacancyS}{\FullElevenFigure{
+\draw[axis](0,0)--(5.5,0)node[right]{$x/l_{600}$};\draw[axis](0,0)--(0,3.6)node[above]{$I/I_0$};\draw[Blue,thick,domain=0:5,samples=80]plot(\x,{3*exp(-\x/6.91772)});\draw[DeepBlue,thick,domain=0:5,samples=80]plot(\x,{3*exp(-\x)});\node[right]at(5,{3*exp(-5/6.91772)}){300 K};\draw[TextGray](3,{3*exp(-3)})--(4.1,.7)node[right]{600 K};\node[left]at(0,3){$1$};\node at(2.5,-.9){$l_{300}/l_{600}=6.918$，同一横坐标尺度};
+}{同一波长下比较声强衰减；热激活空位使600 K的散射更强，衰减长度更短}}

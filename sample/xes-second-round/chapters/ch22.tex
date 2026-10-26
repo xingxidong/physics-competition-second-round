@@ -1,0 +1,21 @@
+\chapter{光学成像}\label{r2ch22:chapter}
+\input{chapters/ch22-diagrams.tex}
+\input{chapters/ch22-review-figures.tex}
+\begingroup
+\tcbset{lines before break=4}
+\RenewDocumentEnvironment{practicebox}{m}{\refstepcounter{practice}\begin{tcolorbox}[enhanced,breakable,colback=white,colframe=RuleGray,boxrule=.5pt,arc=0mm,title={练~\thepractice\quad #1},fonttitle=\bfseries,coltitle=Ink,colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]}{\end{tcolorbox}}
+\RenewDocumentEnvironment{solution}{+b}{\par\nobreak\smallskip\begingroup\small\color{Ink}\noindent{\bfseries\color{DeepBlue}解答}\quad #1\par\endgroup\smallskip}{}
+\ifdefined\rTwoExercisesOnly
+\input{chapters/ch22-practice.tex}
+\else
+\input{chapters/ch22-foundations.tex}
+\input{chapters/ch22-systems.tex}
+\input{chapters/ch22-matrix.tex}
+\input{chapters/ch22-examples.tex}
+
+\input{chapters/ch22-practice.tex}
+
+\input{chapters/ch22-solutions.tex}
+\fi
+\endgroup
+\let\bookcaption\FullTwentyTwoOriginalCaption

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "all_registered_snapshots_intact": true,
+  "shared_style_unchanged": true,
+  "book_config_unchanged": true,
+  "nonchapter_inputs_unchanged": true,
+  "all_other_chapter_states_unchanged": true,
+  "release_status": "not_ready"
+}

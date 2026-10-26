@@ -1,0 +1,35 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{A｜正方形薄片的零至四阶质量矩}
+均匀面密度$\sigma$的正方形位于$0\le x,y\le l,\ z=0$。
+计算零阶至四阶全部笛卡尔矩，并用二阶矩求质心处垂直薄片的转动惯量。
+\Hfig{p08q}{\Haxes\draw[thick,fill=PaleBlue](0,0)rectangle(2,2);
+\node[below]at(2,0){$l$};\node[left]at(0,2){$l$};\node at(1,1){$\sigma$};}{正方形薄片的零至四阶质量矩的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+按图\ref{h1:fig:p08q}，直接分离积分得到
+\[
+ M_{pq0}=\frac{\sigma l^{p+q+2}}{(p+1)(q+1)}
+        =\frac{Ml^{p+q}}{(p+1)(q+1)},\quad M=\sigma l^2.
+\]
+含正次幂$z$的矩均为零。用对称性$M_{pq0}=M_{qp0}$，只需列半边：
+\[
+\begin{array}{c|l}
+p+q& M_{pq0}/(Ml^{p+q})\\ \hline
+0& M_{000}:1\\
+1& M_{100}:1/2\\
+2& M_{200}:1/3,\ M_{110}:1/4\\
+3& M_{300}:1/4,\ M_{210}:1/6\\
+4& M_{400}:1/5,\ M_{310}:1/8,\ M_{220}:1/9
+\end{array}
+\]
+表内$M$符号仅标记对应分量，所有数值已按列头归一化。
+\Hfig{p08s}{\draw[thick](0,0)rectangle(2,2);\fill(1,1)circle(2pt)node[right]{$G$};
+\draw[dashed](1,0)--(1,2);\draw[dashed](0,1)--(2,1);
+\node at(4,1){$\langle(x-l/2)^2\rangle=l^2/12$};}{正方形薄片的零至四阶质量矩的解图。}
+图\ref{h1:fig:p08s}中$G=(l/2,l/2)$，
+$I_{G,z}=M[\langle(x-l/2)^2\rangle+\langle(y-l/2)^2\rangle]=Ml^2/6$。
+原点惯量$2Ml^2/3$减去$M[(l/2)^2+(l/2)^2]$也得到同值。
+矩的量纲必须为质量乘长度的阶数，面积密度中的两个长度积分不能漏掉。
+\end{solution}
+\fi

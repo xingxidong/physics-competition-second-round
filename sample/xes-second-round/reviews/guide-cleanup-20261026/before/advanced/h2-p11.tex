@@ -1,0 +1,36 @@
+\Kspace{10\baselineskip}
+\begin{practicebox}{B｜经典与超相对论气体的能量和压强}
+固定$N$的三维稀薄全同粒子气体，无内禀自由度。
+分别用$\epsilon=p^2/(2m)$和$\epsilon=pc$求单粒子及总配分函数，
+证明$U=3NkT/2,\ pV=2U/3$与$U=3NkT,\ pV=U/3$。
+\Kfig{p11q}{\draw[->](0,0)--(3.8,0)node[right]{$p$};\draw[->](0,0)--(0,2.1)node[above]{$\epsilon$};
+\draw[DeepBlue,thick,domain=0:3]plot({\x},{.18*\x*\x});
+\draw[TextGray,thick](0,0)--(3,1.7);
+\node[right]at(2.1,.5){$p^2/(2m)$};\node[above]at(1.6,1.4){$pc$};}{相同动量空间计数配上不同色散关系，改变平均能量。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h2:fig:p11q}中非相对论积分是三个高斯积分，
+\[
+ z_{\rm nr}=\frac V{h^3}\int\dd^3p\,\e^{-\beta p^2/(2m)}
+ =\frac V{h^3}(2\pi mkT)^{3/2}=\frac V{\lambda_T^3}.
+\]
+超相对论时
+\[
+ z_{\rm ur}=\frac{4\pi V}{h^3}\int_0^\infty p^2\e^{-\beta cp}\dd p
+ =\frac{8\pi V}{h^3}\left(\frac{kT}{c}\right)^3.
+\]
+稀薄极限两者均有$Z_N=z_1^N/N!$。
+于是$U=-\partial_\beta\ln Z_N$分别给$3NkT/2$和$3NkT$。
+\Kfig{p11s}{\draw[->](0,0)--(3.8,0)node[right]{$T$};\draw[->](0,0)--(0,2.1)node[above]{$U/(Nk)$};
+\draw[DeepBlue,thick](0,0)--(3.1,1);
+\draw[TextGray,thick](0,0)--(3.1,2);
+\node[right]at(3.1,1){$\frac32T$};\node[right]at(3.1,2){$3T$};}{解图：三维二次色散与线性色散的平均能量系数不同。}
+两种情况下$z_1\propto V$，故$p=kT\partial_V\ln Z_N=NkT/V$，
+与图\ref{h2:fig:p11s}的能量一起给出所求比例。
+若只讨论单粒子平均能量，应写$\bar\epsilon=3kT/2$或$3kT$，
+不能把它与体系总能量$U$共用数值。
+第二种模型要求超相对论且粒子数固定；黑体光子气体的$N$不是固定控制量。
+\end{solution}
+\fi
+

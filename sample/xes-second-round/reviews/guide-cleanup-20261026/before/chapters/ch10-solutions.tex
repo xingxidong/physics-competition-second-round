@@ -1,0 +1,390 @@
+\section{训练题详解}
+\label{r2ch10:sec:solutions}
+\subsection*{练10.1\quad 能量守恒之外的检验}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:001}
+\FullTenImpossibleS
+结合题设图~\ref{full:c10:q:pr:001}与解答图~\ref{full:c10:s:pr:001}，两图的三个能量箭头完全相抵，但解答图标出的两个热源熵变之和为负；循环工作物质不留下熵变化，因而不能补偿这个负值。
+
+
+由热力学第一定律得 $W=1000-500=500\,\mathrm J$，形式上符合第一定律。工作物质完成循环，熵变化为零；两热源的总熵变应为非负，但声称的数值给出
+\[
+\Delta S_{\rm total}=-1000/500+500/300=-1/3\,\mathrm{J/K}<0.
+\]
+所以该循环不可能。改为未知排热量 $Q_L$，要求 $Q_L/300-1000/500\ge0$，得到 $\boxed{Q_{L,\min}=600\,\mathrm J}$，于是 $\boxed{W_{\max}=400\,\mathrm J}$。等号对应全过程可逆。也可由卡诺效率 $1-300/500=0.4$ 求最大功；两种方法一致。排热温度取冷源温度，不能用气体某一末态温度替代。
+\end{solution}
+
+\subsection*{练10.2\quad 卡诺循环的状态闭合}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:002}
+\FullTenCarnotPracticeS
+结合题设图~\ref{full:c10:q:pr:002}与解答图~\ref{full:c10:s:pr:002}，题图的水平边分别位于600 K与300 K，解答图的两条竖边熵不变；两段绝热把体积比固定下来，两条等温边再交换同样大小、方向相反的熵。
+
+
+绝热膨胀 $BC$ 满足 $600V_B^{2/5}=300V_C^{2/5}$，故 $V_C/V_B=2^{5/2}$，$\boxed{V_C=2^{7/2}\,\mathrm L\simeq11.314\,\mathrm L}$。绝热压缩 $DA$ 同理给 $V_D/V_A=2^{5/2}$，$\boxed{V_D\simeq5.657\,\mathrm L}$。因此低温等温压缩的体积比 $V_C/V_D=2$，与高温膨胀比相同，保证熵收支闭合。
+
+高温段吸热 $Q_H=600R\ln2\simeq3457.89\,\mathrm J$，低温段放热大小 $Q_L=300R\ln2\simeq1728.94\,\mathrm J$。净功 $\boxed{W=300R\ln2\simeq1728.94\,\mathrm J}$，效率 $\boxed{1/2}$。$AB$ 的气体熵变为 $R\ln2$，两段可逆绝热熵变均为零，$CD$ 的熵变为 $R\ln(V_D/V_C)=-R\ln2$。四段相加为零；两个热源的熵变分别为 $-R\ln2,+R\ln2$，整体也为零。气体每周熵变为零与全过程可逆在此同时成立，但前者单独不能证明后者。
+\end{solution}
+
+\subsection*{练10.3\quad 没有预先压缩的循环}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:003}
+\FullTenLenoirS
+结合题设图~\ref{full:c10:q:pr:003}与解答图~\ref{full:c10:s:pr:003}，两图的等容边先把压强提高八倍，绝热边一直延伸至初压；返回边等压，因此其体积比也等于 $T_3/T_1$，这把闭合条件带入放热量。
+
+
+等容加热给 $T_2=8T_1=2400\,\mathrm K$。绝热膨胀至 $p_3=p_1$，由 $p_2V_1^\gamma=p_1V_3^\gamma$ 得 $V_3/V_1=8^{5/7}$。末段等压放热，故 $T_3/T_1=V_3/V_1$，$\boxed{T_3=300\times8^{5/7}\simeq1324.91\,\mathrm K}$。
+\[
+Q_H=\frac52R(2400-300)\simeq43.651\,\mathrm{kJ},\quad
+Q_L=\frac72R(1324.91-300)\simeq29.825\,\mathrm{kJ}.
+\]
+所以 $\boxed{W\simeq13.825\,\mathrm{kJ},\eta\simeq31.673\%}$。等压放热必须用 $C_{p,m}$，不能与等容吸热共用一个热容。
+
+令一般爆发比为 $r_p$，$\eta=1-\gamma(r_p^{1/\gamma}-1)/(r_p-1)$。当 $r_p=1+\epsilon$，展开 $r_p^{1/\gamma}=1+\epsilon/\gamma+(1/\gamma)(1/\gamma-1)\epsilon^2/2+\cdots$，得 $\eta=(\gamma-1)\epsilon/(2\gamma)+O(\epsilon^2)\to0$。吸热为一阶小量，循环面积和功为二阶小量，因此功相对于吸热的比也趋于零。不能仅看到分式为 $0/0$ 就说效率未定义而停止计算极限。
+\end{solution}
+
+\subsection*{练10.4\quad 相同压缩比的两种循环}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:004}
+\FullTenCompareS
+结合题设图~\ref{full:c10:q:pr:004}与解答图~\ref{full:c10:s:pr:004}，两图把等容吸热与等压吸热区分，末体积都回到共同的压缩前体积；比较效率时保留截断比 $a$，不能把两种加热段的热容混用。
+
+
+奥托效率为 $\eta_O=1-10^{-2/5}\simeq60.189\%$；柴油效率为 $\eta_D=1-(2^{7/5}-1)/[(7/5)10^{2/5}]\simeq53.393\%$。
+
+一般 $\gamma>1,a>1$ 时，函数 $a^\gamma$ 为严格凸函数。它在 $a=1$ 的切线为 $1+\gamma(a-1)$，所以 $a^\gamma>1+\gamma(a-1)$，即 $(a^\gamma-1)/[\gamma(a-1)]>1$。柴油效率的扣除项因而大于 $r^{1-\gamma}$，故 $\boxed{\eta_D<\eta_O}$。当 $a\to1^+$，两者效率趋于相等，但柴油循环该吸热段的热量也趋于零。
+
+此结论统一了工作物质、恒热容近似和压缩比。实际柴油机与汽油机的压缩比、最高温度、燃烧方式、摩擦及辅助设备耗能可以不同，不能把不同条件下的装置比较套入这个固定参数结论。同样，这里没有固定两循环的吸热量，效率比较也不直接等于每周功或功率比较。
+\end{solution}
+
+\subsection*{练10.5\quad 回热器改变外部吸热量}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:005}
+\FullTenStirlingS
+结合题设图~\ref{full:c10:q:pr:005}与解答图~\ref{full:c10:s:pr:005}，题图两条弯边为等容过程，解答图把这些过程的热量移到工质与回热器之间；完全回热时，它们不穿过整机的外边界，外部吸热只剩高温等温段。
+
+
+两段等容不做体积功。高温等温膨胀功为 $600R\ln2$，低温等温压缩功为 $-300R\ln2$，故两种配置均有 $\boxed{W=300R\ln2\simeq1728.94\,\mathrm J}$。
+
+完全回热时，等容冷却放出 $(3R/2)(600-300)$，等容加热从回热器取回同样的热。将回热器也包含在循环装置边界内，它每周回到初态，外部吸热只有 $Q_{H,r}=600R\ln2\simeq3457.89\,\mathrm J$，所以 $\boxed{\eta_r=1/2}$。理想回热还要求不同温度层的热按匹配温度存取，不能只凭“储热量相等”就断言没有熵产生。
+
+没有回热器时，等容加热也从外界吸热，所以 $Q_H=600R\ln2+450R\,\mathrm K\simeq7199.40\,\mathrm J$，$Q_L=300R\ln2+450R\,\mathrm K$，$\boxed{\eta\simeq0.24015}$。等容两段净热相消，却分别增加了外部吸热与放热的正大小，故降低了效率。按题设用连续温度热源可使气体过程取可逆极限；这时外界热源不止两个，不能把全部外部吸热都视为在 $600\,\mathrm K$ 进行。
+\end{solution}
+
+\subsection*{练10.6\quad 直线过程中的吸热与放热}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:006}
+\FullTenLineS
+结合题设图~\ref{full:c10:q:pr:006}与解答图~\ref{full:c10:s:pr:006}，题图的直线给实际 $p(V)$，解答图把它转换为热量微分系数；系数过零后转为放热，两个有向三角形必须分开求面积。
+
+
+令 $x=V/V_0$，$p=p_0(4-x)$。可逆热量微元为
+\[
+\delta Q=\frac{V\dd p+\gamma p\dd V}{\gamma-1}
+=p_0V_0(14-6x)\dd x.
+\]
+热量变号点为 $\boxed{x_M=7/3}$，位于 $1<x<3$。此时 $p_M=5p_0/3$。$x<7/3$ 时向右走吸热，之后向右走放热。
+
+初末 $pV$ 均为 $3p_0V_0$，温度相同，故 $\boxed{\Delta U=0}$。全程功为 $W=p_0V_0\int_1^3(4-x)\dd x=\boxed{4000\,\mathrm J}$，净吸热也为 $\boxed{Q=4000\,\mathrm J}$。分别积分两个区间，
+\[
+Q_+=p_0V_0[14x-3x^2]_1^{7/3}=\boxed{\frac{16000}{3}\,\mathrm J},\quad
+Q_-= -p_0V_0[14x-3x^2]_{7/3}^3=\boxed{\frac{4000}{3}\,\mathrm J}.
+\]
+有 $Q_+-Q_-=Q$。净热量和正吸热量不同。
+
+记这份气体的总定容热容为 $C_V=\nu C_{V,m}>0$。熵导数 $S_x=C_V[-1/(4-x)+\gamma/x]$ 在 $x_M$ 为零，二阶导数 $S_{xx}=C_V[-1/(4-x)^2-\gamma/x^2]<0$，所以该点为熵极大值。题目没有限定一摩尔，计算总熵时不能漏掉物质的量因子；它不影响极值的位置。温度极大值却在 $x=2$，来自 $pV\propto4x-x^2$；熵极值和温度极值不是同一个条件。
+\end{solution}
+
+\subsection*{练10.7\quad 温变热容的熵积分}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:007}
+\FullTenCvS
+结合题设图~\ref{full:c10:q:pr:007}与解答图~\ref{full:c10:s:pr:007}，题图的热容直线在解答图中仍是同一函数，熵积分要先除以对应温度；体积加倍产生的 $R\ln2$ 另加，不能与内能积分混淆。
+
+
+可选择先在初体积等容升温到 $600\,\mathrm K$，再在此温度可逆等温膨胀到两倍体积。第一段有
+\[
+\Delta S_1=\int_{300}^{600}\left(\frac{3R}{2T}+\frac{R}{600\,\mathrm K}\right)\dd T
+=\frac32R\ln2+\frac12R.
+\]
+第二段 $\Delta S_2=R\ln2$，故 $\boxed{\Delta S=(5\ln2/2+1/2)R\simeq18.565\,\mathrm{J/K}}$。这是初末状态的熵差，不论实际路径是否采用所构造的两段。
+
+初温 $C_{V,m}=2R$、$C_{p,m}=3R$，$\gamma=3/2$；末温 $C_{V,m}=5R/2$、$C_{p,m}=7R/2$，$\gamma=7/5$。绝热公式 $TV^{\gamma-1}=\text{常数}$ 的固定指数条件不满足。即使要构造一段可逆绝热路径，也须从 $C_{V,m}(T)\dd T/T+R\dd V/V=0$ 积分，不能取初温指数覆盖全程。先等温膨胀再等容升温也会给出相同的两个熵项，证明辅助路径选择不影响结果。
+\end{solution}
+
+\subsection*{练10.8\quad 突然降低外载的熵产生}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:008}
+结合题设图~\ref{full:c10:q:pr:008}与解答图~\ref{full:c10:s:pr:008}，题图的外载骤降，解答图给实际末态与可逆末态两支；实际功使用恒定外压乘体积增量，随后用能量守恒求温度，末态确定后才计算熵。
+
+
+实际中间过程非准静态，不能用 $pV^\gamma$。合取气体与活塞，整体绝热，初末活塞动能零，最终 $p_f=p_0/2$。令 $t=T_f/T_0,v=V_f/V_0$，物态式给 $t=v/2$，能量守恒给
+\[
+\frac{p_0V_0}{\gamma-1}(t-1)=-\frac{p_0}{2}V_0(v-1).
+\]
+代入 $\gamma=7/5$，得 $\boxed{t=6/7,v=12/7}$。气体对外功 $W=(p_0/2)(V_f-V_0)=\boxed{5p_0V_0/14}$，内能减少同样大小。
+
+因无熵传递，全部熵变为产生量：
+\[
+\boxed{S_{\rm gen}=\frac52R\ln\frac67+R\ln\frac{12}7
+\simeq1.27727\,\mathrm{J/K}>0}.
+\]
+可逆绝热到相同末压满足 $p_rV_r^\gamma=p_0V_0^\gamma$。代入 $p_r=p_0/2$ 得 $V_r/V_0=2^{1/\gamma}=2^{5/7}$，再由两态理想气体式相除得 $T_r/T_0=(p_r/p_0)(V_r/V_0)=2^{-2/7}$。因此 $T_r/T_0\simeq0.820335$、$V_r/V_0\simeq1.64067$，熵不变。由绝热能量守恒，功为
+\[
+W_r=C_V(T_0-T_r)=\frac52p_0V_0(1-2^{-2/7})\simeq0.44916p_0V_0,
+\]
+大于实际的 $0.35714p_0V_0$。两种末态压强相同但温度与体积不同，不能说它们是同一初末态之间的两条绝热路径。
+\figEntropyLoadStates
+\end{solution}
+
+\subsection*{练10.9\quad 不同热容物体的直接接触}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:009}
+\FullTenContactS
+结合题设图~\ref{full:c10:q:pr:009}与解答图~\ref{full:c10:s:pr:009}，题图允许选择传热或取功，解答图显示两种选择的不同终温；直接接触保能量，可逆热机保整体熵，不能共用同一个末温。
+
+
+直接传热不输出功，内能守恒给 $400(500-T_d)=600(T_d-300)$，故 $\boxed{T_d=380\,\mathrm K}$。总熵变
+\[
+\boxed{\Delta S=400\ln(380/500)+600\ln(380/300)
+\simeq32.0585\,\mathrm{J/K}>0}.
+\]
+可逆热机工作时整体熵不变，因此 $400\ln(T_r/500)+600\ln(T_r/300)=0$，$\boxed{T_r=500^{2/5}300^{3/5}\simeq368.011\,\mathrm K}$。最大功等于总内能减少：
+\[
+\boxed{W_{\max}=400\times500+600\times300-1000T_r
+\simeq11.9890\,\mathrm{kJ}}.
+\]
+不可逆过程达到共同温度 $T_f$ 时，熵不等式要求 $T_f\ge T_r$，而能量守恒要求输出功为 $380000-1000T_f$，所以没有其他允许过程可给更大的功。热机本身每周回到初态，不能将它的吸热重复计成整体能量流入。
+\end{solution}
+
+\subsection*{练10.10\quad 热容并非常数的有限热源}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:010}
+\FullTenRootCS
+结合题设图~\ref{full:c10:q:pr:010}与解答图~\ref{full:c10:s:pr:010}，两图中的同一条 $C(T)$ 曲线分别进入能量积分与熵积分；前者积分 $T^{1/2}$，后者积分 $T^{-1/2}$，因此对应不同的温度平均。
+
+
+对一个物体积分 $\dd U=k\sqrt T\dd T$，得 $U=(2k/3)T^{3/2}+u_*$；积分 $\dd S=C(T)\dd T/T$，得 $S=2k\sqrt T+s_*$。直接接触时总内能守恒：
+\[
+2T_d^{3/2}=T_h^{3/2}+T_c^{3/2},\qquad
+\boxed{T_d=[(T_h^{3/2}+T_c^{3/2})/2]^{2/3}}.
+\]
+可逆热机时总熵守恒，故 $2\sqrt{T_r}=\sqrt{T_h}+\sqrt{T_c}$，$\boxed{T_r=[(\sqrt{T_h}+\sqrt{T_c})/2]^2}$。输出最大功为
+\[
+\boxed{W_{\max}=\frac{2k}{3}[T_h^{3/2}+T_c^{3/2}-2T_r^{3/2}]}.
+\]
+设 $a=\sqrt{T_h},b=\sqrt{T_c}$，$a>b>0$。$\sqrt{T_r}=(a+b)/2$，$\sqrt{T_d}=[(a^3+b^3)/2]^{1/3}$。严格凸性给 $[(a+b)/2]^3<(a^3+b^3)/2$，所以 $T_r<T_d$；两种平均都严格处于两端温度之间，得到要求的不等式。还可化简括号：$a^3+b^3-(a+b)^3/4=3(a+b)(a-b)^2/4$，故 $W_{\max}=k(a+b)(a-b)^2/2>0$。常数参考能量和参考熵在收支中均相消。
+\end{solution}
+
+\subsection*{练10.11\quad 温度不均匀的绝热杆}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:011}
+结合题设图~\ref{full:c10:q:pr:011}与解答图~\ref{full:c10:s:pr:011}，题图的初温沿杆长线性变化，解答图中的400 K水平线只对应没有功输出的均温过程；若通过微型热机可逆取功，须改以各小段总熵不变求较低终温。
+
+
+每小段热容 $\dd C=(C/L)\dd x$。无功输出时，末温为初温的算术平均：
+\[\boxed{T_d=\frac1L\int_0^LT(x)\dd x=400\,\mathrm K}.\]熵变用每段的初末态积分，令 $t=T(x)$，$\dd x/L=\dd t/(200\,\mathrm K)$：
+\[
+\Delta S=\frac C{200\,\mathrm K}\int_{300\,\mathrm K}^{500\,\mathrm K}\ln\frac{400\,\mathrm K}{t}\dd t
+=\boxed{10.6180\,\mathrm{J/K}}.
+\]
+例如取 $T_*=1\,\mathrm K$ 作对数参考，上式等于 $C\{\ln(400/T_*)-[t\ln(t/T_*)-t]_{300}^{500}/(200\,\mathrm K)\}$，参考温度最终相消。
+
+可逆提功至共同温度 $T_r$ 时，整体熵守恒给
+\[
+\ln\frac{T_r}{T_*}=\frac{[t\ln(t/T_*)-t]_{300}^{500}}{200\,\mathrm K},
+\qquad \boxed{T_r\simeq395.775\,\mathrm K}.
+\]
+最大功为初始总内能与最终内能之差：$\boxed{W_{\max}=C(400\,\mathrm K-T_r)\simeq4.22474\,\mathrm{kJ}}$。热机在许多温度小段间可逆工作是求界限的构造假设，不能把真实杆内的直接导热当成该过程。初始连续分布的几何平均低于算术平均，正好使功为正。
+\figEntropyRod
+\end{solution}
+
+\subsection*{练10.12\quad 混合熵中的可区分性}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:012}
+\FullTenDistinguishS
+结合题设图~\ref{full:c10:q:pr:012}与解答图~\ref{full:c10:s:pr:012}，两图上下两组容器具有相同温度与压强，区别只在右室粒子的种类；不同气体各自扩大可用体积，同种气体撤板则没有可测的组成变化。
+
+
+两室若是同一种气体，初始温度、压强和数密度相同，撤板前后宏观平衡状态没有改变，$\boxed{\Delta S=0}$。不能把来自左室和右室的同种粒子当成两个可区分化学组分，再各算 $R\ln2$。这种人为标签并不提供可实现的选择性分离方式。
+
+不同气体时，每个组分的可用体积从 $V_0$ 增到 $2V_0$，自由混合时 $Q=W=0$、终温不变，熵变为
+\[\boxed{\Delta S=2R\ln2\simeq11.5263\,\mathrm{J/K}}.\]
+这就是整体熵产生。若用半透膜可逆等温混合，每组分都可提取膨胀功 $RT\ln2$，故
+\[
+\boxed{W_{\max}=2RT\ln2\simeq3.45789\,\mathrm{kJ}},\qquad
+\boxed{\Delta S_{\rm bath}=-W_{\max}/T=-2R\ln2}.
+\]
+气体内能只依赖温度，变化为零，因此热库供热 $Q=W_{\max}$。气体熵仍增加而整体熵不变。若要把混合气体再分开并恢复热库，至少须输入同样大小的可逆功，这个混合操作不能构成单热源循环永动机。
+\end{solution}
+
+\subsection*{练10.13\quad 题设物性是否相容}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:013}
+\FullTenConsistentS
+结合题设图~\ref{full:c10:q:pr:013}与解答图~\ref{full:c10:s:pr:013}，题图两条等温线的温度系数与理想气体不同，解答图由 $Tp_T-p$ 确定内能的体积导数；再对温度求导，直接检验题给热容能否与该物态式相容。
+
+
+能态关系给 $U_V|_T=T(2aT/V)-aT^2/V=aT^2/V$。对温度再求导，$\partial C_V/\partial V=2aT/V$，非零；所以把 $C_V$ 指定为处处同一个常数 $c$ 与状态方程不相容。
+
+以参考体积量热条件积分，$U(T,V_*)=cT+u_*$，再沿等温积分体积项：
+\[
+\boxed{U(T,V)=cT+aT^2\ln(V/V_*)+u_*},\qquad
+\boxed{C_V=c+2aT\ln(V/V_*)}.
+\]
+必须只讨论 $V,T>0$ 且后一个热容正的区域。熵微分为
+\[
+\dd S=\left[\frac cT+2a\ln\frac V{V_*}\right]\dd T
++\frac{2aT}V\dd V.
+\]
+它正是 $\dd[c\ln(T/T_*)+2aT\ln(V/V_*)]$，因此
+\[
+\boxed{S(T,V)-S(T_*,V_*)=c\ln(T/T_*)+2aT\ln(V/V_*)}.
+\]
+两个混合偏导均为 $2a/V$，相互一致。$a$ 的单位为 $\mathrm{J/K^2}$，所以各内能、熵及热容项分别有正确量纲。最后由 $F=U-TS$ 固定温度求导，$-F_V=aT^2/V=p$，恢复题设状态式，构成独立互检。
+\end{solution}
+
+\subsection*{练10.14\quad 由实验响应求热容和压缩系数}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:014}
+\FullTenResponseS
+结合题设图~\ref{full:c10:q:pr:014}与解答图~\ref{full:c10:s:pr:014}，题图在同一参考态比较等温与等熵的微小压缩，解答图的等熵线较平；其斜率绝对值之比等于 $C_V/C_p$，与热容差的计算相互核对。
+
+
+这里给的是整体热容，直接使用 $C_p-C_V=TV\alpha_p^2/\kappa_T$，代入得
+\[
+C_p-C_V=\frac{300\times10^{-3}\times(2\times10^{-4})^2}{5\times10^{-10}}
+=24\,\mathrm{J/K},\qquad \boxed{C_V=976\,\mathrm{J/K}}.
+\]
+由 $\kappa_S/\kappa_T=C_V/C_p$，$\boxed{\kappa_S=4.88\times10^{-10}\,\mathrm{Pa^{-1}}}$，等熵体积模量 $\boxed{B_S=1/\kappa_S\simeq2.04918\times10^9\,\mathrm{Pa}}$。它大于等温体积模量 $2.0\times10^9\,\mathrm{Pa}$，符合绝热压缩响应较小的预期。
+
+若只有 $\alpha_p$ 改变符号、其他已给数值均保持不变，以上结果都不变，因为热容差和两压缩系数之差含 $\alpha_p^2$。但固定体积的压强温度系数及等熵压缩的温度变化方向会改变。热缩材料并不意味着热容差为负；稳定性约束要按实际公式判断。
+\end{solution}
+
+\subsection*{练10.15\quad 橡胶的热弹性与熵}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:015}
+\FullTenRubberS
+结合题设图~\ref{full:c10:q:pr:015}与解答图~\ref{full:c10:s:pr:015}，题图的外拉力输入 $X\dd L$，解答图的直线下三角形给等温输入功；温度依赖的斜率还决定熵减少，因而等温拉伸同时向外放热。
+
+
+勒让德变换 $F=U-TS$ 给 $\dd F=-S\dd T+X\dd L$，所以 $F_L|_T=X$。令 $y=L-L_0$，积分长度得
+\[
+F=f(T)+\frac{k}{2}(1+T/T_0)y^2.
+\]
+在 $y=0$，已给 $U=CT$，而 $U=F-TF_T$，故 $f-Tf'=CT$。将它除以 $-T^2$，恰得
+\[
+\frac{\dd}{\dd T}\left(\frac fT\right)=-\frac CT,
+\qquad \frac fT=K-C\ln(T/T_*).
+\]
+积分常数由熵参考确定。令 $K=C-S_*$，便有 $f=CT-T[S_*+C\ln(T/T_*)]$。固定长度求 $S=-F_T$，再以 $U=F+TS$ 求内能：
+\[
+\boxed{S=S_*+C\ln(T/T_*)-\frac{k y^2}{2T_0}},\qquad
+\boxed{U=CT+\frac{k y^2}{2}}.
+\]
+代入基本关系检查 $U_L=k y=T S_L+X=-Tky/T_0+k(1+T/T_0)y$，确实一致。
+
+在固定温度从 $y=0$ 拉伸至 $\ell$，输入功
+\[
+\boxed{W_{\rm in}=\int_0^\ell X\dd y=\tfrac12k(1+T/T_0)\ell^2},\qquad
+\boxed{Q_{\rm rev}=T\Delta S=-\frac{kT\ell^2}{2T_0}<0}.
+\]
+拉伸使这个模型的构型熵降低，橡胶放热；内能只增加 $k\ell^2/2$，恰好等于输入功加带符号热量。它与液膜拉伸吸热的结果不同，因为两者共轭力的温度偏导符号不同，不能凭“拉伸”动作给热量预设符号。
+\end{solution}
+
+\subsection*{练10.16\quad 总压强如何影响反应组成}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:016}
+\FullTenDimerS
+结合题设图~\ref{full:c10:q:pr:016}与解答图~\ref{full:c10:s:pr:016}，题图把两个单体结合成一个二聚体，解答图保留 $n_A+2n_B$ 的守恒；总压增大有利于粒子数较少的一侧，但总物质的量本身并不守恒。
+
+
+平衡要求 $\mu_{m,B}-2\mu_{m,A}=0$，理想混合物给
+\[
+0=\Delta\mu_m^{\circ}+RT\ln\frac{p_B/p^{\circ}}{(p_A/p^{\circ})^2}.
+\]
+因此 $p_Bp^{\circ}/p_A^2=K$。设 $x=x_B,x_A=1-x$，代入分压得
+\[
+\frac{x}{(1-x)^2}=K\frac p{p^{\circ}}\equiv h>0.
+\]
+展开 $x=h(1-2x+x^2)$ 得二次方程 $h x^2-(2h+1)x+h=0$，判别式为 $(2h+1)^2-4h^2=1+4h$。两个根为 $x_\pm=(2h+1\pm\sqrt{1+4h})/(2h)$。因 $x_+>1$，只能取减号；分子分母同乘 $2h+1+\sqrt{1+4h}$，分子化为 $4h^2$，从而
+\[
+\boxed{x_B=\frac{2h}{2h+1+\sqrt{1+4h}}}.
+\]
+另一个根大于1，不可用。函数 $x/(1-x)^2$ 在 $(0,1)$ 上严格递增，故增压使 $h$ 增大、$x_B$ 增大，倾向总气体摩尔数较少的 $B$ 侧。$h\to0$ 时 $x_B\sim h$，$h\to\infty$ 时 $x_B\to1$，符合极限。
+
+计量守恒的总量是 $n_A+2n_B$，并非 $n_A+n_B$。这里用摩尔分数直接求比例，若再求实际摩尔数，应由 $n_A+2n_B=(1+x_B)(n_A+n_B)$ 得总量，不能把初始总摩尔数当成恒定。
+\end{solution}
+
+\subsection*{练10.17\quad 用热泵维持室温}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:017}
+\FullTenHouseS
+结合题设图~\ref{full:c10:q:pr:017}与解答图~\ref{full:c10:s:pr:017}，题图的热泵向室内排热、墙壁向室外漏热，解答图让这两支热流在稳态相等；室温升高同时降低热泵性能并增大漏热，决定平衡与稳定性。
+
+
+理想热泵的制热系数为 $T/(T-T_0)$，室内排热功率为 $P T/(T-T_0)$。稳态要求它等于漏热 $G(T-T_0)$。令 $\theta=T-T_0>0$，则 $G\theta^2=P(T_0+\theta)$，正根为
+\[
+\boxed{\theta=\frac{P+\sqrt{P^2+4GPT_0}}{2G}\simeq82.8011\,\mathrm K},\quad
+\boxed{T\simeq342.801\,\mathrm K}.
+\]
+负根不满足室温高于室外。直接电阻加热仅有供热功率 $P$，$G\theta=P$，得 $\boxed{T_{
+\rm resist}=280\,\mathrm K}$。
+
+若室内有效热容 $C_{
+\rm room}>0$，动态方程为 $C_{
+\rm room}\dot\theta=P(T_0+\theta)/\theta-G\theta$。右边对 $\theta$ 求导为 $-PT_0/\theta^2-G<0$。在稳态附近温度偏高会导致净散热、偏低会导致净供热，因此线性稳定。$\theta\to0$ 时理想制热系数发散，并不意味着现实装置可用固定小功率传递无限热；题设忽略了有限换热面积和速率。求出的温度只是这些固定参数和理想可逆假设下的结果。
+\end{solution}
+
+\subsection*{练10.18\quad 示热图的三角循环}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:018}
+\FullTenTriangleS
+结合题设图~\ref{full:c10:q:pr:018}与解答图~\ref{full:c10:s:pr:018}，题图的三条边在解答图中围成净功三角形；斜边下面还包含放热矩形，吸热量为二者之和，不能仅把三角形面积当作吸热量。
+
+
+$AB$ 为等熵段，$Q_{AB}=\int T\dd S=0$。$BC$ 向熵增加方向行进，温度从 $T_H$ 线性降到 $T_L$，吸热为梯形面积：
+\[
+\boxed{Q_{BC}=\frac{T_H+T_L}{2}\Delta S=2250\,\mathrm J}.
+\]
+$CA$ 在 $T_L$ 下向熵减少方向压回，$\boxed{Q_{CA}=-T_L\Delta S=-1500\,\mathrm J}$。循环内能变化为零，$\boxed{W=750\,\mathrm J}$，这也是三角形面积 $\tfrac12(T_H-T_L)\Delta S$。效率 $\boxed{\eta=750/2250=1/3}$，而卡诺温限效率为 $1/2$。
+
+本循环吸热不全在最高温度，斜边的较低温度热量可提供的功比例较小。即使每一步都由匹配温度的热源可逆交换，外部热源也是连续温度集合，不能把它等同于两恒温热源间的卡诺循环。若改由单一 $600\,\mathrm K$ 热源供给斜边全部热量，斜边气体温度低于它的部分会增加传热不可逆性，但初末态确定的熵差仍为 $\Delta S$。
+\end{solution}
+
+\subsection*{练10.19\quad 导热棒的局部熵产生}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:019}
+\FullTenConductionS
+结合题设图~\ref{full:c10:q:pr:019}与解答图~\ref{full:c10:s:pr:019}，两图的热流从400 K端流向300 K端，解答曲线随温度下降而上升；局部熵产生用同一热流除以当地温度的平方，积分后等于两端熵流之差。
+
+
+取 $x=0$ 为热端，$x=L$ 为冷端。常热导率、无内部热源的稳态满足 $T''=0$，温度分布为
+\[\boxed{T(x)=400\,\mathrm K-(200\,\mathrm{K/m})x}.\]热流密度 $J_q=-\kappa T'=400\,\mathrm{W/m^2}$，全棒热流率 $\boxed{\dot Q=AJ_q=4.00\,\mathrm W}$，方向由热端到冷端。
+
+局部熵产生率密度为
+\[
+\boxed{\dot s_{\rm gen}(x)=\frac{\kappa(T')^2}{T(x)^2}
+=\frac{80000\,\mathrm{W\,K/m^3}}{T(x)^2}}.
+\]
+热端为 $0.500\,\mathrm{W/(m^3K)}$，冷端为 $0.88889\,\mathrm{W/(m^3K)}$。对体积积分，令 $\dd x=-\dd T/(200\,\mathrm{K/m})$，
+\[
+\boxed{\dot S_{\rm gen}=\kappa A(200\,\mathrm{K/m})\int_{300}^{400}\frac{\dd T}{T^2}
+=4(1/300-1/400)=\frac1{300}\,\mathrm{W/K}}.
+\]
+两热源熵变率之和独立给出 $-4/400+4/300=1/300\,\mathrm{W/K}$。棒自身稳态熵不变，产生的熵通过边界流出；$\partial s/\partial t=0$ 不能被解释成内部无不可逆性。
+\end{solution}
+
+\subsection*{练10.20\quad 输运矩阵的可行性与约束}
+\begin{solution}
+\FullTenBindNextFigure{full:c10:s:pr:020}
+\FullTenMatrixS
+结合题设图~\ref{full:c10:q:pr:020}与解答图~\ref{full:c10:s:pr:020}，题图的椭圆说明 $L_A$ 对所有力方向都有非负熵产生，解答图另外标出指定的力向量；$L_B$ 沿图示直线却给负值，故对角元为正仍不足以保证可行。
+
+
+两矩阵对称，第二定律要求对应二次型对所有驱动力非负。$L_A$ 的对角元正、行列式 $8-1=7>0$，为正定，所以满足。$L_B$ 虽然对角元正，行列式为 $4-9=-5<0$，不满足。例如取 $\vect{X}=(\epsilon,-3\epsilon)$，则 $\Sigma=4\epsilon^2-18\epsilon^2+9\epsilon^2=-5\epsilon^2<0$，任意小非零 $\epsilon$ 都可产生矛盾。
+
+对 $L_A$ 和给定驱动力，$J_1=4(0.10)-0.20=\boxed{0.20}$，$J_2=0.10+2(-0.20)=\boxed{-0.30}$，于是 $\boxed{\Sigma=0.20(0.10)+(-0.30)(-0.20)=0.080}$。此处数值按题目归一化单位理解，不能无凭据写成实际的瓦每开尔文。
+
+若约束 $J_2=0$，$X_1+2X_2=0$，所以 $X_2=-X_1/2$，代回 $J_1=4X_1+X_2$，得 $\boxed{J_1/X_1=7/2=3.5}$。它小于原始 $L_{11}=4$，且仍为正。对角元正仅控制分别单独施加一种力的结果，对称只表达互易结构，完整可行性还要检查所有力的组合，等价于检查对称矩阵半正定。
+\end{solution}

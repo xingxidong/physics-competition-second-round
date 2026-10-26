@@ -1,0 +1,203 @@
+{
+  "lecture": {
+    "status": "passed",
+    "pages": 23,
+    "figure_count": 25,
+    "figures": [
+      {
+        "number": 1,
+        "page": 4,
+        "caption": "图5.1：束缚运动与吸引散射；初始切向速度、瞄准距离及速度偏转角分别标明。"
+      },
+      {
+        "number": 2,
+        "page": 5,
+        "caption": "图5.2：三类幂律有效势的代表曲线，分别取𝑛= −4, −2, 1；驻点与能量线交点均由函数计算，超出显示"
+      },
+      {
+        "number": 3,
+        "page": 9,
+        "caption": "图5.3：椭圆几何中心𝐶与引力焦点𝑂不重合，近心点为𝑃、远心点为𝐴。"
+      },
+      {
+        "number": 4,
+        "page": 10,
+        "caption": "图5.4：从同一半径沿切向发射；圆形虚线不预先代表真实轨道。"
+      },
+      {
+        "number": 5,
+        "page": 11,
+        "caption": "图5.5：同一角动量使近心点快、远心点慢；图中两个速度箭头的长度比为3。"
+      },
+      {
+        "number": 6,
+        "page": 11,
+        "caption": "图5.6：线性有心力的初态：位置和速度分别沿两条互相垂直的坐标轴。"
+      },
+      {
+        "number": 7,
+        "page": 12,
+        "caption": "图5.7：线性中心力的轨道以力心为中心；径向往返两次，质点才沿椭圆走完一周。"
+      },
+      {
+        "number": 8,
+        "page": 12,
+        "caption": "图5.8：从星体外部静止释放，运动沿同一径向，积分终点在星体表面。"
+      },
+      {
+        "number": 9,
+        "page": 13,
+        "caption": "图5.9：纯径向下落沿固定直线进行；到达表面后不能继续使用外部点质量势能描述内部运动。"
+      },
+      {
+        "number": 10,
+        "page": 13,
+        "caption": "图5.10：同一焦点下的两条圆轨道与转移椭圆；𝑃1, 𝑃2 是两个变速位置。"
+      },
+      {
+        "number": 11,
+        "page": 14,
+        "caption": "图5.11：转移椭圆与两个圆轨道在点火位置相切；图取𝑅2 = 2𝑅1，速度增量箭头仅标方向。"
+      },
+      {
+        "number": 12,
+        "page": 14,
+        "caption": "图5.12：瞄准距离在远处按来流直线量取，实际轨迹受引力弯曲。"
+      },
+      {
+        "number": 13,
+        "page": 15,
+        "caption": "图5.13：临界碰撞由最近距离而非远处直线是否穿过天体决定；曲线按𝑏max/𝑅∗= 1.5 的临界双曲"
+      },
+      {
+        "number": 14,
+        "page": 16,
+        "caption": "图5.14：按实际离心率绘制的近日点附近轨道；速度在当前径向与横向分解，方向角最终相对𝑆𝑃0"
+      },
+      {
+        "number": 15,
+        "page": 16,
+        "caption": "图5.15：示意同一惯性系中的爆炸瞬间；箭长仅区分两颗星，不指定质量比。"
+      },
+      {
+        "number": 16,
+        "page": 17,
+        "caption": "图5.16：以当前径向与切向为局部基矢，近心点方向需由所证守恒矢量确定。"
+      },
+      {
+        "number": 17,
+        "page": 17,
+        "caption": "图5.17：飞船静止系中尘埃从左方入射；环带按瞄准距离分组，并与直接撞击部分分开。"
+      },
+      {
+        "number": 18,
+        "page": 17,
+        "caption": "图5.18：以半径𝑅的圆轨道作微扰参考，两个径向力方向相反。"
+      },
+      {
+        "number": 19,
+        "page": 18,
+        "caption": "图5.19：画出某一时刻的密切开普勒椭圆；弱阻力沿速度反向，实际长时轨迹并不闭合。"
+      },
+      {
+        "number": 20,
+        "page": 18,
+        "caption": "图5.20：速度三角形采用同一速度缩尺；径向、切向和近日点方向分别标示。"
+      },
+      {
+        "number": 21,
+        "page": 20,
+        "caption": "图5.21：爆炸前质心𝐶与两条圆轨道；球对称表示恒星瞬时静止系中喷出动量相消。图取𝑀= 2𝑚。"
+      },
+      {
+        "number": 22,
+        "page": 20,
+        "caption": "图5.22：离心率矢量指向近心点；动量箭头按轨道切线绘制，角动量垂直纸面向外。"
+      },
+      {
+        "number": 23,
+        "page": 21,
+        "caption": "图5.23：左：吸引散射与速度夹角；右：瞄准距离环带的面积为2𝜋𝑏d𝑏。"
+      },
+      {
+        "number": 24,
+        "page": 22,
+        "caption": "图5.24：相邻径向周期的近心方向示意；顺行进动时下一次近心方向沿运动方向转过正角。"
+      },
+      {
+        "number": 25,
+        "page": 23,
+        "caption": "图5.25：三个不同时刻的平均瞬时椭圆，共用力心且形状相似；不是将三条椭圆拼成一条精确运动轨迹。"
+      }
+    ],
+    "pdf_sha256": "f59beda30c5582933db1cf767c4f722571a54933f76d1e908a633a8105e1dc97",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch05-diagrams.tex": "dbd8cab4e2ca9279ef6ad239e2683a81fd62466c9d9c141a2aefc551fb2d9407",
+      "chapters/ch05-examples.tex": "ad3d14a8780b80a899fb0d65084629357c9103e901088edb90d7a18ddbadbcba",
+      "chapters/ch05-practice.tex": "734660567d018a453cb51f5cbca0920352a2c6a90c5ea66a21b6383e85acc7f3",
+      "chapters/ch05-review-figures.tex": "6d898b6c471dfd5c580a648c28d7ef178092f278f00b62b564f0e07465158fcb",
+      "chapters/ch05-solutions.tex": "235583330d8aa1c15224ac8de7749b3eced2ca462e016b5e4e63c7b5b02eb83f",
+      "chapters/ch05-theory.tex": "e37719c86cd2681f51083774a30e00fbc1e4bd5b8438879310a6cb7f7e8076ac",
+      "chapters/ch05.tex": "adc71fc8182783e5a814d4536d0a38d9bf39be924e0402a75932b39aefe7732f",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  },
+  "training": {
+    "status": "passed",
+    "pages": 4,
+    "figure_count": 6,
+    "figures": [
+      {
+        "number": 1,
+        "page": 2,
+        "caption": "图5.1：按实际离心率绘制的近日点附近轨道；速度在当前径向与横向分解，方向角最终相对𝑆𝑃0"
+      },
+      {
+        "number": 2,
+        "page": 3,
+        "caption": "图5.2：示意同一惯性系中的爆炸瞬间；箭长仅区分两颗星，不指定质量比。"
+      },
+      {
+        "number": 3,
+        "page": 3,
+        "caption": "图5.3：以当前径向与切向为局部基矢，近心点方向需由所证守恒矢量确定。"
+      },
+      {
+        "number": 4,
+        "page": 4,
+        "caption": "图5.4：飞船静止系中尘埃从左方入射；环带按瞄准距离分组，并与直接撞击部分分开。"
+      },
+      {
+        "number": 5,
+        "page": 4,
+        "caption": "图5.5：以半径𝑅的圆轨道作微扰参考，两个径向力方向相反。"
+      },
+      {
+        "number": 6,
+        "page": 4,
+        "caption": "图5.6：画出某一时刻的密切开普勒椭圆；弱阻力沿速度反向，实际长时轨迹并不闭合。"
+      }
+    ],
+    "pdf_sha256": "2dbcee24c835d60c07cb23ccd7ab9fef22e532baa11e1a8797712917f1fb8f9d",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch05-diagrams.tex": "dbd8cab4e2ca9279ef6ad239e2683a81fd62466c9d9c141a2aefc551fb2d9407",
+      "chapters/ch05-examples.tex": "ad3d14a8780b80a899fb0d65084629357c9103e901088edb90d7a18ddbadbcba",
+      "chapters/ch05-practice.tex": "734660567d018a453cb51f5cbca0920352a2c6a90c5ea66a21b6383e85acc7f3",
+      "chapters/ch05-review-figures.tex": "6d898b6c471dfd5c580a648c28d7ef178092f278f00b62b564f0e07465158fcb",
+      "chapters/ch05-solutions.tex": "235583330d8aa1c15224ac8de7749b3eced2ca462e016b5e4e63c7b5b02eb83f",
+      "chapters/ch05-theory.tex": "e37719c86cd2681f51083774a30e00fbc1e4bd5b8438879310a6cb7f7e8076ac",
+      "chapters/ch05.tex": "adc71fc8182783e5a814d4536d0a38d9bf39be924e0402a75932b39aefe7732f",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  }
+}

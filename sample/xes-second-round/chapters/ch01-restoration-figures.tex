@@ -1,0 +1,96 @@
+% 补充解图；均以同一组坐标关系绘制。
+\newcommand{\figDifferentialVectors}{%
+\begin{rTwoChOneDiagramBlock}
+\begin{tikzpicture}[font=\small,scale=.94]
+  \begin{scope}
+    \draw[axis] (-.2,0)--(3.4,0) node[right]{$x/\ell$};
+    \draw[axis] (0,-.15)--(0,2.5) node[above]{$y/\ell$};
+    \draw[curve,domain=.2:2.65,samples=70] plot (\x,{.3*\x*\x});
+    \coordinate (P) at (1.4,.588);
+    \coordinate (Q) at (2,1.2);
+    \draw[vector,TextGray] (0,0)--(P);
+    \draw[vector,TextGray] (0,0)--(Q);
+    \draw[vector] (P)--(Q) node[midway,right=2mm]{$\Delta\vect r$};
+    \draw[component] (P)--++(.75,.63) node[right]{$\vect v(t)$};
+    \node[point,label=below:$P(t)$] at (P){};
+    \node[point,label=above left:{$Q(t+\Delta t)$}] at (Q){};
+    \node at (1.6,-.55){(a) 位移割线趋向速度切线};
+  \end{scope}
+  \begin{scope}[xshift=7cm]
+    \draw[axis] (-.2,0)--(3.2,0) node[right]{$v_x/(\ell/\tau)$};
+    \draw[axis] (0,-.15)--(0,2.5) node[above]{$v_y/(\ell/\tau)$};
+    \draw[curve] (1,.12)--(1,1.9);
+    \coordinate (V) at (1,.84);
+    \coordinate (W) at (1,1.2);
+    \draw[vector,TextGray] (0,0)--(V);
+    \draw[vector,TextGray] (0,0)--(W);
+    \draw[vector] (V)--(W);
+    \draw[component] (W)--++(0,.6) node[right]{$\vect a$};
+    \node[point,label=below right:$V(t)$] at (V){};
+    \node[point,label=above left:{$W(t+\Delta t)$}] at (W){};
+    \node[anchor=west] at (1.65,1.12){$\Delta\vect v$};
+    \draw[guide] (1.6,1.06)--(1.03,1.02);
+    \node at (1.6,-.55){(b) 速度增量趋向加速度方向};
+  \end{scope}
+\end{tikzpicture}
+\bookcaption{同一运动在位置空间与速度空间中的增量；箭头按各自的量纲缩放。}
+\label{r2ch01:fig:differentials}
+\end{rTwoChOneDiagramBlock}}
+
+\newcommand{\figContactCurvatures}{%
+\begin{rTwoChOneDiagramBlock}
+\begin{tikzpicture}[font=\small,scale=.9]
+  \draw[thick] (0,1.3) circle (1.3);
+  \draw[thick] (0,-.9) circle (.9);
+  \draw[guide] (-2.1,0)--(3.1,0);
+  \node[point,label=left:$C_1$] at (0,1.3){};
+  \node[point,label=left:$C_2$] at (0,-.9){};
+  \draw[guide] (0,1.3)--(0,-.9);
+  \node[point,label=below left:$P_3$] at (0,0){};
+  \draw[vector] (0,0)--(1.7,0) node[above right]{$u\uvec\tau$};
+  \draw[component] (0,0)--(0,.8) node[right]{$\uvec n_1$};
+  \draw[component] (0,0)--(0,-.65) node[right]{$\uvec n_2$};
+  \draw[axis] (2.3,.2)--(3.25,.2) node[right]{$\uvec\tau$};
+  \draw[component] (1.55,1.3) arc[start angle=0,end angle=65,radius=1.55];
+  \node[right] at (1.55,1.55){$\omega_1$};
+  \draw[component] (1.1,-.9) arc[start angle=0,end angle=65,radius=1.1];
+  \node[right] at (1.15,-1.15){$\omega_2$};
+  \node[left] at (-1.5,1.25){$\kappa_1=1/R_1$};
+  \node[left] at (-1.1,-1.1){$\kappa_2=1/R_2$};
+  \node[anchor=west,align=left] at (4.0,.6){两材料点瞬时速度相同：$\vect v_m$\\[3pt]
+  几何切点相对速度：$u\uvec\tau$\\[3pt]
+  两个内法向：$\uvec n_2=-\uvec n_1$\\[3pt]
+  角速度均以逆时针为正};
+\end{tikzpicture}
+\bookcaption{外接触处的局部曲率圆、公切线与符号约定；箭头表示所取正方向。}
+\label{r2ch01:fig:contact-curvatures}
+\end{rTwoChOneDiagramBlock}}
+
+\newcommand{\figRodRopeLocal}{%
+\begin{rTwoChOneDiagramBlock}
+\begin{tikzpicture}[font=\small,scale=.92]
+  \begin{scope}
+    \coordinate (A) at (0,0);\coordinate (B) at (3,1);
+    \draw[very thick] (A)--(B) node[midway,below=2mm]{$l$};
+    \node[point,label=below:$2$] at (A){};
+    \node[point,label=below right:$1$] at (B){};
+    \draw[component] (B)--++(.95,.317) node[right]{$\uvec e$};
+    \draw[vector] (B)--++(-.45,1.35) node[above]{$\vect v_1-\vect v_2$};
+    \draw[component] (A)--++(-.317,.95) node[above]{$\uvec e_\perp$};
+    \node at (1.5,-.7){(a) 定长杆的相对速度垂直于杆};
+  \end{scope}
+  \begin{scope}[xshift=7.6cm]
+    \draw[curve,domain=-1.1:2.3,samples=60] plot (\x,{.22*\x*\x});
+    \coordinate (P) at (.7,.1078);\coordinate (Q) at (1.4,.4312);
+    \node[point,label=below:$s$] at (P){};
+    \node[point,label=below right:{$s+\dd s$}] at (Q){};
+    \draw[vector] (P)--++(.2,1.0) node[above left]{$\vect v$};
+    \draw[vector] (Q)--++(.2,1.0) node[above]{$\vect v$};
+    \draw[component] (P)--++(.95,.2926) node[right]{$\uvec\tau$};
+    \draw[component] (P)--++(-.294,.956) node[left]{$\uvec n$};
+    \node at (.6,-.7){(b) 同一平移速度在不同切向的投影可不同};
+  \end{scope}
+\end{tikzpicture}
+\bookcaption{杆与弯绳的局部约束；(b) 用整段弯绳平移说明不可伸长不等于切向分量处处相同。}
+\label{r2ch01:fig:rod-rope-local}
+\end{rTwoChOneDiagramBlock}}

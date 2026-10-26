@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。",
+  "editorial_decision": "展开固定边界能量、恒压源功、互易积分、双极坐标和四系数消元；重算球场线通量及郎之万样点。",
+  "pdfs": {
+    "lecture": {
+      "pages": 68,
+      "figures": 101,
+      "sha256": "e5c33e5169954e883d5d985c323b492c602c2f3bbe4ffaba3b332e09fee8cfc7"
+    },
+    "training": {
+      "pages": 12,
+      "figures": 30,
+      "sha256": "a2bec01494067fc3926ae4a7bb316157421708299e1cbe9ca5366fcc105ec8ab"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/15/pdf_checks.json": "2ae8f077b3ca9b4abc63d1124d22a1d6f533595bc8e6e99da1721eb4c68f653a",
+    "reviews/fullbook-figure-solution-20261024/ch15-independent-checks.json": "9e9872eaaa467c3198f63cc2bd0b1cdfa372c1826bfb9b2cb727518ddf832ac5",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/15/render/lecture-figures-01.jpg": "6851490d3014f03af419b3b95725db043f98ba644e88ec0ff494dc48821b47f3",
+    "reviews/fullbook-figure-solution-20261024/15/render/lecture-figures-02.jpg": "700df234f406d2ccfa79d9338ffa6bbe0361d4968918ca0557000e99925d6645",
+    "reviews/fullbook-figure-solution-20261024/15/render/lecture-figures-03.jpg": "802805ec91e674300fab3b4bb7242fdc7266ceead9b54bfd475613363cfb39b5",
+    "reviews/fullbook-figure-solution-20261024/15/render/lecture-figures-04.jpg": "e77b4cf03b4d186c5965efec7c41ead38026e48439cbfa6beb505f356d47be99",
+    "reviews/fullbook-figure-solution-20261024/15/render/lecture-figures-05.jpg": "5576ea8e2bca5ea38a1c17ca4078dbf1212b20823b92ec3f01431e820bd0878d",
+    "reviews/fullbook-figure-solution-20261024/15/render/lecture-figures-06.jpg": "ae0c4c4fe218e3182f7e58fce8ae84586e67df416018cb38c1f438818903a748",
+    "reviews/fullbook-figure-solution-20261024/15/render/lecture-figures-07.jpg": "eee3adc48b52cd8a8df4768078d21969fef4cc97d307536ff9c330b4094a5f26",
+    "reviews/fullbook-figure-solution-20261024/15/render/lecture-figures-08.jpg": "3307adc758509651aaf899945bae7a5a42f7152d6c1df998ae2c9ed57e70f87d",
+    "reviews/fullbook-figure-solution-20261024/15/render/lecture-figures-09.jpg": "1099662fe54db1a4d68dea8f5f0e7deca547b72e7b4f0579b7eb08bfa2fffa1f",
+    "reviews/fullbook-figure-solution-20261024/15/render/lecture-pages-01.jpg": "78dc5215d41e7b1c4501c3b956103089d1e546f4244eeea5e4d97afba29b706b",
+    "reviews/fullbook-figure-solution-20261024/15/render/lecture-pages-02.jpg": "d05e8c96e3ea9bc9d9ad804ea3b2e8dd6f76c72536dd2e984a2a806a61e26c0e",
+    "reviews/fullbook-figure-solution-20261024/15/render/lecture-pages-03.jpg": "5988658c01f340c7d405d13f259df5d029cb007b8ddcdb750a1f0697d778aaf0",
+    "reviews/fullbook-figure-solution-20261024/15/render/lecture-pages-04.jpg": "cbaf08f49863abd9c6aa4b5e67e95280550a3bd870373b38bcdeb421af876bc3",
+    "reviews/fullbook-figure-solution-20261024/15/render/lecture-pages-05.jpg": "d3cff75c40e57ef0909376db558f0139b1af4a6dc6a8cba9b964768b090e7b36",
+    "reviews/fullbook-figure-solution-20261024/15/render/lecture-pages-06.jpg": "d10d5566fa4d58ebba308cc26c1a554fbf10f78a97ab652521515bc321875b27",
+    "reviews/fullbook-figure-solution-20261024/15/render/lecture-pages-07.jpg": "fb2081ac66e9acc18807358e5903efe35babbb4a5116ea7170b800b74d19c5e6",
+    "reviews/fullbook-figure-solution-20261024/15/render/lecture-pages-08.jpg": "4c3e704ae04a7f3c6cdca4f60610cf3a93d8bcecca1c8c26c06069d12ec9b84a",
+    "reviews/fullbook-figure-solution-20261024/15/render/lecture-pages-09.jpg": "3da66b444ba6a3f0d99818e517c18a6d1819c0af0c7ef7b802eea7204c2ef033",
+    "reviews/fullbook-figure-solution-20261024/15/render/training-pages-01.jpg": "6f1f7dab8f6fe9d533b49b66d315340df575226972c17d6d07a752263f9ede6c",
+    "reviews/fullbook-figure-solution-20261024/15/render/training-pages-02.jpg": "ec1ff7de4ae963438b184077157ef8840ce0c00e483e4a626b742ea20e9f331c"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

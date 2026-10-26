@@ -1,0 +1,127 @@
+\newcommand{\rTwoFluidFig}[3]{\begin{center}\begin{tikzpicture}[font=\small]#1\end{tikzpicture}\bookcaption{#2\label{r2ch08:fig:#3}}\end{center}}
+
+\newcommand{\figFlowKinematics}{\rTwoFluidFig{
+ \fill[Blue!10] (-4,-.9)..controls(-1.5,-1.1)and(1.2,-.1)..(3.9,.7)--(3.9,1.8)..controls(1.2,1.1)and(-1.5,.4)..(-4,.5)--cycle;
+ \foreach \s in {-.9,-.2,.5}{\draw[curve,postaction={decorate},decoration={markings,mark=at position .55 with {\arrow{Latex}}}] (-4,\s)..controls(-1.5,\s-.2)and(1.2,\s+.8)..(3.9,\s+1.3);}
+ \draw[curve] (-4,-.2) ellipse(.27 and .7);\draw[curve] (3.9,1.25) ellipse(.27 and .55);
+ \node[below] at (-4,-1){$C_1$};\node[above] at (3.9,1.9){$C_2$};
+ \node at (0,-.65){流管侧面};\node at (.7,1.35){时刻 $t_0$ 的流线};
+ \draw[guide,orange!85!black,thick] (-3.3,1.55)..controls(-1.7,.9)and(-.3,1.6)..(.8,.35)..controls(2,-1.0)and(3,-.1)..(4.1,-.75);
+ \fill[orange!85!black] (-3.3,1.55) circle(2pt);\node[above] at (-2.8,1.55){示踪质元起点};\node[right] at (2.7,-.7){迹线};
+}{流线围成流管；虚线追踪同一质元在不同时刻的位置。}{001}}
+
+\newcommand{\figStrainRotation}{\rTwoFluidFig{
+ \begin{scope}[xshift=-3.2cm]\draw[guide] (-.8,-.8)rectangle(.8,.8);\draw[curve,rotate=28] (-.8,-.8)rectangle(.8,.8);\draw[->] (1.15,-.15)arc(-10:110:1.2);\node at (0,-1.7){刚体转动：$\boldsymbol D=0$};\end{scope}
+ \begin{scope}[xshift=3.2cm]\draw[guide] (-.8,-.8)rectangle(.8,.8);\draw[curve] (-1.3,-.5)rectangle(1.3,.5);\draw[vector] (1.3,0)--(2,0);\draw[vector] (-1.3,0)--(-2,0);\draw[vector] (0,1.1)--(0,.55);\draw[vector] (0,-1.1)--(0,-.55);\node at (0,-1.7){拉伸与压缩：$\operatorname{tr}\boldsymbol D=0$};\end{scope}
+}{两种体积不变的局部运动：左侧不改变形状，右侧有形变率。}{strain}}
+
+\newcommand{\figHydrostatic}{\rTwoFluidFig{
+ \fill[Blue!10] (-4,-1.8)rectangle(4,1.5);\draw[curve] (-4,1.5)--(4,1.5);\node[above] at (2.9,1.5){自由面 $p_a$};
+ \draw[curve,fill=white] (-1,-.9)rectangle(1,.55);
+ \foreach \x in {-.7,0,.7}{\draw[component] (\x,1.02)--(\x,.56);\draw[component] (\x,-1.65)--(\x,-.91);}
+ \foreach \y in {-.65,-.15,.35}{\draw[component] (-1.65,\y)--(-1,\y);\draw[component] (1.65,\y)--(1,\y);}
+ \draw[vector] (0,-.15)--(0,1.15)node[right]{$F_b$};\draw[axis] (-3.1,-1.4)--(-3.1,1.15)node[above]{$z$};
+ \node[right] at (1.8,.55){$p_{\rm top}$};\node[right] at (1.8,-.9){$p_{\rm bottom}>p_{\rm top}$};
+}{矩形浸没体的面压力均指向体内，底面压力较大，合力向上。}{002}}
+
+\newcommand{\figBernoulliTube}{\rTwoFluidFig{
+ \fill[Blue!10] (-4.2,-1.3)--(-1.5,-1.3)--(1,.65)--(4,.65)--(4,1.3)--(.8,1.3)--(-1.8,.05)--(-4.2,.05)--cycle;
+ \draw[curve] (-4.2,-1.3)--(-1.5,-1.3)--(1,.65)--(4,.65);\draw[curve] (-4.2,.05)--(-1.8,.05)--(.8,1.3)--(4,1.3);
+ \draw[thick] (-3.2,-1.3)--(-3.2,.05);\draw[thick] (2.8,.65)--(2.8,1.3);
+ \draw[vector] (-3.8,-.6)--(-2.4,-.6)node[below]{$v_1$};\draw[vector] (2.2,.95)--(3.8,.95)node[above]{$v_2$};
+ \draw[guide] (-4.6,-1.8)--(4.6,-1.8);\draw[<->] (-4.4,-1.8)--(-4.4,-.6)node[midway,left]{$z_1$};\draw[<->] (4.4,-1.8)--(4.4,.95)node[midway,right]{$z_2$};
+ \node at (-2.9,.55){$p_1,\rho_1,A_1$};\node at (2.7,1.75){$p_2,\rho_2,A_2$};
+}{流管的两截面和高度；截面上的速度和密度均匀时，质量流率为 $\rho vA$。}{003}}
+
+\newcommand{\figNewtonViscosity}{\rTwoFluidFig{
+ \fill[Blue!8] (-4,0)rectangle(4,2);\draw[ground] (-4,0)--(4,0);\draw[very thick] (-4,2)--(4,2);\draw[vector] (-1.2,2.4)--(1.2,2.4)node[right]{$V$};
+ \foreach \y in {.3,.7,1.1,1.5,1.9}{\draw[vector] (-3.5,\y)--++({1.6*\y},0);}
+ \draw[<->] (4.4,0)--(4.4,2)node[midway,right]{$d$};\draw[axis] (-4.5,0)--(-4.5,2.4)node[above]{$y$};
+ \node at (1.7,.6){$v_x=Vy/d$};\draw[component] (.3,1.6)--(1.8,1.6)node[right]{$\tau_{xy}$};
+}{平板间的简单剪切；无压强梯度时，速度由下板的零增至上板的 $V$。}{004}}
+
+\newcommand{\figShearFaces}{\rTwoFluidFig{
+ \draw[curve,fill=Blue!6] (-1,-.8)rectangle(1,.8);
+ \draw[component] (-.65,1.1)--(.65,1.1)node[right]{$\tau_{xy}$};\draw[component] (.65,-1.1)--(-.65,-1.1);
+ \draw[component] (1.3,-.55)--(1.3,.55)node[above]{$\tau_{yx}$};\draw[component] (-1.3,.55)--(-1.3,-.55);
+ \draw[axis] (2.6,-.8)--(3.7,-.8)node[right]{$x$};\draw[axis] (2.6,-.8)--(2.6,.5)node[above]{$y$};
+ \node at (-3,0){$\tau_{xy}=\tau_{yx}$};
+}{微元互相垂直面上的剪应力共同保持力矩平衡。}{shearfaces}}
+
+\newcommand{\figPoiseuille}{\rTwoFluidFig{
+ \draw[curve] (-4,1.2)--(3,1.2);\draw[curve] (-4,-1.2)--(3,-1.2);
+ \foreach \r in {-1,-.65,-.3,0,.3,.65,1}{\draw[vector] (-3.6,\r)--++({2.7*(1-\r*\r/1.44)},0);}
+ \draw[curve,domain=-1.2:1.2,samples=50] plot({.5+1.6*(1-\x*\x/1.44)},\x);
+ \draw[<->] (3.5,0)--(3.5,1.2)node[midway,right]{$R$};\draw[axis] (3.5,0)--(4.5,0)node[right]{$z$};
+ \node at (-2.5,1.6){$p_{\rm in}$};\node at (2.1,1.6){$p_{\rm out}$};\node at (.9,-1.7){抛物线速度剖面，$v_{\max}=2\bar v$};
+}{充分发展圆管层流：压强沿轴向降低，轴向速度在管壁为零。}{pipe}}
+
+\newcommand{\figUTubeModes}{\rTwoFluidFig{
+ \draw[very thick] (-4,2.5)--(-4,-.3)--(4,-.3)--(4,2.5);\draw[very thick] (-3.65,2.5)--(-3.65,.05)--(3.65,.05)--(3.65,2.5);
+ \fill[TextGray!30] (-3.98,2)rectangle(-3.67,.05);\fill[TextGray!30] (-3.98,-.28)rectangle(-2.9,.03);\fill[TextGray!30] (1.8,-.28)rectangle(3.98,.03);\fill[TextGray!30] (3.67,.05)rectangle(3.98,2);
+ \draw[<->] (-4.5,.05)--(-4.5,2)node[midway,left]{$24\,\mathrm{cm}$};\draw[<->] (4.5,.05)--(4.5,2)node[midway,right]{$24\,\mathrm{cm}$};
+ \draw[<->] (-3.65,-.65)--(-2.9,-.65)node[midway,below]{$8\,\mathrm{cm}$};\draw[<->] (-2.9,-.65)--(1.8,-.65)node[midway,below]{$100\,\mathrm{cm}$};\draw[<->] (1.8,-.65)--(3.65,-.65)node[midway,below]{$36\,\mathrm{cm}$};
+ \node at (0,1.35){$p_a=\rho g(76\,\mathrm{cm})$};\node at (0,.35){封闭空气};
+}{等截面双水银柱的平衡构形；尺寸示意不按比例，76 cm 为大气压的等效水银高度。}{005}}
+
+\newcommand{\figUTubeDisplacement}{\rTwoFluidFig{
+ \draw[very thick] (-3.8,2.4)--(-3.8,-.3)--(3.8,-.3)--(3.8,2.4);\draw[very thick] (-3.45,2.4)--(-3.45,.05)--(3.45,.05)--(3.45,2.4);
+ \fill[TextGray!25] (-3.78,1.4)rectangle(-3.47,.05);\fill[TextGray!25] (-3.78,-.28)rectangle(-2.25,.03);\fill[TextGray!25] (2.05,-.28)rectangle(3.78,.03);\fill[TextGray!25] (3.47,.05)rectangle(3.78,1.5);
+ \draw[guide] (-4.2,1.9)--(-3.2,1.9);\draw[guide] (3.2,1.9)--(4.2,1.9);
+ \draw[vector] (-3.62,1.9)--(-3.62,1.4)node[left]{$x_1$};\draw[vector] (3.62,1.9)--(3.62,1.5)node[right]{$x_2$};
+ \draw[vector] (-2.6,.4)--(-1.6,.4)node[midway,above]{$x_1$};\draw[vector] (2.4,.4)--(1.4,.4)node[midway,above]{$x_2$};
+ \node at (0,1.35){$P+\delta p$};\node at (0,-.8){气柱长 $L-x_1-x_2$，自由面下降};
+}{把两内端向气柱内侧的位移取为正；不可压缩水银使对应自由面同步下降。}{ut-displacement}}
+
+\newcommand{\figCouette}{\rTwoFluidFig{
+ \fill[Blue!12](0,0)circle(1.8);\fill[white](0,0)circle(.85);\draw[curve](0,0)circle(1.8);\draw[curve](0,0)circle(.85);
+ \draw[->,thick](.5,0)arc(0:110:.5);\node at(0,2.25){内筒 $\omega_0$};\node at(0,-2.2){外筒静止};
+ \draw[component](0,0)--(-.85,0)node[midway,above]{$R_1$};\draw[component](0,0)--(0,-1.8)node[pos=.72,right]{$R_2$};
+ \node[right]at(2.2,.3){间隙中为牛顿流体 $\rho,\eta$};
+}{同轴圆筒横截面，内筒转动、外筒静止；图示不含轴向流动。}{006}}
+
+\newcommand{\figCouetteSolution}{\rTwoFluidFig{
+ \begin{scope}[xshift=-2.7cm]\fill[Blue!12] (0,0)circle(1.8);\fill[white] (0,0)circle(.85);\draw[curve] (0,0)circle(1.8);\draw[curve] (0,0)circle(.85);\draw[->,thick] (.05,1.15)arc(87:345:1.15);\node at (0,0){$R_1$};\draw[component] (0,0)--(1.8,0)node[midway,below]{$r$};\node at (0,2.25){内筒 $\omega_0$};\node at (0,-2.2){外筒静止，半径 $R_2$};\end{scope}
+ \begin{scope}[xshift=1.5cm]\draw[axis] (0,0)--(4,0)node[right]{$r$};\draw[axis] (0,0)--(0,2.5)node[above]{$\omega$};\draw[curve,domain=1.7:3.6,samples=80] plot(\x,{2.1*((3.6/\x)^2-1)/((3.6/1.7)^2-1)});\draw[guide] (1.7,0)--(1.7,2.1)--(0,2.1);\node[left] at (0,2.1){$\omega_0$};\node[below] at (1.7,0){$R_1$};\node[below] at (3.6,0){$R_2$};\node at (2.5,2.5){$\omega=A+B/r^2$};\end{scope}
+}{同轴圆筒层流的横截面与角速度分布，曲线满足两侧无滑移条件。}{couette-profile}}
+
+\newcommand{\figHangar}{\rTwoFluidFig{
+ \draw[ground] (-4.7,0)--(4.7,0);\draw[curve,fill=Blue!8] (-2.5,0)arc(180:0:2.5)--cycle;
+ \foreach \b in {.25,.65,1.1}{\draw[curve,domain=17:163,samples=90,variable=\t,postaction={decorate},decoration={markings,mark=at position .55 with {\arrow{Latex}}}] plot({(.5*(\b/sin(\t)+sqrt((\b/sin(\t))^2+25)))*cos(\t)},{(.5*(\b/sin(\t)+sqrt((\b/sin(\t))^2+25)))*sin(\t)});}
+ \node[below] at (-2.5,0){开口 $A$};\fill (0,0)circle(1.5pt);\node[below] at (0,0){$O$};\draw[component] (0,0)--(1.6,1.92)node[midway,left]{$R$};\draw[thin] (.7,0)arc(0:50:.7);\node at (.9,.4){$\theta$};
+ \draw[vector] (4.5,2.1)--(3.1,2.1)node[midway,above]{$v_0$};\node at (0,1){棚内 $p_{\rm in}$};
+}{半圆棚与外部势流；给定速度势的远处来流向左，门口 $A$ 位于左端。}{007}}
+
+\newcommand{\figHangarPressure}{\rTwoFluidFig{
+ \draw[curve] (-2.5,0)arc(180:0:2.5);\draw[guide] (-2.5,0)--(2.5,0);\draw[axis] (0,0)--(3.2,0)node[right]{$x$};\draw[axis] (0,0)--(0,3.3)node[above]{$y$};
+ \foreach \t in {35,65,90,115,145}{\draw[component] ({2.5*cos(\t)},{2.5*sin(\t)})--++({.6*sin(\t)^2*cos(\t)},{.6*sin(\t)^2*sin(\t)});}
+ \draw[vector] (0,.3)--(0,1.7)node[right]{$F_y$};\node at (-2.7,3.1){$\Delta p=2\rho v_0^2\sin^2\theta$};\node at (2.2,-.6){$\dd S=Rl\dd\theta$};
+}{内外压差沿屋面外法线作用；对称面元的水平分力相消。}{hangar-pressure}}
+
+\newcommand{\figFunnel}{\rTwoFluidFig{
+ \fill[Blue!14] (-2.4,2)--(0,-1.5)--(2.4,2)--cycle;\draw[curve] (-2.4,2)--(-.12,-1.5);\draw[curve] (2.4,2)--(.12,-1.5);\draw[curve] (-2.4,2)--(2.4,2);
+ \draw[guide] (-1.2,.25)--(1.2,.25);\node[right] at (1.2,.25){$H/2$};\draw[<->] (-3,-1.5)--(-3,2)node[midway,left]{$H$};\draw[<->] (0,2.4)--(2.4,2.4)node[midway,above]{$R$};
+ \draw[very thick] (-.12,-1.5)--(-.12,-2);\draw[very thick] (.12,-1.5)--(.12,-2);\draw[vector] (0,-2)--(0,-2.7)node[right]{$v$};\node[right] at (.35,-1.8){孔口半径 $r$};
+}{圆锥漏斗与小孔；水面降到一半高度时，自由面半径也为原来的一半。}{008}}
+
+\newcommand{\figShallowRay}{\rTwoFluidFig{
+ \begin{scope}[xshift=-3cm]\fill[Blue!15] (-2,0)--(2.1,0)--(2.1,-1.45)--cycle;\draw[curve] (-2,0)--(2.1,-1.45);\draw[curve] (-2,0)--(2.1,0);\draw[<->] (1.6,0)--(1.6,-1.27)node[midway,left]{$h$};\draw[axis] (-2,.5)--(2.2,.5)node[right]{$y$};\draw[thin] (-1.1,0)arc(0:-19:.9);\node at (-.7,-.3){$\alpha$};\node at (0,1.1){剖面：$h=y\tan\alpha$};\end{scope}
+ \begin{scope}[xshift=2.5cm]\draw[axis] (0,0)--(4.3,0)node[right]{$x$};\draw[axis] (0,0)--(0,2.8)node[above]{$y$};\draw[curve,domain=0:180,samples=100,variable=\t] plot({1.2*(rad(\t)+sin(\t))},{1.2*(1+cos(\t))});\fill (0,2.4)circle(2pt);\node[left] at (0,2.4){$B$};\fill ({1.2*pi},0)circle(2pt);\node[below] at ({1.2*pi},0){$A$};\draw[vector] (0,2.4)--(1,2.4);\node at (2,1.5){水平面内的射线};\end{scope}
+}{左侧为水深剖面；右侧为波包在水平面内折向浅水区的摆线。}{009}}
+
+\newcommand{\figHose}{\rTwoFluidFig{
+ \coordinate(O)at(0,2.2);\coordinate(E)at({-3*sin(31.1)},{2.2-3*cos(31.1)});\coordinate(J)at({3*(cos(31.1)-sin(31.1))},{2.2-3*(cos(31.1)+sin(31.1))});
+ \draw[guide] (O)--(0,-.8)--(3,-.8);\draw[curve,line width=3pt] (O)--(E)--(J);\fill(O)circle(2pt);\node[above]at(O){转轴 $O$};
+ \draw[vector] (O)--++({-.6*sin(31.1)},{-.6*cos(31.1)})node[left]{$u$};\draw[vector] (J)--++({cos(31.1)},{-sin(31.1)})node[right]{$u$};
+ \draw[thin] (0,1.5)arc(-90:-121.1:.7);\node at(-.38,1.25){$\alpha$};
+ \node[left]at($(O)!.5!(E)$){$l$};\node[below]at($(E)!.5!(J)$){$l$};
+ \draw[thin] ($(E)+(.18,-.1)$)--++(.1,.18)--++(-.18,.1);
+ \node[right,text width=4cm] at (2,1.2){灰虚线为第一段竖直向下的参照位置；软管折角保持 $90^\circ$。};
+}{直角软管与水流方向；偏转角从竖直向下沿顺时针量取。}{010}}
+
+\newcommand{\figHoseTorque}{\rTwoFluidFig{
+ \coordinate(O)at(0,1.6);\coordinate(E)at(-1.3,-.55);\coordinate(J)at(.85,-1.85);\draw[curve] (O)--(E)--(J);\fill(O)circle(2pt);\node[above right]at(O){$O$};
+ \coordinate(C)at(-.4375,-.3375);\fill[orange!85!black](C)circle(2.3pt);\draw[component] (C)--++(0,-1)node[left]{$Mg$};\draw[guide] (O)--(-.4375,1.6)--(C);\draw[<->](0,2.1)--(-.4375,2.1);\node[left]at(-.5,2.1){$x_C$};
+ \draw[->,very thick,DeepBlue] (.3,.9)arc(0:-230:.6);\node[right]at(1,.6){$\tau_f=\rho Qul$};
+ \node[right,text width=4cm]at(2,-.5){$M=m+2\rho Al$\\合成重力与射流反力矩共同决定平衡角。};
+}{软管和管内水具有同一个质心位置；合成重力矩应与射流反力矩一同计入。}{hose-torque}}

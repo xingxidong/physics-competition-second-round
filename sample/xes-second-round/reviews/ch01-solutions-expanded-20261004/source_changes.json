@@ -1,0 +1,20 @@
+{
+  "ch01-solutions.tex": {
+    "sha256": "51bd176dde83719db0b2e2b698b73b391707c6348ff82ad4d0352b90d5c92d2a",
+    "characters": 26716,
+    "after_characters": 34101,
+    "after_sha256": "9e3f065d8ddf49087bd50b6abc6932b6a53538f2b16032c398e674ceb6594089"
+  },
+  "ch01-sample-examples.tex": {
+    "sha256": "3ae76748333cb79b225caa9657214ee8227a96951257274e1f5d2b45b61cbec4",
+    "characters": 9786,
+    "after_characters": 13063,
+    "after_sha256": "4dfa017c7c3e047cddb9dc167cae3da4706a4cf2da6f985ab76d07657f4aba06"
+  },
+  "ch01-theory.tex": {
+    "sha256": "dc69fa4140165fcec4c857c96242b5c09f1b6aafe0839c97de4f1437efbaa534",
+    "characters": 37501,
+    "after_characters": 38015,
+    "after_sha256": "3b3b15a6fecb318950bb93efa4ea962190b0f7e6437a5a683fa3fe97bb744391"
+  }
+}

@@ -1,0 +1,50 @@
+第四章”相变与相平生                 +135 +
+
+dav_
+Vv dT
+
+解 ESTED OG MR LAY p AG T ZIRE AR He ETT Ds a
+L
+
+dp i ~上
+dT ~ TW Va) TV
+
+气相可视为理想气体,其状态方程为 PV一RT,对它求微分得
+
+Wy dp ar
+整理得
+
+aw
+
+VdT
+SERA A BURA. PUA RAC
+
+8-4-1 -H-#)
+
+Vdt~ T TeV” T
+4.27 一容器装有 10K(在临界点以上)氨气,容器是绝热的,且人允许气体缓慢地通过
+-根毛细管泄漏,直到容器内的压强为 latm,温度为 4. 2K(氨的正常沸点)为止. 如果气
+体是理想气体,若在过程结束时容器内的氨完全液化,求容器的初始压强.
+已知 He在4. 2K 时的潜热了上一20cal/mol,氨气的摩尔比热 = 3cal/(mol + K).
+解 ”把未态在容器内的液氨作为我们考察的系统. 把氢气从 10K 冷却到4. 2K 并液
+化成液氨的过程看作为可逆绝热过程,则系统的入变 AS一0. SPER THE HB
+变
+aS = bey +R) En P
+给出,完成积分得氨气从 10K 到 4. 2K HAH
+AS, = nly + Rin Enkin
+
+T,            站
+氨气在 4. 2K 时液化所引起的坑变
+
+As snk
+系统的总精变
+AS = AS, +S, = mgev +R)n Ft nin Bn
+由题意 AS一0,由此可得
+SR
+
+4.28 已知冰在 0C及 latm 时的熔化热为 3. 338 10°J/kg, AE 100°C & Latm at
+的汽化热为 2. 257X 10"JV/kg,此时水和水蒸气的比体积分别为 1. 043X 10“m /kg 和
+1.673m/kg,水在 0C到 100C之间的平均比热为4. 184X10J/(kg，K).今在 latm 下
+将 lmol 0C的冰变为 100C的蒸汽,试计算其内能及灼变化 AU Al AH
+
+解 1mol 0的冰在 latm 下变成 100YC 的蒸汽需吸收热量

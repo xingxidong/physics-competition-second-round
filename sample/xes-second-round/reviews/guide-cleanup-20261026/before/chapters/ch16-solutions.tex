@@ -1,0 +1,535 @@
+\section{训练题提示与详细解答}
+\subsection*{练16.1}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:01}
+\FullSixteenAluminumS
+结合题设图~\ref{full:c16:q:pr:01}与解答图~\ref{full:c16:s:pr:01}，题图给电流和材料参数，解答图把常规电流与电子漂移方向分开。随机运动只贡献速率分布，不能把其平均速率直接当成定向漂移。
+
+
+先换SI单位，$S=10^{-7}\,\mathrm{m^2}$、$I=5\times10^{-4}\,\mathrm A$。
+原子数密度为$\rho_mN_{\rm A}/M$，自由电子密度
+$n=3(2700/0.027)N_{\rm A}=1.80664\times10^{29}\,\mathrm{m^{-3}}$。
+$J=I/S=5000\,\mathrm{A/m^2}$，电子漂移速率
+$u=J/(ne)=1.7274\times10^{-7}\,\mathrm{m/s}$，方向与常规电流相反。
+
+经典平均热速为$\bar v=\sqrt{8k_{\rm B}T/(\pi m_e)}
+ =1.0760\times10^5\,\mathrm{m/s}$。它不是均方根速率$\sqrt{3k_{\rm B}T/m_e}$；
+实际金属电子具有简并费米分布，因此该值只是在题设德鲁德经典估计下的答案。
+场强$E=\rho_\Omega J=1.4\times10^{-4}\,\mathrm{V/m}$，
+焦耳功率密度$w_J=\rho_\Omega J^2=0.7\,\mathrm{W/m^3}$。
+很小的漂移速度不妨碍大量电子共同形成可测电流。
+\end{solution}
+\subsection*{练16.2}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:02}
+\FullSixteenStoppingS
+结合题设图~\ref{full:c16:q:pr:02}与解答图~\ref{full:c16:s:pr:02}，题图的绕制方向确定惯性驱动的有向积分，解答图仅以单向RL衰减示例说明总通过电量对应波形面积。计算总量所需的是初末电流相同，具体波形不必预先求出。
+
+
+在随晶格停转的参考系中，载流子受切向惯性力$-m\dot v_{\rm lattice}$，
+每单位电荷的驱动为$-(m/q)r\dot\omega$。
+沿同向绕制的全长$l$积分，惯性电动势为
+$\mathcal E_{\rm in}=-(m/q)lr\dot\omega$。
+总电路满足$L_c\dot I+R_cI=\mathcal E_{\rm in}$。
+从停转前积到所有暂态消失后，初末电流均为零，自感项积分$L_c\Delta I=0$，
+所以
+\[
+ R_c\int I\dd t=-\frac mq lr\int\dot\omega\dd t
+ =\frac mq lr\omega_0.
+\]
+取绝对值得
+$|q|/m=lr\omega_0/(R_c|Q_{\rm pass}|)
+=1.3393\times10^{11}\,\mathrm{C/kg}$。
+这是所给测量数据在该模型下推得的值，不能直接替换成另一个精确常数。
+自感改变电流的时间形状，不改变在这些初末条件下的总通过电量。
+若导线各处半径不同，应把$lr$改成沿导线的$\int r(s)\dd s$。
+\end{solution}
+\subsection*{练16.3}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:03}
+\FullSixteenAtmosphereS
+结合题设图~\ref{full:c16:q:pr:03}与解答图~\ref{full:c16:s:pr:03}，题图的径向坐标向外，地表场却指向地面；解答图同时保留有向场、电流和地球净电荷的符号。球对称连续性先固定$r^2J_r$，再由本构和高斯定律得到空间电荷。
+
+
+取径向向外为正。球对称稳恒连续性给$r^2J_r$为常数，地表$J_r(R)=-\sigma_0E_0$，
+故
+\[
+ J_r=-\frac{\sigma_0E_0R^2}{r^2},\quad
+ E_r=-\frac{\sigma_0E_0R^2}{r^2\sigma(r)},\quad
+ \rho_q=\frac{\varepsilon_0}{r^2}\frac{\dd(r^2E_r)}{\dd r}
+ =\frac{\varepsilon_0\sigma_0E_0R^2\,2a(r-R)}
+ {r^2[\sigma_0+a(r-R)^2]^2}.
+\]
+因此该模型的大气中有正自由电荷，地球净电荷为
+$Q_E=-4\pi\varepsilon_0R^2E_0$。
+总常规电流向地球流入，速率为$4\pi R^2\sigma_0E_0$。
+允许地表场随漏电缓慢变化并保持上述准稳态形状时，
+$\dot Q_E=-(\sigma_0/\varepsilon_0)Q_E$，
+所以$t_{99}=(\varepsilon_0/\sigma_0)\ln100
+ \simeq1359\,\mathrm s=22.65\,\mathrm{min}$。
+这个时间采用准稳态漏电模型，不是从最一般的变系数电磁初值问题得到的无条件结果。
+
+全球大气电路由雷暴等过程持续分离和搬运电荷，晴天微弱漏电与这些供能区配合维持长期状态。
+空气电导率极低，而且放入近似导电的人体会改变周围场，身体接近平衡等势体；
+未扰动空气中的$E_0h$不再是身体内部保持的电势差。
+因此不能把一个没有物体时的空气场直接乘身高，视作加在人体两端的理想电压源。
+\end{solution}
+\subsection*{练16.4}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:04}
+\FullSixteenMHDS
+结合题设图~\ref{full:c16:q:pr:04}与解答图~\ref{full:c16:s:pr:04}，题图中流动、磁场与横向电流两两垂直，解答图把磁阻力与流动方向对照。通道压差供给的机械功必须同时支付黏性耗散和电路输出。
+
+
+流动方向$x$、磁场$z$，$\vect v\times\vect B$沿$-y$。
+两板之间的动生电动势大小为$\mathcal E=Bdv$，
+气体内阻$R_i=\rho_\Omega d/S$，负载电流
+$I=Bdv/(R_L+R_i)$，电流密度$j=I/S$。
+磁力密度$\vect J\times\vect B$反向阻碍流动，对长度$\ell$的磁压降为$jB\ell$，
+故
+\[
+ p=\zeta v+\frac{B^2d\ell}{S(R_L+R_i)}v,\qquad
+ v=\frac{v_0}{1+B^2d\ell/[\zeta S(R_L+R_i)]}.
+\]
+代回$\mathcal E=Bdv$即得电动势；连接负载后$v<v_0$。
+若不规定压降与速度的关系，只给$p$和$v_0$不能唯一确定接通后的$v$。
+例如采用惯性压降$\propto v^2$会得到另一种代数方程。
+
+总磁阻力为$I Bd$，它从流体取出的机械功率为$IBdv=I\mathcal E$，
+其中$I^2R_L$在负载上耗散，$I^2R_i$在气体中耗散；
+黏性部分另耗散压降$\zeta v$对应的机械功。
+磁洛伦兹力本身对单个粒子的瞬时速度不做功，能量转换应结合流体、电荷与电磁场之间的能量传递分析。
+
+绝缘介质无稳恒传导电流。由开路法向$D=0$及题给本构，
+$\varepsilon_0\vect E+\varepsilon_0(\kappa-1)(\vect E+\vect v\times\vect B)=0$，
+所以$\vect E=-(1-1/\kappa)\vect v\times\vect B$。
+电压大小为$(1-1/\kappa)Bdv_0$，理想稳态无负载电流，也无上述持续磁阻力；
+建立极化时的暂态另需考虑。$\kappa=1$时没有该材料极化电压，$\kappa\to\infty$给导电开路型的幅值。
+\end{solution}
+\subsection*{练16.5}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:05}
+\FullSixteenHallSignS
+结合题设图~\ref{full:c16:q:pr:05}与解答图~\ref{full:c16:s:pr:05}，题图未给横向场预定符号，解答图用一组明确迁移率比说明符号翻转。一般结果仍须由两种电导张量相加，再施加总横向开路条件得到。
+
+
+对带电$q$、正迁移率大小$\mu$的载流子，解横纵两个平均运动方程。
+一类的纵向电导为$n_q|q|\mu/(1+\mu^2B^2)$，
+横向电导为$\operatorname{sgn}(q)n_q|q|\mu^2B/(1+\mu^2B^2)$，
+矩阵采用$\begin{pmatrix}\sigma_{xx}&\sigma_{xy}\\-\sigma_{xy}&\sigma_{xx}\end{pmatrix}$。
+求和后，在弱场下
+$\sigma_{xx}=e(p\mu_p+n\mu_n)+O(B^2)$，
+$\sigma_{xy}=eB(p\mu_p^2-n\mu_n^2)+O(B^3)$。
+
+横向开路给$E_y=(\sigma_{xy}/\sigma_{xx})E_x$，
+而$J_x=(\sigma_{xx}^2+\sigma_{xy}^2)E_x/\sigma_{xx}$，因此
+\[
+ R_H=\frac{\sigma_{xy}}{B(\sigma_{xx}^2+\sigma_{xy}^2)}
+ \simeq\frac{p\mu_p^2-n\mu_n^2}{e(p\mu_p+n\mu_n)^2}.
+\]
+$p\mu_p^2=n\mu_n^2$时相消，较大的一项决定符号。
+必须同时满足$\mu_p|B|\ll1,\mu_n|B|\ll1$；否则用上面的完整分母重新计算。
+只令两类横向速度分别为零，会错误地要求同一$E_y$满足两个不相容的单载流子条件。
+\end{solution}
+\subsection*{练16.6}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:06}
+\FullSixteenSheetS
+结合题设图~\ref{full:c16:q:pr:06}与解答图~\ref{full:c16:s:pr:06}，题图给二维样品和复场，解答图把两种互斥的横向边界并列。张量求逆后再施加开路条件，面密度与面电流的单位须一直保持。
+
+
+令$\gamma=\tau^{-1}-\ii\omega$，$\omega_c=eB/m$。幅值方程
+$\gamma u_x+\omega_cu_y=-eE_x/m$、
+$-\omega_cu_x+\gamma u_y=-eE_y/m$。
+二维面电流为$\vect J_s=-ne\vect u$，矩阵求逆后
+\[
+ \boldsymbol\sigma_s=\frac{ne^2}{m(\gamma^2+\omega_c^2)}
+ \begin{pmatrix}\gamma&-\omega_c\\\omega_c&\gamma\end{pmatrix},
+ \qquad
+ \boldsymbol\rho_s=\frac m{ne^2}
+ \begin{pmatrix}\gamma&\omega_c\\-\omega_c&\gamma\end{pmatrix}.
+\]
+两矩阵相乘为单位阵，核对符号与分母。若强制$E_y=0$，则$J_{sy}=ne^2\omega_cE_x/[m(\gamma^2+\omega_c^2)]$，一般不为零；横向开路时反而须由电荷积累建立非零的$E_y$，不能同时施加这两种边界条件。
+横向开路$J_{sy}=0$时，$E_x=\rho_{s,xx}J_{sx}$、
+$E_y=-B J_{sx}/(ne)$，故霍尔系数为$-1/(ne)$，
+纵向电阻率$m(\tau^{-1}-\ii\omega)/(ne^2)$不含$B$。
+直流单载流子模型无纵向磁电阻；固定$E_y=0$的另一测量却有随$B$改变的纵向电导。
+
+$n$的单位为$\mathrm{m^{-2}}$，$J_s$为$\mathrm{A/m}$，
+面电导为西门子，面电阻率为欧姆。若题目改给厚度$t$的均匀三维薄层，
+$n_s=n_{\rm 3D}t$，面电导是体电导乘厚度，不应把面密度直接塞进三维单位的公式里。
+\end{solution}
+\subsection*{练16.7}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:07}
+\FullSixteenRelaxationS
+结合题设图~\ref{full:c16:q:pr:07}与解答图~\ref{full:c16:s:pr:07}，题图中的内球和无限外介质有各自传导参数，解答图分别追踪体电荷、包围总电荷及它们的差。界面积累由内外法向传导电流之差决定。
+
+
+球内由连续性与欧姆关系，
+$\dot\rho_{q,2}=-(\sigma_2/\varepsilon_2)\rho_{q,2}$，
+所以$Q_v(t)=Q\e^{-\sigma_2t/\varepsilon_2}$仍均匀分布。
+记内体电荷与界面自由电荷之和为$Q_T$。
+球外任一半径的电流为$4\pi r^2J_{1r}=(\sigma_1/\varepsilon_1)Q_T$，
+故$\dot Q_T=-(\sigma_1/\varepsilon_1)Q_T$，得到
+\[
+ Q_T=Q\e^{-\sigma_1t/\varepsilon_1},\quad
+ Q_s=Q_T-Q_v,\quad
+ \rho_{q,2}=\frac{3Q_v}{4\pi a^3},\quad
+ \sigma_f=\frac{Q_s}{4\pi a^2}.
+\]
+内场$E_{2r}=Q_vr/(4\pi\varepsilon_2a^3)$，外场$E_{1r}=Q_T/(4\pi\varepsilon_1r^2)$，
+各自$J_{ir}=\sigma_iE_{ir}$，球外自由体密度为零。
+
+界面高斯条件$\varepsilon_1E_{1r}-\varepsilon_2E_{2r}=\sigma_f$成立；
+界面连续性$\dot\sigma_f=J_{2r}(a)-J_{1r}(a)$也成立。
+两时间常数相同则界面不积累自由电荷；外介质绝缘时$Q_T=Q$不变，
+内体电荷逐渐移到界面。两时间常数不同，界面电荷甚至可与初始$Q$异号，
+其符号来自内外传导快慢而非额外电源。
+\end{solution}
+\subsection*{练16.8}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:08}
+\FullSixteenPrEightS
+结合题设图~\ref{full:c16:q:pr:08}与解答图~\ref{full:c16:s:pr:08}，题图保留五条实际电阻，解答桥口等效图只替换断桥后的四臂及电源。等效图中$Y$重排在上端，$Y\to X$仍对应原图向上的电流。
+
+
+取$V_B=0,V_A=3/2\,\mathrm V$，上节点$X$、下节点$Y$。
+节点法方程为
+\[
+ \frac{V_X-3/2}{10}+\frac{V_X}{100}+\frac{V_X-V_Y}{100}=0,\qquad
+ \frac{V_Y-3/2}{20}+\frac{V_Y}{300}+\frac{V_Y-V_X}{100}=0.
+\]
+解得$V_X=41/30\,\mathrm V,V_Y=7/5\,\mathrm V$，
+$I_g=(V_Y-V_X)/100=1/3000\,\mathrm A$，方向向上。
+四臂由左到右电流分别为$1/75,41/3000,1/200,7/1500\,\mathrm A$。
+
+网孔法取左上、右上和下方三网孔电流$J_1,J_2,J_3$，均顺时针。
+方程为
+\[
+ 130J_1-100J_2-20J_3=0,\quad
+ -100J_1+500J_2-300J_3=0,\quad
+ -20J_1-300J_2+320J_3=3/2.
+\]
+解为$J_1=1/75,J_2=41/3000,J_3=11/600\,\mathrm A$，
+桥上向上电流$J_2-J_1=1/3000\,\mathrm A$。
+支路的共边差与节点法电流逐条一致。
+
+戴维南法先断桥，开路电压
+$V_Y-V_X=(3/2)(300/320-100/110)=15/352\,\mathrm V$。
+关闭主电压源后$A,B$短接，桥口内阻
+$10\parallel100+20\parallel300=1225/44\,\Omega$。
+接回$100\,\Omega$给
+$I_g=(15/352)/(100+1225/44)=1/3000\,\mathrm A$。
+源总电流$11/600\,\mathrm A$，源输出功率$11/400\,\mathrm W$；
+代四臂和桥电流到$\sum I_p^2R_p$也得$11/400\,\mathrm W$。
+\end{solution}
+\subsection*{练16.9}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:09}
+结合题设图~\ref{full:c16:q:pr:09}与解答图~\ref{full:c16:s:pr:09}，题图中的重合线只计一次，解答图则对一个角块的开路内角作节点消元。角块的电导随尺寸缩小而放大三倍，连接角块的中间线段也要采用同一比例。
+
+
+任何四端线性无源网络可把内部节点消去。正方形对称性使等效完整图只有两种电导：
+相邻端为$G/R$，对角端为$H/R$。
+其四端傅里叶模式$V_j\propto\e^{\ii kj}$，$k=0,\pi/2,\pi,3\pi/2$，
+对应非零导纳特征值为$2(G+H)/R,4G/R,2(G+H)/R$。
+相邻端注入单位电流后
+$R_{\rm adj}/R=1/[2(G+H)]+1/(4G)$，对角为$1/(G+H)$。
+
+每个角块只有外角和两个连接端参与大网络，第四个内角开路。
+设该开路内角的电势为$Z$，外角势为$V$，两个连接端势为$L,R$。它的KCL为$(2G+H)Z=HV+G(L+R)$。代回其余三端的电流，相当于在原有边上分别增加$GH/(2G+H)$及$G^2/(2G+H)$的电导。因此三端三角的外角--连接端电导为
+$p=2G(G+H)/(2G+H)$，两个连接端之间为$q=(G+H)^2/(2G+H)$，
+这里省略共同的$1/R$。角块尺寸是三分之一，所以这些电导再乘3；
+相邻角块之间的中间线段电阻为$R/3$，电导也是$3/R$。
+\ChSixteenFractalReduction
+
+对第$j$角块的左右连接端写电势$L_j,R_j$，外角为$V_j$。
+除去共同因子3，KCL为
+$(p+q+1)L_j-qR_j-R_{j-1}=pV_j$、
+$(p+q+1)R_j-qL_j-L_{j+1}=pV_j$。
+代入$L_j=L\e^{\ii kj}$、$R_j=R\e^{\ii kj}$、$V_j=V\e^{\ii kj}$，记$u=p+q+1$，两式变成
+\[
+ \begin{pmatrix}u&-(q+\e^{-\ii k})\\-(q+\e^{\ii k})&u\end{pmatrix}
+ \begin{pmatrix}L\\R\end{pmatrix}=pV\begin{pmatrix}1\\1\end{pmatrix}.
+\]
+行列式为$D_k=u^2-q^2-2q\cos k-1=p^2+2p(q+1)+2q(1-\cos k)$，故$L=pV(u+q+\e^{-\ii k})/D_k$、$R=pV(u+q+\e^{\ii k})/D_k$。外角只有两条电导$3p$的支路，输出电流为
+\[
+ I=3p(2V-L-R)
+ =\frac{6pV}{D_k}\{D_k-p(u+q+\cos k)\}.
+\]
+括号化为$(p+2q)(1-\cos k)$，除以外角电势幅值$V$，得到整个网络该模式的无量纲导纳
+\[
+ \lambda(k)=\frac{6p(p+2q)(1-\cos k)}
+ {p^2+2p(q+1)+2q(1-\cos k)}.
+\]
+自相似极限需满足$\lambda(\pi/2)=2(G+H)$、
+$\lambda(\pi)=4G$。代入$p,q$并约去正因子，得到
+$2G^2+2GH-3G+H=0$和$G^2+GH-G-2H=0$。
+用第一式减去第二式的两倍，得$-G+5H=0$，即$H=G/5$。代回第二式，得$G(6G-7)=0$；网络有有限非零的端口导纳，排除$G=0$。正电导解为$G=7/6,H=7/30$，于是
+$R_{AB}=4R/7$；同一解还给对角电阻$5R/7$。
+
+有限层从只有外方框的$G=1,H=0$开始，按上述$\lambda$更新
+$G_{\rm new}=\lambda(\pi)/4$、
+$H_{\rm new}=\lambda(\pi/2)/2-G_{\rm new}$，逐层趋向该正解。
+它同时提供计算核对，不必把无限图的所有内部节点同时列出来。
+\end{solution}
+\subsection*{练16.10}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:10}
+\FullSixteenHypercubeS
+结合题设图~\ref{full:c16:q:pr:10}与解答图~\ref{full:c16:s:pr:10}，题图给二进制邻接的三维示例，解答图将体对角线分层与一般端点的模式筛选分开。一般$k$时只有与差集相交为奇数的模式承担源投影。
+
+
+相邻顶点恰好有一个坐标不同，每顶点度为$N$，总边数为$N2^{N-1}$。
+体对角线激励保持所有坐标置换对称，第$j$汉明层有$\binom Nj$个点，
+向下一层的边数$\binom Nj(N-j)$，故
+$R_N(N)=R\sum_{j=0}^{N-1}[\binom Nj(N-j)]^{-1}$。
+一般距离$k$时不同坐标组不能全部合并，需要保留更多结构。
+
+用二进制向量$x$标记顶点。对坐标子集$S$定义
+$\chi_S(x)=2^{-N/2}(-1)^{\sum_{i\in S}x_i}$。
+每次沿一条边翻转一个坐标；$i\notin S$时函数值不变，$i\in S$时变号。
+图拉普拉斯作用给
+$L\chi_S=(2|S|/R)\chi_S$。
+这些函数彼此正交，因对任意非空差集按某个坐标求和都会相消；
+共$2^N$个函数，故构成完整基。
+
+在两端$a,b$注入$+1,-1$单位电流，源向量$\vect s$与常数零模正交。
+势可逐个非零模求出，端电阻为
+$R_{ab}=\sum_{S\ne\varnothing}
+ |\chi_S(a)-\chi_S(b)|^2/(2|S|/R)$。
+取$a=0$，$b$的非零坐标集合为$D$、$|D|=k$。
+只有$|S\cap D|$为奇数时差值非零，平方为$4/2^N$，所以
+\[
+ R_N(k)=\frac{R}{2^{N-1}}\sum_{s=1}^N\frac1s
+ \sum_{\substack{j=1\\j\ {\rm odd}}}^{s}
+ \binom{k}{j}\binom{N-k}{s-j}.
+\]
+超出允许范围的组合数取零。
+$N=3$分别给邻角$7R/12$、面角$3R/4$、体对角$5R/6$，
+最后一项与分层法相同。$k=0$虽不在题目范围，将其代入也得到零电阻。
+\end{solution}
+\subsection*{练16.11}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:11}
+\FullSixteenCircularModesS
+结合题设图~\ref{full:c16:q:pr:11}与解答图~\ref{full:c16:s:pr:11}，题图的激励端相差一格，解答图显示上下圈同相和反相的局部模式。径向支路只对反相模式增加电势差，源位置的一格相差则进入傅里叶相位。
+
+
+对两个圆环沿节点下标作离散傅里叶分解，波数$k_m=2\pi m/N$。
+两圈同相模式的拉普拉斯特征值为$(2-2\cos k_m)/r$，
+反相模式为$(4-2\cos k_m)/r$；后者多出径向电阻的贡献2。
+注入端为外圈0，抽出端为内圈1。
+把两个圆环上的归一化模式分别写成$(\e^{\ii k_mj},\pm\e^{\ii k_mj})/\sqrt{2N}$。源向量在$O_0$为$+1$、在$I_1$为$-1$，所以其投影分别为$(1-\e^{-\ii k_m})/\sqrt{2N}$与$(1+\e^{-\ii k_m})/\sqrt{2N}$。模平方由$|1\pm\e^{-\ii k}|^2=2(1\pm\cos k)$得到：同相为$(1-\cos k_m)/N$，反相为$(1+\cos k_m)/N$。将每项投影平方除以对应非零特征值，得到
+\[
+ R_{AB}=\frac rN\left[
+ \sum_{m=1}^{N-1}\frac{1-\cos k_m}{2-2\cos k_m}
+ +\sum_{m=0}^{N-1}\frac{1+\cos k_m}{4-2\cos k_m}\right].
+\]
+零波数的同相零模不能除以零，源在它上面的投影也为零，须直接省去。
+第一和为$(N-1)/2$，第二个被积项可写成
+$3/(4-2\cos k_m)-1/2$。
+令$\alpha=\operatorname{arcosh}2=\ln(2+\sqrt3)$，利用几何级数
+$[4-2\cos k]^{-1}=(2\sqrt3)^{-1}
+[1+2\sum_{j\ge1}\e^{-j\alpha}\cos(jk)]$。
+这个几何级数可令$t=\e^{-\alpha}=2-\sqrt3$后，从$1+2\sum_{j\ge1}t^j\cos(jk)=(1-t^2)/(1-2t\cos k+t^2)$直接求和，并用$\cosh\alpha=2$核对分母。对$N$个波数求和，$\sum_{m=0}^{N-1}\e^{2\pi\ii jm/N}$只有$j$为$N$倍数时等于$N$，其余为零。因此剩余因子为$1+2\sum_{l\ge1}t^{lN}=(1+t^N)/(1-t^N)=\coth(N\alpha/2)$，得到
+$\sum_m[4-2\cos k_m]^{-1}=N\coth(N\alpha/2)/(2\sqrt3)$。
+最终
+\[
+ R_{AB}=\frac{\sqrt3}{2}r\coth\frac{N\alpha}{2}-\frac r{2N}
+ \longrightarrow\frac{\sqrt3}{2}r.
+\]
+$A,B$不是同一径向电阻的两端；若误把$I_1$当成$I_0$，源投影及结果都将改变。
+\end{solution}
+\subsection*{练16.12}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:12}
+\FullSixteenRhombicS
+结合题设图~\ref{full:c16:q:pr:12}与解答图~\ref{full:c16:s:pr:12}，题图的浅色立方体棱只是坐标辅助，解答商图把32条真实电阻按对称类合并。图边数字$m$表示电导$m/R$；若写单个代表节点的KCL，还须除以该类的实际节点数。
+
+
+原网中每个面心度为4，每个角点度为4，体心度为8，且图是二分图，没有三角形。
+所以既无串并联化简，也无三端星或三角形可作第一步Y--$\Delta$变换。
+一般星--网不受这个度数限制。四端等阻星每支路电导$1/R$，
+总电导$4/R$，删除中心后每一对的电导为$1/(4R)$，故网边电阻$4R$。
+
+体对角线激励取端点$(-1,-1,-1)$势1、$(1,1,1)$势0。
+坐标置换使三个靠近源的面心势相同，记$f$，
+三个只变一个坐标的角点势相同，记$c$。
+中心为$1/2$，其余两组由反演为$1-f,1-c$。
+面心相邻的四角为源端、两个$c$及一个$1-c$，因此$4f=2+c$。
+一个$c$角点邻接两个$f$、一个$1-f$和中心，故$4c=f+3/2$。
+解得$f=19/30,c=8/15$。
+源端输出电流为$3(1-f)/R+(1-1/2)/R=8/(5R)$，
+所以$R_{\rm eq}=5R/8$。这个解保留全部32条电阻，不应额外把立方体棱也加进去。
+\end{solution}
+\subsection*{练16.13}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:13}
+\FullSixteenSurfaceS
+结合题设图~\ref{full:c16:q:pr:13}与解答图~\ref{full:c16:s:pr:13}，题图的六面组成同一个网络，解答商图保留16个对称类和全部类间电导。反演成对的电势互补，使图中的14个未知类只需七个独立变量；每边数字都来自实际小边计数。
+
+
+按题给坐标建立图。全部$4^3$个格点扣去$2^3$个内部点，得56节点；沿每个坐标方向有三段，每段可取的另外两坐标中至少一个在边界，共$4^2-2^2=12$种，故总边数为$3\times3\times12=108$。两节点坐标曼哈顿距离为1时相连；
+所有坐标置换保持激励不变，故排序后相同的三元组等势。
+反演$(x,y,z)\mapsto(3-x,3-y,3-z)$交换源汇，因此对应电势之和为1。
+取$V_{000}=1,V_{333}=0$，只需七个未知量
+$a,b,c,d,e,f,g$，分别对应$001,002,003,011,012,013,022$。
+
+
+逐点统计相邻节点，KCL化为
+\[
+ \begin{aligned}
+ 4a&=1+b+2d,&4b&=a+c+2e,&3c&=b+2f,\\
+ 2d&=a+e,&4e&=d+g+b+f,&5f&=c+e-g+2,\\
+ 2g&=e+1-f.
+ \end{aligned}
+\]
+例如$013$的四邻居为$003,012,023,113$，后两项分别为$1-f,1-g$，
+所以移项得到第六式。为展示求解过程，依次由第四、第一、第二、第三及第七式得到
+\[
+ d=\frac{a+e}{2},\quad b=3a-e-1,\quad c=11a-6e-4,
+ \quad f=\frac{30a-17e-11}{2},\quad g=\frac{-30a+19e+13}{4}.
+\]
+将它们代入第五、第六式，只剩$44a-33e=13$及$226a-131e=89$。前式乘131、后式乘33再相减，得$1694a=1234$，所以$a=617/847$，再由第一条二元方程求$e=489/847$。逐项代回上述五个表达式，解为
+\[
+ a=\frac{617}{847},\ b=\frac{515}{847},\ c=\frac{465}{847},\
+ d=\frac{79}{121},\ e=\frac{489}{847},\ f=\frac{40}{77},\ g=\frac{64}{121}.
+\]
+源端只有三条边，每条电流为$(1-a)/R$，
+总电流$690/(847R)$，故$R_{\rm eq}=847R/690$。
+端电阻大于一根小边的$R$并不异常，源汇相距多个小格；
+若把每个面独立计算再并联，会把共用的棱和角重复计入。
+\end{solution}
+\subsection*{练16.14}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:14}
+\FullSixteenPrFourteenS
+结合题设图~\ref{full:c16:q:pr:14}与解答图~\ref{full:c16:s:pr:14}，题图有主端口和桥端口两对不同端子，解答等效图以$A_2,B_2$为桥口。计算$R_*$时关闭的是主端口测试电流源，必须开路，不能套用关闭电压源的短接条件。
+
+
+桥臂短接时两中间节点合并，
+$R_0=R_1\parallel R_3+R_2\parallel R_4$；
+桥臂断开时两串联支路并联，
+$R_\infty=(R_1+R_2)\parallel(R_3+R_4)$。
+为了得到完整函数，在$A_1$注入固定测试电流$I$、$B_1$抽出$I$，
+先断桥求中间端开路电压$V_{xy}^{(0)}=\beta I$。
+再连接桥臂，令流过它的电流为$i$，原网对这对端口的响应为
+$V_{xy}=V_{xy}^{(0)}-R_*i$。
+
+计算$R_*$时关闭端口测试电流源，意味着外端开路，
+所以
+$R_*=(R_1+R_3)\parallel(R_2+R_4)$。
+于是$i=\beta I/(R_5+R_*)$。
+由电阻网络互易，桥端口电流改变主端电压的系数也是$\beta$，
+所以$R_{\rm eq}=R_\infty-\beta^2/(R_5+R_*)$。
+令$R_5=0$给$\beta^2=(R_\infty-R_0)R_*$，最后
+\[
+ R_{\rm eq}(R_5)=
+ \frac{R_\infty R_5+R_0R_*}{R_5+R_*}.
+\]
+仅$R_0,R_\infty$不够，还需尺度$R_*$或等价的一个斜率数据；
+本题四臂都给定，故该尺度可直接计算。
+与求戴维南电压源内阻时把主电压源短接不同，这里固定测试电流源关闭后应开路。
+若桥平衡，$R_0=R_\infty$，整个函数为常数，桥臂电流为零。
+\end{solution}
+\subsection*{练16.15}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:15}
+\FullSixteenPrechargedS
+结合题设图~\ref{full:c16:q:pr:15}与解答图~\ref{full:c16:s:pr:15}，题图的第二源输出电流按向上取正，解答曲线用一组参数展示它的过零点。过零时该内阻无电势降，端电压等于第二电动势。
+
+
+KCL为$(\mathcal E_1-V)/r_1+(\mathcal E_2-V)/r_2=V/R_L$，
+故$V=(\mathcal E_1/r_1+\mathcal E_2/r_2)/(1/r_1+1/r_2+1/R_L)$。
+第二源临界电流为零，要求$V=\mathcal E_2$，
+于是$R_{Lc}=\mathcal E_2r_1/(\mathcal E_1-\mathcal E_2)$。
+大于此值时负载较轻，端电压较高，第二源充电；小于时它也放电。
+源输出电流$I_i=(\mathcal E_i-V)/r_i$，
+逐个有$\mathcal E_iI_i=VI_i+r_iI_i^2$。
+求和并用$\sum I_i=V/R_L$，得
+$\sum\mathcal E_iI_i=V^2/R_L+\sum r_iI_i^2$，包含充电时的负源功率。
+\end{solution}
+\subsection*{练16.16}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:16}
+\FullSixteenAreaS
+结合题设图~\ref{full:c16:q:pr:16}与解答图~\ref{full:c16:s:pr:16}，题图的面积与电阻率按相同比例变化，解答图将单位长度与单位体积耗散分别归一。面积乘回功率密度后，等长小段的耗散恰好保持相同。
+
+
+$\rho_\Omega(x)/S(x)=\rho_0/S_0$为常数，
+所以$R=\rho_0L/S_0$、$I=US_0/(\rho_0L)$。
+$J(x)=I/[S_0(1+x/L)]$，场$E=\rho_\Omega J=U/L$处处相同，
+功率密度为$w_J=U^2/[\rho_0L^2(1+x/L)]$。
+等长小段的耗散$w_JS\dd x=U^2S_0\dd x/(\rho_0L^2)$相同；
+等体积小段的耗散与$w_J$成正比，靠近较小截面处更大。
+总积分$P=UI=U^2/R$，与端口结果相同。
+\end{solution}
+\subsection*{练16.17}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:17}
+\FullSixteenVariationS
+结合题设图~\ref{full:c16:q:pr:17}与解答图~\ref{full:c16:s:pr:17}，题图选出一条可变电阻及其所在回路，解答图的附加环流不改变源汇注入。真实电压与无源环流的交叉功为零，留下正的二阶耗散，才可对极小值求参数导数。
+
+
+固定源汇电流，任何满足KCL的支路分配可写为真实解$I_p$加一个无源环流$\delta I_p$。
+耗散差为$\sum R_p[(I_p+\delta I_p)^2-I_p^2]$。
+交叉项$\sum R_pI_p\delta I_p=\sum U_p\delta I_p=0$，
+因为$\delta I$满足零注入KCL而真实$U$满足KVL；余下$\sum R_p(\delta I_p)^2\ge0$。
+真实解因此使耗散最小。
+
+令第$p$条电阻缓慢改变，在极小值处由电流重分布引起的一阶变分为零，
+所以$\dd P=I_p^2\dd R_p$。
+又$P=I^2R_{\rm eq}$且$I$固定，得到
+$\partial R_{\rm eq}/\partial R_p=(I_p/I)^2$。
+正值保证单调性；无电流边的一阶影响为零。
+在本题其他参数与激励固定时，原解仍满足改变这条电阻后的全部方程，所以对该端电阻的影响实际为零；若改动激励或其他边，则须重新判断它是否仍无电流。
+\end{solution}
+\subsection*{练16.18}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:18}
+\FullSixteenCompleteS
+结合题设图~\ref{full:c16:q:pr:18}与解答图~\ref{full:c16:s:pr:18}，题图的完全图可交换所有非激励端，解答图保留直接支路和经过等势中间节点的间接支路。中间节点之间的电阻无电流，删去后每条间接路径为$2R$。
+
+
+两激励端电势取$U,0$。另外$N-2$节点可任意互换，故等势；
+由KCL各为$U/2$，它们彼此之间的电阻无电流。
+端口有一条直接$R$支路及$N-2$条$2R$支路并联，
+$1/R_{\rm eq}=1/R+(N-2)/(2R)=N/(2R)$，故$R_{\rm eq}=2R/N$。
+
+一般星--网公式说明，$N$端等阻星每支路$r_s$的完整网边为$Nr_s$。
+取$r_s=R/N$，得到本题完整图；任两端通过星中心的电阻为$2r_s=2R/N$。
+其他外端开路，星上的相应支路没有电流，两种求法一致。
+\end{solution}
+\subsection*{练16.19}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:19}
+\FullSixteenLadderS
+结合题设图~\ref{full:c16:q:pr:19}与解答图~\ref{full:c16:s:pr:19}，题图每段先串联再并联，解答图从开路和短路两种有限端接方式追踪同一递推。可实现的正极限由两侧夹逼选定，而不是任取二次方程的代数根。
+
+
+输入先经过串联$R$，随后一个$R$与剩余同型网并联，令极限输入电阻为$X$，
+有$X=R+RX/(R+X)$。整理为$X^2-RX-R^2=0$，
+正根$X=(1+\sqrt5)R/2$，负根不符合正电阻网络的能量性质。
+若有限层最末端开路，令$X_0=\infty$，第一次$X_1=2R$，
+以后$X_{n+1}=R+RX_n/(R+X_n)$，从上方单调趋向正根。
+若末端短路，初值为0，则从下方趋向同一根。
+不能只利用无限图外形相似便接受任何代数根，还要满足正性及有限层极限。
+\end{solution}
+\subsection*{练16.20}
+\begin{solution}
+\FullSixteenBindNextFigure{full:c16:s:pr:20}
+\FullSixteenDiffusionS
+结合题设图~\ref{full:c16:q:pr:20}与解答图~\ref{full:c16:s:pr:20}，题图的电子浓度向右降低，解答图中电子扩散所带的常规电流向左。内建电场引起同样大小的向右漂移电流，所以开路并不要求电场为零。
+
+
+电子漂移--扩散电流为$J_x=en\mu E_x+eD\partial_xn$，
+而$\partial_xn=-n/L$。开路$J_x=0$给
+$E_x=D/(\mu L)=k_{\rm B}T/(eL)$，向正$x$。
+势满足$\partial_xV=-E_x$，所以
+$V(0)-V(\ell)=k_{\rm B}T\ell/(eL)$。
+电子扩散粒子通量朝正$x$，对应的扩散电流朝负$x$；
+电场引起的常规漂移电流朝正$x$，两者恰好抵消。
+这里的非均匀浓度要求使用输运模型，不能仅由$j=\sigma E$断言有场就一定有净电流。
+\end{solution}

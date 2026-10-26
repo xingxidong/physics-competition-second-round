@@ -1,0 +1,33 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{B｜三维球坐标的三个分量}
+取$\theta$为与正$z$轴的夹角，$\phi$为方位角。
+由拉格朗日方法导出球坐标中质点的三个动力学方程，并核对基矢法。
+\Hfig{p02q}{\draw(0,0)circle(1);\draw[dashed](0,0)ellipse(1 and .3);
+\draw[->](0,0)--(0,1.6)node[above]{$z$};\draw[->](0,0)--(1.3,.8)node[right]{$r,\vect e_r$};
+\node[anchor=west]at(1.8,-.3){$\theta:\ z$轴夹角；$\phi:$方位角};}{三维球坐标的三个分量的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h1:fig:p02q}的线元给出
+$T=m(\dot r^2+r^2\dot\theta^2+r^2\sin^2\theta\dot\phi^2)/2$，
+三个广义力为$F_r,rF_\theta,r\sin\theta F_\phi$。
+先求导再除去相应尺度因子：
+\begin{align*}
+ F_r/m&=\ddot r-r\dot\theta^2-r\sin^2\theta\dot\phi^2,\\
+ F_\theta/m&=r\ddot\theta+2\dot r\dot\theta-r\sin\theta\cos\theta\dot\phi^2,\\
+ F_\phi/m&=r\sin\theta\ddot\phi+2\dot r\sin\theta\dot\phi
+             +2r\cos\theta\dot\theta\dot\phi.
+\end{align*}
+\Hfig{p02s}{\fill(0,0)circle(2pt)node[left]{$P$};
+\draw[->](0,0)--(1.5,.6)node[right]{$\vect e_r$};
+\draw[->](0,0)--(.6,-1)node[below]{$\vect e_\theta$};
+\draw[->](0,0)--(-.8,.7)node[left]{$\vect e_\phi$};
+\node at(3.5,0){三方向的速度尺度：$1,r,r\sin\theta$};}{三维球坐标的三个分量的解图。}
+图\ref{h1:fig:p02s}的基矢满足
+$\dot{\vect e}_r=\dot\theta\vect e_\theta+\dot\phi\sin\theta\vect e_\phi$、
+$\dot{\vect e}_\theta=-\dot\theta\vect e_r+\dot\phi\cos\theta\vect e_\phi$、
+$\dot{\vect e}_\phi=-\dot\phi(\sin\theta\vect e_r+\cos\theta\vect e_\theta)$。
+把它们代入$\dd(\dot r\vect e_r+r\dot\theta\vect e_\theta+r\sin\theta\dot\phi\vect e_\phi)/\dd t$
+逐分量收集，得到同样三式。赤道固定$\theta=\pi/2$时，径向与方位角式还原为平面极坐标。
+\end{solution}
+\fi

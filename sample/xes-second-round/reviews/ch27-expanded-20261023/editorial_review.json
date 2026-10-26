@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-24",
+  "source_tex_sha256": {
+    "ch27-collisions.tex": "765259b50525402e175356f299aaf1595075748a11ab48b6f6b75bac411b4a5a",
+    "ch27-continuum.tex": "85f153d40a074f2a5c21760fb1d7d5a7c29ffbb63cafa135fe8ee3de4a47476e",
+    "ch27-diagrams.tex": "96efb15702071187280acbc92e012a7c758e55717580bf145e9936d4f929c35a",
+    "ch27-dynamics.tex": "16e0eab23baf53a888c283b190369ffdfee16d3c559435a797029b364748d55b",
+    "ch27-examples.tex": "87db592ceabd54a045eaa5e594b8a28e00486d8107a2c322c3db3b22ea791f0c",
+    "ch27-kinematics.tex": "e180fb553637a1ee78558bbae8831f46dd9e0ce493eae7e9c8eaa08f264729a8",
+    "ch27-practice.tex": "bab189de5ade4c3b355c2cb85e7877d8e5a3e0ef6ddc683697c6f4bae9e76629",
+    "ch27-solutions.tex": "4a2a1dad3dec2b8d589330d5c02e3798f32517f0a544ad53f81faed5bf44ffe7",
+    "ch27.tex": "eadde9dae7e66ae5ec9a2fefdada2c28744eb76e7ba9d5ed0046ae1af823c38f"
+  },
+  "scope": "第27章知识讲解与34份解答的教学审查；原件映射另见source_audit.json。",
+  "criteria": "从物理问题和测量约定引入模型，再推导公式，说明适用条件，通过图文与极限核对结论。",
+  "reviewed_sections": [
+    {
+      "file": "ch27-kinematics.tex",
+      "finding": "同步过程、事件取样和世界线进入推导；区分固有时、同时长度及光行差；未以公式清单替代解释。"
+    },
+    {
+      "file": "ch27-dynamics.tex",
+      "finding": "由间隔与四速度建立能动量，推导三维力、四维力和纵横加速度关系；恒力积分说明为何不等于恒实验室加速度。"
+    },
+    {
+      "file": "ch27-collisions.tex",
+      "finding": "完整系统守恒、系统质量与整体动能区分清楚；逐步建立固定靶阈值与两体衰变，注明质量壳和选取物理解的条件。"
+    },
+    {
+      "file": "ch27-continuum.tex",
+      "finding": "选读的密度、波与力密度明确取样体积和边界，给出发射与接收时间的差别；不将物质四速度套用于多组分总电流。"
+    },
+    {
+      "file": "ch27-examples.tex / ch27-solutions.tex",
+      "finding": "全部34份解答包含题图和解图引用、建模与推导；复杂题补充子过程与条件，保留原题全部小问。"
+    }
+  ],
+  "language": "学生正文未出现账、帐或帳类比喻；不混入原件出处与编审文字。",
+  "limitations": "171为计算核验用例数，不表示全面形式化证明或外部专家认证。",
+  "unresolved_findings": []
+}

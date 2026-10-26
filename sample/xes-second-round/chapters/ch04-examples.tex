@@ -1,0 +1,185 @@
+\newcommand{\chFourFullFig}[2]{\begin{center}\begin{minipage}{\linewidth}\centering#1\bookcaption{#2}\end{minipage}\end{center}}
+\newcommand{\chFourFig}[2]{\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\small,>=Latex]#1\end{tikzpicture}\bookcaption{#2}\end{minipage}\end{center}}
+
+\newcommand{\chFourExampleA}{\begin{examplebox}{双弹簧夹持圆柱：惯性系数与纯滚条件}
+\FullFourBindNextFigure{full:c04:q:ex:001}
+
+质量为 $m$、半径为 $r$ 的均匀实心圆柱在粗糙水平面上纯滚。两根劲度系数均为 $k$ 的水平轻弹簧通过不传递力矩的轴承连接圆心，两端固定。圆柱处于平衡时两弹簧均为自然长，质心偏离平衡的位移为 $x$。求小振动频率，并检查振幅为 $A$ 时纯滚所需的静摩擦条件。
+\label{r2ch04:ex:001}
+
+\FullFourCylinderQ
+\begin{solution}
+\FullFourBindNextFigure{full:c04:s:ex:001}
+结合题设图~\ref{full:c04:q:ex:001}与解答图~\ref{full:c04:s:ex:001}，弹簧的合力通过圆心，图中的地面静摩擦提供自转力矩，因此动能必须同时计入平动和转动。
+
+
+位移为 $x$ 时，一根弹簧伸长 $x$，另一根压缩 $x$，总弹性势能为 $V=kx^2$。纯滚使圆心速度与自转角速度大小满足 $\dot x=r\omega_s$，所以
+\[
+ T=\frac12m\dot x^2+\frac12\left(\frac12mr^2\right)\frac{\dot x^2}{r^2}
+ =\frac12\left(\frac32m\right)\dot x^2.
+\]
+惯性系数为 $3m/2$，刚度为 $2k$，故
+\[
+ \boxed{\omega^2=\frac{4k}{3m}},\qquad
+ \boxed{T=\pi\sqrt{\frac{3m}{k}}}.
+\]
+\chFourFig{
+\draw[ground](-4,-1)--(4,-1);\draw[ground](-4,-1)--(-4,1);\draw[ground](4,-1)--(4,1);
+\draw[thick](.6,0)circle(1);\draw[spring](-4,0)--(-.4,0);\draw[thick](-.4,0)--(.6,0);
+\draw[spring](1.6,0)--(4,0);\draw[thick](.6,0)--(1.6,0);\fill(.6,0)circle(2pt);
+\node[above]at(-2,0){$k$};\node[above]at(2.8,0){$k$};
+\draw[guide,dashed](0,-1.3)--(0,1.3);\draw[<->](0,1.35)--(.6,1.35)node[midway,above]{$x$};
+\draw[vector](.6,-1)--(1.7,-1)node[midway,below]{$f$};\node at(.6,.5){$m$};
+}{弹簧力通过圆心；质心位于右侧时，静摩擦力向右以提供自转力矩。}
+再由受力验证纯滚是否能够维持。取向右为正、顺时针自转为正，
+\[
+ m\ddot x=-2kx+f,\qquad I\alpha=-fr,\qquad \ddot x=r\alpha.
+\]
+因此 $f=-I\ddot x/r^2=2kx/3$，摩擦力与位移同向，与恢复加速度反向。它并不是始终取极限值。最大所需摩擦为 $2kA/3$，法向力为 $mg$，于是
+\[
+ \boxed{\mu_s\ge\frac{2kA}{3mg}}.
+\]
+若不满足，运动会发生滑动，原惯性系数与频率式便不能继续贯穿全程。静摩擦在接触点瞬时不做功，仍可改变平动和转动之间的能量分配。
+\end{solution}\end{examplebox}}
+
+\newcommand{\chFourExampleB}{\begin{examplebox}{共振策动从静止建立}
+\FullFourBindNextFigure{full:c04:q:ex:002}
+
+振子满足 $\ddot x+2\beta\dot x+\omega_0^2x=(F_0/m)\cos\omega_0t$，其中 $0<\beta<\omega_0$。在 $t=0$ 时开始策动，振子原来静止在平衡点。求完整运动，并讨论小阻尼时为何不能立即使用稳态振幅。
+\label{r2ch04:ex:002}
+
+\FullFourDrivenQ{\omega_0}{初始位移和速度均为零，$t=0$ 开始驱动}
+\begin{solution}
+\FullFourBindNextFigure{full:c04:s:ex:002}
+结合题设图~\ref{full:c04:q:ex:002}与解答图~\ref{full:c04:s:ex:002}，解答曲线由零初态建立；暂态与稳态在起点抵消速度，不能把稳态振幅直接当成释放后的包络。
+
+
+先求与策动力同频的特解，设 $x_s=A\cos\omega_0t+B\sin\omega_0t$。由于此频率恰为 $\omega_0$，$\ddot x_s+\omega_0^2x_s$ 相消，只剩 $2\beta\omega_0(-A\sin\omega_0t+B\cos\omega_0t)=(F_0/m)\cos\omega_0t$。分别比较正弦、余弦系数，得到 $A=0$、$B=F_0/(2m\beta\omega_0)$。故共振稳态相对余弦策动力滞后 $\pi/2$，具体为
+\[
+ x_s=A_s\sin\omega_0t,\qquad A_s=\frac{F_0}{2m\beta\omega_0}.
+\]
+加上齐次解 $e^{-\beta t}(C\cos\omega_dt+D\sin\omega_dt)$，其中 $\omega_d=\sqrt{\omega_0^2-\beta^2}$。初始位移为零给 $C=0$；初始速度为零给 $A_s\omega_0+D\omega_d=0$。故
+\[
+ \boxed{x=A_s\left[\sin\omega_0t-\frac{\omega_0}{\omega_d}e^{-\beta t}\sin\omega_dt\right]}.
+\]
+\chFourFig{
+\draw[axis](0,0)--(10.2,0)node[right]{$\omega_0t$};\draw[axis](0,-1.4)--(0,1.5)node[above]{$x/A_s$};
+\draw[curve,domain=0:30,samples=240]plot({\x/3},{sin(deg(\x))-exp(-.1*\x)/sqrt(.99)*sin(deg(sqrt(.99)*\x))});
+\draw[guide,domain=0:30,samples=80]plot({\x/3},{1-exp(-.1*\x)});\draw[guide,domain=0:30,samples=80]plot({\x/3},{-1+exp(-.1*\x)});
+\node at(7.7,1.3){$\beta/\omega_0=0.1$};\node[below]at(10,0){$30$};
+}{完整解由零初态建立；虚线是弱阻尼近似包络。\label{r2ch04:fig:resonant-build-solution}}
+图~\ref{r2ch04:fig:resonant-build-solution} 中实线包含齐次项与受迫项，两者在初始时刻抵消速度。对 $\beta\ll\omega_0$ 且尚未积累明显的失谐相位，有 $\omega_d\simeq\omega_0$，运动近似为
+\[
+ x\simeq A_s(1-e^{-\beta t})\sin\omega_0t.
+\]
+在 $\beta t\ll1$ 时，包络约为 $F_0t/(2m\omega_0)$，与无阻尼共振的线性增长一致；在 $t\gg1/\beta$ 时才接近稳态。稳态平均输入功率为 $F_0^2/(4m\beta)$，等于耗散功率；建立阶段输入功率还要用来增加机械能，不能直接套用“输入等于耗散”的稳态关系。
+\end{solution}\end{examplebox}}
+
+\newcommand{\chFourExampleC}{\begin{examplebox}{两个质量、三根弹簧：模的投影}
+\FullFourBindNextFigure{full:c04:q:ex:003}
+
+两个质量均为 $m$ 的小块在光滑水平面上运动，依次由三根劲度系数均为 $k$ 的轻弹簧连接在两面固定墙之间。以平衡位置为原点，位移为 $x_1,x_2$。初态 $x_1=a,x_2=0$，速度均为零。求运动及两个简正模的能量。
+\label{r2ch04:ex:003}
+
+\FullFourTwoMassQ
+\begin{solution}
+\FullFourBindNextFigure{full:c04:s:ex:003}
+结合题设图~\ref{full:c04:q:ex:003}与解答图~\ref{full:c04:s:ex:003}，两个位移均向右为正，中间弹簧的相对伸长是 $x_2-x_1$；同向模和反向模必须分别投影初值。
+
+
+三根弹簧的形变量依次为 $x_1,x_2-x_1,-x_2$，所以
+\[
+ T=\frac m2(\dot x_1^2+\dot x_2^2),\qquad
+ V=\frac k2[x_1^2+(x_2-x_1)^2+x_2^2].
+\]
+\chFourFig{
+\draw[ground](-4,-.6)--(4,-.6);\draw[ground](-4,-.6)--(-4,.8);\draw[ground](4,-.6)--(4,.8);
+\foreach\p in{-1.5,1.5}{\draw[fill=Blue!10](\p-.35,-.6)rectangle(\p+.35,.2);\node at(\p,-.2){$m$};}
+\draw[spring](-4,-.2)--(-1.85,-.2);\draw[spring](-1.15,-.2)--(1.15,-.2);\draw[spring](1.85,-.2)--(4,-.2);
+\foreach\p in{-2.9,0,2.9}{\node[above]at(\p,.1){$k$};}
+\draw[vector](-1.5,.6)--(-.5,.6)node[above]{$x_1$};\draw[vector](1.5,.6)--(2.5,.6)node[above]{$x_2$};
+}{中间弹簧的形变量为两个位移之差。}
+运动方程为 $m\ddot{\vect x}+k\bigl(\begin{smallmatrix}2&-1\\-1&2\end{smallmatrix}\bigr)\vect x=0$。左右交换对称性给出两个模式 $(1,1)$ 与 $(1,-1)$，代入即得 $\omega_S^2=k/m$、$\omega_A^2=3k/m$。令
+\[
+ q_S=\frac{x_1+x_2}{2},\qquad q_A=\frac{x_1-x_2}{2},
+\]
+则 $q_S(0)=q_A(0)=a/2$，速度都为零，因此
+\[
+ \boxed{x_1=\frac a2(\cos\omega_St+\cos\omega_At)},\qquad
+ \boxed{x_2=\frac a2(\cos\omega_St-\cos\omega_At)}.
+\]
+代回能量，$T=m(\dot q_S^2+\dot q_A^2)$、$V=kq_S^2+3kq_A^2$。两模的惯性系数均为 $2m$，所以
+\[
+ \boxed{E_S=\frac14ka^2},\qquad \boxed{E_A=\frac34ka^2}.
+\]
+相同的坐标振幅不意味着相同能量，因为两模刚度不同。总能量 $ka^2$ 与初态直接计算的两根伸缩弹簧能量之和一致。
+\end{solution}\end{examplebox}}
+
+\newcommand{\chFourExampleD}{\begin{examplebox}{不对称势阱：平均位置与二次谐波}
+\FullFourBindNextFigure{full:c04:q:ex:004}
+
+质点势能为 $V=m\omega_0^2x^2/2+\alpha x^3/3$，从 $x(0)=A,\dot x(0)=0$ 释放，且 $|\alpha A/(m\omega_0^2)|\ll1$。求位移的一阶修正，并判断运动的时间平均位置。
+\label{r2ch04:ex:004}
+
+\FullFourAsymmetricQ
+\begin{solution}
+\FullFourBindNextFigure{full:c04:s:ex:004}
+结合题设图~\ref{full:c04:q:ex:004}与解答图~\ref{full:c04:s:ex:004}，势阱左、右陡缓不同，位移修正中的常量项描述时间平均位置，不能把它与静态平衡点混同。
+
+
+运动方程是 $\ddot x+\omega_0^2x=-(\alpha/m)x^2$。一阶驱动中可代入零阶解 $A\cos\omega_0t$，于是
+\[
+ \ddot x_1+\omega_0^2x_1=-\frac{\alpha A^2}{2m}(1+\cos2\omega_0t).
+\]
+右侧只有常量和二倍频，没有基频共振项，所以一阶不需修正频率。常量特解为 $-\alpha A^2/(2m\omega_0^2)$，二倍频特解为 $\alpha A^2\cos2\omega_0t/(6m\omega_0^2)$。为满足 $x_1(0)=\dot x_1(0)=0$，补入基频齐次项，得到
+\[
+ \boxed{x=A\cos\omega_0t+\frac{\alpha A^2}{m\omega_0^2}
+ \left(-\frac12+\frac13\cos\omega_0t+\frac16\cos2\omega_0t\right)+O(\epsilon^2A)}.
+\]
+这里 $\epsilon=\alpha A/(m\omega_0^2)$。逐项取周期平均得
+$\boxed{\langle x\rangle=-\alpha A^2/(2m\omega_0^2)}$。
+\chFourFig{
+\draw[axis](-2,0)--(2,0)node[right]{$x/A$};\draw[axis](0,-.15)--(0,1.7)node[above]{$V/(m\omega_0^2A^2)$};
+\draw[guide,domain=-1.6:1.5,samples=80]plot(\x,{.5*\x*\x});
+\draw[curve,domain=-1.6:1.5,samples=80]plot(\x,{.5*\x*\x+.2*\x*\x*\x/3});
+\node[right,align=left]at(2.5,.8){实线：$\epsilon=0.2$\\虚线：二次势近似};
+}{三次势能项使势阱左右不对称；图中只画局部允许范围。}
+当 $\alpha>0$ 时，右侧更陡，左侧更缓，时间平均位置偏向负侧。平均位置不等于静态平衡点：后者仍由 $V'(0)=0$ 给出，而前者取决于有限振幅运动在不同位置停留的时间。频移从更高阶出现，不应因为一阶没有频移就说非线性完全不影响周期。
+\end{solution}\end{examplebox}}
+
+\newcommand{\chFourExampleE}{\begin{examplebox}{格波的波峰与包络怎样前进}
+\FullFourBindNextFigure{full:c04:q:ex:005}
+
+单原子链的质量、相邻弹簧劲度和格点间距分别为 $m,k,a$。一个窄带右行波包的中心波数为 $K_0=\pi/(3a)$。求中心频率、相速度和群速度，并与长波声速比较。
+\label{r2ch04:ex:005}
+
+\FullFourPacketQ
+\begin{solution}
+\FullFourBindNextFigure{full:c04:s:ex:005}
+结合题设图~\ref{full:c04:q:ex:005}与解答图~\ref{full:c04:s:ex:005}，色散图在中心波数处的原点连线和切线分别给出相速度与群速度；先由链的差分方程确定这条曲线。
+
+
+把 $x_n=C\exp[\mathrm i(Kna-\omega t)]$ 代入题设链的方程
+$m\ddot x_n=k(x_{n-1}-2x_n+x_{n+1})$，约去非零公共因子，得到
+$-m\omega^2=k(2\cos Ka-2)=-4k\sin^2(Ka/2)$。
+取正频率，并在 $0<K<\pi/a$ 的分支上求导，便有
+\[
+ \omega=2\sqrt{\frac{k}{m}}\sin\frac{Ka}{2},\qquad
+ v_g=a\sqrt{\frac{k}{m}}\cos\frac{Ka}{2}.
+\]
+代入 $K_0a=\pi/3$，得到
+\[
+ \boxed{\omega_c=\sqrt{\frac{k}{m}}},\quad
+ \boxed{v_p=\frac{3a}{\pi}\sqrt{\frac{k}{m}}},\quad
+ \boxed{v_g=\frac{\sqrt3a}{2}\sqrt{\frac{k}{m}}}.
+\]
+\chFourFig{
+\draw[axis](0,0)--(5,0)node[right]{$Ka$};\draw[axis](0,0)--(0,2.7)node[above]{$\omega/\sqrt{k/m}$};
+\draw[curve,domain=0:3.14159,samples=100]plot({1.35*\x},{2*sin(deg(\x/2))});
+\draw[component](0,0)--(2.7,{6/pi});\draw[guide]({1.35*.3},{1+sqrt(3)/2*(.3-pi/3)})--({1.35*2.5},{1+sqrt(3)/2*(2.5-pi/3)});
+\fill({1.35*pi/3},1)circle(2pt);\node[below]at({1.35*pi/3},0){$\pi/3$};
+\node[right,align=left]at(5,.9){原点连线斜率：相速度\\曲线切线斜率：群速度};
+}{色散使波峰速度和窄带包络速度不同。}
+长波声速为 $c_s=a\sqrt{k/m}$，本题有 $v_g<v_p<c_s$。这里波长为 $6a$，还不能把正弦函数完全替换成自变量。若同一波包改取负的中心波数，频率保持正值，而相速度与群速度同时反向。求传播方向时不能只看频率的正负。
+\end{solution}\end{examplebox}}

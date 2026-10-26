@@ -1,0 +1,53 @@
+\Qspace{13\baselineskip}
+\begin{examplebox}{谐振子的能级、归一化与Hermite多项式}
+对$H=P^2/(2m)+m\omega^2X^2/2$，
+证明所有束缚能级与归一化波函数，明确无量纲变量及量子数。
+\Qfig{e10q}{
+\draw[->](-2,0)--(2.5,0)node[right]{$x$};\draw[->](0,0)--(0,2.7)node[above]{$V$};
+\draw[DeepBlue]plot[domain=-1.8:1.8,samples=60](\x,{.65*\x*\x});
+\draw[dashed](-1.1,.8)--(1.1,.8);\node[right]at(1.85,.8){$E_0$};
+\draw[dashed](-1.6,1.6)--(1.6,1.6);\node[right]at(1.85,1.6){$E_1$};
+}{势能随距离平方增长；最低能量仍高于势能最低点。}
+\end{examplebox}
+\begin{solution}
+对图\ref{h6:fig:e10q}的抛物势阱，取$a=\sqrt{m\omega/(2\hbar)}X+iP/\sqrt{2m\hbar\omega}$，
+$[X,P]=i\hbar$给$[a,a^\dagger]=1$、
+$H=\hbar\omega(a^\dagger a+1/2)$。
+因$\|a\psi\|^2=\langle a^\dagger a\rangle\ge0$，数算符不能有负本征值。
+若$N\psi=n\psi$，则$Na\psi=(n-1)a\psi$、
+$\|a\psi\|^2=n\|\psi\|^2$。
+反复下降必须在非负性被破坏前终止，故$n$是非负整数，
+基态满足$a\psi_0=0$，能级$E_n=(n+1/2)\hbar\omega$。
+
+\Qfig{e10s}{
+\foreach \y/\n in{0/0,.7/1,1.4/2,2.1/3}{\draw(0,\y)--(2,\y);\node[left]at(0,\y){$|\n\rangle$};}
+\draw[->,DeepBlue](2.5,.1)--(2.5,1.2)node[midway,right]{$a^\dagger$};
+\draw[->](3.7,1.3)--(3.7,.2)node[midway,right]{$a$};
+\node at(1,2.55){等间隔$\hbar\omega$};
+}{解图：升降系数的模由范数决定，基态向下作用得到零向量。}
+图\ref{h6:fig:e10s}给
+$a|n\rangle=\sqrt n|n-1\rangle$、
+$a^\dagger|n\rangle=\sqrt{n+1}|n+1\rangle$。
+令$\xi=\sqrt{m\omega/\hbar}\,x$，
+$a=(\xi+\partial_\xi)/\sqrt2$，基态方程得
+$\psi_0=(m\omega/(\pi\hbar))^{1/4}e^{-\xi^2/2}$。
+归一化升阶关系给$|n\rangle=(a^\dagger)^n|0\rangle/\sqrt{n!}$。
+对任意多项式$F$，直接求导有
+$(\xi-\partial_\xi)(F e^{-\xi^2/2})=(2\xi F-F')e^{-\xi^2/2}$。
+从$F=1$反复作用，产生$H_0=1,H_1=2\xi$及递推$H_{n+1}=2\xi H_n-H_n'$；
+这等价于Rodrigues式
+$H_n(\xi)=(-1)^ne^{\xi^2}\dd^ne^{-\xi^2}/\dd\xi^n$。
+每次$a^\dagger$还带$1/\sqrt2$，合并$n!$归一化，便有
+\[
+ \boxed{\psi_n(x)=\frac{(m\omega/(\pi\hbar))^{1/4}}{\sqrt{2^nn!}}\,
+ H_n(\xi)e^{-\xi^2/2}},\qquad n=0,1,\ldots .
+\]
+$\xi$无量纲，不能把$x^2$直接放进Hermite多项式当其自变量。
+由升降归一化或积分
+$\int_{\mathbb R}e^{-\xi^2}H_nH_m\,\dd\xi=\sqrt\pi\,2^nn!\delta_{nm}$
+核查系数；Hermite函数在$L^2(\mathbb R)$完备。
+基态有$\Delta X=\sqrt{\hbar/(2m\omega)}$、
+$\Delta P=\sqrt{m\hbar\omega/2}$，乘积为$\hbar/2$，
+零点能体现了不可同时压低位置与动量涨落。
+\end{solution}
+

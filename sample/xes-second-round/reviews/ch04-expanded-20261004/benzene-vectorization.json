@@ -1,0 +1,362 @@
+[
+  {
+    "mode": 1,
+    "crop": [
+      60,
+      18,
+      186,
+      136
+    ],
+    "contours": 29,
+    "frequency": 395,
+    "symmetry": "E_{2u}"
+  },
+  {
+    "mode": 2,
+    "crop": [
+      197,
+      18,
+      323,
+      136
+    ],
+    "contours": 30,
+    "frequency": 395,
+    "symmetry": "E_{2u}"
+  },
+  {
+    "mode": 3,
+    "crop": [
+      335,
+      18,
+      461,
+      136
+    ],
+    "contours": 17,
+    "frequency": 599,
+    "symmetry": "E_{2g}"
+  },
+  {
+    "mode": 4,
+    "crop": [
+      475,
+      18,
+      601,
+      136
+    ],
+    "contours": 16,
+    "frequency": 599,
+    "symmetry": "E_{2g}"
+  },
+  {
+    "mode": 5,
+    "crop": [
+      616,
+      18,
+      742,
+      136
+    ],
+    "contours": 39,
+    "frequency": 677,
+    "symmetry": "A_{2u}"
+  },
+  {
+    "mode": 6,
+    "crop": [
+      758,
+      18,
+      884,
+      136
+    ],
+    "contours": 31,
+    "frequency": 700,
+    "symmetry": "B_{2g}"
+  },
+  {
+    "mode": 7,
+    "crop": [
+      898,
+      18,
+      1024,
+      136
+    ],
+    "contours": 32,
+    "frequency": 838,
+    "symmetry": "E_{1g}"
+  },
+  {
+    "mode": 8,
+    "crop": [
+      1035,
+      18,
+      1161,
+      136
+    ],
+    "contours": 31,
+    "frequency": 838,
+    "symmetry": "E_{1g}"
+  },
+  {
+    "mode": 9,
+    "crop": [
+      58,
+      190,
+      184,
+      308
+    ],
+    "contours": 32,
+    "frequency": 954,
+    "symmetry": "E_{2u}"
+  },
+  {
+    "mode": 10,
+    "crop": [
+      195,
+      190,
+      321,
+      308
+    ],
+    "contours": 34,
+    "frequency": 954,
+    "symmetry": "E_{2u}"
+  },
+  {
+    "mode": 11,
+    "crop": [
+      336,
+      190,
+      462,
+      308
+    ],
+    "contours": 36,
+    "frequency": 981,
+    "symmetry": "B_{2g}"
+  },
+  {
+    "mode": 12,
+    "crop": [
+      482,
+      190,
+      608,
+      308
+    ],
+    "contours": 15,
+    "frequency": 994,
+    "symmetry": "B_{2u}"
+  },
+  {
+    "mode": 13,
+    "crop": [
+      618,
+      190,
+      744,
+      308
+    ],
+    "contours": 14,
+    "frequency": 1014,
+    "symmetry": "A_{1g}"
+  },
+  {
+    "mode": 14,
+    "crop": [
+      760,
+      190,
+      886,
+      308
+    ],
+    "contours": 16,
+    "frequency": 1048,
+    "symmetry": "E_{1u}"
+  },
+  {
+    "mode": 15,
+    "crop": [
+      898,
+      190,
+      1024,
+      308
+    ],
+    "contours": 15,
+    "frequency": 1048,
+    "symmetry": "E_{1u}"
+  },
+  {
+    "mode": 16,
+    "crop": [
+      1038,
+      190,
+      1164,
+      308
+    ],
+    "contours": 14,
+    "frequency": 1137,
+    "symmetry": "B_{1u}"
+  },
+  {
+    "mode": 17,
+    "crop": [
+      58,
+      361,
+      184,
+      479
+    ],
+    "contours": 14,
+    "frequency": 1162,
+    "symmetry": "E_{2g}"
+  },
+  {
+    "mode": 18,
+    "crop": [
+      197,
+      361,
+      323,
+      479
+    ],
+    "contours": 16,
+    "frequency": 1162,
+    "symmetry": "E_{2g}"
+  },
+  {
+    "mode": 19,
+    "crop": [
+      340,
+      361,
+      466,
+      479
+    ],
+    "contours": 14,
+    "frequency": 1332,
+    "symmetry": "A_{2g}"
+  },
+  {
+    "mode": 20,
+    "crop": [
+      481,
+      361,
+      607,
+      479
+    ],
+    "contours": 15,
+    "frequency": 1376,
+    "symmetry": "B_{1u}"
+  },
+  {
+    "mode": 21,
+    "crop": [
+      622,
+      361,
+      748,
+      479
+    ],
+    "contours": 15,
+    "frequency": 1477,
+    "symmetry": "E_{1u}"
+  },
+  {
+    "mode": 22,
+    "crop": [
+      758,
+      361,
+      884,
+      479
+    ],
+    "contours": 14,
+    "frequency": 1477,
+    "symmetry": "E_{1u}"
+  },
+  {
+    "mode": 23,
+    "crop": [
+      900,
+      361,
+      1026,
+      479
+    ],
+    "contours": 18,
+    "frequency": 1612,
+    "symmetry": "E_{2g}"
+  },
+  {
+    "mode": 24,
+    "crop": [
+      1037,
+      361,
+      1163,
+      479
+    ],
+    "contours": 14,
+    "frequency": 1612,
+    "symmetry": "E_{2g}"
+  },
+  {
+    "mode": 25,
+    "crop": [
+      198,
+      531,
+      324,
+      649
+    ],
+    "contours": 14,
+    "frequency": 3080,
+    "symmetry": "B_{2u}"
+  },
+  {
+    "mode": 26,
+    "crop": [
+      340,
+      531,
+      466,
+      649
+    ],
+    "contours": 14,
+    "frequency": 3092,
+    "symmetry": "E_{2g}"
+  },
+  {
+    "mode": 27,
+    "crop": [
+      480,
+      531,
+      606,
+      649
+    ],
+    "contours": 14,
+    "frequency": 3092,
+    "symmetry": "E_{2g}"
+  },
+  {
+    "mode": 28,
+    "crop": [
+      619,
+      531,
+      745,
+      649
+    ],
+    "contours": 14,
+    "frequency": 3110,
+    "symmetry": "E_{1u}"
+  },
+  {
+    "mode": 29,
+    "crop": [
+      758,
+      531,
+      884,
+      649
+    ],
+    "contours": 16,
+    "frequency": 3110,
+    "symmetry": "E_{1u}"
+  },
+  {
+    "mode": 30,
+    "crop": [
+      898,
+      531,
+      1024,
+      649
+    ],
+    "contours": 16,
+    "frequency": 3121,
+    "symmetry": "A_{1g}"
+  }
+]

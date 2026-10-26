@@ -1,0 +1,147 @@
+\section{电流体系、磁矩与对称磁场}
+\subsection{远场展开与磁偶极子}
+设有界稳恒电流集中在原点附近，场点距离远大于源的尺度。矢势中的核可展开为
+\[
+ \frac1{|\vect r-\vect r'|}
+ =\frac1r+\frac{\uvec r\cdot\vect r'}{r^2}
+ +\order{\frac{r'^2}{r^3}}.
+\]
+对线圈，
+\[
+ \vect A=\frac{\mu_0 I}{4\pi r}\oint\dd\vect r'
+ +\frac{\mu_0 I}{4\pi r^2}
+ \oint(\uvec r\cdot\vect r')\dd\vect r'+\cdots.
+\]
+第一项因回路闭合而为零，因此有界稳恒电流的远场矢势没有类似总电荷的$1/r$项。第二项表面上含坐标与线元的张量乘积，可以借助一个任意常矢量$\vect a$来求。
+
+令$\uvec r$在源积分中作为常矢量，则
+\[
+\begin{aligned}
+ \vect a\cdot\oint(\uvec r\cdot\vect r')\dd\vect r'
+ &=\oint[(\uvec r\cdot\vect r')\vect a]\cdot\dd\vect r'\\
+ &=\int_S[\nabla'\times((\uvec r\cdot\vect r')\vect a)]
+ \cdot\dd\vect S'\\
+ &=\int_S(\uvec r\times\vect a)\cdot\dd\vect S'
+ =\vect a\cdot(\vect S\times\uvec r).
+\end{aligned}
+\]
+其中$\vect S=\int_S\dd\vect S'$。由于$\vect a$任意，点乘相等就意味着两矢量相等，故
+$\oint(\uvec r\cdot\vect r')\dd\vect r'=\vect S\times\uvec r$。这个常矢量点乘法把不直观的张量积分化为斯托克斯定理，是许多矢量积分证明中的实用工具。
+\ChSeventeenArea
+面矢量也可以直接用边界曲线定义：
+\begin{equation}
+ \vect S=\frac12\oint\vect r'\times\dd\vect r'.
+\end{equation}
+先检查原点选择。把原点平移$\vect a$后，
+\[
+ \frac12\oint(\vect r'-\vect a)\times\dd\vect r'
+ =\vect S-\frac12\vect a\times\oint\dd\vect r'=\vect S.
+\]
+所以看似含位矢的式子其实与原点无关。$\frac12\vect r'\times\dd\vect r'$还可理解为原点、曲线上一点和相邻一点组成的有向小三角形面积；这些三角形拼成一张锥面，积分得到整张面的矢量面积，而不是一般弯曲面的标量面积。
+
+同一闭合曲线可以围成不同曲面。若两张可定向曲面$S_1,S_2$方向一致，则差构成闭合面的有向积分。任取常矢量$\vect a$，由散度定理
+\[
+ \vect a\cdot(\vect S_1-\vect S_2)
+ =\oint\vect a\cdot\dd\vect S
+ =\int\nabla\cdot\vect a\,\dd V=0,
+\]
+于是$\vect S_1=\vect S_2$。最后证明边界定义与面元定义确实一致：
+\[
+\begin{aligned}
+ \vect a\cdot\frac12\oint\vect r'\times\dd\vect r'
+ &=\frac12\oint(\vect a\times\vect r')\cdot\dd\vect r'\\
+ &=\frac12\int_S[\nabla'\times(\vect a\times\vect r')]
+ \cdot\dd\vect S'\\
+ &=\int_S\vect a\cdot\dd\vect S',
+\end{aligned}
+\]
+这里$\nabla'\times(\vect a\times\vect r')=2\vect a$。再次利用$\vect a$任意，即得所要的矢量恒等式。
+\ChSeventeenMobius
+莫比乌斯带等不可定向面无法建立全局一致的法向，不能直接充当上述有向曲面积分的积分面。它的边界仍是一条闭合曲线，可以使用边界线积分，或另选可定向曲面讨论面矢量。这个例子说明“有一个边界”与“可以处处选一致法向”是两件事；遇到复杂、扭曲或打结回路时，边界定义尤其可靠。
+
+定义线圈磁矩$\vect m=I\vect S$。多个回路时先按有向面积求和，
+$\vect m=\sum_k I_k\vect S_k$，则远场领先项为
+\[
+ \vect A_{\rm dip}=\frac{\mu_0}{4\pi}
+ \frac{\vect m\times\uvec r}{r^2},\qquad
+ \vect B_{\rm dip}=\frac{\mu_0}{4\pi r^3}
+ [3(\vect m\cdot\uvec r)\uvec r-\vect m].
+\]
+以$\vect m$为极轴，矢势只有方位分量，
+$A_\varphi=\mu_0m\sin\theta/(4\pi r^2)$。球坐标旋度的两个分量为
+\[
+ B_r=\frac1{r\sin\theta}\frac{\partial(\sin\theta A_\varphi)}{\partial\theta},
+ \qquad B_\theta=-\frac1r\frac{\partial(rA_\varphi)}{\partial r}.
+\]
+第一项对$\sin^2\theta$求导给出$2\sin\theta\cos\theta$，第二项对$1/r$求导，负号抵消。因此极轴方向的场是赤道面场大小的两倍，赤道面场方向又与磁矩相反。检查这两个特殊方向，可以同时核对系数二、径向幂次和方向。把两分量还原成直角坐标矢量形式，恰好得到$3(\vect m\cdot\uvec r)\uvec r-\vect m$。
+
+以$\vect m$为极轴，
+$B_r=\mu_0(2m\cos\theta)/(4\pi r^3)$，
+$B_\theta=\mu_0m\sin\theta/(4\pi r^3)$。
+它与电偶极子的角向形式相同，反映了同一个偶极调和函数结构。电磁系数不同，场的物理来源也不同，不能因此把电偶极矩和磁矩直接互换。
+
+磁矩公式还可由角动量型积分直接检查。小回路沿其正向走一周，面积矢量的法向由右手规则决定；把电流反向，磁矩也反向。若改变积分原点，体电流公式中的变化正比于$\vect a\times\int\vect j\dd V$。对有界无散电流，
+$\int j_i\dd V=\int\nabla\cdot(r_i\vect j)\dd V$，边界外无电流，故每个分量都为零。于是体积分的磁矩同样与原点无关。对于存在电流输入、输出的局部开口区域，这个论证的边界项未必为零，应把完整返回体系纳入以后再讨论它的总磁矩。
+
+任意有界稳恒体电流的磁矩为
+\[
+ \vect m=\frac12\int\vect r'\times\vect j(\vect r')\dd V'.
+\]
+对半径$R$的平面圆环，$\vect m=I\pi R^2\uvec n$。取线圈尺度趋零、同时保持$m$有限，就得到点磁偶极子模型；上述场是$r>0$区域的严格表达。真实有限线圈在近场仍需完整积分。若某体系的总磁矩恰为零，偶极领先项也消失，远场由更高阶矩决定，不能说所有电流体系都有非零偶极场。
+
+把线圈围成的面分成许多小网格，每格沿相同法向通同样电流。相邻网格的公共边上电流反向抵消，最后只剩外边界电流。因此线圈可表示为许多小磁偶极子的组合，这既适用于外场计算，也适用于在变化缓慢的外场中求总力矩。小线圈近似下
+\[
+ U=-\vect m\cdot\vect B_{\rm ext},\quad
+ \vect N=\vect m\times\vect B_{\rm ext},\quad
+ \vect F=\nabla(\vect m\cdot\vect B_{\rm ext}).
+\]
+磁矩固定且外部区域无电流时，$\nabla\times\vect B_{\rm ext}=0$，最后一式等于$(\vect m\cdot\nabla)\vect B_{\rm ext}$。对可被外场诱导的磁矩，求能量时还要计入磁化过程，不能机械套用固定磁矩的势能。
+\subsection{磁化与束缚电流}
+宏观磁化强度$\vect M$是单位体积的磁矩总和；单类分子平均磁矩为$\langle\vect m_{\rm mol}\rangle$、数密度为$n$时，$\vect M=n\langle\vect m_{\rm mol}\rangle$。相邻小线圈的内部边界抵消，空间变化及材料边界留下的电流分别为
+\[
+ \vect j_{\rm b}=\nabla\times\vect M,\qquad
+ \vect K_{\rm b}=\vect M\times\uvec n.
+\]
+法向$\uvec n$从材料指向外部。均匀磁化体的体束缚电流为零，表面电流却一般不为零。磁化强度是$\mathrm{A/m}$量纲，所以这两个公式的单位分别与体、面电流密度一致。
+
+束缚电流的方向可以从小线圈叠加得到。把均匀磁化体划成许多小单元，每个单元的磁矩由右手定则确定环流方向；两个相邻单元在共用边界上的电流等大反向，内部抵消，材料外边缘却没有另一个单元与之抵消。若磁化强度随位置变化，共用边界两侧的环流不再等大，差值除以单元尺寸，极限便产生 $\nabla\times\vect M$。
+
+以半径 $a$、沿轴均匀磁化的长圆柱为检验，$\vect M=M\uvec z$。侧面外法线为 $\uvec r$，故 $\vect K_{\rm b}=M\uvec\varphi$，等效为密绕螺线管；端面外法线与 $\vect M$ 平行，面电流为零。若改为 $\vect M=M_z(r)\uvec z$，柱坐标旋度给
+\[
+ j_{{\rm b},\varphi}=-\frac{\dd M_z}{\dd r},\qquad
+ K_{{\rm b},\varphi}=M_z(a).
+\]
+计算时应把这两类源同时代入磁场方程，再检查界面。只看到体旋度为零就认定没有磁场，会漏掉均匀磁化体最主要的表面电流；只保留表面项，又不能处理非均匀磁化。后面例题的柱内场正用这组关系与安培环路相互核对。
+\subsection{常用对称体系：场与矢势的选择}
+无限长直导线沿$z$方向通电流$I$。圆柱对称和安培环路定律给出
+\[
+ \vect B=\frac{\mu_0I}{2\pi r}\uvec\varphi,\qquad
+ \vect A=-\frac{\mu_0I}{2\pi}\ln\frac r{r_0}\,\uvec z.
+\]
+$r_0$是人为选定的参考长度，不影响旋度。无限线的矢势不能要求在无穷远为零，正如无限线电荷的电势一样，必须用差值或参考位置定义。
+\ChSeventeenPlaneWire
+无限大平面有均匀面电流$\vect K$，$\uvec n$指向上半空间。两侧场分别为
+\[
+ \vect B_+=\frac{\mu_0}{2}\vect K\times\uvec n,\qquad
+ \vect B_-=-\frac{\mu_0}{2}\vect K\times\uvec n.
+\]
+两侧场相反，跳变量满足面电流的边界条件。若外部另有匀强场，还须叠加，不能把上述对称结果当成任意边界下的唯一总场。
+
+圆环轴线上的横向分量互相抵消。圆环每一段电流元与指向轴上场点的位矢垂直，微元场大小为$\mu_0I\dd l/(4\pi(R^2+z^2))$，但它与轴线的夹角余弦为$R/\sqrt{R^2+z^2}$。只有轴向投影能够全部同向叠加，再用$\oint\dd l=2\pi R$，才能得到轴线场。在中心$z=0$处结果为$\mu_0I/(2R)$，在远处$|z|\gg R$则为$\mu_0m/(2\pi |z|^3)$，与磁偶极子的极轴场一致。中心极限与远场极限分别检查了完整线圈积分和多极展开之间的衔接。
+
+半径$R$、电流$I$的圆环在轴线$z$处有
+\[
+ B_z(0,z)=\frac{\mu_0IR^2}{2(R^2+z^2)^{3/2}}.
+\]
+离轴但$r\ll\sqrt{R^2+z^2}$时，轴对称无散条件
+$r^{-1}\partial_r(rB_r)+\partial_zB_z=0$给出
+\[
+ B_r(r,z)=-\frac r2\frac{\dd B_z(0,z)}{\dd z}
+ +\order{r^3}
+ =\frac{3\mu_0IR^2rz}{4(R^2+z^2)^{5/2}}+\order{r^3}.
+\]
+这是近轴展开，不是全空间径向场的精确式。由于轴对称，$B_r$在轴线上为零，靠近轴线时可设$B_r=a(z)r+\cdots$，而$B_z=B_0(z)+b(z)r^2+\cdots$。代入无散条件，最低阶为$2a+B'_0=0$，这正是上式。源外还满足无旋条件，进一步得到$b=-B''_0/4$，于是离轴轴向场也有修正。两条局域方程合用，才能逐阶恢复近轴磁场；把轴线公式不加条件地延伸到离轴位置，会同时破坏磁场的无散性和实际几何。
+
+无限长、密绕螺线管的面电流为$K=nI$，其中$n=N/l$是单位轴向长度的匝数。截取一条长边在管内、另一条长边在外的矩形安培回路，只有两条轴向边贡献，因而$(B_{\rm in}-B_{\rm out})l=\mu_0nlI$。无外加场且无穷远要求外场消失，就得到$B_{\rm in}=\mu_0nI$。无论均匀截面的具体形状，只要忽略端部、绕制可近似成闭合均匀面电流，这个结论都成立。有限螺线管会有端部漏磁；计算时必须说明所用的是无限长理想化，或另作端点修正。
+
+在匀强外场中，闭合线圈总力为$I(\oint\dd\vect l)\times\vect B=0$，各段的力却可以形成力偶，合力矩一般非零。这给出一个必要的区分：没有平动加速度不代表没有转动趋势。磁矩与场平行或反平行时力矩都为零，但只有平行方向是固定磁矩模型的势能极小值；反平行方向受到小角度扰动后会继续偏离。

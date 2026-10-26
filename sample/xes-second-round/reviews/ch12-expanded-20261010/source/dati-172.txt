@@ -1,0 +1,45 @@
+132 。                   热学 热力学 统计物理
+
+由此解得
+
+1     1
+b= sin? /(4—4)
+式中 N Py bal AME? HEAL FA po =760mmHg, p= mmHg, T, =4. 2K, T=1. 2K 代入，
+得平均汽化热
+= 93J/mol
+
+4.24 “求菜单元复相系在两相平衡时的二阶导数各的表达式, 如果其中一相是
+气相,公式如何化简?
+
+解 设两相为" 相和月相,两相平衡时的4由克拉珀龙方程给
+
+dp _ S'S _ AS
+dT Ve         AV
+式中 AS 和 AV SP SH Be CE PAE ONT BY HA 2 A EC PR BRE. 由此求二阶导数
+
+BA OCH) 09) 9G),
+
+dP AVL NOT.     Op a  «avy?   aT),    op), aT.
+~The   avy4    » CAV) \op)y
+其中已利用了(2      2s) (2) BASS. 5h A Mm NIA
+JP=TAS=T(S一9),则上式可表示为
+让 dcp _2L* -a(%) _ day  (x
+aT? TAV TOAVW aaT1， TOAV ap人7
+如果有相为气相,a 相为凝聚相,则
+vow.(Fn),> (路) | (3p )el> | (3p)s|
+CPT AE REAR EL BURT EAC SORE IT EN
+pV = RT
+则有
+wy Rav) __ RT
+(7), = 万”    (35), = $F
+
+代入  p/dT? 的表达式,得
+€p_d-G 2 as)
+a TV TV REV
+4.25. BAT lmol 某种液体处在气液两相平衡共存状态,其温度和压强分别为 T 和
+户 ,现令其经历如下循环，
+A. lmol 液体在 Ty» pi FIER RRs
+BARA PEAK FESR 户 下降到 pos
+C. RABI MAU ARAS Ti pos
+D. MERE SUHE Te pe 下完全凝结成液体;
+E. 液体由 Ts» pe 经加热回复到初始状态 Ti pi.

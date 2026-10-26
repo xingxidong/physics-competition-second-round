@@ -1,0 +1,35 @@
+\Espace{12\baselineskip}
+\begin{practicebox}{A｜圆锥立体角与球面微元}
+求半顶角$\theta_0$的圆锥在顶点张成的立体角，
+求半顶角增加$\dd\theta$产生的角元，并推广到球坐标微元。
+\Efig{p02q}{
+\draw[DeepBlue](0,0)--(60:2);\draw[DeepBlue](0,0)--(120:2);
+\draw(60:2)arc(60:120:2);
+\draw[dashed](0,0)--(0,2.3);
+\draw(0,.8)arc(90:60:.8);\node[right]at(.35,.85){$\theta_0$};
+\fill(0,0)circle(1.5pt)node[below]{$O$};
+}{立体角等于任意半径球面上截得的面积除以半径平方。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+取图\ref{h4:fig:p02q}中以$O$为心、半径$r$的球面。
+纬圈半径为$r\sin\theta$，经向宽度为$r\dd\theta$，
+故窄环面积$\dd S=2\pi r^2\sin\theta\dd\theta$。
+除以$r^2$并从$0$积到$\theta_0$，得到
+$\Omega=2\pi(1-\cos\theta_0)$，与所选$r$无关。
+\Efig{p02s}{
+\draw(0,0)arc(180:0:1.6 and .45);
+\draw[DeepBlue](.1,-.2)arc(180:0:1.5 and .45);
+\node[above]at(1.6,.8){纬圈长度$2\pi r\sin\theta$};
+\node[below]at(1.6,-.4){带宽$r\dd\theta$};
+}{解图：微小球面带的两个方向分别贡献纬圈长度和经向宽度。}
+由图\ref{h4:fig:p02s}，
+$\dd\Omega=2\pi\sin\theta_0\dd\theta$。
+若还限制方位角宽$\dd\varphi$，纬圈长度改为$r\sin\theta\dd\varphi$，
+于是$\dd\Omega=\sin\theta\dd\theta\dd\varphi$。
+$\theta_0\to0$时$\Omega\simeq\pi\theta_0^2$；
+半球$\theta_0=\pi/2$给$2\pi$，整球给$4\pi$。
+这些是无向张角；若用于通量积分，还须按面元法向加入有向符号。
+\end{solution}
+\fi
+

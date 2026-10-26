@@ -1,0 +1,670 @@
+{
+  "status": "passed",
+  "count": 113,
+  "checks": [
+    {
+      "name": "Gaussian moment 0",
+      "value": 0.9999999999999997,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "Gaussian moment 1",
+      "value": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Gaussian moment 2",
+      "value": 1.000000000000001,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "Gaussian moment 4",
+      "value": 3.0000000000000053,
+      "expected": 3.0,
+      "passed": true
+    },
+    {
+      "name": "one-dimensional energy moment 0",
+      "value": 0.9999999999997646,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "one-dimensional energy moment 1",
+      "value": 0.5000000000004816,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "one-dimensional energy moment 2",
+      "value": 0.7499999999983313,
+      "expected": 0.75,
+      "passed": true
+    },
+    {
+      "name": "energy variance",
+      "value": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "without replacement normalization",
+      "value": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "red second marginal",
+      "value": 0.6666666666666667,
+      "expected": 0.6666666666666666,
+      "passed": true
+    },
+    {
+      "name": "red given red",
+      "value": 0.6,
+      "expected": 0.6,
+      "passed": true
+    },
+    {
+      "name": "without replacement not independent",
+      "passed": true
+    },
+    {
+      "name": "conditional sum 0,0",
+      "value": 0.4,
+      "expected": 0.4,
+      "passed": true
+    },
+    {
+      "name": "conditional sum 0,1",
+      "value": 0.26666666666666666,
+      "expected": 0.26666666666666666,
+      "passed": true
+    },
+    {
+      "name": "conditional sum 1,0",
+      "value": 0.26666666666666666,
+      "expected": 0.26666666666666666,
+      "passed": true
+    },
+    {
+      "name": "conditional sum 1,1",
+      "value": 0.06666666666666667,
+      "expected": 0.06666666666666667,
+      "passed": true
+    },
+    {
+      "name": "entropy grouping",
+      "value": 1.6094379124341005,
+      "expected": 1.6094379124341003,
+      "passed": true
+    },
+    {
+      "name": "log information additivity",
+      "value": 2.3025850929940455,
+      "expected": 2.3025850929940455,
+      "passed": true
+    },
+    {
+      "name": "Gaussian differential entropy",
+      "value": 1.4189385332046733,
+      "expected": 1.4189385332046727,
+      "passed": true
+    },
+    {
+      "name": "Maxwell moment 0",
+      "value": 1.0000000000000018,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "Maxwell moment 1",
+      "value": 1.1283791670955123,
+      "expected": 1.1283791670955126,
+      "passed": true
+    },
+    {
+      "name": "Maxwell moment 2",
+      "value": 1.4999999999999996,
+      "expected": 1.5,
+      "passed": true
+    },
+    {
+      "name": "Maxwell moment 4",
+      "value": 3.7500000000000004,
+      "expected": 3.75,
+      "passed": true
+    },
+    {
+      "name": "effusive moment 0",
+      "value": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "effusive moment 1",
+      "value": 1.3293403881791366,
+      "expected": 1.329340388179137,
+      "passed": true
+    },
+    {
+      "name": "effusive moment 2",
+      "value": 2.0,
+      "expected": 2.0,
+      "passed": true
+    },
+    {
+      "name": "angular flux factor",
+      "value": 0.25,
+      "expected": 0.25,
+      "passed": true
+    },
+    {
+      "name": "angular pressure factor",
+      "value": 0.16666666666666666,
+      "expected": 0.16666666666666666,
+      "passed": true
+    },
+    {
+      "name": "Maxwell interval integral",
+      "value": 0.5263949987816485,
+      "expected": 0.5263949987816485,
+      "passed": true
+    },
+    {
+      "name": "Maxwell tail",
+      "value": 0.04601170568923136,
+      "expected": 0.04601170568923137,
+      "passed": true
+    },
+    {
+      "name": "effusion one-axis Gaussian integral",
+      "value": 2.874777470416943e+27,
+      "expected": 2.874777470416943e+27,
+      "passed": true
+    },
+    {
+      "name": "gas pressure kinetic formula",
+      "value": 99999.99999815696,
+      "expected": 100000.0,
+      "passed": true
+    },
+    {
+      "name": "barometric mean height",
+      "value": 0.9999999999999998,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "barometric norm",
+      "value": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "finite column mean",
+      "value": 0.6869647145006688,
+      "expected": 0.6869647145006688,
+      "passed": true
+    },
+    {
+      "name": "twolevel heat capacity finite difference",
+      "value": 0.8215197847931677,
+      "expected": 0.8215197848060152,
+      "passed": true
+    },
+    {
+      "name": "twolevel microstate entropy",
+      "value": 0.9182837654579435,
+      "expected": 0.9182837654579434,
+      "passed": true
+    },
+    {
+      "name": "twolevel heat capacity maximum",
+      "passed": true
+    },
+    {
+      "name": "harmonic Gaussian energy kinetic",
+      "value": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "harmonic total energy",
+      "value": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "harmonic adiabatic entropy change",
+      "value": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "name": "maxentropy mean",
+      "value": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "maxentropy better than feasible comparator",
+      "passed": true
+    },
+    {
+      "name": "photon pressure energy",
+      "value": 1.3333333333333332e-06,
+      "expected": 1.3333333333333332e-06,
+      "passed": true
+    },
+    {
+      "name": "nonquadratic power 1 mean",
+      "value": 0.9999999999999998,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "nonquadratic power 2 mean",
+      "value": 0.5000000000000012,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "nonquadratic power 3 mean",
+      "value": 0.333333333333337,
+      "expected": 0.3333333333333333,
+      "passed": true
+    },
+    {
+      "name": "nonquadratic power 4 mean",
+      "value": 0.2500000000000001,
+      "expected": 0.25,
+      "passed": true
+    },
+    {
+      "name": "sphere direction normalization",
+      "value": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "sphere direction second moment",
+      "value": 0.3333333333333333,
+      "expected": 0.3333333333333333,
+      "passed": true
+    },
+    {
+      "name": "sphere cap probability",
+      "value": 0.25,
+      "expected": 0.25,
+      "passed": true
+    },
+    {
+      "name": "uniform velocity energy norm",
+      "value": 0.9999999999999997,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "uniform velocity mean energy relative max",
+      "value": 0.3333333333333334,
+      "expected": 0.3333333333333333,
+      "passed": true
+    },
+    {
+      "name": "mutual information direct",
+      "value": 0.19274475702175753,
+      "expected": 0.1927447570217573,
+      "passed": true
+    },
+    {
+      "name": "refining entropy",
+      "value": 0.33650583350462837,
+      "expected": 0.33650583350462826,
+      "passed": true
+    },
+    {
+      "name": "canonical relative energy N=10000.0",
+      "value": 0.008164965809277261,
+      "expected": 0.008164965809277261,
+      "passed": true
+    },
+    {
+      "name": "canonical relative energy N=1e+23",
+      "value": 2.5819888974716115e-12,
+      "expected": 2.581988897471611e-12,
+      "passed": true
+    },
+    {
+      "name": "two dimensional speed moment 0",
+      "value": 1.0000000000000002,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "two dimensional speed moment 1",
+      "value": 0.8862269254527599,
+      "expected": 0.8862269254527579,
+      "passed": true
+    },
+    {
+      "name": "two dimensional speed moment 2",
+      "value": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "He Ar equal mean energy",
+      "value": 3741.5081781000004,
+      "expected": 3741.5081781000004,
+      "passed": true
+    },
+    {
+      "name": "microcanonical oscillator norm",
+      "value": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "microcanonical oscillator x2",
+      "value": 0.49999999999999994,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "microcanonical oscillator central probability",
+      "value": 0.3333333333333333,
+      "expected": 0.3333333333333333,
+      "passed": true
+    },
+    {
+      "name": "randomwalk normalization",
+      "value": 0.9999999999999999,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "randomwalk mean",
+      "value": 159.99999999999994,
+      "expected": 159.99999999999997,
+      "passed": true
+    },
+    {
+      "name": "randomwalk variance",
+      "value": 1536.0,
+      "expected": 1536.0,
+      "passed": true
+    },
+    {
+      "name": "negative temperature entropy slope",
+      "value": -1.0986122887524097,
+      "expected": -1.0986122886681098,
+      "passed": true
+    },
+    {
+      "name": "zipper finite geometric norm",
+      "value": 1.96875,
+      "expected": 1.96875,
+      "passed": true
+    },
+    {
+      "name": "zipper average derivative",
+      "value": 0.9047619047619048,
+      "expected": 0.9047619047619048,
+      "passed": true
+    },
+    {
+      "name": "zipper infinite temperature mean",
+      "value": 2.5,
+      "expected": 2.5,
+      "passed": true
+    },
+    {
+      "name": "twolevel work integral",
+      "value": 0.18633367647525034,
+      "expected": 0.18633367647525018,
+      "passed": true
+    },
+    {
+      "name": "twolevel first law",
+      "value": -0.03053557732576001,
+      "expected": -0.030535577325760038,
+      "passed": true
+    },
+    {
+      "name": "twolevel reversible heat entropy",
+      "value": -0.21686925380101038,
+      "expected": -0.2168692538010103,
+      "passed": true
+    },
+    {
+      "name": "canonical beta 0.2 norm",
+      "value": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "canonical beta 0.2 fluctuation",
+      "value": 0.6004386191582611,
+      "expected": 0.6004386191562862,
+      "passed": true
+    },
+    {
+      "name": "canonical beta 0.2 positive capacity",
+      "passed": true
+    },
+    {
+      "name": "canonical beta 1 norm",
+      "value": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "canonical beta 1 fluctuation",
+      "value": 0.5795539969211116,
+      "expected": 0.5795539969284857,
+      "passed": true
+    },
+    {
+      "name": "canonical beta 1 positive capacity",
+      "passed": true
+    },
+    {
+      "name": "canonical beta 3 norm",
+      "value": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "canonical beta 3 fluctuation",
+      "value": 0.10613022618025102,
+      "expected": 0.10613022617751697,
+      "passed": true
+    },
+    {
+      "name": "canonical beta 3 positive capacity",
+      "passed": true
+    },
+    {
+      "name": "practice1 joint 0,0",
+      "value": 0.3,
+      "expected": 0.3,
+      "passed": true
+    },
+    {
+      "name": "practice1 joint 0,1",
+      "value": 0.3,
+      "expected": 0.3,
+      "passed": true
+    },
+    {
+      "name": "practice1 joint 1,0",
+      "value": 0.3,
+      "expected": 0.3,
+      "passed": true
+    },
+    {
+      "name": "practice1 joint 1,1",
+      "value": 0.1,
+      "expected": 0.1,
+      "passed": true
+    },
+    {
+      "name": "practice1 reverse conditional",
+      "value": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "binary entropy maximum",
+      "value": 0.6931471805599453,
+      "expected": 0.6931471805599453,
+      "passed": true
+    },
+    {
+      "name": "binary entropy decreases away from equal",
+      "passed": true
+    },
+    {
+      "name": "independent entropy additivity 0.1",
+      "value": 0.6501659467828964,
+      "expected": 0.6501659467828964,
+      "passed": true
+    },
+    {
+      "name": "independent entropy additivity 0.4",
+      "value": 1.346023334018513,
+      "expected": 1.346023334018513,
+      "passed": true
+    },
+    {
+      "name": "independent entropy additivity 0.8",
+      "value": 1.0008048470763755,
+      "expected": 1.0008048470763757,
+      "passed": true
+    },
+    {
+      "name": "three dimensional energy moment 0",
+      "value": 1.0000000000009635,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "three dimensional energy moment 1",
+      "value": 1.4999999999966627,
+      "expected": 1.5,
+      "passed": true
+    },
+    {
+      "name": "three dimensional energy moment 2",
+      "value": 3.7499999999912648,
+      "expected": 3.75,
+      "passed": true
+    },
+    {
+      "name": "three dimensional energy variance",
+      "value": 1.5,
+      "expected": 1.5,
+      "passed": true
+    },
+    {
+      "name": "dipole partition x=0.1",
+      "value": 2.0033350003968806,
+      "expected": 2.0033350003968806,
+      "passed": true
+    },
+    {
+      "name": "dipole mean x=0.1",
+      "value": 0.0333111322539896,
+      "expected": 0.033311132253990294,
+      "passed": true
+    },
+    {
+      "name": "dipole partition x=1",
+      "value": 2.350402387287603,
+      "expected": 2.3504023872876028,
+      "passed": true
+    },
+    {
+      "name": "dipole mean x=1",
+      "value": 0.3130352854993313,
+      "expected": 0.31303528549933146,
+      "passed": true
+    },
+    {
+      "name": "dipole partition x=3",
+      "value": 6.678583284939935,
+      "expected": 6.678583284939935,
+      "passed": true
+    },
+    {
+      "name": "dipole mean x=3",
+      "value": 0.6716364899803557,
+      "expected": 0.671636489980356,
+      "passed": true
+    },
+    {
+      "name": "Gaussian entropy sign and scale",
+      "value": 1.4189385332046727,
+      "expected": 1.4189385332046727,
+      "passed": true
+    },
+    {
+      "name": "joint Gaussian mutual information",
+      "value": 0.0871766935723889,
+      "expected": 0.0871766935723889,
+      "passed": true
+    },
+    {
+      "name": "finite column short height",
+      "value": 4.999916666670323e-05,
+      "expected": 4.999916666666667e-05,
+      "passed": true
+    },
+    {
+      "name": "finite column tall height",
+      "value": 0.9999999999971927,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "decay mean t=0.1",
+      "value": 90.48374180359596,
+      "expected": 90.48374180359595,
+      "passed": true
+    },
+    {
+      "name": "decay variance t=0.1",
+      "value": 8.610666495797776,
+      "expected": 8.610666495797776,
+      "passed": true
+    },
+    {
+      "name": "decay mean t=1",
+      "value": 36.787944117144235,
+      "expected": 36.787944117144235,
+      "passed": true
+    },
+    {
+      "name": "decay variance t=1",
+      "value": 23.254415793482963,
+      "expected": 23.254415793482963,
+      "passed": true
+    },
+    {
+      "name": "decay mean t=2",
+      "value": 13.53352832366127,
+      "expected": 13.53352832366127,
+      "passed": true
+    },
+    {
+      "name": "decay variance t=2",
+      "value": 11.70196443478785,
+      "expected": 11.701964434787852,
+      "passed": true
+    }
+  ]
+}

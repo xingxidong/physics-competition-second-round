@@ -1,0 +1,121 @@
+\Kspace{13\baselineskip}
+\begin{examplebox}{重力场中的气体与悬挂球热容问题}
+$N$个经典分子质量为$m$，在横截面固定、高度$0\le z\le H$的容器中达到温度$T$的平衡。
+每分子不含重力势能的二次能量自由度为$f$，重力加速度$g\ge0$。
+（1）求包含重力势能的总能量$E(g,T)$和固定$g$的热容$C_g$。
+（2）求$(\partial C_g/\partial g)_T$的符号及$g=0,\infty$极限。
+（3）相同金属球A从顶部悬挂、B放在地板上，吸收相同小热量。
+检验“只计质心升降而假设内部能量只依赖温度”的推理，构造循环指出矛盾。
+（4）令球的质量为$M$，质心相对固定支点的有向坐标为$y$，
+$\alpha=y^{-1}(\partial y/\partial T)_g$，推导$\partial_g C_g$。
+（5）用气体检验该式，并说明球的升温大小取决于哪些材料量。
+\Kfig{e03q}{
+\draw[thick](0,0)rectangle(1.5,2.1);
+\foreach \y/\n in{.25/4,.65/3,1.1/2,1.7/1}{\foreach \i in{1,...,\n}{\fill({.25*\i},\y)circle(1.5pt);}}
+\draw[->](-.4,0)--(-.4,2.4)node[above]{$z$};
+\node[left]at(-.4,2.1){$H$};\draw[->](1.9,1.6)--(1.9,.6)node[below]{$g$};
+\draw[thick](3,2.4)--(4.7,2.4);\draw(3.85,2.4)--(3.85,1.9);
+\draw(3.85,1.3)circle(.6);\node at(3.85,1.3){A};\draw[<->](4.6,2.4)--(4.6,1.3)node[midway,right]{$y_A<0$};
+\draw[thick](5.5,0)--(7.3,0);\draw(6.4,.6)circle(.6);\node at(6.4,.6){B};
+\draw[<->](7.2,0)--(7.2,.6)node[midway,right]{$y_B>0$};
+}{气体密度随高度下降；球的坐标从各自固定支点向上取正，$y_A<0,\ y_B>0$。}
+\end{examplebox}
+\begin{solution}
+（1）图\ref{h2:fig:e03q}左侧的单分子高度分布正比$\e^{-mgz/(kT)}$。
+令$x=mgH/(kT)$，归一化高度积分为
+$I_z=H(1-\e^{-x})/x$，因此
+\[
+ \bar z=-\frac{\partial\ln I_z}{\partial(\beta mg)}
+ =H\left(\frac1x-\frac1{\e^x-1}\right),\qquad
+ E=\frac f2NkT+Nmg\bar z.
+\]
+$E$已经把重力势能计入。固定容器与$g$时没有其他外功，吸热就是$\dd E$。
+先写$E=NkT[f/2+1-x/(\e^x-1)]$。
+固定$g$时$T\dd x/\dd T=-x$，故其导数为
+$Nk[f/2+1-x/(\e^x-1)+x\,\dd(x/(\e^x-1))/\dd x]$。
+其中单独的$x/(\e^x-1)$两项抵消，得到
+\[
+ \frac{C_g}{Nk}=\frac f2+1-\frac{x^2\e^x}{(\e^x-1)^2}
+ =\frac f2+1-\left[\frac{x}{2\sinh(x/2)}\right]^2.
+\]
+（2）设$A(x)=[x/(2\sinh(x/2))]^2$，则
+\[
+ \left(\frac{\partial C_g}{\partial g}\right)_T
+ =Nk\frac{mH}{kT}A(x)\left[\coth(x/2)-\frac2x\right]>0
+ \quad(x>0).
+\]
+不等号来自$\tanh u<u$。$x\to0$时$A=1-x^2/12+\cdots$，
+所以$C_0=fNk/2$且在$g=0$的一阶导数为零；
+$x\to\infty$时$C_g\to(f/2+1)Nk$。
+强重力把分子压在底部附近，平均势能趋于$NkT$，仍贡献一个$Nk$的热容。
+\Kfig{e03s1}{
+\Kaxes{x}{C_g/(Nk)}
+\draw[dashed](0,.45)--(4,.45);\node[left]at(0,.45){$f/2$};
+\draw[dashed](0,1.75)--(4,1.75);\node[left]at(0,1.75){$f/2+1$};
+\draw[DeepBlue,thick](0,.45)..controls(1,.45)and(2,.8)..(2.7,1.3)
+..controls(3.2,1.6)and(3.7,1.7)..(4,1.73);
+\node at(2,-.5){$x=mgH/(kT)$};
+}{解图一：固定高度气体的热容随重力增强单调上升。}
+图\ref{h2:fig:e03s1}的两个端点也提醒我们：取$g\to0$与先取$H\to\infty$
+不是同一种极限，半无限高度的柱状气体不能用来替代有限盒的弱重力极限。
+
+（3）设错误假设为内部能量$U=U(T)$、半径$R=R(T)$且与支撑应力无关。
+那么B在地板上加热时$C_B=C_0+MgR'$，A悬挂时$C_A=C_0-MgR'$。
+取单个球在地板上从$T$加热至$T+\dd T$，
+再无代价地改成悬挂并冷却回$T$，最后把球降回原高度取功。
+按上述假设，前两步每次都使质心上升$R'\dd T$，净功为$2MgR'\dd T$。
+\Kfig{e03s2}{
+\node[draw,align=center](a)at(0,1.3){地板支撑\\$T$};
+\node[draw,align=center](b)at(3,1.3){地板支撑\\$T+\dd T$};
+\node[draw,align=center](c)at(3,-.2){悬挂\\$T+\dd T$};
+\node[draw,align=center](d)at(0,-.2){悬挂\\$T$};
+\draw[->](a)--node[above]{吸热}(b);\draw[->](b)--node[right]{换支撑}(c);
+\draw[->](c)--node[below]{放热}(d);\draw[->](d)--node[left]{降回取功}(a);
+\node[align=left]at(6, .6){错误假设给出\\与$\dd T$无关的效率};
+}{解图二：反证循环只用于检验“支撑不改变状态”的假设。}
+图\ref{h2:fig:e03s2}给出的效率
+$\eta=2MgR'/(C_0+MgR')$在$\dd T\to0$时不消失，
+却超过卡诺上限$\dd T/(T+\dd T)$，故假设不自洽。
+真实换支撑时球会伸长或压缩，内部相互作用能、热膨胀和热容也随应力改变。
+能量守恒本身没有错；错在把总内部能量仅等同于平均热运动动能，
+并继续假设同一$U(T)$可用于不同支撑条件。
+
+（4）对给定支撑方式，采用含重力势能的哈密顿量
+$\mathcal H=\mathcal H_0+Mgy$，忽略其他可变外参量。
+其自由能满足$\dd F=-S\dd T+M\bar y\dd g$，因此
+\[
+ (\partial S/\partial g)_T=-M(\partial\bar y/\partial T)_g,
+ \qquad C_g=T(\partial S/\partial T)_g,
+\]
+\[
+ \boxed{\left(\frac{\partial C_g}{\partial g}\right)_T
+ =-MT\left(\frac{\partial^2\bar y}{\partial T^2}\right)_g
+ =-MT\bar y\left(\alpha^2+\frac{\partial\alpha}{\partial T}\right)_g.}
+\]
+第一种写法不依赖高度零点，最稳妥；第二种仅在$\bar y\ne0$时定义。
+这里$C_g$包括外场势能，不能换成仅内部能量对温度的偏导。
+\Kfig{e03s3}{
+\draw[->](0,0)--(3.4,0)node[right]{$T$};\draw[->](0,0)--(0,2)node[above]{$\bar y$};
+\draw[thick,DeepBlue](.3,.3)..controls(1.1,.45)and(1.8,.8)..(2.9,1.8);
+\draw[dashed](1.1,.45)--(2.9,1.25);
+\node[align=left]at(5.7,1){曲率$\bar y_{TT}$\\决定$\partial_g C_g$\\斜率$\bar y_T$本身不够};
+}{解图三：热容对重力的响应由质心高度随温度变化的曲率决定。}
+（5）对气体把$M=Nm,\bar y=\bar z$代入。
+由$I_z$的混合偏导可得$E_g=Nm(\bar z-T\bar z_T)$，
+再对$T$求导就得到$C_{g,g}=-NmT\bar z_{TT}$，
+与前面的显式结果相同；图\ref{h2:fig:e03s3}说明为何不能只保留膨胀的一阶斜率。
+
+对弱重力的同种球，以支点为零点，零场时
+$\bar y_B=R_0(T),\bar y_A=-R_0(T)$。
+若两种支撑在零场热容相同，则一阶近似
+\[
+ C_B-C_A=-2MgT R_0''(T)
+ =-2MgTR_0(\alpha_0^2+\alpha_0').
+\]
+若$\alpha_0^2+\alpha_0'>0$，B的热容较小，相同小热量使地板上的B升温更多，
+与只计势能的朴素结论相反。
+若材料的这一组合为负，比较方向会改变；
+没有膨胀系数及其温度依赖，不能对任意材料给出无条件答案。
+以上比较还要求弹性响应可逆、支撑的额外热容可以忽略且两球初温相同。
+\end{solution}
+

@@ -1,0 +1,419 @@
+{
+  "status": "passed",
+  "reviewed_on": "2026-10-24",
+  "source": "参考资料/学而思资料/二轮/讲义 .pdf",
+  "physical_pages": [
+    5,
+    66
+  ],
+  "native_inventory": "source/inventory.json",
+  "page_images_reviewed": "source/pages-05.jpg … source/pages-65.jpg，覆盖62页；第42、66页含图，未误作空白排除。",
+  "mapping": [
+    {
+      "source_problem": "1.1.1",
+      "physical_page": 6,
+      "target": "advanced/h1-e01.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.1.2",
+      "physical_page": 9,
+      "target": "advanced/h1-e02.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.1.3",
+      "physical_page": 11,
+      "target": "advanced/h1-p01.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.1.4",
+      "physical_page": 11,
+      "target": "advanced/h1-p02.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.1.5",
+      "physical_page": 11,
+      "target": "advanced/h1-e03.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.1.6",
+      "physical_page": 13,
+      "target": "advanced/h1-p03.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.1.7",
+      "physical_page": 14,
+      "target": "advanced/h1-p04.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.1.8",
+      "physical_page": 16,
+      "target": "advanced/h1-e04.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.1.9",
+      "physical_page": 18,
+      "target": "advanced/h1-e05.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.1.10",
+      "physical_page": 19,
+      "target": "advanced/h1-e06.tex",
+      "treatment": "原仅题名或课上描述，补成明确可独立求解的教学模型；不声称恢复未知口述题。"
+    },
+    {
+      "source_problem": "1.1.11",
+      "physical_page": 23,
+      "target": "advanced/h1-p05.tex",
+      "treatment": "原仅题名或课上描述，补成明确可独立求解的教学模型；不声称恢复未知口述题。"
+    },
+    {
+      "source_problem": "1.1.12",
+      "physical_page": 28,
+      "target": "advanced/h1-e07.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.1.13",
+      "physical_page": 29,
+      "target": "advanced/h1-p06.tex",
+      "treatment": "原仅题名或课上描述，补成明确可独立求解的教学模型；不声称恢复未知口述题。"
+    },
+    {
+      "source_problem": "1.1.14",
+      "physical_page": 29,
+      "target": "advanced/h1-p07.tex",
+      "treatment": "原仅题名或课上描述，补成明确可独立求解的教学模型；不声称恢复未知口述题。"
+    },
+    {
+      "source_problem": "1.2.1",
+      "physical_page": 30,
+      "target": "advanced/h1-e08.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.2.2",
+      "physical_page": 30,
+      "target": "advanced/h1-p08.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.2.3",
+      "physical_page": 30,
+      "target": "advanced/h1-p09.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.2.4",
+      "physical_page": 33,
+      "target": "advanced/h1-e09.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.2.5",
+      "physical_page": 35,
+      "target": "advanced/h1-p10.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.2.6",
+      "physical_page": 35,
+      "target": "advanced/h1-p11.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.2.7",
+      "physical_page": 38,
+      "target": "advanced/h1-p12.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.2.8",
+      "physical_page": 41,
+      "target": "advanced/h1-e10.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.2.9",
+      "physical_page": 41,
+      "target": "advanced/h1-e11.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.3.1",
+      "physical_page": 43,
+      "target": "advanced/h1-e12.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.3.2",
+      "physical_page": 43,
+      "target": "advanced/h1-p13.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.3.3",
+      "physical_page": 43,
+      "target": "advanced/h1-e13.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.3.4",
+      "physical_page": 43,
+      "target": "advanced/h1-e14.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.3.5",
+      "physical_page": 45,
+      "target": "advanced/h1-e15.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.3.6",
+      "physical_page": 46,
+      "target": "advanced/h1-p14.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.3.7",
+      "physical_page": 46,
+      "target": "advanced/h1-p15.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.3.8",
+      "physical_page": 49,
+      "target": "advanced/h1-p16.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.3.9",
+      "physical_page": 50,
+      "target": "advanced/h1-p17.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.3.10",
+      "physical_page": 52,
+      "target": "advanced/h1-p18.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.3.11",
+      "physical_page": 54,
+      "target": "advanced/h1-p19.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.3.12",
+      "physical_page": 56,
+      "target": "advanced/h1-e16.tex",
+      "treatment": "原仅题名或课上描述，补成明确可独立求解的教学模型；不声称恢复未知口述题。"
+    },
+    {
+      "source_problem": "1.3.13",
+      "physical_page": 56,
+      "target": "advanced/h1-p20.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.3.14",
+      "physical_page": 61,
+      "target": "advanced/h1-p21.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.3.15",
+      "physical_page": 61,
+      "target": "advanced/h1-p22.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.3.16",
+      "physical_page": 62,
+      "target": "advanced/h1-e17.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.3.17",
+      "physical_page": 64,
+      "target": "advanced/h1-p23.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.3.18",
+      "physical_page": 65,
+      "target": "advanced/h1-e18.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    },
+    {
+      "source_problem": "1.3.19",
+      "physical_page": 65,
+      "target": "advanced/h1-p24.tex",
+      "treatment": "保留实质求解目标，修正条件并补齐推导与图。"
+    }
+  ],
+  "source_figure_mapping": [
+    {
+      "source": "图1.1 欧拉角",
+      "page": 35,
+      "target": "t03"
+    },
+    {
+      "source": "图1.2 角动量空间轨迹",
+      "page": 40,
+      "target": "t04"
+    },
+    {
+      "source": "图1.3 势场中的运动",
+      "page": 41,
+      "target": "e10q"
+    },
+    {
+      "source": "图1.4 牛顿黏滞定律",
+      "page": 64,
+      "target": "t08"
+    },
+    {
+      "source": "三角形板无编号图",
+      "page": 42,
+      "target": "e11q"
+    },
+    {
+      "source": "下落圆柱无编号图",
+      "page": 66,
+      "target": "p24q"
+    }
+  ],
+  "theory_coverage": [
+    {
+      "original": "1.1.1拉格朗日方程",
+      "target": "h1-analytical.tex：局部秩、广义坐标、动能、虚功、时变约束、广义势、协变投影。"
+    },
+    {
+      "original": "1.1.2守恒量",
+      "target": "h1-analytical.tex：哈密顿量、能量条件、循环坐标、连续对称、罗斯约化。"
+    },
+    {
+      "original": "1.1.3小振动",
+      "target": "h1-analytical.tex：合同变换证明、零模、陀螺耦合、傅科、规范变换、Fourier四类与原子链。"
+    },
+    {
+      "original": "1.2.1质量几何",
+      "target": "h1-rigid.tex：矩、生成函数、平移、卷积、条件化唯一性。"
+    },
+    {
+      "original": "1.2.2欧拉运动学",
+      "target": "h1-rigid.tex：SO(3)、生成元、指数、主动转动、轴矢量、欧拉角。"
+    },
+    {
+      "original": "1.2.3欧拉动力学",
+      "target": "h1-rigid.tex：惯量、主轴、功率、欧拉方程、自由陀螺稳定性、Poinsot、对称重陀螺。"
+    },
+    {
+      "original": "1.3.1变分",
+      "target": "h1-variation.tex：分部积分、自然边界、高阶、积分及点约束、Hamilton、曲面、最大熵与耗散。"
+    },
+    {
+      "original": "1.3.2弹性体",
+      "target": "h1-elastic.tex：棒三流、Noether、有限/线性应变、张量分解、应力、各向同性本构、波速、模量、梁与扭转。"
+    },
+    {
+      "original": "1.3.3流体",
+      "target": "h1-fluid.tex：欧拉/随体、质量/动量/热能、本构、正压/环流/涡量/应变率、势流/棚顶/达朗贝尔、黏性/NS/管流/斯托克斯。"
+    }
+  ],
+  "corrections": [
+    "原二维极坐标横向式补r。",
+    "矩平移的幂指数与矩指标配对修正。",
+    "小振动保留零模，M归一化除以范数。",
+    "反射下的角速度额外乘det O。",
+    "应变精确式保留HᵀH，线性式标明近似。",
+    "机械动量与波伪动量区分；守恒式须计边界通量。",
+    "流体应力统一为-pI，偏应变率除以3，局部角速度为涡量一半。",
+    "正压定义为ρ(p)，不能由一般ρ(p,T)推得；应变率式用正压导数并计体力势。",
+    "场的自然边界是法向通量条件。",
+    "最小耗散改为给定连续性与边界通量的凸泛函，说明原总功约束不足。",
+    "平方反比最速线补2π/3奇异边界及时间下确界。",
+    "棚顶净力补内压条件；圆柱落体计端压与侧剪。"
+  ],
+  "model_completions": [
+    "e05明确两段绳各L/2、对径固定、理想轴；分退绕与展开后不接触阶段，给张力与重新接触判据。",
+    "e11说明理想水平底边约束不供竖直轴力矩；另给外电机恒速答案。",
+    "p07限定每点一个有效标量耦合，不能冒充自由几何原子环的全部振动。",
+    "e16选定自重悬臂梁；原题未给载荷与支承，不可能唯一计算弯角。"
+  ],
+  "external_verification": [
+    {
+      "url": "https://www.damtp.cam.ac.uk/user/tong/dynamics/clas.pdf",
+      "use": "转动约定、惯量、约化与小振动方法核对；正文为自行推导。"
+    },
+    {
+      "url": "https://www.damtp.cam.ac.uk/user/tong/fluids/fluids1.pdf",
+      "use": "随体导数、势流、环流与涡量方法核对；正文为自行推导。"
+    }
+  ],
+  "unresolved_findings": [],
+  "source_tex_sha256": {
+    "h1-analytical.tex": "2c6e565529175604ff9d07f1e1555bd1026f6e25e69899299b385d594e90fcb4",
+    "h1-diagrams.tex": "45e8b5ff5e8b34fe70413c6c90617e168c2024d4b7c801d2881c91b3b1bc9b8a",
+    "h1-e01.tex": "85465a3c16a4e583478545a2489857b51eba0c9eb3bd908e5045eafe1f7af9d2",
+    "h1-e02.tex": "e27fac730c5b10e042a9211398d2377a7864839b7af3d4a1519b7e143a4a0e75",
+    "h1-e03.tex": "5e6c645069444b6fa35a39a9dc63da7647674b39fcae1197347e41e7844a35df",
+    "h1-e04.tex": "e39326c9c8e08b757ed4bb4a1beb05b93e7839acb56fe4532ee737b7e3eb0779",
+    "h1-e05.tex": "aec933186a08e8ef5bf5f62f64e88d1b491a13a2ff1f1b38877e27a5fb254202",
+    "h1-e06.tex": "55a0d0b011bbfff50bd2d4e7e078a5286012fcf55bcad699a329f8e43229fc0b",
+    "h1-e07.tex": "26ee882c1a67103400856889add0a25be1f68f60d4efaca1bdefe8cf8f7c2d09",
+    "h1-e08.tex": "1861d743c592694bf6d21da2228df0177ab84bf5d217369b7b2b4bf6c5c70f4d",
+    "h1-e09.tex": "b786cffeecf64262eca7b1eba21923b5b2a68006cbc2ad439853c34c58fc46ae",
+    "h1-e10.tex": "1f3e2546b5f3371eb8c5cf1ce1cef2bd0362ab8cabf1bbf0bf7af32c342ccfc1",
+    "h1-e11.tex": "e8dbd9074bea5fd66abe8bd2931a04cddf1b7a080814222b0dec71a9d4936e95",
+    "h1-e12.tex": "53acf76c810660ba95a2ead7e1ef39f39ba6d314052230909a315f85263ec4b7",
+    "h1-e13.tex": "7f917a29e21f3e73a3b50555476fbeecb12954cde9d14e8ff26a9bdf123da19b",
+    "h1-e14.tex": "b5338de970148d7e080cd5fb2ea5fc460bf286ec760296be5bfe426ea0a4d01a",
+    "h1-e15.tex": "a7d434bd656086dadbb846c530104e7bc0c7ea1110909aa415fa3ea45c55a757",
+    "h1-e16.tex": "6378b359306d7f59436c5b02cb503eb7efd06c8f9242187a249f2ebd54abf050",
+    "h1-e17.tex": "7b39d2b5d06f2d9882d00a66c1c24db7e0f8cbd1423c944ca293bf35c5c42ae2",
+    "h1-e18.tex": "0c29558d4ca60acb328a70551791efe479b8135b2126febdbb8dd7682e3917f3",
+    "h1-elastic.tex": "a3501f18e3b961269400d6e4c754caf5bacb781d5ad79f6399c91f7ce79ba182",
+    "h1-fluid.tex": "2b8cfac05f958baa7db87f22bbe7f7b089b0ceff0d5818998b8f173e2ed78b40",
+    "h1-p01.tex": "d20bad8e3df5e10be13bdf86d0f2707719d65bffa9d662fd29fbaccf52adb621",
+    "h1-p02.tex": "a1726ab5c6785b30b4c06489d82e261822f397f24769a00c96a15f981d37b4a3",
+    "h1-p03.tex": "b0c351d6e2aa76a14458542fda1b74801780ec430c529f4849246b10bb54dd47",
+    "h1-p04.tex": "996f81d6f368c96bfd42c1c9b0f829a664b267cab69b87159fafcb8cbf576c4d",
+    "h1-p05.tex": "6da289bb53af4ddb23a7bdecdd8012a1050ea8d84728b80ab53694f30005a7c7",
+    "h1-p06.tex": "763ea6a6d72107ddbfcb91ff3597dea2f12e4337fd763d81c658a9181d589f53",
+    "h1-p07.tex": "5e5e750c3203c40bbd5ac2d69005cabf4eb3db1800c487539bbf3345ef0b747b",
+    "h1-p08.tex": "3e134b6f666f07461a112bcdfbf1c65b46cbd8eb12027a27b2f632193c2a3487",
+    "h1-p09.tex": "d3688ca5fe9ab894228e9dc3e8eb45d803947d94c13509c39d74c8c9c090d195",
+    "h1-p10.tex": "b42332e9ed66eb3b89da726e4453e1b8eb851aba88ac81ba280335ed524fa25d",
+    "h1-p11.tex": "a6bfeafad7e48e052356d856c0a52a96f37fa66eb54e453a90b5d5ec80534b3a",
+    "h1-p12.tex": "39a78a8900aa31adf08c8e5448e4ecccbf9a60723264e23635a450892910d216",
+    "h1-p13.tex": "0c5eb336ec3b55833a70ac5419d1d7d275fda9438c6dfa67b1ef10c83f565a1c",
+    "h1-p14.tex": "4b7476eadac6caf64e7bf187de961960bcdb7283f1e71055e164f4bddc1e71e4",
+    "h1-p15.tex": "42c1b66f7f8a3f10a1b6d6fa9aa05fceeb1fb1627e4f829c0458397425ac7d2a",
+    "h1-p16.tex": "f6821b5384556e41a903dcb755056bfb9604da5bd6be07b5f9470df4f3052ff1",
+    "h1-p17.tex": "ecd8c19265559a7a71dbe8926f361344923fa3046a3cba379b9478b171d6e52f",
+    "h1-p18.tex": "726c38313321d7dce1e2445ab1e01b86d915069ef167e8336760f1bb7d0f0bab",
+    "h1-p19.tex": "0e77145050bac37a01dd7e4f6d65fedc4c6763f23ec2ae6e5b8f53f89a8ec0c1",
+    "h1-p20.tex": "21f3b1f1600b5c34b14df215b71904150c5bfaa08d3e0f8afd475b1c36c554fe",
+    "h1-p21.tex": "329c319d22e42e71cf578d5a4939a48c4f10ad8440ff638d3354eed7d2fb931b",
+    "h1-p22.tex": "9d330fc59da777cd6b8f262ecdf3c90bdec17c500b37d4c9abf033609c5993e6",
+    "h1-p23.tex": "9505e637c6f885100477ab6303779f97f5801ac02a647c2db61269006799956f",
+    "h1-p24.tex": "a7b0956a77861bfde65cc302cfd6bab8e25a31e2e101f1e3339d4cf211cdd3d9",
+    "h1-practice.tex": "f5ad5182b1b90b7e7a08e4f66e89db6294e29b4b9400c79ace6435c5d3e2e00b",
+    "h1-rigid.tex": "1bfc43ed3bd89a37fe268adbc83ef2156e317495d50ddd00e075f06c06391643",
+    "h1-variation.tex": "911dd06a53e80bf6c1d8c0d46879755a4420cb5c791e51e524c975a0dc6e3cdd",
+    "h1.tex": "904381295817ce0274441638cc86005d6330e5cd27d3fdb1a19bc17180331e66"
+  },
+  "source_pdf_sha256": "7fc1fe760505033b0dfbd434d206188f66849af0c1ffaafa446dabb237b1c95b"
+}

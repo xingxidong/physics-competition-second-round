@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-24",
+  "source_tex_sha256": {
+    "ch28-atom.tex": "4bcf8a116d37a465f652e819ee5b5fcb0089723d47e8be3530ebc4a066ce9e43",
+    "ch28-diagrams.tex": "49fa6a0e51dd56c3667ebba0d1b3f057a33600a809d22709e69c64c63b28a7fd",
+    "ch28-examples.tex": "59816a46b18cc0c0f307e9778ae2b356bb4e42f447e325f55902ffc398eea6e0",
+    "ch28-nuclear-examples.tex": "60c28093207c2b7dc6f062997cb0195b44502b0963339436c92eb3e2af8e0a00",
+    "ch28-nuclear-practice.tex": "c9cf92517343eea215ab26782247d74d78ef601c3963824f56584834162c0335",
+    "ch28-nuclear-solutions.tex": "1da9efeca13e775cf049b4a41d39f11fbe128129ec280643e82e35a80062419d",
+    "ch28-nuclear.tex": "a2569363791ea38aa4066e69bddd101eacd1d806ec9edda8d2c6e4086fd49051",
+    "ch28-practice.tex": "4e6541cb5c82ba847da0eb052d8ed017da4b11a24f798a7309560c923900b33b",
+    "ch28-radiation.tex": "fcc94260c1af0d0fe8d1829a660fd2bcc9ca5e743296c6bd6cdb30bdb7783e91",
+    "ch28-semiclassical.tex": "c790f97f44059ecb20aaf4b5595dd7331c66255044e9d33ebd7e7f5a07e137f2",
+    "ch28-solutions.tex": "f6d32f58a1dd1402940f80f36cc93f3f86d738f2f11b2545357a816ce9090537",
+    "ch28-waves.tex": "4a73911be0383f798596cb5050dc8e8da1ccfb81554160265bf9c87ed8911ed8",
+    "ch28.tex": "8962a3e3221130f5ed186d775d1fa139a8b542d661f305d85d4c52696117ca90"
+  },
+  "pdf_sha256": {
+    "chapter-28-sample": "18f97ef3179be845f987976eadaf61fd4066e41fb65b9ff67e7539dd04c253b4",
+    "chapter-28-training-sample": "89177e9053ecb21b01f625071327eca5e8eb8a89a16792352b7f1e4fde786cca"
+  },
+  "editable_zip_sha256": "703d31b5352fbf0a780024531022b4f418150c5c56809bfeb6a829df256227d9",
+  "metadata_sha256": "4e31a57fc48b0d9acbb231a7678c250dc0ca0cc661ae79ed5f2399341998595d",
+  "chapter_status_sha256": "827118942b0550b099a6ec2b5e78dc9b57e04087590adbdff51fc39c3787bed4",
+  "evidence_sha256": {
+    "reviews/ch28-nuclear-20261024/source_audit.json": "a44871adcead60763ce2a407ecd06296cfe49884ba6cdf422abcc5363360632a",
+    "reviews/ch28-nuclear-20261024/editorial_review.json": "322fed3901b435d6c5c86c6ca88e777b6e330ebac3af7597a1c58d02859c4c23",
+    "reviews/ch28-nuclear-20261024/content_checks.json": "05659899b2aadcc9c67ca3ab4a8629b29e1a4b99ce25349894ef6f7fddf2b7ee",
+    "reviews/ch28-nuclear-20261024/physics_checks.json": "6e0a27df1fb8a65dbd31adfaeabd89298230b92336f00c1c08572dd28b448e3d",
+    "reviews/ch28-nuclear-20261024/pdf_checks.json": "7f80b6f080cf0648316fa338389a058a70932b34bc7d0160560f79aa7a9881cf",
+    "reviews/ch28-nuclear-20261024/visual_review.json": "7fbcb53b26849c2107a198607157cf8e0db88cc817cfaaf718a3c58060f84a46",
+    "reviews/ch28-nuclear-20261024/package_checks.json": "240ec89b07675cb2db75ddf95956d9a7b4634c0a9ae615d205f3b05f9af21a7c",
+    "reviews/ch28-nuclear-20261024/bundle_compile_checks.json": "7a7027735b2fd9041fe5977471841172afc26b8b99d6335941b44768c451f6b5"
+  },
+  "document_sha256": {
+    "README.md": "41b6b9bb1dd0398bb61e44ee902ffc5441c5f40122ca61860f1f6a724d03d722",
+    "sample/xes-second-round/README.md": "a2f7a6d03e47f79009cffa6c1f3606176c69ae67633c0acc5437a37b2f4ccfd2",
+    "output/pdf/二轮/审阅样章/README.md": "6cf708e28d5ca691e9073551986652e51f45e478526dd3ece160b0d62bc2a6b7",
+    "output/pdf/二轮/审阅样章/第28章交付清单.md": "296af04df969790a343c278fd6133dc1de8bd5036fbe9ac799a4c3fa756eeca3",
+    "sample/xes-second-round/reviews/ch28-nuclear-20261024/README.md": "c2feed281aae8bcce519a4d4c577f8cc6b5a02d82d11663b1514e92a29b2ef22"
+  },
+  "protected_source_files": 323,
+  "unchanged_other_outputs": 66,
+  "previous_chapter28_outputs_backed_up": 3,
+  "previous_chapter28_modules_unchanged": 8,
+  "other_chapters_unchanged": true,
+  "book_and_style_unchanged": true,
+  "lecture_pages_added": 12,
+  "training_pages_added": 2,
+  "release_status": "not_ready",
+  "unresolved_findings": []
+}

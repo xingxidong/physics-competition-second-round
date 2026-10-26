@@ -1,0 +1,283 @@
+{
+  "status": "passed",
+  "count": 49,
+  "checks": [
+    {
+      "name": "capacitor electric-energy first frequency correction",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "capacitor magnetic-energy first frequency correction",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "circular capacitor electric-energy radial quadrature x=0.1",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    },
+    {
+      "name": "circular capacitor magnetic-energy radial quadrature x=0.1",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    },
+    {
+      "name": "circular capacitor electric-energy radial quadrature x=0.3",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    },
+    {
+      "name": "circular capacitor magnetic-energy radial quadrature x=0.3",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    },
+    {
+      "name": "circular capacitor electric-energy radial quadrature x=0.7",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    },
+    {
+      "name": "circular capacitor magnetic-energy radial quadrature x=0.7",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    },
+    {
+      "name": "charged shell pointwise Poynting balance",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "charged shell surface work and magnetic energy",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "perfect reflection time-averaged sheet force",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "finite surface impedance electric boundary",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "classical crossed-fields x equation",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "classical crossed-fields y equation",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "relativistic crossed-field conserved energy/px u=0.3",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    },
+    {
+      "name": "relativistic crossed-field turn by original momentum ODE u=0.3",
+      "method": "direct numerical Lorentz dynamics",
+      "passed": true
+    },
+    {
+      "name": "relativistic crossed-field conserved energy/px u=0.45",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    },
+    {
+      "name": "relativistic crossed-field turn by original momentum ODE u=0.45",
+      "method": "direct numerical Lorentz dynamics",
+      "passed": true
+    },
+    {
+      "name": "relativistic crossed-field conserved energy/px u=0.51",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    },
+    {
+      "name": "relativistic crossed-field turn by original momentum ODE u=0.51",
+      "method": "direct numerical Lorentz dynamics",
+      "passed": true
+    },
+    {
+      "name": "relativistic crossed-field conserved energy/px u=0.8",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    },
+    {
+      "name": "relativistic crossed-field turn by original momentum ODE u=0.8",
+      "method": "direct numerical Lorentz dynamics",
+      "passed": true
+    },
+    {
+      "name": "relativistic crossed-field conserved energy/px u=1.0",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    },
+    {
+      "name": "relativistic crossed-field turn by original momentum ODE u=1.0",
+      "method": "direct numerical Lorentz dynamics",
+      "passed": true
+    },
+    {
+      "name": "relativistic crossed-field conserved energy/px u=1.2",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    },
+    {
+      "name": "relativistic crossed-field turn by original momentum ODE u=1.2",
+      "method": "direct numerical Lorentz dynamics",
+      "passed": true
+    },
+    {
+      "name": "relativistic turn velocity sign q=1",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    },
+    {
+      "name": "relativistic turn velocity sign q=-1",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    },
+    {
+      "name": "coherent binary quadrupole mass combination",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "binary quadrupole full power",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "binary orbital frequency from energy loss",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "chirp mass fifth-third combination masses 2.0,3.0",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    },
+    {
+      "name": "chirp mass fifth-third combination masses 1.0,1.0",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    },
+    {
+      "name": "dipole same-phase normal frequency",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "dipole opposite-phase normal frequency",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "radiation dipole angular integral",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "anti-phase finite-separation angular integral",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "laser upper population stationary equation",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "laser lower population stationary equation",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "laser saturated inversion",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "laser optical gain from stimulated number rate",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "laser full counterbeam saturated cavity integral",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "Lorentz oscillator absorption equals mechanical dissipation",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "coax Poynting cross-section integral",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "good conductor volume heat versus surface magnetic amplitude",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "skin depth supplied sample parameters",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    },
+    {
+      "name": "surface resistance supplied sample parameters",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    },
+    {
+      "name": "classical electron radius",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    },
+    {
+      "name": "Thomson scattering cross section",
+      "method": "independent integration or numerical dynamics",
+      "passed": true
+    }
+  ],
+  "crossed_fields_numerical_results": [
+    {
+      "u": 0.3,
+      "min_px": -0.49816832659030724,
+      "turn": true
+    },
+    {
+      "u": 0.45,
+      "min_px": -0.12957150208321952,
+      "turn": true
+    },
+    {
+      "u": 0.51,
+      "min_px": 0.026850696699470575,
+      "turn": false
+    },
+    {
+      "u": 0.8,
+      "min_px": 1.3333333333333337,
+      "turn": false
+    },
+    {
+      "u": 1.0,
+      "min_px": 1.3333333333333337,
+      "turn": false
+    },
+    {
+      "u": 1.2,
+      "min_px": 1.3333333333333337,
+      "turn": false
+    }
+  ]
+}

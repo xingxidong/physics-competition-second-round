@@ -1,0 +1,93 @@
+% Editable circuit primitives; each occupies one unit along its local x axis.
+\newcommand{\ACTwentyLabel}[2]{\ifnum#1=0 \node[above] at(.5,.18){$#2$};\else\ifnum#1=-90 \node[right] at(.5,.18){$#2$};\else \node[left] at(.5,.22){$#2$};\fi\fi}
+\newcommand{\ACTwentyR}[4]{\begin{scope}[shift={(#1,#2)},rotate=#3]\draw(0,0)--(.2,0)(.8,0)--(1,0);\draw[fill=white](.2,-.1)rectangle(.8,.1);\ACTwentyLabel{#3}{#4}\end{scope}}
+\newcommand{\ACTwentyL}[4]{\begin{scope}[shift={(#1,#2)},rotate=#3]\draw(0,0)--(.18,0)(.82,0)--(1,0);\draw[decorate,decoration={coil,aspect=.6,segment length=3.5pt,amplitude=3pt}](.18,0)--(.82,0);\ACTwentyLabel{#3}{#4}\end{scope}}
+\newcommand{\ACTwentyC}[4]{\begin{scope}[shift={(#1,#2)},rotate=#3]\draw(0,0)--(.43,0)(.57,0)--(1,0)(.43,-.18)--(.43,.18)(.57,-.18)--(.57,.18);\ACTwentyLabel{#3}{#4}\end{scope}}
+\newcommand{\ACTwentyD}[4]{\begin{scope}[shift={(#1,#2)},rotate=#3]\draw(0,0)--(.3,0)(.7,0)--(1,0);\draw[fill=white](.3,-.18)--(.3,.18)--(.65,0)--cycle;\draw(.67,-.2)--(.67,.2);\ACTwentyLabel{#3}{#4}\end{scope}}
+\newcommand{\ACTwentyGround}[2]{\draw(#1,#2)--++(0,-.18)++(-.22,0)--++(.44,0)++(-.07,-.09)--++(-.3,0)++(.07,-.09)--++(.16,0);}
+\newcommand{\ChTwentySignals}{\par\noindent\begin{minipage}{\linewidth}\begin{center}\begin{tikzpicture}[x=1cm,y=.65cm]
+\foreach \s/\lab in {0/正弦,4/方波,8/三角波}{\begin{scope}[shift={(\s,0)}]\draw[axis](-.15,0)--(3.3,0)node[right]{$t$};\draw[axis](0,-1.35)--(0,1.4);\node at(1.5,1.85){\lab};\end{scope}}
+\draw[curve,domain=0:3.05,samples=100]plot(\x,{sin(120*\x)});
+\draw[curve](4,1)--(5.5,1)--(5.5,-1)--(7,-1);
+\draw[curve](8,0)--(8.75,1)--(10.25,-1)--(11,0);
+\end{tikzpicture}\end{center}\bookcaption{三种零平均值、相同峰值的周期波形，其有效值分别为峰值的$1/\sqrt2$、1和$1/\sqrt3$。}\end{minipage}\par}
+\newcommand{\ChTwentyPhasors}{\par\noindent\begin{minipage}{\linewidth}\begin{center}\begin{tikzpicture}[scale=.85]
+\draw[axis](-.3,0)--(4.5,0)node[right]{$\operatorname{Re}$};\draw[axis](0,-.3)--(0,2.8)node[above]{$\operatorname{Im}$};
+\draw[vector](0,0)--(2.6,0)node[midway,below]{$\underline U_1$};\draw[vector](2.6,0)--(3.6,1.8)node[midway,right]{$\underline U_2$};\draw[vector](0,0)--(3.6,1.8)node[midway,above]{$\underline U$};\draw[guide](0,0)--(1,1.8);\draw(.65,0)arc(0:61:.65);\node at(.9,.82){$\phi$};
+\node[align=left]at(8,1.2){共同时间因子：$\e^{\ii\omega t}$\\同频分量先作复数相加\\有效值为合相量的模};
+\end{tikzpicture}\end{center}\bookcaption{相量首尾相接构成复数和；斜边的长度不能用两个幅值直接相加得到。}\end{minipage}\par}
+\newcommand{\ChTwentyFilter}{\par\noindent\begin{minipage}{\linewidth}\begin{center}\begin{tikzpicture}
+\draw(0,0)--(5,0)(0,2)--(1,2)(2,2)--(5,2);\ACTwentyR{1}{2}{0}{R}\ACTwentyC{3}{1.5}{-90}{C}\draw(3,2)--(3,1.5)(3,.5)--(3,0);\ACTwentyR{4.5}{1.5}{-90}{}\node[left]at(4.3,1){$R_L$};\draw(4.5,2)--(4.5,1.5)(4.5,.5)--(4.5,0);\node[left]at(0,1){$\underline U_{\rm in}$};\node[right]at(5,1){$\underline U_{\rm out}$};\foreach \p in {(0,0),(0,2),(5,0),(5,2)}\fill\p circle(1.2pt);
+\begin{scope}[shift={(7,0)}]\draw[axis](0,0)--(4,0)node[right]{$\omega RC$};\draw[axis](0,0)--(0,2.2)node[above]{$|H|$};\draw[curve,domain=0:3.6,samples=70]plot(\x,{2/sqrt(1+\x*\x)});\node[left]at(0,2){1};\draw[guide](1,0)--(1,1.414)--(0,1.414);\node[below]at(1,0){1};\end{scope}
+\end{tikzpicture}\end{center}\bookcaption{带测量负载的低通。右图为$R_L\to\infty$时的幅频曲线；有限负载须使用正文中的修正公式。}\end{minipage}\par}
+\newcommand{\ChTwentyPower}{\par\noindent\begin{minipage}{\linewidth}\begin{center}\begin{tikzpicture}
+\draw[vector](0,0)--(3,0)node[midway,below]{$P$};\draw[vector](3,0)--(3,1.8)node[midway,right]{$Q_{\rm r}$};\draw[vector](0,0)--(3,1.8)node[midway,above]{$\mathcal S$};\draw(.75,0)arc(0:31:.75);\node at(.95,.27){$\phi$};\node[align=left]at(7.6,1){感性：$Q_{\rm r}>0$\\容性：$Q_{\rm r}<0$\\$S=|\mathcal S|=UI$};
+\end{tikzpicture}\end{center}\bookcaption{复功率三角形。图示感性负载；容性负载的虚部箭头向下。}\end{minipage}\par}
+\newcommand{\ChTwentyTransformer}{\par\noindent\begin{minipage}{\linewidth}\begin{center}\begin{tikzpicture}
+\ACTwentyL{3}{2}{-90}{}\node[left]at(2.8,1.5){$N_1$};\ACTwentyL{4.5}{2}{-90}{N_2}\draw(3,2)--(1,2)(3,1)--(3,0)--(1,0)(4.5,2)--(7,2)(4.5,1)--(4.5,0)--(7,0);\draw[double,double distance=3pt](3.75,.5)--(3.75,2.4);\ACTwentyR{7}{1.5}{-90}{Z_L}\draw(7,2)--(7,1.5)(7,.5)--(7,0);\fill(2.8,2.05)circle(2pt)(4.7,2.05)circle(2pt);\draw[vector](1.3,2.25)--(2.4,2.25)node[midway,above]{$I_1$};\draw[vector](4.9,2.25)--(6,2.25)node[midway,above]{$I_L$};\node[left]at(1,1){$U_1$};\node at(5.6,1){$U_2$};
+\end{tikzpicture}\end{center}\bookcaption{两电压正端取同名端，负载电流流出副边同名端；在这些方向下$U_1=nU_2$、$I_1=I_L/n$。}\end{minipage}\par}
+\newcommand{\ChTwentyResonanceCircuits}{\par\noindent\begin{minipage}{\linewidth}\begin{center}\begin{tikzpicture}
+\draw(0,0)--(3,0)(0,0)--(0,2)(0,2)--(1,2)(2,2)--(3,2);\ACTwentyR{1}{2}{0}{R}\ACTwentyC{3}{2}{-90}{C}\ACTwentyL{3}{1}{-90}{L}\draw[fill=white](0,1)circle(.24);\node at(0,1){$\sim$};\node[left]at(-.25,1){$U$};\node at(1.5,-.65){串联：$|Z|$在$\omega_0$最小};
+\begin{scope}[shift={(6.2,0)}]\draw(0,0)--(4,0)(0,0)--(0,2.8)--(4,2.8)(2,2.8)--(2,2.3)(4,2.8)--(4,2.3);\ACTwentyR{2}{2.3}{-90}{r_C}\ACTwentyC{2}{1.3}{-90}{C}\ACTwentyR{4}{2.3}{-90}{r_L}\ACTwentyL{4}{1.3}{-90}{L}\draw(2,.3)--(2,0)(4,.3)--(4,0);\draw[fill=white](0,1.3)circle(.24);\node at(0,1.3){$\sim$};\node[left]at(-.25,1.3){$U$};\node at(2,-.65){并联：相位零点与阻抗峰可不同};\end{scope}
+\end{tikzpicture}\end{center}\bookcaption{串联与带支路损耗的并联谐振电路。并联图保留电容和线圈两种串联损耗；不能无条件把两种谐振都标成同一频率。}\end{minipage}\par}
+\newcommand{\ChTwentyResponse}{\par\noindent\begin{minipage}{\linewidth}\begin{center}\begin{tikzpicture}
+\begin{axis}[width=7.2cm,height=5cm,xmin=0,xmax=2,ymin=0,ymax=3.5,xlabel={$x=\omega/\omega_0$},ylabel={幅值比},legend style={font=\footnotesize,at={(1,.98)},anchor=north east},samples=130,domain=0:2]
+\addplot[thick,DeepBlue]{1/sqrt(1+9*(x-1/max(x,.0001))^2)};\addlegendentry{$I/I_{\max}$}
+\addplot[thick,TextGray,dashed]{1/sqrt((1-x*x)^2+x*x/9)};\addlegendentry{$U_C/U$}
+\end{axis}
+\begin{axis}[at={(7.4cm,0)},width=6cm,height=5cm,xmin=0,xmax=2,ymin=-95,ymax=95,xlabel={$x$},ylabel={$\arg Z$（度）},samples=120,domain=.001:2]
+\addplot[thick,DeepBlue]{atan(3*(x-1/x))};\draw[densely dashed](axis cs:0,0)--(axis cs:2,0);
+\end{axis}
+\end{tikzpicture}\end{center}\bookcaption{串联回路$\mathcal Q=3$时的响应与阻抗相位。电容电压峰在电流峰左侧；低频呈容性，高频呈感性。}\end{minipage}\par}
+\newcommand{\ChTwentyCoupled}{\par\noindent\begin{minipage}{\linewidth}\begin{center}\begin{tikzpicture}
+\draw(0,0)--(3,0)(0,0)--(0,2)--(1,2)(2,2)--(3,2);\ACTwentyC{1}{2}{0}{C_1}\ACTwentyL{3}{2}{-90}{L_1}\draw(3,1)--(3,0);\draw(5,0)--(8,0)--(8,2)--(7,2)(6,2)--(5,2);\ACTwentyC{6}{2}{0}{C_2}\ACTwentyL{5}{2}{-90}{L_2}\draw(5,1)--(5,0);\fill(2.8,2)circle(2pt)(5.2,2)circle(2pt);\draw[<->,thick](3.5,2.5)to[bend left=20]node[above]{$M$}(4.5,2.5);\draw[vector](2.6,1.8)--(2.6,1.2)node[left]{$i_1$};\draw[vector](4.6,1.8)--(4.6,1.2)node[left]{$i_2$};\ifdefined\FullTwentyHideModes\node[align=left]at(10.5,1){$q_1(0)=Q_0,\quad q_2(0)=0$\\$i_1(0)=i_2(0)=0$};\else\node[align=left]at(10.5,1){同相：$L+M$\\反相：$L-M$};\fi
+\end{tikzpicture}\end{center}\bookcaption{无损耦合回路；两电流均流入标点端。正文模式公式取$L_1=L_2=L$、$C_1=C_2=C$。}\end{minipage}\par}
+\newcommand{\ChTwentyLadder}{\par\noindent\begin{minipage}{\linewidth}\begin{center}\begin{tikzpicture}
+\draw(0,0)--(10,0);\foreach \x in {0,2.5,5,7.5}{\ACTwentyL{\x}{2}{0}{L}\draw(\x+1,2)--(\x+2.5,2);\ACTwentyC{\x+1.8}{1.5}{-90}{C}\draw(\x+1.8,2)--(\x+1.8,1.5)(\x+1.8,.5)--(\x+1.8,0);\fill(\x+1.8,2)circle(1.2pt);}\node at(10.5,1){$\cdots$};\node[left]at(0,1){输入};\draw[vector](3,-.6)--(7,-.6)node[midway,below]{向远端的能量传播};
+\end{tikzpicture}\end{center}\bookcaption{每节先串联电感、再并联电容的半无限梯形链；端口定义决定输入阻抗的虚部。}\end{minipage}\par}
+\newcommand{\ChTwentyLRC}{\par\noindent\begin{minipage}{\linewidth}\begin{center}\begin{tikzpicture}
+\draw(0,0)--(5,0)(0,2)--(.7,2)(1.7,2)--(5,2);\ACTwentyL{.7}{2}{0}{L}\ACTwentyR{3}{1.5}{-90}{R}\ACTwentyC{5}{1.5}{-90}{C}\draw(3,2)--(3,1.5)(3,.5)--(3,0)(5,2)--(5,1.5)(5,.5)--(5,0);\node[left]at(0,1){$U$};\draw[vector](2.6,1.6)--(2.6,.7)node[left]{$I_R$};
+\end{tikzpicture}\end{center}\bookcaption{电感与$R\parallel C$串联，电阻支路电流与输入电流不同。}\end{minipage}\par}
+\newcommand{\ChTwentyHarmonicCircuit}{\par\noindent\begin{minipage}{\linewidth}\begin{center}\begin{tikzpicture}
+\draw(0,0)--(5,0)--(5,3)--(3.5,3)(2.5,3)--(2,3)--(2,2)--(1,2)(0,2)--(0,0);\ACTwentyR{0}{2}{0}{R}\ACTwentyL{2.5}{3}{0}{L}\draw(2,2)--(2,1.3)--(2.5,1.3)(3.5,1.3)--(5,1.3);\ACTwentyR{2.5}{1.3}{0}{R}\draw[fill=white](0,.8)circle(.25);\node at(0,.8){$\sim$};\node[left]at(-.3,.8){$e(t)$};\node[right]at(5,2){$u_L(t)$};
+\end{tikzpicture}\end{center}\bookcaption{一个电阻串联$R\parallel L$，输出取并联支路两端的电压；不同谐波须分别分析。}\end{minipage}\par}
+\newcommand{\ChTwentyLCFilter}{\par\noindent\begin{minipage}{\linewidth}\begin{center}\begin{tikzpicture}
+\draw(0,0)--(5,0)(0,2)--(1,2)(2,2)--(5,2);\ACTwentyL{1}{2}{0}{L}\ACTwentyC{3.2}{1.5}{-90}{C}\draw(3.2,2)--(3.2,1.5)(3.2,.5)--(3.2,0);\node[left]at(0,1){$U_{\rm in}$};\node[right]at(5,1){$U_{\rm out}$};\node at(2.5,-.55){输出开路；需要时另接负载$R_L$};
+\end{tikzpicture}\end{center}\bookcaption{单节LC电路。输出端并联负载会改变传递函数及谐振峰。}\end{minipage}\par}
+\newcommand{\ChTwentyTwinT}{\par\noindent\begin{minipage}{\linewidth}\begin{center}\begin{tikzpicture}
+\draw(0,0)--(0,3)--(1,3)(2,3)--(4,3)(5,3)--(6,3)--(6,0);\ACTwentyR{1}{3}{0}{R}\ACTwentyR{4}{3}{0}{R}\ACTwentyC{3}{2.5}{-90}{C'}\draw(3,3)--(3,2.5);\ACTwentyGround{3}{1.5}
+\draw(0,.8)--(1,.8)(2,.8)--(4,.8)(5,.8)--(6,.8);\ACTwentyC{1}{.8}{0}{C}\ACTwentyC{4}{.8}{0}{C}\ACTwentyR{3}{.4}{-90}{R/2}\draw(3,.8)--(3,.4);\ACTwentyGround{3}{-.6}\node[left]at(0,1.8){$U_{\rm in}$};\node[right]at(6,1.8){$U_{\rm out}$};\node[above]at(3,3){$V_a$};\node[above left]at(2.8,.8){$V_b$};\node at(8,1.2){输出开路};
+\end{tikzpicture}\end{center}\bookcaption{无源双T网络，两中点分别经$C'$和$R/2$接共同参考地；两中点之间没有导线。}\end{minipage}\par}
+\newcommand{\ChTwentyRCMutual}{\par\noindent\begin{minipage}{\linewidth}\begin{center}\begin{tikzpicture}
+\draw(0,0)--(5,0)(0,2)--(2.5,2)(3.5,2)--(5,2);\ACTwentyC{2.5}{2}{0}{C}\ACTwentyR{1.5}{1.5}{-90}{R}\ACTwentyR{5}{1.5}{-90}{}\node[left]at(4.8,1){$R$};\draw(1.5,2)--(1.5,1.5)(1.5,.5)--(1.5,0)(5,2)--(5,1.5)(5,.5)--(5,0);\draw[vector](0,2.35)--(1,2.35)node[midway,above]{$I$};\node[right]at(5.3,1){$U_o$};\node[align=left]at(8.5,1){比较开路互感输出\\$\underline U_o=\ii\omega M\underline I$};
+\end{tikzpicture}\end{center}\bookcaption{RC网络用于模拟给定频率下的开路转移阻抗，不意味着全部端口性质相同。}\end{minipage}\par}
+\newcommand{\ChTwentyTriplerParts}{\par\noindent\begin{minipage}{\linewidth}\begin{center}\begin{tikzpicture}
+\draw(0,0)rectangle(3,2);\ACTwentyD{1}{1.4}{0}{D}\ACTwentyC{1}{.5}{0}{C}\draw(.4,1.4)--(1,1.4)(2,1.4)--(2.6,1.4)(.4,.5)--(1,.5)(2,.5)--(2.6,.5);\node[left]at(.4,1.4){$+$};\node[right]at(2.6,1.4){$-$};\node[left]at(.4,.5){$c$};\node[right]at(2.6,.5){$c$};\node at(1.5,2.4){三组独立D、C};
+\draw(4.5,0)rectangle(7.5,2);\ACTwentyL{5.3}{1.5}{-90}{}\ACTwentyL{6.7}{1.5}{-90}{}\draw[double](6,.3)--(6,1.7);\node at(6,2.4){隔离变压器$1:1$};\node[left]at(5.1,1.5){$A_1$};\node[left]at(5.1,.5){$B_1$};\node[right]at(6.9,1.5){$A_2$};\node[right]at(6.9,.5){$B_2$};\fill(5.1,1.7)circle(1.5pt)(6.9,1.7)circle(1.5pt);
+\draw(9,0)rectangle(12,2);\node at(10.5,2.4){待连接网络};\node[left]at(9,1.5){1};\node[left]at(9,.5){0};\node[right]at(12,1.5){$1'$};\node[right]at(12,.5){$0'$};\node at(10.5,1){$0=0'$};
+\end{tikzpicture}\end{center}\bookcaption{倍压题的元件接口与共地要求。每组内二极管和电容互不相连，由外部连线决定拓扑。}\end{minipage}\par}
+\newcommand{\ChTwentyTriplerSolution}{\par\noindent\begin{minipage}{\linewidth}\begin{center}\begin{tikzpicture}[scale=.88]
+\draw(0,0)--(10,0);\draw(0,0)--(0,2)--(1,2)(2,2)--(3,2);\ACTwentyD{1}{2}{0}{D_1}\ACTwentyC{3}{1.5}{-90}{C_1}\draw(3,2)--(3,1.5)(3,.5)--(3,0);\node[above]at(3,2){$b=U_m$};\node[left]at(-.4,1){$u(t)$};\draw[fill=white](0,1)circle(.27);\node at(0,1){$\sim$};
+\draw(3,2)--(4.5,2);\draw[fill=white](4.5,2.6)circle(.4);\node at(4.5,2.6){$u$};\draw(4.5,2)--(4.5,2.2)(4.5,3)--(4.5,4)--(5.3,4);\node[left]at(4.5,3.7){$a$};\ACTwentyC{5.3}{4}{0}{C_2}\draw(6.3,4)--(7.5,4);\node[above]at(7.5,4){$x$};\ACTwentyD{7.5}{.8}{90}{D_2}\draw(3.6,2)--(3.6,.6)--(7.5,.6)--(7.5,.8)(7.5,1.8)--(7.5,4);\fill(3.6,2)circle(1.4pt);\ACTwentyD{8.3}{4}{0}{D_3}\draw(7.5,4)--(8.3,4)(9.3,4)--(10,4)--(10,3);\ACTwentyC{10}{3}{-90}{C_3}\draw(10,2)--(10,0);\node[right]at(10,3.6){$1':3U_m$};\node[right]at(10,0){$0'$};\node at(5.2,-.55){浮置电源$u$为隔离变压器副边，原边跨接输入};
+\end{tikzpicture}\end{center}\bookcaption{一种三倍压连接。$D_2$从$b$指向$x$，把$x$的最低值钳位到$b$；副边下端接$b$，上端$a$满足$V_a-V_b=u(t)$。}\end{minipage}\par}
+\newcommand{\ChTwentySlit}{\par\noindent\begin{minipage}{\linewidth}\begin{center}\begin{tikzpicture}[scale=.9]
+\draw[thick](8:2)arc(8:352:2);\draw[thick](8:1.76)arc(8:352:1.76);\draw(8:1.76)--(8:2)(352:1.76)--(352:2);\fill(0,0)circle(2pt);\draw[vector](120:.6)--(120:1.88);\node[above left]at(120:1.88){电刷};\draw(120:.6)--(-.9,.3);\node[below]at(-1,.3){低势端};\node[align=left]at(.65,-.65){细线$r$\\$+V$};\draw[->](215:1.1)arc(215:270:1.1);\node at(-1.2,-1.05){$\omega$};\draw[guide](0,0)--(8:2)(0,0)--(-8:2);\node[right]at(2.1,0){窄缝$\theta$};\draw[<->](-2.2,0)--(-2.2,1.88)node[midway,left]{$a$};\node at(0,-2.5){横截面；壳厚$h=\delta/2$};
+\begin{scope}[shift={(5,0)}]\draw(0,0)--(2.5,0)(3.5,0)--(6,0);\draw(0,0)--(0,1.5)--(2,1.5)(3,1.5)--(3.5,1.5)(4.5,1.5)--(6,1.5)--(6,0);\ACTwentyR{2}{1.5}{0}{R_g}\ACTwentyL{3.5}{1.5}{0}{L_g}\ACTwentyC{2.5}{0}{0}{C_g}\node[align=center]at(3,-1.3){环向平均分量的储能与耗散\\[4pt]径向漏电、电刷回流形成驱动\\[4pt]测量跨缝的$u=V_{0}-V_{\ell}$};\end{scope}
+\end{tikzpicture}\end{center}\bookcaption{旋转电刷与开缝圆柱的截面、环向等效参数。电刷与轴线细线绝缘，分别接电源低势端与高势端；$a\simeq D/2$。等效图只表示环向响应，分布电流驱动由题解给出。}\end{minipage}\par}
+
+\newcommand{\ChTwentyCoupledMatch}{\par\noindent\begin{minipage}{\linewidth}\begin{center}\begin{tikzpicture}
+\draw(0,0)--(4,0)(0,0)--(0,2.6)--(.5,2.6)(1.5,2.6)--(2,2.6)(3,2.6)--(4,2.6)--(4,2.1);
+\ACTwentyR{.5}{2.6}{0}{R_1}\ACTwentyC{2}{2.6}{0}{C}\ACTwentyL{4}{2.1}{-90}{L}
+\draw(4,1.1)--(4,0);\draw[fill=white](0,1.3)circle(.25);\node at(0,1.3){$\sim$};\node[left]at(-.3,1.3){$U$};
+\draw(6,2.1)--(6,2.6)--(8.5,2.6)--(8.5,2)(8.5,1)--(8.5,0)--(6,0)--(6,1.1);
+\ACTwentyL{6}{2.1}{-90}{L}\ACTwentyR{8.5}{2}{-90}{R_2}\fill(3.8,2.2)circle(1.8pt)(6.2,2.2)circle(1.8pt);
+\draw[<->](4.4,2.7)to[bend left=20]node[above]{$M$}(5.6,2.7);
+\draw[vector](3.5,2)--(3.5,1.2)node[left]{$I_1$};\draw[vector](5.5,2)--(5.5,1.2)node[left]{$I_2$};
+\end{tikzpicture}\end{center}\bookcaption{原边串联电容可补偿总电抗，互感决定反映到原边的有功负载；两者须同时优化。}\end{minipage}\par}
+\newcommand{\ChTwentyTwoRC}{\par\noindent\begin{minipage}{\linewidth}\begin{center}\begin{tikzpicture}
+\draw(0,0)--(7,0)(0,2)--(1,2)(2,2)--(4,2)(5,2)--(7,2);
+\ACTwentyR{1}{2}{0}{R}\ACTwentyR{4}{2}{0}{R}\ACTwentyC{3}{1.5}{-90}{C}\ACTwentyC{6}{1.5}{-90}{C}
+\draw(3,2)--(3,1.5)(3,.5)--(3,0)(6,2)--(6,1.5)(6,.5)--(6,0);
+\fill(3,2)circle(1.5pt)(6,2)circle(1.5pt);\node[above]at(3,2){1};\node[above]at(6,2){2};
+\node[left]at(0,1){$V_{\rm in}$};\node[right]at(7,1){$V_2$};
+\end{tikzpicture}\end{center}\bookcaption{两级RC直接级联。第二级经串联电阻从节点1吸取电流，改变第一级的响应。}\end{minipage}\par}

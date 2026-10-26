@@ -1,0 +1,58 @@
+[
+  {
+    "chapter": 1,
+    "pdf_page": 64,
+    "file": "reviews/humanizer-20261008/render/chapter-01-sample-revised-solution-page-64.png",
+    "source_file": "chapters/ch01-solutions.tex",
+    "paragraph": "对机构的速度式逐项求导；各基矢也随机构转动，其时间导数一并保留："
+  },
+  {
+    "chapter": 2,
+    "pdf_page": 49,
+    "file": "reviews/humanizer-20261008/render/chapter-02-sample-revised-solution-page-49.png",
+    "source_file": "chapters/ch02-solutions.tex",
+    "paragraph": "各级采用同一个质量比，所以最优中间质量构成几何级数；这一选择对应上面等号成立的条件。"
+  },
+  {
+    "chapter": 3,
+    "pdf_page": 40,
+    "file": "reviews/humanizer-20261008/render/chapter-03-sample-revised-solution-page-40.png",
+    "source_file": "chapters/ch03-solutions.tex",
+    "paragraph": "增大摩擦因数仍不能补足这个方向的反力矩，所以不存在满足全部力矩平衡方程的静止解。"
+  },
+  {
+    "chapter": 4,
+    "pdf_page": 45,
+    "file": "reviews/humanizer-20261008/render/chapter-04-sample-revised-solution-page-45.png",
+    "source_file": "chapters/ch04-solutions.tex",
+    "paragraph": "斜劈可沿水平方向移动，质点的高度还取决于它相对斜面的位移。因此要分别写出这两种位移，再由几何关系将它们与杆长联系起来。"
+  },
+  {
+    "chapter": 5,
+    "pdf_page": 16,
+    "file": "reviews/humanizer-20261008/render/chapter-05-sample-revised-solution-page-16.png",
+    "source_file": "chapters/ch05-solutions.tex",
+    "paragraph": "这个数值关系采用了上述长度和时间单位；改用其他单位时，要保留相应的比例系数。"
+  },
+  {
+    "chapter": 6,
+    "pdf_page": 23,
+    "file": "reviews/humanizer-20261008/render/chapter-06-sample-revised-solution-page-23.png",
+    "source_file": "chapters/ch06-solutions.tex",
+    "paragraph": "当前接触处的材料点在下一瞬间会离开地面，其加速度不受零值条件约束。这里应对持续成立的几何约束求导，不能只看接触瞬间的速度。"
+  },
+  {
+    "chapter": 7,
+    "pdf_page": 28,
+    "file": "reviews/humanizer-20261008/render/chapter-07-sample-revised-solution-page-28.png",
+    "source_file": "chapters/ch07-solutions.tex",
+    "paragraph": "两组数分别来自整数谱和奇数谱，对应不同的驱动端边界条件。它们的差别需要从端点响应解释，单位换算不会改变谱的类型。"
+  },
+  {
+    "chapter": 8,
+    "pdf_page": 8,
+    "file": "reviews/humanizer-20261008/render/chapter-08-humanized-draft-revised-solution-page-8.png",
+    "source_file": "chapters/ch08-practice.tex",
+    "paragraph": "由这个抵消可见，黏性应力取决于形变率。整体刚体转动虽有角速度，质元间距离和夹角却不变，所以这里的黏性应力为零。"
+  }
+]

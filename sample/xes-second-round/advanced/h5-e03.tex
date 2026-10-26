@@ -1,0 +1,48 @@
+\Ospace{15\baselineskip}
+\begin{examplebox}{构造点到点的等光程折射率场}
+构造二维轴对称折射率，使点$S$发出的连续方向光线都再次到达同一像点$S'$。
+给出一个具体光线族、物像对应及光程，解释有限波长和截断介质的限制。
+\Ofig{e03q}{
+\foreach \c in {-.75,0,.75}{
+\pgfmathsetmacro{\rad}{sqrt(1.5625+\c*\c)}
+\draw[RuleGray](-.75,\c)circle(\rad);}
+\fill(.5,0)circle(2pt)node[right]{$S$};
+\fill(-2,0)circle(2pt)node[left]{$S'$};
+\node[below]at(-.75,-2.1){寻找使各条弧都成为真实波线的$n(r)$};
+}{同一物像点间可有一族真实光线，不能先假定只有一条传播路径。}
+\end{examplebox}
+\begin{solution}
+图\ref{h5:fig:e03q}提示把平面光程改写为球面的弧长。
+半径$a$球面作立体投影，平面径向坐标$r=a\tan(\chi/2)$，
+对$r=a\tan(\chi/2)$微分，
+$\dd\chi=2a\,\dd r/(a^2+r^2)$，
+$\sin\chi=2ar/(a^2+r^2)$。
+将它们代入$a^2(\dd\chi^2+\sin^2\chi\,\dd\varphi^2)$，球面线元成为
+\[
+ \dd\ell_{\rm sph}^2
+ =\frac{4a^4}{(a^2+r^2)^2}(\dd r^2+r^2\dd\varphi^2).
+\]
+因此选Maxwell鱼眼分布
+$n(r)=2n_0/(1+r^2/a^2)$，就有$n\,\dd s=n_0\dd\ell_{\rm sph}$。
+费马驻光程路径对应球面大圆；所有从球面一点出发的大圆，
+走半周都到其对跖点，光程均为$\pi n_0a$。
+
+\Ofig{e03s}{
+\draw(0,0)circle(1.2);
+\draw[DeepBlue](-1.2,0)arc(180:0:1.2 and .35);
+\draw[dashed](-1.2,0)arc(180:360:1.2 and .35);
+\fill(-1.2,0)circle(2pt)node[left]{$\widetilde S$};
+\fill(1.2,0)circle(2pt)node[right]{$-\widetilde S$};
+\draw[->](2,.3)--(3,.3)node[right]{$S'=-a^2S/|S|^2$};
+\node[below]at(0,-1.6){球面大圆：光程$\pi n_0a$};
+}{解图：借助光学度量把求折射率转为球面上的共轭点问题。}
+图\ref{h5:fig:e03s}对跖点再投回平面，得到$r'=a^2/r$且方位角加$\pi$，
+即$S'=-a^2S/|S|^2$。原图可取$S=(a/2,0),S'=(-2a,0)$；
+过这两点的像大圆为圆心$x=-3a/4$的圆族，
+其半径满足$\mathcal R^2=|c|^2+a^2$，并包含一条直线极限。
+原点对应无穷远像，故需在扩充平面中理解。
+
+该构造证明的是射线族的等光程聚焦。
+$n\to0$的无穷远区域、真实材料色散以及任何截断边界都需要另外处理；
+有限波长的点扩散函数仍有衍射宽度，不能仅凭射线会聚宣称无限分辨率。
+\end{solution}

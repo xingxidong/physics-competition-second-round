@@ -1,0 +1,157 @@
+% 本轮复核配图；全部坐标、路径和标注均可在此编辑。
+\newcommand{\FullTenBindNextFigure}[1]{\gdef\FullTenPendingLabel{#1}\xdef\FullTenExpectedNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullTenOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullTenOriginalCaption{#1\ifdefined\FullTenPendingLabel\ifnum\value{figure}=\FullTenExpectedNumber\relax\label{\FullTenPendingLabel}\fi\fi}}
+\newcommand{\FullTenFigure}[2]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[font=\small]#1\end{tikzpicture}\bookcaption{#2}\end{minipage}\par\smallskip}
+\newcommand{\FullTenCarnotQ}{\FullTenFigure{
+\draw[axis](0,0)--(7,0)node[right]{$\log_2(V/V_0)$};\draw[axis](0,0)--(0,3)node[above]{$\log_2(T/T_0)$};
+\draw[guide](0,2)--(6.3,2);\node[left]at(0,2){$2$};\node[below left]at(0,0){$0$};\fill(0,2)circle(.05)node[above right]{$A$};\fill(6,0)circle(.05)node[above]{$C$};\node[below]at(6,0){$6$};\draw[->,Blue,thick](.5,2)--(2,2)node[midway,above]{等温膨胀};\node[align=center]at(3.3,1){两种气体：$\gamma=5/3,7/5$\\$B,D$ 由绝热闭合确定};
+}{例1的共同已知状态；对数坐标保留从 $V_0$ 到 $64V_0$ 的完整跨度}}
+\newcommand{\FullTenDiesel}[1]{\FullTenFigure{
+\draw[axis](0,0)--(6.2,0)node[right]{$\ln(V/V_2)$};\draw[axis](0,0)--(0,4.3)node[above]{$T/(600\,\mathrm K)$};
+\draw[->,Blue,thick,domain=2.772589:0,samples=60]plot({1+1.5*\x},{.5*exp(.4*(2.772589-\x))});
+\draw[->,Blue,thick,domain=0:.693147,samples=50]plot({1+1.5*\x},{.5*16^.4*exp(\x)});
+\draw[->,Blue,thick,domain=.693147:2.772589,samples=60]plot({1+1.5*\x},{16^.4*exp(-.4*(\x-.693147))});\draw[->,Blue,thick]({1+1.5*ln(16)},{2^.4})--({1+1.5*ln(16)},.5);
+\node[right]at(5.16,.5){$1$};\node[left]at(1,{.5*16^.4}){$2$};\node[above]at({1+1.5*ln(2)},{16^.4}){$3$};\node[right]at(5.16,{2^.4}){$4$};\node[below]at(1,0){$0$};\node[below]at(2.04,0){$\ln2$};\node[below]at(5.16,0){$\ln16$};
+\ifnum#1=1\node[align=center]at(3.35,3.7){$T_2=909.4\,\mathrm K$\\$T_3=1818.9\,\mathrm K$};\fi
+}{柴油循环的实际状态关系；横坐标平移一个绘图单位以容纳等容边，$V_3/V_2=2,V_1/V_2=16$}}
+\newcommand{\FullTenDieselQ}{\FullTenDiesel{0}}
+\newcommand{\FullTenDieselS}{\FullTenDiesel{1}}
+\newcommand{\FullTenBraytonQ}{\FullTenFigure{
+\draw[axis](0,0)--(5.5,0)node[right]{$T/(300\,\mathrm K)$};\draw[axis](0,0)--(0,3.5)node[above]{$p/p_L$};
+\draw[->,Blue,thick](1,1)--(2,2.8);\draw[->,Blue,thick](2,2.8)--(4,2.8);\draw[->,Blue,thick](4,2.8)--(3,1);\draw[->,Blue,thick](3,1)--(1,1);
+\node[below]at(1,1){$1:T_L$};\node[above]at(2,2.8){$2:xT_L$};\node[above]at(4,2.8){$3:T_H$};\node[below]at(3,1){$4:T_H/x$};\node at(2.6,1.8){$x=(p_H/p_L)^{2/7}$};
+}{布莱顿循环的状态示意；斜边只表示绝热连接，待定压比使其位置可变，图不把直线面积解释为功}}
+\newcommand{\FullTenFinite}[4]{\FullTenFigure{
+\node[draw,fill=PaleGold,align=center,minimum width=2.5cm](H)at(0,1){热体\\#1};\node[draw,fill=PaleBlue,align=center,minimum width=2.5cm](C)at(6,1){冷体\\#2};
+\node[draw,circle,minimum size=1.2cm](E)at(3,1){热机};\draw[vector](H)--(E);\draw[vector](E)--(C);\draw[vector](E)--(3,-.8)node[below]{$W$};
+\node[align=center]at(3,2.7){#3};\node[align=center]at(3,-1.8){#4};
+}{有限热体之间的能量流；可逆热机逐步调节，直接接触则移去热机并令 $W=0$}}
+\newcommand{\FullTenFiniteQ}{\FullTenFinite{$1000\,\mathrm{J/K},600\,\mathrm K$}{$2000\,\mathrm{J/K},300\,\mathrm K$}{$C_1,C_2$ 均恒定}{$T_f$ 与 $W_{\max}$ 待求}}
+\newcommand{\FullTenFiniteS}{\FullTenFinite{$C_1,T_1$}{$C_2,T_2$}{$C_1\ln(T_f/T_1)+C_2\ln(T_f/T_2)=0$}{$T_f=377.976\,\mathrm K,\quad W_{\max}=66.071\,\mathrm{kJ}$}}
+\newcommand{\FullTenAvailable}[1]{\FullTenFigure{
+\draw[axis](0,0)--(6.7,0)node[right]{$T/\mathrm K$};\draw[axis](0,0)--(0,2.4)node[above]{$\delta W/(-C\dd T)$};
+\fill[PaleGold]plot[domain=3:6,samples=60](\x,{3*(1-3/\x)})--(6,0)--(3,0)--cycle;\draw[Blue,thick,domain=3:6,samples=60]plot(\x,{3*(1-3/\x)});\draw[vector](5.5,1.36)--(4.7,1.08);\node[below]at(3,0){$300$};\node[below]at(6,0){$600$};\node[left]at(0,1.5){$1/2$};
+\ifnum#1=1\node[align=center]at(2.8,2.05){$W_{\max}=C\int_{300}^{600}(1-300/T)\dd T$};\else\node at(2.9,2.05){热体降温，冷源恒为300 K};\fi
+}{有限热体每释放一份能量可变为功的比例；横坐标一绘图单位为100 K，纵坐标一单位为 $1/3$}}
+\newcommand{\FullTenAvailableQ}{\FullTenAvailable{0}}
+\newcommand{\FullTenAvailableS}{\FullTenAvailable{1}}
+\newcommand{\FullTenMixQ}{\FullTenFigure{
+\draw[thick](0,0)rectangle(7.5,1.8);\draw[thick](2.5,0)--(2.5,1.8);\node[align=center]at(1.25,.9){氦气1 mol\\$V_1$};\node[align=center]at(5,.9){氮气2 mol\\$V_2=2V_1$};\node at(3.75,2.4){共同 $T=300\,\mathrm K$，共同初压 $p$};\node at(3.75,-.65){绝热刚壁；撤板后各组分可占据 $V_1+V_2$};
+}{自由混合初态；区室宽度按体积比 $1:2$ 绘制}}
+\newcommand{\FullTenVdwQ}{\FullTenFigure{
+\draw[thick](0,0)rectangle(7,1.8);\draw[dashed,thick](3.5,0)--(3.5,1.8);\node[align=center]at(1.75,.9){1 mol非理想气体\\$300\,\mathrm K,10\,\mathrm L$};\node at(5.25,.9){真空10 L};\draw[vector](2.7,2.4)--(4.3,2.4);\node at(3.5,-.65){绝热刚壁，撤去隔板后体积20 L};
+}{例7的自由膨胀装置；外界不输入热，也没有边界移动功}}
+\newcommand{\FullTenFilmQ}{\figEntropyFilm}
+\newcommand{\FullTenReaction}[1]{\FullTenFigure{
+\node[draw,minimum width=7cm,minimum height=2.2cm,fill=PaleBlue]at(3,0){};\node[draw,circle](A)at(1.3,0){$A$};\node[draw,circle](B)at(4.7,0){$B$};\draw[<->,thick](A)--node[above]{反应坐标 $\xi$}(B);\node at(3,1.65){恒定 $T,p$，理想混合物};
+\ifnum#1=1\node at(3,-1.65){$\mu_B-\mu_A=RT\ln(2x_B/x_A)=0$};\node at(3,-2.25){$x_A=2/3,\quad x_B=1/3$};\else\node at(3,-1.65){$\mu_B^\circ-\mu_A^\circ=RT\ln2$};\fi
+}{一比一反应只改变组成；平衡点由沿反应方向的吉布斯自由能导数为零确定}}
+\newcommand{\FullTenReactionQ}{\FullTenReaction{0}}
+\newcommand{\FullTenReactionS}{\FullTenReaction{1}}
+\newcommand{\FullTenCoolerQ}{\FullTenFigure{
+\node[draw,fill=PaleBlue](C)at(0,0){冷源300 K};\node[draw,align=center](M)at(3.5,0){热电模块\\$\alpha=.05\,\mathrm{V/K}$\\$R=2\,\Omega,\ K=.5\,\mathrm{W/K}$};\node[draw,fill=PaleGold](H)at(7,0){热源320 K};\draw[vector](C)--node[above]{$\dot Q_c$}(M);\draw[vector](M)--node[above]{$\dot Q_h$}(H);\draw[vector](3.5,-2)--(M)node[pos=0,below]{$P_{\rm in}$};
+}{固定两端温度的模块边界；电功输入与冷端吸热共同构成热端排热}}
+\newcommand{\FullTenImpossible}[1]{\FullTenFigure{
+\node[draw,fill=PaleGold](H)at(0,1.8){500 K};\node[draw,circle](E)at(0,0){机器};\node[draw,fill=PaleBlue](C)at(0,-1.8){300 K};\draw[vector](H)--node[right]{$1000\,\mathrm J$}(E);\draw[vector](E)--node[right]{$500\,\mathrm J$}(C);\draw[vector](E)--(4,0)node[right]{$W=500\,\mathrm J$};
+\ifnum#1=1\node at(4,1.7){$\Delta S_H=-2\,\mathrm{J/K}$};\node at(4,-1.7){$\Delta S_L=5/3\,\mathrm{J/K}$};\fi
+}{所称循环的能量流；箭头数值满足能量守恒，能否循环还受热源总熵变约束}}
+\newcommand{\FullTenImpossibleQ}{\FullTenImpossible{0}}
+\newcommand{\FullTenImpossibleS}{\FullTenImpossible{1}}
+\newcommand{\FullTenCarnotPractice}[1]{\FullTenFigure{
+\draw[axis](0,0)--(4.7,0)node[right]{$S-S_A$};\draw[axis](0,0)--(0,3.6)node[above]{$T/\mathrm K$};\draw[->,Blue,thick](1,3)--(3.5,3);\draw[->,Blue,thick](3.5,3)--(3.5,1.5);\draw[->,Blue,thick](3.5,1.5)--(1,1.5);\draw[->,Blue,thick](1,1.5)--(1,3);\node[above]at(1,3){$A:1\,\mathrm L$};\node[above]at(3.5,3){$B:2\,\mathrm L$};\node[below]at(3.5,1.5){$C$};\node[below]at(1,1.5){$D$};\node[left]at(0,3){$600$};\node[left]at(0,1.5){$300$};
+\ifnum#1=1\node at(2.25,2.25){$\Delta S=R\ln2$};\node at(2.25,-.6){$V_C=2^{7/2}\,\mathrm L,\quad V_D=2^{5/2}\,\mathrm L$};\fi
+}{练2的卡诺循环；熵横轴作平移以容纳左边界，绝热边没有熵变化}}
+\newcommand{\FullTenCarnotPracticeQ}{\FullTenCarnotPractice{0}}
+\newcommand{\FullTenCarnotPracticeS}{\FullTenCarnotPractice{1}}
+\newcommand{\FullTenLenoir}[1]{\FullTenFigure{
+\draw[axis](0,0)--(5.3,0)node[right]{$V/V_1$};\draw[axis](0,0)--(0,4.5)node[above]{$p/p_1$};\draw[->,Blue,thick](1,.5)--(1,4);\draw[->,Blue,thick,domain=1:4.416358,samples=70]plot(\x,{4/\x^1.4});\draw[->,Blue,thick](4.416358,.5)--(1,.5);\node[left]at(1,.5){$1$};\node[left]at(1,4){$2$};\node[right]at(4.416358,.5){$3$};\node[left]at(0,.5){$1$};\node[left]at(0,4){$8$};
+\ifnum#1=1\node[align=center]at(3.35,3.2){$V_3/V_1=8^{5/7}$\\$T_3/T_1=8^{5/7}$};\fi
+}{练3的勒努瓦循环；压强纵轴一绘图单位对应 $2p_1$，绝热端点精确落在等压返回线上}}
+\newcommand{\FullTenLenoirQ}{\FullTenLenoir{0}}
+\newcommand{\FullTenLenoirS}{\FullTenLenoir{1}}
+\newcommand{\FullTenCompare}[1]{\FullTenFigure{
+\draw[axis](0,0)--(5.6,0)node[right]{$\ln(V/V_2)$};\draw[axis](0,0)--(0,4)node[above]{$p$};
+\draw[Blue,thick](.6,1.8)--(.6,3.3);\draw[->,Blue,thick,domain=0:2.302585,samples=60]plot({.6+1.8*\x},{3.3*exp(-1.4*\x)});
+\draw[->,DeepBlue,thick](.6,1.8)--({.6+1.8*ln(2)},1.8);\draw[->,DeepBlue,thick,domain=.693147:2.302585,samples=60]plot({.6+1.8*\x},{1.8*exp(-1.4*(\x-ln(2)))});
+\node[above]at(2.2,3.3){奥托：等容吸热};\node at(3,2.3){柴油：等压吸热};\node[below]at(.6,0){$0$};\node[below]at(4.74,0){$\ln10$};\node at(3.1,-.75){共同压缩比 $r=10$，柴油截断比 $a=2$};
+\ifnum#1=1\node at(3.1,-1.35){$\eta_O=0.6019>\eta_D=0.5339$};\fi
+}{相同压缩比下两种加热方式的几何区别；奥托吸热量未指定，蓝色上端仅作代表构形}}
+\newcommand{\FullTenCompareQ}{\FullTenCompare{0}}
+\newcommand{\FullTenCompareS}{\FullTenCompare{1}}
+\newcommand{\FullTenStirlingQ}{\figEntropyRegenerator}
+\newcommand{\FullTenStirlingS}{\FullTenFigure{
+\node[draw,fill=PaleGold](H)at(0,1.5){600 K热库};\node[draw](G)at(3.5,1.5){工质};\node[draw,fill=PaleBlue](L)at(7,1.5){300 K热库};\node[draw,align=center](R)at(3.5,-1){回热器\\储存/返还 $450R$};\draw[vector](H)--node[above]{$600R\ln2$}(G);\draw[vector](G)--node[above]{$300R\ln2$}(L);\draw[<->,thick](G)--(R);\node at(3.5,-2.1){无回热器：$450R$ 须另由外部热库提供};
+}{相同工质循环的外部热量不同；完全回热把等容热留在机器内部}}
+\newcommand{\FullTenLineS}{\FullTenFigure{
+\draw[axis](0,0)--(4,0)node[right]{$V/V_0$};\draw[axis](0,-2.1)--(0,3.4)node[above]{$\delta Q/(p_0\dd V)$};\fill[PaleGold](1,0)--(1,3)--({7/3},0)--cycle;\fill[PaleBlue]({7/3},0)--(3,-1.5)--(3,0)--cycle;\draw[->,Blue,thick](1,3)--(3,-1.5);\node[below left]at({7/3},0){$7/3$};\node[above]at(1,3){$8$};\node[right]at(3,-1.5){$-4$};\node at(2.1,2.8){纵向比例：$3/8$};\node at(2,-2.7){$Q_+=16p_0V_0/3,\quad |Q_-|=4p_0V_0/3$};
+}{热量微分的系数 $14-6V/V_0$；两块三角形分开计算吸热与放热}}
+\newcommand{\FullTenCv}[1]{\FullTenFigure{
+\draw[axis](0,0)--(6.6,0)node[right]{$T/\mathrm K$};\draw[axis](0,0)--(0,3.1)node[above]{$C_{V,m}/R$};\draw[Blue,thick](3,2)--(6,2.5);\draw[guide](3,0)--(3,2);\draw[guide](6,0)--(6,2.5);\node[below]at(3,0){$300$};\node[below]at(6,0){$600$};\node[left]at(0,2){$2$};\node[left]at(0,2.5){$5/2$};
+\ifnum#1=1\node at(3.3,4.15){$\Delta S_V=R\int_{300}^{600}(3/(2T)+1/600)\dd T$};\node at(3.4,-.8){另有等温体积项 $R\ln2$};\fi
+}{温变热容的已知函数；算熵时积分 $C_V/T$，图下的 $C_V\dd T$ 面积只给内能变化}}
+\newcommand{\FullTenCvQ}{\FullTenCv{0}}
+\newcommand{\FullTenCvS}{\FullTenCv{1}}
+\newcommand{\FullTenLoadQ}{\FullTenFigure{
+\draw[thick](0,0)--(0,2.4);\draw[thick](4,2.4)--(4,0)--(0,0);\fill[PaleBlue](.05,.05)rectangle(3.95,1.5);\draw[very thick](0,1.5)--(4,1.5);\node at(2,.7){$p_0,V_0,T_0$};\draw[vector](2,3.5)--(2,1.8)node[pos=0,above]{$p_{\rm ext}:p_0\longrightarrow p_0/2$};\draw[vector](4.8,1.4)--(4.8,2.2);\node at(2,-.65){绝热；撤去部分外载，最终重新静止};
+}{突降外载的实际边界；过程中活塞可能加速，外压不能直接当作气体的平衡压强}}
+\newcommand{\FullTenContact}[1]{\FullTenFinite{$400\,\mathrm{J/K},500\,\mathrm K$}{$600\,\mathrm{J/K},300\,\mathrm K$}{\ifnum#1=1 直接接触：$T_f=380\,\mathrm K$\else 两种过程：直接接触或可逆取功\fi}{\ifnum#1=1 可逆取功：$T_r=368.011\,\mathrm K$\else 整体绝热，终温由过程条件确定\fi}}
+\newcommand{\FullTenContactQ}{\FullTenContact{0}}
+\newcommand{\FullTenContactS}{\FullTenContact{1}}
+\newcommand{\FullTenRootC}[1]{\FullTenFigure{
+\draw[axis](0,0)--(5,0)node[right]{$T$};\draw[axis](0,0)--(0,2.9)node[above]{$C(T)$};\draw[Blue,thick,domain=.3:4.5,samples=60]plot(\x,{sqrt(\x)});\fill(1,1)circle(.04)node[left]{$T_c$};\fill(4,2)circle(.04)node[right]{$T_h$};\draw[vector](3.4,1.84)--(2.6,1.61);\node at(2.7,2.7){两个相同物体：$C=k\sqrt T$};
+\ifnum#1=1\node[align=center]at(2.4,-1){直接接触保 $T^{3/2}$ 的平均\\可逆取功保 $\sqrt T$ 的平均};\fi
+}{热容随温度增加；能量积分与熵积分给出不同的温度平均}}
+\newcommand{\FullTenRootCQ}{\FullTenRootC{0}}
+\newcommand{\FullTenRootCS}{\FullTenRootC{1}}
+\newcommand{\FullTenDistinguish}[1]{\FullTenFigure{
+\foreach \y/\b in{0/B,-2.7/A}{\begin{scope}[yshift=\y cm]\draw[thick](0,0)rectangle(6,1.5);\draw[dashed](3,0)--(3,1.5);\node at(1.5,.75){$A$:1 mol};\node at(4.5,.75){$\b$:1 mol};\end{scope}}
+\node at(3,2.1){相同 $T,p$；撤去中间隔板};\ifnum#1=1\node[right]at(6.3,.75){$\Delta S=2R\ln2$};\node[right]at(6.3,-1.95){$\Delta S=0$};\fi
+}{上图为不同气体，下图为同种气体；同种粒子的来源不是末态可区分的组分标签}}
+\newcommand{\FullTenDistinguishQ}{\FullTenDistinguish{0}}
+\newcommand{\FullTenDistinguishS}{\FullTenDistinguish{1}}
+\newcommand{\FullTenConsistent}[1]{\FullTenFigure{
+\draw[axis](0,0)--(5,0)node[right]{$V$};\draw[axis](0,0)--(0,3.6)node[above]{$p$};\draw[Blue,thick,domain=.8:4.5,samples=60]plot(\x,{2/\x});\draw[DeepBlue,thick,domain=1.2:4.5,samples=60]plot(\x,{4/\x});\node[right]at(4.5,{4/4.5}){$T_2$};\node[right]at(4.5,{2/4.5}){$T_1$};\node at(3.2,2.8){$p=aT^2/V$，$T_2>T_1$};
+\ifnum#1=1\node at(2.5,-.7){$U_V=T p_T-p=aT^2/V$};\node at(2.5,-1.3){$\partial_V C_V=2aT/V\ne0$};\fi
+}{该物态式的等温双曲线；曲线的温度依赖要求内能和热容也具有相应体积依赖}}
+\newcommand{\FullTenConsistentQ}{\FullTenConsistent{0}}
+\newcommand{\FullTenConsistentS}{\FullTenConsistent{1}}
+\newcommand{\FullTenResponse}[1]{\FullTenFigure{
+\draw[axis](0,0)--(5,0)node[right]{$p-p_*$};\draw[axis](0,-2.5)--(0,1)node[above]{$V-V_*$};\draw[->,Blue,thick](0,0)--(4,-1.9)node[right]{等温};\draw[->,DeepBlue,thick](0,0)--(4,-1.8544);\draw[DeepBlue](2,-.9272)--(2,1.3)--(3.4,1.3)node[right,align=left]{等熵\\斜率绝对值更小};
+\ifnum#1=1\node at(2.4,-3.1){$C_V=976\,\mathrm{J/K},\quad \kappa_S=.976\kappa_T$};\else\node at(2.5,-3.1){$\alpha,\kappa_T,C_p$ 均在同一参考态测量};\fi
+}{参考态附近的线性响应；等熵、等温两线的差用引线标明，不将局部切线外推为全局物态式}}
+\newcommand{\FullTenResponseQ}{\FullTenResponse{0}}
+\newcommand{\FullTenResponseS}{\FullTenResponse{1}}
+\newcommand{\FullTenRubberS}{\FullTenFigure{
+\draw[axis](0,0)--(5,0)node[right]{$L-L_0$};\draw[axis](0,0)--(0,3.4)node[above]{$X$};\fill[PaleGold](0,0)--(4,2.6)--(4,0)--cycle;\draw[->,Blue,thick](0,0)--(4,2.6);\draw[guide](4,2.6)--(4,0)node[below]{$\ell$};\node at(2.1,2.9){固定 $T$，斜率 $k(1+T/T_0)$};\node at(2.7,.7){$W_{\rm in}$};\node at(2.4,-1){$\Delta U=k\ell^2/2,\quad Q=-kT\ell^2/(2T_0)$};
+}{橡胶等温拉伸；输入功为三角形面积，其中一部分转为内能，余下以热排出}}
+\newcommand{\FullTenDimer}[1]{\FullTenFigure{
+\node[draw,minimum width=8cm,minimum height=2.3cm,fill=PaleBlue]at(3.5,0){};\draw[thick](.6,0)circle(.3);\draw[thick](1.5,0)circle(.3);\node at(1.05,-.7){$2A$};\draw[<->,thick](2.2,0)--(4.2,0);\draw[thick](5.2,0)circle(.3);\draw[thick](5.7,0)circle(.3);\draw[very thick](5.2,0)--(5.7,0);\node at(5.45,-.7){$B$};\node at(3.5,1.65){恒温，外界可改变总压强 $p$};
+\ifnum#1=1\node at(3.5,-1.8){$p\uparrow\ \Longrightarrow\ x_B\uparrow,\quad n_A+2n_B=\mathrm{const}$};\else\node at(3.5,-1.8){粒子数减少，原子总数守恒};\fi
+}{二聚反应的粒子图；平衡常数使用分压，总粒子数随反应进度改变}}
+\newcommand{\FullTenDimerQ}{\FullTenDimer{0}}
+\newcommand{\FullTenDimerS}{\FullTenDimer{1}}
+\newcommand{\FullTenHouse}[1]{\FullTenFigure{
+\node[draw,fill=PaleGold,minimum width=3cm,minimum height=2cm](R)at(4,0){室内 $T$};\node[draw,fill=PaleBlue](O)at(0,0){室外260 K};\node[draw](P)at(2,-2){热泵};\draw[vector](O)--(P);\draw[vector](P)--(R);\draw[vector](4,1)--(0,1)node[midway,above]{$G(T-260)$};\draw[vector](2,-3.3)--(P)node[pos=0,below]{$P=200\,\mathrm W$};
+\ifnum#1=1\node at(3,-4.3){$T=342.801\,\mathrm K$};\node at(3,-4.95){热泵制热率等于漏热率};\fi
+}{房间边界上的热流；稳态要求热泵排入室内的热量补偿墙壁漏热}}
+\newcommand{\FullTenHouseQ}{\FullTenHouse{0}}
+\newcommand{\FullTenHouseS}{\FullTenHouse{1}}
+\newcommand{\FullTenTriangleS}{\FullTenFigure{
+\draw[axis](0,0)--(5,0)node[right]{$S$};\draw[axis](0,0)--(0,3.7)node[above]{$T$};\fill[PaleGold](1,1.5)--(1,3)--(4,1.5)--cycle;\fill[PaleBlue](1,0)rectangle(4,1.5);\draw[->,Blue,thick](1,1.5)--(1,3);\draw[->,Blue,thick](1,3)--(4,1.5);\draw[->,Blue,thick](4,1.5)--(1,1.5);\node[above]at(1,3){$B$};\node[left]at(1,1.5){$A$};\node[right]at(4,1.5){$C$};\node at(2.6,1.9){$W=750\,\mathrm J$};\node at(2.5,.65){$|Q_{CA}|=1500\,\mathrm J$};\node at(2.5,-.65){$Q_{BC}=750+1500=2250\,\mathrm J$};
+}{三角形给净功，三角形与下方矩形之和给斜边吸热；竖边等熵，热量为零}}
+\newcommand{\FullTenConduction}[1]{\FullTenFigure{
+\draw[fill=PaleBlue,thick](0,0)rectangle(6,1);\node[left]at(0,.5){400 K};\node[right]at(6,.5){300 K};\draw[vector](1.8,.5)--(4.2,.5)node[midway,above]{$\dot Q$};\draw[<->](0,-.5)--(6,-.5)node[midway,below]{$L=.5\,\mathrm m,\quad A=.01\,\mathrm{m^2}$};\draw[axis](0,-2.1)--(6.6,-2.1)node[right]{$x$};\draw[axis](0,-2.1)--(0,-.8)node[above]{$s_{\rm gen}$};
+\ifnum#1=1\draw[Blue,thick,domain=0:6,samples=60]plot(\x,{-2.1+8/(4-\x/6)^2});\node at(3,-2.9){$\dot S_{\rm gen}=4(1/300-1/400)=1/300\,\mathrm{W/K}$};\else\node at(3,-1.4){$\kappa=2\,\mathrm{W/(m\,K)}$，局部熵产生待求};\fi
+}{稳态导热棒；相同热流通过每一截面，较冷处每单位体积的熵产生更大}}
+\newcommand{\FullTenConductionQ}{\FullTenConduction{0}}
+\newcommand{\FullTenConductionS}{\FullTenConduction{1}}
+\newcommand{\FullTenMatrix}[1]{\FullTenFigure{
+\draw[axis](-2.9,0)--(3.3,0)node[right]{$X_1$};\draw[axis](0,-2)--(0,2.6)node[above]{$X_2$};
+\draw[Blue,thick,domain=0:360,samples=100]plot({sqrt(18/7)*cos(\x)},{-.5*sqrt(18/7)*cos(\x)+sqrt(4.5)*sin(\x)});\node at(1.6,2.7){$\mathbf X^T L_A\mathbf X=9$};\draw[DeepBlue,thick](-.65,1.95)--(.65,-1.95);\node at(0,-2.7){$L_B$:存在负熵产生方向};
+\ifnum#1=1\draw[vector](0,0)--(.1,-.2);\fill(.1,-.2)circle(.04);\draw(.1,-.2)--(1.2,-.8)node[right]{$\mathbf X=(.1,-.2)$};\node at(0,-3.5){$\Sigma_A=.08>0$};\else\node at(0,-3.5){任意大小、方向的力均须满足 $\Sigma\ge0$};\fi
+}{矩阵 $L_A$ 的正定熵产生等值椭圆；直线 $X_2=-3X_1$ 给出 $L_B$ 的一个负方向}}
+\newcommand{\FullTenMatrixQ}{\FullTenFigure{
+\draw[axis](-.6,0)--(3.2,0)node[right]{$X_1$};\draw[axis](0,-1.8)--(0,1)node[above]{$X_2$};\draw[vector](0,0)--(.65,-1.3);\fill(.65,-1.3)circle(.04);\draw(.65,-1.3)--(1.4,-1.5)node[right]{$\mathbf X=(.10,-.20)$};\node at(1.8,.8){$\mathbf J=L\mathbf X$};
+}{指定驱动力的两个分量；两种矩阵还须分别检验其他任意方向的熵产生}}
+\newcommand{\FullTenMatrixS}{\FullTenMatrix{1}}

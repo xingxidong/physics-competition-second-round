@@ -1,0 +1,378 @@
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<18\baselineskip\newpage\fi
+\section{分层训练详解}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:01}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:01}
+题设图~\ref{full:c25:q:pr:01}中，传播方向由单缝相消确定，平屏坐标还需与屏面求交。
+
+图~\ref{r2ch25:fig:p01q} 中半宽 $A=5.00\,\mu$m，$N_F=A^2/(\lambda L)=2.50\times10^{-5}$，孔面二次相位可忽略。第一暗纹满足 $\sin\theta_1=.0500$。平屏坐标应按图中的直线传播求交点：
+\[
+ x_1=\pm L\frac{.0500}{\sqrt{1-.0500^2}}=\pm.1001252\ \mathrm m,
+ \qquad x_{1,\rm parax}=\pm.1000000\ \mathrm m.
+\]
+\DFfig{p01s}{\DFpeak[$x$]{$2|x_1|=.200250\,$m}{近轴值略小\\相对偏差约 $.125\%$}}{练25.1的解图：两零点关于光轴对称，横坐标为平屏长度。}
+图~\ref{r2ch25:fig:p01s} 标出零点间隔。以精确值为分母，近似值的相对低估为 $1-\sqrt{1-.05^2}=.00125078$。远场积分和屏坐标的小角换算是两次独立近似。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:02}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:02}
+题设图~\ref{full:c25:q:pr:02}中，矩孔两边界分别约束两个方向的积分，不能把孔形直接投影成亮区。
+
+按图~\ref{r2ch25:fig:p02q} 的轴，横向相位为 $-k(x\xi+y\eta)/f$，矩孔边界分别为 $|\xi|\le a/2$、$|\eta|\le b/2$。均匀照明的归一化振幅可以分离：
+\[
+ \frac{U(x,y)}{U(0,0)}=
+ \left[\frac1a\int_{-a/2}^{a/2}\e^{-\ii kx\xi/f}\dd\xi\right]
+ \left[\frac1b\int_{-b/2}^{b/2}\e^{-\ii ky\eta/f}\dd\eta\right].
+\]
+每个积分都是单缝sinc因子，强度取模平方；第一零点的无量纲参数为 $\pm\pi$，故
+\[
+ \frac I{I(0,0)}=\operatorname{sinc}^2\!\left(\frac{\pi ax}{\lambda f}\right)
+ \operatorname{sinc}^2\!\left(\frac{\pi by}{\lambda f}\right),\quad
+ W_x=\frac{2\lambda f}a=.800\ \mathrm{mm},\quad W_y=2.400\ \mathrm{mm}.
+\]
+\DFfig{p02s}{\DFrect}{练25.2的解图：孔的长边沿 $\xi$，中央亮区的长边沿 $y$。}
+图~\ref{r2ch25:fig:p02s} 的竖向亮区较长，因为孔的竖向尺寸较小；不能把孔的外形按比例直接投影成衍射图样。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:03}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:03}
+题设图~\ref{full:c25:q:pr:03}中，主级的传播范围和单缝包络零点是两个独立约束。
+
+图~\ref{r2ch25:fig:p03q} 中传播条件 $|m|<d/\lambda=10/3$，得到 $m=0,\pm1,\pm2,\pm3$。缺级要求 $m/4$ 为非零整数，第一个是4级，超出本题传播范围，故共7个非零主级。
+\DFfig{p03s}{\DFOrderFan{2}{.6}{0}{.25}{-3}{3}}{练25.3的七个非零阵列主级，零级也计入。二级实际方向为$36.8699^\circ$；本题传播范围内没有缺级。}
+由图~\ref{r2ch25:fig:p03s}，$\theta_2=\arcsin .6=36.8699^\circ$；$\alpha_2=\pi ma/d=\pi/2$，所以包络强度因子 $\operatorname{sinc}^2\alpha_2=4/\pi^2\simeq.405285$。这里“非零主级”含中央零级的非零强度。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:04}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:04}
+题设图~\ref{full:c25:q:pr:04}中，新增缝带来新增入射功率，因此峰高变化须与峰宽一起比较。
+
+图~\ref{r2ch25:fig:p04q} 固定单缝照明，$I(\theta_m)\propto N^2$，故峰值变为4倍；零点全宽 $\propto1/N$，变为一半；$R=|m|N$ 变为2倍。局部形状约为 $N^2\operatorname{sinc}^2(cN\Delta\theta)$，换元 $w=N\Delta\theta$ 后积分正比 $N$，故该窄峰积分功率量级变为2倍。
+\DFfig{p04s}{\DFApertureGrowth}{练25.4：同一角坐标尺度上的局部主峰近似，20缝的峰高为10缝的四倍，零点间距为一半。}
+图~\ref{r2ch25:fig:p04s} 的缩窄补偿了部分增高。上述积分比较采用大 $N$、局部包络慢变近似；本题10、20缝的比例应理解为该尺度关系。零级 $m=0$ 不用于分光，$R$ 的比较指同一非零级。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:05}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:05}
+题设图~\ref{full:c25:q:pr:05}中，题设给孔直径，第一暗环公式给角半径和像面半径。
+
+图~\ref{r2ch25:fig:p05q} 中采用 $1.219670$ 系数，得到
+\[
+ \theta_1\simeq1.219670\frac{650\times10^{-9}}{.0500}=1.58557\times10^{-5}\ \mathrm{rad},
+ \quad r_1=f\theta_1=7.92785\,\mu\mathrm m,\quad 2r_1=15.8557\,\mu\mathrm m.
+\]
+\DFfig{p05s}{\DFpupil{$D$}{$7.92785\,\mu$m}}{练25.5的解图：第一暗环半径从光轴量到暗环，直径跨过两侧。}
+图~\ref{r2ch25:fig:p05s} 的长度箭头只表示半径。若使用近似常数1.22，末位稍有变化，不改变有效数字结论。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:06}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:06}
+题设图~\ref{full:c25:q:pr:06}中，相位板在整条缝内连续改变相位，传播核中的横向波数因此平移。
+
+图~\ref{r2ch25:fig:p06q} 的孔面振幅因子为 $\e^{\ii K\xi}$，传播因子为 $\e^{-\ii q\xi}$，其中 $q=k\sin\theta$。两者相乘后，归一化振幅为
+\[
+ \frac{U(q)}{U(0;K=0)}=\frac1a\int_{-a/2}^{a/2}\e^{-\ii(q-K)\xi}\dd\xi
+ =\operatorname{sinc}\left[\frac a2(q-K)\right].
+\]
+中央峰由 $q-K=0$ 给出，相邻两暗纹由 $(q-K)a/2=\pm\pi$ 给出，所以
+\[
+ I(q)=I(0;K=0)\operatorname{sinc}^2\!\left[\frac a2(q-K)\right],\quad
+ \sin\theta_0=K/k,\quad \sin\theta_\pm=K/k\pm\lambda/a.
+\]
+只有右式位于 $[-1,1]$ 的零点才有传播方向。$q$ 变量中的零点全宽仍为 $4\pi/a$。
+\DFfig{p06s}{\DFpeak[$q-K$]{$\Delta q=4\pi/a$}{中心移到 $q=K$\\$q$ 坐标宽度不变}}{练25.6的解图：横轴从移位后的中心量起；换算角宽时还要考虑 $\cos\theta_0$。}
+图~\ref{r2ch25:fig:p06s} 的不变宽度是 $q$ 宽度，不能据此声称大角度下的 $\theta$ 宽度也严格不变。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:07}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:07}
+题设图~\ref{full:c25:q:pr:07}中，观察点固定，扩孔只把积分的上边界移到下一半波带。
+
+图~\ref{r2ch25:fig:p07q} 开到第 $n$ 带，$s=n/2$。由连续积分 $U/U_{\rm free}=1-\e^{\ii\pi n}$：三带给振幅2、强度4；四带给振幅0、强度0。
+\DFfig{p07s}{\DFcirclephasor{三带终点为 $2$\\四带终点回到 $0$}}{练25.7的解图：每增加一整带，相量沿圆周再走半圈。}
+图~\ref{r2ch25:fig:p07s} 表明第四带的相量抵消前三带的合振幅，所以孔扩大后轴上反而变暗。真实倾斜因子和振幅随带号变化时，完全为零只是本题近似模型的极限结果。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:08}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:08}
+题设图~\ref{full:c25:q:pr:08}中，中央包络采用严格开区间，边界上的两个干涉主级需要另作判断。
+
+图~\ref{r2ch25:fig:p08q} 的干涉主级满足 $d\sin\theta=m\lambda$。代入中央包络开区间得 $|m|<d/a=5$，即 $m=-4,\ldots,4$，共9级。$m=\pm5$ 正好落在单缝第一零点，强度为零。
+\DFfig{p08s}{\DFDoubleEnvelope}{练25.8：整数横坐标标出阵列主级，实际峰受包络斜率影响向中央偏移；$\pm5$级与包络零点重合。}
+完整强度为 $I=4I_1(0)\operatorname{sinc}^2\alpha\cos^2\beta$。图~\ref{r2ch25:fig:p08s} 的主级方向使阵列因子导数为零，但包络导数一般不为零，因此实际局部峰位可偏移。本题计的是阵列主级，不把9个方向一概说成完整函数的严格极值。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:09}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:09}
+题设图~\ref{full:c25:q:pr:09}中，入射和出射有向角共用法线，邻缝的总相位差须由两部分合成。
+
+根据图~\ref{r2ch25:fig:p09q}，把缝位置沿 $+\xi$ 平移一个周期 $d$，入射孔面相位增加 $kd\sin i$，传播到同一观察方向的相位减少 $kd\sin\theta$，邻缝总相位差为 $kd(\sin i-\sin\theta)$。主级须使它为 $2\pi$ 的整数倍；定义正级次对应出射横向波数增加，即 $kd(\sin\theta_m-\sin i)=2\pi m$，故
+\[
+ \sin\theta_m=\sin20^\circ+.250m.
+\]
+要求 $-1<.342020+.250m<1$，即 $-5.36808<m<2.63192$，整数级为 $-5,-4,\ldots,2$，共8级。零级满足 $\theta_0=i=20.0^\circ$，沿入射光直行。
+\DFfig{p09s}{\DFOrderFan{2}{.5}{20}{0}{-5}{2}}{练25.9：八个主级按实际角度绘制，零级沿入射方向$20^\circ$直行。窄缝极限不计包络缺级。}
+图~\ref{r2ch25:fig:p09s} 中两端的正弦均在传播区间；再向外各加一级就越界。若另取入射角的符号，须同时改变孔面入射相位。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:10}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:10}
+题设图~\ref{full:c25:q:pr:10}中，传播端点不计，缺级还要求非零整数的单缝相消条件。
+
+图~\ref{r2ch25:fig:p10q} 中单缝零点条件为 $ma/d=3m/8\in\mathbb Z\setminus\{0\}$。3、8互素，故首个正缺级是8级，其后为16、24等。传播开区间要求 $|m|<d/\lambda=16$，候选 $-15,\ldots,15$ 共31级，去掉 $m=\pm8$ 得29级。
+\DFfig{p10s}{\DFOrderFan{8}{.5}{0}{.375}{-15}{15}}{练25.10：31个可传播阵列方向中，$\pm8$级被包络消去，余29级。灰虚线只是被消去方向的定位线。}
+图~\ref{r2ch25:fig:p10s} 的零级应保留，因为 $\lim_{\alpha\to0}\sin\alpha/\alpha=1$。把 $\alpha=0$ 误按分子为零判断，会错误消去中央峰。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:11}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:11}
+题设图~\ref{full:c25:q:pr:11}中，两波长共享出射方向，却有各自的单缝相位宽度。
+
+图~\ref{r2ch25:fig:p11q} 两者都满足 $m\lambda=1200\,$nm，因此共同 $\sin\theta=.600$。$a=d/4$ 时，两个包络因子分别为
+\[
+ f_{400,3}=\operatorname{sinc}^2(3\pi/4)=\frac8{9\pi^2}\simeq.0900633,
+ \qquad f_{600,2}=\operatorname{sinc}^2(\pi/2)=\frac4{\pi^2}\simeq.405285.
+\]
+\DFfig{p11s}{\DFgrating{$d$}{同方向 $\theta=36.87^\circ$\\改成 $a/d=1/2$ 后二级缺失}}{练25.11的解图：重叠由周期决定，各波长的包络权重分别计算。}
+改为 $a=d/2$ 时，400nm三级的包络为 $4/(9\pi^2)$，仍非零；600nm二级有 $\alpha=\pi$，缺级。图~\ref{r2ch25:fig:p11s} 因而只有前一条仍有该主级；题目未给两波长入射强度，不能由包络比直接断言实际谱线强度比。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:12}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:12}
+题设图~\ref{full:c25:q:pr:12}中，有效缝数取实际相干照亮的宽度，附加光源角宽会引入额外展宽。
+
+图~\ref{r2ch25:fig:p12q} 中实际受光缝数为 $N=600\times12.0=7200$。同级近邻谱线峰距为 $|m|\Delta\lambda/(d\cos\theta_m)$，单条谱线的第一零点半宽为 $\lambda/(Nd\cos\theta_m)$。令两者相等得到理想瑞利极限 $\Delta\lambda_{\min}=\lambda/(|m|N)$。取 $m=2$，并由 $d\sin\theta_2=2\lambda$ 求角度，得
+\[
+ \Delta\lambda_{\min}=\frac{500}{14400}=.0347222\ \mathrm{nm},
+ \quad \sin\theta_2=.600,\quad
+ \delta\theta_{\rm null}=\frac{500\times10^{-9}}{7200(1/600000)(.800)}
+ =5.20833\times10^{-5}\ \mathrm{rad}.
+\]
+\DFfig{p12s}{\DFpeak{$1.04167\times10^{-4}\,$rad}{一侧半宽为\\$5.20833\times10^{-5}\,$rad}}{练25.12的解图：图标全宽，所求一侧半宽为其一半。}
+图~\ref{r2ch25:fig:p12s} 的宽度只含有限刻线数效应。入射狭缝变宽通常增大入射角分布，使谱线额外展宽；可增加光通量，却不保证改善分辨。给出的最小波长差是其他展宽可略时的理想值。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:13}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:13}
+题设图~\ref{full:c25:q:pr:13}中，有限照明的全宽场仍有自己的衍射结构，减去中央条后才是透射振幅。
+
+图~\ref{r2ch25:fig:p13q} 的透光区为 $[-B/2,-a/2]\cup[a/2,B/2]$，所以可以先对全宽 $B$ 积分，再减去中心宽 $a$ 的积分。去掉共同传播常数与单位面振幅，
+\[
+ \mathcal A_{\text{条}}(q)=\int_{-B/2}^{B/2}\e^{-\ii q\xi}\dd\xi
+ -\int_{-a/2}^{a/2}\e^{-\ii q\xi}\dd\xi,
+\]
+即
+\[
+ \mathcal A_{\text{条}}(q)=B\operatorname{sinc}(qB/2)-a\operatorname{sinc}(qa/2).
+\]
+正前方振幅 $B-a=9a$，强度为互补宽 $a$ 狭缝的81倍，绝不相等。
+\DFfig{p13s}{\DFBarAmplitude}{练25.13：轴上自由场、遮条后场、互补缝场分别为$10a,9a,a$。自由场振幅减去遮条后振幅，得到互补缝场，强度不能直接相减。}
+在图~\ref{r2ch25:fig:p13s} 对应远场中，若 $|B\operatorname{sinc}(qB/2)|\ll|a\operatorname{sinc}(qa/2)|$，则两振幅近似相反，强度近似相等。仅说“偏离中心”不总充分：有限宽光束仍有旁瓣，应在具体角度检查该不等式。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:14}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:14}
+题设图~\ref{full:c25:q:pr:14}中，不透明盘遮住内圆，透射积分在盘外，须与圆孔振幅互补。
+
+图~\ref{r2ch25:fig:p14q} 的圆内应遮光。令 $s_0=\rho_0^2/(2\lambda z)$，若同一区域改为圆孔，其轴上振幅为 $g(0,s_0)=1-\e^{2\pi\ii s_0}$。由互补屏线性关系，圆盘外透射场为
+\[
+ \frac{U_{\text{盘}}}{U_{\rm free}}=1-g(0,s_0)=\e^{2\pi\ii s_0},\qquad
+ \frac{I_{\text{盘}}}{I_{\rm free}}=1.
+\]
+\DFfig{p14s}{\DFdiskphasor}{练25.14的解图：自由场减去圆孔场，得到不透明盘的轴上场；其终点位于以原点为中心的单位圆。}
+图~\ref{r2ch25:fig:p14s} 只比较轴上一点；离轴后，同一环上各方位角路程不等，不能继续以整环端点相量替代，阴影内强度随位置变化。模型还要求有效照明足够宽及近轴常权重近似可用。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:15}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:15}
+题设图~\ref{full:c25:q:pr:15}中，点源球面相位、波带片会聚相位和后续传播共同决定像距。
+
+图~\ref{r2ch25:fig:p15q} 中，半径 $\rho$ 处相对轴线多出的入射与出射路程为 $\rho^2/(2a_s)+\rho^2/(2b)$；波带片一级因子提供 $-k\rho^2/(2f_1)$ 的会聚相位。若这些孔面点在轴上同相，合成的二次相位系数必须为零：
+\[
+ \frac{k\rho^2}{2}\left(\frac1{a_s}+\frac1b-\frac1{f_1}\right)=0,
+ \qquad \frac1{a_s}+\frac1b=\frac1{f_1}.
+\]
+因此 $1/b=5.00-1.25=3.75\,$m$^{-1}$，得 $b=.266667\,$m。
+\DFfig{p15s}{\DFzones{$.800\,$m}{$.266667\,$m}}{练25.15的解图：波带片一级把入射发散球面波改为会聚球面波。}
+图~\ref{r2ch25:fig:p15s} 只画一级光。若 $a_s=f_1$，出射该级曲率为零，成为准直波；若 $a_s<f_1$，$1/b<0$，该级仍发散，可用负像距描述虚像。有限带数与其他级背景仍会影响实际图像。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:16}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:16}
+题设图~\ref{full:c25:q:pr:16}中，强度频率由两瞳点的坐标差决定，最大差等于整个瞳径。
+
+图~\ref{r2ch25:fig:p16q} 中以每米周期数表示空间频率。振幅频率对应 $\xi/(\lambda f)$；强度由振幅与共轭振幅相乘，频率为两瞳点坐标之差除以 $\lambda f$。最大差为 $D$，故
+\[
+ \nu_c=\frac D{\lambda f}=2.00\times10^5\ \mathrm{m^{-1}},\qquad
+ p_{\max}=\frac1{2\nu_c}=2.50\,\mu\mathrm m.
+\]
+\DFfig{p16s}{\DFSampling{4}{5}}{练25.16：最短可传空间周期$5.00\,\mu$m与实际采样间距$4.00\,\mu$m按同一横坐标绘制；每个周期不足两个样点。图中先取理想点采样，像素面积平均另计。}
+由图~\ref{r2ch25:fig:p16s}，$4.00\,\mu$m 不足以完整采样该频带。固定 $D$ 时，需 $f\ge2Dp/\lambda=.128\,$m，即焦距至少128mm。增大焦距扩大像面尺度而改善采样，不改变由 $D$ 决定的角分辨尺度；面积像素的积分效应另计。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:17}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:17}
+题设图~\ref{full:c25:q:pr:17}中，波带片边界和观察面均固定，变波长只改变该处的传播相位。
+
+由图~\ref{r2ch25:fig:p17q}，最外半径满足 $\rho_M^2=M\lambda_0f_0$。固定传播距离 $f_0$ 时，实际边缘相位为 $k\rho_M^2/(2f_0)=\pi M\lambda_0/\lambda$，设计相位为 $\pi M$，故
+\[
+ \Delta\Phi=\pi M(\lambda_0/\lambda-1),\quad
+ \left|\lambda_0/\lambda-1\right|\le\frac1{4M}.
+\]
+\DFfig{p17s}{\DFdisk{$\rho_M$}{边缘相位失配与中心比较}}{练25.17的解图：同一孔缘在固定观察点产生失配，不能用新焦距消去它。}
+因 $\lambda>0$，不等式给
+\[
+ \frac{\lambda_0}{1+1/(4M)}\le\lambda\le\frac{\lambda_0}{1-1/(4M)},
+ \quad 498.7531\ \mathrm{nm}\le\lambda\le501.2531\ \mathrm{nm}.
+\]
+图~\ref{r2ch25:fig:p17s} 的边缘判据是一项明确约定，一阶相对半容差为 $|\lambda-\lambda_0|/\lambda_0\lesssim1/(4M)=.00250$。精确区间略不对称。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:18}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:18}
+题设图~\ref{full:c25:q:pr:18}中，孔径自身的平移、旋转要与照明场和焦面坐标分别跟踪。
+
+图~\ref{r2ch25:fig:p18q} 的孔径可推广为任意 $t(\vect\rho)$。定义 $T(\vect q)=\int t(\vect\rho)\e^{-\ii\vect q\cdot\vect\rho}\dd^2\rho$，换元 $\vect\rho'=\vect\rho-\vect\rho_0$ 得
+\[
+ T_{\rm shift}(\vect q)=\e^{-\ii\vect q\cdot\vect\rho_0}T(\vect q),
+ \qquad |T_{\rm shift}|^2=|T|^2.
+\]
+若 $R$ 为平面转动矩阵，转后孔径为 $t(R^{-1}\vect\rho)$。令 $\vect u=R^{-1}\vect\rho$，转动不改变面积，且 $\vect q\cdot R\vect u=(R^{-1}\vect q)\cdot\vect u$，积分化为 $T(R^{-1}\vect q)$，因此图样同角转动。孔径位移和转动的结论均以均匀照明、未被其他孔径截断为前提。
+\DFfig{p18s}{\DFshiftphase}{练25.18的解图：孔径位移产生焦面相位 $-q_x\xi_0$；必须区分孔面与焦面的相位。}
+图~\ref{r2ch25:fig:p18s} 提醒区分相位所在平面。非均匀照明下实际函数为 $U_{\rm in}(\vect\rho)t(\vect\rho-\vect\rho_0)$，换元后照明变为 $U_{\rm in}(\vect\rho'+\vect\rho_0)$，通常不再只是共同相位，强度可能改变。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:19}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:19}
+题设图~\ref{full:c25:q:pr:19}中，测量给的是两倍掠射角，各级计算须使用同一个晶面间距。
+
+图~\ref{r2ch25:fig:p19q} 中一级掠射角 $\theta_{B1}=25.0^\circ$，所以
+\[
+ d=\frac{.154}{2\sin25^\circ}=.182198\ \mathrm{nm}.
+\]
+二级 $\sin\theta_{B2}=2\sin25^\circ=.845237<1$，可传播，散射角 $2\arcsin(.845237)\simeq115.394^\circ$；三级要求 $3\sin25^\circ=1.26785>1$，无传播方向。
+\DFfig{p19s}{\DFBraggAngle{25}{$d=.182198\,\mathrm{nm}$}}{练25.19：由一级散射角$50^\circ$得到的真实掠射几何；二级仍使用这个晶面间距。}
+图~\ref{r2ch25:fig:p19s} 的同一晶面间距用于各级，不能每次都把探测器角直接代入 $\sin\theta_B$；所求只判断几何条件，未保证结构因子非零。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:20}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:20}
+题设图~\ref{full:c25:q:pr:20}中，观察者随银河系运动，题定的横向角速度来自两星系的相对运动。
+
+(a) 图~\ref{r2ch25:fig:p20q} 取两体相对圆轨道。相对加速度为 $G(M_1+M_2)/r^2$，故
+\[
+ \Omega=\sqrt{\frac{G(M_1+M_2)}{r^3}}=2.90607\times10^{-18}\ \mathrm{s^{-1}}.
+\]
+地球随银河系中心运动且相对速度横向，视线角速度为 $v_{\rm rel}/r=\Omega$；不能只取仙女座绕质心的速度。瑞利角 $\theta_R\simeq1.22\lambda/D=1.01667\times10^{-7}\,$rad，于是
+\[
+ \Delta t\simeq\theta_R/\Omega=3.4984\times10^{10}\ \mathrm s
+ \simeq1.109\times10^3\ \text{年}.
+\]
+\DFfig{p20s}{\DFgalaxy}{练25.20的解图：角位移按银河系共动观察者的相对横向速度计算，时间远小于轨道周期。}
+(b) 图~\ref{r2ch25:fig:p20s} 的圆轨道、横向投影、观察者运动和“达到一个瑞利角”都是额外模型条件。只给质量与距离，不能确定真实轨道速度、方向或实际最短间隔。星像质心定位可在足够信噪比下优于两点瑞利分辨尺度，照片比较还依赖参考星、系统误差和曝光。因此上式是题定模型的时间估计，不能解释为真实观测的硬下限。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:21}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:21}
+题设图~\ref{full:c25:q:pr:21}中，每一格内相位恒定，须先做单格积分，再求格间的有限级数。
+
+(a) 图~\ref{r2ch25:fig:p21q} 第 $j$ 格的附加相位为 $k(n_j-1)d=\phi_0+j\delta$。在该格用局部坐标 $y=ja+\zeta$，$0\le\zeta<a$，先积分再求和：
+\[
+ \mathcal A=\e^{\ii\phi_0}\sum_{j=0}^{2N-1}\e^{\ii j(\delta-u)}
+ \int_0^a\e^{-\ii u\zeta/a}\dd\zeta
+ =\e^{\ii\phi_0}a\operatorname{sinc}(u/2)\e^{-\ii u/2}
+ \sum_{j=0}^{2N-1}\e^{\ii j(\delta-u)}.
+\]
+归一化参考是全部 $2N$ 格同相、$Y=0$ 的强度，故
+\begin{equation}\label{r2ch25:eq:phaseanswer}
+ \frac{I(Y)}{I_{\rm ref}}=\operatorname{sinc}^2(u/2)
+ \left[\frac{\sin N(\delta-u)}{2N\sin((\delta-u)/2)}\right]^2.
+\end{equation}
+分母为零处取连续极限，不能将可去奇点当成暗纹。
+\DFfig{p21s}{\DFphaseplot}{练25.21的解图：取 $2N=8$；$\delta=0,\pi$ 对称，$\pi/2$ 一般不对称；包络始终以 $u=0$ 为中心。}
+(b) 为避免只凭图猜测，把阵列强度写成有限余弦和，令 $M=2N$：
+\[
+ H(u)=\left|\sum_{j=0}^{M-1}\e^{\ii j(\delta-u)}\right|^2
+ =M+2\sum_{\ell=1}^{M-1}(M-\ell)\cos[\ell(\delta-u)].
+\]
+包络是偶函数且在开区间非零，强度对称等价于 $H(u)=H(-u)$。两式相减得
+\[
+ 4\sum_{\ell=1}^{M-1}(M-\ell)\sin(\ell\delta)\sin(\ell u)=0.
+\]
+不同整数正弦函数线性独立，且 $M\ge2$，特别有 $\sin\delta=0$。反过来 $\delta\in\pi\mathbb Z$ 时各项均为偶函数。故充要条件为
+\[
+ \boxed{k\alpha ad\in\pi\mathbb Z}.
+\]
+(c) 图~\ref{r2ch25:fig:p21s} 中阵列峰列随 $\delta$ 偏移，单格积分仍含 $\operatorname{sinc}(u/2)$，所以完整强度通常不是整体刚性平移；把阶梯折射率误当成每点连续梯度，会丢掉这个固定包络。$\delta=\pi$ 也对称，不能只保留 $2\pi$ 的整数倍。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:22}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:22}
+题设图~\ref{full:c25:q:pr:22}中，透光区的径向边界和方位角份额共同决定轴上复振幅。
+
+先依图~\ref{r2ch25:fig:p22q} 列透光区，再计算复数。记整环 $g(s_1,s_2)=\e^{2\pi\ii s_1}-\e^{2\pi\ii s_2}$，角度只占整圆的比例为 $w$ 时，贡献为 $wg$。该乘法只因轴上相位与方位角无关。E用自由场减去遮挡环；F把三个全透象限与左下四分之一环相加。
+\begin{center}\small
+\begin{tabular}{c p{7.0cm} c c}\toprule
+屏&归一化振幅的组成&$U/U_{\rm free}$&$I/I_{\rm free}$\\\midrule
+A&$g(0,1/2)+g(3/4,1)=2+(-\ii-1)$&$1-\ii$&$2$\\
+B&$g(1,5/4)=1-\ii$&$1-\ii$&$2$\\
+C&右半平面，占完整自由场的一半&$1/2$&$1/4$\\
+D&$g(0,1/2)+\tfrac12 g(1/2,1)=2-1$&$1$&$1$\\
+E&$1-g(1/2,3/4)=1-(-1+\ii)$&$2-\ii$&$5$\\
+F&$\tfrac34+\tfrac14g(1/2,1)=3/4-1/2$&$1/4$&$1/16$\\\bottomrule
+\end{tabular}
+\end{center}
+\DFfig{p22s}{\DFmaskvectors}{练25.22的解图：六屏分别按复振幅相加或相减，最后取模平方；坐标单位为自由场振幅。}
+图~\ref{r2ch25:fig:p22s} 的A、B虽孔形不同，在这一轴上点得到相同复振幅。F的左下象限外侧也遮光，不能只减去中心四分之一圆，否则会漏算外侧贡献。E移去的是与剩余场部分抵消的区域，轴上可亮至5倍，不能由透光面积大小判断。无限外区采用自由场归一化的衰减极限；若照明有限且边缘显著，须把真实照明一并积分，不能直接套用表中常数。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:23}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:23}
+题设图~\ref{full:c25:q:pr:23}中，两种带均透明，效率由傅里叶系数模平方给出，需计入正负级。
+
+按图~\ref{r2ch25:fig:p23q}，在无量纲周期坐标$0\le w<1$令$t=1$（前半周期）、$t=\e^{\ii\delta}$（后半周期）。傅里叶系数应按这两个区间分别积分。对非零整数$m$，
+\[
+ \begin{aligned}
+ c_m&=\int_0^{1/2}\e^{-2\pi\ii mw}\dd w
+       +\e^{\ii\delta}\int_{1/2}^{1}\e^{-2\pi\ii mw}\dd w\\
+ &=\frac{1-(-1)^m}{2\pi\ii m}
+   +\e^{\ii\delta}\frac{(-1)^m-1}{2\pi\ii m}
+ =\frac{[1-(-1)^m](1-\e^{\ii\delta})}{2\pi\ii m}.
+ \end{aligned}
+\]
+偶数$m$的两端相消，奇数$m$的括号为2；零级则直接积分各半区的常数透射率。因此
+\[
+ c_0=\frac{1+\e^{\ii\delta}}2,\qquad
+ c_m=\frac{1-\e^{\ii\delta}}{\ii\pi m}\quad(m\text{ 为奇数}),
+ \qquad c_m=0\quad(m\ne0\text{ 为偶数}).
+\]
+所以 $\eta_0=\cos^2(\delta/2)$，每一个 $\pm1$ 级分别有
+$\eta_{\pm1}=4\sin^2(\delta/2)/\pi^2$；正一级最大在 $\delta=(2j+1)\pi$，为 $40.528\%$。
+\DFfig{p23s}{\begin{tikzpicture}[font=\footnotesize]\begin{axis}[width=10cm,height=4cm,axis lines=left,xmin=0,xmax=2,ymin=0,ymax=1.05,xlabel={$\delta/\pi$},ylabel={功率比例},legend style={font=\footnotesize,at={(.98,.98)},anchor=north east}]
+\addplot[DeepBlue,thick,domain=0:2,samples=101]{cos(deg(pi*x/2))^2};\addlegendentry{$\eta_0$}
+\addplot[TextGray,dashed,thick,domain=0:2,samples=101]{4*sin(deg(pi*x/2))^2/pi^2};\addlegendentry{$\eta_{+1}$}
+\end{axis}\end{tikzpicture}}{练25.23的解图：相差 $\pi$ 时零级消失，单独正一级效率达到最大。}
+图~\ref{r2ch25:fig:p23s} 未画出的功率在负级与更高奇数级。利用奇数倒数平方和，
+\[
+ \sum_{\substack{m>0\\m\text{ 为奇数}}}\frac1{m^2}=\frac{\pi^2}8,
+ \qquad \eta_0+2\sum_{\substack{m>0\\m\text{ 为奇数}}}\frac{4\sin^2(\delta/2)}{\pi^2m^2}=1.
+\]
+开闭型则 $c_0=1/2$、奇数 $|c_m|=1/(\pi|m|)$，单独正一级 $10.132\%$、总透射 $1/2$。相位型的优势来自不吸收和振幅重排，不能把全部透射功率都归到正一级。
+\end{solution}
+\FullTwentyFiveSolutionHeading{练~\ref{r2ch25:pr:24}}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:pr:24}
+题设图~\ref{full:c25:q:pr:24}中，开放区为正半轴，几何阴影侧的符号决定菲涅耳积分的下限。
+
+图~\ref{r2ch25:fig:p24q} 的开放区为 $\xi>0$。在菲涅耳核中令 $t=(\xi-X)\sqrt{2/(\lambda z)}$，下限为 $-v$。完整自由场对应 $\int_{-\infty}^{\infty}\e^{\ii\pi t^2/2}\dd t=1+\ii$，因而
+\[
+ \frac U{U_{\rm free}}=\frac1{1+\ii}\int_{-v}^{\infty}\e^{\ii\pi t^2/2}\dd t
+ =\frac{1-\ii}2\left[\frac12+C(v)+\ii\left(\frac12+S(v)\right)\right].
+\]
+取模平方，$I/I_{\rm free}=\tfrac12[(\tfrac12+C)^2+(\tfrac12+S)^2]$。$C,S$ 为奇函数，代入给定数值后得到
+\[
+ \begin{array}{c|rrrr}v&-1&0&1&2\\\hline I/I_{\rm free}&.0410761&.250000&1.259229&.843997\end{array}.
+\]
+\DFfig{p24s}{\DFcornu}{练25.24的解图：左为柯努曲线，右为直边强度；亮侧在 $v>0$，出现超过1的峰和随后的振荡。}
+图~\ref{r2ch25:fig:p24s} 的边界强度是 $1/4$，源于边界振幅恰为自由振幅的一半，而不是简单“半个面积就半个强度”。远亮侧 $C,S\to1/2$ 得1，远阴影侧趋向 $-1/2$ 得0；有限阴影点仍非零。亮侧过冲来自相干叠加，不能用几何透光面积单独解释。
+\end{solution}

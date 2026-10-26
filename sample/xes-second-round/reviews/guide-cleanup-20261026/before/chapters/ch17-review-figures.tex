@@ -1,0 +1,92 @@
+% 本轮逐题图文复核；所有图均保留可编辑TikZ。
+\newcommand{\FullSeventeenBindNextFigure}[1]{\gdef\FullSeventeenPendingLabel{#1}\xdef\FullSeventeenExpectedNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullSeventeenOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullSeventeenOriginalCaption{#1\ifdefined\FullSeventeenPendingLabel\ifnum\value{figure}=\FullSeventeenExpectedNumber\relax\label{\FullSeventeenPendingLabel}\fi\fi}}
+\newcommand{\FullSeventeenFigure}[2]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\ifdefined\rTwoExercisesOnly\begin{tikzpicture}[font=\small,x=.82cm,y=.82cm]#1\end{tikzpicture}\else\begin{tikzpicture}[font=\small]#1\end{tikzpicture}\fi\bookcaption{#2}\end{minipage}\par\smallskip}
+\newcommand{\FullSeventeenLoopQ}{\FullSeventeenFigure{
+\draw[axis](-1,0)--(6.2,0)node[right]{$z$};\draw[thick,DeepBlue](0,0)ellipse(.5 and 1.5);\draw[component](.5,0)arc(0:80:.5 and 1.5)node[above]{$I$};\draw[<->](0,-2)--(3.7,-2)node[midway,below]{$R$};\draw[<->](0,0)--(0,-1.5)node[midway,left]{$R$};\draw[guide](3.7,-.5)--(3.7,1.7);\fill(3.7,1)circle(.04)node[right]{$P(r,R),\quad r\ll R$};\draw[<->](3.25,0)--(3.25,1)node[midway,left]{$r$};\node at(3.7,-.7){考察截面$z=R$};
+}{圆环的题图；径向小距离$r$与轴向距离$R$是两个不同坐标}}
+\newcommand{\FullSeventeenBarrierQ}{\FullSeventeenFigure{
+\fill[PaleBlue](-3,0)rectangle(3,2.6);\draw[axis](-3.3,0)--(3.6,0)node[right]{$x$};\draw[axis](0,-.6)--(0,3)node[above]{$y$};\fill(0,0)circle(.04)node[below right]{$O$};\draw[vector](0,0)--(0,1.1)node[right]{$v_0$};\node at(-1.8,1.7){$\vect A=By\uvec x$};\node at(2,1.7){$q,m$};\node at(-1.8,-.6){磁场区域为$y>0$};
+}{磁屏障仅给定入口速度和矢势；轨道弯曲方向在解答中由旋度确定}}
+\newcommand{\FullSeventeenCylinderQ}[1]{\FullSeventeenFigure{
+\filldraw[fill=PaleBlue](0,0)circle(1.5);\draw[guide](0,0)--(150:1.5)node[midway,above]{$a$};\node at(0,.3){$\odot\,\vect M$};\draw[vector](1.5,0)--(2.2,0)node[right]{$\uvec n=\uvec r$};\node[align=left]at(5.3,.4){#1\\无限长，无自由电流\\无外加场，远处$B\to0$};\node at(0,-2.1){截面正法向$+z$向纸面外};
+}{给定磁化圆柱的横截面；边界法线指向材料外部}}
+\newcommand{\FullSeventeenMagQ}{\FullSeventeenCylinderQ{$\vect M=M\uvec z$，均匀}}
+\newcommand{\FullSeventeenNonuniformQ}{\FullSeventeenCylinderQ{$\vect M=Cr^2\uvec z$}}
+\newcommand{\FullSeventeenDipoleQ}{\FullSeventeenFigure{
+\draw[axis](0,-1.3)--(0,2.5)node[above]{$z$};\draw[thick,DeepBlue](0,0)ellipse(1.25 and .4);\draw[vector](0,0)--(0,1.5)node[left]{$\vect m=m\uvec z$};\node[align=left]at(4.8,1){源外轴线场$B_0(z)\uvec z$\\线圈尺寸远小于场变化尺度};\begin{scope}[xshift=8cm]\draw[vector](0,0)--(0,1.8)node[above]{$\vect B$};\draw[vector](0,0)--(55:1.6)node[right]{$\vect m$};\draw(0,.6)arc(90:55:.6);\node at(73:.9){$\theta$};\end{scope}
+}{平动时采用轴线场的局部变化，转动时比较磁矩与局部磁场的夹角}}
+\newcommand{\FullSeventeenInductanceQ}{\FullSeventeenFigure{
+\draw[fill=PaleBlue](0,-.6)rectangle(4,.6);\draw[thick,decorate,decoration={coil,aspect=.5,segment length=5pt,amplitude=4pt}](-.4,.85)--(4.4,.85);\draw[fill=white,thick](2,-.35)rectangle(5.5,.35);\draw[vector](5,.7)--(6.5,.7)node[right]{$x$};\node at(2,-1.2){可移动部件使$L=L(x)>0$};\node[align=left]at(8.3,-.2){恒流：$I$给定\\恒磁链：$\Psi$给定\\电阻忽略};
+}{可变电感的示意几何；位移正向与广义力的正向均取$+x$}}
+\newcommand{\FullSeventeenWireQ}{\FullSeventeenFigure{
+\foreach\x/\txt in{0/{轴向均匀电流$I$},5.5/{侧面净电荷随$\omega$旋转}}{\draw[fill=PaleBlue](\x,0)circle(1.25);\draw[guide](\x,0)--(\x+1.25,0)node[midway,below]{$a$};\node at(\x,.45){$\lambda$在侧面};\node[align=center]at(\x,-1.85){\txt};}\node at(0,0){$\odot$};\draw[component](6.75,0)arc(0:80:1.25);\node[right]at(7,.8){$\omega$};\node at(2.7,2){两种模型分别讨论，不把转动等同于轴向输运};
+}{无限柱状导线的两种给定模型；图中略去磁力导致的电荷再分布}}
+\newcommand{\FullSeventeenSkewS}{\FullSeventeenFigure{
+\coordinate(A)at(-2,1.7);\coordinate(B)at(2,1.7);\coordinate(D)at(1,-1);\coordinate(C)at(-1,-2.4);\draw[vector,DeepBlue](A)--(B);\draw[vector,Blue,dashed](B)--(D);\draw[vector,DeepBlue](D)--(C);\draw[vector,Blue,dashed](C)--(A);\foreach\p in{A,B,C,D}{\fill(\p)circle(.04)node[above left]{$\p$};}\node at(0,-3){空间回路的同一投影};
+\begin{scope}[xshift=6.2cm]\draw[axis](-2.6,0)--(1,0)node[right]{$x$};\draw[axis](0,-.5)--(0,2.7)node[above]{$y$};\draw[vector] (0,0)--(-2,0)node[midway,below]{$B_x<0$};\draw[vector](0,0)--(0,2)node[midway,right]{$B_y>0$};\draw[vector,DeepBlue](0,0)--(-2,2)node[above left]{$\vect B_O$};\draw[guide](-2,0)--(-2,2)--(0,2);\node[align=center]at(-.6,-1.9){分量图：$B_x=-B_y$\\两斜边的$z$分量相消};\end{scope}
+}{左侧保持真实电流绕向，右侧另画直角分量图；合场沿$-\uvec x+\uvec y$}}
+\newcommand{\FullSeventeenWireS}{\FullSeventeenFigure{
+\begin{axis}[width=8cm,height=4.5cm,axis lines=left,xmin=0,xmax=3,ymin=0,ymax=1.15,xlabel={$r/a$},ylabel={归一化场},legend style={draw=none,at={(.5,1.16)},anchor=south,legend columns=2}]
+\addplot[DeepBlue,thick,domain=0:1,samples=2]{x};\addlegendentry{轴向$I$的$B_\varphi$}
+\addplot[DeepBlue,thick,domain=1:3,samples=101,forget plot]{1/x};
+\addplot[Ink,dashed,domain=0:1,samples=2]{1};\addlegendentry{旋转电荷的$B_z$}
+\addplot[Ink,dashed,domain=1:3,samples=2,forget plot]{0};\draw[guide](axis cs:1,0)--(axis cs:1,1.05);\end{axis}\node[align=left]at(9.2,2){蓝线除以$\mu_0I/(2\pi a)$\\虚线除以$\mu_0\lambda\omega/(2\pi)$\\径向$E$：内零、外$\propto1/r$};
+}{两种电流的磁场分布不同；各自除以边界内侧的场尺度，虚线在侧面有跳变}}
+\newcommand{\FullSeventeenQuasiQ}{\FullSeventeenFigure{
+\draw[axis](0,0)--(4,0)node[right]{$p$};\draw[axis](0,0)--(0,2.7)node[above]{$K$};\draw[DeepBlue,thick,domain=0:3,samples=101]plot(\x,{.18*\x*\x+.25*\x});\node at(2,2.8){$K=p^2/(2m)+v_0p$};\begin{scope}[xshift=6cm]\draw[axis](-.4,0)--(3.5,0)node[right]{$x$};\draw[axis](0,-.4)--(0,2.7)node[above]{$y$};\draw[vector](0,0)--(0,1.3)node[left]{$p_{y0}$};\draw[vector](1.2,1.9)--(3,1.9)node[midway,above]{$E$};\node[align=center]at(1.8,.6){电场运动的初始条件\\磁场运动另取$\vect B\perp xy$};\end{scope}
+}{非抛物线色散与电场初始几何；磁场和电场分别研究}}
+\newcommand{\FullSeventeenQuasiS}{\FullSeventeenFigure{
+\draw[thick,DeepBlue](0,0)circle(1.4);\fill(1.4,0)circle(.04);\draw[vector](1.4,0)--(1.4,1.2)node[right]{$\vect p\parallel\vect v$};\draw[vector](1.4,0)--(.4,0)node[midway,below]{$q\vect v\times\vect B$};\draw[guide](0,0)--(0,-1.4)node[midway,left]{$p/(|q|B)$};\node at(0,1.95){磁场中仅改变动量方向};\begin{scope}[xshift=6.2cm]\draw[axis](0,0)--(3.5,0)node[right]{$p_x$};\draw[axis](0,0)--(0,2.7)node[above]{$p_y$};\draw[vector](0,1.2)--(3,1.2)node[midway,above]{$qEt$};\draw[vector](0,0)--(3,1.2)node[midway,below right]{$\vect p$};\node[left]at(0,1.2){$p_{y0}$};\node at(1.6,-.8){示例$qE>0$；斜率$=p_y/p_x$};\end{scope}
+}{动量空间中恒模转动与横向平移对应圆周运动和电场曲线；左图磁场方向按电荷选定}}
+\newcommand{\FullSeventeenBoundaryS}{\FullSeventeenFigure{
+\fill[PaleBlue](-1.7,-1.7)rectangle(0,1.7);\draw[thick](0,-1.7)--(0,1.7);\draw[axis](0,0)--(2,0)node[right]{$\uvec n$};\draw[vector](-.9,-1.2)--(-.9,.7)node[left]{$H_{t,1}$};\draw[vector](.9,-1.2)--(.9,.7)node[right]{$H_{t,2}$};\draw[vector](-1.5,1.2)--(-.3,1.2)node[midway,above]{$B_{n,1}$};\draw[vector](.3,1.2)--(1.5,1.2)node[midway,above]{$B_{n,2}$};\node at(-.9,-2.2){球内$\mu$};\node at(.9,-2.2){球外$\mu_0$};\node[align=left]at(5.4,0){$H_{t,1}=H_{t,2}$\\$B_{n,1}=B_{n,2}$\\同一$\theta$上分解后逐项联立};
+}{球面局部放大后的边界分量；箭头表示比较方向，未知场幅由方程决定}}
+\newcommand{\FullSeventeenCoaxParticleQ}{\FullSeventeenFigure{
+\draw[thick](0,0)circle(.6)(0,0)circle(1.8);\node at(0,0){$\odot\,I$};\node at(-1.5,1.2){$\otimes\,I$};\draw[guide](0,0)--(135:.6)node[left]{$a$};\draw[guide](0,0)--(-45:1.8)node[right]{$b$};\fill(1.1,0)circle(.04)node[below]{$q,m$};\draw[vector](1.1,0)--(1.7,0)node[above]{$E_r$};\draw[vector](1.1,0)--(1.1,.7)node[right]{$B_\varphi$};\node[align=left]at(5.8,.6){$b/a=\e^{2\pi}$，$U=IR_L$\\直线：$v_z=c/5$\\螺旋：$v_r=0,\ v_\varphi/v_z=\tan\alpha$\\扰动轨道须保持$a<r<b$};
+}{同轴电缆的粒子题图；径向电场与环向磁场决定径向运动方程}}
+\newcommand{\FullSeventeenCoaxFieldQ}{\FullSeventeenFigure{
+\fill[PaleBlue,even odd rule](0,0)circle(1.8)(0,0)circle(.65);\draw[thick](0,0)circle(.65)(0,0)circle(1.8);\node at(0,0){$\odot\,I$};\node at(-1.5,1.2){$\otimes\,I$};\draw[guide](0,0)--(135:.65)node[left]{$a$};\draw[guide](0,0)--(-40:1.8)node[right]{$b$};\node[align=left]at(5.2,.5){薄内导体沿$+z$载流\\薄外导体返回相同电流\\内导体电势减外导体电势为$U$\\两导体间是真空};
+}{同轴线的给定场源与边界；单位长度参数由环带内的场能求出}}
+\newcommand{\FullSeventeenCoaxS}{\FullSeventeenFigure{
+\begin{axis}[width=8.8cm,height=4.6cm,axis lines=left,xmin=.55,xmax=1.65,ymin=.99,ymax=1.27,xlabel={$r/r_0$},ylabel={$\mathcal H/(cp_0)$},xtick={.6,1,1.6}]
+\addplot[DeepBlue,thick,domain=.55:1.65,samples=181]{sqrt(.36/x^2+(.8+.6*ln(x))^2)-.12*ln(x)};\fill(axis cs:1,1)circle(1.6pt);\draw[guide](axis cs:1,1)--(axis cs:1,1.2);\node[right]at(axis cs:1.02,1.2){固定$\ell,P_z$};\end{axis}\node[align=left]at(9.6,2){$p_r=0$的有效势\\$s=3/5,\ h=4/5$\\$qk/p_0=3/5$\\最低点$r=r_0$};
+}{以指定守恒量取截面的有效势具有局部极小值；不能固定螺距后单独扰动半径}}
+\newcommand{\FullSeventeenGravS}{\FullSeventeenFigure{
+\draw[thick](0,0)circle(1.7);\filldraw[fill=PaleBlue](0,0)circle(.35);\node at(0,.75){$\odot\,\vect S$};\fill(1.7,0)circle(.04)node[below right]{$P$};\draw[vector](1.7,0)--(1.7,1.3)node[right]{$v_\varphi=\Omega r$};\draw[vector](1.7,0)--(.5,0)node[midway,below]{$-m\vect E_g$};\draw[vector](1.7,.15)--(2.7,.15)node[right]{$-2m\vect v\times\vect B_g$};\node at(0,-2.4){顺行$\Omega>0$示例：$\vect B_g$向纸内};\node[align=left]at(6.4,-1.2){径向正向向外\\引力项向内\\给定引磁项在顺行时向外};
+}{按题定类比模型作赤道受力图，角速度的正负保留到径向方程中}}
+\newcommand{\FullSeventeenHelmholtzS}{\FullSeventeenFigure{
+\begin{axis}[width=10cm,height=4.7cm,axis lines=left,xmin=-.6,xmax=.6,ymin=.9,ymax=1.14,xlabel={$z/R$},ylabel={$B_0(z)/B_0(0)$},legend style={draw=none,at={(.5,1.13)},anchor=south,legend columns=2}]
+\addplot[DeepBlue,thick,domain=-.6:.6,samples=161]{((1+(x-.5)^2)^(-1.5)+(1+(x+.5)^2)^(-1.5))/(2*1.25^(-1.5))};\addlegendentry{$d=R$}
+\addplot[Ink,dashed,domain=-.6:.6,samples=161]{((1+(x-.75)^2)^(-1.5)+(1+(x+.75)^2)^(-1.5))/(2*1.5625^(-1.5))};\addlegendentry{$d=1.5R$}\end{axis}
+}{使用完整轴线公式比较两种间距；四阶修正只在中心附近展开}}
+\newcommand{\FullSeventeenArcS}{\FullSeventeenFigure{
+\draw[thick](0,3)--(0,1.5);\draw[thick,DeepBlue](0,1.5)arc(90:0:1.5);\draw[thick](1.5,0)--(3.5,0);\draw[vector](0,2.8)--(0,2)node[left]{$I$};\draw[vector](35:1.5)arc(35:10:1.5);\draw[guide](0,0)--(0,2.5)(0,0)--(3.2,0);\draw[vector](0,2.5)--(0,1.9);\node[above right]at(.2,2.5){$\dd\vect l\parallel\vect R$};\fill(0,0)circle(.04)node[below]{$\otimes\,B_O$};\draw[guide](0,0)--(45:1.5)node[midway,below right]{$R$};\node[align=left]at(5.7,1){两径向线段：叉乘为零\\圆弧：各$\dd B$同向叠加\\$\Delta\varphi=\pi/2$};
+}{只给圆弧着色以标明非零贡献；电流沿图示顺时针方向}}
+\newcommand{\FullSeventeenSplitS}{\FullSeventeenFigure{
+\draw[thick](0,0)circle(1.5);\coordinate(P)at(130:1.5);\coordinate(Q)at(0:1.5);\draw[guide](P)--(0,0)--(Q);\node[above]at(P){$P$};\node[below]at(Q){$Q$};\draw[vector](90:1.5)arc(90:35:1.5)node[above right]{$I_1$};\draw[vector](200:1.5)arc(200:260:1.5)node[below left]{$I_2$};\node at(0,.2){$B_1+B_2=0$};\node[align=left]at(5.7,.3){$I_1\theta=I_2(2\pi-\theta)$\\短角弧与余弧的场方向相反\\径向引线的圆心贡献均为零};
+}{电流乘以各自圆心角后相等；即使两支电流不同，圆心场也恰好抵消}}
+\newcommand{\FullSeventeenRotatingQ}{\FullSeventeenFigure{
+\draw[fill=PaleBlue](0,0)circle(1.6);\draw[guide](0,0)ellipse(1.6 and .4);\draw[axis](0,-2)--(0,2.5)node[above]{$\vect\omega=\omega\uvec z$};\draw[guide](0,0)--(45:1.6)node[above right]{$a$};\draw(0,.5)arc(90:45:.5);\node at(67:.8){$\theta$};\node[align=left]at(4.8,.2){均匀面电荷$\sigma_q=Q/(4\pi a^2)$\\电荷随球壳整体转动\\纬圈半径$a\sin\theta$};
+}{球壳的几何角由正极轴量起，纬圈的速度随纬度变化}}
+\newcommand{\FullSeventeenRotatingS}{\FullSeventeenFigure{
+\draw[thick](0,0)circle(1.6);\draw[fill=PaleBlue](0,.7)ellipse(1.44 and .23);\draw[component](1.44,.7)arc(0:110:1.44 and .23)node[above]{$\dd I$};\draw[axis](0,-1.9)--(0,2.4)node[above]{$z$};\draw[vector](0,.7)--(0,1.7)node[right]{$\dd\vect m$};\draw[<->](0,.35)--(1.44,.35)node[midway,below]{$a\sin\theta$};\node[align=left]at(5.3,.6){纬带宽$a\dd\theta$\\$\dd I=\sigma_q\omega a^2\sin\theta\dd\theta$\\$\dd m=\pi a^2\sin^2\theta\,\dd I$\\全部纬圈磁矩沿$z$叠加};
+}{纬带电流与面积分别贡献一个和两个正弦因子，磁矩积分因而含$\sin^3\theta$}}
+\newcommand{\FullSeventeenNonuniformS}{\FullSeventeenFigure{
+\begin{axis}[width=8.8cm,height=4.5cm,axis lines=left,xmin=0,xmax=1.5,ymin=-2.3,ymax=1.3,xlabel={$r/a$},ylabel={归一化量},legend style={draw=none,at={(.5,1.16)},anchor=south,legend columns=2}]
+\addplot[DeepBlue,thick,domain=0:1,samples=101]{x^2};\addlegendentry{$B_z/(\mu_0Ca^2)$}\addplot[DeepBlue,thick,domain=1:1.5,samples=2,forget plot]{0};
+\addplot[Ink,dashed,domain=0:1,samples=2]{-2*x};\addlegendentry{$j_{b\varphi}/(Ca)$}\draw[guide](axis cs:1,-2.1)--(axis cs:1,1.1);\end{axis}\node[align=left]at(9.2,1.7){$C>0$的示例\\表面$K_{b\varphi}=Ca^2>0$\\体电流沿$-\uvec\varphi$\\$H=0$仍容许$B\ne0$};
+}{体束缚电流与侧面电流方向相反；蓝线在边界由$1$跳到$0$}}
+\newcommand{\FullSeventeenCavityQ}{\FullSeventeenFigure{
+\fill[PaleBlue](-2.5,-1.8)rectangle(2.5,1.8);\filldraw[fill=white](0,0)circle(1.2);\draw[guide](0,0)--(140:1.2)node[left]{$a$};\node at(0,-.4){真空$\mu_0$};\node at(1.8,-1.3){$\mu$};\draw[vector](-2,-.6)--(-2,.9)node[above]{$H_0$};\draw[vector](2,-.6)--(2,.9)node[above]{$H_0$};\node[align=left]at(5.5,.2){无限线性磁介质\\腔面无自由电流\\远处给定$\vect H_0=H_0\uvec z$};
+}{球腔题图明确远处给定的是介质中的场强$H_0$}}
+\newcommand{\FullSeventeenLoopsQ}{\FullSeventeenFigure{
+\draw[thick](0,0)ellipse(.55 and 1);\draw[thick](5,0)ellipse(.55 and 1);\draw[axis](-1,0)--(7,0)node[right]{$z$};\draw[vector](0,0)--(1.4,0)node[above]{$m_1$};\draw[vector](5,0)--(6.4,0)node[above]{$m_2$};\draw[<->](0,-1.5)--(5,-1.5)node[midway,below]{$z\gg R_1,R_2$};\node at(2.5,1.6){两线圈电流分别由电源维持};
+}{同向磁矩的几何示例；反向情形将$m_2$取负}}
+\newcommand{\FullSeventeenLoopsS}{\FullSeventeenFigure{
+\foreach\x/\i in{0/1,5/2}{\draw[thick,DeepBlue](\x,0)ellipse(.45 and .9);\draw[vector](\x,0)--(\x+1.2,0)node[above]{$m_\i$};}\draw[vector](.1,-1.3)--(1.5,-1.3)node[midway,below]{$F_{1z}>0$};\draw[vector](4.9,-1.3)--(3.5,-1.3)node[midway,below]{$F_{2z}<0$};\node[align=center]at(2.5,1.7){$m_1m_2>0$时吸引\\$U=-\mu_0m_1m_2/(2\pi z^3)$};
+}{对每个完整回路求合力，同向磁矩时两力相向且大小相等}}
+\newcommand{\FullSeventeenGapS}{\FullSeventeenFigure{
+\draw[thick](-1,0)--(0,0)(2,0)--(3,0)(5,0)--(6,0);\draw[fill=PaleBlue](0,-.35)rectangle(2,.35);\draw[fill=white](3,-.35)rectangle(5,.35);\draw[vector](-.8,.7)--(1,.7)node[midway,above]{$\Phi$};\node at(1,-1){$(l-g)/(\mu S)$};\node at(4,-1){$g/(\mu_0S)$};\node at(2.5,1.6){驱动量$NI=\Phi\mathcal R_m$};\node[align=center]at(2.5,-2){同一磁通通过两段，磁势降串联相加\\$W_i=\tfrac12\mathcal R_i\Phi^2$};
+}{磁阻示意图的方块表示磁路段；气隙很窄仍可能承担主要磁势降和能量}}

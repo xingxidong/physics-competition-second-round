@@ -1,0 +1,99 @@
+\section{典型对称体系与表面场}
+\subsection{薄球壳与均匀体球}
+均匀薄球壳具有绕球心任意转动的对称性，故场只能沿半径，且球面上场模相同。内部高斯面不含电荷，外部高斯面含全部电荷，因此
+\[
+ \vect E=\begin{cases}0,&r<R,\\k_{\rm e}Q\uvec r/r^2,&r>R,\end{cases}
+ \qquad
+ \varphi=\begin{cases}k_{\rm e}Q/R,&r<R,\\k_{\rm e}Q/r,&r>R.\end{cases}
+\]
+内部势是常数，通常并不等于零；无场意味着电势没有位置变化。表面势连续，场的法向分量有跃变，$E_{n,+}-E_{n,-}=\sigma/\varepsilon_0$，$\sigma=Q/(4\pi R^2)$。把球壳的电量放在球心只对球外有效，球内不能这样替代。
+
+均匀体球的 $\rho=3Q/(4\pi R^3)$，内高斯面含电量 $Q(r/R)^3$。由场积分势，先从无穷远到 $R$，再从 $R$ 到 $r$，
+\[
+ \vect E=\begin{cases}k_{\rm e}Q\vect r/R^3,&r<R,\\k_{\rm e}Q\uvec r/r^2,&r>R,\end{cases}
+ \qquad
+ \varphi=\begin{cases}\dfrac{k_{\rm e}Q}{2R}(3-r^2/R^2),&r<R,\\k_{\rm e}Q/r,&r>R.\end{cases}
+\]
+球内势的二次项系数与球心常数均已确定，不可只积分内场后把积分常数设零。球面上势与径向场均连续，但二阶导数可以因体密度的跳变而不连续。
+\rTwoFourteenFigure{spherecurves}{球壳与体球的势曲线在边界连续；球壳一阶导数跳变，体球一阶导数连续}
+
+\subsection{表面自身场、单侧场与主值}
+一个平滑有限面电荷在面上的势通常是有限的。围绕场点取半径 $a$ 的小圆盘，近似密度为 $\sigma$，其势贡献量级为
+\[
+ \int_0^a k_{\rm e}\frac{\sigma\,2\pi s\dd s}s
+ =\frac{\sigma a}{2\varepsilon_0},
+\]
+随 $a\to0$ 消失。场核却含更强的局部奇异，孤立扇形贡献含 $\int\dd s/s$；完整邻域的矢量方向可相消，仍需明确取极限的方式。边缘、尖角、不完整的扇形不能直接套用光滑完整面元的对称抵消。
+
+对光滑面两侧取极限，有
+\[
+ \vect E_{\pm}=\vect E_{\rm pv}
+              \pm\frac{\sigma}{2\varepsilon_0}\uvec n,
+ \qquad \vect E_{\rm pv}=\frac{\vect E_++\vect E_-}{2}.
+\]
+这里主值场 $\vect E_{\rm pv}$ 是以对称小圆盘截去自身邻域后得到的值。作用于表面某个电荷元的其余电荷场，要排除该元自身，采用此主值或两侧平均；它不是把任意微观电荷正好放在理想面上时都能测到的唯一普通场值。
+
+均匀球壳内场零，外场 $Q/(4\pi\varepsilon_0R^2)$，所以其表面电荷所受有效径向场为两者平均，$Q/(8\pi\varepsilon_0R^2)$。乘以 $\sigma$ 得电压力 $p_E=\sigma^2/(2\varepsilon_0)$，指向外侧。采用外侧全部场直接乘面电荷会多算二倍自身邻域的贡献。
+
+\subsection{无限平面、直线和圆柱}
+均匀无限平面置于 $z=0$，由镜面对称性与柱盒高斯面得
+\[
+ \vect E=\frac{\sigma}{2\varepsilon_0}\operatorname{sgn}(z)\uvec z,
+ \qquad \varphi(z)-\varphi(0)=-\frac\sigma{2\varepsilon_0}|z|.
+\]
+若 $\sigma>0$，场从平面向两侧离开。势随 $|z|$ 线性变化，没有无穷远统一零点，不能拿有限局域源的势积分直接赋值。平面上的理想场有跳变，需要区分两侧极限和主值。
+\rTwoFourteenFigure{planeline}{无限平面的场垂直于面；无限直线的场在横截面径向分布，图中不包含端部效应}
+
+均匀无限线沿 $z$ 轴，线密度 $\lambda$，横向距离为 $s$，
+\[
+ \vect E=\frac\lambda{2\pi\varepsilon_0s}\uvec s,
+ \qquad \varphi(s)-\varphi(s_0)
+ =-\frac\lambda{2\pi\varepsilon_0}\ln\frac s{s_0}.
+\]
+对数内必须是无量纲比值，负号由 $E_s=-\partial_s\varphi$ 决定。沿线方向的平移和绕线旋转是分布的对称性，因此不存在轴向与方位角向场。若只是一段很长但有限的线，该结论可在离端点很远的局部近似使用，电势的参考问题仍须按完整分布处理。
+
+无限圆柱薄壳半径 $R$、每单位长度电量 $\lambda$，内场为零，外场与同电量无限线相同。若是均匀体圆柱，$\lambda=\rho\pi R^2$，
+\[
+ E_s=\begin{cases}\rho s/(2\varepsilon_0),&s<R,\\
+                    \rho R^2/(2\varepsilon_0s),&s>R.
+       \end{cases}
+\]
+以 $\varphi(R)=0$ 为参考，圆柱薄壳内部势为零；体圆柱内势为 $\rho(R^2-s^2)/(4\varepsilon_0)$，外势为 $-\rho R^2\ln(s/R)/(2\varepsilon_0)$。此处仅因参考点特意选在表面才使内部常势为零，与导体接地没有关系。
+
+\subsection{圆环轴线与中心附近的二阶势}
+均匀圆环半径 $R$、总电量 $Q=2\pi R\lambda$，轴线场点 $z$ 到每个电荷元等距，
+\[
+ \varphi(0,z)=\frac{k_{\rm e}Q}{\sqrt{R^2+z^2}},\qquad
+ E_z(0,z)=\frac{k_{\rm e}Qz}{(R^2+z^2)^{3/2}}.
+\]
+中心 $E=0$ 而势不为零；$E_z$ 的正负随 $z$ 改变。离轴场一般不再有如此简洁的初等式，中心附近却可展开到二阶。设柱坐标横距 $s$，源角为 $\psi$，
+\[
+ \varphi(s,z)=k_{\rm e}\lambda\int_0^{2\pi}
+ \left[1+\frac{s^2+z^2-2Rs\cos\psi}{R^2}\right]^{-1/2}\dd\psi.
+\]
+保留二阶，并利用 $\int\cos\psi\dd\psi=0$、$\int\cos^2\psi\dd\psi=\pi$，
+\[
+ \varphi(s,z)=\frac{k_{\rm e}Q}{R}
+ \left(1-\frac{z^2}{2R^2}+\frac{s^2}{4R^2}\right)
+ +O\!\left(\frac{k_{\rm e}Q(s^2+z^2)^2}{R^5}\right).
+\]
+于是 $E_s=-k_{\rm e}Qs/(2R^3)$、$E_z=k_{\rm e}Qz/R^3$。正电荷受横向恢复力而轴向不稳定，负电荷恰好相反。三个直角方向曲率相加为零，这也是静电自由稳定性限制的一个具体例子。
+\rTwoFourteenFigure{ring}{轴线上各电荷元横向分量抵消；中心附近必须同时保留轴向与横向二阶项}
+
+\subsection{均匀极化球}
+半径 $R$ 的球内 $\vect P=P\uvec z$ 为常量，体束缚电荷为零，表面密度 $\sigma_b=P\cos\theta$。可用两个密度为 $\pm\rho$、中心相距 $l$ 的球叠加，令 $l\to0$、$\rho l=P$。球内两个线性场相减，留下均匀场；球外两个等效点电荷场的差给出偶极场。
+\rTwoFourteenFigure{polarballs}{均匀极化球可由错位的正负密度球取极限；图中极轴取水平方向，表面密度仍随相对极轴的极角余弦变化}
+\[
+ \vect E_{\rm in}=-\frac{\vect P}{3\varepsilon_0},\quad
+ \varphi_{\rm in}=\frac{\vect P\cdot\vect r}{3\varepsilon_0},\quad
+ \vect p=\frac43\pi R^3\vect P,
+\]
+\[
+ \varphi_{\rm out}=k_{\rm e}\frac{\vect p\cdot\uvec r}{r^2},\qquad
+ \vect E_{\rm out}=\frac{k_{\rm e}}{r^3}
+       [3(\vect p\cdot\uvec r)\uvec r-\vect p].
+\]
+内势与外势在 $r=R$ 相同，切向场连续，法向场相差 $P\cos\theta/\varepsilon_0$。内部场反向于极化，称为退极化场。这个反号来自正负球中心错位：偶极矩由负中心指向正中心，而内部两场相减后的方向相反。
+\rTwoFourteenFigure{polarfield}{图中极轴取水平方向；极化球内场均匀且反向于极化，外场是偶极场，场线与表面束缚电荷连接}
+
+表面电荷在上下半球符号相反，不具有完整球对称性，所以不能用一个同心高斯球直接求出它的各点场。此处用错位球叠加取得结果，再检查势连续和场跃变，构成相互独立的核对。实际介质的极化强度可能由外场响应决定；给定 $P$ 的源问题与求自洽极化响应的问题要分开处理。

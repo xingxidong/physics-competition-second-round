@@ -1,0 +1,128 @@
+\section{分层训练}
+\begin{definitionbox}{训练次序与作答要求}
+先做A层1—7，检查事件选择、速度、质量壳与实验室计时。B层8—10、13—17、22、24分别深化光、加速杆、非共线换系、散射与受力。C层11、12、18—21、23需要连续积分、曲面源或多阶段守恒，可分次完成。
+
+每题先在图上注明参考系、事件或动量方向，再列方程。天体辐射中的“看到”须转换为明确的接收事件；开放区域的电荷须说明同时性切片。除题目另给数据，数值取 $c=3.00\times10^8\,$m/s、$e=1.602\times10^{-19}\,$C、$m_ec^2=.5110\,$MeV、$\varepsilon_0=8.854\times10^{-12}\,$F/m。运动学阈值均不讨论反应概率与势垒。
+\end{definitionbox}
+
+\begin{practicebox}{A｜存在同地系还是同时系}\label{r2ch27:pr:01}
+两组事件分别满足：甲 $\Delta x=300\,$m、$\Delta t=2.00\,\mu$s；乙 $\Delta x=900\,$m、$\Delta t=1.00\,\mu$s。各求间隔类型、可使其同地或同时的惯性系速度，以及在该系中剩余的时间差或空间距离。
+\SRfig{p01q}{\begin{tikzpicture}[font=\footnotesize,scale=.8]\draw[axis](-.3,0)--(5,0)node[right]{$\Delta x$};\draw[axis](0,-.3)--(0,4.5)node[above]{$c\Delta t$};\draw[guide](0,0)--(4,4);\fill(1,2)circle(2pt)(3,1)circle(2pt);\node[right]at(1,2){甲};\node[right]at(3,1){乙};\node[below left]at(0,0){O};\end{tikzpicture}}{练27.1：横纵坐标采用相同比例，先看事件相对光线的位置。}
+\end{practicebox}
+
+\begin{practicebox}{A｜寿命分布与探测比例}\label{r2ch27:pr:02}
+不稳定粒子固有平均寿命 $\tau_0=2.00\,\mu$s，在实验室以 $.800c$ 匀速运动。其固有寿命分布满足 $N(\tau)=N_0\e^{-\tau/\tau_0}$。忽略减速，求到达 $600\,$m 外探测器时的存活比例，并在粒子系重新计算。
+\SRfig{p02q}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](-.5,0)--(6.5,0)node[right]{$x$};\fill(0,0)circle(2pt);\draw[thick](5,-.6)--(5,.6);\draw[vector](.4,.6)--(2,.6)node[midway,above]{$.800c$};\draw[<->](0,-.7)--(5,-.7)node[midway,below]{$600\,$m};\node[above]at(5,.6){探测器};\end{tikzpicture}}{练27.2：比较同一产生、到达事件，平均寿命不是每个粒子的确定寿命。}
+\end{practicebox}
+
+\begin{practicebox}{A｜光信号雷达测距}\label{r2ch27:pr:03}
+实验室原点观察者在 $t=0$ 向 $+x$ 发光，镜子在该时刻位于 $x=L$，以速度 $v$ 沿 $+x$ 匀速运动并立即反射。求反射事件、返回事件，以及观察者按雷达定义赋给反射事件的时间和距离。
+\SRfig{p03q}{\begin{tikzpicture}[font=\footnotesize,scale=.8]\draw[axis](-.3,0)--(5.4,0)node[right]{$x$};\draw[axis](0,-.2)--(0,4.8)node[above]{$ct$};\draw[TextGray,thick](2,0)--(4,4)node[above]{镜};\draw[vector](0,0)--(3.6,3.6);\node[below]at(2,0){$L$};\node[below left]at(0,0){A};\end{tikzpicture}}{练27.3：反射点由光线与镜的世界线相交确定；图中斜率仅作示意。}
+\end{practicebox}
+
+\begin{practicebox}{A｜流水中的光速与一阶拖曳}\label{r2ch27:pr:04}
+透明无色散介质在实验室以 $v\ll c$ 沿 $+x$ 匀速流动，静止介质中的相速度为 $c/n$，$n>1$。求沿、逆流传播的光的带符号实验室速度，并展开到 $v/c$ 一阶。说明所得拖曳系数的适用条件。
+\SRfig{p04q}{\begin{tikzpicture}[font=\footnotesize]\draw[thick](0,-.5)rectangle(6,.8);\draw[vector](2,1.3)--(4,1.3)node[midway,above]{$v$};\draw[component](.5,.5)--(2,.5)node[midway,above]{$+c/n$};\draw[component](5.5,-.2)--(4,-.2)node[midway,below]{$-c/n$};\node at(3,.1){$n$};\end{tikzpicture}}{练27.4：$\pm c/n$ 是介质系中的速度，实验室速度须用速度变换。}
+\end{practicebox}
+
+\begin{practicebox}{A｜两光子的系统质量}\label{r2ch27:pr:05}
+两个光子能量分别为 $2\varepsilon,\varepsilon$，传播方向夹角为 $60^\circ$。求系统不变质量与动量中心系速度的大小、方向；再讨论两光子同向时的变化。
+\SRfig{p05q}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](-.2,0)--(4.6,0)node[right]{$x$};\draw[vector](0,0)--(3.5,0)node[below]{$2\varepsilon/c$};\draw[vector](0,0)--(1,1.732)node[above]{$\varepsilon/c$};\draw[TextGray](.6,0)arc(0:60:.6);\node at(.8,.4){$60^\circ$};\end{tikzpicture}}{练27.5：箭头长度按 $2:1$ 表示光子动量，必须先作矢量和。}
+\end{practicebox}
+
+\begin{practicebox}{A｜由两条光谱线反求母粒子运动}\label{r2ch27:pr:06}
+运动母粒子衰变为两个光子，实验室测得两光子恰沿 $\pm x$ 传播，能量之比为 $9:1$，较高者沿 $+x$。求母粒子速度、洛伦兹因子，以及母粒子不变质量与两光子能量和的关系。
+\SRfig{p06q}{\begin{tikzpicture}[font=\footnotesize]\fill(0,0)circle(2pt);\draw[vector](0,0)--(4,0)node[right]{$9\varepsilon$};\draw[vector](0,0)--(-2,0)node[left]{$\varepsilon$};\node[below]at(0,0){衰变点};\end{tikzpicture}}{练27.6：箭头给传播方向，能量以标注为准。}
+\end{practicebox}
+
+\begin{practicebox}{A｜磁偏转半径与回旋周期}\label{r2ch27:pr:07}
+电荷量绝对值为 $q$、质量 $m$ 的粒子以动能 $K$ 垂直进入匀强磁场 $B$。忽略辐射，求轨道半径、回旋角频率与周期；求 $K=mc^2$ 时相对于非相对论公式的差别。
+\SRfig{p07q}{\begin{tikzpicture}[font=\footnotesize,scale=.8]\draw[DeepBlue,thick](0,0)circle(1.6);\fill(1.6,0)circle(2pt);\draw[vector](1.6,0)--(1.6,1.2)node[above]{$u$};\draw[<->](0,0)--(1.6,0)node[midway,below]{$R$};\node at(-2.5,1){$B\perp$轨道面};\end{tikzpicture}}{练27.7：磁场不做功，速率与 $\gamma$ 恒定；弯曲由动量决定。}
+\end{practicebox}
+
+\begin{practicebox}{B｜斜杆、有限光脉冲与运动望远镜}\label{r2ch27:pr:08}
+$S'$ 相对 $S$ 以 $v$ 沿 $+x$ 运动，轴平行。(a) 一根在 $S$ 静止的发光杆长 $l$、与 $+x$ 夹角 $\theta$，求在 $S'$ 同时测得的方向与长度。(b) 将杆改为在 $S$ 中沿该方向传播、纵向厚度为 $l$ 的平面光脉冲，求 $S'$ 同时切片中沿其传播方向的厚度与方向；脉冲边界为两个等相位平面。(c) 恒星系中望远镜向右运动，光传播方向为 $\vect n$。不换系，用光从镜筒口到筒底的相对运动求静态快照中镜筒应对准的方向。(d) 换到望远镜系，用(a)(b)核对镜筒轴与光的方向。
+\SRfig{p08q}{\SRrod{40}{静止杆：端点随物质运动}{光脉冲：边界随光传播}}{练27.8：两对象均在 $S$ 中绘出；光脉冲厚度沿传播方向量取，边界不是物质杆端。}
+\SRfig{p08sky}{\SRtelescope}{练27.8的望远镜结构：$\alpha$ 为镜筒快照的天空指向角，$\theta_{\rm sky}$ 为恒星来向角；光经过筒口后到达向右移动的筒底，不能把两角直接设为相等。}
+\end{practicebox}
+
+\begin{practicebox}{B｜运动光源的角功率与恒星角密度}\label{r2ch27:pr:09}
+(a) 点光源在自身静止系各向同性辐射，固有总功率 $P_0$，实验室中以 $v\uvec x$ 匀速运动。求单位实验室\emph{发射时间}、单位实验室传播立体角的功率；再求远处固定探测器按\emph{接收时间}定义的对应角功率。(b) 在恒星静止系，极远恒星的天空方向数密度为 $n_\Omega=N/(4\pi)$。观察者以 $v\uvec x$ 运动，求其天空方向数密度 $n'_\Omega(\theta')$；另按 $t'=0$ 的恒星瞬时几何位置方向统计，求该方向密度，与光学天空图比较。忽略视差、遮挡、有限距离及流量阈值选择，不把亮度增强当作恒星数增加。
+\SRfig{p09q}{\begin{tikzpicture}[font=\footnotesize]\fill(0,0)circle(3pt);\draw[vector](.2,0)--(2,0)node[below]{$v$};\draw[vector](0,0)--(3,1.5)node[above]{$\dd\Omega,\theta$};\draw[thick](5,.2)--(5,2.5);\node[right]at(5,1.4){远探测器};\node[left]at(0,0){$P_0$};\end{tikzpicture}}{练27.9：对同一束光，发射时间间隔与到达时间间隔不同。}
+\end{practicebox}
+
+\begin{practicebox}{B｜缓慢加速的杆与端点钟频差}\label{r2ch27:pr:10}
+固有长度 $L$ 的杆沿自身 $+x$ 方向运动，尾端瞬时速度为 $u>0$、实验室加速度为 $a$，定义 $\gamma_u=(1-u^2/c^2)^{-1/2}$。杆按玻恩刚性加速，当前共动系中尾端固有加速度 $a_0$ 近似恒定，且 $a_0L/c^2\ll1$。(a) 求实验室同时测得长度 $L_{\rm lab}$ 的主阶变化率，写成 $-u^{-1}\dd L_{\rm lab}/\dd t=\lambda\gamma_u^\mu(aL/c^2)^\nu$，确定 $\lambda,\mu,\nu$。(b) 在 $L\to0$ 时求 $a_0/a$ 与沿杆方向 $F_0/F$。(c) 尾端以自身固有频率 $\nu_1$ 向前发信号，求头端接收频率，写出恒定尾端固有加速度的精确比值，并解释近似条件。
+\SRfig{p10q}{\begin{tikzpicture}[font=\footnotesize]\draw[very thick](0,0)--(5,0);\node[below]at(0,0){尾端 $\xi=0$};\node[below]at(5,0){头端 $\xi=L$};\draw[vector](.3,.6)--(2,.6)node[midway,above]{$a_0$};\draw[component](.3,-.8)--(4.7,-.8)node[midway,below]{$\nu_1\ \longrightarrow\ \nu_2$};\end{tikzpicture}}{练27.10：箭头朝杆头方向；保持固有长度要求各位置固有加速度不同。}
+\end{practicebox}
+
+\begin{practicebox}{C｜加速、半圆偏转与换系后的区域电荷}\label{r2ch27:pr:11}
+电子从静止连续注入宽 $L$ 的极板区，下路沿 $+x$ 由 $\vect E=-E_0\uvec x$ 加速，到X后在 $\vect B=B\uvec z$ 中转过半圆，沿上路从Z返回并减速到静止离开。上下路孔距为 $D$，半圆最右端为Y，束流电荷绝对注入率为 $I$，忽略自场与辐射。(a) 求 $B$，及下路、上路、半圆区域同时存留的电子总电荷。(b) 换到以X处电子速度沿 $+x$ 运动的 $S'$，求X、Y、Z处电子速度及三个\emph{装置所围世界管}在 $t'=\mathrm{const}$ 切片中的电荷；再不用预设场变换公式，借粒子受力求两场区中的 $\vect E',\vect B'$。
+\SRfig{p11q}{\SRaccelerator{电子电荷 $-e$\\下路从左向右加速\\$x$ 向右，$y$ 向上}}{练27.11：电场向左才能使电子向右加速；磁场出纸面使X处电子向上弯转。}
+\end{practicebox}
+
+\begin{practicebox}{C｜经典原子寿命与同步辐射的到达时间}\label{r2ch27:pr:12}
+(a) 经典氢原子中电子在核库仑力下近似缓慢收缩的圆轨道上运动，初始半径 $a_H=5.292\times10^{-11}\,$m。用非相对论拉莫尔功率 $P=e^2a^2/(6\pi\varepsilon_0c^3)$ 估计坠落时间，并说明模型的限度。(b) 储存环总长 $L_r=432\,$m，电子总能量 $3.50\,$GeV，束流 $I=.300\,$A，有 $N=20$ 个相同弯道，偏转磁场 $B=1.27\,$T。直线段不辐射，各弯道圆弧半径相同、总转角 $2\pi$。给定横向加速的相对论功率 $P=e^2\gamma^4a_\perp^2/(6\pi\varepsilon_0c^3)$，求平均每个弯道光口可得到的总辐射功率。(c) 远处观察者沿某点切线接收单电子辐射，只把速度方向与视线夹角小于 $1/\gamma$ 的区间计为脉冲。求该区间的接收持续时间和高能主阶。
+\SRfig{p12q}{\SRring{$E=3.50\,$GeV，$I=.300\,$A\\$B=1.27\,$T，$N=20$\\直线段不计辐射}}{练27.12：储存环总长不是磁弯道总长；脉冲时间还包含光程变化。}
+\end{practicebox}
+
+\begin{practicebox}{B｜两次垂直推促后的实物轴方向}\label{r2ch27:pr:13}
+$S'$ 相对 $S$ 沿 $+x$ 以 $v_1$ 运动，$S''$ 相对 $S'$ 沿 $+y'$ 以 $v_2$ 运动。两次均采用轴平行的标准推促。把 $x''$ 轴理解为在 $S''$ 静止、沿 $x''$ 放置的一列标记，在 $S$ 的\emph{同一时刻}测量其空间方向。求该方向与 $+x$ 的带符号夹角。(a) 用长度收缩和同时性说明；(b) 用两次坐标变换核对。区分这一实物方向与四维图中 $ct''=y''=0$ 的抽象坐标轴。
+\SRfig{p13q}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](0,0)--(4,0)node[right]{$x'$};\draw[axis](0,0)--(0,2.4)node[above]{$y'$};\draw[vector](.2,-.6)--(2,-.6)node[midway,below]{$v_1\uvec x$};\draw[vector](4.5,.1)--(4.5,2)node[midway,right]{$v_2\uvec y'$};\node at(2,1.5){$S''$ 的杆沿 $x'$};\end{tikzpicture}}{练27.13：两个推促的方向在不同中间系中定义，不能直接作三维速度加法。}
+\end{practicebox}
+
+\begin{practicebox}{B｜核反冲与共振吸收}\label{r2ch27:pr:14}
+两个核的基态质量均为 $M$，跃迁能分别为 $\Delta=hc\sigma,\Delta'=hc\sigma'$，其中 $\sigma,\sigma'$ 为能级差对应的波数。N的激发态初始静止，向右发光后回到基态；N'初始基态，以速率 $v$ 向左接近并吸收光子到激发态。(a) 求发射光子实际能量和在N'静止系中恰好共振所需的光子能量；(b) 求共振所需 $v$，并在 $\Delta,\Delta'\ll Mc^2$、$|\sigma'-\sigma|\ll\sigma$ 时展开。(c) 若晶格整体承担反冲，说明如何修改有效质量，以及这与无反冲共振的联系。
+\SRfig{p14q}{\SRmossbauer{$\Delta=hc\sigma$，$\Delta'=hc\sigma'$\\先算核反冲，再算两核间频移}}{练27.14：核自由反冲模型与晶格无反冲模型须区分，不把二者混为同一近似。}
+\end{practicebox}
+
+\begin{practicebox}{B｜光子散射中的虚内线与出射波矢范围}\label{r2ch27:pr:15}
+两光子可通过电子环过程散射为两个光子，四条内部电子线构成方框。(a) 为什么不能把图解释为一个自由光子先真实产生一对电子、随后再逐步发生其他过程，并要求所有内线都为实的未来向自由粒子？(b) 两入射光子频率均为 $\nu_0$，夹角 $120^\circ$，在其角平分线方向取 $+x$。求出射一个光子的频率与实验室传播角 $\theta$ 的关系、极值及全部出射波矢的三维轨迹；给出入射平面内的截线。
+\SRfig{p15q}{\SRphotonbox}{练27.15：左为四内线拓扑，右为 $120^\circ$ 入射的散射几何；内线不是可直接观测的粒子轨迹，右图出射方向只是允许构型的示例。}
+\end{practicebox}
+
+\begin{practicebox}{B｜等速追逐中的力与接收频移}\label{r2ch27:pr:16}
+R沿 $+x$ 以恒定速率 $v<c$ 运动，D也保持速率 $v$，每时每刻速度方向指向R的\emph{当时位置}。初始两者连线垂直于 $x$，距离为 $L$。以后连线与 $+x$ 夹角为 $\theta$，$0<\theta\le\pi/2$，距离为 $r$。D的不变质量为 $m$。(a) 求 $r(\theta)$，判断能否追上；(b) 求维持该轨迹的力的大小和方向；(c) D在此刻发出固有频率 $\nu_0$ 的极短信号，恰被R接收，求接收频率。必须先求指向R未来接收位置的光线方向。
+\SRfig{p16q}{\SRpursuit{虚线DR是瞬时连线\\实线DB是实际光路}}{练27.16：短脉冲的光路与D的瞬时速度方向一般不同。}
+\SRfig{p16path}{\SRpursuitpath}{练27.16的全程轨迹：D从正下方出发，运动方向始终对准R；两者等速时，D的曲线渐近于R的直线。}
+\end{practicebox}
+
+\begin{practicebox}{B｜中性载流导线的电磁力换系}\label{r2ch27:pr:17}
+实验室中无限长直导线沿 $x$，总线电荷密度为零，传统电流为 $I\uvec x$；可视为正电荷静止、电子向左运动。位于 $y=a$ 的点电荷 $q$ 以 $v\uvec x$ 运动。(a) 求其受力。(b) 换到以任意亚光速 $w\uvec x$ 运动的惯性系，分别变换两类电荷，求净线电荷、电流、点电荷速度及受力；特别讨论 $w=v$。(c) 将导线推广为同时具有净线电荷 $\lambda$ 和电流 $I$，由圆柱对称的高斯、安培定律推出这一几何下 $E_y,B_z$ 的变换，再写出横向矢量形式。
+\SRfig{p17q}{\SRwire{实验室 $\lambda=0$\\在 $y=a$ 处 $B_z>0$}}{练27.17：传统电流向右，正电荷若向右运动，其磁力向导线。}
+\end{practicebox}
+
+\begin{practicebox}{C｜连续十九次释放核子的最大反冲}\label{r2ch27:pr:18}
+一种假想核物质由质量 $m$ 的核子组成，结合时平均\emph{每个核子}吸收能量 $Q>0$。明确采用质量模型 $M_n=n(m+Q/c^2)$（$n\ge2$），单核子 $M_1=m$。一个20核子核初始静止，连续发生 $M_n\to M_{n-1}+m$，最后留下一个核子，共十九次。每步无其他辐射。求最后核子最大速率与光速之比，允许用十九项有限和或乘积表示；说明每步反冲如何取向，并核对最后一次与前面各次的放能差别。
+\SRfig{p18q}{\begin{tikzpicture}[font=\footnotesize]\foreach\x/\lab in {0/{M_{20}},4/{M_{19}},8/{M_{18}}}\node[draw,circle,minimum size=1cm]at(\x,0){$\lab$};\draw[component](.6,0)--(3.3,0);\draw[component](4.6,0)--(7.3,0);\draw[vector](4,-.6)--(2.5,-1.5)node[left]{$m$};\draw[vector](8,-.6)--(6.5,-1.5)node[left]{$m$};\node at(8.8,0){$\cdots$};\end{tikzpicture}}{练27.18：释放的核子要一起满足各步能量动量守恒，不能把总放能全给最后一个核子。}
+\end{practicebox}
+
+\begin{practicebox}{C｜椭圆电流面换系为圆柱}\label{r2ch27:pr:19}
+$S_0$ 中无限长椭圆柱轴沿 $z$，截面半轴为 $a>b$。柱面重合分布 $+\sigma_0$、$-\sigma_0$ 两组电荷，正电荷沿截面逆时针以恒定弧速 $u<c$ 运动，负电荷静止。换到相对 $S_0$ 沿 $-x_0$ 以速率 $v$ 运动的 $S$，在 $S$ 同时测得截面为半径 $b$ 的圆。(a) 求 $S_0$ 内场和 $v$。(b) 以圆柱当前圆心为原点、半径与 $+x$ 夹角为 $\theta$，求 $S$ 中总面电荷密度和实验室总面电流的 $x,y$ 分量，另求相对于移动柱面的传导电流。(c) 不使用预设电磁场变换式，利用电磁边界条件求圆柱内场。已知两系外部场均为零，内部均匀；说明移动边界上位移电流的作用。
+\SRfig{p19q}{\SRelipse{$S$ 中圆柱向右运动\\$\gamma_v=a/b$}}{练27.19：左侧全部正电流逆时针，柱轴垂直纸面；右侧 $\theta$ 从当前圆心量起。}
+\end{practicebox}
+
+\begin{practicebox}{C｜中微子阈值与三体衰变电子端点}\label{r2ch27:pr:20}
+射电阵列可借助出地球的 $\tau$ 轻子衰变所引起的大气簇射寻找高能 $\nu_\tau$。只考察理想粒子反应 $\nu_\tau+n\to\tau^-+p$，靶中子孤立静止，忽略中微子质量，取 $m_\tau c^2=1777\,$MeV、$m_pc^2=938.2\,$MeV、$m_nc^2=939.6\,$MeV。(a) 求中微子能量阈值，保留四位有效数字。(b) 入射能量恰为阈值，生成的 $\tau^-$ 衰变为 $e^-+\bar\nu_e+\nu_\tau$。电子静能为 $.5110\,$MeV；在与原入射方向成 $30^\circ$ 的实验室方向探测电子，求电子能量端点。先给出含电子质量的条件，再判断四位有效数字时能否忽略它。
+\SRfig{p20q}{\begin{tikzpicture}[font=\footnotesize]\draw[vector](-3,0)--(-.3,0)node[midway,above]{$\nu_\tau$};\fill(0,0)circle(2.5pt);\node[below]at(0,0){$n$ 静止};\draw[component](.3,0)--(3,0)node[midway,below]{$\tau^-\parallel p$};\fill(3,0)circle(1.8pt);\draw[vector](3,0)--(5.6,1.5)node[right]{$e^-,30^\circ$};\draw[guide](3,0)--(6,0);\end{tikzpicture}}{练27.20：阈值生成后，$\tau$ 与质子具有同一实验室速度；电子方向在实验室给定。}
+\end{practicebox}
+
+\begin{practicebox}{C｜闭合轨迹的钟同步接缝}\label{r2ch27:pr:21}
+有质量粒子沿实验室中固定、光滑简单闭合平面曲线作周期运动，弧长参数 $s\in[0,S]$，动量大小 $p(s)>0$ 连续，围成面积 $A$。(a) 求该粒子钟走完一圈的固有时间 $T_1$。(b) 大量全同粒子在同一路径上形成稳态流。在某个给定实验室时刻，沿开曲线 $0<s<S$ 逐邻居作瞬时局域爱因斯坦同步；每个粒子钟按自身固有时走时。求在O接缝两侧的读数差绝对值 $T_2$。这里只要求该时刻的局域校准，不额外假设变速钟流在以后永久保持同一校准。(c) 证明 $T_1T_2\ge4\pi A/c^2$，讨论等号。
+\SRfig{p21q}{\SRloop{$s=0$ 与 $s=S$：同一空间点\\局域同时面逐段连接\\钟读数可能有接缝}}{练27.21：闭合的空间路径不保证局域同时性可以无缝延拓。}
+\end{practicebox}
+
+\begin{practicebox}{B｜两光子产生粒子对的角阈值}\label{r2ch27:pr:22}
+能量 $E$ 的高能光子与能量 $\epsilon$ 的低能光子夹角为 $\psi$，在真空中产生 $e^-e^+$。求 $E$ 的阈值；取 $\epsilon=1.00\,$eV，分别计算正碰与 $\psi=60^\circ$ 时的阈值，并解释同向情况。
+\SRfig{p22q}{\begin{tikzpicture}[font=\footnotesize]\draw[vector](-3,0)--(0,0)node[midway,above]{$E$};\draw[vector](-1.5,-2.6)--(0,0)node[midway,left]{$\epsilon$};\draw[component](0,0)--(2.5,.8)node[right]{$e^-,e^+$};\node[below right]at(0,0){入射夹角 $\psi$};\end{tikzpicture}}{练27.22：夹角指两个入射传播方向的夹角；示意取 $60^\circ$。}
+\end{practicebox}
+
+\begin{practicebox}{C｜光子火箭的质量比}\label{r2ch27:pr:23}
+火箭初始在实验室静止，初始不变质量 $M_0$，不断沿自身瞬时静止系的后方发出准直光，除光外无物质喷出，也无外力。剩余质量降至 $M$ 时，求快度、速度及实验室中累计光能；再与只把静能损失当作火箭动能的错误算法比较。忽略有限尺寸与自引力。
+\SRfig{p23q}{\begin{tikzpicture}[font=\footnotesize]\draw[thick,fill=PaleBlue](0,-.5)--(2,-.5)--(2.8,0)--(2,.5)--(0,.5)--cycle;\foreach\y in {-.3,0,.3}\draw[vector](-.2,\y)--(-2.5,\y);\draw[vector](3.2,0)--(5,0)node[midway,above]{$u$};\node at(1,0){$M$};\node[below]at(-1.4,-.6){向后光束};\end{tikzpicture}}{练27.23：每小步都在当时的火箭静止系列四动量守恒，再积累快度。}
+\end{practicebox}
+
+\begin{practicebox}{B｜有限质量退行镜的反冲}\label{r2ch27:pr:24}
+将理想反射体视为内部状态不变、质量 $M$ 的自由粒子，初始以 $u>0$ 沿 $+x$ 运动。能量 $\varepsilon$ 的光子从后方沿 $+x$ 入射，恰沿 $-x$ 返回。求返回能量、反射体末态能量和动量，并讨论 $M\to\infty$、$u=0$ 两个极限。设初态反射体总能量、动量分别为 $E,p$。
+\SRfig{p24q}{\begin{tikzpicture}[font=\footnotesize]\draw[vector](-3,.4)--(0,.4)node[midway,above]{$\varepsilon$};\node[draw,minimum width=1cm,minimum height=1.6cm]at(1,0){$M$};\draw[vector](1.8,.8)--(3.8,.8)node[midway,above]{$u$};\draw[component](0,-.5)--(-3,-.5)node[midway,below]{$\varepsilon_r$};\end{tikzpicture}}{练27.24：反射前后反射体四动量不同，不能把同一镜系中的光能直接设为相等。}
+\end{practicebox}

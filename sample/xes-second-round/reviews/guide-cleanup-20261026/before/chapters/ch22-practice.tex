@@ -1,0 +1,159 @@
+\section{分层训练}\label{r2ch22:practice}
+\begin{tcolorbox}[colback=PaleGold,colframe=RuleGray,title={训练顺序与自检},fonttitle=\bfseries,coltitle=Ink]
+A层练22.1—22.7检查基本共轭与符号；B层练22.8—22.20处理折轴、多面与移动成像；C层练22.21—22.24讨论精确成像、三维光线和运动界面。每题先在图上确定传播方向与参考面，再计算。图中不按比例的结构与三维投影会明确标注；解答中的虚线均须区分几何延长线和实际传播线。
+\end{tcolorbox}
+\begin{practicebox}{A｜平面折射与视深}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:01}
+\label{r2ch22:pr:01}
+折射率$n=1.5$的透明液体中，一点在平界面左方$30\,\mathrm{cm}$，光向右出射到空气$n'=1$。取界面$x=0$，求近轴像坐标、横向放大率及相对原物的视深比。斜入射的有限孔径光束是否仍严格交于这个近轴像？
+\IMfig{r2ch22:fig:p01q}{\IMPlane{0}{$u=-30\,\mathrm{cm},\quad n=1.5,\ n'=1$}}{练\ref{r2ch22:pr:01}的平面界面和物方方向。}
+\end{practicebox}
+\begin{practicebox}{A｜球面公式的倒像}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:02}
+\label{r2ch22:pr:02}
+$n=1$到$n'=1.6$的凸球面$R=12\,\mathrm{cm}$，轴上物在顶点左方$40\,\mathrm{cm}$。求$v,m$及两侧焦距，并检验焦距之比。
+\IMfig{r2ch22:fig:p02q}{\IMSpherical{1}{1.6}{12}{-40}{1}{0}{$R=12\,\mathrm{cm},\ u=-40\,\mathrm{cm}$}}{练\ref{r2ch22:pr:02}的球面参考顶点。}
+\end{practicebox}
+\begin{practicebox}{A｜发散透镜与虚像}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:03}
+\label{r2ch22:pr:03}
+空气中薄凹透镜$f=-15\,\mathrm{cm}$，实物位于左方$30\,\mathrm{cm}$。求像坐标与$m$，用两条光线说明虚像、正立与缩小分别由什么判断。
+\IMfig{r2ch22:fig:p03q}{\IMSingle{-15}{-30}{1}{0}{$f=-15\,\mathrm{cm},\quad u=-30\,\mathrm{cm}$}}{练\ref{r2ch22:pr:03}中$F'$位于入射侧，焦距保留负号。}
+\end{practicebox}
+\begin{practicebox}{A｜插入平行平板后的焦点}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:04}
+\label{r2ch22:pr:04}
+空气中的会聚束原来将于$x=30\,\mathrm{cm}$过轴。现把$n_L=1.5,d=9\,\mathrm{cm}$的平行平板放在$0\le x\le9\,\mathrm{cm}$，光轴垂直板面。求近轴焦点的新坐标；说明出射方向与入射方向平行为何不意味着成像位置不变。
+\IMfig{r2ch22:fig:p04q}{\IMPlate{0}{$0\le x\le9\,\mathrm{cm},\ n_L=1.5$\\同一入射束原焦点在$x=30\,\mathrm{cm}$}}{练\ref{r2ch22:pr:04}的平行平板与会聚入射线，比较有、无板时的后续传播。}
+\end{practicebox}
+\begin{practicebox}{A｜密接透镜组浸水}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:05}
+\label{r2ch22:pr:05}
+两玻璃薄透镜$n_L=1.5$在空气中焦距分别为$20\,\mathrm{cm},-30\,\mathrm{cm}$，密接且忽略厚度。求空气中组合焦距。两镜一起浸入$n_0=4/3$的水中后，再求各焦距和组合焦距，曲率保持不变。
+\IMfig{r2ch22:fig:p05q}{\IMChain{$L_1,L_2$密接}{0}{$\Phi_{\rm total}=\Phi_1+\Phi_2$\\同种玻璃，外界折射率共同改变}}{练\ref{r2ch22:pr:05}的零间隔极限。方框只代表两面组，不表示有一段待计厚度。}
+\end{practicebox}
+\begin{practicebox}{A｜三种放大率的相互校验}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:06}
+\label{r2ch22:pr:06}
+一近轴透射系统的物、像方折射率为$1.5,1$，某共轭面的横向放大率$m=-1/2$。求有向角放大率$g_\theta$、同向坐标中的纵向放大率$\ell$，并核对$m=\ell g_\theta$。
+\IMfig{r2ch22:fig:p06q}{\IMConeScaled{$n=1.5,\ n'=1,\ m=-1/2$\\角均按光线的有向斜率定义}}{练\ref{r2ch22:pr:06}的两束共轭线与小角宽。}
+\end{practicebox}
+\begin{practicebox}{A｜高斯式与牛顿式}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:07}
+\label{r2ch22:pr:07}
+空气中$f=20\,\mathrm{cm}$的薄凸透镜，物在前焦点左方$10\,\mathrm{cm}$。用高斯和牛顿公式分别求像的位置、$m$和像离后焦点的距离。
+\IMfig{r2ch22:fig:p07q}{\IMSingle{20}{-30}{1}{0}{$\xi=u+f=-10\,\mathrm{cm}$，不是正的实物距}}{练\ref{r2ch22:pr:07}须分别标出顶点与前焦点。}
+\end{practicebox}
+
+\begin{practicebox}{B｜半球的两种反射像}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:08}
+\label{r2ch22:pr:08}
+半径$R=0.128\,\mathrm m$的玻璃半球，平面在$x=0$，球心$O$在平面，玻璃占$x\ge0$。轴上细棒$A_1A_2$长$l=0.020\,\mathrm m$，近端$A_2$在$x=-0.020\,\mathrm m$。从左侧$E$观察：一像由前平面直接反射形成，另一像由光进入玻璃、在球面反射后穿回平面形成。两像恰好首尾相接，求$n$。只取两条指定支路，忽略更高次反射，使用近轴几何。
+\IMfig{r2ch22:fig:p08q}{\IMHemisphere{0}{$R=0.128\,\mathrm m,\ l=0.020\,\mathrm m$\\$A_2O=l,\ A_1O=2l$}}{练\ref{r2ch22:pr:08}保留直接平面反射和球面往返两种支路，观察侧均在左方。}
+\end{practicebox}
+\begin{practicebox}{B｜直角棱镜折轴后的成像}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:09}
+\label{r2ch22:pr:09}
+$n=1.5$的等腰直角棱镜两直角边长$a=6\,\mathrm{cm}$。主光线从上表面中点垂直进入，经斜面反射后从竖直面垂直出射；物在入射面上方$6\,\mathrm{cm}$，横向高度$y=1\,\mathrm{cm}$。出射面右方$10\,\mathrm{cm}$放$f_1=20\,\mathrm{cm}$的薄凸透镜，再右方$5\,\mathrm{cm}$放$f_2=-10\,\mathrm{cm}$的薄凹透镜。求最终像的位置、虚实、像高及正倒，说明所用折轴横向方向。
+\IMfig{r2ch22:fig:p09q}{\IMPrism{0}{输入横向取向右；反射后连续搬运为向下\\两透镜均以出射水平轴为光轴}}{练\ref{r2ch22:pr:09}的棱镜、物和两镜间距。主光线在棱镜内共走$a$，不是$2a$。}
+\end{practicebox}
+\begin{practicebox}{B｜凸透镜与可移动凹面镜}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:10}
+\label{r2ch22:pr:10}
+轴上物与薄凸透镜位置固定，物在镜左方正距离$s$，凹面镜位于透镜右方$d$，曲率半径$R>0$。光依次穿透镜、经凹面镜反射、再次穿透镜。(a)求最终横向放大率为$+1$的两个镜位置，并列出何时它们确实不同且位于右侧。(b)已知$s=10\,\mathrm{cm},R=7\,\mathrm{cm}$，两个位置相距$\Delta=2\,\mathrm{cm}$；求满足题意的凸透镜焦距，给出相应最终像位置。
+\IMfig{r2ch22:fig:p10q}{\IMMirror{0}{物和凸透镜固定，凹面镜只沿轴平移\\最终像不预设与原物重合}}{练\ref{r2ch22:pr:10}的三次成像与返回方向。}
+\end{practicebox}
+\begin{practicebox}{B｜厚透镜的消色差目标}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:11}
+\label{r2ch22:pr:11}
+空气中厚透镜厚度$d$，有向半径$R_1,R_2$，两端波长$\lambda_a,\lambda_b$对应$n_a,n_b$，平均色散率$k=(n_b-n_a)/(\lambda_b-\lambda_a)$。先求两端有效焦距相同的条件；再求两端平行光在同一后顶点后焦点重合的条件。给出窄波段一阶形式，并说明两种“消色差”为什么通常不等价。
+\IMfig{r2ch22:fig:p11q}{\IMThick{0}{$d,R_1,R_2$固定，$n=n(\lambda)$\\比较同一后顶点后的焦点时还须保留$A(n)$}}{练\ref{r2ch22:pr:11}明确比较的参考面，以免把有效焦距相同误当作后焦点重合。}
+\end{practicebox}
+\begin{practicebox}{B｜四透镜变倍成像}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:12}
+\label{r2ch22:pr:12}
+物$Q$高$2.00\,\mathrm{cm}$，经薄凸透镜$L_1$单独成实像，像距$40.0\,\mathrm{cm}$。在其右方依次加薄凹透镜$L_2,L_3$及薄凸透镜$L_4$，后接屏$P$。相邻距离为$2.5,27.5,5.0,26.0\,\mathrm{cm}$，$f_2=f_3=-15.0\,\mathrm{cm}$。四镜最终在屏上成倒立实像，高$0.500\,\mathrm{cm}$。(a)求$f_1,f_4$及物$Q$到$L_1$距离。(b)固定$Q,P,L_1,L_4$，只移动$L_2,L_3$，使屏上倒立像高$1.82\,\mathrm{cm}$；求保持$L_1<L_2<L_3<L_4$顺序的两镜位置。
+\IMfig{r2ch22:fig:p12q}{\IMFour{0}{$Q$和屏均垂直光轴；透镜薄、共轴\\图示间距文字给出实际数值，镜片图形未按同一比例}}{练\ref{r2ch22:pr:12}保留四个间隔和两种像高条件。}
+\end{practicebox}
+\begin{practicebox}{B｜玻璃球的等效系统}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:13}
+\label{r2ch22:pr:13}
+空气中玻璃球半径$r=2\,\mathrm{cm}$、折射率$n=1.5$。取前、后顶点$x=0,4\,\mathrm{cm}$，求焦点、主点和有效焦距，证明近轴等效为一个主平面位于球心的透镜。对前球面顶点附近的小物，求像的位置、虚实和横向放大率，并用作图验证。
+\IMfig{r2ch22:fig:p13q}{\IMBall}{练\ref{r2ch22:pr:13}的同心球面与共同球心，指向球心的射线沿两个面的法线传播。}
+\end{practicebox}
+\begin{practicebox}{B｜凸凹组合的四个基点}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:14}
+\label{r2ch22:pr:14}
+空气中$f_1=10\,\mathrm{cm}$的薄凸透镜位于$x=0$，$f_2=-15\,\mathrm{cm}$的薄凹透镜位于$x=5\,\mathrm{cm}$。求两焦点、两主点。物在$x=-10\,\mathrm{cm}$时，分别用高斯式和牛顿式求最终像的位置与大小，讨论虚实正倒。
+\IMfig{r2ch22:fig:p14q}{\IMTwo{10}{-15}{5}{-10}{1}{0}{物在第一镜的前焦平面；第一级出射平行光\\不能把无穷远中间像直接当作最终像}}{练\ref{r2ch22:pr:14}的凸凹顺序与5cm间距。}
+\end{practicebox}
+\begin{practicebox}{B｜平面朝前的厚透镜}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:15}
+\label{r2ch22:pr:15}
+空气中$n=1.5,d=6\,\mathrm{cm}$的平凸透镜，第一面为平面，第二面$R_2=-12\,\mathrm{cm}$，前顶点$x=0$。求有效焦距、两个主点、前后焦点，并用矩阵解释哪一个主平面恰好在顶点。
+\IMfig{r2ch22:fig:p15q}{\IMPlano{0}{本题第一面平直：$\Phi_1=0$\\第二面凸出，按统一坐标$R_2=-12\,\mathrm{cm}$}}{练\ref{r2ch22:pr:15}的平凸透镜，图中第一面没有曲率功率。}
+\end{practicebox}
+\begin{practicebox}{B｜Bessel法的另一组数据}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:16}
+\label{r2ch22:pr:16}
+固定物屏距离$90\,\mathrm{cm}$，两次清晰实像对应透镜位置差$30\,\mathrm{cm}$。求焦距、两个正物距与放大率；若$D$测量无误而$\Delta$多测$0.10\,\mathrm{cm}$，用一阶微分估计焦距误差。
+\IMfig{r2ch22:fig:p16q}{\IMChain{两位置薄透镜}{0}{$D=90\,\mathrm{cm},\ \Delta=30\,\mathrm{cm}$\\像屏固定，移动的是同一镜片}}{练\ref{r2ch22:pr:16}中两根来自同一个二次成像条件。}
+\end{practicebox}
+\begin{practicebox}{B｜瞬时不动的像}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:17}
+\label{r2ch22:pr:17}
+物固定，薄凸透镜$f=15\,\mathrm{cm}$以$2\,\mathrm{cm/s}$向右匀速移动。$t=0$时透镜在$x=0$、物在$x=-30\,\mathrm{cm}$。求此时像速度和加速度，判断像是否会在随后一段时间一直不动。
+\IMfig{r2ch22:fig:p17q}{\IMSingle{15}{-30}{1}{0}{$u(0)=-30\,\mathrm{cm},\ \dot x_L=2\,\mathrm{cm/s}$}}{练\ref{r2ch22:pr:17}的等大成像瞬间。}
+\end{practicebox}
+\begin{practicebox}{B｜镜片横向偏心}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:18}
+\label{r2ch22:pr:18}
+空气中薄凸透镜$f=20\,\mathrm{cm}$，物在镜片左方$60\,\mathrm{cm}$、高度为实验室$y_P=0$。透镜向上平移$2.0\,\mathrm{mm}$，不倾斜且不遮挡光束。求像面轴向位置及像的实验室高度，说明计算时先减后加哪个坐标。
+\IMfig{r2ch22:fig:p18q}{\IMSingle{20}{-60}{-1}{0}{图以移动后的透镜光轴为局部$y=0$\\物的局部高度是$-2.0\,\mathrm{mm}$}}{练\ref{r2ch22:pr:18}的物高必须相对偏心后的镜片中心定义。}
+\end{practicebox}
+\begin{practicebox}{B｜两类无焦束径变换}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:19}
+\label{r2ch22:pr:19}
+空气中用$f_1=20\,\mathrm{cm}$的汇聚透镜，分别配$f_2=+5\,\mathrm{cm}$与$f_2=-5\,\mathrm{cm}$的后镜，组成无焦系统。求两种镜距、轴向平行束的有向横向倍率、直径比和角倍率，画出边缘线并比较内部是否经过实焦点。
+\IMfig{r2ch22:fig:p19q}{\IMAfocal{1}{0}{$f_1=20$；后镜取$+5$或$-5\,\mathrm{cm}$\\均需从矩阵的$C=0$求几何间距}}{练\ref{r2ch22:pr:19}的轴向入射束来自无穷远。}
+\end{practicebox}
+\begin{practicebox}{B｜先检查矩阵是否可能成立}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:20}
+\label{r2ch22:pr:20}
+空气中无损共轴近轴系统的矩阵测为
+$M=\left(\begin{smallmatrix}1&20\,\mathrm{cm}\\-0.02\,\mathrm{cm^{-1}}&D\end{smallmatrix}\right)$。
+先由不变量求$D$。物点位于前参考面左方$30\,\mathrm{cm}$、小物高$1.0\,\mathrm{cm}$时，输出是有限像还是平行束？求出射角。若另一测量声称$D=0.7$，解释它为何不符合所用模型。
+\IMfig{r2ch22:fig:p20q}{\IMChain{$A=1,\ B=20,\ C=-.02$}{0}{$D$待定；输出会聚关系待求\\长度统一用cm，矩阵使用$(y,\theta)$}}{练\ref{r2ch22:pr:20}在空气中可用行列式1作结构检查。}
+\end{practicebox}
+
+\begin{practicebox}{C｜笛卡尔卵形面与真实传播分支}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:21}
+\label{r2ch22:pr:21}
+均匀介质$n,n'>0$之间的旋转折射面，将轴上$P$发出的光无像差地会聚到轴上$P'$。求曲面方程及其法线与Snell定律的关系。讨论何时代数轨迹可化为二次曲面；再允许虚共轭，求球面半径$R$时的齐明点距离，说明哪些曲面片对应实际透射，不能只靠平方后的方程选解。
+\IMfig{r2ch22:fig:p21q}{\IMOval{0}{$P,P'$与旋转轴固定，孔径点$Q$待定\\先研究实物、实像；虚共轭须改用有向光程}}{练\ref{r2ch22:pr:21}的曲面片必须同时满足等光程和真实传播方向。}
+\end{practicebox}
+\begin{practicebox}{C｜三维斜光线与辐射力矩}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:22}
+\label{r2ch22:pr:22}
+理想薄凸透镜位于$z=0$、光心为原点、$f=10\,\mathrm{cm}$，光从$z<0$向$z>0$传播。经过$A=(1,0,-10)\,\mathrm{cm}$的细平行光束经透镜后通过$B=(0,1,20)\,\mathrm{cm}$。(a)求入、出射中心线各自距$z$轴最近的点，判断是否共轭；给出入射线上该最近点的真正近轴像。(b)光束功率$90\,\mathrm W$、完全透射，求透镜受到的力与对原点的力矩，说明何时可忽略自旋角动量。定位采用近轴理想投影；受力求横向一阶及轴向二阶，力矩保留该模型可确定的最低非零阶，取$c=3.00\times10^8\,\mathrm{m/s}$。
+\IMfig{r2ch22:fig:p22q}{\IMSkew{0}{$A=(1,0,-10)$，$B=(0,1,20)$，坐标单位cm\\入射、出射线不必与主轴处于同一子午面}}{练\ref{r2ch22:pr:22}的三维投影。题中有限角度只允许所述近轴精度，不把投影模型外推为精确非近轴透镜。}
+\end{practicebox}
+\begin{practicebox}{C｜折轴与无焦压束的采光设计}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:23}
+\label{r2ch22:pr:23}
+正午太阳光与水平夹角$45^\circ$。朝南墙上的圆窗直径$W=10\,\mathrm{cm}$、中心高$H$。要求射入室内的是充满圆窗、垂直墙面且辐照度为原太阳直射束2倍的平行光。可选一个反射率0.8的平面镜、两个透射率均0.7的凸透镜、两个透射率均0.7的凹透镜。选最少元件，画出光路，求每个所选元件的最小通光尺寸与焦距条件。忽略太阳有限角直径、像差及额外表面反射，器件可在室外自由放置；原光强指垂直太阳传播方向的截面辐照度。
+\IMfig{r2ch22:fig:p23q}{\IMDaylight{0}{窗中心决定最终水平轴高度$H$\\选用元件的相对顺序也会影响平面镜所需尺寸}}{练\ref{r2ch22:pr:23}的一个待设计布局：先无焦压束，再折为水平，镜在窄束处。}
+\end{practicebox}
+\begin{practicebox}{C｜沿界面运动的介质}
+\FullTwentyTwoBindNextFigure{full:c22:q:pr:24}
+\label{r2ch22:pr:24}
+真空光以$\theta_i$入射平界面，介质沿入射面内的切向以$v$运动；其静止系内折射率$n>1$，在所涉频带内无色散。$\theta_t$定义为实验室中透射相位波矢与法线的夹角。由相位匹配及洛伦兹变换推导
+\[
+ \frac{\sin\theta_t}{\sin\theta_i}
+ =\sqrt{\frac{1-\beta^2}
+ {1-\beta^2+(n^2-1)(1-\beta\sin\theta_i)^2}},
+ \qquad \beta=v/c .
+\]
+核对$v=0$极限，并解释为何不能一般把$\theta_t$直接当作运动介质中的能流方向；正入射时的比值用连续极限解释。
+\IMfig{r2ch22:fig:p24q}{\IMMoving{0}{界面形状在实验室静止，介质沿界面滑动\\入射侧真空，所有角均从同一法线量起}}{练\ref{r2ch22:pr:24}保留运动方向与相位角定义，角比的次序须与静止Snell极限一致。}
+\end{practicebox}

@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "reviewed_on": "2026-10-13",
+  "all_pages_viewed": {
+    "lecture": 27,
+    "training": 6
+  },
+  "numbered_lecture_figures_viewed": 21,
+  "original_pages_viewed": [
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174
+  ],
+  "artifact_sha256": {
+    "chapter-17-sample": "128a38e6f40351514150f78e03720c531a22ab12df5dab8831a8ba762a5f9915",
+    "chapter-17-training-sample": "1a028f66929e549219a3ba2c7def21f8b2c9a2f0fdca54bfdca4b5bcd281e4cb"
+  },
+  "corrections": [
+    "isolated chapter-local unbreakable practice boxes retain exercise/diagram pairs",
+    "separated sphere outside label from radius arrow",
+    "aligned skew-loop y-axis projection",
+    "coax radial electric arrow corrected",
+    "current-element magnetic direction shown by into-page cross",
+    "continuous two-turn linking path"
+  ],
+  "findings": [],
+  "scope": "All 33 final pages inspected via contact sheets; all 21 figure crops inspected, affected figures enlarged and rechecked; source figure groups mapped individually."
+}

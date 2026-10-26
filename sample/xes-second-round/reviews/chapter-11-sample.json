@@ -1,0 +1,79 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "chapter": 11,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 8,
+    "practices": 18,
+    "solutions": 26,
+    "figures": 68,
+    "training_figures": 18
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch11-classical.tex": "a245456124fcc5c47ca709c799ec5f0103b8b6aa895e84ffdcf491678f592cae",
+    "chapters/ch11-diagrams.tex": "650e4669675ad1631ad98b06a86bb7d940f2b072391950d76f2ddcd63a69eeba",
+    "chapters/ch11-electrons.tex": "a84f9d8ca45f1d357acc791a74b04ecf4021f7aeafd044d5f5c059c2ba09907d",
+    "chapters/ch11-examples.tex": "b79d15720f5932cf2c67df8ba1f3263bdabf8d51059c8635c7cf601273909b70",
+    "chapters/ch11-extreme.tex": "a1d6815a95650b5100b12f849df490de17ff0a4fdc53eb966b8022d632028c36",
+    "chapters/ch11-guide.tex": "7b8b3657eec11ac71a7dd61fd7b7fb3deefdb974c36915604c9ae0eb381e90bc",
+    "chapters/ch11-liquids.tex": "4d9e6b4dd9210614d35d5ae4cc843f2f447ebc1a2db183d2531508a995c8c6a6",
+    "chapters/ch11-practice.tex": "bee737b8ea698c24a1ed6a9c6f7a8f1cab9207eb6dda09c508e9cf2a9ab08b6d",
+    "chapters/ch11-quantum.tex": "37c004e1543d698b35f4255c5e687b5a0adf036923c8d222c1ee0719a9031554",
+    "chapters/ch11-review-figures.tex": "4fdbd591a37ed33d9dc22cd398ea64da702afc2dfabbb5f462e0b2126a726a04",
+    "chapters/ch11-solutions.tex": "d1999f38240539aef966d6f5e3d6a1dea0d4ba62b0db63045ebdb325d321a556",
+    "chapters/ch11-surface.tex": "4d6760a80f2313c1ba1acb1a9f12d6010ec644aa9d2f618727b54a2822bc8b26",
+    "chapters/ch11.tex": "88f48fec7f09bb4a07b4003bbaf415da7e0fd966faf993afce0767f190c92251",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第11章_液体与固体的性质_含详解.pdf",
+      "sha256": "981b2869f2fae559abd8ca8adde179cfb86a3e294a0800fb0dd211e82729d668",
+      "pages": 43,
+      "figures": 68,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第11章_液体与固体的性质_无解答.pdf",
+      "sha256": "09546083f7caef21630dbc53210f1992a123e2c2f939f3cb96ef80283bc6c9d2",
+      "pages": 7,
+      "figures": 18,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第11章_可编辑TeX与TikZ源码.zip",
+    "sha256": "7ff2bf60984c404c63084f332691eb42bfa1e24aea99a7e56388b05fe0eae3ba",
+    "files": 18,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/ch11-independent-checks.json"
+  },
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/chapter-11-sample.json",
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/11/visual_editorial_review.json": "1d8941c5f6ac2af6db94e0be0045484d3327fe44583c2eb8227d8792c21ca9e1",
+    "reviews/fullbook-figure-solution-20261024/11/pdf_checks.json": "f335aa6bfd113c1242e55b310aafd9554e770b47d299cd097ce9bef79d7b19a5",
+    "reviews/fullbook-figure-solution-20261024/ch11-independent-checks.json": "b71b57147aeae322d2bbbefa312b84265c40ffdf78d66ac20b329cbd2f089244",
+    "reviews/fullbook-figure-solution-20261024/packages/11-package.json": "cf524cd5e50c973170f7bdef1f0be08242224ed082279a1c2ca70b911c8558fb"
+  },
+  "visual_review": "reviews/fullbook-figure-solution-20261024/11/visual_editorial_review.json",
+  "unresolved_findings": [],
+  "release_status": "ready",
+  "review_scope": "展开热应力、U管、泡自由能稳定性、链行列式和接触线双解；校正液面、拟合点、微元与弯月面。",
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/11/visual_editorial_review.json"
+}

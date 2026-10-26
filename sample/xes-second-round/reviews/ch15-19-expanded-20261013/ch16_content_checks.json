@@ -1,0 +1,406 @@
+{
+  "status": "passed",
+  "counts": {
+    "examples": 9,
+    "practices": 20,
+    "solutions": 29
+  },
+  "modules": [
+    {
+      "name": "微观输运和形成条件",
+      "original_ocr_chinese_count": 5655,
+      "current_chinese_count": 5820,
+      "source_physical_pages": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ]
+    },
+    {
+      "name": "元件和基尔霍夫定律",
+      "original_ocr_chinese_count": 1865,
+      "current_chinese_count": 1908,
+      "source_physical_pages": [
+        65,
+        66,
+        67
+      ]
+    },
+    {
+      "name": "图论与三种求解方法",
+      "original_ocr_chinese_count": 3746,
+      "current_chinese_count": 3817,
+      "source_physical_pages": [
+        68,
+        69,
+        70,
+        71,
+        72
+      ]
+    },
+    {
+      "name": "叠加、等效源与特勒根",
+      "original_ocr_chinese_count": 299,
+      "current_chinese_count": 804,
+      "source_physical_pages": [
+        73,
+        74
+      ]
+    }
+  ],
+  "page_checks": [
+    {
+      "physical_page": 57,
+      "topic": "Drude与泊松散射",
+      "review": "scan inspected; substantive content preserved, corrected and expanded"
+    },
+    {
+      "physical_page": 58,
+      "topic": "经典热导、电导比及热容困难",
+      "review": "scan inspected; substantive content preserved, corrected and expanded"
+    },
+    {
+      "physical_page": 59,
+      "topic": "费米海、态计数、低温热容",
+      "review": "scan inspected; substantive content preserved, corrected and expanded"
+    },
+    {
+      "physical_page": 60,
+      "topic": "焦耳热和周期势能带",
+      "review": "scan inspected; substantive content preserved, corrected and expanded"
+    },
+    {
+      "physical_page": 61,
+      "topic": "能带分类、元素分布及有效质量",
+      "review": "scan inspected; substantive content preserved, corrected and expanded"
+    },
+    {
+      "physical_page": 62,
+      "topic": "惯性阻尼、L/R区别和等离子振荡",
+      "review": "scan inspected; substantive content preserved, corrected and expanded"
+    },
+    {
+      "physical_page": 63,
+      "topic": "复响应、连续性与非静电驱动",
+      "review": "scan inspected; substantive content preserved, corrected and expanded"
+    },
+    {
+      "physical_page": 64,
+      "topic": "路径电动势和宏观含源支路",
+      "review": "scan inspected; substantive content preserved, corrected and expanded"
+    },
+    {
+      "physical_page": 65,
+      "topic": "电池内阻、关联方向及元件",
+      "review": "scan inspected; substantive content preserved, corrected and expanded"
+    },
+    {
+      "physical_page": 66,
+      "topic": "源输出特性与等效",
+      "review": "scan inspected; substantive content preserved, corrected and expanded"
+    },
+    {
+      "physical_page": 67,
+      "topic": "KCL、KVL及开放路径",
+      "review": "scan inspected; substantive content preserved, corrected and expanded"
+    },
+    {
+      "physical_page": 68,
+      "topic": "星节点KCL与图的定义",
+      "review": "scan inspected; substantive content preserved, corrected and expanded"
+    },
+    {
+      "physical_page": 69,
+      "topic": "可平面化、K33和立方体重画",
+      "review": "scan inspected; substantive content preserved, corrected and expanded"
+    },
+    {
+      "physical_page": 70,
+      "topic": "回路秩、Euler、未知量计数",
+      "review": "scan inspected; substantive content preserved, corrected and expanded"
+    },
+    {
+      "physical_page": 71,
+      "topic": "回路电流与支路法",
+      "review": "scan inspected; substantive content preserved, corrected and expanded"
+    },
+    {
+      "physical_page": 72,
+      "topic": "节点法和网孔法",
+      "review": "scan inspected; substantive content preserved, corrected and expanded"
+    },
+    {
+      "physical_page": 73,
+      "topic": "叠加、戴维南、特勒根",
+      "review": "scan inspected; substantive content preserved, corrected and expanded"
+    },
+    {
+      "physical_page": 74,
+      "topic": "空白页，仅页眉页脚",
+      "review": "scan inspected; substantive content preserved, corrected and expanded"
+    }
+  ],
+  "source_figures": [
+    {
+      "original_number": "3.1",
+      "current_macro": "ChSixteenFermiSea",
+      "review": "editable vector redraw; original topology and variables cross-checked"
+    },
+    {
+      "original_number": "3.2",
+      "current_macro": "ChSixteenPeriodicBands",
+      "review": "editable vector redraw; original topology and variables cross-checked"
+    },
+    {
+      "original_number": "3.3",
+      "current_macro": "ChSixteenMaterialBands",
+      "review": "editable vector redraw; original topology and variables cross-checked"
+    },
+    {
+      "original_number": "3.4",
+      "current_macro": "ChSixteenElements",
+      "review": "editable vector redraw; original topology and variables cross-checked"
+    },
+    {
+      "original_number": "3.5",
+      "current_macro": "ChSixteenNonElectrostatic",
+      "review": "editable vector redraw; original topology and variables cross-checked"
+    },
+    {
+      "original_number": "3.6",
+      "current_macro": "ChSixteenSourceBranch:first",
+      "review": "editable vector redraw; original topology and variables cross-checked"
+    },
+    {
+      "original_number": "3.7",
+      "current_macro": "ChSixteenSourceBranch:second",
+      "review": "editable vector redraw; original topology and variables cross-checked"
+    },
+    {
+      "original_number": "3.8",
+      "current_macro": "ChSixteenComponents",
+      "review": "editable vector redraw; original topology and variables cross-checked"
+    },
+    {
+      "original_number": "3.9",
+      "current_macro": "ChSixteenChargingSigns",
+      "review": "editable vector redraw; original topology and variables cross-checked"
+    },
+    {
+      "original_number": "3.10",
+      "current_macro": "ChSixteenOutputCharacteristics",
+      "review": "editable vector redraw; original topology and variables cross-checked"
+    },
+    {
+      "original_number": "3.11",
+      "current_macro": "ChSixteenKirchhoff:first",
+      "review": "editable vector redraw; original topology and variables cross-checked"
+    },
+    {
+      "original_number": "3.12",
+      "current_macro": "ChSixteenKirchhoff:second",
+      "review": "editable vector redraw; original topology and variables cross-checked"
+    },
+    {
+      "original_number": "3.13",
+      "current_macro": "ChSixteenPathVoltage",
+      "review": "editable vector redraw; original topology and variables cross-checked"
+    },
+    {
+      "original_number": "3.14",
+      "current_macro": "ChSixteenStarNode",
+      "review": "editable vector redraw; original topology and variables cross-checked"
+    },
+    {
+      "original_number": "3.15",
+      "current_macro": "ChSixteenTopologyEquivalence",
+      "review": "editable vector redraw; original topology and variables cross-checked"
+    },
+    {
+      "original_number": "3.16",
+      "current_macro": "ChSixteenNonplanar",
+      "review": "editable vector redraw; original topology and variables cross-checked"
+    },
+    {
+      "original_number": "3.17",
+      "current_macro": "ChSixteenCubePlanar",
+      "review": "editable vector redraw; original topology and variables cross-checked"
+    },
+    {
+      "original_number": "3.18",
+      "current_macro": "ChSixteenMeshCurrents",
+      "review": "editable vector redraw; original topology and variables cross-checked"
+    }
+  ],
+  "source_practice_questions": [
+    {
+      "original_block": "稳恒电流",
+      "original_question": 1,
+      "target": "练16.1",
+      "topic": "铝线"
+    },
+    {
+      "original_block": "稳恒电流",
+      "original_question": 2,
+      "target": "练16.2",
+      "topic": "停转线圈"
+    },
+    {
+      "original_block": "稳恒电流",
+      "original_question": 3,
+      "target": "练16.3",
+      "topic": "大气传导"
+    },
+    {
+      "original_block": "稳恒电流",
+      "original_question": 4,
+      "target": "练16.4",
+      "topic": "磁流体发电"
+    },
+    {
+      "original_block": "稳恒电流",
+      "original_question": 5,
+      "target": "练16.5",
+      "topic": "两载流子Hall"
+    },
+    {
+      "original_block": "稳恒电流",
+      "original_question": 6,
+      "target": "练16.6",
+      "topic": "二维交流Hall"
+    },
+    {
+      "original_block": "稳恒电流",
+      "original_question": 7,
+      "target": "练16.7",
+      "topic": "双介质球弛豫"
+    },
+    {
+      "original_block": "电路分析",
+      "original_question": 1,
+      "target": "练16.8",
+      "topic": "数值电桥三方法"
+    },
+    {
+      "original_block": "电路分析",
+      "original_question": 2,
+      "target": "练16.9",
+      "topic": "自相似方框"
+    },
+    {
+      "original_block": "电路分析",
+      "original_question": 3,
+      "target": "练16.10",
+      "topic": "N维立方体"
+    },
+    {
+      "original_block": "电路分析",
+      "original_question": 4,
+      "target": "练16.11",
+      "topic": "环形双圈网"
+    },
+    {
+      "original_block": "电路分析",
+      "original_question": 5,
+      "target": "练16.12",
+      "topic": "十二菱面体加体心"
+    },
+    {
+      "original_block": "电路分析",
+      "original_question": 6,
+      "target": "练16.13",
+      "topic": "三阶魔方表面"
+    },
+    {
+      "original_block": "电路分析",
+      "original_question": 7,
+      "target": "练16.14",
+      "topic": "可变桥臂函数"
+    }
+  ],
+  "references": [
+    {
+      "source": "大题典物理56—57页题1.45",
+      "target": "电荷弛豫与练16.7，拓展为内外双介质"
+    },
+    {
+      "source": "大题典物理322页题3.1",
+      "target": "例16.9，重新列节点方程求八种加权输出"
+    },
+    {
+      "source": "程书物理231页练2-39",
+      "target": "练16.18，完整图推广与星网二次核对"
+    },
+    {
+      "source": "程书物理232页练2-41",
+      "target": "例16.7，对称分层核对"
+    },
+    {
+      "source": "程书物理221—222页、227—228页",
+      "target": "等效源与例16.5星三角，核对端口约束"
+    }
+  ],
+  "corrections": [
+    "泊松生存概率与概率密度分别定义",
+    "Fermi动量计数的边界约定统一",
+    "复电导、复介电函数保留虚部",
+    "宏观几何电感不等同于电子带有效质量",
+    "Kuratowski表述为含细分子图",
+    "MHD增加通道几何和线性黏阻假设",
+    "两载流子Hall注明弱场",
+    "可变电桥需第三尺度R*；关闭测试电流源为开路",
+    "环网按原图A外0、B内1",
+    "训练图删除4R答案标注"
+  ],
+  "source_scan_sha256": {
+    "original-057.png": "b25f38f998dc711a5e5eae08b34e50ee8bbdf523f9dc786ea48f86b1a3217fce",
+    "original-058.png": "395f3a3c48398cc3f0ddaddef1d9ab4de22a1f62a7d18b280c92ce26091c278f",
+    "original-059.png": "3e26cf7a465d151e894b2209cb78c418f533b212c63bfb0b018dafcbab887438",
+    "original-060.png": "701ebe9f5025549896a0f0001a2107bc03ee9d5bf45394904619c679a95e027a",
+    "original-061.png": "e50f1e0c6d2e5d47ffbd48e4715609885c5022550bf51092c19de2bce949fabe",
+    "original-062.png": "3e323a97ea4a5a6f7ae20d7853ca9852d57b15824e2977ebbfa1910d6dc9c59f",
+    "original-063.png": "c1781ed7145745181a4a4efa41cd4356c70df09bdbc3d920d187be21438d825b",
+    "original-064.png": "9e89fa489735cff65f22304c867ec6ef38959448585af2a9caf66b517cc31690",
+    "original-065.png": "e159a463f8b99259c5e7992ab1821137da5a7dd19de9c741d54e0e20f99fe4bd",
+    "original-066.png": "832328c96534a721f14c382533841b47c8e6f8b398118e2a020de3465083b5fe",
+    "original-067.png": "86a75d70391dced543068639e4a7c6e43d9395f0a5b65b3edca64f99e08de0c0",
+    "original-068.png": "ed5ee2159bc5aa1a4cdc4eac50ae08af0dc972cab1305f8b3e5f1efd9d5fdb89",
+    "original-069.png": "48fe7e5da549569ec99f3fa589089b31a6585f7d13f67d546c0ae980ee7cc10f",
+    "original-070.png": "95f76f43f87b2cbce133dd435c8e571ef42c0ab6cdb8a89c252292cf87932d6f",
+    "original-071.png": "7faad80d2a98fd6dc67c846735f8bb8f5e70e307583402409b90c741339858d4",
+    "original-072.png": "cb09b5ccf6879ef520e909c2dcea8517135af6a46b46c66173167797afa430f8",
+    "original-073.png": "36b5149deed455a5938f5335c7d4d8d83019ad150004c37ac2e50eaaf92d0136",
+    "original-074.png": "4a0c3095e3e98aea76893f0be59bb81216840a971468b4af282235316ea5105b",
+    "original-158.png": "a81e0add56064359bfba7f891cc08d780facd85bc69b41a3018252f0f0f9c719",
+    "original-159.png": "c6f86db3ee7ca9d0fe683e581b3716326b6615e0364b644cc9211b2da62664f9",
+    "original-160.png": "94ddac36823c5b176411efeb940bf0f413aa708fd46c1ad5efcd9f797bc070c2",
+    "original-161.png": "d39ab8fa49ded9570f1cd988435b51ad2bbe3f03c6b31561dd4e35b0d7b4cf15",
+    "original-163.png": "d3024fe6d6f7a18f01c58c8d1ad341ee263518e83a27639f0d1ec376bd9f128f",
+    "original-164.png": "f28d5c4a0cd359fad6009c1318f9382e79ceff39d50992e5cc86cb8bbf4c4620",
+    "original-165.png": "1ee97a1ce888ea92ac278fcd1e4519d90a49b7e6b4fbe8447eb83fc2d12199b1",
+    "original-166.png": "3806e65f5815702a9cdad4e7c77480d40ed2a118161c0e35ab9a9ebbed0a4682",
+    "original-167.png": "defb79958b653ac517cac6fe6444222f2a71420902ae4d17458899d5dd6a8837"
+  },
+  "source_tex_sha256": {
+    "ch16-microscopic.tex": "f80deb9cb999e383e0dde513b1e6b540f3fd7d98c0e9f158d0a8574f64490caa",
+    "ch16-diagrams.tex": "56ee484dc6952958e1d0ba6dd26bd85e6a013d0339dd113763ec3fcfd7e7c95c",
+    "ch16-practice.tex": "0a340f4b7d5229184dba0f36a3f58a509f5d986fa3a8395527f0f4d80eb03171",
+    "ch16-topology.tex": "1faea874744783abae4ed3cae5b789ae1df84fa10ef491e8f6b200881465c820",
+    "ch16-surface-diagram.tex": "75202dbdaa8256c265b597971b468f7d77e512fa5dd452a36fc78f49ef021794",
+    "ch16-examples.tex": "d820c563e31cde422ef2b799772dc5110bd01163a52e1a1e887f7770717beac0",
+    "ch16-theorems.tex": "7d52db806a4cccf71970b727f91eb90a7af4484471a90abec23eb30f25cb1fcc",
+    "ch16-laws.tex": "be26c6139991a6fc60b9757a5c609bdba87d9a3d5d3901b1734618ae4a8baa2b",
+    "ch16-solutions.tex": "63b0d85d03c98e639f9cdd874d5cb4be8a220ef3937bcef8fcbb045c99d9a04f",
+    "ch16-elements-diagram.tex": "aedcc3b42bd34e4f13b34a6d6fa58b9a6f4227aeed0ec7b7a9f781b6d27976ab",
+    "ch16-fractal-diagram.tex": "801b8eb824f1394f840c68ee57690ebae0a680a2f0bdec79cd41c863fd3a7649",
+    "ch16-problem-diagrams.tex": "c6a0798b322e8d36873300ad3b4ec7e77a993d317463eee1d7d75716e680b3cf",
+    "ch16.tex": "d17118b8fb2e312a9189690c8cf552bf0549dffdbc92ddb03cdb882ac2ca7858",
+    "ch16-rhombic-diagram.tex": "af4032afd2ceb27f3ffbcef118c5db0bc3c060df6971af8a4152b0d7e1b77d7a"
+  },
+  "limits": "OCR字数只作辅助。原物理74、157、162为空白教学页不补造内容。时谐约定由原e^+iwt改成全书统一e^-iwt并明确共轭关系。周期表图保留原1—112元素范围，不声称是完整的现代表。"
+}

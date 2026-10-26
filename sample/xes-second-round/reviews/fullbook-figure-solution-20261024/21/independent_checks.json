@@ -1,0 +1,1750 @@
+{
+  "passed": 436,
+  "total": 436,
+  "checks": [
+    {
+      "name": "ch21-examples.tex retained question count",
+      "passed": true
+    },
+    {
+      "name": "ch21-examples.tex full question and subparts 1",
+      "passed": true
+    },
+    {
+      "name": "ch21-examples.tex full question and subparts 2",
+      "passed": true
+    },
+    {
+      "name": "ch21-examples.tex full question and subparts 3",
+      "passed": true
+    },
+    {
+      "name": "ch21-examples.tex full question and subparts 4",
+      "passed": true
+    },
+    {
+      "name": "ch21-examples.tex full question and subparts 5",
+      "passed": true
+    },
+    {
+      "name": "ch21-examples.tex full question and subparts 6",
+      "passed": true
+    },
+    {
+      "name": "ch21-examples.tex full question and subparts 7",
+      "passed": true
+    },
+    {
+      "name": "ch21-examples.tex full question and subparts 8",
+      "passed": true
+    },
+    {
+      "name": "ch21-examples.tex full question and subparts 9",
+      "passed": true
+    },
+    {
+      "name": "ch21-examples.tex full question and subparts 10",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex retained question count",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 1",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 2",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 3",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 4",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 5",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 6",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 7",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 8",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 9",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 10",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 11",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 12",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 13",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 14",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 15",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 16",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 17",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 18",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 19",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 20",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 21",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 22",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 23",
+      "passed": true
+    },
+    {
+      "name": "ch21-practice.tex full question and subparts 24",
+      "passed": true
+    },
+    {
+      "name": "lecture completed build",
+      "passed": true
+    },
+    {
+      "name": "lecture real unique q/s figure anchors",
+      "passed": true
+    },
+    {
+      "name": "lecture resolved references",
+      "passed": true
+    },
+    {
+      "name": "lecture no source control characters",
+      "passed": true
+    },
+    {
+      "name": "training completed build",
+      "passed": true
+    },
+    {
+      "name": "training real unique q/s figure anchors",
+      "passed": true
+    },
+    {
+      "name": "training resolved references",
+      "passed": true
+    },
+    {
+      "name": "training no source control characters",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1, 1.5, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1, 1.5, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1, 1.5, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1, 1.5, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1, 1.5, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1, 1.5, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1, 1.5, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1, 1.5, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1, 1.5, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1, 1.5, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1, 1.5, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1, 1.5, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1, 1.5, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1, 1.5, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1, 1.5, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1, 1.5, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1, 1.5, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1, 1.5, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1, 1.5, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1, 1.5, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1, 1.5, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1, 1.5, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1, 1.5, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1, 1.5, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1, 1.5, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1, 1.5, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1, 1.5, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1, 1.5, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1, 1.5, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1, 1.5, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1, 1.5, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1, 1.5, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1, 1.5, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1, 1.5, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1, 1.5, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1, 1.5, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.5, 1, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.5, 1, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.5, 1, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.5, 1, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.5, 1, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.5, 1, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.5, 1, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.5, 1, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.5, 1, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.5, 1, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.5, 1, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.5, 1, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.5, 1, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.5, 1, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.5, 1, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.5, 1, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.5, 1, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.5, 1, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.5, 1, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.5, 1, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.5, 1, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.5, 1, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "TIR s unit modulus 0.7853981633974483",
+      "passed": true
+    },
+    {
+      "name": "TIR p unit modulus 0.7853981633974483",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.5, 1, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.5, 1, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.5, 1, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.5, 1, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "TIR s unit modulus 1.0471975511965976",
+      "passed": true
+    },
+    {
+      "name": "TIR p unit modulus 1.0471975511965976",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.5, 1, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.5, 1, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.5, 1, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.5, 1, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "TIR s unit modulus 1.3962634015954636",
+      "passed": true
+    },
+    {
+      "name": "TIR p unit modulus 1.3962634015954636",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.2, 1.8, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.2, 1.8, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.2, 1.8, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.2, 1.8, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.2, 1.8, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.2, 1.8, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.2, 1.8, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.2, 1.8, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.2, 1.8, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.2, 1.8, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.2, 1.8, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.2, 1.8, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.2, 1.8, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.2, 1.8, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.2, 1.8, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.2, 1.8, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.2, 1.8, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.2, 1.8, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.2, 1.8, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.2, 1.8, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.2, 1.8, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.2, 1.8, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.2, 1.8, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.2, 1.8, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.2, 1.8, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.2, 1.8, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.2, 1.8, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.2, 1.8, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.2, 1.8, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.2, 1.8, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.2, 1.8, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.2, 1.8, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.2, 1.8, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.2, 1.8, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.2, 1.8, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.2, 1.8, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.3, 1.3, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.3, 1.3, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.3, 1.3, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.3, 1.3, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.3, 1.3, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.3, 1.3, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.3, 1.3, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.3, 1.3, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.3, 1.3, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.3, 1.3, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.3, 1.3, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.3, 1.3, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.3, 1.3, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.3, 1.3, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.3, 1.3, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.3, 1.3, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.3, 1.3, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.3, 1.3, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.3, 1.3, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.3, 1.3, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.3, 1.3, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.3, 1.3, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.3, 1.3, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.3, 1.3, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.3, 1.3, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.3, 1.3, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.3, 1.3, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.3, 1.3, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.3, 1.3, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.3, 1.3, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.3, 1.3, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.3, 1.3, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.3, 1.3, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.3, 1.3, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.3, 1.3, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.3, 1.3, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.3333333333333333, 1.5, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.3333333333333333, 1.5, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.3333333333333333, 1.5, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.3333333333333333, 1.5, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.3333333333333333, 1.5, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.3333333333333333, 1.5, np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.3333333333333333, 1.5, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.3333333333333333, 1.5, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.3333333333333333, 1.5, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.3333333333333333, 1.5, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.3333333333333333, 1.5, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.3333333333333333, 1.5, np.float64(0.2617993877991494))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.3333333333333333, 1.5, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.3333333333333333, 1.5, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.3333333333333333, 1.5, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.3333333333333333, 1.5, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.3333333333333333, 1.5, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.3333333333333333, 1.5, np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.3333333333333333, 1.5, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.3333333333333333, 1.5, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.3333333333333333, 1.5, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.3333333333333333, 1.5, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.3333333333333333, 1.5, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.3333333333333333, 1.5, np.float64(0.7853981633974483))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.3333333333333333, 1.5, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.3333333333333333, 1.5, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.3333333333333333, 1.5, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.3333333333333333, 1.5, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.3333333333333333, 1.5, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.3333333333333333, 1.5, np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "s electric boundary (1.3333333333333333, 1.5, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "p magnetic boundary (1.3333333333333333, 1.5, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "s magnetic boundary (1.3333333333333333, 1.5, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "p electric boundary (1.3333333333333333, 1.5, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "s actual normal energy (1.3333333333333333, 1.5, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "p actual normal energy (1.3333333333333333, 1.5, np.float64(1.3962634015954636))",
+      "passed": true
+    },
+    {
+      "name": "phase-plane norm",
+      "passed": true
+    },
+    {
+      "name": "phase-wavefront orthogonality",
+      "passed": true
+    },
+    {
+      "name": "wavelength in medium",
+      "passed": true
+    },
+    {
+      "name": "visible color band logarithmic coordinate 380",
+      "passed": true
+    },
+    {
+      "name": "visible color band logarithmic coordinate 750",
+      "passed": true
+    },
+    {
+      "name": "mechanics two plots same n 0",
+      "passed": true
+    },
+    {
+      "name": "mechanics two plots same n 1",
+      "passed": true
+    },
+    {
+      "name": "mechanics two plots same n 2",
+      "passed": true
+    },
+    {
+      "name": "mechanics two plots same n 3.5",
+      "passed": true
+    },
+    {
+      "name": "Fermat intersection",
+      "passed": true
+    },
+    {
+      "name": "Fermat weighted path",
+      "passed": true
+    },
+    {
+      "name": "Fermat strictly convex -5",
+      "passed": true
+    },
+    {
+      "name": "Fermat strictly convex 0",
+      "passed": true
+    },
+    {
+      "name": "Fermat strictly convex 2.9058005737881807",
+      "passed": true
+    },
+    {
+      "name": "Fermat strictly convex 5",
+      "passed": true
+    },
+    {
+      "name": "Fermat strictly convex 10",
+      "passed": true
+    },
+    {
+      "name": "45-degree exact rp equals rs squared",
+      "passed": true
+    },
+    {
+      "name": "example natural reflectance",
+      "passed": true
+    },
+    {
+      "name": "two layers water angle",
+      "passed": true
+    },
+    {
+      "name": "second layer forbidden propagating ray",
+      "passed": true
+    },
+    {
+      "name": "prism minimum actual nearby rays 1.0471975511965976",
+      "passed": true
+    },
+    {
+      "name": "prism n derivative 1.0471975511965976",
+      "passed": true
+    },
+    {
+      "name": "prism minimum actual nearby rays 0.6981317007977318",
+      "passed": true
+    },
+    {
+      "name": "prism n derivative 0.6981317007977318",
+      "passed": true
+    },
+    {
+      "name": "parabolic optical path (0.2, 2)",
+      "passed": true
+    },
+    {
+      "name": "parabolic horizontal invariant (0.2, 0)",
+      "passed": true
+    },
+    {
+      "name": "parabolic horizontal invariant (0.2, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "parabolic horizontal invariant (0.2, 1)",
+      "passed": true
+    },
+    {
+      "name": "parabolic optical path (1, 3)",
+      "passed": true
+    },
+    {
+      "name": "parabolic horizontal invariant (1, 0)",
+      "passed": true
+    },
+    {
+      "name": "parabolic horizontal invariant (1, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "parabolic horizontal invariant (1, 1)",
+      "passed": true
+    },
+    {
+      "name": "parabolic optical path (3, 0.5)",
+      "passed": true
+    },
+    {
+      "name": "parabolic horizontal invariant (3, 0)",
+      "passed": true
+    },
+    {
+      "name": "parabolic horizontal invariant (3, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "parabolic horizontal invariant (3, 1)",
+      "passed": true
+    },
+    {
+      "name": "focus from actual second-order ODE 0.05",
+      "passed": true
+    },
+    {
+      "name": "focusing invariant (0.05, 0.2)",
+      "passed": true
+    },
+    {
+      "name": "focusing invariant (0.05, 0.8)",
+      "passed": true
+    },
+    {
+      "name": "focusing invariant (0.05, 1.3)",
+      "passed": true
+    },
+    {
+      "name": "focus from actual second-order ODE 0.3",
+      "passed": true
+    },
+    {
+      "name": "focusing invariant (0.3, 0.2)",
+      "passed": true
+    },
+    {
+      "name": "focusing invariant (0.3, 0.8)",
+      "passed": true
+    },
+    {
+      "name": "focusing invariant (0.3, 1.3)",
+      "passed": true
+    },
+    {
+      "name": "focus from actual second-order ODE 0.7",
+      "passed": true
+    },
+    {
+      "name": "focusing invariant (0.7, 0.2)",
+      "passed": true
+    },
+    {
+      "name": "focusing invariant (0.7, 0.8)",
+      "passed": true
+    },
+    {
+      "name": "focusing invariant (0.7, 1.3)",
+      "passed": true
+    },
+    {
+      "name": "focus from actual second-order ODE 0.95",
+      "passed": true
+    },
+    {
+      "name": "focusing invariant (0.95, 0.2)",
+      "passed": true
+    },
+    {
+      "name": "focusing invariant (0.95, 0.8)",
+      "passed": true
+    },
+    {
+      "name": "focusing invariant (0.95, 1.3)",
+      "passed": true
+    },
+    {
+      "name": "GH s direct complex derivative (0.4, np.float64(0.9911565864311923))",
+      "passed": true
+    },
+    {
+      "name": "GH p direct complex derivative (0.4, np.float64(0.9911565864311923))",
+      "passed": true
+    },
+    {
+      "name": "GH s direct complex derivative (0.4, 1.4)",
+      "passed": true
+    },
+    {
+      "name": "GH p direct complex derivative (0.4, 1.4)",
+      "passed": true
+    },
+    {
+      "name": "GH s direct complex derivative (0.6666666666666666, np.float64(1.1502619915109316))",
+      "passed": true
+    },
+    {
+      "name": "GH p direct complex derivative (0.6666666666666666, np.float64(1.1502619915109316))",
+      "passed": true
+    },
+    {
+      "name": "GH s direct complex derivative (0.6666666666666666, 1.4)",
+      "passed": true
+    },
+    {
+      "name": "GH p direct complex derivative (0.6666666666666666, 1.4)",
+      "passed": true
+    },
+    {
+      "name": "GH s direct complex derivative (0.8, np.float64(1.2490457723982544))",
+      "passed": true
+    },
+    {
+      "name": "GH p direct complex derivative (0.8, np.float64(1.2490457723982544))",
+      "passed": true
+    },
+    {
+      "name": "GH s direct complex derivative (0.8, 1.4)",
+      "passed": true
+    },
+    {
+      "name": "GH p direct complex derivative (0.8, 1.4)",
+      "passed": true
+    },
+    {
+      "name": "numerical GH s micrometers",
+      "passed": true
+    },
+    {
+      "name": "numerical GH p micrometers",
+      "passed": true
+    },
+    {
+      "name": "second variation sign from direct integral 2.5132741228718345",
+      "passed": true
+    },
+    {
+      "name": "degenerate quartic direct optical integral",
+      "passed": true
+    },
+    {
+      "name": "second variation sign from direct integral 3.7699111843077517",
+      "passed": true
+    },
+    {
+      "name": "Kepler full arc-length optical integral 0",
+      "passed": true
+    },
+    {
+      "name": "Kepler full domain 0",
+      "passed": true
+    },
+    {
+      "name": "Kepler full arc-length optical integral 0.2",
+      "passed": true
+    },
+    {
+      "name": "Kepler full domain 0.2",
+      "passed": true
+    },
+    {
+      "name": "Kepler full arc-length optical integral 0.6",
+      "passed": true
+    },
+    {
+      "name": "Kepler full domain 0.6",
+      "passed": true
+    },
+    {
+      "name": "Kepler full arc-length optical integral 0.9",
+      "passed": true
+    },
+    {
+      "name": "Kepler full domain 0.9",
+      "passed": true
+    },
+    {
+      "name": "Kepler actual radial guide endpoint",
+      "passed": true
+    },
+    {
+      "name": "log spiral tangent vs drawn angle",
+      "passed": true
+    },
+    {
+      "name": "runway numerical range",
+      "passed": true
+    },
+    {
+      "name": "runway exact height",
+      "passed": true
+    },
+    {
+      "name": "runway horizontal launch maximum 0.2",
+      "passed": true
+    },
+    {
+      "name": "runway horizontal launch maximum 0.5",
+      "passed": true
+    },
+    {
+      "name": "runway horizontal launch maximum 0.8",
+      "passed": true
+    },
+    {
+      "name": "runway horizontal launch maximum 0.99",
+      "passed": true
+    },
+    {
+      "name": "normal transmission rate",
+      "passed": true
+    },
+    {
+      "name": "analyzer bright dark",
+      "passed": true
+    },
+    {
+      "name": "evanescent decay wavevector",
+      "passed": true
+    },
+    {
+      "name": "turning ray max height",
+      "passed": true
+    },
+    {
+      "name": "mirror intersection",
+      "passed": true
+    },
+    {
+      "name": "reciprocal ray y invariant 0.01",
+      "passed": true
+    },
+    {
+      "name": "reciprocal ray y invariant 0.0869582239399523",
+      "passed": true
+    },
+    {
+      "name": "reciprocal ray y invariant 0.16391644787990461",
+      "passed": true
+    },
+    {
+      "name": "reciprocal ray y invariant 0.24087467181985692",
+      "passed": true
+    },
+    {
+      "name": "reciprocal ray y invariant 0.3178328957598092",
+      "passed": true
+    },
+    {
+      "name": "reciprocal ray y invariant 0.39479111969976155",
+      "passed": true
+    },
+    {
+      "name": "reciprocal exit angle",
+      "passed": true
+    },
+    {
+      "name": "two free interface invariant",
+      "passed": true
+    },
+    {
+      "name": "two free interface first point",
+      "passed": true
+    },
+    {
+      "name": "two free interface second point",
+      "passed": true
+    },
+    {
+      "name": "rainbow stationary derivative 1.329",
+      "passed": true
+    },
+    {
+      "name": "rainbow stationary derivative 1.343",
+      "passed": true
+    },
+    {
+      "name": "rainbow red-violet angular width",
+      "passed": true
+    },
+    {
+      "name": "slab actual power series",
+      "passed": true
+    },
+    {
+      "name": "slab reflected independent series",
+      "passed": true
+    },
+    {
+      "name": "circular atmosphere density ratio",
+      "passed": true
+    },
+    {
+      "name": "window analyzer ratio",
+      "passed": true
+    },
+    {
+      "name": "conjugate ellipse s phase",
+      "passed": true
+    },
+    {
+      "name": "conjugate ellipse p phase",
+      "passed": true
+    },
+    {
+      "name": "conjugate ellipse arbitrary ratio 1",
+      "passed": true
+    },
+    {
+      "name": "conjugate ellipse arbitrary ratio 0.3",
+      "passed": true
+    },
+    {
+      "name": "conjugate ellipse arbitrary ratio 2",
+      "passed": true
+    },
+    {
+      "name": "returning ray initial height 0.1",
+      "passed": true
+    },
+    {
+      "name": "returning ray initial slope 0.1",
+      "passed": true
+    },
+    {
+      "name": "returning ray final height 0.1",
+      "passed": true
+    },
+    {
+      "name": "returning ray turning height 0.1",
+      "passed": true
+    },
+    {
+      "name": "returning ray initial height 0.3",
+      "passed": true
+    },
+    {
+      "name": "returning ray initial slope 0.3",
+      "passed": true
+    },
+    {
+      "name": "returning ray final height 0.3",
+      "passed": true
+    },
+    {
+      "name": "returning ray turning height 0.3",
+      "passed": true
+    },
+    {
+      "name": "returning ray initial height 0.7",
+      "passed": true
+    },
+    {
+      "name": "returning ray initial slope 0.7",
+      "passed": true
+    },
+    {
+      "name": "returning ray final height 0.7",
+      "passed": true
+    },
+    {
+      "name": "returning ray turning height 0.7",
+      "passed": true
+    },
+    {
+      "name": "returning ray initial height 1.2",
+      "passed": true
+    },
+    {
+      "name": "returning ray initial slope 1.2",
+      "passed": true
+    },
+    {
+      "name": "returning ray final height 1.2",
+      "passed": true
+    },
+    {
+      "name": "returning ray turning height 1.2",
+      "passed": true
+    },
+    {
+      "name": "fiber drawn input Snell",
+      "passed": true
+    },
+    {
+      "name": "fiber drawn strict TIR",
+      "passed": true
+    },
+    {
+      "name": "fiber NA",
+      "passed": true
+    },
+    {
+      "name": "Brewster p zero",
+      "passed": true
+    },
+    {
+      "name": "Brewster slab s transfer",
+      "passed": true
+    },
+    {
+      "name": "Brewster output polarization",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (-0.9, 0)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (-0.9, 0)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (-0.9, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (-0.9, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (-0.9, 0.9)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (-0.9, 0.9)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (-0.9, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (-0.9, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg common wavefront actual path -0.9",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (-0.5, 0)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (-0.5, 0)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (-0.5, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (-0.5, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (-0.5, 0.9)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (-0.5, 0.9)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (-0.5, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (-0.5, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg common wavefront actual path -0.5",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (0, 0)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (0, 0)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (0, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (0, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (0, 0.9)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (0, 0.9)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (0, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (0, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg common wavefront actual path 0",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (0.5, 0)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (0.5, 0)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (0.5, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (0.5, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (0.5, 0.9)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (0.5, 0.9)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (0.5, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (0.5, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg common wavefront actual path 0.5",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (0.9, 0)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (0.9, 0)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (0.9, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (0.9, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (0.9, 0.9)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (0.9, 0.9)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray remains in sphere (0.9, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg zero auxiliary energy (0.9, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "Luneburg common wavefront actual path 0.9",
+      "passed": true
+    },
+    {
+      "name": "fish-eye circular-arc optical length 0.2",
+      "passed": true
+    },
+    {
+      "name": "fish-eye circular-arc optical length 0.7",
+      "passed": true
+    },
+    {
+      "name": "fish-eye circular-arc optical length 1.5",
+      "passed": true
+    },
+    {
+      "name": "fish-eye circular-arc optical length 4.0",
+      "passed": true
+    },
+    {
+      "name": "fish-eye radial actual optical length",
+      "passed": true
+    },
+    {
+      "name": "TE vacuum cutoff",
+      "passed": true
+    },
+    {
+      "name": "TM vacuum cutoff",
+      "passed": true
+    },
+    {
+      "name": "TE strict monotonicity",
+      "passed": true
+    },
+    {
+      "name": "TE actual bound root 0.5933163765594731",
+      "passed": true
+    },
+    {
+      "name": "TE actual bound root 1.3844048786387706",
+      "passed": true
+    },
+    {
+      "name": "TE actual bound root 1.9579440426462613",
+      "passed": true
+    },
+    {
+      "name": "TE no root above cutoff",
+      "passed": true
+    },
+    {
+      "name": "TM strict monotonicity",
+      "passed": true
+    },
+    {
+      "name": "TM actual bound root 0.5135565352736893",
+      "passed": true
+    },
+    {
+      "name": "TM actual bound root 1.198298582305275",
+      "passed": true
+    },
+    {
+      "name": "TM actual bound root 1.6947365664031746",
+      "passed": true
+    },
+    {
+      "name": "TM no root above cutoff",
+      "passed": true
+    },
+    {
+      "name": "noncollinear overlap (0, 0)",
+      "passed": true
+    },
+    {
+      "name": "direct vector fringe (0, 0, 0)",
+      "passed": true
+    },
+    {
+      "name": "direct vector fringe (0, 0, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "direct vector fringe (0, 0, 3.141592653589793)",
+      "passed": true
+    },
+    {
+      "name": "noncollinear overlap (0.2, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "direct vector fringe (0.2, 0.3, 0)",
+      "passed": true
+    },
+    {
+      "name": "direct vector fringe (0.2, 0.3, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "direct vector fringe (0.2, 0.3, 3.141592653589793)",
+      "passed": true
+    },
+    {
+      "name": "noncollinear overlap (0.5, 0.8)",
+      "passed": true
+    },
+    {
+      "name": "direct vector fringe (0.5, 0.8, 0)",
+      "passed": true
+    },
+    {
+      "name": "direct vector fringe (0.5, 0.8, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "direct vector fringe (0.5, 0.8, 3.141592653589793)",
+      "passed": true
+    },
+    {
+      "name": "noncollinear overlap (1.0, 0.1)",
+      "passed": true
+    },
+    {
+      "name": "direct vector fringe (1.0, 0.1, 0)",
+      "passed": true
+    },
+    {
+      "name": "direct vector fringe (1.0, 0.1, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "direct vector fringe (1.0, 0.1, 3.141592653589793)",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "artifacts": {
+    "chapter-13-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第13章_统计物理_含详解.pdf",
+      "sha256": "ac7489b0bf83a5ea62be12734ffe888a3ca8ab9f70823028553a480625ad61af",
+      "pages": 31,
+      "status": "sample_reviewed"
+    },
+    "chapter-13-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第13章_统计物理_无解答.pdf",
+      "sha256": "4907a1ef1b41db8f19b8f661aa3e3740a305befdeec3936b1b8ae8e7fe854f3f",
+      "pages": 4,
+      "status": "sample_reviewed"
+    }
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch13-diagrams.tex": "20324fc00d84c3365a87f76c49dd2ea9d015c2770772eb4a26201ed53c108c85",
+    "chapters/ch13-ensemble.tex": "c2fe1a6a8b3a4ecedcd3ec2a0ca0308b74d62a623840f5e42f699ed2dcb473bf",
+    "chapters/ch13-entropy.tex": "8b69a091be6ebc7ba3ac5e610b2c6d4dd47368c36fc7ef79f1f15ceb67e6d5b4",
+    "chapters/ch13-equipartition.tex": "5e7e6ff5f4a1d8ef0436887e85c5e042ad8f7bd2c0ec34e34b260f2691a2fbac",
+    "chapters/ch13-examples.tex": "6b0782c140a8d5c41c8bf886408d3740ac79b3cf9b75b540210013e9612d4ed5",
+    "chapters/ch13-maxwell.tex": "30aa273c46a70b1c99b25d776acfd0830690764cd75b40bd0d921f73cecd9015",
+    "chapters/ch13-moments.tex": "7ddcaa5572ed6b320667b038fe58c3f4821d1387e8195822a3b20ef5afe71fa6",
+    "chapters/ch13-practice.tex": "0a4d8c6a1ec525acf2d074920d03182903ff935778f5f3c175ac57120b94bcbc",
+    "chapters/ch13-probability.tex": "050fd2ee16292a8034be498411b2d73d603a352fca339ee2330e4cdc9c40b70e",
+    "chapters/ch13-solutions.tex": "7be7bd13ec48ca53e0e21993f697ac5a87a9a198f20f65334c8a692afc0e3b8d",
+    "chapters/ch13-workheat.tex": "40e547db1595371654aa50a83ca4bb1656d5e9b7722af2fed57e567edb88a415",
+    "chapters/ch13.tex": "deb24ffa29d4f3c034d4ac076cbf669abb6d58f540c4d1a645ef0840819ef8c1",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "review_sha256": "cf1ae920d020da67674a8b4f014f60c249577677b0ece05117eaf77687203135",
+  "formal_release_status": "not_ready",
+  "other_chapter_states_unchanged": true,
+  "previous_chapter_records_sha256": {
+    "12": "5e15017bc549651befee2c0bfe5492513035b2143ec144afc8ceb895c90acc76"
+  },
+  "previous_chapter_inputs_and_deliveries_still_match": true
+}

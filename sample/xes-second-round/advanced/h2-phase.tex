@@ -1,0 +1,84 @@
+\section{相平衡、稳定性与自发破缺}
+\subsection{共存线来自化学势相等}
+同一种物质的两个均匀相要同时满足$T_1=T_2,p_1=p_2,\mu_1=\mu_2$。
+沿共存线对最后一个等式微分，利用$\dd\mu=-s\dd T+v\dd p$得到
+\[
+ \frac{\dd p}{\dd T}=\frac{\Delta s}{\Delta v}
+ =\frac{\ell}{T\Delta v},
+\]
+其中差值统一取“相2减相1”，$\ell=T\Delta s$为每粒子潜热。
+一级相变时$\mu$连续而它的一阶导数可以跳变，
+并非化学势自身不连续。若熵和体积连续而响应函数跳变，
+在连续相变的适用条件下，沿相界有
+$0=\dd(\Delta s)=(\Delta c_p/T)\dd T-\Delta(v\alpha)\dd p$，
+其中用了$s_p=-v\alpha$；
+同时$0=\dd(\Delta v)=\Delta(v\alpha)\dd T-\Delta(v\kappa_T)\dd p$。
+两相在边界的$v$相同，分别解出斜率，得
+\[
+ \frac{\dd p}{\dd T}=
+ \frac{\Delta c_p}{Tv\,\Delta\alpha}
+ =\frac{\Delta\alpha}{\Delta\kappa_T}.
+\]
+这类埃伦费斯特关系要求有限的导数跳变；临界发散时需重新分析，不能约去发散量。
+
+\Kfig{t03}{
+\draw[->](0,0)--(3.2,0)node[right]{$T$};\draw[->](0,0)--(0,2)node[above]{$p$};
+\draw[thick,DeepBlue](.3,.25)..controls(1,.35)and(1.4,1.3)..(2.5,1.7);
+\fill(2.5,1.7)circle(2pt)node[above right]{临界点};
+\node at(.7,1.25){液相};\node at(2,.4){气相};
+\begin{scope}[shift={(5,0)}]
+\draw[->](0,0)--(3.3,0)node[right]{$v$};\draw[->](0,0)--(0,2)node[above]{$p$};
+\draw[DeepBlue,thick](.4,1.9)..controls(.6,.3)and(.9,.2)..(1.3,.8)
+..controls(1.8,1.6)and(2.2,.65)..(3,.45);
+\draw[dashed](.55,.8)--(2.75,.8);\node[above]at(1.7,1.7){低温等温线};
+\end{scope}
+}{相图中的共存线与范德瓦耳斯回环；回环中间段不代表稳定均匀相。}
+以每粒子体积$v=V/N$写范德瓦耳斯方程
+$p=kT/(v-b)-a/v^2$。临界等温线满足$p_v=p_{vv}=0$，
+第一式给$kT=2a(v-b)^2/v^3$，第二式给$kT=3a(v-b)^3/v^4$，
+联立即
+\[
+ v_c=3b,\qquad p_c=\frac{a}{27b^2},\qquad
+ kT_c=\frac{8a}{27b},\qquad
+ \left(\pi+\frac3{\nu^2}\right)(3\nu-1)=8t.
+\]
+这里$\nu=v/v_c,\pi=p/p_c,t=T/T_c$。
+图\ref{h2:fig:t03}右侧回环中$p_v>0$的部分有负等温压缩率，不能稳定。
+共存压力由两相化学势相等决定，等价于麦克斯韦等面积条件
+$\int_{v_l}^{v_g}(p-p_{\rm coex})\dd v=0$。
+这是因为每粒子Helmholtz自由能$f$满足$\dd f=-p\,\dd v$，
+故$f_g-f_l=-\int_{v_l}^{v_g}p\,\dd v$。
+另一方面$\mu=f+pv$，两相在共同压力$p_{\rm coex}$下$\mu_g=\mu_l$，
+要求$f_g-f_l=-p_{\rm coex}(v_g-v_l)$，两式相减即得等面积条件。
+其余局部可稳定分支仍可能只是亚稳态，应比较自由能全局最低值。
+
+\input{advanced/h2-e04.tex}
+\subsection{从平均场到朗道自由能}
+自发破缺的含义是：外场为零时，平衡态仍选择非零序参量，
+且存在由对称操作联系的等价状态。不是所有连续相变都能简单归结为一种对称性破缺。
+对于铁磁体，零场正、负磁化的对称性很直观，
+但平均场近似用邻居的平均值替代涨落，临界指数未必等于真实材料的值。
+\input{advanced/h2-e05.tex}
+如果自由能对序参量$\phi$是偶函数，且小$\phi$展开适用，可写
+$F=F_0+a(T-T_c)\phi^2+b\phi^4$，$a,b>0$。
+令$F_\phi=0$再比较曲率和自由能，得到
+$T>T_c$时$\phi=0$，$T<T_c$时$\phi^2=a(T_c-T)/(2b)$。
+平衡自由能下降$a^2(T-T_c)^2/(4b)$，于是
+\[
+ S_--S_+=\frac{a^2}{2b}(T-T_c),\qquad
+ C_--C_+=\frac{a^2T}{2b}.
+\]
+在$T_c$处熵连续，热容有限跳变。
+若四次项为负，六次项就不能忽略，转变可以在二次项仍为正时发生。
+\input{advanced/h2-e06.tex}
+为了把序参量推广到空间不均匀情形，可考虑复场$\psi(\vect r)$的泛函
+\[
+ \mathcal F=\int\left[f_n+a|\psi|^2+\frac b2|\psi|^4+
+ \frac{|(-\ii\hbar\nabla-q\mathbf A)\psi|^2}{2m_*}
+ +\frac{|\mathbf B|^2}{2\mu_0}\right]\dd^3r.
+\]
+这是金兹堡--朗道形式，$q$包含电荷符号，超导配对的$|q|=2e$。
+梯度项惩罚空间变化，协变导数使结果与规范选择无关；
+$\psi\mapsto\e^{\ii q\chi/\hbar}\psi,\ \mathbf A\mapsto\mathbf A+\nabla\chi$时该项不变。
+均匀、零场时它退化为前面的局域自由能，而不是一个额外独立的热力学定律。
+

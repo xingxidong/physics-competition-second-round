@@ -1,0 +1,53 @@
+\Mspace{12\baselineskip}
+\begin{examplebox}{贝塞尔方程的权与本征函数}
+把$x^2y''+xy'+(x^2-\alpha^2)y=0$化为自伴形式。
+它是否产生通常意义上的正交多项式族？若用于圆盘的径向分离变量，怎样得到正交本征函数？
+\Mfig{e07q}{
+\draw(0,0)circle(1); \fill(0,0)circle(1.3pt);
+\draw[->,DeepBlue](0,0)--(1,0)node[midway,above]{$R$};
+\node[below]at(0,-1.2){圆盘内的径向坐标$x$};
+\draw[->](2.2,0)--(5.4,0)node[right]{$x$};
+\node[below]at(2.2,0){$0$};\node[below]at(5,0){$R$};
+\node[above]at(3.6,.3){原点正则，外边界固定};
+}{圆盘径向面积元含$x\dd x$，这也预示了正交权。}
+\end{examplebox}
+\begin{solution}
+在$x>0$除以$x$，并把常数$1$推广为谱参数$\lambda$，得
+\[
+ -(xy')'+\frac{\alpha^2}{x}y=\lambda xy.
+\]
+因此$p=x,q=\alpha^2/x,w=x$，原方程是$\lambda=1$。
+令$\nu=|\alpha|$。图\ref{h3:fig:e07q}若要求原点处有界的正则分支，
+选$J_\nu(kx)$，$\lambda=k^2$；外边界$y(R)=0$给
+$k_n=j_{\nu,n}/R$，其中$j_{\nu,n}$是$J_\nu$的第$n$个正零点。
+\Mfig{e07s}{
+\draw[->](0,0)--(4.5,0)node[right]{$x$};
+\draw[->](0,-.1)--(0,1.5)node[above]{$y$};
+\draw[DeepBlue,thick]plot[smooth]coordinates{(0,1.1)(.7,1.06)(1.4,.94)(2.1,.73)(2.8,.46)(3.5,.18)(4,0)};
+\node[below]at(4,0){$R$};\node at(2.5,1.3){$J_0(j_{0,1}x/R)$示意};
+}{解图：原点正则性与外端零值共同选出离散径向模态。}
+对图\ref{h3:fig:e07s}所代表的两个不同模态，用拉格朗日恒等式有
+\[
+ (k_n^2-k_m^2)\int_0^R x\,y_m y_n\dd x
+ =[x(y'_m y_n-y_m y'_n)]_0^R=0.
+\]
+具体地，将$n$方程乘$y_m$、$m$方程乘$y_n$后相减，
+$qy_my_n$抵消，导数项合成$[x(y'_my_n-y_my'_n)]'$，积分即得上式。
+外端因$y_m=y_n=0$消失；
+$\nu>0$时$y_n=O(x^\nu),y_n'=O(x^{\nu-1})$，
+边界型为$O(x^{2\nu})\to0$。
+$\nu=0$时$J_0(kx)=1-k^2x^2/4+O(x^4)$，$y_n'=O(x)$，边界型也趋零。因此
+所以正交权确为$x$。这不是没有条件的端点结论：$0$是奇端点；
+尤其$0\le\nu<1$时，仅要求平方可积可能仍容许另一个分支，须明确正则性或自伴端点条件。
+
+对$\lambda>0$，若$y$是非零有限次多项式，方程
+$x^2y''+xy'+(\lambda x^2-\alpha^2)y=0$的最高次项来自$\lambda x^2y$，
+无法与低两次的导数项抵消。因此贝塞尔本征函数一般不是多项式。
+其正则级数
+\[
+ J_\nu(z)=\sum_{r=0}^{\infty}
+ \frac{(-1)^r(z/2)^{2r+\nu}}{r!\Gamma(r+\nu+1)}
+\]
+不终止；“具有正交本征函数”与“具有正交多项式族”是两个不同判断。
+\end{solution}
+

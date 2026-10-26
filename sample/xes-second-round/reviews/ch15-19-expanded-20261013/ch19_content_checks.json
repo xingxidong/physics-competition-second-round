@@ -1,0 +1,161 @@
+{
+  "status": "passed",
+  "original_theory_pages": [
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "original_practice_pages": [
+    181,
+    182,
+    183,
+    184,
+    185,
+    186
+  ],
+  "source_boundary_review": {
+    "110": "blank theory separator",
+    "186": "exercise 7 continues, parts c–f retained",
+    "187": "blank separator",
+    "188": "AC chapter, excluded from chapter 19"
+  },
+  "source_figures": [
+    {
+      "original": "6.1 charging capacitor with surfaces S1/S2",
+      "current_macro": "ChNineteenCapSurfaces",
+      "format": "editable TikZ",
+      "preserved": [
+        "shared circular boundary",
+        "wire current I crossing S1",
+        "surface S2 around upper plate",
+        "electric field in gap",
+        "magnetic circulation"
+      ]
+    }
+  ],
+  "original_practices": {
+    "1": "19.1",
+    "2": "19.2",
+    "3": "19.3",
+    "4": "19.4",
+    "5": "19.5",
+    "6": "19.6",
+    "7": "19.7"
+  },
+  "original_practice_topics": [
+    "finite frequency capacitor energy and effective C/L",
+    "accelerating charged shell and Poynting theorem",
+    "conducting half-space reflection, current and pressure",
+    "classical and relativistic crossed fields including no-turn regimes",
+    "binary quadrupole radiation and chirp exponents",
+    "coupled dipole small oscillations and radiative decay",
+    "Einstein coefficients, population inversion, saturation, cavity threshold and output (a–f)"
+  ],
+  "module_chinese": {
+    "maxwell_potentials_dynamics": {
+      "source": 5282,
+      "current": 5325
+    },
+    "waves": {
+      "source": 1458,
+      "current": 1487
+    },
+    "energy": {
+      "source": 56,
+      "current": 423
+    },
+    "radiation": {
+      "source": 1691,
+      "current": 1746
+    }
+  },
+  "word_count_limit": "Chinese-character comparison is an auxiliary check, not a substitute for source-page inspection or derivation review.",
+  "examples": 8,
+  "practices": 14,
+  "solutions": 22,
+  "corrections": [
+    "Continuity determines divergence of the added current; it does not uniquely derive all Maxwell equations.",
+    "Lorenz gauge is a covariant choice; canonical momentum qA is gauge-dependent and not a universal field momentum.",
+    "Vacuum momentum density epsilon0 E cross B = S/c^2 is not automatically valid as D cross B in arbitrary media.",
+    "Passive e^(-i omega t) convention fixes positive imaginary permittivity and decaying k branch.",
+    "Radiated instantaneous and averaged powers distinguished; coherent opposite-charge sources cannot be split into independent Larmor powers.",
+    "Thomson name and weak radiation-reaction energy balance corrected.",
+    "Capacitor W is stored energy; first relative C correction is order x^4, L correction is order x^2.",
+    "Crossed-field source text and diagram direction conflict resolved by explicit right-handed coordinates; strict reversal differs from touching zero.",
+    "Binary mass quadrupoles summed coherently; orbital frequency differs from gravitational-wave frequency by factor two.",
+    "Dipole anti-phase leading electric-dipole radiation cancels; higher-order rate retained with long-wave and weak-damping assumptions.",
+    "Laser B uses photon number density; saturation and both counterpropagating beams enter the steady-state output.",
+    "Final reading corrected shell surface power density to K_phi E_phi = -mu0 sigma_q^2 beta^2 a^3 t/2; circumference integration yields a^4 per-length power."
+  ],
+  "supplement_sources": [
+    {
+      "file": "物理学大题典2",
+      "physical_pages": [
+        190
+      ],
+      "use": "problem 2.30 coaxial DC Poynting flow, example 19.6; original page viewed"
+    },
+    {
+      "file": "程稼夫电磁学篇",
+      "physical_pages": [
+        586,
+        587,
+        588,
+        589
+      ],
+      "printed_pages": [
+        576,
+        577,
+        578,
+        579
+      ],
+      "use": "Maxwell displacement-current explanation and open LC/dipole radiation, qualitative theory comparison; historical date in source not adopted"
+    }
+  ],
+  "primary_references": [
+    {
+      "url": "https://dcc.ligo.org/public/0126/P1600161/016/BBHBasicsANDPFullAuth.pdf",
+      "use": "chirp mass and gravitational-wave frequency convention"
+    },
+    {
+      "url": "https://www.nobelprize.org/prizes/physics/1993/press-release/",
+      "use": "Hulse–Taylor history"
+    },
+    {
+      "url": "https://www.nobelprize.org/prizes/physics/2017/press-release/",
+      "use": "2015 observation and 2017 laureates"
+    },
+    {
+      "url": "https://fr.wikisource.org/wiki/Sur_la_dynamique_de_l%E2%80%99%C3%A9lectron_(juin)",
+      "use": "Poincare 1905 primary text on finite-speed gravitation"
+    },
+    {
+      "url": "https://physics.nist.gov/cuu/pdf/all.pdf",
+      "use": "electron constants for Thomson numerical check"
+    }
+  ],
+  "source_tex_sha256": {
+    "ch19-diagrams.tex": "f0861e4954379969c3f8b66bab95ef68f828a3f1378dfa5e1f962b4da99c33d0",
+    "ch19-dynamics.tex": "3da457ed7233d5e465788d731c6279f92070781d6ece581d68295d4d375c8172",
+    "ch19-energy.tex": "18cf12ba02a8140befe5090aca90b25dd834fdda7c37a04c73e30b9618671197",
+    "ch19-equations.tex": "88c17f0c88b48bb045af25a34b857ef56a38f46e7ec202681117e1ac5bf6d88c",
+    "ch19-examples.tex": "9961d9da01e7de6a12ba9b849cb8d7ff879e5d073e65732f7093c8ad2187f5d6",
+    "ch19-potentials.tex": "a3d11b77e80f27366310d59e70efe21cdd7022e025e687c00a9bc6767e03baca",
+    "ch19-practice.tex": "1388ff2a64902ca83ea3c8abea6c68f0840e9060ec9f006a9837add5a4ed6116",
+    "ch19-radiation.tex": "4472aa0fdd90d4df16af4a0034483d5f39ec26e4490e28caaf26dddf6c1f9b29",
+    "ch19-solutions.tex": "16433f86dc6b02e5e7fda37396b592d7c7a06e7860cb266436275af8888b815b",
+    "ch19-waves.tex": "6b49ed00d432750b72122714d1dd6adbda057f4f631977d75c798cde622a16f4",
+    "ch19.tex": "a282aae2230fcb05dca9d7befbc831850a45fa1ad257dc08a0090d7af2c5704f"
+  }
+}

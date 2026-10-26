@@ -1,0 +1,43 @@
+\Espace{12\baselineskip}
+\begin{examplebox}{半球正电势、半球负电势}
+半径$a$的球面在$z>0$维持$+V$，$z<0$维持$-V$，
+赤道有可忽略宽度的绝缘缝。求球内电势。
+\Efig{e07q}{
+\fill[PaleBlue](0,0)circle(1.2);
+\draw(0,0)circle(1.2);\draw[dashed](-1.2,0)--(1.2,0);
+\node at(0,.6){$+V$};\node at(0,-.6){$-V$};
+\draw[->](0,0)--(1,.7)node[right]{$r,\theta$};
+\node[right]at(2,0){赤道绝缘缝};
+}{边界关于赤道反号，所以球内势也为奇宇称。}
+\end{examplebox}
+\begin{solution}
+图\ref{h4:fig:e07q}的轴对称性和原点正则性给
+$\phi=\sum_{l\ge0}a_l(r/a)^lP_l(\cos\theta)$。
+由勒让德正交性，
+$a_l=(2l+1)V\int_{-1}^1\operatorname{sgn}(x)P_l(x)\dd x/2$。
+偶数$l$为零；奇数$l$有
+\[
+ a_l=(2l+1)V\int_0^1P_l(x)\dd x
+ =V[P_{l-1}(0)-P_{l+1}(0)].
+\]
+最后一步用$(2l+1)P_l=P'_{l+1}-P'_{l-1}$且$P_j(1)=1$。
+\Efig{e07s}{
+\draw(0,0)circle(1.2);\draw[dashed](-1.2,0)--(1.2,0);
+\draw[->,DeepBlue](0,.7)--(0,-.7)node[right]{$E(0)$};
+\node[right,align=left]at(2,.5){偶数$l$系数全零\\首项$l=1$决定中心场\\$\phi(0)=0$};
+}{解图：奇阶角模态匹配反号边界，中心附近以偶极型势为主。}
+所以所求为
+\[
+ \phi=V\sum_{\substack{l\ge1\\l\ {\rm odd}}}
+ [P_{l-1}(0)-P_{l+1}(0)](r/a)^lP_l(\cos\theta),
+\]
+前几项为$V[\frac32(r/a)P_1-\frac78(r/a)^3P_3+
+\frac{11}{16}(r/a)^5P_5+\cdots]$。
+图\ref{h4:fig:e07s}给$\phi(0)=0$及$E(0)=-3V\hat z/(2a)$，
+方向由正半球指向负半球。
+对任意$r<a$，径向幂使级数收敛并可逐项求导；
+趋向边界时，在电势连续处恢复$\pm V$，理想跳跃处取两侧平均$0$。
+缝附近的理想边缘场可发散，不影响内部调和解的唯一性；
+不能要求同一点同时取$+V$和$-V$。
+\end{solution}
+

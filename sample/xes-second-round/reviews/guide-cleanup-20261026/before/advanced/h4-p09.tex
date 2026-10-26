@@ -1,0 +1,48 @@
+\Espace{12\baselineskip}
+\begin{practicebox}{C｜超导软线圈的收缩}
+轻质均匀长螺线管匝数$N$、固定截面积$S$，初长$l$、初电流$I$，
+两端各接质量$m$的质点，从静止释放。回路理想超导，
+忽略边缘、引线自感、机械弹性与耗散。求长度$x(t)$和电流$i(t)$。
+\Efig{p09q}{
+\draw[fill=PaleBlue](-.4,-.25)rectangle(.1,.25);
+\draw[fill=PaleBlue](4,-.25)rectangle(4.5,.25);
+\draw[decorate,decoration={coil,segment length=6pt,amplitude=5pt}](.1,0)--(4,0);
+\draw(-.15,-.25)--(-.15,-1)--(4.25,-1)--(4.25,-.25);
+\draw[->,DeepBlue](2.7,-1)--(1.5,-1)node[midway,below]{$I$};
+\node[above]at(-.15,.3){$m$};\node[above]at(4.25,.3){$m$};
+\node[above]at(2, .6){$N,S,x$};
+}{闭合超导回路保存磁链，电流随几何变化而改变。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h4:fig:p09q}的长线圈有$L(x)=\mu_0N^2S/x$。
+法拉第定律和零电阻给$\Phi=L(x)i=\mu_0N^2SI/l$恒定，
+所以$i=Ix/l$，不能把$I$当成全程恒定电流。
+磁能
+$U_B=\Phi^2/[2L(x)]=\mu_0N^2SI^2x/(2l^2)$。
+两端位置为$\pm x/2$，总动能为$m\dot x^2/4$，
+故相对坐标的有效质量为$m/2$。
+对相对坐标用Lagrange方程，
+$\frac{\dd}{\dd t}\partial_{\dot x}(m\dot x^2/4)
+=-\partial_xU_B$，即
+$(m/2)\ddot x=-\mu_0N^2SI^2/(2l^2)$。
+所以$\ddot x=-\mu_0N^2SI^2/(ml^2)$。
+\Efig{p09s}{
+\draw[->](0,0)--(4.5,0)node[right]{$t$};
+\draw[->](0,0)--(0,2)node[above]{$x/l=i/I$};
+\draw[DeepBlue,thick,domain=0:4,samples=50]plot({\x},{1.7*(1-\x*\x/16)});
+\node[below]at(4,-.2){$t_c$};\node[right]at(1,1.8){$1-(t/t_c)^2$};
+}{解图：长度与电流以同一抛物规律减小，模型只取接触前的时间。}
+由初值$x(0)=l,\dot x(0)=0$，图\ref{h4:fig:p09s}给
+\[
+ x=l-\frac{\mu_0N^2SI^2}{2ml^2}t^2,\qquad
+ i=I\left(1-\frac{\mu_0N^2SI^2}{2ml^3}t^2\right),\quad
+ t_c=\sqrt{\frac{2ml^3}{\mu_0N^2SI^2}}.
+\]
+仅用于$0\le t<t_c$且长线圈近似仍有效的阶段。
+场强$B=\mu_0Ni/x=\mu_0NI/l$恒定，磁场体积缩小，能量转为质点动能。
+代回$m\dot x^2/4+U_B(x)=U_B(l)$可检验系数。
+接近碰撞时边缘和有限线圈尺寸会破坏理想模型。
+\end{solution}
+\fi
+

@@ -1,0 +1,54 @@
+43 电流体系                                                                                                            ROR Ams
+
+4.3.1 BBR
+
+同样类似于对静电学中一个分布在原点附近的电流体系在远场产生的电势进行展开的思想, 我们此时
+运用到静磁学情形: 计算一个分布在原点附近的电流体系在远场产生的磁矢势:
+
+A=   [i Ho jaVv'
+4n |r —r'|
+
+利用分解为线圈可以简化以上计算:
+
+五di;
+A=  vf |r —r;|
+
+依然利用静电学中的展开公式:
+1              1                  1
+lr—ri| [r = ri)*]7? = (9? — Or tr)?
+1     rir
+和  a  r2  )
+1 eé,
+— + 2   ri
+
+代入上式, 注意到 dl; = dr, 得到磁矢势展开的前两项:
+Awa Lh yari+    人  er  mi)dm;
+
+第一项由于对回路积分必然为零. 第二个积分中需要注意 er 照理应当是可以提取到积分号外面的常
+矢量, 但是这样积分内部的 ridr; 构成了一个不直观的张量.我们采用一个更加简单的做法: 常矢量点乘
+法(method of dot product by a constant vector). 任意取一个常矢量 v 来点乘积分结果:
+
+全 filer ‘ri )dr; = fle ‘rij(v- dr;) =e, - fw - drji)r;
+
+这样倒是可以实现 er 移到积分外, 但代价是另一个类似的 v 又到了积分内. 其实无济于事. 但是注意
+到中间的积分其实完全可以使用开尔文-斯托克斯定理:
+
+filer ri)(v « dri) =f ler  rv] dr, = xie  rv] . aS;
+
+根据又乘的定义:
+
+Ox         Oy
+V x [(e, - ri)v] = (€, Ti)uz (er mi (er * Ti)vz
+
+er                   ey                   e-
+
+其中 er = (Cnr, Cras erz) 和 (Ve, Vy, U2) 都是常的. 故求偏导只发生在点乘式 em;i 中的一项上给出
+不为零的系数. BY:
+
+erz Err err
+
+Vxler mol=lu  v    =e,Xv
+
+y Uz
+
+80                                                                     高二物理竞赛

@@ -1,0 +1,233 @@
+% Editable vector diagrams. Source images are used only in internal review.
+\newcommand{\rTwoElevenStructure}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.6]
+\foreach \s/\title in {0/单晶,5/多晶,10/非晶}{\node at (\s+1.6,4.1){\title};}
+\foreach \x in {0,...,4}\foreach \y in {0,...,4}{\fill[DeepBlue] (\x*.7,\y*.7) circle(.12);}
+\begin{scope}[shift={(5,0)}]
+\draw[guide](0,1.5)--(1.5,1.9)--(3.2,1.2);\draw[guide](1.5,1.9)--(1.9,3.3);
+\foreach \x in {0,...,4}\foreach \y in {0,1}{\fill[DeepBlue](\x*.65,\y*.65+.1)circle(.11);}
+\begin{scope}[shift={(.2,1.9)},rotate=14]\foreach \x in {0,...,2}\foreach \y in {0,1}{\fill[DeepBlue](\x*.65,\y*.65)circle(.11);}\end{scope}
+\begin{scope}[shift={(2,1.5)},rotate=-18]\foreach \x in {0,1}\foreach \y in {0,...,2}{\fill[DeepBlue](\x*.65,\y*.65)circle(.11);}\end{scope}\end{scope}
+\begin{scope}[shift={(10,0)}]\foreach \x/\y in {.1/.2,.8/.1,1.5/.2,2.3/.1,2.9/.5,.2/.9,.9/.8,1.8/.95,2.5/1.1,3.2/1.2,.1/1.6,.7/1.5,1.4/1.8,2.1/1.65,2.8/1.9,.35/2.3,1/2.5,1.8/2.4,2.55/2.55,3.1/2.8,.05/3,.7/3.1,1.4/3,2.1/3.1}{\fill[DeepBlue](\x,\y)circle(.11);}\end{scope}
+\end{tikzpicture}\bookcaption{单晶的统一取向、多晶中的不同晶粒，以及非晶的非周期排列\ifcsname FullElevenLegacyr2ch11:fig:001\endcsname\else\label{r2ch11:fig:001}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:001\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenGraphene}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.75]
+\begin{scope}\clip(-2.2,-2.3)rectangle(5,2.4);
+\foreach \p in {-3,...,3}\foreach \q in {-3,...,3}{
+\pgfmathsetmacro{\xx}{1.5*(\p+\q)}\pgfmathsetmacro{\yy}{.8660254*(\p-\q)}
+\foreach \dx/\dy in {1/0,-.5/.8660254,-.5/-.8660254}{\draw[TextGray](\xx,\yy)--++(\dx,\dy);}
+\fill[DeepBlue](\xx,\yy)circle(.08);\fill[TextGray](\xx+1,\yy)circle(.08);}
+\end{scope}
+\draw[very thick,Blue,dashed](0,0)--(1.5,.866)--(3,0)--(1.5,-.866)--cycle;
+\draw[vector](0,0)--(1.5,.866)node[midway,above]{$\vect a$};
+\draw[vector](0,0)--(1.5,-.866)node[midway,below]{$\vect b$};
+\node[below left]at(0,0){$A$};\node[below]at(1,0){$B$};
+\end{tikzpicture}\bookcaption{蜂窝结构的两原子基元与菱形原胞；两种点表示同种原子的两个子点阵\ifcsname FullElevenLegacyr2ch11:fig:002\endcsname\else\label{r2ch11:fig:002}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:002\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenChain}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\foreach \n in {0,...,4}{\node[draw,minimum size=6mm] (a\n)at(\n*1.9,0){$m$};\node[above=2mm]at(a\n.north){$u_{\n}$};}
+\foreach \n in {0,...,3}{\pgfmathtruncatemacro{\j}{\n+1}\draw[spring](a\n.east)--(a\j.west)node[midway,above=3mm]{$K$};\draw[<->,TextGray](\n*1.9,-.8)--(\j*1.9,-.8)node[midway,below]{$a$};}
+\end{tikzpicture}\bookcaption{最近邻弹性原子链；$a$ 为平衡间距，$u_n$ 为位移\ifcsname FullElevenLegacyr2ch11:fig:003\endcsname\else\label{r2ch11:fig:003}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:003\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenPotential}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\begin{axis}[width=9cm,height=5cm,xmin=.82,xmax=1.7,ymin=-1.2,ymax=1.5,axis lines=left,xlabel={$r/a$},ylabel={$V/D$},xtick={1,1.5},ytick={-1,0,1},legend style={font=\small,at={(1,1)},anchor=north east,draw=none}]
+\addplot[DeepBlue,thick,domain=.85:1.7,samples=110]{x^(-12)-2*x^(-6)};\addlegendentry{非谐势}
+\addplot[TextGray,dashed,domain=.84:1.25,samples=60]{-1+36*(x-1)^2};\addlegendentry{局部谐近似}
+\addplot[only marks,mark=*]coordinates{(1,-1)};
+\end{axis}\end{tikzpicture}\bookcaption{势阱右侧较平缓；二次近似自身保持对称\ifcsname FullElevenLegacyr2ch11:fig:potential\endcsname\else\label{r2ch11:fig:potential}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:potential\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenConstraint}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\draw[ground](0,-.5)--(0,.5);\draw[ground](6,-.5)--(6,.5);\draw[fill=PaleBlue](0,-.18)rectangle(2.5,.18);\draw[fill=PaleGold](2.5,-.18)rectangle(6,.18);
+\node[above]at(1.25,.3){$E_1,A_1,L_1,\alpha_1$};\node[above]at(4.25,.3){$E_2,A_2,L_2,\alpha_2$};
+\draw[vector](-.6,0)--(0,0);\draw[vector](6.6,0)--(6,0);
+\node[below]at(3,-.5){固定端距：$\Delta L_1+\Delta L_2=0$};
+\end{tikzpicture}\bookcaption{串联热应力问题同时满足内力平衡和端距兼容\ifcsname FullElevenLegacyr2ch11:fig:constraint\endcsname\else\label{r2ch11:fig:constraint}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:constraint\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenDispersion}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\begin{axis}[width=8cm,height=4.5cm,axis lines=left,xmin=-1,xmax=1,ymin=0,ymax=2.25,xlabel={$qa/\pi$},ylabel={$\omega/\sqrt{K/m}$},xtick={-1,0,1},ytick={0,2}]
+\addplot[DeepBlue,thick,domain=-1:1,samples=101]{2*abs(sin(90*x))};
+\addplot[TextGray,dashed,domain=-.65:.65]{pi*abs(x)};
+\end{axis}\end{tikzpicture}\bookcaption{单原子链的色散；虚线为长波连续近似\ifcsname FullElevenLegacyr2ch11:fig:dispersion\endcsname\else\label{r2ch11:fig:dispersion}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:dispersion\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenPeriodic}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.8]
+\foreach \x/\name in {0/0,1.4/1,3.6/{N-2},5/{N-1}}{\node[draw](p\name)at(\x,0){$u_{\name}$};}
+\draw[spring](p0.east)--(p1.west);\draw[spring](pN-2.east)--(pN-1.west);\node at(2.5,0){$\cdots$};
+\draw[guide](0,-.2)..controls(0,-1.6)and(5,-1.6)..(5,-.2);\node at(2.5,-1.6){$u_{n+N}=u_n$};
+\begin{scope}[shift={(8.5,0)}]\draw[TextGray](0,0)circle(1.45);
+\foreach \a in {90,30,-30,-90,-150,-210}{\pgfmathsetmacro{\start}{\a-12}\pgfmathsetmacro{\stop}{\a-48}\draw[spring](\start:1.45)arc(\start:\stop:1.45);}
+\foreach \a/\n in {90/0,30/1,-30/2,-90/{N-3},-150/{N-2},150/{N-1}}{\node[draw,fill=white,minimum size=4mm]at(\a:1.45){$\n$};}
+\end{scope}
+\end{tikzpicture}\bookcaption{周期性链的端点识别与环形表示，保留有限个模式\ifcsname FullElevenLegacyr2ch11:fig:004\endcsname\else\label{r2ch11:fig:004}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:004\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenHeatCurve}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\begin{axis}[width=8.5cm,height=4.8cm,xmin=0,xmax=1.8,ymin=0,ymax=1.08,axis lines=left,xlabel={$T/\Theta$},ylabel={$C_V/(3Nk_B)$},legend style={font=\small,at={(.98,.3)},anchor=south east,draw=none}]
+\addplot[DeepBlue,thick] table[row sep=\\]{x y\\0.0300000 0.0021040\\
+0.0661224 0.0225125\\
+0.1022449 0.0807012\\
+0.1383673 0.1771906\\
+0.1744898 0.2903086\\
+0.2106122 0.3995680\\
+0.2467347 0.4951974\\
+0.2828571 0.5750328\\
+0.3189796 0.6403370\\
+0.3551020 0.6934196\\
+0.3912245 0.7366158\\
+0.4273469 0.7719411\\
+0.4634694 0.8010272\\
+0.4995918 0.8251596\\
+0.5357143 0.8453394\\
+0.5718367 0.8623448\\
+0.6079592 0.8767823\\
+0.6440816 0.8891263\\
+0.6802041 0.8997511\\
+0.7163265 0.9089534\\
+0.7524490 0.9169704\\
+0.7885714 0.9239929\\
+0.8246939 0.9301759\\
+0.8608163 0.9356458\\
+0.8969388 0.9405064\\
+0.9330612 0.9448437\\
+0.9691837 0.9487292\\
+1.0053061 0.9522228\\
+1.0414286 0.9553749\\
+1.0775510 0.9582282\\
+1.1136735 0.9608188\\
+1.1497959 0.9631778\\
+1.1859184 0.9653317\\
+1.2220408 0.9673034\\
+1.2581633 0.9691129\\
+1.2942857 0.9707772\\
+1.3304082 0.9723114\\
+1.3665306 0.9737286\\
+1.4026531 0.9750404\\
+1.4387755 0.9762569\\
+1.4748980 0.9773870\\
+1.5110204 0.9784387\\
+1.5471429 0.9794191\\
+1.5832653 0.9803344\\
+1.6193878 0.9811903\\
+1.6555102 0.9819917\\
+1.6916327 0.9827431\\
+1.7277551 0.9834487\\
+1.7638776 0.9841120\\
+1.8000000 0.9847364\\};\addlegendentry{德拜}
+\addplot[TextGray,dashed,domain=.02:1.8,samples=110]{(1/x)^2*exp(1/x)/(exp(1/x)-1)^2};\addlegendentry{爱因斯坦}
+\addplot[TextGray,dotted,domain=0:1.8]{1};
+\end{axis}\end{tikzpicture}\bookcaption{两种热容模型的低温差异与共同的经典上限；各自用相应特征温度归一化\ifcsname FullElevenLegacyr2ch11:fig:heat\endcsname\else\label{r2ch11:fig:heat}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:heat\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenBands}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[x=1.5cm,y=1cm]
+\foreach \x/\title in {0/金属,2/绝缘体,4/半导体}{\node at(\x+.5,3.3){\title};\draw[fill=PaleBlue](\x,0)rectangle(\x+1,1);\draw[fill=PaleBlue](\x,2)rectangle(\x+1,3);}
+\draw[fill=DeepBlue!35](0,0)rectangle(1,1);\draw[fill=DeepBlue!35](0,2)rectangle(1,2.5);\draw[dashed](-.15,2.5)--(1.15,2.5)node[right]{$E_F$};
+\draw[fill=DeepBlue!35](2,0)rectangle(3,1);\draw[fill=DeepBlue!35](4,0)rectangle(5,1);
+\draw[vector](4.5,.7)--(4.5,2.3);\node[right]at(4.6,1.5){热激发};
+\node[left]at(2,1.5){带隙};\node[left]at(0,.5){满带};
+\end{tikzpicture}\bookcaption{部分填充的带、满带与空带，以及半导体中成对产生的电子和空穴\ifcsname FullElevenLegacyr2ch11:fig:bands\endcsname\else\label{r2ch11:fig:bands}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:bands\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenRadial}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\begin{axis}[width=9cm,height=5cm,xmin=0,xmax=3,ymin=0,ymax=7,xlabel={$r/d$},ylabel={$g(r)$},axis lines=left,xtick={0,.5,1,1.5,2,2.5,3},ytick={0,1,...,7},legend style={font=\small,at={(.98,.98)},anchor=north east,draw=none}]
+\addplot[DeepBlue,thick,domain=.02:3,samples=550]{6.3*exp(-((x-1)/.052)^2)+3.5*exp(-((x-1.73)/.075)^2)+1.3*exp(-((x-2.12)/.06)^2)+2.2*exp(-((x-2.45)/.065)^2)+2.4*exp(-((x-2.86)/.07)^2)};\addlegendentry{晶体}
+\addplot[Ink,thick,domain=0:3,samples=250]{(1+exp(-18*(x-.95)))^(-1)*(1+.85*exp(-((x-1.13)/.19)^2)+.3*exp(-((x-1.92)/.25)^2)-.26*exp(-((x-1.48)/.18)^2))};\addlegendentry{液体}
+\addplot[TextGray,dashed,thick,domain=0:3,samples=250]{(1+exp(-28*(x-.86)))^(-1)*(1+.5*exp(-((x-1.07)/.24)^2))};\addlegendentry{气体}
+\end{axis}\end{tikzpicture}\bookcaption{三态径向分布的结构示意：晶体峰列延伸，液体振荡衰减，稀薄气体远处趋于一\ifcsname FullElevenLegacyr2ch11:fig:006\endcsname\else\label{r2ch11:fig:006}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:006\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenOobleck}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.8]
+\foreach \s in {0,6}{\draw[fill=PaleBlue](\s,-1)rectangle(\s+4,0);\draw[ground](\s,-1)--(\s+4,-1);}
+\draw[very thick](1.5,2)--(1.5,.45)--(2.9,.1)--(1.1,.1)--(1.1,.45);
+\draw[pattern=north east lines](.85,-.55)--(3.1,-.55)--(2.9,0)--(1.1,0)--cycle;
+\draw[vector](2,-.8)--(2,-.2)node[right]{$N$};\draw[vector](2,1.2)--(2,.45);
+\node at(2,2.6){快速踩踏};\node at(2,-1.5){局部动态堵塞};
+\draw[very thick](7.5,2)--(7.5,-.35)--(8.9,-.65)--(7.1,-.65)--(7.1,-.35);
+\draw[vector](8,.5)--(8,-.25);\node at(8,2.6){慢速施力};\node at(8,-1.5){颗粒重排、下沉};
+\end{tikzpicture}\bookcaption{浓淀粉悬浮液的快慢响应；快速承重由局部堵塞区传递载荷\ifcsname FullElevenLegacyr2ch11:fig:005\endcsname\else\label{r2ch11:fig:005}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:005\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenFilm}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\draw[ground](0,2)--(0,0)--(4,0);\draw[ground](0,2)--(4,2);
+\draw[fill=PaleBlue](0,0)rectangle(3,2);\draw[very thick](3,-.2)--(3,2.2);
+\draw[vector](3,1.4)--(4.3,1.4)node[right]{$F_{\rm ext}=2\sigma l$};\draw[vector](3,.6)--(1.4,.6)node[midway,below]{$2\sigma l$};\draw[<->](2.7,0)--(2.7,2)node[midway,left]{$l$};
+\draw[axis](3,2.6)--(4,2.6)node[right]{$\dd x$};\node at(1.2,1.45){两面液膜};
+\end{tikzpicture}\bookcaption{活动边移动时两面液膜的总面积增量为 $2l\dd x$\ifcsname FullElevenLegacyr2ch11:fig:film\endcsname\else\label{r2ch11:fig:film}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:film\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenCurvature}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.8]
+\draw[fill=PaleBlue](0,0)circle(1);\draw[vector](0,0)--(1,0)node[midway,above]{$R$};\node at(0,-1.6){液滴：$2\sigma/R$};
+\draw(4,0)circle(1);\draw(4,0)circle(.91);\node at(4,0){气体};\node at(4,-1.6){薄膜：$4\sigma/R$};
+\draw(7.4,-.9)--(7.4,.9);\draw(8.6,-.9)--(8.6,.9);\draw(8,.9)ellipse(.6 and .2);\draw(8,-.9)ellipse(.6 and .2);\node at(8,-1.6){柱面：$\sigma/R$};
+\draw[DeepBlue,thick](11,-.8)..controls(11.4,.7)and(12,.7)..(12.4,-.8);
+\draw[TextGray,thick](10.9,.7)..controls(11.5,-.5)and(12,-.5)..(12.6,.7);\node at(11.7,-1.6){鞍面：曲率异号};
+\end{tikzpicture}\bookcaption{同一张力下的界面数和曲率决定附加压强\ifcsname FullElevenLegacyr2ch11:fig:curvature\endcsname\else\label{r2ch11:fig:curvature}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:curvature\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenContact}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\draw[ground](-2,0)--(3.5,0);
+\draw[fill=PaleBlue](0,0)..controls(.5,.87)and(1.5,.87)..(2,0)--cycle;
+\draw[vector](0,0)--(-1.3,0)node[above]{$\sigma_{sg}$};\draw[vector](0,0)--(1.3,0)node[below]{$\sigma_{sl}$};
+\draw[vector](0,0)--(.65,1.12)node[left]{$\sigma$};\draw(.5,0)arc(0:60:.5);\node at(.49,.15){$\theta$};
+\node at(1.3,.4){液体};
+\begin{scope}[shift={(5,0)}]\draw[ground](0,0)--(3,0);\draw[fill=PaleBlue](.6,0)..controls(-.1,1.25)and(3.1,1.25)..(2.4,0)--cycle;\node at(1.5,-.4){不浸润：$\theta>90^\circ$};\end{scope}
+\end{tikzpicture}\bookcaption{接触角从液体内量起；左图显示三种界面张力的水平平衡\ifcsname FullElevenLegacyr2ch11:fig:contact\endcsname\else\label{r2ch11:fig:contact}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:contact\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenCapillary}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.8]
+\draw[fill=PaleBlue](-2,-1)rectangle(3,0);\draw[ground](-2,.3)--(-2,-1)--(3,-1)--(3,.3);
+\draw[fill=PaleBlue](0,-1)--(0,2.133975)arc(240:300:1)--(1,-1)--cycle;
+\draw[ground](0,-.8)--(0,3);\draw[ground](1,-.8)--(1,3);\draw[guide](-1,2)--(2,2);
+\draw[<->](-1.3,0)--(-1.3,2)node[midway,left]{$h$};\draw[<->](0,2.7)--(1,2.7)node[midway,above]{$2r$};
+\begin{scope}[shift={(6,0)}]\draw[fill=PaleBlue](-1,-1)rectangle(3,0);
+\draw[fill=PaleBlue,draw=none](0,0)--(.65,0)--(1.9833,2)--(1.3333,2)--cycle;
+\draw[ground](0,0)--(2,3);\draw[ground](.65,0)--(2.65,3);
+\draw[guide](-.5,2)--(2.4,2);\draw[<->](-.5,0)--(-.5,2)node[midway,left]{$h$};\draw[<->](.65,.2)--(1.85,2)node[midway,right]{$\ell$};\draw(.8,0)arc(0:56:.8);\node at(1.15,.3){$\varphi$};\end{scope}
+\end{tikzpicture}\bookcaption{竖直管与倾斜管；平衡高度是竖直高度 $h$，倾斜液柱长 $\ell=h/\sin\varphi$\ifcsname FullElevenLegacyr2ch11:fig:capillary\endcsname\else\label{r2ch11:fig:capillary}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:capillary\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenBridge}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\draw[ground](-2,1)--(2,1);\draw[ground](-2,-1)--(2,-1);
+\draw[fill=PaleBlue](-1,1)..controls(-.5,.3)and(-.5,-.3)..(-1,-1)--(1,-1)..controls(.5,-.3)and(.5,.3)..(1,1)--cycle;
+\draw[vector](-1.5,1.8)--(-1.5,1.05)node[left]{$F_{\rm attr}$};\draw[<->](0,1.3)--(1,1.3)node[midway,above]{$a$};\node at(0,0){$\Delta p$};
+\end{tikzpicture}\bookcaption{液桥的张力与压差同时作用；一般受力还要取接触线切向的竖直投影\ifcsname FullElevenLegacyr2ch11:fig:bridge\endcsname\else\label{r2ch11:fig:bridge}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:bridge\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenUTube}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\draw[fill=PaleBlue](0,1.3)--(0,-1)--(4,-1)--(4,1.396)--(3.4,1.396)--(3.4,-.4)--(.6,-.4)--(.6,1.3)--cycle;
+\draw[ground](0,2.4)--(0,-1)--(4,-1)--(4,2.4);\draw[ground](.6,2.4)--(.6,-.4)--(3.4,-.4)--(3.4,2.4);
+\draw[guide](-.5,-.7)--(4.6,-.7);\draw[<->](-.4,-.7)--(-.4,1.3)node[midway,left]{$h_1,T_1$};\draw[<->](4.5,-.7)--(4.5,1.396)node[midway,right]{$h_2,T_2$};
+\node at(2,.2){同一水平压强};
+\end{tikzpicture}\bookcaption{两臂温度不同的同种液体；高度从选定的共同参考水平起算\ifcsname FullElevenLegacyr2ch11:fig:utube\endcsname\else\label{r2ch11:fig:utube}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:utube\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenBubble}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\draw(0,0)circle(1);\draw(0,0)circle(.92);\draw[vector](0,0)--(1,0)node[midway,above]{$R_0$};\node at(0,-1.4){$p_{g0}=p_0+4\sigma/R_0$};
+\draw[axis](1.5,0)--(3,0);\draw(4.5,0)circle(1.3);\draw(4.5,0)circle(1.22);\node[align=center]at(4.5,0){$n,T$ 不变\\$p_e=0,\ R_f$ 待求};\node at(4.5,-1.7){半径不按比例绘制};
+\end{tikzpicture}\bookcaption{气体状态方程与薄膜附加压强必须同时满足\ifcsname FullElevenLegacyr2ch11:fig:bubble\endcsname\else\label{r2ch11:fig:bubble}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:bubble\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenFit}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\draw[axis](0,0)--(5,0)node[right]{$T^2/\mathrm{K^2}$};\draw[axis](0,0)--(0,3.2)node[above]{$C_m/T$};\draw[DeepBlue,thick](0,1.2)--(4.5,2.64);
+\node[left]at(0,1.2){$3$};\node[above left]at(3,2.3){斜率 $\beta_D$};\fill[DeepBlue](1,1.52)circle(.05);\fill[DeepBlue](4,2.48)circle(.05);\draw[guide](1,0)--(1,1.52);\draw[guide](4,0)--(4,2.48);\node[below]at(1,0){$4$};\node[below]at(4,0){$16$};\node at(2.5,-1){纵轴数值单位：$10^{-3}\,\mathrm{J\,mol^{-1}K^{-2}}$};
+\end{tikzpicture}\bookcaption{低温热容的线性化：电子项为截距，晶格项为斜率\ifcsname FullElevenLegacyr2ch11:fig:fit\endcsname\else\label{r2ch11:fig:fit}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:fit\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenAlternating}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\foreach \n in {0,...,4}{\node[draw,minimum size=5mm](b\n)at(1.7*\n,0){$m$};}
+\foreach \n/\k in {0/10K,1/K,2/10K,3/K}{\pgfmathtruncatemacro{\j}{\n+1}\draw[spring](b\n.east)--(b\j.west)node[midway,above=3mm]{$\k$};}
+\draw[<->](0,-.8)--(3.4,-.8)node[midway,below]{$a$};\node[above=8mm]at(b0){$u_n$};\node[above=8mm]at(b1){$v_n$};\node[above=8mm]at(b2){$u_{n+1}$};
+\end{tikzpicture}\bookcaption{等质量、交替强弱弹簧的两原子原胞\ifcsname FullElevenLegacyr2ch11:fig:alternating\endcsname\else\label{r2ch11:fig:alternating}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:alternating\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenBranches}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\begin{axis}[width=8cm,height=4.5cm,xmin=0,xmax=1,ymin=0,ymax=5.25,clip=false,axis lines=left,xlabel={$qa/\pi$},ylabel={$\omega/\sqrt{K/m}$},xtick={0,1},ytick={0,1.4142},yticklabels={$0$,$\sqrt2$}]
+\addplot[DeepBlue,thick,domain=0:1,samples=100]{sqrt(11-sqrt(101+20*cos(180*x)))};
+\addplot[TextGray,thick,domain=0:1,samples=100]{sqrt(11+sqrt(101+20*cos(180*x)))};
+\draw[TextGray,dashed](axis cs:0,4.4721)--(axis cs:1,4.4721);
+\draw[TextGray](axis cs:0,4.6904)--(axis cs:-.03,5.02)node[left]{$\sqrt{22}$};
+\draw[TextGray](axis cs:0,4.4721)--(axis cs:-.03,4.13)node[left]{$\sqrt{20}$};
+\end{axis}\end{tikzpicture}\bookcaption{声学支从零频开始，光学支在零波数仍有有限频率\ifcsname FullElevenLegacyr2ch11:fig:branches\endcsname\else\label{r2ch11:fig:branches}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:branches\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenParallel}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\draw[very thick](0,-.7)--(0,.7);\draw[very thick](5,-.7)--(5,.7);\draw[fill=PaleBlue](0,.2)rectangle(5,.5);\draw[fill=PaleGold](0,-.5)rectangle(5,-.2);\draw[<->](5.4,-.4)--(5.9,-.4);\node[right]at(5.4,.4){允许轴向平移};
+\draw[<->,TextGray](-.55,-.7)--(-.55,.7)node[midway,left,align=center]{端板\\保持平行};\node[above]at(2.5,.6){杆1};\node[below]at(2.5,-.6){杆2};\draw[<->](0,-1.1)--(5,-1.1)node[midway,below]{$\Delta L_1=\Delta L_2$};
+\end{tikzpicture}\bookcaption{导向保持端板平行且不施加轴向力，两杆同应变、轴向内力之和为零\ifcsname FullElevenLegacyr2ch11:fig:parallel\endcsname\else\label{r2ch11:fig:parallel}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:parallel\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenTwoBubbles}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\draw(-2,0)circle(.6);\draw(-2,0)circle(.55);\draw(2,0)circle(1.2);\draw(2,0)circle(1.15);
+\draw[thick](-1.4,.08)--(.8,.08);\draw[thick](-1.4,-.08)--(.8,-.08);\draw[thick](-.35,-.2)--(-.15,.2);\node at(0,.7){开启中间阀门};
+\node at(-2,-1.5){$R_1=1\,\mathrm{mm}$};\node at(2,-1.5){$R_2=2\,\mathrm{mm}$};
+\end{tikzpicture}\bookcaption{两个半径不同的薄膜气泡处于相同外压，打开阀门后的流向由内压差决定\ifcsname FullElevenLegacyr2ch11:fig:two-bubbles\endcsname\else\label{r2ch11:fig:two-bubbles}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:two-bubbles\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenWashburn}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\draw[fill=PaleBlue](0,-.3)--(0,.3)--(3.5,.3)arc(90:270:.3)--cycle;\draw[ground](0,.3)--(6,.3);\draw[ground](0,-.3)--(6,-.3);
+\draw[DeepBlue](3.5,.3)arc(90:270:.3);\draw[<->](0,-.8)--(3.2,-.8)node[midway,below]{$x(t)$};\draw[vector](1.5,0)--(2.5,0);\node at(5,0){气体};
+\end{tikzpicture}\bookcaption{水平细管中的黏性吸液：毛细压差驱动增长的液柱\ifcsname FullElevenLegacyr2ch11:fig:washburn\endcsname\else\label{r2ch11:fig:washburn}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:washburn\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenRing}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\draw[TextGray](0,0)circle(1.3);\foreach \a/\n in {0/0,90/1,180/2,270/3}{\node[draw,fill=white](r\n)at(\a:1.3){$m_{\n}$};}
+\node at(0,0){$N=4$};\node[right,align=left]at(2,0){一维周期端点识别\\所有质量均为 $m$};
+\end{tikzpicture}\bookcaption{四原子周期链的离散模式，不重复计算等价波数\ifcsname FullElevenLegacyr2ch11:fig:ring\endcsname\else\label{r2ch11:fig:ring}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:ring\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenVacancy}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\foreach \x in {0,...,5}\foreach \y in {0,...,2}{\ifnum\x=3\ifnum\y=1\draw[dashed](\x*.65,\y*.65)circle(.12);\else\fill[DeepBlue](\x*.65,\y*.65)circle(.1);\fi\else\fill[DeepBlue](\x*.65,\y*.65)circle(.1);\fi}
+\draw[vector](-1,.65)--(1.6,.65);\draw[vector](1.95,.65)--(3.3,1.8);\draw[vector](1.95,.65)--(3.3,-.5);\node at(2,-1){空位使入射声波散射};
+\end{tikzpicture}\bookcaption{缺陷散射缩短声波的衰减长度，浓度可有热激活依赖\ifcsname FullElevenLegacyr2ch11:fig:vacancy\endcsname\else\label{r2ch11:fig:vacancy}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:vacancy\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenEllipse}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\draw[TextGray,dashed](0,0)circle(1);\draw[DeepBlue,thick](0,0)ellipse(1.3 and 1.6);
+\draw[axis](-1.7,0)--(1.8,0)node[right]{$x$};\draw[axis](0,-1.9)--(0,2)node[above]{$y$};
+\draw[<->](0,-.3)--(1.3,-.3)node[midway,below]{$a_x$};\draw[<->](-.3,0)--(-.3,1.6)node[midway,left]{$a_y$};
+\node[right,align=left]at(2,.8){只把半轴增量放大300倍\\真实 $a_x=1.001\,\mathrm{cm}$\\真实 $a_y=1.002\,\mathrm{cm}$};
+\end{tikzpicture}\bookcaption{自由各向异性膨胀把圆孔映射为椭圆；两方向采用同一增量放大倍数，虚线为原边界\ifcsname FullElevenLegacyr2ch11:fig:ellipse\endcsname\else\label{r2ch11:fig:ellipse}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:ellipse\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenPlates}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\draw[fill=PaleBlue](-2,-1)rectangle(3,0);\draw[fill=PaleBlue](0,0)--(0,2)arc(180:360:.5)--(1,0)--cycle;
+\draw[ground](0,-.5)--(0,2.8);\draw[ground](1,-.5)--(1,2.8);
+\draw[vector](0,2)--(0,2.6);\draw[vector](1,2)--(1,2.6);\draw[vector](.5,1.1)--(.5,.4);\draw[TextGray](.5,.4)--(1.8,.4)node[right]{$\rho g dwh$};
+\draw[<->](0,3)--(1,3)node[midway,above]{$d$};\draw[guide](-.6,1.5)--(1.2,1.5);\draw[<->](-.7,0)--(-.7,1.5)node[midway,left]{$h$};
+\node[right]at(1.2,2.4){每条上拉力 $\sigma w$};
+\end{tikzpicture}\bookcaption{两平板之间液柱的竖直受力，按板宽 $w$ 计量\ifcsname FullElevenLegacyr2ch11:fig:plates\endcsname\else\label{r2ch11:fig:plates}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:plates\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoElevenMode}{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\foreach \n in {0,...,3}{\fill[TextGray](\n*1.8,0)circle(.05);\node[below]at(\n*1.8,-.25){$n=\n$};}
+\draw[vector](0,0)--(.8,0)node[above]{$+d$};\draw[vector](3.6,0)--(2.8,0)node[above]{$-d$};
+\node[above]at(1.8,.2){$0$};\node[above]at(5.4,.2){$0$};
+\node at(2.7,-1){$Q_1=Q_3=d/2$：一对共轭模式组成实驻波};
+\end{tikzpicture}\bookcaption{给定位移是同频的正、负波数模式叠加，不含零模式\ifcsname FullElevenLegacyr2ch11:fig:mode\endcsname\else\label{r2ch11:fig:mode}\expandafter\gdef\csname FullElevenLegacyr2ch11:fig:mode\endcsname{1}\fi}\end{minipage}\par\smallskip}

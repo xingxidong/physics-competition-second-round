@@ -1,0 +1,80 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "chapter": 7,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 6,
+    "practices": 12,
+    "solutions": 18,
+    "figures": 51,
+    "training_figures": 12
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch07-boundaries-detail.tex": "41639f084110d46f243e0723874e58f9e2c3520cfd2d9244ad8ce4c79d046b1c",
+    "chapters/ch07-description-detail.tex": "cf129857c64eb07f70fd2dc3ba5d6d16177742ee8f4b7c492aa0121d94d42464",
+    "chapters/ch07-diagrams.tex": "e3698616bb02220e63db2077b5f32e54673f41668bc82d4dd8db9c020452f265",
+    "chapters/ch07-examples.tex": "c8445d07914ba35e3ebb975807786d31538d57cad245f0df85e80f2a92294bb4",
+    "chapters/ch07-extra-diagrams.tex": "94caed00125211dcbd6053e4cc2c782f29a60c0ae3945946367a1b43c017e9ee",
+    "chapters/ch07-extra-practice.tex": "2ded2e61aa3826cf539ffcf211feefad1397b2184a79464ef9e7e3db57be6888",
+    "chapters/ch07-extra-solutions.tex": "d33f5394bf39c1a21dd41ce23082d3cc178867c9d7e8771a2ad02e4f08b7e6c7",
+    "chapters/ch07-models-detail.tex": "223583d26677db089804d5180b7cd8841163bb8ddfc690350db00a7cc296cc64",
+    "chapters/ch07-practice.tex": "59f1cc37376777b416015fd26e31c46a98bdc765c54fc12d7ee8ad09810b227e",
+    "chapters/ch07-review-figures.tex": "be3bfbac4762a5dd28ce8ec74c1e15281bacd068519c21a1e59d16b0fa439ee6",
+    "chapters/ch07-solutions.tex": "ba374cbd53eb456959ddae5028e9c241809affe69dd5966a18aa635363c56652",
+    "chapters/ch07-theory.tex": "e0e051179c769521107c8e6405f47b544c9f585e021c6e0b9ff3f3541e2d4984",
+    "chapters/ch07-waves-detail.tex": "8ae00b54850084ca83659434a4d52c5b4b26c67ebd98b0261d9e01d31352aa62",
+    "chapters/ch07.tex": "a49caaea6d79ff548ec4f69193bf92e0280d8c0f00385edd29a92549c0922c72",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第07章_弹性体_含详解.pdf",
+      "sha256": "f26950dc2c1c336d540808a0c26d7ce8b00411aeda6b7b0148b1b1aa53885ad4",
+      "pages": 39,
+      "figures": 51,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第07章_弹性体_无解答.pdf",
+      "sha256": "1d38badf286e28505bbdba676fc41808f488855b33f972c6d23f559076976cbe",
+      "pages": 6,
+      "figures": 12,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第07章_可编辑TeX与TikZ源码.zip",
+    "sha256": "19a0cf815234d0c4bb247111cc6727578280f90b5638aa7e661097f76eed116a",
+    "files": 19,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/ch07-independent-checks.json"
+  },
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/chapter-07-sample.json",
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/07/visual_editorial_review.json": "0d7387508b071a0adb42cfb554e7affc50ab1f4ac29834342d47d48a0057fdfc",
+    "reviews/fullbook-figure-solution-20261024/07/pdf_checks.json": "c30802ebaa1a759fae6e632887465f1949ee57f263e6e1b7c65cf72fdef7a5e3",
+    "reviews/fullbook-figure-solution-20261024/ch07-independent-checks.json": "a0b325b35c22beafe243e91d97f8e35e300b333250622ac48c20f024e509417c",
+    "reviews/fullbook-figure-solution-20261024/packages/07-package.json": "7d7a057911e89de26a9b54352b0671fbdab641fd0dbd54cffbae8c7a536495db"
+  },
+  "visual_review": "reviews/fullbook-figure-solution-20261024/07/visual_editorial_review.json",
+  "unresolved_findings": [],
+  "release_status": "ready",
+  "review_scope": "补全部题图和解答图，展开波包能量及悬绳求根，校正微元张力、膜边界、剪切、扭线及声管比例。",
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/07/visual_editorial_review.json"
+}

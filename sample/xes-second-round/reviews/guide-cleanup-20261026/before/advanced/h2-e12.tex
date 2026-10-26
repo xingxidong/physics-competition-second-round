@@ -1,0 +1,71 @@
+\Kspace{12\baselineskip}
+\begin{examplebox}{弱简并气体的第一量子修正}
+取$c=\hbar=k=1$，考虑三维、质量$m$、单内态的非相对论理想气体，
+数密度$n=N/V$。（1）由麦克斯韦--玻尔兹曼分布求$\mu,U,p$。
+（2）给出弱简并条件。（3）求费米和玻色气体的首个量子修正。
+（4）与$(p+a_{\rm eff}n^2)=nT$比较，讨论所得“吸引”和“排斥”的意义。
+用$\eta=+1$表示费米、$-1$表示玻色。
+\Kfig{e12q}{
+\Kbox \foreach \x/\y in{.4/.4,1.4/1.2,2.5/.6}{\fill(\x,\y)circle(2pt);\draw[dashed](\x,\y)circle(.3);}
+\node[above]at(1.5,2){平均间距$n^{-1/3}$};
+\node[align=left]at(5.5,1){热波长$\lambda_T=\sqrt{2\pi/(mT)}$\\比较$\lambda_T$与粒子间距};
+}{热波长与平均间距的比较决定量子交换修正是否小。}
+\end{examplebox}
+\begin{solution}
+（1）图\ref{h2:fig:e12q}使用标准热波长。
+动量积分为
+$\int\dd^3p/(2\pi)^3\,\e^{-p^2/(2mT)}=\lambda_T^{-3}$，
+故$n=\e^{\mu/T}/\lambda_T^3$，
+\[
+ \mu_{\rm MB}=T\ln(n\lambda_T^3),\qquad
+ U_{\rm MB}=\frac32NT,\qquad p_{\rm MB}=nT.
+\]
+（2）令$y=n\lambda_T^3$，弱简并要求$y\ll1$，
+同时采用非相对论色散要求$T\ll m$（恢复单位后为$kT\ll mc^2$）。
+这是低密度或足够高温的条件，不等于只说$n$“数值小”。
+
+（3）逸度$z=\e^{\mu/T}\ll1$时，逐态展开
+\[
+ f(\epsilon)=z\e^{-\epsilon/T}
+ -\eta z^2\e^{-2\epsilon/T}+\order(z^3).
+\]
+利用第二项动量积分缩小为$2^{-3/2}$倍，有
+\[
+ y=z-\frac{\eta z^2}{2^{3/2}}+\order(z^3),\qquad
+ \frac{p\lambda_T^3}{T}
+ =z-\frac{\eta z^2}{2^{5/2}}+\order(z^3).
+\]
+第二式也可由$\ln\Xi$展开得到。
+先反解$z=y+\eta y^2/2^{3/2}+\order(y^3)$，再消去逸度：
+\[
+ \mu=T\left[\ln y+\frac{\eta y}{2^{3/2}}+\order(y^2)\right],
+ \quad
+ p=nT\left[1+\frac{\eta y}{2^{5/2}}+\order(y^2)\right],
+\]
+\[
+ U=\frac32pV=\frac32NT
+ \left[1+\frac{\eta y}{2^{5/2}}+\order(y^2)\right].
+\]
+能量关系$U=3pV/2$来自二次色散，量子修正后仍成立。
+\Kfig{e12s}{
+\draw[->](0,0)--(4.3,0)node[right]{$y=n\lambda_T^3$};
+\draw[->](0,0)--(0,2.2)node[above]{$p/(nT)$};
+\draw[dashed](0,1)--(3.7,1)node[right]{MB};
+\draw[DeepBlue,thick](0,1)--(3.5,1.7)node[right]{费米};
+\draw[TextGray,thick](0,1)--(3.5,.3)node[right]{玻色};
+\node[left]at(0,1){$1$};\node[below]at(2,-.35){仅示$y\ll1$的首阶趋势};
+}{解图：交换效应使费米压强上移，玻色压强下移。}
+（4）按图\ref{h2:fig:e12s}的压强变化比较到$n^2$阶，得到
+\[
+ a_{\rm eff}=-\eta\frac{T\lambda_T^3}{2^{5/2}}
+ =-\eta\frac{\pi^{3/2}}{2m^{3/2}\sqrt T}.
+\]
+在质量给定时它随温度变化，费米为负、玻色为正。
+这仅表示在指定阶数与指定物态方程形式下，
+费米交换类似压强增大的有效排斥，玻色交换类似压强减小的有效吸引。
+哈密顿量中并没有增加真实两体势；
+更不能用这个近似范德瓦耳斯形式预言真实气液凝聚。
+若把它当作随温度变化的真实势能参数再使用普通定参量内能公式，
+会破坏已经由分布算出的$U=3pV/2$。
+\end{solution}
+

@@ -1,0 +1,93 @@
+\section{格林函数、分离变量与导体电容}
+\subsection{边界类型决定核的条件与唯一性}
+在区域$V$取外法向$n$，统一用
+$\Delta'G(r,r')=-4\pi\delta(r-r')$。
+对$\phi$与$G$用格林第二公式，
+\[
+ \phi(r)=\frac1{4\pi\epsilon_0}\int_VG\rho\dd V'
+ +\frac1{4\pi}\oint_{\partial V}(G\partial_n\phi-\phi\partial_nG)\dd S'.
+\]
+狄利克雷核$G_D|_{\partial V}=0$使第一种边界项消失，留下已知电势。
+两解之差$h$满足$\Delta h=0,h|_{\partial V}=0$，由
+$\int|\nabla h|^2=\oint h\partial_nh=0$得到唯一性。
+诺伊曼问题给$\partial_n\phi=g$，有界区域首先必须满足
+$\oint g=-Q/\epsilon_0$，解只差常数。
+
+有界区域不能同时要求上述含单点源的核在整个边界上零法向导数：
+散度定理会给$0=-4\pi$。
+一种可行规范是$\partial_nG_N=-4\pi\varsigma$、$\oint\varsigma=1$，
+再用$\oint G_N\varsigma=0$固定常数。
+于是$\phi=\langle\phi\rangle_\varsigma+
+\int G_N\rho/(4\pi\epsilon_0)+\oint G_Ng/(4\pi)$。
+对两个核用格林公式，零加权边界平均消去余项，便得
+$G_N(r,r')=G_N(r',r)$；$G_D$的对称性同样得到。
+也可采用补偿体源且零体平均的诺伊曼核，两种规范须与表示公式配套。
+
+\Efig{t06}{
+\draw[thick](0,0)circle(1);
+\draw[->](.7,.7)--(1.3,1.3)node[right]{$n$};
+\draw[thick](4,0)circle(1);
+\draw[->](4.7,.7)--(4.25,.25)node[below left]{$n$};
+\node[below]at(0,-1.3){求球内区域};\node[below]at(4,-1.3){求球外区域};
+}{相同几何球面，作为内外问题的边界时外法向相反。}
+图\ref{h4:fig:t06}右侧的外问题还包含无穷远边界。
+若势衰减，核在有限球面上可用齐次诺伊曼条件；
+源通量由无穷远承担，因此不能套用有界闭区域的零通量禁令。
+\input{advanced/h4-e05.tex}
+\input{advanced/h4-e06.tex}
+
+\subsection{分离变量先匹配边界，再讨论级数}
+球内无源轴对称解在原点正则，故
+$\phi=\sum_{l\ge0}a_l(r/a)^lP_l(\cos\theta)$。
+系数$a_l=(2l+1)\int_{-1}^1f(x)P_l(x)\dd x/2$，
+是边界电势的正交投影，不能任意拟合。
+\input{advanced/h4-e07.tex}
+直角坐标的侧壁零电势问题，可用
+$\sin(n\pi x/a)\sin(m\pi y/b)$，
+纵向系数满足$Z''-\gamma_{nm}^2Z=0$、
+$\gamma_{nm}^2=(n\pi/a)^2+(m\pi/b)^2$，
+所以由端面数据选择双曲正弦或余弦。
+非零侧壁可先减去延拓或把各面贡献分别叠加；立方体中心题则用对称性更直接。
+
+球谐加法定理
+\[
+ P_l(\hat r\cdot\hat r')=\frac{4\pi}{2l+1}
+ \sum_{m=-l}^lY_l^m(\hat r)\overline{Y_l^m(\hat r')}
+\]
+把轴对称核推广到一般角分布。
+左侧只依赖两方向的夹角，右侧则是$l$阶子空间的旋转不变投影核。
+在两个方向相同时用球面积分归一，确定系数$(2l+1)/(4\pi)$。
+于是库仑核展开为
+\[
+ \frac1{|r-r'|}=\sum_{l=0}^{\infty}
+ \frac{r_<^l}{r_>^{l+1}}P_l(\cos\gamma).
+\]
+
+柱坐标中若圆柱侧壁为零，径向、角向和纵向的乘积模态可取
+\[
+ J_\nu(j_{\nu m}\varrho/a)
+ \{\cos\nu\varphi,\sin\nu\varphi\}
+ \exp(\pm j_{\nu m}z/a).
+\]
+包含轴线时排去奇异的第二类贝塞尔支；
+环域中才可保留它，并重新由两个径向边界选谱。
+\input{advanced/h4-e08.tex}
+
+\subsection{电容矩阵的对称性来自同一个能量积分}
+设有限个互不接触的导体，以无穷远或已接地外壳为零电势。
+令$u_i$在第$i$个导体为$1$，其他导体为$0$，介质区内调和。
+线性给$\phi=\sum V_i u_i$、$q_i=\sum C_{ij}V_j$。
+对调和函数分部积分，外法向须按介质区域取，得到
+\[
+ C_{ij}=\epsilon_0\int\nabla u_i\cdot\nabla u_j\dd V,\qquad
+ U=\frac12\sum_{ij}C_{ij}V_iV_j.
+\]
+所以$C$对称；$\sum V_iC_{ij}V_j=\epsilon_0\int E^2>0$
+对非零电势组成立，故固定参考后可逆。
+写$P=C^{-1}$，则$U=\frac12q^{\mathsf T}Pq$，
+$\partial U/\partial q_i=V_i$。电势是电量的能量共轭量。
+Maxwell电容系数通常$C_{ii}>0,C_{ij}\le0\ (i\ne j)$，
+而电路中定义为正数的“两端互电容”不应直接当作这个负的非对角元。
+若未固定公共零点且把全部封闭导体一起列入，矩阵可能有规范零模，
+不能无条件取逆。
+

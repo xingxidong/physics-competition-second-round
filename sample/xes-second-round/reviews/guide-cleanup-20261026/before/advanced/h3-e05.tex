@@ -1,0 +1,56 @@
+\Mspace{11\baselineskip}
+\begin{examplebox}{格林第一、第二恒等式与边界唯一性}
+设$V$为有界连通区域，边界分片光滑，$\phi,\psi$在闭区域足够光滑。
+证明
+\[
+ \int_V(\phi\Delta\psi+\nabla\phi\cdot\nabla\psi)\dd V
+ =\oint_{\partial V}\phi\,\partial_n\psi\dd S,
+\]
+\[
+ \int_V(\phi\Delta\psi-\psi\Delta\phi)\dd V
+ =\oint_{\partial V}(\phi\partial_n\psi-\psi\partial_n\phi)\dd S.
+\]
+再用第一式说明拉普拉斯方程的狄利克雷边值解为什么唯一。
+\Mfig{e05q}{
+\Mnormal \node[above left]at(-1.1,.65){$\partial V$};
+\node[align=left]at(4.2,.4){$\partial_n\psi=\vect n\cdot\nabla\psi$\\法向统一向外\\$\phi,\psi$定义在同一区域};
+}{区域、外法向及法向导数共同决定边界项的符号。}
+\end{examplebox}
+\begin{solution}
+图\ref{h3:fig:e05q}的法向约定固定后，取$F=\phi\nabla\psi$。
+乘法求导给
+$\nabla\cdot F=\nabla\phi\cdot\nabla\psi+\phi\Delta\psi$。
+对$V$应用散度定理，右侧边界通量恰为
+$\phi\nabla\psi\cdot n=\phi\partial_n\psi$，第一式成立。
+交换$\phi,\psi$再相减，两个梯度内积相消，
+留下$\phi\Delta\psi-\psi\Delta\phi$和相应边界差，得到第二式。
+这就是为什么第二式内部没有梯度内积项。
+\Mfig{e05s1}{
+\draw[fill=PaleBlue](0,0)ellipse(1.5 and .8);
+\draw[->,DeepBlue](1,.5)--(2.2,1.1)node[right]{$F=\phi\nabla\psi$};
+\node at(0,0){$\nabla\cdot F$};
+\node[below]at(0,-1.2){体积分由边界通量确定};
+}{解图一：格林公式是对特定乘积场使用散度定理。}
+图\ref{h3:fig:e05s1}显示选对乘积场比记忆公式更可靠。
+若原问题包含点源奇性，应先挖去小球并保留小球边界项；
+不能直接声称$\phi,\psi$满足本题的光滑条件。
+
+若$u_1,u_2$满足同一狄利克雷数据，令$h=u_1-u_2$，
+则$\Delta h=0$且$h|_{\partial V}=0$。
+在第一式取$\phi=\psi=h$，得到
+\[
+ \int_V|\nabla h|^2\dd V
+ =\oint_{\partial V}h\partial_nh\dd S-\int_Vh\Delta h\dd V=0.
+\]
+\Mfig{e05s2}{
+\draw[thick](0,0)ellipse(1.6 and .85);
+\node at(0,0){$\nabla h=0$};\node[above]at(0,1.1){边界$h=0$};
+\draw[->](1.8,0)--(3,0);\node[right]at(3,0){连通区域内$h\equiv0$};
+}{解图二：能量积分为零使内部解为常数，边界再确定该常数。}
+由图\ref{h3:fig:e05s2}，非负连续被积函数的积分为零，故$\nabla h=0$；
+连通性给$h$为常数，边界零值给该常数为零。
+若换成同一诺伊曼数据$\partial_n h=0$，
+证明仍只得到常数差，而不能得到唯一的绝对零点。
+这说明唯一性中每一条边界条件都有明确作用。
+\end{solution}
+

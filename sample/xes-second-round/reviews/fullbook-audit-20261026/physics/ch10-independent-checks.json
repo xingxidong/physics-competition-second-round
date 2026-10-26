@@ -1,0 +1,519 @@
+{
+  "chapter": "10",
+  "passed": 128,
+  "total": 128,
+  "checks": [
+    {
+      "name": "all thirty original questions retained",
+      "passed": true
+    },
+    {
+      "name": "{A｜能量守恒之外的检验} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{A｜卡诺循环的状态闭合} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B｜没有预先压缩的循环} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B｜相同压缩比的两种循环} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B｜回热器改变外部吸热量} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B｜直线过程中的吸热与放热} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{A｜温变热容的熵积分} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B｜突然降低外载的熵产生} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B｜不同热容物体的直接接触} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B｜热容并非常数的有限热源} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B｜温度不均匀的绝热杆} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B｜混合熵中的可区分性} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{C｜题设物性是否相容} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B｜由实验响应求热容和压缩系数} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{C｜橡胶的热弹性与熵} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{C｜总压强如何影响反应组成} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B｜用热泵维持室温} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B｜示热图的三角循环} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B｜导热棒的局部熵产生} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{C｜输运矩阵的可行性与约束} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{效率相同，每周功也相同吗} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{柴油循环的状态表} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{布莱顿循环的最大净功} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{两个有限热容物体的最大功} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{有限热体的可用功} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{自由混合与可逆混合} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{非理想气体自由膨胀会降温} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{等温拉伸液膜的功和热} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{理想混合物的反应平衡} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{热电模块的最大制冷量} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "lecture all labels bind unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "lecture references resolve",
+      "passed": true
+    },
+    {
+      "name": "training all labels bind unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "training references resolve",
+      "passed": true
+    },
+    {
+      "name": "Carnot gamma=1.6666666666666667 BC adiabatic",
+      "passed": true
+    },
+    {
+      "name": "Carnot gamma=1.6666666666666667 DA adiabatic",
+      "passed": true
+    },
+    {
+      "name": "Carnot gamma=1.6666666666666667 isothermal entropy closure",
+      "passed": true
+    },
+    {
+      "name": "Carnot gamma=1.4 BC adiabatic",
+      "passed": true
+    },
+    {
+      "name": "Carnot gamma=1.4 DA adiabatic",
+      "passed": true
+    },
+    {
+      "name": "Carnot gamma=1.4 isothermal entropy closure",
+      "passed": true
+    },
+    {
+      "name": "Carnot two gases work ratio",
+      "passed": true
+    },
+    {
+      "name": "Diesel fourth temperature",
+      "passed": true
+    },
+    {
+      "name": "Diesel integrated energy and boundary work",
+      "passed": true
+    },
+    {
+      "name": "Diesel numerical efficiency",
+      "passed": true
+    },
+    {
+      "name": "Diesel diagram final point",
+      "passed": true
+    },
+    {
+      "name": "Brayton independent stationary ratio",
+      "passed": true
+    },
+    {
+      "name": "Brayton maximum work",
+      "passed": true
+    },
+    {
+      "name": "Brayton interior maximum exceeds both zero endpoints",
+      "passed": true
+    },
+    {
+      "name": "finite bodies 1000/2000 reversible temperature",
+      "passed": true
+    },
+    {
+      "name": "finite bodies 1000/2000 work and direct entropy signs",
+      "passed": true
+    },
+    {
+      "name": "finite bodies 400/600 reversible temperature",
+      "passed": true
+    },
+    {
+      "name": "finite bodies 400/600 work and direct entropy signs",
+      "passed": true
+    },
+    {
+      "name": "available work integrated variable efficiency",
+      "passed": true
+    },
+    {
+      "name": "mixing independent work integrals",
+      "passed": true
+    },
+    {
+      "name": "semipermeable membrane left passes A right passes B",
+      "passed": true
+    },
+    {
+      "name": "vdW independent energy closure",
+      "passed": true
+    },
+    {
+      "name": "vdW entropy from two reversible integrations",
+      "passed": true
+    },
+    {
+      "name": "film force and two-face area work",
+      "passed": true
+    },
+    {
+      "name": "film surface internal energy from heat plus work",
+      "passed": true
+    },
+    {
+      "name": "reaction one-to-one minimum",
+      "passed": true
+    },
+    {
+      "name": "cooler maximum current",
+      "passed": true
+    },
+    {
+      "name": "cooler maximum heat",
+      "passed": true
+    },
+    {
+      "name": "cooler entropy production",
+      "passed": true
+    },
+    {
+      "name": "cooler actual diagram u=0",
+      "passed": true
+    },
+    {
+      "name": "cooler actual diagram u=0.3",
+      "passed": true
+    },
+    {
+      "name": "cooler actual diagram u=1",
+      "passed": true
+    },
+    {
+      "name": "cooler actual diagram u=1.8",
+      "passed": true
+    },
+    {
+      "name": "cooler actual diagram u=2.1",
+      "passed": true
+    },
+    {
+      "name": "impossible cycle entropy",
+      "passed": true
+    },
+    {
+      "name": "practice Carnot volume ratio",
+      "passed": true
+    },
+    {
+      "name": "Lenoir numerical efficiency",
+      "passed": true
+    },
+    {
+      "name": "Lenoir drawn adiabatic endpoint",
+      "passed": true
+    },
+    {
+      "name": "Lenoir small amplitude eps=0.001",
+      "passed": true
+    },
+    {
+      "name": "Lenoir small amplitude eps=0.0001",
+      "passed": true
+    },
+    {
+      "name": "Otto versus Diesel actual efficiencies",
+      "passed": true
+    },
+    {
+      "name": "Stirling perfect regenerative efficiency",
+      "passed": true
+    },
+    {
+      "name": "Stirling diagram same monatomic heat capacity",
+      "passed": true
+    },
+    {
+      "name": "Stirling no regenerator efficiency",
+      "passed": true
+    },
+    {
+      "name": "line path split heat gain",
+      "passed": true
+    },
+    {
+      "name": "line path split heat loss",
+      "passed": true
+    },
+    {
+      "name": "line path work equals net heat",
+      "passed": true
+    },
+    {
+      "name": "line entropy maximum after temperature maximum",
+      "passed": true
+    },
+    {
+      "name": "variable Cv entropy independent integration",
+      "passed": true
+    },
+    {
+      "name": "sudden load final volume",
+      "passed": true
+    },
+    {
+      "name": "sudden load entropy",
+      "passed": true
+    },
+    {
+      "name": "sqrt heat capacity entropy closure 600",
+      "passed": true
+    },
+    {
+      "name": "sqrt heat capacity ordered means 600",
+      "passed": true
+    },
+    {
+      "name": "sqrt heat capacity maximum work 600",
+      "passed": true
+    },
+    {
+      "name": "sqrt heat capacity entropy closure 301",
+      "passed": true
+    },
+    {
+      "name": "sqrt heat capacity ordered means 301",
+      "passed": true
+    },
+    {
+      "name": "sqrt heat capacity maximum work 301",
+      "passed": true
+    },
+    {
+      "name": "sqrt heat capacity entropy closure 1000",
+      "passed": true
+    },
+    {
+      "name": "sqrt heat capacity ordered means 1000",
+      "passed": true
+    },
+    {
+      "name": "sqrt heat capacity maximum work 1000",
+      "passed": true
+    },
+    {
+      "name": "rod direct entropy from spatial integral",
+      "passed": true
+    },
+    {
+      "name": "rod reversible temperature",
+      "passed": true
+    },
+    {
+      "name": "rod maximum work",
+      "passed": true
+    },
+    {
+      "name": "distinguishable mixing maximum work",
+      "passed": true
+    },
+    {
+      "name": "nonlinear state equation restored T=2",
+      "passed": true
+    },
+    {
+      "name": "nonlinear state equation restored T=4",
+      "passed": true
+    },
+    {
+      "name": "response heat capacity difference",
+      "passed": true
+    },
+    {
+      "name": "response isentropic compressibility",
+      "passed": true
+    },
+    {
+      "name": "rubber F+TS recovered U T=300",
+      "passed": true
+    },
+    {
+      "name": "rubber work heat energy T=300",
+      "passed": true
+    },
+    {
+      "name": "rubber F+TS recovered U T=500",
+      "passed": true
+    },
+    {
+      "name": "rubber work heat energy T=500",
+      "passed": true
+    },
+    {
+      "name": "dimer physical root h=0.01",
+      "passed": true
+    },
+    {
+      "name": "dimer physical root h=1",
+      "passed": true
+    },
+    {
+      "name": "dimer physical root h=100",
+      "passed": true
+    },
+    {
+      "name": "heat pump independent steady heat balance",
+      "passed": true
+    },
+    {
+      "name": "heat pump stable",
+      "passed": true
+    },
+    {
+      "name": "triangle actual heat integral",
+      "passed": true
+    },
+    {
+      "name": "conduction local to global entropy production",
+      "passed": true
+    },
+    {
+      "name": "transport matrix applied force",
+      "passed": true
+    },
+    {
+      "name": "transport matrix eigenvalue feasibility",
+      "passed": true
+    },
+    {
+      "name": "transport negative direction",
+      "passed": true
+    },
+    {
+      "name": "transport ellipse exact level angle=0",
+      "passed": true
+    },
+    {
+      "name": "transport ellipse exact level angle=0.3",
+      "passed": true
+    },
+    {
+      "name": "transport ellipse exact level angle=1",
+      "passed": true
+    },
+    {
+      "name": "transport ellipse exact level angle=2",
+      "passed": true
+    },
+    {
+      "name": "transport ellipse exact level angle=3",
+      "passed": true
+    },
+    {
+      "name": "area mapping determinant",
+      "passed": true
+    },
+    {
+      "name": "polytrope matching pV and TS v=1",
+      "passed": true
+    },
+    {
+      "name": "polytrope matching pV and TS v=1.8",
+      "passed": true
+    },
+    {
+      "name": "polytrope matching pV and TS v=3.5",
+      "passed": true
+    },
+    {
+      "name": "finite two-isotherm two-isochore PV area",
+      "passed": true
+    },
+    {
+      "name": "same cycle TS area including isochores",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "status": "sample_reviewed",
+  "completed_on": "2026-10-04",
+  "revision": "expanded-step-by-step-solutions",
+  "scope": "第1章解答扩写与解答分析图补充；非全书发布",
+  "artifacts": {
+    "chapter-01-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第01章_运动学_含详解.pdf",
+      "sha256": "dc4a74fa66513f73f358dc5fb6ef505c322c5999d02cf8a1251249fefd5f371d",
+      "pages": 69
+    },
+    "chapter-01-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第01章_运动学_无解答.pdf",
+      "sha256": "04c482536706cc265f0f4c2b3b478ba96cbae24bd5d9ced866e445a0d8dc5849",
+      "pages": 9
+    }
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch01-background.tex": "f2c42dba18f9ab427802ffd41efb427a9b3732aaad1c5a37b692db85d58ab564",
+    "chapters/ch01-diagrams.tex": "22c93df454d0e4bb06608ae307ab7ae93b58c2bbf52c503ef7a925d6b7d1bdbc",
+    "chapters/ch01-introduction.tex": "0ca67a01de2e077edd133fbafd06470d15a8eb9828d7c94db0b49781ed4a4069",
+    "chapters/ch01-practice.tex": "deb07c9f9250123c4c3841fcb72c5b0190cd6e730b0b70ac8024d1d41aa45d40",
+    "chapters/ch01-restoration-figures.tex": "890f82a0c2ae4ef4aa46968c240e3151c555a564ef3661d399186991739e00f8",
+    "chapters/ch01-sample-examples.tex": "4dfa017c7c3e047cddb9dc167cae3da4706a4cf2da6f985ab76d07657f4aba06",
+    "chapters/ch01-sample-figures.tex": "9019151cf0f589e205f7e02f6dc77022edefa6abf27bccd1d38a2c5763e19ec0",
+    "chapters/ch01-solutions.tex": "9e3f065d8ddf49087bd50b6abc6932b6a53538f2b16032c398e674ceb6594089",
+    "chapters/ch01-theory.tex": "3b3b15a6fecb318950bb93efa4ea962190b0f7e6437a5a683fa3fe97bb744391",
+    "chapters/ch01-training-layout.tex": "cd9829cd5fdb96d614b446dab6f12c80bdf55bed0fe413ef8bd6c3ece8ae511b",
+    "chapters/ch01.tex": "cef5ad80c565d811ea9071f35abeff3deb780278f63602baa29a2f6c81955cc4",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "evidence_sha256": {
+    "reviews/ch01-solutions-expanded-20261004/before.json": "89ce87b2dc262a849e1277586d08cd1bba5c533394332fd57ab82f21baba56d8",
+    "reviews/ch01-solutions-expanded-20261004/check_physics.py": "57a8ae5b58be2610dfd58dd3e107c8d6f820f98cfe99791b4b77568c74151294",
+    "reviews/ch01-solutions-expanded-20261004/source_changes.json": "86062d44463f5d0ca0ab5e03d2233c4b48b6da1185f2d52f7b240b02d323eb55",
+    "reviews/ch01-solutions-expanded-20261004/example_edits.json": "7741a338df87e5cb742a4ae8c8edcdf4450b021ed74fddb7578a5869d27850b2",
+    "reviews/ch01-solutions-expanded-20261004/pdf_checks.json": "add8d47414803c0f442f244ad0e8e07908dee16f7e909dab39f4b9f7acfe2709",
+    "reviews/ch01-solutions-expanded-20261004/finalize.py": "9f6c85b089b14b379fef3ad2ce29032c73432000e7c9017106cc1ea4ec16ed28",
+    "reviews/ch01-solutions-expanded-20261004/README.md": "4c99d89a16d6970903fdf3ebfbdaae8af8a23b9f06e572fa0f2a807d741bf419",
+    "reviews/ch01-solutions-expanded-20261004/check_expansion.py": "28d2fb280eb7f1b7e7076c7a729c64610b73b0ff06d1b8323f467a59bbfbcb12",
+    "reviews/ch01-solutions-expanded-20261004/previous_review.json": "7df2d342f88959a0b9209a92434283a21b1130f44480b08d5f085bf546869100",
+    "reviews/ch01-solutions-expanded-20261004/physics_checks.json": "344a04ce7114478e14553af2711c6a05bc86ccffdb30aac768fc18c3d5c78dde",
+    "reviews/ch01-solutions-expanded-20261004/expansion_checks.json": "fe563dc60767cad68a9f3689a265e55256dd8f62568131a5083e2684a011993b",
+    "reviews/ch01-solutions-expanded-20261004/solution_edits.json": "813927a6aed9e678842e58220cc4a5e21eb939e5f8b9ab8c0c68c14531fa80a7",
+    "reviews/ch01-solutions-expanded-20261004/check_sample.py": "9456563380cc829dc3df8e4d80bdc73ec29db9df7e361e9d3dc516e376806fa3",
+    "reviews/ch01-solutions-expanded-20261004/render/chapter-01-sample-contact-01.jpg": "48b82958969acbd067a173af392231ce4f8063fd83962b97ff087836fc48b090",
+    "reviews/ch01-solutions-expanded-20261004/render/chapter-01-sample-contact-02.jpg": "4150152ae3accb047cb6f548399370c5d93d366ece62536fdc39776dd4304f92",
+    "reviews/ch01-solutions-expanded-20261004/render/chapter-01-sample-contact-03.jpg": "7bd1e3fd0516d2b9d1c3d0b6c3e6153746798ec873ff89c3fbb3477829d5c540",
+    "reviews/ch01-solutions-expanded-20261004/render/chapter-01-sample-contact-04.jpg": "712b1b1387b39839693d2397109e9ac8453b04a95c8a3f7e168548603df9de8f",
+    "reviews/ch01-solutions-expanded-20261004/render/chapter-01-sample-contact-05.jpg": "a06db0930ee9244440220bda72c1e1bdd2089210834125019898cb8b23d6b92b",
+    "reviews/ch01-solutions-expanded-20261004/render/chapter-01-sample-contact-06.jpg": "67ce29212ab4b969d152200183871d8d4b5cc4b6a0484640ce46392188cb9eac",
+    "reviews/ch01-solutions-expanded-20261004/render/chapter-01-sample-contact-07.jpg": "6e3d95bec93c3784d3926fdcff07345c8382a6c262f9fa6bd20c3a08ba5c1af5",
+    "reviews/ch01-solutions-expanded-20261004/render/chapter-01-sample-contact-08.jpg": "e4e18fa037072a794af2b74048af2ba7414481e5da42eeda1af079ba053c2108",
+    "reviews/ch01-solutions-expanded-20261004/render/chapter-01-training-sample-contact-01.jpg": "8f67f20800a9e9c98d7917b867fec9f7e2bc0eee45bf5755e4ad052a69fe11f8",
+    "reviews/ch01-solutions-expanded-20261004/render/figures-contact-01.jpg": "3b97b1a0d18a0057355f8c1463633b80821d6e3bcf47012764eb047d3d29cef6",
+    "reviews/ch01-solutions-expanded-20261004/render/figures-contact-02.jpg": "7f803fc5af2594f6e3e2918d6e1393206efe1306149a1274250f6698ce700a88",
+    "reviews/ch01-solutions-expanded-20261004/render/figures-contact-03.jpg": "ac31c32932bb30e25cfcf24e5e373bc88f4b84e9a754816a7ecdbf3b2ea54919",
+    "reviews/ch01-solutions-expanded-20261004/render/figures-contact-04.jpg": "3e91613438a7241287b26f2ea14fce5b0fd21682da0d937ee004e762bef961dd",
+    "reviews/ch01-solutions-expanded-20261004/render/figures-contact-05.jpg": "834527c2f1fb8719574cb5895c8969ba56a9fe3690e68689c72dd8f70f1b22f0",
+    "reviews/ch01-solutions-expanded-20261004/render/figures-contact-06.jpg": "2e3b1fa485c98e5b8da58a8da4a0d2ab3463a7576b4cbdc90a2f4e0d3bf1e8c6",
+    "reviews/ch01-solutions-expanded-20261004/render/figure-09.png": "186a2bd7509750951f1b5395adf07e77cbd4f4e6111cae033d34fc8ae6d6c723",
+    "reviews/ch01-solutions-expanded-20261004/render/figure-44.png": "5a5131c5c62736c5433995cff09c7c67c1b1f6a665e5f74813db54e20f7fcb27",
+    "reviews/ch01-solutions-expanded-20261004/render/figure-45.png": "ddbfe5d9baaa4b1a761a32250b472735ca9ac45bd9c3967336e391f6e8721abf",
+    "reviews/ch01-solutions-expanded-20261004/render/figure-46.png": "6f41b0cf4b2bef993637ab2af5dd08e2329ed1ffa507646eedb7b31378e51e02"
+  },
+  "visual_review": {
+    "pages": "讲义69页及训练版9页联系表已检查",
+    "figures": 48,
+    "zoomed_figure_numbers": [
+      9,
+      44,
+      45,
+      46
+    ],
+    "notes": "新增四图放大复核；无公式越界、引用缺失或可见图文遮挡。"
+  },
+  "pedagogical_review": {
+    "solutions_reviewed": 34,
+    "examples_expanded": 8,
+    "training_solutions_expanded": 13,
+    "record": "reviews/ch01-solutions-expanded-20261004/README.md"
+  },
+  "source_review_scope": "原学生讲义物理7—25页；26页无教学正文。306项来源对象落点及10幅正文源图对照，按五模块保留并扩写讲解，文字量检查独立列明口径。",
+  "prior_restoration_evidence": "reviews/ch01-restoration-20261004/README.md",
+  "unresolved_findings": []
+}

@@ -1,0 +1,84 @@
+\begin{practicebox}{初相位与首次到达}
+\FullFourBindNextFigure{full:c04:q:pr:007}
+
+质点作角频率为 $\omega$、振幅为 $A$ 的简谐振动。$t=0$ 时 $x=A/2$，速度为 $+\sqrt3\omega A/2$。采用 $x=A\cos(\omega t+\varphi)$，求主值区间 $(-\pi,\pi]$ 内的初相位、首次到达 $x=-A/2$ 的时刻，以及此时速度。用相图说明为何不能只由位移确定初相位。
+\label{r2ch04:pr:007}
+
+\FullFourPhaseQ
+\end{practicebox}
+
+\begin{practicebox}{干摩擦使振动何时停止}
+\FullFourBindNextFigure{full:c04:q:pr:008}
+
+水平弹簧振子质量为 $m$，劲度系数为 $k$，弹簧原长处为 $x=0$。滑动摩擦力大小及最大静摩擦力均为 $F_f$，令 $d=F_f/k$。从 $x=8d$ 处静止释放。求每次转向位置、停止位置与总运动时间，并用功与能检验结果。
+\label{r2ch04:pr:008}
+\chFourFullFig{\begin{tikzpicture}[x=.7cm,y=.8cm]
+\draw[ground] (-4,-.4)--(4,-.4);\draw[thick] (-4,-.4)--(-4,1);
+\draw[spring] (-4,.1)--(1,.1);\draw[fill=Blue!12] (1,-.4) rectangle(2,.6);\node at (1.5,.1){$m$};
+\draw[axis] (-1,-1.1)--(4,-1.1) node[right]{$x$};\node[below] at (0,-1.1){$0$};\node[below] at (1.5,-1.1){$8d$};
+\draw[vector] (1.5,.9)--(2.8,.9) node[right]{向左滑动时的摩擦力};
+\end{tikzpicture}}{干摩擦振子的受力方向随速度改变}
+\end{practicebox}
+
+\begin{practicebox}{由峰值记录反求阻尼}
+\FullFourBindNextFigure{full:c04:q:pr:009}
+
+振子满足 $\ddot x+2\beta\dot x+\omega_0^2x=0$。测得相邻同侧位移峰的时间间隔为 $T_d=\SI{1.00}{s}$，相隔五个这样的周期后，峰值大小变为原来的一半。求 $\beta,\omega_d,\omega_0,Q$；比较这两个峰值时刻的机械能，并说明这个结论是否意味着任意时刻都有 $E(t)=E(0)\e^{-2\beta t}$。
+\label{r2ch04:pr:009}
+
+\FullFourPeaksQ
+\end{practicebox}
+
+\begin{practicebox}{位移共振与吸收功率的峰值}
+\FullFourBindNextFigure{full:c04:q:pr:010}
+
+振子满足 $\ddot x+2\beta\dot x+\omega_0^2x=(F_0/m)\cos\omega t$，且 $\beta=\omega_0/2$。求稳态位移振幅最大的驱动频率及最大振幅；求平均吸收功率最大的频率，并求功率降到峰值一半时的两个频率及带宽。说明两个峰值为何不在同一频率。
+\label{r2ch04:pr:010}
+
+\FullFourDrivenQ{\omega}{固定阻尼比：$\beta/\omega_0=1/2$}
+\end{practicebox}
+
+\begin{practicebox}{不等质量耦合摆的初值分解}
+\FullFourBindNextFigure{full:c04:q:pr:011}
+
+两个等长为 $l$ 的单摆，摆球质量分别为 $m,2m$，通过劲度系数为 $k$ 的水平轻弹簧连接；平衡时弹簧为原长。忽略阻尼，在小角度范围求两个简正频率及振型。若初始角位移为 $(\Theta,0)$、角速度均为零，求两摆的角位移随时间的变化，并验证两个模态在质量内积下正交。
+\label{r2ch04:pr:011}
+\chFourFullFig{\begin{tikzpicture}[scale=.8]
+\draw[ground] (-3,2.5)--(3,2.5);\draw (-2,2.5)--(-2,0) node[midway,left]{$l$};\draw (2,2.5)--(2,0) node[midway,right]{$l$};
+\draw[spring] (-1.85,0)--(1.8,0);\fill (-2,0) circle(.15);\fill (2,0) circle(.21);
+\node[below] at (-2,-.3){$m$};\node[below] at (2,-.3){$2m$};\node[above] at (0,.15){$k$};
+\end{tikzpicture}}{平衡时弹簧水平，两个摆球质量不同}
+\end{practicebox}
+
+\begin{practicebox}{三个质点的有限链}
+\FullFourBindNextFigure{full:c04:q:pr:012}
+
+三个质量均为 $m$ 的质点由四根劲度系数均为 $k$ 的弹簧连接，两端固定。沿链方向振动，平衡时所有弹簧均为原长。求全部简正频率和一组对应振型。若只有中间质点初始位移为 $a$，其余初位移及全部初速度为零，求三质点的运动。
+\label{r2ch04:pr:012}
+\chFourFullFig{\begin{tikzpicture}[scale=.8]
+\draw[thick] (-4,-.6)--(-4,.6) (4,-.6)--(4,.6);
+\foreach \x in {-2,0,2}{\draw[fill=Blue!12] (\x-.2,-.25) rectangle(\x+.2,.25);}
+\draw[spring] (-4,0)--(-2.2,0);\draw[spring] (-1.8,0)--(-.2,0);\draw[spring] (.2,0)--(1.8,0);\draw[spring] (2.2,0)--(4,0);
+\foreach \x/\n in {-2/1,0/2,2/3}{\node[below] at (\x,-.4){$x_{\n}$};}
+\end{tikzpicture}}{固定边界下的三质点链}
+\end{practicebox}
+
+\begin{practicebox}{双原子链的带边与长波声速}
+\FullFourBindNextFigure{full:c04:q:pr:013}
+
+无限一维双原子链中，交替排列的质量为 $M=4m$ 和 $m$，相邻原子由劲度系数为 $k$ 的弹簧连接。相邻同类原子的平衡间距为 $a$。求声学支的最高频率、光学支的最低与最高频率、频率禁带及长波声速；求 $K=0$ 时光学模中轻、重原子的位移振幅比。绘制第一布里渊区内的两条色散曲线。
+\label{r2ch04:pr:013}
+
+\FullFourDiatomicQ
+\end{practicebox}
+
+\begin{practicebox}{从周期积分得到单摆的振幅修正}
+\FullFourBindNextFigure{full:c04:q:pr:014}
+
+长度为 $l$ 的理想单摆从角度 $\theta_{max}$ 处静止释放，其中 $0<\theta_{max}\ll1$。从能量守恒写出精确周期积分，并推导
+$T=2\pi\sqrt{l/g}[1+\theta_{max}^2/16+\order{\theta_{max}^4}]$。
+求振幅为 $10^\circ$ 与 $20^\circ$ 时相对小角周期的首阶增量。解释为什么直接在积分中把 $\cos\theta$ 截断后再于端点展开容易出错。
+\label{r2ch04:pr:014}
+
+\FullFourPendulumQ
+\end{practicebox}

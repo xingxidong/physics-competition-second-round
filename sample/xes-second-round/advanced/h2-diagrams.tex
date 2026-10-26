@@ -1,0 +1,12 @@
+\newcommand{\Kspace}[1]{\par\begingroup\dimen0=\pagegoal\advance\dimen0 by-\pagetotal\ifdim\dimen0<#1\penalty-9999\fi\endgroup}
+\newcommand{\Kfig}[3]{\par\smallskip\noindent\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[>=Stealth,line width=.7pt,every node/.append style={font=\small},x=1cm,y=1cm]
+#2
+\end{tikzpicture}
+\bookcaption{#3\label{h2:fig:#1}}\end{minipage}\par\smallskip}
+\newcommand{\Kaxes}[2]{\draw[->,TextGray](-.15,0)--(4.4,0)node[right]{$#1$};
+\draw[->,TextGray](0,-.15)--(0,2.2)node[above]{$#2$};}
+\newcommand{\Kbox}{\draw[thick](0,0)rectangle(3,1.7);}
+\newcommand{\Klevels}{\foreach \y/\s in{0/{0},.7/{\epsilon_1},1.4/{\epsilon_2}}{
+\draw(0,\y)--(2,\y)node[right]{$\s$};}}
+

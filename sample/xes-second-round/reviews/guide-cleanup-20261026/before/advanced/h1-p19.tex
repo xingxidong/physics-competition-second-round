@@ -1,0 +1,36 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{B｜从应力散度到弹性动力学}
+各向同性均匀线弹性体满足
+$\sigma_{ij}=\lambda(\partial_ku_k)\delta_{ij}
++\mu(\partial_ju_i+\partial_iu_j)$。
+从局部动量守恒推导纳维—柯西方程，并核对纵波与横波的速度。
+\Hfig{p19q}{\draw[thick](0,0)rectangle(1.5,1.5);
+\draw[->,DeepBlue](1.5,1)--(2.3,1.8)node[above]{$\sigma\vect n$};
+\draw[->,TextGray](1.5,.4)--(2.3,.4)node[below]{$\vect n$};
+\node[anchor=west]at(2.8,.9){体元质量$\rho\,\dd V$};}{从应力散度到弹性动力学的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h1:fig:p19q}中相对两面的应力差除以体积，给合力密度$\partial_j\sigma_{ij}$。
+常数$\lambda,\mu$下，
+\[
+ \partial_j\sigma_{ij}
+ =\lambda\partial_i\partial_ku_k+
+ \mu\partial_j\partial_ju_i+\mu\partial_i\partial_ju_j.
+\]
+所以
+$\rho\ddot{\vect u}=(\lambda+\mu)\nabla\nabla\cdot\vect u+\mu\nabla^2\vect u+\vect f$。
+若参数随位置改变，必须在求散度时保留其梯度，不能直接沿用此简式。
+\Hfig{p19s}{\draw[->](0,0)--(3.8,0)node[right]{$\vect k$};
+\draw[->,DeepBlue](1,.5)--(2.3,.5)node[right]{$\vect a_L$};
+\draw[->,DeepBlue](1,-.5)--(1,-1.5)node[below]{$\vect a_T$};
+\node at(3,-1){横向有两个偏振};}{从应力散度到弹性动力学的解图。}
+令$\vect u=\vect a\e^{\ii(\vect k\cdot\vect x-\omega t)}$，
+无体力时
+$\rho\omega^2\vect a=\mu k^2\vect a+(\lambda+\mu)\vect k(\vect k\cdot\vect a)$。
+图\ref{h1:fig:p19s}的纵向给$c_L^2=(\lambda+2\mu)/\rho$，
+横向给$c_T^2=\mu/\rho$。
+稳定条件$\mu>0,3\lambda+2\mu>0$保证两波速平方正且$c_L>c_T$。
+质量密度出现在惯性项，不能把杨氏模量$E$与纵波模量$\lambda+2\mu$混用。
+\end{solution}
+\fi

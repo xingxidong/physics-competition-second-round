@@ -1,0 +1,262 @@
+% 机械波补充图。坐标轴与结构线分层，所有物理量在正文中定义。
+\newcommand{\figChSevenPulses}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[x=.72cm,y=1.2cm]
+ \begin{scope}[yshift=2.6cm]
+  \draw[axis] (-6,0)--(6,0) node[right]{$x$};
+  \draw[curve,domain=-5.7:5.7,samples=130] plot(\x,{exp(-\x*\x)});
+  \node[labelclean,left] at (-6,.65){$t=0$};
+  \node[labelclean,above] at (0,1){$h(x)$};
+ \end{scope}
+ \draw[axis] (-6,0)--(6,0) node[right]{$x$};
+ \draw[curve,domain=-5.7:5.7,samples=150] plot(\x,{.5*exp(-(\x-2.5)^2)+.5*exp(-(\x+2.5)^2)});
+ \node[labelclean,left] at (-6,.55){$t>0$};
+ \draw[vector] (-2.5,.85)--(-4,.85) node[midway,above]{$c$};
+ \draw[vector] (2.5,.85)--(4,.85) node[midway,above]{$c$};
+ \node[labelclean,below] at (-2.5,-.05){$-ct$};
+ \node[labelclean,below] at (2.5,-.05){$ct$};
+\end{tikzpicture}
+\bookcaption{初速度为零的局域位移分成两个半振幅波包；这是初值条件决定的结果。}
+\label{r2ch07:fig:pulses}
+\end{minipage}\end{center}}
+
+\newcommand{\chSevenTaperPicture}{%
+\begin{tikzpicture}[scale=.86]
+ \draw[ground] (-4,-1.55)--(-4,1.55);
+ \draw[curve,fill=Blue!10] (-4,-.42)--(3.8,-.84)--(3.8,.84)--(-4,.42)--cycle;
+ \draw[guide] (-4,0)--(3.8,0);
+ \draw[vector] (3.8,0)--(5,0) node[right]{$F$};
+ \draw[guide] (-.4,-.613846)--(-.4,.613846);
+ \draw[guide] (.15,-.643462)--(.15,.643462);
+ \draw[<->,TextGray] (-.4,1.22)--(.15,1.22) node[midway,above]{$\dd x$};
+ \draw[<->,TextGray] (-4,-1.25)--(3.8,-1.25) node[midway,below]{$L$};
+ \draw[axis] (-4,1.85)--(3.8,1.85) node[right]{$x$};
+ \node[labelclean] at (-2.2,.85){$S(0)=S_0$};
+ \node[labelclean] at (2.1,1.13){$S(x)$};
+\end{tikzpicture}}
+\newcommand{\figChSevenTaper}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\chSevenTaperPicture
+\bookcaption{变截面棒按材料坐标分段，各微元串联传递同一个轴向拉力。}
+\label{r2ch07:fig:taper}\end{minipage}\end{center}}
+\newcommand{\figChSevenTaperExample}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\chSevenTaperPicture
+\bookcaption{例题中的渐粗棒。示意图只表示截面逐渐增加，计算以给定的面积函数为准。}
+\label{r2ch07:fig:taper-example}\end{minipage}\end{center}}
+
+\newcommand{\figChSevenInterface}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[scale=.85]
+ \draw[axis] (-5.5,0)--(5.6,0) node[right]{$x$};
+ \draw[DeepBlue,line width=1.1pt] (-5.2,0)--(0,0);
+ \draw[DeepBlue,line width=2.4pt] (0,0)--(5.2,0);
+ \draw[Blue,thin,domain=-5.2:0,samples=110] plot(\x,{.34*(cos(45-90*\x)-.2*cos(45+90*\x))});
+ \draw[Blue,thin,domain=0:5.2,samples=130] plot(\x,{.34*.8*cos(45-135*\x)});
+ \fill (0,{.34*.8*cos(45)}) circle(2.5pt);
+ \draw[guide] (0,-.8)--(0,1.5);
+ \draw[vector] (-4.6,1)--(-2.4,1) node[midway,above]{$A_i,\ P_i>0$};
+ \draw[vector,TextGray] (-2.4,-1)--(-4.6,-1) node[midway,below]{$A_r,\ P_r<0$};
+ \draw[vector] (2.1,1)--(4.5,1) node[midway,above]{$A_t,\ P_t>0$};
+ \node[labelclean] at (-2.7,1.9){$\mu_1,\ c_1,\ Z_1$};
+ \node[labelclean] at (2.7,1.9){$\mu_2,\ c_2,\ Z_2$};
+ \node[labelclean] at (0,-2.2){无质量接点：位移连续，横向合力为零};
+\end{tikzpicture}
+\bookcaption{示例取 $Z_2/Z_1=3/2$；蓝曲线为同一时刻的总位移，在接点位移、斜率均连续。箭头表示各行波的传播与能流方向。}
+\label{r2ch07:fig:interface}\end{minipage}\end{center}}
+
+\newcommand{\figChSevenEnds}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[scale=.79]
+ \begin{scope}[xshift=-3.65cm]
+  \draw[ground] (2,-1.3)--(2,1.3);
+  \draw[axis] (-2.6,0)--(2,0);
+  \draw[curve,domain=-2.5:2,samples=100] plot(\x,{.65*sin(90*(\x-2))});
+  \fill (2,0) circle(3pt);
+  \node[labelclean] at (-.15,1.4){固定端：$y=0$};
+  \node[labelclean] at (-.15,-1.4){位移反射 $r=-1$};
+ \end{scope}
+ \begin{scope}[xshift=3.65cm]
+  \draw[TextGray,thick] (2,-1.3)--(2,1.3);
+  \draw[fill=Blue!15,DeepBlue] (2,.65) circle(.13);
+  \draw[axis] (-2.6,0)--(1.8,0);
+  \draw[curve,domain=-2.5:2,samples=100] plot(\x,{.65*cos(90*(\x-2))});
+  \node[labelclean] at (-.15,1.4){自由滑环端：$y_x=0$};
+  \node[labelclean] at (-.15,-1.4){位移反射 $r=+1$};
+ \end{scope}
+\end{tikzpicture}
+\bookcaption{两种无耗散端点。曲线表示相应驻波的瞬时形状，固定端为波节，自由端为波腹。}
+\label{r2ch07:fig:ends}\end{minipage}\end{center}}
+
+\newcommand{\figChSevenStanding}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[x=.9cm,y=.7cm]
+ \foreach \n/\yy in {1/4.2,2/2.1,3/0}{
+  \begin{scope}[yshift=\yy cm]
+   \draw[guide] (0,0)--(8,0);
+   \draw[ground] (0,-.55)--(0,.55);
+   \draw[ground] (8,.55)--(8,-.55);
+   \draw[curve,domain=0:8,samples=120] plot(\x,{.7*sin(\n*180*\x/8)});
+   \foreach \j in {0,...,\n}{\fill[DeepBlue] ({8*\j/\n},0) circle(2pt);}
+   \node[labelclean,left] at (-.1,0){$n=\n$};
+  \end{scope}
+ }
+ \begin{scope}[yshift=-2.1cm]
+  \draw[guide] (0,0)--(8,0);
+  \draw[ground] (0,-.55)--(0,.55);
+  \draw[TextGray,thick] (8,-.8)--(8,.8);
+  \draw[curve,domain=0:8,samples=120] plot(\x,{.7*sin(90*\x/8)});
+  \draw[orange!80!black,dashed,thick,domain=0:8,samples=120]
+   plot(\x,{-.7*cos(90*\x/8)});
+  \draw[fill=Blue!15,DeepBlue] (8,.7) circle(.10);
+  \node[labelclean,left] at (-.1,0){固定—自由};
+ \end{scope}
+ \draw[<->,TextGray] (0,-4.5)--(8,-4.5) node[midway,below]{$L$};
+ \node[labelclean] at (4,-5.3){末行：蓝为位移，橙为归一化声压};
+\end{tikzpicture}
+\bookcaption{两端固定的前三个振型与固定—自由的基模。末行类比闭—开声管，声压与位移的节腹互换。}
+\label{r2ch07:fig:standing}\end{minipage}\end{center}}
+
+\newcommand{\figChSevenDoppler}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[scale=.85]
+ \begin{scope}[yshift=1.8cm]
+  \draw[axis] (-5,0)--(5,0) node[right]{$x$};
+  \fill[DeepBlue] (-3.2,0) circle(4pt);
+  \fill[TextGray] (3.2,0) circle(4pt);
+  \node[labelclean,below] at (-3.2,-.1){声源};
+  \node[labelclean,below] at (3.2,-.1){观察者};
+  \draw[vector] (-3.2,.65)--(-1.9,.65) node[midway,above]{$v_s$};
+  \draw[vector] (3.2,.65)--(4.4,.65) node[midway,above]{$v_o$};
+  \foreach \x in {-1.35,-.45,.45,1.35}{\draw[DeepBlue] (\x,-.4)--(\x,.4);}
+  \draw[<->,TextGray] (-1.35,-.8)--(-.45,-.8) node[midway,below]{$\lambda=(c-v_s)/f_s$};
+ \end{scope}
+ \begin{scope}[yshift=-1.3cm]
+  \fill[DeepBlue] (-3.5,0) circle(4pt);
+  \node[labelclean,below] at (-3.5,-.1){静止声源兼接收器};
+  \draw[ground] (3,-.7)--(3,.7);
+  \draw[vector] (-1.4,.5)--(1.8,.5) node[midway,above]{入射};
+  \draw[vector,TextGray] (1.8,-.5)--(-1.4,-.5) node[midway,below]{回波};
+  \draw[vector] (3.2,1)--(4.5,1) node[midway,above]{$V$};
+ \end{scope}
+\end{tikzpicture}
+\bookcaption{多普勒效应的速度均相对介质测量。下图移动反射面先作为接收者，再作为返回波的声源。}
+\label{r2ch07:fig:doppler}\end{minipage}\end{center}}
+
+\newcommand{\figChSevenDispersion}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[scale=.84]
+ \begin{scope}[yshift=2.6cm]
+  \foreach \j in {0,...,6}{
+   \filldraw[fill=Blue!20,DeepBlue] ({-4.5+1.5*\j},0) circle(.14);
+   \ifnum\j<6\relax
+    \draw[spring] ({-4.35+1.5*\j},0)--({-3.15+1.5*\j},0);
+   \fi
+  }
+  \draw[<->,TextGray] (-1.5,-.55)--(0,-.55) node[midway,below]{$a$};
+  \node[labelclean] at (-3, .55){质量 $m$};
+  \node[labelclean] at (2.2,.55){弹簧劲度 $\kappa$};
+ \end{scope}
+ \begin{scope}[x=2.3cm,y=1.2cm,xshift=-3.7cm,yshift=-1.4cm]
+  \draw[axis] (0,0)--(3.45,0) node[right]{$ka$};
+  \draw[axis] (0,0)--(0,2.3) node[above]{$\omega/\sqrt{\kappa/m}$};
+  \draw[curve,domain=0:pi,samples=100] plot(\x,{2*sin(deg(\x/2))});
+  \draw[guide] (0,0)--(2.1,2.1);
+  \draw[TextGray] (pi,0)--(pi,2);
+  \node[labelclean,below] at (pi,0){$\pi$};
+  \node[labelclean,right] at (1.9,2.15){长波切线};
+ \end{scope}
+\end{tikzpicture}
+\bookcaption{单原子弹簧链的色散。长波段近似直线，接近布里渊区边界时群速度趋于零。}
+\label{r2ch07:fig:dispersion}\end{minipage}\end{center}}
+
+\newcommand{\figChSevenRodMass}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[scale=.86]
+ \draw[ground] (-4,-1.1)--(-4,1.1);
+ \draw[curve,fill=Blue!10] (-4,-.35) rectangle (2.8,.35);
+ \draw[curve,fill=Blue!22] (2.8,-.65) rectangle (4.1,.65);
+ \node[labelclean] at (3.45,0){$m$};
+ \node[labelclean] at (-.6,0){$E,\rho,S$};
+ \draw[vector] (3.5,.9)--(4.8,.9) node[midway,above]{$\xi(L,t)$};
+ \draw[<->,TextGray] (-4,-.8)--(2.8,-.8) node[midway,below]{$L$};
+ \draw[axis] (-4,1.65)--(4.7,1.65) node[right]{$x$};
+\end{tikzpicture}
+\bookcaption{细棒末端附加质量随棒端纵振动；棒端力必须等于附加质量的质量乘加速度。}
+\label{r2ch07:fig:rodmass}\end{minipage}\end{center}}
+
+\newcommand{\figChSevenMassSpring}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[scale=.86]
+ \draw[axis] (-5,0)--(1.5,0) node[right]{$x$};
+ \draw[curve] (-4.8,0)--(0,0);
+ \filldraw[fill=Blue!20,DeepBlue] (0,0) circle(.18);
+ \draw[spring] (0,.18)--(0,1.8);
+ \draw[ground] (-.75,1.8)--(.75,1.8);
+ \node[labelclean,right] at (.35,1.0){$\kappa$};
+ \node[labelclean,right] at (.35,-.35){$m$};
+ \draw[vector] (-4.5,.65)--(-2.4,.65) node[midway,above]{$A_i$};
+ \draw[vector,TextGray] (-2.4,-.65)--(-4.5,-.65) node[midway,below]{$A_r$};
+ \draw[vector,TextGray] (1,-.6)--(1,.6) node[above]{$y$};
+ \node[labelclean] at (-2.6,1.4){弦张力 $T$、线密度 $\mu$};
+\end{tikzpicture}
+\bookcaption{半无限弦的质量—弹簧端点。竖直弹簧在平衡位置附近提供 $-\kappa y$ 的恢复力。}
+\label{r2ch07:fig:massspring}\end{minipage}\end{center}}
+
+\newcommand{\figChSevenTube}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[scale=.83]
+ \draw[curve] (-5,.45)--(0,.45)--(0,.9)--(5,.9);
+ \draw[curve] (-5,-.45)--(0,-.45)--(0,-.9)--(5,-.9);
+ \draw[guide] (0,-.9)--(0,.9);
+ \draw[vector] (-4,1.3)--(-2,1.3) node[midway,above]{$p_i$};
+ \draw[vector,TextGray] (-2,-1.3)--(-4,-1.3) node[midway,below]{$p_r$};
+ \draw[vector] (2,1.7)--(4,1.7) node[midway,above]{$p_t$};
+ \node[labelclean] at (-2.8,0){$S_1$};
+ \node[labelclean] at (2.8,0){$S_2=4S_1$};
+ \node[labelclean] at (0,-2){接点：声压连续，体积流率连续};
+\end{tikzpicture}
+\bookcaption{长波声波遇到截面积突变；图示圆管直径比为 $2$，对应题设截面积比 $4$。}
+\label{r2ch07:fig:tube}\end{minipage}\end{center}}
+
+\newcommand{\figChSevenAcrobatForces}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[scale=.82]
+ \coordinate (P) at (0,0);
+ \draw[guide] (-7,2.4)--(0,2.4)--(1,2.4);
+ \draw[curve] (-7,2.4)--(P)--(1,2.4);
+ \draw[vector] (P)--(-1.418919,.486486);\node at(-1.7,.15){$T$};
+ \draw[vector] (P)--(.576923,1.384615) node[right]{$T$};
+ \draw[vector] (P)--(0,-1.871101) node[below]{$G$};
+ \draw[vector] (P)--(.841996,0);\node[below]at(.65,-.25){$F_{\rm ext}$};
+ \draw[fill=Blue!15,DeepBlue] (P) circle(.13);
+ \draw[<->,TextGray] (2.6,0)--(2.6,2.4) node[midway,right]{$y$};
+ \node[labelclean] at (-3.8,1.65){$\ell_1$};
+ \node[labelclean] at (1.35,1.35){$\ell_2$};
+ \node[labelclean] at (-3.9,-.9){光滑滑轮：两侧张力相等};
+\end{tikzpicture}
+\bookcaption{不可伸长分支末态的准静态受力：两张力等长、沿各自绳段；重力和水平外力与它们合成零矢量。}
+\label{r2ch07:fig:acrobat-forces}\end{minipage}\end{center}}
+
+\newcommand{\figChSevenAcrobatStates}{%
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[scale=.78]
+ \coordinate (L) at (-4,0);\coordinate (R) at (4,0);
+ \coordinate (P0) at (0,-3);\coordinate (P1) at (3,-2.4);\coordinate (P2) at (3,-2.2582);
+ \draw[axis] (-4.8,0)--(4.9,0) node[right]{$x$};
+ \draw[axis] (0,.6)--(0,-4.0) node[below]{$y$};
+ \fill (L) circle(2.5pt);\fill (R) circle(2.5pt);
+ \node[labelclean,above=5pt] at (L){$(-4l,0)$};\node[labelclean,above=5pt] at (R){$(4l,0)$};
+ \draw[guide] (L)--(P0)--(R);
+ \draw[curve] (L)--(P1)--(R);
+ \draw[orange!80!black,dash pattern=on 4pt off 2pt] (L)--(P2)--(R);
+ \fill[TextGray] (P0) circle(2.3pt);\node[labelclean,left=6pt] at (P0){初态 $(0,3l)$};
+ \draw[DeepBlue] (P1) circle(.10);
+ \draw[TextGray] (P1)--(4.6,-3.2);\node[labelclean,right] at (4.6,-3.2){(a) $y=2.4l$};
+ \draw[orange!80!black] (P2) circle(.10);
+ \draw[TextGray] (P2)--(4.6,-1.65);\node[labelclean,right] at (4.6,-1.65){(b) $y\simeq2.258l$};
+ \draw[vector] (P0)--++(0,-.78) node[left=4pt]{$G$};
+ \draw[<->,TextGray] (.22,-4.05)--(3,-4.05) node[midway,below=3pt]{$3l$};
+\end{tikzpicture}
+\bookcaption{同一整根绳穿过演员携带的光滑滑轮。灰虚线为初态，蓝实线与橙虚线分别为不可伸长绳和零原长弹性绳的末态。}
+\label{r2ch07:fig:acrobat-states}
+\end{minipage}\end{center}}
+

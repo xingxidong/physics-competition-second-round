@@ -1,0 +1,44 @@
+\Hspace{12\baselineskip}
+\begin{examplebox}{电流的最小耗散与非静电力}
+导体区域$\mathcal D$电阻率$\rho_e(\vect r)>0$，给定非静电单位电荷力$\vect K$。
+在散度为零且边界法向电流已给定的可容许电流中，证明实际稳恒电流唯一极小化
+$\mathcal F[\vect j]=\int(\rho_e j^2/2-\vect K\cdot\vect j)\dd V$，
+并导出电势方程。说明“只固定非静电力总功”能否替代局部电流约束。
+\Hfig{e14q}{
+ \draw[rounded corners](0,0)rectangle(4,1.7);
+ \draw[->,DeepBlue](-.8,.85)--(.7,.85)node[midway,above]{$j_n$};
+ \draw[->,DeepBlue](3.3,.85)--(4.8,.85);
+ \draw[->](1.4,.8)--(2.5,1.2)node[above]{$\vect K$};
+ \node at(2,.25){$\nabla\cdot\vect j=0$};
+}{题图：固定边界通量与内部连续性共同限制可比较的电流。}
+\end{examplebox}
+\begin{solution}
+图\ref{h1:fig:e14q}的允许扰动满足$\nabla\cdot\delta\vect j=0$，
+$\delta\vect j\cdot\vect n=0$。
+引入乘子$\phi$，把$-\int\phi\nabla\cdot\vect j$加入泛函，分部后给出
+$\rho_e\vect j-\vect K+\nabla\phi=0$，即
+\[
+ \vect j=\sigma(\vect K-\nabla\phi),\quad
+ \nabla\cdot[\sigma(\vect K-\nabla\phi)]=0,\quad \sigma=1/\rho_e.
+\]
+电势在纯通量边界下只确定到加常数，电流则唯一。
+设$\vect j_*$满足上式，任意另一可容许电流写$\vect j_*+\vect q$，
+则
+\[
+ \mathcal F[\vect j_*+\vect q]-\mathcal F[\vect j_*]
+ =-\int\nabla\phi\cdot\vect q\,\dd V+\frac12\int\rho_eq^2\dd V
+ =\frac12\int\rho_eq^2\dd V\ge0.
+\]
+\Hfig{e14s}{
+ \node[draw]at(0,0){$\vect j_*+\vect q$};
+ \draw[->](1.1,0)--(2.1,0);
+ \node[draw,align=center]at(3.6,0){差值$=\frac12\int\rho_eq^2\dd V$\\正定，等号仅$q=0$};
+ \node at(2.4,1){交叉项由连续性与边界消失};
+}{解图：全局极小性由一个正定差值给出。}
+图\ref{h1:fig:e14s}解释了边界条件的作用。
+$\vect K=0$时，在固定法向电流类中直接极小化焦耳热，这就是常用的最小耗散形式。
+若只给$\int\vect K\cdot\vect j=P$而不要求连续性与边界通量，
+乘子法会得到$\rho_e\vect j\propto\vect K$，它一般不满足$\nabla\cdot\vect j=0$。
+另外，$\vect j=-\sigma\nabla\phi$会漏掉非静电力本身的贡献。
+因此一个全局总功条件不能替代局部电学条件。
+\end{solution}

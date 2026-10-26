@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。",
+  "editorial_decision": "展开露点、混合气体、Maxwell迭代、成核稳定性和临界因子；校正等面积图、压缩方向、液量比和露点路径。",
+  "pdfs": {
+    "lecture": {
+      "pages": 40,
+      "figures": 67,
+      "sha256": "c069abd45f5670ad8826fc3f5219bb9bfca685d58acaf1646a41df83ae645302"
+    },
+    "training": {
+      "pages": 8,
+      "figures": 18,
+      "sha256": "6e9e493dbebd8a70fd8f51236c2255fce5e8aedf44c5cbe7a7b4e14102db3eb8"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/12/pdf_checks.json": "64f028443c9c1f24ad508a8ad03145d6c31ed7eac91a8d4af213348b84c3d868",
+    "reviews/fullbook-figure-solution-20261024/ch12-independent-checks.json": "9372006d74ae96a2e0e13f19b108d632b6c6d0331501ffe5f68b8076c5349ef0",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/12/render/lecture-figures-01.jpg": "8d067b4592bde1ce5ceda06a36cbae390adcb62060478ffac9eb8edc4b44b220",
+    "reviews/fullbook-figure-solution-20261024/12/render/lecture-figures-02.jpg": "44408510f2a2578e07d9105fef7207d8d4e51fe307cc28d6d0a581b6bfae6db1",
+    "reviews/fullbook-figure-solution-20261024/12/render/lecture-figures-03.jpg": "efe7a3002b7a1cff74027cbe1a45dd79f40bab33984b05be888166be4bbc0520",
+    "reviews/fullbook-figure-solution-20261024/12/render/lecture-figures-04.jpg": "3ef37273762d4e18fd4dbfe222533274fd2ccb93f02053e27710f3d397b90cdb",
+    "reviews/fullbook-figure-solution-20261024/12/render/lecture-figures-05.jpg": "63bdb793f822a5ae8e42c2af98886903208036a161498657a35c7359b91b8691",
+    "reviews/fullbook-figure-solution-20261024/12/render/lecture-figures-06.jpg": "c87060308c5bc786aa8151608c3761c5be1bbc136ab41803cff9062cfc87e477",
+    "reviews/fullbook-figure-solution-20261024/12/render/lecture-pages-01.jpg": "bc005f99ed229153ca2533cc8dba0e3fa54994abf72e83b2619b2da14f3bae58",
+    "reviews/fullbook-figure-solution-20261024/12/render/lecture-pages-02.jpg": "59cf307ca554833a8734c8c8e5fcca7b9be369ae6d44a57ab1b9a7641d7d9bcc",
+    "reviews/fullbook-figure-solution-20261024/12/render/lecture-pages-03.jpg": "a71efdaefb71a966dec088b07e2dafa38b238e230d856fc563d5676de3d9c298",
+    "reviews/fullbook-figure-solution-20261024/12/render/lecture-pages-04.jpg": "8d79879c9e37ebdcb399ba3d655b53d56d66207c02a55619942d1d8d0fa45645",
+    "reviews/fullbook-figure-solution-20261024/12/render/lecture-pages-05.jpg": "629dd5c6660a5199ea20fb00de6ec4d50fc1a715bda2f6048c0321cbc52e80a0",
+    "reviews/fullbook-figure-solution-20261024/12/render/training-pages-01.jpg": "92bb4e12194b08e26428fd9a9acad4cb23d2a1162bdee8ff1ec46ecaa47daa64",
+    "reviews/fullbook-figure-solution-20261024/12/render/training-pages-02.jpg": "b316ab193b8aa7bd99042fd215f1264786802119bee2ee0ae1e074992cfb98bb"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

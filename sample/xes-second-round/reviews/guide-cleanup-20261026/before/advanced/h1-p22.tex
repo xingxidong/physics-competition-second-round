@@ -1,0 +1,36 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{C｜应变率的随体导数}
+设$G_{ij}=\partial_jv_i$，$D=(G+G^{\mathsf T})/2$，
+$W=(G-G^{\mathsf T})/2$。
+在无黏性、正压$\rho=\rho(p)$、体力$-\nabla\Phi$的流体中，
+求$DD/Dt$，说明为什么不能直接交换空间导数与随体导数。
+\Hfig{p22q}{\draw[->](0,0)--(3.8,0)node[right]{$x$};
+\fill(1,0)circle(2pt)node[below]{$P$};\fill(2,0)circle(2pt)node[below]{$P+\delta x$};
+\draw[->,DeepBlue](1,0)--(1.5,.7);\draw[->,DeepBlue](2,0)--(2.9,.7);
+\node at(2,1.6){相邻质元的相对位置随流场改变};}{应变率的随体导数的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h1:fig:p22q}中对任意函数$f$，
+$D(\partial_jf)/Dt=\partial_j(Df/Dt)-(\partial_jv_k)\partial_kf$。
+取$f=v_i$便有$DG/Dt=\nabla\vect a-G^2$，
+$\vect a=-\nabla p/\rho-\nabla\Phi$。
+正压条件下
+$\partial_ja_i=-p_{,ij}/\rho+\rho'(p)p_{,i}p_{,j}/\rho^2-\Phi_{,ij}$，
+它是对称矩阵。
+\Hfig{p22s}{\node[draw]at(0,0){$G=D+W$};\draw[->](1,0)--(2,0);
+\node[draw]at(3.9,0){$\operatorname{sym}G^2=D^2+W^2$};
+\node at(2.8,1){$DW+WD$反对称，取对称部分后消失};}{应变率的随体导数的解图。}
+按图\ref{h1:fig:p22s}取对称部分得到
+\[
+ \frac{DD}{Dt}
+ =-\frac{\nabla\nabla p}{\rho}
+ +\frac{\dd\rho}{\dd p}\frac{\nabla p\,(\nabla p)^{\mathsf T}}{\rho^2}
+ -\nabla\nabla\Phi-D^2-W^2.
+\]
+没有体力势时去掉相应项。
+这里$\dd\rho/\dd p$沿所给正压关系求导，不能无条件换成等温偏导。
+常密度刚性转动的压强$p=\rho\Omega^2(x^2+y^2)/2$，
+其海森矩阵恰好抵消$-W^2$，故$DD/Dt=0$，提供非平凡的独立检验。
+\end{solution}
+\fi

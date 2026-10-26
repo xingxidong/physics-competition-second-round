@@ -1,0 +1,29 @@
+\Mspace{11\baselineskip}
+\begin{practicebox}{B｜雅可比恒等式}
+证明$u\times(v\times w)+v\times(w\times u)+w\times(u\times v)=0$。
+\Mfig{p01q}{
+\draw[->](0,0)--(2,0)node[right]{$u$};\draw[->](0,0)--(.7,1.4)node[above]{$v$};\draw[->](0,0)--(-1,1)node[left]{$w$};\node[right]at(3,.7){依次循环$(u,v,w)$};
+}{三向量从同一原点出发，循环排列保持各项的次序。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+对图\ref{h3:fig:p01q}的三个向量，逐项使用三重积公式：
+\[
+ \begin{aligned}
+ u\times(v\times w)&=v(u\cdot w)-w(u\cdot v),\\
+ v\times(w\times u)&=w(v\cdot u)-u(v\cdot w),\\
+ w\times(u\times v)&=u(w\cdot v)-v(w\cdot u).
+ \end{aligned}
+\]
+内积对称，使每个向量前的两个标量系数相消。
+\Mfig{p01s}{
+\foreach \x/\s in {0/u,3/v,6/w}{\node[draw,fill=PaleBlue]at(\x,0){$\s$};}
+\node[below]at(0,-.5){$-(v\cdot w)+(w\cdot v)=0$};
+\node[above]at(3,.5){$u\cdot w-w\cdot u=0$};
+\node[below]at(6,-.5){$-u\cdot v+v\cdot u=0$};
+}{解图：按向量方向分组后，每一组系数分别为零。}
+图\ref{h3:fig:p01s}将六项分为三组，证明并不要求$u,v,w$线性独立。
+不能把各项逐个设为零；雅可比恒等式说的是循环和相消。
+\end{solution}
+\fi
+

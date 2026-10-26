@@ -1,0 +1,37 @@
+\Kspace{10\baselineskip}
+\begin{practicebox}{B｜压强、温度与耦合交换}
+两部分组成孤立复合体系，$T_1<T_2,p_1<p_2$。
+若同时允许能量与体积交换，能否只凭这些大小关系断言体系1的体积必须减小？
+从总熵变解释低压一侧体积增加为何未必违反第二定律，并说明对普通被动活塞的限制。
+\Kfig{p01q}{\draw(0,0)rectangle(4,1.6);\draw[thick](2,0)--(2,1.6);
+\node[align=center]at(1,.8){1\\$T_1<T_2$};\node[align=center]at(3,.8){2\\$p_1<p_2$};
+\draw[->,DeepBlue](2.7,2)--(1.3,2)node[midway,above]{能量交换};
+\draw[->](2,-.4)--(2.7,-.4)node[right]{$\dd V_1>0$？};}{两种交换同时存在时，总熵变的各项必须一起检查。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h2:fig:p01q}中取$\dd U_2=-\dd U_1,\dd V_2=-\dd V_1$且粒子数各自固定，
+则
+\[
+ \dd S_{\rm tot}=(T_1^{-1}-T_2^{-1})\dd U_1+
+ (p_1/T_1-p_2/T_2)\dd V_1.
+\]
+第一系数为正，第二系数仅由$p_1<p_2,T_1<T_2$不能确定；
+即使第二系数为负，足够的能量流入1也可以补偿它。
+例如取$T_1=T_0,T_2=2T_0,p_1=p_0,p_2=3p_0$，
+允许的耦合交换若满足$\dd U_1=2p_0\dd V_1$，便有
+$\dd S_{\rm tot}=p_0\dd V_1/(2T_0)>0$。
+\Kfig{p01s}{\draw[->](0,0)--(3.6,0)node[right]{$\dd V_1$};
+\draw[->](0,0)--(0,2.2)node[above]{$\dd U_1/p_0$};
+\fill[PaleBlue](0,0)--(3,1.5)--(3,2.1)--(0,2.1)--cycle;
+\draw[dashed](0,0)--(3,1.5)node[right]{$\dd S=0$};
+\draw[->,DeepBlue](0,0)--(2,2)node[above right]{可容许方向};
+\node[below]at(1.7,-.35){示例中$\dd U_1>p_0\dd V_1$};}{解图：第二定律允许的交换方向是一个区域，不是单独的体积正负号。}
+图\ref{h2:fig:p01s}只表示熵增的必要条件，不是某个具体装置的动力学方程。
+无摩擦、无外部耦合的普通活塞在压差下怎样加速，还要满足受力与能量守恒；
+不能由上述例子声称它一定自发逆压差移动。
+若要实现该耦合方向，需要明确传热和机械耦合机制。
+错误在于把多个交换量的总熵增拆成每一项都必须非负，或把熵增允许误当作装置必然发生。
+\end{solution}
+\fi
+

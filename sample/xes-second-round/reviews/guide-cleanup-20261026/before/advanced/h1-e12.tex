@@ -1,0 +1,38 @@
+\Hspace{10\baselineskip}
+\begin{examplebox}{固定平均速度与能量的最大熵分布}
+概率密度$f(v)\ge0$满足$\int f\dd v=1$，$\int vf\dd v=0$，
+$\int mv^2f/2\,\dd v=k_BT/2$。求使$-\int f\ln f\,\dd v$最大的分布，
+并证明它是全局最大值。熵的对数使用同一固定速度单位。
+\Hfig{e12q}{
+ \draw[->](-2.5,0)--(2.7,0)node[right]{$v$};
+ \draw[->](0,0)--(0,1.8)node[above]{$f$};
+ \draw[dashed](-1,0)--(-1,1.1);\draw[dashed](1,0)--(1,1.1);
+ \node at(3.7,1){$\langle v^2\rangle=k_BT/m$};
+}{题图：约束固定方差，不固定密度的具体形状。}
+\end{examplebox}
+\begin{solution}
+对$-\int f\ln f-\lambda_0\int f-\lambda_1\int vf-\lambda_2\int v^2f$取变分，
+得$\ln f=-1-\lambda_0-\lambda_1v-\lambda_2v^2$。
+可积性要求$\lambda_2>0$，平均为零使$\lambda_1=0$，归一化与方差决定
+\[
+ f_*(v)=\sqrt{\frac{m}{2\pi k_BT}}
+ \exp\left(-\frac{mv^2}{2k_BT}\right).
+\]
+\Hfig{e12s}{
+ \draw[->](-2.5,0)--(2.7,0)node[right]{$v/\sigma$};
+ \draw[->](0,0)--(0,1.8)node[above]{$\sigma f$};
+ \draw[thick,DeepBlue,domain=-2.4:2.4,samples=80]plot(\x,{1.4*exp(-\x*\x/2)});
+ \draw[dashed](-1,0)--(-1,.85);\draw[dashed](1,0)--(1,.85);
+ \node at(3.7,1){$\sigma^2=k_BT/m$};
+}{解图：最大熵密度为给定方差的高斯分布。}
+还需排除其他驻点。由相对熵
+$D(f\Vert f_*)=\int f\ln(f/f_*)\dd v\ge0$。
+非负性可由$u\ln u-u+1\ge0$直接证明：
+取$u=f/f_*$乘$f_*$积分，后两项由共同归一化相消。
+等号要求$u=1$几乎处处。
+而$\ln f_*$只含常数和$v^2$，两个约束使
+$\int f\ln f_*=\int f_*\ln f_*$。
+故$S[f]\le S[f_*]=\tfrac12\ln(2\pi\e k_BT/m)$，且等号仅在$f=f_*$几乎处处成立。
+图\ref{h1:fig:e12q}的所有可容许密度都受此界限制，图\ref{h1:fig:e12s}达到它。
+这一步给出全局结论，单独解乘子方程只能给候选解。
+\end{solution}

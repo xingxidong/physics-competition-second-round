@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "zip_sha256": "ab6864868c064ab91f2f85b2a048b599b8ab943c31151e2fb2d550e11d968ff2",
+  "entry_points": {
+    "main": {
+      "status": "passed",
+      "pages": 33,
+      "pdf_sha256": "2ca434369eb2c3dbbf087d8335e29165fb2b87541828ab8b2ec34f602a6a84a3",
+      "same_text_as_reviewed": true,
+      "project_pdf_sha256": "5fb6efdb3045080626a22673c5d71858da7a90b70cc99877b486cf7dd5ae11d1"
+    },
+    "training": {
+      "status": "passed",
+      "pages": 5,
+      "pdf_sha256": "53346c49b977b88c2fa8de3bf6f03b9ed542ee53daac45491c7c1140daed42d5",
+      "same_text_as_reviewed": true,
+      "project_pdf_sha256": "c98fe0500e54ecbfcf4c6b4d4112e2a8f5a531a4394ca53a676faa7590ea2fcb"
+    }
+  }
+}

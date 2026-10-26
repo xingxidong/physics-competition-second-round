@@ -1,0 +1,602 @@
+{
+  "status": "passed",
+  "count": 104,
+  "checks": [
+    {
+      "name": "example1 temperature",
+      "value": 4.30622009569378,
+      "expected": 4.30622,
+      "passed": true
+    },
+    {
+      "name": "example1 enthalpy conservation",
+      "value": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "name": "example1 phase assumption",
+      "passed": true
+    },
+    {
+      "name": "example2 x1",
+      "value": 0.17156143740351767,
+      "expected": 0.1715614374,
+      "passed": true
+    },
+    {
+      "name": "example2 x2",
+      "value": 0.3434322422557694,
+      "expected": 0.3434322423,
+      "passed": true
+    },
+    {
+      "name": "example2 volume conservation",
+      "value": 0.02,
+      "expected": 0.02,
+      "passed": true
+    },
+    {
+      "name": "example2 latent heat",
+      "value": 13749.66438818014,
+      "expected": 13749.6644,
+      "passed": true
+    },
+    {
+      "name": "example2 internal energy",
+      "value": 12749.66438818014,
+      "expected": 12749.6644,
+      "passed": true
+    },
+    {
+      "name": "example2 both states coexist",
+      "passed": true
+    },
+    {
+      "name": "example3 rigid dewpoint",
+      "value": 291.07249956950847,
+      "expected": 291.07249957,
+      "passed": true
+    },
+    {
+      "name": "example3 coexist at dewpoint",
+      "value": 1746.4349974170443,
+      "expected": 1746.4349974170507,
+      "passed": true
+    },
+    {
+      "name": "example3 initial water grams",
+      "value": 0.2597882868970762,
+      "expected": 0.2597882869,
+      "passed": true
+    },
+    {
+      "name": "example3 final vapor grams",
+      "value": 0.13158978745120242,
+      "expected": 0.1315897875,
+      "passed": true
+    },
+    {
+      "name": "example3 condensed grams",
+      "value": 0.1281984994458738,
+      "expected": 0.1281984994,
+      "passed": true
+    },
+    {
+      "name": "example3 saturation pressure at280",
+      "value": 850.9653978572353,
+      "expected": 850.9653979,
+      "passed": true
+    },
+    {
+      "name": "example3 condensed quantity valid",
+      "passed": true
+    },
+    {
+      "name": "example4 inverse melting slope",
+      "value": -13334886.481509222,
+      "expected": -13334886.48,
+      "passed": true
+    },
+    {
+      "name": "example4 melting temperature shift",
+      "value": -0.14998252911813637,
+      "expected": -0.1499825291,
+      "passed": true
+    },
+    {
+      "name": "example5 mountain cooker K",
+      "value": 392.7755372775374,
+      "expected": 392.7755373,
+      "passed": true
+    },
+    {
+      "name": "example5 open mountain K",
+      "value": 355.5635966845274,
+      "expected": 355.5635967,
+      "passed": true
+    },
+    {
+      "name": "example5 pressure comparison",
+      "passed": true
+    },
+    {
+      "name": "Maxwell root converges",
+      "passed": true
+    },
+    {
+      "name": "Maxwell liquid volume",
+      "value": 0.5533604584394473,
+      "expected": 0.5533604584,
+      "passed": true
+    },
+    {
+      "name": "Maxwell gas volume",
+      "value": 3.127639292397749,
+      "expected": 3.1276392924,
+      "passed": true
+    },
+    {
+      "name": "Maxwell coexistence pressure",
+      "value": 0.5044916497907938,
+      "expected": 0.5044916498,
+      "passed": true
+    },
+    {
+      "name": "Maxwell equation residual0",
+      "value": 1.2040368702059823e-12,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Maxwell equation residual1",
+      "value": 7.847056338050606e-13,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Maxwell equation residual2",
+      "value": -8.511330529259453e-12,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Maxwell middle root",
+      "value": 1.1453052057179838,
+      "expected": 1.1453052057,
+      "passed": true
+    },
+    {
+      "name": "Maxwell slopes",
+      "passed": true
+    },
+    {
+      "name": "Maxwell lever fraction",
+      "value": 0.17350084057280776,
+      "expected": 0.1735008406,
+      "passed": true
+    },
+    {
+      "name": "Maxwell lever mean volume",
+      "value": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "name": "nucleation radius nm",
+      "value": 104.4340296742443,
+      "expected": 104.4340297,
+      "passed": true
+    },
+    {
+      "name": "nucleation barrier joules",
+      "value": 3.2893128194565242e-15,
+      "expected": 3.28931282e-15,
+      "passed": true
+    },
+    {
+      "name": "nucleation thermal barrier",
+      "value": 794146.5256451915,
+      "expected": 794146.526,
+      "passed": true
+    },
+    {
+      "name": "nucleation derivative zero",
+      "value": -2.6469779601696886e-23,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "name": "nucleation second derivative negative",
+      "passed": true
+    },
+    {
+      "name": "nucleation Kelvin matches ambient",
+      "value": 1.01,
+      "expected": 1.01,
+      "passed": true
+    },
+    {
+      "name": "triple point K",
+      "value": 195.1977401129942,
+      "expected": 195.1977401,
+      "passed": true
+    },
+    {
+      "name": "triple pressure mmHg",
+      "value": 44.62168586700964,
+      "expected": 44.6216859,
+      "passed": true
+    },
+    {
+      "name": "triple two vapor pressures",
+      "value": 44.62168586700964,
+      "expected": 44.62168586700956,
+      "passed": true
+    },
+    {
+      "name": "triple vaporization heat",
+      "value": 25467.198998934,
+      "expected": 25467.199,
+      "passed": true
+    },
+    {
+      "name": "triple sublimation heat",
+      "value": 31212.492667972,
+      "expected": 31212.4927,
+      "passed": true
+    },
+    {
+      "name": "triple fusion heat",
+      "value": 5745.293669038,
+      "expected": 5745.29367,
+      "passed": true
+    },
+    {
+      "name": "practice1 work",
+      "value": 1246.1693927000001,
+      "expected": 1246.16939,
+      "passed": true
+    },
+    {
+      "name": "practice1 internal energy",
+      "value": 18753.8306073,
+      "expected": 18753.83061,
+      "passed": true
+    },
+    {
+      "name": "practice1 entropy",
+      "value": 66.66666666666667,
+      "expected": 66.6666667,
+      "passed": true
+    },
+    {
+      "name": "practice2 melted mass",
+      "value": 0.0748502994011976,
+      "expected": 0.0748502994,
+      "passed": true
+    },
+    {
+      "name": "practice2 ice mass",
+      "value": 0.32514970059880244,
+      "expected": 0.3251497006,
+      "passed": true
+    },
+    {
+      "name": "practice2 liquid mass",
+      "value": 0.2748502994011976,
+      "expected": 0.2748502994,
+      "passed": true
+    },
+    {
+      "name": "practice2 two phases",
+      "passed": true
+    },
+    {
+      "name": "practice3 saturation grams",
+      "value": 0.24741741609245357,
+      "expected": 0.2474174161,
+      "passed": true
+    },
+    {
+      "name": "practice3 small amount pressure",
+      "value": 16167.010646111115,
+      "expected": 16166.999535,
+      "passed": true
+    },
+    {
+      "name": "practice3 phase branches",
+      "passed": true
+    },
+    {
+      "name": "practice4 onset volume L",
+      "value": 6.0,
+      "expected": 6.0,
+      "passed": true
+    },
+    {
+      "name": "practice4 condensed grams",
+      "value": 0.06494707172426906,
+      "expected": 0.0649470717,
+      "passed": true
+    },
+    {
+      "name": "practice5 onset volume L",
+      "value": 8.0,
+      "expected": 8.0,
+      "passed": true
+    },
+    {
+      "name": "practice5 total pressure kPa",
+      "value": 497.0,
+      "expected": 497.0,
+      "passed": true
+    },
+    {
+      "name": "practice5 condensed grams",
+      "value": 0.08659609563235875,
+      "expected": 0.0865960956,
+      "passed": true
+    },
+    {
+      "name": "practice6 constant-pressure dew K",
+      "value": 288.6574426447986,
+      "expected": 288.6574426,
+      "passed": true
+    },
+    {
+      "name": "practice6 rigid dew equation",
+      "value": 1440.085249342992,
+      "expected": 1440.0852493429968,
+      "passed": true
+    },
+    {
+      "name": "practice6 dew ordering",
+      "passed": true
+    },
+    {
+      "name": "practice7 partial pressure",
+      "value": 2010.0,
+      "expected": 2010.0,
+      "passed": true
+    },
+    {
+      "name": "practice7 relative humidity",
+      "value": 0.6340694006309149,
+      "expected": 0.6340694006,
+      "passed": true
+    },
+    {
+      "name": "practice7 incorrect humidity percentage",
+      "value": 10.410094637223976,
+      "expected": 10.4100946,
+      "passed": true
+    },
+    {
+      "name": "practice8 hydrostatic pressure",
+      "value": 49000.0,
+      "expected": 49000.0,
+      "passed": true
+    },
+    {
+      "name": "practice8 curvature pressure",
+      "value": 120.0,
+      "expected": 120.0,
+      "passed": true
+    },
+    {
+      "name": "practice8 boiling K",
+      "value": 384.48964013704784,
+      "expected": 384.4896401,
+      "passed": true
+    },
+    {
+      "name": "practice9 air temperature K",
+      "value": 368.8478809350273,
+      "expected": 368.8478809,
+      "passed": true
+    },
+    {
+      "name": "practice9 dry partial pressure",
+      "value": 119260.81483565885,
+      "expected": 119260.8148,
+      "passed": true
+    },
+    {
+      "name": "practice9 vapor partial pressure",
+      "value": 80739.18516434121,
+      "expected": 80739.1852,
+      "passed": true
+    },
+    {
+      "name": "practice9 pressure sum",
+      "value": 200000.00000000006,
+      "expected": 200000.0,
+      "passed": true
+    },
+    {
+      "name": "practice9 pure vapor temperature K",
+      "value": 393.7417406645992,
+      "expected": 393.7417407,
+      "passed": true
+    },
+    {
+      "name": "practice9 temperature ordering",
+      "passed": true
+    },
+    {
+      "name": "practice10 max work",
+      "value": 61815.06460144052,
+      "expected": 61815.0646,
+      "passed": true
+    },
+    {
+      "name": "practice10 ice mass",
+      "value": 1.0664219622711362,
+      "expected": 1.0664219623,
+      "passed": true
+    },
+    {
+      "name": "practice10 total entropy",
+      "value": 2.2737367544323206e-13,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "name": "practice11 slope",
+      "value": 20000000.0,
+      "expected": 20000000.0,
+      "passed": true
+    },
+    {
+      "name": "practice11 shift",
+      "value": 0.2,
+      "expected": 0.2,
+      "passed": true
+    },
+    {
+      "name": "practice12 mean latent heat",
+      "value": 38036.7657221492,
+      "expected": 38036.76572,
+      "passed": true
+    },
+    {
+      "name": "practice12 pressure at315 kPa",
+      "value": 4.134231132028113,
+      "expected": 4.134231132,
+      "passed": true
+    },
+    {
+      "name": "practice13 helium mean latent heat",
+      "value": 92.65616328662402,
+      "expected": 92.65616329,
+      "passed": true
+    },
+    {
+      "name": "practice14 saturation slope",
+      "value": 176.399454065916,
+      "expected": 176.3994531,
+      "passed": true
+    },
+    {
+      "name": "practice14 latent derivative",
+      "value": -40.0029370509102,
+      "expected": -40.00293705,
+      "passed": true
+    },
+    {
+      "name": "practice15 critical volume",
+      "value": 0.0001281,
+      "expected": 0.0001281,
+      "passed": true
+    },
+    {
+      "name": "practice15 critical temperature",
+      "value": 303.78445475832524,
+      "expected": 303.7844548,
+      "passed": true
+    },
+    {
+      "name": "practice15 critical pressure",
+      "value": 7394041.255906344,
+      "expected": 7394041.256,
+      "passed": true
+    },
+    {
+      "name": "practice15 critical Z",
+      "value": 0.37499999999999994,
+      "expected": 0.375,
+      "passed": true
+    },
+    {
+      "name": "practice15 EOS at critical",
+      "value": 7394041.255906347,
+      "expected": 7394041.255906344,
+      "passed": true
+    },
+    {
+      "name": "practice15 first derivative dimensionless",
+      "value": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "name": "practice15 second derivative dimensionless",
+      "value": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "name": "practice16 root0",
+      "value": 0.5456325054131604,
+      "expected": 0.5456325054,
+      "passed": true
+    },
+    {
+      "name": "practice16 root1",
+      "value": 1.4311707511461198,
+      "expected": 1.4311707511,
+      "passed": true
+    },
+    {
+      "name": "practice16 root2",
+      "value": 2.134307854551831,
+      "expected": 2.1343078546,
+      "passed": true
+    },
+    {
+      "name": "practice16 mechanical slopes",
+      "passed": true
+    },
+    {
+      "name": "practice16 signed area",
+      "value": -0.19947353710098698,
+      "expected": -0.1994735371,
+      "passed": true
+    },
+    {
+      "name": "practice16 not in chemical equilibrium",
+      "passed": true
+    },
+    {
+      "name": "practice17 Kelvin ratio 1e-08",
+      "value": 1.1095064921121438,
+      "expected": 1.1095064921,
+      "passed": true
+    },
+    {
+      "name": "practice17 Kelvin ratio 1e-07",
+      "value": 1.0104457109456855,
+      "expected": 1.0104457109,
+      "passed": true
+    },
+    {
+      "name": "practice17 ripening direction",
+      "passed": true
+    },
+    {
+      "name": "practice18 Poynting ratio",
+      "value": 1.0740556161779333,
+      "expected": 1.0740556162,
+      "passed": true
+    },
+    {
+      "name": "potential equilibrium depth",
+      "value": -1.0,
+      "expected": -1.0,
+      "passed": true
+    },
+    {
+      "name": "potential equilibrium derivative",
+      "value": -2.520206265899105e-08,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "name": "potential second derivative",
+      "value": 72.0000015164146,
+      "expected": 72.0,
+      "passed": true
+    }
+  ]
+}

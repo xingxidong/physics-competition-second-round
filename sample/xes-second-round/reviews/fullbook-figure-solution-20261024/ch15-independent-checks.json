@@ -1,0 +1,1215 @@
+{
+  "chapter": "15",
+  "passed": 302,
+  "total": 302,
+  "checks": [
+    {
+      "name": "all forty-two original questions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:ex:01 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:ex:02 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:ex:03 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:ex:04 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:ex:05 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:ex:06 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:ex:07 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:ex:08 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:ex:09 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:ex:10 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:ex:11 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:ex:12 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:01 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:02 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:03 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:04 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:05 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:06 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:07 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:08 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:09 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:10 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:11 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:12 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:13 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:14 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:15 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:16 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:17 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:18 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:19 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:20 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:21 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:22 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:23 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:24 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:25 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:26 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:27 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:28 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:29 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch15:pr:30 wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "lecture all real q/s anchors unique",
+      "passed": true
+    },
+    {
+      "name": "lecture resolved references",
+      "passed": true
+    },
+    {
+      "name": "training all real q/s anchors unique",
+      "passed": true
+    },
+    {
+      "name": "training resolved references",
+      "passed": true
+    },
+    {
+      "name": "cavity renormalized initial field energy 0.4",
+      "passed": true
+    },
+    {
+      "name": "cavity final shell self energy 1",
+      "passed": true
+    },
+    {
+      "name": "cavity renormalized initial field energy 1",
+      "passed": true
+    },
+    {
+      "name": "cavity final shell self energy 3",
+      "passed": true
+    },
+    {
+      "name": "three plate mixed energy force (1.0, 0.0)",
+      "passed": true
+    },
+    {
+      "name": "three plate mixed energy force (0.7, 0.4)",
+      "passed": true
+    },
+    {
+      "name": "three plate mixed energy force (2.4, -1.0)",
+      "passed": true
+    },
+    {
+      "name": "grounded sphere energy derivative",
+      "passed": true
+    },
+    {
+      "name": "neutral sphere energy derivative",
+      "passed": true
+    },
+    {
+      "name": "neutral sphere far field",
+      "passed": true
+    },
+    {
+      "name": "right angle boundary x=0 0.3",
+      "passed": true
+    },
+    {
+      "name": "right angle boundary y=0 1",
+      "passed": true
+    },
+    {
+      "name": "right angle boundary x=0 2",
+      "passed": true
+    },
+    {
+      "name": "right angle boundary y=0 0.7",
+      "passed": true
+    },
+    {
+      "name": "quadrupole zero total induced charge",
+      "passed": true
+    },
+    {
+      "name": "quadrupole normal derivative factor five",
+      "passed": true
+    },
+    {
+      "name": "dielectric image potential boundary (1, 4)",
+      "passed": true
+    },
+    {
+      "name": "dielectric image displacement boundary (1, 4)",
+      "passed": true
+    },
+    {
+      "name": "dielectric bound jump (1, 4)",
+      "passed": true
+    },
+    {
+      "name": "dielectric image potential boundary (3, 2)",
+      "passed": true
+    },
+    {
+      "name": "dielectric image displacement boundary (3, 2)",
+      "passed": true
+    },
+    {
+      "name": "dielectric bound jump (3, 2)",
+      "passed": true
+    },
+    {
+      "name": "dielectric image potential boundary (2, 2)",
+      "passed": true
+    },
+    {
+      "name": "dielectric image displacement boundary (2, 2)",
+      "passed": true
+    },
+    {
+      "name": "dielectric bound jump (2, 2)",
+      "passed": true
+    },
+    {
+      "name": "dielectric plane density radial integral",
+      "passed": true
+    },
+    {
+      "name": "dielectric sphere potential match 1",
+      "passed": true
+    },
+    {
+      "name": "dielectric sphere displacement match 1",
+      "passed": true
+    },
+    {
+      "name": "dielectric sphere potential match 5",
+      "passed": true
+    },
+    {
+      "name": "dielectric sphere displacement match 5",
+      "passed": true
+    },
+    {
+      "name": "dielectric sphere potential match 2",
+      "passed": true
+    },
+    {
+      "name": "dielectric sphere displacement match 2",
+      "passed": true
+    },
+    {
+      "name": "mixed series parallel capacitance",
+      "passed": true
+    },
+    {
+      "name": "mixed layers total field energy",
+      "passed": true
+    },
+    {
+      "name": "constant voltage source work split",
+      "passed": true
+    },
+    {
+      "name": "bridge X node",
+      "passed": true
+    },
+    {
+      "name": "bridge Y node",
+      "passed": true
+    },
+    {
+      "name": "bridge charge sign",
+      "passed": true
+    },
+    {
+      "name": "orientation electric entropy",
+      "passed": true
+    },
+    {
+      "name": "orientation internal energy",
+      "passed": true
+    },
+    {
+      "name": "orientation isolated voltage monotonic",
+      "passed": true
+    },
+    {
+      "name": "three plates net density",
+      "passed": true
+    },
+    {
+      "name": "three plate voltage with d and 2d",
+      "passed": true
+    },
+    {
+      "name": "layered sphere voltage 0.4",
+      "passed": true
+    },
+    {
+      "name": "layered sphere bound interface 1",
+      "passed": true
+    },
+    {
+      "name": "layered sphere voltage 0.8",
+      "passed": true
+    },
+    {
+      "name": "layered sphere bound interface 3",
+      "passed": true
+    },
+    {
+      "name": "metal slab neutral force cancellation",
+      "passed": true
+    },
+    {
+      "name": "charged dielectric boundary total jump 2",
+      "passed": true
+    },
+    {
+      "name": "charged dielectric boundary total jump 5",
+      "passed": true
+    },
+    {
+      "name": "nonlinear charge work",
+      "passed": true
+    },
+    {
+      "name": "Langevin cubic correction",
+      "passed": true
+    },
+    {
+      "name": "Langevin value x=3",
+      "passed": true
+    },
+    {
+      "name": "linear excess percent",
+      "passed": true
+    },
+    {
+      "name": "two sphere heat",
+      "passed": true
+    },
+    {
+      "name": "two sphere heat",
+      "passed": true
+    },
+    {
+      "name": "plane equilibrium force",
+      "passed": true
+    },
+    {
+      "name": "plane force growth coefficient",
+      "passed": true
+    },
+    {
+      "name": "constant potential ball charge derivative",
+      "passed": true
+    },
+    {
+      "name": "two cavities external net charge",
+      "passed": true
+    },
+    {
+      "name": "grounded outer radius force derivative",
+      "passed": true
+    },
+    {
+      "name": "reverse connection heat square",
+      "passed": true
+    },
+    {
+      "name": "pull in extremum position",
+      "passed": true
+    },
+    {
+      "name": "pull in maximum squared voltage coefficient",
+      "passed": true
+    },
+    {
+      "name": "precharged series energy",
+      "passed": true
+    },
+    {
+      "name": "radial variable dielectric bound volume charge",
+      "passed": true
+    },
+    {
+      "name": "radial total bound charge zero",
+      "passed": true
+    },
+    {
+      "name": "electret open displacement zero",
+      "passed": true
+    },
+    {
+      "name": "bipolar level sets orthogonal",
+      "passed": true
+    },
+    {
+      "name": "bipolar geometry (0.7, -0.5)",
+      "passed": true
+    },
+    {
+      "name": "bipolar direct stress force (0.7, -0.5)",
+      "passed": true
+    },
+    {
+      "name": "bipolar transverse force zero (0.7, -0.5)",
+      "passed": true
+    },
+    {
+      "name": "bipolar geometry (1.1, -1.4)",
+      "passed": true
+    },
+    {
+      "name": "bipolar direct stress force (1.1, -1.4)",
+      "passed": true
+    },
+    {
+      "name": "bipolar transverse force zero (1.1, -1.4)",
+      "passed": true
+    },
+    {
+      "name": "bipolar geometry (1.2, 0.4)",
+      "passed": true
+    },
+    {
+      "name": "bipolar direct stress force (1.2, 0.4)",
+      "passed": true
+    },
+    {
+      "name": "bipolar transverse force zero (1.2, 0.4)",
+      "passed": true
+    },
+    {
+      "name": "bipolar geometry (2.0, 0.6)",
+      "passed": true
+    },
+    {
+      "name": "bipolar direct stress force (2.0, 0.6)",
+      "passed": true
+    },
+    {
+      "name": "bipolar transverse force zero (2.0, 0.6)",
+      "passed": true
+    },
+    {
+      "name": "bubble linear force derivative",
+      "passed": true
+    },
+    {
+      "name": "neutral dipole kernel (0.4, 0, 0)",
+      "passed": true
+    },
+    {
+      "name": "neutral dipole kernel (0.4, 0, 1)",
+      "passed": true
+    },
+    {
+      "name": "neutral dipole kernel (0.4, 0, 2)",
+      "passed": true
+    },
+    {
+      "name": "neutral dipole kernel (0.4, 1, 0)",
+      "passed": true
+    },
+    {
+      "name": "neutral dipole kernel (0.4, 1, 1)",
+      "passed": true
+    },
+    {
+      "name": "neutral dipole kernel (0.4, 1, 2)",
+      "passed": true
+    },
+    {
+      "name": "neutral dipole kernel (0.4, 2, 0)",
+      "passed": true
+    },
+    {
+      "name": "neutral dipole kernel (0.4, 2, 1)",
+      "passed": true
+    },
+    {
+      "name": "neutral dipole kernel (0.4, 2, 2)",
+      "passed": true
+    },
+    {
+      "name": "dipole torque and orbit torque cancel 0.4",
+      "passed": true
+    },
+    {
+      "name": "dipole radial energy lower 0.4",
+      "passed": true
+    },
+    {
+      "name": "neutral dipole kernel (1.0, 0, 0)",
+      "passed": true
+    },
+    {
+      "name": "neutral dipole kernel (1.0, 0, 1)",
+      "passed": true
+    },
+    {
+      "name": "neutral dipole kernel (1.0, 0, 2)",
+      "passed": true
+    },
+    {
+      "name": "neutral dipole kernel (1.0, 1, 0)",
+      "passed": true
+    },
+    {
+      "name": "neutral dipole kernel (1.0, 1, 1)",
+      "passed": true
+    },
+    {
+      "name": "neutral dipole kernel (1.0, 1, 2)",
+      "passed": true
+    },
+    {
+      "name": "neutral dipole kernel (1.0, 2, 0)",
+      "passed": true
+    },
+    {
+      "name": "neutral dipole kernel (1.0, 2, 1)",
+      "passed": true
+    },
+    {
+      "name": "neutral dipole kernel (1.0, 2, 2)",
+      "passed": true
+    },
+    {
+      "name": "dipole torque and orbit torque cancel 1.0",
+      "passed": true
+    },
+    {
+      "name": "dipole radial energy lower 1.0",
+      "passed": true
+    },
+    {
+      "name": "gate isolated final potential 1.0",
+      "passed": true
+    },
+    {
+      "name": "gate isolated final potential 0.4",
+      "passed": true
+    },
+    {
+      "name": "insulating sphere layer direct field energy 0.0",
+      "passed": true
+    },
+    {
+      "name": "insulating sphere layer direct field energy 0.5",
+      "passed": true
+    },
+    {
+      "name": "insulating sphere layer direct field energy 0.99",
+      "passed": true
+    },
+    {
+      "name": "hemisphere pressure vertical integral",
+      "passed": true
+    },
+    {
+      "name": "reciprocal grounded induced total 1",
+      "passed": true
+    },
+    {
+      "name": "reciprocal grounded induced total 0.3",
+      "passed": true
+    },
+    {
+      "name": "rigid electron cloud normalization",
+      "passed": true
+    },
+    {
+      "name": "electron cloud potential derivative",
+      "passed": true
+    },
+    {
+      "name": "rigid cloud central field coefficient",
+      "passed": true
+    },
+    {
+      "name": "Clausius Mossotti ratio 0.01",
+      "passed": true
+    },
+    {
+      "name": "Clausius Mossotti ratio 0.1",
+      "passed": true
+    },
+    {
+      "name": "cavity inner potential 1.0",
+      "passed": true
+    },
+    {
+      "name": "cavity inner displacement 1.0",
+      "passed": true
+    },
+    {
+      "name": "cavity outer potential 1.0",
+      "passed": true
+    },
+    {
+      "name": "cavity outer displacement 1.0",
+      "passed": true
+    },
+    {
+      "name": "cavity inner potential 3.0",
+      "passed": true
+    },
+    {
+      "name": "cavity inner displacement 3.0",
+      "passed": true
+    },
+    {
+      "name": "cavity outer potential 3.0",
+      "passed": true
+    },
+    {
+      "name": "cavity outer displacement 3.0",
+      "passed": true
+    },
+    {
+      "name": "cavity inner potential 20.0",
+      "passed": true
+    },
+    {
+      "name": "cavity inner displacement 20.0",
+      "passed": true
+    },
+    {
+      "name": "cavity outer potential 20.0",
+      "passed": true
+    },
+    {
+      "name": "cavity outer displacement 20.0",
+      "passed": true
+    },
+    {
+      "name": "liquid surface and local bound amounts 1.0",
+      "passed": true
+    },
+    {
+      "name": "liquid surface and local bound amounts 2.0",
+      "passed": true
+    },
+    {
+      "name": "liquid surface and local bound amounts 5.0",
+      "passed": true
+    },
+    {
+      "name": "switch state 0 energy",
+      "passed": true
+    },
+    {
+      "name": "switch state 1 energy",
+      "passed": true
+    },
+    {
+      "name": "switch state 2 energy",
+      "passed": true
+    },
+    {
+      "name": "switch state 3 energy",
+      "passed": true
+    },
+    {
+      "name": "switch first source charge",
+      "passed": true
+    },
+    {
+      "name": "switch first heat",
+      "passed": true
+    },
+    {
+      "name": "switch disconnect heat",
+      "passed": true
+    },
+    {
+      "name": "switch final heat",
+      "passed": true
+    },
+    {
+      "name": "slab gap voltage integral 2.0",
+      "passed": true
+    },
+    {
+      "name": "slab bound signs 2.0",
+      "passed": true
+    },
+    {
+      "name": "slab gap voltage integral 5.0",
+      "passed": true
+    },
+    {
+      "name": "slab bound signs 5.0",
+      "passed": true
+    },
+    {
+      "name": "all original Langevin plotted samples analytic",
+      "passed": true
+    },
+    {
+      "name": "harmonic panel 1 curve count",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 0)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 0)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 0)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 1)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 1)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 1)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 2)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 2)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 2)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 3)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 3)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 3)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 4)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 4)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 4)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 5)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 5)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 5)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 6)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 6)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 6)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 7)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 7)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 7)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 8)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 8)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 8)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 9)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 9)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 9)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 10)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 10)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 10)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 11)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 11)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 11)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 12)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 12)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 12)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 13)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 13)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 13)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 14)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 14)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 14)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 15)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 15)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 15)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 16)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 16)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 16)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 17)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 17)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 17)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 18)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 18)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 18)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 19)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 19)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 19)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 20)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 20)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 20)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (1, 21)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (1, 21)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (1, 21)",
+      "passed": true
+    },
+    {
+      "name": "harmonic panel 3 curve count",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (3, 0)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (3, 0)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (3, 0)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (3, 1)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (3, 1)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (3, 1)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (3, 2)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (3, 2)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (3, 2)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (3, 3)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (3, 3)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (3, 3)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (3, 4)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (3, 4)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (3, 4)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (3, 5)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (3, 5)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (3, 5)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (3, 6)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (3, 6)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (3, 6)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (3, 7)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (3, 7)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (3, 7)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (3, 8)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (3, 8)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (3, 8)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (3, 9)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (3, 9)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (3, 9)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (3, 10)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (3, 10)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (3, 10)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (3, 11)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (3, 11)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (3, 11)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (3, 12)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (3, 12)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (3, 12)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve conserved flux (3, 13)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve arrow follows field (3, 13)",
+      "passed": true
+    },
+    {
+      "name": "harmonic curve stays in physical domain (3, 13)",
+      "passed": true
+    }
+  ]
+}

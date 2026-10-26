@@ -1,0 +1,600 @@
+{
+  "chapter-26-sample": {
+    "status": "passed",
+    "pages": 35,
+    "figure_count": 70,
+    "figures": [
+      {
+        "number": 1,
+        "page": 3,
+        "caption": "图26.1：无耗区域中一种非均匀波：相位沿𝑥改变，振幅沿垂直方向衰减。"
+      },
+      {
+        "number": 2,
+        "page": 4,
+        "caption": "图26.2：矩形波导的横截面与轴向坐标；横向驻波不能当成沿壁面自由传播的波。"
+      },
+      {
+        "number": 3,
+        "page": 4,
+        "caption": "图26.3：截止以下的场幅与场强平方的衰减尺度相差一倍。"
+      },
+      {
+        "number": 4,
+        "page": 5,
+        "caption": "图26.4：窄束透射测量；𝐿是样品厚度，端面反射应另行处理。"
+      },
+      {
+        "number": 5,
+        "page": 6,
+        "caption": "图26.5：爱因斯坦与洛伦兹的人物示意，以及经典电磁理论与电子响应的历史联系。"
+      },
+      {
+        "number": 6,
+        "page": 7,
+        "caption": "图26.6：电子的机械位移方向与所形成的偶极矩方向相反。"
+      },
+      {
+        "number": 7,
+        "page": 8,
+        "caption": "图26.7：单共振模型，Γ/𝜔0 = .12, 𝜔2"
+      },
+      {
+        "number": 8,
+        "page": 8,
+        "caption": "图26.8：归一化吸收线的半高全宽；横坐标的单位是角频率阻尼率。"
+      },
+      {
+        "number": 9,
+        "page": 9,
+        "caption": "图26.9：水的可见—红外光谱形状示意；实线读左轴𝑛，虚线读右轴𝜅，阴影为可见光区。"
+      },
+      {
+        "number": 10,
+        "page": 9,
+        "caption": "图26.10：不同响应机制的频率尺度示意；上方实线为实部，下方曲线为损耗，纵轴未作统一数值标定。"
+      },
+      {
+        "number": 11,
+        "page": 10,
+        "caption": "图26.11：保留柯西式前两项时，𝑛−1 对1/𝜆2"
+      },
+      {
+        "number": 12,
+        "page": 10,
+        "caption": "图26.12：载波相位与包络峰分别由𝑣𝑝、𝑣𝑔描述；示意图不把群速度等同于信号前沿速度。"
+      },
+      {
+        "number": 13,
+        "page": 11,
+        "caption": "图26.13：电偶极辐射方向图的一个截面；曲线半径表示相对角功率。"
+      },
+      {
+        "number": 14,
+        "page": 12,
+        "caption": "图26.14：虚线为𝐹/𝐹0，实线为排除未来失控后得到的𝑚𝑎/𝐹0；注意它在𝑡< 0 不为零。"
+      },
+      {
+        "number": 15,
+        "page": 13,
+        "caption": "图26.15：球体准静态极化后相当于振荡偶极子；散射角𝜃不等于偶极辐射角𝜓。"
+      },
+      {
+        "number": 16,
+        "page": 14,
+        "caption": "图26.16：自然光瑞利散射的归一化角功率；零度在入射光的前向。"
+      },
+      {
+        "number": 17,
+        "page": 14,
+        "caption": "图26.17：完全吸收圆偏振光时，平移与转动同时发生。"
+      },
+      {
+        "number": 18,
+        "page": 15,
+        "caption": "图26.18：横坐标为角频率；阴影窄条表示一个频带的能量密度。"
+      },
+      {
+        "number": 19,
+        "page": 16,
+        "caption": "图26.19：例26.1：只计算材料内部的传播因子。"
+      },
+      {
+        "number": 20,
+        "page": 17,
+        "caption": "图26.20：例26.1 的解图：强度到1/10 时，振幅是1/"
+      },
+      {
+        "number": 21,
+        "page": 17,
+        "caption": "图26.21：例26.2：横向半波由宽边𝑎决定。"
+      },
+      {
+        "number": 22,
+        "page": 17,
+        "caption": "图26.22：例26.2 的解图：同一个横向边界条件对应两种轴向行为。"
+      },
+      {
+        "number": 23,
+        "page": 18,
+        "caption": "图26.23：例26.3：峰宽与静态强度分别约束两个不同参数。"
+      },
+      {
+        "number": 24,
+        "page": 18,
+        "caption": "图26.24：例26.3 的解图：共振处有显著相位滞后，不能把虚部删去。"
+      },
+      {
+        "number": 25,
+        "page": 18,
+        "caption": "图26.25：例26.4：相位移动和包络到达时刻由不同折射率描述。"
+      },
+      {
+        "number": 26,
+        "page": 19,
+        "caption": "图26.26：例26.4 的解图：比较材料与真空中跨越同一长度的包络到达时刻。"
+      },
+      {
+        "number": 27,
+        "page": 19,
+        "caption": "图26.27：例26.5：振子有两个不同的能量转移通道。"
+      },
+      {
+        "number": 28,
+        "page": 19,
+        "caption": "图26.28：例26.5 的解图：只有𝑃𝑟按偶极辐射角分布离开；其余部分进入非辐射通道。"
+      },
+      {
+        "number": 29,
+        "page": 20,
+        "caption": "图26.29：例26.6：𝜃从入射光的传播方向量起。"
+      },
+      {
+        "number": 30,
+        "page": 20,
+        "caption": "图26.30：例26.6 的解图：60∘处的总强度为前向的5/8。"
+      },
+      {
+        "number": 31,
+        "page": 20,
+        "caption": "图26.31：例26.7：外力在0 < 𝑡< 𝑇为常数，其余时段为零。"
+      },
+      {
+        "number": 32,
+        "page": 21,
+        "caption": "图26.32：例26.7 的解图：提前部分面积与脉冲内缺少的面积相等。"
+      },
+      {
+        "number": 33,
+        "page": 21,
+        "caption": "图26.33：例26.8：谱在共振宽度内近似常量，并非在所有频率都取白噪声。"
+      },
+      {
+        "number": 34,
+        "page": 21,
+        "caption": "图26.34：例26.8 的解图：峰高随1/Γ2 增大，积分面积随1/Γ 增大。"
+      },
+      {
+        "number": 35,
+        "page": 22,
+        "caption": "图26.35：练26.1：将图中相位方向记为𝑥，衰减方向记为𝑧。"
+      },
+      {
+        "number": 36,
+        "page": 22,
+        "caption": "图26.36：练26.2：探测器只接收原方向窄光束。"
+      },
+      {
+        "number": 37,
+        "page": 22,
+        "caption": "图26.37：练26.3：取向内传播且衰减的平方根分支。"
+      },
+      {
+        "number": 38,
+        "page": 23,
+        "caption": "图26.38：练26.4：电子带负电，机械位移与偶极矩方向相反。"
+      },
+      {
+        "number": 39,
+        "page": 23,
+        "caption": "图26.39：练26.5：不要把偶极轴角误作入射光轴角。"
+      },
+      {
+        "number": 40,
+        "page": 23,
+        "caption": "图26.40：练26.6：图示仅表示保留到二阶时的直线近似。"
+      },
+      {
+        "number": 41,
+        "page": 24,
+        "caption": "图26.41：练26.7：线宽、振幅衰减率和能量衰减率的二倍关系。"
+      },
+      {
+        "number": 42,
+        "page": 24,
+        "caption": "图26.42：练26.8：检查允许的模式编号，再比较截止频率。"
+      },
+      {
+        "number": 43,
+        "page": 24,
+        "caption": "图26.43：练26.9：介质无碰撞，但仍可不支持体传播波。"
+      },
+      {
+        "number": 44,
+        "page": 25,
+        "caption": "图26.44：练26.10：求比值时比较两个通道的公共因子。"
+      },
+      {
+        "number": 45,
+        "page": 25,
+        "caption": "图26.45：练26.11：保持的是颗粒材料总体积，而非颗粒数。"
+      },
+      {
+        "number": 46,
+        "page": 25,
+        "caption": "图26.46：练26.12：角分布关于前后方向对称。"
+      },
+      {
+        "number": 47,
+        "page": 26,
+        "caption": "图26.47：练26.13：无内耗不等于无散射，也不等于动态极化率严格为实数。"
+      },
+      {
+        "number": 48,
+        "page": 26,
+        "caption": "图26.48：练26.14：输入包络为高斯，载波与包络须分开。"
+      },
+      {
+        "number": 49,
+        "page": 26,
+        "caption": "图26.49：练26.15：平方规律的谱只积分至Ω，阴影面积对应有限频带能量。"
+      },
+      {
+        "number": 50,
+        "page": 27,
+        "caption": "图26.50：练26.16：横坐标波长必须使用米，纵坐标为𝑛−1。"
+      },
+      {
+        "number": 51,
+        "page": 27,
+        "caption": "图26.51：练26.17：入射沿+𝑧，散射平面取𝑥𝑧，自然光分解为𝑥, 𝑦两偏振。"
+      },
+      {
+        "number": 52,
+        "page": 27,
+        "caption": "图26.52：练26.18：完整保留入射光束、黑球、质量和半径信息。"
+      },
+      {
+        "number": 53,
+        "page": 28,
+        "caption": "图26.53：练26.1 的解图：衰减与相位传播发生在不同方向。"
+      },
+      {
+        "number": 54,
+        "page": 28,
+        "caption": "图26.54：练26.2 的解图：沿程移出直射束的功率在两个通道间分配。"
+      },
+      {
+        "number": 55,
+        "page": 28,
+        "caption": "图26.55：练26.3 的解图：强度的1/e 点对应𝑠= 1/2。"
+      },
+      {
+        "number": 56,
+        "page": 29,
+        "caption": "图26.56：练26.4 的解图：负电荷位移的符号必须保留到偶极矩。"
+      },
+      {
+        "number": 57,
+        "page": 29,
+        "caption": "图26.57：练26.5 的解图：积分时要计入球面立体角微元。"
+      },
+      {
+        "number": 58,
+        "page": 29,
+        "caption": "图26.58：练26.6 的解图：波包使用对色散关系求导后的群折射率。"
+      },
+      {
+        "number": 59,
+        "page": 30,
+        "caption": "图26.59：练26.7 的解图：虚线能量按振幅包络平方衰减。"
+      },
+      {
+        "number": 60,
+        "page": 30,
+        "caption": "图26.60：练26.8 的解图：逐一排除其余模式，才能说明列表完整。"
+      },
+      {
+        "number": 61,
+        "page": 30,
+        "caption": "图26.61：练26.9 的解图：实线为等离子体色散关系，虚线为真空的𝜔= 𝑐𝑘。"
+      },
+      {
+        "number": 62,
+        "page": 31,
+        "caption": "图26.62：练26.10 的解图：散射分支的比例随频率增加而上升。"
+      },
+      {
+        "number": 63,
+        "page": 31,
+        "caption": "图26.63：练26.11 的解图：数目减少不足以抵消单球散射的增长。"
+      },
+      {
+        "number": 64,
+        "page": 31,
+        "caption": "图26.64：练26.12 的解图：前后对称使偏振度不能单独区分两个角。"
+      },
+      {
+        "number": 65,
+        "page": 32,
+        "caption": "图26.65：练26.13 的解图：为维持散射，外场必须向偶极子供能。"
+      },
+      {
+        "number": 66,
+        "page": 32,
+        "caption": "图26.66：练26.14 的解图：二阶色散使包络展宽并降低峰值，面积积分保持不变。"
+      },
+      {
+        "number": 67,
+        "page": 32,
+        "caption": "图26.67：练26.15 的解图：上限从Ω 增为2Ω 时，平方曲线下的面积变为8 倍。"
+      },
+      {
+        "number": 68,
+        "page": 33,
+        "caption": "图26.68：练26.16 的解图：氢气每分子有两个原子，也有两个所计电子振子。"
+      },
+      {
+        "number": 69,
+        "page": 34,
+        "caption": "图26.69：练26.17 的解图：上图建立球面边界，下图把两个自然光偏振分别投影到观察方向。"
+      },
+      {
+        "number": 70,
+        "page": 34,
+        "caption": "图26.70：练26.18 的解图：实线为某偏轴材料点轨迹在含轴平面上的投影；实际轨迹绕直行质心轴旋转。"
+      }
+    ],
+    "pdf_sha256": "b645edb19b18f6d3087d8366363a8d4bf0ebce42bcc039118911393f94038070",
+    "errors": [],
+    "white_text": [],
+    "outside_page": [],
+    "fonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nIGBSZJ+STSongti-SC-Bold              CID TrueType      Identity-H       yes yes yes     54  0\nYETVOG+STSongti-SC-Light             CID TrueType      Identity-H       yes yes yes     56  0\nYQOKRT+LMRoman17-Regular-Identity-H  CID Type 0C       Identity-H       yes yes yes     58  0\nMNNGHA+LMRoman12-Bold-Identity-H     CID Type 0C       Identity-H       yes yes yes     64  0\nLUXZSM+LMRoman12-Regular-Identity-H  CID Type 0C       Identity-H       yes yes yes     66  0\nGJJWJR+LatinModernMath-Regular-Identity-H CID Type 0C       Identity-H       yes yes yes     78  0\nLTKRNH+LMRoman8-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes     80  0\nRKFHTS+LMRoman10-Regular-Identity-H  CID Type 0C       Identity-H       yes yes yes     83  0\nGMRKCQ+LMRoman6-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes     90  0\nIIMAHJ+LMRoman9-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes    115  0\nXJUSFI+LMRoman7-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes    158  0\n",
+    "bookmarks": [
+      [
+        1,
+        "物理光学",
+        3
+      ],
+      [
+        2,
+        "复波矢、边界与强度衰减",
+        3
+      ],
+      [
+        3,
+        "相位方向与衰减方向",
+        3
+      ],
+      [
+        3,
+        "矩形波导：边界决定截止",
+        3
+      ],
+      [
+        3,
+        "比尔定律与平均自由程",
+        4
+      ],
+      [
+        3,
+        "从麦克斯韦方程到复折射率",
+        5
+      ],
+      [
+        2,
+        "受迫电子、色散与吸收",
+        6
+      ],
+      [
+        3,
+        "经典电子模型的建立",
+        6
+      ],
+      [
+        3,
+        "实部、虚部和共振线宽",
+        8
+      ],
+      [
+        3,
+        "多种极化与真实物质的光谱",
+        9
+      ],
+      [
+        3,
+        "塞尔迈耶式与柯西式的近似顺序",
+        10
+      ],
+      [
+        3,
+        "相速度、群速度与波包",
+        10
+      ],
+      [
+        2,
+        "辐射阻尼与散射截面",
+        11
+      ],
+      [
+        3,
+        "偶极辐射与能量去向",
+        11
+      ],
+      [
+        3,
+        "亚伯拉罕—洛伦兹方程及其限度",
+        11
+      ],
+      [
+        3,
+        "单频响应、汤姆孙极限与瑞利极限",
+        12
+      ],
+      [
+        3,
+        "小介质球与自然光的角分布",
+        13
+      ],
+      [
+        3,
+        "吸收光束的力与力矩",
+        14
+      ],
+      [
+        2,
+        "频谱响应与经典热平衡的边界",
+        15
+      ],
+      [
+        3,
+        "单频能量与任意外场",
+        15
+      ],
+      [
+        3,
+        "各向同性辐射与共振积分",
+        15
+      ],
+      [
+        2,
+        "例题与方法",
+        16
+      ],
+      [
+        2,
+        "分层训练",
+        22
+      ],
+      [
+        2,
+        "分层训练详解",
+        28
+      ]
+    ]
+  },
+  "chapter-26-training-sample": {
+    "status": "passed",
+    "pages": 7,
+    "figure_count": 18,
+    "figures": [
+      {
+        "number": 1,
+        "page": 2,
+        "caption": "图26.1：练26.1：将图中相位方向记为𝑥，衰减方向记为𝑧。"
+      },
+      {
+        "number": 2,
+        "page": 2,
+        "caption": "图26.2：练26.2：探测器只接收原方向窄光束。"
+      },
+      {
+        "number": 3,
+        "page": 3,
+        "caption": "图26.3：练26.3：取向内传播且衰减的平方根分支。"
+      },
+      {
+        "number": 4,
+        "page": 3,
+        "caption": "图26.4：练26.4：电子带负电，机械位移与偶极矩方向相反。"
+      },
+      {
+        "number": 5,
+        "page": 3,
+        "caption": "图26.5：练26.5：不要把偶极轴角误作入射光轴角。"
+      },
+      {
+        "number": 6,
+        "page": 3,
+        "caption": "图26.6：练26.6：图示仅表示保留到二阶时的直线近似。"
+      },
+      {
+        "number": 7,
+        "page": 4,
+        "caption": "图26.7：练26.7：线宽、振幅衰减率和能量衰减率的二倍关系。"
+      },
+      {
+        "number": 8,
+        "page": 4,
+        "caption": "图26.8：练26.8：检查允许的模式编号，再比较截止频率。"
+      },
+      {
+        "number": 9,
+        "page": 4,
+        "caption": "图26.9：练26.9：介质无碰撞，但仍可不支持体传播波。"
+      },
+      {
+        "number": 10,
+        "page": 5,
+        "caption": "图26.10：练26.10：求比值时比较两个通道的公共因子。"
+      },
+      {
+        "number": 11,
+        "page": 5,
+        "caption": "图26.11：练26.11：保持的是颗粒材料总体积，而非颗粒数。"
+      },
+      {
+        "number": 12,
+        "page": 5,
+        "caption": "图26.12：练26.12：角分布关于前后方向对称。"
+      },
+      {
+        "number": 13,
+        "page": 6,
+        "caption": "图26.13：练26.13：无内耗不等于无散射，也不等于动态极化率严格为实数。"
+      },
+      {
+        "number": 14,
+        "page": 6,
+        "caption": "图26.14：练26.14：输入包络为高斯，载波与包络须分开。"
+      },
+      {
+        "number": 15,
+        "page": 6,
+        "caption": "图26.15：练26.15：平方规律的谱只积分至Ω，阴影面积对应有限频带能量。"
+      },
+      {
+        "number": 16,
+        "page": 7,
+        "caption": "图26.16：练26.16：横坐标波长必须使用米，纵坐标为𝑛−1。"
+      },
+      {
+        "number": 17,
+        "page": 7,
+        "caption": "图26.17：练26.17：入射沿+𝑧，散射平面取𝑥𝑧，自然光分解为𝑥, 𝑦两偏振。"
+      },
+      {
+        "number": 18,
+        "page": 7,
+        "caption": "图26.18：练26.18：完整保留入射光束、黑球、质量和半径信息。"
+      }
+    ],
+    "pdf_sha256": "5c951847a5a43b31fc4b15945c575cc2cf1d444f513574624c9c866e6c9c5438",
+    "errors": [],
+    "white_text": [],
+    "outside_page": [],
+    "fonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nGBLGXZ+STSongti-SC-Bold              CID TrueType      Identity-H       yes yes yes     54  0\nDTNKIJ+STSongti-SC-Light             CID TrueType      Identity-H       yes yes yes     56  0\nZLWJVI+LMRoman17-Regular-Identity-H  CID Type 0C       Identity-H       yes yes yes     58  0\nTBHYYM+LMRoman12-Bold-Identity-H     CID Type 0C       Identity-H       yes yes yes     64  0\nACHXTV+LMRoman12-Regular-Identity-H  CID Type 0C       Identity-H       yes yes yes     66  0\nHDIJSB+LatinModernMath-Regular-Identity-H CID Type 0C       Identity-H       yes yes yes     68  0\nPPQHVL+LMRoman8-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes     70  0\nXPJWKI+LMRoman10-Regular-Identity-H  CID Type 0C       Identity-H       yes yes yes     72  0\nMKNVXZ+LMRoman9-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes     77  0\nBGLVJM+LMRoman6-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes     88  0\n",
+    "bookmarks": [
+      [
+        1,
+        "物理光学",
+        2
+      ],
+      [
+        2,
+        "分层训练",
+        2
+      ]
+    ]
+  }
+}

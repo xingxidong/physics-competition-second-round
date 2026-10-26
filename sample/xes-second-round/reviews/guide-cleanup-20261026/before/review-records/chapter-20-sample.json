@@ -1,0 +1,80 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "chapter": 20,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 10,
+    "practices": 24,
+    "solutions": 34,
+    "figures": 78,
+    "training_figures": 24
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch20-diagrams.tex": "738b8fe5a53247f1485a57f5c2ece023758a4738796be46726882df0061ee412",
+    "chapters/ch20-examples.tex": "78143d692e45f9de57b68965515a8ff043b8cacb5f56f5020c70c1145cdca31e",
+    "chapters/ch20-figure-cards.tex": "6013dbbd49c44052276e6cabda6567690a49a82260d06f24cd796943351c62b5",
+    "chapters/ch20-figures.tex": "7c24d80f2f004d499e6f4e8d8897d69358e3b224f0892b65a337e5f4f23159b4",
+    "chapters/ch20-guide.tex": "0282f0359a123aab8ff99ec06a5791085add7631acc6bef49867b1f753194eec",
+    "chapters/ch20-networks.tex": "738f0f250dcd345ab25d75581a07851a13a6310b08e9d802d581eb03c42b5a3d",
+    "chapters/ch20-power.tex": "f24c9314fa344fc087ad3d641c8650cf2940d4886d67b6ada835d6812ba11a0b",
+    "chapters/ch20-practice.tex": "10dbbf1daf44a232f072d73738c8433a8bcd5e9d2ca437c28abc37ac4e3d6f21",
+    "chapters/ch20-resonance.tex": "e155ba430ed76cca2238281d2285671122e316224c355cafcfc204609d5abb75",
+    "chapters/ch20-review-figures.tex": "b5a34d6e601c0ebaceba0a6d3655f95c1aa222181b59d5f9a7fe6ff0b8332411",
+    "chapters/ch20-signals.tex": "cc45e795592f92584840b6cbc277eb2b61bc18ec8db1f918f10f99c8e8a14c84",
+    "chapters/ch20-solutions.tex": "5174ca8c650b9b9d5254a2ba51e728b06bb96fb78dc0ac838cb29495955fb9c8",
+    "chapters/ch20-transients.tex": "75dd9b6fe4d0afa717fffc160937c3a003d2e6d6db097328db326d144c27b052",
+    "chapters/ch20.tex": "65e5e11440409d1691c48127bd3b7c4509cf7094601f27c4b0de567c05bf3094",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第20章_交流电_含详解.pdf",
+      "sha256": "d2a9874dbb6f79382effb1d363ceb4ee92353a90fdb1e744be597082f725f764",
+      "pages": 45,
+      "figures": 78,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第20章_交流电_无解答.pdf",
+      "sha256": "503c30c3508d9ef3b07d58c1b612c79a526b9d1ee5b387b5d01ee255dafff242",
+      "pages": 10,
+      "figures": 24,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第20章_可编辑TeX与TikZ源码.zip",
+    "sha256": "fc96751054eb5a99e55b81ec0b8b51a764137cd25dacc284e2c4a2fe83b8504f",
+    "files": 19,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/20/independent_checks.json"
+  },
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/chapter-20-sample.json",
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/20/visual_editorial_review.json": "1b6690527deaa2be32404d53586d96f0e62bc92a160be45acd6922ad89ac005e",
+    "reviews/fullbook-figure-solution-20261024/20/pdf_checks.json": "6e21d85f253978a16d57d04bd57802c6c9e324cb3e32d32e112c2042d166b4cd",
+    "reviews/fullbook-figure-solution-20261024/20/independent_checks.json": "9430e2f80e595724327e2b1f08c621652c2a3d6a995f66b292923bcaafab6855",
+    "reviews/fullbook-figure-solution-20261024/packages/20-package.json": "b9114be54dcf416ca01543493f904ba56904009854c1b9610b1e03f48299d74e"
+  },
+  "visual_review": "reviews/fullbook-figure-solution-20261024/20/visual_editorial_review.json",
+  "unresolved_findings": [],
+  "release_status": "ready",
+  "review_scope": "展开相量、支路功率、双初值、补偿区间、双T消元和LC选根；修窄峰采样、耦合拍曲线及电路标注。",
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/20/visual_editorial_review.json"
+}

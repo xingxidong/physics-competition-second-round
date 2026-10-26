@@ -1,0 +1,37 @@
+\Kspace{10\baselineskip}
+\begin{practicebox}{B｜巨配分函数的三个直接偏导}
+给定$\Xi(T,V,\mu)=\sum_{N,i}\e^{-[E_{N,i}(V)-\mu N]/(kT)}$，
+推导$\langle N\rangle,p,S$的直接表达式。
+同时写出$U$，并说明$pV=kT\ln\Xi$需要的附加条件。
+\Kfig{p10q}{\draw(0,0)rectangle(2.5,1.6);\node at(1.25,.8){体系$(T,V,\mu)$};
+\draw[->,DeepBlue](3.2,1.2)--(2.6,1.2)node[midway,above]{$E$};
+\draw[->](3.2,.4)--(2.6,.4)node[midway,below]{$N$};
+\node[draw,align=center]at(4.5,.8){热库\\粒子库};}{巨正则体系同时与环境交换能量和粒子。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h2:fig:p10q}中$\mu$是环境控制量。
+由$\Omega=-kT\ln\Xi$的微分读出
+\[
+ \langle N\rangle=kT\left(\frac{\partial\ln\Xi}{\partial\mu}\right)_{T,V},
+ \quad p=kT\left(\frac{\partial\ln\Xi}{\partial V}\right)_{T,\mu},
+\]
+\[
+ S=k\ln\Xi+kT\left(\frac{\partial\ln\Xi}{\partial T}\right)_{V,\mu}.
+\]
+用求和直接验证第一式时，导数将每项乘$\beta N$；
+体积导数将每项乘$-\beta\partial_VE$，给出平均广义力。
+\Kfig{p10s}{\draw[->](0,0)--(3.8,0)node[right]{$V$};\draw[->](0,0)--(0,2.1)node[above]{$\ln\Xi$};
+\draw[DeepBlue,thick](0,0)--(3.1,1.8);
+\node[above,rotate=29]at(1.9,1.3){均匀体相：斜率$p/(kT)$};
+\node[below]at(1.8,-.35){固定$T,\mu$并忽略边界修正};}{解图：只有体积广延的均匀体相才能把体积偏导替换为除以体积。}
+在固定$\mu$时
+$-\partial_\beta\ln\Xi=U-\mu\langle N\rangle$，所以
+$U=-\partial_\beta\ln\Xi|_{\mu,V}+\mu\langle N\rangle$，
+也可写$S=k\ln\Xi+(U-\mu\langle N\rangle)/T$。
+图\ref{h2:fig:p10s}若满足$\Omega=-pV$，才有$pV=kT\ln\Xi$。
+有限盒的表面项、外场或非均匀体系中，直接偏导公式仍有意义，
+但简单的$pV$等式一般需要修正。
+\end{solution}
+\fi
+

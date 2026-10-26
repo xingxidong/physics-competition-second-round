@@ -1,0 +1,84 @@
+\section{从等光程到矩阵成像}
+\subsection{符号必须先于代数}
+以下按展开光路的正$z$方向传播，横向$y$向上、倾角$\theta=\dd y/\dd z$；
+球面半径$R$以球心在顶点右侧为正。对物在顶点左侧距离$s$、像在右侧距离$s'$，
+实物实像均取正；虚物虚像取负。
+在一族连续可变、连接相同物像点的驻光程路径中，光程沿路径族不变。
+这个论证支持理想成像的等光程条件；一般介质中两点间可能有多条真实光线，
+不能把“有且仅有一条”当作普遍前提。
+
+设轴上物点在$z=-s$，像点在$z=s'$，折射点高为$y$。
+球面近轴矢高$z=y^2/(2R)+O(y^4)$，
+两段几何长度分别展开为
+$s+z+y^2/(2s)$和$s'-z+y^2/(2s')$。
+乘各段折射率后，相对轴上路径的光程差是
+$\tfrac12[n/s+n'/s'-(n'-n)/R]y^2$。为了让不同高度的近轴光线同相成像，令二次项消失，得
+\[
+ \frac ns+\frac{n'}{s'}=\Phi,\quad \Phi=\frac{n'-n}{R},\qquad
+ m=\frac{y'}y=-\frac{ns'}{n's}.
+\]
+若物、像高度分别为$y_o,y_i$，两段距离中的横向项改为
+$(y-y_o)^2/(2s)$和$(y-y_i)^2/(2s')$。
+光程中关于折射高度$y$的一次项为
+$-[ny_o/s+n'y_i/s']y$，令其也消失，便得上式的$m=y_i/y_o$。
+这里的顶点是参考点，不能一般称为“光心”。
+若镜面把传播方向反转，先把反射后的轴展开，再用相应镜面光焦度；凹球面镜的实焦距为$R_{\rm concave}/2$。
+\Ofig{t02}{
+\draw[->](-.3,0)--(7.2,0)node[right]{$z$};
+\draw[DeepBlue]plot[domain=-1:1,samples=30]({3+.15*\x*\x},\x);
+\fill(0,0)circle(1.4pt)node[below]{$S$};\fill(6,0)circle(1.4pt)node[below]{$S'$};
+\draw(0,0)--(3.1,.8)--(6,0);
+\draw[<->](0,-.6)--(3,-.6)node[midway,below]{$s$};
+\draw[<->](3,-.6)--(6,-.6)node[midway,below]{$s'$};
+\node at(1.4,1){$n$};\node at(5,1){$n'$};
+}{球面两侧分别累计光程，矢高项携带曲率半径的符号。}
+
+\subsection{用约化倾角避免介质交界处混乱}
+令$q=n\theta$，用列向量$(y,q)^{\mathsf T}$描述近轴光线。均匀介质中传播长度$d$，
+以及光焦度为$\Phi$的折射面，分别给
+\[
+ T(d/n)=\begin{pmatrix}1&d/n\\0&1\end{pmatrix},\qquad
+ R(\Phi)=\begin{pmatrix}1&0\\-\Phi&1\end{pmatrix}.
+\]
+后一式直接来自$n'\theta'=n\theta-(n'-n)y/R$。
+矩阵按光线经过的顺序从右向左相乘；两种基本矩阵的行列式都是1。
+设整个系统$M=\begin{psmallmatrix}A&B\\C&D\end{psmallmatrix}$。
+再前后传播到物像面，成像条件是
+\[
+ [T(s'/n')MT(s/n)]_{12}=0.
+\]
+这使同一物点发出的不同$q$得到同一像高。共轭面间矩阵必为
+$\begin{psmallmatrix}m&0\\C_*&1/m\end{psmallmatrix}$，
+对轴上物点$y=0$发出的光线，$q'=q/m$，故角放大率为
+$\mathcal A=\theta'/\theta=n/(n'm)$。
+离轴光线还含$q'=C_*y+q/m$，不能把单根光线的$ny\theta$当成一般不变量。
+正确的不变量属于任意两根光线：由于$\det M=1$，
+\[
+ y_1q_2-y_2q_1=y'_1q'_2-y'_2q'_1
+ \quad\Longleftrightarrow\quad
+ n(y_1\theta_2-y_2\theta_1)=n'(y'_1\theta'_2-y'_2\theta'_1).
+\]
+这里轴上角放大率是横向放大率的倒数并带折射率比，
+不能写成与$m$成正比；这也是核查符号和倒数最可靠的方式。
+
+对于同一物像介质的薄透镜，$\Phi=1/f$，
+$1/s+1/s'=1/f,\ m=-s'/s$。两相隔$d$的薄透镜有
+\[
+ \Phi_{\rm eq}=\Phi_1+\Phi_2-d\Phi_1\Phi_2 .
+\]
+厚透镜用$R(\Phi_2)T(d/n_L)R(\Phi_1)$，其中
+$\Phi_1=(n_L-n)/R_1,\ \Phi_2=(n'-n_L)/R_2$。
+这套有符号半径公式自动处理双凸、双凹、弯月及平凸透镜，无需背六套公式。
+在空气中$\Phi=(n_L-1)[1/R_1-1/R_2+(n_L-1)d/(n_LR_1R_2)]$。
+若$C=0$则系统无焦，不能再用$-1/C$当有限焦距。
+\Ofig{t12}{
+\foreach \x/\lab in {0/双凸,2/双凹,4/平凸,6/平凹,8/正弯月,10/负弯月}{
+\begin{scope}[shift={(\x,0)}]
+\ifnum\x=0 \draw[fill=PaleBlue](0,-.7)to[bend left=35](0,.7)to[bend left=35](0,-.7);\fi
+\ifnum\x=2 \draw[fill=PaleBlue](-.4,-.7)to[bend right=25](-.4,.7)--(.4,.7)to[bend right=25](.4,-.7)--cycle;\fi
+\ifnum\x=4 \draw[fill=PaleBlue](0,-.7)--(0,.7)to[bend left=40](0,-.7);\fi
+\ifnum\x=6 \draw[fill=PaleBlue](0,-.7)--(0,.7)--(.5,.7)to[bend right=30](.5,-.7)--cycle;\fi
+\ifnum\x=8 \draw[fill=PaleBlue](0,-.7)to[bend left=45](0,.7)--(.25,.7)to[bend right=18](.25,-.7)--cycle;\fi
+\ifnum\x=10 \draw[fill=PaleBlue](0,-.7)to[bend left=18](0,.7)--(.6,.7)to[bend right=45](.6,-.7)--cycle;\fi
+\node[below]at(0,-.9){\lab};\end{scope}}
+}{六类截面形状示意。最终正负光焦度仍由半径、厚度及外界折射率代入矩阵判断。}

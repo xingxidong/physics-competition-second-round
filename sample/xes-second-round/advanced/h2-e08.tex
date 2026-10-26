@@ -1,0 +1,59 @@
+\Kspace{11\baselineskip}
+\begin{examplebox}{一、二、三维自由粒子的六种态密度}
+无内禀简并的自由粒子分别在长度$L$、面积$A$、体积$V$中运动。
+用周期边界条件求$\epsilon=p^2/(2m)$与超相对论色散$\epsilon=pc$的态密度。
+说明计数中如何包括正、负动量，以及二维超相对论结果的系数。
+\Kfig{e08q}{
+\draw[->](-1.7,0)--(1.9,0)node[right]{$p_x$};
+\draw[->](0,-1.5)--(0,1.8)node[above]{$p_y$};
+\draw[fill=PaleBlue,even odd rule](0,0)circle(1.2)(0,0)circle(.95);
+\draw[->,DeepBlue](0,0)--(.75,.75)node[midway,above left]{$p$};
+\draw[<->](1,0)--(1.2,0);\node[right]at(1.22,.25){$\dd p$};
+\node[align=left]at(4.8,.8){动量格点间距$2\pi\hbar/L_i$\\$g(\epsilon)\dd\epsilon=$壳内态数};
+}{二维动量圆环示意；高维改为球壳，一维则包括左右两个端点。}
+\end{examplebox}
+\begin{solution}
+图\ref{h2:fig:e08q}中每个态占的动量空间体积是
+$(2\pi\hbar)^d/\mathcal V_d$，$\mathcal V_d=L,A,V$。
+单位$(d-1)$维球面的面积为$S_0=2,S_1=2\pi,S_2=4\pi$。
+于是统一公式为
+\[
+ g_d(\epsilon)=\frac{\mathcal V_dS_{d-1}}{(2\pi\hbar)^d}
+ p^{d-1}\frac{\dd p}{\dd\epsilon}.
+\]
+一维的$S_0=2$已经包括$p>0$和$p<0$，不能再次乘二。
+非相对论色散下$\dd p/\dd\epsilon=m/p$，得
+\[
+\begin{array}{c|ccc}
+ d&1&2&3\\ \hline
+g_d(\epsilon)&
+ \dfrac{L}{\pi\hbar}\sqrt{\dfrac m{2\epsilon}}&
+ \dfrac{mA}{2\pi\hbar^2}&
+ \dfrac{V(2m)^{3/2}}{4\pi^2\hbar^3}\sqrt\epsilon
+\end{array}
+\]
+超相对论下$p=\epsilon/c$，故
+\[
+\begin{array}{c|ccc}
+ d&1&2&3\\ \hline
+g_d(\epsilon)&
+ \dfrac{L}{\pi\hbar c}&
+ \dfrac{A\epsilon}{2\pi\hbar^2c^2}&
+ \dfrac{V\epsilon^2}{2\pi^2\hbar^3c^3}
+\end{array}
+\]
+\Kfig{e08s}{
+\draw[->](0,0)--(4.1,0)node[right]{$\epsilon$};
+\draw[->](0,0)--(0,2.2)node[above]{$g_2(\epsilon)$};
+\draw[DeepBlue,thick](0,1)--(3.5,1)node[right]{非相对论};
+\draw[TextGray,thick](0,0)--(3.4,1.9)node[right]{超相对论};
+\node[below]at(2,-.35){同为二维，色散改变幂次};
+}{解图：二维非相对论态密度恒定，二维超相对论态密度正比于能量。}
+图\ref{h2:fig:e08s}中的二维系数也可以直接数圆盘：
+累计态数$\Phi(p)=A\pi p^2/(2\pi\hbar)^2=Ap^2/(4\pi\hbar^2)$，
+对$\epsilon=pc$求导就是$A\epsilon/(2\pi\hbar^2c^2)$。
+分母只有一个$\pi$。所有$g$的单位都是能量的倒数，
+积分$\int_0^E g(\epsilon)\dd\epsilon$应恢复动量球内的态数。
+若有$g_s$种内禀态，再把六个结果统一乘$g_s$。
+\end{solution}
+

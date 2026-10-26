@@ -1,0 +1,178 @@
+\section{例题与详细解答}
+\begin{examplebox}{圆形电容的位移电流磁场}
+\FullNineteenBindNextFigure{full:c19:q:ex:01}
+\label{r2ch19:ex:01}
+
+半径$a$的圆形平板电容以电流$I(t)$充电，忽略边缘场，板间场在当前准静态阶均匀。求板间半径$r$处的环向磁场及$r>a$的结果。
+
+\FullNineteenCapQ
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:ex:01}
+结合题设图~\ref{full:c19:q:ex:01}与解答图~\ref{full:c19:s:ex:01}，题图中的充电电流固定板间电场的时间变化，解答图把测试圆与有场截面的交集区分开。半径小于$a$时只截获部分位移电流，超过$a$后有效面积不再随$r$增加。
+
+
+忽略边缘时 $Q=\varepsilon_0E_z\pi a^2$，对时间求导得到 $I=\varepsilon_0\pi a^2\dot E_z$，所以位移电流密度为 $j_d=\varepsilon_0\dot E_z=I/(\pi a^2)$。图~\ref{r2ch19:fig:capacitor-field-solution} 中安培圆以内的有效面积为 $\pi\min(r^2,a^2)$，由安培—麦克斯韦定律，
+\[
+ 2\pi rB_\varphi=\mu_0j_d\pi\min(r^2,a^2),\qquad
+ B_\varphi=\begin{cases}\mu_0Ir/(2\pi a^2),&r<a,\\
+ \mu_0I/(2\pi r),&r>a.\end{cases}
+\]
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\footnotesize]
+\filldraw[fill=PaleBlue](0,0)circle(1.2);\draw[TextGray,dashed](0,0)circle(2.1);
+\draw[component](0,0)--(120:1.2)node[above]{$a$};
+\draw[component](0,0)--(20:2.1)node[above]{$r>a$};
+\draw[vector](2.1,0)arc(0:60:2.1)node[right]{$B_\varphi$};
+\node at(0,-.3){$\odot\,\dot E_z$};\node[align=left]at(4.7,.5){蓝色：电场变化区域\\外回路截获全部 $I_d=I$};
+\end{tikzpicture}
+\bookcaption{圆形电容的解图：电场变化的有限截面决定安培回路截获的位移电流。\label{r2ch19:fig:capacitor-field-solution}}\end{minipage}\end{center}
+两式在 $r=a$ 连续，轴线上 $B_\varphi\to0$。这里使用的是电场变化产生的位移项，不表示电子实际穿过真空。高频时 $E_z$ 会随 $r$ 变化，训练题进一步保留有限传播修正；外部结果也是题给忽略边缘模型中的局部近似。
+\end{solution}\end{examplebox}
+\begin{examplebox}{同一均匀电场的两种势}
+\FullNineteenBindNextFigure{full:c19:q:ex:02}
+\label{r2ch19:ex:02}
+
+$\vect E=E_0\uvec x,\vect B=0$。从$\varphi=-E_0x,\vect A=0$变换到$\varphi'=0$，给出规范函数和矢势，再核对初始静止粒子的机械动量。
+
+\FullNineteenUniformQ
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:ex:02}
+结合题设图~\ref{full:c19:q:ex:02}与解答图~\ref{full:c19:s:ex:02}，题图给同一均匀电场和初始静止粒子，解答动量箭头对应相同机械轨道。规范变换改变正则量的表示，初始值代入后必须恢复同一个$mv_x$。
+
+
+规范变换为 $\vect A'=\vect A+\nabla\chi$、$\varphi'=\varphi-\partial_t\chi$。要令 $\varphi'=0$，可取 $\chi=-E_0xt$，于是
+\[
+ \varphi'=-E_0x-(-E_0x)=0,\qquad
+ \vect A'=-E_0t\uvec x.
+\]
+直接核对场：$\vect B'=\nabla\times\vect A'=0$，$\vect E'=-\nabla\varphi'-\partial_t\vect A'=E_0\uvec x$。在第一种势中，由 $\dot p_x=qE_0$ 和初始静止得 $p_x=qE_0t$；在第二种势中，拉格朗日量不显含 $x$，正则动量 $P'_x=mv_x+qA'_x=mv_x-qE_0t$ 守恒。初始值为零，故仍有 $mv_x=qE_0t$。
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](-.3,0)--(6.6,0)node[right]{$x$};
+\foreach \y in {.6,1.2,1.8}\draw[vector](.3,\y)--(5.8,\y);
+\filldraw[fill=PaleGold](1.5,0)circle(.12);\draw[vector](1.5,-.35)--(3.6,-.35)node[right]{$p_x=qE_0t$};
+\node at(3,2.2){$E_0\uvec x$，两种势给出同一均匀场};
+\end{tikzpicture}
+\bookcaption{均匀电场的规范变换解图，动量箭头以 $qE_0>0$ 示意；正则动量的表示改变，机械动量不变。\label{r2ch19:fig:gauge-mechanical-solution}}\end{minipage}\end{center}
+图~\ref{r2ch19:fig:gauge-mechanical-solution} 的机械轨道由同一电场决定。规范函数的全导数改变正则量，却不改变运动。
+\end{solution}\end{examplebox}
+\begin{examplebox}{有非零势却为零场的平面波}
+\FullNineteenBindNextFigure{full:c19:q:ex:03}
+\label{r2ch19:ex:03}
+
+取$\chi=\chi_0\e^{\ii(kz-\omega t)}$、$\omega=ck$，令$\vect A=\nabla\chi,\varphi=-\partial_t\chi$。检验洛伦茨规范和场。
+
+\FullNineteenPureQ
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:ex:03}
+\FullNineteenPureS
+结合题设图~\ref{full:c19:q:ex:03}与解答图~\ref{full:c19:s:ex:03}，题图只画规范函数的实部，解答图把形成电场的两个复振幅贡献分别画出。它们共享同一相位、系数反向相等，非零的势因此没有产生任何真实能流。
+
+
+$\vect A=\ii k\chi\uvec z$、$\varphi=\ii\omega\chi$。$\nabla\cdot\vect A+c^{-2}\partial_t\varphi=(-k^2+\omega^2/c^2)\chi=0$，而$\vect B=\nabla\times\nabla\chi=0$、$\vect E=-\nabla\varphi-\partial_t\vect A=0$。这是一组纯规范势，没有非零能流。真正自由波的横向势不能通过这个纵向构造全部消除。
+\end{solution}\end{examplebox}
+\begin{examplebox}{无损介质界面的正入射反射}
+\FullNineteenBindNextFigure{full:c19:q:ex:04}
+\label{r2ch19:ex:04}
+
+真空波正入射到$\mu=\mu_0,\varepsilon=4\varepsilon_0$的无损介质，求电场反射、透射系数及功率份额。
+\ChNineteenInterface
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:ex:04}
+结合题设图~\ref{full:c19:q:ex:04}与解答图~\ref{full:c19:s:ex:04}，题图以$\vect k$表示传播、以横向箭头表示场，解答图取入射正峰值展示反射相位。反射电场向下，磁场仍向纸外，正是边界方程中$E_i-E_r$的来源。
+
+
+真空阻抗$Z_1=Z_0$，介质$Z_2=Z_0/2$。切向电场和磁场强度连续，$E_i+E_r=E_t$、
+$(E_i-E_r)/Z_1=E_t/Z_2$。解得
+$r_E=(Z_2-Z_1)/(Z_2+Z_1)=-1/3$，
+$t_E=2Z_2/(Z_1+Z_2)=2/3$。
+\ChNineteenSolutionDraw{r2ch19:fig:interface-power-solution}{\FullNineteenInterfaceS}{正入射反射的解图：反射波传播方向反转，磁场相对电场的符号随之反转，形成边界方程中的减号。}
+图~\ref{r2ch19:fig:interface-power-solution} 中，无耗行波的平均能流为 $|E|^2/(2Z)$。因此反射功率份额为 $\mathcal R=|E_r|^2/|E_i|^2=1/9$，透射份额为 $\mathcal T=[|E_t|^2/(2Z_2)]/[|E_i|^2/(2Z_1)]=(Z_1/Z_2)t_E^2=8/9$，两者之和为一。$r_E<0$ 还说明反射电场相位反转；功率份额本身为非负，不能把带符号振幅系数直接当成反射率。
+\end{solution}\end{examplebox}
+\begin{examplebox}{良导体的趋肤深度与表面阻抗}
+\FullNineteenBindNextFigure{full:c19:q:ex:05}
+\label{r2ch19:ex:05}
+
+给定材料$\sigma=5.8\times10^7\,\mathrm{S/m},\mu=\mu_0$，频率$f=1.00\,\mathrm{MHz}$，用常电导率模型求$\delta$、表面阻抗及场衰减到初值$\e^{-3}$所需深度。
+
+\FullNineteenSkinNumericQ
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:ex:05}
+结合题设图~\ref{full:c19:q:ex:05}与解答图~\ref{full:c19:s:ex:05}，题图规定导体占据$z>0$，解答图中的包络随深度衰减。相位前进与振幅衰减来自同一个复波数，不能独立选取两个不相容的支路。
+
+
+先检验良导体条件：在本题频率下 $\omega\varepsilon_0/\sigma\ll1$，可以忽略相对于传导电流的位移电流。采用 $\e^{-\ii\omega t}$ 约定，从 $k^2\simeq\ii\mu_0\sigma\omega$ 选择正衰减根，写 $k=(1+\ii)/\delta$，于是 $\delta=\sqrt{2/(\mu_0\sigma\omega)}$；波阻抗由 $Z_s=\mu_0\omega/k$ 求得。代入 $\omega=2\pi f$，
+$\delta=\sqrt{2/(\mu_0\sigma\omega)}
+\simeq66.1\,\mu\mathrm m$，
+$Z_s=(1-\ii)\sqrt{\mu_0\omega/(2\sigma)}
+\simeq(1-\ii)2.61\times10^{-4}\,\Omega$。
+\ChNineteenSolutionDraw{r2ch19:fig:skin-depth-solution}{\ChNineteenSkin}{趋肤效应的数值解图：每深入一个 $\delta$，振幅乘 $\e^{-1}$，场强平方乘 $\e^{-2}$。}
+图~\ref{r2ch19:fig:skin-depth-solution} 中沿深度的场因子为 $\exp(\ii z/\delta-z/\delta)$。由 $z/\delta=3$，振幅在 $z=3\delta\simeq198\,\mu$m 处衰减到 $\e^{-3}$，强度则衰减到 $\e^{-6}$。数值使用题给参数，不代表材料在所有频率、温度下的电导率均相同。
+\end{solution}\end{examplebox}
+\begin{examplebox}{同轴直流输电的坡印廷能流}
+\FullNineteenBindNextFigure{full:c19:q:ex:06}
+\label{r2ch19:ex:06}
+
+薄壁同轴导体半径$a,b$，内外电压$U$，内导体沿$+z$通$I$、外导体返回。求两导体间的能流与穿过横截面的总功率。
+\FullNineteenCoaxQ
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:ex:06}
+结合题设图~\ref{full:c19:q:ex:06}与解答图~\ref{full:c19:s:ex:06}，题图只给同轴场源与电压，解答图才将径向电场、环向磁场和轴向能流联系起来。功率积分必须覆盖$a<r<b$的整个环形截面。
+
+
+由同轴高斯面及电压积分，$E_r=U/[r\ln(b/a)]$；由安培圆 $2\pi rH_\varphi=I$，得到 $H_\varphi=I/(2\pi r)$。图~\ref{r2ch19:fig:coax-power-solution} 中 $\uvec r\times\uvec\varphi=\uvec z$，所以能流沿 $+z$，
+\[
+ S_z=E_rH_\varphi=\frac{UI}{2\pi r^2\ln(b/a)},\qquad
+ P=\int_a^bS_z\,2\pi r\dd r
+ =\frac{UI}{\ln(b/a)}\int_a^b\frac{\dd r}{r}=UI.
+\]
+\ChNineteenSolutionDraw{r2ch19:fig:coax-power-solution}{\ChNineteenCoaxFlow}{同轴输电的解图：径向电场与环向磁场叉乘，得到沿导体间隙轴向输送的能流。}
+功率通过导体之间的场区域沿轴输送，与电路端口关系相同。若末端接电阻，能流会从周围进入电阻材料，在那里由 $\vect j\cdot\vect E$ 转成热。
+\end{solution}\end{examplebox}
+\begin{examplebox}{简谐电偶极子的功率与角分布}
+\FullNineteenBindNextFigure{full:c19:q:ex:07}
+\label{r2ch19:ex:07}
+
+电偶极矩$p(t)=p_0\cos\omega t$沿$z$，求平均总功率及极角$\theta=\pi/2$处的平均角功率密度，并求两极轴夹角$\theta_0$内两个圆锥所占功率份额，$0\le\theta_0\le\pi/2$。
+
+\FullNineteenDipoleQ
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:ex:07}
+结合题设图~\ref{full:c19:q:ex:07}与解答图~\ref{full:c19:s:ex:07}，题图的观测极角从偶极轴量起，解答图将两个极锥覆盖的方向着色。极图半径给角功率，阴影覆盖方向的功率仍须按球面立体角加权。
+
+
+先由远区偶极场 $E_\theta=\ddot p\sin\theta/(4\pi\varepsilon_0c^2r)$ 求能流。辐射区 $S_r=\varepsilon_0cE_\theta^2$，乘 $r^2$ 并对周期平均，$\overline{\ddot p^2}=\omega^4p_0^2/2$，得到
+\[
+ \frac{\dd\langle P\rangle}{\dd\Omega}
+ =\frac{\omega^4p_0^2}{32\pi^2\varepsilon_0c^3}\sin^2\theta.
+\]
+\ChNineteenSolutionDraw{r2ch19:fig:dipole-cone-solution}{\FullNineteenConeS}{偶极角功率的解图：极图半径表示角功率，求锥内份额仍须乘球面立体角微元。}
+图~\ref{r2ch19:fig:dipole-cone-solution} 的赤道处 $\sin^2\theta=1$，故赤道角功率为 $\omega^4p_0^2/(32\pi^2\varepsilon_0c^3)$。总功率使用 $\int\sin^2\theta\dd\Omega=2\pi\int_0^\pi\sin^3\theta\dd\theta=8\pi/3$，得到 $\langle P\rangle=\omega^4p_0^2/(12\pi\varepsilon_0c^3)$。两个极锥对称，积分上下限分别为 $[0,\theta_0]$ 与 $[\pi-\theta_0,\pi]$；用 $\int\sin^3\theta\dd\theta=-\cos\theta+\cos^3\theta/3$，其功率份额为
+\[
+ \frac{4\pi\int_0^{\theta_0}\sin^3\theta\dd\theta}{8\pi/3}
+ =1-\frac32\cos\theta_0+\frac12\cos^3\theta_0.
+\]
+$\theta_0=0$时为零，$\theta_0=\pi/2$时为一。小锥角内辐射很弱，因为极轴上横向加速度投影为零。
+\end{solution}\end{examplebox}
+\begin{examplebox}{汤姆孙截面的量纲与数值}
+\FullNineteenBindNextFigure{full:c19:q:ex:08}
+\label{r2ch19:ex:08}
+
+使用$e=1.602176634\times10^{-19}\,\mathrm C$、
+$m_e=9.1093837\times10^{-31}\,\mathrm{kg}$，求经典电子半径与汤姆孙截面。说明它们与电子刚性尺寸的区别。
+
+\FullNineteenThomsonQ
+\begin{solution}
+\FullNineteenBindNextFigure{full:c19:s:ex:08}
+结合题设图~\ref{full:c19:q:ex:08}与解答图~\ref{full:c19:s:ex:08}，题图的电子沿电场偏振轴受迫振动，解答散射图也以这条轴为极轴。先积分全部方向的辐射，再除以入射平均强度，才能得到面积量纲的截面。
+
+
+经典电子半径定义为能量尺度 $e^2/(4\pi\varepsilon_0r_e)=m_ec^2$，所以 $r_e=e^2/(4\pi\varepsilon_0m_ec^2)\simeq2.818\times10^{-15}\,$m。为说明截面的来源，令自由电子受 $E_c\cos\omega t$ 驱动，其加速度峰值为 $a_c=eE_c/m_e$。非相对论偶极辐射的周期平均总功率为 $\overline P=e^2a_c^2/(12\pi\varepsilon_0c^3)$，入射强度为 $I=\varepsilon_0cE_c^2/2$，故
+\[
+ \sigma_T=\frac{\overline P}{I}
+ =\frac{e^4}{6\pi\varepsilon_0^2m_e^2c^4}
+ =\frac{8\pi}{3}r_e^2\simeq6.652\times10^{-29}\ \mathrm{m^2}.
+\]
+\ChNineteenSolutionDraw{r2ch19:fig:thomson-solution}{\FullNineteenThomsonS}{汤姆孙散射的解图：电场驱动电子沿偏振方向振动，散射按偶极方向分布，截面由积分功率除以入射强度得到。}
+图~\ref{r2ch19:fig:thomson-solution} 的散射分布表明截面是功率归一化量，量纲为面积；$r_e$ 则由库仑能尺度与静质量能联系。二者均不能据此解释为电子的经典刚性尺寸。所用近似还要求非相对论振动，并忽略高能光子散射中的反冲效应。
+\end{solution}\end{examplebox}

@@ -1,0 +1,25 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{A｜刚体摆的周期及最优悬点}
+刚体质量$m$，质心转动惯量$I_G$。在距质心$d>0$、与质心轴平行的水平轴上悬挂，
+求小角振动周期。若可改变$d$而$I_G$保持，求最短周期及其条件。
+\Hfig{p05q}{\draw[thick](0,0)--(1.1,-2);\fill(0,0)circle(2pt)node[above]{$O$};
+\fill(.7,-1.27)circle(3pt)node[right]{$G$};
+\node[right]at(.4,-.55){$d$};\draw[dashed](0,0)--(0,-2);}{刚体摆的周期及最优悬点的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h1:fig:p05q}中$I_O=I_G+md^2$，
+$T=I_O\dot\theta^2/2$、$V=mgd(1-\cos\theta)$。
+拉格朗日方程为$I_O\ddot\theta+mgd\sin\theta=0$。
+小角极限$\omega^2=mgd/I_O$，周期
+$T=2\pi\sqrt{(I_G+md^2)/(mgd)}$。
+\Hfig{p05s}{\draw[->](0,0)--(4,0)node[right]{$d$};\draw[->](0,0)--(0,2)node[above]{$T^2$};
+\draw[DeepBlue,domain=.4:3.5,samples=50]plot(\x,{.45*(\x+1/\x)});
+\draw[dashed](1,0)--(1,.9)node[below right]{$\sqrt{I_G/m}$};}{刚体摆的周期及最优悬点的解图。}
+令回转半径$k_G=\sqrt{I_G/m}$，则$T^2=(4\pi^2/g)(d+k_G^2/d)$。
+图\ref{h1:fig:p05s}的极小值由$d=k_G$给出，
+$T_{\min}=2\pi\sqrt{2k_G/g}$。
+$d\to0$时重力回复矩消失，周期发散；$d\to\infty$时平移惯量占主导，周期也增大。
+实际刚体上未必能找到允许的悬点$d=k_G$，最优值还受几何可达性限制。
+\end{solution}
+\fi

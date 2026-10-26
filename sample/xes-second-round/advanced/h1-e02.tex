@@ -1,0 +1,46 @@
+\Hspace{10\baselineskip}
+\begin{examplebox}{膨胀球面上的功与广义动量}
+质点$m$满足$x^2+y^2+z^2=v^2t^2$，$v>0,t>0$。用球坐标$\theta,\phi$表示位矢和动能；
+求两广义机械动量及其全导数、合力球坐标分量$F_r,F_\theta,F_\phi$对应的广义力；
+最后写出实际位移$\dd t,\dd\theta,\dd\phi$上的功。
+\Hfig{e02q}{
+ \draw(0,0)circle(1.1);\draw[dashed](0,0)ellipse(1.1 and .3);
+ \draw[->](0,0)--(1.55,1)node[right]{$\vect e_r,\ r=vt$};
+ \draw[->](0,0)--(0,1.7)node[above]{$z$};
+ \draw[->,DeepBlue](.92,.59)--(1.18,.24)node[right]{$\vect e_\theta$};
+ \node at(3.8,0){球面向外运动};
+}{题图：角坐标描述球面内运动，半径由外界规定。}
+\end{examplebox}
+\begin{solution}
+图\ref{h1:fig:e02q}中$\vect r=vt(\sin\theta\cos\phi,\sin\theta\sin\phi,\cos\theta)$，故
+\[
+ T=\frac m2\left[v^2+v^2t^2(\dot\theta^2+\sin^2\theta\,\dot\phi^2)\right].
+\]
+求偏导与全导数分别得到
+\begin{align*}
+ p_\theta&=mv^2t^2\dot\theta,&
+ \dot p_\theta&=mv^2(t^2\ddot\theta+2t\dot\theta),\\
+ p_\phi&=mv^2t^2\sin^2\theta\,\dot\phi,&
+ \dot p_\phi&=mv^2[t^2\sin^2\theta\,\ddot\phi+
+ 2t\sin^2\theta\,\dot\phi+2t^2\sin\theta\cos\theta\,\dot\theta\dot\phi].
+\end{align*}
+固定$t$时，两个角坐标对应的位移分别沿$\vect e_\theta$和$\vect e_\phi$。
+位移的尺度因子为$r$与$r\sin\theta$，所以
+\[
+ Q_\theta=vtF_\theta,\qquad Q_\phi=vt\sin\theta F_\phi.
+\]
+动力学方程是$\dot p_\theta-mv^2t^2\sin\theta\cos\theta\,\dot\phi^2=Q_\theta$，
+$\dot p_\phi=Q_\phi$，而不是两动量的导数都直接等于广义力。
+\Hfig{e02s}{
+ \fill(0,0)circle(2pt)node[left]{$P$};
+ \draw[->,DeepBlue](0,0)--(1.8,0)node[right]{$v\dd t\,\vect e_r$};
+ \draw[->](0,0)--(.3,1.4)node[above]{$r\dd\theta\,\vect e_\theta$};
+ \draw[->](0,0)--(-.7,-.7)node[below]{$r\sin\theta\dd\phi\,\vect e_\phi$};
+ \node at(4,.7){$\dd W=\vect F\cdot\dd\vect r$};
+}{解图：实际位移含额外的径向分量。}
+由图\ref{h1:fig:e02s}，
+$\dd W=vF_r\dd t+Q_\theta\dd\theta+Q_\phi\dd\phi$。
+理想球面反力没有角向广义力，却能通过第一项做功。
+径向牛顿方程还给出$F_r=-mvt(\dot\theta^2+\sin^2\theta\,\dot\phi^2)$；
+因此总功与$\dd T$相容。$\theta=0,\pi$处的方位角奇异是坐标问题，不是质点失去运动自由度。
+\end{solution}

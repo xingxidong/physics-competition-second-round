@@ -1,0 +1,2649 @@
+{
+  "status": "passed",
+  "count": 197,
+  "checks": [
+    {
+      "name": "spherical wave exact source-free radial equation",
+      "status": "passed",
+      "detail": "0"
+    },
+    {
+      "name": "cylindrical inverse-square-root is asymptotic, residual 1/(4r^2)",
+      "status": "passed",
+      "detail": "0"
+    },
+    {
+      "name": "film projection gives cosine",
+      "status": "passed",
+      "detail": "0"
+    },
+    {
+      "name": "polarizer projector 0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "waveplate unitary 0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "half wave direction 0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "polarizer projector 0.12",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.734723475976807e-18,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "waveplate unitary 0.12",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          2.7755575615628914e-17,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "half wave direction 0.12",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.1197232797277903e-16,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "polarizer projector 0.4",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "waveplate unitary 0.4",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          5.551115123125783e-17,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "half wave direction 0.4",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.1939594511092555e-16,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "polarizer projector 1.0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          7.850462293418876e-17,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "waveplate unitary 1.0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          2.482534153247273e-16,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "half wave direction 1.0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.7559463672321948e-16,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e01 direct complex superposition",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          19.000000000000004,
+          0.0
+        ],
+        "expected": [
+          19.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e01 max",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          25.0,
+          0.0
+        ],
+        "expected": [
+          25.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e01 min",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e01 visibility",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.923076923076923,
+          0.0
+        ],
+        "expected": [
+          0.9230769230769231,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e02 period",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0036000000000000003,
+          0.0
+        ],
+        "expected": [
+          0.0036,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e02 shift",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.036000000000000004,
+          0.0
+        ],
+        "expected": [
+          0.036,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e02 center order",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -10.0,
+          0.0
+        ],
+        "expected": [
+          -10.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e02 paraxial phase error small",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "e03 source separation",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.002,
+          0.0
+        ],
+        "expected": [
+          0.002,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e03 period",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0003,
+          0.0
+        ],
+        "expected": [
+          0.0003,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e03 common width",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.008,
+          0.0
+        ],
+        "expected": [
+          0.008,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e03 illuminated bright count",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "e04 quarter film thickness",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          99.6376811594203,
+          0.0
+        ],
+        "expected": [
+          99.63768116,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e04 exact residual R",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.01411045864177841,
+          0.0
+        ],
+        "expected": [
+          0.0141104586418,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e04 optimal index",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.224744871391589,
+          0.0
+        ],
+        "expected": [
+          1.224744871,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e05 center is bright",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.5,
+          0.0
+        ],
+        "expected": [
+          0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e05 first dark mm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.5477225575051661,
+          0.0
+        ],
+        "expected": [
+          0.5477225575,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e05 sixth dark mm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.816590212458495,
+          0.0
+        ],
+        "expected": [
+          1.816590212,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e05 square radius difference",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          2.9999999999999997e-06,
+          0.0
+        ],
+        "expected": [
+          3e-06,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e06 periods",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          20.0,
+          0.0
+        ],
+        "expected": [
+          20.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e06 final order",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          980.0,
+          0.0
+        ],
+        "expected": [
+          980.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e06 fifth angle",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.10105825249613631,
+          0.0
+        ],
+        "expected": [
+          0.101058252496,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e07 Jones output",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.2412670766236366e-16,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e07 x intensity",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.6250000000000002,
+          0.0
+        ],
+        "expected": [
+          0.625,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e07 y intensity",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.37499999999999994,
+          0.0
+        ],
+        "expected": [
+          0.375,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e07 C",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.21650635094610973,
+          0.4330127018922193
+        ],
+        "expected": [
+          0.21650635094610965,
+          0.4330127018922193
+        ]
+      }
+    },
+    {
+      "name": "e07 major axis",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.5235987755982987,
+          0.0
+        ],
+        "expected": [
+          0.5235987755982988,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e07 component phase deg",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -63.43494882292201,
+          0.0
+        ],
+        "expected": [
+          -63.434948823,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e08 eigenvalues",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          7.771561172376096e-16,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e08 degree",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.5999999999999999,
+          0.0
+        ],
+        "expected": [
+          0.6,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e08 linear projection 0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          3.0,
+          0.0
+        ],
+        "expected": [
+          3.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e08 linear projection 1.5707963267948966",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          2.0,
+          0.0
+        ],
+        "expected": [
+          2.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e08 phase compensation",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.414213562373095,
+          -1.1102230246251565e-16
+        ],
+        "expected": [
+          1.4142135623730951,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e08 linear min",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.381966011250105,
+          0.0
+        ],
+        "expected": [
+          1.38196601125,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e09 orthogonal total 0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          2.0,
+          0.0
+        ],
+        "expected": [
+          2.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e09 common analyzer 0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.9999999999999996,
+          0.0
+        ],
+        "expected": [
+          2.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e09 orthogonal total 1.0471975511965976",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          2.0,
+          0.0
+        ],
+        "expected": [
+          2.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e09 common analyzer 1.0471975511965976",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.5000000000000002,
+          0.0
+        ],
+        "expected": [
+          1.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e09 orthogonal total 3.141592653589793",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          2.0,
+          0.0
+        ],
+        "expected": [
+          2.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e09 common analyzer 3.141592653589793",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          3.2150702201465907e-32,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e10 visibility",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.592384847188389,
+          0.0
+        ],
+        "expected": [
+          0.5923848472,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e10 1/e length",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.05729577951308232,
+          0.0
+        ],
+        "expected": [
+          0.057295779513,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e11 F",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          360.00000000000017,
+          0.0
+        ],
+        "expected": [
+          360.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e11 FSR GHz",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          29.9792458,
+          0.0
+        ],
+        "expected": [
+          29.9792458,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e11 finesse",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          29.789955883029805,
+          0.0
+        ],
+        "expected": [
+          29.789955883,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e11 FWHM GHz",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0063541523093704,
+          0.0
+        ],
+        "expected": [
+          1.0063541523,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e12 jitter rad",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.6680472308365775,
+          0.0
+        ],
+        "expected": [
+          0.6680472308,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e12 optical path nm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          63.79381140389625,
+          0.0
+        ],
+        "expected": [
+          63.793811404,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e12 read phase",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.012499999999999999,
+          0.0
+        ],
+        "expected": [
+          0.0125,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e12 mirror nm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.5968310365946076,
+          0.0
+        ],
+        "expected": [
+          0.59683103659,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p01 period",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0024999999999999996,
+          0.0
+        ],
+        "expected": [
+          0.0025,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p01 zero",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -0.0006249999999999999,
+          0.0
+        ],
+        "expected": [
+          -0.000625,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p01 center",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          2.0,
+          0.0
+        ],
+        "expected": [
+          2.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p02 exact period mm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.6000000250000007,
+          0.0
+        ],
+        "expected": [
+          0.600000025,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p03 ratio",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.11111111111111106,
+          0.0
+        ],
+        "expected": [
+          0.1111111111111111,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p04 bright nm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          112.78195488721803,
+          0.0
+        ],
+        "expected": [
+          112.781954887,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p04 nonzero dark nm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          225.56390977443607,
+          0.0
+        ],
+        "expected": [
+          225.563909774,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p05 angle",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.001,
+          0.0
+        ],
+        "expected": [
+          0.001,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p05 beta",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.00025,
+          0.0
+        ],
+        "expected": [
+          0.00025,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p05 dark lines",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          81.0,
+          0.0
+        ],
+        "expected": [
+          81.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p06 natural train",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.09375000000000006,
+          0.0
+        ],
+        "expected": [
+          0.09375,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p06 optimum",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.12500000000000003,
+          0.0
+        ],
+        "expected": [
+          0.125,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p07 thickness um",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          15.27777777777778,
+          0.0
+        ],
+        "expected": [
+          15.277777778,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p07 circular vector",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          4.329780281177466e-17,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p07 analyzer60",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.4999999999999999,
+          0.0
+        ],
+        "expected": [
+          0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p08 wavelength nm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          500.00000000000006,
+          0.0
+        ],
+        "expected": [
+          500.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p08 uncertainty nm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          2.1213203435596424,
+          0.0
+        ],
+        "expected": [
+          2.12132034356,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p09 bare R",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.29752066115702475,
+          0.0
+        ],
+        "expected": [
+          0.297520661157,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p09 index",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.8439088914585775,
+          0.0
+        ],
+        "expected": [
+          1.84390889146,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p09 thickness nm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          126.0908286070939,
+          0.0
+        ],
+        "expected": [
+          126.090828607,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p09 matching reflected amplitudes",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.29674259045118545,
+          0.0
+        ],
+        "expected": [
+          0.29674259045118545,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p10 integer ambiguity",
+      "status": "passed",
+      "detail": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "name": "p10 boundary-bright initial",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          40.0,
+          0.0
+        ],
+        "expected": [
+          40.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p10 fifth angle deg",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          41.40962210927086,
+          0.0
+        ],
+        "expected": [
+          41.4096221093,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p10 resolution nm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          39.55,
+          0.0
+        ],
+        "expected": [
+          39.55,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p10 range scale m",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.20021792,
+          0.0
+        ],
+        "expected": [
+          0.20021792,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p11 separation",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0004,
+          0.0
+        ],
+        "expected": [
+          0.0004,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p11 beta",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0012499999999999998,
+          0.0
+        ],
+        "expected": [
+          0.00125,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p12 first d",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.002,
+          0.0
+        ],
+        "expected": [
+          0.002,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p12 first beta",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.00025,
+          0.0
+        ],
+        "expected": [
+          0.00025,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p12 new beta",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0001375,
+          0.0
+        ],
+        "expected": [
+          0.0001375,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p12 width",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.018000000000000002,
+          0.0
+        ],
+        "expected": [
+          0.018,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p13 v",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.30000000000000004,
+          0.0
+        ],
+        "expected": [
+          0.3,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p13 image separation",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0015,
+          0.0
+        ],
+        "expected": [
+          0.0015,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p13 beta",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.00023999999999999998,
+          0.0
+        ],
+        "expected": [
+          0.00024,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p14 R",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.3600000000000003,
+          0.0
+        ],
+        "expected": [
+          1.36,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p14 gap um",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.47058823529411775,
+          0.0
+        ],
+        "expected": [
+          0.470588235294,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p14 liquid square gap mm2",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          2.5500000000000007,
+          0.0
+        ],
+        "expected": [
+          2.55,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p15 450nm R",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.041597337770382666,
+          0.0
+        ],
+        "expected": [
+          0.04159733777,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p16 x semiaxis mm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.22360679774997896,
+          0.0
+        ],
+        "expected": [
+          0.22360679775,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p16 y semiaxis mm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.4472135954999579,
+          0.0
+        ],
+        "expected": [
+          0.4472135955,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p17 index change",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0006328,
+          0.0
+        ],
+        "expected": [
+          0.0006328,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p17 single pass periods",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          50.0,
+          0.0
+        ],
+        "expected": [
+          50.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p18 finesse",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          14.020255064534272,
+          0.0
+        ],
+        "expected": [
+          14.0202550645,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p18 FSR GHz",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          99.93081933333333,
+          0.0
+        ],
+        "expected": [
+          99.9308193333,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p18 order",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          5000.0,
+          0.0
+        ],
+        "expected": [
+          5000.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p19 Vmax",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.8,
+          0.0
+        ],
+        "expected": [
+          0.8,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p19 first zero",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.149896229,
+          0.0
+        ],
+        "expected": [
+          0.149896229,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p19 revival",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.299792458,
+          0.0
+        ],
+        "expected": [
+          0.299792458,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p20 source visible",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.6366197723675814,
+          0.0
+        ],
+        "expected": [
+          0.6366197723675814,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p20 first zero d",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0005,
+          0.0
+        ],
+        "expected": [
+          0.0005,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p20 recorded",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.40528473456935116,
+          0.0
+        ],
+        "expected": [
+          0.4052847345693511,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p21 H then P",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.5000000000000001,
+          0.0
+        ],
+        "expected": [
+          0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p21 reverse zero",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          3.749399456654644e-33,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p22 angle deg",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          63.43494882292202,
+          0.0
+        ],
+        "expected": [
+          63.434948823,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p22 average",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.5999999999999996,
+          0.0
+        ],
+        "expected": [
+          1.6,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p22 matched amplitudes",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.8944271909999156,
+          0.0
+        ],
+        "expected": [
+          0.894427190999916,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p22 at45 V",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.8,
+          0.0
+        ],
+        "expected": [
+          0.8,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p23 eigen",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p23 transformed",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          8.659560562354933e-17,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p23 linear max",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          3.0,
+          0.0
+        ],
+        "expected": [
+          3.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p23 linear min",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p24 gamma",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0,
+          0.3535533905932738
+        ],
+        "expected": [
+          0.0,
+          0.35355339059327373
+        ]
+      }
+    },
+    {
+      "name": "p24 output max",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.75,
+          0.0
+        ],
+        "expected": [
+          1.75,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p24 min",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.7500000000000001,
+          0.0
+        ],
+        "expected": [
+          0.75,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p24 degree",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.4,
+          0.0
+        ],
+        "expected": [
+          0.4,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p25 amplitude-polarization factor",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.4,
+          0.0
+        ],
+        "expected": [
+          0.4,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p25 first zero OPD",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0749481145,
+          0.0
+        ],
+        "expected": [
+          0.0749481145,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p25 nominal revival",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.38762897052192424,
+          0.0
+        ],
+        "expected": [
+          0.387628970522,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p25 shifted peak ns",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.49840850361754585,
+          0.0
+        ],
+        "expected": [
+          0.498408503618,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p25 derivative vanishes",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -7.450580596923828e-08,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p26 synthetic nm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          360600.0,
+          0.0
+        ],
+        "expected": [
+          360600.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p26 length nm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          6000.0,
+          0.0
+        ],
+        "expected": [
+          6000.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p26 coarse sigma nm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          81.16351590156313,
+          0.0
+        ],
+        "expected": [
+          81.163515902,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p26 fine sigma nm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0954929658551372,
+          0.0
+        ],
+        "expected": [
+          0.095492965855,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p26 three-sigma index condition",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "p27 reflected unit",
+      "status": "passed",
+      "detail": "0"
+    },
+    {
+      "name": "p27 electric transverse",
+      "status": "passed",
+      "detail": "0"
+    },
+    {
+      "name": "p27 electric unit",
+      "status": "passed",
+      "detail": "0"
+    },
+    {
+      "name": "p27 polarization overlap",
+      "status": "passed",
+      "detail": "0"
+    },
+    {
+      "name": "p27 radial phase derivative",
+      "status": "passed",
+      "detail": "0"
+    },
+    {
+      "name": "p27 illustrated landing x",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          3.464101615137754,
+          0.0
+        ],
+        "expected": [
+          3.46410161514,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p27 illustrated reflection point radius",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          2.0000000000009726,
+          0.0
+        ],
+        "expected": [
+          2.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p28 normalized transfer intensity N=1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p28 normalized transfer intensity N=2",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.9999277517400038,
+          0.0
+        ],
+        "expected": [
+          0.999927751740004,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p28 normalized transfer intensity N=3",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.9998555086998193,
+          0.0
+        ],
+        "expected": [
+          0.9998555086998192,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p28 normalized transfer intensity N=5",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.9997110382773745,
+          0.0
+        ],
+        "expected": [
+          0.9997110382773742,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p28 normalized transfer intensity N=8",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.9994943717828627,
+          0.0
+        ],
+        "expected": [
+          0.9994943717828626,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p28 normalized transfer intensity N=2020",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.8642661560910069,
+          0.0
+        ],
+        "expected": [
+          0.8642661560909202,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p28 visible orders",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "p28 lower band m3",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          532.286911467484,
+          0.0
+        ],
+        "expected": [
+          532.286911467484,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p28 upper band m3",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          534.3838776211094,
+          0.0
+        ],
+        "expected": [
+          534.383877621109,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p28 half intensity m3",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.4999999999999954,
+          0.0
+        ],
+        "expected": [
+          0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p28 lower band m4",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          399.411098838404,
+          0.0
+        ],
+        "expected": [
+          399.411098838404,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p28 upper band m4",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          400.59064030540577,
+          0.0
+        ],
+        "expected": [
+          400.590640305406,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p28 half intensity m4",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.4999999999999954,
+          0.0
+        ],
+        "expected": [
+          0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p28 period400 mm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.049999999999999996,
+          0.0
+        ],
+        "expected": [
+          0.05,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p28 period533 mm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.06666666666666668,
+          0.0
+        ],
+        "expected": [
+          0.06666666666666667,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p28 shared maximum mm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.2,
+          0.0
+        ],
+        "expected": [
+          0.2,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p29 lens focal",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.3,
+          0.0
+        ],
+        "expected": [
+          0.3,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p29 pitch um",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          57.295779513082316,
+          0.0
+        ],
+        "expected": [
+          57.2957795131,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p29 image distance",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.30303030303030304,
+          0.0
+        ],
+        "expected": [
+          0.30303030303,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p29 lower bound excludes52",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "p29 construction53",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "p29 width mm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.09979012304141394,
+          0.0
+        ],
+        "expected": [
+          0.0997901230414,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p29 phase depth",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.015707963267948967,
+          0.0
+        ],
+        "expected": [
+          0.015707963267948967,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p29 first-order efficiency",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0131999970752556e-05,
+          0.0
+        ],
+        "expected": [
+          1.013211836423378e-05,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p30 beat cycles N1000",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          999.9999999999999,
+          0.0
+        ],
+        "expected": [
+          999.9999999999999,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p30 beat cycles N1200",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          6.666666666666667,
+          0.0
+        ],
+        "expected": [
+          6.666666666666667,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p30 beat cycles N256",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          512.0,
+          0.0
+        ],
+        "expected": [
+          512.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "Gaussian phase average sigma=0.1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.995012479192682,
+          -2.6682265130081295e-18
+        ],
+        "expected": [
+          0.9950124791926823,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "Gaussian phase average sigma=0.3",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.9559974818330994,
+          -8.867599408458243e-18
+        ],
+        "expected": [
+          0.9559974818331,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "Gaussian phase average sigma=0.6680472308",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.8000000000195482,
+          -1.2679700823914271e-17
+        ],
+        "expected": [
+          0.8000000000195484,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "Gaussian phase average sigma=1.0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.6065306597126332,
+          -2.407034885454199e-18
+        ],
+        "expected": [
+          0.6065306597126334,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "Gaussian phase average sigma=1.5",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.3246524673583494,
+          1.525513019993839e-17
+        ],
+        "expected": [
+          0.32465246735834974,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "uniform source Fourier u=0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.9999999999999999,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "uniform source Fourier u=0.2",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.9354892837886383,
+          1.9325903724554117e-17
+        ],
+        "expected": [
+          0.935489283788639,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "uniform source Fourier u=0.5",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.6366197723675779,
+          3.382710778154774e-17
+        ],
+        "expected": [
+          0.6366197723675814,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "uniform source Fourier u=0.8",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.23387232094715404,
+          -1.0083080204115191e-17
+        ],
+        "expected": [
+          0.23387232094715982,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "uniform source Fourier u=1.0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -5.480858822348722e-15,
+          6.794051269926743e-18
+        ],
+        "expected": [
+          3.8981718325193755e-17,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "uniform source Fourier u=1.3",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -0.19809085184634195,
+          8.348356728138384e-18
+        ],
+        "expected": [
+          -0.19809085184633993,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "figure mirror law sign-1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          4.264833368276782e-13,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "figure mirror virtual collinearity sign-1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -2.7205325946063842e-11,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "figure mirror law sign1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          5.172059936024119e-13,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "figure mirror virtual collinearity sign1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.1517024193728975e-12,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "figure biprism upper virtual collinear",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -0.10000000000000003,
+          0.0
+        ],
+        "expected": [
+          -0.09999999999999999,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "figure Lloyd reflected slope",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.3125,
+          0.0
+        ],
+        "expected": [
+          0.3125,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "figure Billet upper no kink",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -0.1333333333333334,
+          0.0
+        ],
+        "expected": [
+          -0.13333333333332498,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "figure equal-inclination lens ray 0.6",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -0.1166666666666667,
+          0.0
+        ],
+        "expected": [
+          -0.11666666666666664,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "figure equal-inclination lens ray -0.6",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.2833333333333333,
+          0.0
+        ],
+        "expected": [
+          0.2833333333333333,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "figure equal-inclination lens ray 1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -0.4166666666666667,
+          0.0
+        ],
+        "expected": [
+          -0.41666666666666663,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "figure equal-inclination lens ray 0.2",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -0.15,
+          0.0
+        ],
+        "expected": [
+          -0.15000000000000002,
+          0.0
+        ]
+      }
+    }
+  ],
+  "source_tex_sha256": {
+    "ch24-amplitude.tex": "66e06404b253dfb1775fa9cd59bd827fd332f232a45d8e9cf28bc0a59137ef65",
+    "ch24-coherence.tex": "dbcc5f21ac38f173867a744d244e76bad99077dce4df3c956fd943b19a5240e9",
+    "ch24-diagrams.tex": "0fb5b93391120892c790ec7564cfb29bf7242614c95371fcb1b48e961adee8e9",
+    "ch24-examples.tex": "7bec35e08f7a0b67576d311e6e352b570cba36f54cc7d72030ca04cedc35a9ac",
+    "ch24-polarization.tex": "9537776d736eff78e705a38d0d8d8d388642d61a978dffd18a6011c7c69d1d7d",
+    "ch24-practice.tex": "0bef6f9e4ec59949062a12c1b41e24cd643736673cdbfc1a43c5870958237b71",
+    "ch24-solutions.tex": "f593a7e3e19162f46921503f8fae7aa13df3f0151c3b58b23ba0b5c7b38d7022",
+    "ch24-wavefront.tex": "cc1b69c5f142bf419792b82fc4bbfe4bf057a22c9ec1e936cbd1dc9a82669d4e",
+    "ch24-waves.tex": "537f5d15020cc78d8d4ec152cdb9e739d1d7cbadd4388759569f0abdc54953ec",
+    "ch24.tex": "df7f7160853d6e013cbb26698cea268694bc10592b88f08db6a05c84f77400d1"
+  },
+  "assets_sha256": {}
+}

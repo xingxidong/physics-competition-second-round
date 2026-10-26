@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。最终图注锚点更新以已审页面为基准逐页比较，全部17个非图注变动页另行目视。",
+  "editorial_decision": "补两柱摩擦可行性、放绳守恒消元、三体下界和转向边界；校正隔离图、移力力偶与三力方向，虚功讲解连续。",
+  "pdfs": {
+    "lecture": {
+      "pages": 61,
+      "figures": 63,
+      "sha256": "5f37294d2d306a0d63f7a3efa7b8a4759ddded0d398adc857013c8a205988142"
+    },
+    "training": {
+      "pages": 9,
+      "figures": 18,
+      "sha256": "c233f904a1890f9ed6043fd1427f0caa316f29078d9e9734c82ba8f7f9df0751"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/03/pdf_checks.json": "76e09e532d0f07c451227d2639c66e2ccdf14cd6d87e264e9ac030b6ce69fe9b",
+    "reviews/fullbook-figure-solution-20261024/ch03-independent-checks.json": "cc0f5d16d14054a4225bf176f733ae689177e50e0294a0a2a41b3f0e0c3c662b",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/03/render/lecture-figures-01.jpg": "37483c3fcb06508e314ad42499cd28beeb374624c736bb8bfede72985ea47bbc",
+    "reviews/fullbook-figure-solution-20261024/03/render/lecture-figures-02.jpg": "fc94e74561d5883bd8921d206e3e461beb79b74cf3280d001ea6c57c08a4fbe0",
+    "reviews/fullbook-figure-solution-20261024/03/render/lecture-figures-03.jpg": "cd47cf8ca2660f302ed9a9927235f030f78d5b469b0e37b9178ca9ddec630fd9",
+    "reviews/fullbook-figure-solution-20261024/03/render/lecture-figures-04.jpg": "f7ba1e127d5657687d1cbca497c4643bf13fddc6d3feff62ad46ffdba52d92ea",
+    "reviews/fullbook-figure-solution-20261024/03/render/lecture-figures-05.jpg": "8c3a31d012a1a360ecf2f9bb69c13e3aaf78f399c8100489676f2c4cefefdd28",
+    "reviews/fullbook-figure-solution-20261024/03/render/lecture-figures-06.jpg": "c57e862ad7071f1b92422aeb94516d09f1281380267dac4b0cf659124e6e7e4a",
+    "reviews/fullbook-figure-solution-20261024/03/render/lecture-pages-01.jpg": "f34cf729d1b28b69d51a4a57c6dc904123ec29eb34176026ec898df7e6cc80b9",
+    "reviews/fullbook-figure-solution-20261024/03/render/lecture-pages-02.jpg": "c5ac5b0a024709487013761d71ff1104d2efe22cc40361201987d33a5063eeee",
+    "reviews/fullbook-figure-solution-20261024/03/render/lecture-pages-03.jpg": "01861a9a8b0ef9f6b1cf4080e6d463500446dd533123a45dccc568a98354852b",
+    "reviews/fullbook-figure-solution-20261024/03/render/lecture-pages-04.jpg": "080a7b1c4b39dc6d38cec140513741df845ce21d0da0bd3cc1dcb283bbd97008",
+    "reviews/fullbook-figure-solution-20261024/03/render/lecture-pages-05.jpg": "1d8fb84c6e4eab7dc112a14a62807c221702268b9dbbbbe4ecb6681835042ef5",
+    "reviews/fullbook-figure-solution-20261024/03/render/lecture-pages-06.jpg": "2389c2d2aded535357221769cb9b6952b290ae0f89ef350884a8db90594bc776",
+    "reviews/fullbook-figure-solution-20261024/03/render/lecture-pages-07.jpg": "fcacf52d665da5c508a667c10859f69ded3c47754a46abb45ba007e946ef4a5a",
+    "reviews/fullbook-figure-solution-20261024/03/render/lecture-pages-08.jpg": "4127e3649bf5146e08b64965a9bd28885fbe8e282a4656db706a9084524ec031",
+    "reviews/fullbook-figure-solution-20261024/03/render/training-pages-01.jpg": "f700b35f1c4e7e5f37cefd52a66707664f651265c04933e3734b8473f5da553c",
+    "reviews/fullbook-figure-solution-20261024/03/render/training-pages-02.jpg": "1377f8a2db9503d472c79205fabc0309cb4371d9528982c91c1ed56bd8e6a4cc",
+    "reviews/fullbook-figure-solution-20261024/01-07-caption-continuity.json": "bfd715ff3961be7b0b72f307b466b86df22133d30cebac746ade67625dbd7cce"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

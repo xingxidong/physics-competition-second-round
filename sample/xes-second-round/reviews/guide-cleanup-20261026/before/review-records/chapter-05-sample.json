@@ -1,0 +1,73 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "chapter": 5,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 5,
+    "practices": 6,
+    "solutions": 11,
+    "figures": 25,
+    "training_figures": 6
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch05-diagrams.tex": "dbd8cab4e2ca9279ef6ad239e2683a81fd62466c9d9c141a2aefc551fb2d9407",
+    "chapters/ch05-examples.tex": "ad3d14a8780b80a899fb0d65084629357c9103e901088edb90d7a18ddbadbcba",
+    "chapters/ch05-practice.tex": "734660567d018a453cb51f5cbca0920352a2c6a90c5ea66a21b6383e85acc7f3",
+    "chapters/ch05-review-figures.tex": "6d898b6c471dfd5c580a648c28d7ef178092f278f00b62b564f0e07465158fcb",
+    "chapters/ch05-solutions.tex": "235583330d8aa1c15224ac8de7749b3eced2ca462e016b5e4e63c7b5b02eb83f",
+    "chapters/ch05-theory.tex": "e37719c86cd2681f51083774a30e00fbc1e4bd5b8438879310a6cb7f7e8076ac",
+    "chapters/ch05.tex": "adc71fc8182783e5a814d4536d0a38d9bf39be924e0402a75932b39aefe7732f",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第05章_万有引力_含详解.pdf",
+      "sha256": "f59beda30c5582933db1cf767c4f722571a54933f76d1e908a633a8105e1dc97",
+      "pages": 23,
+      "figures": 25,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第05章_万有引力_无解答.pdf",
+      "sha256": "2dbcee24c835d60c07cb23ccd7ab9fef22e532baa11e1a8797712917f1fb8f9d",
+      "pages": 4,
+      "figures": 6,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第05章_可编辑TeX与TikZ源码.zip",
+    "sha256": "800ac28f162bd88b9fa099f8467b68202b81eb560b2796e1256afc341e15b9ae",
+    "files": 12,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/ch05-independent-checks.json"
+  },
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/chapter-05-sample.json",
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/05/visual_editorial_review.json": "6b4e22f625b78d3cf5a78b154b3ea8a3374091618b5181343d79dbdf0cf209a0",
+    "reviews/fullbook-figure-solution-20261024/05/pdf_checks.json": "42309a4c230940a7f2a7485685187f4eb3c9f18e1850aa896729080a8ae55d77",
+    "reviews/fullbook-figure-solution-20261024/ch05-independent-checks.json": "7813c5acd756a59c4529687894bdbf0f4e71c78b495a1aa9a819469b280f7b02",
+    "reviews/fullbook-figure-solution-20261024/packages/05-package.json": "aee8e576fe6d4f7531726b1e67bbfe1a956dc98d9fb7e44434bdbd0d185f677e"
+  },
+  "visual_review": "reviews/fullbook-figure-solution-20261024/05/visual_editorial_review.json",
+  "unresolved_findings": [],
+  "release_status": "ready",
+  "review_scope": "补轨道题图及彗星解答图，展开轨道求导、速度投影和环带阻力积分，修图注拥挤及题框分页。",
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/05/visual_editorial_review.json"
+}

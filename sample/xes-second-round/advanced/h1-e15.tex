@@ -1,0 +1,72 @@
+\Hspace{12\baselineskip}
+\begin{examplebox}{平方反比引力与均匀球内的最速降线}
+粒子从半径$R$处静止出发，在给定中心引力场中沿无摩擦导轨到同半径、
+夹心角$0<\Delta\le\pi$的另一点。分别研究
+(i) $g(r)=GM/r^2$，轨道避开力心；
+(ii) 均匀球形天体内部$g(r)=\Omega_g^2r$，$\Omega_g^2=GM/R^3$。
+建立最速轨道与时间的确定方法，给出第二种情形的显式参数解。
+\Hfig{e15q}{
+ \draw(0,0)circle(1.3);\fill(-1.3,0)circle(2pt)node[left]{$A$};
+ \fill(.92,.92)circle(2pt)node[right]{$B$};
+ \draw[dashed](-1.3,0)--(0,0)--(.92,.92);
+ \draw[DeepBlue](-1.3,0)..controls(-.6,.2)and(.15,.2)..(.92,.92);
+ \node at(3,0){$\dd T=n(r)\dd s,\ n=1/v(r)$};
+}{题图：先由势能差确定速度，再求变折射率形式的路径。}
+\end{examplebox}
+\begin{solution}
+图\ref{h1:fig:e15q}中$v^2=2[\Phi(R)-\Phi(r)]$。旋转对称使
+\[
+ b=n(r)r\sin\alpha
+ =\frac{nr^2\theta'}{\sqrt{1+r^2\theta'^2}}
+\]
+守恒，$\alpha$是轨道切线与径向的夹角。
+轨道关于最小半径$r_*$对称；$b=n(r_*)r_*$，于是
+\[
+ \frac{\Delta}{2}=\int_{r_*}^{R}\frac{b\,\dd r}{r\sqrt{n^2r^2-b^2}},
+ \qquad
+ \frac T2=\int_{r_*}^{R}\frac{n^2r\,\dd r}{\sqrt{n^2r^2-b^2}}.
+\]
+对平方反比场，
+$n(r)=[2GM(1/r-1/R)]^{-1/2}$。
+对$0<\Delta<2\pi/3$，把它代入第一积分求$r_*$，再用第二积分求时间，
+得到避开力心的最短分支。积分在两端的根号奇点可积。
+这个点质量模型有一个重要边界：$r_*\to0$时
+\[
+ \Delta\longrightarrow2\int_1^\infty\frac{\dd x}{x\sqrt{x^3-1}}=\frac{2\pi}{3}.
+\]
+对$2\pi/3\le\Delta\le\pi$，避开力心的可容许曲线中没有达到最短时间的光滑轨道，
+但可以先几乎径向下降、在极小半径处转向、再几乎径向上升。
+其时间下确界为两倍径向落心时间
+\[
+ \inf T=2\int_0^R\frac{\dd r}{\sqrt{2GM(1/r-1/R)}}
+       =\pi\sqrt{\frac{R^3}{2GM}}.
+\]
+在转向点的极小半径趋零时才能逼近这一值；真实天体内部不服从点质量的平方反比场，
+因此不能把这种奇异极限当作可实际穿越力心的导轨。
+一般端点可用同一守恒式分段积分，不必强求初等函数。
+
+均匀球内部有$v^2=\Omega_g^2(R^2-r^2)$。
+令$q=\Delta/(2\pi)$，$a=R(1-q),b_0=Rq$，旋转坐标使$A$位于正实轴，在复平面取
+\[
+ z(\tau)=a\e^{\ii q\tau}+b_0\e^{-\ii(1-q)\tau},
+ \quad0\le\tau\le2\pi .
+\]
+\Hfig{e15s}{
+ \draw[TextGray](0,0)circle(1.4);
+ \draw[DeepBlue,thick,domain=0:360,samples=100]
+ plot({1.05*cos(\x/4)+.35*cos(-3*\x/4)},{1.05*sin(\x/4)+.35*sin(-3*\x/4)});
+ \fill(1.4,0)circle(2pt)node[right]{$A$};\fill(0,1.4)circle(2pt)node[above]{$B$};
+ \node at(3.5,.5){示例：$\Delta=\pi/2$};\node at(3.5,-.4){球内最速线为内摆线};
+}{解图：小圆在大圆内滚动产生的内摆线分支。}
+直接计算
+$R^2-|z|^2=4ab_0\sin^2(\tau/2)$、
+$|\dd z/\dd\tau|=2ab_0|\sin(\tau/2)|/R$，
+所以$\dd t/\dd\tau=\sqrt{ab_0}/(R\Omega_g)$为常数。
+端点$z(2\pi)=R\e^{\ii\Delta}$，得到
+\[
+ T_{\min}=\frac{\sqrt{\Delta(2\pi-\Delta)}}{\Omega_g}.
+\]
+将参数曲线代入前述$b$守恒式，或由相应等时面的$|\nabla T|=1/v$检验，可以确认最短分支。
+图\ref{h1:fig:e15s}展示$\Delta=\pi/2$；$\Delta=\pi$退化为直径，
+$T=\pi/\Omega_g$，与简谐引力场中从一端到另一端的半周期一致。
+\end{solution}

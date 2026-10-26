@@ -1,0 +1,28 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{A｜二维极坐标的方程}
+质点质量$m$，平面位置$\vect r=r(\cos\theta,\sin\theta)$。
+从动能与广义力推导径向、横向牛顿方程，再由基矢求导验证。力的物理分量记为$F_r,F_\theta$。
+\Hfig{p01q}{\draw[->](0,0)--(3,0)node[right]{$x$};\draw[->,DeepBlue](0,0)--(2,1.2)node[midway,above]{$r$};
+\draw[->](2,1.2)--(1.4,2.2)node[above]{$\vect e_\theta$};\node at(3.6,1.3){$\theta$为方位角};}{二维极坐标的方程的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h1:fig:p01q}给$T=m(\dot r^2+r^2\dot\theta^2)/2$，
+$Q_r=F_r,\ Q_\theta=rF_\theta$。
+径向欧拉方程为$m\ddot r-mr\dot\theta^2=F_r$；
+角向为$\dd(mr^2\dot\theta)/\dd t=rF_\theta$。因此
+\[
+ m(\ddot r-r\dot\theta^2)=F_r,\qquad
+ m(r\ddot\theta+2\dot r\dot\theta)=F_\theta.
+\]
+横向方程中的$r\ddot\theta$不可漏掉$r$，否则量纲不对。
+\Hfig{p01s}{\draw[->](0,0)--(1.7,1)node[right]{$\vect e_r$};
+\draw[->](0,0)--(-.7,1.2)node[left]{$\vect e_\theta$};
+\node[align=left]at(3.8,.8){$\dot{\vect e}_r=\dot\theta\vect e_\theta$\\$\dot{\vect e}_\theta=-\dot\theta\vect e_r$};}{二维极坐标的方程的解图。}
+按图\ref{h1:fig:p01s}，
+$\vect v=\dot r\vect e_r+r\dot\theta\vect e_\theta$再求导，
+正好得到$\vect a=(\ddot r-r\dot\theta^2)\vect e_r+
+(r\ddot\theta+2\dot r\dot\theta)\vect e_\theta$。
+匀速圆周极限仅剩径向$-r\dot\theta^2$，直线径向运动则仅剩$\ddot r$。
+\end{solution}
+\fi

@@ -1,0 +1,34 @@
+\Mspace{11\baselineskip}
+\begin{practicebox}{B｜逐一识别偏微分方程}
+按主部分类波动方程、热方程、薛定谔方程、拉普拉斯方程、
+亥姆霍兹方程及泊松方程，并判断线性、齐次性及势函数的作用。
+薛定谔势分别取库仑势、各向同性谐振子势和半轴线性重力势。
+\Mfig{p08q}{
+\node[draw]at(0,0){主部二阶系数矩阵$A$};
+\draw[->](2.2,0)--(3.3,0);\node[right,align=left]at(3.3,0){实特征值的符号\\时间的一阶导数\\系数是否复数};
+}{先确定分类所用的变量和主部，再讨论源项及势。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+按图\ref{h3:fig:p08q}，在$(x_1,\ldots,x_d,t)$中：
+$u_{tt}-c^2\Delta u=0$的主部有一个正号、$d$个负号，属双曲型；
+$u_t-\kappa\Delta u=0$属抛物型，时间仅一阶。
+在纯空间变量中，$\Delta u=0$、$(\Delta+k^2)u=0$、$\Delta u=s(x)$
+的主部均正定，均为椭圆型。
+前两者线性齐次；泊松方程在线性算子意义下非齐次，除非$s=0$。
+齐次性不由是否含零阶$u$项决定。
+\Mfig{p08s}{
+\foreach \x/\t in {0/{双曲：传播},3.5/{抛物：扩散},7/{椭圆：边值}}{
+\node[draw,fill=PaleBlue]at(\x,0){\t};}
+\node[below]at(3.5,-.7){薛定谔方程：复系数的色散演化};
+}{解图：实主部分类与复振幅演化需要分别说明。}
+薛定谔方程$i\hbar\psi_t=-\hbar^2\Delta\psi/(2m)+V\psi$
+也是线性齐次方程，外势$V$为给定函数时只是零阶系数。
+库仑$V=-K/r$、谐振子$V=m\omega^2r^2/2$、半轴重力$V=mgx$均不改变该判断。
+图\ref{h3:fig:p08s}特别保留了复系数的色散性质：
+不能把$i$当实数符号，机械套用实抛物型的耗散结论。
+定态方程在避开势奇点的区域具有椭圆主部；
+奇点、无穷远或半轴硬壁仍要另列边界条件。
+\end{solution}
+\fi
+

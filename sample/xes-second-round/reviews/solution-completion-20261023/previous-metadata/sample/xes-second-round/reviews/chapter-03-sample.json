@@ -1,0 +1,98 @@
+{
+  "status": "sample_reviewed",
+  "completed_on": "2026-10-08",
+  "revision": "humanizer-20261008",
+  "scope": "既有内容审阅基础上的文字修订、公式与图源比对及本版PDF检查；未重新开展全量逐源页审阅。",
+  "artifacts": {
+    "chapter-03-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第03章_静力学_含详解.pdf",
+      "sha256": "6b1da5ae6d495f75747e6f075d400178ea60ef42e513e71e69512654faf3738f",
+      "pages": 54,
+      "status": "sample_reviewed"
+    },
+    "chapter-03-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第03章_静力学_无解答.pdf",
+      "sha256": "e46077f962a25a83a76bc97670b4a938424936b3c5c6f42d208cf83901d0cad3",
+      "pages": 8,
+      "status": "sample_reviewed"
+    }
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch03-analytical-detail.tex": "c590382b942f7c7e71380b0b034521fb62d87247de8b3cefc3c48a3784193803",
+    "chapters/ch03-constraint-detail.tex": "550d0aec859e0cd3fc407dd7af01f34fbf3a445743f23f832f2bd546e65a642d",
+    "chapters/ch03-diagrams.tex": "90f908d39585a81113eccbfc99eb85bf5ec1b7e820a2505b8d06e4a5f6d7d87f",
+    "chapters/ch03-examples.tex": "a840aad01ec64191499a478c7f8e12f88a3d22d27cdb1b69d320f3caf6e6fe71",
+    "chapters/ch03-force-detail.tex": "eccdae144cbe0c5a3ef9b18ad31c51006049a71f6f4b11df58414277e5d14d10",
+    "chapters/ch03-practice.tex": "08b650decefed0db77bf84f6f054b9d1f01339c95466b80d63712bd6ffe4621a",
+    "chapters/ch03-solutions.tex": "cd52c1ebf092288be1212019724996f6594ae6378ea7f8759fc01adf0c6f378f",
+    "chapters/ch03-statics-detail.tex": "97f865cfdaed832942b416c703d4f923f766d5e45aa2475adedd93c1ac5baf36",
+    "chapters/ch03-theory.tex": "2520fb18077e98f3fe8d8f3d9802b0318d6bc11e559c9d89f32d4858ccf75399",
+    "chapters/ch03-virtual-detail.tex": "62e5a2c606e1b456d8590de4657657d978bcef25fd86ce236e20876d0cf562f3",
+    "chapters/ch03.tex": "a77be31fe6e75d1c48174950c3f0881c0410df854337c21d72ebace242c60ba2",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "counts": {
+    "examples": 5,
+    "practices": 18,
+    "solutions": 23,
+    "figures": 41
+  },
+  "prose_edits": 27,
+  "layout_adjustments": 1,
+  "previous_review": "reviews/humanizer-20261008/previous_reviews.json",
+  "prior_content_review": {
+    "completed_on": "2026-10-04",
+    "revision": "ch01-04-model-closure-and-source-gap-repair",
+    "source_review_scope": {
+      "current_record": "reviews/ch01-04-revision-20261004/source_crosswalk.md",
+      "object_locations": "reviews/ch01-04-revision-20261004/source_locations.json",
+      "limits": "对象定位和文字量不能证明语义零遗漏；本轮仅对所列原页内容作针对性复核。"
+    },
+    "independent_physics_check_groups": null,
+    "evidence_sha256": {
+      "reviews/ch01-04-revision-20261004/README.md": "cb81af5b6ffb5490823c5d1c9f6b4d6ab7417d1492eca3300fd6b8f6d26c7b3b",
+      "reviews/ch01-04-revision-20261004/source_crosswalk.md": "a5a7267dc5476c593308c4f092dc338694917aa9a9b53b2062e4edc01e3cab0a",
+      "reviews/ch01-04-revision-20261004/source_locations.json": "54fe867f9809666924ad7db088e0be109ab3186ef9fb8edb151161c6b2ed646f",
+      "reviews/ch01-04-revision-20261004/revision_checks.json": "69793a3ae8fd4de133e0b4c440e811bba59e8f66414007a329936d8acd9fa1b6",
+      "reviews/ch01-04-revision-20261004/ch03_pdf_checks.json": "077721e1da471c7f212e5421e27eec2a9df7bec31c1d26d1fa2c40f25e585858",
+      "reviews/ch01-04-revision-20261004/ch03_regressions.json": "cbcca0d544c15626f885d4f39a61f7532eb2edf616e6ecf6244936261253450e",
+      "reviews/ch01-04-revision-20261004/check_revision.py": "43bc2bea9389c014beb9e550ba0c21d43363ebaa8457e1eb08c27f6a096efa89",
+      "reviews/ch01-04-revision-20261004/check_pdf_03.py": "c6be1d7bcde94d221545d7bffee49015e438d458506eef98a98119352814e223"
+    },
+    "limits": "这些证据绑定修订前版本；本版以不变量比对保留其公式、题目和图源，未重新运行历史物理复算。"
+  },
+  "visual_review": {
+    "pdf_sha256": "6b1da5ae6d495f75747e6f075d400178ea60ef42e513e71e69512654faf3738f",
+    "evidence_sha256": {
+      "reviews/humanizer-20261008/render/chapter-03-sample-contact-01.jpg": "0da7b34eca2ee02d1207fcee990059a368ead1b4170b2225eecc4dd87db9cfde",
+      "reviews/humanizer-20261008/render/chapter-03-sample-contact-02.jpg": "7113f4377565c2111c689c899af19d817fd4dbfce6b30b383bfb88f120f6ba54",
+      "reviews/humanizer-20261008/render/chapter-03-sample-contact-03.jpg": "c13f40268855955f380879ad976f46006cd0e343581f71a970e9d3458dc22d8b",
+      "reviews/humanizer-20261008/render/chapter-03-sample-contact-04.jpg": "88e8ef9d7fa30a14d5f5f02995c878a0dcb569b607f4ac376ab873be6eac1520",
+      "reviews/humanizer-20261008/render/chapter-03-sample-contact-05.jpg": "2a4fa9856a60a1fc7866d04e9755a9bdfc6218874299c3c26baf63fdd5b36170",
+      "reviews/humanizer-20261008/render/chapter-03-sample-opening.png": "0777ca8b67e2781e0616bba3fc674112a6420403d22d6167df0f91f33d52ea1b",
+      "reviews/humanizer-20261008/render/chapter-03-sample-revised-solution-page-40.png": "c2248c52ba1442684768607eafa647556a9f421903389dac1aa31be058c1fc78",
+      "reviews/humanizer-20261008/render/ch03-after-page-32.png": "a9a18841b4e22f0a02f8cfbf77922d1e6a2d76e2c88f0b89e5ebd4a743a05740"
+    }
+  },
+  "model_limits": [
+    "练3.3数值对应补充后的固定环模型；练3.6有几何和锁止冲量理想化；练3.7为全长均匀导向；练3.9不求低初速松弛模型。"
+  ],
+  "unresolved_findings_in_this_revision": [],
+  "native_editor_compile": "内置编辑器受多文件工程路径和系统字体权限限制；工程现有XeLaTeX双遍编译及PDF检查通过。",
+  "evidence_sha256": {
+    "reviews/humanizer-20261008/README.md": "578eb3b65d153439b5884ec25e69ff005e50791524566fb60c6872ba327cfc61",
+    "reviews/humanizer-20261008/文字修改对照.md": "863baff21dc0272794d4c517012bfd66a31345473a9886e55d6a9564cbd770f9",
+    "reviews/humanizer-20261008/source_checks.json": "5591d0650aef1e8854f8e4632f777aad99cd66037cc1284ee7b327b4289bfdea",
+    "reviews/humanizer-20261008/changes.json": "fb978bbfa79747a1e0c2a52d1b266d2afc8bc012d94409534726339a50f8e221",
+    "reviews/humanizer-20261008/pdf_checks.json": "cc6128267ad54c5e89c9f0601f7d99a113bab34b472b030f1a3902ec48cf0db4",
+    "reviews/humanizer-20261008/visual_review.json": "dc96a4cabc48be20a1bc0f5f03067e792265970b9ecd0e858846898c009ae6fe",
+    "reviews/humanizer-20261008/module_volume_checks.json": "0ab5299ec6737293d9909ee6474219432407a3a20d0eced4cc01a8a81e9248c9",
+    "reviews/humanizer-20261008/log_checks.json": "eb2ae1e4a81b1bfbef38c17391e5eaa856d53e4c22cb11721e1f29fbe8b651b7",
+    "reviews/humanizer-20261008/native_editor_compile.json": "d31498c9e08d4cd69b20b3d9704178ccf8a5d87d66163c6fd76e3a9fd02cde85",
+    "reviews/humanizer-20261008/latex_skill_compile.json": "5b9ca0f9d174d5743c50ebe7f9623eda452a28d98b5fa0af1e8ca60fcabfb10a",
+    "reviews/humanizer-20261008/previous_reviews.json": "f696a137bd486e3cd9d6c485c7859dda20ef624ec5a3123f2667a903c57a4f54",
+    "reviews/humanizer-20261008/before_status.json": "1b102f728e485a9655462230d007a5a9273b7f168029029172f88739c2da387d"
+  }
+}

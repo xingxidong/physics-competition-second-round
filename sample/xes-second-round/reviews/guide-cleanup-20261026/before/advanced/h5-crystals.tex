@@ -1,0 +1,54 @@
+\section{晶体中波法线与能流的分离}
+线性各向异性介质满足$D=\epsilon E$。
+静态、实数、互易且无耗散的介质中，二次能量
+$u_E=\tfrac12E^{\mathsf T}\epsilon E$的混合导数相等，使$\epsilon$实对称；
+它可用实正交轴对角化。
+在更一般的单频无损介质中应要求$\epsilon=\epsilon^\dagger$，
+含陀螺效应时可以有虚反对称项，不能仅凭能量守恒宣称所有情形都实对称。
+色散介质的能量表达式也需作相应修改。
+以下限于实正定、无色散、磁导率为标量的透明晶体。
+
+令$\epsilon=\operatorname{diag}(\epsilon_x,\epsilon_y,\epsilon_z)$，
+$v_i^2=1/(\mu\epsilon_i)$、$\hat p=k/|k|$、$v_p=\omega/|k|$。
+Maxwell方程先给$k\cdot D=0$，再给
+\[
+ [\,I-\hat p\hat p^{\mathsf T}-v_p^2\mu\epsilon\,]E=0 .
+\]
+非零解要求行列式为零。为看清化简过程，记$q=\hat p\cdot E$，
+各分量方程为$(1-v_p^2/v_i^2)E_i=p_iq$。
+在$q\ne0$且分母非零时，代入$q=\sum_i p_iE_i$并约去$q$，得
+\[
+ 1=\sum_i\frac{p_i^2v_i^2}{v_i^2-v_p^2}
+   =1+v_p^2\sum_i\frac{p_i^2}{v_i^2-v_p^2}.
+\]
+因$v_p>0$，遂得$\sum_i p_i^2/(v_p^2-v_i^2)=0$。
+用这个有分母形式时，沿主轴或两个$v_i$相同的退化模必须回到行列式，
+否则会把普通光分支约掉。
+能流方向$\hat r$与波法线一般不同，射线速度$v_r=S/u$；
+与波法线曲面互为对偶的射线方程可写为
+$\sum_i r_i^2/(v_r^{-2}-v_i^{-2})=0$，同样按清分母后的极限解释。
+
+单轴晶体取$\epsilon_x=\epsilon_y=\epsilon_o,\epsilon_z=\epsilon_e$，
+$\theta$为$k$与光轴$z$的夹角。
+普通光有$v_{po}=v_o$且$E_o\perp(k,z)$；
+非常光满足
+\[
+ \omega^2=v_e^2k_\perp^2+v_o^2k_z^2,\qquad
+ v_{pe}^2=v_o^2\cos^2\theta+v_e^2\sin^2\theta .
+\]
+它的$D$仍垂直$k$，$E$却一般不垂直$k$。
+对无色散模求群速度，得到
+$v_g=(v_e^2k_\perp,v_o^2k_z)/\omega$，方向与$S$一致。
+若$\psi$是能流与光轴夹角，则
+$\tan\psi=(v_e^2/v_o^2)\tan\theta$，$\psi-\theta$为走离角。
+\Ofig{t11}{
+\draw[->](0,-.2)--(0,2.6)node[above]{光轴$z$};
+\draw[->](0,0)--(3,0)node[right]{$x$};
+\draw[->,DeepBlue,thick](0,0)--(1.3,2)node[above right]{$k,\theta$};
+\draw[->,TextGray,thick](0,0)--(2.2,1.5)node[right]{$S,\psi$};
+\draw(0,.7)arc(90:57:.7);
+\node[right,align=left]at(4,1.3){$\hat k\cdot D=0$\\$S$沿色散曲面的法向};
+}{图示为一种走离方向，正负取决于$v_e/v_o$，不能预设能流永远偏向某一侧。}
+晶体界面上的频率和切向波矢连续；
+先按色散曲面找允许的普通、非常波法线，再按能流法向分量选向介质内部传能的支。
+把普通的标量Snell定律直接套在非常光的能流方向上，会得到错误的折射光路。

@@ -1,0 +1,326 @@
+\section{训练题详解}
+\label{r2ch09:sec:solutions}
+\subsection*{练9.1\quad 同一初末状态的两条路径}
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:pr:001}
+\FullNinePathsS
+结合题设图~\ref{full:c09:q:pr:001}与解答图~\ref{full:c09:s:pr:001}，题图的两条有向折线在解答图中围成矩形；高压路径比低压路径多做的功就是阴影面积，而两条路径的端点内能差完全相同。
+
+
+初态物态关系为 $p_0V_0=\nu RT_0$，末态 $2p_0\times2V_0=\nu RT_B$，因此 $T_B=4T_0$。两条路径的内能变化完全相同：$\boxed{\Delta U=3\nu cRT_0=3c p_0V_0}$。
+
+路径一的膨胀段压力为 $p_0$，功为 $p_0(2V_0-V_0)=p_0V_0$；随后等容段不做体积功，故 $W_1=p_0V_0$，$Q_1=\Delta U+W_1=(3c+1)p_0V_0$。路径二先等容、不做功，随后在 $2p_0$ 下膨胀，$W_2=2p_0V_0$，$Q_2=(3c+2)p_0V_0$。所以 $\boxed{Q_2-Q_1=W_2-W_1=p_0V_0}$，而每条路径都有 $Q-W=\Delta U$。
+
+在题图中，两条曲线之间的长方形面积恰为 $(2p_0-p_0)(2V_0-V_0)=p_0V_0$，对应功差。内能由端点决定，热量和功由路径决定；不能因为终温相同就判定两条路径吸热相同。
+\end{solution}
+
+\subsection*{练9.2\quad 随机平动与整体流动}
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:pr:002}
+\FullNineRandomS
+结合题设图~\ref{full:c09:q:pr:002}与解答图~\ref{full:c09:s:pr:002}，题图的小箭头表示质心系随机速度，解答图将整体动能与随机平动内能分列；全部停止且无能量流失时，前者的减少恰等于后者增加。
+
+
+写每个粒子的实验室速度为 $\vect v_i=\vect u+\vect c_i$，相对于质心的随机速度满足 $\sum_i m_i\vect c_i=0$。展开平方后，交叉项相加为零，因此
+\[
+ \sum_i\frac12m_i v_i^2=\frac12Mu^2+\sum_i\frac12m_i c_i^2.
+\]
+单原子氦的热内能全部为随机平动能，$U=(3/2)RT\simeq3741.3\,\mathrm J$。整团质量 $M=\nu\mu=0.004\,\mathrm{kg}$，整体动能 $K=Mu^2/2=0.800\,\mathrm J$。故实验室系的总分子平动动能为 $U+K\simeq3742.1\,\mathrm J$。
+
+气体停止时若这 $0.800\,\mathrm J$ 全部转为气体内能，$\nu C_{V,m}\Delta T=K$，得 $\boxed{\Delta T=2K/(3R)\simeq0.0642\,\mathrm K}$。前后总能量相同，只有有序运动与随机运动的分配变化。若由外界装置提取部分机械功，或容器有明显热容，气体温升将小于此值，不能套用本题的全部转换假设。
+\end{solution}
+
+\subsection*{练9.3\quad 热容随温度变化}
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:pr:003}
+\FullNineCvS
+结合题设图~\ref{full:c09:q:pr:003}与解答图~\ref{full:c09:s:pr:003}，题图给热容随温度的直线，解答图的绝热曲线则由热容除以温度后的积分生成；内能差与体积比使用不同被积函数，不能互相替代。
+
+
+无论采用哪条路径，给定物质量气体从 $300\,\mathrm K$ 到 $600\,\mathrm K$ 的内能差为
+\[
+ \Delta U=\int_{300}^{600}\left(\frac32R+\frac{RT}{600\,\mathrm K}\right)\dd T
+ =\frac32R(300\,\mathrm K)+\frac R{1200\,\mathrm K}(600^2-300^2)\,\mathrm K^2
+ =675R\,\mathrm K.
+\]
+等容过程中没有其他功，故 $\boxed{Q=675R\,\mathrm K\simeq5612\,\mathrm J}$。
+
+绝热压缩时 $C_{V,m}(T)\dd T+RT\dd V/V=0$，先除以 $T$ 再定积分：
+\[
+ \frac32R\ln2+\frac R{600\,\mathrm K}(600-300)\,\mathrm K
+ +R\ln\frac{V_f}{V_i}=0.
+\]
+所以 $\boxed{V_f/V_i=2^{-3/2}e^{-1/2}\simeq0.2144}$。温升来源于外界做功，气体对外功 $\boxed{W=-\Delta U=-675R\,\mathrm K}$。这里 $C_{V,m}$ 从 $2R$ 增至 $5R/2$，相应 $\gamma$ 从 $3/2$ 变到 $7/5$，用其中任意一个常数指数代替全过程都会改变结果。
+\end{solution}
+
+\subsection*{练9.4\quad 绝热小孔逸出与选择性冷却}
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:pr:004}
+结合题设图~\ref{full:c09:q:pr:004}与解答图~\ref{full:c09:s:pr:004}，题图的小孔让粒子从容器单向逸出，解答图沿着剩余粒子数减少的方向降温；带走的能量按穿孔通量加权，超过容器内随机抽样的平均能量。
+
+
+设短时间内剩余粒子数改变 $\dd N<0$，流出的粒子数为 $-\dd N$，带走能量 $2k_{\rm B}T(-\dd N)$。容器刚性绝热，没有机械轴功，因此剩余气体内能变化为 $\dd U=2k_{\rm B}T\dd N$。由 $U=3Nk_{\rm B}T/2$，展开为
+\[
+ \frac32k_{\rm B}(N\dd T+T\dd N)=2k_{\rm B}T\dd N,
+ \qquad \frac{\dd T}{T}=\frac13\frac{\dd N}{N}.
+\]
+积分并使用初值，得 $\boxed{T/T_0=(N/N_0)^{1/3}}$。粒子数减少时温度也降低，而不是自由膨胀的温度不变。
+\figHeatEffusionResult
+孔口粒子流出率为 $-\dot N=a(N/V)\bar v/4$。由于 $\bar v/\bar v_0=\sqrt{T/T_0}=(N/N_0)^{1/6}$，令 $x=N/N_0$，有 $\dot x=-x^{7/6}/\tau_0$。分离变量，$\int_1^x x^{-7/6}\dd x=-t/\tau_0$，得到
+\[
+ \boxed{\frac{N(t)}{N_0}=\left(1+\frac{t}{6\tau_0}\right)^{-6}},\qquad
+ \boxed{\frac{T(t)}{T_0}=\left(1+\frac{t}{6\tau_0}\right)^{-2}}.
+\]
+初始导数为 $\dot N(0)=-N_0/\tau_0$，与初始通量一致。随着密度下降，自由程变长，最终可能不再满足容器内局部平衡和快速弛豫的假设；上述形式不能未经检查延伸到只剩很少粒子的极限。它还假设有效碰撞和孔口模型在所考察温区保持有效。
+\end{solution}
+
+\subsection*{练9.5\quad 混合物的小幅绝热压缩}
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:pr:005}
+\FullNineMixS
+结合题设图~\ref{full:c09:q:pr:005}与解答图~\ref{full:c09:s:pr:005}，题图中的两组分已共享体积和温度，解答图只画这一公共温度的微小变化；公共温升与两分压的固定比例必须同时满足。
+
+
+摩尔分数为 $x_{\rm He}=1/3,x_{\rm N_2}=2/3$。平均定容热容 $\bar C_{V,m}=(1/3)(3R/2)+(2/3)(5R/2)=13R/6$，平均定压热容 $19R/6$，所以 $\boxed{\gamma=19/13}$。整体满足 $TV^{6/13}=\text{常量}$，$pV^{19/13}=\text{常量}$，故
+\[
+ \boxed{T_f=300(1/0.99)^{6/13}\,\mathrm K\simeq301.395\,\mathrm K},\qquad
+ \boxed{p_f/p_0=(1/0.99)^{19/13}\simeq1.01480}.
+\]
+各分压比例仍为 $1:2$，分别为总压的 $1/3$ 和 $2/3$。小变化的一阶结果为 $\Delta T/T_0\simeq(6/13)\times0.01$，$\Delta p/p_0\simeq(19/13)\times0.01$，与准确式接近。
+
+各组分不断碰撞而交换能量，公共温度是必须满足的约束；若分别套 $\gamma_{\rm He}=5/3$ 和 $\gamma_{\rm N_2}=7/5$，会给出不同的温升，违反题设。组分之间的交换在整体能量中抵消，但对单独某个组分并非零，故它们各自不满足无热交换的绝热方程。
+\end{solution}
+
+\subsection*{练9.6\quad 一次、两次与无限多次降低外压}
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:pr:006}
+\FullNineStepsS
+结合题设图~\ref{full:c09:q:pr:006}与解答图~\ref{full:c09:s:pr:006}，题图纵轴是分级外载，解答图比较相同初态和最终外压下的总功；每一阶段都用初末能量方程，不能把有限外载台阶当作可逆绝热线。
+
+
+一次恒外压变化的两态关系为 $V_f/V_i=1+(p_i/p_f-1)/\gamma$，温度比由物态关系 $T_f/T_i=(p_f/p_i)(V_f/V_i)$ 求。
+
+一次降到 $p_0/4$，$\boxed{V_f/V_0=1+3/(7/5)=22/7}$，$\boxed{T_f/T_0=11/14\simeq0.785714}$。两次每次压力都减半，各步体积比均为 $1+1/\gamma=12/7$，温度比均为 $6/7$；因此 $\boxed{V_f/V_0=144/49}$，$\boxed{T_f/T_0=36/49\simeq0.734694}$。
+
+无耗散准静态绝热过程的末体积、温度分别为
+\[
+ \boxed{V_f/V_0=4^{5/7}\simeq2.69180},\qquad
+ \boxed{T_f/T_0=4^{-2/7}\simeq0.672950}.
+\]
+三种过程都绝热，初末活塞动能均相同，所以总对外功均可写 $W=\nu C_{V,m}T_0(1-T_f/T_0)$。初态相同而准静态过程终温最低，因此准静态功最大，两级过程居中，一级过程最小。以 $p_0V_0=\nu RT_0$ 为单位，三个功依次为 $15p_0V_0/28,65p_0V_0/98,(5/2)(1-4^{-2/7})p_0V_0$。
+
+外载的台阶线可以用于计算外界获得的功，却不是气体内部压强的平衡路径。阶段内压力不均或活塞运动不改变初末能量式的适用性；它改变的是能否使用全过程的 $pV^\gamma$。
+\end{solution}
+
+\subsection*{练9.7\quad 搅拌轴功和电功}
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:pr:007}
+\FullNineWorkS
+结合题设图~\ref{full:c09:q:pr:007}与解答图~\ref{full:c09:s:pr:007}，题图把轴与导线两种输入穿过的边界画清，解答箭头都指向包括内部部件的整体；只取气体时，电热丝传热与搅拌机械功还需按小边界分别记录。
+
+
+重物势能减少 $Mgh=19.6\,\mathrm J$，无损传动把它变成进入容器的轴功。电输入为 $I^2r_et=200\,\mathrm J$。最终内部部件不储能，所有输入转为气体内能，所以
+\[
+ 2\frac52R\Delta T=19.6+200,\qquad
+ \boxed{\Delta T=219.6/(5R)\,\mathrm K\simeq5.283\,\mathrm K}.
+\]
+若系统包括气体、搅拌器和电热丝，绝热外壁使 $Q=0$；轴功和电功都是外界对系统做的正功，即按本章对外功约定 $W=-219.6\,\mathrm J$，从而 $\Delta U=-W$。若只取气体，搅拌器直接向气体输入机械功，电热丝在温差下向气体传递热量；需要按更小边界分开记录。两种划分都给出相同的最终气体温升，不能在已经计入电功的整体式中再次加入“电热丝产生的热量”。
+\end{solution}
+
+\subsection*{练9.8\quad 真空侧弹簧与竖直活塞}
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:pr:008}
+\FullNineSpringS
+结合题设图~\ref{full:c09:q:pr:008}与解答图~\ref{full:c09:s:pr:008}，题图中活塞上升会进一步压缩上方弹簧，解答图先用一对竖直力求 $pS=kh$；同一高度再通过体积连接气体内能与弹簧势能。
+
+
+轻活塞缓慢平衡时，下方压力作用 $pS$ 向上，压缩弹簧的力 $kh$ 向下，所以 $pS=kh$。气体体积 $V=Sh$，物态关系给 $pSh=\nu RT$，联立得 $\nu RT=kh^2$。因此 $\Delta U=\nu C_{V,m}\Delta T=(C_{V,m}/R)k(h_2^2-h_1^2)$。
+
+外界为真空，气体推动活塞所做的功全部成为弹簧势能增加，$W=k(h_2^2-h_1^2)/2$。第一定律给
+\[
+ Q=k\left(\frac{C_{V,m}}R+\frac12\right)(h_2^2-h_1^2),
+\]
+故
+\[
+ \boxed{h_2=\sqrt{h_1^2+\frac{2RQ}{k(2C_{V,m}+R)}}},\qquad
+ \boxed{\Delta T=\frac{2Q}{\nu(2C_{V,m}+R)}}.
+\]
+$Q>0$ 时活塞上升、弹簧进一步压缩，温度也增加，与受力图和储能变化一致。本题的有效过程摩尔热容为 $C_{V,m}+R/2$，可由 $p\propto V$ 即多方指数 $n=-1$ 再次核对。若活塞有明显质量，应改为 $pS=kh+M_pg$，同时加入重力势能，不能直接沿用这里的平方关系。
+\end{solution}
+
+\subsection*{练9.9\quad 两个有限热容物体的接触}
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:pr:009}
+结合题设图~\ref{full:c09:q:pr:009}与解答图~\ref{full:c09:s:pr:009}，题图的热导连接两个有限热容物体，解答曲线在能量加权约束下从两侧趋于同一温度；两条温度曲线的变化幅度与各自热容成反比。
+
+
+两物体作为整体没有能量输入或输出，所以 $C_1T_1+C_2T_2=C_1\times400+C_2\times300$。最终温度相同，得 $\boxed{T_f=340\,\mathrm K}$。热导条件给 $C_1\dot T_1=-G(T_1-T_2)$，$C_2\dot T_2=G(T_1-T_2)$。令 $\theta=T_1-T_2$，两式相减为
+\[
+ \dot\theta=-G\left(\frac1{C_1}+\frac1{C_2}\right)\theta,
+ \quad\tau=\frac{C_1C_2}{G(C_1+C_2)}=24.0\,\mathrm s.
+\]
+因 $\theta(0)=100\,\mathrm K$，$\theta(t)=100e^{-t/(24\,\mathrm s)}\,\mathrm K$。记不变的总储能为 $E=C_1\times400\,\mathrm K+C_2\times300\,\mathrm K$，联立 $C_1T_1+C_2T_2=E$ 和 $T_1-T_2=\theta$，逐项消元得到 $T_1=(E+C_2\theta)/(C_1+C_2)$、$T_2=(E-C_1\theta)/(C_1+C_2)$，故
+\[
+ \boxed{T_1(t)=[340+60e^{-t/(24\,\mathrm s)}]\,\mathrm K},\quad
+ \boxed{T_2(t)=[340-40e^{-t/(24\,\mathrm s)}]\,\mathrm K}.
+\]
+上式中各数字均按开尔文计。温差变为初始的 $1/10$ 要 $\boxed{t=24\ln10\,\mathrm s\simeq55.3\,\mathrm s}$。初温、终温以及加权总能量均满足原条件。
+\figHeatFiniteCooling
+初始热流 $G\theta_0=500\,\mathrm W$，于是 $\dot T_1(0)=-2.5\,\mathrm{K/s},\dot T_2(0)=5/3\,\mathrm{K/s}$，与解析式初始导数相符。最终温度由热容和初始储能决定，时间常数另外依赖于热导。
+\end{solution}
+
+\subsection*{练9.10\quad 小黑球的辐射冷却}
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:pr:010}
+\FullNineSphereS
+结合题设图~\ref{full:c09:q:pr:010}与解答图~\ref{full:c09:s:pr:010}，题图中外向箭头表示净辐射输出，解答两曲线用同一参考时间比较半径；储能随半径三次方增长而辐射面积只随平方增长，故大球降温较慢。
+
+
+小球质量 $M=4\pi r^3\rho_s/3$，总热容 $C=Mc_s$，辐射面积 $A_s=4\pi r^2$。外包围面温度近零时，吸收的外来辐射可忽略，净输出功率为 $\varepsilon\sigma A_sT^4$。能量式为
+\[
+ \frac43\pi r^3\rho_sc_s\dot T=-4\pi r^2\varepsilon\sigma T^4,
+ \qquad\dot T=-\frac{3\varepsilon\sigma}{\rho_sc_sr}T^4.
+\]
+分离变量 $T^{-4}\dd T=-[3\varepsilon\sigma/(\rho_sc_sr)]\dd t$，由初值积分得
+\[
+ \boxed{T(t)=T_0\left(1+\frac{9\varepsilon\sigma T_0^3}{\rho_sc_sr}t\right)^{-1/3}}.
+\]
+这是代数衰减，并非全过程的指数衰减。给定相同温度，$|\dot T|\propto1/r$：较小球单位质量对应的表面积更大，降温更快。括号中的系数单位是时间的倒数，且 $t=0$ 时回到 $T_0$，可用于量纲和初值核对。若外界温度不为零，需保留 $T^4-T_e^4$；若内部不能迅速均温，还需考虑内部导热。
+\end{solution}
+
+\subsection*{练9.11\quad 大气温度剖面与浮力振动}
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:pr:011}
+\FullNineAtmosS
+结合题设图~\ref{full:c09:q:pr:011}与解答图~\ref{full:c09:s:pr:011}，题图给环境温度剖面，解答图的振动来自气团与环境的温差；上移气团更冷、更密，才有指向原高度的浮力回复项。
+
+
+先统一长度单位：$\Gamma=0.0060\,\mathrm{K/m}$，所以 $T(2000\,\mathrm m)=288-0.0060\times2000=276\,\mathrm K$。静力平衡积分给
+\[
+ p=p_0\left(\frac{276}{288}\right)^{\mu g/(R\Gamma)},\qquad
+ \frac{\mu g}{R\Gamma}=\frac{0.029\times9.8}{8.314\times0.0060}\simeq5.697.
+\]
+代入得 $\boxed{p\simeq7.847\times10^4\,\mathrm{Pa}}$，再用 $\rho=\mu p/(RT)$ 得 $\boxed{\rho\simeq0.992\,\mathrm{kg/m^3}}$。不能同时把此处密度当作地面常量来积分气压。
+
+干绝热递减率为 $\Gamma_d=(\gamma-1)\mu g/(\gamma R)\simeq0.009767\,\mathrm{K/m}$。它大于环境递减率，故分层稳定。气团向上微移时比同高度环境更冷、更密，受到向下回复作用。在地面附近，
+\[
+ N_B^2=\frac{9.8}{288}(0.009767-0.0060)\,\mathrm{s^{-2}}
+ \simeq1.282\times10^{-4}\,\mathrm{s^{-2}},
+ \qquad \boxed{P_B=\frac{2\pi}{N_B}\simeq555\,\mathrm s}.
+\]
+这个周期约为九分钟，是忽略阻力和混合的局部微扰结果，不能理解成所有大气团都会长期保持的精确周期。如果环境递减率大于 $\Gamma_d$，频率平方变负，解转为不稳定增长而不是周期振动。
+\end{solution}
+
+\subsection*{练9.12\quad 收缩管道的两种流速响应}
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:pr:012}
+\FullNineAreaS
+结合题设图~\ref{full:c09:q:pr:012}与解答图~\ref{full:c09:s:pr:012}，题图的两个收缩段分别处于亚声速和超声速分支，解答图逐项保留相对变化的符号；速度的变化再通过欧拉式和能量式决定静压与静温。
+
+
+令 $\eta=\dd S/S=-0.01$，当地马赫数视为初始值进行一阶计算。面积关系给 $\dd u/u=-\eta/(1-\mathrm{Ma}^2)$。由欧拉式 $\dd p=-\rho u\dd u$ 及 $\rho u^2/p=\gamma\mathrm{Ma}^2$，得到 $\dd p/p=-\gamma\mathrm{Ma}^2\dd u/u$；能量式给 $\dd T/T=-[u^2/(c_pT)]\dd u/u=-(\gamma-1)\mathrm{Ma}^2\dd u/u$。代入同一个速度变化后，三式为
+\[
+ \frac{\dd u}{u}=-\frac{\eta}{1-\mathrm{Ma}^2},\quad
+ \frac{\dd p}{p}=\frac{\gamma\mathrm{Ma}^2\eta}{1-\mathrm{Ma}^2},\quad
+ \frac{\dd T}{T}=\frac{(\gamma-1)\mathrm{Ma}^2\eta}{1-\mathrm{Ma}^2}.
+\]
+$\mathrm{Ma}=0.30$ 时，分母为 $0.91$，三者依次为 $\boxed{+1.099\%,-0.1385\%,-0.03956\%}$。亚声速气体收缩加速，静压和静温下降。
+
+$\mathrm{Ma}=1.50$ 时，分母为 $-1.25$，三者依次为 $\boxed{-0.800\%,+2.520\%,+0.720\%}$。超声速气体在收缩段减速，静压和静温上升。由 $\dd\rho/\rho=(\dd p/p)-(\dd T/T)$ 与连续性，可以分别检查 $\dd\rho/\rho+\dd u/u+\eta=0$。
+
+这是一阶局部近似，要求三种相对变化仍小、马赫数离一不太近，且无激波和显著损耗。靠近声速时，同样 $1\%$ 的面积变化可能使线性化失效；应积分完整关系并核对几何及边界条件，不能按分母很小就预测无穷大的速度变化。
+\end{solution}
+
+\subsection*{练9.13\quad 低速公式估计停滞压强的误差}
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:pr:013}
+\FullNinePitotS
+结合题设图~\ref{full:c09:q:pr:013}与解答图~\ref{full:c09:s:pr:013}，题图中的迎流口将气体停住，解答曲线用压强增量放大显示两种公式的差；题目误差仍除以完整的准确停滞压强，不能改除较小的增量。
+
+
+等熵减速时，准确比值为
+\[
+ \boxed{\frac{p_0}{p}=(1+0.2\times0.40^2)^{3.5}
+ =1.032^{3.5}\simeq1.11655}.
+\]
+不可压缩式仍用当地密度和声速，则 $\rho u^2/(2p)=\gamma\mathrm{Ma}^2/2=0.112$，得到估计 $p_{0,\rm app}/p=1.112$。估计相对于准确值的百分比误差为
+\[
+ \boxed{\frac{p_{0,\rm app}-p_0}{p_0}\times100\%\simeq-0.408\%}.
+\]
+为看出误差的来源，令 $x=(\gamma-1)\mathrm{Ma}^2/2$、$b=\gamma/(\gamma-1)$，使用 $(1+x)^b=1+bx+b(b-1)x^2/2+O(x^3)$。其中 $bx=\gamma\mathrm{Ma}^2/2$，且
+\[
+ \frac{b(b-1)}2x^2
+ =\frac12\frac{\gamma}{\gamma-1}\frac1{\gamma-1}
+ \frac{(\gamma-1)^2}{4}\mathrm{Ma}^4
+ =\frac\gamma8\mathrm{Ma}^4.
+\]
+所以 $p_0/p=1+\gamma\mathrm{Ma}^2/2+\gamma\mathrm{Ma}^4/8+O(\mathrm{Ma}^6)$。不可压缩公式保留到二阶而漏掉正的四阶项，所以在低速范围内偏低，最低阶差为 $\gamma\mathrm{Ma}^4p/8$。这里比较的是停滞压强本身；若改比较较小的压强差 $p_0-p$，相对误差的百分比会明显更大，应说明采用哪个分母。
+\end{solution}
+
+\subsection*{练9.14\quad 给已经有气体的绝热罐补气}
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:pr:014}
+\FullNineFillS
+结合题设图~\ref{full:c09:q:pr:014}与解答图~\ref{full:c09:s:pr:014}，题图保留罐内原有气体，解答图只给新增粒子乘入口焓；原有内能应从末态储能中减去，不能把这道题当成初始真空。
+
+
+初始物质量 $\nu_i=p_iV_c/(RT_s)$，流入量 $\nu_{\rm in}=\nu_f-\nu_i$。气源近静止且维持温度，入口每摩尔提供焓 $C_{p,m}T_s$。罐作为控制体的积分能量式为
+\[
+ \nu_fC_{V,m}T_f-\nu_iC_{V,m}T_s
+ =(\nu_f-\nu_i)C_{p,m}T_s.
+\]
+用初末物态方程，可先消去温度与物质量的乘积，得到 $C_{V,m}(p_s-p_i)V_c/R=\nu_{\rm in}C_{p,m}T_s$，从而
+\[
+ \nu_{\rm in}=\frac{(p_s-p_i)V_c}{\gamma RT_s},\quad
+ \nu_f=\frac{V_c}{RT_s}\left[p_i+\frac{p_s-p_i}{\gamma}\right],\quad
+ \boxed{T_f=\frac{\gamma p_sT_s}{p_s+(\gamma-1)p_i}}.
+\]
+本题 $p_i=p_s/2$，$T_f=(7/6)T_s=350\,\mathrm K$；代入容积得到 $\boxed{\nu_f\simeq0.3437\,\mathrm{mol},\nu_{\rm in}\simeq0.1432\,\mathrm{mol}}$，初始量约为 $0.2005\,\mathrm{mol}$。
+
+令 $p_i\to0$，终温趋于 $\gamma T_s$，恢复向真空罐充气的结果；令 $p_i=p_s$，流入量为零，$T_f=T_s$。末温位于这两个极限之间，且三项物质量满足相加关系。以上终温假设没有热量进入罐壁或环境；它不是经过充分外界冷却后的最终室温。
+\end{solution}
+
+\subsection*{练9.15\quad 气体弹性与小活塞振动}
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:pr:015}
+\FullNinePistonS
+结合题设图~\ref{full:c09:q:pr:015}与解答图~\ref{full:c09:s:pr:015}，题图中气体在活塞下方，解答图只画相对平衡态新增的力；活塞上移使气体膨胀降压，新增向下合力就是气体弹性的回复力。
+
+
+平衡时内压作用向上，外压和重力向下，所以 $p_*S=p_eS+mg$，即 $\boxed{p_*=p_e+mg/S}$。令活塞相对于平衡位置向上微移 $x$，气体容积变为 $V_*+Sx$。无耗散准静态绝热条件给
+\[
+ p(V_*+Sx)^\gamma=p_*V_*^\gamma,
+ \qquad \delta p=-\frac{\gamma p_*S}{V_*}x+O(x^2).
+\]
+相对于平衡时，常外压和重力都不变，新增合力为 $S\delta p$，故
+\[
+ m\ddot x=-\frac{\gamma p_*S^2}{V_*}x,
+ \qquad \boxed{\omega=\sqrt{\frac{\gamma p_*S^2}{mV_*}}}.
+\]
+活塞上移，气体膨胀而压力减小，合力向下，回复力符号正确。等温时把压力导数中的 $\gamma$ 改为 $1$，得 $\omega_T=\sqrt{p_*S^2/(mV_*)}$，所以 $\boxed{\omega/\omega_T=\sqrt\gamma}$。
+
+题设需要压力调整时间远小于振动周期，换热时间又远大于振动周期。若气体质量和流动惯性不可忽略，会产生附加惯性甚至声学驻波，不能仍把全部气体看成瞬时均匀的质量可忽略弹簧。求出频率后要用它反查这两个时间尺度。
+\end{solution}
+
+\subsection*{练9.16\quad 同心球壳的辐射屏作用}
+\begin{solution}
+\FullNineBindNextFigure{full:c09:s:pr:016}
+\FullNineShellS
+结合题设图~\ref{full:c09:q:pr:016}与解答图~\ref{full:c09:s:pr:016}，题图中的内球与外壳面积不同，解答能流图在壳处连接同一个净功率；球到壳按内球面积计算，壳到环境按外壳面积计算。
+
+
+内球全部被黑壳包围，内球向壳发出的功率为 $4\pi r^2\sigma T^4$。对同心球面，辐射形状因子互易关系给出壳内向辐射被内球截获的比例 $r^2/R^2$；壳内面总发射为 $4\pi R^2\sigma T_s^4$，乘此比例后是 $4\pi r^2\sigma T_s^4$。两者相减，球到壳的净辐射功率为 $P_{\rm in}=4\pi r^2\sigma(T^4-T_s^4)$，使用内球面积。外壳完全被巨大外包围面包围，相同道理给出 $P_{\rm out}=4\pi R^2\sigma(T_s^4-T_e^4)$。
+
+壳瞬时稳态要求 $P_{\rm in}=P_{\rm out}$，故
+\[
+ r^2(T^4-T_s^4)=R^2(T_s^4-T_e^4),\qquad
+ \boxed{T_s^4=\frac{r^2T^4+R^2T_e^4}{r^2+R^2}}.
+\]
+反代任一功率式，得到
+\[
+ \boxed{P=4\pi r^2\sigma\frac{R^2}{r^2+R^2}(T^4-T_e^4)}.
+\]
+无壳时功率为 $P_0=4\pi r^2\sigma(T^4-T_e^4)$，因此 $\boxed{P/P_0=R^2/(r^2+R^2)}$，$R=2r$ 时为 $\boxed{4/5}$。
+
+与平行等面积辐射屏的减半效果不同，外壳面积变大，向外辐射的能力增加，$R\gg r$ 时其降温作用反而很弱；当 $R\to r^+$ 时，两面面积趋近，功率比趋于 $1/2$。结果始终满足 $T_e<T_s<T$，球、壳、环境间的净热流方向正确。若壳有显著热容，最初还会储能，应另写壳的温度演化方程而不是立即套稳态式。
+\end{solution}

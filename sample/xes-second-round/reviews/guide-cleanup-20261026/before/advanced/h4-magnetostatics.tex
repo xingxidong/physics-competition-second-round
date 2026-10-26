@@ -1,0 +1,69 @@
+\section{静磁场、线圈能量与多极矩}
+\subsection{稳恒闭合电流怎样产生矢势}
+静磁条件为$\nabla\times B=\mu_0j,\nabla\cdot B=0$，
+并由连续性要求$\nabla\cdot j=0$。
+局域闭合电流在全空间的解可取
+\[
+ A(r)=\frac{\mu_0}{4\pi}\int\frac{j(r')}{|r-r'|}\dd V',\qquad
+ B=\frac{\mu_0}{4\pi}\int\frac{j(r')\times(r-r')}{|r-r'|^3}\dd V'.
+\]
+$\nabla\cdot A=0$需要源的稳恒性和无穷远边界项消失，证明见练习。
+它不是说任意规范变换后的矢势都自动无散。
+电流元可分别写成$j\dd V,K\dd S,I\dd l$。
+力与关于指定原点的力矩为
+$F=\int j\times B_{\rm ext}\dd V$、
+$\tau=\int r\times(j\times B_{\rm ext})\dd V$；
+同样不能把理想细线的自场奇性直接代入受力积分。
+
+核的对称性给$\int j_1\cdot A_2=\int j_2\cdot A_1$。
+再用$\nabla\cdot(A\times B)=B\cdot(\nabla\times A)-A\cdot(\nabla\times B)$，
+\[
+ U_B=\frac12\int j\cdot A\dd V
+ =\frac1{2\mu_0}\int B^2\dd V
+\]
+在边界通量消失时成立。
+对线圈组$\Phi_i=\sum L_{ij}I_j$，能量为$\frac12I^{\mathsf T}LI$；
+互感对称性及其物理含义在例题中证明。
+
+\Efig{t07}{
+\node[draw,fill=PaleBlue](a)at(0,0){固定电流$I$};
+\node[draw](b)at(5,0){固定磁链$\Phi$};
+\node[below,align=center]at(0,-.7){电源参与做功\\$F_q=+\partial_qU_B|_I$};
+\node[below,align=center]at(5,-.7){无电源输入\\$F_q=-\partial_qU_B|_\Phi$};
+\draw[<->](a)--node[above]{先确定约束}(b);
+}{相同磁场能函数，在不同控制条件下的机械导数不同。}
+图\ref{h4:fig:t07}左侧电源功为$\sum I_i\dd\Phi_i$。
+由$\dd U_B=\dd W_{\rm source}-F_q\dd q$，
+固定$I$时$\dd W_{\rm source}=2\dd U_B$，所以力是正导数。
+固定磁链且回路无耗散时则用$U_B(\Phi,q)=\frac12\Phi^{\mathsf T}L^{-1}\Phi$的负导数。
+这就是磁共能或相应勒让德变换的来由；
+把$-U_B$叫作机械势能时必须同时声明固定电流。
+\input{advanced/h4-e09.tex}
+
+\subsection{磁偶极项为何是第一个可能的非零项}
+对局域稳恒电流，$\partial_k(x_i j_k)=j_i$。
+体积积分后边界项为零，故$\int j_i=0$，不存在这种电流的“磁单极矢势项”。
+再积分$\partial_k(x_ix_jj_k)$，得
+$\int(x_i j_j+x_jj_i)=0$。
+因此一阶矩$M_{ij}=\int x_i j_j$反对称，等价于
+\[
+ \vect m=\frac12\int r\times j\dd V,\qquad
+ M_{ij}=\epsilon_{ijk}m_k.
+\]
+泰勒展开矢势核便得$A=\mu_0m\times r/(4\pi r^3)+\cdots$。
+更高阶项可按$\int x_{i_1}\cdots x_{i_n}j_j$与
+$(-1)^n\nabla^n(1/r)/n!$缩并；源和核中的迹、对称性约束仍应先化简，
+不能把每个分量都当作独立磁矩。
+
+由旋度得到点电流偶极的全空间磁场
+\[
+ B_m=\frac{\mu_0}{4\pi}\operatorname{PV}
+ \frac{3(m\cdot\hat r)\hat r-m}{r^3}
+ +\frac{2\mu_0}{3}m\,\delta^{(3)}(r).
+\]
+它的接触项与电偶极不同：对$m\times\nabla(1/r)$求旋度会另含拉普拉斯项，
+与海森矩阵的接触项合并后系数为$2/3$。
+固定永久磁矩在光滑外场中$U=-m\cdot B$、
+$\tau=m\times B$、$F=\nabla(m\cdot B)$。
+仅在磁矩所在处$\nabla\times B=0$时，才可进一步写成$(m\cdot\nabla)B$。
+

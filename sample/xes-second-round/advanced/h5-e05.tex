@@ -1,0 +1,70 @@
+\Ospace{19\baselineskip}
+\begin{examplebox}{带刻线厚目镜的望远镜设计}
+物镜为薄凸透镜，厚目镜折射率$n=3$，两者装在$L=8\,\mathrm{cm}$镜筒内。
+按传播顺序，物镜到目镜第一面的距离为$y$，目镜厚$x$，$x+y=L$。
+目镜第一面上有刻线，要求远物与刻线同时清晰，出射为平行光；
+第一面把物镜孔径成像到目镜第二面。视角放大率绝对值$M=5$，
+眼瞳$d=4\,\mathrm{mm}$。求$x,y,f_O$、两面曲率半径及匹配物镜孔径$D$。
+两面凸起的几何半径记为$R_{\rm in},R_{\rm out}>0$，仅按近轴模型设计。
+\Ofig{e05q}{
+\draw[->](-.5,0)--(7.3,0);
+\Olens{0}{1.1}\node[above]at(0,1.15){物镜};
+\draw[fill=PaleBlue](3.2,-.9)to[bend left=15](3.2,.9)--(5,.9)to[bend left=15](5,-.9)--cycle;
+\node at(4.1,.1){$n=3$};
+\draw[dashed](3.2,-1.2)--(3.2,1.2)node[above]{刻线};
+\draw[<->](0,-1.4)--(3.2,-1.4)node[midway,below]{$y$};
+\draw[<->](3.2,-1.4)--(5,-1.4)node[midway,below]{$x$};
+\node[right]at(5.6,.7){眼瞳};
+}{原图按光传播方向展开；刻线清晰与孔径共轭是两个独立的设计条件。}
+\end{examplebox}
+\begin{solution}
+图\ref{h5:fig:e05q}中远物的实像必须落在刻线面，故$f_O=y$。
+从刻线到目镜出射面只剩厚$x$的玻璃传播及第二次折射；
+要使刻线点发出的近轴光出射平行，出射面的光焦度必须为
+$\Phi_2=n/x=(n-1)/R_{\rm out}$，即$R_{\rm out}=(n-1)x/n$。
+
+另从物镜孔径面经目镜第一面成像到第二面，球面式给
+$1/y+n/x=\Phi_1=(n-1)/R_{\rm in}$；
+孔径横向放大率为$m_p=-x/(ny)$。
+瞳放大率与视角放大率互为倒数，所以$x/(ny)=1/M$。
+也可用矩阵独立验证：令$s=x/n$，
+$M_E=R(\Phi_2)T(s)R(\Phi_1)$。
+孔径共轭使$[M_ET(y)]_{12}=0$，
+而远物无焦使$[M_ET(y)R(1/f_O)]_{21}=0$；
+代入$\Phi_2=1/s,\Phi_1=1/y+1/s$，逐乘得到
+\[
+ M_E=\begin{pmatrix}-s/y&s\\-1/s&0\end{pmatrix},\qquad
+ M_ET(y)R(1/y)
+ =\begin{pmatrix}-s/y&0\\0&-y/s\end{pmatrix}.
+\]
+因此瞳的横向倍率为$-s/y$，完整无焦系统的角倍率为$-y/s=-ny/x$；
+两者相乘为1，这里并未假设单根任意光线的$y\theta$守恒。
+\Ofig{e05s1}{
+\draw[->](-.3,0)--(6,0);
+\draw[thick](0,-.9)--(0,.9)node[above]{$D$};
+\draw[dashed](2.5,-1)--(2.5,1)node[above]{$\Phi_1$};
+\draw[thick](4.3,-.45)--(4.3,.45)node[above]{$d$};
+\draw[DeepBlue](0,.8)--(2.5,.35)--(4.3,-.16);
+\draw[DeepBlue](0,-.8)--(2.5,-.35)--(4.3,.16);
+\node[right]at(4.8,-.7){$|m_p|=1/M$};
+}{解图一：这里只追踪瞳面的共轭关系，图中线高按示意比例绘制。}
+由$x+y=L,\ x=ny/M$得
+\[
+ x=\frac{nL}{M+n}=3\,\mathrm{cm},\quad
+ y=f_O=\frac{ML}{M+n}=5\,\mathrm{cm}.
+\]
+于是$\Phi_1=1.2\,\mathrm{cm}^{-1}$、$\Phi_2=1.0\,\mathrm{cm}^{-1}$，
+$R_{\rm in}=5/3\,\mathrm{cm},\ R_{\rm out}=2\,\mathrm{cm}$。
+原图眼侧半径$R$即$R_{\rm out}$，物侧$R'$即$R_{\rm in}$。
+匹配轴上瞳孔给$D=Md=20\,\mathrm{mm}$。
+\Ofig{e05s2}{
+\node[draw](a)at(0,0){远物像与刻线共面};
+\node[draw](b)at(5,0){刻线经末面出射平行};
+\draw[->,DeepBlue](a)--(b);
+\node[below]at(2.5,-.8){$f_O=y,\quad \Phi_2=n/x$};
+}{解图二：刻线条件消除了只给孔径共轭时仍存在的一族曲率设计。}
+图\ref{h5:fig:e05s1}与\ref{h5:fig:e05s2}合起来才足以定出全部参数。
+若没有“刻线与远物同焦、眼调焦于无穷远”，原来的孔径条件不足以唯一确定$f_O$和末面曲率。
+“无光能浪费”这里只指轴上近轴瞳匹配；有限视场、球差、Fresnel反射与材料损耗不在这个理想模型中，
+特别是给出的较大孔径不能保证全部大角度光线仍精确满足近轴结果。
+\end{solution}

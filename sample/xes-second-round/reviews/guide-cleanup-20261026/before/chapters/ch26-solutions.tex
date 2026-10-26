@@ -1,0 +1,269 @@
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<18\baselineskip\newpage\fi
+\section{分层训练详解}
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<16\baselineskip\newpage\fi
+\subsection*{A层：约定、量纲与方向}
+\POanswerheading{练26.1}
+\begin{solution}
+图~\ref{r2ch26:fig:p01q} 中 $\vect k_R\perp\vect k_I$，且 $\vect k\cdot\vect k=2k_0^2-k_0^2=k_0^2$，满足真空色散关系。沿 $x$ 相位增加 $2\pi$ 的长度为 $\lambda_x=2\pi/(\sqrt2k_0)=\lambda_0/\sqrt2$；沿 $+z$ 振幅为 $\e^{-k_0z}$，故 $\delta_A=1/k_0=\lambda_0/(2\pi)$。
+\POfig{p01s}{\POdecay{$s=k_0z$}}{练26.1的解图：衰减与相位传播发生在不同方向。}
+图~\ref{r2ch26:fig:p01s} 只展示振幅及场强平方的空间变化。真空不耗散，指数衰减来自非均匀波形式及其激发边界；其存在不能证明真空吸收。还必须给出满足 $\vect k\cdot\vect E_0=0$ 的场偏振和边界，才构成完整电磁问题。
+\end{solution}
+
+\POanswerheading{练26.2}
+\begin{solution}
+在图~\ref{r2ch26:fig:p02q} 的厚度 $\dd z$ 内，直射束发生两类作用的比例分别为 $N_1\sigma_1\dd z$、$N_2\sigma_2\dd z$。独立粒子的损失率相加，故
+\[
+ \frac{\dd I}{\dd z}=-(\mu_r+\mu_a)I,\qquad
+ I(z)=I(0)\e^{-\mu z},\quad
+ \mu=N_1\sigma_1+N_2\sigma_2=.300\ \mathrm{m^{-1}}.
+\]
+令 $I(L)/I(0)=1/2$，得到 $L=\ln2/.300=2.31049\,$m。
+\POfig{p02s}{\POslab{$L=\ln2/.300$}{$\mu_r=.100\,\mathrm{m^{-1}}$\\$\mu_a=.200\,\mathrm{m^{-1}}$}}{练26.2的解图：沿程移出直射束的功率在两个通道间分配。}
+图~\ref{r2ch26:fig:p02s} 的每个薄层中，散射、吸收损失比为 $1:2$。沿程积分可得 $P_r/P_0=\int_0^L\mu_r\e^{-\mu z}\dd z=(\mu_r/\mu)(1-\e^{-\mu L})=1/6$，同理 $P_a/P_0=1/3$，余下 $1/2$ 留在直射束，三项之和为1。不能把全部 $1/2$ 的直射损失解释为发热；散射光的后续吸收需要另算。
+\end{solution}
+
+\POanswerheading{练26.3}
+\begin{solution}
+由图~\ref{r2ch26:fig:p03q} 的介电常数，令 $(n+\ii\kappa)^2=4+.400\ii$。实部、虚部和模长分别给出 $n^2-\kappa^2=4$、$2n\kappa=.400$、$n^2+\kappa^2=\sqrt{16.16}$，联立并取被动介质的正分支，得到
+\[
+ n=\sqrt{\frac{\sqrt{16.16}+4}{2}}=2.00249,\quad
+ \kappa=\sqrt{\frac{\sqrt{16.16}-4}{2}}=.0998755.
+\]
+弱损耗式为 $n\simeq2,\ \kappa\simeq .400/(2\times2)=.100$，相对偏差约 $.125\%$。
+\POfig{p03s}{\POdecay{$s=\kappa\omega z/c$}}{练26.3的解图：强度的 $1/\e$ 点对应 $s=1/2$。}
+图~\ref{r2ch26:fig:p03s} 给出 $L_I=\lambda_0/(4\pi\kappa)=398.38\,$nm。若错用振幅衰减长度，会得到其二倍；弱损耗近似给 $397.89\,$nm。
+\end{solution}
+
+\POanswerheading{练26.4}
+\begin{solution}
+以图~\ref{r2ch26:fig:p04q} 的 $+x$ 为正向，电子电荷为 $-e$，运动方程为 $m\ddot x+m\omega_0^2x=-eE_c\cos\omega t$。在受迫稳态中代入 $x=x_c\cos\omega t$，得到 $(\omega_0^2-\omega^2)x_c=-eE_c/m$。本题 $\omega=\omega_0/2$，所以
+\[
+ x=-\frac{eE_c}{m(\omega_0^2-\omega^2)}\cos\omega t
+ =-\frac{4eE_c}{3m\omega_0^2}\cos\omega t,\quad
+ p=-ex=\frac{4e^2E_c}{3m\omega_0^2}\cos\omega t.
+\]
+\POfig{p04s}{\POosc{$x$ 与 $E$ 反向\\$p=-ex$ 与 $E$ 同向\\幅度为静态的 $4/3$}}{练26.4的解图：负电荷位移的符号必须保留到偶极矩。}
+图~\ref{r2ch26:fig:p04s} 中两种幅度都为同场强静态值的 $4/3$。低于共振，电子位移反向而偶极矩同向；无阻尼时还可能叠加由初始条件决定的自由振动，本题明确只求受迫稳态。
+\end{solution}
+
+\POanswerheading{练26.5}
+\begin{solution}
+由图~\ref{r2ch26:fig:p05q}，$\overline{a^2}=\omega^4z_c^2/2$，单位立体角平均功率为 $e^2\omega^4z_c^2\sin^2\psi/(32\pi^2\varepsilon_0c^3)$，故 $30^\circ$ 与 $90^\circ$ 的比为 $1/4$。
+\POfig{p05s}{\POdipole{$\int\sin^2\psi\dd\Omega=8\pi/3$\\两端轴向均不辐射}}{练26.5的解图：积分时要计入球面立体角微元。}
+对图~\ref{r2ch26:fig:p05s} 绕振动轴积分，$\int_0^{2\pi}\dd\varphi\int_0^\pi\sin^3\psi\dd\psi=8\pi/3$，因此 $\overline P=e^2\omega^4z_c^2/(12\pi\varepsilon_0c^3)$。图的截面不是立体角面积，不能仅对平面角作一次积分。
+\end{solution}
+
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<16\baselineskip\newpage\fi
+\subsection*{B层：模型组合与近似检验}
+\POanswerheading{练26.6}
+\begin{solution}
+对图~\ref{r2ch26:fig:p06q} 的长波区域，令 $q=\lambda_r^2/\lambda_0^2\ll1$。先用 $1/(1-q)=1+q+q^2+\cdots$，得到 $n^2=(1+a)+aq+aq^2+\cdots$。再令 $A=\sqrt{1+a}$，使用
+\[
+ \sqrt{A^2+\eta}=A+\frac{\eta}{2A}-\frac{\eta^2}{8A^3}+\cdots,
+ \qquad \eta=aq+aq^2,
+\]
+并在 $\eta^2$ 中只保留 $a^2q^2$，得
+\[
+ n=A+\frac B{\lambda_0^2}+\frac C{\lambda_0^4}+\order{\lambda_0^{-6}},\quad
+ B=\frac{a\lambda_r^2}{2A},\quad
+ C=\frac{a\lambda_r^4}{2A}-\frac{a^2\lambda_r^4}{8A^3}.
+\]
+\POfig{p06s}{\POpacket{$n_g=A+3B/\lambda_0^2+5C/\lambda_0^4$}}{练26.6的解图：波包使用对色散关系求导后的群折射率。}
+图~\ref{r2ch26:fig:p06s} 的 $n_g=n-\lambda_0n'$，故二阶、四阶项的系数分别变为3与5。靠近 $\lambda_r$ 时 $\lambda_r/\lambda_0$ 不小，不能作此展开；吸收显著时无耗塞尔迈耶式本身也不再适用。
+\end{solution}
+
+\POanswerheading{练26.7}
+\begin{solution}
+图~\ref{r2ch26:fig:p07q} 的弱阻尼共振轮廓正比于 $[4(\omega-\omega_0)^2+\Gamma^2]^{-1}$。在半高处，分母是峰值分母的二倍，故 $|\omega-\omega_0|=\Gamma/2$，角频率\emph{全宽}为 $\Gamma=4.00\times10^{13}\,\mathrm{s^{-1}}$。由 $\omega=2\pi\nu$，普通频率全宽为 $\Gamma/(2\pi)=6.36620\times10^{12}\,$Hz，$Q=\omega_0/\Gamma=100$。
+\POfig{p07s}{\POdecay[A/A_0][\overline K/\overline K_0]{$s=\Gamma t/2$}}{练26.7的解图：虚线能量按振幅包络平方衰减。}
+自由方程 $\ddot x+\Gamma\dot x+\omega_0^2x=0$ 的特征根为 $-\Gamma/2\pm\ii\sqrt{\omega_0^2-\Gamma^2/4}$，所以振幅包络为 $A_0\e^{-\Gamma t/2}$。图~\ref{r2ch26:fig:p07s} 中振幅的 $1/\e$ 时间由 $\Gamma t/2=1$ 得 $2/\Gamma=5.00\times10^{-14}\,$s；周期平均能量正比于振幅平方，其 $1/\e$ 时间为 $1/\Gamma=2.50\times10^{-14}\,$s。严格瞬时机械能会有小的周期调制，此处使用弱阻尼平均。
+\end{solution}
+
+\POanswerheading{练26.8}
+\begin{solution}
+图~\ref{r2ch26:fig:p08q} 的截面为矩形。TE 模的 $H_z$ 满足侧壁法向导数为零，可取 $\cos(m\pi x/a)\cos(n\pi y/b)$，其中 $m,n$ 为非负整数且不能同时为零。TM 模的 $E_z$ 在侧壁为零，可取 $\sin(m\pi x/a)\sin(n\pi y/b)$，所以 $m,n$ 必须都为正整数。这些边界条件给出 $k_c^2=(m\pi/a)^2+(n\pi/b)^2$；由 $k_z^2=\omega^2/c^2-k_c^2$，传播要求 $\nu>\nu_{c,mn}$，其中
+\[
+ \nu_{c,mn}=\frac c2\sqrt{(m/a)^2+(n/b)^2}.
+\]
+TE$_{10}$、TE$_{20}$、TE$_{01}$、TM$_{11}$ 分别为 $5.00,10.0,15.0,\sqrt{250}=15.811\,$GHz。
+\POfig{p08s}{\POguide{$12\,\mathrm{GHz}$：TE$_{10}$、TE$_{20}$\\$n\ge1$ 的模式均截止\\$m\ge3,n=0$ 也截止}}{练26.8的解图：逐一排除其余模式，才能说明列表完整。}
+图~\ref{r2ch26:fig:p08s} 中所有 $n\ge1$ 模式的截止至少 $15\,$GHz，$n=0,m\ge3$ 也至少 $15\,$GHz。TM 不允许 $n=0$。所以仅有 TE$_{10}$、TE$_{20}$，不存在 TE$_{00}$ 或独立 TEM 模式。
+\end{solution}
+
+\POanswerheading{练26.9}
+\begin{solution}
+先令自由电子模型中的固有频率为零。在图~\ref{r2ch26:fig:p09q} 中，$\varepsilon_r=1-\omega_p^2/\omega^2$，故 $k^2=(\omega^2-\omega_p^2)/c^2$。取 $\Gamma\to0^+$ 选择被动衰减分支。低频 $\omega<\omega_p$ 时右端为负，$k=\ii q$，其中 $q=\sqrt{\omega_p^2-\omega^2}/c$。场因子为 $\e^{-qz}$，由 $q\delta_A=1$ 得 $\delta_A=c/\sqrt{\omega_p^2-\omega^2}$。这不是碰撞发热，而是无耗介质内的非传播响应。
+\POfig{p09s}{\POplasma}{练26.9的解图：实线为等离子体色散关系，虚线为真空的 $\omega=ck$。}
+图~\ref{r2ch26:fig:p09s} 的传播分支只在 $\omega>\omega_p$ 存在。高频 $n=\sqrt{1-\omega_p^2/\omega^2}$，$v_p=c/n>c$，$v_g=c^2k/\omega=cn<c$。界面反射须另由边界求解；仅有内部指数场不能推出吸收系数对应的热功率。
+\end{solution}
+
+\POanswerheading{练26.10}
+\begin{solution}
+图~\ref{r2ch26:fig:p10q} 中非辐射通道为
+$P_a=m\Gamma_a\langle\dot x^2\rangle
+=m\Gamma_a\omega^2|x_0|^2/2$；
+辐射通道为
+$P_r=m\tau\langle\ddot x^2\rangle
+=m\tau\omega^4|x_0|^2/2$。
+两个通道都有公共因子 $m\omega^2|x_0|^2/2$，故 $P_r/P_a=\tau\omega^2/\Gamma_a$。在 $\omega_1$ 相等意味着 $\Gamma_a=\tau\omega_1^2$；到 $2\omega_1$ 时比值为4。
+\POfig{p10s}{\POdipole{$P_r/P_a=4$\\$P_r/P_{\rm ext}=4/5$}}{练26.10的解图：散射分支的比例随频率增加而上升。}
+图~\ref{r2ch26:fig:p10s} 给出散射比例 $4/(1+4)=4/5$。位移幅通常确实改变，因而绝对功率不能只乘4；但同一频率下两个通道取比时，位移幅严格约去。仍须满足线性、非相对论及辐射阻尼近似的条件。
+\end{solution}
+
+\POanswerheading{练26.11}
+\begin{solution}
+图~\ref{r2ch26:fig:p11q} 中每球体积随 $R^3$，所以半径加倍后 $N'=N/8$。单球瑞利截面随 $R^6$，故 $\sigma'=64\sigma$。
+\POfig{p11s}{\POsphere{$N'=N/8$\\$\sigma'=64\sigma$\\$\mu_r'=8\mu_r$}}{练26.11的解图：数目减少不足以抵消单球散射的增长。}
+由图~\ref{r2ch26:fig:p11s}，单位光程散射系数 $N\sigma$ 增为8倍。需要两种粒径均远小于波长且内部准静态、粒子独立不相干、总体积与折射率不变。密集关联、团聚、多次散射或粒径接近波长时，这一幂律不再可靠。
+\end{solution}
+
+\POanswerheading{练26.12}
+\begin{solution}
+对图~\ref{r2ch26:fig:p12q}，令 $q=\cos^2\theta$，$\Pi=(1-q)/(1+q)=1/3$，得 $q=1/2$，故 $\theta=45^\circ$ 或 $135^\circ$。
+\POfig{p12s}{\POangular}{练26.12的解图：前后对称使偏振度不能单独区分两个角。}
+图~\ref{r2ch26:fig:p12s} 在这两个方向均有角强度比 $(1+q)/2=3/4$。强偏振方向均垂直各自的散射平面；若要区分前向与后向，须增加几何观测信息。
+\end{solution}
+
+\POanswerheading{练26.13}
+\begin{solution}
+图~\ref{r2ch26:fig:p13q} 的功率满足 $P_{\rm ext}=P_r+P_a$，被动性要求 $\sigma_a=\sigma_{\rm ext}-\sigma_r\ge0$，因此
+\[
+ \operatorname{Im}\alpha\ge\frac{k^3}{6\pi\varepsilon_0}|\alpha|^2.
+\]
+令 $b=k^3/(6\pi\varepsilon_0)$，把给定修正式分母实化：
+\[
+ \alpha=\frac{\alpha_0(1+\ii b\alpha_0)}{1+b^2\alpha_0^2},\quad
+ \operatorname{Im}\alpha=\frac{b\alpha_0^2}{1+b^2\alpha_0^2},\quad
+ |\alpha|^2=\frac{\alpha_0^2}{1+b^2\alpha_0^2}.
+\]
+因此 $\operatorname{Im}\alpha=b|\alpha|^2$ 恰取等号；再代回截面式，$\sigma_{\rm ext}=\sigma_r$，吸收截面为零。若 $\alpha_0=0$ 则两者也都为零。
+\POfig{p13s}{\POdipole{无内耗：$P_{\rm ext}=P_r$\\$\alpha''=k^3|\alpha|^2/(6\pi\varepsilon_0)$}}{练26.13的解图：为维持散射，外场必须向偶极子供能。}
+图~\ref{r2ch26:fig:p13s} 中 $\sigma_a=0$，但 $\alpha''>0$。直接把实静态 $\alpha_0$ 代入精确消光关系、同时保留 $k^4\alpha_0^2$ 的散射，会出现形式上负吸收；这是混用不同近似阶数，不是无耗球真的产生能量。
+\end{solution}
+
+\POanswerheading{练26.14}
+\begin{solution}
+对图~\ref{r2ch26:fig:p14q} 采用 $A(t)=\int\widetilde A(\Omega)\e^{-\ii\Omega t}\dd\Omega/(2\pi)$ 的约定，输入谱为 $\widetilde A(0,\Omega)=A_c\sqrt{2\pi}T_0\exp(-T_0^2\Omega^2/2)$。传播时每个频率分量乘以 $\exp[\ii(k_1\Omega+k_2\Omega^2/2)L]$。令 $B=k_2L$、$\tau_t=t-k_1L$，略去载波公共相位后，反变换为
+\[
+ A(L,t)=\frac{A_cT_0}{\sqrt{2\pi}}\int_{-\infty}^{\infty}
+ \exp\left[-\frac{T_0^2-\ii B}{2}\Omega^2-\ii\tau_t\Omega\right]\dd\Omega.
+\]
+用 $\int\exp(-a\Omega^2/2+b\Omega)\dd\Omega=\sqrt{2\pi/a}\exp[b^2/(2a)]$（$\operatorname{Re}a>0$），取 $a=T_0^2-\ii B$、$b=-\ii\tau_t$，得到
+\[
+ A(L,t)=\frac{A_cT_0}{\sqrt{T_0^2-\ii k_2L}}
+ \exp\left[-\frac{(t-k_1L)^2}{2(T_0^2-\ii k_2L)}\right].
+\]
+\POfig{p14s}{\PObroadening}{练26.14的解图：二阶色散使包络展宽并降低峰值，面积积分保持不变。}
+取模平方时须同时处理前因子和指数。由于
+\[
+ |T_0^2-\ii B|=\sqrt{T_0^4+B^2},\qquad
+ \operatorname{Re}\frac1{T_0^2-\ii B}=\frac{T_0^2}{T_0^4+B^2},
+\]
+定义展宽后的半宽参数
+\[
+ \boxed{T_L^2=T_0^2+\frac{(k_2L)^2}{T_0^2}},\qquad
+ \boxed{T_L=T_0\sqrt{1+\left(\frac{k_2L}{T_0^2}\right)^2}}.
+\]
+于是图~\ref{r2ch26:fig:p14s} 的强度为
+\[
+ |A|^2=|A_c|^2\frac{T_0}{T_L}\exp[-(t-k_1L)^2/T_L^2].
+\]
+中心到达时刻 $k_1L=L/v_g$；$T_L$ 是强度降至峰值 $1/\e$ 的半宽，输入相应半宽为 $T_0$。若 $|k_2|L=T_0^2$，宽度增加为 $\sqrt2$ 倍、峰值降为 $1/\sqrt2$，正对应图中的输出曲线。检验可见 $k_2=0$ 或 $L=0$ 时恢复输入宽度；任意 $B$ 下都有 $\int|A|^2\dd t=\sqrt\pi|A_c|^2T_0$，与输入相等。展宽与 $k_2$ 的符号无关，复包络的相位调制则与符号有关。近似要求三阶及更高项在脉冲带宽内可忽略、损耗很小。
+\end{solution}
+
+\POanswerheading{练26.15}
+\begin{solution}
+在图~\ref{r2ch26:fig:p15q} 的规定频带内，
+\[
+ u_{[0,\Omega]}=\int_0^\Omega\frac{k_BT\omega^2}{\pi^2c^3}\dd\omega
+ =\frac{k_BT\Omega^3}{3\pi^2c^3}.
+\]
+\POfig{p15s}{\POrj[2]}{练26.15的解图：上限从 $\Omega$ 增为 $2\Omega$ 时，平方曲线下的面积变为8倍。}
+频率换元满足 $u_\nu=2\pi u_\omega(2\pi\nu)=8\pi k_BT\nu^2/c^3$，从0积分到 $\Omega/(2\pi)$ 得相同结果。图~\ref{r2ch26:fig:p15s} 表示上限翻倍后形式积分增大8倍。取无限上限会发散，说明全频段经典均分不适用，不能据此给真实黑体赋予无限能量。
+\end{solution}
+
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<16\baselineskip\newpage\fi
+\subsection*{C层：完整推导与模型解释}
+\POanswerheading{练26.16}
+\begin{solution}
+图~\ref{r2ch26:fig:p16q} 的直线截距记为 $A=1.36\times10^{-4}$，斜率 $B=1.06\times10^{-18}\,\mathrm{m^2}$。对每个氢原子一个振子的稀薄模型，$n-1\ll1$，且 $\omega\ll\omega_0$，因此
+\[
+ n-1\simeq\frac{N e^2}{2\varepsilon_0m\omega_0^2}
+ \left(1+\frac{\omega^2}{\omega_0^2}\right)
+ =\frac{N e^2}{2\varepsilon_0m\omega_0^2}
+ \left(1+\frac{4\pi^2c^2}{\omega_0^2\lambda_0^2}\right).
+\]
+比较两个系数，$B/A=4\pi^2c^2/\omega_0^2$，故
+\[
+ \omega_0=2\pi c\sqrt{A/B}=2.1351\times10^{16}\ \mathrm{s^{-1}},\quad
+ \lambda_r=\sqrt{B/A}=88.284\ \mathrm{nm}.
+\]
+\POfig{p16s}{\POosc{$N=\rho/m_H$\\$A=N e^2/(2\varepsilon_0m\omega_0^2)$\\$\lambda_r=88.3\,$nm}}{练26.16的解图：氢气每分子有两个原子，也有两个所计电子振子。}
+图~\ref{r2ch26:fig:p16s} 的数密度为 $N=\rho/m_H=5.3361\times10^{25}\,\mathrm{m^{-3}}$；若先用氢分子数密度，必须再乘2，不能只数每分子一个电子。由 $A$ 得
+\[
+ \frac em=\frac{2\varepsilon_0A\omega_0^2}{Ne}=1.2842\times10^{11}\ \mathrm{C/kg}.
+\]
+这里给出的是题设经验系数在\textbf{单一有效振子}假设下的反演值；电子本身的带符号荷质比为 $-e/m$。它并不精确等于自由电子荷质比：真实氢分子有多条电子响应、分子结构与被舍去的其他贡献，模型中的有效参数不宜强行解释为自由电子的精密常数。对应共振在远紫外，且测量波段最短波长仍大于 $\lambda_r$，展开具有数量级上的依据。
+\end{solution}
+
+\POanswerheading{练26.17}
+\begin{solution}
+先按图~\ref{r2ch26:fig:p17q} 取入射电场沿 $x$，以 $x$ 轴为球坐标极轴、极角为 $\vartheta$，写
+\[
+ \Phi_i=-CE_0r\cos\vartheta,\quad
+ \Phi_o=-E_0r\cos\vartheta+\frac{p\cos\vartheta}{4\pi\varepsilon_0r^2}.
+\]
+在球面 $r=R$，电势连续给出 $-CE_0R=-E_0R+p/(4\pi\varepsilon_0R^2)$；对电势求径向导数，得到内场 $E_{r,i}=CE_0\cos\vartheta$、外场 $E_{r,o}=[E_0+2p/(4\pi\varepsilon_0R^3)]\cos\vartheta$。界面没有自由电荷，故 $\varepsilon_0n^2E_{r,i}=\varepsilon_0E_{r,o}$。令 $b=p/(4\pi\varepsilon_0R^3E_0)$，两式化为 $C=1-b$、$n^2C=1+2b$。消去 $C$ 得 $(n^2+2)b=n^2-1$，故
+\[
+ C=\frac3{n^2+2},\qquad
+ \alpha_s=\frac p{E_0}=4\pi\varepsilon_0R^3\frac{n^2-1}{n^2+2}.
+\]
+\POfig{p17s}{\POsphereboundary\par\POsphere{$E_i=3E_0/(n^2+2)$\\$I_\parallel\propto\cos^2\theta$\\$I_\perp\propto1$}}{练26.17的解图：上图建立球面边界，下图把两个自然光偏振分别投影到观察方向。}
+图~\ref{r2ch26:fig:p17s} 中 $x$ 偶极与观察方向的夹角满足 $\sin^2\psi=\cos^2\theta$，$y$ 偶极则有 $\sin^2\psi=1$。两偏振各占入射强度一半，记 $g=(n^2-1)/(n^2+2)$，得
+\[
+ \frac{\dd\sigma}{\dd\Omega}=k^4R^6g^2\frac{1+\cos^2\theta}{2},\qquad
+ \frac{\dd P}{\dd\Omega}=S\frac{\dd\sigma}{\dd\Omega}.
+\]
+积分 $2\pi\int_0^\pi(1+\cos^2\theta)\sin\theta\dd\theta/2=8\pi/3$，于是
+\[
+ \sigma=\frac{8\pi}3k^4R^6g^2,\qquad P=S\sigma,\qquad
+ \Pi=\frac{\sin^2\theta}{1+\cos^2\theta}.
+\]
+在 $90^\circ$ 完全线偏振，振动垂直散射平面。这里的无耗指无内耗，不应把散射截面误设为零；电偶极准静态结果只保留主导 $R^6$ 阶，若要在同阶核对消光须补入辐射反作用的虚部。
+\end{solution}
+
+\POanswerheading{练26.18}
+\begin{solution}
+图~\ref{r2ch26:fig:p18q} 的光束覆盖整个投影圆面。采用几何吸收近似 $R\gg\lambda_0$，把受光功率取为 $Q=I\pi R^2$；光束均匀且随时间不变，球保持刚性均匀，吸收使 $M,R$ 的改变及非均匀热效应可忽略。观测期间要求 $v_{\rm cm}\ll c,\ \Omega_sR\ll c$，并忽略这些小速度引起的多普勒、辐射拖曳和端面几何变化。若考虑再辐射，取其在球瞬时静止系中平均各向同性，不产生本阶合力矩。
+
+完全吸收的线动量通量给 $F_z=Q/c$。圆偏振角动量通量可用经典场力矩求出：对 $\vect E=E_c(\uvec x\cos\omega t+\sigma\uvec y\sin\omega t)$，$\vect p_0=\alpha E_c(\uvec x+\ii\sigma\uvec y)$，有
+\[
+ \overline{(\vect p\times\vect E)_z}=\sigma\alpha''E_c^2,\qquad
+ \overline{\dot{\vect p}\cdot\vect E}=\omega\alpha''E_c^2.
+\]
+例如令 $\alpha=\alpha'+i\alpha''$，偶极矩的实分量为
+$p_x=E_c(\alpha'\cos\omega t+\alpha''\sin\omega t)$、
+$p_y=\sigma E_c(\alpha'\sin\omega t-\alpha''\cos\omega t)$。
+于是 $p_xE_y-p_yE_x=\sigma\alpha''E_c^2$，
+而 $\dot p_xE_x+\dot p_yE_y=\omega\alpha''E_c^2$，
+其余项恰相消。两者之比为 $\sigma/\omega$，故完全吸收功率 $Q$ 时 $\mathcal N_z=\sigma Q/\omega$，其中 $\sigma=\pm1$ 指定光的旋向。这个经典场推导无需为光束逐个计数光子。
+\POfig{p18s}{\POhelix}{练26.18的解图：实线为某偏轴材料点轨迹在含轴平面上的投影；实际轨迹绕直行质心轴旋转。}
+图~\ref{r2ch26:fig:p18s} 的轴线为质心轨迹。均匀实心球转动惯量 $J=2MR^2/5$，初始静止时
+\[
+ z_{\rm cm}=\frac{Qt^2}{2Mc},\qquad
+ \phi=\frac{\sigma Qt^2}{2J\omega},\qquad
+ v_{\rm cm}=\frac{Qt}{Mc},\quad\Omega_s=\frac{\sigma Qt}{J\omega}.
+\]
+若某材料点相对球心的初始柱坐标为 $(r_\perp,\phi_0,z_b)$，则
+\[
+ x=r_\perp\cos(\phi_0+\phi),\quad
+ y=r_\perp\sin(\phi_0+\phi),\quad
+ z=z_b+z_{\rm cm}.
+\]
+消去 $t$ 得 $z-z_b=\sigma J\omega\phi/(Mc)$，偏轴点走定螺距螺旋线，螺距的绝对值为
+\[
+ h=\frac{2\pi J\omega}{Mc}=\frac{4\pi\omega R^2}{5c}
+ =\boxed{\frac{8\pi^2R^2}{5\lambda_0}}.
+\]
+速度和角速度都随时间增加，所以不是匀速螺旋运动；二者之比恒定才使几何螺距恒定。\textbf{质心沿直线，轴上材料点也沿直线}；旋向改变螺旋的手性，不改变 $h$。强度和质量影响沿轨迹运动的快慢，在上述近似下不影响螺距。吸收总能量 $Qt\ll Mc^2$ 以及热学形变可忽略的时间窗也应满足。
+\end{solution}

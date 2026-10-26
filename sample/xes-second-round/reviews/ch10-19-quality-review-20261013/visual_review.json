@@ -1,0 +1,263 @@
+{
+  "status": "passed",
+  "reviewed_on": "2026-10-13",
+  "method": "两版全部页面图集目视检查；含详解版全部编号图的图示图集检查；关键公式和修改图放大检查。最后文字、分页调整引起变化的80页再次检查，第16章最终p_F标签调整另行复核。",
+  "total_pages": 419,
+  "total_figures": 276,
+  "artifact_sha256": {
+    "chapter-10-sample": "2c33dc667ae3e4950f0bfc5b1dcd708b8bdd039cf79a91aed4ff2a80235efb88",
+    "chapter-10-training-sample": "c42ce0f3fc843d2e84b37cf5c2a6c68b32f2711dd3996985367b2a0eca60414e",
+    "chapter-11-sample": "79f03abef71b6e5c321801685581cc6931714bfb587e58395582152fe697ba6c",
+    "chapter-11-training-sample": "108832f35feb9ae289e1f7967ca81af16921dedb2ac1633c792d8ff05414bfc5",
+    "chapter-12-sample": "3bd41d00b9a2fcdfcc25200c5ddd78032a103c3e71ccaf1dd7c5b443cce73f76",
+    "chapter-12-training-sample": "d003450dd2c203d0912b366b1c0615ce652de1c06379f46d501281d3d8e9595e",
+    "chapter-13-sample": "4356857341eec152b13758a234f78bd39f0cb540102bd0068bca27d4c35727b3",
+    "chapter-13-training-sample": "eea7f6cb763cce7f2b008527c227c12eea17c4f8ec3c18ae4da19ecf25bd53e3",
+    "chapter-14-sample": "162e86f576b2b67f1715589032a595f514228c310e8022c37e926d1ad867e5ca",
+    "chapter-14-training-sample": "d9f1546ff4c423a36bfceb3fc2b5d5459b075eee7147763c556ec1bb4a1f6a8d",
+    "chapter-15-sample": "e51e46ba20a5bcbbb6009938131aa59b80c24915511ac7918f093d0df523bb55",
+    "chapter-15-training-sample": "19b9c6505f9cef256149c621c00ffd0c5a721724e912ec8ca06cdef9158545f1",
+    "chapter-16-sample": "194a743a3d77c4f43c8454714d05e6d74c2768937b8f89aeec9ba2e75f5a4ccd",
+    "chapter-16-training-sample": "0f45a33fa90ff3520811c9689110a679d21166385980553a3d1a98e38a8b07d5",
+    "chapter-17-sample": "f6316650d062a17c23cb883b33cf57bafc34ff085262de93b77d40f149d2d495",
+    "chapter-17-training-sample": "dc1c87729e8a9f001fde1407c30506f1d1297a34b03b433f865d1698098eaad0",
+    "chapter-18-sample": "98552e89e8a2b4e5c79a6d0e18594ccd26aadc35c1b6f739df8a3c2e14399454",
+    "chapter-18-training-sample": "5bda2c3ddfc5da172af980255bbca1fb557ad9e5f5d2885d6c7e0c78480ff0e1",
+    "chapter-19-sample": "0f09f7280a542c9a4efa1bf1180320fa22f3682c80f2694bfc46764142672173",
+    "chapter-19-training-sample": "826f054fe84997fda5facc611d86568fac4cb23c5c295960711593e5e20a58a9"
+  },
+  "chapters": {
+    "10": {
+      "status": "passed",
+      "lecture_pages": 51,
+      "training_pages": 6,
+      "figures": 37,
+      "high_resolution_pages": [
+        37,
+        46
+      ],
+      "high_resolution_figures": [],
+      "unresolved_findings": []
+    },
+    "11": {
+      "status": "passed",
+      "lecture_pages": 32,
+      "training_pages": 5,
+      "figures": 29,
+      "high_resolution_pages": [
+        9
+      ],
+      "high_resolution_figures": [
+        22
+      ],
+      "unresolved_findings": []
+    },
+    "12": {
+      "status": "passed",
+      "lecture_pages": 28,
+      "training_pages": 5,
+      "figures": 26,
+      "high_resolution_pages": [
+        17
+      ],
+      "high_resolution_figures": [
+        4
+      ],
+      "unresolved_findings": []
+    },
+    "13": {
+      "status": "passed",
+      "lecture_pages": 33,
+      "training_pages": 5,
+      "figures": 26,
+      "high_resolution_pages": [
+        19
+      ],
+      "high_resolution_figures": [],
+      "unresolved_findings": []
+    },
+    "14": {
+      "status": "passed",
+      "lecture_pages": 51,
+      "training_pages": 7,
+      "figures": 41,
+      "high_resolution_pages": [],
+      "high_resolution_figures": [],
+      "unresolved_findings": []
+    },
+    "15": {
+      "status": "passed",
+      "lecture_pages": 48,
+      "training_pages": 7,
+      "figures": 28,
+      "high_resolution_pages": [
+        46
+      ],
+      "high_resolution_figures": [],
+      "unresolved_findings": []
+    },
+    "16": {
+      "status": "passed",
+      "lecture_pages": 37,
+      "training_pages": 8,
+      "figures": 37,
+      "high_resolution_pages": [
+        5,
+        6,
+        33
+      ],
+      "high_resolution_figures": [
+        1
+      ],
+      "unresolved_findings": []
+    },
+    "17": {
+      "status": "passed",
+      "lecture_pages": 28,
+      "training_pages": 6,
+      "figures": 21,
+      "high_resolution_pages": [],
+      "high_resolution_figures": [],
+      "unresolved_findings": []
+    },
+    "18": {
+      "status": "passed",
+      "lecture_pages": 21,
+      "training_pages": 7,
+      "figures": 16,
+      "high_resolution_pages": [
+        19,
+        21
+      ],
+      "high_resolution_figures": [],
+      "unresolved_findings": []
+    },
+    "19": {
+      "status": "passed",
+      "lecture_pages": 28,
+      "training_pages": 6,
+      "figures": 15,
+      "high_resolution_pages": [
+        10,
+        24
+      ],
+      "high_resolution_figures": [],
+      "unresolved_findings": []
+    }
+  },
+  "evidence_sha256": {
+    "reviews/ch10-19-quality-review-20261013/ch10/render/chapter-10-sample-contact-01.jpg": "01ccf0e6f8e2778dffcb3fc5be5f9d4710825afe2ee5fcb6d0b99b5e774cecb0",
+    "reviews/ch10-19-quality-review-20261013/ch10/render/chapter-10-sample-contact-02.jpg": "d69684cd00bc39da0de46b8253e12ad7d2b9e55929cc4e86275f8dfb0cbaaba5",
+    "reviews/ch10-19-quality-review-20261013/ch10/render/chapter-10-sample-contact-03.jpg": "9ba8f43cded598d80145338d82a91ca0910091f0befc7c78fa5425f2257c91ad",
+    "reviews/ch10-19-quality-review-20261013/ch10/render/chapter-10-sample-contact-04.jpg": "f49271ece91a8d7db798a47672ff2682d6b432d5de9ed54900b10d4852565b62",
+    "reviews/ch10-19-quality-review-20261013/ch10/render/chapter-10-sample-contact-05.jpg": "706da44f47dee0c1faf7b779f0eebb417676a7f98b9e817328deab2dcf789a62",
+    "reviews/ch10-19-quality-review-20261013/ch10/render/chapter-10-sample-contact-06.jpg": "27175421fa35124d7496d2cfb29baa356a7b22a8e886ec0c1e8894ec72063d7b",
+    "reviews/ch10-19-quality-review-20261013/ch10/render/chapter-10-training-sample-contact-01.jpg": "7c4cb3bdfe2fa82192026499c92e73fba25b64db5c859ecbc66a5b9577802a0d",
+    "reviews/ch10-19-quality-review-20261013/ch10/render/figures-contact-01.jpg": "f6d73f8dd75c5640e90ce317556b02e6ad86dd30051463ccd2ac9dab3260ad79",
+    "reviews/ch10-19-quality-review-20261013/ch10/render/figures-contact-02.jpg": "4651430c0f597cd5d6d6e08e07cd74fa8c9311ddd2249e2bc261571c75c2188c",
+    "reviews/ch10-19-quality-review-20261013/ch10/render/figures-contact-03.jpg": "a07b614c745f6537566fe9b7c8e3c08275869fd3bbdcdbf336717d6377c47259",
+    "reviews/ch10-19-quality-review-20261013/ch10/render/figures-contact-04.jpg": "c454cf8dfe1a4b39da70fe0d26efbb70878d4afedd9e938c206260d3733cdf9f",
+    "reviews/ch10-19-quality-review-20261013/ch10/render/figures-contact-05.jpg": "3fe89342ab0ebb37ecd0af04470ad762edd1b553f1705b07129b1ab4a820ccf2",
+    "reviews/ch10-19-quality-review-20261013/ch10/render/chapter-10-sample-detail-37.png": "bad736ac2a1d358123c1f2e6165f6c1f257c516e1125526349ee651313331255",
+    "reviews/ch10-19-quality-review-20261013/ch10/render/chapter-10-sample-detail-46.png": "d0df482764c7257bde1b582a60e807706b95cffc39dfd5db15307e3f54cd0485",
+    "reviews/ch10-19-quality-review-20261013/ch11/render/chapter-11-sample-contact-01.jpg": "fdbfecdc7da447ff14bed93ebd63374e419ecb7e8a26c9cc49bbc83246401780",
+    "reviews/ch10-19-quality-review-20261013/ch11/render/chapter-11-sample-contact-02.jpg": "5eb5b7c2751ab92f6df6ca43a863f9107ce36e201a7cd54a14e6d3f627139a3a",
+    "reviews/ch10-19-quality-review-20261013/ch11/render/chapter-11-sample-contact-03.jpg": "e8879e8fc7dc0f11d4a548a33debb39fdfd99053f30890bf496c17b678ce0042",
+    "reviews/ch10-19-quality-review-20261013/ch11/render/chapter-11-sample-contact-04.jpg": "7a52042299d8055a0ee489f547e83830eea1d67de62e53a0b8a034f5a113b5b5",
+    "reviews/ch10-19-quality-review-20261013/ch11/render/chapter-11-training-sample-contact-01.jpg": "307d55859da65c3594451f9dff24d3a0d3c79100ed2ce495c6d26d727d664d4c",
+    "reviews/ch10-19-quality-review-20261013/ch11/render/figures-contact-01.jpg": "eb7b9d29bb5be3228cddc8d4f9e15e3512ef93edb7eca20cc7dd9675fc1f9a53",
+    "reviews/ch10-19-quality-review-20261013/ch11/render/figures-contact-02.jpg": "e84d185d8f3d99054f4d18d081bf738f279ba9a9e24fcb071def9c25e7201317",
+    "reviews/ch10-19-quality-review-20261013/ch11/render/figures-contact-03.jpg": "6050e1853874a9a0527380db462b1ce281de57b0cf7e2ae226aec278697b900d",
+    "reviews/ch10-19-quality-review-20261013/ch11/render/figures-contact-04.jpg": "1355a8385e8793f50b3c11e736d7a3721a93df1d19a3f9142f2f01cbaf3fcd47",
+    "reviews/ch10-19-quality-review-20261013/ch11/render/chapter-11-sample-detail-09.png": "b556f4359d62d93a603ba3a9e14b2621e037c59601a404c92439f22e128668fd",
+    "reviews/ch10-19-quality-review-20261013/ch11/render/figure-22.png": "dfef5b2891afdfac85f87dcc2f23abfaa74b4870fd762eb93f8f323682fda066",
+    "reviews/ch10-19-quality-review-20261013/ch12/render/chapter-12-sample-contact-01.jpg": "1b157aa1095809ad7ca241e2b6adf73ba1f9c9ed1a93a63b1438f45bc64ea567",
+    "reviews/ch10-19-quality-review-20261013/ch12/render/chapter-12-sample-contact-02.jpg": "4b90dc2d885188002fac00d7b999f6027e65bf32e4f8aff3e4005a1c43a95ea1",
+    "reviews/ch10-19-quality-review-20261013/ch12/render/chapter-12-sample-contact-03.jpg": "8395308f09d3e4a7968d2c2932307834e1fd796acd5e8a3e28e3bef9c9fe8392",
+    "reviews/ch10-19-quality-review-20261013/ch12/render/chapter-12-sample-contact-04.jpg": "0938f20a0e2eeeb3593a261ba14cf3465395e8bf05389088254a4ce1be8f9799",
+    "reviews/ch10-19-quality-review-20261013/ch12/render/chapter-12-training-sample-contact-01.jpg": "ede1f540f8bb2ff8948bb9dfbd74e29f7d5272aea9e557d2712828212a62a841",
+    "reviews/ch10-19-quality-review-20261013/ch12/render/figures-contact-01.jpg": "59c80aff36d75c939014e281979448696fc2ee759780016b058d76bfed0a4651",
+    "reviews/ch10-19-quality-review-20261013/ch12/render/figures-contact-02.jpg": "bd4b53c06beb155663b9c41f688f9d436d71565bf7e26317a96fd296ec498d5a",
+    "reviews/ch10-19-quality-review-20261013/ch12/render/figures-contact-03.jpg": "4abc40b658340225ca9c20a262fb86efe5c0d218d425225d4f030a3fe9ebc651",
+    "reviews/ch10-19-quality-review-20261013/ch12/render/figures-contact-04.jpg": "6ff738a28c698cc9cb1e4ac4540dbbf9edcfdc2adf482c2b7265664ce0ef965a",
+    "reviews/ch10-19-quality-review-20261013/ch12/render/chapter-12-sample-detail-17.png": "83e5bbc11072f611ddf217ee05e82dfdb3d28d9c626715bd9412de9b1c24c4f0",
+    "reviews/ch10-19-quality-review-20261013/ch12/render/figure-04.png": "366f4ca736a3d79c5e79b386f5bf533153ddfe9b0a55689035cf44e11df86981",
+    "reviews/ch10-19-quality-review-20261013/ch13/render/chapter-13-sample-contact-01.jpg": "cf263d0b05af15fa57ed1304db351ce7db2f7963c07f812b8db273fa3c745035",
+    "reviews/ch10-19-quality-review-20261013/ch13/render/chapter-13-sample-contact-02.jpg": "7e4adbe7d4740b57216e30440716f9dce73e9f00177a8614c6728ab5e6eff230",
+    "reviews/ch10-19-quality-review-20261013/ch13/render/chapter-13-sample-contact-03.jpg": "1791805270a61963348b87c0dc822d8b1316ab7733f232932591becb73b94f42",
+    "reviews/ch10-19-quality-review-20261013/ch13/render/chapter-13-sample-contact-04.jpg": "547fef3a9a0e50fe11b57733147335c4fd3c26bc52f14761caa2a6542a525f20",
+    "reviews/ch10-19-quality-review-20261013/ch13/render/chapter-13-training-sample-contact-01.jpg": "72370952f06898196d97986e5703e4b4a13a2d1c22fc073fba7a64edd6ab839e",
+    "reviews/ch10-19-quality-review-20261013/ch13/render/figures-contact-01.jpg": "f004fb2e4baab01f14b29ebed553f3bdedf1fa7fee8685bce9edcf936f84ff4c",
+    "reviews/ch10-19-quality-review-20261013/ch13/render/figures-contact-02.jpg": "766f765f1b982247560a30c657add19864030f444311203a1cdc47d61dcf5213",
+    "reviews/ch10-19-quality-review-20261013/ch13/render/figures-contact-03.jpg": "0b01226a2a6c711477c42a5fa901c7e83c5ba5d713729a8986a7a80d2b994f56",
+    "reviews/ch10-19-quality-review-20261013/ch13/render/figures-contact-04.jpg": "4f4502528febe1716a86d188cb3eb7868882009cccf969606c50374c0817d77b",
+    "reviews/ch10-19-quality-review-20261013/ch13/render/chapter-13-sample-detail-19.png": "f7acfbd9887e6fbc2e525d219b467df51c81b210d2e0253d6f4ae7fb2fa2940f",
+    "reviews/ch10-19-quality-review-20261013/ch14/render/chapter-14-sample-contact-01.jpg": "3ae83af8ec0352d05453895a3497d3624f3748e19f55be86f998ccca9d990363",
+    "reviews/ch10-19-quality-review-20261013/ch14/render/chapter-14-sample-contact-02.jpg": "b8a1384df8c2203d5f6708b0328505650a969366cd2cf8b5e6e65f78bb7368a0",
+    "reviews/ch10-19-quality-review-20261013/ch14/render/chapter-14-sample-contact-03.jpg": "0d5df8cc5b8f5efea7c563629ea9ca3957fcfdb52ce951332a7af7bd2747ebbc",
+    "reviews/ch10-19-quality-review-20261013/ch14/render/chapter-14-sample-contact-04.jpg": "dd5554ac5b82ffa3d702097b314507efe8047aaeeea0a3b80bd714f3abf37acf",
+    "reviews/ch10-19-quality-review-20261013/ch14/render/chapter-14-sample-contact-05.jpg": "318ffa6ed61be0cf06b2155dcea946cf38ef39827dfa6b66179b39e6cbcc445d",
+    "reviews/ch10-19-quality-review-20261013/ch14/render/chapter-14-sample-contact-06.jpg": "4b16ba93000e9bd8276f4f558ce0f789501dc8e55d49d133934d2bf4853317f4",
+    "reviews/ch10-19-quality-review-20261013/ch14/render/chapter-14-training-sample-contact-01.jpg": "2ee9dd4fcd25cc0befc969958299c7bad0b8554e49f7abf5f7e6b06f067297e9",
+    "reviews/ch10-19-quality-review-20261013/ch14/render/figures-contact-01.jpg": "c99490fd8f4863eee29fe8cddaa87e597b1d6aceeb2b6760f255b97f909a198d",
+    "reviews/ch10-19-quality-review-20261013/ch14/render/figures-contact-02.jpg": "039e8e2e0042092af158cbb26d5ad40780098314e98ed1ee99cfe8d3981493dd",
+    "reviews/ch10-19-quality-review-20261013/ch14/render/figures-contact-03.jpg": "160da91fdba406b9e001504e80db812bd2d0170bfc9034611d2d616cb04fa65a",
+    "reviews/ch10-19-quality-review-20261013/ch14/render/figures-contact-04.jpg": "2be141810331617ea904182cc483a46393de3302d87376dbb4eb4655c5f165e2",
+    "reviews/ch10-19-quality-review-20261013/ch14/render/figures-contact-05.jpg": "bc467269ca73a37cd272bf3e0ec74c05a750fbe445d5fef15fa4d9e8a09ca14b",
+    "reviews/ch10-19-quality-review-20261013/ch14/render/figures-contact-06.jpg": "54007fa14566118a4b74e9ee07e6b2ee225afd0fd73b45416ceeff619a162cab",
+    "reviews/ch10-19-quality-review-20261013/ch15/render/chapter-15-sample-contact-01.jpg": "01b04d0b847f04b0d2574163523f060a474ea548ac588cedb0d3e6077af1ab39",
+    "reviews/ch10-19-quality-review-20261013/ch15/render/chapter-15-sample-contact-02.jpg": "3cdcfdbc189ed6abc43d81c531ab7cf468a8694010b3f6e297f55825f1c9963d",
+    "reviews/ch10-19-quality-review-20261013/ch15/render/chapter-15-sample-contact-03.jpg": "c18eb5138c37f4dbf1a2ff45c873c8ae1cfa449d72fbb3d07691995f7f53eb3a",
+    "reviews/ch10-19-quality-review-20261013/ch15/render/chapter-15-sample-contact-04.jpg": "ba8e19a23369218e6e97dced504a5f7dacfdb0b5af7b61a448f3a98c71bbdd22",
+    "reviews/ch10-19-quality-review-20261013/ch15/render/chapter-15-sample-contact-05.jpg": "bc0ddfe17127b3aae026e731bdcdd7e28fa89adb4bf76d09333e5e2520a196fe",
+    "reviews/ch10-19-quality-review-20261013/ch15/render/chapter-15-sample-contact-06.jpg": "90057411d2b977dd51fba8083b0368c24cabf3ca98a171442ff85741a4bd757e",
+    "reviews/ch10-19-quality-review-20261013/ch15/render/chapter-15-training-sample-contact-01.jpg": "f9d10126a2a6428e9c1a96160cbbdfe68c6746578c8170ad1b944a95fd4f8c0d",
+    "reviews/ch10-19-quality-review-20261013/ch15/render/figures-contact-01.jpg": "799669b3e0af7cef747fd5203f8983b4b9c1bc397d924d4ef8c03fffa604458b",
+    "reviews/ch10-19-quality-review-20261013/ch15/render/figures-contact-02.jpg": "1d483275ade6711898e9638bed403b5e4a5048994bcc0b7057d0fc85d149fb02",
+    "reviews/ch10-19-quality-review-20261013/ch15/render/figures-contact-03.jpg": "852cd1d9e724e058a171f7ad8235c073632fd1a313b00e58f9b0a2e4a37c8c3f",
+    "reviews/ch10-19-quality-review-20261013/ch15/render/figures-contact-04.jpg": "8b2ab344eedbea12601093dfeb075fc5eb9a8c97111a94eb784d67e2d9a3c26d",
+    "reviews/ch10-19-quality-review-20261013/ch15/render/chapter-15-sample-detail-46.png": "73eada57a9580d298032bb968bdabb372d2d9b728ee9ebd97f2eceb5d01c5443",
+    "reviews/ch10-19-quality-review-20261013/ch16/render/chapter-16-sample-contact-01.jpg": "c9a7021e88046393ba175374bbf5d26c0753551120c05cd9d4c5493481e2b5cd",
+    "reviews/ch10-19-quality-review-20261013/ch16/render/chapter-16-sample-contact-02.jpg": "1a5bb67e21f0ee058270801f9d19567d3c74efcca07067df7a684ceb689c0608",
+    "reviews/ch10-19-quality-review-20261013/ch16/render/chapter-16-sample-contact-03.jpg": "a603dee2e19792cd8f69e3944e862306b4ee63f1407f7b4d9de61cc252f74476",
+    "reviews/ch10-19-quality-review-20261013/ch16/render/chapter-16-sample-contact-04.jpg": "596304d20e0eb5316f217d052792fe44f147e13e0a16b23a103ce165a0135226",
+    "reviews/ch10-19-quality-review-20261013/ch16/render/chapter-16-sample-contact-05.jpg": "541e9671da775df23f62aba7b7f3900328e659cacecae833998c1cd3e91902d9",
+    "reviews/ch10-19-quality-review-20261013/ch16/render/chapter-16-training-sample-contact-01.jpg": "87934b87e640ebf2607029d3b75af383c3e4989bb811f7a677fbd04930ccbd86",
+    "reviews/ch10-19-quality-review-20261013/ch16/render/figures-contact-01.jpg": "2e1ca86d2273185e7f3f6e858ea429ca4503397117ba1111151fc59ab869f8f8",
+    "reviews/ch10-19-quality-review-20261013/ch16/render/figures-contact-02.jpg": "85a379e1fc51a8b4cd566566c1e9dae8e9eeb002ad67c173efea03aaf4cbed06",
+    "reviews/ch10-19-quality-review-20261013/ch16/render/figures-contact-03.jpg": "75fdd5a141ce17be5e6dc6451169373f133f4a15898d63f8d35d99cbb858680f",
+    "reviews/ch10-19-quality-review-20261013/ch16/render/figures-contact-04.jpg": "92d4e56c3fc544a9cc227f79eda922641a7da0da8cbf2f5044a75de608c3e615",
+    "reviews/ch10-19-quality-review-20261013/ch16/render/figures-contact-05.jpg": "ed0e99fb9cd35abeaef7a497bf456e00fc930b9fca6a0070835d4152ff296467",
+    "reviews/ch10-19-quality-review-20261013/ch16/render/chapter-16-sample-detail-05.png": "c04952e0219ca673844d91bd747dbb3557bd1d1a843824d0c4a88a53cd0ea066",
+    "reviews/ch10-19-quality-review-20261013/ch16/render/chapter-16-sample-detail-06.png": "6e8d447a4aba1b20ae9a9466141750ee7b49d6db5450c0cadd72ee41847098b9",
+    "reviews/ch10-19-quality-review-20261013/ch16/render/chapter-16-sample-detail-33.png": "00c59498f92ae1a80f6620957e00baf61365f8c2d199012b8e1448476a6d73f0",
+    "reviews/ch10-19-quality-review-20261013/ch16/render/figure-01.png": "8328789ac86701f580301bdd157fd2ed55adb6c7699c8a8de1056ce238667b78",
+    "reviews/ch10-19-quality-review-20261013/ch17/render/chapter-17-sample-contact-01.jpg": "1eacb70cd83d2ea47e5b67a442eb670c8d5631f3cfb0e74d055c7ce40cb9c25c",
+    "reviews/ch10-19-quality-review-20261013/ch17/render/chapter-17-sample-contact-02.jpg": "43a464c8ab6f23555380ee03d11a7b14a2b864927b86d7e1826a78de5c5fba01",
+    "reviews/ch10-19-quality-review-20261013/ch17/render/chapter-17-sample-contact-03.jpg": "c9a21fa1f801d1432f6e097405cf418e4032c2492a92a2461ec6002a193d8919",
+    "reviews/ch10-19-quality-review-20261013/ch17/render/chapter-17-sample-contact-04.jpg": "5b7b9eee1cee6ffe4308fae8815c114efc49eb3aef62161c596aac62db03248a",
+    "reviews/ch10-19-quality-review-20261013/ch17/render/chapter-17-training-sample-contact-01.jpg": "990dcb9e753d37bfbb18e6a425d3a451529ad3e89a4da4513c8bc18cb07705d7",
+    "reviews/ch10-19-quality-review-20261013/ch17/render/figures-contact-01.jpg": "20e4431a0fa08afe8a3e7b402106611079dfe40037edf4e3117b0220f4fda8ab",
+    "reviews/ch10-19-quality-review-20261013/ch17/render/figures-contact-02.jpg": "da5f784e3e3575c7c010b83d7285a17dabe090548eee18e05a6e46f37b4bf520",
+    "reviews/ch10-19-quality-review-20261013/ch17/render/figures-contact-03.jpg": "ce70d01fa538a94ade701d565249263738e263dbe82a19a0184eea4f16c1a280",
+    "reviews/ch10-19-quality-review-20261013/ch18/render/chapter-18-sample-contact-01.jpg": "9a397021018ce64cc3df16a77a7a651a018c06339d582f7c48285bd4015f466a",
+    "reviews/ch10-19-quality-review-20261013/ch18/render/chapter-18-sample-contact-02.jpg": "f70b222ada2309c4646f9fada6f9b32425356c5ce852634400faf8582608b64c",
+    "reviews/ch10-19-quality-review-20261013/ch18/render/chapter-18-sample-contact-03.jpg": "796d65c9645d3fb50de7e17d94d60b9720296cad059f1ce263ac08aa92d389e1",
+    "reviews/ch10-19-quality-review-20261013/ch18/render/chapter-18-training-sample-contact-01.jpg": "fb689db292dcf61641de86e400a057a39490e3843066d21cda9ab73e9b55452e",
+    "reviews/ch10-19-quality-review-20261013/ch18/render/figures-contact-01.jpg": "8019c33e792ebc81167604e316dacc9e8f699b04e8524c177e7214e82c0fe744",
+    "reviews/ch10-19-quality-review-20261013/ch18/render/figures-contact-02.jpg": "eb37f08e427621632bf5e0c343edccfa5d635f501ed59c78ab7d00700e098590",
+    "reviews/ch10-19-quality-review-20261013/ch18/render/chapter-18-sample-detail-19.png": "36c56fc307d778563c56bfd8af35b76049565015abd33d9017cefb980cf468a5",
+    "reviews/ch10-19-quality-review-20261013/ch18/render/chapter-18-sample-detail-21.png": "e004af76524558fe428289e321cec435f0ec5fffdbb74782ab1d7d030700a0f1",
+    "reviews/ch10-19-quality-review-20261013/ch19/render/chapter-19-sample-contact-01.jpg": "e8fd0412299d98c8f960a982b7161cc67ff5a74867ce083d2ddaca04c6a0d464",
+    "reviews/ch10-19-quality-review-20261013/ch19/render/chapter-19-sample-contact-02.jpg": "2d744b28f241926ef0c023cf9e057f8c4208e522cd8c0cc196ecc8e014dc677b",
+    "reviews/ch10-19-quality-review-20261013/ch19/render/chapter-19-sample-contact-03.jpg": "d7e7f355cf75492df59212ea2edfc5490895c4d9bbce65c5c8d697431a08c47e",
+    "reviews/ch10-19-quality-review-20261013/ch19/render/chapter-19-sample-contact-04.jpg": "4937c57e2624f3280a2aee42bb5bcc066fd5732c3c56efb3fe96ffd7adbdf561",
+    "reviews/ch10-19-quality-review-20261013/ch19/render/chapter-19-training-sample-contact-01.jpg": "c4084b80e0070454f442360fc4bb22366d4e76cee0f52b7c4fd9ee1f3c458e3a",
+    "reviews/ch10-19-quality-review-20261013/ch19/render/figures-contact-01.jpg": "7b4bff1f56048aba57a70fe09f02d28f1d528d587de40ebebffedabb4b7350a7",
+    "reviews/ch10-19-quality-review-20261013/ch19/render/figures-contact-02.jpg": "43e2734da35f0a3ba579dacfe03830fbbe490ca97d7cf43128ee978ebbbf8007",
+    "reviews/ch10-19-quality-review-20261013/ch19/render/chapter-19-sample-detail-10.png": "572da33f6cf9a3b5ad9401e04ed992c905c3fff16ce8f298f96aa44340c30f48",
+    "reviews/ch10-19-quality-review-20261013/ch19/render/chapter-19-sample-detail-24.png": "8c3a2d2c011f31e349a9d3a5c7edd14b5bcec14effc5539a94d010ea1856e0f7"
+  },
+  "limits": "整页与图示图集用于检查总体布局及图文关系，未宣称每一页均以高倍率逐字检查。高倍率复核范围单列；物理与文本检查另有记录。",
+  "unresolved_findings": []
+}

@@ -1,0 +1,73 @@
+{
+  "status": "sample_reviewed",
+  "completed_on": "2026-10-04",
+  "revision": "expanded-dynamics-with-detailed-solutions",
+  "scope": "第2章扩写、例题和训练详解；非全书发布",
+  "artifacts": {
+    "chapter-02-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第02章_动力学_含详解.pdf",
+      "sha256": "cef882ded8f64a1d82f2b439ac5d99920cb4301178995bb02120386237a4fdda",
+      "pages": 54
+    },
+    "chapter-02-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第02章_动力学_无解答.pdf",
+      "sha256": "66aecbc75730f2978f7e3767fbca304352482a32c08005ddb3444f50218097da",
+      "pages": 7
+    }
+  },
+  "inputs": {
+    "assets/ch02/newtons-cradle-provenance.md": "20d6fce7e25268678a8715fffdb6c519f03e5937684cbb4ccd96f81ed373e64d",
+    "assets/ch02/newtons-cradle.png": "fa67806ac9c1016a995f6aafd09e9093c1a14ad1a1027e5cd7cb9a2273de69fb",
+    "assets/ch02/side-step-provenance.md": "897a01cf755d31a3e479c6c6e1cabdebf1014c30a6300db658626a4c12fd1928",
+    "assets/ch02/side-step-scenario.png": "f5f9d22d4bf72ed4157f4b199171175f2cc86dc5067ef36d0131dba15a14ff41",
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch02-diagrams.tex": "403da815f7d24302e1cb8a1b187306e8d15d7328b38c1b3fe0cf5bf0db8e6981",
+    "chapters/ch02-examples.tex": "159fbcfa7958d6031d472f81949954e0ed0b7c222eb6f911baa5d8e53a4209c5",
+    "chapters/ch02-practice.tex": "d3ac705a0bb29d3d347053b538b344b008667d55f8abdcb76e16c70985036004",
+    "chapters/ch02-solutions.tex": "10e715dbec51c04e43fb7b3d7c86283c7f341e37745d5059d0eda50c42207e1e",
+    "chapters/ch02-theory.tex": "07e752b2d6e2cf1d6fee44b809fee7edd7b7e3ad81463af207bc00cc5cea8d96",
+    "chapters/ch02.tex": "f019c0460980c5233d928e637d9600b0ee63060d6d6b7c03e18f3f4fa688c463",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "evidence_sha256": {
+    "reviews/ch02-expanded-20261004/README.md": "e63c25de485d15f52fd51e29b5af387d99cb6f5b311463106d49a49843421585",
+    "reviews/ch02-expanded-20261004/before.json": "0eadc27d66513b91f5b1bc64755a4e534982d012ee4498baf48073c6c5ecb57f",
+    "reviews/ch02-expanded-20261004/build_sample.py": "ab5a8010ded84844ef784b29a1f2d5d9c78b6fb56608a946c7fefe0e2368401a",
+    "reviews/ch02-expanded-20261004/check_content.py": "e9b9e91a28881e37d5200fdca5db7d5e8fe20bcf7a14e7b422bfe5aa89fb1f21",
+    "reviews/ch02-expanded-20261004/check_physics.py": "3b86f835752ad18a710b77d6d959e6aa11ff7529d3546499e41d5c6824727c97",
+    "reviews/ch02-expanded-20261004/check_sample.py": "95a3092b5634d0676cb3f9e616b8d9d10513a32b7775884b4d29a3653c0bf282",
+    "reviews/ch02-expanded-20261004/content_checks.json": "dd20f6fae955692029fe5ea9fd581543ae6d381c6c8b396474735891bc49651c",
+    "reviews/ch02-expanded-20261004/finalize.py": "6c97a63679f8c74ae923dc1b432017c52790d0aa34d53a9fe653934a3ca9e0fb",
+    "reviews/ch02-expanded-20261004/pdf_checks.json": "93957d27ddb902402af3907e4f71ac4150ca6b69d1ab8490b7c72503941156a8",
+    "reviews/ch02-expanded-20261004/physics_checks.json": "f1bf768d272530adf32b792376e65f1c62fbc00d7d34b9540afe7b191a7ddd81",
+    "reviews/ch02-expanded-20261004/previous_review.json": "70b0fd644dd180eb14ec6fed0c8ed7038f2350d4b2e97bdf68a327786657a859",
+    "reviews/ch02-expanded-20261004/render/chapter-02-sample-contact-01.jpg": "e453b802d8f88660cc7d4948f197db84c5bbd44eb9fb0d636ccfcef8b4f3017a",
+    "reviews/ch02-expanded-20261004/render/chapter-02-sample-contact-02.jpg": "8498324f7d4d78e7603f2e64f8e3819d9fb394481a8b2c8eaa7b5a022c53d40f",
+    "reviews/ch02-expanded-20261004/render/chapter-02-sample-contact-03.jpg": "4d4cfb6da40b89bae8322850eb2b4d7e9df94eebaaea8c219dcd1dc1f41bd581",
+    "reviews/ch02-expanded-20261004/render/chapter-02-sample-contact-04.jpg": "3595904651cfa1773abb1eda37a8c2bbc19a13918412496b191d1e8b8b870bbe",
+    "reviews/ch02-expanded-20261004/render/chapter-02-sample-contact-05.jpg": "aeab348a3812cf46e20e2a52cb28c3145c7b8e2f59ab7fbac28d94d6802cd29e",
+    "reviews/ch02-expanded-20261004/render/chapter-02-sample-contact-06.jpg": "95168c59ab42a38c52b4deae88dfb9100b933550ea2c375cca568c7c6894454b",
+    "reviews/ch02-expanded-20261004/render/chapter-02-training-sample-contact-01.jpg": "cdb8e839f384c8346ab438b177fb4806e2b5a9d047f149a0fc3a30636675e72b",
+    "reviews/ch02-expanded-20261004/render/figures-contact-01.jpg": "61f6652292bc803e1f350fb8467ad92d300b9fd7110c8c410ee388be8191b3e6",
+    "reviews/ch02-expanded-20261004/render/figures-contact-02.jpg": "bfd5fa43de60d1249fded7497cc6f7687637acf9a976b56cf809a00df01f6b37",
+    "reviews/ch02-expanded-20261004/render/figures-contact-03.jpg": "85bb60140fc5f3850dd7a653e490820d006803025d1531bc36bbabc639cc622d"
+  },
+  "visual_review": {
+    "pages": "54页讲义和7页训练版联系表已检查",
+    "figures": 24,
+    "zoomed_figure_numbers": [
+      5
+    ],
+    "notes": "四次势阱图已修正并放大确认，题干与图保持同页；无可见图文重叠。"
+  },
+  "pedagogical_review": {
+    "solutions": 27,
+    "added_examples": 6,
+    "training": 21,
+    "record": "reviews/ch02-expanded-20261004/README.md"
+  },
+  "source_review_scope": "原学生资料物理27—46页、习题物理9—21页；344项既有对象落点保留，110个原理论段落及21道题干保留；各模块文字量排除新增例题计数。",
+  "compile_note": "项目XeLaTeX编译成功；内置预览受多文件读取限制。",
+  "unresolved_findings": []
+}

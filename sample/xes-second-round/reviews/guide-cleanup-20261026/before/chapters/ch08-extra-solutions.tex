@@ -1,0 +1,167 @@
+\section{分层训练详解}
+\label{r2ch08:sec:extra-solutions}
+
+\subsection*{练8.7\quad 拉伸与转动叠加的二维流场}
+\begin{solution}
+\FullEightBindNextFigure{full:c08:s:pr:007}
+\FullEightLinearS
+结合题设图~\ref{full:c08:q:pr:007}与解答图~\ref{full:c08:s:pr:007}，题图的局部映射在解答图中拆成伸缩与刚体转动；速度梯度的对称部分决定形变率，反对称部分决定转动，二者不能用总速度梯度混算耗散。
+
+
+逐项求偏导，$\partial_xv_x=a,\partial_yv_y=-a$，所以 $\nabla\cdot\vect v=0$。涡量的 $z$ 分量为 $\partial_xv_y-\partial_yv_x=2\Omega$，其余分量为零。按 $L_{ij}=\partial_jv_i$ 的约定，
+\[
+ \boldsymbol L=\begin{pmatrix}a&-\Omega&0\\\Omega&-a&0\\0&0&0\end{pmatrix},
+ \qquad \boldsymbol D=\begin{pmatrix}a&0&0\\0&-a&0\\0&0&0\end{pmatrix},
+ \qquad \boldsymbol W=\begin{pmatrix}0&-\Omega&0\\\Omega&0&0\\0&0&0\end{pmatrix}.
+\]
+由此可见旋转改变涡量，却不直接进入应变率。
+
+定常流没有局部加速度，但对流加速度不为零。分别计算：
+\[
+ a_x=v_xa-v_y\Omega=(a^2-\Omega^2)x,
+ \qquad a_y=v_x\Omega-v_ya=(a^2-\Omega^2)y.
+\]
+速度是位置的线性函数，所以 $\nabla^2\vect v=0$，黏性体积合力为零。纳维--斯托克斯方程给出 $\partial_xp=\rho(\Omega^2-a^2)x$、$\partial_yp=\rho(\Omega^2-a^2)y$、$\partial_zp=0$。积分后
+\[
+ \boxed{p=p_0+\frac\rho2(\Omega^2-a^2)(x^2+y^2)}.
+\]
+$p_0$ 需由一个压强边界值给定；这一场只在与外部条件相容的局部区域内讨论，不能要求无限空间中的二次压强处处满足任意边界条件。
+
+不可压缩耗散率为 $2\eta\boldsymbol D:\boldsymbol D$，而 $\boldsymbol D:\boldsymbol D=a^2+(-a)^2=2a^2$，故 $\boxed{\mathcal P_{\rm diss}=4\eta a^2}$。黏性合力为零并不等于黏性耗散为零：均匀剪应力或正应力差仍能通过边界作功，维持内部形变和耗散。
+
+$a=0$ 时为刚体旋转，压强向外增加，耗散为零；$\Omega=0$ 时为无旋拉伸流，压强向外降低，应变率和耗散非零；$a^2=\Omega^2$ 时对流加速度为零，压强可均匀，但只要 $a\ne0$ 仍有耗散。
+\end{solution}
+
+\subsection*{练8.8\quad 匀加速水箱的液面与端壁压力}
+\begin{solution}
+\FullEightBindNextFigure{full:c08:s:pr:008}
+\FullEightTankS
+结合题设图~\ref{full:c08:q:pr:008}与解答图~\ref{full:c08:s:pr:008}，题图的液面坡向来自向左下的有效重力，解答图把两端压力画成三角形；两壁受水推力的反作用之差，正好提供整团水向右的加速度。
+
+
+相对水箱静止的质元，在惯性系中加速度为 $a\uvec x$。由 $\rho a\uvec x=-\nabla p-\rho g\uvec z$，可得
+\[
+ \partial_xp=-\rho a,\qquad\partial_zp=-\rho g,
+ \qquad p=C-\rho ax-\rho gz.
+\]
+自由面 $z=h(x)$ 上 $p=p_a$，因此 $h'(x)=-a/g$，写成 $h(x)=h_L-ax/g$。体积守恒使 $L^{-1}\int_0^Lh(x)\dd x=H$，故
+\[
+ \boxed{h(x)=H+\frac ag\left(\frac L2-x\right)},
+ \qquad\boxed{p(x,z)=p_a+\rho g[h(x)-z]}.
+\]
+在水箱系中也可加入惯性力，将有效重力写为 $\vect g_{\rm eff}=-a\uvec x-g\uvec z$，自由面与它垂直，和图中的坡向一致。
+
+左右端深度分别为 $h_L=H+aL/(2g)$、$h_R=H-aL/(2g)$。底部全湿要求 $h_R>0$，箱壁高度还须超过 $h_L$。端壁外侧也受大气压，计算净水平压力用表压 $\rho g(h_{L,R}-z)$，积分得
+\[
+ F_L=b\int_0^{h_L}\rho g(h_L-z)\dd z=\tfrac12\rho gbh_L^2,
+ \quad F_R=\tfrac12\rho gbh_R^2.
+\]
+水对左壁向左，对右壁向右。反作用力即左壁对水向右、右壁对水向左，所以水的净水平外力为
+\[
+ F_x=F_L-F_R=\tfrac12\rho gb(h_L-h_R)(h_L+h_R)
+ =\rho bLH\,a=M_{\rm water}a.
+\]
+底面对水的法向力竖直，两侧长壁的法向力沿宽度方向相消，故水平合力与整团水的加速度相符。若把液面始终画成水平面，就会同时违背压强梯度式和整体动量平衡。
+\end{solution}
+
+\subsection*{练8.9\quad 水槽经竖直毛细管排液}
+\begin{solution}
+\FullEightBindNextFigure{full:c08:s:pr:009}
+\FullEightCapillaryS
+结合题设图~\ref{full:c08:q:pr:009}与解答图~\ref{full:c08:s:pr:009}，题图标明液面到入口的 $h$ 和入口到出口的 $l$，解答图取向下管轴；入口压强降与管内重力合成总水头 $h+l$，不可漏掉后者。
+
+
+槽底入口的压强为 $p_a+\rho gh$，出口为 $p_a$，两者压差是 $\rho gh$。取解答图中的向下管轴 $z$，定常、充分发展流动满足 $0=-\partial_zp+\rho g+\eta r^{-1}\partial_r(r\partial_rv_z)$。因 $\partial_zp=-\rho gh/l$，驱动项为 $D=\rho g(h+l)/l$；径向积分并用壁面 $v_z(a)=0$、中心速度有限，得到 $v_z=D(a^2-r^2)/(4\eta)$。截面积分为 $Q=\int_0^av_z2\pi r\dd r=\pi a^4D/(8\eta)$，故
+\[
+ \boxed{Q(h)=\frac{\pi a^4\rho g}{8\eta l}(h+l)}.
+\]
+若只把 $\rho gh$ 代入水平管泊肃叶式，会漏掉管内重力，错误地得到无限长的排空尾段。
+
+令 $K=\pi a^4\rho g/(8\eta l)$，体积守恒为 $S\dot h=-K(h+l)$。分离变量，从 $h_0$ 到 $h(t)$ 积分：
+\[
+ \ln\frac{h(t)+l}{h_0+l}=-\frac KS t,
+ \qquad\boxed{h(t)=(h_0+l)e^{-t/\tau}-l},
+ \quad\tau=\frac{8\eta lS}{\pi a^4\rho g}.
+\]
+令 $h=0$，得到 $\boxed{t_{\rm empty}=\tau\ln(1+h_0/l)}$。这一时间是自由面下降到槽底的时间；空气进入后管中剩余液体的排出过程已经改变，不再用这条公式描述。
+
+平均管速为 $\bar U=Q/(\pi a^2)$，最大流量出现在初始水深。可先反查 $2a\bar U(h_0)/\nu$ 是否足够小、管长是否足以形成充分发展剖面；忽略出口动能还要求 $\bar U(h_0)^2/[2g(h_0+l)]\ll1$。此外自由面速度与管速之比为 $\pi a^2/S\ll1$；管内调整时间应远短于液面变化时间；出口表面张力若与 $\rho g(h+l)$ 同量级，也需计入。题设已给出这些简化条件，公式的适用性仍应以得到的流速反查。
+\end{solution}
+
+\subsection*{练8.10\quad 单块运动平板承受射流}
+\begin{solution}
+\FullEightBindNextFigure{full:c08:s:pr:010}
+\FullEightMovingS
+结合题设图~\ref{full:c08:q:pr:010}与解答图~\ref{full:c08:s:pr:010}，题图的速度均对地定义，解答图另画随板运动的控制体；撞击质量取决于相对速度 $U-V$，每单位质量的动量变化仍由绝对进出速度相减。
+
+
+在 $\dd t$ 内，板相对水流向前运动 $V\dd t$，因此撞上板的水柱长度为 $(U-V)\dd t$，撞击质量为 $\rho A(U-V)\dd t$。质量流率为 $\dot m_{\rm hit}=\rho A(U-V)$，比固定喷嘴流出的 $\rho AU$ 小。
+
+入射水的绝对 $x$ 速度为 $U$；出射水相对板只有沿板面的分量，因此绝对 $x$ 速度为 $V$。板使每单位质量水的 $x$ 动量减少 $U-V$，水对板的反力为
+\[
+ \boxed{F=\dot m_{\rm hit}(U-V)=\rho A(U-V)^2}.
+\]
+板受到的力沿运动方向，水向板传递机械功率为 $\boxed{P=FV=\rho AV(U-V)^2}$。板静止时推力最大但功率为零；$V\to U$ 时几乎没有水追上板，推力和功率均趋于零。这两个极限能检查是否把相对撞击流量算错。
+
+固定喷嘴的动能流率为 $P_0=\tfrac12\rho AU^3$。令 $z=V/U$，则
+\[
+ \frac P{P_0}=2z(1-z)^2,\qquad
+ \frac{\dd}{\dd z}[2z(1-z)^2]=2(1-z)(1-3z).
+\]
+在 $0<z<1$ 内，最大值出现在 $z=1/3$，得 $\boxed{V=U/3,\ (P/P_0)_{\max}=8/27}$。这里分母取固定喷嘴的全部动能流率，且装置只有一块向前运动的平板；若连续多片叶片使全部射流水量都被截获，质量流率和效率表达式会改变，不能混用。
+\end{solution}
+
+\subsection*{练8.11\quad 双臂喷水器的角动量通量}
+\begin{solution}
+\FullEightBindNextFigure{full:c08:s:pr:011}
+\FullEightSprinklerS
+结合题设图~\ref{full:c08:q:pr:011}与解答图~\ref{full:c08:s:pr:011}，题图的两个喷口向逆转向喷水，解答图只放大右喷口的速度合成；另一喷口的绝对速度方向反转，但力臂也反转，因此两个角动量通量同号。
+
+
+两喷口对称，每口相对于喷管的体积流量为 $Q/2$，故相对喷速为 $w=Q/(2a)$。取装置旋转方向为环向正方向，喷口本身的速度为 $\Omega R$，水相对喷口向反方向流出，因此绝对出口切向速度为
+\[
+ \boxed{v_{\theta,\rm out}=\Omega R-w}.
+\]
+入口在轴上，入口比角动量为零。每个出口的质量流率是 $\rho Q/2$，两个出口相对于转轴的角动量具有同一符号，故流出的总角动量流率为 $\rho QR(\Omega R-w)$。水对装置的驱动力矩与之反向，得到
+\[
+ \boxed{\tau_{
+\rm jet}=\rho QR(w-\Omega R)}.
+\]
+这个式子使用相对喷口速度计算穿越质量流率，而用绝对速度计算比角动量。若在角动量通量中误用 $-w$，就会把驱动力矩错误地算成与转速无关。
+
+匀速时射流力矩与轴摩擦力矩平衡：$\rho QR(w-\Omega R)=b\Omega$，所以
+\[
+ \boxed{\Omega_*=\frac{\rho QRw}{b+\rho QR^2}}.
+\]
+保持给定流量的准定常模型中，净力矩随 $\Omega$ 的斜率为 $-(b+\rho QR^2)<0$，转速增大会减小驱动并增大阻力，故该匀速状态具有恢复性。
+
+$b\to0$ 时 $\Omega_*=w/R$。此时绝对出口切向速度为零，水没有净角动量流出，射流力矩也为零。相对喷口的水仍以速度 $w$ 流出，不能把“绝对环向速度为零”误解为装置没有水流；维持流量的供水系统仍需提供能量。
+\end{solution}
+
+\subsection*{练8.12\quad 设计水面匀速下降的容器}
+\begin{solution}
+\FullEightBindNextFigure{full:c08:s:pr:012}
+\FullEightDrainS
+结合题设图~\ref{full:c08:q:pr:012}与解答图~\ref{full:c08:s:pr:012}，题图的轮廓是待求边界，解答图才画保留自由面速度后的结果；横向尺度取出口等效半径，故底部截面积趋于 $a$，没有再缩成零。
+
+
+令自由面面积 $S(h)=\pi b(h)^2$，自由面下降速率恒为 $W$，出口速度为 $v$。连续性给 $S(h)W=av$，所以 $v=S(h)W/a$。两端受相同大气压，保留自由面速度的准定常伯努利关系为
+\[
+ \frac{W^2}{2}+gh=\frac{v^2}{2}.
+\]
+将连续性代入，得到 $[S(h)^2/a^2-1]W^2=2gh$。面积为正，因此
+\[
+ \boxed{S(h)=a\sqrt{1+\frac{2gh}{W^2}}},
+ \qquad\boxed{b(h)=\sqrt{\frac a\pi}\left(1+\frac{2gh}{W^2}\right)^{1/4}}.
+\]
+这表示容器越向上越宽，增加的截面积恰好补偿水头增加带来的出口流量增加。此结果由准定常模型得到；设计和验证时还需保证流场随液面下降的调整足够快。
+
+若自由面面积远大于孔口面积，就有 $2gh/W^2\gg1$，可略去括号中的1，得到
+\[
+ \boxed{b(h)\simeq\sqrt{\frac a\pi}\left(\frac{2gh}{W^2}\right)^{1/4}},
+ \qquad h\simeq\frac{\pi^2W^2}{2ga^2}b^4.
+\]
+因此轮廓高度与半径的四次方成正比。相同结论也可由 $v\simeq\sqrt{2gh}$ 与 $S(h)W=av$ 得到，但前提是 $v\gg W$。
+
+当 $h\to0$，精确保留自由面速度的模型给 $S\to a$，不再有面积远大于孔口的条件；近似式却给 $S\to0$，与有限出口面积冲突。越接近孔口，三维流动、自由面变形和非定常效应也越难忽略。故所求轮廓用于题设的给定深度范围，不能把小孔近似一路延伸到完全排空。
+\end{solution}

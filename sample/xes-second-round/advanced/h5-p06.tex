@@ -1,0 +1,44 @@
+\Ospace{13\baselineskip}
+\begin{practicebox}{B｜高斯谱与双光束条纹能见度}
+两臂光强比$I_2/I_1=4$，同偏振。
+源的角频率谱为高斯，均值$\omega_0$、均方宽$\sigma_\omega$；
+延时为$\tau$。求相干度和条纹能见度，
+并求能见度不低于0.4时的允许真空光程差。
+\Ofig{p06q}{
+\draw[->](0,0)--(4,0);
+\draw[DeepBlue](.5,.6)--(2,.6)--(2,0)--(3.5,0);
+\draw[TextGray](.5,-.6)--(1.5,-.6)--(1.5,0);
+\node[above]at(2.8,.7){两臂延时$\tau$};
+\node[right]at(4,.1){同偏振合束};
+}{延时控制谱的相位平均，强度不平衡则先限制能见度的最大值。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+图\ref{h5:fig:p06q}把相干度写为归一化谱积分。
+令$\Omega=\omega-\omega_0$，归一化谱积分为
+\[
+ \gamma=\frac{\e^{-i\omega_0\tau}}{\sqrt{2\pi}\sigma_\omega}
+ \int_{\mathbb R}\e^{-\Omega^2/(2\sigma_\omega^2)}
+ \e^{-i\Omega\tau}\dd\Omega .
+\]
+令$u=\Omega/\sigma_\omega$，积分化为标准Gaussian特征函数
+$\int e^{-u^2/2}e^{-i\sigma_\omega\tau u}\dd u/\sqrt{2\pi}
+=e^{-\sigma_\omega^2\tau^2/2}$，因此
+$\gamma(\tau)=\e^{-\ii\omega_0\tau}
+\e^{-\sigma_\omega^2\tau^2/2}$。
+此处高斯窄谱可延拓到全实线，物理上需$\omega_0\gg\sigma_\omega$；
+不能把负频率尾部当额外独立光能。
+\Ofig{p06s}{
+\begin{axis}[width=8cm,height=4cm,xlabel={$\sigma_\omega|\tau|$},ylabel={$\mathcal V$},xmin=0,xmax=3,ymin=0,ymax=.9]
+\addplot[DeepBlue,domain=0:3,samples=60]{.8*exp(-x*x/2)};
+\addplot[dashed,domain=0:3]{.4};
+\end{axis}
+}{解图：零延时的能见度也只有0.8；谱宽决定随延时衰减的尺度。}
+由图\ref{h5:fig:p06s}及强度比，
+$\mathcal V=2\sqrt4/(1+4)\,|\gamma|
+=0.8\,\e^{-\sigma_\omega^2\tau^2/2}$。
+要求$\mathcal V\ge0.4$，得
+$|\tau|\le\sqrt{2\ln2}/\sigma_\omega$，
+真空光程差$|\Delta|\le c\sqrt{2\ln2}/\sigma_\omega$。
+这里宽度定义为均方宽；换成频率$\nu$或谱半高全宽时须带相应$2\pi$与$\sqrt{2\ln2}$系数。
+若两臂正交偏振，交叉项为零，即使$\tau=0$也没有这组条纹。
+\end{solution}\fi

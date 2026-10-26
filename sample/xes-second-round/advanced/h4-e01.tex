@@ -1,0 +1,40 @@
+\Espace{12\baselineskip}
+\begin{examplebox}{复标量平面波的能量和动量}
+对$\mathcal L_m=\hbar^2(c^{-2}|\dot\psi|^2-|\nabla\psi|^2)/m-mc^2|\psi|^2$，
+取$\psi=A\e^{\ii(k\cdot r-\omega t)}$，$\bar\psi$为其复共轭。
+求能量密度与动量密度，并检查它们与传播方向、色散关系相容。
+\Efig{e01q}{
+\foreach \x in {0,.7,1.4,2.1}{\draw[TextGray](\x,-.6)--(\x,1);}
+\draw[->,DeepBlue,thick](0,.2)--(3.3,.2)node[right]{$k$};
+\node[above]at(1,1.2){等相位面};\node[below]at(1,-.9){间距$2\pi/|k|$};
+}{平面波的传播由相位决定，均匀振幅不表示动量为零。}
+\end{examplebox}
+\begin{solution}
+图\ref{h4:fig:e01q}所用约定给$\dot\psi=-\ii\omega\psi$、
+$\nabla\psi=\ii k\psi$，共轭式中两个$\ii$的符号均反转。
+先从给定拉格朗日密度求共轭动量：
+$\pi_\psi=\hbar^2\dot{\bar\psi}/(mc^2)$、
+$\pi_{\bar\psi}=\hbar^2\dot\psi/(mc^2)$。
+Legendre变换$\mathcal H=\pi_\psi\dot\psi+\pi_{\bar\psi}\dot{\bar\psi}-\mathcal L$
+使时间导数项保留一份，而空间梯度项及质量项改为正号。
+再用$|\dot\psi|^2=\omega^2|A|^2,|\nabla\psi|^2=k^2|A|^2$，
+\[
+ \mathcal H_m=\left[\frac{\hbar^2\omega^2}{mc^2}
+ +\frac{\hbar^2k^2}{m}+mc^2\right]|A|^2
+ =\frac{2\hbar^2\omega^2}{mc^2}|A|^2.
+\]
+末步用了$\omega^2=c^2k^2+m^2c^4/\hbar^2$，不能先把质量项遗漏。
+动量式的两个乘积均为$-\omega k|A|^2$，故
+$g_m=2\hbar^2\omega k|A|^2/(mc^2)$。
+\Efig{e01s}{
+\draw[->,thick](0,0)--(3.5,0)node[right]{$g_m\parallel k$};
+\node[above]at(1.8,.5){$g_m/\mathcal H_m=k/\omega$};
+\node[below]at(1.8,-.6){能量输运速度$c^2k/\omega<c$};
+}{解图：正频率模态的动量沿波矢，速度由色散关系的斜率确定。}
+图\ref{h4:fig:e01s}中正频率支$\omega>0$给$n=2\hbar\omega|A|^2/(mc^2)$，
+从而$\mathcal H_m/n=\hbar\omega,g_m/n=\hbar k$。
+群速度$\nabla_k\omega=c^2k/\omega$，且$|g_m|c<\mathcal H_m$。
+这些密度处处恒定，因为相位与共轭相位相消；无限平面波总能量发散，
+可以按单位体积或有限盒归一理解。此处是复场本身的能量，无需再对它取实部而额外除以二。
+\end{solution}
+

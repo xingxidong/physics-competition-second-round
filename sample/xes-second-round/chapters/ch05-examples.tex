@@ -1,0 +1,221 @@
+\section{方法例题：把初态转成轨道信息}
+
+\begin{examplebox}{切向发射：起点究竟是近心点还是远心点}
+\FullFiveBindNextFigure{full:c05:q:ex:001}
+
+中心天体的引力参数为 $\mathcal G$，忽略其他天体与大气。在距离力心 $R$ 处给质点纯切向速度 $v_0=\lambda\sqrt{\mathcal G/R}$，其中 $\lambda>0$。判断轨道类型和起点性质；对 $\lambda=\sqrt{3/2}$ 求另一拱点距离、速度及周期。假定轨道不会与中心天体表面相交。
+\label{r2ch05:ex:001}
+
+\FullFiveLaunchQ
+\begin{solution}
+\FullFiveBindNextFigure{full:c05:s:ex:001}
+结合题设图~\ref{full:c05:q:ex:001}与解答图~\ref{full:c05:s:ex:001}，题图中初速度与径向垂直；解答椭圆取所问的 $\lambda^2=3/2$ 分支。起点虽然满足 $\dot r=0$，仍需径向加速度的符号来区分两种拱点。
+
+
+由给定初态计算能量和角动量，利用这两个积分不变量确定轨道形状：
+\[
+ h=Rv_0=\lambda\sqrt{\mathcal GR},\qquad
+ \varepsilon=\frac{v_0^2}{2}-\frac{\mathcal G}{R}
+ =\frac{\mathcal G}{2R}(\lambda^2-2).
+\]
+因此 $\lambda<\sqrt2$ 束缚，$\lambda=\sqrt2$ 临界抛物线，$\lambda>\sqrt2$ 双曲线。
+再由 $p=h^2/\mathcal G$ 和离心率公式，得到
+\[
+ p=\lambda^2R,\qquad e^2=1+\lambda^2(\lambda^2-2)=(\lambda^2-1)^2,
+ \qquad e=|\lambda^2-1|.
+\]
+不能漏掉绝对值。虽然起点 $\dot r=0$，判定它是近心点还是远心点仍须算
+\[
+ \ddot r(0)=\frac{h^2}{R^3}-\frac{\mathcal G}{R^2}
+ =\frac{\mathcal G}{R^2}(\lambda^2-1).
+\]
+若 $0<\lambda<1$，随后半径减小，起点是远心点；$\lambda=1$ 为圆；$\lambda>1$ 则起点是近心点。
+对椭圆分支，$a=R/(2-\lambda^2)$，另一拱点由两端距离之和为 $2a$ 得
+\[
+ r_{\rm other}=2a-R=\frac{\lambda^2R}{2-\lambda^2}.
+\]
+这个式子同时适用于起点在近心点和远心点的两种椭圆。
+
+给定 $\lambda^2=3/2$ 时，$a=2R,e=1/2$，起点为近心点，所以
+\[
+ \boxed{r_a=3R},\qquad \boxed{v_a=\frac{v_0}{3}=\sqrt{\frac{\mathcal G}{6R}}},\qquad
+ \boxed{T=2\pi\sqrt{\frac{8R^3}{\mathcal G}}}.
+\]
+拱点处速度纯切向，故第二个结论来自 $Rv_0=r_av_a$。将 $r_a,v_a$ 再代回能量，仍得 $\varepsilon=-\mathcal G/(4R)$，与 $a=2R$ 相符。
+\chFiveFigure{
+\draw[curve](-1,0)ellipse(2 and 1.73205);\fill(0,0)circle(2pt)node[below]{$O$};
+\draw[guide](-3.3,0)--(1.4,0);\draw[vector](1,0)--(1,1.1)node[right]{$v_0$};
+\draw[vector](-3,0)--(-3,-.36667)node[left]{$v_a$};
+\draw[<->](0,-.5)--(1,-.5)node[midway,below]{$R$};\draw[<->](-3,-.8)--(0,-.8)node[midway,below]{$3R$};
+}{同一角动量使近心点快、远心点慢；图中两个速度箭头的长度比为3。}{r2ch05:fig:ex1}
+最后，若真实天体有半径 $R_*$，还应检查算出的近心点大于 $R_*$。能量为负只表示理想点引力轨道束缚，并不保证卫星不会撞击表面。
+\end{solution}\end{examplebox}
+
+\begin{examplebox}{线性中心力：闭合椭圆不一定以力心为焦点}
+\FullFiveBindNextFigure{full:c05:q:ex:002}
+
+质点在平面内受力 $\vect F=-k\vect r$，$k>0$。初态为 $x=A,y=0,\dot x=0,\dot y=\omega B$，其中 $\omega=\sqrt{k/m}$、$A>B>0$。求轨道、能量、角动量与径向周期，并和幂律稳定性判据核对。
+\label{r2ch05:ex:002}
+
+\FullFiveHookeQ
+\begin{solution}
+\FullFiveBindNextFigure{full:c05:s:ex:002}
+结合题设图~\ref{full:c05:q:ex:002}与解答图~\ref{full:c05:s:ex:002}，初速度沿 $+y$，使运动从长轴正端逆时针开始；解答图中的 $O$ 是椭圆中心，故不能把平方反比力的焦点几何用于本题。
+
+
+直角坐标的两个方程分别是 $\ddot x+\omega^2x=0$ 与 $\ddot y+\omega^2y=0$。
+用各自的两项初值确定积分常数，得到
+\[
+ x=A\cos\omega t,\qquad y=B\sin\omega t,
+ \qquad \boxed{\frac{x^2}{A^2}+\frac{y^2}{B^2}=1}.
+\]
+力心是这个椭圆的几何中心。两个半轴端点分别满足 $r=A,B$，但它们都不是以力心为焦点的开普勒椭圆的拱点结构。
+直接代入动能与势能，含时间的三角项相加为1，给出
+\[
+ \boxed{E=\frac12m\omega^2(A^2+B^2)},\qquad
+ \boxed{L=m(x\dot y-y\dot x)=m\omega AB}.
+\]
+这里所有轨道的能量均非负，因为势能零点取在 $r=0$；不能把“负能量才束缚”当成任意势能都成立的规则。
+\[
+ r^2=A^2\cos^2\omega t+B^2\sin^2\omega t
+ =\frac{A^2+B^2}{2}+\frac{A^2-B^2}{2}\cos2\omega t.
+\]
+故 $A>B$ 时 $\boxed{T_r=\pi/\omega}$，位置矢量回到初态的周期却为 $2\pi/\omega$。
+一个径向周期内位矢转过 $\pi$，两个径向周期才绕完闭合椭圆。
+\chFiveFigure{
+\draw[axis](-2.7,0)--(2.9,0)node[right]{$x$};\draw[axis](0,-1.6)--(0,1.8)node[above]{$y$};
+\draw[curve](0,0)ellipse(2.3 and 1.2);\fill(0,0)circle(2pt)node[below left]{$O$};
+\draw[vector](2.3,0)--(2.3,.85)node[right]{$\omega B$};
+\node[below right]at(2.3,0){$A$};\node[above right]at(0,1.2){$B$};
+}{线性中心力的轨道以力心为中心；径向往返两次，质点才沿椭圆走完一周。}{r2ch05:fig:ex2}
+在近圆极限，幂律指数 $n=1$，理论公式给 $\omega_r=\sqrt{n+3}\,\Omega=2\Omega$。
+圆运动的 $\Omega=\omega$，与精确解的径向频率一致。恰为圆时半径恒定，谈径向频率应理解为对圆轨道施加微扰后的频率。
+\end{solution}\end{examplebox}
+
+\begin{examplebox}{从静止径向下落：角动量为零时怎样求时间}
+\FullFiveBindNextFigure{full:c05:q:ex:003}
+
+质点从中心天体外部 $r_0$ 处由静止释放，天体表面半径为 $R_*<r_0$，引力参数为 $\mathcal G$。求到达表面的时间，并求理想点引力下到达中心的时间极限。
+\label{r2ch05:ex:003}
+
+\FullFiveRadialQ
+\begin{solution}
+\FullFiveBindNextFigure{full:c05:s:ex:003}
+结合题设图~\ref{full:c05:q:ex:003}与解答图~\ref{full:c05:s:ex:003}，题图的释放位置 $r_0$ 与解答图的中间位置 $r$ 在同一射线上；向内速度为负，而到达表面的时间取正，积分上下限须相应处理。
+
+
+本题 $h=0$，角坐标不变，不能用含 $1/h$ 的比耐方程。能量守恒为
+\[
+ \frac12\dot r^2-\frac{\mathcal G}{r}=-\frac{\mathcal G}{r_0},
+ \qquad \dot r=-\sqrt{2\mathcal G\left(\frac1r-\frac1{r_0}\right)}.
+\]
+负号来自正在向内下落。将 $\dd t=\dd r/\dot r$ 从初态积分至 $r$，并反转积分上下限，得
+\[
+ t(r)=\int_r^{r_0}\frac{\dd s}{\sqrt{2\mathcal G(1/s-1/r_0)}}.
+\]
+令 $s=r_0\cos^2\eta$。释放点对应 $\eta=0$，$\dd s=-2r_0\sin\eta\cos\eta\,\dd\eta$，
+分母为 $\sqrt{2\mathcal G/r_0}\tan\eta$，约去正弦后积分成为
+\[
+ t(r)=\sqrt{\frac{2r_0^3}{\mathcal G}}\int_0^{\arccos\sqrt{r/r_0}}\cos^2\eta\,\dd\eta.
+\]
+利用 $\int\cos^2\eta\,\dd\eta=(\eta+\sin\eta\cos\eta)/2$，得到
+\[
+ \boxed{t(R_*)=\sqrt{\frac{r_0^3}{2\mathcal G}}
+ \left[\arccos\sqrt{\frac{R_*}{r_0}}+
+ \sqrt{\frac{R_*}{r_0}\left(1-\frac{R_*}{r_0}\right)}\right]}.
+\]
+\chFiveFigure{
+\draw[thick](0,0)circle(.65);\fill(0,0)circle(2pt)node[below]{$O$};
+\draw[guide](0,0)--(5.3,0);\fill(4.7,0)circle(2pt)node[above]{$r_0,\ v_0=0$};
+\fill(2.8,0)circle(2pt)node[above]{$r$};\draw[vector](2.8,0)--(1.8,0)node[midway,below]{$\vect v$};
+\node[above]at(.65,0){$R_*$};
+}{纯径向下落沿固定直线进行；到达表面后不能继续使用外部点质量势能描述内部运动。}{r2ch05:fig:ex3}
+令 $R_*\to0$，得到理想极限 $\boxed{t_c=\pi\sqrt{r_0^3/(8\mathcal G)}}$。
+初始根号为零并没有使积分发散，因为释放点是普通的可积转折点。另一方面，$r\to0$ 时速度发散，点引力模型出现奇点；有限到达时间不意味着可以无条件把轨迹穿过中心延拓。
+\end{solution}\end{examplebox}
+
+\begin{examplebox}{两次切向加速完成圆轨道转移}
+\FullFiveBindNextFigure{full:c05:q:ex:004}
+
+航天器由半径 $R_1$ 的圆轨道转移到同平面同向的半径 $R_2>R_1$ 的圆轨道。用两次瞬时切向加速，令中间轨道的近、远心距离恰为 $R_1,R_2$。求两次速度增量及飞行时间；不考虑推力作用时长与其他天体。
+\label{r2ch05:ex:004}
+
+\FullFiveTransferQ
+\begin{solution}
+\FullFiveBindNextFigure{full:c05:s:ex:004}
+结合题设图~\ref{full:c05:q:ex:004}与解答图~\ref{full:c05:s:ex:004}，沿上半个转移椭圆从右侧 $P_1$ 到左侧 $P_2$，局部速度由向上变为向下；解答图的两次增量都沿当地速度方向。
+
+
+转移椭圆的半长轴与离心率由几何直接给出
+\[
+ a_t=\frac{R_1+R_2}{2},\qquad e_t=\frac{R_2-R_1}{R_2+R_1}.
+\]
+第一次加速发生在转移椭圆近日点。初始圆速 $v_{c1}=\sqrt{\mathcal G/R_1}$，
+由活力公式得到转移轨道近心速度
+\[
+ v_{tp}=\sqrt{\mathcal G\left(\frac2{R_1}-\frac1{a_t}\right)}
+ =\sqrt{\frac{\mathcal G}{R_1}}\sqrt{\frac{2R_2}{R_1+R_2}}.
+\]
+两速度同向，所以增量是大小之差。远心处同理，
+\[
+ v_{ta}=\sqrt{\frac{\mathcal G}{R_2}}\sqrt{\frac{2R_1}{R_1+R_2}},\qquad
+ v_{c2}=\sqrt{\frac{\mathcal G}{R_2}}.
+\]
+于是
+\begin{align*}
+ \boxed{\Delta v_1=\sqrt{\frac{\mathcal G}{R_1}}
+ \left(\sqrt{\frac{2R_2}{R_1+R_2}}-1\right)},\\
+ \boxed{\Delta v_2=\sqrt{\frac{\mathcal G}{R_2}}
+ \left(1-\sqrt{\frac{2R_1}{R_1+R_2}}\right)}.
+\end{align*}
+二者均为正。航天器在远心点最慢，而该处所需圆速更大，因此第二次仍须沿速度方向加速。
+若不进行第二次点火，它将沿转移椭圆重新返回近心点。
+\chFiveFigure{
+\draw[guide](0,0)circle(1);\draw[guide](0,0)circle(2);\draw[curve](-.5,0)ellipse(1.5 and 1.414214);
+\fill(0,0)circle(2pt)node[below]{$O$};\fill(1,0)circle(2pt);\fill(-2,0)circle(2pt);
+\draw[vector](1,0)--(1,1)node[right]{$\Delta\vect v_1$};
+\draw[vector](-2,0)--(-2,-1)node[left]{$\Delta\vect v_2$};
+\node[below right]at(1,0){$R_1$};\node[above left]at(-2,0){$R_2$};
+}{转移椭圆与两个圆轨道在点火位置相切；图取 $R_2=2R_1$，速度增量箭头仅标方向。}{r2ch05:fig:ex4}
+从近心点飞到远心点占椭圆周期的一半，所以
+\[
+ \boxed{t_t=\pi\sqrt{\frac{(R_1+R_2)^3}{8\mathcal G}}}.
+\]
+当 $R_2\to R_1$ 时两次增量都趋于零，而这个指定“飞半周”的时间趋于圆轨道半周期；这不是说相同轨道之间必须等待半周才能完成零速度增量的转移。上述推导只计算题目指定的半周转移方案。若允许其他转移时间或路径，最优性需在新的约束下另作比较。
+\end{solution}\end{examplebox}
+
+\begin{examplebox}{引力聚焦怎样增大撞击截面}
+\FullFiveBindNextFigure{full:c05:q:ex:005}
+
+半径 $R_*$、质量 $M$ 的球形天体吸收碰到表面的尘粒。尘粒从无穷远以速率 $v_\infty$ 入射，忽略尘粒之间的相互作用。求能撞击天体的最大瞄准距离及捕获截面，并说明何时可采用几何截面。
+\label{r2ch05:ex:005}
+
+\FullFiveCaptureQ
+\begin{solution}
+\FullFiveBindNextFigure{full:c05:s:ex:005}
+结合题设图~\ref{full:c05:q:ex:005}与解答图~\ref{full:c05:s:ex:005}，题图中的 $b$ 在无穷远来流线上量取；临界解答图中 $R_*$ 指向实际切点，该处径向速度为零，才可把角动量转成全部切向动能。
+
+
+设临界轨道恰好与天体表面相切。无穷远处 $\varepsilon=v_\infty^2/2$，$h=bv_\infty$。
+临界轨道最近点为 $R_*$，该处径向速度为零，所以
+\[
+ \frac{v_\infty^2}{2}=\frac{b_{\max}^2v_\infty^2}{2R_*^2}-\frac{GM}{R_*}.
+\]
+乘以 $2R_*^2/v_\infty^2$ 并整理，得到
+\[
+ \boxed{b_{\max}=R_*\sqrt{1+\frac{2GM}{R_*v_\infty^2}}},\qquad
+ \boxed{\sigma_{\mathrm{hit}}=\pi R_*^2\left(1+\frac{2GM}{R_*v_\infty^2}\right)}.
+\]
+若 $b>b_{\max}$，粒子在接触表面之前已经到达转折点；若 $b<b_{\max}$，则穿过表面半径并被吸收。
+这里“捕获”来自表面的非弹性吸收，纯粹无耗散的点引力散射本身不能将正能量尘粒变成束缚轨道。
+\chFiveFigure{
+\draw[thick](0,0)circle(1);\fill(0,0)circle(2pt)node[below]{$M$};
+\draw[guide](-4,0)--(1.5,0);\draw[curve] plot coordinates {(-4.436424,1.409010) (-4.177718,1.404290) (-3.943774,1.399590) (-3.731116,1.394907) (-3.536889,1.390241) (-3.358729,1.385592) (-3.194658,1.380959) (-3.043009,1.376340) (-2.902371,1.371736) (-2.771536,1.367145) (-2.649469,1.362567) (-2.535273,1.358001) (-2.428171,1.353447) (-2.327485,1.348904) (-2.232620,1.344370) (-2.143053,1.339846) (-2.058321,1.335331) (-1.978013,1.330824) (-1.901765,1.326324) (-1.829250,1.321831) (-1.760176,1.317345) (-1.694280,1.312864) (-1.631326,1.308387) (-1.571100,1.303915) (-1.513407,1.299447) (-1.458073,1.294982) (-1.404936,1.290519) (-1.353851,1.286058) (-1.304684,1.281598) (-1.257314,1.277138) (-1.211627,1.272678) (-1.167521,1.268218) (-1.124900,1.263756) (-1.083677,1.259292) (-1.043771,1.254825) (-1.005106,1.250356) (-0.967613,1.245882) (-0.931228,1.241404) (-0.895891,1.236920) (-0.861544,1.232431) (-0.828137,1.227935) (-0.795621,1.223432) (-0.763950,1.218922) (-0.733081,1.214403) (-0.702975,1.209875) (-0.673594,1.205337) (-0.644903,1.200789) (-0.616868,1.196230) (-0.589460,1.191659) (-0.562648,1.187075) (-0.536405,1.182479) (-0.510704,1.177868) (-0.485521,1.173244) (-0.460833,1.168603) (-0.436617,1.163947) (-0.412853,1.159274) (-0.389520,1.154584) (-0.366600,1.149875) (-0.344074,1.145147) (-0.321926,1.140400) (-0.300140,1.135631) (-0.278699,1.130842) (-0.257589,1.126030) (-0.236796,1.121195) (-0.216306,1.116336) (-0.196107,1.111453) (-0.176186,1.106543) (-0.156531,1.101608) (-0.137131,1.096644) (-0.117975,1.091653) (-0.099052,1.086631) (-0.080353,1.081580) (-0.061867,1.076497) (-0.043586,1.071382) (-0.025500,1.066234) (-0.007601,1.061051) (0.010120,1.055833) (0.027671,1.050578) (0.045060,1.045285) (0.062294,1.039954) (0.079380,1.034582) (0.096327,1.029169) (0.113141,1.023714) (0.129828,1.018214) (0.146396,1.012670) (0.162850,1.007079) (0.179197,1.001440) (0.195444,0.995752) (0.211595,0.990013) (0.227658,0.984222) (0.243638,0.978377) (0.259540,0.972477) (0.275370,0.966520) (0.291133,0.960504) (0.306836,0.954428) (0.322482,0.948290) (0.338078,0.942087) (0.353629,0.935819) (0.369140,0.929483) (0.384615,0.923077)};
+\draw[vector](-3.8,1.5)--(-2.8,1.5)node[above]{$v_\infty$};
+\draw[<->](-3.5,0)--(-3.5,1.5)node[midway,left]{$b_{\max}$};
+\draw[<->](0,0)--(.384615,.923077)node[midway,right]{$R_*$};\node at(-1.5,-1.45){引力聚焦示意：$b_{\max}>R_*$};
+}{临界碰撞由最近距离而非远处直线是否穿过天体决定；曲线按 $b_{\max}/R_*=1.5$ 的临界双曲线绘制，与球面相切。}{r2ch05:fig:ex5}
+几何截面近似要求 $2GM/(R_*v_\infty^2)\ll1$。它和外部掠过尘埃的小角散射条件有相同的弱聚焦尺度。
+若此参数不小，直接撞击的质量流率应以 $\rho v_\infty\sigma_{\mathrm{hit}}$ 计算，不能仍用 $\pi R_*^2$；
+外部散射积分的下限也必须与撞击部分分开，否则会重复计入同一批尘粒。
+\end{solution}\end{examplebox}

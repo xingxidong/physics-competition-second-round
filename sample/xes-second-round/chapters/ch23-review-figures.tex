@@ -1,0 +1,95 @@
+% Actual caption anchors and editable, physically matched ray diagrams.
+\newcommand{\FullTwentyThreeBindNextFigure}[1]{\gdef\FullTwentyThreePendingLabel{#1}\xdef\FullTwentyThreeExpectedNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullTwentyThreeOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullTwentyThreeOriginalCaption{#1\ifdefined\FullTwentyThreePendingLabel\ifnum\value{figure}=\FullTwentyThreeExpectedNumber\relax\label{\FullTwentyThreePendingLabel}\fi\fi}}
+\newcommand{\FullTwentyThreeSolutionHeading}[1]{\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<10\baselineskip\newpage\fi\subsection*{#1}}
+\renewcommand{\OIRadiance}[2]{\begin{tikzpicture}[font=\small]
+\draw[oi axis](-.8,0)--(7,0);
+\fill[PaleBlue](-.15,-.75)rectangle(.15,.75);\fill[PaleBlue](5.85,-.75)rectangle(6.15,.75);
+\node[above]at(0,1.15){物面$\dd A$};\node[above]at(6,1.15){像面$\dd A'$};
+\draw[oi lens](3,-1.4)--(3,1.4)node[above]{$L$};
+\foreach\h in{-.6,.6}{\foreach\a in{-1,1}{\draw[oi ray](0,\h)--(3,\a)--(6,{-\h});}}
+\node at(1.4,-.4){$n,\Omega$};\node at(4.6,-.4){$n',\Omega'$};
+\ifnum#1=1\node[align=center]at(3,2.4){$\dd G=n^2\dd A\cos\theta\dd\Omega$\\$L_v'/n'^2=\tau L_v/n^2$};\fi
+\node[align=center,anchor=north]at(3,-1.9){#2\\代表光路取$n=n'$、$m=-1$；同一物点的两线在同一倒置像点交会};
+\end{tikzpicture}}
+\renewcommand{\OICone}[2]{\begin{tikzpicture}[font=\small]
+\draw[oi axis](-3,0)--(.9,0);\draw[oi axis](3.8,0)--(8.1,0);
+\draw[oi stop](0,-.8)--(0,.8)node[above]{$A,\ n=1$};
+\draw[oi stop](5.4,-.3)--(5.4,.3);\node[above left]at(5.4,.7){$A',\ n'=1.5$};
+\foreach\a in{-10,0,10}{\draw[oi ray]({-2.6*cos(\a)},{2.6*sin(\a)})--(0,0);}
+\draw[oi guide](-2.6,0)arc(180:170:2.6);\node at(-1.2,.45){$\alpha=10^\circ$};
+\draw[oi guide](5.4,-1.9)arc(-90:90:1.9);
+\ifnum#1=1
+\foreach\a in{-90,-60,-30,0,30,60,90}{\draw[oi ray](5.4,0)--({5.4+1.8*cos(\a)},{1.8*sin(\a)});}
+\node[right]at(7.3,1.5){$\beta=90^\circ$};
+\node[align=center]at(2.8,2.8){$n^2A\sin^2\alpha=n'^2A'\sin^2\beta$\\右侧表示输出方向充满半球的几何上限};
+\else
+\node[align=center]at(6.7,1.2){输出角度待定\\$\beta\le90^\circ$};
+\fi
+\node[align=center,anchor=north]at(2.8,-2.4){#2\\两图分别表示入、出口某点的局部方向范围，孔口面积另以$A,A'$标记\\两孔口不按面积比例绘制；图间不画未经确定的内部光路};
+\end{tikzpicture}}
+\newcommand{\OIImageCones}{\begin{tikzpicture}[font=\small]
+\foreach\mm/\shift in{10/0,20/5.4}{\begin{scope}[xshift=\shift cm,x=.13cm,y=.65cm]
+\pgfmathsetmacro{\na}{.25/\mm}\pgfmathsetmacro{\hh}{30*\na/sqrt(1-\na^2)}
+\draw[oi axis](-35,0)--(4,0);\draw[very thick](0,{-\mm/15})--(0,{\mm/15});
+\draw[oi ray](-30,\hh)--(0,0);\draw[oi ray](-30,-\hh)--(0,0);
+\fill(0,0)circle(1pt);\node[above]at(-15,2.4){$|m|=\mm$};
+\node[align=center,anchor=north]at(-15,-2.1){$A'=\mm^2 A$\\$\mathrm{NA}'=\pgfmathprintnumber[fixed,precision=4]{\na}$};
+\end{scope}}
+\node[align=center,anchor=north]at(.5,-2.7){物方$\mathrm{NA}=.250$，像点处取实际$\sin\alpha'=\mathrm{NA}'$\\纵横显示尺度分别缩放；右格像面线段长度加倍、面积增为四倍};
+\end{tikzpicture}}
+\renewcommand{\OIMicro}[2]{\begin{tikzpicture}[font=\scriptsize,x=.45cm,y=1cm]
+\pgfmathsetmacro{\vo}{16.8}\pgfmathsetmacro{\dd}{19.3}\pgfmathsetmacro{\so}{.84}\pgfmathsetmacro{\yo}{.006}\pgfmathsetmacro{\hi}{-.12}
+\draw[oi axis](-2.5,0)--(23.7,0);\draw[oi lens](0,-1.9)--(0,1.5)node[above]{$O$};\draw[oi lens](\dd,-1.9)--(\dd,1.5)node[above]{$E$};
+\draw[->,TextGray](-\so,0)--(-\so,{10*\yo});\fill(-\so,{10*\yo})circle(1pt);\draw[oi guide](-\so,{10*\yo})--(-2,1);\node[above]at(-2,1){$P$};
+\draw[->,TextGray](\vo,0)--(\vo,{10*\hi})node[below]{$I$};
+\draw[oi guide](.8,0)--(.8,2.1);\node[above right]at(.8,1.6){$F_O'$};\draw[oi guide](\vo,-1.3)--(\vo,2.1);\node[above]at(\vo,1.65){$F_E$};
+\ifnum#1=1
+\foreach\h in{-.065,.065}{\pgfmathsetmacro{\sl}{(\hi-\h)/\vo}\pgfmathsetmacro{\he}{\hi+(\dd-\vo)*\sl}\pgfmathsetmacro{\st}{\sl-\he/2.5}
+\draw[oi ray](-\so,{10*\yo})--(0,{10*\h})--(\vo,{10*\hi})--(\dd,{10*\he})--(23,{10*(\he+(23-\dd)*\st)});}
+\fi
+\draw[oi dim](.8,2.4)--(\vo,2.4)node[midway,above]{$\Delta=16\,\mathrm{cm}$};
+\node[align=center,anchor=north]at(10,-2.3){#2\\按例23.5的$f_O=.8,f_E=2.5,d=19.3$cm追迹；纵横尺度分别缩放};
+\end{tikzpicture}}
+\newcommand{\OISampling}{\begin{tikzpicture}[font=\small]
+\draw[oi axis](-.5,0)--(8.8,0);\draw[oi lens](3,-1.3)--(3,1.3)node[above]{$L$};
+\foreach\y in{-.25,.25}{\fill(0,\y)circle(1.2pt);\draw[oi guide](0,\y)--(3,0)--(7,{-2*\y});}
+\draw[oi dim](-.3,-.25)--(-.3,.25)node[midway,left]{$\delta x$};
+\draw[thick](7,-1.2)--(7,1.2)node[above]{传感器};\foreach\y in{-1,-.75,...,1}\draw(7,\y)--(7.3,\y);
+\fill(7,-.5)circle(1.2pt)(7,.5)circle(1.2pt);\draw[oi dim](7.7,-.5)--(7.7,.5)node[midway,right]{$|m|\delta x$};
+\draw[oi dim](6.5,.75)--(6.5,1)node[midway,left]{$p$};
+\node[align=center,anchor=north]at(4,-1.8){物面分辨尺度经横向倍率换算到像素平面\\线段只示意对应关系；采样下限由$|m|\delta x\ge2p$计算};
+\end{tikzpicture}}
+\newcommand{\OIDefocus}{\begin{tikzpicture}[font=\small,x=.022cm,y=.28cm]
+\pgfmathsetmacro{\tanA}{.025/sqrt(1-.025^2)}\pgfmathsetmacro{\zz}{6.9/(2*\tanA)}
+\draw[oi axis](-195,0)--(190,0)node[above=7pt]{$z'$};\draw[oi guide](0,-5.4)--(0,5.8)node[above]{最佳像面};
+\draw[very thick](\zz,-4.3)--(\zz,4.3)node[above]{离焦接收面};
+\foreach\sgn in{-1,1}{\draw[oi ray](-180,{\sgn*180*\tanA})--(0,0)--(\zz,{-\sgn*3.45});}
+\fill(0,0)circle(1.2pt)node[above left]{$P'$};
+\draw[oi dim]({\zz+18},-3.45)--({\zz+18},3.45)node[midway,right,fill=white,inner sep=2pt]{$c=2p=6.90\,\mu\mathrm m$};
+\draw[oi dim](0,-6.1)--(\zz,-6.1)node[midway,below]{$|\Delta z'|=c/(2\tan\alpha')$};
+\node[align=center,anchor=north]at(0,-8){$\sin\alpha'=.025$；纵横显示尺度分别缩放\\光线穿过最佳像点后继续直线传播，在离焦面截出弥散圆};
+\end{tikzpicture}}
+\renewcommand{\OIMicroNear}[2]{\begin{tikzpicture}[font=\scriptsize,x=.36cm,y=8cm]
+\pgfmathsetmacro{\vo}{4225/270}\pgfmathsetmacro{\dd}{17.5}\pgfmathsetmacro{\so}{845/4171}\pgfmathsetmacro{\yo}{.00012}\pgfmathsetmacro{\hi}{-4171/54*\yo}\pgfmathsetmacro{\hv}{13.5*\hi}
+\draw[oi axis](-9,0)--(22,0);\draw[oi lens](0,-.035)--(0,.065)node[above]{$O$};\draw[oi lens](\dd,-.035)--(\dd,.065)node[above]{$E$};
+\fill(-\so,\yo)circle(1pt);\draw[oi guide](-\so,\yo)--(-2,.055);\node[above]at(-2,.055){$P$};
+\draw[->,TextGray](\vo,0)--(\vo,\hi);\draw[oi guide](\vo,\hi)--(14,-.045);\node[below]at(14,-.045){$I$};
+\draw[oi guide](15.5,0)--(15.5,.09)--(13,.09);\node[above]at(13,.09){$F_E$};
+\ifnum#1=1
+\foreach\h in{-.012,.012}{\pgfmathsetmacro{\sl}{(\hi-\h)/\vo}\pgfmathsetmacro{\he}{\hi+(\dd-\vo)*\sl}\pgfmathsetmacro{\st}{\sl-\he/2}
+\draw[oi ray](-\so,\yo)--(0,\h)--(\vo,\hi)--(\dd,\he)--(21,{\he+(21-\dd)*\st});
+\draw[oi guide](\dd,\he)--(-7.5,\hv);}
+\draw[->,TextGray](-7.5,0)--(-7.5,\hv)node[below]{$P'$虚像};
+\fi
+\node[align=center,anchor=north]at(6,-.19){#2\\按练23.10的实际共轭追迹；$I:x=4225/270$cm，$F_E:x=15.5$cm\\纵横尺度分别缩放，细小原物点与中间像以引线标出};
+\end{tikzpicture}}
+\renewcommand{\OIDisk}[2]{\begin{tikzpicture}[font=\small]
+\draw[very thick](-1,0)--(1,0)node[right]{发光圆盘};\draw[oi guide](0,0)--(0,2.8)node[above]{轴};
+\draw[thick](-.3,2)--(.3,2);\fill(0,2)circle(1.2pt)node[right]{$P$};
+\draw[oi ray](-1,0)--(0,2);\draw[oi ray](1,0)--(0,2);
+\draw[oi dim](-1,-.5)--(1,-.5)node[midway,below]{$2a$};\draw[oi dim](1.7,0)--(1.7,2)node[midway,right]{$z$};
+\draw(0,1.45)arc(270:243.43495:.55);\node at(-.25,1.15){$\alpha$};
+\ifnum#1=1\node[align=left]at(4.3,1.3){$L_v=\mathrm{const}$\\$E_v=\pi L_v\sin^2\alpha$\\$\sin^2\alpha=a^2/(a^2+z^2)$};\fi
+\node[align=center,anchor=north]at(2,-1.1){#2\\代表几何取练23.2的$a/z=1/2$，两平面平行};\end{tikzpicture}}

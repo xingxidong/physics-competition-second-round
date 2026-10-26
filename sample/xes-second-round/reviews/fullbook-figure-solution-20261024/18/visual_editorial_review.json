@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。",
+  "editorial_decision": "展开动生功率、功热积分、壳能量、滚动约束、十二杆电动势及冻结镜像力；统一电路和同名端符号。",
+  "pdfs": {
+    "lecture": {
+      "pages": 33,
+      "figures": 48,
+      "sha256": "1a3460f6e1b027207908ff27bfca26e96a14e68a27191521234e363b527b7600"
+    },
+    "training": {
+      "pages": 8,
+      "figures": 15,
+      "sha256": "67bdeae3793e4b34422cfe7e1f464f9c5366c48a17f73c23d1c9770362369bd1"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/18/pdf_checks.json": "b022c97e027e05ed93f7372c3a307d47e1dff6425a90b44a6643a348efab7ad8",
+    "reviews/fullbook-figure-solution-20261024/ch18-independent-checks.json": "1a09ff1f82a61215e582d876bcf51500a9bce96da76f6c972a71a0d6531ca45a",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/18/render/lecture-figures-01.jpg": "82c0b6dc52fcf1f1f6ce59667ddc6367ba6334bea4e398fc9ce694e96dbdced8",
+    "reviews/fullbook-figure-solution-20261024/18/render/lecture-figures-02.jpg": "d04333e48b02fdf20c35a57d97431b9dfe00895a58e32952acc5b71851f0d7a5",
+    "reviews/fullbook-figure-solution-20261024/18/render/lecture-figures-03.jpg": "b9de1d17c5dd5d6676b59d2e026de16b2fb1a938c78ca79e16556c8d929b1de3",
+    "reviews/fullbook-figure-solution-20261024/18/render/lecture-figures-04.jpg": "1607220456e7daccdd2f81e7eb08bf2334c98a8226aac1a407949e25978e7241",
+    "reviews/fullbook-figure-solution-20261024/18/render/lecture-pages-01.jpg": "f346e2a0fbad6a487f7f21546705170d03e94374ceea539bcdf54a09e63b39f6",
+    "reviews/fullbook-figure-solution-20261024/18/render/lecture-pages-02.jpg": "8a14d9d05c7d3a86617c88dd1e39d2431fde33c430005889094123b0a2d9ef67",
+    "reviews/fullbook-figure-solution-20261024/18/render/lecture-pages-03.jpg": "caaab619acf1a5a749d2e7904d99e9acf1159aec6427d5d5dfd489c7cda16376",
+    "reviews/fullbook-figure-solution-20261024/18/render/lecture-pages-04.jpg": "0c0b84be4d039323c147702d09cdf5c0b2a3725fe02fe7a6156c8d9eba1b4e7f",
+    "reviews/fullbook-figure-solution-20261024/18/render/lecture-pages-05.jpg": "6c12dc88afe69ea76b27e8b2e16c8b7b297f32da9debf03c356126a087e5a1c0",
+    "reviews/fullbook-figure-solution-20261024/18/render/training-pages-01.jpg": "ef2fa4722ec87cea003b665b97d346a88b375dfd149c1a800d472494dbcd566b"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

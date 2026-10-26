@@ -1,0 +1,329 @@
+{
+  "status": "passed",
+  "count": 58,
+  "checks": [
+    {
+      "name": "aluminium number density",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "aluminium drift",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "aluminium mean classical thermal speed",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "aluminium heat density",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "stopped-coil q/m from integrated emf",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "classical Lorenz ratio",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "Fermi Lorenz ratio",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "AC Hall tensor inverse 0,0",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "AC Hall tensor inverse 0,1",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "AC Hall tensor inverse 1,0",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "AC Hall tensor inverse 1,1",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "single-carrier longitudinal magnetoresistance absent",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "dielectric sphere interface Gauss",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "dielectric sphere interface continuity",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "dielectric sphere volume continuity",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "dielectric sphere exterior free density",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "atmosphere volume free charge",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "atmosphere stationary current",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "atmosphere 99 percent decay seconds",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "variable bridge entire resistance function",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "Rayleigh derivative on bridge",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "zero-current balanced bridge independent of bridge resistor",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "numerical bridge current",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "independent mesh bridge current",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "numerical bridge all-edge dissipation",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "three-input weighted output",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "star-mesh first terminal current",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "star-mesh second terminal current",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct graph N=2, k=1",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct graph N=2, k=2",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct graph N=3, k=1",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct graph N=3, k=2",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct graph N=3, k=3",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct graph N=4, k=1",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct graph N=4, k=2",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct graph N=4, k=3",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct graph N=4, k=4",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct graph N=5, k=1",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct graph N=5, k=2",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct graph N=5, k=3",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct graph N=5, k=4",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "hypercube direct graph N=5, k=5",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "circular ladder direct graph N=3",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "circular ladder direct graph N=4",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "circular ladder direct graph N=5",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "circular ladder direct graph N=8",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "circular ladder direct graph N=12",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "fractal fixed mode pi/2",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "fractal fixed mode pi",
+      "method": "independent symbolic derivation",
+      "passed": true
+    },
+    {
+      "name": "fractal explicit wires versus reduced model level=0",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "fractal explicit wires versus reduced model level=1",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "fractal explicit wires versus reduced model level=2",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "fractal explicit wires versus reduced model level=3",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "fractal explicit wires versus reduced model level=4",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "fractal reduced limit after explicit finite graph checks",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "rhombic-plus-center full 15-node graph",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "surface cube full 56-node graph",
+      "method": "independent numerical or graph solution",
+      "passed": true
+    },
+    {
+      "name": "surface cube independent symmetry reduction",
+      "method": "independent symbolic derivation",
+      "passed": true
+    }
+  ],
+  "fractal_finite_networks": [
+    {
+      "level": 0,
+      "nodes": 4,
+      "edges": 4,
+      "R_adjacent_over_R": 0.75
+    },
+    {
+      "level": 1,
+      "nodes": 16,
+      "edges": 20,
+      "R_adjacent_over_R": 0.6666666666666665
+    },
+    {
+      "level": 2,
+      "nodes": 72,
+      "edges": 92,
+      "R_adjacent_over_R": 0.624999999999998
+    },
+    {
+      "level": 3,
+      "nodes": 320,
+      "edges": 404,
+      "R_adjacent_over_R": 0.6018518518518449
+    },
+    {
+      "level": 4,
+      "nodes": 1384,
+      "edges": 1724,
+      "R_adjacent_over_R": 0.5887345679014833
+    }
+  ],
+  "limits": "Selected independent physics and network checks; source and visual review remain separate."
+}

@@ -1,0 +1,300 @@
+\section{例题与详细解答}
+\begin{examplebox}{不放回抽样的条件概率}
+\FullThirteenBindNextFigure{full:c13:q:ex:01}
+\label{r2ch13:ex:01}
+袋中有4个红球、2个蓝球。各球被取出的机会相同，连续取两个球且不放回。求第二个是红球的概率、已知第一个为红时第二个为红的概率，判断两次颜色是否独立。
+
+\FullThirteenExOneQ
+\end{examplebox}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:ex:01}
+结合题设图~\ref{full:c13:q:ex:01}与解答图~\ref{full:c13:s:ex:01}，题图按取出顺序区分两次事件，解答树中第二层的分母已变为五；到达同一末颜色的互斥分支先相乘再相加，条件概率则只保留已知的第一层分支。
+
+
+先区分无条件概率与已知第一次结果后的条件概率。取出一个红球后，剩3红2蓝；取出一个蓝球后，剩4红1蓝。分支概率见图。
+\chThirteenDrawTree
+记 $R_1,R_2$ 为两次取红球的事件，则
+\[
+ P(R_2\mid R_1)=\frac35=0.6,\quad
+ P(R_2\mid\bar R_1)=\frac45=0.8.
+\]
+两条互斥路径覆盖第二次为红的所有可能性，故
+\[
+ P(R_2)=\frac46\frac35+\frac26\frac45=\frac23.
+\]
+联合概率 $P(R_1R_2)=(4/6)(3/5)=2/5$，而 $P(R_1)P(R_2)=(2/3)^2=4/9$，两者不同，所以不独立。第一次为红会降低第二次为红的概率，虽然两次的边缘概率均为 $2/3$。若每次取球后放回并充分混合，剩余组成不变，才有本题模型下的独立抽样。
+\end{solution}
+
+\begin{examplebox}{速度平方的概率密度}
+\FullThirteenBindNextFigure{full:c13:q:ex:02}
+\label{r2ch13:ex:02}
+一个无量纲速度分量 $X$ 满足标准高斯分布。令 $E=X^2/2$，求 $E$ 的密度、平均值、方差，说明密度在零附近发散是否与归一性矛盾。
+
+\FullThirteenGaussianQ
+\end{examplebox}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:ex:02}
+结合题设图~\ref{full:c13:q:ex:02}与解答图~\ref{full:c13:s:ex:02}，题图的高斯速度包含正负两侧，解答图的能量却只在正半轴；同一能量由两支贡献，雅可比产生的反平方根奇点须用面积判断归一性。
+
+
+对任意 $E>0$，两个原取值为 $x_\pm=\pm\sqrt{2E}$。各支雅可比均为 $1/\sqrt{2E}$，代入式\eqref{r2ch13:eq:transform}：
+\[
+ f_E(E)=\frac{2}{\sqrt{2\pi}}\e^{-E}\frac1{\sqrt{2E}}
+ =\frac{\e^{-E}}{\sqrt{\pi E}}.
+\]
+负能量范围的密度为零，点 $E=0$ 的概率也为零，尽管附近的密度变大。
+\chThirteenEnergyDensity
+直接从 $E=X^2/2$ 计算矩最方便。令 $I_j=\int_{-\infty}^{\infty}x^j\e^{-x^2/2}\dd x$，将一个 $x\e^{-x^2/2}$ 视为 $-\dd(\e^{-x^2/2})/\dd x$，分部积分且边界项为零，得到 $I_j=(j-1)I_{j-2}$。故 $I_2=I_0$、$I_4=3I_2=3I_0$，除以归一积分 $I_0$ 后，$\langle X^2\rangle=1$、$\langle X^4\rangle=3$。因此
+\[
+ \langle E\rangle=\frac12,\qquad
+ \langle E^2\rangle=\frac34,\qquad
+ \operatorname{Var}(E)=\frac34-\frac14=\frac12.
+\]
+也可对新密度积分：$\langle E^j\rangle=\Gamma(j+1/2)/\sqrt\pi$，对 $j=0,1,2$ 分别给出1、$1/2$、$3/4$。零附近 $f_E\sim E^{-1/2}/\sqrt\pi$，$\int_0^\delta E^{-1/2}\dd E=2\sqrt\delta$ 有限，所以发散可积。恢复实际速度尺度时，单分量动能 $\varepsilon=m\sigma^2E$ 的平均值为 $m\sigma^2/2$；取 $\sigma^2=kT/m$ 就是 $kT/2$。
+\end{solution}
+
+\begin{examplebox}{按奇偶分组计算信息熵}
+\FullThirteenBindNextFigure{full:c13:q:ex:03}
+\label{r2ch13:ex:03}
+六面骰子各面的概率按1至6依次为 $(0.4,0.2,0.1,0.1,0.1,0.1)$。先只观察奇偶，再观察具体点数。求总信息熵，并用分组公式核验。
+
+\FullThirteenDiceQ
+\end{examplebox}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:ex:03}
+结合题设图~\ref{full:c13:q:ex:03}与解答图~\ref{full:c13:s:ex:03}，题图的六根柱高是完整结果的概率，解答图将奇偶两组分别细分；组内的条件权重要除以组概率，而组内熵再乘回进入该组的概率。
+
+
+奇数组包含1、3、5，概率为 $0.6$；偶数组包含2、4、6，概率为 $0.4$。各组条件概率要除以本组总概率，所以奇数组为 $(2/3,1/6,1/6)$，偶数组为 $(1/2,1/4,1/4)$。
+\chThirteenGroupTree
+逐项计算自然对数熵：
+\begin{align*}
+ H_{\rm group}&=-0.6\ln0.6-0.4\ln0.4=0.67301,\\
+ H_{\rm odd}&=-\frac23\ln\frac23-2\frac16\ln\frac16=0.86756,\\
+ H_{\rm even}&=-\frac12\ln\frac12-2\frac14\ln\frac14=1.03972.
+\end{align*}
+因此 $H=H_{\rm group}+0.6H_{\rm odd}+0.4H_{\rm even}=1.60944$。直接计算则为
+\[
+ H=-0.4\ln0.4-0.2\ln0.2-4(0.1\ln0.1)=1.60944.
+\]
+两者一致。第一次只确认奇偶，平均信息为 $H_{\rm group}$；确认具体点数新增的信息是条件熵的概率平均，不能把两个组内熵不加权地相加。本题的总熵小于等概率骰子的 $\ln6=1.79176$。
+\end{solution}
+
+\begin{examplebox}{氧气的代表速率与区间计数}
+\FullThirteenBindNextFigure{full:c13:q:ex:04}
+\label{r2ch13:ex:04}
+经典理想氧气温度为300 K，摩尔质量 $M=32.0\,\mathrm{g/mol}$。求最概然速率、平均速率和方均根速率。若有 $10^8$ 个分子，平均多少个分子的速率在 $v_{\rm mp}$ 至 $2v_{\rm mp}$ 之间？
+
+\FullThirteenOxygenQ
+\end{examplebox}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:ex:04}
+结合题设图~\ref{full:c13:q:ex:04}与解答图~\ref{full:c13:s:ex:04}，题图的蓝色条带只标区间，解答图才用速率密度的阴影面积赋予它概率；温度与摩尔质量先决定速度尺度，不能把端点密度直接当成计数。
+
+
+先把质量换为 $M=0.0320\,\mathrm{kg/mol}$。用 $k/m=R/M$，有
+\begin{align*}
+ v_{\rm mp}&=\sqrt{2RT/M}=394.84\,\mathrm{m/s},\\
+ \bar v&=\sqrt{8RT/(\pi M)}=445.53\,\mathrm{m/s},\\
+ v_{\rm rms}&=\sqrt{3RT/M}=483.57\,\mathrm{m/s}.
+\end{align*}
+三者的排序与理论一致。令 $x=v/v_{\rm mp}$，指定区间变为 $1\leq x\leq2$，比例是面积：
+\[
+ P=\frac4{\sqrt\pi}\int_1^2x^2\e^{-x^2}\dd x.
+\]
+分部积分有 $\int x^2\e^{-x^2}\dd x=-(x/2)\e^{-x^2}+(\sqrt\pi/4)\operatorname{erf}x$，于是
+\[
+ P=\left[\operatorname{erf}x-\frac{2x}{\sqrt\pi}\e^{-x^2}\right]_1^2
+ =0.526395.
+\]
+\chThirteenInterval
+平均数量 $NP=5.26395\times10^7$。对近独立粒子的瞬时区间计数，可再用二项分布估计方差 $NP(1-P)$。把端点密度 $F(v_{\rm mp})$ 乘 $N$ 会得到带速率倒数单位的量，不是所求计数。
+\end{solution}
+
+\begin{examplebox}{小孔逸出为何偏重快分子}
+\FullThirteenBindNextFigure{full:c13:q:ex:05}
+\label{r2ch13:ex:05}
+大容器内氮气保持 $T=300\,\mathrm K$、$p=0.100\,\mathrm{Pa}$，$M=28.0\,\mathrm{g/mol}$。面积为 $0.0100\,\mathrm{mm^2}$ 的薄壁小孔外是真空，孔尺寸远小于平均自由程。求每秒逸出分子数及其平均平动能，比较逸出分子的平均速率与容器内平均速率。
+
+\FullThirteenEffusionQ
+\end{examplebox}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:ex:05}
+结合题设图~\ref{full:c13:q:ex:05}与解答图~\ref{full:c13:s:ex:05}，题图的小孔外侧为真空，解答图比较容器随机样本与穿孔样本；后者多一个速率权重，因此其二阶矩给出的携出平动能较高。
+
+
+$A=1.00\times10^{-8}\,\mathrm{m^2}$，数密度 $n=p/(kT)$。容器内平均速率 $\bar v=\sqrt{8RT/(\pi M)}=476.29\,\mathrm{m/s}$，单向通量为
+\[
+ \Gamma=\frac14n\bar v=2.87478\times10^{21}\,\mathrm{m^{-2}s^{-1}},\quad
+ \dot N=A\Gamma=2.87478\times10^{13}\,\mathrm{s^{-1}}.
+\]
+检验题目的稀薄条件：把分子近似为碰撞直径 $d=0.37\,\mathrm{nm}$ 的硬球，有 $\ell=1/(\sqrt2\pi d^2n)\simeq0.068\,\mathrm m$；圆孔等效直径 $D=2\sqrt{A/\pi}\simeq0.113\,\mathrm{mm}$，故 $D/\ell\simeq1.66\times10^{-3}\ll1$。若把压强改到常压而孔径不变，就不能继续按逸流处理。
+
+从固定速率球壳来的通量正比于 $vF(v)$，故逸出密度为 $F_{\rm exit}=2a^2v^3\e^{-av^2}$，$a=m/(2kT)$。先验证 $\int_0^\infty F_{\rm exit}\dd v=1$，再算
+\[
+ \langle v^2\rangle_{\rm exit}=2a^2\int_0^\infty v^5\e^{-av^2}\dd v=\frac2a,
+ \quad\langle\varepsilon\rangle_{\rm exit}=\frac m2\frac2a=2kT.
+\]
+每摩尔逸出分子携带的平均平动能为 $2RT=4.98868\,\mathrm{kJ/mol}$。同温度容器内随机取分子则为 $3RT/2=3.74151\,\mathrm{kJ/mol}$，两种取样权重不同。
+\chThirteenExit
+平均逸出速率为
+\[
+ \bar v_{\rm exit}=2a^2\int_0^\infty v^4\e^{-av^2}\dd v
+ =\frac{3\sqrt\pi}{4}\frac1{\sqrt a}=561.11\,\mathrm{m/s}.
+\]
+它比容器内 $476.29\,\mathrm{m/s}$ 大。若容器不与热库交换热量且不断失去快分子，其温度会变化；本题用大容器和恒温条件限定所算的稳定状态，不能把该通量当作任意全过程中的常数。
+\end{solution}
+
+\begin{examplebox}{重力场中的非二次势能}
+\FullThirteenBindNextFigure{full:c13:q:ex:06}
+\label{r2ch13:ex:06}
+等温稀薄氮气位于竖直重力场，$T=290\,\mathrm K$、$M=28.0\,\mathrm{g/mol}$，$g=9.80\,\mathrm{m/s^2}$。求高度5.00 km与底部的数密度比。若气柱从 $z=0$ 延伸至足够高处，求随机选一个分子的平均高度和平均重力势能。
+
+\FullThirteenGravityQ
+\end{examplebox}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:ex:06}
+结合题设图~\ref{full:c13:q:ex:06}与解答图~\ref{full:c13:s:ex:06}，题图以底部为高度零点，解答图中的指数由向上的势能增长决定；求随机粒子的高度时，还要把数密度曲线按整根等截面气柱归一化。
+
+
+势能为 $mgz$，位置权重正比于 $\e^{-mgz/(kT)}$。定义尺度高度 $H=kT/(mg)=RT/(Mg)$，得到
+\[
+ H=8.78715\,\mathrm{km},\qquad
+ \frac{n(5.00\,\mathrm{km})}{n(0)}=\e^{-5000/H}=0.566084.
+\]
+用静力平衡也可核验：$\dd p/\dd z=-nmg$，$p=nkT$ 且温度固定，故 $\dd n/n=-\dd z/H$，积分得到同一结果。
+\chThirteenGravity
+半无限且横截面不变的气柱中，高度密度归一化为 $f_z=H^{-1}\e^{-z/H}$。令 $t=z/H$，有
+\[
+ \langle z\rangle=H\int_0^\infty t\e^{-t}\dd t=H,
+ \qquad\langle mgz\rangle=mgH=kT.
+\]
+势能不是二次型，所以不等于 $kT/2$。顶部若在有限高度 $L$，密度需除以 $1-\e^{-L/H}$，平均高度也不再是 $H$。本题是假想等温模型，不用它替代温度随高度变化的真实大气或绝热大气模型。
+\end{solution}
+
+\begin{examplebox}{含简并度的两能级热容}
+\FullThirteenBindNextFigure{full:c13:q:ex:07}
+\label{r2ch13:ex:07}
+$N$ 个独立定域粒子每个具有基态 $0$（简并度1）和激发能级 $\Delta$（简并度3），$\Delta/k=600\,\mathrm K$。在300 K时，求激发粒子比例、内能、热容和熵。说明热容峰值位置怎样确定。
+
+\FullThirteenDegenerateQ
+\end{examplebox}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:ex:07}
+结合题设图~\ref{full:c13:q:ex:07}与解答图~\ref{full:c13:s:ex:07}，两图把三个简并激发态画在同一能量高度；它们分别参与态数求和，故整个激发能级的概率含三倍因子，而非仅有一个激发态。
+
+
+一个粒子的配分函数 $z=1+3\e^{-x}$，$x=\Delta/(kT)$。激发能级的总概率 $q=3\e^{-x}/z$，每个激发微观态的概率才是 $q/3$。
+\chThirteenLevels
+在300 K，$x=2$，因此
+\[
+ q=0.288765,\qquad U=N\Delta q=173.259\,Nk\,\mathrm K.
+\]
+对温度求导，$\dd x/\dd T=-x/T$，$\dd q/\dd x=-q(1-q)$，所以
+\[
+ C=N\Delta\frac{x}{T}q(1-q)=Nkx^2q(1-q)
+ =0.821520\,Nk.
+\]
+按微观态求熵或用 $S=Nk(\ln z+xq)$，都得到 $S=0.918284\,Nk$。若只把两个能级当成两个状态计算二元熵，会漏掉 $N k q\ln3$ 的简并贡献。
+\chThirteenCapacity
+低温时 $q\simeq3\e^{-x}$、热容趋零；高温时 $q\to3/4$、$x\to0$，热容也趋零。求峰位时令 $\dd\ln[x^2q(1-q)]/\dd x=0$，得到
+\[
+ \frac2x-(1-2q)=0,\qquad
+ x\frac{1-3\e^{-x}}{1+3\e^{-x}}=2.
+\]
+令 $h(x)=x[1-2q(x)]-2$。由 $q'(x)=-q(1-q)$，有 $h'(x)=1-2q+2xq(1-q)$。先算 $h(2.8)=-0.063991$、$h(2.9)=0.078243$，在此区间内用牛顿更新
+\[
+ x_{j+1}=x_j-\frac{h(x_j)}{1-2q(x_j)+2x_jq(x_j)[1-q(x_j)]}.
+\]
+从 $x_0=2.85$ 出发，得到 $x_1=2.844988956$，残差约 $-1.50\times10^{-8}$；再迭代得 $x_2=2.844988966$。因此 $T_{\rm peak}=600/x_2=210.90\,\mathrm K$。当 $0<x\leq\ln3$ 时 $h(x)<0$；当 $x>\ln3$ 时 $q<1/2$，上式给出 $h'(x)>0$，且 $h\to+\infty$，故正根只有一个。结合两端热容趋零，可知此驻点是全局峰值。峰位取决于简并度，不能把非简并两能级的数值直接用于本题。
+\end{solution}
+
+\begin{examplebox}{改变谐振子频率的两种过程}
+\FullThirteenBindNextFigure{full:c13:q:ex:08}
+\label{r2ch13:ex:08}
+1.00 mol相互独立的一维谐振子初温300 K。频率由 $\omega_0$ 准静态增至 $2\omega_0$，整个过程中保持 $kT\gg\hbar\omega$。分别求可逆绝热和等温两条路径的末温、内能变化、外界做功及热量。
+
+\FullThirteenFrequencyQ
+\end{examplebox}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:ex:08}
+结合题设图~\ref{full:c13:q:ex:08}与解答图~\ref{full:c13:s:ex:08}，题图只固定两个频率端点，解答图在温度和频率平面区分两条路径；绝热斜线保留温频比，等温水平线则必须向热库排热。
+
+
+经典单振子的两个高斯积分相乘，使用相空间单元 $2\pi\hbar$：
+\[
+ z=\frac1{2\pi\hbar}\int\e^{-\beta p^2/(2m)}\dd p
+ \int\e^{-\beta m\omega^2q^2/2}\dd q
+ =\frac1{2\pi\hbar}\sqrt{\frac{2\pi m}{\beta}}\sqrt{\frac{2\pi}{\beta m\omega^2}}
+ =\frac{kT}{\hbar\omega}.
+\]
+于是 $U=NkT$，$S=Nk[1+\ln(kT/(\hbar\omega))]$。固定粒子数下
+\[
+ \dd S=Nk\left(\frac{\dd T}{T}-\frac{\dd\omega}{\omega}\right),\quad
+ \delta W_{\rm on}=U\frac{\dd\omega}{\omega}.
+\]
+后一个式子也可由 $\langle\partial h/\partial\omega\rangle=m\omega\langle q^2\rangle=kT/\omega$ 验证。
+
+可逆绝热有 $\dd S=0$，所以 $T/\omega$ 固定，末温600 K。每摩尔内能增加 $R(600-300)=2.49434\,\mathrm{kJ}$，无热交换，外界做功也是 $+2.49434\,\mathrm{kJ}$。其原位置方差减半，动量方差加倍，故原相空间密度形状改变，但这不代表吸热。
+\chThirteenAdiabatic
+等温时 $T=300\,\mathrm K$，$\Delta U=0$，而
+\[
+ W_{\rm on}=NkT\int_{\omega_0}^{2\omega_0}\frac{\dd\omega}{\omega}
+ =RT\ln2=1.72894\,\mathrm{kJ}.
+\]
+由第一定律 $Q=-W_{\rm on}=-1.72894\,\mathrm{kJ}$，热量流向热库。熵变 $\Delta S=-R\ln2$，可逆热 $T\Delta S$ 与所求热量一致。两条路径的末频率相同，末温和功却不同，频率变化量本身不能确定过程热量。
+\end{solution}
+
+\begin{examplebox}{三个状态的约束最大熵}
+\FullThirteenBindNextFigure{full:c13:q:ex:09}
+\label{r2ch13:ex:09}
+一个粒子的三个非简并状态能量为 $0,\varepsilon,2\varepsilon$，平均能量为 $\varepsilon/2$。求最大信息熵的概率分布，并与同样满足约束的 $(0.6,0.3,0.1)$ 比较。
+
+\FullThirteenThreeStatesQ
+\end{examplebox}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:ex:09}
+结合题设图~\ref{full:c13:q:ex:09}与解答图~\ref{full:c13:s:ex:09}，题图中的三个非简并状态对应三个独立概率，解答柱图给出满足两项约束的最大熵权重；相邻能级的同一指数比由平均能量条件确定。
+
+
+最大熵分布为玻尔兹曼形式。令 $x=\e^{-\beta\varepsilon}$，则 $Z=1+x+x^2$，概率为 $(1,x,x^2)/Z$。平均能量约束要求
+\[
+ \frac{x+2x^2}{1+x+x^2}=\frac12
+ \quad\Longrightarrow\quad3x^2+x-1=0.
+\]
+负根不能作为指数权重，故 $x=(\sqrt{13}-1)/6=0.434259$，$\beta\varepsilon=-\ln x=0.834115$。因此
+\[
+ (p_0,p_1,p_2)=(0.616204,0.267592,0.116204).
+\]
+其概率和为1，$p_1+2p_2=0.5$，两项约束均满足。
+\chThirteenThreeStates
+熵为 $H=\ln Z+\beta\varepsilon/2=0.901235$。比较分布的熵为 $-0.6\ln0.6-0.3\ln0.3-0.1\ln0.1=0.897946$，确实更小。对任意同平均能量的分布 $r_i$，有 $H(p)-H(r)=\sum_i r_i\ln(r_i/p_i)\geq0$，所以所求并非只与一个例子比较后猜出的最大值。若有 $N$ 个独立定域粒子，全体系配分函数为 $Z^N$；它并非把三个有限能级误当成两组无界振子后得到的几何级数乘积。
+\end{solution}
+
+\begin{examplebox}{光场的能流与壁面压力}
+\FullThirteenBindNextFigure{full:c13:q:ex:10}
+\label{r2ch13:ex:10}
+腔内各向同性光场能量密度为 $u=4.00\times10^{-6}\,\mathrm{J/m^3}$。求完全反射壁面所受辐射压强，及面积 $A=0.0100\,\mathrm{m^2}$ 小孔向外逸出的功率。若同面积壁面只完全吸收入射光，不考虑其自身发射，求入射光产生的力。
+
+\FullThirteenPhotonQ
+\end{examplebox}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:ex:10}
+结合题设图~\ref{full:c13:q:ex:10}与解答图~\ref{full:c13:s:ex:10}，题图的小孔与壁面面对同一各向同性光场，解答图的入射和反射方向保持相等夹角；到达频率带一个法向投影，反射法向动量再带另一个。
+
+
+用 $\theta$ 表示光子的入射方向与外法线夹角，入射半球的能流角积分为
+\[
+ j_E=cu\int_0^{\pi/2}\cos\theta\frac{\sin\theta}{2}\dd\theta=\frac14cu.
+\]
+这只含一个法向投影。反射壁面每个光子的法向动量变化是 $2(\varepsilon/c)\cos\theta$，再乘到达频率带来的一个 $\cos\theta$，得到
+\[
+ p_{\rm reflect}=2u\int_0^{\pi/2}\cos^2\theta\frac{\sin\theta}{2}\dd\theta=\frac13u.
+\]
+\chThirteenPhotons
+于是 $p=1.33333\times10^{-6}\,\mathrm{Pa}$，小孔功率 $P=Aj_E=Acu/4=2.99792\,\mathrm W$。完全吸收时没有反射的两倍因子，入射半球动量给出的力为
+\[
+ F_{\rm absorb}=A\frac u6=6.66667\times10^{-9}\,\mathrm N.
+\]
+同光场下镜面反射力 $Au/3$ 为它的两倍。真实平衡黑壁还有自身发射的反冲；本题最后一问明确只计算入射光的吸收贡献，因而不把它误认为完整平衡辐射压强。
+\end{solution}

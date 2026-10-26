@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-24",
+  "source_tex_sha256": {
+    "ch28-atom.tex": "4bcf8a116d37a465f652e819ee5b5fcb0089723d47e8be3530ebc4a066ce9e43",
+    "ch28-diagrams.tex": "49fa6a0e51dd56c3667ebba0d1b3f057a33600a809d22709e69c64c63b28a7fd",
+    "ch28-examples.tex": "59816a46b18cc0c0f307e9778ae2b356bb4e42f447e325f55902ffc398eea6e0",
+    "ch28-practice.tex": "4e6541cb5c82ba847da0eb052d8ed017da4b11a24f798a7309560c923900b33b",
+    "ch28-radiation.tex": "fcc94260c1af0d0fe8d1829a660fd2bcc9ca5e743296c6bd6cdb30bdb7783e91",
+    "ch28-semiclassical.tex": "c790f97f44059ecb20aaf4b5595dd7331c66255044e9d33ebd7e7f5a07e137f2",
+    "ch28-solutions.tex": "f6d32f58a1dd1402940f80f36cc93f3f86d738f2f11b2545357a816ce9090537",
+    "ch28-waves.tex": "4a73911be0383f798596cb5050dc8e8da1ccfb81554160265bf9c87ed8911ed8",
+    "ch28.tex": "3eaa61b0f94bd62b4539ca7e6bae0c0822f2fe5d92ff0c82365c8415759c316b"
+  },
+  "pdf_sha256": {
+    "chapter-28-sample": "1803703184115b9dd3b0f63590e50d359f6852abb8e4ffdbaf820ef6ecaa7023",
+    "chapter-28-training-sample": "9e814e1acc321d81e718fe309549d3391047dc6c8ca6abbe63e3c52951a7c45b"
+  },
+  "editable_zip_sha256": "9b6f92f1c0067112e33d7226ccf4412dafd7f28c078341338799dae61ffdcfe7",
+  "metadata_sha256": "a5b496b2c6c56119943f00a52ee90e3e89268f0a6a63ac257a5fae112f33d473",
+  "chapter_status_sha256": "d9db2236bce8f50fedc1533402e0e55ce151fb504ff752e25bdd8ca858051b6d",
+  "evidence_sha256": {
+    "reviews/ch28-expanded-20261024/source_audit.json": "dfec63564a3e96346ab84d84d3c706307874276456958e4fc96b4fea1621f8d1",
+    "reviews/ch28-expanded-20261024/editorial_review.json": "664a1c26c53066e87c18c5e8e87dbaaf9f24abc6a3e26aeb53df064db7439471",
+    "reviews/ch28-expanded-20261024/content_checks.json": "57439b17efeef3f803501a21d83992802ac29adf428372de51fbb90e24da0fd3",
+    "reviews/ch28-expanded-20261024/physics_checks.json": "6d788b297fc601fc8567f834190959fa181e0566934b1fca212628034e77ae0a",
+    "reviews/ch28-expanded-20261024/pdf_checks.json": "ea5e36cfa64119ccc10aff266e3ec53281e0d43cc3f45a9de6025d8cf1f1b149",
+    "reviews/ch28-expanded-20261024/visual_review.json": "5493384abc9e9a96e6fc874874440499f00b77a433eab46dbfa31b17f4fae2a2",
+    "reviews/ch28-expanded-20261024/package_checks.json": "c2740d2b0bd3ff3d6bca68258d81faeabe9b80a40c276bad82d326618610124c",
+    "reviews/ch28-expanded-20261024/bundle_compile_checks.json": "9a25e11294c9108744dc1fbdeb7789a89dc99e68eed9d5f8729879508b41d76f"
+  },
+  "protected_source_files": 315,
+  "unchanged_previous_outputs": 66,
+  "document_sha256": {
+    "README.md": "b968bca45058b3c0978764756545cb767be0cc697e29e6a9794eb79394101f7c",
+    "sample/xes-second-round/README.md": "834de000ba480a5e05469b98404e44a20daeb7e5ed79e0f025140f53c60bd5fd",
+    "output/pdf/二轮/审阅样章/README.md": "1efecd5d2178ecb6890975c8cb049f871978412e081f39ff256e750956bd6e28",
+    "output/pdf/二轮/审阅样章/第28章交付清单.md": "4768af566986eb44a216e4f76ab31c9f37ac2e739087e93e36ab35230a4cd850",
+    "sample/xes-second-round/reviews/ch28-expanded-20261024/README.md": "a493cc6088675679d3f0adc1caaee049967a1b631c5405572be7401dc10f407b"
+  },
+  "other_chapters_unchanged": true,
+  "all_28_chapters_have_samples": true,
+  "release_status": "not_ready",
+  "book_and_style_unchanged": true,
+  "unresolved_findings": []
+}

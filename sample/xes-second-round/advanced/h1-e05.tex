@@ -1,0 +1,71 @@
+\Hspace{12\baselineskip}
+\begin{examplebox}{双端退绕与展开后的角度}
+水平无摩擦轴上的薄壁圆筒质量$M$、半径$R$。两段等长轻绳各长$\ell=L/2$，
+一端分别固定在筒上的对径点，沿相反位置以相同转向缠绕，另一端各系质量$m$的小球。
+绳最初完全缠绕，小球贴着筒面，系统以$\omega_0>0$共同转动。忽略重力在运动平面内的分量。
+解除小球的固定：求每段打开长度；绳完全展开后，在绷直且不再接触筒面的阶段，
+求绳与固定端直径的夹角随时间的关系，并给出该阶段终止的判据。
+\Hfig{e05q}{
+ \draw(0,0)circle(1);\fill(1,0)circle(3pt)node[right]{$m$};\fill(-1,0)circle(3pt)node[left]{$m$};
+ \draw[->](1,0)--(1,1)node[right]{$R\omega_0$};
+ \draw[->](-1,0)--(-1,-1)node[left]{$R\omega_0$};
+ \node at(1.5,-1.7){两段绳对称，单段长$\ell$};
+}{题图：两个小球的初速度分别沿两个相反的切向。}
+\end{examplebox}
+\begin{solution}
+在图\ref{h1:fig:e05q}的右端取初始接触点$(R,0)$。退绕阶段存在精确解
+$\vect r_m=(R,R\omega_0t)$：小球沿初切线匀速运动，绳的自由段恰好以筒面速度打开，
+接触点的空间方向不变，筒的角速度也保持$\omega_0$。
+绳张力在此解中为零，属于绷直而不拉紧的极限，不应额外假设离心力必由绳提供。
+于是
+\[
+ s(t)=R\omega_0t,\qquad t_0=\frac{\ell}{R\omega_0}.
+\]
+展开前总能量与角动量为
+$E_0=(M+2m)R^2\omega_0^2/2,\ J=(M+2m)R^2\omega_0$。
+
+展开后，令固定端直径的方位为$\alpha$，右侧绳的方位为$\beta$，
+$\delta=\beta-\alpha$，在$t=t_0$选择$\alpha=0,\beta=\pi/2$。
+小球位置为$\vect r=R\vect e(\alpha)+\ell\vect e(\beta)$，另一球取相反位置。
+\Hfig{e05s}{
+ \draw(0,0)circle(.8);\draw[dashed](-1,0)--(1.8,0)node[right]{固定端直径};
+ \fill(.8,0)circle(2pt)node[below]{$A$};\draw[thick,DeepBlue](.8,0)--(1.7,1.4)node[midway,right]{$\ell$};
+ \fill(1.7,1.4)circle(3pt)node[above]{$m$};
+ \draw(1.25,0)arc(0:57.3:.45)node[midway,right]{$\delta$};
+ \node at(-2,1.5){另一端按中心对称};
+}{解图：展开后的独立变量是筒角$\alpha$与相对绳角$\delta$。}
+图\ref{h1:fig:e05s}给出速度相加，故
+\[
+ T=\frac12I(\delta)\dot\alpha^2+D(\delta)\dot\alpha\dot\delta+
+ \frac12C\dot\delta^2,
+\]
+其中$I=(M+2m)R^2+2m\ell^2+4mR\ell\cos\delta$，
+$D=2m(\ell^2+R\ell\cos\delta)$，$C=2m\ell^2$。
+循环坐标$\alpha$给$J=I\dot\alpha+D\dot\delta$。
+先解$\dot\alpha=(J-D\dot\delta)/I$，
+代入$\mathcal R=T-J\dot\alpha$，完成平方给
+\[
+ \mathcal R=\frac12\left(C-\frac{D^2}{I}\right)\dot\delta^2
+ +\frac{JD}{I}\dot\delta-\frac{J^2}{2I}.
+\]
+中间项只依赖$\delta$乘$\dot\delta$，是一个全时间导数，故不影响径向运动。
+由此得到$A(\delta)=C-D^2/I>0$及有效势$V=J^2/(2I)$；
+一维运动由
+\[
+ \frac12A(\delta)\dot\delta^2+V(\delta)=E_0,\qquad
+ t-t_0=-\int_{\pi/2}^{\delta(t)}
+ \sqrt{\frac{A(u)}{2[E_0-V(u)]}}\,\dd u
+\]
+确定，初始取$\dot\delta(t_0)=-\omega_0$。这给出角度的完整积分解；
+到转向点后按能量方程改变根号分支。若需筒角，再积分
+$\dot\alpha=(J-D\dot\delta)/I$。
+给定$M,m,R,L$后可数值反解，不存在与质量无关的统一匀速夹角公式。
+还可由筒的力矩方程$MR^2\ddot\alpha=2RT_{\!s}\sin\delta$与小球沿绳方向的方程消元：
+\[
+ T_{\!s}=\frac{mM[R\dot\alpha^2\cos\delta+\ell(\dot\alpha+\dot\delta)^2]}
+ {M+2m\sin^2\delta}.
+\]
+当$-\pi/2\le\delta\le\pi/2$时张力非负，与绳从筒面向外伸出的几何关系一致。
+到再次相切或张力降到零的边界，须检查是否重新缠绕或松绳；
+题目所定的不接触阶段在此结束。轻绳约束与可穿过筒面的刚杆模型不能混用。
+\end{solution}

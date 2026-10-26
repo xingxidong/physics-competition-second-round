@@ -1,0 +1,268 @@
+\section{方法例题：从约束到动力学}
+\begin{examplebox}{细杆的惯量、物理摆与碰撞中心}
+\FullSixBindNextFigure{full:c06:q:ex:001}
+
+均匀细杆长 $\ell$、质量 $m$，在距质心 $d>0$ 处用无摩擦水平轴悬挂。求小振动周期及使周期最小的悬点；再求竖直静止杆受到水平冲量时，使铰链水平冲量为零的打击位置。悬点位于杆上。
+\label{r2ch06:ex:001}
+
+\FullSixRodQ
+\begin{solution}
+\FullSixBindNextFigure{full:c06:s:ex:001}
+结合题设图~\ref{full:c06:q:ex:001}与解答图~\ref{full:c06:s:ex:001}，题图中 $C$ 是均匀杆中点，$O$ 到 $C$ 的偏置为 $d$；解答图中 $P$ 与 $J_O$ 是碰撞阶段的冲量，重力则决定碰撞前所问的小振动回复力矩。
+
+
+先计算过质心且垂直杆的惯量 $I_C=m\ell^2/12$，再用平行轴定理，得 $I_O=m(\ell^2/12+d^2)$。设杆偏离稳定竖直方向的角为 $\theta$，重力对悬点的回复力矩为 $-mgd\sin\theta$，故
+\[
+ I_O\ddot\theta=-mgd\sin\theta.
+\]
+小角度 $\sin\theta\simeq\theta$ 下，
+\[
+ T=2\pi\sqrt{\frac{I_O}{mgd}}
+ =2\pi\sqrt{\frac1g\left(d+\frac{\ell^2}{12d}\right)}.
+\]
+最小化的是 $d+\ell^2/(12d)$，导数为 $1-\ell^2/(12d^2)$。于是 $d=\ell/\sqrt{12}$，确在允许区间 $(0,\ell/2]$ 内；二阶导数正，且 $d\to0$ 时周期发散，故它是全局最小值：
+\[
+ \boxed{T_{\min}=2\pi\sqrt{\frac{\ell}{\sqrt3g}}}.
+\]
+现在保持杆竖直静止，在悬点下方距离 $b$ 处施加向右冲量 $P$，把铰链对杆的向右冲量记为 $J_O$。碰撞足够短，忽略重力冲量。对 $O$ 取角冲量，$I_O\omega=Pb$；碰后质心速度向右、大小 $d\omega$。线动量关系为
+\[
+ md\omega=P+J_O,\qquad
+ J_O=P\left(\frac{mdb}{I_O}-1\right).
+\]
+因此无水平铰链冲量的打击点为
+\[
+ \boxed{b=\frac{I_O}{md}=d+\frac{\ell^2}{12d}}.
+\]
+它等于物理摆的等效摆长，但两者分别来自冲量与小振动方程。若要求打击点也在杆上，还须 $b\le d+\ell/2$，即 $d\ge\ell/6$。把悬点放在杆端 $d=\ell/2$，便得熟悉的 $b=2\ell/3$；悬点太靠近质心时，该点会落在杆外。
+\chSixFigure{\begin{tikzpicture}[scale=.8]
+\draw[very thick,DeepBlue](0,.55)--(0,-3.75);\fill(0,0)circle(2pt)node[left]{$O$};\fill(0,-1.6)circle(2pt)node[left]{$C$};\draw[vector](0,-2.7)--(1.8,-2.7)node[right]{$P$};\draw[vector](0,0)--(1,0)node[right]{$J_O$};\draw[<->](-.7,0)--(-.7,-1.6)node[midway,left]{$d$};\draw[<->](2.7,0)--(2.7,-2.7)node[midway,right]{$b$};\draw[vector](0,-1.6)--(0,-2.4)node[right]{$mg$};
+\end{tikzpicture}}{同一根杆的悬点、质心与打击点；冲量分析和小振动分析分阶段进行。}{r2ch06:fig:ex01}
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{斜面纯滚动：摩擦向哪里，是否作功}
+\FullSixBindNextFigure{full:c06:q:ex:002}
+
+质量 $m$、半径 $a$ 的轴对称物体，绕中心轴惯量 $I_C=\kappa ma^2$，从静止沿倾角 $\alpha$ 的固定粗糙斜面向下纯滚动。求加速度、静摩擦及最低摩擦系数；下降高度 $h$ 后速度多大？
+\label{r2ch06:ex:002}
+
+\FullSixSlopeQ{下滚方向}
+\begin{solution}
+\FullSixBindNextFigure{full:c06:s:ex:002}
+结合题设图~\ref{full:c06:q:ex:002}与解答图~\ref{full:c06:s:ex:002}，题图中的高度差 $h$ 用于能量关系；解答图中接触摩擦向斜面上方，对质心的力矩使滚动角速度增大，两个作用必须同时计入。
+
+
+选沿斜面向下为平动正方向，沿滚下方向为角速度正方向。把摩擦大小 $f$ 先取向上；重力和支持力对质心无力矩，摩擦提供增大的转动角速度：
+\[
+ mg\sin\alpha-f=ma_C,\qquad fa=I_C\dot\omega,
+ \qquad a_C=a\dot\omega.
+\]
+由第二、三式得 $f=\kappa ma_C$，代入第一式，得到
+\[
+ \boxed{a_C=\frac{g\sin\alpha}{1+\kappa}},\qquad
+ \boxed{f=\frac{\kappa}{1+\kappa}mg\sin\alpha}.
+\]
+法向没有加速度，$N=mg\cos\alpha$，故持续纯滚动要求
+\[
+ \boxed{\mu_s\ge\frac{\kappa}{1+\kappa}\tan\alpha}.
+\]
+若不满足，就要改成滑动摩擦并重新求运动，而非继续沿用纯滚动关系。薄环 $\kappa=1$、圆盘 $\kappa=1/2$、实心球 $\kappa=2/5$，同斜面上纯滚动加速度依次增大，所需静摩擦系数依次减小。
+
+固定斜面上接触点瞬时静止，摩擦总功率为零。用质心分解看得更清楚：摩擦对平动的功率是 $-fv_C$，对转动的功率是 $fa\omega$，纯滚动时两者相消。因此
+\[
+ mgh=\tfrac12mv_C^2+\tfrac12\kappa ma^2(v_C/a)^2,
+ \qquad \boxed{v_C=\sqrt{\frac{2gh}{1+\kappa}}}.
+\]
+把 $v_C^2=2a_Cs$ 与 $h=s\sin\alpha$ 代入也得到同一结果。静摩擦不耗散，并不表示它不能改变平动与转动之间的能量分配。
+\chSixFigure{\begin{tikzpicture}[scale=.9,rotate=-20]
+\draw[ground](-2,0)--(2.6,0);\draw[thick,DeepBlue](0,1)circle(1);\draw[vector](0,0)--(-1.3,0)node[below]{$f$};\draw[vector](0,0)--(0,1.65)node[left]{$N$};\draw[vector](0,1)--(.41,-.13)node[right]{$mg$};\draw[vector](0,1)--(1.5,1)node[above]{$a_C$};\draw[dashed](0,1)--(0,0)node[midway,right]{$a$};
+\end{tikzpicture}}{沿斜面下滚的受力图；摩擦向上产生滚动所需力矩，重力始终竖直向下。}{r2ch06:fig:ex02}
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{线轴向哪边滚：拉力矩与摩擦方向的区别}
+\FullSixBindNextFigure{full:c06:q:ex:003}
+
+线轴外半径 $R$、绕线半径 $r<R$，质量 $m$，惯量 $I=\kappa mR^2$。细线从内轴下侧绕出，以与水平向右成角 $\alpha$（$0\le\alpha<\pi/2$）的方向施加恒力 $F$。在水平面纯滚动，求质心加速度及静摩擦，并判断运动方向。
+\label{r2ch06:ex:003}
+
+\FullSixSpoolQ
+\begin{solution}
+\FullSixBindNextFigure{full:c06:s:ex:003}
+结合题设图~\ref{full:c06:q:ex:003}与解答图~\ref{full:c06:s:ex:003}，两图中拉力都从内轴下侧的切点作用，力臂是 $r$；地面摩擦的力臂为 $R$，所以不能用拉力的水平分量单独判断滚动方向。
+
+
+取向右为正、逆时针角加速度 $\beta$ 为正，静摩擦的带符号水平分量为 $f$。线从内轴下侧绕出，拉力对质心产生逆时针力矩 $Fr$；地面摩擦力矩为 $Rf$。纯滚动关系是 $a_C=-R\beta$，故
+\[
+ ma_C=F\cos\alpha+f,\qquad I\beta=Fr+Rf,
+ \qquad N=mg-F\sin\alpha.
+\]
+消去 $\beta$，第二式变为 $-\kappa ma_C=Fr/R+f$，再与第一式相减，得到
+\[
+ \boxed{a_C=\frac{F(\cos\alpha-r/R)}{m(1+\kappa)}},\qquad
+ \boxed{f=-\frac{F(\kappa\cos\alpha+r/R)}{1+\kappa}}.
+\]
+在给定角度范围内摩擦一直向左，但质心可以向右、向左或不加速：当 $\cos\alpha>r/R$ 向右，当 $\cos\alpha<r/R$ 向左。分界角满足 $\cos\alpha_0=r/R$；此时拉力作用线经过接触点，对它的力矩为零，静止线轴可保持静止。
+
+摩擦方向不能单独决定物体的移动方向。应先用合力求质心加速度，再联立力矩方程与滚动约束，才能确定这里的滚动方向。还须检验
+\[
+ N>0,\qquad |f|\le\mu_s(mg-F\sin\alpha).
+\]
+若物体已有初速度，本题的判断是加速度方向，不必与瞬时运动方向相同。
+\chSixFigure{\begin{tikzpicture}[scale=1]
+\draw[ground](-2,-1)--(2.7,-1);\draw[thick,DeepBlue](0,0)circle(1);\draw(0,0)circle(.45);\coordinate(S)at(.225,-.389711);\draw[vector](S)--++(1.6,.92376)node[right]{$F$};\draw[component](0,0)--(S)node[midway,left]{$r$};\draw[vector](0,-1)--(-1.3,-1)node[below]{$f$};\fill(0,0)circle(1.5pt)node[above]{$C$};\draw[guide](S)--++(1,0);\draw(.775,-.389711)arc(0:30:.55);\node at(1.25,-.3){$\alpha$};
+\end{tikzpicture}}{下侧出线的线轴；切点半径与拉力严格垂直。}{r2ch06:fig:ex03}
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{小球嵌入铰接杆：角冲量与碰后摆动}
+\FullSixBindNextFigure{full:c06:q:ex:004}
+
+均匀细杆质量 $M$、长度 $\ell$，上端铰接，初始竖直静止。小球质量 $m$、水平速度 $u$，撞在铰链下方距离 $b$ 处并嵌入杆内。求碰后角速度、铰链水平冲量，以及系统能摆到的最大角度。忽略空气阻力、铰链摩擦及碰撞期间重力冲量。
+\label{r2ch06:ex:004}
+
+\FullSixEmbeddingQ
+\begin{solution}
+\FullSixBindNextFigure{full:c06:s:ex:004}
+结合题设图~\ref{full:c06:q:ex:004}与解答图~\ref{full:c06:s:ex:004}，题图中的球先撞到 $B$，解答图再标出摆起角；碰撞时固定铰链消去关于 $O$ 的外角冲量，碰后上升阶段才使用机械能守恒。
+
+
+系统取“杆加球”，关于铰链 $O$ 的外冲量矩为零，因此碰撞前后关于 $O$ 的角动量守恒。碰后惯量为 $I=M\ell^2/3+mb^2$，于是
+\[
+ mub=I\omega_+,\qquad\boxed{\omega_+=\frac{mub}{M\ell^2/3+mb^2}}.
+\]
+不能同时令水平动量守恒，因为铰链通常提供水平冲量。碰后杆质心与小球速度分别为 $\omega_+\ell/2$、$\omega_+b$，所以
+\[
+ \boxed{J_O=(M\ell/2+mb)\omega_+-mu}.
+\]
+若代数结果为负，铰链冲量实际向左。碰后的总动能为
+\[
+ T_+=\frac{m^2u^2b^2}{2I},\qquad
+ \frac{T_+}{mu^2/2}=\frac{mb^2}{I}<1\quad(M>0).
+\]
+这给出碰撞耗散的直接检查。自碰撞结束后才使用机械能守恒。令杆偏离竖直向下的角为 $\theta$，重力势能增加
+\[
+ \Delta U=g(M\ell/2+mb)(1-\cos\theta)=Dg(1-\cos\theta),
+ \quad D=M\ell/2+mb.
+\]
+若 $0<T_+<2Dg$，第一次转向点满足
+\[
+ \boxed{\cos\theta_{\max}=1-\frac{T_+}{Dg}}.
+\]
+当 $T_+=2Dg$，理想系统趋近倒立位置，所需时间发散，是转动与摆动的分界；当 $T_+>2Dg$，不再有转向点，而会越过顶点连续转动。这里铰链可以拉也可以推，不能把绳摆在最高点的张力条件搬来使用。
+\chSixFigure{\begin{tikzpicture}[scale=.85]
+\fill(0,1.5)circle(2pt)node[above]{$O$};\draw[very thick,DeepBlue](0,1.5)--(0,-2);\draw[guide](0,1.5)--({3.5*sin(35)},{1.5-3.5*cos(35)});\fill(-1.5,-1)circle(.12)node[above]{$m$};\draw[vector](-1.3,-1)--(-.15,-1)node[midway,above]{$u$};\draw[<->](.5,1.5)--(.5,-1)node[midway,right]{$b$};\draw(0,.6)arc(-90:-55:.9)node[right]{$\theta$};\node[left]at(0,-1.8){$M,\ell$};
+\draw[fill=PaleBlue]({2.5*sin(35)},{1.5-2.5*cos(35)})circle(.12);\node[right]at(1.6,-.55){嵌入后的球};
+\end{tikzpicture}}{先处理嵌入碰撞，再处理绕铰链的无耗散摆动；两阶段使用不同守恒关系。}{r2ch06:fig:ex04}
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{无力矩转动：为什么中间主轴不稳定}
+\FullSixBindNextFigure{full:c06:q:ex:005}
+
+刚体的三个主惯量满足 $I_1<I_2<I_3$，无外力矩。分别考察它以角速度 $\Omega$ 近似绕三条主轴转动时，小横向扰动是否增长。
+\label{r2ch06:ex:005}
+
+\FullSixPrincipalQ
+\begin{solution}
+\FullSixBindNextFigure{full:c06:s:ex:005}
+结合题设图~\ref{full:c06:q:ex:005}与解答图~\ref{full:c06:s:ex:005}，题图把三种主轴初态分开，解答图放大中间轴附近的两个横向分量；稳定性由这两个分量耦合后的二阶方程决定。
+
+
+先绕第一主轴，令 $\omega_1=\Omega+O(\epsilon^2)$、$\omega_2,\omega_3=O(\epsilon)$。欧拉方程去掉二阶小量，得
+\[
+ I_2\dot\omega_2=(I_3-I_1)\Omega\omega_3,\qquad
+ I_3\dot\omega_3=-(I_2-I_1)\Omega\omega_2.
+\]
+再求一次导数并消元，
+\[
+ \ddot\omega_2+\nu_1^2\omega_2=0,\qquad
+ \nu_1^2=\frac{(I_3-I_1)(I_2-I_1)}{I_2I_3}\Omega^2>0.
+\]
+扰动有界振荡，故最小主惯量轴在线性近似下稳定。绕第三主轴同理得到
+\[
+ \nu_3^2=\frac{(I_3-I_1)(I_3-I_2)}{I_1I_2}\Omega^2>0,
+\]
+这里第三轴附近的一阶方程是
+\[
+ I_1\dot\omega_1=-(I_3-I_2)\Omega\omega_2,\qquad
+ I_2\dot\omega_2=(I_3-I_1)\Omega\omega_1.
+\]
+对第一式求导，再把第二式代入，得到 $\ddot\omega_1=-\nu_3^2\omega_1$，所以最大主惯量轴也稳定。
+
+绕第二主轴时，保留 $\omega_1,\omega_3$ 的一阶量：
+\[
+ I_1\dot\omega_1=-(I_3-I_2)\Omega\omega_3,\qquad
+ I_3\dot\omega_3=-(I_2-I_1)\Omega\omega_1.
+\]
+这次两个负号相乘给正号，
+\[
+ \ddot\omega_1-\lambda^2\omega_1=0,\qquad
+ \lambda^2=\frac{(I_3-I_2)(I_2-I_1)}{I_1I_3}\Omega^2>0.
+\]
+一般扰动含 $e^{\lambda t}$ 分量，所以中间轴不稳定。少数精确落在衰减方向的线性初态不能推翻“一般扰动会增长”的稳定性判断。扰动长大后线性化失效，后续翻转必须解完整方程。
+
+在惯性系中，三个情形都满足 $\vect L$ 守恒和转动动能守恒。发生变化的是刚体相对固定角动量方向的姿态，而不是无中生有地产生了外力矩。若主惯量出现简并，上述某个频率变为零，须另作简并情况分析，不能沿用严格不等式下的结论。
+\chSixFigure{\begin{tikzpicture}[scale=.85]
+\draw[axis](0,0)--(2,0)node[right]{$1$};\draw[axis](0,0)--(-1.5,-1.4)node[below]{$2$};\draw[axis](0,0)--(0,2)node[above]{$3$};
+\draw[vector](0,0)--(-1.2,-1.12);\node[left]at(-1.4,-.7){$\Omega$};
+\draw[vector](-1.2,-1.12)--(-.3,-1.12)node[midway,below]{$\delta\omega_1$};
+\draw[vector](-1.2,-1.12)--(-1.2,-.2)node[left]{$\delta\omega_3$};
+\node[align=left,right]at(2.8,.7){$I_1<I_2<I_3$\\绕 $1,3$：小扰动振荡\\绕 $2$：一般扰动增长};
+\end{tikzpicture}}{主轴系中的中间轴转动及两个横向扰动分量。}{r2ch06:fig:ex05}
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{陀螺的慢进动：近似公式从何而来}
+\FullSixBindNextFigure{full:c06:q:ex:006}
+
+轴对称陀螺有固定支点 $O$，质心在沿对称轴距支点 $d$ 处。关于 $O$ 的横向主惯量为 $I_1$，对称轴惯量为 $I_3$；轴与竖直向上成恒定角 $0<\theta<\pi$，轴向总角速度为 $\omega_3$。求匀速进动角速度 $\Omega$ 的条件，解释高速自转下的慢进动公式。
+\label{r2ch06:ex:006}
+
+\FullSixGyroQ
+\begin{solution}
+\FullSixBindNextFigure{full:c06:s:ex:006}
+结合题设图~\ref{full:c06:q:ex:006}与解答图~\ref{full:c06:s:ex:006}，题图标的是沿对称轴的总角速度投影，解答图标的是绕竖直轴的进动；两者共同构成真实角速度，不能直接相加它们的大小。
+
+
+令轴向单位矢量为 $\uvec n$，竖直向上为 $\uvec k$。定倾角进动时
+\[
+ \vect\omega=\Omega\uvec k+(\omega_3-\Omega\cos\theta)\uvec n.
+\]
+注意括号中的自转参数不是轴向总投影 $\omega_3$。因轴对称，角动量为
+\[
+ \vect L_O=I_1\Omega\uvec k+(I_3\omega_3-I_1\Omega\cos\theta)\uvec n.
+\]
+稳态下各标量不变，$\dot{\uvec n}=\Omega\uvec k\times\uvec n$。重力矩为
+\[
+ \vect M_O=d\uvec n\times(-mg\uvec k)=mgd\uvec k\times\uvec n.
+\]
+两者相等，消去非零的 $\uvec k\times\uvec n$，得到
+\[
+ \boxed{I_1\Omega^2\cos\theta-I_3\omega_3\Omega+mgd=0}.
+\]
+若 $\cos\theta\ne0$，解为
+\[
+ \Omega_\pm=\frac{I_3\omega_3\pm\sqrt{(I_3\omega_3)^2-4I_1mgd\cos\theta}}
+ {2I_1\cos\theta}.
+\]
+实根存在要求判别式非负。取 $\omega_3>0$ 且 $0<\theta<\pi/2$，高速自转使 $4I_1mgd\cos\theta\ll(I_3\omega_3)^2$，将小根有理化，
+\[
+ \Omega_- =\frac{2mgd}{I_3\omega_3+
+ \sqrt{(I_3\omega_3)^2-4I_1mgd\cos\theta}}
+ \simeq\boxed{\frac{mgd}{I_3\omega_3}}.
+\]
+此时 $I_1\Omega\cos\theta\ll I_3\omega_3$，角动量近似沿轴，力矩主要转动角动量方向。大根对应快进动分支，不能用同一近似。
+
+题设还允许其他倾角与自转方向，须回到同一个二次方程判断。当 $\cos\theta>0$ 时，
+实根要求 $(I_3\omega_3)^2\ge4I_1mgd\cos\theta$，两个根都与 $\omega_3$ 同号。
+若 $\omega_3<0$，高速自转下的慢支也反向，且趋近零的是带加号的根；不能固定把带减号的代数根称为慢进动。
+当 $\cos\theta<0$ 时，判别式总为正，根的乘积 $mgd/(I_1\cos\theta)<0$，故存在一正一负两个进动根，$\omega_3=0$ 也允许。
+$\theta=\pi/2$ 时二次项消失：$\omega_3\ne0$ 才有 $\Omega=mgd/(I_3\omega_3)$；
+若同时 $\omega_3=0$，方程只剩 $mgd=0$，与有重力且质心偏离支点的题设矛盾，不能实现所设定的定倾角运动。
+这些是定倾角运动的存在条件；若释放初态不满足它，一般会伴随章动，不能因为自转很快就把任何初态直接称作匀速进动。
+\chSixFigure{\begin{tikzpicture}[scale=.9]
+\coordinate(O)at(0,0);\draw[axis](O)--(0,3)node[above]{$\uvec k$};\draw[thick,DeepBlue](O)--(2,2.5)node[above]{$\uvec n$};\fill(1.2,1.5)circle(2pt)node[right]{$C$};\draw[vector](1.2,1.5)--(1.2,.5)node[right]{$mg$};\draw[<->](-.65,.52)--(.55,2.02)node[midway,left]{$d$};\draw(0,1)arc(90:51.34:1);\node at(.4,.9){$\theta$};\draw[guide](0,2.5)ellipse(2 and .45);\fill(O)circle(2pt)node[below]{$O$};
+\end{tikzpicture}}{固定支点陀螺的进动圆锥；精确角动量包含竖直分量与轴向分量。}{r2ch06:fig:ex06}
+\end{solution}
+\end{examplebox}

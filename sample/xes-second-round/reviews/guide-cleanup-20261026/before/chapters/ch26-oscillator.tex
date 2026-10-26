@@ -1,0 +1,147 @@
+\section{受迫电子、色散与吸收}
+\subsection{经典电子模型的建立}
+麦克斯韦的电磁理论建立后，电子的发现使物质的微观电荷模型成为可能。汤姆孙于1897年确立阴极射线中带电粒子的电子性质；洛伦兹把电子运动与宏观电磁响应相联系。图~\ref{r2ch26:fig:history} 用人物示意保留这一历史联系。经典模型能解释许多响应曲线的形状，其共振频率、强度和阻尼仍须由物质结构或实验确定，不能给出原子离散能级的完整解释。
+\POfig{history}{\POhistory}{爱因斯坦与洛伦兹的人物示意，以及经典电磁理论与电子响应的历史联系。}
+电子电荷为 $-e$，$e=1.602176634\times10^{-19}\,$C；自由电子质量约为 $9.109\times10^{-31}\,$kg。模型中的 $m$ 可以是有效质量，$K$ 是平衡位置附近的等效回复系数；不能在任何材料中都把二者取成同一组自由电子参数。
+
+取原子核远重于电子并在所考察时间内近似固定，位移很小时回复力为 $-K\vect r$。外场波长远大于原子尺寸，故同一原子内部可用同一外电场；电子速度远小于 $c$ 时，磁力相对电力为小量。加入线性耗散后
+\begin{equation}\label{r2ch26:eq:lorentz}
+ m\ddot{\vect r}+m\Gamma\dot{\vect r}+m\omega_0^2\vect r=-e\vect E,
+ \qquad\omega_0^2=K/m.
+\end{equation}
+图~\ref{r2ch26:fig:osc} 中电子位移与外场一般有相位差。$\Gamma$ 可包含碰撞、晶格及辐射引起的有效衰减；辐射项在宽频域中不必与速度成固定比例，后文会给出它的频率依赖。
+\POfig{osc}{\POosc{$\omega_0^2=K/m$\\$\gamma=m\Gamma$\\$\vect p=-e\vect r$}}{电子的机械位移方向与所形成的偶极矩方向相反。}
+对单频外场，$\partial_t\to-\ii\omega$，于是
+\[
+ \vect r_0=-\frac{e\vect E_0/m}{\omega_0^2-\omega^2-\ii\Gamma\omega},\quad
+ \vect p_0=\alpha(\omega)\vect E_0,\quad
+ \alpha(\omega)=\frac{e^2/m}{\omega_0^2-\omega^2-\ii\Gamma\omega}.
+\]
+要辨认相位，可把外场取成 $E_c\cos\omega t$，写 $\alpha=|\alpha|\e^{\ii\delta}$，则偶极矩为 $|\alpha|E_c\cos(\omega t-\delta)$。在低于共振且远离吸收带时，$\delta$ 接近零，偶极矩近似跟随电场；共振附近 $\delta$ 接近 $\pi/2$；高于共振时相位逐渐接近 $\pi$。电子位移还多一个负号，不能把偶极矩的相位直接说成电子位移的相位。计算 $\delta$ 时必须根据实部、虚部选择象限，只用 $\arctan(\alpha''/\alpha')$ 的主值会在跨过共振后丢失一个 $\pi$。
+
+阻尼的力学意义也可直接检验。将运动方程乘速度，再对周期平均，回复势能与动能的全导数均为零，外场平均供能恰为 $m\Gamma\langle\dot r^2\rangle$。自由振动时振幅包络按 $\e^{-\Gamma t/2}$ 衰减，能量包络按 $\e^{-\Gamma t}$ 衰减。因而同一个 $\Gamma$ 同时控制共振宽度和能量寿命；把振幅寿命与能量寿命混用，会把由寿命测得的谱宽错算一倍。
+
+$\alpha$ 是单个电子振子的动态极化率；若每个粒子有 $Z$ 个同类独立振子，分子中总极化率乘 $Z$。定义粒子数密度为 $N$，稀薄极限局域场近似为宏观场，则 $\vect P=N\vect p=\varepsilon_0\chi\vect E$，从而
+\begin{equation}\label{r2ch26:eq:eps}
+ \widetilde\varepsilon_r=1+\frac{\omega_p^2}{\omega_0^2-\omega^2-\ii\Gamma\omega},\qquad
+ \omega_p^2=\frac{NZe^2}{\varepsilon_0m}.
+\end{equation}
+把 $\omega_p$ 称为等离子体频率参数；当有回复力时，它描述总响应强度，不等于束缚电子的共振频率 $\omega_0$。对液体、固体，邻近偶极子的局域场及多种极化方式会修正这个稀薄模型。若取球形局域场近似 $E_{\rm loc}=E+P/(3\varepsilon_0)$，
+则 $P=N\alpha[E+P/(3\varepsilon_0)]$。
+用 $P=\varepsilon_0(\widetilde\varepsilon_r-1)E$ 代入，
+移项得 $\widetilde\varepsilon_r-1
+=(N\alpha/\varepsilon_0)[1+(\widetilde\varepsilon_r-1)/3]
+=(N\alpha/(3\varepsilon_0))(\widetilde\varepsilon_r+2)$，故
+\[
+ \frac{\widetilde\varepsilon_r-1}{\widetilde\varepsilon_r+2}=\frac{N\alpha}{3\varepsilon_0}.
+\]
+这也是近似模型，不能把稀薄式与局域场修正式同时重复使用。
+
+在更强外场下，位移可能离开近似谐势范围，出现非线性响应、频率混合甚至电离，此时线性叠加失效。原子核固定也只是质量和时间尺度的近似：电子主导的高频响应可以使用它，研究红外离子相对振动时则应重新选择有效振子及约化质量。引入等效参数的作用，是把选定频带中最重要的自由度保留下来；它并没有证明所有物质都等价于孤立电子绑在同一种机械弹簧上。
+
+稀薄气体中每个粒子形成的偶极矩由局域电场激发，宏观极化是许多偶极矩的体积平均。前向相干响应影响原传播波的相位，离开前向的辐射构成散射；散射强度还依赖粒子的位置关联。因此由单振子极化率算得宏观折射率，与把单粒子散射截面乘数密度，是在不同观测量和近似条件下进行的两种计算。使用时必须说明哪些方向的光被测量，不能把宏观波的相干叠加与随机粒子的非相干强度相加混在一起。
+
+\subsection{实部、虚部和共振线宽}
+记 $D=(\omega_0^2-\omega^2)^2+\Gamma^2\omega^2$，分离式~\eqref{r2ch26:eq:eps} 得
+\begin{equation}
+ \varepsilon_r'=1+\frac{\omega_p^2(\omega_0^2-\omega^2)}D,\qquad
+ \varepsilon_r''=\frac{\omega_p^2\Gamma\omega}D.
+\end{equation}
+图~\ref{r2ch26:fig:dispersion} 同时画出了两部分。$\varepsilon_r''\ge0$ 对应被动响应。离开吸收带，实部随频率缓慢改变；穿过共振，实部迅速转折，虚部形成峰。只有损耗很小且 $\varepsilon_r'>0$ 时，才能近似取 $n\simeq\sqrt{\varepsilon_r'}$；强吸收区应回到式~\eqref{r2ch26:eq:nk}。
+\POfig{dispersion}{\POlorentz}{单共振模型，$\Gamma/\omega_0=.12,\ \omega_p^2/\omega_0^2=.12$；上下两图分别为实部与虚部。}
+设 $\Delta=\omega-\omega_0$，且 $|\Delta|,\Gamma\ll\omega_0$，则 $\omega_0^2-\omega^2\simeq-2\omega_0\Delta$，有
+\[
+ \varepsilon_r'-1\simeq-\frac{\omega_p^2}{2\omega_0}\frac{\Delta}{\Delta^2+(\Gamma/2)^2},\quad
+ \varepsilon_r''\simeq\frac{\omega_p^2}{2\omega_0}\frac{\Gamma/2}{\Delta^2+(\Gamma/2)^2}.
+\]
+虚部是洛伦兹峰，实部是色散型反对称曲线；二者不能都称为同一个对称峰。图~\ref{r2ch26:fig:linewidth} 中半高点位于 $\Delta=\pm\Gamma/2$，\textbf{半高全宽}为 $\Gamma$，半高半宽为 $\Gamma/2$；换成普通频率，全宽是 $\Gamma/(2\pi)$。弱阻尼下 $Q\simeq\omega_0/\Gamma$。这些结论使用近共振窄线近似，不是任意大阻尼下的精确峰位结论。
+\POfig{linewidth}{\POline{$Q\simeq\omega_0/\Gamma$}}{归一化吸收线的半高全宽；横坐标的单位是角频率阻尼率。}
+模型参数可以分开测定：共振位置估计 $\omega_0$，线宽给出 $\Gamma$，强度或静态折射率给出 $\omega_p$。特别地
+\[
+ \varepsilon_r'(0)=1+\frac{\omega_p^2}{\omega_0^2},\qquad
+ n^2(0)=1+\frac{\omega_p^2}{\omega_0^2}
+\]
+适用于这一非磁性束缚模型；分母是 $\omega_0^2$，不能换成阻尼率平方。单个振子的平均受场功率为
+\begin{equation}
+ \overline P_{\rm ext}=\overline{\dot{\vect p}\cdot\vect E}
+ =\frac\omega2\operatorname{Im}\alpha\,|\vect E_0|^2.
+\end{equation}
+若衰减完全来自辐射，该功率最终以散射光离开；有非辐射耗散时，其中才有不可逆转化为内能的部分。不能把所有正虚部造成的相干束衰减一概等同于发热。
+
+\subsection{多种极化与真实物质的光谱}
+图~\ref{r2ch26:fig:water} 给出水在可见至红外的典型形状示意：可见光区 $n$ 约为1.33且 $\kappa$ 很小，约 $3\,\mu$m、$6\,\mu$m 附近及更长波处有明显吸收结构，并伴随色散转折。图是定性曲线，不能据图读出精密光学常数；右侧 $\kappa$ 的线性刻度也不能分辨透明窗口中非常小的吸收。单个电子共振不足以描述整个频谱。
+\POfig{water}{\POwater}{水的可见—红外光谱形状示意；实线读左轴 $n$，虚线读右轴 $\kappa$，阴影为可见光区。}
+取向极化、分子转动、离子或晶格相对振动、电子响应的时间尺度不同。微波常涉及取向及转动，红外常涉及分子振动或晶格光学振动，可见与紫外常涉及电子跃迁，更高频还可能电离。具体频带依物质而变，不能机械地按频率一一归类。图~\ref{r2ch26:fig:mechanisms} 的台阶和峰只是区分响应尺度：取向响应通常更适合用弛豫模型，振动、电子共振可用振子模型；固体中正负离子相对振动对应光学支，与同相运动的声学支不同。
+\POfig{mechanisms}{\POfrequency}{不同响应机制的频率尺度示意；上方实线为实部，下方曲线为损耗，纵轴未作统一数值标定。}
+对多个独立振子求和，写成
+\begin{equation}
+ \widetilde\varepsilon_r=1+\sum_j\frac{f_j\omega_p^2}{\omega_j^2-\omega^2-\ii\Gamma_j\omega},
+ \quad f_j\ge0,\quad\sum_j f_j=1.
+\end{equation}
+实部与虚部各自把单振子的分式按 $f_j$ 加权。$\omega_p^2$ 包含总强度，$f_j$ 为各响应的相对权重；若另用每项独立强度 $F_j$，就不必再要求 $\sum F_j=1$。这些权重在经典模型中作为参数引入。
+
+\subsection{塞尔迈耶式与柯西式的近似顺序}
+远离各吸收带、阻尼项可忽略时，非磁性介质满足
+\[
+ n^2=1+\sum_j\frac{f_j\omega_p^2}{\omega_j^2-\omega^2}
+ =1+\sum_j a_j\frac{\lambda_0^2}{\lambda_0^2-\lambda_j^2},\quad
+ a_j=\frac{f_j\omega_p^2}{\omega_j^2},\quad\lambda_j=\frac{2\pi c}{\omega_j}.
+\]
+这就是无耗振子形式的塞尔迈耶色散关系；经验式的系数和有效极点须在指定波段使用。这里各波长均为真空波长。靠近极点时不能继续省去阻尼，也不能认为物理折射率真的发散。
+
+若观察波段长于主要紫外共振波长，$\lambda_j^2/\lambda_0^2\ll1$，则
+\[
+ n^2\simeq A_0+\frac{B_0}{\lambda_0^2}+\frac{C_0}{\lambda_0^4},\qquad
+ A_0=1+\sum_j a_j,\ B_0=\sum_j a_j\lambda_j^2.
+\]
+进一步开平方，才得到柯西式
+\begin{equation}\label{r2ch26:eq:cauchy}
+ n\simeq A+\frac B{\lambda_0^2}+\frac C{\lambda_0^4},\quad
+ A=\sqrt{A_0},\quad B=\frac{B_0}{2A},\quad
+ C=\frac{C_0}{2A}-\frac{B_0^2}{8A^3}.
+\end{equation}
+图~\ref{r2ch26:fig:cauchy} 在舍去四阶项时为直线。若同时存在邻近红外共振，其贡献未必是常数，简单的 $A+B/\lambda_0^2$ 可能失效。不能一边声称接近某一共振，一边把该共振分母展开为远离共振的形式。
+\POfig{cauchy}{\POcauchy[A-1]{斜率 $B$，截距 $A-1$}}{保留柯西式前两项时，$n-1$ 对 $1/\lambda_0^2$ 作图；$A$ 沿用式中的定义。}
+
+\subsection{相速度、群速度与波包}
+对损耗很小的窄频带，令 $k(\omega)=n(\omega)\omega/c$。双频叠加的快振荡与慢包络分别随平均相位和相位差移动；对中心频率作一阶展开，得到图~\ref{r2ch26:fig:packet} 的两种速度
+\[
+ v_p=\frac\omega k=\frac cn,\quad
+ v_g=\left(\frac{\dd k}{\dd\omega}\right)^{-1}
+ =\frac{c}{n+\omega\dd n/\dd\omega}
+ =\frac{c}{n-\lambda_0\dd n/\dd\lambda_0}.
+\]
+正常色散常指透明区 $\dd n/\dd\omega>0$，亦即 $\dd n/\dd\lambda_0<0$；反常色散对应反向斜率，常伴吸收。窄带、弱损耗且二阶色散积累很小时，群速度可描述包络移动；强吸收、展宽或重塑时，峰的移动未必代表能量或新信息的传播。局部导数算出 $v_g>c$ 或负值，不能据此断言信息超光速。
+\POfig{packet}{\POpacket{窄带、弱损耗}}{载波相位与包络峰分别由 $v_p$、$v_g$ 描述；示意图不把群速度等同于信号前沿速度。}
+若传播距离为 $L$、带宽为 $\Delta\omega$，一阶近似还要求 $|k''|L(\Delta\omega)^2\ll1$，且吸收系数在带宽内变化小。波导也是色散系统：$\omega^2=c^2(k_z^2+k_c^2)$ 给出 $v_pv_g=c^2$，其中 $v_p>c$、$v_g<c$ 并不矛盾。
+
+群延迟可以直接从波包积分读出。以 $\omega_*$ 为本段波包的中心角频率，令 $\Omega=\omega-\omega_*$，并在透明窄带内展开
+\[
+ k(\omega)=k_*+k_1\Omega+\frac12k_2\Omega^2+\cdots,
+ \quad k_1=\left.\frac{\dd k}{\dd\omega}\right|_{\omega_*},
+ \quad k_2=\left.\frac{\dd^2k}{\dd\omega^2}\right|_{\omega_*}.
+\]
+这里 $k_*=k(\omega_*)$。以 $A(0,t)=(2\pi)^{-1}\int_{-\infty}^{\infty}\widehat A(\Omega)\e^{-\ii\Omega t}\dd\Omega$ 定义输入包络的谱幅，剥去载波因子后，传播包络满足
+\[
+ A(L,t)=\frac1{2\pi}\int_{-\infty}^{\infty}\widehat A(\Omega)
+ \exp\!\left[-\ii\Omega(t-k_1L)+\frac{\ii k_2L}{2}\Omega^2\right]\dd\Omega.
+\]
+若二次项可略，积分就是输入包络在 $t-k_1L$ 处的值，整个包络平移，延迟为 $k_1L=L/v_g$。保留二次项时，各频率获得不同的额外相位，包络会展宽并产生啁啾；这说明一阶导数负责整体延迟，二阶导数负责相对错开。
+
+对输入 $A(0,t)=A_0\exp[-t^2/(2T_0^2)]$，其谱幅为高斯。把它代入并作复高斯积分，可得输出强度
+\[
+ |A(L,t)|^2=|A_0|^2\frac{T_0}{T_L}
+  \exp\!\left[-\frac{(t-k_1L)^2}{T_L^2}\right],\qquad
+ T_L^2=T_0^2+\frac{(k_2L)^2}{T_0^2}.
+\]
+$T_0,T_L$ 分别是输入、输出强度从峰值下降到 $1/\e$ 的时间半宽；半高全宽应再乘 $2\sqrt{\ln2}$。图~\ref{r2ch26:fig:packet-spread} 把整体延迟从横坐标中移去后比较两条包络。无损二阶色散降低峰值、增加宽度，时间积分 $\int|A|^2\dd t=|A_0|^2T_0\sqrt\pi$ 不变；改变 $k_2$ 的符号改变啁啾方向，这个无初始啁啾的高斯包络宽度则不变。计算群速度后再检查二次相位尺度，才能判断用“原波形以群速度平移”是否足够。
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\footnotesize,x=1cm,y=1.7cm]
+\draw[axis](-3.25,0)--(3.5,0)node[right]{$\tau/T_0$};
+\draw[axis](0,0)--(0,1.3)node[above]{$|A|^2/|A_0|^2$};
+\draw[curve,domain=-3.1:3.1,samples=85]plot(\x,{exp(-\x*\x)});
+\draw[Blue,dashed,thick,domain=-3.1:3.1,samples=85]plot(\x,{exp(-\x*\x/2)/sqrt(2)});
+\node[align=left,right]at(3.8,.95){实线：输入，$\tau=t$\\虚线：输出，$\tau=t-k_1L$\\示例 $|k_2|L/T_0^2=1$\\$T_L=\sqrt2T_0$};
+\end{tikzpicture}
+\bookcaption{扣除群延迟后，高斯包络仍因二阶色散展宽；两条强度曲线的时间积分相同。}
+\label{r2ch26:fig:packet-spread}\end{minipage}\end{center}

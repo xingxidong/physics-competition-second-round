@@ -1,0 +1,78 @@
+{
+  "status": "passed",
+  "tag": "28",
+  "filename": "第28章_可编辑TeX与TikZ源码.zip",
+  "sha256": "1d47a6f2b18cf707f9ad45ac5df5723aa0cf275f919b59eddc6472861532450d",
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch28-atom.tex": "4bcf8a116d37a465f652e819ee5b5fcb0089723d47e8be3530ebc4a066ce9e43",
+    "chapters/ch28-compton-examples.tex": "1d0aae2cbe7f786b2a78cdb6dee3c3f17ca6c4a4d53878d9d6a419f046831d65",
+    "chapters/ch28-compton-practice.tex": "8be1375f7e1819706df7834bf8973d487d54eb12b85be3afa69182153ed3b409",
+    "chapters/ch28-compton-solutions.tex": "904047ad1a793b13fd7c255fd529bead371436e7fca2685894f3cac4b7d610cf",
+    "chapters/ch28-compton.tex": "38ab71dea470fa0781be5b183a9496a02b91f6128168fdf9312e38783c24c847",
+    "chapters/ch28-diagrams.tex": "1bcbbdfa6f77b6fd7b86f24c27d4a2b721055c6a81c7a313a32d9045109d49f3",
+    "chapters/ch28-examples.tex": "2f4e644979487b736e345ef85fa00f3e5db9602cdcbb2d6d74a5cdcb98a38c22",
+    "chapters/ch28-nuclear-examples.tex": "60c28093207c2b7dc6f062997cb0195b44502b0963339436c92eb3e2af8e0a00",
+    "chapters/ch28-nuclear-practice.tex": "5fa58601d7c45ef4cb77641ee86f5e80ee82d50e77cec004643afd6a36badf17",
+    "chapters/ch28-nuclear-solutions.tex": "1da9efeca13e775cf049b4a41d39f11fbe128129ec280643e82e35a80062419d",
+    "chapters/ch28-nuclear.tex": "8c2d10e432d287e8c5dd44328ffe7d9aeb62a0f09d821eb1dcce58fdb91c0289",
+    "chapters/ch28-practice.tex": "27489a5cff54234e66bd2c2a9a423677deb9765389efab94229487f12e7af01e",
+    "chapters/ch28-radiation.tex": "a97296ea5d9208ff1cf6076f84f265d2137a46370e72555938082a61abfd00ca",
+    "chapters/ch28-semiclassical.tex": "c790f97f44059ecb20aaf4b5595dd7331c66255044e9d33ebd7e7f5a07e137f2",
+    "chapters/ch28-solutions.tex": "b0db093dd98c870e59fdf170c0f727772161daf3e12b134d3e05ecebbdecf628",
+    "chapters/ch28-waves.tex": "335ed5824a172266f3e9b0b3a199d6f2aae286b6207857e132271a878480f9b0",
+    "chapters/ch28.tex": "cc26b9aeca2fbb3cb068f17417202acd603fd1a676eb0690cd2c72874dccc079",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "source_manifest": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch28-atom.tex": "4bcf8a116d37a465f652e819ee5b5fcb0089723d47e8be3530ebc4a066ce9e43",
+    "chapters/ch28-compton-examples.tex": "1d0aae2cbe7f786b2a78cdb6dee3c3f17ca6c4a4d53878d9d6a419f046831d65",
+    "chapters/ch28-compton-practice.tex": "8be1375f7e1819706df7834bf8973d487d54eb12b85be3afa69182153ed3b409",
+    "chapters/ch28-compton-solutions.tex": "904047ad1a793b13fd7c255fd529bead371436e7fca2685894f3cac4b7d610cf",
+    "chapters/ch28-compton.tex": "38ab71dea470fa0781be5b183a9496a02b91f6128168fdf9312e38783c24c847",
+    "chapters/ch28-diagrams.tex": "1bcbbdfa6f77b6fd7b86f24c27d4a2b721055c6a81c7a313a32d9045109d49f3",
+    "chapters/ch28-examples.tex": "2f4e644979487b736e345ef85fa00f3e5db9602cdcbb2d6d74a5cdcb98a38c22",
+    "chapters/ch28-nuclear-examples.tex": "60c28093207c2b7dc6f062997cb0195b44502b0963339436c92eb3e2af8e0a00",
+    "chapters/ch28-nuclear-practice.tex": "5fa58601d7c45ef4cb77641ee86f5e80ee82d50e77cec004643afd6a36badf17",
+    "chapters/ch28-nuclear-solutions.tex": "1da9efeca13e775cf049b4a41d39f11fbe128129ec280643e82e35a80062419d",
+    "chapters/ch28-nuclear.tex": "8c2d10e432d287e8c5dd44328ffe7d9aeb62a0f09d821eb1dcce58fdb91c0289",
+    "chapters/ch28-practice.tex": "27489a5cff54234e66bd2c2a9a423677deb9765389efab94229487f12e7af01e",
+    "chapters/ch28-radiation.tex": "a97296ea5d9208ff1cf6076f84f265d2137a46370e72555938082a61abfd00ca",
+    "chapters/ch28-semiclassical.tex": "c790f97f44059ecb20aaf4b5595dd7331c66255044e9d33ebd7e7f5a07e137f2",
+    "chapters/ch28-solutions.tex": "b0db093dd98c870e59fdf170c0f727772161daf3e12b134d3e05ecebbdecf628",
+    "chapters/ch28-waves.tex": "335ed5824a172266f3e9b0b3a199d6f2aae286b6207857e132271a878480f9b0",
+    "chapters/ch28.tex": "cc26b9aeca2fbb3cb068f17417202acd603fd1a676eb0690cd2c72874dccc079",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "main.tex": "fc7702cd004cc56d5d116e34dc91c7020f0e4b68e33963ba8c6579c30db8da5c",
+    "training.tex": "f4bbc93e2d2f05db451029d9d73d3a9bae293d63eb6fc05f68b0ada64cc1cdf6",
+    "README.md": "4d57caaa5bc7c6de4ef31c12d87867ac67383bbe67df284b5ff52d8849c97eaf"
+  },
+  "entry_points": [
+    "main.tex",
+    "training.tex"
+  ],
+  "compile_checks": {
+    "main.tex": {
+      "status": "passed",
+      "pages": 54,
+      "pdf_sha256": "0b4f7c0af16ff72895c793615878a55420ccfe6aaec6d4c200259de568fa3911",
+      "project_pdf_sha256": "cf05cd65cf8b3b17064d1f35f7c9f841936861e86573d013f57d320bdd2ac634",
+      "same_text": true,
+      "identical_rendered_pages": 54,
+      "compiler_receipt": "28-1d47a6f2b18c-main-compiler.json",
+      "compiler_receipt_sha256": "e5aefc32dbb6a2b14f2e42778392bef2459e945c78e4897c80f6e3aa171a7bbd"
+    },
+    "training.tex": {
+      "status": "passed",
+      "pages": 13,
+      "pdf_sha256": "aa7010eda518b54a7b6ff4f1b748832819d40ecd0b210179d32ce582f4c6397a",
+      "project_pdf_sha256": "9b6e57a543f3c18743c9911144d114990125da81ad5cda65f5fd70ec9dcd088d",
+      "same_text": true,
+      "identical_rendered_pages": 13,
+      "compiler_receipt": "28-1d47a6f2b18c-training-compiler.json",
+      "compiler_receipt_sha256": "39182e886c3283e62846ed909d530eecb7fce75acbe6e3cd12f2cab45159dda2"
+    }
+  }
+}

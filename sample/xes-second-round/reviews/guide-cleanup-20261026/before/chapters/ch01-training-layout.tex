@@ -1,0 +1,7 @@
+% 在调用者的局部分组内使用，保证每道训练题的题干与题图不拆页。
+\RenewDocumentEnvironment{practicebox}{m}{%
+  \refstepcounter{practice}%
+  \begin{tcolorbox}[enhanced,unbreakable,colback=white,colframe=RuleGray,
+    boxrule=0.5pt,arc=0mm,title={练~\thepractice\quad #1},fonttitle=\bfseries,
+    coltitle=Ink,colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]
+}{\end{tcolorbox}}

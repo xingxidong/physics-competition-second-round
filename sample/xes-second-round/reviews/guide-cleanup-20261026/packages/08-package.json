@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "tag": "08",
+  "filename": "第08章_可编辑TeX与TikZ源码.zip",
+  "sha256": "ab746192cbcd18f3d06a27a2470c1717af5ff881103ed2831c4dd625987ef5c9",
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch08-diagrams.tex": "bde9a1ac6593b63e5a354539faa9b776b3b6c3d01051072676fa9714485afdcb",
+    "chapters/ch08-examples.tex": "bfe5096d8463c643a5337b02402d1afe733d91ab72028e2c38218f271d2b28e2",
+    "chapters/ch08-extra-diagrams.tex": "e16daaecad96bbc6f992a91e2dbc0ab802a490c9b1b182146645d9c5d01387d4",
+    "chapters/ch08-extra-practice.tex": "4df7bf859a64d83d785fc608508b08faf62b1c8978202572474d0bd21dc5f39c",
+    "chapters/ch08-extra-solutions.tex": "b372492036ae9252b942a8dc4e611e75c3cdb80bb8b88a316b4f469f2ee1ea25",
+    "chapters/ch08-practice.tex": "ac6a0b362bafdb04802ad379f5f7deea56e2610c46a4be17bb89edbabee61033",
+    "chapters/ch08-review-figures.tex": "76ae74bca7162b48dc1b20f7958ff7c595eaac898685989ca420e5715541d292",
+    "chapters/ch08-solutions.tex": "eec3771522c2d3fe84a7e563c8bfa0225a8a6fee56acb6715ce989dba6360371",
+    "chapters/ch08-theory.tex": "b4f197140b3cb2376c6c6e353f44a6fe33217304490f30ce77b5f7b472da7a61",
+    "chapters/ch08.tex": "6e70b0ca82dbee5a19a9235d1034d0a93dd95ed0193c398d79209fe5a37caff8",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "source_manifest": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch08-diagrams.tex": "bde9a1ac6593b63e5a354539faa9b776b3b6c3d01051072676fa9714485afdcb",
+    "chapters/ch08-examples.tex": "bfe5096d8463c643a5337b02402d1afe733d91ab72028e2c38218f271d2b28e2",
+    "chapters/ch08-extra-diagrams.tex": "e16daaecad96bbc6f992a91e2dbc0ab802a490c9b1b182146645d9c5d01387d4",
+    "chapters/ch08-extra-practice.tex": "4df7bf859a64d83d785fc608508b08faf62b1c8978202572474d0bd21dc5f39c",
+    "chapters/ch08-extra-solutions.tex": "b372492036ae9252b942a8dc4e611e75c3cdb80bb8b88a316b4f469f2ee1ea25",
+    "chapters/ch08-practice.tex": "ac6a0b362bafdb04802ad379f5f7deea56e2610c46a4be17bb89edbabee61033",
+    "chapters/ch08-review-figures.tex": "76ae74bca7162b48dc1b20f7958ff7c595eaac898685989ca420e5715541d292",
+    "chapters/ch08-solutions.tex": "eec3771522c2d3fe84a7e563c8bfa0225a8a6fee56acb6715ce989dba6360371",
+    "chapters/ch08-theory.tex": "b4f197140b3cb2376c6c6e353f44a6fe33217304490f30ce77b5f7b472da7a61",
+    "chapters/ch08.tex": "6e70b0ca82dbee5a19a9235d1034d0a93dd95ed0193c398d79209fe5a37caff8",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "main.tex": "88670ce2b8599851aa4f4b36ec3e82e1d7c79b0a91a0592a77b3ecdc5bb965e4",
+    "training.tex": "46305c094f21b1838a9eead2a13510e0551025e0d59623fba697ce6186b04f2d",
+    "README.md": "4d57caaa5bc7c6de4ef31c12d87867ac67383bbe67df284b5ff52d8849c97eaf"
+  },
+  "entry_points": [
+    "main.tex",
+    "training.tex"
+  ],
+  "compile_checks": {
+    "main.tex": {
+      "status": "passed",
+      "pages": 33,
+      "pdf_sha256": "e103211903181252c99cda230be57f4942ba1eebe8bb05dc35201f4bb0f1f239",
+      "project_pdf_sha256": "36577410ba6a24e02e2bb0b3dd4976a6a4c85bac94ce02f0f56c150585bd533b",
+      "same_text": true,
+      "identical_rendered_pages": 33,
+      "compiler_receipt": "08-ab746192cbcd-main-compiler.json",
+      "compiler_receipt_sha256": "5392af3fa16e1c3839763ca4e507785660c7a539657f16c5d7513818186da6fc"
+    },
+    "training.tex": {
+      "status": "passed",
+      "pages": 7,
+      "pdf_sha256": "0790190e16616a68cecbe39e8b83ca190af9f94e66e331949ed6dcb09192694d",
+      "project_pdf_sha256": "a1d823c6eb9ee1ff902948cc794cd096674faaaf507ab514a4ef6782c68142ed",
+      "same_text": true,
+      "identical_rendered_pages": 7,
+      "compiler_receipt": "08-ab746192cbcd-training-compiler.json",
+      "compiler_receipt_sha256": "5aac837cd4f56a2bf288105c26763a831fdeab2d294920779e63bf2c6996b2cf"
+    }
+  }
+}

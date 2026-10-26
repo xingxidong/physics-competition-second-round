@@ -1,0 +1,73 @@
+6.1 界面上的反射与折射                                                                      第六章“光波与光线
+
+它们的正方向如图所示, HR A, x 4p//人.而反射折射系数则定义为在 (0, 0,0) 点处的界面两侧各光
+振幅比:
+
+=    i(k“ r-wt) gr = por gilk” ro gt _ pt gilk’ re
+Any = Bayt          + Ay = 及ne            + Any = Baye
+
+?
+
+对于 s-光, 电磁场在界面两侧切向电场连续, 切向磁场强度连续". 而对于 产光,切向也有电场连续, 法向
+可以用电位移连续. 注意到边界条件对任意 t 成立,这给出了:
+
+w=w" =ut
+
+也就是折射反射不能改变光的频率, 也就是颜色. 从光量子论的角度理解这代表弹性(elastic) 作用,光
+w           w
+
+子的能量将不受改变,介质不会以某种共振的方式吸收入射光的能量.上式还意味着人 = -六 = n= =
+
+qn "e
+nko Xn, PRANK ARE HRS AZARAE n fF.
+而这个边界条件对任意界面 y 坐标也是恒成立的, 这给出了:
+
+ky = ksin@ = k" sing” = k' sino!
+
+即折射时平行于界面方向的波矢是不变的.光量子论下可以理解为这个方向动量不变,没有受到沿平行
+界面方向的相互作用. 但注意到人 与 mn 的正比关系, 将折射方折射率记做 必,折射角记做 O 我们得到了著
+名的斯湿耳定律(Snell's Law):
+
+及= ; nsin@=n'sing
+
+再注意到在光学问题中我们一般只讨论透明介质,它们磁导率十分接近真空 A s Jo在此时实际上
+
+cog BET n= vs = Ver. HO SEAR EAD ARBRE D = 2B = mso已 x n2 EB 磁感应强度振
+MELE B= VE = "Fx nk, ERIE H SERRA RSME po. 依此我们写出 *-光与 关光的边
+
+界条件:
+
+c
+
+BE. + El = El; nB,cosé —nE! cosd = n' El cos 6!
+E,,cos0 — E’.cos = Et cos’; n?E,sin@ +n? E? sind =n Et sin 6!
+FEZ, RAMSEY MSS hh FFE RAZ (Fresnel’s equations):
+
+ncos@ — n' cos"               2ncos6
+
+'s=             1 t=             : ts—r=1
+ncos@ +n! cos 6!             ncos@ +n! cos 6!
+n’ cos6 — ncos 6"   t     2ncosé      ny     1
+rp =           :   =           > bana
+? "nl cos + nos 6’    ? nl cos + ncos 6!    n? oP
+
+都满足:
+
+ml一|rspP)cosg = n'|te.p|? cos"
+
+其中反射率(reflectance) 与透射率(transmittance) 分别被定义为:
+
+n' cos
+
+Tap =           Itewl?
+
+neos@
+
+透射率与透射振幅系数 +， 关系前多出来的系数, 一是由于在介质中能流密度正比于折射率 Tsx |E x
+A x n杞,二是折射后方向改变, 两侧对应光束部分的横截面积也会发生改变.下图展示了空气 (" = 1) 与
+玻璃 (n = 1.5) 界面上的外入射(external incidention) 与内入射(internal incidention) 时的情形.
+
+5法向电位移为零
+
+80                                                           高二物理竞赛
+

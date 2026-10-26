@@ -1,0 +1,113 @@
+\section{因果响应、辐射反作用与散射}
+\subsection{从微观方程得到响应核}
+取时间约定$E(t)=\Re(E_\omega e^{-i\omega t})$。束缚电子满足
+$m(\ddot x+\Gamma\dot x+\omega_0^2x)=-eE$，极化强度$P=-Nex$，故
+\[
+ \chi(\omega)=\frac{\omega_p^2}{\omega_0^2-\omega^2-i\Gamma\omega},
+ \qquad \omega_p^2=\frac{Ne^2}{m\varepsilon_0}.
+\]
+其中$N$为数密度，$\Gamma>0$为阻尼率。响应关系的完整含义是
+$P(t)=\varepsilon_0\int_0^\infty h(u)E(t-u)\,\dd u$。
+只用过去的场叫因果性；$h$不是任意选取的相位因子，而是带初始条件的动力学解。
+\Qfig{t05}{
+\draw[->](-.5,0)--(5,0)node[right]{$u$};
+\draw[->](0,-.8)--(0,1.5)node[above]{$h(u)$};
+\draw[DeepBlue]plot[domain=0:4.8,samples=100](\x,{exp(-.45*\x)*sin(150*\x)});
+\draw[very thick](-.5,0)--(0,0);
+\node at(3,1.2){$\Gamma>0$};
+}{核在负延迟处为零，正延迟处的振荡描述电子的惯性。}
+图\ref{h6:fig:t05}的核由例6求出。其傅里叶表示
+$\chi(z)=\int_0^\infty h(u)e^{izu}\,\dd u$在$\Im z>0$解析。
+若高频衰减足够快，在上半平面用Cauchy公式
+$\chi(z)=(2\pi i)^{-1}\int_{\mathbb R}\chi(\omega')/(\omega'-z)\,\dd\omega'$。
+令$z\to\omega+i0$，利用
+$(x-i0)^{-1}=\operatorname{PV}(1/x)+i\pi\delta(x)$，
+右侧的$\delta$项为$\chi(\omega)/2$。移到左侧并乘2，
+得$\chi(\omega)=(i\pi)^{-1}\operatorname{PV}\int
+\chi(\omega')/(\omega'-\omega)\,\dd\omega'$。
+取实、虚部，给出
+\[
+ \chi_1(\omega)=\frac1\pi\mathop{\rm PV}\int_{-\infty}^{\infty}
+ \frac{\chi_2(\omega')}{\omega'-\omega}\,\dd\omega',
+ \qquad
+ \chi_2(\omega)=-\frac1\pi\mathop{\rm PV}\int_{-\infty}^{\infty}
+ \frac{\chi_1(\omega')}{\omega'-\omega}\,\dd\omega'.
+\]
+实响应还要求$\chi(-\omega)=\chi^*(\omega)$，从而实部偶、虚部奇。
+本约定下平均吸收功率密度为
+$\frac12\varepsilon_0\omega\chi_2|E_\omega|^2$，被动介质在正频率有$\chi_2\ge0$。
+这里的解析性与衰减条件不可省略：有瞬时项或高频常数时须先减去相应项。
+
+\input{advanced/h6-e06.tex}
+\subsection{辐射损失为何不能直接当作瞬时摩擦}
+非相对论带电粒子的Larmor功率为
+$P_{\rm rad}=m\tau a^2$，$\tau=e^2/(6\pi\varepsilon_0mc^3)$。
+在经典点电荷近似中，Abraham--Lorentz方程写作
+\[
+ a-\tau\dot a=\frac{F_{\rm ext}}m .
+\]
+它的齐次解$Ce^{t/\tau}$会失控。若用未来不发散的边界条件排除它，所得解却为
+\[
+ a(t)=\frac1{m\tau}\int_t^\infty e^{-(t'-t)/\tau}F_{\rm ext}(t')\,\dd t' .
+\]
+该解会出现预加速。以$0<t<T$内恒定的力$F_0$为例，$t<0$时
+$a=(F_0/m)e^{t/\tau}(1-e^{-T/\tau})$；
+$0<t<T$时$a=(F_0/m)[1-e^{(t-T)/\tau}]$，$t>T$时为零。
+\Qfig{t06}{
+\draw[->](-2.5,0)--(4,0)node[right]{$t/\tau$};
+\draw[dashed](0,0)--(0,1.6);\draw[dashed](2,0)--(2,1.6);
+\draw[TextGray](-2,0)--(0,0)--(0,1.4)--(2,1.4)--(2,0)--(3.5,0);
+\draw[DeepBlue,thick]plot[domain=-2:0,samples=40](\x,{1.4*exp(\x)*(1-exp(-2))});
+\draw[DeepBlue,thick]plot[domain=0:2,samples=40](\x,{1.4*(1-exp(\x-2))});
+\node[above]at(1,1.4){$F/m$};\node[left]at(-1,.7){$a$};\node[below]at(2,0){$T/\tau$};
+}{方波外力的无失控解在力开启以前已有加速度；这标明经典近似的困难。}
+图\ref{h6:fig:t06}不是允许利用未来信息的装置。该近似适用于外力变化时间
+$T_{\rm var}\gg\tau$，此时降阶得到$a\simeq F/m+\tau\dot F/m$；
+不能反把$T_{\rm var}\ll\tau$当适用条件，更不能把经典方程称作量子电动力学的完整结果。
+把原方程乘$m$后点乘$v$，用
+$m a\cdot v=\dd(mv^2/2)/\dd t$，
+以及$\dot a\cdot v=\dd(a\cdot v)/\dd t-a^2$，
+就把辐射反作用分成全导数和确定符号的损失项，整理出
+\[
+ \frac{\dd}{\dd t}\left(\frac12mv^2-m\tau v\cdot a\right)
+ =F_{\rm ext}\cdot v-m\tau a^2 .
+\]
+括号第二项为近场能量的Schott项。周期平均时它的全导数消失，外力平均做功才等于辐射损失；
+瞬时的$F_{\rm rr}\cdot v$不必处处为负。
+
+\subsection{从受迫振子到Rayleigh、共振与Thomson极限}
+对于谐振束缚力，代入$e^{-i\omega t}$得
+$x_\omega=(-eE_\omega/m)/(\omega_0^2-\omega^2-i\tau\omega^3)$。
+用$\langle P_{\rm rad}\rangle=e^2\omega^4|x_\omega|^2/(12\pi\varepsilon_0c^3)$
+除以入射强度$\varepsilon_0c|E_\omega|^2/2$，得到
+\[
+ \sigma_{\rm sc}=\sigma_T\frac{\omega^4}
+ {(\omega_0^2-\omega^2)^2+\tau^2\omega^6},\quad
+ \sigma_T=\frac{8\pi}3r_e^2,\quad r_e=\frac{e^2}{4\pi\varepsilon_0mc^2}.
+\]
+低频$\sigma\propto\omega^4$，共振附近阻尼限制振幅；
+$\omega_0\ll\omega\ll1/\tau$时趋于$\sigma_T$。
+后一个极限还需$\hbar\omega\ll mc^2$，否则电子反冲使经典Thomson模型失效。
+只有辐射阻尼时，移出的能量重新作为散射辐射流出，不代表全部变成介质热量。
+\Qfig{t07}{
+\draw[->](0,0)--(6,0)node[right]{$\omega$};\draw[->](0,0)--(0,2)node[above]{$\sigma_{\rm sc}$};
+\draw[DeepBlue,thick]plot[smooth]coordinates{(0,0)(.7,.03)(1.3,.18)(1.7,.8)(2,1.8)(2.3,.95)(2.8,.55)(4,.45)(5.5,.44)};
+\draw[dashed](2,0)--(2,1.8);\node[below]at(2,0){$\omega_0$};
+\node at(.8,1){$\omega^4$};\node at(4.5,1.1){$\sigma_T$区间};
+}{三个频段由同一个振子响应联系；图中共振高度作示意。}
+再检验经典热平衡。定义单边电场谱$\langle E_x^2\rangle=\int_0^\infty S_E(\omega)\,\dd\omega$；
+各向同性辐射的谱能量密度$u_\omega=3\varepsilon_0S_E$。
+振子的平均总能量为
+\[
+ \langle{\cal E}\rangle=\frac{e^2}{2m}\int_0^\infty
+ \frac{(\omega^2+\omega_0^2)S_E(\omega)}
+ {(\omega_0^2-\omega^2)^2+\tau^2\omega^6}\,\dd\omega .
+\]
+弱阻尼、谱在共振宽度内平滑时，令$\delta=\omega-\omega_0$，
+分母近似$\omega_0^2(4\delta^2+\tau^2\omega_0^4)$，
+并用$\int_{-\infty}^\infty\dd\delta/(4\delta^2+b^2)=\pi/(2b)$，
+得到$\langle{\cal E}\rangle=\pi^2c^3u_{\omega_0}/\omega_0^2$。
+经典能均分给$k_{\rm B}T$，于是
+$u_\omega=k_{\rm B}T\omega^2/(\pi^2c^3)$，正是Rayleigh--Jeans律。
+频率幂次应为2；它与本章模式计数相符，也暴露经典高频发散的根源。
+

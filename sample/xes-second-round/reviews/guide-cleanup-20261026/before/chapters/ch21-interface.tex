@@ -1,0 +1,102 @@
+\section{界面上的相位、振幅与能量}\label{r2ch21:interface}
+\subsection{相位匹配先确定方向}
+设平界面为$z=0$，介质1占$z<0$，介质2占$z>0$。为便于图示，图\ref{r2ch21:fig:basis}把入射侧画在界面上方，法线正向沿透射方向；坐标正向与纸面的上下无关。对静止平界面，边界条件必须在任意时刻、界面上任意位置成立，所以
+\[
+ \omega_i=\omega_r=\omega_t,\qquad
+ (\vect k_i)_\parallel=(\vect k_r)_\parallel=(\vect k_t)_\parallel.
+\]
+由波矢长度$k_j=n_j\omega/c$得到反射定律与Snell定律：
+\[
+ i_r=i,\qquad n_1\sin i=n_2\sin t.
+\]
+它们约束的是相位，尚未给出反射、透射各带走多少能量。多个平行界面保持同一切向量$p=n_j\sin\theta_j$；各层都须满足$p\le n_j$才有传播光线。有限厚低折射率层中的倏逝场可能与另一界面耦合，此时不能只用光线的“不能通过”代替场的边值问题。
+\OCfigure{r2ch21:fig:basis}{\OCInterface{n_1}{n_2}{40}{25}{入射面为纸面；$s$垂直纸面\\$\vect e_{p,j}=\vect e_s\times\uvec k_j$}{1}}{界面、三条波矢和偏振基矢。每束光分别定义$p$方向，反射波的$p$基矢不能直接沿用入射波的空间方向。}
+
+\subsection{从边界条件得到Fresnel公式}
+令$\vect e_s$沿垂直入射面的统一方向，$\vect e_{p,j}=\vect e_s\times\uvec k_j$。定义电场振幅系数$r_{s,p}=E_{r,s,p}/E_{i,s,p}$、$t_{s,p}=E_{t,s,p}/E_{i,s,p}$。这里各标量分量是沿\emph{各自}基矢的有符号复数。无自由面电流、面电荷时，切向$E,H$连续，法向$D,B$连续；在各向同性非磁性介质中$H_m=nE_m/(\mu_0c)$。
+
+对$s$分量，电场和磁场的切向关系分别为
+\[
+ 1+r_s=t_s,\qquad
+ n_1\cos i(1-r_s)=n_2\cos t\,t_s.
+\]
+对$p$分量，反射波基矢的切向投影改变符号，因而
+\[
+ \cos i(1-r_p)=\cos t\,t_p,\qquad
+ n_1(1+r_p)=n_2t_p.
+\]
+解得
+\begin{align}
+ r_s&=\frac{n_1\cos i-n_2\cos t}{n_1\cos i+n_2\cos t},&
+ t_s&=\frac{2n_1\cos i}{n_1\cos i+n_2\cos t},\label{r2ch21:eq:fresnels}\\
+ r_p&=\frac{n_2\cos i-n_1\cos t}{n_2\cos i+n_1\cos t},&
+ t_p&=\frac{2n_1\cos i}{n_2\cos i+n_1\cos t}.\label{r2ch21:eq:fresnelp}
+\end{align}
+正入射时$r_p=-r_s$，是因为反射波$p$基矢相对入射波反向；把它们还原到同一固定空间方向，得到同一物理反射相位。当$n_2>n_1$时，固定方向的反射电场相差$\pi$，这就是通常所说的半波损失。它是特定界面与方向约定下的相位关系，不能把任意反射都加上$\pi$。
+
+\subsection{振幅系数怎样变成能量系数}
+对通过同一界面小面积的法向平均能流作比较，得到
+\[
+ R_{s,p}=|r_{s,p}|^2,\qquad
+ T_{s,p}=\frac{n_2\cos t}{n_1\cos i}|t_{s,p}|^2,
+ \qquad R_{s,p}+T_{s,p}=1.
+\]
+最后一式限定两侧均有传播波，且无吸收、无表面耗散。透射场振幅可以大于入射场，而透射功率仍不超过入射功率。若比较垂直光线的截面，入射与折射光束的横截面并不相等，$\cos t/\cos i$正是这项几何变化。对自然光，$R=(R_s+R_p)/2$；对已偏振光，应按实际两分量的入射能量加权。
+
+图\ref{r2ch21:fig:fresnelcurves}同时画能量和振幅曲线。由空气入玻璃时，$p$反射率先下降到零，再趋近掠入射的1；玻璃入空气时，达到临界角以后，反射率为1，但反射\emph{相位}仍随角度改变。振幅图的全反射区域已成为复数，不能继续当作一条实数曲线延长。
+\OCfigure{r2ch21:fig:fresnelcurves}{\OCFresnelCurves}{空气与$n=1.5$玻璃的四组响应。上排为$R,T$，下排为实传播区的$r,t$；下排全反射区域须改看复相位。图中$s$、$p$方向沿用图\ref{r2ch21:fig:basis}。}
+
+\subsection{布儒斯特条件与选择性反射}
+令$r_p=0$，结合Snell定律可得
+\[
+ i_B+t_B=\frac\pi2,\qquad \tan i_B=\frac{n_2}{n_1}.
+\]
+图\ref{r2ch21:fig:brewster}中反射与透射方向互相垂直。电偶极辐射在偶极轴向为零，可帮助理解$p$反射消失；定量结果仍由边界条件给出。自然光在这个角度的反射光只有$s$分量，透射光则一般只是部分偏振。布儒斯特窗用两平行表面，使$p$光在两次入射时都满足相应的零反射条件；吸收、散射和表面膜层会改变理想结论。
+\OCfigure{r2ch21:fig:brewster}{\OCInterface{1}{1.5}{56.31}{33.69}{$i_B+t_B=90^\circ$\\反射光只含$s$分量}{1}}{布儒斯特入射。自然光的两分量均参与入射，$p$分量的反射振幅为零；透射光并非因此只剩$p$分量。}
+
+\section{全反射、倏逝场与光束位移}\label{r2ch21:tir}
+\subsection{没有传播透射光不等于没有透射场}
+若$n_1>n_2$且$i>i_c=\arcsin(n_2/n_1)$，定义$m=n_2/n_1$、$q=\sqrt{\sin^2i-m^2}>0$。界面切向波数仍为$k_x=k_1\sin i$，法向波数应取
+\[
+ k_{z,2}=+\ii\kappa,\qquad \kappa=k_1q,
+ \quad \vect E_t\propto\e^{\ii k_xx-\kappa z-\ii\omega t}.
+\]
+选正虚部使场在远离界面时衰减。另一符号会无界增长，不符合无源半空间边界。电场幅度的$1/e$深度为$\ell_E=1/\kappa$，强度型量$|E|^2$的$1/e$深度则为$\ell_E/2$。一般不能把这两种“穿透深度”混为一谈。
+
+在低折射率一侧，单个倏逝波的法向平均能流为零，切向仍可存在能流。其$p$电场由$\vect k\cdot\vect E=0$联系切向和法向分量，两者相差$\pi/2$，所以可在入射面内形成椭圆运动。这不是一条以复角度传播的真实折射光线。第二个高折射率介质若进入衰减区，两个倏逝分量共同满足新边界，就可有非零法向能量传输，即受抑全反射；它的透射量必须由完整层结构计算。
+\OCfigure{r2ch21:fig:evanescent}{\OCEvanescent}{全反射及倏逝场。界面右侧图显示振幅随法向距离衰减；切向相位前进与法向指数衰减同时存在。}
+
+把$\cos t=\ii q/m$代入式\eqref{r2ch21:eq:fresnels}、\eqref{r2ch21:eq:fresnelp}，可得
+\[
+ r_s=\frac{\cos i-\ii q}{\cos i+\ii q}=\e^{\ii\phi_s},\qquad
+ r_p=\frac{m^2\cos i-\ii q}{m^2\cos i+\ii q}=\e^{\ii\phi_p},
+\]
+\[
+ \phi_s=-2\arctan\frac q{\cos i},\qquad
+ \phi_p=-2\arctan\frac q{m^2\cos i}.
+\]
+两者模均为1，故$R_s=R_p=1$；但两相位一般不同，因此全反射可以改变偏振椭圆。临界角上两相位趋于0，掠入射时趋于$-\pi$。计算相位差时应连续选支，不能让反正切的主值跳变制造额外的物理相位。
+
+\subsection{有限光束的位移及近似条件}
+窄角谱光束可以写成不同$k_x$平面波的叠加。反射后每个分量多出$\phi(k_x)$。在中心波数附近作一阶展开，$\phi\simeq\phi_0+(k_x-k_{x0})\phi'_0$，其包络相当于在界面方向平移
+\[
+ D=-\left.\frac{\partial\phi}{\partial k_x}\right|_\omega
+ =-\frac1{k_1\cos i}\frac{\dd\phi}{\dd i}.
+\]
+这一步依靠傅里叶平移性质：$\e^{\ii k_xx+\ii k_x\phi'_0}$把包络中心移到$x=-\phi'_0$。将上面的反射相位求导，得到沿界面的古斯—汉欣位移
+\[
+ D_s=\frac{2\tan i}{k_1q}=2\ell_E\tan i,\qquad
+ D_p=D_s\frac{m^2}{\sin^2i-m^2\cos^2i}.
+\]
+图\ref{r2ch21:fig:gh}用几何反射点与真实反射光束中心的间距定义$D$；若测量面垂直于反射光束，位移的投影又会改变。宽光束、窄角谱且中心角远离临界角时，上式才可靠。靠近临界角的形式发散说明线性相位展开失效，不能解释为有限光束可以出现无限位移。
+为核对求导中的投影因子，记$s_i=\sin i,c_i=\cos i$，则$q'=s_ic_i/q$、$c_i^2+q^2=1-m^2$。逐项求导有
+\[
+ \phi_s'=-2\frac{q'c_i+qs_i}{c_i^2+q^2}
+ =-\frac{2s_i}{q},\qquad
+ \phi_p'=-\frac{2m^2(q'c_i+qs_i)}{m^4c_i^2+q^2}
+ =-\frac{2m^2s_i}{q(s_i^2-m^2c_i^2)}.
+\]
+第二式使用$m^4c_i^2+q^2=(1-m^2)(s_i^2-m^2c_i^2)$。再分别除以$-k_1c_i$，便得到上面的$D_s,D_p$。这样两种偏振的差别来自反射相位，沿界面的位移还共同包含$1/c_i$；换到另一测量截面时应再作几何投影。
+\OCfigure{r2ch21:fig:gh}{\OCGH}{有限光束与几何光线的区别。$O$是几何反射点，$O'$是反射包络沿界面的平移位置，$D=OO'$；两支箭头所代表的是包络中心。}
+
+圆或椭圆偏振的有限光束还可能产生垂直入射面的横向位移，即伊姆贝尔—费多罗夫效应，它与偏振和角动量输运有关。本章只保留这一物理边界：二维光线图没有包含全部有限光束修正；不能用古斯—汉欣公式直接计算另一方向的位移。偏振态的空间比较、探测面的定义及光束角谱都须另行给定。

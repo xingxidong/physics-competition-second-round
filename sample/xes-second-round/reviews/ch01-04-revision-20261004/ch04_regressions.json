@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "wedge: equations, second positive-time minimum, pre-impact second maximum",
+      "status": "passed",
+      "valid_interval": "0 <= Omega*t <= 4*pi",
+      "answer_coefficient": 58.217626406536155
+    },
+    {
+      "name": "rope: event integration and unilateral slack branch",
+      "status": "passed",
+      "collision_time": 0.6282972924003631,
+      "relative_speed": 1.5375853895594043,
+      "gap_at_first_stop": 0.09402813836442567,
+      "remaining_stopping_distance": 0.4880562767288498
+    },
+    {
+      "name": "governor: kinetic coefficient and angular momentum reduction",
+      "status": "passed"
+    },
+    {
+      "name": "sphere: exact constrained potential Hessian",
+      "status": "passed",
+      "eigenvalues": [
+        8.326672630825677e-09,
+        1.0177044306772892e-08,
+        2.0354088707580414e-08,
+        0.5773502879484008,
+        0.721687888981201,
+        0.721687895652811
+      ],
+      "maximum_error": 5.9165778831804516e-08
+    },
+    {
+      "name": "chain: pickup/drop momentum balances and averaged cubic loss",
+      "status": "passed"
+    },
+    {
+      "name": "spring pendulum: constrained cubic expansion and 2:1 forcing",
+      "status": "passed"
+    },
+    {
+      "name": "forced oscillator: exact switched-on solution and arbitrary-damping half-power width",
+      "status": "passed"
+    },
+    {
+      "name": "normal modes: mass-weighted orthogonality, fixed three-particle chain, full diatomic dispersion",
+      "status": "passed"
+    },
+    {
+      "name": "nonlinear examples: perturbation residuals and exact pendulum period quadrature",
+      "status": "passed"
+    },
+    {
+      "name": "dry friction: all stop conditions and work-energy consistency",
+      "status": "passed"
+    }
+  ],
+  "limits": [
+    "链题采用地面链堆静止、完全非弹性接合/停止的理想模型，振幅须小且缓变。",
+    "斜劈题计数只包含释放后的正时间极值；落地后不延用原运动方程。",
+    "苯分子图按所给资料逐模矢量描绘，标注频率是资料中的示意数值，未独立开展分子光谱计算。"
+  ]
+}

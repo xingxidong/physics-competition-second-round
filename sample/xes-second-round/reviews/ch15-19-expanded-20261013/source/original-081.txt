@@ -1,0 +1,66 @@
+ROR Wms                                                                                    4.2 两个定律与矢势
+
+将此前的立体角微分代入, 得到:
+
+(dr x dr’) - er
+
+rr
+
+最后代入此前的磁场环量, 得到:
+= poll;
+
+最后我们总结出:
+f Bod = wo Doh
+dA                          i
+
+现在做极限化处理, 注意到求和式实际上就是统计了所有以右手规则为正向通过面的电流, 统一用电
+流密度表示就变成了自带正负的点乘的积分:
+
+f Bo d= da4
+OA      A
+
+此即环路定律, 由数学上的开尔文-斯托克斯定理, 我们可以把上式写出局域的微分形式:
+
+V x B= poj
+
+4.2.2”矢势与磁场的高斯定律
+对电流元产生的磁场 AB = MOIS’ er 引入以下矢量场是方便的;
+
+— Ho JaV
+Ar or
+这是因为如果计算球坐标下的旋度, 考虑到 A 分解到 ”, 6 方向分别为:
+A, = Ho JAV se   ， Ag= _ Ho IW sing
+
+4n 7      4n 7
+
+那么考虑一个回路?35 : (r, 0) —(r+dr, 0) —(r+dr, 0+d0) —(r, 04+) —(r, 0), 利用旋度的定义式:
+
+nvxam jn fa-at/s
+S一0
+
+os
+
+得到其旋度:
+
+1 /OrAg OA,
+VxA=>( or oi)
+
+jdV
+= Ho Je sin be, =VxA
+
+4n r?
+A XP KEM EEA SA (magnetic vector potential). HF#WRH, 一个电流分布体系的磁矢势和磁
+
+代入便得到以下关系式:
+
+A=   [iz Lo gdV              Ho JAV x er
+
+4n 7              J  47     r2
+同样地将满足:
+B=VxA
+以上旋度关系写成积分形式意味着一种计算磁通量的特殊方法:
+
+e-faa-/B-as
+os     Ss
+
+?为了避免与磁矢势符号重复, 暂时用 S 表示面元.

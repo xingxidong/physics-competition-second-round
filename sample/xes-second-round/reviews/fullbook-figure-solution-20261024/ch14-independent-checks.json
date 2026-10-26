@@ -1,0 +1,759 @@
+{
+  "chapter": "14",
+  "passed": 188,
+  "total": 188,
+  "checks": [
+    {
+      "name": "all thirty-five original questions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:ex:01 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:ex:02 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:ex:03 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:ex:04 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:ex:05 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:ex:06 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:ex:07 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:ex:08 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:ex:09 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:ex:10 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:01 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:02 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:03 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:04 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:05 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:06 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:07 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:08 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:09 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:10 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:11 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:12 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:13 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:14 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:15 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:16 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:17 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:18 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:19 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:20 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:21 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:22 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:23 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:24 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch14:pr:25 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "lecture all q/s anchors real and unique",
+      "passed": true
+    },
+    {
+      "name": "lecture references resolve",
+      "passed": true
+    },
+    {
+      "name": "training all q/s anchors real and unique",
+      "passed": true
+    },
+    {
+      "name": "training references resolve",
+      "passed": true
+    },
+    {
+      "name": "finite rod field L=1.0 a=0.3",
+      "passed": true
+    },
+    {
+      "name": "finite rod potential L=1.0 a=0.3",
+      "passed": true
+    },
+    {
+      "name": "finite rod field L=2.0 a=1.0",
+      "passed": true
+    },
+    {
+      "name": "finite rod potential L=2.0 a=1.0",
+      "passed": true
+    },
+    {
+      "name": "finite rod field L=0.2 a=3.0",
+      "passed": true
+    },
+    {
+      "name": "finite rod potential L=0.2 a=3.0",
+      "passed": true
+    },
+    {
+      "name": "graded ball charge direct shell integral",
+      "passed": true
+    },
+    {
+      "name": "graded ball assembly energy scaled",
+      "passed": true
+    },
+    {
+      "name": "graded ball inside field energy",
+      "passed": true
+    },
+    {
+      "name": "graded ball outside field energy",
+      "passed": true
+    },
+    {
+      "name": "graded ball inside fraction",
+      "passed": true
+    },
+    {
+      "name": "disk axis potential z=-3.0",
+      "passed": true
+    },
+    {
+      "name": "disk axis field z=-3.0",
+      "passed": true
+    },
+    {
+      "name": "disk axis potential z=-0.1",
+      "passed": true
+    },
+    {
+      "name": "disk axis field z=-0.1",
+      "passed": true
+    },
+    {
+      "name": "disk axis potential z=0.1",
+      "passed": true
+    },
+    {
+      "name": "disk axis field z=0.1",
+      "passed": true
+    },
+    {
+      "name": "disk axis potential z=3.0",
+      "passed": true
+    },
+    {
+      "name": "disk axis field z=3.0",
+      "passed": true
+    },
+    {
+      "name": "disk angular quadrupole factor theta=0.0",
+      "passed": true
+    },
+    {
+      "name": "disk angular quadrupole factor theta=0.5",
+      "passed": true
+    },
+    {
+      "name": "disk angular quadrupole factor theta=1.2",
+      "passed": true
+    },
+    {
+      "name": "disk angular quadrupole factor theta=1.5707963267948966",
+      "passed": true
+    },
+    {
+      "name": "disk radial second moment",
+      "passed": true
+    },
+    {
+      "name": "cavity field independent point position",
+      "passed": true
+    },
+    {
+      "name": "cavity potential expanded [0. 0. 0.]",
+      "passed": true
+    },
+    {
+      "name": "cavity potential expanded [ 0.3  0.1 -0.2]",
+      "passed": true
+    },
+    {
+      "name": "shell expansion energy work",
+      "passed": true
+    },
+    {
+      "name": "shell pressure surface virtual work",
+      "passed": true
+    },
+    {
+      "name": "response exterior field divergence zero",
+      "passed": true
+    },
+    {
+      "name": "induced force x exact",
+      "passed": true
+    },
+    {
+      "name": "induced force y exact",
+      "passed": true
+    },
+    {
+      "name": "two tilted dipoles equal true magnitude",
+      "passed": true
+    },
+    {
+      "name": "two tilted dipoles equal polar angle",
+      "passed": true
+    },
+    {
+      "name": "tilted interaction tensor versus angles",
+      "passed": true
+    },
+    {
+      "name": "tilted field magnitude",
+      "passed": true
+    },
+    {
+      "name": "tilted Q projected B x",
+      "passed": true
+    },
+    {
+      "name": "tilted Q projected B z",
+      "passed": true
+    },
+    {
+      "name": "uniform polarization zero total charge angular",
+      "passed": true
+    },
+    {
+      "name": "uniform polarization dipole angular moment",
+      "passed": true
+    },
+    {
+      "name": "uniform polarization exterior angular energy",
+      "passed": true
+    },
+    {
+      "name": "uniform polarization interior total energy ratio",
+      "passed": true
+    },
+    {
+      "name": "uniform polarization exterior total energy ratio",
+      "passed": true
+    },
+    {
+      "name": "ring line total force kernel",
+      "passed": true
+    },
+    {
+      "name": "ring line finite potential kernel L=0.5",
+      "passed": true
+    },
+    {
+      "name": "ring line finite potential kernel L=2",
+      "passed": true
+    },
+    {
+      "name": "ring line finite potential kernel L=100",
+      "passed": true
+    },
+    {
+      "name": "opposed dipole flux radial",
+      "passed": true
+    },
+    {
+      "name": "opposed dipole flux polar",
+      "passed": true
+    },
+    {
+      "name": "opposed dipole separatrix radius",
+      "passed": true
+    },
+    {
+      "name": "triangle pair energy",
+      "passed": true
+    },
+    {
+      "name": "triangle move external work",
+      "passed": true
+    },
+    {
+      "name": "cube centered six face flux sum",
+      "passed": true
+    },
+    {
+      "name": "screened continuous charge through radius 0.1",
+      "passed": true
+    },
+    {
+      "name": "screened continuous charge through radius 1",
+      "passed": true
+    },
+    {
+      "name": "screened continuous charge through radius 3",
+      "passed": true
+    },
+    {
+      "name": "screened continuous total charge",
+      "passed": true
+    },
+    {
+      "name": "quadratic potential Hessian trace zero",
+      "passed": true
+    },
+    {
+      "name": "arc center field projection theta=0.01",
+      "passed": true
+    },
+    {
+      "name": "arc center field projection theta=0.7",
+      "passed": true
+    },
+    {
+      "name": "arc center field projection theta=3.1315926535897933",
+      "passed": true
+    },
+    {
+      "name": "decreasing sphere total charge coefficient",
+      "passed": true
+    },
+    {
+      "name": "decreasing sphere peak field",
+      "passed": true
+    },
+    {
+      "name": "decreasing sphere global peak exceeds surface",
+      "passed": true
+    },
+    {
+      "name": "decreasing sphere potential negative derivative",
+      "passed": true
+    },
+    {
+      "name": "thick shell inner potential boundary a=0.2",
+      "passed": true
+    },
+    {
+      "name": "thick shell outer potential boundary a=0.2",
+      "passed": true
+    },
+    {
+      "name": "thick shell layer derivative a=0.2",
+      "passed": true
+    },
+    {
+      "name": "thick shell inner potential boundary a=0.5",
+      "passed": true
+    },
+    {
+      "name": "thick shell outer potential boundary a=0.5",
+      "passed": true
+    },
+    {
+      "name": "thick shell layer derivative a=0.5",
+      "passed": true
+    },
+    {
+      "name": "thick shell inner potential boundary a=0.9",
+      "passed": true
+    },
+    {
+      "name": "thick shell outer potential boundary a=0.9",
+      "passed": true
+    },
+    {
+      "name": "thick shell layer derivative a=0.9",
+      "passed": true
+    },
+    {
+      "name": "slab potential continuity branch x=-2.0",
+      "passed": true
+    },
+    {
+      "name": "slab potential continuity branch x=-1.0",
+      "passed": true
+    },
+    {
+      "name": "slab potential continuity branch x=-0.5",
+      "passed": true
+    },
+    {
+      "name": "slab potential continuity branch x=0.5",
+      "passed": true
+    },
+    {
+      "name": "slab potential continuity branch x=1.0",
+      "passed": true
+    },
+    {
+      "name": "slab potential continuity branch x=2.0",
+      "passed": true
+    },
+    {
+      "name": "cylinder axis surface voltage",
+      "passed": true
+    },
+    {
+      "name": "cross planes field equipotential orthogonal (-1, -1)",
+      "passed": true
+    },
+    {
+      "name": "cross planes field equipotential orthogonal (-1, 1)",
+      "passed": true
+    },
+    {
+      "name": "cross planes field equipotential orthogonal (1, -1)",
+      "passed": true
+    },
+    {
+      "name": "cross planes field equipotential orthogonal (1, 1)",
+      "passed": true
+    },
+    {
+      "name": "quadrupole axial rational reduction z=2.0",
+      "passed": true
+    },
+    {
+      "name": "quadrupole axial rational reduction z=4.0",
+      "passed": true
+    },
+    {
+      "name": "quadrupole axial rational reduction z=10.0",
+      "passed": true
+    },
+    {
+      "name": "charged dipole translated origin",
+      "passed": true
+    },
+    {
+      "name": "neutral dipole translated origin",
+      "passed": true
+    },
+    {
+      "name": "ring center potential Laplacian",
+      "passed": true
+    },
+    {
+      "name": "uniform ball field energy interior",
+      "passed": true
+    },
+    {
+      "name": "uniform ball assembly energy",
+      "passed": true
+    },
+    {
+      "name": "uniform ball numerical total energy",
+      "passed": true
+    },
+    {
+      "name": "shell contraction work",
+      "passed": true
+    },
+    {
+      "name": "shell contraction pressure factor",
+      "passed": true
+    },
+    {
+      "name": "radial polarization total bound charge",
+      "passed": true
+    },
+    {
+      "name": "radial polarization energy coefficient",
+      "passed": true
+    },
+    {
+      "name": "radial polarization potential continuity",
+      "passed": true
+    },
+    {
+      "name": "cavity field numerical total",
+      "passed": true
+    },
+    {
+      "name": "cavity field diagram sum scaled",
+      "passed": true
+    },
+    {
+      "name": "coaxial dipole force sign -1",
+      "passed": true
+    },
+    {
+      "name": "coaxial dipole force sign 1",
+      "passed": true
+    },
+    {
+      "name": "sector common cutoff cancellation 0.01",
+      "passed": true
+    },
+    {
+      "name": "sector common cutoff cancellation 0.0001",
+      "passed": true
+    },
+    {
+      "name": "sector common cutoff cancellation 1e-07",
+      "passed": true
+    },
+    {
+      "name": "opposite lines same cutoff 1000.0",
+      "passed": true
+    },
+    {
+      "name": "opposite lines same cutoff 100000.0",
+      "passed": true
+    },
+    {
+      "name": "trihedron boundary versus independent solid angle integral alpha=0.1",
+      "passed": true
+    },
+    {
+      "name": "trihedron closed angular coefficient alpha=0.1",
+      "passed": true
+    },
+    {
+      "name": "trihedron boundary versus independent solid angle integral alpha=0.3",
+      "passed": true
+    },
+    {
+      "name": "trihedron closed angular coefficient alpha=0.3",
+      "passed": true
+    },
+    {
+      "name": "trihedron boundary versus independent solid angle integral alpha=0.7",
+      "passed": true
+    },
+    {
+      "name": "trihedron closed angular coefficient alpha=0.7",
+      "passed": true
+    },
+    {
+      "name": "trihedron boundary versus independent solid angle integral alpha=1.2",
+      "passed": true
+    },
+    {
+      "name": "trihedron closed angular coefficient alpha=1.2",
+      "passed": true
+    },
+    {
+      "name": "trihedron boundary versus independent solid angle integral alpha=1.55",
+      "passed": true
+    },
+    {
+      "name": "trihedron closed angular coefficient alpha=1.55",
+      "passed": true
+    },
+    {
+      "name": "moving ring trajectory sum and difference t=0.0",
+      "passed": true
+    },
+    {
+      "name": "moving ring trajectory sum and difference t=0.5",
+      "passed": true
+    },
+    {
+      "name": "moving ring trajectory sum and difference t=2.0",
+      "passed": true
+    },
+    {
+      "name": "moving ring trajectory sum and difference t=5.0",
+      "passed": true
+    },
+    {
+      "name": "perpendicular dipole zero gradient",
+      "passed": true
+    },
+    {
+      "name": "perpendicular dipole full Hessian",
+      "passed": true
+    },
+    {
+      "name": "perpendicular dipole trace zero",
+      "passed": true
+    },
+    {
+      "name": "saddle positive principal direction",
+      "passed": true
+    },
+    {
+      "name": "saddle negative principal direction",
+      "passed": true
+    },
+    {
+      "name": "saddle orthogonal principal axes",
+      "passed": true
+    },
+    {
+      "name": "saddle rotation degrees",
+      "passed": true
+    },
+    {
+      "name": "hemisphere center angular field",
+      "passed": true
+    },
+    {
+      "name": "hemiball center potential radial integral",
+      "passed": true
+    },
+    {
+      "name": "drawn scattering deflection",
+      "passed": true
+    },
+    {
+      "name": "drawn scattering outgoing tangent ratio",
+      "passed": true
+    },
+    {
+      "name": "hyperbolic radiation angular integral e=1.01",
+      "passed": true
+    },
+    {
+      "name": "hyperbolic radiation angular integral e=1.5",
+      "passed": true
+    },
+    {
+      "name": "hyperbolic radiation angular integral e=3.0",
+      "passed": true
+    },
+    {
+      "name": "hyperbolic radiation angular integral e=10.0",
+      "passed": true
+    },
+    {
+      "name": "hyperbolic radiation angular integral e=100.0",
+      "passed": true
+    },
+    {
+      "name": "hyperbola eccentricity energy relation kappa=0.1",
+      "passed": true
+    },
+    {
+      "name": "hyperbola pericenter energy kappa=0.1",
+      "passed": true
+    },
+    {
+      "name": "hyperbola eccentricity energy relation kappa=0.6",
+      "passed": true
+    },
+    {
+      "name": "hyperbola pericenter energy kappa=0.6",
+      "passed": true
+    },
+    {
+      "name": "hyperbola eccentricity energy relation kappa=2.0",
+      "passed": true
+    },
+    {
+      "name": "hyperbola pericenter energy kappa=2.0",
+      "passed": true
+    },
+    {
+      "name": "weak radiation straight path integral",
+      "passed": true
+    },
+    {
+      "name": "induced scatter straight path integral",
+      "passed": true
+    },
+    {
+      "name": "induced scatter angular impulse coefficient",
+      "passed": true
+    },
+    {
+      "name": "induced dipole energy force power",
+      "passed": true
+    }
+  ]
+}

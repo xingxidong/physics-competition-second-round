@@ -1,0 +1,75 @@
+\section{四矢量、能量动量与受力}
+\subsection{保留间隔的变换与四矢量}
+用 $X^\mu=(ct,x,y,z)$，取度规 $g=\operatorname{diag}(1,-1,-1,-1)$。沿 $x$ 的推促写成
+\[
+ X'=\Lambda X,\qquad
+ \Lambda=\begin{pmatrix}\gamma&-\gamma\beta&0&0\\-\gamma\beta&\gamma&0&0\\0&0&1&0\\0&0&0&1\end{pmatrix},
+ \qquad \Lambda^{\mathsf T}g\Lambda=g.
+\]
+最后一式直接说明间隔不变。空间转动与沿三个方向的推促生成与恒等变换连续相接的洛伦兹变换 $SO^+(1,3)$；更大的洛伦兹群还含宇称、时间反演等分支。本章使用保持未来时间方向的分支。牛顿力学符合伽利略协变性，但不符合完整的洛伦兹协变性；不能笼统地说经典物理“没有协变性”。
+
+四矢量的含义是四个分量按上述同一规则变换，而非把一个标量和一个三维矢量任意拼在一起。若 $A^\mu=(A^0,\vect A)$、$B^\mu=(B^0,\vect B)$，降低指标得 $A_\mu=(A^0,-\vect A)$，于是
+\[
+ A_\mu B^\mu=A^0B^0-\vect A\cdot\vect B
+\]
+为四标量。类时且未来向的 $A$ 可用 $\vect v=c\vect A/A^0$ 找到空间分量为零的本征系，届时 $A'^0=\sqrt{A_\mu A^\mu}$。类光矢量没有这样的系；类空矢量可令时间分量为零，却不能令空间分量也为零。这些存在条件必须先检查。
+
+\subsection{四速度、四动量与系统不变质量}
+沿粒子世界线除以固有时微分，定义
+\[
+ U^\mu=\frac{\dd X^\mu}{\dd\tau}=\gamma_u(c,\vect u),\quad U_\mu U^\mu=c^2;
+ \qquad P^\mu=mU^\mu=(E/c,\vect p).
+\]
+低速极限将空间部分确定为牛顿动量 $m\vect u$，并使守恒方程在换系后仍成立。因此
+\begin{equation}
+ \vect p=\gamma_u m\vect u,\quad E=\gamma_u mc^2,\quad
+ E^2-p^2c^2=m^2c^4,\quad \vect u=c^2\vect p/E.
+ \label{r2ch27:eq:energy}
+\end{equation}
+总能量中的静能不是可随意删去的常数：粒子种类或内部状态改变时，前后静能之和可能不同。单一恒质量粒子的动能为 $K=(\gamma_u-1)mc^2\simeq mu^2/2$；若需要低速相对误差，须继续展开 $3mu^4/(8c^2)$。光子满足 $E=pc$，其四动量类光，不能套用 $E=\gamma mc^2$ 后令 $m=0$。
+\SRfig{mass-shell}{\SRmassshell}{能量动量关系。图中质量以 $m$ 归一化；虚线是无质量粒子的关系。}
+图~\ref{r2ch27:fig:mass-shell} 的双曲线在 $p=0$ 仍有能量 $mc^2$；斜率为 $\dd E/\dd p=u$。高动量处曲线接近 $E=pc$，但有限动量的有质量粒子始终满足 $u<c$。
+
+对完整孤立系统先将每个粒子的四动量相加：$E_\Sigma=\sum_iE_i,\vect P_\Sigma=\sum_i\vect p_i$。若还存在场、辐射或容器，应一并计入。定义
+\begin{equation}
+ M^2c^4=E_\Sigma^2-P_\Sigma^2c^2,\qquad
+ \vect V_{\rm cm}=c^2\vect P_\Sigma/E_\Sigma.
+ \label{r2ch27:eq:system}
+\end{equation}
+只有总四动量类时时才有动量中心系；在该系总三动量为零，$E_\Sigma^*=Mc^2$。整体换到速度 $\vect V$ 的系时，$E_\Sigma=\Gamma_VMc^2$、$\vect P_\Sigma=\Gamma_VM\vect V$，形式与一个不变质量为 $M$ 的粒子相同。$M$ 包含内部相对运动、内能和相互作用能，不必等于 $\sum m_i$。例如两个等能反向光子组成的系统 $M=2\varepsilon/c^2$，同向光子系统却 $M=0$。系统速度也不是将各粒子速度作算术平均。
+
+\subsection{三维力与四维力的不同角色}
+对恒定不变质量的粒子，三维力定义为 $\vect F=\dd\vect p/\dd t$。对式~\eqref{r2ch27:eq:energy} 微分得 $E\dd E=c^2\vect p\cdot\dd\vect p$，故
+\[
+ \frac{\dd E}{\dd t}=\vect F\cdot\vect u.
+\]
+再将四动量对固有时微分，定义四力与四加速度：
+\begin{equation}
+ \mathcal F^\mu=\frac{\dd P^\mu}{\dd\tau}
+ =\gamma_u(\vect F\cdot\vect u/c,\vect F)=m A^\mu,
+ \qquad A^\mu=\frac{\dd U^\mu}{\dd\tau}.
+ \label{r2ch27:eq:four-force}
+\end{equation}
+逐分量展开时，$A^0=c\gamma_u\dot\gamma_u$、$\vect A=\gamma_u(\dot\gamma_u\vect u+\gamma_u\vect a)$，其中点表示对实验室 $t$ 求导。空间部分的两项都必须保留；只对 $\gamma_u$ 求导会漏掉速度方向或大小的变化。
+由 $U\cdot U=c^2$ 微分可得 $U\cdot A=0$，于是恒质量时 $U\cdot\mathcal F=0$。瞬时静止系中 $U_*=(c,0)$，所以 $A_*=(0,\vect a_0),\mathcal F_*=(0,\vect F_0)$，$\vect F_0=m\vect a_0$、$A\cdot A=-a_0^2$。若物体吸收热或辐射导致 $m$ 改变，则 $\dd(mU)/\dd\tau$ 多出 $\dot mU$，四力不再与四速度正交，不能继续沿用恒质量结论。
+
+直接对 $\vect p=\gamma_u m\vect u$ 求导：
+\[
+ \vect F=m\gamma_u\vect a+m\gamma_u^3\frac{\vect u\cdot\vect a}{c^2}\vect u.
+\]
+按瞬时速度分解，得
+\begin{equation}
+ F_\parallel=m\gamma_u^3a_\parallel,\qquad
+ \vect F_\perp=m\gamma_u\vect a_\perp.
+ \label{r2ch27:eq:force-components}
+\end{equation}
+图~\ref{r2ch27:fig:force-split} 的切向分量改变速率，法向分量改变方向；一般的力与加速度不平行。用四力变换到瞬时静止系，并注意 $\mathcal F$ 的空间分量是 $\gamma_u\vect F$，得到 $F_\parallel=F_{0\parallel}$、$F_\perp=F_{0\perp}/\gamma_u$，相应 $a_{0\parallel}=\gamma_u^3a_\parallel$、$a_{0\perp}=\gamma_u^2a_\perp$。所谓“纵向力不变”只适用于沿该方向推促并满足相应一维运动条件，不是任意换系下所有力都不变。
+\SRfig{force-split}{\SRforce}{曲线运动的切向和法向分解；$a_n=u^2/R$，$F_n=\gamma_u mu^2/R$。}
+
+\subsection{恒力积分与恒固有加速度}
+沿 $x$ 方向的恒力 $F>0$ 作用于初始静止的粒子，先积分动量而不是加速度：$p=Ft$。由式~\eqref{r2ch27:eq:energy} 得
+\[
+ u(t)=\frac{Ft/m}{\sqrt{1+(Ft/mc)^2}},\quad
+ x(t)=\frac{mc^2}{F}\left[\sqrt{1+(Ft/mc)^2}-1\right].
+\]
+因此实验室加速度随时间下降，固有加速度 $a_0=F/m$ 却不变。以固有时作参数有 $\eta=a_0\tau/c$、$ct=(c^2/a_0)\sinh\eta$、$x=(c^2/a_0)(\cosh\eta-1)$。双曲线 $(x+c^2/a_0)^2-c^2t^2=(c^2/a_0)^2$ 说明速度趋近 $c$，从不越过它。极低速时恢复 $x\simeq Ft^2/(2m)$；高能时应使用动量、能量或快度积分，不再把恒力误当恒实验室加速度。

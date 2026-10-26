@@ -1,0 +1,33 @@
+\Hspace{10\baselineskip}
+\begin{examplebox}{转动矩阵为什么不对易}
+写出主动右手转动$R_x(\theta),R_y(\theta),R_z(\theta)$，证明一般不对易；
+讨论能否通过另选广义坐标使所有转动同时对角化。
+\Hfig{e09q}{
+ \draw[->](0,0)--(2,0)node[right]{$x$};\draw[->](0,0)--(-.9,-.7)node[left]{$y$};
+ \draw[->](0,0)--(0,1.8)node[above]{$z$};
+ \draw[->,DeepBlue](.8,.7)arc(45:300:.45 and .25);
+ \node at(3.5,1){先绕$x$还是先绕$y$？};
+}{题图：转动次序是物理操作的一部分。}
+\end{examplebox}
+\begin{solution}
+记$c=\cos\theta,s=\sin\theta$，按图\ref{h1:fig:e09q}的右手系有
+\[
+ R_x=\begin{pmatrix}1&0&0\\0&c&-s\\0&s&c\end{pmatrix},\quad
+ R_y=\begin{pmatrix}c&0&s\\0&1&0\\-s&0&c\end{pmatrix},\quad
+ R_z=\begin{pmatrix}c&-s&0\\s&c&0\\0&0&1\end{pmatrix}.
+\]
+取$\theta=\pi/2$作用于$\vect e_z$：
+$R_xR_y\vect e_z=\vect e_x$，而$R_yR_x\vect e_z=-\vect e_y$。
+\Hfig{e09s}{
+ \node[draw]at(0,0){$\vect e_z$};
+ \draw[->](.6,.15)--(2,1)node[midway,above]{$R_y$};
+ \node[draw]at(2.7,1){$\vect e_x$};
+ \draw[->](.6,-.15)--(2,-1)node[midway,below]{$R_x$};
+ \node[draw]at(2.7,-1){$-\vect e_y$};
+ \node at(5,1){再绕$x$：$\vect e_x$};\node at(5,-1){再绕$y$：$-\vect e_y$};
+}{解图：同一初向量在两种次序下到达不同方向。}
+图\ref{h1:fig:e09s}已经给出反例。共同相似变换$S^{-1}R_iS$保持交换子是否为零，
+故不可能使所有这些矩阵同时对角化。单个绕固定轴的转动在复数域中可对角化，
+本征值为$1,\e^{\ii\theta},\e^{-\ii\theta}$；实数域通常只化成一个二维转动块与一个轴向块。
+非线性改用欧拉角只是重新标记姿态，不会使实际转动操作变成可交换操作。
+\end{solution}

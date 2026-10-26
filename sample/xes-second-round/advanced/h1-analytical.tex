@@ -1,0 +1,164 @@
+\section{分析力学：从约束到可检验的运动方程}
+质点位置与速度、外界控制量以及约束共同决定运动。选坐标的目的，是把独立运动显露出来。
+本节采用非相对论质点、光滑约束与已给定的外力模型。拉格朗日方法不免除判断约束是否理想、力是否耗散的责任。
+\subsection{广义坐标、动力学量与虚功}
+对$n$个质点，若$N$个完整约束$f_A(\vect r_i,t)=0$的梯度局部独立，独立坐标数为$f=3n-N$。
+这个计数是局部结论；奇异构形处必须重新检查秩。与时间无关的约束称定常约束，显含时间的称时变约束。
+速度约束若不能积分成位置约束，就是非完整约束；此时不能直接把允许速度的关系当作任意变分的关系。
+
+在一个可用坐标片内写$\vect r_i=\vect r_i(q_1,\ldots,q_f,t)$，由链式法则
+\[
+ \dot{\vect r}_i=\sum_\alpha\vect r_{i,\alpha}\dot q_\alpha+\vect r_{i,t},
+ \qquad
+ T=\frac12a_{\alpha\beta}\dot q_\alpha\dot q_\beta+b_\alpha\dot q_\alpha+c,
+\]
+其中约定重复的希腊指标求和，
+$a_{\alpha\beta}=\sum_i m_i\vect r_{i,\alpha}\cdot\vect r_{i,\beta}$，
+$b_\alpha=\sum_i m_i\vect r_{i,\alpha}\cdot\vect r_{i,t}$，
+$c=\sum_i m_i|\vect r_{i,t}|^2/2$。
+$T$在时变坐标中一般同时含二次、一次和零次速度项。$q,\dot q$在同一时刻可作为独立状态变量；
+沿轨道求全导数时仍有$\dd q/\dd t=\dot q$，不能把两种操作混同：
+\[
+ \frac{\dd A(q,\dot q,t)}{\dd t}
+ =A_{,t}+A_{,q_\alpha}\dot q_\alpha+A_{,\dot q_\alpha}\ddot q_\alpha .
+\]
+若要把右侧表示成仅含$q,\dot q,t$的状态函数，须另用运动方程消去加速度。
+
+固定时刻的虚位移是$\delta\vect r_i=\vect r_{i,\alpha}\delta q_\alpha$，广义力与广义机械动量定义为
+\[
+ Q_\alpha=\sum_i\vect F_i\cdot\vect r_{i,\alpha},\qquad
+ p^{(T)}_\alpha=\frac{\partial T}{\partial\dot q_\alpha}.
+\]
+广义力的量纲随坐标改变；角坐标的广义力通常是力矩。图\ref{h1:fig:t01}把虚位移与实际位移分开了：
+\Hfig{t01}{
+ \draw[DeepBlue,thick,domain=-.3:2.2]plot(\x,{.35*(\x-1)^2-.2});
+ \draw[TextGray,dashed,domain=2.5:5]plot(\x,{.25*(\x-3.7)^2+.5});
+ \fill(1,-.2)circle(2pt)node[below left]{$P(t)$};
+ \draw[->,DeepBlue](1,-.2)--(1.85,-.2)node[midway,below]{$\delta\vect r$};
+ \draw[->](1,-.2)--(3.7,.5)node[midway,above]{$\dd\vect r$};
+ \node at(.8,1.05){固定$t$的允许位置};\node at(4,1.55){$t+\dd t$的允许位置};
+}{虚位移沿同一时刻的约束面；实际位移还包含约束面的运动。}
+实际功满足
+\[
+ \dd W=Q_\alpha\dd q_\alpha+
+ \left(\sum_i\vect F_i\cdot\vect r_{i,t}\right)\dd t.
+\]
+理想约束的反力在允许虚位移上总虚功为零，但在移动约束上仍可做实际功。
+\input{advanced/h1-e01.tex}
+\input{advanced/h1-e02.tex}
+\subsection{拉格朗日方程的推导及坐标变换}
+把牛顿方程$m_i\ddot{\vect r}_i=\vect F_i$投影到$\vect r_{i,\alpha}$上。注意
+$\partial\dot{\vect r}_i/\partial\dot q_\alpha=\vect r_{i,\alpha}$与
+$\dd\vect r_{i,\alpha}/\dd t=\partial\dot{\vect r}_i/\partial q_\alpha$，
+具体地，
+$\dd(T_{,\dot q_\alpha})/\dd t
+=\sum_i m_i[\ddot{\vect r}_i\cdot\vect r_{i,\alpha}
++\dot{\vect r}_i\cdot\dd\vect r_{i,\alpha}/\dd t]$，
+而$T_{,q_\alpha}=\sum_i m_i\dot{\vect r}_i\cdot
+\partial\dot{\vect r}_i/\partial q_\alpha$。
+两式相减，后两项逐项抵消，便有
+\[
+ \frac{\dd}{\dd t}\frac{\partial T}{\partial\dot q_\alpha}
+ -\frac{\partial T}{\partial q_\alpha}=Q_\alpha .
+\]
+若反力理想，它们的投影相消；若某部分外力来自广义势$U(q,\dot q,t)$，
+$Q_\alpha^{(U)}=\dd(\partial U/\partial\dot q_\alpha)/\dd t-\partial U/\partial q_\alpha$，
+定义$L=T-U$，剩余非保守广义力记为$Q_\alpha^{\rm nc}$，得到
+\begin{equation}
+ \frac{\dd}{\dd t}\frac{\partial L}{\partial\dot q_\alpha}
+ -\frac{\partial L}{\partial q_\alpha}=Q_\alpha^{\rm nc}.
+ \label{h1:EL}
+\end{equation}
+对普通位置势$U=V(q,t)$，这就是$L=T-V$。电磁力则可用
+$U=e\Phi-e\vect A\cdot\vect v$；因而正则动量$\partial L/\partial\dot q$与机械动量可以不同。
+理想LC电路也可把电容电荷$q$作为坐标：
+$L_{\rm circuit}=\mathcal L_{\rm ind}\dot q^2/2-q^2/(2C)$，
+欧拉方程给$\mathcal L_{\rm ind}\ddot q+q/C=0$。
+电感是速度二次项的系数，不能写成它的倒数。
+
+可逆点变换$Q=Q(q,t)$使式\eqref{h1:EL}保持形式，这来自虚功的一致性：
+$Q^{\rm force}_a\delta Q_a=Q_\alpha\delta q_\alpha$。
+若$\delta q=J\,\delta Q$，则力和动量按$J^{\mathsf T}$变换，速度按坐标雅可比变换。
+它们的对偶配对保持，不意味着所有对象都是同一种矢量。
+\input{advanced/h1-e03.tex}
+\subsection{守恒量、能量积分与罗斯约化}
+令正则动量$p_\alpha=\partial L/\partial\dot q_\alpha$。在无额外非保守力时，
+\[
+ H=p_\alpha\dot q_\alpha-L,\qquad
+ \frac{\dd H}{\dd t}=-\frac{\partial L}{\partial t}.
+\]
+证明只需展开$\dd(p\dot q-L)/\dd t$，用$\dot p_\alpha=L_{,q_\alpha}$抵消含$\dot q$的项。
+若速度的海森矩阵可逆，可把$\dot q$反解为$(q,p,t)$，进一步得到
+$\dot q_\alpha=H_{,p_\alpha},\ \dot p_\alpha=-H_{,q_\alpha}$。
+定常坐标、普通位置势的自然系统有$H=T+V$；时变坐标中一般为$H=T_2-T_0+V$，并不等于实验室机械能。
+
+如果$L$不显含$q_f$，则$p_f$守恒。更一般地，连续变换
+$\delta q_\alpha=\varepsilon\eta_\alpha(q,t)$若满足$\delta L=\varepsilon\,\dd F/\dd t$，
+则
+\[
+ J=p_\alpha\eta_\alpha-F,\qquad \dot J=0.
+\]
+这由$\delta L=L_{,q}\delta q+L_{,\dot q}\delta\dot q$分部整理直接得到。
+平移给出总动量，转动给出角动量；对称性必须属于包含外界控制的完整模型。
+已知$p_f=\ell$后，先反解$\dot q_f$，再构造
+\[
+ \mathcal R=L-\ell\dot q_f .
+\]
+记反解为$\dot q_f=w(q,\dot q_a,\ell,t)$。
+对其余任一变量$z=q_a$或$\dot q_a$求偏导，
+$\mathcal R_{,z}=L_{,z}+(L_{,\dot q_f}-\ell)w_{,z}=L_{,z}$，
+所以其余坐标仍满足$\dd\mathcal R_{,\dot q}/\dd t=\mathcal R_{,q}$。
+直接把$\dot q_f(q,\dot q,\ell)$代入$L$会漏掉链式求导项；减去$\ell\dot q_f$正是消去这些项。
+\input{advanced/h1-e04.tex}
+\input{advanced/h1-e05.tex}
+\input{advanced/h1-e06.tex}
+\subsection{小振动、简正坐标与陀螺耦合}
+在平衡点$q_0$附近令$\eta=q-q_0$。对定常自然系统保留二阶项，
+\[
+ L_2=\frac12\dot\eta^{\mathsf T}M\dot\eta-\frac12\eta^{\mathsf T}K\eta,
+ \qquad M\ddot\eta+K\eta=0.
+\]
+$M$在独立坐标中正定，$K$为势能海森矩阵。$K$可以有零本征值，不能以“存在小振动”为由排除平移等零模。
+正值、负值、零值的$\omega^2$分别产生振荡、指数不稳定与线性理论中的匀速模；零模的非线性稳定性还须检查高阶势。
+
+寻找$\eta=a\e^{-\ii\omega t}$给出$Ka=\omega^2Ma$。
+为说明所有模态如何得到，取$M^{1/2}$，把$M^{-1/2}KM^{-1/2}$正交对角化为$O\Omega^2O^{\mathsf T}$。
+于是$A=M^{-1/2}O$满足
+$A^{\mathsf T}MA=1,\ A^{\mathsf T}KA=\Omega^2$。
+令$\eta=AQ$便分解成独立方程$\ddot Q_i+\omega_i^2Q_i=0$。
+这是二次型的合同变换，而不是简单把$M^{-1}K$当作欧氏空间对称矩阵。
+对简并模态要在同一子空间内按$M$内积正交归一，归一因子应除以$\sqrt{a^{\mathsf T}Ma}$。
+
+若存在速度的一次项，还可能出现反对称陀螺矩阵$G$：
+$M\ddot\eta+G\dot\eta+K\eta=0$。它不适用上述纯势能对角化，但陀螺力$\dot\eta^{\mathsf T}G\dot\eta=0$不做功。
+\input{advanced/h1-e07.tex}
+\subsection{从有限链到傅里叶变换}
+离散平移对称的链适合用波数表示。设平衡间距$a$，相邻标量位移耦合为
+\[
+ L=\sum_n\frac m2\dot u_n^2-\sum_n\frac\kappa2(u_{n+1}-u_n)^2.
+\]
+对$N$点周期链，试探$u_n\propto\e^{\ii(kna-\omega t)}$，
+$k=2\pi j/(Na)$，代入差分方程得
+\[
+ \omega^2=\frac{4\kappa}{m}\sin^2\frac{ka}{2}.
+\]
+$k$与$k+2\pi/a$给同一组离散位移，故只需第一布里渊区。
+图\ref{h1:fig:t02}中邻接弹簧的伸长$u_{n+1}-u_n$直接产生余弦因子；
+长波极限的波速$a\sqrt{\kappa/m}$，区边界群速度为零。
+\Hfig{t02}{\Hchain
+ \draw[->](1,.5)--(1.55,.5)node[right]{$u_n$};
+ \node at(2,1.25){$\omega=2\sqrt{\kappa/m}\,|\sin(ka/2)|$};
+}{链的空间平移决定模态相位差，不是把各质点速度设成相同。}
+无限链可取
+$\widetilde u(k)=\sum_n u_n\e^{-\ii kna}$，
+$u_n=a(2\pi)^{-1}\int_{-\pi/a}^{\pi/a}\widetilde u(k)\e^{\ii kna}\dd k$。
+利用积分产生的$\delta_{mn}$可证Parseval关系
+$\sum_n|u_n|^2=a(2\pi)^{-1}\int|\widetilde u|^2\dd k$，从而每个$k$独立振动。
+实位移要求$\widetilde u(-k)=\widetilde u(k)^*$，不是把正负波数各当独立实自由度。
+量子化每个正常模后，能级间距为$\hbar\omega$，相应能量量子称声子。
+
+连续周期函数用傅里叶级数，连续非周期函数用傅里叶积分；离散非周期序列对应周期波数函数，有限周期序列对应离散傅里叶变换。
+在$L^2$意义下，
+$\widetilde f(k)=(2\pi)^{-1/2}\int f(x)\e^{-\ii kx}\dd x$，
+反演指数取正号。平方可积保证范数意义的反演，不自动保证每点都收敛或一致收敛。
+这些条件会影响边界、简并度和独立模态数，不能只背变换名称。

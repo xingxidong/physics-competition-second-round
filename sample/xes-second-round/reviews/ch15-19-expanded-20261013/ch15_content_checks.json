@@ -1,0 +1,398 @@
+{
+  "status": "passed",
+  "counts": {
+    "examples": 12,
+    "practices": 30,
+    "solutions": 42
+  },
+  "modules": [
+    {
+      "name": "导体与静电平衡",
+      "source_physical_pages": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "original_ocr_chinese_count": 5610,
+      "current_chinese_count": 5630
+    },
+    {
+      "name": "电像、立体谐函数与反演",
+      "source_physical_pages": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "original_ocr_chinese_count": 3017,
+      "current_chinese_count": 3094
+    },
+    {
+      "name": "微观与宏观介质",
+      "source_physical_pages": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "original_ocr_chinese_count": 5988,
+      "current_chinese_count": 5999
+    },
+    {
+      "name": "静电能",
+      "source_physical_pages": [
+        54,
+        55,
+        56
+      ],
+      "original_ocr_chinese_count": 1961,
+      "current_chinese_count": 2053
+    }
+  ],
+  "page_checks": [
+    {
+      "physical_page": 31,
+      "topic": "载流子、漏电、击穿",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 32,
+      "topic": "导体与超导、暂态",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 33,
+      "topic": "静电平衡表与表面场",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 34,
+      "topic": "边值问题定义",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 35,
+      "topic": "广义叠加与唯一性",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 36,
+      "topic": "格林恒等式与平板",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 37,
+      "topic": "平板电容和同心球",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 38,
+      "topic": "同轴柱与δ分布",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 39,
+      "topic": "半空间反射与格林核",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 40,
+      "topic": "球面反演几何",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 41,
+      "topic": "规定球势与总电荷、内问题",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 42,
+      "topic": "正规非正规谐函数",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 43,
+      "topic": "笛卡尔低阶谐多项式与球面响应",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 44,
+      "topic": "四类低阶场、母函数",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 45,
+      "topic": "拉格朗日反演证明",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 46,
+      "topic": "内外多极展开、极化导言",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 47,
+      "topic": "位移极化、氢云模型",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 48,
+      "topic": "取向极化和郎之万平均",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 49,
+      "topic": "弛豫、本构与D",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 50,
+      "topic": "平板退极化与分层",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 51,
+      "topic": "球形退极化与界面条件",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 52,
+      "topic": "泊松方程与边界场",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 53,
+      "topic": "微观局部场和CM关系",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 54,
+      "topic": "导体能量、介质自由能",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 55,
+      "topic": "极化能二次展开",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    },
+    {
+      "physical_page": 56,
+      "topic": "自由电荷能量积分与界面抵消",
+      "review": "scan inspected; equations and prose mapped to current theory"
+    }
+  ],
+  "source_figures": [
+    {
+      "original_number": "2.1",
+      "current_macro": "ChFifteenBreakdown",
+      "review": "vector redraw; some geometric labels also expanded in adjacent theory"
+    },
+    {
+      "original_number": "2.2",
+      "current_macro": "ChFifteenDomains",
+      "review": "vector redraw; some geometric labels also expanded in adjacent theory"
+    },
+    {
+      "original_number": "2.3",
+      "current_macro": "ChFifteenSurface",
+      "review": "vector redraw; some geometric labels also expanded in adjacent theory"
+    },
+    {
+      "original_number": "2.4",
+      "current_macro": "ChFifteenBoundary",
+      "review": "vector redraw; some geometric labels also expanded in adjacent theory"
+    },
+    {
+      "original_number": "2.5",
+      "current_macro": "ChFifteenPlates",
+      "review": "vector redraw; some geometric labels also expanded in adjacent theory"
+    },
+    {
+      "original_number": "2.6",
+      "current_macro": "ChFifteenPlates",
+      "review": "vector redraw; some geometric labels also expanded in adjacent theory"
+    },
+    {
+      "original_number": "2.7",
+      "current_macro": "ChFifteenShells",
+      "review": "vector redraw; some geometric labels also expanded in adjacent theory"
+    },
+    {
+      "original_number": "2.8",
+      "current_macro": "ChFifteenPlaneImage",
+      "review": "vector redraw; some geometric labels also expanded in adjacent theory"
+    },
+    {
+      "original_number": "2.9",
+      "current_macro": "ChFifteenSphereImage",
+      "review": "vector redraw; some geometric labels also expanded in adjacent theory"
+    },
+    {
+      "original_number": "2.10",
+      "current_macro": "ChFifteenHarmonics",
+      "review": "vector redraw; some geometric labels also expanded in adjacent theory"
+    },
+    {
+      "original_number": "2.11",
+      "current_macro": "ChFifteenExpansion",
+      "review": "vector redraw; some geometric labels also expanded in adjacent theory"
+    },
+    {
+      "original_number": "2.12",
+      "current_macro": "ChFifteenLangevin",
+      "review": "vector redraw; some geometric labels also expanded in adjacent theory"
+    },
+    {
+      "original_number": "2.13",
+      "current_macro": "ChFifteenDepolarization",
+      "review": "vector redraw; some geometric labels also expanded in adjacent theory"
+    },
+    {
+      "original_number": "2.14",
+      "current_macro": "ChFifteenLayered",
+      "review": "vector redraw; some geometric labels also expanded in adjacent theory"
+    },
+    {
+      "original_number": "2.15",
+      "current_macro": "ChFifteenInterface",
+      "review": "vector redraw; some geometric labels also expanded in adjacent theory"
+    }
+  ],
+  "original_static_questions": [
+    {
+      "source": "静电平衡第1题",
+      "target": "练15.18"
+    },
+    {
+      "source": "静电平衡第2题",
+      "target": "练15.19"
+    },
+    {
+      "source": "静电平衡第3题",
+      "target": "练15.20"
+    },
+    {
+      "source": "静电平衡第4题",
+      "target": "练15.21"
+    },
+    {
+      "source": "静电平衡第5题",
+      "target": "练15.22"
+    },
+    {
+      "source": "静电平衡第6题",
+      "target": "练15.23"
+    },
+    {
+      "source": "静电平衡第7题",
+      "target": "练15.24"
+    },
+    {
+      "source": "电介质第1题",
+      "target": "练15.25"
+    },
+    {
+      "source": "电介质第2题",
+      "target": "练15.26"
+    },
+    {
+      "source": "电介质第3题",
+      "target": "练15.28"
+    },
+    {
+      "source": "电介质第4题",
+      "target": "练15.27"
+    },
+    {
+      "source": "电介质第5题",
+      "target": "练15.29"
+    },
+    {
+      "source": "电介质第6题",
+      "target": "练15.30"
+    }
+  ],
+  "deferred_source_question": {
+    "source": "电介质第7题，物理156页",
+    "target": "第18章RC暂态",
+    "status": "pending_chapter18"
+  },
+  "references": [
+    {
+      "source": "大题典物理57—58页、题1.46",
+      "target": "练15.11，保留屏蔽并补精确外力"
+    },
+    {
+      "source": "大题典物理58页、题1.47",
+      "target": "练15.12，补压力积分"
+    },
+    {
+      "source": "大题典物理61—62页、题1.50",
+      "target": "练15.23与谐函数，核对半球压力"
+    },
+    {
+      "source": "程书物理140—141页",
+      "target": "例15.1及静电能，按本题断线约束重推"
+    },
+    {
+      "source": "程书物理142—143页",
+      "target": "例15.3，接地反演力与孤立中性球比较"
+    }
+  ],
+  "source_scan_sha256": {
+    "original-031.png": "fd55ad7dd99a63583424aef88b04460acf87b062f147d3012a9410c27f143672",
+    "original-032.png": "d5ccb83b9520a77d600315af234398d4e84b8d458dbe0c5423522f37eaba09ed",
+    "original-033.png": "0d557a8f51b6fa82648766ad31cffd51861e044cfef0741ff0874f26a17e469d",
+    "original-034.png": "c0ff7b6461936f5fbe0f0182df93be36de0415a497799fb1bce3d73f59964723",
+    "original-035.png": "12f0adb188cae744868969484b9fe8d9e8154952dab72aa33f6749913751a90f",
+    "original-036.png": "56b814e6d950dbb81da0c232c89392f84584aab84e26daffa7928ad565d33149",
+    "original-037.png": "56084c18b81ae66916af7b2b82b70d6015a94e8cdf2174c78a27f0f7668d3d9b",
+    "original-038.png": "c2e18f3522fc8644d8bfe484012641b48c8bc39bcd12f825a3675fe70a28a93c",
+    "original-039.png": "590cd35ddfb8d97c5bd4c3bf2e47a985576fbb67e1b9a2f82844fa1b642c5e73",
+    "original-040.png": "16f1844758c9bd3afc540c8b9fba507b75ab19a779f4f43c801e7eb4de444d0c",
+    "original-041.png": "d61323a367e19901620c502e151f07224120571b43ebe906a2820eb5a854e226",
+    "original-042.png": "d117b84d7300cd7a233111c36ad526a736410327d018e373bf6cb6ceb0997960",
+    "original-043.png": "f8778985dbe23774f6651fb481b108edb99098b52fce33adef42ded23a49adb2",
+    "original-044.png": "b0abac21d41e6a6c44b3deb8683eaaa194002b2f6df50f2e556e0b3bc0dbc6f2",
+    "original-045.png": "4d240b893ed148e4e047b34d938ac1b4eb4761154d0798f9ca31716147ff2316",
+    "original-046.png": "d8e48f206015c650e7b1e755995dcb2d4476044753afe6d6d468d10ed0114f78",
+    "original-047.png": "b3b23c1b73f3cc1a8ee3a8c01e118c1de669ef0b65b9f31da792ae714ce42407",
+    "original-048.png": "29ad502417dfa3e749afd775ee54d553a76ec1d54d3f11891546023a2179b45e",
+    "original-049.png": "4b6e2edd3096719883d8f187b2a6f6da5208b83392358f9461b3e6b7f60756a6",
+    "original-050.png": "5df2f7713ce508dad586eba5916aa23e0998108574ff0a9f65a0bdae6cbd2f46",
+    "original-051.png": "1e1f84f26850a35795ba8a5156f9688457dc621c925e9d7b6f7c333433292520",
+    "original-052.png": "6c97c7f323a4981c8110d634bfac4ed9cc9e1f6b138b2cb545fcd08221eb5a9e",
+    "original-053.png": "d41bb9da62f469bc217c12db70ffec56728fa04ec6430ab64b8cb2240c4fec0e",
+    "original-054.png": "10d0ca34fcedb4c83e302ac8ea2ba197b944524cd5ac78778ec167b30469e48a",
+    "original-055.png": "e2de63522fa79fd3b96192be33bea4ced8d98430d57848326b9baecd917fb34e",
+    "original-056.png": "c61c0e0b71dbab8bcbabfe1665032dc5c92597f2f85d2ff7fc7346978a027ec1"
+  },
+  "source_tex_sha256": {
+    "ch15-diagrams.tex": "8c317d87d47c8ab754d3fc782bc07d484ffc9f8e27ab06cdaa2458acc3494e31",
+    "ch15-dielectric.tex": "84b9a8314637cd74bdad53c38e47559abbea8e3ed886a2ff7e05c0fe1d8d7f99",
+    "ch15-energy.tex": "a1ca637cf5ae134f6750646292ac86ec892103856b8fe13926f726a1db54fd28",
+    "ch15-equilibrium.tex": "0678c6bae1d61b2d428b505ba5e79f003efedfd16850979b07644c7e9d7d67eb",
+    "ch15-examples.tex": "eae761b35e34b4392931c4bc735bdaa61c592641cfed980ec6f76d38388fe385",
+    "ch15-harmonic-diagram.tex": "d601a42fddbf12d575b9c57a7f93c4ac11068b51e70a082292dded3fea28ebd1",
+    "ch15-harmonics.tex": "763acbc2102bb8afef54b9914122f5bd191f9cddd100e980a30b8771b43f45c5",
+    "ch15-images.tex": "d22a3bde6ca2ba05f3efc33de8d302bfe4a7c4727b8378118b844b21828c39eb",
+    "ch15-microscopic.tex": "09d56a2932eac772b1a07a622fac01f96704f6e03f26f480db707059ff7acc49",
+    "ch15-practice.tex": "97cb31eb03e8d224041ba1bac091b9a0d7635da6766c98ba5e3a6e6100ea23a4",
+    "ch15-problem-diagrams.tex": "19c597780ddfc1b4bf43dd17366b7ec958a6b14bf7fe95b3f289370154d0fca0",
+    "ch15-solutions.tex": "e24d98a71903cba788eed63cf58a56aae62a5bb20ad7e35628e7908e2cfb01e2",
+    "ch15.tex": "f425fcbd96da0c5ac9e05410e09fe218ea1d16b2e23de0c1f6d91216dd5a5e26"
+  },
+  "limits": "OCR字数仅作辅助；原页和题图人工对照。超导历史最高温及原文错误公式已纠正。第18章RC题尚未交付。"
+}

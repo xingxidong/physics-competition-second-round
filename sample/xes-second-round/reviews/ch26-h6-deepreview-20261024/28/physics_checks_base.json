@@ -1,0 +1,1022 @@
+{
+  "status": "passed",
+  "count": 132,
+  "checks": [
+    {
+      "name": "Planck dimensionless integral",
+      "passed": true,
+      "details": {
+        "actual": 6.493939402266823,
+        "expected": 6.493939402266828
+      }
+    },
+    {
+      "name": "Lambert hemisphere normalization",
+      "passed": true,
+      "details": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "name": "cone half-angle 30 degrees",
+      "passed": true,
+      "details": {
+        "actual": 0.24999999999999994,
+        "expected": 0.25
+      }
+    },
+    {
+      "name": "isotropic radiation pressure factor",
+      "passed": true,
+      "details": {
+        "actual": 0.3333333333333333,
+        "expected": 0.3333333333333333
+      }
+    },
+    {
+      "name": "spectral peak power 3",
+      "passed": true,
+      "details": {
+        "actual": 2.8214393721,
+        "expected": 2.8214393721181366
+      }
+    },
+    {
+      "name": "spectral peak power 5",
+      "passed": true,
+      "details": {
+        "actual": 4.9651142317,
+        "expected": 4.9651142317427315
+      }
+    },
+    {
+      "name": "e01 aperture power",
+      "passed": true,
+      "details": {
+        "actual": 0.17812830345854125,
+        "expected": 0.1781283
+      }
+    },
+    {
+      "name": "e02 cutoff",
+      "passed": true,
+      "details": {
+        "actual": 1.1,
+        "expected": 1.1
+      }
+    },
+    {
+      "name": "e02 saturation current microamp",
+      "passed": true,
+      "details": {
+        "actual": 64.51612903225806,
+        "expected": 64.51612903
+      }
+    },
+    {
+      "name": "e03 normal force at 45",
+      "passed": true,
+      "details": {
+        "actual": 1.0000000000000002,
+        "expected": 1.0
+      }
+    },
+    {
+      "name": "Bohr centripetal equation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Bohr angular action",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Bohr negative total energy",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "e04 helium radius nm",
+      "passed": true,
+      "details": {
+        "actual": 0.23805,
+        "expected": 0.23805
+      }
+    },
+    {
+      "name": "e04 photon energy eV",
+      "passed": true,
+      "details": {
+        "actual": 7.555555555555555,
+        "expected": 7.5555555556
+      }
+    },
+    {
+      "name": "e04 wavelength nm",
+      "passed": true,
+      "details": {
+        "actual": 164.11764705882354,
+        "expected": 164.11764706
+      }
+    },
+    {
+      "name": "e05 reduced mass factor",
+      "passed": true,
+      "details": {
+        "actual": 0.5,
+        "expected": 0.5
+      }
+    },
+    {
+      "name": "e05 transition eV",
+      "passed": true,
+      "details": {
+        "actual": 5.1,
+        "expected": 5.1
+      }
+    },
+    {
+      "name": "e05 wavelength nm",
+      "passed": true,
+      "details": {
+        "actual": 243.1372549019608,
+        "expected": 243.137254902
+      }
+    },
+    {
+      "name": "e06 electron wavelength pm",
+      "passed": true,
+      "details": {
+        "actual": 100.14383007029454,
+        "expected": 100.14
+      }
+    },
+    {
+      "name": "e06 velocity m/s",
+      "passed": true,
+      "details": {
+        "actual": 7263677.140323507,
+        "expected": 7264000.0
+      }
+    },
+    {
+      "name": "e06 nonrelativistic validity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "electron same-wavelength photon much higher energy",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "e07 normalization",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "e07 position mean",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "e07 kinetic quadratic form",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "e07 variational bound",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "well normalization 1",
+      "passed": true,
+      "details": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "name": "well mean position 1",
+      "passed": true,
+      "details": {
+        "actual": 0.5,
+        "expected": 0.5
+      }
+    },
+    {
+      "name": "well second position moment 1",
+      "passed": true,
+      "details": {
+        "actual": 0.2826727415121645,
+        "expected": 0.2826727415121644
+      }
+    },
+    {
+      "name": "well uncertainty 1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "well normalization 2",
+      "passed": true,
+      "details": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "name": "well mean position 2",
+      "passed": true,
+      "details": {
+        "actual": 0.5,
+        "expected": 0.5
+      }
+    },
+    {
+      "name": "well second position moment 2",
+      "passed": true,
+      "details": {
+        "actual": 0.32066818537804115,
+        "expected": 0.3206681853780411
+      }
+    },
+    {
+      "name": "well uncertainty 2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "well normalization 3",
+      "passed": true,
+      "details": {
+        "actual": 1.0000000000000004,
+        "expected": 1.0
+      }
+    },
+    {
+      "name": "well mean position 3",
+      "passed": true,
+      "details": {
+        "actual": 0.5000000000000002,
+        "expected": 0.5
+      }
+    },
+    {
+      "name": "well second position moment 3",
+      "passed": true,
+      "details": {
+        "actual": 0.3277043786865369,
+        "expected": 0.3277043786865368
+      }
+    },
+    {
+      "name": "well uncertainty 3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "e08 half-well coherence",
+      "passed": true,
+      "details": {
+        "actual": 0.42441318157838753,
+        "expected": 0.4244131815783876
+      }
+    },
+    {
+      "name": "e09 overlap new n1",
+      "passed": true,
+      "details": {
+        "actual": 0.3602530973949788,
+        "expected": 0.36025309739497874
+      }
+    },
+    {
+      "name": "e09 overlap new n2",
+      "passed": true,
+      "details": {
+        "actual": 0.5000000000000001,
+        "expected": 0.5
+      }
+    },
+    {
+      "name": "e09 retained kinetic energy",
+      "passed": true,
+      "details": {
+        "actual": 9.86960440108936,
+        "expected": 9.869604401089358
+      }
+    },
+    {
+      "name": "e10 Gaussian kinetic-gradient integral",
+      "passed": true,
+      "details": {
+        "actual": 0.5,
+        "expected": 0.5
+      }
+    },
+    {
+      "name": "e10 Gaussian eigen-equation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "p03 h/e slope",
+      "passed": true,
+      "details": {
+        "actual": 4.15e-15,
+        "expected": 4.15e-15
+      }
+    },
+    {
+      "name": "p03 work function eV",
+      "passed": true,
+      "details": {
+        "actual": 1.9900000000000002,
+        "expected": 1.99
+      }
+    },
+    {
+      "name": "p04 adjacent length ratios",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "p05 isotope frequency ratio",
+      "passed": true,
+      "details": {
+        "actual": 1.000272257010618,
+        "expected": 1.000272257010618
+      }
+    },
+    {
+      "name": "p06 wavelength nm",
+      "passed": true,
+      "details": {
+        "actual": 0.18089550184824388,
+        "expected": 0.1808955
+      }
+    },
+    {
+      "name": "p06 Bragg angle deg",
+      "passed": true,
+      "details": {
+        "actual": 26.887411098619133,
+        "expected": 26.88741
+      }
+    },
+    {
+      "name": "p07 Gaussian probability normalization",
+      "passed": true,
+      "details": {
+        "actual": 1.0000000000000002,
+        "expected": 1.0
+      }
+    },
+    {
+      "name": "p07 Gaussian position variance",
+      "passed": true,
+      "details": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "name": "p07 Gaussian gradient variance",
+      "passed": true,
+      "details": {
+        "actual": 0.25,
+        "expected": 0.25
+      }
+    },
+    {
+      "name": "p07 spreading doubled variance",
+      "passed": true,
+      "details": {
+        "actual": 2.0,
+        "expected": 2.0
+      }
+    },
+    {
+      "name": "p08 middle probability",
+      "passed": true,
+      "details": {
+        "actual": 0.8183098861837907,
+        "expected": 0.8183098861837907
+      }
+    },
+    {
+      "name": "p10 absorption mass shell",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "p10 emission final mass shell",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "p11 flux conservation 2",
+      "passed": true,
+      "details": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "name": "p11 flux conservation 1.01",
+      "passed": true,
+      "details": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "name": "p11 flux conservation 5",
+      "passed": true,
+      "details": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "name": "p12 matrix matching T 0.4",
+      "passed": true,
+      "details": {
+        "actual": 0.6878077758055116,
+        "expected": 0.6878077758055117
+      }
+    },
+    {
+      "name": "p12 scattering unitarity 0.4",
+      "passed": true,
+      "details": {
+        "actual": 1.0000000000000002,
+        "expected": 1.0
+      }
+    },
+    {
+      "name": "p12 matrix matching T 0.9",
+      "passed": true,
+      "details": {
+        "actual": 0.44103566882464207,
+        "expected": 0.44103566882464207
+      }
+    },
+    {
+      "name": "p12 scattering unitarity 0.9",
+      "passed": true,
+      "details": {
+        "actual": 0.9999999999999999,
+        "expected": 1.0
+      }
+    },
+    {
+      "name": "p12 matrix matching T 0.2",
+      "passed": true,
+      "details": {
+        "actual": 0.00045966023245953396,
+        "expected": 0.00045966023245953396
+      }
+    },
+    {
+      "name": "p12 scattering unitarity 0.2",
+      "passed": true,
+      "details": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "name": "p13 current (1+2j)",
+      "passed": true,
+      "details": {
+        "actual": 8.075000000000001,
+        "expected": 8.075000000000001
+      }
+    },
+    {
+      "name": "p13 current 0.5",
+      "passed": true,
+      "details": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "name": "p13 current 1",
+      "passed": true,
+      "details": {
+        "actual": 1.7,
+        "expected": 1.7
+      }
+    },
+    {
+      "name": "p14 separation fm",
+      "passed": true,
+      "details": {
+        "actual": 0.014214285714285714,
+        "expected": 0.0142142857143
+      }
+    },
+    {
+      "name": "p14 period seconds",
+      "passed": true,
+      "details": {
+        "actual": 1.861886906939057e-24,
+        "expected": 1.86188690694e-24
+      }
+    },
+    {
+      "name": "p14 decay before full orbit",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "p14 pair width exceeds binding",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "p15 exact finite filling N=1",
+      "passed": true,
+      "details": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "name": "p15 compression work N=1",
+      "passed": true,
+      "details": {
+        "actual": 3.0,
+        "expected": 3.0
+      }
+    },
+    {
+      "name": "p15 exact finite filling N=2",
+      "passed": true,
+      "details": {
+        "actual": 2.0,
+        "expected": 2.0
+      }
+    },
+    {
+      "name": "p15 compression work N=2",
+      "passed": true,
+      "details": {
+        "actual": 6.0,
+        "expected": 6.0
+      }
+    },
+    {
+      "name": "p15 exact finite filling N=3",
+      "passed": true,
+      "details": {
+        "actual": 6.0,
+        "expected": 6.0
+      }
+    },
+    {
+      "name": "p15 compression work N=3",
+      "passed": true,
+      "details": {
+        "actual": 18.0,
+        "expected": 18.0
+      }
+    },
+    {
+      "name": "p15 exact finite filling N=5",
+      "passed": true,
+      "details": {
+        "actual": 19.0,
+        "expected": 19.0
+      }
+    },
+    {
+      "name": "p15 compression work N=5",
+      "passed": true,
+      "details": {
+        "actual": 57.0,
+        "expected": 57.0
+      }
+    },
+    {
+      "name": "p15 exact finite filling N=6",
+      "passed": true,
+      "details": {
+        "actual": 28.0,
+        "expected": 28.0
+      }
+    },
+    {
+      "name": "p15 compression work N=6",
+      "passed": true,
+      "details": {
+        "actual": 84.0,
+        "expected": 84.0
+      }
+    },
+    {
+      "name": "p15 exact finite filling N=9",
+      "passed": true,
+      "details": {
+        "actual": 85.0,
+        "expected": 85.0
+      }
+    },
+    {
+      "name": "p15 compression work N=9",
+      "passed": true,
+      "details": {
+        "actual": 255.0,
+        "expected": 255.0
+      }
+    },
+    {
+      "name": "p15 exact finite filling N=10",
+      "passed": true,
+      "details": {
+        "actual": 110.0,
+        "expected": 110.0
+      }
+    },
+    {
+      "name": "p15 compression work N=10",
+      "passed": true,
+      "details": {
+        "actual": 330.0,
+        "expected": 330.0
+      }
+    },
+    {
+      "name": "p16 zero mode excluded",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "p17 recoil differential Jacobian",
+      "passed": true,
+      "details": {
+        "actual": 19.953225304690253,
+        "expected": 19.95322530319346
+      }
+    },
+    {
+      "name": "p17 recoil kinetic energy",
+      "passed": true,
+      "details": {
+        "actual": 0.9600000000000002,
+        "expected": 0.96
+      }
+    },
+    {
+      "name": "p17 total energy after boost",
+      "passed": true,
+      "details": {
+        "actual": 4.0,
+        "expected": 4.0
+      }
+    },
+    {
+      "name": "p17 lab target angle",
+      "passed": true,
+      "details": {
+        "actual": 0.5235987755982988,
+        "expected": 0.5235987755982988
+      }
+    },
+    {
+      "name": "p18 phase weak-gravity line integral",
+      "passed": true,
+      "details": {
+        "actual": -9.057196196593509e-06,
+        "expected": -9.05718702531123e-06
+      }
+    },
+    {
+      "name": "p18 port1 0",
+      "passed": true,
+      "details": {
+        "actual": 0.4999999999999998,
+        "expected": 0.5
+      }
+    },
+    {
+      "name": "p18 port2 0",
+      "passed": true,
+      "details": {
+        "actual": 0.0,
+        "expected": 0.0
+      }
+    },
+    {
+      "name": "p18 retained flux 0",
+      "passed": true,
+      "details": {
+        "actual": 0.4999999999999998,
+        "expected": 0.5
+      }
+    },
+    {
+      "name": "p18 port1 0.3",
+      "passed": true,
+      "details": {
+        "actual": 0.48883412228140116,
+        "expected": 0.4888341222814015
+      }
+    },
+    {
+      "name": "p18 port2 0.3",
+      "passed": true,
+      "details": {
+        "actual": 0.011165877718598491,
+        "expected": 0.011165877718598505
+      }
+    },
+    {
+      "name": "p18 retained flux 0.3",
+      "passed": true,
+      "details": {
+        "actual": 0.49999999999999967,
+        "expected": 0.5
+      }
+    },
+    {
+      "name": "p18 port1 3.141592653589793",
+      "passed": true,
+      "details": {
+        "actual": 1.874699728327321e-33,
+        "expected": 0.0
+      }
+    },
+    {
+      "name": "p18 port2 3.141592653589793",
+      "passed": true,
+      "details": {
+        "actual": 0.4999999999999998,
+        "expected": 0.5
+      }
+    },
+    {
+      "name": "p18 retained flux 3.141592653589793",
+      "passed": true,
+      "details": {
+        "actual": 0.4999999999999998,
+        "expected": 0.5
+      }
+    },
+    {
+      "name": "p18 port1 6.283185307179586",
+      "passed": true,
+      "details": {
+        "actual": 0.4999999999999998,
+        "expected": 0.5
+      }
+    },
+    {
+      "name": "p18 port2 6.283185307179586",
+      "passed": true,
+      "details": {
+        "actual": 7.498798913309284e-33,
+        "expected": 0.0
+      }
+    },
+    {
+      "name": "p18 retained flux 6.283185307179586",
+      "passed": true,
+      "details": {
+        "actual": 0.4999999999999998,
+        "expected": 0.5
+      }
+    },
+    {
+      "name": "p19 canonical action n=0",
+      "passed": true,
+      "details": {
+        "actual": 3.141592653589793,
+        "expected": 3.141592653589793
+      }
+    },
+    {
+      "name": "p19 mechanical angular momentum n=0",
+      "passed": true,
+      "details": {
+        "actual": 1.0,
+        "expected": 1.0
+      }
+    },
+    {
+      "name": "p19 canonical action n=1",
+      "passed": true,
+      "details": {
+        "actual": 9.42477796076938,
+        "expected": 9.42477796076938
+      }
+    },
+    {
+      "name": "p19 mechanical angular momentum n=1",
+      "passed": true,
+      "details": {
+        "actual": 3.0,
+        "expected": 3.0
+      }
+    },
+    {
+      "name": "p19 canonical action n=3",
+      "passed": true,
+      "details": {
+        "actual": 21.991148575128552,
+        "expected": 21.991148575128552
+      }
+    },
+    {
+      "name": "p19 mechanical angular momentum n=3",
+      "passed": true,
+      "details": {
+        "actual": 7.0,
+        "expected": 7.0
+      }
+    },
+    {
+      "name": "p20 circular fixed-energy stationarity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "p21 finite N5 energy",
+      "passed": true,
+      "details": {
+        "actual": 19.0,
+        "expected": 19.0
+      }
+    },
+    {
+      "name": "p21 lowest spatial excitation",
+      "passed": true,
+      "details": {
+        "actual": 5.0,
+        "expected": 5.0
+      }
+    },
+    {
+      "name": "p22 flux-periodic ground 0.1",
+      "passed": true,
+      "details": {
+        "actual": 0.010000000000000002,
+        "expected": 0.009999999999999995
+      }
+    },
+    {
+      "name": "p22 flux-periodic ground 0.5",
+      "passed": true,
+      "details": {
+        "actual": 0.25,
+        "expected": 0.25
+      }
+    },
+    {
+      "name": "p22 flux-periodic ground 0.8",
+      "passed": true,
+      "details": {
+        "actual": 0.03999999999999998,
+        "expected": 0.03999999999999998
+      }
+    },
+    {
+      "name": "p22 half-flux degeneracy",
+      "passed": true,
+      "details": {
+        "actual": 0.25,
+        "expected": 0.25
+      }
+    },
+    {
+      "name": "p23 triangular action",
+      "passed": true,
+      "details": {
+        "actual": 0.6666666666666669,
+        "expected": 0.6666666666666666
+      }
+    },
+    {
+      "name": "p24 full revival n=1",
+      "passed": true,
+      "details": {
+        "actual": 2.4492935982947064e-16,
+        "expected": 0.0
+      }
+    },
+    {
+      "name": "p24 half revival n=1",
+      "passed": true,
+      "details": {
+        "actual": 1.2246467991473532e-16,
+        "expected": 0.0
+      }
+    },
+    {
+      "name": "p24 full revival n=2",
+      "passed": true,
+      "details": {
+        "actual": 9.797174393178826e-16,
+        "expected": 0.0
+      }
+    },
+    {
+      "name": "p24 half revival n=2",
+      "passed": true,
+      "details": {
+        "actual": 4.898587196589413e-16,
+        "expected": 0.0
+      }
+    },
+    {
+      "name": "p24 full revival n=3",
+      "passed": true,
+      "details": {
+        "actual": 2.204364238465236e-15,
+        "expected": 0.0
+      }
+    },
+    {
+      "name": "p24 half revival n=3",
+      "passed": true,
+      "details": {
+        "actual": 1.102182119232618e-15,
+        "expected": 0.0
+      }
+    },
+    {
+      "name": "p24 full revival n=4",
+      "passed": true,
+      "details": {
+        "actual": 3.91886975727153e-15,
+        "expected": 0.0
+      }
+    },
+    {
+      "name": "p24 half revival n=4",
+      "passed": true,
+      "details": {
+        "actual": 1.959434878635765e-15,
+        "expected": 0.0
+      }
+    },
+    {
+      "name": "p24 full revival n=5",
+      "passed": true,
+      "details": {
+        "actual": 9.82193361864236e-16,
+        "expected": 0.0
+      }
+    },
+    {
+      "name": "p24 half revival n=5",
+      "passed": true,
+      "details": {
+        "actual": 4.91096680932118e-16,
+        "expected": 0.0
+      }
+    },
+    {
+      "name": "p24 full revival n=6",
+      "passed": true,
+      "details": {
+        "actual": 8.817456953860943e-15,
+        "expected": 0.0
+      }
+    },
+    {
+      "name": "p24 half revival n=6",
+      "passed": true,
+      "details": {
+        "actual": 4.408728476930472e-15,
+        "expected": 0.0
+      }
+    }
+  ],
+  "source_tex_sha256": {
+    "ch28-atom.tex": "4bcf8a116d37a465f652e819ee5b5fcb0089723d47e8be3530ebc4a066ce9e43",
+    "ch28-compton-examples.tex": "1d0aae2cbe7f786b2a78cdb6dee3c3f17ca6c4a4d53878d9d6a419f046831d65",
+    "ch28-compton-practice.tex": "63a033c0dbdf8d45fa7ffdc9d40bf40c121c9acbaf212a8ca2faed18afe1d9e9",
+    "ch28-compton-solutions.tex": "904047ad1a793b13fd7c255fd529bead371436e7fca2685894f3cac4b7d610cf",
+    "ch28-compton.tex": "38ab71dea470fa0781be5b183a9496a02b91f6128168fdf9312e38783c24c847",
+    "ch28-diagrams.tex": "82980a50ef31803968c9dd5c63b4b024712665fae07680d08c801ac17cee17e9",
+    "ch28-examples.tex": "2f4e644979487b736e345ef85fa00f3e5db9602cdcbb2d6d74a5cdcb98a38c22",
+    "ch28-nuclear-examples.tex": "60c28093207c2b7dc6f062997cb0195b44502b0963339436c92eb3e2af8e0a00",
+    "ch28-nuclear-practice.tex": "c9cf92517343eea215ab26782247d74d78ef601c3963824f56584834162c0335",
+    "ch28-nuclear-solutions.tex": "1da9efeca13e775cf049b4a41d39f11fbe128129ec280643e82e35a80062419d",
+    "ch28-nuclear.tex": "8c2d10e432d287e8c5dd44328ffe7d9aeb62a0f09d821eb1dcce58fdb91c0289",
+    "ch28-practice.tex": "4e6541cb5c82ba847da0eb052d8ed017da4b11a24f798a7309560c923900b33b",
+    "ch28-radiation.tex": "a346b38c44ac6b29a3a935870d3ab107035e7bc852c72e3dbf8105ef3e8ca380",
+    "ch28-semiclassical.tex": "c790f97f44059ecb20aaf4b5595dd7331c66255044e9d33ebd7e7f5a07e137f2",
+    "ch28-solutions.tex": "b0db093dd98c870e59fdf170c0f727772161daf3e12b134d3e05ecebbdecf628",
+    "ch28-waves.tex": "335ed5824a172266f3e9b0b3a199d6f2aae286b6207857e132271a878480f9b0",
+    "ch28.tex": "cc26b9aeca2fbb3cb068f17417202acd603fd1a676eb0690cd2c72874dccc079"
+  },
+  "scope": "独立积分、边界匹配、有限占据枚举、守恒、相位和数值核验；用例数不等于独立定理数。"
+}

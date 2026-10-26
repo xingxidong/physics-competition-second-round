@@ -1,0 +1,61 @@
+\Qspace{15\baselineskip}
+\begin{examplebox}{加速杆的长度、固有加速度与频移}
+一根沿$x$运动的杆，固有长度$L_0$。后端瞬时速度$v$、实验室加速度$a$，
+假设加速度变化缓慢。(1)在$\gamma^3aL_0/c^2\ll1$的局部准静态近似下，
+用$d\ell$表示实验室长度的减少量，求$(d\ell/dt)/v$关于$\gamma,a,L_0,c$的关系。
+(2)求固有加速度$a_0$及共线力$F_0$与实验室量的关系。
+(3)后端随后保持恒定固有加速度$a_0$，杆按Born刚性运动；
+后端向前端发出光，求接收与发射固有频率之比。发射和接收均在该加速阶段内。
+\Qfig{e01q}{
+\draw[->](-.5,0)--(5.5,0)node[right]{$x$};
+\draw[very thick](.3,.5)--(3.5,.5);
+\fill(.3,.5)circle(2pt)node[above]{后端};
+\fill(3.5,.5)circle(2pt)node[above]{前端};
+\draw[<->](.3,-.4)--(3.5,-.4)node[midway,below]{$\ell$（同一$t$）};
+\draw[->,DeepBlue](1.5,1.1)--(2.8,1.1)node[right]{$v,a$};
+}{固有长度与实验室同一时刻测得的长度属于不同的同时性截面。}
+\end{examplebox}
+\begin{solution}
+图\ref{h6:fig:e01q}中$d\ell$定义为正的减少量，不是有符号增量。
+局部准静态取$\ell\simeq L_0/\gamma$，微分给
+\[
+ \frac{d\ell/dt}{v}\simeq\frac{\gamma aL_0}{c^2},
+ \qquad \gamma=(1-v^2/c^2)^{-1/2}.
+\]
+这里左侧的$d\ell/dt=-\dot\ell$；$\dot\gamma=\gamma^3va/c^2$。
+所求$\gamma,a,L_0$幂次均为1。局部条件须控制固有尺度$a_0L_0/c^2$，
+仅有$aL_0/c^2\ll1$在极大$\gamma$时并不足够。对有限加速杆，实验室同时截面并不等于瞬时共动截面；
+$\ell=L_0/\gamma$只在本题的局部、缓变极限使用，不能当任意加速运动的严格有限长度公式。
+在$v=0$处长度瞬时变化率为零，上式的比值按连续极限理解。
+
+固有加速度是瞬时共动惯性系测得的加速度。共线速度合成微分得到
+$a_0=\gamma^3a$，而$F=\dd(\gamma mv)/\dd t=m\gamma^3a=ma_0=F_0$。
+相等的是纵向三维力，不是任意方向的三维力，也不是把质量换成$\gamma m$后直接乘$a$。
+
+\Qfig{e01s}{
+\draw[->](-.2,0)--(5.3,0)node[right]{$x$};
+\draw[->](0,-.1)--(0,3.3)node[above]{$ct$};
+\draw[DeepBlue]plot[domain=0:1.2,samples=50]({cosh(\x)-1},{sinh(\x)})node[above]{$\xi=0$};
+\draw[DeepBlue]plot[domain=0:1.2,samples=50]({2*cosh(\x)-1},{2*sinh(\x)})node[above right]{$\xi=L_0$};
+\draw[->,TextGray](0,0)--(2.5,2.5)node[right]{光线};
+}{解图：Born刚性要求不同位置具有不同固有加速度，光在两条双曲世界线之间传播。}
+以图\ref{h6:fig:e01s}后端固有时间$\tau$和杆上固有坐标$\xi$表示世界线：
+\[
+ ct=(c^2/a_0+\xi)\sinh(a_0\tau/c),\quad
+ x=(c^2/a_0+\xi)\cosh(a_0\tau/c)-c^2/a_0 .
+\]
+代入Minkowski线元得
+$ds^2=(1+a_0\xi/c^2)^2c^2d\tau^2-d\xi^2$。
+所以前端固有加速度为$a_0/(1+a_0L_0/c^2)$，并非与后端相同。
+对向前的光，$d\xi/d\tau=c(1+a_0\xi/c^2)$；
+从0积分到$L_0$，飞行的坐标时间为
+$(c/a_0)\ln(1+a_0L_0/c^2)$，与发射时刻无关。
+相邻波峰的$d\tau$相同，而前端固有时间间隔为
+$(1+a_0L_0/c^2)d\tau$，于是
+\[
+ \boxed{\frac{\nu_{\text{前}}}{\nu_{\text{后}}}=\frac1{1+a_0L_0/c^2}} .
+\]
+前端沿加速方向远离后端，发生红移。任意变化的加速历史不由一个瞬时$a$唯一确定频移；
+恒定固有加速度和Born刚性是本问结论的必要模型条件。
+\end{solution}
+

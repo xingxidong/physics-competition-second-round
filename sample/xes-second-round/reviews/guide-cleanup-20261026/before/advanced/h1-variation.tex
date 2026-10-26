@@ -1,0 +1,64 @@
+\section{变分法：从一条轨道到一个场}
+\subsection{一阶变分、边界与约束}
+有限维极值是改变有限个坐标；泛函极值则改变整条函数。
+取$S[y]=\int_a^b F(y,y',x)\dd x$，令$y_\varepsilon=y+\varepsilon\eta$，先对$\varepsilon$求导再分部积分：
+\[
+ \delta S=[F_{,y'}\eta]_a^b+
+ \int_a^b\left(F_{,y}-\frac{\dd F_{,y'}}{\dd x}\right)\eta\,\dd x .
+\]
+固定端点使第一项消失，内部$\eta$任意便要求欧拉方程
+$F_{,y}-\dd F_{,y'}/\dd x=0$。
+这是驻值的必要条件；二阶变分与可容许函数的整体性质决定是否为极小值。
+图\ref{h1:fig:t05}的变分曲线与真实轨迹具有相同端点，却不是相邻时刻的位移。
+\Hfig{t05}{
+ \fill(0,0)circle(2pt)node[left]{$A$};\fill(4,1.3)circle(2pt)node[right]{$B$};
+ \draw[thick,DeepBlue](0,0)..controls(1,1.7)and(2,0)..(4,1.3);
+ \draw[dashed](0,0)..controls(1,2.2)and(2,.5)..(4,1.3);
+ \draw[->](1.6,.72)--(1.6,1.1)node[right]{$\varepsilon\eta$};
+}{同端点函数族的比较；变分参数$\varepsilon$不是时间。}
+若端点的$y$值自由但$x$固定，边界系数$F_{,y'}$必须为零。
+对多维区域$\mathcal D$与场$u$，
+\[
+ \delta S=\int_{\mathcal D}(F_{,u}-\partial_iF_{,u_{,i}})\delta u\,\dd V+
+ \int_{\partial\mathcal D} n_iF_{,u_{,i}}\delta u\,\dd S .
+\]
+自由边界对应的是法向通量为零，不能要求每个$F_{,u_{,i}}$都分别为零。
+若端点或边界的位置也自由，还须额外的横截条件。
+
+含$y''$时反复分部积分得到
+$F_{,y}-\dd F_{,y'}/\dd x+\dd^2F_{,y''}/\dd x^2=0$，
+边界项为$[F_{,y'}\eta+F_{,y''}\eta'- (\dd F_{,y''}/\dd x)\eta]$。
+这些项正是梁的端力与端力矩的来源。
+积分约束$\int C_i\dd x=c_i$用常数乘子$\lambda_i$加入$F-\sum\lambda_iC_i$；
+逐点约束则须用随位置变化的乘子场，不能用同一个常数代替。
+
+把独立变量换成时间，$F$换成$L$，便有哈密顿原理
+$\delta\int L\,\dd t=0$及式\eqref{h1:EL}。
+“最小作用量”在一般轨道上应理解为驻作用量；长时间区间中也可能是鞍点。
+\input{advanced/h1-e12.tex}
+\input{advanced/h1-e13.tex}
+\input{advanced/h1-e14.tex}
+\input{advanced/h1-e15.tex}
+\subsection{场方程、守恒流与诺特恒等式}
+对时空中的多个场$\varphi_a$，令
+$S=\int\mathcal L(\varphi_a,\partial_\mu\varphi_a,x^\mu)\dd t\dd^3x$，
+沿用上面的分部积分得到
+$\partial_\mu(\partial\mathcal L/\partial(\partial_\mu\varphi_a))
+=\partial\mathcal L/\partial\varphi_a$。
+若连续场变换$\delta\varphi_a=\varepsilon\Psi_a$使
+$\delta\mathcal L=\varepsilon\partial_\mu B^\mu$，
+在运动方程上有
+\[
+ \partial_\mu j^\mu=0,\qquad
+ j^\mu=\frac{\partial\mathcal L}{\partial(\partial_\mu\varphi_a)}\Psi_a-B^\mu .
+\]
+证明是把$\delta\mathcal L$中的含导数项移成散度，其余正好是场方程乘$\Psi_a$。
+令$j^0=\rho_J$，则区域中的荷$J=\int\rho_J\dd V$满足
+$\dot J=-\int_{\partial\mathcal D}\vect j\cdot\vect n\dd S$；
+只有边界无净通量才是区域守恒，局部连续方程不等于任意有限区域中的荷恒定。
+
+若$\mathcal L$不显含某个时空坐标，可构造
+$T^\mu{}_\nu=(\partial\mathcal L/\partial\varphi_{a,\mu})\varphi_{a,\nu}
+-\delta^\mu{}_\nu\mathcal L$，满足$\partial_\mu T^\mu{}_\nu=0$。
+这是时空平移对应的典范能量动量流。场本身的常量平移可能产生另一种守恒量，
+两种变换不同；在弹性棒中尤其要分清机械动量与波的伪动量。

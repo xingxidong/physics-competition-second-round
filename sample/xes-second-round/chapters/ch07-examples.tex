@@ -1,0 +1,143 @@
+\section{方法例题}
+
+\begin{examplebox}{截面线性变化的受拉杆}
+\FullSevenBindNextFigure{full:c07:q:ex:001}
+
+一根原长 $L$ 的杆，杨氏模量为 $E$，截面积 $S(x)=S_0(1+x/L)$，不计自重。两端受轴向拉力 $F$。求伸长量、等效刚度和弹性势能。
+\label{r2ch07:ex:001}
+
+\FullSevenTaperQ
+\begin{solution}
+\FullSevenBindNextFigure{full:c07:s:ex:001}
+结合题设图~\ref{full:c07:q:ex:001}与解答图~\ref{full:c07:s:ex:001}，题图直接画出截面积随材料坐标的变化，解答图再从杆内截取微段；同一个轴向内力作用于不同截面，故应变须按 $1/S(x)$ 逐点积分。
+
+
+\figChSevenTaperExample
+先取任意截面以外的一段杆，轴向合力为零，所以每个截面的内力都是 $F$，而非每处应力相同。应力为 $F/S(x)$，应变为 $F/[ES(x)]$。把原长微元的伸长相加：
+\[
+ \Delta L=\frac{F}{ES_0}\int_0^L\frac{\dd x}{1+x/L}
+ =\frac{FL\ln2}{ES_0},\qquad
+ k_{\rm eq}=\frac{ES_0}{L\ln2}.
+\]
+从零准静态加载，任意阶段仍有 $F=k_{\rm eq}\Delta L$，故 $U=\tfrac12F\Delta L=F^2L\ln2/(2ES_0)$。也可以逐点积分 $\int_0^L\tfrac12E\varepsilon^2S\dd x$，得到同一结果。载荷与伸长的线性关系使这两种能量计算等价。非均匀截面的影响已经包含在逐点积分中，不能改用平均截面积替代该积分。杆的细端应变最大，为 $F/(ES_0)$，小形变要求这个数远小于一。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{静止鼓包为什么分裂成两个波包}
+\FullSevenBindNextFigure{full:c07:q:ex:002}
+
+无限均匀弦的波速为 $c$。初始位移 $y(x,0)=a\exp(-x^2/b^2)$，初始速度为零。求以后位移；再求仅产生向右同形波包所需的初速度。
+\label{r2ch07:ex:002}
+
+\FullSevenPulseQ
+\begin{solution}
+\FullSevenBindNextFigure{full:c07:s:ex:002}
+\FullSevenPulseS
+结合题设图~\ref{full:c07:q:ex:002}与解答图~\ref{full:c07:s:ex:002}，题图只给一个静止鼓包，解答上图的两包由这一初值演化而来；下图的非零初速度则属于单向原振幅波的另一种初态，不能混用两者的能量。
+
+
+初速度为零，达朗贝尔初值公式直接给出
+\[
+ y(x,t)=\frac a2\left[\exp\left(-\frac{(x-ct)^2}{b^2}\right)
+ +\exp\left(-\frac{(x+ct)^2}{b^2}\right)\right].
+\]
+两项分别向右、向左走，经过 $t\gg b/c$ 后基本分离，各自峰值约为 $a/2$。在 $t=0$ 它们重叠，位移相加回到原鼓包，两列波的速度则相互抵消。图~\ref{r2ch07:fig:pulses} 中减半的是每列行波的振幅，并非初始能量被丢掉。
+
+若希望 $y=a\exp[-(x-ct)^2/b^2]$，直接对时间求导，再令 $t=0$，得到 $w(x)=2acx\exp(-x^2/b^2)/b^2$。即 $w=-ch'$。此时初态具有动能；它与原先“释放时静止”的初态不是同一实验。这个初速度还改变了总能量。记 $h(x)=a\e^{-x^2/b^2}$，静止初态只有势能，而
+\[
+ h'=-\frac{2ax}{b^2}\e^{-x^2/b^2},\qquad
+ \int_{-\infty}^{\infty}x^2\e^{-2x^2/b^2}\dd x=\frac{\sqrt\pi b^3}{4\sqrt2}.
+\]
+因此 $U_0=(T/2)\int h'^2\dd x=Ta^2\sqrt\pi/(2\sqrt2 b)$。
+每个分离后的半振幅行波同时含相等的动能和势能，总能量为
+$T\int(h'/2)^2\dd x=U_0/2$。单向原振幅行波则有
+$T\int h'^2\dd x=2U_0$，多出的一份 $U_0$ 恰好是补加初速度带来的动能。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{两段弦的振幅比与能量比}
+\FullSevenBindNextFigure{full:c07:q:ex:003}
+
+两段无限弦以无质量接头连接，张力为 $100\,\mathrm N$，线密度分别为 $0.040$ 和 $0.090\,\mathrm{kg/m}$。波从第一段正入射。求反射、透射的位移振幅系数和能量系数。
+\label{r2ch07:ex:003}
+
+\FullSevenInterfaceQ
+\begin{solution}
+\FullSevenBindNextFigure{full:c07:s:ex:003}
+\FullSevenInterfaceS
+结合题设图~\ref{full:c07:q:ex:003}与解答图~\ref{full:c07:s:ex:003}，题图中的入射方向固定，解答图由同一个时间相位计算两侧总弦形；位移和横向力连续同时决定反射的负号与两侧波长之比。
+
+
+先算 $c_1=50\,\mathrm{m/s}$、$c_2=100/3\,\mathrm{m/s}$，再算阻抗 $Z_1=2$、$Z_2=3\,\mathrm{N\,s/m}$。位移连续给 $A+B=C$；接头受力为零给 $Z_1(A-B)=Z_2C$。联立得
+\[
+ \frac BA=-\frac15,\qquad \frac CA=\frac45.
+\]
+反射位移反相，透射位移同相。频率相同，所以透射波波长是入射的 $c_2/c_1=2/3$，图~\ref{r2ch07:fig:interface} 的左右波长应不同。按平均能流而非只按振幅求比：
+\[
+ \mathcal R=\frac1{25}=0.040,\qquad
+ \mathcal T=\frac{Z_2}{Z_1}\frac{16}{25}=0.960.
+\]
+和为一。透射振幅小于入射，不表示透射能量只有 $0.64$；第二段的阻抗较大，同样位移振幅携带的能流较多。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{细棒的末端质量怎样改变共振频率}
+\FullSevenBindNextFigure{full:c07:q:ex:004}
+
+均匀细棒长 $L$、截面 $S$、密度 $\rho$、模量 $E$。左端固定，右端连接只沿棒方向运动的质量 $m$，无外力。求纵振动的频率方程，并讨论 $m=0$ 和 $m\gg\rho SL$ 时的基频。
+\label{r2ch07:ex:004}
+
+\FullSevenRodQ
+\begin{solution}
+\FullSevenBindNextFigure{full:c07:s:ex:004}
+结合题设图~\ref{full:c07:q:ex:004}与解答图~\ref{full:c07:s:ex:004}，题图的端质量可以沿棒轴移动，解答图的端位移必须与质量位移相同；它的惯性由棒端应力提供，不能把右端同时当作自由端。
+
+
+\figChSevenRodMass
+写 $u(x,t)=X(x)\cos\omega t$，$c=\sqrt{E/\rho}$，$k=\omega/c$。左端 $X(0)=0$，故 $X=A\sin kx$。右端质量受到杆向左的力 $-ESu_x(L,t)$，牛顿定律是 $m u_{tt}(L,t)=-ESu_x(L,t)$，所以
+\[
+ ES k\cos kL=m\omega^2\sin kL.
+\]
+令 $z=kL$、$\beta=m/(\rho SL)$，用 $\omega=ck$ 化为 $\cot z=\beta z$。基模的根在 $0<z\le\pi/2$。$m=0$ 时恢复自由端条件，$z=\pi/2$，$f_1=c/(4L)$。$m$ 很大时基模 $z\ll1$，$\cot z\simeq1/z$，得到 $z^2\simeq1/\beta$，即 $\omega_1\simeq\sqrt{ES/(mL)}$。这正是杆近似作为劲度 $ES/L$ 的无质量弹簧、推动端质量的结果；高阶模式不能都用这个静态弹簧近似。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{闭口声管中的两种波节}
+\FullSevenBindNextFigure{full:c07:q:ex:005}
+
+长 $L=0.850\,\mathrm m$ 的细直声管，左端刚性封闭，右端理想开口，声速为 $343\,\mathrm{m/s}$，忽略开口端修正。求前三个共振频率，并写基模的位移与声压分布。
+\label{r2ch07:ex:005}
+
+\FullSevenPipeQ
+\begin{solution}
+\FullSevenBindNextFigure{full:c07:s:ex:005}
+\FullSevenPipeS
+结合题设图~\ref{full:c07:q:ex:005}与解答图~\ref{full:c07:s:ex:005}，题图的左闭右开边界在解答的两行中分别作用于位移和声压；压强来自空间导数，因此两种变量的节腹位置互换。
+
+
+闭端要求质点位移 $\xi(0,t)=0$，开端要求声压 $p'(L,t)=0$。因 $p'=-K\xi_x$，空间位移模式为 $\sin kx$，右端要求 $\cos kL=0$。故 $k_nL=(2n-1)\pi/2$，
+\[
+ (f_1,f_2,f_3)=(100.88,302.65,504.41)\,\mathrm{Hz}.
+\]
+基模取 $\xi=A\sin(\pi x/2L)\cos\omega_1t$，则 $p'=-K A\pi\cos(\pi x/2L)\cos\omega_1t/(2L)$。压强的空间因子是余弦，位移的是正弦：闭口处位移为零而压强振幅最大，开口处恰好相反，见图~\ref{r2ch07:fig:standing}。质点速度 $v=\xi_t$ 与位移相差四分之一周期，不能用位移的时间因子同时代表速度。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{移动反射面的回声频率}
+\FullSevenBindNextFigure{full:c07:q:ex:006}
+
+介质静止，声速 $c=340\,\mathrm{m/s}$。静止发射器发出 $1000\,\mathrm{Hz}$ 的声波，平面反射体沿入射方向以 $17.0\,\mathrm{m/s}$ 远离。求发射器收到的回声频率。
+\label{r2ch07:ex:006}
+
+\FullSevenEchoQ
+\begin{solution}
+\FullSevenBindNextFigure{full:c07:s:ex:006}
+\FullSevenEchoS
+结合题设图~\ref{full:c07:q:ex:006}与解答图~\ref{full:c07:s:ex:006}，题图中的反射面向右远离，解答图比较它两次向左发射的波前；旧波前与新发射位置分离得更快，返回波长包含 $c+V$。
+
+
+先在反射体处数入射波前。相邻波前在介质中的间距是 $c/f_s$，它们追上反射体的相对速度是 $c-V$，因此反射体接收 $f_1=f_s(c-V)/c=950\,\mathrm{Hz}$。在反射体参考系中，反射波同样按这个频率产生。
+
+返回波向左，而反射体向右，返回方向上的相邻波前间距是 $(c+V)/f_1$。静止接收器每秒收到 $c$ 除以这个间距个波前，故 $f_2=f_1c/(c+V)=1000(323/357)=904.76\,\mathrm{Hz}$。图~\ref{r2ch07:fig:doppler} 示意波前间距与运动方向。只用一次移动观察者公式会漏掉反射体作为移动波源造成的第二次频移。$V=0$ 时恢复原频率，$V>0$ 时降低，两个极限与物理判断一致。
+\end{solution}
+\end{examplebox}

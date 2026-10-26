@@ -1,0 +1,61 @@
+\Mspace{11\baselineskip}
+\begin{examplebox}{从单位矩阵行列式得到反对称缩并}
+记单位矩阵第$i$行为$E_i^{\rm r}$、第$i$列为$E_i^{\rm c}$。
+（1）证明$\epsilon_{ijk}=\det(E_i^{\rm r},E_j^{\rm r},E_k^{\rm r})
+=\det(E_i^{\rm c},E_j^{\rm c},E_k^{\rm c})$。
+（2）由此证明全反对称性。
+（3）证明两个$\epsilon$乘积的六指标行列式公式及其一重、二重、三重缩并。
+\Mfig{e01q}{
+\draw[->](0,0)--(1.8,0)node[right]{$e_1$};\draw[->](0,0)--(0,1.6)node[above]{$e_2$};
+\draw(0,0)circle(.12);\fill(0,0)circle(1pt);\node[below left]at(0,0){$e_3$朝外};
+\draw[->,DeepBlue](.9,0)arc(0:80:.9);
+\node[align=left]at(4.7,.9){$(1,2,3)$：右手次序\\交换两行或两列使行列式变号};
+}{单位基的定向与$\epsilon_{123}=1$相对应。}
+\end{examplebox}
+\begin{solution}
+图\ref{h3:fig:e01q}选择右手基。
+若$i,j,k$互异，选出的三行是单位矩阵各行的一个排列，行列式等于置换符号；
+若存在重复指标，则出现相同行，行列式为零。
+列版本是行版本的转置，行列式不变。
+交换任意两个指标即交换两行，立刻证明全反对称性，包含相等指标时的零值。
+
+将六个指标分成两组，若任一组重复，下面两边同时为零；
+否则两组都是$(1,2,3)$的排列，其符号相乘恰好是交叉内积矩阵的行列式：
+\[
+ \epsilon_{ijk}\epsilon_{lmn}
+ =\begin{vmatrix}
+ \delta_{il}&\delta_{im}&\delta_{in}\\
+ \delta_{jl}&\delta_{jm}&\delta_{jn}\\
+ \delta_{kl}&\delta_{km}&\delta_{kn}
+ \end{vmatrix}.
+\]
+按第一行展开，六项为
+\[
+ \delta_{il}(\delta_{jm}\delta_{kn}-\delta_{jn}\delta_{km})
+-\delta_{im}(\delta_{jl}\delta_{kn}-\delta_{jn}\delta_{kl})
++\delta_{in}(\delta_{jl}\delta_{km}-\delta_{jm}\delta_{kl}).
+\]
+每项各选一次不同的行、列，符号对应两组指标的相对置换。
+\Mfig{e01s}{
+\draw[draw=TextGray](0,0)rectangle(3,1.5);
+\foreach \x in{1,2}{\draw[TextGray](\x,0)--(\x,1.5);}
+\foreach \y in{.5,1}{\draw[TextGray](0,\y)--(3,\y);}
+\node at(.5,1.25){$\delta_{il}$};\node at(1.5,.75){$\delta_{jm}$};\node at(2.5,.25){$\delta_{kn}$};
+\draw[->,DeepBlue](3.4,.75)--(4.3,.75);
+\node[anchor=west,align=left]at(4.7,.75){一对缩并：二维行列式\\两对缩并：$2\delta$\\全部缩并：$6$};
+}{解图：每次缩并减少自由指标，结果的阶数随之降低。}
+依图\ref{h3:fig:e01s}的阶数检查，逐级得到
+\[
+ \sum_i\epsilon_{ijk}\epsilon_{imn}
+ =\delta_{jm}\delta_{kn}-\delta_{jn}\delta_{km},\qquad
+ \sum_{i,j}\epsilon_{ijk}\epsilon_{ijn}=2\delta_{kn},
+ \qquad
+ \sum_{i,j,k}\epsilon_{ijk}^2=6.
+\]
+第一个式子在$j=k$时两边为零；
+$j\ne k$时只有余下的那个$i$可能非零，符号决定右侧两项的顺序。
+第二个式子取$m=j$后求和，得到$3\delta_{kn}-\delta_{kn}$；
+最后取$k=n$求和得到$2\times3$。
+这样每一步都能同时核对指标类型、计数因子和符号。
+\end{solution}
+

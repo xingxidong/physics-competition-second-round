@@ -1,0 +1,29 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{B｜一维无限电阻梯形链}
+半无限梯形网络每节由上支路串联电阻$R$和节点到公共下支路的并联电阻$R$组成。
+输入端先经过一只串联$R$再到第一节点；所有电阻均为正。
+求等效输入电阻，并由有限截断的极限说明应取哪个根。
+\Hfig{p06q}{\draw(0,0)--(5,0);
+\foreach \i in{0,1,2}{\draw(\i*1.5,1.5)--(\i*1.5+.25,1.5);
+\draw[decorate,decoration={zigzag,segment length=4pt,amplitude=2pt}](\i*1.5+.25,1.5)--(\i*1.5+1,1.5);
+\draw(\i*1.5+1,1.5)--(\i*1.5+1.5,1.5);
+\draw[decorate,decoration={zigzag,segment length=4pt,amplitude=2pt}](\i*1.5+1.5,1.5)--(\i*1.5+1.5,0);}
+\node at(5.4,1.5){$\cdots$};}{一维无限电阻梯形链的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h1:fig:p06q}从第一节点右侧看去，余下网络与输入网络相同。
+若输入电阻为$X$，则$X=R+(R\parallel X)=R+RX/(R+X)$。
+所以$X^2-RX-R^2=0$，被动电阻必须取正根
+$X=(1+\sqrt5)R/2$。
+\Hfig{p06s}{\node[draw](h1xn)at(0,0){$X_n$};
+\node[draw,right=12mm of h1xn](h1xnext){$X_{n+1}=R+RX_n/(R+X_n)$};
+\draw[->](h1xn.east)--(h1xnext.west);
+\node at(2,1){$|f'(X)|=R^2/(R+X)^2<1$};}{一维无限电阻梯形链的解图。}
+图\ref{h1:fig:p06s}从有限截断开始反复接入一节：
+$X_{n+1}=f(X_n)$。例如取开路尾端，相应有限网络首个$X_1=2R$；
+之后均落在$[R,2R]$，且$|f'|\le1/4$，故唯一收敛到上述正根。
+负根无法由正电阻网络的任何这种截断得到。
+此题把离散平移对称化成自洽方程，不能直接用“无限多电阻所以无限大”的计数代替连接关系。
+\end{solution}
+\fi

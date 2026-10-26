@@ -1,0 +1,158 @@
+\subsection*{练~\ref{r2ch07:pr:007}：同一种材料的两种纵向刚度}
+\begin{solution}
+\FullSevenBindNextFigure{full:c07:s:pr:007}
+\FullSevenMaterialS
+结合题设图~\ref{full:c07:q:pr:007}与解答图~\ref{full:c07:s:pr:007}，题图中两种侧向条件使同一轴向形变对应不同应力，解答图的两条斜率正是这两种纵向刚度；波速用各自刚度除以同一个密度后开平方。
+
+
+先用各向同性关系计算
+\[
+ \begin{aligned}
+ E&=\frac{G(3\lambda+2G)}{\lambda+G}
+ =\frac{30(120+60)}{70}\,\mathrm{GPa}
+ =77.1429\,\mathrm{GPa},\\
+ \nu&=\frac{40}{2(40+30)}=\frac27,\qquad
+ K=40+\frac23\times30=60.0\,\mathrm{GPa}.
+ \end{aligned}
+\]
+自由细棒的侧向正应力为零，允许泊松收缩，应使用 $E$；因此 $c_{\rm rod}=\sqrt{77.1429\times10^9/2500}=5554.9\,\mathrm{m/s}$。无界体纵波的位移沿波矢，平面波不产生横向应变，对应纵向刚度 $\lambda+2G=100\,\mathrm{GPa}$，故 $c_P=6324.6\,\mathrm{m/s}$。
+
+对于给定侧向约束，直接代入 $\sigma_x=2G\varepsilon_x+\lambda(\varepsilon_x+\varepsilon_y+\varepsilon_z)$，得到 $\sigma_x/\varepsilon_x=\lambda+2G=100\,\mathrm{GPa}$。两侧还产生 $\sigma_y=\sigma_z=\lambda\varepsilon_x$；它们是约束反力，不能同时要求它们为零。差别来自横向边界条件，而非更换了材料。检查 $K,G>0$，$\nu$ 位于稳定范围，且体纵波快于自由细棒纵波，结论彼此一致。
+\end{solution}
+
+\subsection*{练~\ref{r2ch07:pr:008}：端点动态刚度决定反射相位}
+\begin{solution}
+\FullSevenBindNextFigure{full:c07:s:pr:008}
+\FullSevenReflectionS
+结合题设图~\ref{full:c07:q:pr:008}与解答图~\ref{full:c07:s:pr:008}，题图的末端没有向右透射通道，解答相位曲线却仍随频率改变；在 $D=0$ 处等效为自由端，指的是弦端横向力为零的动态边界。
+
+
+令 $Z=\sqrt{T\mu}$，$k=\omega\sqrt{\mu/T}$。左侧复位移为 $(A\e^{-\ii kx}+B\e^{\ii kx})\e^{\ii\omega t}$。末端位移振幅是 $A+B$，斜率振幅是 $\ii k(B-A)$。图~\ref{r2ch07:fig:massspring} 中弦只在末端左侧，弦的竖直力为 $-Ty_x(0)$，弹簧力为 $-\kappa y(0)$，因此
+\[
+ m y_{tt}(0,t)=-Ty_x(0,t)-\kappa y(0,t).
+\]
+代入振幅，令 $D=\kappa-m\omega^2$，得 $D(A+B)=\ii Z\omega(A-B)$。把含 $B$ 的项收集到一侧，可得
+\[
+ \boxed{r=\frac BA=\frac{\ii Z\omega-D}{D+\ii Z\omega}}.
+\]
+$D,Z,\omega$ 都是实数，分子与分母的模均为 $\sqrt{D^2+Z^2\omega^2}$，故 $\mathcal R=|r|^2=1$。无透射通道与阻尼，所有入射能量平均返回弦内，端点质量和弹簧仅交替存储动能与势能。
+
+当 $\omega^2=\kappa/m$，动态刚度 $D=0$，质量惯性与弹簧恢复项抵消，$r=+1$，弦端看见自由端边界；端位移是入射振幅的两倍，并非无穷大。当 $\kappa\to\infty$、其他量固定，$r\to-1$，恢复固定端。质量很大且频率固定也趋于固定端。一般端点的反射率仍为一，但相位随频率变，因而不能把所有无耗散反射都等同于固定端反射。
+\end{solution}
+
+\subsection*{练~\ref{r2ch07:pr:009}：初位移和初速度分别选出模式系数}
+\begin{solution}
+\FullSevenBindNextFigure{full:c07:s:pr:009}
+\FullSevenModesS
+结合题设图~\ref{full:c07:q:pr:009}与解答图~\ref{full:c07:s:pr:009}，题图两行分别是位移与速度初值，解答曲线则是各自模式的位移系数；第二系数经过零值时仍有非零斜率，所以该模式的动能并未消失。
+
+
+令 $c=\sqrt{T/\mu}$，$\omega_n=n\pi c/L$。满足两端固定的展开为
+\[
+ y=\sum_{n=1}^{\infty}\sin\frac{n\pi x}{L}
+ \bigl(A_n\cos\omega_nt+B_n\sin\omega_nt\bigr).
+\]
+$t=0$ 时初始位移只给出 $A_1=a$；初始速度则是 $\sum\omega_nB_n\sin(n\pi x/L)$，因此 $B_2=b/\omega_2$，其他系数为零。于是
+\[
+ \boxed{y=a\sin\frac{\pi x}{L}\cos\omega_1t
+ +\frac b{\omega_2}\sin\frac{2\pi x}{L}\sin\omega_2t}.
+\]
+$a$ 的单位是长度，$b$ 是速度；$b/\omega_2$ 才是第二模式的位移振幅。直接取 $t=0$ 及求导检验，可分别恢复两项初值。
+
+能量可在 $t=0$ 最方便地计算。速度只含第二模式，斜率只含第一模式，积分 $\int_0^L\sin^2(n\pi x/L)\dd x=\int_0^L\cos^2(n\pi x/L)\dd x=L/2$，得
+\[
+ E_{\rm tot}=\frac{\mu Lb^2}{4}+\frac{T\pi^2a^2}{4L}
+ =\boxed{\frac{\mu L}{4}(b^2+a^2\omega_1^2)}.
+\]
+在其他时刻两模式同时存在，但不同整数 $n$ 的正弦积、余弦积在 $[0,L]$ 上积分均为零，交叉项消失。每个模式的动、势能之和分别不变，总和仍是上述结果。
+
+若 $b\ne0$，只有 $\sin\omega_2t=0$ 时第二模式的瞬时位移消失，即 $t=j\pi/\omega_2$，$j$ 为非负整数。这时弦形可写成第一模式的倍数，但第二模式一般还有速度与动能，不能说它停止或从运动中消失。若两项位移同时为零，只能说弦瞬间回到直线。若 $b=0$，第二模式从未激发，所有时刻都仅含第一模式。
+\end{solution}
+
+\subsection*{练~\ref{r2ch07:pr:010}：声压阻抗与体积流率}
+\begin{solution}
+\FullSevenBindNextFigure{full:c07:s:pr:010}
+\FullSevenTubeS
+结合题设图~\ref{full:c07:q:pr:010}与解答图~\ref{full:c07:s:pr:010}，题图的面积突变约束声压与体积流率，解答图把声压符号、传播方向和有向流率分别标清；反射声压为负，恰好使其流率振幅沿正方向。
+
+
+同一介质的特性声阻抗为 $z=\rho c$，正向波有 $v=p'/z$，反向波有 $v=-p'/z$。接头需要守恒的是体积流率 $Q=Sv$，所以定义用于这一变量对的阻抗 $Z_Q=z/S$。图~\ref{r2ch07:fig:tube} 的接头无长度、无惯性时，声压连续；不可在一瞬间积累质量，因此流率连续：
+\[
+ p_i+p_r=p_t,\qquad
+ \frac{p_i-p_r}{Z_{Q1}}=\frac{p_t}{Z_{Q2}}.
+\]
+这里反射声压的系数可以带符号，反向传播速度的负号已在流率式中写出。联立并用 $Z_{Q2}=Z_{Q1}/4$，
+\[
+ \boxed{r_p=\frac{Z_{Q2}-Z_{Q1}}{Z_{Q2}+Z_{Q1}}=-\frac35},
+ \qquad
+ \boxed{t_p=1+r_p=\frac25}.
+\]
+声功率是声压乘体积流率，简谐行波平均功率为 $|p|^2/(2Z_Q)$，故
+\[
+ \mathcal R=|r_p|^2=\frac9{25}=0.36,\qquad
+ \mathcal T=\frac{Z_{Q1}}{Z_{Q2}}|t_p|^2
+ =4\frac4{25}=\frac{16}{25}=0.64.
+\]
+两者之和为一。介质相同，所以 $v_t/v_i=p_t/p_i=0.4$；但 $Q_t/Q_i=(S_2/S_1)(v_t/v_i)=1.6$。反射流率的有向系数是 $-r_p=+0.6$，与入射流率合起来恰好为 $1.6$，连续条件没有违反。切忌把面积变化处的速度连续当成流率连续。真实突然扩张会有局部高阶模式与接头修正，本题长波一维模型已忽略它们。
+\end{solution}
+
+\subsection*{练~\ref{r2ch07:pr:011}：从相邻质点受力到色散}
+\begin{solution}
+\FullSevenBindNextFigure{full:c07:s:pr:011}
+\FullSevenChainS
+结合题设图~\ref{full:c07:q:pr:011}与解答图~\ref{full:c07:s:pr:011}，题图的每根弹簧只比较相邻位移，解答图在 $ka=\pi/2$ 处同时作割线与切线；两种斜率分别给相速度与群速度，使用同一组坐标单位。
+
+
+第 $j$ 个质点右侧弹簧的增量力为 $\kappa(u_{j+1}-u_j)$，左侧为 $-\kappa(u_j-u_{j-1})$，所以
+\[
+ m\ddot u_j=\kappa(u_{j+1}-2u_j+u_{j-1}).
+\]
+代入题给模式，约去共同的 $u_j$，得到
+\[
+ -m\omega^2=\kappa(\e^{-\ii ka}+\e^{\ii ka}-2)
+ =-4\kappa\sin^2(ka/2),\qquad
+ \boxed{\omega^2=\frac{4\kappa}{m}\sin^2\frac{ka}{2}}.
+\]
+在指定的正波数区间，$\sin(ka/2)>0$，可取正频率 $\omega=2\sqrt{\kappa/m}\sin(ka/2)$。于是
+\[
+ \boxed{v_{\rm p}=\frac{\omega}{k}
+ =a\sqrt{\frac\kappa m}\frac{\sin(ka/2)}{ka/2}},\qquad
+ \boxed{v_{\rm g}=\frac{\dd\omega}{\dd k}
+ =a\sqrt{\frac\kappa m}\cos\frac{ka}{2}}.
+\]
+图~\ref{r2ch07:fig:dispersion} 中群速度是曲线切线斜率，相速度是原点到曲线上一点的连线斜率；两者从定义就不同。
+
+波长 $4a$ 对应 $k=\pi/(2a)$，所以
+\[
+ v_{\rm p}=\frac{2\sqrt2}{\pi}a\sqrt{\frac\kappa m}
+ \simeq0.90032a\sqrt{\frac\kappa m},\qquad
+ v_{\rm g}=\frac1{\sqrt2}a\sqrt{\frac\kappa m}
+ \simeq0.70711a\sqrt{\frac\kappa m}.
+\]
+当 $ka\to0$，正弦与余弦展开给两者均趋于 $a\sqrt{\kappa/m}$，恢复连续介质长波速度。当 $ka\to\pi$，群速度趋于零而相速度仍有限；一个近区边界的包络不会以单个相位峰的速度前进。单位检查：$\sqrt{\kappa/m}$ 是频率，乘 $a$ 才是速度。
+\end{solution}
+
+\subsection*{练~\ref{r2ch07:pr:012}：先写两次波前间距}
+\begin{solution}
+\FullSevenBindNextFigure{full:c07:s:pr:012}
+\FullSevenFrequencyS
+结合题设图~\ref{full:c07:q:pr:012}与解答图~\ref{full:c07:s:pr:012}，题图两次声源速率相同且方向相反，解答图显示对称的是频率的倒数；倒数中点给出 $1/f_s$，再取倒数才得到所求自身频率。
+
+
+观察者静止。设声源自身频率为 $f_s$，速率为 $u$。接近时相邻前向波前距离 $(c-u)/f_s$，远离时发往观察者方向的相邻波前距离 $(c+u)/f_s$，因此
+\[
+ f_+=f_s\frac c{c-u}=600,\qquad
+ f_-=f_s\frac c{c+u}=480.
+\]
+两式相除，$f_+/f_-=(c+u)/(c-u)$；交叉相乘、收集 $u$，得到
+\[
+ \boxed{u=c\frac{f_+-f_-}{f_++f_-}
+ =340\frac{120}{1080}=37.7778\,\mathrm{m/s}}.
+\]
+再用任意一式算 $f_s$，或把倒数相加：
+\[
+ \frac1{f_+}+\frac1{f_-}=\frac2{f_s},\qquad
+ \boxed{f_s=\frac{2f_+f_-}{f_++f_-}=533.333\,\mathrm{Hz}}.
+\]
+这是两观测频率的调和平均，而非算术平均 $540\,\mathrm{Hz}$。代回得到 $f_s c/(c-u)=600$、$f_s c/(c+u)=480$，两个观测同时满足。若 $u/c$ 很小，算术平均只在忽略二阶差别的近似中可用；本题已给精确频率，应使用上式。$u<c$ 也保证推导中声源尚未超越它前方的波前。
+\end{solution}

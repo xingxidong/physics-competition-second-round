@@ -1,0 +1,51 @@
+\Kspace{12\baselineskip}
+\begin{examplebox}{热力学临界场与超导相变潜热}
+理想I型超导体的热力学临界场
+$H_c(T)=H_0[1-(T/T_c)^2]$。
+采用SI制，忽略正常态磁化，超导态完全抗磁。
+在规定外场$H$的系综中，材料势密度满足$\dd g=-s\dd T-\mu_0M\dd H$。
+求沿相界从正常态转为超导态的单位体积潜热，
+以及$H=0,T=T_c$处超导态减正常态的热容跳变。
+\Kfig{e04q}{
+\Kaxes{T/T_c}{H/H_0}
+\draw[thick,DeepBlue,domain=0:3.4]plot({\x},{1.8*(1-(\x/3.4)^2)});
+\node[left]at(0,1.8){$1$};\node[below]at(3.4,0){$1$};
+\node at(1,.4){超导};\node at(2,1.8){正常};
+\fill(2.2,1.05)circle(2pt);\draw[->](2.2,1.65)--(2.2,.55);
+}{降低外场穿过$H_c(T)$，进入完全抗磁的超导相。}
+\end{examplebox}
+\begin{solution}
+图\ref{h2:fig:e04q}的外场是控制量，不能把$H$与磁感应强度$B$混用。
+因$M_n=0,\ M_s=-H$，
+$\partial_H(g_s-g_n)=\mu_0H$。
+在$H=H_c(T)$两相势相等，故
+\[
+ g_s-g_n=-\frac{\mu_0}{2}[H_c^2(T)-H^2].
+\]
+在固定$H$下对$T$求导，才得到熵差
+\[
+ \Delta s=s_s-s_n=\mu_0H_cH_c'
+ =-\frac{2\mu_0H_0^2}{T_c}\,t(1-t^2),\qquad t=T/T_c.
+\]
+沿相界可逆转变的吸热量为
+$\ell_{n\to s}=T\Delta s=-2\mu_0H_0^2t^2(1-t^2)$，
+负号表示放热；逆转变的潜热取相反号。
+\Kfig{e04s}{
+\draw[->](0,0)--(3.7,0)node[right]{$t$};
+\draw[->](0,-1.5)--(0,.5)node[above]{$\Delta s$};
+\draw[DeepBlue,thick,domain=0:3.2,samples=60]plot({\x},{-3*(\x/3.2)*(1-(\x/3.2)^2)});
+\node[below right]at(3.2,0){$1$};\node at(1.6,-1.45){$s_s<s_n$};
+\node[align=left]at(6,0){$t=1$潜热为零\\$\Delta C_H(T_c)>0$};
+}{解图：超导态熵较低，共存线终点潜热消失而热容仍可跳变。}
+由图\ref{h2:fig:e04s}对应的熵差继续在固定$H$下求导：
+\[
+ \Delta C_H=T\frac{\partial\Delta s}{\partial T}
+ =\mu_0T[(H_c')^2+H_cH_c'']
+ =\frac{2\mu_0H_0^2T}{T_c^2}(3t^2-1).
+\]
+因此$T_c$处
+$\Delta C_H=4\mu_0H_0^2/T_c$，而$\Delta s=0$，这是零场连续转变的特征。
+在有限场相界上一般有潜热，不能把整条相界都称为同一种二级相变。
+这些均为每单位体积的量，乘体积才得到总潜热与总热容。
+\end{solution}
+

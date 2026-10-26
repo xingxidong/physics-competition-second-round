@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。最终图注锚点更新以已审页面为基准逐页比较，全部17个非图注变动页另行目视。",
+  "editorial_decision": "补齐题图和解答图，更正弹性常量中截面积的量纲；展开弹簧摆三阶势能及晶格连续极限。",
+  "pdfs": {
+    "lecture": {
+      "pages": 55,
+      "figures": 55,
+      "sha256": "c1fbb303293221a7543e6551fd007484084dfd8776ae3b6ac24c4fac21e6712f"
+    },
+    "training": {
+      "pages": 7,
+      "figures": 14,
+      "sha256": "357142d93e4b696298b787153728e59738fbaec303b74f8f3f70a80f5548d819"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/04/pdf_checks.json": "55b247c89474e1e0c22b33a5222700691f9fd5d9f2d0c56f4cde97c338108c17",
+    "reviews/fullbook-figure-solution-20261024/ch04-independent-checks.json": "0140ccc7416bb984a25526f04221011b1f7b01061c902185a6d103006c7ed474",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/04/render/lecture-figures-01.jpg": "45b4ef8393bca62e7d6468da6683a2bb80a23b46e69bfd673513bba2eedccce5",
+    "reviews/fullbook-figure-solution-20261024/04/render/lecture-figures-02.jpg": "29b844125ba0e2e778884cf9c7a6039316b81c540b978954ea329cae10d99137",
+    "reviews/fullbook-figure-solution-20261024/04/render/lecture-figures-03.jpg": "6018bfffe9795c774ad2fe4225f64009222f379825421fa3a9e37bcb1eaf19b8",
+    "reviews/fullbook-figure-solution-20261024/04/render/lecture-figures-04.jpg": "0e09265d7ac0675e7ed4adfaeac3989f207f511573846c9c5872ed131e3a1f17",
+    "reviews/fullbook-figure-solution-20261024/04/render/lecture-figures-05.jpg": "a82cec226e97c3705f197ea868bf81971b751c5fd407fd5cdc918921f417f925",
+    "reviews/fullbook-figure-solution-20261024/04/render/lecture-pages-01.jpg": "744a2906426ff25c2a7ea6f60ceb2329f5d1d087cc73294e34b6f6b65d1d7593",
+    "reviews/fullbook-figure-solution-20261024/04/render/lecture-pages-02.jpg": "6c21bdb074f84e71bb4025baaa2427d26425413095f3c80fc937805a9d99849f",
+    "reviews/fullbook-figure-solution-20261024/04/render/lecture-pages-03.jpg": "386c2d569d2e3e130c1d52894804d59908350720b0641cda12363682b9310993",
+    "reviews/fullbook-figure-solution-20261024/04/render/lecture-pages-04.jpg": "651bd99dd472ee03384a9e593382d150459e1df8e0887db4fdf91024092169a6",
+    "reviews/fullbook-figure-solution-20261024/04/render/lecture-pages-05.jpg": "0d160918b63aa9ee6bf7bf8fca9f550df6997efe613fe8082565c09397b359d2",
+    "reviews/fullbook-figure-solution-20261024/04/render/lecture-pages-06.jpg": "3b16bbd77146a5af3751d306e3a85249badd02c83d50d3492746b7b4267f17ab",
+    "reviews/fullbook-figure-solution-20261024/04/render/lecture-pages-07.jpg": "b57933467c711173d6fe57dc69cb57802fed6fa4884c607a7a4b6dd01fdfd73a",
+    "reviews/fullbook-figure-solution-20261024/04/render/training-pages-01.jpg": "f4023b3dcd41846f36e824ad9d67e5c585ec2cdf18a23b2d5367c49f8c78e53e",
+    "reviews/fullbook-figure-solution-20261024/01-07-caption-continuity.json": "bfd715ff3961be7b0b72f307b466b86df22133d30cebac746ade67625dbd7cce"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

@@ -1,0 +1,92 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "guide-cleanup-20261026",
+  "chapter": 23,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 8,
+    "practices": 18,
+    "solutions": 26,
+    "figures": 71,
+    "training_figures": 18
+  },
+  "inputs": {
+    "assets/ch23/CIE_lms_cf_2deg.csv": "f48160edf11c1a121aaaf41d4c3b7513385bfc9c60d726b88e735519f6d37b1f",
+    "assets/ch23/CIE_lms_cf_2deg.csv_metadata.json": "c488310e9f076a9e00bff69d206eae8821bd17137e6a3ba260570eae4ff91fab",
+    "assets/ch23/CIE_sle_photopic.csv": "ee5d5d17922ae645d4af52cacf6a50bdb9385749f9d2181ca312eb2b08febac2",
+    "assets/ch23/CIE_sle_photopic.csv_metadata.json": "e6786484f9c1d45b75e05156947382bf37519d1195d52571eaee8fc8d3d21840",
+    "assets/ch23/CIE_sle_scotopic.csv": "6a75d3fdbcbf5e9e9a07478511933eefeda953f3e2cc14b74459e5a099ec3759",
+    "assets/ch23/CIE_sle_scotopic.csv_metadata.json": "7addeeca8c7e4fb9594fc87c92e37caa9e5ca4f71de7fe23cb1251abdddbfeee",
+    "assets/ch23/CIE_xyz_1931_2deg.csv": "fa663e3535a7e0763a745993a1f0a192eb0275ac46ad2d1befd7626841e713c1",
+    "assets/ch23/CIE_xyz_1931_2deg.csv_metadata.json": "03abcaecf4e63d77045ef57c4514b52c8bb1a46dd18e1f93a50044a0f4f481c8",
+    "assets/ch23/cassini-paths.tex": "d3cde7cb1c8a4511c416667d6a92bdbf09e14fd5fbc4c44d42c8cff0bee1840b",
+    "assets/ch23/chromatic-fill.tex": "dd3c08e6469551a3dc46385acfb4b81d5b861bca9da8300a320d3f0d4ffbdf02",
+    "assets/ch23/cie-plot.dat": "23add4e0912bb9c3efaccafae89c1ccb211a5c630ebf89de02cc7146d3309ff7",
+    "assets/ch23/locus-path.dat": "8ab16474e15961347e037dbcf4f3340c38c6780ee54d579881ad6b43fa88cfe2",
+    "assets/ch23/planck-path.dat": "c5a61be6b9fb9540f677080308bd013d6a27ecc553c198e727fa4ece43aed7fb",
+    "assets/ch23/planck.dat": "53da7f0d08b37b696211081de2f8a95499d5b73a43b3a456dd3145fbbe0ab1fb",
+    "assets/ch23/v-table.tex": "cf8c577e943ce86cb1f2f2d951262d21e47c1a55b57faebab589867c0b32c9d2",
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch23-apertures.tex": "827fee34ee403fdc224e2c24905f495bbfc05380ef0dd43ad140964eb5c060ed",
+    "chapters/ch23-color.tex": "bf15cddb4219743653195b9db67fa0ba1cff078cce8f505836e75fd0b87a6c56",
+    "chapters/ch23-diagrams.tex": "493ae2436277a82a1d903b04603028f116e640d838711500de9dc796bb7b2ac2",
+    "chapters/ch23-examples.tex": "ef2a271c4506c4c4b230869ae981e988829ebf0c372b399a76c82fee33898732",
+    "chapters/ch23-instruments.tex": "0f542a7bc4032b5c3e5438d4b7cd7e84e3d89d28d2a2484791737202c83f0856",
+    "chapters/ch23-photometry.tex": "d99c94c8a88fccf376e5fde97263afa0cb8b8df38c13f75f7cfd1ba2d69a5fa5",
+    "chapters/ch23-practice.tex": "e623ea1a279bd5baa1db5dde6738aee912886b84942b4d135d16afe0e3b75fe7",
+    "chapters/ch23-review-figures.tex": "30603c5d6af85276ed9fc9098cbe2787c96fbcb680c2479553e2ad8ca50044bc",
+    "chapters/ch23-solutions.tex": "79505adadfed627cfa602b31afda39b358b6e1244cd565a2ef65f78f98cc3a49",
+    "chapters/ch23.tex": "a465d065821e393846bea21cf7c41716a9e4a75789ccc7c059226d9d22562cef",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第23章_光学仪器_含详解.pdf",
+      "sha256": "8d4e16a63885e9c5669aae6b8318975e11424f100fc24cd47cbd74c9a04d16d0",
+      "pages": 46,
+      "figures": 71,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第23章_光学仪器_无解答.pdf",
+      "sha256": "25161dc2dff1e31049feb4451485e7c34db5dd9cf29f85de800580339e15be89",
+      "pages": 10,
+      "figures": 18,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第23章_可编辑TeX与TikZ源码.zip",
+    "sha256": "067609318125f71db52c47f6dbd74977ea30a997d2cc372778ee290fe28db168",
+    "files": 31,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "题目、解答和配图源逐题一致，沿用前一版独立物理检查；本轮不记作重跑。",
+    "report": "reviews/guide-cleanup-20261026/source_audit.json"
+  },
+  "prior_review": "reviews/guide-cleanup-20261026/before/review-records/chapter-23-sample.json",
+  "evidence_sha256": {
+    "reviews/guide-cleanup-20261026/source_audit.json": "ad78d3843fe60de56e924e0ecdcf963bc7e877a04a01b575dd33811854283a83",
+    "reviews/guide-cleanup-20261026/23/pdf_checks.json": "c46de194367f0da5ec1e385f199bbbd9b7832ea1f7a0c5eeb76b846764226e30",
+    "reviews/guide-cleanup-20261026/23/layout_continuity.json": "e18e1b909a9513a1dd9f76d037a890ece89d8879e0565880bd4303f56c2c1fd4",
+    "reviews/guide-cleanup-20261026/visual_review.md": "50b06f037bf7c84f06656bc487d067473c1b8811604d8b3eae4f320ac84a1b90",
+    "reviews/guide-cleanup-20261026/packages/23-package.json": "4af1cde1ce123c0fcf732041b1bb1125b17330585103d59341f1fee3bab640d3"
+  },
+  "visual_review": "reviews/guide-cleanup-20261026/visual_review.md",
+  "unresolved_findings": [],
+  "release_status": "published",
+  "review_scope": "删除导学、自检与训练安排，具体物理条件并入正文；题目、解答和TikZ图源保持完整，复核当前分页与独立源码编译。",
+  "editorial_review": "reviews/guide-cleanup-20261026/REVISION.md"
+}

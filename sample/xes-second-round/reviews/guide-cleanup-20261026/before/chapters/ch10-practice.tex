@@ -1,0 +1,167 @@
+\section{分层训练}
+\begin{definitionbox}{将装置条件写入守恒关系}
+本组训练从循环状态的连接延伸到最大功、混合与物性相容性。同温限只约束可逆热机效率，指定体积还会改变每周功；同一末压也可以对应不同的末温与熵产生。解题中应把这些限制落实到图中的状态点、边界和流向，使每个热量、功及熵项都对应一个明确过程。
+\end{definitionbox}
+
+\label{r2ch10:sec:practice}
+\begin{practicebox}{A｜能量守恒之外的检验}
+\FullTenBindNextFigure{full:c10:q:pr:001}
+
+\label{r2ch10:pr:001}
+某循环热机声称从 $500\,\mathrm K$ 的热源吸收 $1000\,\mathrm J$，向 $300\,\mathrm K$ 的冷源排热 $500\,\mathrm J$，其余全部输出功。判断是否可能，求同样吸热量下的最小排热量及最大功。热源温度恒定。
+
+\FullTenImpossibleQ
+\end{practicebox}
+\begin{practicebox}{A｜卡诺循环的状态闭合}
+\FullTenBindNextFigure{full:c10:q:pr:002}
+
+\label{r2ch10:pr:002}
+$1\,\mathrm{mol}$ 双原子理想气体，$\gamma=7/5$，在 $600\,\mathrm K$ 与 $300\,\mathrm K$ 间完成卡诺循环。高温等温膨胀从 $V_A=1.0\,\mathrm L$ 到 $V_B=2.0\,\mathrm L$，随后绝热膨胀到 $C$，低温等温压缩到 $D$，最后绝热压缩回 $A$。求 $V_C,V_D$、吸放热、净功、效率以及工作气体每段的熵变。
+
+\FullTenCarnotPracticeQ
+\end{practicebox}
+\begin{practicebox}{B｜没有预先压缩的循环}
+\FullTenBindNextFigure{full:c10:q:pr:003}
+
+\label{r2ch10:pr:003}
+$1\,\mathrm{mol}$ 理想气体完成勒努瓦循环，$T_1=300\,\mathrm K,\gamma=7/5$，等容加热后的压强为初态的8倍。求三个状态温度、吸放热、净功和效率，并说明压强比趋近1时为什么效率趋近零。
+
+\FullTenLenoirQ
+\end{practicebox}
+\begin{practicebox}{B｜相同压缩比的两种循环}
+\FullTenBindNextFigure{full:c10:q:pr:004}
+
+\label{r2ch10:pr:004}
+奥托循环和柴油循环均采用 $\gamma=7/5$ 的恒热容理想气体，压缩比都为10，柴油循环截止比为2。求两种效率，并证明固定压缩比下任意 $1<a<r$ 的理想柴油循环效率低于奥托循环。说明这一比较为什么不能直接用于断言实际柴油机效率较低。
+
+\FullTenCompareQ
+\end{practicebox}
+\begin{practicebox}{B｜回热器改变外部吸热量}
+\FullTenBindNextFigure{full:c10:q:pr:005}
+
+\label{r2ch10:pr:005}
+$1\,\mathrm{mol}$ 单原子理想气体完成斯特林动力循环：在 $600\,\mathrm K$ 等温从 $V_0$ 膨胀到 $2V_0$，等容冷却至 $300\,\mathrm K$，低温等温压缩至 $V_0$，再等容加热回初态。求净功，比较完全回热与没有回热器两种情况下的外部吸热量和效率。各气体过程取可逆极限，未回热的变温热交换可由连续温度热源提供。
+
+\FullTenStirlingQ
+\end{practicebox}
+\begin{practicebox}{B｜直线过程中的吸热与放热}
+\FullTenBindNextFigure{full:c10:q:pr:006}
+
+\label{r2ch10:pr:006}
+恒热容理想气体的 $\gamma=7/5$，沿可逆直线 $p/p_0=4-V/V_0$，从 $V=V_0$ 变到 $V=3V_0$，其中 $p_0V_0=1000\,\mathrm J$。求热量变号点、全程内能变化、功、净热量，以及分别从外界吸收和向外放出的热量大小。证明变号点为熵极大值。
+\figEntropyLine
+\end{practicebox}
+\begin{practicebox}{A｜温变热容的熵积分}
+\FullTenBindNextFigure{full:c10:q:pr:007}
+
+\label{r2ch10:pr:007}
+$1\,\mathrm{mol}$ 理想气体的摩尔等容热容为 $C_{V,m}(T)=3R/2+RT/(600\,\mathrm K)$。初温 $300\,\mathrm K$，末温 $600\,\mathrm K$，末体积为初体积的2倍。求熵变，构造一条辅助可逆路径计算，并说明为什么不能用初温的固定 $\gamma$ 覆盖全过程。
+
+\FullTenCvQ
+\end{practicebox}
+\begin{practicebox}{B｜突然降低外载的熵产生}
+\FullTenBindNextFigure{full:c10:q:pr:008}
+
+\label{r2ch10:pr:008}
+绝热气缸内 $1\,\mathrm{mol}$ 理想气体初态为 $p_0,V_0,T_0$，$\gamma=7/5$。突然把外压降为 $p_0/2$ 并保持不变，最终活塞静止。活塞无干摩擦，其热容忽略，内部耗散均留在气体中，初末活塞动能为零。求终温、终体积、功和熵产生，比较可逆绝热膨胀到相同末压的结果。
+
+\FullTenLoadQ
+\end{practicebox}
+\begin{practicebox}{B｜不同热容物体的直接接触}
+\FullTenBindNextFigure{full:c10:q:pr:009}
+
+\label{r2ch10:pr:009}
+两物体热容分别为 $400\,\mathrm{J/K},600\,\mathrm{J/K}$，初温分别 $500\,\mathrm K,300\,\mathrm K$，与外界绝热且不形变。求直接接触的终温和总熵变；若用理想可逆热机直至同温，求终温与最大功。
+
+\FullTenContactQ
+\end{practicebox}
+\begin{practicebox}{B｜热容并非常数的有限热源}
+\FullTenBindNextFigure{full:c10:q:pr:010}
+
+\label{r2ch10:pr:010}
+两个相同物体的热容为 $C(T)=k\sqrt T$，$k>0$ 为常数，初温 $T_h>T_c>0$。求直接接触后的共同温度 $T_d$；若用可逆热机在二者之间工作至同温，求 $T_r$ 和最大功。证明 $T_c<T_r<T_d<T_h$。物体不形变，整体与外界绝热。
+
+\FullTenRootCQ
+\end{practicebox}
+\begin{practicebox}{B｜温度不均匀的绝热杆}
+\FullTenBindNextFigure{full:c10:q:pr:011}
+
+\label{r2ch10:pr:011}
+一根杆长 $L$、总热容 $C=1000\,\mathrm{J/K}$，单位长度热容均匀且不随温度变化。初温为 $T(x)=300\,\mathrm K+(200\,\mathrm K)x/L$。所有表面绝热，忽略形变功，最终达到均匀温度。求终温和总熵变。若允许理想热机从不同小段之间提取功，最终同温且整体无熵产生，求该终温和最大功。
+\figEntropyRodInitial
+\end{practicebox}
+\begin{practicebox}{B｜混合熵中的可区分性}
+\FullTenBindNextFigure{full:c10:q:pr:012}
+
+\label{r2ch10:pr:012}
+绝热刚性容器由隔板分成等体积两室，各含 $1\,\mathrm{mol}$、$300\,\mathrm K$、同压的理想气体。分别讨论两室为同一种气体和两种不同气体时撤去隔板的熵变。对不同气体，若改用理想半透膜进行可逆等温混合，求最大输出功和热库熵变。
+
+\FullTenDistinguishQ
+\end{practicebox}
+\begin{practicebox}{C｜题设物性是否相容}
+\FullTenBindNextFigure{full:c10:q:pr:013}
+
+\label{r2ch10:pr:013}
+固定物质的量系统在稳定单相区满足 $p(T,V)=aT^2/V$，$a>0$ 的单位使右边为压强。有人另给 $C_V(T,V)=c$，其中 $c>0$ 为常数。判断两式是否相容；若改用 $C_V(T,V_*)=c$ 作为参考体积的量热条件，求相容的 $U(T,V)$、$C_V(T,V)$ 及 $S(T,V)-S(T_*,V_*)$，只讨论所得热容为正的区域。
+
+\FullTenConsistentQ
+\end{practicebox}
+\begin{practicebox}{B｜由实验响应求热容和压缩系数}
+\FullTenBindNextFigure{full:c10:q:pr:014}
+
+\label{r2ch10:pr:014}
+某固定质量单相材料在 $300\,\mathrm K$ 时 $V=1.0\times10^{-3}\,\mathrm{m^3}$，$\alpha_p=2.0\times10^{-4}\,\mathrm{K^{-1}}$，$\kappa_T=5.0\times10^{-10}\,\mathrm{Pa^{-1}}$，总定压热容 $C_p=1000\,\mathrm{J/K}$。求 $C_V,\kappa_S$ 和等熵体积模量，并说明若 $\alpha_p$ 改变符号，哪些结果保持不变。
+
+\FullTenResponseQ
+\end{practicebox}
+\begin{practicebox}{C｜橡胶的热弹性与熵}
+\FullTenBindNextFigure{full:c10:q:pr:015}
+
+\label{r2ch10:pr:015}
+橡胶条在一维模型中满足 $\dd U=T\dd S+X\dd L$，$X=k(1+T/T_0)(L-L_0)$，其中 $k,T_0,L_0$ 均为正的常数；长度为 $L_0$ 时 $U(T,L_0)=CT$，$C>0$ 恒定。求 $F(T,L)$、$U(T,L)$、$S(T,L)$ 的相容形式（熵可保留一个参考常数），以及在温度 $T$ 下从 $L_0$ 可逆拉伸至 $L_0+\ell$ 的输入功和热量。
+\figEntropyRubber
+\end{practicebox}
+\begin{practicebox}{C｜总压强如何影响反应组成}
+\FullTenBindNextFigure{full:c10:q:pr:016}
+
+\label{r2ch10:pr:016}
+理想混合气体发生 $2A\rightleftharpoons B$，定义 $K(T)=\exp[-(\mu_{m,B}^{\circ}-2\mu_{m,A}^{\circ})/(RT)]$，标准压强为 $p^{\circ}$。在恒温恒总压 $p$ 下，求平衡摩尔分数 $x_B$ 对 $K,p/p^{\circ}$ 的关系，并说明增压对组成的影响。仅有 $A,B$ 两种组分，计量守恒为 $n_A+2n_B=\text{常数}$。
+
+\FullTenDimerQ
+\end{practicebox}
+\begin{practicebox}{B｜用热泵维持室温}
+\FullTenBindNextFigure{full:c10:q:pr:017}
+
+\label{r2ch10:pr:017}
+室外恒温 $T_0=260\,\mathrm K$，建筑在室温 $T>T_0$ 时向外漏热率为 $G(T-T_0)$，$G=10\,\mathrm{W/K}$。理想可逆热泵耗电功率 $P=200\,\mathrm W$，以室外为冷源、室内为热源。求稳态室温，比较直接电阻加热的室温。若室内有正热容且参数恒定，判断所得热泵稳态是否稳定。
+
+\FullTenHouseQ
+\end{practicebox}
+\begin{practicebox}{B｜示热图的三角循环}
+\FullTenBindNextFigure{full:c10:q:pr:018}
+
+\label{r2ch10:pr:018}
+固定物质的量的简单系统完成图示可逆循环 $A\to B\to C\to A$。$A,C$ 温度为 $300\,\mathrm K$，$B$ 温度为 $600\,\mathrm K$，$A,B$ 熵相同，$S_C-S_A=5.0\,\mathrm{J/K}$，$BC$ 在 $T$—$S$ 图上为直线。求各段热量、净功及效率，解释它为何小于同温限卡诺效率。各段热交换由匹配温度的热源实现。
+\figEntropyTriangle
+\end{practicebox}
+\begin{practicebox}{B｜导热棒的局部熵产生}
+\FullTenBindNextFigure{full:c10:q:pr:019}
+
+\label{r2ch10:pr:019}
+均匀棒长 $L=0.50\,\mathrm m$、截面积 $A=0.010\,\mathrm{m^2}$、热导率 $\kappa=2.0\,\mathrm{W/(m\,K)}$，侧面绝热，两端由恒温热源维持 $400\,\mathrm K$ 与 $300\,\mathrm K$。求稳态温度分布、热流率、单位体积熵产生率密度与全棒熵产生率，并从两热源熵变率独立复核。
+
+\FullTenConductionQ
+\end{practicebox}
+\begin{practicebox}{C｜输运矩阵的可行性与约束}
+\FullTenBindNextFigure{full:c10:q:pr:020}
+
+\label{r2ch10:pr:020}
+选定一组一致的单位并将两个热力学力和通量无量纲化后，有 $\vect{J}=L\vect{X}$，归一化熵产生率为 $\Sigma=\vect{J}\cdot\vect{X}$。比较矩阵
+\[
+L_A=\begin{pmatrix}4&1\\1&2\end{pmatrix},\qquad
+L_B=\begin{pmatrix}4&3\\3&1\end{pmatrix}.
+\]
+判断它们能否在任意小驱动力下满足第二定律。对 $L_A$ 取 $\vect{X}=(0.10,-0.20)$，求通量和 $\Sigma$；再在 $J_2=0$ 约束下求有效 $J_1/X_1$。说明为什么正对角元和矩阵对称还不足以保证可行。
+
+\FullTenMatrixQ
+\end{practicebox}

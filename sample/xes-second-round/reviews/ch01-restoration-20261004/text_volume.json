@@ -1,0 +1,30 @@
+{
+  "method": "只统计汉字。现稿只计理论和背景源文件，不计独立新增例题、训练及解答文件；原稿保留页眉页脚汉字。计数仅作为表述量不缩减的辅助检查，不代替逐项内容核对。",
+  "modules": [
+    {
+      "module": "时空与物质",
+      "source_cjk": 5189,
+      "revision_cjk": 9353
+    },
+    {
+      "module": "质点运动",
+      "source_cjk": 4811,
+      "revision_cjk": 5392
+    },
+    {
+      "module": "刚体运动",
+      "source_cjk": 1347,
+      "revision_cjk": 1391
+    },
+    {
+      "module": "参考系变换",
+      "source_cjk": 1751,
+      "revision_cjk": 2181
+    },
+    {
+      "module": "接触、纯滚与约束",
+      "source_cjk": 1664,
+      "revision_cjk": 2805
+    }
+  ]
+}

@@ -1,0 +1,519 @@
+{
+  "chapter": "12",
+  "passed": 128,
+  "total": 128,
+  "checks": [
+    {
+      "name": "all twenty-six original questions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:ex:01 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:ex:02 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:ex:03 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:ex:04 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:ex:05 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:ex:06 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:ex:07 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:ex:08 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:pr:01 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:pr:02 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:pr:03 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:pr:04 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:pr:05 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:pr:06 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:pr:07 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:pr:08 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:pr:09 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:pr:10 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:pr:11 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:pr:12 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:pr:13 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:pr:14 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:pr:15 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:pr:16 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:pr:17 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch12:pr:18 original wording retained",
+      "passed": true
+    },
+    {
+      "name": "lecture all labels bind unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "lecture references resolve",
+      "passed": true
+    },
+    {
+      "name": "training all labels bind unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "training references resolve",
+      "passed": true
+    },
+    {
+      "name": "calorimetry positive final temperature",
+      "passed": true
+    },
+    {
+      "name": "calorimetry stage boundary",
+      "passed": true
+    },
+    {
+      "name": "calorimetry common axis Q=4.2",
+      "passed": true
+    },
+    {
+      "name": "calorimetry common axis Q=71.0",
+      "passed": true
+    },
+    {
+      "name": "calorimetry common axis Q=83.6",
+      "passed": true
+    },
+    {
+      "name": "piston lever recovers volume 0.01",
+      "passed": true
+    },
+    {
+      "name": "piston lever recovers volume 0.02",
+      "passed": true
+    },
+    {
+      "name": "piston vaporization from direct volume difference",
+      "passed": true
+    },
+    {
+      "name": "piston energy closes",
+      "passed": true
+    },
+    {
+      "name": "piston actual drawn liquid ratio",
+      "passed": true
+    },
+    {
+      "name": "piston drawn total volume ratio",
+      "passed": true
+    },
+    {
+      "name": "dew phi=0.6 constant pressure root",
+      "passed": true
+    },
+    {
+      "name": "dew phi=0.6 constant volume root",
+      "passed": true
+    },
+    {
+      "name": "dew phi=0.6 order and actual pre-condensation constraint",
+      "passed": true
+    },
+    {
+      "name": "dew phi=0.5 constant pressure root",
+      "passed": true
+    },
+    {
+      "name": "dew phi=0.5 constant volume root",
+      "passed": true
+    },
+    {
+      "name": "dew phi=0.5 order and actual pre-condensation constraint",
+      "passed": true
+    },
+    {
+      "name": "dew condensed water mass",
+      "passed": true
+    },
+    {
+      "name": "dew remaining vapor pressure",
+      "passed": true
+    },
+    {
+      "name": "dew explicit first Newton iteration",
+      "passed": true
+    },
+    {
+      "name": "dew explicit second Newton iteration",
+      "passed": true
+    },
+    {
+      "name": "ice pressure melting shift",
+      "passed": true
+    },
+    {
+      "name": "cooker mountain absolute pressure",
+      "passed": true
+    },
+    {
+      "name": "cooker mountain boiling temperature",
+      "passed": true
+    },
+    {
+      "name": "cooker unpressurized boiling temperature",
+      "passed": true
+    },
+    {
+      "name": "spinodal true minimum pressure",
+      "passed": true
+    },
+    {
+      "name": "corrected Maxwell and stability axes include complete lower lobe",
+      "passed": true
+    },
+    {
+      "name": "Maxwell pressure from independent quadrature root",
+      "passed": true
+    },
+    {
+      "name": "Maxwell liquid endpoint",
+      "passed": true
+    },
+    {
+      "name": "Maxwell middle endpoint",
+      "passed": true
+    },
+    {
+      "name": "Maxwell gas endpoint",
+      "passed": true
+    },
+    {
+      "name": "Maxwell equal chemical potential area",
+      "passed": true
+    },
+    {
+      "name": "Maxwell stable outer roots unstable middle",
+      "passed": true
+    },
+    {
+      "name": "Maxwell lever at mean reduced volume one",
+      "passed": true
+    },
+    {
+      "name": "Maxwell bracket lower signed area",
+      "passed": true
+    },
+    {
+      "name": "Maxwell bracket upper signed area",
+      "passed": true
+    },
+    {
+      "name": "Maxwell explicit first Newton iteration",
+      "passed": true
+    },
+    {
+      "name": "Maxwell explicit second Newton iteration",
+      "passed": true
+    },
+    {
+      "name": "Maxwell two filled lobes independently equal",
+      "passed": true
+    },
+    {
+      "name": "nucleation critical radius",
+      "passed": true
+    },
+    {
+      "name": "nucleation barrier",
+      "passed": true
+    },
+    {
+      "name": "nucleation second derivative",
+      "passed": true
+    },
+    {
+      "name": "nucleation universal plotted curve r/r*=0",
+      "passed": true
+    },
+    {
+      "name": "nucleation universal plotted curve r/r*=0.4",
+      "passed": true
+    },
+    {
+      "name": "nucleation universal plotted curve r/r*=1",
+      "passed": true
+    },
+    {
+      "name": "nucleation universal plotted curve r/r*=1.5",
+      "passed": true
+    },
+    {
+      "name": "nucleation universal plotted curve r/r*=1.8",
+      "passed": true
+    },
+    {
+      "name": "nucleation Kelvin equality at critical radius",
+      "passed": true
+    },
+    {
+      "name": "triple temperature",
+      "passed": true
+    },
+    {
+      "name": "triple pressure mmHg",
+      "passed": true
+    },
+    {
+      "name": "triple two vapor pressure lines",
+      "passed": true
+    },
+    {
+      "name": "triple enthalpy path closure",
+      "passed": true
+    },
+    {
+      "name": "vaporization exact liquid-volume boundary work",
+      "passed": true
+    },
+    {
+      "name": "vaporization entropy",
+      "passed": true
+    },
+    {
+      "name": "ice mixture melting mass",
+      "passed": true
+    },
+    {
+      "name": "ice mixture total mass",
+      "passed": true
+    },
+    {
+      "name": "limited water saturation mass g",
+      "passed": true
+    },
+    {
+      "name": "limited water two different phase branches",
+      "passed": true
+    },
+    {
+      "name": "limited water unsaturated pressure",
+      "passed": true
+    },
+    {
+      "name": "pure compression initial condensation volume L",
+      "passed": true
+    },
+    {
+      "name": "pure compression condensed mass g",
+      "passed": true
+    },
+    {
+      "name": "humid compression condensation volume L",
+      "passed": true
+    },
+    {
+      "name": "humid compression final total pressure kPa",
+      "passed": true
+    },
+    {
+      "name": "humid compression condensed mass g",
+      "passed": true
+    },
+    {
+      "name": "wet bulb water vapor pressure",
+      "passed": true
+    },
+    {
+      "name": "wet bulb relative humidity",
+      "passed": true
+    },
+    {
+      "name": "wet bulb incorrect dew approximation error percentage points",
+      "passed": true
+    },
+    {
+      "name": "deep bubble liquid and curvature pressure",
+      "passed": true
+    },
+    {
+      "name": "deep bubble boiling temperature",
+      "passed": true
+    },
+    {
+      "name": "air plus vapor total-pressure root",
+      "passed": true
+    },
+    {
+      "name": "air plus vapor actual dry partial pressure",
+      "passed": true
+    },
+    {
+      "name": "pure vapor temperature at same total pressure",
+      "passed": true
+    },
+    {
+      "name": "finite hot water maximum work",
+      "passed": true
+    },
+    {
+      "name": "finite hot water reversible entropy closure",
+      "passed": true
+    },
+    {
+      "name": "finite hot water ice melting mass",
+      "passed": true
+    },
+    {
+      "name": "normal melting pressure slope",
+      "passed": true
+    },
+    {
+      "name": "normal melting temperature increase",
+      "passed": true
+    },
+    {
+      "name": "two vapor points effective latent heat",
+      "passed": true
+    },
+    {
+      "name": "intermediate saturation pressure kPa",
+      "passed": true
+    },
+    {
+      "name": "saturation fit stable exponent algebra",
+      "passed": true
+    },
+    {
+      "name": "helium effective latent heat",
+      "passed": true
+    },
+    {
+      "name": "latent heat derivative pressure correction",
+      "passed": true
+    },
+    {
+      "name": "critical temperature",
+      "passed": true
+    },
+    {
+      "name": "critical pressure MPa",
+      "passed": true
+    },
+    {
+      "name": "critical first derivative",
+      "passed": true
+    },
+    {
+      "name": "critical second derivative normalized",
+      "passed": true
+    },
+    {
+      "name": "critical compression factor",
+      "passed": true
+    },
+    {
+      "name": "two mole critical total volume",
+      "passed": true
+    },
+    {
+      "name": "wrong pressure cubic root 0",
+      "passed": true
+    },
+    {
+      "name": "wrong pressure cubic root 1",
+      "passed": true
+    },
+    {
+      "name": "wrong pressure cubic root 2",
+      "passed": true
+    },
+    {
+      "name": "wrong pressure outer roots stable but unequal chemical potential",
+      "passed": true
+    },
+    {
+      "name": "Kelvin droplet radius 1e-08",
+      "passed": true
+    },
+    {
+      "name": "Kelvin droplet radius 1e-07",
+      "passed": true
+    },
+    {
+      "name": "droplets Q/S true radius ratio",
+      "passed": true
+    },
+    {
+      "name": "Poynting pressure shift factor",
+      "passed": true
+    },
+    {
+      "name": "Poynting plotted exponent coefficient",
+      "passed": true
+    }
+  ]
+}

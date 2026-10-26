@@ -1,0 +1,427 @@
+{
+  "chapter": "09",
+  "passed": 105,
+  "total": 105,
+  "checks": [
+    {
+      "name": "all twenty-four original questions retained",
+      "passed": true
+    },
+    {
+      "name": "{弹簧活塞的过程方程与吸热} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{只加热一室的绝热隔板} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{恒力突然压缩气体} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{不同温度气体的混合与绝热指数} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{降温却吸热的多方膨胀} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{向真空绝热罐充气为何会升温} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{由气源状态求喷管出口状态} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{两层黑体辐射屏的稳态温度} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{同一初末状态的两条路径} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{随机平动与整体流动} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{热容随温度变化} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{绝热小孔逸出与选择性冷却} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{混合物的小幅绝热压缩} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{一次、两次与无限多次降低外压} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{搅拌轴功和电功} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{真空侧弹簧与竖直活塞} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{两个有限热容物体的接触} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{小黑球的辐射冷却} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{大气温度剖面与浮力振动} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{收缩管道的两种流速响应} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{低速公式估计停滞压强的误差} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{给已经有气体的绝热罐补气} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{气体弹性与小活塞振动} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{同心球壳的辐射屏作用} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "lecture all labels bind unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "lecture references resolve",
+      "passed": true
+    },
+    {
+      "name": "training all labels bind unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "training references resolve",
+      "passed": true
+    },
+    {
+      "name": "spring piston k=0 force and volume work",
+      "passed": true
+    },
+    {
+      "name": "spring piston k=0 temperature from actual pressure",
+      "passed": true
+    },
+    {
+      "name": "spring piston k=0.3 force and volume work",
+      "passed": true
+    },
+    {
+      "name": "spring piston k=0.3 temperature from actual pressure",
+      "passed": true
+    },
+    {
+      "name": "spring piston k=2 force and volume work",
+      "passed": true
+    },
+    {
+      "name": "spring piston k=2 temperature from actual pressure",
+      "passed": true
+    },
+    {
+      "name": "partition unheated chamber adiabatic constraint",
+      "passed": true
+    },
+    {
+      "name": "partition total input from both chamber internal energies",
+      "passed": true
+    },
+    {
+      "name": "partition B work integrated equals minus internal energy",
+      "passed": true
+    },
+    {
+      "name": "actual final partition position matches volume ratio",
+      "passed": true
+    },
+    {
+      "name": "sudden constant load P/p0=0.25 independent energy root",
+      "passed": true
+    },
+    {
+      "name": "sudden constant load P/p0=0.25 energy closure",
+      "passed": true
+    },
+    {
+      "name": "sudden constant load P/p0=0.5 independent energy root",
+      "passed": true
+    },
+    {
+      "name": "sudden constant load P/p0=0.5 energy closure",
+      "passed": true
+    },
+    {
+      "name": "sudden constant load P/p0=1.0 independent energy root",
+      "passed": true
+    },
+    {
+      "name": "sudden constant load P/p0=1.0 energy closure",
+      "passed": true
+    },
+    {
+      "name": "sudden constant load P/p0=2.25 independent energy root",
+      "passed": true
+    },
+    {
+      "name": "sudden constant load P/p0=2.25 energy closure",
+      "passed": true
+    },
+    {
+      "name": "sudden compression actual numerical values",
+      "passed": true
+    },
+    {
+      "name": "mixture weighted energy",
+      "passed": true
+    },
+    {
+      "name": "mixture mean molar mass and gamma",
+      "passed": true
+    },
+    {
+      "name": "mixture common volume partial pressures add",
+      "passed": true
+    },
+    {
+      "name": "polytropic work from independent pressure integration",
+      "passed": true
+    },
+    {
+      "name": "polytrope cooling with positive heat",
+      "passed": true
+    },
+    {
+      "name": "empty rigid tank entrance enthalpy gives final energy",
+      "passed": true
+    },
+    {
+      "name": "nozzle exit energy independently closes",
+      "passed": true
+    },
+    {
+      "name": "nozzle momentum entropy relation",
+      "passed": true
+    },
+    {
+      "name": "nozzle published numbers within rounding",
+      "passed": true
+    },
+    {
+      "name": "nozzle actual energy point on correctly normalized axes",
+      "passed": true
+    },
+    {
+      "name": "two radiation screens three independent net fluxes",
+      "passed": true
+    },
+    {
+      "name": "two paths c=1.5 same energy different heat",
+      "passed": true
+    },
+    {
+      "name": "two paths c=2.5 same energy different heat",
+      "passed": true
+    },
+    {
+      "name": "two paths c=4.0 same energy different heat",
+      "passed": true
+    },
+    {
+      "name": "lab kinetic energy decomposes into centre of mass and random parts",
+      "passed": true
+    },
+    {
+      "name": "variable Cv independent caloric integral",
+      "passed": true
+    },
+    {
+      "name": "variable Cv reversible volume ratio from entropy integral",
+      "passed": true
+    },
+    {
+      "name": "effusion coupled particle-energy ODE t/tau=0",
+      "passed": true
+    },
+    {
+      "name": "effusion coupled particle-energy ODE t/tau=1",
+      "passed": true
+    },
+    {
+      "name": "effusion coupled particle-energy ODE t/tau=6",
+      "passed": true
+    },
+    {
+      "name": "effusion coupled particle-energy ODE t/tau=12",
+      "passed": true
+    },
+    {
+      "name": "mixed gas one-percent compression consistent common T",
+      "passed": true
+    },
+    {
+      "name": "external load 1 stages greater work than previous coarser path",
+      "passed": true
+    },
+    {
+      "name": "external load 2 stages greater work than previous coarser path",
+      "passed": true
+    },
+    {
+      "name": "external load 10 stages greater work than previous coarser path",
+      "passed": true
+    },
+    {
+      "name": "external load 100 stages greater work than previous coarser path",
+      "passed": true
+    },
+    {
+      "name": "external load 1000 stages greater work than previous coarser path",
+      "passed": true
+    },
+    {
+      "name": "two-stage exact volume and temperature",
+      "passed": true
+    },
+    {
+      "name": "stirrer plus electric input warming",
+      "passed": true
+    },
+    {
+      "name": "vertical spring Cv/R=1.5 independent energy balance",
+      "passed": true
+    },
+    {
+      "name": "vertical spring Cv/R=2.5 independent energy balance",
+      "passed": true
+    },
+    {
+      "name": "finite thermal bodies independent coupled ODE",
+      "passed": true
+    },
+    {
+      "name": "finite thermal total energy conserved",
+      "passed": true
+    },
+    {
+      "name": "radiating sphere independent normalized ODE",
+      "passed": true
+    },
+    {
+      "name": "atmosphere hydrostatic pressure independently integrated",
+      "passed": true
+    },
+    {
+      "name": "atmosphere density and stable period",
+      "passed": true
+    },
+    {
+      "name": "area-Mach branch 0.3 finite nonlinear conservation check",
+      "passed": true
+    },
+    {
+      "name": "area-Mach branch 1.5 finite nonlinear conservation check",
+      "passed": true
+    },
+    {
+      "name": "Pitot compressible pressure and relative error",
+      "passed": true
+    },
+    {
+      "name": "Pitot fourth-order coefficient M=0.02",
+      "passed": true
+    },
+    {
+      "name": "Pitot fourth-order coefficient M=0.04",
+      "passed": true
+    },
+    {
+      "name": "Pitot fourth-order coefficient M=0.08",
+      "passed": true
+    },
+    {
+      "name": "part-filled tank pi/ps=0 exact storage-enthalpy balance",
+      "passed": true
+    },
+    {
+      "name": "part-filled tank pi/ps=0 added matter",
+      "passed": true
+    },
+    {
+      "name": "part-filled tank pi/ps=0.5 exact storage-enthalpy balance",
+      "passed": true
+    },
+    {
+      "name": "part-filled tank pi/ps=0.5 added matter",
+      "passed": true
+    },
+    {
+      "name": "part-filled tank pi/ps=1.0 exact storage-enthalpy balance",
+      "passed": true
+    },
+    {
+      "name": "part-filled tank pi/ps=1.0 added matter",
+      "passed": true
+    },
+    {
+      "name": "gas piston gamma=1.0 stiffness from finite force derivative",
+      "passed": true
+    },
+    {
+      "name": "gas piston gamma=1.4 stiffness from finite force derivative",
+      "passed": true
+    },
+    {
+      "name": "gas piston gamma=1.6666666666666667 stiffness from finite force derivative",
+      "passed": true
+    },
+    {
+      "name": "spherical screen R/r=1.001 both net radiative powers",
+      "passed": true
+    },
+    {
+      "name": "spherical screen R/r=1.001 reduction and bounds",
+      "passed": true
+    },
+    {
+      "name": "spherical screen R/r=2.0 both net radiative powers",
+      "passed": true
+    },
+    {
+      "name": "spherical screen R/r=2.0 reduction and bounds",
+      "passed": true
+    },
+    {
+      "name": "spherical screen R/r=10.0 both net radiative powers",
+      "passed": true
+    },
+    {
+      "name": "spherical screen R/r=10.0 reduction and bounds",
+      "passed": true
+    }
+  ]
+}

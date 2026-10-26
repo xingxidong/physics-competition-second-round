@@ -1,0 +1,42 @@
+\Kspace{10\baselineskip}
+\begin{practicebox}{C｜三转动自由度的刚性转子}
+一个非线性刚性转子的三个主惯量$I_1,I_2,I_3>0$，
+转动能$\sum_aL_a^2/(2I_a)$，分子取向对称数为$\sigma$。
+在高温经典转动极限求单转子配分函数。
+分别写出$N$个固定中心的独立转子，以及可平动的稀薄分子气体的配分函数。
+\Kfig{p13q}{\draw[->](0,0)--(1.8,.2)node[right]{$e_1$};\draw[->](0,0)--(-.5,1.5)node[above]{$e_2$};
+\draw[->](0,0)--(-.7,-.9)node[below]{$e_3$};
+\draw[thick,fill=PaleBlue](-.9,-.3)--(.9,-.3)--(.3,.9)--cycle;
+\node[align=left]at(4.5,.6){$I_1,I_2,I_3$\\三条体轴，整体取向可变};}{非线性刚性转子的取向空间为三维旋转群。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h2:fig:p13q}的取向用欧拉角描述。
+正则相元换成体轴角动量后，
+$\dd^3q\,\dd^3p=\sin\theta\,\dd\phi\,\dd\theta\,\dd\psi\,\dd^3L$。
+这个Jacobian可由角速度核对：$p_\alpha=L_a\partial\omega_a/\partial\dot q_\alpha$，
+而ZXZ欧拉角的角速度系数矩阵的行列式绝对值为$\sin\theta$，
+故$\dd^3p=\sin\theta\,\dd^3L$。
+在$\phi,\psi\in[0,2\pi)$、$\theta\in[0,\pi]$积分，
+$(2\pi)^2\int_0^\pi\sin\theta\,\dd\theta=8\pi^2$；若$\sigma$种取向是同一分子的对称等价态，除以$\sigma$。
+三个角动量各做高斯积分，得到
+\[
+ z_{\rm rot}=\frac{8\pi^2}{\sigma h^3}
+ \prod_{a=1}^3\sqrt{2\pi I_a kT}
+ =\frac{\sqrt\pi}{\sigma}
+ \left(\frac{8\pi^2kT}{h^2}\right)^{3/2}\sqrt{I_1I_2I_3}.
+\]
+\Kfig{p13s}{\draw[->](0,0)--(3.7,0)node[right]{$T$};
+\draw[->](0,0)--(0,2.1)node[above]{$U_{\rm rot}$};
+\draw[DeepBlue,thick](0,0)--(3,1.8)node[right]{$\frac32NkT$};
+\node[below]at(1.7,-.35){三个二次角动量贡献三个半$kT$};}{解图：经典转动区内，三个角动量自由度贡献$3NkT/2$。}
+图\ref{h2:fig:p13s}可由$-\partial_\beta\ln z_{\rm rot}^N$检验。
+固定中心的$N$个转子有$Z=z_{\rm rot}^N$，无需粒子交换的$N!$；
+可平动的稀薄全同分子则有
+$Z_N=[(V/\lambda_T^3)z_{\rm rot}]^N/N!$。
+$\sigma$消除单分子取向的重复计数，$N!$消除分子交换的重复计数，作用不同。
+线性分子的一个主惯量为零，只有两个有效转动自由度，不能把$I_3=0$直接代入该式。
+低温应使用离散转动能级。
+\end{solution}
+\fi
+

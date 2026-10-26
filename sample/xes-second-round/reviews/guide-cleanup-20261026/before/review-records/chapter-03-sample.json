@@ -1,0 +1,78 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "chapter": 3,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 5,
+    "practices": 18,
+    "solutions": 23,
+    "figures": 63,
+    "training_figures": 18
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch03-analytical-detail.tex": "09aa760c6ee4667b0669232577994ead896d1b3e62236da739cec5c4cf22bf5d",
+    "chapters/ch03-constraint-detail.tex": "a08d1a6f8e5f4e741a6c5d492ecd98c87ebd99de45bc5d2b2748aed87560231e",
+    "chapters/ch03-diagrams.tex": "cb3ff0eaa3024b49a50baead8c6db8342ac0086bf9705df17bd7836de9ec34de",
+    "chapters/ch03-examples.tex": "2709386d7b0b0870d336bb2429b96cb5d4c3f499a204f4b404758c73a90d1adc",
+    "chapters/ch03-force-detail.tex": "4035b34e510d4e98da212b39cd163fe330450482b4cf54fd5cf7464a5cad392c",
+    "chapters/ch03-practice.tex": "1c31a0a880541747990f3cb7accf151e599ba959a922d8c6cc5a127f920d914e",
+    "chapters/ch03-review-figures.tex": "669668964d33370ff79bea7e184e17ac4903e1fb4be3031bd326c8e6a6551d5a",
+    "chapters/ch03-solutions.tex": "ef6d4bb3ccb81977da7603ef6645533e485d67cc698948f1e837adf314a49b65",
+    "chapters/ch03-statics-detail.tex": "97f865cfdaed832942b416c703d4f923f766d5e45aa2475adedd93c1ac5baf36",
+    "chapters/ch03-theory.tex": "d1afa9163b57af42671593a1397b3f121106cabc5c4851f0b3f7e35107a669f3",
+    "chapters/ch03-virtual-detail.tex": "62e5a2c606e1b456d8590de4657657d978bcef25fd86ce236e20876d0cf562f3",
+    "chapters/ch03.tex": "441fd157b175b66fe57db249b6a7390fadbda13fbc83ed29d84eb7052fece563",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第03章_静力学_含详解.pdf",
+      "sha256": "5f37294d2d306a0d63f7a3efa7b8a4759ddded0d398adc857013c8a205988142",
+      "pages": 61,
+      "figures": 63,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第03章_静力学_无解答.pdf",
+      "sha256": "c233f904a1890f9ed6043fd1427f0caa316f29078d9e9734c82ba8f7f9df0751",
+      "pages": 9,
+      "figures": 18,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第03章_可编辑TeX与TikZ源码.zip",
+    "sha256": "6cb9ffaf8dd18c4cd2b3d7f5606f60209c4a032dba037e3bbbdaaabf72dc6e49",
+    "files": 17,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/ch03-independent-checks.json"
+  },
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/chapter-03-sample.json",
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/03/visual_editorial_review.json": "c5158283beff8a1f4f242e568fe10759b065c8d00d46676715749d7255923306",
+    "reviews/fullbook-figure-solution-20261024/03/pdf_checks.json": "76e09e532d0f07c451227d2639c66e2ccdf14cd6d87e264e9ac030b6ce69fe9b",
+    "reviews/fullbook-figure-solution-20261024/ch03-independent-checks.json": "cc0f5d16d14054a4225bf176f733ae689177e50e0294a0a2a41b3f0e0c3c662b",
+    "reviews/fullbook-figure-solution-20261024/packages/03-package.json": "b29c9748aa58af61a39b1033755d22c6b4b66ff71c56aa1cc35ed1e4126df6be"
+  },
+  "visual_review": "reviews/fullbook-figure-solution-20261024/03/visual_editorial_review.json",
+  "unresolved_findings": [],
+  "release_status": "ready",
+  "review_scope": "补两柱摩擦可行性、放绳守恒消元、三体下界和转向边界；校正隔离图、移力力偶与三力方向，虚功讲解连续。",
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/03/visual_editorial_review.json"
+}

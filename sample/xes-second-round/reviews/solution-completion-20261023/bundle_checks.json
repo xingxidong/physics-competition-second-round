@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "zip_sha256": "124808204c43ec1cd639c8ae2d8c1608bafa063a72725d70d7181e4a381835cc",
+  "extracted_source_root": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/reviews/solution-completion-20261023/bundle-compile/124808204c43",
+  "entry_points": {
+    "main-ch24": {
+      "status": "passed",
+      "pages": 49,
+      "same_text_as_checked_pdf": true,
+      "pdf_sha256": "a12704a47911c63bdc3c3b997326e42106b0c8eb219a1bbf26ae51cae5efc057",
+      "project_pdf_sha256": "066bcbcb5a24781c616b05e46e6855264e04965b4ef7a4737a4ca5c969326959"
+    },
+    "main-ch26": {
+      "status": "passed",
+      "pages": 36,
+      "same_text_as_checked_pdf": true,
+      "pdf_sha256": "cdece8c4d4d4c316497959927b97a551e938183a8a79d9a6877d7c23d66b8bb0",
+      "project_pdf_sha256": "aed32ca14a47a4c5e2563a94494e7b71db713a2365ea535157ecbd576eeb4901"
+    },
+    "training-ch26": {
+      "status": "passed",
+      "pages": 7,
+      "same_text_as_checked_pdf": true,
+      "pdf_sha256": "ff9207f255de61a07d72927b2a95d6bf06afddb4fc3f1b198c96abff8bf9467b",
+      "project_pdf_sha256": "c96642fc2878bd65f0a864a945f3a33d978a95097f27175818160c8fd67fd3d7"
+    }
+  }
+}

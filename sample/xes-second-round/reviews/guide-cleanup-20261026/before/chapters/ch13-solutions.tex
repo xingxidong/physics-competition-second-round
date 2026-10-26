@@ -1,0 +1,430 @@
+\section*{训练提示与详细解答}\addcontentsline{toc}{section}{训练提示与详细解答}
+\subsection*{练13.1\quad 不放回的四条路径}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:01}
+\FullThirteenPrOneS
+结合题设图~\ref{full:c13:q:pr:01}与解答图~\ref{full:c13:s:pr:01}，题图固定不放回的取样条件，解答图把四条颜色路径放入联合表；行和与列和给边缘概率，而已知第二次为红时只在对应一列内重新归一化。
+
+
+首次红、蓝的概率分别为 $3/5,2/5$。首次红后剩2红2蓝，首次蓝后剩3红1蓝。因此按行表示第一次、按列表示第二次，红在前、蓝在后，联合矩阵为
+\[
+ \begin{pmatrix}(3/5)(2/4)&(3/5)(2/4)\\(2/5)(3/4)&(2/5)(1/4)\end{pmatrix}
+ =\begin{pmatrix}0.3&0.3\\0.3&0.1\end{pmatrix}.
+\]
+矩阵元素和为1。红的两次边缘概率都是 $0.3+0.3=0.6$。已知第二次为红，第一次为红的概率为 $0.3/0.6=0.5$，与边缘概率0.6不同；联合概率0.3也不同于乘积0.36，所以不独立。条件取样限制了结果集合，不能因为边缘相同就省去条件。
+
+
+\end{solution}
+
+\subsection*{练13.2\quad 方向余弦的密度}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:02}
+\FullThirteenSphereS
+结合题设图~\ref{full:c13:q:pr:02}与解答图~\ref{full:c13:s:pr:02}，题图按球面面积取样，解答图把锥体边界变为方向余弦区间；投影的雅可比抵消球面面元中的正弦因子，阴影矩形面积才是锥体概率。
+
+
+各向同性有 $\dd P=\sin\theta\dd\theta\dd\varphi/(4\pi)$。对 $\varphi$ 积分为 $\dd P=(1/2)\sin\theta\dd\theta$，而 $|\dd\mu|=\sin\theta\dd\theta$，故 $f_\mu=1/2$，范围 $[-1,1]$。于是
+\[
+ \langle\mu\rangle=\frac12\int_{-1}^1\mu\dd\mu=0,\qquad
+ \langle\mu^2\rangle=\frac12\int_{-1}^1\mu^2\dd\mu=\frac13.
+\]
+锥体对应 $1/2\leq\mu\leq1$，概率为 $\int_{1/2}^1\dd\mu/2=1/4$。若把极角当均匀变量，会误得 $1/3$；球面的实际面元排除了这种取样方式。
+
+
+\end{solution}
+
+\subsection*{练13.3\quad 两个速度分支}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:03}
+\FullThirteenUniformS
+结合题设图~\ref{full:c13:q:pr:03}与解答图~\ref{full:c13:s:pr:03}，题图是有限速度区间上的均匀密度，解答图显示平方变换后的反平方根密度；两端速度对应同一能量上界，两条分支共同保证总概率为一。
+
+
+速度密度 $f_V=1/(2a)$。$0<E<E_{\max}=ma^2/2$ 时，$v_\pm=\pm\sqrt{2E/m}$，$|\dd v/\dd E|=1/\sqrt{2mE}$，因此
+\[
+ f_E(E)=2\frac1{2a}\frac1{\sqrt{2mE}}=\frac1{a\sqrt{2mE}}.
+\]
+其他范围密度为零，归一性可直接检查：
+\[
+ \int_0^{ma^2/2}\frac{\dd E}{a\sqrt{2mE}}=1.
+\]
+用速度矩直接算 $\langle V^2\rangle=(1/(2a))\int_{-a}^av^2\dd v=a^2/3$，故 $\langle E\rangle=ma^2/6=E_{\max}/3$。同一结果也可从能量密度积分得到，二者可用于互相核验。
+
+
+\end{solution}
+
+\subsection*{练13.4\quad 交叉项不能删掉}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:04}
+\FullThirteenCorrelatedS
+结合题设图~\ref{full:c13:q:pr:04}与解答图~\ref{full:c13:s:pr:04}，题图中的各次测量彼此正相关，解答图将协方差分成对角和非对角两类；平均的方差按所有有序项求和，不能只保留一百个对角项。
+
+
+每次方差 $\sigma^2=16$，两次协方差为 $\rho\sigma^2=0.32$。平均方差展开为
+\[
+ \operatorname{Var}(\bar X)=\frac1{100^2}[100(16)+100(99)(0.32)]
+ =0.4768.
+\]
+标准差为 $0.69051$ 个测量单位。独立时只有对角项，标准差为 $4/\sqrt{100}=0.4$。固定正相关模型下，$\operatorname{Var}(\bar X)=16[(1-\rho)/n+\rho]$，当 $n\to\infty$ 仍趋 $16\rho=0.32$，标准差趋 $4\sqrt{0.02}=0.56569$。重复次数增加只降低独立成分，不会消除各次共有的波动。
+
+
+\end{solution}
+
+\subsection*{练13.5\quad 粒子数二项分布}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:05}
+\FullThirteenCountS
+结合题设图~\ref{full:c13:q:pr:05}与解答图~\ref{full:c13:s:pr:05}，题图的分组只记录粒子是否入区间，解答图将其转成零一变量；单粒子方差为进入与不进入概率的乘积，近独立才允许总方差直接相加。
+
+
+令每个粒子的指示变量为 $I_i$，在区间内取1，否则取0。$\langle I_i\rangle=p$，$\operatorname{Var}(I_i)=p(1-p)$，总计数 $N_A=\sum_iI_i$。近独立时
+\[
+ \langle N_A\rangle=Np=300000,\quad
+ \operatorname{Var}(N_A)=Np(1-p)=210000.
+\]
+标准差 $458.258$，相对均方根涨落 $458.258/300000=0.00152753$，即约 $0.153\%$。方差并非标准差，也不应把每次瞬时计数都写成平均数量。
+
+
+\end{solution}
+
+\subsection*{练13.6\quad 互信息的具体数值}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:06}
+\FullThirteenJointS
+结合题设图~\ref{full:c13:q:pr:06}与解答图~\ref{full:c13:s:pr:06}，题图给定每格联合权重，解答图另标行和、列和及独立比较分布；互信息比较的是每格实际概率与两个边缘概率的乘积。
+
+
+各行和及各列和都是0.5，所以 $H(X)=H(Y)=\ln2=0.693147$。联合熵逐格计算：
+\[
+ H(X,Y)=-2(0.4\ln0.4)-2(0.1\ln0.1)=1.193550.
+\]
+互信息 $I=2\ln2-H(X,Y)=0.192745$。直接求密度比也得到 $I=0.8\ln(0.4/0.25)+0.2\ln(0.1/0.25)$。若独立，各格都应为0.25；本题知道 $X$ 后，同值的 $Y$ 条件概率为0.8，故平均不确定性减少。条件熵 $H(Y\mid X)=H(X,Y)-H(X)=0.500402$，小于原边缘熵。
+
+
+\end{solution}
+
+\subsection*{练13.7\quad 只在被细分组内增加信息}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:07}
+\FullThirteenRefineS
+结合题设图~\ref{full:c13:q:pr:07}与解答图~\ref{full:c13:s:pr:07}，两图只把A组分成两个新结果，B保持原样；新增条件熵来自A组内部，必须乘进入A组的二分之一权重。
+
+
+原熵 $H_0=\ln2=0.693147$。细分后概率 $(0.3,0.2,0.5)$，故
+\[
+ H_1=-0.3\ln0.3-0.2\ln0.2-0.5\ln0.5=1.029653.
+\]
+增加量 $0.336506$。被细分的组总概率0.5，内部条件概率为 $(0.6,0.4)$，所以
+\[
+ \Delta H=0.5[-0.6\ln0.6-0.4\ln0.4]=0.336506.
+\]
+这与直接计算一致，没有细分的第二组内部熵仍为零。
+
+
+\end{solution}
+
+\subsection*{练13.8\quad 相对熵给出全局上限}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:08}
+\FullThirteenFiveS
+结合题设图~\ref{full:c13:q:pr:08}与解答图~\ref{full:c13:s:pr:08}，题图保留五个允许状态，解答图的等高柱对应熵上限；删去一个真实零概率状态会减少可用状态数，有限样本未出现却没有改变允许空间。
+
+
+令 $q_i=1/5$，相对熵 $D(p\|q)=\sum_ip_i\ln(p_i/q_i)\geq0$。利用归一性得 $D=\ln5-H(p)$，所以 $H\leq\ln5$。等号要求每个 $p_i=q_i=1/5$。若某状态概率为零，最多只有4个可用状态，最大熵为 $\ln4<\ln5$；把零概率项按极限 $0\ln0=0$ 处理，也不会改变这一结论。但有限次观测中未出现，只是一个样本结果，不能推出真实概率为零；例如概率为 $p>0$ 的状态，在 $n$ 次独立观测中仍以 $(1-p)^n$ 的概率一次也不出现。
+
+
+\end{solution}
+
+\subsection*{练13.9\quad 先推导再代粒子数}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:09}
+\FullThirteenFluctuationS
+结合题设图~\ref{full:c13:q:pr:09}与解答图~\ref{full:c13:s:pr:09}，题图保持粒子数和容积而允许热交换，解答图的下降直线表示相对能量涨落；总能量方差与粒子数同增，除以平均能量后才出现平方根反比。
+
+
+正则分布 $P_i=\e^{-\beta E_i}/Z$，其中 $Z=\sum_i\e^{-\beta E_i}$。保持N、V及各能级 $E_i$ 固定，对 $\beta$ 求导，有
+\[
+ U=\frac{\sum_iE_i\e^{-\beta E_i}}Z,\qquad
+ \frac{\partial Z}{\partial\beta}=-\sum_iE_i\e^{-\beta E_i}=-ZU.
+\]
+平均能量的分子与分母都随 $\beta$ 改变。使用商的求导法则，得到
+\[
+ \frac{\partial U}{\partial\beta}
+ =-\frac{\sum_iE_i^2\e^{-\beta E_i}}Z
+  -\frac UZ\frac{\partial Z}{\partial\beta}
+ =-\langle E^2\rangle+\langle E\rangle^2=-\operatorname{Var}(E).
+\]
+$C_V=(\partial U/\partial\beta)(-1/(kT^2))$，故 $\operatorname{Var}(E)=kT^2C_V$。单原子理想气体 $U=3NkT/2$、$C_V=3Nk/2$，于是
+\[
+ \frac{\sqrt{\operatorname{Var}(E)}}{U}=\sqrt{\frac2{3N}}.
+\]
+两种粒子数分别给出 $8.16497\times10^{-3}$ 和 $2.58199\times10^{-12}$。也可用单粒子高斯速度的四阶矩得到 $\operatorname{Var}(\varepsilon)=3(kT)^2/2$，独立相加后核验总方差。严格隔绝且总能量固定的体系不具备本题所算的正则总能量涨落。
+
+
+\end{solution}
+
+\subsection*{练13.10\quad 计算完整尾部面积}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:10}
+结合题设图~\ref{full:c13:q:pr:10}与解答图~\ref{full:c13:s:pr:10}，题图指定从阈值一直延伸到无穷远的区间，解答图的阴影表示尾部面积；分部积分产生的阈值边界项与高斯尾积分缺一不可。
+
+
+取 $x=v/v_{\rm mp}$，比例为 $P=(4/\sqrt\pi)\int_2^\infty x^2\e^{-x^2}\dd x$。把 $x\e^{-x^2}\dd x$ 写成 $-\dd(\e^{-x^2})/2$，分部积分得
+\[
+ \int_2^\infty x^2\e^{-x^2}\dd x
+ =\left[-\frac x2\e^{-x^2}\right]_2^\infty
+ +\frac12\int_2^\infty\e^{-x^2}\dd x
+ =\e^{-4}+\frac{\sqrt\pi}{4}\operatorname{erfc}(2).
+\]
+无穷远的边界项为零，代回概率系数有
+\[
+ P=\operatorname{erfc}(2)+\frac4{\sqrt\pi}\e^{-4}
+ =0.00467773+0.04133397=0.04601170.
+\]
+\chThirteenTail
+约 $4.60\%$ 的分子超过该速率。端点 $G(2)$ 是每单位无量纲速率的密度，尾部概率须计整个区域；物理密度 $F(2v_{\rm mp})$ 还有速率倒数的单位，不是概率。
+
+
+\end{solution}
+
+\subsection*{练13.11\quad 二维的圆环测度}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:11}
+\FullThirteenPlaneS
+结合题设图~\ref{full:c13:q:pr:11}与解答图~\ref{full:c13:s:pr:11}，题图的两个分量构成平面速度空间，解答图用薄圆环汇集同一速率的全部方向；圆周长度乘径向厚度提供一个速率因子。
+
+
+联合密度 $f_{v_x,v_y}=m\e^{-mv^2/(2kT)}/(2\pi kT)$。平面速度圆环面积为 $2\pi v\dd v$，故
+\[
+ F_2(v)=\frac m{kT}v\e^{-mv^2/(2kT)},\quad v\geq0.
+\]
+令 $a=m/(2kT)$，归一性 $\int_0^\infty2av\e^{-av^2}\dd v=1$。求导使 $1/v-2av=0$，得到 $v_{\rm mp}=\sqrt{kT/m}$。再求一、二阶矩：
+\[
+ \bar v=\int_0^\infty2av^2\e^{-av^2}\dd v=\sqrt{\frac{\pi kT}{2m}},\quad
+ \langle v^2\rangle=\frac{2kT}{m},\quad v_{\rm rms}=\sqrt{\frac{2kT}{m}}.
+\]
+上述两个矩可用 $J_j=\int_0^\infty v^j\e^{-av^2}\dd v$ 逐项核验：$J_2=\sqrt\pi/(4a^{3/2})$、$J_3=1/(2a^2)$，所以 $\bar v=2aJ_2=\sqrt\pi/(2\sqrt a)$，$\langle v^2\rangle=2aJ_3=1/a$。代回 $a=m/(2kT)$ 即得到前面的表达式。平均平动能为 $m\langle v^2\rangle/2=kT$，对应两个二次动能项。三维的 $4\pi v^2$ 不能替代本题的二维圆环因子。
+
+
+\end{solution}
+
+\subsection*{练13.12\quad 温度相同不等于速率相同}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:12}
+\FullThirteenMixtureS
+结合题设图~\ref{full:c13:q:pr:12}与解答图~\ref{full:c13:s:pr:12}，题图的两组分粒子数相同，解答图在同一速度坐标比较两条密度；轻组分较宽，两条曲线按各二分之一合成，不能先平均质量再代入。
+
+
+同容积、同温度、同粒子数时，各组分分压 $p_i=N_i kT/V$，所以分压比为1。方均根速率满足 $v_{{\rm rms},i}=\sqrt{3RT/M_i}$，故氦与氩的速率比 $\sqrt{40/4}=\sqrt{10}$。两者平均平动能均为 $3kT/2$，比值为1。随机从混合气体选一个分子，其速率密度为 $F_{\rm mix}(v)=(F_{\rm He}(v)+F_{\rm Ar}(v))/2$；一般权重是粒子数分数。由于两种质量不同，该混合密度一般不是把平均摩尔质量代入后的一条Maxwell曲线。
+
+
+\end{solution}
+
+\subsection*{练13.13\quad 净流率是两条单向流率之差}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:13}
+结合题设图~\ref{full:c13:q:pr:13}与解答图~\ref{full:c13:s:pr:13}，题图两侧均有气体，解答图的两个相反箭头是同时存在的单向通量；选向右为正后，先相减再乘孔面积和单分子质量。
+
+
+取穿过孔口向右为 $+x$。左侧分子在短时间 $\dd t$ 内能穿孔的体积为 $A v_x\dd t$，但只有 $v_x>0$ 的分子参与，所以单向数通量要对速度加权，而不只是取分子数的一半。Maxwell分布的 $x$ 分量为 $f_x(v_x)=\sqrt{m/(2\pi kT)}\e^{-mv_x^2/(2kT)}$，故
+\[
+ \Gamma_i=n_i\int_0^\infty v_xf_x(v_x)\dd v_x
+ =n_i\sqrt{\frac{kT}{2\pi m}}
+ =\frac{p_i}{kT}\sqrt{\frac{kT}{2\pi m}}.
+\]
+图~\ref{r2ch13:fig:two-way-effusion-solution} 中两侧都有非零的单向流。向右为正的净质量流率是二者之差再乘单分子质量和孔面积：
+\[
+ \dot M=A m(\Gamma_1-\Gamma_2)
+ =A(p_1-p_2)\sqrt{\frac m{2\pi kT}}
+ =A(p_1-p_2)\sqrt{\frac M{2\pi RT}}.
+\]
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\footnotesize]
+\draw[thick](-3,-1.4)rectangle(3,1.4);\draw[very thick](0,-1.4)--(0,-.25)(0,.25)--(0,1.4);
+\draw[vector](-1.6,.15)--(1.6,.15)node[right]{$\Gamma_1$};
+\draw[vector](1.4,-.15)--(-1.4,-.15)node[left]{$\Gamma_2$};
+\node at(-1.7,.9){$p_1=120\,$mPa};\node at(1.7,.9){$p_2=80\,$mPa};
+\node at(-1.7,-.9){$T,m$};\node at(1.7,-.9){$T,m$};\node[below]at(0,-1.65){小孔面积 $A$，净流率 $Am(\Gamma_1-\Gamma_2)$};
+\end{tikzpicture}
+\bookcaption{双向逸出的解图：两束分子流同时存在，等温同种气体的净流只由压力差决定。\label{r2ch13:fig:two-way-effusion-solution}}
+\end{minipage}\end{center}
+代入 $A=2.00\times10^{-8}\,\mathrm{m^2}$、压差 $4.00\times10^{-2}\,\mathrm{Pa}$、$M=0.0280\,\mathrm{kg/mol}$，得 $\dot M=1.06930\times10^{-12}\,\mathrm{kg/s}$，方向从120 mPa一侧到80 mPa一侧。若两压强相等，单向通量仍非零而净流为零，符合热平衡。公式要求孔尺度小于平均自由程、孔内碰撞与长管黏性流效应可忽略。封闭容器的压差随转移而变化，不能把此初始流率直接乘任意长时间求全过程转移质量。
+
+
+\end{solution}
+
+\subsection*{练13.14\quad 时间密度由停留时间决定}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:14}
+\FullThirteenOscillatorS
+结合题设图~\ref{full:c13:q:pr:14}与解答图~\ref{full:c13:s:pr:14}，题图在一个周期内均匀选时刻，解答图的两端密度较大，因为转折点附近停留更久；中央区间概率由两条相角分支共同贡献。
+
+
+写 $q=A\sin\phi$，相角 $\phi$ 在 $[0,2\pi)$ 上均匀。对 $|q|<A$，每个位置有两条相角分支，$|\dd\phi/\dd q|=1/\sqrt{A^2-q^2}$，故
+\[
+ f_q(q)=\frac1{\pi\sqrt{A^2-q^2}}.
+\]
+令 $q=A\sin\phi$ 可验证密度积分为1。用相角平均 $\langle q^2\rangle=A^2\langle\sin^2\phi\rangle=A^2/2$。中央区间概率为
+\[
+ P(|q|<A/2)=\frac2\pi\int_0^{A/2}\frac{\dd q}{\sqrt{A^2-q^2}}
+ =\frac2\pi\arcsin\frac12=\frac13.
+\]
+固定能量把取样限制在一条轨道；热库平衡还要按玻尔兹曼权重平均不同能量轨道，位置密度才成为 $\sqrt{m\omega^2/(2\pi kT)}\e^{-m\omega^2q^2/(2kT)}$。两种统计约束不同，不能互换。
+
+
+\end{solution}
+
+\subsection*{练13.15\quad 有偏跳跃的均值与方差}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:15}
+\FullThirteenWalkS
+结合题设图~\ref{full:c13:q:pr:15}与解答图~\ref{full:c13:s:pr:15}，题图给定每步向左右的概率和步长，解答图分别标平均漂移与围绕均值的波动范围；标准差不能与包含漂移的原点方均根混淆。
+
+
+单步位移 $Y$ 取 $+a,-a$，故 $\langle Y\rangle=a(p-q)$，$\langle Y^2\rangle=a^2$，方差 $a^2[1-(p-q)^2]=4a^2pq$。400步独立相加：
+\[
+ \langle X\rangle=Na(p-q)=400(2.00)(0.2)=160\,\mathrm{nm},
+\]
+\[
+ \operatorname{Var}(X)=4Na^2pq=1536\,\mathrm{nm^2},\quad
+ \sqrt{\operatorname{Var}(X)}=39.1918\,\mathrm{nm}.
+\]
+注意这里求的是关于平均位置的涨落。位置本身的方均根为 $\sqrt{\langle X^2\rangle}=\sqrt{\operatorname{Var}(X)+\langle X\rangle^2}$，包含漂移，数值更大。以右跳次数服从二项分布也可得到同一结果。
+
+
+\end{solution}
+
+\subsection*{练13.16\quad 顶部边界改变归一性}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:16}
+\FullThirteenFiniteColumnS
+结合题设图~\ref{full:c13:q:pr:16}与解答图~\ref{full:c13:s:pr:16}，题图的顶部将高度限制为有限区间，解答图中的指数曲线在顶部终止并重新归一化；有限上限的边界项保留在平均高度中。
+
+
+玻尔兹曼权重为 $\e^{-z/H}$，因此
+\[
+ f_z(z)=\frac{\e^{-z/H}}{H(1-\e^{-L/H})},\quad0\leq z\leq L.
+\]
+对 $z\e^{-z/H}$ 分部积分，$\int_0^Lz\e^{-z/H}\dd z=H^2(1-\e^{-L/H})-HL\e^{-L/H}$，故
+\[
+ \langle z\rangle=H-\frac{L}{\e^{L/H}-1}.
+\]
+$L=2H$ 时 $\langle z\rangle/H=1-2/(\e^2-1)=0.686965$。$L\gg H$ 时 $L/(\e^{L/H}-1)\sim L\e^{-L/H}\to0$，恢复半无限柱的 $H$。为看清浅柱极限，令 $x=L/H\ll1$，展开分母并取倒数：
+\[
+ \frac{x}{\e^x-1}=\frac1{1+x/2+x^2/6+\cdots}
+ =1-\frac x2+\frac{x^2}{12}+O(x^4).
+\]
+因此 $\langle z\rangle=H[1-x/(\e^x-1)]=L/2-L^2/(12H)+\cdots$，首项是均匀分布的中点，重力使均值略向下偏。平均势能为 $mg\langle z\rangle$，因此有限柱不能一律写成 $kT$。
+
+
+\end{solution}
+
+\subsection*{练13.17\quad 直接计算非二次势能}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:17}
+\FullThirteenCubicS
+结合题设图~\ref{full:c13:q:pr:17}与解答图~\ref{full:c13:s:pr:17}，题图的三次势能只定义在正半轴，解答图将坐标按热能尺度缩放；归一化密度的三阶矩给平均势能，不能按二次项直接均分。
+
+
+取 $\beta=1/(kT)>0$。坐标与动量的玻尔兹曼权重相乘，归一化积分也分解为两个因子，所以两项平均可分别计算。动量在整条实数轴上取值，二次动能的平均仍为 $kT/2$。
+
+先把平均势能写成归一化比值：
+\[
+ \langle aq^3\rangle
+ =\frac{a\int_0^\infty q^3\e^{-\beta aq^3}\dd q}
+ {\int_0^\infty\e^{-\beta aq^3}\dd q}.
+\]
+因为 $q\e^{-\beta aq^3}$ 在 $q=0$ 和无穷远都为零，积分其导数得到
+\[
+ 0=\int_0^\infty\frac{\dd}{\dd q}
+       (q\e^{-\beta aq^3})\dd q
+ =\int_0^\infty\e^{-\beta aq^3}\dd q
+  -3\beta a\int_0^\infty q^3\e^{-\beta aq^3}\dd q.
+\]
+因此分子为分母的 $1/(3\beta)$ 倍，平均势能为 $kT/3$。
+
+也可换元独立核验。令 $t=\beta aq^3$，有 $\dd q=(\beta a)^{-1/3}t^{-2/3}\dd t/3$，于是
+\[
+ \int_0^\infty\e^{-\beta aq^3}\dd q
+ =\frac{(\beta a)^{-1/3}}3\Gamma(1/3),\qquad
+ a\int_0^\infty q^3\e^{-\beta aq^3}\dd q
+ =\frac{(\beta a)^{-1/3}}{3\beta}\Gamma(4/3).
+\]
+取比值并用 $\Gamma(4/3)=\Gamma(1/3)/3$，同样得到
+\[
+ \langle aq^3\rangle=
+ \frac{\beta^{-1}\Gamma(4/3)}{\Gamma(1/3)}
+ =\frac{kT}{3},
+\]
+因此 $\langle h\rangle=(1/2+1/3)kT=5kT/6$。保持a、m和坐标范围固定，对温度求导，单粒子热容为 $5k/6$，$N$ 个独立粒子则为 $5Nk/6$。位势的次幂和取值边界都参与积分；按“两个能量项”直接分成两份 $kT/2$ 会得到错误结果。
+
+
+\end{solution}
+
+\subsection*{练13.18\quad 正则占据和孤立态计数}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:18}
+\FullThirteenTwoLevelS
+结合题设图~\ref{full:c13:q:pr:18}与解答图~\ref{full:c13:s:pr:18}，题图的两能级给能量设置上界，解答熵曲线在激发过半后下降；熵对内能的斜率变负定义负温度，热流方向仍由总熵增加决定。
+
+
+正则时 $x=\Delta/(kT)=2$，$z=1+\e^{-2}$，激发概率 $q=1/(1+\e^2)=0.119203$。于是
+\[
+ \frac C{Nk}=x^2q(1-q)=0.419974,\qquad
+ \frac S{Nk}=\ln z+xq=0.365334.
+\]
+孤立体系若激发数为 $Nq$，微观态数为 $\Omega=N!/\{(Nq)![N(1-q)]!\}$。用Stirling公式写成 $S=Nk[-q\ln q-(1-q)\ln(1-q)]$，$U=Nq\Delta$，则
+\[
+ \frac1T=\left(\frac{\partial S}{\partial U}\right)_N
+ =\frac k\Delta\ln\frac{1-q}{q}.
+\]
+$q=3/4$ 给出 $T=-400/\ln3=-364.096\,\mathrm K$。这要求能量上界有限、粒子数固定且能级体系可隔离准备，不能推广给无上界平动气体。接触正温度热库时，若能量 $\delta U>0$ 流入负温度体系，总熵变化 $\delta U(1/T_{\rm neg}-1/T_b)<0$；允许的初始方向相反，即负温度体系向正温度热库放热。
+
+
+\end{solution}
+
+\subsection*{练13.19\quad 六个允许状态的有限和}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:19}
+\FullThirteenZipperS
+结合题设图~\ref{full:c13:q:pr:19}与解答图~\ref{full:c13:s:pr:19}，题图只允许从一端连续打开，解答图因此只有六根概率柱；按独立开关计数会额外加入不允许的中间开口状态。
+
+
+打开状态只由 $n$ 决定，每个 $n$ 一个状态，令 $r=\e^{-\varepsilon/(kT)}$。归一化后，打开n节的概率为 $r^n/Z$。因此
+\[
+ \langle n\rangle=\frac{\sum_{n=0}^5nr^n}Z
+ =\frac rZ\frac{\dd}{\dd r}\sum_{n=0}^5r^n
+ =r\frac{\partial\ln Z}{\partial r}.
+\]
+先对有限几何级数求和，再对其对数求导，得到
+\[
+ Z=\sum_{n=0}^5r^n=\frac{1-r^6}{1-r},\quad
+ \langle n\rangle=r\frac{\partial\ln Z}{\partial r}
+ =\frac r{1-r}-\frac{6r^6}{1-r^6}.
+\]
+题给 $r=1/2$，$Z=63/32=1.96875$，$\langle n\rangle=1-6/63=19/21=0.904762$。无限高温时 $r\to1$，用原有限求和最稳妥：六状态等概率，平均 $(0+1+\cdots+5)/6=2.5$。不能把有限和中的第二项丢掉后再令 $r\to1$；也不能写成 $(1+r)^5$，因为那会把不允许的中间开口状态全部计入。有限节数下配分函数是正的有限多项式，本模型不产生真正的热力学奇点。
+
+
+\end{solution}
+
+\subsection*{练13.20\quad 移动能级的功与改变占据的热}
+\begin{solution}
+\FullThirteenBindNextFigure{full:c13:s:pr:20}
+结合题设图~\ref{full:c13:q:pr:20}与解答图~\ref{full:c13:s:pr:20}，题图只规定等温增加能隙，解答图另给两端平衡激发概率；移动能级的功和重新分配占据的热量分别进入内能全微分。
+
+
+激发概率 $q(\Delta)=1/(1+\e^{\Delta/(kT)})$。基态能量零，$U=Nq\Delta$，所以 $\dd U=Nq\dd\Delta+N\Delta\dd q$，两项分别是外界做功和吸热。
+\chThirteenGapChange
+令 $x=\Delta/(kT)$，端点为1和2，$q_1=0.268941$、$q_2=0.119203$。内能变化为
+\[
+ \Delta U=NkT(2q_2-q_1)=-0.0305356\,NkT.
+\]
+外界做功积分为
+\[
+ W_{\rm on}=NkT\int_1^2\frac{\dd x}{1+\e^x}
+ =NkT\ln\frac{1+\e^{-1}}{1+\e^{-2}}=0.186334\,NkT.
+\]
+热量 $Q=\Delta U-W_{\rm on}=-0.216869\,NkT$，系统放热。用熵公式 $S/(Nk)=\ln(1+\e^{-x})+x/(1+\e^x)$，端点相减得到 $\Delta S=-0.216869\,Nk$，故 $T\Delta S=Q$，同时 $Q+W_{\rm on}=\Delta U$。虽然能隙增加，激发概率下降得足够多，内能仍略下降；只看能级上移而忽略占据重排，会把功误认为内能的全部变化。
+
+\end{solution}
+

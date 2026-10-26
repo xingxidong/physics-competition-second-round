@@ -1,0 +1,45 @@
+{
+  "scope": "structural census of all solutions plus chapter-by-chapter content sampling",
+  "chapters": 26,
+  "solutions": 704,
+  "examples": 216,
+  "practices": 488,
+  "unchanged_source_files": 277,
+  "report_links_checked": 26,
+  "pdf_evidence": [
+    {
+      "chapter": 22,
+      "pdf": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第22章_光学成像_含详解.pdf",
+      "sha256": "2eae034cae28baccd2998b987fb409299d81e7691d8980b0adbafee24e69a04b",
+      "page": 17,
+      "marker": "逐次成像与主平面给出同一个像",
+      "image": "/Users/dongxingxi/Documents/物理竞赛一轮资料/audit/solution-depth-20261023/ch22-pdf-page-17.png"
+    },
+    {
+      "chapter": 24,
+      "pdf": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第24章_光的干涉与偏振_含详解.pdf",
+      "sha256": "988e05590273eb53fc478549a1a6c2ed99d9d767b5b63af7480a3373b57583fb",
+      "page": 22,
+      "marker": "对称腔的峰宽",
+      "image": "/Users/dongxingxi/Documents/物理竞赛一轮资料/audit/solution-depth-20261023/ch24-pdf-page-22.png"
+    },
+    {
+      "chapter": 25,
+      "pdf": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第25章_光的衍射_含详解.pdf",
+      "sha256": "43de47857655a259dc9a98cbf96871e146c2e19b7385e84c43e5699272779d24",
+      "page": 15,
+      "marker": "沿图25.26",
+      "image": "/Users/dongxingxi/Documents/物理竞赛一轮资料/audit/solution-depth-20261023/ch25-pdf-page-15.png"
+    },
+    {
+      "chapter": 26,
+      "pdf": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第26章_物理光学_含详解.pdf",
+      "sha256": "b645edb19b18f6d3087d8366363a8d4bf0ebce42bcc039118911393f94038070",
+      "page": 32,
+      "marker": "输入傅里叶包络",
+      "image": "/Users/dongxingxi/Documents/物理竞赛一轮资料/audit/solution-depth-20261023/ch26-pdf-page-32.png"
+    }
+  ],
+  "report_sha256": "93888e8135ea42420a441392bd84f4b0451d0828c37074cec6927b170f85806c",
+  "manuscript_changes": false
+}

@@ -1,0 +1,63 @@
+\section{相空间与三种系综}
+\subsection{从哈密顿流理解概率守恒}
+对$f$个正则坐标$q_i$和动量$p_i$，哈密顿方程为
+$\dot q_i=H_{p_i},\dot p_i=-H_{q_i}$。
+令$\xi=(q_1,\ldots,q_f,p_1,\ldots,p_f)$，则
+$\dot\xi=J\nabla H$，其中$J=\left(\begin{smallmatrix}0&I\\-I&0\end{smallmatrix}\right)$。
+相空间速度散度
+$\nabla_\xi\cdot\dot\xi=\sum_i(H_{p_iq_i}-H_{q_ip_i})=0$，
+所以随流体积元保持不变。由概率连续方程
+$\partial_t\rho+\nabla_\xi\cdot(\rho\dot\xi)=0$，便得到刘维尔定理
+$\dd\rho/\dd t=0$。
+
+\Kfig{t04}{
+\draw[->](0,0)--(3.4,0)node[right]{$q$};\draw[->](0,0)--(0,2.1)node[above]{$p$};
+\draw[fill=PaleBlue](.5,.5)rectangle(1.2,1.2);
+\draw[fill=PaleGold](1.7,.3)--(2.4,.6)--(2.75,1.45)--(2.05,1.15)--cycle;
+\draw[->,DeepBlue](1.2,1.4)..controls(1.55,1.8)..(2.15,1.6);
+\node[align=left]at(5.5,1){形状可变\\相体积不变\\沿轨道概率密度不变};
+}{哈密顿流搬运概率密度；细粒化的系综熵并不因此增加。}
+图\ref{h2:fig:t04}中的体积保持与概率守恒意味着
+$S_{\rm fine}=-k\int\rho\ln\rho\,\dd\Gamma$保持不变，
+这里$\int\rho\,\dd\Gamma=1$且$\dd\Gamma$已用适当相元无量纲化。
+它与宏观不可逆熵增并不矛盾：粗粒化丢弃细节，或在碰撞理论中采用分子混沌假设后，
+才会得到玻尔兹曼$H$定理的单向演化；不能由刘维尔定理直接推出$\dot H<0$。
+对$N$个无内禀简并的全同经典粒子，
+$\dd\Gamma=\dd^{3N}q\,\dd^{3N}p/(N!h^{3N})$。
+固定位置的独立振子则没有可任意交换的粒子标签，不能照搬$N!$。
+
+\subsection{环境允许交换什么，就使用什么权重}
+孤立体系只允许处在能量壳$E\le H<E+\delta E$内。
+将壳内态数记为$W(E,V,N)$，而把壳内概率密度归一化，等概率分布给出$S=k\ln W$。
+累计相体积$\Phi(E)=\int_{H<E}\dd\Gamma$与态密度$g(E)=\partial_E\Phi$不同；
+窄壳近似$W\simeq g(E)\delta E$，不要把这三个对象用一个符号替代。
+壳有有限宽度时平均能量只近似等于下边界$E$。
+\input{advanced/h2-e07.tex}
+体系与大热库弱耦合，总能量固定。给定体系微观态$i$，热库态数正比
+$\exp[S_b(E_{\rm tot}-E_i)/k]$。
+展开到一阶得到权重$\e^{-\beta E_i}$，
+归一化后的$P_i=\e^{-\beta E_i}/Z$，$\beta=1/(kT)$。
+若还可以交换粒子，热库熵多出$+\mu N_i/T$，
+权重变成$\e^{-\beta(E_i-\mu N_i)}$。因此
+\[
+ Z(T,V,N)=\sum_i\e^{-\beta E_i},\qquad
+ \Xi(T,V,\mu)=\sum_{N=0}^\infty\e^{\beta\mu N}Z(T,V,N).
+\]
+这两个求和都包括相应的态简并度；使用经典积分时要保留刚才的相元。
+由归一化概率直接计算平均量，得
+\[
+ U=-\left(\frac{\partial\ln Z}{\partial\beta}\right)_{V,N},
+ \quad F=-kT\ln Z,\quad
+ S=k(\ln Z+\beta U),\quad
+ C_V=k\beta^2\bigl(\langle E^2\rangle-\langle E\rangle^2\bigr).
+\]
+其中$\partial_\beta P_i=-(E_i-U)P_i$，
+故$\partial_\beta U=-\sum_i E_i(E_i-U)P_i
+=-(\langle E^2\rangle-U^2)$。
+再乘$\dd\beta/\dd T=-1/(kT^2)$，即得$C_V$公式。
+它解释正则热容非负：加热响应等于平衡能量涨落的尺度。
+巨正则下$\Omega=-kT\ln\Xi$，在固定逸度$z=\e^{\beta\mu}$时
+$U=-(\partial_\beta\ln\Xi)_{z,V}$；
+固定$\mu$求同一偏导则得到$U-\mu\langle N\rangle$。
+这一区别会在量子气体计算中反复出现。
+

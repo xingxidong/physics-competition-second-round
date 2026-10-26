@@ -1,0 +1,2522 @@
+{
+  "20": {
+    "pages": 39,
+    "figures": [
+      {
+        "number": 1,
+        "page": 4,
+        "caption": "图20.1：三种零平均值、相同峰值的周期波形，其有效值分别为峰值的1/",
+        "path": "before/ch20-fig-001.png"
+      },
+      {
+        "number": 2,
+        "page": 4,
+        "caption": "图20.2：相量首尾相接构成复数和；斜边的长度不能用两个幅值直接相加得到。",
+        "path": "before/ch20-fig-002.png"
+      },
+      {
+        "number": 3,
+        "page": 6,
+        "caption": "图20.3：带测量负载的低通。右图为𝑅𝐿→∞时的幅频曲线；有限负载须使用正文中的修正公式。",
+        "path": "before/ch20-fig-003.png"
+      },
+      {
+        "number": 4,
+        "page": 6,
+        "caption": "图20.4：复功率三角形。图示感性负载；容性负载的虚部箭头向下。",
+        "path": "before/ch20-fig-004.png"
+      },
+      {
+        "number": 5,
+        "page": 7,
+        "caption": "图20.5：两电压正端取同名端，负载电流流出副边同名端；在这些方向下𝑈1 = 𝑛𝑈2、𝐼1 = 𝐼𝐿/𝑛。",
+        "path": "before/ch20-fig-005.png"
+      },
+      {
+        "number": 6,
+        "page": 8,
+        "caption": "图20.6：串联与带支路损耗的并联谐振电路。并联图保留电容和线圈两种串联损耗；不能无条件把两种谐",
+        "path": "before/ch20-fig-006.png"
+      },
+      {
+        "number": 7,
+        "page": 9,
+        "caption": "图20.7：串联回路𝒬= 3 时的响应与阻抗相位。电容电压峰在电流峰左侧；低频呈容性，高频呈感性。",
+        "path": "before/ch20-fig-007.png"
+      },
+      {
+        "number": 8,
+        "page": 10,
+        "caption": "图20.8：无损耦合回路；两电流均流入标点端。正文模式公式取𝐿1 = 𝐿2 = 𝐿、𝐶1 = 𝐶2 = 𝐶。",
+        "path": "before/ch20-fig-008.png"
+      },
+      {
+        "number": 9,
+        "page": 11,
+        "caption": "图20.9：每节先串联电感、再并联电容的半无限梯形链；端口定义决定输入阻抗的虚部。",
+        "path": "before/ch20-fig-009.png"
+      },
+      {
+        "number": 10,
+        "page": 12,
+        "caption": "图20.10：多频电源与同一串联𝑅𝐿负载。图中电流方向按电源向负载供电取正。",
+        "path": "before/ch20-fig-010.png"
+      },
+      {
+        "number": 11,
+        "page": 12,
+        "caption": "图20.11：多频电压和计算得到的稳态电流。两曲线的单位不同，只用来比较各自波形与相位。",
+        "path": "before/ch20-fig-011.png"
+      },
+      {
+        "number": 12,
+        "page": 12,
+        "caption": "图20.12：测量电阻𝑅𝐿与电容同跨输出节点；本题使用有限𝑅𝐿，不能直接读取空载曲线。",
+        "path": "before/ch20-fig-012.png"
+      },
+      {
+        "number": 13,
+        "page": 13,
+        "caption": "图20.13：有限测量负载下的实际幅频曲线。截止点应比较1/2 与1/(2",
+        "path": "before/ch20-fig-013.png"
+      },
+      {
+        "number": 14,
+        "page": 13,
+        "caption": "图20.14：电感与𝑅∥𝐶串联，𝐼𝑅只经过电阻支路，输入电流还包含电容支路。",
+        "path": "before/ch20-fig-014.png"
+      },
+      {
+        "number": 15,
+        "page": 13,
+        "caption": "图20.15：电阻支路电流与输入电压的相位比较。图中的𝑈是总端电压，不能当作电阻两端电压。",
+        "path": "before/ch20-fig-015.png"
+      },
+      {
+        "number": 16,
+        "page": 14,
+        "caption": "图20.16：同一戴维南电源的两种负载选择。源电抗是否允许由负载抵消，是两个优化问题的区别。",
+        "path": "before/ch20-fig-016.png"
+      },
+      {
+        "number": 17,
+        "page": 14,
+        "caption": "图20.17：两种可调范围对应不同功率曲线。消除电抗后得到的上界包含了额外的调节自由度。",
+        "path": "before/ch20-fig-017.png"
+      },
+      {
+        "number": 18,
+        "page": 14,
+        "caption": "图20.18：串联回路及元件位置。电流、电容电压和电感电压可以有不同的响应峰。",
+        "path": "before/ch20-fig-018.png"
+      },
+      {
+        "number": 19,
+        "page": 15,
+        "caption": "图20.19：电流与电容电压的响应。半功率带宽由电流曲线定义，电容电压峰另由其自身函数求导。",
+        "path": "before/ch20-fig-019.png"
+      },
+      {
+        "number": 20,
+        "page": 15,
+        "caption": "图20.20：有损线圈与理想电容并联。求端口同相须检验导纳虚部，求阻抗峰还须检验其模。",
+        "path": "before/ch20-fig-020.png"
+      },
+      {
+        "number": 21,
+        "page": 15,
+        "caption": "图20.21：有损并联网络的阻抗模。曲线上模峰的位置不能单由电纳虚部为零确定。",
+        "path": "before/ch20-fig-021.png"
+      },
+      {
+        "number": 22,
+        "page": 16,
+        "caption": "图20.22：原边内阻、电源与副边复负载。原边端电压是扣除内阻压降后的线圈电压。",
+        "path": "before/ch20-fig-022.png"
+      },
+      {
+        "number": 23,
+        "page": 16,
+        "caption": "图20.23：以电源电动势为参考的电流相位。原边内阻和反映负载串联，二者共用𝐼1。",
+        "path": "before/ch20-fig-023.png"
+      },
+      {
+        "number": 24,
+        "page": 16,
+        "caption": "图20.24：方波驱动的𝑅𝐿回路。电压可跳变，电感电流仍由相邻半周期的连续条件衔接。",
+        "path": "before/ch20-fig-024.png"
+      },
+      {
+        "number": 25,
+        "page": 17,
+        "caption": "图20.25：时域稳态的过程图。图示参数下两端电流相等，半周期末分别达到± tanh 1。",
+        "path": "before/ch20-fig-025.png"
+      },
+      {
+        "number": 26,
+        "page": 17,
+        "caption": "图20.26：接通相位与初始储能。开关前的零电流限制完整响应，不能只取相量特解。",
+        "path": "before/ch20-fig-026.png"
+      },
+      {
+        "number": 27,
+        "page": 17,
+        "caption": "图20.27：两种接通相位的完整电流。两曲线都满足初始电流为零，但自然响应系数不同。",
+        "path": "before/ch20-fig-027.png"
+      },
+      {
+        "number": 28,
+        "page": 18,
+        "caption": "图20.28：两个电流均流入同名端。副边由𝐿, 𝑅2 闭合，原边的𝐶和互感𝑀是两个独立调节量。",
+        "path": "before/ch20-fig-028.png"
+      },
+      {
+        "number": 29,
+        "page": 18,
+        "caption": "图20.29：耦合功率的两步优化。图线只表示总电抗已补偿后的功率上界。",
+        "path": "before/ch20-fig-029.png"
+      },
+      {
+        "number": 30,
+        "page": 19,
+        "caption": "图20.30：有效值相量驱动复阻抗。上端对下端为电压正向，电流按从源上端流向负载取正。",
+        "path": "before/ch20-fig-030.png"
+      },
+      {
+        "number": 31,
+        "page": 19,
+        "caption": "图20.31：有漏电电容的两种端口模型。左侧电阻的阻值为1/𝐺，不是𝐺。",
+        "path": "before/ch20-fig-031.png"
+      },
+      {
+        "number": 32,
+        "page": 20,
+        "caption": "图20.32：两个并联负载。给定的是各支路复功率，虚部符号表示不同的无功方向。",
+        "path": "before/ch20-fig-032.png"
+      },
+      {
+        "number": 33,
+        "page": 20,
+        "caption": "图20.33：三个理想元件并联。相同电压分别决定三支路的电流，再由节点关系求干路电流。",
+        "path": "before/ch20-fig-033.png"
+      },
+      {
+        "number": 34,
+        "page": 20,
+        "caption": "图20.34：受迫谐振回路。电源补充电阻耗散，电感与电容之间周期性交换储能。",
+        "path": "before/ch20-fig-034.png"
+      },
+      {
+        "number": 35,
+        "page": 20,
+        "caption": "图20.35：高通的输入、输出与元件次序。输出跨电阻，不能沿用取电容电压的低通公式。",
+        "path": "before/ch20-fig-035.png"
+      },
+      {
+        "number": 36,
+        "page": 21,
+        "caption": "图20.36：同一对线圈的两种串联接法。第二行交换第二线圈的接线端，改变互感项符号。",
+        "path": "before/ch20-fig-036.png"
+      },
+      {
+        "number": 37,
+        "page": 21,
+        "caption": "图20.37：串联𝐿、并联𝐶的单节网络。题目分别考虑输出开路及跨接𝑅𝐿。",
+        "path": "before/ch20-fig-037.png"
+      },
+      {
+        "number": 38,
+        "page": 21,
+        "caption": "图20.38：第二级经电阻从节点1 取电流，两节点必须联立求解。",
+        "path": "before/ch20-fig-038.png"
+      },
+      {
+        "number": 39,
+        "page": 22,
+        "caption": "图20.39：电容电压峰的问题。正频率有峰与否，取决于𝒬而非仅有𝐿𝐶固有尺度。",
+        "path": "before/ch20-fig-039.png"
+      },
+      {
+        "number": 40,
+        "page": 22,
+        "caption": "图20.40：待辨认的二端网络与三项测量条件。图中没有预先指定内部拓扑。",
+        "path": "before/ch20-fig-040.png"
+      },
+      {
+        "number": 41,
+        "page": 22,
+        "caption": "图20.41：受限匹配。负载没有可调电抗，不能先把源电抗抵消。",
+        "path": "before/ch20-fig-041.png"
+      },
+      {
+        "number": 42,
+        "page": 23,
+        "caption": "图20.42：图中右侧电阻属于网络内部，开路输出只表示未另接外部负载。",
+        "path": "before/ch20-fig-042.png"
+      },
+      {
+        "number": 43,
+        "page": 23,
+        "caption": "图20.43：电压、电流的频率分量。平均有功只含与电压同频的电流分量。",
+        "path": "before/ch20-fig-043.png"
+      },
+      {
+        "number": 44,
+        "page": 23,
+        "caption": "图20.44：通过匝比改变原边所见电阻。变压器传递功率，电源内阻仍会耗散。",
+        "path": "before/ch20-fig-044.png"
+      },
+      {
+        "number": 45,
+        "page": 24,
+        "caption": "图20.45：两个独立初值共同约束RLC 完整响应。改变接通相位只提供一个调节参数。",
+        "path": "before/ch20-fig-045.png"
+      },
+      {
+        "number": 46,
+        "page": 24,
+        "caption": "图20.46：外串联电阻与𝑅∥𝐿分压，电感电压须按𝜔与3𝜔分别求出。",
+        "path": "before/ch20-fig-046.png"
+      },
+      {
+        "number": 47,
+        "page": 24,
+        "caption": "图20.47：同一原负载的并联、串联补偿。只在左图的理想恒压条件下，原负载电压保持不变。",
+        "path": "before/ch20-fig-047.png"
+      },
+      {
+        "number": 48,
+        "page": 25,
+        "caption": "图20.48：环形线圈的几何参数和调谐支路。磁路长度、导线每匝长度以及导线截面积是三个不同的",
+        "path": "before/ch20-fig-048.png"
+      },
+      {
+        "number": 49,
+        "page": 25,
+        "caption": "图20.49：两个T 网络共用输入与输出，各中点分别接地。节点间的负载关系必须保留。",
+        "path": "before/ch20-fig-049.png"
+      },
+      {
+        "number": 50,
+        "page": 26,
+        "caption": "图20.50：半无限LC 链。题设的端口在串联电感之前，向远端无回波是选根的条件。",
+        "path": "before/ch20-fig-050.png"
+      },
+      {
+        "number": 51,
+        "page": 26,
+        "caption": "图20.51：三组独立二极管、电容和一只隔离变压器。低端0, 0′ 必须共地，其他接口由所设计拓扑",
+        "path": "before/ch20-fig-051.png"
+      },
+      {
+        "number": 52,
+        "page": 26,
+        "caption": "图20.52：两个相同无损LC 回路。两电流均流入同名端，且按题设𝑞𝑗的定义有𝑖𝑗=",
+        "path": "before/ch20-fig-052.png"
+      },
+      {
+        "number": 53,
+        "page": 27,
+        "caption": "图20.53：壳体、电刷、窄缝和环向等效参数。展开坐标𝑥沿壳体取正，缝电压按𝑢= 𝑉(0) −𝑉(ℓ)",
+        "path": "before/ch20-fig-053.png"
+      },
+      {
+        "number": 54,
+        "page": 28,
+        "caption": "图20.54：电压与电流的相位图。箭头夹角由阻抗决定，箭头长度使用不同的归一化单位。",
+        "path": "before/ch20-fig-054.png"
+      },
+      {
+        "number": 55,
+        "page": 28,
+        "caption": "图20.55：在固定频率把同一端口阻抗分解为实部与容性虚部。右图参数随频率改变。",
+        "path": "before/ch20-fig-055.png"
+      },
+      {
+        "number": 56,
+        "page": 29,
+        "caption": "图20.56：复功率的首尾相加图。无功分量一正一负，总视在功率是合矢量的模。",
+        "path": "before/ch20-fig-056.png"
+      },
+      {
+        "number": 57,
+        "page": 29,
+        "caption": "图20.57：支路电流方向和分量。图中电流箭头表示统一的正方向，实际相位包含在复数系数中。",
+        "path": "before/ch20-fig-057.png"
+      },
+      {
+        "number": 58,
+        "page": 29,
+        "caption": "图20.58：谐振时两种储能的交换。分母𝑊= 𝐿𝐼2 是总储能，不是单一元件的平均储能。",
+        "path": "before/ch20-fig-058.png"
+      },
+      {
+        "number": 59,
+        "page": 30,
+        "caption": "图20.59：高通的幅频图。直流输出为零，高频输出趋近输入；相位还须保留复分压。",
+        "path": "before/ch20-fig-059.png"
+      },
+      {
+        "number": 60,
+        "page": 30,
+        "caption": "图20.60：互感符号与等效电感的结果图。翻转第二线圈的连接改变交叉项，不能改变其自感符号。",
+        "path": "before/ch20-fig-060.png"
+      },
+      {
+        "number": 61,
+        "page": 30,
+        "caption": "图20.61：两种有限负载下的幅频曲线。电容支路与负载并联，越强的耗散使理想LC 奇点变成有限峰。",
+        "path": "before/ch20-fig-061.png"
+      },
+      {
+        "number": 62,
+        "page": 31,
+        "caption": "图20.62：实际两节点网络与理想缓冲级联的比较。差别来自第二级对节点1 的取电流。",
+        "path": "before/ch20-fig-062.png"
+      },
+      {
+        "number": 63,
+        "page": 31,
+        "caption": "图20.63：不同品质因数下的电容电压响应。小品质因数并不使参数定义失效，但可能不再有共振峰。",
+        "path": "before/ch20-fig-063.png"
+      },
+      {
+        "number": 64,
+        "page": 32,
+        "caption": "图20.64：由测量条件确定的内部连接。直流时电容使右支路开路，电阻独自决定端口电流。",
+        "path": "before/ch20-fig-064.png"
+      },
+      {
+        "number": 65,
+        "page": 32,
+        "caption": "图20.65：纯电阻匹配与共轭匹配的比较。图示源电抗非零，两个约束的峰值位置和高度均不同。",
+        "path": "before/ch20-fig-065.png"
+      },
+      {
+        "number": 66,
+        "page": 33,
+        "caption": "图20.66：实际RC 转移阻抗与理想互感转移阻抗。长度相同不等于相位完全相同。",
+        "path": "before/ch20-fig-066.png"
+      },
+      {
+        "number": 67,
+        "page": 33,
+        "caption": "图20.67：基波同相而真实功率因数小于1 的一例。三次谐波增加电流均方值，却不增加与基波电压的平",
+        "path": "before/ch20-fig-067.png"
+      },
+      {
+        "number": 68,
+        "page": 34,
+        "caption": "图20.68：匝比把固定负载沿功率曲线移动。峰值来自电阻匹配，变压器本身不增加输入功率。",
+        "path": "before/ch20-fig-068.png"
+      },
+      {
+        "number": 69,
+        "page": 34,
+        "caption": "图20.69：稳态电荷的两个零初值条件。实点与空圈分属不同相位，不存在同时满足两者的位置。",
+        "path": "before/ch20-fig-069.png"
+      },
+      {
+        "number": 70,
+        "page": 35,
+        "caption": "图20.70：两频稳态响应的分解图。三次余弦分解的输入系数和网络响应共同决定输出振幅。",
+        "path": "before/ch20-fig-070.png"
+      },
+      {
+        "number": 71,
+        "page": 35,
+        "caption": "图20.71：两种补偿接法的电压比较。串联电容改变原负载电流，不能维持原来的2904 W 功率。",
+        "path": "before/ch20-fig-071.png"
+      },
+      {
+        "number": 72,
+        "page": 36,
+        "caption": "图20.72：采用题设极简损耗模型的邻频响应。纵轴取对数，以显示1214 kHz 处很小的电流比。",
+        "path": "before/ch20-fig-072.png"
+      },
+      {
+        "number": 73,
+        "page": 36,
+        "caption": "图20.73：双T 网络的陷波结果。输出零点不等于内部所有支路都断流。",
+        "path": "before/ch20-fig-073.png"
+      },
+      {
+        "number": 74,
+        "page": 37,
+        "caption": "图20.74：离散LC 链的色散与群速度。𝑘按每一节的相位增量定义，不是有量纲的连续介质波数。",
+        "path": "before/ch20-fig-074.png"
+      },
+      {
+        "number": 75,
+        "page": 38,
+        "caption": "图20.75：三倍压的一种连接与节点标记。𝐷2 从𝑏指向𝑥，副边满足𝑉𝑎−𝑉𝑏= 𝑢(𝑡)。",
+        "path": "before/ch20-fig-075.png"
+      },
+      {
+        "number": 76,
+        "page": 38,
+        "caption": "图20.76：两个正常模式叠加后的电荷。初始只给第一回路充电，两条曲线展示电荷振幅的缓慢交换。",
+        "path": "before/ch20-fig-076.png"
+      },
+      {
+        "number": 77,
+        "page": 39,
+        "caption": "图20.77：沿缝展开后的瞬时电流分布。两段斜率由径向均匀注入决定，电刷位置处有抽取电流造成的跳变。",
+        "path": "before/ch20-fig-077.png"
+      }
+    ],
+    "pdf_sha256": "f46e76ccde13ee5df85456486a0129650a8fabcff1b36899c63f5126af2ee5c5"
+  },
+  "21": {
+    "pages": 42,
+    "figures": [
+      {
+        "number": 1,
+        "page": 3,
+        "caption": "图21.1：电磁波谱与可见波段的放大示意。上、下刻度分别表示频率与真空波长，二者乘积为𝑐；色带只作",
+        "path": "before/ch21-fig-001.png"
+      },
+      {
+        "number": 2,
+        "page": 4,
+        "caption": "图21.2：线偏振平面电磁波的投影图。横向电场与磁场相互垂直，波矢沿纵向；所画场值为同一时刻的截",
+        "path": "before/ch21-fig-002.png"
+      },
+      {
+        "number": 3,
+        "page": 5,
+        "caption": "图21.3：平面、柱面和球面波的波面与光线。柱面、球面以子午截面和轮廓区别显示；箭头均沿相位增大",
+        "path": "before/ch21-fig-003.png"
+      },
+      {
+        "number": 4,
+        "page": 5,
+        "caption": "图21.4：界面、三条波矢和偏振基矢。每束光分别定义𝑝方向，反射波的𝑝基矢不能直接沿用入射波的空",
+        "path": "before/ch21-fig-004.png"
+      },
+      {
+        "number": 5,
+        "page": 7,
+        "caption": "图21.5：空气与𝑛= 1.5 玻璃的四组响应。上排为𝑅, 𝑇，下排为实传播区的𝑟, 𝑡；下排全反射区域须改看",
+        "path": "before/ch21-fig-005.png"
+      },
+      {
+        "number": 6,
+        "page": 7,
+        "caption": "图21.6：布儒斯特入射。自然光的两分量均参与入射，𝑝分量的反射振幅为零；透射光并非因此只剩𝑝分",
+        "path": "before/ch21-fig-006.png"
+      },
+      {
+        "number": 7,
+        "page": 8,
+        "caption": "图21.7：全反射及倏逝场。界面右侧图显示振幅随法向距离衰减；切向相位前进与法向指数衰减同时存在。",
+        "path": "before/ch21-fig-007.png"
+      },
+      {
+        "number": 8,
+        "page": 9,
+        "caption": "图21.8：有限光束与几何光线的区别。𝑂是几何反射点，𝑂′ 是反射包络沿界面的平移位置，𝐷= 𝑂𝑂′；两",
+        "path": "before/ch21-fig-008.png"
+      },
+      {
+        "number": 9,
+        "page": 9,
+        "caption": "图21.9：固定端点的光程变分。Γ𝜀= Γ + 𝜀𝜼，𝜼(𝐴) = 𝜼(𝐵) = 0；中间各点的变化才是需要检验的自由度。",
+        "path": "before/ch21-fig-009.png"
+      },
+      {
+        "number": 10,
+        "page": 10,
+        "caption": "图21.10：∇𝑛的切向和法向分解。图中的𝒏⟂是几何主法线，不是折射率；曲率方向与∇⟂𝑛一致。",
+        "path": "before/ch21-fig-010.png"
+      },
+      {
+        "number": 11,
+        "page": 11,
+        "caption": "图21.11：平方折射率线性变化时的精确抛物光线。图中水平轴、竖直轴分别用无量纲坐标𝑋, 𝑌；原点是",
+        "path": "before/ch21-fig-011.png"
+      },
+      {
+        "number": 12,
+        "page": 11,
+        "caption": "图21.12：光线与辅助粒子问题的对应。初值必须取𝒑0 = 𝑛(𝒓0)𝒕0，不能另选任意能量的力学轨道充作光",
+        "path": "before/ch21-fig-012.png"
+      },
+      {
+        "number": 13,
+        "page": 12,
+        "caption": "图21.13：Kepler 型折射率场的一条非径向光线。外虚圆是模型的𝑟= 2𝑎边界，椭圆的两个径向极值均在",
+        "path": "before/ch21-fig-013.png"
+      },
+      {
+        "number": 14,
+        "page": 13,
+        "caption": "图21.14：平稳点与最小值的区别。原点附近沿两个方向的二阶变化符号相反，不能由“斜率为零”推出最短",
+        "path": "before/ch21-fig-014.png"
+      },
+      {
+        "number": 15,
+        "page": 15,
+        "caption": "图21.15：例21.1 的两端点及待定交点。𝑥从𝐴的垂足向右量。",
+        "path": "before/ch21-fig-015.png"
+      },
+      {
+        "number": 16,
+        "page": 15,
+        "caption": "图21.16：交点变动的解图。虚折线给出相邻试探路径；沿界面位移产生两段符号相反的一阶变化。",
+        "path": "before/ch21-fig-016.png"
+      },
+      {
+        "number": 17,
+        "page": 16,
+        "caption": "图21.17：例21.2 的入射与折射光束。角从法线量起，未预设两偏振具有相同反射率。",
+        "path": "before/ch21-fig-017.png"
+      },
+      {
+        "number": 18,
+        "page": 16,
+        "caption": "图21.18：解图分别标出偏振基矢与共同切向波数。功率核对按每个独立偏振通道进行。",
+        "path": "before/ch21-fig-018.png"
+      },
+      {
+        "number": 19,
+        "page": 16,
+        "caption": "图21.19：例21.3 的层次示意，水—空气界面后的传播支路须由临界条件判断。",
+        "path": "before/ch21-fig-019.png"
+      },
+      {
+        "number": 20,
+        "page": 17,
+        "caption": "图21.20：解图在第二界面转回水层。穿过第一界面不保证能穿过最后界面；平行界面共享同一切向不变量。",
+        "path": "before/ch21-fig-020.png"
+      },
+      {
+        "number": 21,
+        "page": 17,
+        "caption": "图21.21：例21.4 的对称候选光路。是否确为极小还须检验，不能只凭图的对称性断言。",
+        "path": "before/ch21-fig-021.png"
+      },
+      {
+        "number": 22,
+        "page": 17,
+        "caption": "图21.22：解图中两侧相同的内角给出对称透射。凸性检验排除了把其他驻值误作最小值。",
+        "path": "before/ch21-fig-022.png"
+      },
+      {
+        "number": 23,
+        "page": 18,
+        "caption": "图21.23：例21.5 的渐变介质与初始方向。坐标缩放为𝑎𝑥, 𝑎𝑦，图示朝高折射率一侧弯曲。",
+        "path": "before/ch21-fig-023.png"
+      },
+      {
+        "number": 24,
+        "page": 18,
+        "caption": "图21.24：解图把轨迹终点与光程积分联系。切向分量𝑝不变，但𝑛与线元长度都随位置变化。",
+        "path": "before/ch21-fig-024.png"
+      },
+      {
+        "number": 25,
+        "page": 18,
+        "caption": "图21.25：例21.6 的一条离轴光线，取𝑋= 𝑔𝑥/√1 −𝑔2𝑏2、𝑌= 𝑦/𝑏。纵坐标可为负，轨迹在高折",
+        "path": "before/ch21-fig-025.png"
+      },
+      {
+        "number": 26,
+        "page": 19,
+        "caption": "图21.26：解图显示过轴后继续传播的分支；横坐标的缩放包含初始高度，不能据这张归一化图误判为严格",
+        "path": "before/ch21-fig-026.png"
+      },
+      {
+        "number": 27,
+        "page": 19,
+        "caption": "图21.27：例21.7 的测量方向。所求是界面上的𝑂𝑂′，不是垂直反射束截面的投影。",
+        "path": "before/ch21-fig-027.png"
+      },
+      {
+        "number": 28,
+        "page": 19,
+        "caption": "图21.28：相位求导解图。法向参考线与沿界面的𝑘𝑥明确了导数所用变量；下方箭头仅作衰减方向，透射",
+        "path": "before/ch21-fig-028.png"
+      },
+      {
+        "number": 29,
+        "page": 20,
+        "caption": "图21.29：例21.8 的路径变化：两端均在轴线上，内部按给定正弦函数偏离。",
+        "path": "before/ch21-fig-029.png"
+      },
+      {
+        "number": 30,
+        "page": 20,
+        "caption": "图21.30：二阶判别的解图。𝐿> 𝜋/𝑔时最低正弦变化使光程下降，而足够高阶的变化仍使其上升，对应鞍",
+        "path": "before/ch21-fig-030.png"
+      },
+      {
+        "number": 31,
+        "page": 21,
+        "caption": "图21.31：例21.9 的中心对称介质。轨道图示为一条候选椭圆，初值决定其偏心率与近点方向。",
+        "path": "before/ch21-fig-031.png"
+      },
+      {
+        "number": 32,
+        "page": 21,
+        "caption": "图21.32：解图用两个径向转向点检验光路范围。所有非径向轨道半长轴相同，但偏心率和取向可不同。",
+        "path": "before/ch21-fig-032.png"
+      },
+      {
+        "number": 33,
+        "page": 22,
+        "caption": "图21.33：例21.10 的极限光线形状。图示只表示轨迹结构，实际ℎ/𝑅远小于图中的高度比。",
+        "path": "before/ch21-fig-033.png"
+      },
+      {
+        "number": 34,
+        "page": 22,
+        "caption": "图21.34：解图中𝑃代表固定眼高处的终点；使地面方向更陡会减小水平可达距离。",
+        "path": "before/ch21-fig-034.png"
+      },
+      {
+        "number": 35,
+        "page": 23,
+        "caption": "图21.35：练21.1 的等相位线及法向。标量场的等相位线与电场振动方向不是同一概念。",
+        "path": "before/ch21-fig-035.png"
+      },
+      {
+        "number": 36,
+        "page": 23,
+        "caption": "图21.36：练21.2 的共线几何。两反向箭头重合于法线，基矢的空间反向仍须单独判断。",
+        "path": "before/ch21-fig-036.png"
+      },
+      {
+        "number": 37,
+        "page": 24,
+        "caption": "图21.37：练21.3 的一个可逆传播支路。临界路径由其掠射极限获得。",
+        "path": "before/ch21-fig-037.png"
+      },
+      {
+        "number": 38,
+        "page": 24,
+        "caption": "图21.38：练21.4 的同一窗面两种检偏状态。两幅图的照明和观测方向保持相同。",
+        "path": "before/ch21-fig-038.png"
+      },
+      {
+        "number": 39,
+        "page": 24,
+        "caption": "图21.39：练21.5 的场衰减方向。右图比较的是场幅度，不能直接当作强度衰减图。",
+        "path": "before/ch21-fig-039.png"
+      },
+      {
+        "number": 40,
+        "page": 25,
+        "caption": "图21.40：练21.6 的上升及返回支路。高度极值处的切向为水平，不是竖直。",
+        "path": "before/ch21-fig-040.png"
+      },
+      {
+        "number": 41,
+        "page": 25,
+        "caption": "图21.41：练21.7 的有限镜面，延长线上的代数交点不自动属于镜面。",
+        "path": "before/ch21-fig-041.png"
+      },
+      {
+        "number": 42,
+        "page": 25,
+        "caption": "图21.42：练21.8 保留原点、出射点𝐴、厚度及外侧法线。图中长度比例按最终可行支路绘制。",
+        "path": "before/ch21-fig-042.png"
+      },
+      {
+        "number": 43,
+        "page": 26,
+        "caption": "图21.43：练21.9 的两界面光路，图不按长度比例绘制。两交点都可沿各自界面变化。",
+        "path": "before/ch21-fig-043.png"
+      },
+      {
+        "number": 44,
+        "page": 26,
+        "caption": "图21.44：练21.10 的一次内反射分支。滴内折线与各段半径相配，图按代表性水折射率绘制。",
+        "path": "before/ch21-fig-044.png"
+      },
+      {
+        "number": 45,
+        "page": 26,
+        "caption": "图21.45：练21.11 的正入射界面；各次回返的先后关系在解图中展开。",
+        "path": "before/ch21-fig-045.png"
+      },
+      {
+        "number": 46,
+        "page": 27,
+        "caption": "图21.46：练21.12 的最小偏向支路；改变波长时，入射角也随最小值位置改变。",
+        "path": "before/ch21-fig-046.png"
+      },
+      {
+        "number": 47,
+        "page": 27,
+        "caption": "图21.47：练21.13 的曲率比较。图将光路略画在地表上方，以区分介质中的光线与不透明地面。",
+        "path": "before/ch21-fig-047.png"
+      },
+      {
+        "number": 48,
+        "page": 27,
+        "caption": "图21.48：练21.14 的亮暗对照。两状态只改变检偏方向；没有给背景条件时，照片总亮度不只由界",
+        "path": "before/ch21-fig-048.png"
+      },
+      {
+        "number": 49,
+        "page": 28,
+        "caption": "图21.49：练21.15 的共轭椭圆示意。图给一组分量幅值与相位作为代表，题目没有预设两分量幅值",
+        "path": "before/ch21-fig-049.png"
+      },
+      {
+        "number": 50,
+        "page": 28,
+        "caption": "图21.50：练21.16 的逆问题。轨迹只经过𝑦≥0，不能由它推断未访问区域的介质。",
+        "path": "before/ch21-fig-050.png"
+      },
+      {
+        "number": 51,
+        "page": 28,
+        "caption": "图21.51：练21.17 的两个传播分支。最高点处平滑连接，平方方程本身不选择上升或下降。",
+        "path": "before/ch21-fig-051.png"
+      },
+      {
+        "number": 52,
+        "page": 29,
+        "caption": "图21.52：练21.18 的纵截面。所画光线在接收锥内，侧壁折线不适用于任意斜光线。",
+        "path": "before/ch21-fig-052.png"
+      },
+      {
+        "number": 53,
+        "page": 29,
+        "caption": "图21.53：练21.19 的往返次序示意，图中回返支路代表𝑠分量；𝑝分量是否回返须由条件判断。",
+        "path": "before/ch21-fig-053.png"
+      },
+      {
+        "number": 54,
+        "page": 29,
+        "caption": "图21.54：练21.20 的中心场。坐标轴仅作角度参考，未另加外侧界面。",
+        "path": "before/ch21-fig-054.png"
+      },
+      {
+        "number": 55,
+        "page": 30,
+        "caption": "图21.55：练21.21 的平行入射与待求会合点。端面处折射率连续，初始方向不发生突跳。",
+        "path": "before/ch21-fig-055.png"
+      },
+      {
+        "number": 56,
+        "page": 30,
+        "caption": "图21.56：练21.22 的鱼眼介质。共同会合必须由轨道或投影证明，不能仅凭中心对称断定。",
+        "path": "before/ch21-fig-056.png"
+      },
+      {
+        "number": 57,
+        "page": 30,
+        "caption": "图21.57：练21.23 保留三层、厚度与临界漏出支路。射线全反射条件本身没有选出横向模式。",
+        "path": "before/ch21-fig-057.png"
+      },
+      {
+        "number": 58,
+        "page": 31,
+        "caption": "图21.58：练21.24 的𝑦𝑧截面；𝑥轴垂直纸面，屏为𝑧= 0。两束均向+𝑧侧传播。",
+        "path": "before/ch21-fig-058.png"
+      },
+      {
+        "number": 59,
+        "page": 32,
+        "caption": "图21.59：相位梯度的分解图。法向为(1.2, 1.6)，等相位线的切向可取(4, −3)，两者点积为零。",
+        "path": "before/ch21-fig-059.png"
+      },
+      {
+        "number": 60,
+        "page": 32,
+        "caption": "图21.60：正入射的解图。沿同一法线反向传播时，𝑝标量的正号须与基矢反向同时还原。",
+        "path": "before/ch21-fig-060.png"
+      },
+      {
+        "number": 61,
+        "page": 33,
+        "caption": "图21.61：反向的临界解图。为显示箭头，透射束略离界面绘制；临界极限应沿界面。",
+        "path": "before/ch21-fig-061.png"
+      },
+      {
+        "number": 62,
+        "page": 33,
+        "caption": "图21.62：检偏解图。标注的𝑠, 𝑝表示各自相对于入射面的透振方向，不代表所有建筑照片中固定的水平或",
+        "path": "before/ch21-fig-062.png"
+      },
+      {
+        "number": 63,
+        "page": 33,
+        "caption": "图21.63：倏逝根的选择图。法向虚波数表示衰减，沿界面的实波数仍表示相位前进。",
+        "path": "before/ch21-fig-063.png"
+      },
+      {
+        "number": 64,
+        "page": 34,
+        "caption": "图21.64：转向解图。两个分支在最高点相接，所取归一化使最高点的纵坐标为1。",
+        "path": "before/ch21-fig-064.png"
+      },
+      {
+        "number": 65,
+        "page": 34,
+        "caption": "图21.65：反射展开解图。虚线段是辅助路径，不是光穿过镜面的实际路径。",
+        "path": "before/ch21-fig-065.png"
+      },
+      {
+        "number": 66,
+        "page": 35,
+        "caption": "图21.66：圆弧与出射匹配解图。内部守恒的是𝑦分量，上表面匹配的却是𝑥分量，两者不能直接相等。",
+        "path": "before/ch21-fig-066.png"
+      },
+      {
+        "number": 67,
+        "page": 35,
+        "caption": "图21.67：两交点的解图。水平跨度由同一个𝑝分配，每一层的法线与角度仍独立定义。",
+        "path": "before/ch21-fig-067.png"
+      },
+      {
+        "number": 68,
+        "page": 36,
+        "caption": "图21.68：主虹角度解图。𝐷是相对入射方向的偏转，𝜒= 𝜋−𝐷才是相对反太阳方向的视角。",
+        "path": "before/ch21-fig-068.png"
+      },
+      {
+        "number": 69,
+        "page": 36,
+        "caption": "图21.69：多次透射的功率解图。用有序功率支路避免把正入射误画成空间分离的斜光线。",
+        "path": "before/ch21-fig-069.png"
+      },
+      {
+        "number": 70,
+        "page": 36,
+        "caption": "图21.70：最小偏向色散的解图。对称性约束随波长保持，棱镜相对于入射光的姿态则改变。",
+        "path": "before/ch21-fig-070.png"
+      },
+      {
+        "number": 71,
+        "page": 37,
+        "caption": "图21.71：圆光路的局部曲率解图。光线切向为圆周方向，折射率梯度沿径向，因此全部梯度参与弯曲。",
+        "path": "before/ch21-fig-071.png"
+      },
+      {
+        "number": 72,
+        "page": 37,
+        "caption": "图21.72：窗面检偏解图。透𝑠, 𝑝须相对入射面判断，不能脱离光源、窗面和相机的几何位置指定相机上的",
+        "path": "before/ch21-fig-072.png"
+      },
+      {
+        "number": 73,
+        "page": 38,
+        "caption": "图21.73：共轭偏振的解图。两条椭圆形状相同，时间箭头相反；整体反射相位已略去。",
+        "path": "before/ch21-fig-073.png"
+      },
+      {
+        "number": 74,
+        "page": 38,
+        "caption": "图21.74：逆求折射率的解图。已指定的轨迹斜率进入第一积分，不是直接把光线曲率当作𝑛。",
+        "path": "before/ch21-fig-074.png"
+      },
+      {
+        "number": 75,
+        "page": 38,
+        "caption": "图21.75：分支连接解图。归一化后两个端点的高度均为零，最高点处导数连续地变号。",
+        "path": "before/ch21-fig-075.png"
+      },
+      {
+        "number": 76,
+        "page": 39,
+        "caption": "图21.76：接收角解图。两处法线互相垂直，正是把两个角度联系为互余角的几何依据。",
+        "path": "before/ch21-fig-076.png"
+      },
+      {
+        "number": 77,
+        "page": 39,
+        "caption": "图21.77：布儒斯特窗的角度解图。第二面的法线与第一面平行，互余关系保证逆向布儒斯特条件。",
+        "path": "before/ch21-fig-077.png"
+      },
+      {
+        "number": 78,
+        "page": 40,
+        "caption": "图21.78：等角螺线解图。角度从局部向外半径量起，沿曲线传播时半径和极角都增加。",
+        "path": "before/ch21-fig-078.png"
+      },
+      {
+        "number": 79,
+        "page": 40,
+        "caption": "图21.79：球内谐振子轨道的解图。不同入射高度的弧段在同一个球面点𝐹会合，球外部分的光程补偿球",
+        "path": "before/ch21-fig-079.png"
+      },
+      {
+        "number": 80,
+        "page": 41,
+        "caption": "图21.80：鱼眼共轭解图。不同圆心的内侧圆弧均通过𝑃与𝑄；直径光线是同一族的直线极限。",
+        "path": "before/ch21-fig-080.png"
+      },
+      {
+        "number": 81,
+        "page": 41,
+        "caption": "图21.81：模式相位的解图。横向波数为ℎ= 𝑘0𝑎，沿膜传播常量为𝛽= 𝑘0𝑁；各方向分量与几何入射角相",
+        "path": "before/ch21-fig-081.png"
+      },
+      {
+        "number": 82,
+        "page": 42,
+        "caption": "图21.82：矢量干涉解图。𝑥分量与各自𝑝分量的交叉贡献部分抵消，剩余量取决于两传播方向的夹角。",
+        "path": "before/ch21-fig-082.png"
+      }
+    ],
+    "pdf_sha256": "b09f63535df5cd81377f752feedb95a00b05b312e48495eb383b2019cb0aab11"
+  },
+  "22": {
+    "pages": 46,
+    "figures": [
+      {
+        "number": 1,
+        "page": 3,
+        "caption": "图22.1：实物、虚物、实像、虚像分别由本级入射光和出射光的会聚关系定义。虚线只表示延长线，不表",
+        "path": "before/ch22-fig-001.png"
+      },
+      {
+        "number": 2,
+        "page": 4,
+        "caption": "图22.2：同一连续真实光线族的等光程关系。到了成像位置，不同孔径位置的光线具有共同终点；一般位",
+        "path": "before/ch22-fig-002.png"
+      },
+      {
+        "number": 3,
+        "page": 5,
+        "caption": "图22.3：球面折射的近轴解图。𝑉是折射面的顶点，不应把它与任意厚系统的主点、节点或光心混同。图",
+        "path": "before/ch22-fig-003.png"
+      },
+      {
+        "number": 4,
+        "page": 5,
+        "caption": "图22.4：焦点与共轭点的作图。图中的两个焦点关于薄透镜对称，只因为物像方介质相同且该模型为薄透",
+        "path": "before/ch22-fig-004.png"
+      },
+      {
+        "number": 5,
+        "page": 7,
+        "caption": "图22.5：六类常见透镜外形。曲率半径统一按顶点到球心的有向距离计算，形状图不代替折射率和厚度条",
+        "path": "before/ch22-fig-005.png"
+      },
+      {
+        "number": 6,
+        "page": 7,
+        "caption": "图22.6：两镜逐次成像的光线图。本图恰取第一镜的前焦平面作为物面；第二镜的出射线反向延长成虚像，",
+        "path": "before/ch22-fig-006.png"
+      },
+      {
+        "number": 7,
+        "page": 8,
+        "caption": "图22.7：主平面与焦点的特殊光线作图。平行主轴入射的一线经过像方焦点，经过物方焦点的一线平行出",
+        "path": "before/ch22-fig-007.png"
+      },
+      {
+        "number": 8,
+        "page": 8,
+        "caption": "图22.8：不同外界折射率时的主点、节点和焦点。两个节点相对各自主点作同样的有向平移；通过节点的",
+        "path": "before/ch22-fig-008.png"
+      },
+      {
+        "number": 9,
+        "page": 9,
+        "caption": "图22.9：横向尺寸和光束张角的互补变化。图中倒像使𝑚< 0，有向角放大率也为负；若只比较无符号锥",
+        "path": "before/ch22-fig-009.png"
+      },
+      {
+        "number": 10,
+        "page": 10,
+        "caption": "图22.10：四种特殊厚系统的几何信息。第一格表示经过共同球心的特殊光线；第三格只示第一面为平面的",
+        "path": "before/ch22-fig-010.png"
+      },
+      {
+        "number": 11,
+        "page": 11,
+        "caption": "图22.11：矩阵的输入输出面。系统本体矩阵、物面到像面矩阵以及主平面表示是三种不同的参考面选择。",
+        "path": "before/ch22-fig-011.png"
+      },
+      {
+        "number": 12,
+        "page": 12,
+        "caption": "图22.12：厚系统的顶点、主平面与后焦点。图中仅定性区分这些参考位置，题中数值应由完整矩阵读出。",
+        "path": "before/ch22-fig-012.png"
+      },
+      {
+        "number": 13,
+        "page": 13,
+        "caption": "图22.13：上图：射影映射保持共线关系，通常不保持线段长度和等间距。下图：齐次坐标经中心投影落在",
+        "path": "before/ch22-fig-013.png"
+      },
+      {
+        "number": 14,
+        "page": 14,
+        "caption": "图22.14：用共同后顶点比较焦点的参考方式。两色光可有相同有效焦距而不同后焦距，不能仅比较“从各",
+        "path": "before/ch22-fig-014.png"
+      },
+      {
+        "number": 15,
+        "page": 15,
+        "caption": "图22.15：例22.1 的物、顶点与两侧介质。像坐标从同一顶点量起。",
+        "path": "before/ch22-fig-015.png"
+      },
+      {
+        "number": 16,
+        "page": 15,
+        "caption": "图22.16：球面折射的解图。过顶点的光线按𝑛𝜃= 𝑛′𝜃′ 折射，不能画成薄透镜的无偏折中心光线。",
+        "path": "before/ch22-fig-016.png"
+      },
+      {
+        "number": 17,
+        "page": 16,
+        "caption": "图22.17：例22.2 的虚物坐标。𝑃不是透镜左方的发光源。",
+        "path": "before/ch22-fig-017.png"
+      },
+      {
+        "number": 18,
+        "page": 16,
+        "caption": "图22.18：虚物的解图。透镜右方指向𝑃的虚线属于原入射线的延拓，实际出射束在𝑃′ 交会。",
+        "path": "before/ch22-fig-018.png"
+      },
+      {
+        "number": 19,
+        "page": 16,
+        "caption": "图22.19：例22.3 的曲率与介质变化。图中的厚度仅用于区分两面，计算取薄极限。",
+        "path": "before/ch22-fig-019.png"
+      },
+      {
+        "number": 20,
+        "page": 17,
+        "caption": "图22.20：水中的成像解图。透镜两侧同为水，所以可以使用同介质的薄透镜特殊光线。",
+        "path": "before/ch22-fig-020.png"
+      },
+      {
+        "number": 21,
+        "page": 17,
+        "caption": "图22.21：例22.4 的两个不同顶点。第一镜中间像可能越过第二镜。",
+        "path": "before/ch22-fig-021.png"
+      },
+      {
+        "number": 22,
+        "page": 17,
+        "caption": "图22.22：两条独立近轴光线的解图。第二镜在第一镜原会聚点之前截获光束，随后提前成像。",
+        "path": "before/ch22-fig-022.png"
+      },
+      {
+        "number": 23,
+        "page": 18,
+        "caption": "图22.23：例22.5 的厚度必须在玻璃中传播。",
+        "path": "before/ch22-fig-023.png"
+      },
+      {
+        "number": 24,
+        "page": 18,
+        "caption": "图22.24：厚透镜的解图。有效焦距从𝐻′ 量，后顶点焦距从𝑉2 量，二者差𝐻′𝑉2。",
+        "path": "before/ch22-fig-024.png"
+      },
+      {
+        "number": 25,
+        "page": 19,
+        "caption": "图22.25：例22.6 中的𝑠是正的实物距，物坐标为𝑢= −𝑠。",
+        "path": "before/ch22-fig-025.png"
+      },
+      {
+        "number": 26,
+        "page": 19,
+        "caption": "图22.26：一支Bessel 成像光路。第二支将正物距、正像距互换，两次横向放大率的乘积为1。",
+        "path": "before/ch22-fig-026.png"
+      },
+      {
+        "number": 27,
+        "page": 19,
+        "caption": "图22.27：例22.7 的瞬时物距。速度必须区分参考系。",
+        "path": "before/ch22-fig-027.png"
+      },
+      {
+        "number": 28,
+        "page": 20,
+        "caption": "图22.28：瞬时成像的解图。对图中的𝑣求导后，还要加上镜顶点自身的速度。",
+        "path": "before/ch22-fig-028.png"
+      },
+      {
+        "number": 29,
+        "page": 20,
+        "caption": "图22.29：例22.8 的前汇聚、后发散系统。两镜之间尚未到第一镜焦点。",
+        "path": "before/ch22-fig-029.png"
+      },
+      {
+        "number": 30,
+        "page": 20,
+        "caption": "图22.30：无焦系统对有限点的解图。最终出射线的反向延长线相交于两镜之间，那里并非实际出射光已经",
+        "path": "before/ch22-fig-030.png"
+      },
+      {
+        "number": 31,
+        "page": 21,
+        "caption": "图22.31：例22.9 固定了矩阵的两个参考面。",
+        "path": "before/ch22-fig-031.png"
+      },
+      {
+        "number": 32,
+        "page": 21,
+        "caption": "图22.32：矩阵反演的解图。𝑣从后参考面量，不能从第一参考面或未经计算的系统中心量。",
+        "path": "before/ch22-fig-032.png"
+      },
+      {
+        "number": 33,
+        "page": 22,
+        "caption": "图22.33：例22.10 两条不同孔径高度的实际入射线。",
+        "path": "before/ch22-fig-033.png"
+      },
+      {
+        "number": 34,
+        "page": 22,
+        "caption": "图22.34：精确追迹的解图。实线的轴向交点不同，虚线标的是近轴极限位置，不能再把整束光称为严格点",
+        "path": "before/ch22-fig-034.png"
+      },
+      {
+        "number": 35,
+        "page": 23,
+        "caption": "图22.35：练22.1 的平面界面和物方方向。",
+        "path": "before/ch22-fig-035.png"
+      },
+      {
+        "number": 36,
+        "page": 23,
+        "caption": "图22.36：练22.2 的球面参考顶点。",
+        "path": "before/ch22-fig-036.png"
+      },
+      {
+        "number": 37,
+        "page": 24,
+        "caption": "图22.37：练22.3 中𝐹′ 位于入射侧，焦距保留负号。",
+        "path": "before/ch22-fig-037.png"
+      },
+      {
+        "number": 38,
+        "page": 24,
+        "caption": "图22.38：练22.4 的平行平板与会聚入射线，比较有、无板时的后续传播。",
+        "path": "before/ch22-fig-038.png"
+      },
+      {
+        "number": 39,
+        "page": 24,
+        "caption": "图22.39：练22.5 的零间隔极限。方框只代表两面组，不表示有一段待计厚度。",
+        "path": "before/ch22-fig-039.png"
+      },
+      {
+        "number": 40,
+        "page": 25,
+        "caption": "图22.40：练22.6 的两束共轭线与小角宽。",
+        "path": "before/ch22-fig-040.png"
+      },
+      {
+        "number": 41,
+        "page": 25,
+        "caption": "图22.41：练22.7 须分别标出顶点与前焦点。",
+        "path": "before/ch22-fig-041.png"
+      },
+      {
+        "number": 42,
+        "page": 25,
+        "caption": "图22.42：练22.8 保留直接平面反射和球面往返两种支路，观察侧均在左方。",
+        "path": "before/ch22-fig-042.png"
+      },
+      {
+        "number": 43,
+        "page": 26,
+        "caption": "图22.43：练22.9 的棱镜、物和两镜间距。主光线在棱镜内共走𝑎，不是2𝑎。",
+        "path": "before/ch22-fig-043.png"
+      },
+      {
+        "number": 44,
+        "page": 26,
+        "caption": "图22.44：练22.10 的三次成像与返回方向。",
+        "path": "before/ch22-fig-044.png"
+      },
+      {
+        "number": 45,
+        "page": 27,
+        "caption": "图22.45：练22.11 明确比较的参考面，以免把有效焦距相同误当作后焦点重合。",
+        "path": "before/ch22-fig-045.png"
+      },
+      {
+        "number": 46,
+        "page": 27,
+        "caption": "图22.46：练22.12 保留四个间隔和两种像高条件。",
+        "path": "before/ch22-fig-046.png"
+      },
+      {
+        "number": 47,
+        "page": 28,
+        "caption": "图22.47：练22.13 的同心球面与共同球心，指向球心的射线沿两个面的法线传播。",
+        "path": "before/ch22-fig-047.png"
+      },
+      {
+        "number": 48,
+        "page": 28,
+        "caption": "图22.48：练22.14 的凸凹顺序与5cm 间距。",
+        "path": "before/ch22-fig-048.png"
+      },
+      {
+        "number": 49,
+        "page": 28,
+        "caption": "图22.49：练22.15 的平凸透镜，图中第一面没有曲率功率。",
+        "path": "before/ch22-fig-049.png"
+      },
+      {
+        "number": 50,
+        "page": 29,
+        "caption": "图22.50：练22.16 中两根来自同一个二次成像条件。",
+        "path": "before/ch22-fig-050.png"
+      },
+      {
+        "number": 51,
+        "page": 29,
+        "caption": "图22.51：练22.17 的等大成像瞬间。",
+        "path": "before/ch22-fig-051.png"
+      },
+      {
+        "number": 52,
+        "page": 29,
+        "caption": "图22.52：练22.18 的物高必须相对偏心后的镜片中心定义。",
+        "path": "before/ch22-fig-052.png"
+      },
+      {
+        "number": 53,
+        "page": 30,
+        "caption": "图22.53：练22.19 的轴向入射束来自无穷远。",
+        "path": "before/ch22-fig-053.png"
+      },
+      {
+        "number": 54,
+        "page": 30,
+        "caption": "图22.54：练22.20 在空气中可用行列式1 作结构检查。",
+        "path": "before/ch22-fig-054.png"
+      },
+      {
+        "number": 55,
+        "page": 31,
+        "caption": "图22.55：练22.21 的曲面片必须同时满足等光程和真实传播方向。",
+        "path": "before/ch22-fig-055.png"
+      },
+      {
+        "number": 56,
+        "page": 31,
+        "caption": "图22.56：练22.22 的三维投影。题中有限角度只允许所述近轴精度，不把投影模型外推为精确非近",
+        "path": "before/ch22-fig-056.png"
+      },
+      {
+        "number": 57,
+        "page": 32,
+        "caption": "图22.57：练22.23 的一个待设计布局：先无焦压束，再折为水平，镜在窄束处。",
+        "path": "before/ch22-fig-057.png"
+      },
+      {
+        "number": 58,
+        "page": 32,
+        "caption": "图22.58：练22.24 保留运动方向与相位角定义，角比的次序须与静止Snell 极限一致。",
+        "path": "before/ch22-fig-058.png"
+      },
+      {
+        "number": 59,
+        "page": 33,
+        "caption": "图22.59：平面折射的解图。实际出射光向右，像点在其反向延长线上。",
+        "path": "before/ch22-fig-059.png"
+      },
+      {
+        "number": 60,
+        "page": 33,
+        "caption": "图22.60：球面等大倒像的解图。这里两个正焦距不相等，不能按空气薄透镜的对称4f 图判断。",
+        "path": "before/ch22-fig-060.png"
+      },
+      {
+        "number": 61,
+        "page": 34,
+        "caption": "图22.61：发散透镜的解图。透镜右侧实际出射光仍向右传播并逐渐分开。",
+        "path": "before/ch22-fig-061.png"
+      },
+      {
+        "number": 62,
+        "page": 34,
+        "caption": "图22.62：平板移焦的解图。虚线为未插板时的同一入射光线延续，实线经过两次折射后恢复原倾角，但横",
+        "path": "before/ch22-fig-062.png"
+      },
+      {
+        "number": 63,
+        "page": 34,
+        "caption": "图22.63：密接透镜组的解图。方框中两镜的光焦度先按同一外界介质计算，再相加。",
+        "path": "before/ch22-fig-063.png"
+      },
+      {
+        "number": 64,
+        "page": 35,
+        "caption": "图22.64：两种倍率的解图。像高缩小、角宽放大，二者还受外界折射率比约束。",
+        "path": "before/ch22-fig-064.png"
+      },
+      {
+        "number": 65,
+        "page": 35,
+        "caption": "图22.65：牛顿坐标的解图。像离后焦点40cm，并非离透镜40cm。",
+        "path": "before/ch22-fig-065.png"
+      },
+      {
+        "number": 66,
+        "page": 36,
+        "caption": "图22.66：半球两像的解图。两区间都沿正𝑥增大，球面支路较短且更靠近𝑂；相接的是球面支路远端与",
+        "path": "before/ch22-fig-066.png"
+      },
+      {
+        "number": 67,
+        "page": 36,
+        "caption": "图22.67：棱镜光路展开后的两透镜解图。第一镜出射两线平行，第二镜后发散；图中的负物高对应纸面向",
+        "path": "before/ch22-fig-067.png"
+      },
+      {
+        "number": 68,
+        "page": 37,
+        "caption": "图22.68：折返系统的解图。三个成像级必须一起计算，不能把镜自身的放大率误当作最终放大率。",
+        "path": "before/ch22-fig-068.png"
+      },
+      {
+        "number": 69,
+        "page": 38,
+        "caption": "图22.69：厚透镜色差的解图。比较固定屏位置时，𝐴(𝑛) 不能从条件中删掉。",
+        "path": "before/ch22-fig-069.png"
+      },
+      {
+        "number": 70,
+        "page": 38,
+        "caption": "图22.70：四镜逐次成像的解图。所有折点依题中初始镜位与焦距计算，光线最终在屏上同一点交会，像高",
+        "path": "before/ch22-fig-070.png"
+      },
+      {
+        "number": 71,
+        "page": 39,
+        "caption": "图22.71：玻璃球前表面小物的等效作图解图。两条特殊线表示系统外部光线的延长关系，等效透镜不代表",
+        "path": "before/ch22-fig-071.png"
+      },
+      {
+        "number": 72,
+        "page": 40,
+        "caption": "图22.72：凸凹组合的解图。出射光向右发散，反向延长到两镜左方才确定最终虚像。",
+        "path": "before/ch22-fig-072.png"
+      },
+      {
+        "number": 73,
+        "page": 40,
+        "caption": "图22.73：第一面平直的厚透镜解图。第二面的实体曲面与其顶点参考面分开表示，主平面位置由矩阵确定。",
+        "path": "before/ch22-fig-073.png"
+      },
+      {
+        "number": 74,
+        "page": 41,
+        "caption": "图22.74：Bessel 法另一数据组的解图。",
+        "path": "before/ch22-fig-074.png"
+      },
+      {
+        "number": 75,
+        "page": 41,
+        "caption": "图22.75：像的瞬时驻点解图。镜离开等大成像位置后𝑚随时间变化。",
+        "path": "before/ch22-fig-075.png"
+      },
+      {
+        "number": 76,
+        "page": 41,
+        "caption": "图22.76：偏心成像的局部坐标解图。像从局部光轴向上1mm，不能将其直接作为实验室高度。",
+        "path": "before/ch22-fig-076.png"
+      },
+      {
+        "number": 77,
+        "page": 42,
+        "caption": "图22.77：两类无焦系统的边缘光线解图。图内距离按代表焦距比例绘出，均由𝐶= 0 得到平行输出。",
+        "path": "before/ch22-fig-077.png"
+      },
+      {
+        "number": 78,
+        "page": 42,
+        "caption": "图22.78：出射平行性的解图。入射线来自有限物点，出射方向均向右、略向下；此处无穷远像不表示系统",
+        "path": "before/ch22-fig-078.png"
+      },
+      {
+        "number": 79,
+        "page": 43,
+        "caption": "图22.79：上图：笛卡尔卵形面的实物实像支路，用两正路段之和。下图：球面齐明的虚共轭支路，虚线为",
+        "path": "before/ch22-fig-079.png"
+      },
+      {
+        "number": 80,
+        "page": 44,
+        "caption": "图22.80：三维斜线的解图。距主轴最近与通过系统后共轭是两个不同的几何条件，𝑄′ 在出射线继续前进",
+        "path": "before/ch22-fig-080.png"
+      },
+      {
+        "number": 81,
+        "page": 45,
+        "caption": "图22.81：三元件采光方案的解图。反射镜前后都是平行窄束，镜的倾斜只改变方向；轴向压束在前面的无",
+        "path": "before/ch22-fig-081.png"
+      },
+      {
+        "number": 82,
+        "page": 46,
+        "caption": "图22.82：运动介质的解图。角比不能倒置，否则静止极限会得到与Snell 定律相反的结果。",
+        "path": "before/ch22-fig-082.png"
+      }
+    ],
+    "pdf_sha256": "341feab878bc2183c42116874216f616e325e3c8ee0dd92e04af1707c7d5825f"
+  },
+  "23": {
+    "pages": 44,
+    "figures": [
+      {
+        "number": 1,
+        "page": 4,
+        "caption": "图23.1：三类锥体的CIE 2006 两度视场能量响应，以及用于比较暗视觉的𝑉′(𝜆)。各曲线分别归一化；它",
+        "path": "before/ch23-fig-001.png"
+      },
+      {
+        "number": 2,
+        "page": 4,
+        "caption": "图23.2：浦金野现象的机制图。适应状态改变时，红花与绿叶的相对明亮程度发生变化，而不是光本身的",
+        "path": "before/ch23-fig-002.png"
+      },
+      {
+        "number": 3,
+        "page": 5,
+        "caption": "图23.3：CIE 1931 两度标准观察者的色匹配函数。三条曲线采用共同的标准尺度，不分别归一化。",
+        "path": "before/ch23-fig-003.png"
+      },
+      {
+        "number": 4,
+        "page": 5,
+        "caption": "图23.4：CIE 1931 色度图：光谱色轨迹、紫色边界、等能白点𝐸与黑体轨迹。标注的光谱波长单位为nm。",
+        "path": "before/ch23-fig-004.png"
+      },
+      {
+        "number": 5,
+        "page": 6,
+        "caption": "图23.5：CIE 1931 RGB 原色三角形与完整光谱边界。实际非负三原色混合只覆盖三角形及其内部。",
+        "path": "before/ch23-fig-005.png"
+      },
+      {
+        "number": 6,
+        "page": 7,
+        "caption": "图23.6：亮视觉𝑉与暗视觉𝑉′。两者均各自归一化，峰值位置不同；不能只改变一个常数便相互替换。",
+        "path": "before/ch23-fig-006.png"
+      },
+      {
+        "number": 7,
+        "page": 9,
+        "caption": "图23.7：点源照度的两项几何因素：球面扩展给出𝑟−2，接收面的斜置给出cos 𝜃。",
+        "path": "before/ch23-fig-007.png"
+      },
+      {
+        "number": 8,
+        "page": 10,
+        "caption": "图23.8：均匀朗伯圆盘对轴上小接收面的照度。圆盘很近时应作立体角积分，不能使用点源近似。",
+        "path": "before/ch23-fig-008.png"
+      },
+      {
+        "number": 9,
+        "page": 11,
+        "caption": "图23.9：物面和像面之间的光扩展量关系。光阑可以降低总通量和照度，不会在理想模型中提高通过光线",
+        "path": "before/ch23-fig-009.png"
+      },
+      {
+        "number": 10,
+        "page": 12,
+        "caption": "图23.10：实体孔板𝑆、镜片边缘及入瞳的比较。图中通过𝑆边缘的两条轴上极限光线仍能通过镜片。",
+        "path": "before/ch23-fig-010.png"
+      },
+      {
+        "number": 11,
+        "page": 13,
+        "caption": "图23.11：像面边框对视场的限制，以及离轴光束的中心和边缘。图为一个对称共轭关系的结构示意。",
+        "path": "before/ch23-fig-011.png"
+      },
+      {
+        "number": 12,
+        "page": 14,
+        "caption": "图23.12：光束横截面与角度范围相互制约。对均匀充满的圆锥，𝐺= 𝜋𝑛2𝐴sin2 𝛼。",
+        "path": "before/ch23-fig-012.png"
+      },
+      {
+        "number": 13,
+        "page": 14,
+        "caption": "图23.13：用于仪器匹配的简化人眼模型。视角放大率、分辨角、视场和通光瞳径必须分别考虑。",
+        "path": "before/ch23-fig-013.png"
+      },
+      {
+        "number": 14,
+        "page": 15,
+        "caption": "图23.14：有限眼距的放大镜。虚像𝑃′ 在实际出射线的反向延长线上，实线没有从虚像处向透镜传播。",
+        "path": "before/ch23-fig-014.png"
+      },
+      {
+        "number": 15,
+        "page": 15,
+        "caption": "图23.15：显微镜的两级光路。光学筒长量于两焦点之间，目镜并非直接对原物体成像。",
+        "path": "before/ch23-fig-015.png"
+      },
+      {
+        "number": 16,
+        "page": 16,
+        "caption": "图23.16：开普勒式共焦望远镜的边缘光线。物镜到中间焦面的光线在目镜之前已交叉。",
+        "path": "before/ch23-fig-016.png"
+      },
+      {
+        "number": 17,
+        "page": 16,
+        "caption": "图23.17：伽利略式望远镜。虚线延伸到原物镜焦点，实际光线在到达该处之前已经折射。",
+        "path": "before/ch23-fig-017.png"
+      },
+      {
+        "number": 18,
+        "page": 18,
+        "caption": "图23.18：例23.1 的两条窄谱线与等辐射单位。",
+        "path": "before/ch23-fig-018.png"
+      },
+      {
+        "number": 19,
+        "page": 18,
+        "caption": "图23.19：光谱加权后的解图。纵轴已变为光度量，不能再将两峰高度与辐射瓦数比较。",
+        "path": "before/ch23-fig-019.png"
+      },
+      {
+        "number": 20,
+        "page": 19,
+        "caption": "图23.20：例23.2 的两个色度点。相同功率不等于相同三刺激值之和。",
+        "path": "before/ch23-fig-020.png"
+      },
+      {
+        "number": 21,
+        "page": 19,
+        "caption": "图23.21：混色解图。正确的分点权重来自𝑇𝐴, 𝑇𝐵，不是“各一瓦”这一表面相等。",
+        "path": "before/ch23-fig-021.png"
+      },
+      {
+        "number": 22,
+        "page": 20,
+        "caption": "图23.22：例23.3 的距离与入射角。应使用斜距𝑟和接收面法线。",
+        "path": "before/ch23-fig-022.png"
+      },
+      {
+        "number": 23,
+        "page": 20,
+        "caption": "图23.23：点源照度解图。距离增加与斜入射使离轴点照度同时降低。",
+        "path": "before/ch23-fig-023.png"
+      },
+      {
+        "number": 24,
+        "page": 20,
+        "caption": "图23.24：例23.4 的实体孔口。较小的实体孔径还要结合成像和物距判断。",
+        "path": "before/ch23-fig-024.png"
+      },
+      {
+        "number": 25,
+        "page": 21,
+        "caption": "图23.25：入瞳与实际边缘光线的解图。虚线表明从物方看到的孔口延拓，实体遮挡仍发生在𝑆。",
+        "path": "before/ch23-fig-025.png"
+      },
+      {
+        "number": 26,
+        "page": 21,
+        "caption": "图23.26：例23.5 中间像𝐼与两焦点之间的光学筒长。",
+        "path": "before/ch23-fig-026.png"
+      },
+      {
+        "number": 27,
+        "page": 22,
+        "caption": "图23.27：显微镜解图。物镜后的交点𝐼不是光线的折射点；光线连续穿过𝐼后才在目镜处再次折射。",
+        "path": "before/ch23-fig-027.png"
+      },
+      {
+        "number": 28,
+        "page": 22,
+        "caption": "图23.28：例23.6 的两镜与共焦条件。眼瞳也可能成为实际观测中的限制。",
+        "path": "before/ch23-fig-028.png"
+      },
+      {
+        "number": 29,
+        "page": 22,
+        "caption": "图23.29：出瞳与光束直径的解图。图中的束径缩小来自无焦变换；眼的截取发生在随后的出瞳平面。",
+        "path": "before/ch23-fig-029.png"
+      },
+      {
+        "number": 30,
+        "page": 23,
+        "caption": "图23.30：例23.7 的有限共轭参数。像方锥角由𝐷/𝑣决定。",
+        "path": "before/ch23-fig-030.png"
+      },
+      {
+        "number": 31,
+        "page": 23,
+        "caption": "图23.31：近摄照度解图。物面与像面的几何距离只作示意，定量锥角使用题给𝐷, 𝑣。",
+        "path": "before/ch23-fig-031.png"
+      },
+      {
+        "number": 32,
+        "page": 24,
+        "caption": "图23.32：例23.8 的物像标尺。测量必须对应同一对物点及其像点。",
+        "path": "before/ch23-fig-032.png"
+      },
+      {
+        "number": 33,
+        "page": 24,
+        "caption": "图23.33：倍率测量解图。这里只用对应长度之比，图上绘制的线段比例不代替读数。",
+        "path": "before/ch23-fig-033.png"
+      },
+      {
+        "number": 34,
+        "page": 25,
+        "caption": "图23.34：练23.1 区分两个功率分母。",
+        "path": "before/ch23-fig-034.png"
+      },
+      {
+        "number": 35,
+        "page": 25,
+        "caption": "图23.35：练23.2 的发光面、接收点及张角。",
+        "path": "before/ch23-fig-035.png"
+      },
+      {
+        "number": 36,
+        "page": 26,
+        "caption": "图23.36：练23.3 区分距眼的𝐷与距镜的像距。",
+        "path": "before/ch23-fig-036.png"
+      },
+      {
+        "number": 37,
+        "page": 26,
+        "caption": "图23.37：练23.4 的混色线。相同的𝑌不意味着相同的总三刺激尺度。",
+        "path": "before/ch23-fig-037.png"
+      },
+      {
+        "number": 38,
+        "page": 27,
+        "caption": "图23.38：练23.5 的固定像面与可调等效焦距。",
+        "path": "before/ch23-fig-038.png"
+      },
+      {
+        "number": 39,
+        "page": 27,
+        "caption": "图23.39：练23.6 的亮度与通光方向范围。",
+        "path": "before/ch23-fig-039.png"
+      },
+      {
+        "number": 40,
+        "page": 27,
+        "caption": "图23.40：练23.7 比较两个不同的光谱，而不是将它们同时合在一束光中。",
+        "path": "before/ch23-fig-040.png"
+      },
+      {
+        "number": 41,
+        "page": 28,
+        "caption": "图23.41：练23.8 保留镜组参数，区分焦距与结构长度。",
+        "path": "before/ch23-fig-041.png"
+      },
+      {
+        "number": 42,
+        "page": 28,
+        "caption": "图23.42：练23.9 的三镜位置与口径。场镜位于物镜中间像面。",
+        "path": "before/ch23-fig-042.png"
+      },
+      {
+        "number": 43,
+        "page": 29,
+        "caption": "图23.43：练23.10 的近点观察状态。不能沿用放松时𝐼= 𝐹𝐸的位置。",
+        "path": "before/ch23-fig-043.png"
+      },
+      {
+        "number": 44,
+        "page": 29,
+        "caption": "图23.44：练23.11 中的两个孔板分别处于离焦平面和像平面。",
+        "path": "before/ch23-fig-044.png"
+      },
+      {
+        "number": 45,
+        "page": 30,
+        "caption": "图23.45：练23.12 给定真实眼平面，必须在该平面检查光束截取。",
+        "path": "before/ch23-fig-045.png"
+      },
+      {
+        "number": 46,
+        "page": 30,
+        "caption": "图23.46：练23.13 要分开比较三个物理量。",
+        "path": "before/ch23-fig-046.png"
+      },
+      {
+        "number": 47,
+        "page": 31,
+        "caption": "图23.47：练23.14 的口径、光锥与曝光量。",
+        "path": "before/ch23-fig-047.png"
+      },
+      {
+        "number": 48,
+        "page": 31,
+        "caption": "图23.48：练23.15 的面积与角度限制。上限不保证任意给定器件均能实现。",
+        "path": "before/ch23-fig-048.png"
+      },
+      {
+        "number": 49,
+        "page": 32,
+        "caption": "图23.49：练23.16 的曲线族。若定点为±𝑐，临界时𝑎2 = 2𝑐2。",
+        "path": "before/ch23-fig-049.png"
+      },
+      {
+        "number": 50,
+        "page": 32,
+        "caption": "图23.50：练23.17 分开约束分辨、倍率和完整照明视场。图中𝐼是实际中间像面。",
+        "path": "before/ch23-fig-050.png"
+      },
+      {
+        "number": 51,
+        "page": 33,
+        "caption": "图23.51：练23.18 的物方尺度、像面采样与视场。图上比例不代替题设倍率。",
+        "path": "before/ch23-fig-051.png"
+      },
+      {
+        "number": 52,
+        "page": 34,
+        "caption": "图23.52：练23.1 的光度谱解图。",
+        "path": "before/ch23-fig-052.png"
+      },
+      {
+        "number": 53,
+        "page": 34,
+        "caption": "图23.53：练23.2 对圆盘所张立体角积分，余弦取接收面的投影。",
+        "path": "before/ch23-fig-053.png"
+      },
+      {
+        "number": 54,
+        "page": 35,
+        "caption": "图23.54：练23.3 的有限眼距解图。虚像距离必须从眼与镜分别换算。",
+        "path": "before/ch23-fig-054.png"
+      },
+      {
+        "number": 55,
+        "page": 35,
+        "caption": "图23.55：练23.4 的混色解图。与例23.2 相同的色度端点，在不同强度条件下给出不同分点。",
+        "path": "before/ch23-fig-055.png"
+      },
+      {
+        "number": 56,
+        "page": 36,
+        "caption": "图23.56：练23.5 的调焦解图。物距改变由光焦度变化补偿，不能让像面任意前后移动。",
+        "path": "before/ch23-fig-056.png"
+      },
+      {
+        "number": 57,
+        "page": 36,
+        "caption": "图23.57：练23.6 的解图。守恒的是通过光线的亮度关系，不是所有像点的照度。",
+        "path": "before/ch23-fig-057.png"
+      },
+      {
+        "number": 58,
+        "page": 37,
+        "caption": "图23.58：练23.7 的光谱解图。颜色名称与物理谱线数目属于不同层次的描述。",
+        "path": "before/ch23-fig-058.png"
+      },
+      {
+        "number": 59,
+        "page": 37,
+        "caption": "图23.59：练23.8 的实际近轴轴向光路。后组使会聚减弱，而不是先产生一个任意指定的实像。",
+        "path": "before/ch23-fig-059.png"
+      },
+      {
+        "number": 60,
+        "page": 38,
+        "caption": "图23.60：练23.9 的边缘光线与离轴主光线。场镜平面上的像位置不变，后方的光束分布发生变化。",
+        "path": "before/ch23-fig-060.png"
+      },
+      {
+        "number": 61,
+        "page": 39,
+        "caption": "图23.61：练23.10 的近点解图。虚像延长线与实际传输线分开。",
+        "path": "before/ch23-fig-061.png"
+      },
+      {
+        "number": 62,
+        "page": 39,
+        "caption": "图23.62：练23.11 的离轴边缘光线。它们在焦面交于同一点，但在离焦孔板上仍有有限束宽。",
+        "path": "before/ch23-fig-062.png"
+      },
+      {
+        "number": 63,
+        "page": 40,
+        "caption": "图23.63：练23.12 的轴向边缘光线与一条离轴主光线。图中上、下边界对应原物镜的完整口径。",
+        "path": "before/ch23-fig-063.png"
+      },
+      {
+        "number": 64,
+        "page": 41,
+        "caption": "图23.64：练23.13 分别观察出射锥和像面积，避免把总光通量误当照度。",
+        "path": "before/ch23-fig-064.png"
+      },
+      {
+        "number": 65,
+        "page": 41,
+        "caption": "图23.65：练23.14 的曝光解图。倍率与光圈数的变化必须按各自对应的几何量处理。",
+        "path": "before/ch23-fig-065.png"
+      },
+      {
+        "number": 66,
+        "page": 42,
+        "caption": "图23.66：练23.15 的光扩展量解图。面积不能独立于折射率和方向范围任意缩小。",
+        "path": "before/ch23-fig-066.png"
+      },
+      {
+        "number": 67,
+        "page": 42,
+        "caption": "图23.67：练23.16 的局部几何解图。到力心的径向线与墙面法线不同，照度必须取二者夹角的余弦。",
+        "path": "before/ch23-fig-067.png"
+      },
+      {
+        "number": 68,
+        "page": 43,
+        "caption": "图23.68：练23.17 的联合设计解图。上、下边缘光线在𝐼相交，目镜将其变成同方向的出射束。",
+        "path": "before/ch23-fig-068.png"
+      },
+      {
+        "number": 69,
+        "page": 44,
+        "caption": "图23.69：练23.18 的光锥解图。放大像的同时，像方角锥缩小，照度和物方视场均受约束。",
+        "path": "before/ch23-fig-069.png"
+      }
+    ],
+    "pdf_sha256": "af4f1fa4c47baabe9091d7bd579e273a8baa80624280299041a3061cd8bee3da"
+  },
+  "24": {
+    "pages": 47,
+    "figures": [
+      {
+        "number": 1,
+        "page": 3,
+        "caption": "图24.1：平面波、柱面波和球面波的波前及传播方向；后两者振幅衰减规律不同。",
+        "path": "before/ch24-fig-001.png"
+      },
+      {
+        "number": 2,
+        "page": 4,
+        "caption": "图24.2：源平面到观察平面的球面传播；𝑅的二次展开保留波前曲率与离轴相位。",
+        "path": "before/ch24-fig-002.png"
+      },
+      {
+        "number": 3,
+        "page": 4,
+        "caption": "图24.3：相量首尾相接；合振幅长度的平方给出强度。",
+        "path": "before/ch24-fig-003.png"
+      },
+      {
+        "number": 4,
+        "page": 5,
+        "caption": "图24.4：点光源经两缝到达屏点；从同一出发波前到同一探测事件比较两路相位。",
+        "path": "before/ch24-fig-004.png"
+      },
+      {
+        "number": 5,
+        "page": 6,
+        "caption": "图24.5：双面镜的两个虚光源与公共照明区；虚线为实际光路的反向延长。",
+        "path": "before/ch24-fig-005.png"
+      },
+      {
+        "number": 6,
+        "page": 6,
+        "caption": "图24.6：双棱镜分出同一波面的两部分；虚光源间距决定周期，光束重叠决定可观察范围。",
+        "path": "before/ch24-fig-006.png"
+      },
+      {
+        "number": 7,
+        "page": 7,
+        "caption": "图24.7：劳埃德镜：直接路径与反射路径分别来自𝑆及其等效虚像𝑆′。",
+        "path": "before/ch24-fig-007.png"
+      },
+      {
+        "number": 8,
+        "page": 7,
+        "caption": "图24.8：比累对切透镜：两个半片的主轴不同，但形成的两个像来自同一物点。",
+        "path": "before/ch24-fig-008.png"
+      },
+      {
+        "number": 9,
+        "page": 7,
+        "caption": "图24.9：镜前散射元与等效镜像的两路；粉末散射只是提供路径，是否相干仍需检验。",
+        "path": "before/ch24-fig-009.png"
+      },
+      {
+        "number": 10,
+        "page": 8,
+        "caption": "图24.10：同一出射波前上的薄膜两路；几何投影修正把1/ cos 𝑟化为cos 𝑟。",
+        "path": "before/ch24-fig-010.png"
+      },
+      {
+        "number": 11,
+        "page": 8,
+        "caption": "图24.11：左：不同膜厚的位置；右：同厚膜不同倾角经透镜分到焦面不同位置。",
+        "path": "before/ch24-fig-011.png"
+      },
+      {
+        "number": 12,
+        "page": 8,
+        "caption": "图24.12：点源与扩展源的等厚观察：前者可非定域，后者须在适当平面分辨膜面位置；每一源元自身的反",
+        "path": "before/ch24-fig-012.png"
+      },
+      {
+        "number": 13,
+        "page": 9,
+        "caption": "图24.13：迈克耳孙的两臂、分束板与补偿板；移动镜面改变的是往返光程。",
+        "path": "before/ch24-fig-013.png"
+      },
+      {
+        "number": 14,
+        "page": 9,
+        "caption": "图24.14：等倾环在透镜后焦面按倾角排列；环数取决于中心级次及视场边缘。",
+        "path": "before/ch24-fig-014.png"
+      },
+      {
+        "number": 15,
+        "page": 10,
+        "caption": "图24.15：准直、腔内多次反射与会聚观察；同方向透射光在观察点相干相加。",
+        "path": "before/ch24-fig-015.png"
+      },
+      {
+        "number": 16,
+        "page": 10,
+        "caption": "图24.16：同一周期内不同反射率的Airy 透射曲线；高反射率提高峰的精细度。",
+        "path": "before/ch24-fig-016.png"
+      },
+      {
+        "number": 17,
+        "page": 11,
+        "caption": "图24.17：固定空间点的电场端点轨迹；圆的两个箭头分别表示从+𝑥向±𝑦的初始转动。",
+        "path": "before/ch24-fig-017.png"
+      },
+      {
+        "number": 18,
+        "page": 12,
+        "caption": "图24.18：先投影、再延迟、再投影；在波片自身快慢轴中分别求分量最直接。",
+        "path": "before/ch24-fig-018.png"
+      },
+      {
+        "number": 19,
+        "page": 12,
+        "caption": "图24.19：偏振片只测𝐽的投影；波片可把原来测不到的相位信息转成投影强度。",
+        "path": "before/ch24-fig-019.png"
+      },
+      {
+        "number": 20,
+        "page": 14,
+        "caption": "图24.20：同一光源的两路延迟与可见度包络；包络取决于源谱和所采用的宽度定义。",
+        "path": "before/ch24-fig-020.png"
+      },
+      {
+        "number": 21,
+        "page": 14,
+        "caption": "图24.21：扩展源上不同源元使双缝图样横向错位；可见度由这些图样的强度和决定。",
+        "path": "before/ch24-fig-021.png"
+      },
+      {
+        "number": 22,
+        "page": 16,
+        "caption": "图24.22：例24.1：两相量长度比为3 ∶2，相位夹角为𝜋/3。",
+        "path": "before/ch24-fig-022.png"
+      },
+      {
+        "number": 23,
+        "page": 16,
+        "caption": "图24.23：例24.1 的扫描曲线：平均强度13𝐼0，振幅12𝐼0，谷值𝐼0。",
+        "path": "before/ch24-fig-023.png"
+      },
+      {
+        "number": 24,
+        "page": 16,
+        "caption": "图24.24：例24.2：𝑥向上为正，上路插板，下路为空气。",
+        "path": "before/ch24-fig-024.png"
+      },
+      {
+        "number": 25,
+        "page": 17,
+        "caption": "图24.25：例24.2 的条纹整体平移；周期保持3.60 mm。",
+        "path": "before/ch24-fig-025.png"
+      },
+      {
+        "number": 26,
+        "page": 17,
+        "caption": "图24.26：例24.3：两半棱镜向光轴偏转；只统计公共照明区内的明纹。",
+        "path": "before/ch24-fig-026.png"
+      },
+      {
+        "number": 27,
+        "page": 17,
+        "caption": "图24.27：例24.3：几何边界限定可观察级次。",
+        "path": "before/ch24-fig-027.png"
+      },
+      {
+        "number": 28,
+        "page": 18,
+        "caption": "图24.28：例24.4：两个反射振幅都为负，相位相消还须同时满足振幅相等。",
+        "path": "before/ch24-fig-028.png"
+      },
+      {
+        "number": 29,
+        "page": 18,
+        "caption": "图24.29：例24.4：反向相量长度不等时仍有残余；相量图只表示两路相消条件。",
+        "path": "before/ch24-fig-029.png"
+      },
+      {
+        "number": 30,
+        "page": 18,
+        "caption": "图24.30：例24.5：中心有气隙，暗环的级次不能从中心暗点开始数。",
+        "path": "before/ch24-fig-030.png"
+      },
+      {
+        "number": 31,
+        "page": 19,
+        "caption": "图24.31：例24.5：通过平方半径差消去中心厚度。",
+        "path": "before/ch24-fig-031.png"
+      },
+      {
+        "number": 32,
+        "page": 19,
+        "caption": "图24.32：例24.6：中心初始为整数级；第五条亮环不包含中心亮点。",
+        "path": "before/ch24-fig-032.png"
+      },
+      {
+        "number": 33,
+        "page": 19,
+        "caption": "图24.33：例24.6：固定厚度下从中心向外级次逐次减少。",
+        "path": "before/ch24-fig-033.png"
+      },
+      {
+        "number": 34,
+        "page": 20,
+        "caption": "图24.34：例24.7：先在快慢轴上分解，再变回实验室坐标。",
+        "path": "before/ch24-fig-034.png"
+      },
+      {
+        "number": 35,
+        "page": 20,
+        "caption": "图24.35：例24.7：输出为倾斜椭圆，波片未改变能量。",
+        "path": "before/ch24-fig-035.png"
+      },
+      {
+        "number": 36,
+        "page": 20,
+        "caption": "图24.36：例24.8：矩阵按𝐽𝑥𝑦= ⟨𝑈𝑥𝑈∗",
+        "path": "before/ch24-fig-036.png"
+      },
+      {
+        "number": 37,
+        "page": 21,
+        "caption": "图24.37：例24.8：补偿相位后可测到全部偏振对比。",
+        "path": "before/ch24-fig-037.png"
+      },
+      {
+        "number": 38,
+        "page": 21,
+        "caption": "图24.38：例24.9：检偏片同时作用于两路重合光。",
+        "path": "before/ch24-fig-038.png"
+      },
+      {
+        "number": 39,
+        "page": 21,
+        "caption": "图24.39：例24.9：共同投影恢复相位敏感性，代价是平均透射能量降低。",
+        "path": "before/ch24-fig-039.png"
+      },
+      {
+        "number": 40,
+        "page": 21,
+        "caption": "图24.40：例24.10：给出的是功率谱半高全宽，不是场振幅谱宽。",
+        "path": "before/ch24-fig-040.png"
+      },
+      {
+        "number": 41,
+        "page": 22,
+        "caption": "图24.41：例24.10：谱型、宽度和路径定义共同确定数值系数。",
+        "path": "before/ch24-fig-041.png"
+      },
+      {
+        "number": 42,
+        "page": 22,
+        "caption": "图24.42：例24.11：𝑅为强度反射率，腔内相邻透射束振幅比模为𝑅。",
+        "path": "before/ch24-fig-042.png"
+      },
+      {
+        "number": 43,
+        "page": 22,
+        "caption": "图24.43：例24.11 的峰宽定义；图中两条曲线作反射率影响的对比。",
+        "path": "before/ch24-fig-043.png"
+      },
+      {
+        "number": 44,
+        "page": 23,
+        "caption": "图24.44：例24.12：取正交相位附近的最大斜率读数。",
+        "path": "before/ch24-fig-044.png"
+      },
+      {
+        "number": 45,
+        "page": 23,
+        "caption": "图24.45：例24.12：转换系数来自光路，噪声项则须来自明确统计模型。",
+        "path": "before/ch24-fig-045.png"
+      },
+      {
+        "number": 46,
+        "page": 24,
+        "caption": "图24.46：练24.1：下路附加初相𝜋/2。",
+        "path": "before/ch24-fig-046.png"
+      },
+      {
+        "number": 47,
+        "page": 24,
+        "caption": "图24.47：练24.2：相位差由两个波矢的横向差决定。",
+        "path": "before/ch24-fig-047.png"
+      },
+      {
+        "number": 48,
+        "page": 25,
+        "caption": "图24.48：练24.3：先区分强度不等和相干性不足。",
+        "path": "before/ch24-fig-048.png"
+      },
+      {
+        "number": 49,
+        "page": 25,
+        "caption": "图24.49：练24.4：上表面反射相位反转，下表面反射不反转。",
+        "path": "before/ch24-fig-049.png"
+      },
+      {
+        "number": 50,
+        "page": 25,
+        "caption": "图24.50：练24.5：厚度方向放大，端点是否计入已明确。",
+        "path": "before/ch24-fig-050.png"
+      },
+      {
+        "number": 51,
+        "page": 25,
+        "caption": "图24.51：练24.6：自然光只在第一片之后成为确定方向的线偏振。",
+        "path": "before/ch24-fig-051.png"
+      },
+      {
+        "number": 52,
+        "page": 26,
+        "caption": "图24.52：练24.7：慢轴𝑦比快轴增加𝜋/2 的空间相位。",
+        "path": "before/ch24-fig-052.png"
+      },
+      {
+        "number": 53,
+        "page": 26,
+        "caption": "图24.53：练24.8：两端测量位置与周期数都须明确。",
+        "path": "before/ch24-fig-053.png"
+      },
+      {
+        "number": 54,
+        "page": 26,
+        "caption": "图24.54：练24.9：球心到球面的径向光线均为法向入射。",
+        "path": "before/ch24-fig-054.png"
+      },
+      {
+        "number": 55,
+        "page": 27,
+        "caption": "图24.55：练24.10：环的整数计数与视场边缘位置是两类信息。",
+        "path": "before/ch24-fig-055.png"
+      },
+      {
+        "number": 56,
+        "page": 27,
+        "caption": "图24.56：练24.11：同一源的两个镜像决定相位差，镜面口径决定照明边界。",
+        "path": "before/ch24-fig-056.png"
+      },
+      {
+        "number": 57,
+        "page": 27,
+        "caption": "图24.57：练24.12：移动源改变虚源间距，也改变虚源到屏距离。",
+        "path": "before/ch24-fig-057.png"
+      },
+      {
+        "number": 58,
+        "page": 28,
+        "caption": "图24.58：练24.13：半片主轴分离，不能把两像间距直接当成半片位移。",
+        "path": "before/ch24-fig-058.png"
+      },
+      {
+        "number": 59,
+        "page": 28,
+        "caption": "图24.59：练24.14：平方半径差先求𝑅，再由一个绝对级次求中心隙。",
+        "path": "before/ch24-fig-059.png"
+      },
+      {
+        "number": 60,
+        "page": 28,
+        "caption": "图24.60：练24.15：设计外波长的相位不再是奇数倍𝜋。",
+        "path": "before/ch24-fig-060.png"
+      },
+      {
+        "number": 61,
+        "page": 29,
+        "caption": "图24.61：练24.16：两个外凸面的间隙由两项曲率相加。",
+        "path": "before/ch24-fig-061.png"
+      },
+      {
+        "number": 62,
+        "page": 29,
+        "caption": "图24.62：练24.17：气室被经过的次数决定光程增量。",
+        "path": "before/ch24-fig-062.png"
+      },
+      {
+        "number": 63,
+        "page": 29,
+        "caption": "图24.63：练24.18：频率范围与共振级次均由腔内光程确定。",
+        "path": "before/ch24-fig-063.png"
+      },
+      {
+        "number": 64,
+        "page": 30,
+        "caption": "图24.64：练24.19：谱线彼此不相干，但每条谱线各自的分束路径仍可干涉。",
+        "path": "before/ch24-fig-064.png"
+      },
+      {
+        "number": 65,
+        "page": 30,
+        "caption": "图24.65：练24.20：先对源元平均，再对像素范围平均。",
+        "path": "before/ch24-fig-065.png"
+      },
+      {
+        "number": 66,
+        "page": 30,
+        "caption": "图24.66：练24.21：矩阵相乘次序随实际传播次序确定。",
+        "path": "before/ch24-fig-066.png"
+      },
+      {
+        "number": 67,
+        "page": 31,
+        "caption": "图24.67：练24.22：等大投影振幅要求的是2 cos 𝜃= sin 𝜃。",
+        "path": "before/ch24-fig-067.png"
+      },
+      {
+        "number": 68,
+        "page": 31,
+        "caption": "图24.68：练24.23：非对角元为纯虚数，线检偏看不到其虚部。",
+        "path": "before/ch24-fig-068.png"
+      },
+      {
+        "number": 69,
+        "page": 31,
+        "caption": "图24.69：练24.24：相干度的共轭定义和波片快轴均已明确。",
+        "path": "before/ch24-fig-069.png"
+      },
+      {
+        "number": 70,
+        "page": 32,
+        "caption": "图24.70：练24.25：有限线宽给恢复峰加衰减包络，真实峰不必正好在拍频整周期处。",
+        "path": "before/ch24-fig-070.png"
+      },
+      {
+        "number": 71,
+        "page": 32,
+        "caption": "图24.71：练24.26：大无歧义区间与小读数误差须分别评价。",
+        "path": "before/ch24-fig-071.png"
+      },
+      {
+        "number": 72,
+        "page": 32,
+        "caption": "图24.72：练24.27：反射点角𝜃从水平径向量起，图取𝜑= 0；空间图比例仅作几何示意。",
+        "path": "before/ch24-fig-072.png"
+      },
+      {
+        "number": 73,
+        "page": 33,
+        "caption": "图24.73：练24.28：每层有两种路径选择，邻层同侧和异侧的相位不同。",
+        "path": "before/ch24-fig-073.png"
+      },
+      {
+        "number": 74,
+        "page": 34,
+        "caption": "图24.74：练24.29：本题所求最少数在明确的横向周期拼接、实物实像布局内成立。",
+        "path": "before/ch24-fig-074.png"
+      },
+      {
+        "number": 75,
+        "page": 34,
+        "caption": "图24.75：练24.30：两相反级次的频移相反，拍频要取两路频率之差。",
+        "path": "before/ch24-fig-075.png"
+      },
+      {
+        "number": 76,
+        "page": 35,
+        "caption": "图24.76：练24.1：中心位于正交相位，零相位差明纹向下移四分之一周期。",
+        "path": "before/ch24-fig-076.png"
+      },
+      {
+        "number": 77,
+        "page": 35,
+        "caption": "图24.77：练24.2：横向波矢差直接给出条纹周期。",
+        "path": "before/ch24-fig-077.png"
+      },
+      {
+        "number": 78,
+        "page": 35,
+        "caption": "图24.78：练24.3：开方后的振幅比为3 ∶1。",
+        "path": "before/ch24-fig-078.png"
+      },
+      {
+        "number": 79,
+        "page": 36,
+        "caption": "图24.79：练24.4：膜内往返相位𝜋与反射差相位𝜋合成整数周期。",
+        "path": "before/ch24-fig-079.png"
+      },
+      {
+        "number": 80,
+        "page": 36,
+        "caption": "图24.80：练24.5：级次差与条纹条数相差一。",
+        "path": "before/ch24-fig-080.png"
+      },
+      {
+        "number": 81,
+        "page": 36,
+        "caption": "图24.81：练24.6：最优相邻投影角均为45∘。",
+        "path": "before/ch24-fig-081.png"
+      },
+      {
+        "number": 82,
+        "page": 37,
+        "caption": "图24.82：练24.7：图按归一化轨迹绘制，实际Jones 矢量另有1/",
+        "path": "before/ch24-fig-082.png"
+      },
+      {
+        "number": 83,
+        "page": 37,
+        "caption": "图24.83：练24.8：多周期测量降低端点定位误差的相对影响。",
+        "path": "before/ch24-fig-083.png"
+      },
+      {
+        "number": 84,
+        "page": 37,
+        "caption": "图24.84：练24.9：设计𝑛𝑓后两反射振幅等大，四分之一波厚度使其相反。",
+        "path": "before/ch24-fig-084.png"
+      },
+      {
+        "number": 85,
+        "page": 38,
+        "caption": "图24.85：练24.10：该唯一数值使用了初末边缘均为亮环的补充约定。",
+        "path": "before/ch24-fig-085.png"
+      },
+      {
+        "number": 86,
+        "page": 38,
+        "caption": "图24.86：练24.11：相位周期和几何照明边界分别求取。",
+        "path": "before/ch24-fig-086.png"
+      },
+      {
+        "number": 87,
+        "page": 39,
+        "caption": "图24.87：练24.12：新周期.1375 mm，共同区宽度仍为18.0 mm。",
+        "path": "before/ch24-fig-087.png"
+      },
+      {
+        "number": 88,
+        "page": 39,
+        "caption": "图24.88：练24.13：两实像相距1.50 mm，越过实像后作为两个相干发散源。",
+        "path": "before/ch24-fig-088.png"
+      },
+      {
+        "number": 89,
+        "page": 39,
+        "caption": "图24.89：练24.14：几何气隙不变，光程整体乘𝑛。",
+        "path": "before/ch24-fig-089.png"
+      },
+      {
+        "number": 90,
+        "page": 40,
+        "caption": "图24.90：练24.15：450 nm 时反射率约4.160%。",
+        "path": "before/ch24-fig-090.png"
+      },
+      {
+        "number": 91,
+        "page": 40,
+        "caption": "图24.91：练24.16：外接凸柱面产生椭圆等厚条纹，半轴平方随级次线性增长。",
+        "path": "before/ch24-fig-091.png"
+      },
+      {
+        "number": 92,
+        "page": 40,
+        "caption": "图24.92：练24.17：同一介质改变在不同光路中的相位变化不同。",
+        "path": "before/ch24-fig-092.png"
+      },
+      {
+        "number": 93,
+        "page": 41,
+        "caption": "图24.93：练24.18：实线𝑅= .8 的精细度为14.0203；图横轴是相位周期。",
+        "path": "before/ch24-fig-093.png"
+      },
+      {
+        "number": 94,
+        "page": 41,
+        "caption": "图24.94：练24.19：相干度的模有零点和恢复，不能统一当作单调衰减。",
+        "path": "before/ch24-fig-094.png"
+      },
+      {
+        "number": 95,
+        "page": 41,
+        "caption": "图24.95：练24.20：均匀源平均和半周期像素平均共同降低记录对比。",
+        "path": "before/ch24-fig-095.png"
+      },
+      {
+        "number": 96,
+        "page": 42,
+        "caption": "图24.96：练24.21：交换后第一片已完全消光。",
+        "path": "before/ch24-fig-096.png"
+      },
+      {
+        "number": 97,
+        "page": 42,
+        "caption": "图24.97：练24.22：最佳投影使两路各为.8𝐼0，对比为一。",
+        "path": "before/ch24-fig-097.png"
+      },
+      {
+        "number": 98,
+        "page": 42,
+        "caption": "图24.98：练24.23：波片后出现可测的线检偏调制。",
+        "path": "before/ch24-fig-098.png"
+      },
+      {
+        "number": 99,
+        "page": 43,
+        "caption": "图24.99：练24.24：波片后最大透光轴为+30∘，投影曲线周期为180∘。",
+        "path": "before/ch24-fig-099.png"
+      },
+      {
+        "number": 100,
+        "page": 43,
+        "caption": "图24.100：练24.25：有限线宽同时降低峰值并使峰位置偏移。",
+        "path": "before/ch24-fig-100.png"
+      },
+      {
+        "number": 101,
+        "page": 44,
+        "caption": "图24.101：练24.26：合成波长负责量程，单波长负责精读。",
+        "path": "before/ch24-fig-101.png"
+      },
+      {
+        "number": 102,
+        "page": 44,
+        "caption": "图24.102：练24.27：落点映射、反射方向和偏振内积必须使用同一个法线。",
+        "path": "before/ch24-fig-102.png"
+      },
+      {
+        "number": 103,
+        "page": 45,
+        "caption": "图24.103：练24.28：理想双缝链形成两窄通带，白光图样为各通带强度叠加。",
+        "path": "before/ch24-fig-103.png"
+      },
+      {
+        "number": 104,
+        "page": 46,
+        "caption": "图24.104：练24.29：𝑁= 53、𝑑= 57.30 𝜇m、𝑎= 30.00 m、𝑏= .3030 m 的一套实现。",
+        "path": "before/ch24-fig-104.png"
+      },
+      {
+        "number": 105,
+        "page": 47,
+        "caption": "图24.105：练24.30：两相反级次的差频是单级频移的二倍，转角相位为2𝑁Θ。",
+        "path": "before/ch24-fig-105.png"
+      }
+    ],
+    "pdf_sha256": "f50ea6a5fbc97966bb44ba635964afd3b62e0de4a17559f06534007089c41216"
+  }
+}

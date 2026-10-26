@@ -1,0 +1,63 @@
+\section{黑体辐射：从模态计数到能流}
+黑体谱的纵轴是“每单位频率”的能流，换成波长时必须连同区间一起变换；同一段能量分布在不同的变量区间上，可以具有不同的谱峰位置。热辐射与物质的能量交换又涉及离散的量子能量，能级差给出跃迁所需的能量，但不能单独确定跃迁发生的概率。
+
+\subsection{谱密度必须和所用变量一起定义}
+设腔内温度为 $T$，体积足够大，可以把离散电磁模态看成连续分布。波矢空间每个偏振态占体积 $(2\pi)^3/V$，两个横偏振给出
+\[
+ \frac{\dd N}{V}=\frac{2\cdot4\pi k^2\dd k}{(2\pi)^3}
+ =\frac{\omega^2}{\pi^2c^3}\dd\omega.
+\]
+单模态能量为 $n\hbar\omega$。热平衡时，玻色子的占据数允许 $n=0,1,2,\ldots$，令 $z=\e^{-\hbar\omega/(k_BT)}$，归一化概率为 $(1-z)z^n$。由几何级数$\sum_{n\ge0}z^n=(1-z)^{-1}$求导，
+$\sum_{n\ge0}nz^n=z/(1-z)^2$；
+再乘归一化因子$1-z$，平均占据数为 $z/(1-z)$，而不是经典理论对每一模态都赋予同样的 $k_BT$。热辐射能量密度为
+\begin{equation}
+ u_\omega=\frac{\hbar\omega^3}{\pi^2c^3}
+ \frac{1}{\e^{\hbar\omega/(k_BT)}-1},\qquad
+ u=\int_0^\infty u_\omega\dd\omega .
+ \label{r2ch28:planck}
+\end{equation}
+这里讨论可交换的热光子，化学势为零。真空零点能没有计入可测的热发射能流；不能把各模态的零点能直接再积分一次当成黑体功率。
+
+$\hbar\omega\ll k_BT$ 时，分母近似 $\hbar\omega/(k_BT)$，恢复瑞利—金斯谱；高频端则有指数衰减，避免经典高频发散。这个低频近似不能用于全频积分。
+
+\subsection{从各向同性的腔内能量到半空间发射}
+记 $J_\omega\dd\omega$ 为表面单位面积、单位时间、向外半球发出的能量。各向同性辐射在方向 $\dd\Omega$ 的能量密度为 $u_\omega\dd\Omega/(4\pi)$。穿过面元的法向速度是 $c\cos\theta$，故
+\[
+ \frac{\dd J_\omega}{\dd\Omega}
+ =\frac{cu_\omega}{4\pi}\cos\theta,\qquad
+ J_\omega=\frac c4u_\omega,\qquad
+ \frac{\dd J}{\dd\Omega}=\frac J\pi\cos\theta.
+\]
+$\int_{\text{半球}}\cos\theta\dd\Omega=\pi$ 是因子 $1/4$ 的来源。$J$ 的单位为 $\mathrm{W/m^2}$，$u$ 为 $\mathrm{J/m^3}$，二者不是同一个“强度”。
+\QUfig{t01}{\begin{tikzpicture}[font=\footnotesize]
+\draw[ground](-2,0)--(2,0);\draw[axis](0,0)--(0,2.3)node[above]{法线};
+\draw[vector](0,0)--(1.6,1.8)node[right]{$\dd\Omega$};
+\draw[TextGray](0,.65)arc(90:48.37:.65)node[midway,above right]{$\theta$};
+\node[align=left,anchor=west]at(3,1){面元投影：$\dd S\cos\theta$\\只积分向外半球};\end{tikzpicture}}{朗伯因子来自面元投影；腔内各向同性并不意味着各方向穿出面元的功率相同。}
+图~\ref{r2ch28:fig:t01} 的余弦因子属于方向分布，不是额外的温度因子。将式~\eqref{r2ch28:planck} 积分，作 $x=\hbar\omega/(k_BT)$，利用 $\int_0^\infty x^3/(\e^x-1)\dd x=\pi^4/15$，得到
+\begin{equation}
+ J=\sigma T^4,\quad u=\frac{4\sigma}{c}T^4,\quad
+ \sigma=\frac{\pi^2k_B^4}{60\hbar^3c^2}
+ =\frac{2\pi^5k_B^4}{15h^3c^2}.
+\end{equation}
+温度为 $T$ 的灰体与大环境 $T_0$ 交换辐射，若发射率在相关谱带近似常数 $\epsilon$，才有净功率 $\epsilon\sigma A(T^4-T_0^4)$。在热平衡、互易介质且方向与偏振配对一致的条件下，基尔霍夫定律要求同一频率的发射率等于吸收率；它不要求两者在所有频率上恒定。
+
+从 $\omega$ 换到 $\lambda$，必须满足 $J_\lambda\dd\lambda=-J_\omega\dd\omega$（正区间积分用绝对值），于是
+\[
+ J_\lambda=\frac{2\pi hc^2}{\lambda^5}
+ \frac{1}{\e^{hc/(\lambda k_BT)}-1}.
+\]
+$J_\omega$ 的峰满足 $x=3(1-\e^{-x})$，而 $J_\lambda$ 的峰满足 $x=5(1-\e^{-x})$，取各自非零正根。两峰不是用 $\omega=2\pi c/\lambda$ 直接互换得到的，因为谱密度的雅可比同时改变了曲线。
+
+\section{光子的能量、动量和探测}
+\subsection{光电效应同时约束能量和粒子数}
+光子满足 $E_\gamma=h\nu=\hbar\omega$、$\vect p_\gamma=\hbar\vect k$，真空中 $p_\gamma=E_\gamma/c$。电子从金属逸出至少需要功函数 $W$，逸出后的最大动能为
+\[
+ K_{\max}=h\nu-W,\qquad eU_s=K_{\max},\qquad \nu_{\rm th}=W/h.
+\]
+这里 $e>0$，$U_s$ 是阻止电势差的大小。实际电子还可能损失能量，因而不能把每个电子的动能都设为 $K_{\max}$。反向电压小于 $U_s$ 时，是否有多少电子抵达电极，取决于逸出能量和方向的分布。
+
+\QUfig{t02}{\QUphoto{功函数 $W$\\反向势垒 $eU$\\截止：$eU_s=h\nu-W$}}{发射极提供束缚，电场控制电子能否到达收集极；截止电压由最大动能决定。}
+图~\ref{r2ch28:fig:t02} 中，提高同一频率的入射功率主要增加光子数。若有效收集的量子效率为 $\eta$，饱和电流为 $I_{\rm sat}=\eta eP/(h\nu)$；提高频率却会同时改变光子数和最大电子能量。电流与截止电压分别检查粒子数和单次能量，不能互相代替。
+
+光子动量可用吸收体或反射体的反冲检验。完全吸收、入射功率 $P$ 的正入射光束给出轴向力 $P/c$；理想反射、反冲可忽略时为 $2P/c$。有质量的自由粒子不能独自吸收一个真空实光子而保持同一静质量，因为四动量平方将改变。金属、原子内部激发或多体过程提供了不同的末态自由度，必须在具体系统中判断守恒条件。

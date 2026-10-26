@@ -1,0 +1,62 @@
+{
+  "status": "changed_pages_visually_checked",
+  "method": "默认72dpi逐页像素SHA与已经目视的上一修订比对；变化页以108dpi重新检查。",
+  "artifacts": {
+    "chapter-11-sample": {
+      "pages": 32,
+      "changed_pages": [
+        8
+      ],
+      "unchanged_pages": 31,
+      "final_page_pixel_sha256": [
+        "1b1fbe2de5edce76ee88f4d05474444b3b08dcc21f760ef3e772b4eead5ea02a",
+        "3dce4ea6174aca3d3c3eb0eac19421fd596996a12a4cd1d9c5be545e15cc45d4",
+        "4341eefe14a78d82c224c9bd21fb973484e27fcf1b9fcfc8c89e7bacdfe80632",
+        "8fecdf1786ff1899469da5669834ce482803c1c43da2d14803339ef5b265b8d3",
+        "e9e955b06aff7343301d926c32b2807b86ffcc520131091c841f04e500efeb8d",
+        "275ffaaac33db6cf2abe6b20deb18e46d1778c9eee52079c049e0c8b4612c07d",
+        "f8068939183b84c7c4338761a870fd768215084fba07660081667caa20eb1290",
+        "b1d8bf634b8f8aa08af72a1db434b7baa91efe5c66922c6413a1a4f767d8f2f5",
+        "e72772a182123a3c8c2fe5355e5ab501a82e2600ea88d42d1bf83d850c52e76d",
+        "0053776d3fa6f6dd89c486765acdf77442bc9b3abd96e37ba3561632a911ba16",
+        "385276d3b6a4a3c4013dfc37ef49d21d4fd65bd65804ae8d4bc675992396805c",
+        "b02d81408e757f5cca31ab06b472e1b7e5c780cc51deac92ec7558a1ac257755",
+        "09584c8f3d61f6043c707dd5b9174243b7d0a895682ec2cf9b9fda4723df4ef7",
+        "152942d001cbd0ca2e7cf820a41c46da2d4dd61dcfa4664ecfac4db7686bfd0a",
+        "32c2ed48d45e08424ebc3889d38273540297ed5db773342f32e44724f1665f72",
+        "183e50de89c37668bb563edcbed21c260b0c79f197ed152aa71e613fbc0166c4",
+        "9fbfaabfb278fd0121900b22bf413b605a6f646e29a65784f5fd13c89a3798e6",
+        "cc04b28a08c98e584503a204d40f6519a13fa76051552a49569c64185ce4aa00",
+        "2f85a224ba95ba79539f6910ca28fee1834fc8b5b3896a0b5effe19dd901a6a4",
+        "57e4acde95e47c7a58e3cdd788999fa14c4b1d3e0fada54a38e29d46e7270dc7",
+        "74406d686e5c0a8102adcdc43b66aebb5c604110997280777c479973f4a227b3",
+        "55b5ffd780b75755d23614c9f4df727c0989254556fb01023385a4fb722675e0",
+        "c894f85d05fcfb8a99973bb2781e8805216be49f4e50da0bb1103fc7f234fd43",
+        "375b2e1a7070be9f50ad3cdbf3da0357995253ebb689208d23b82d4bcfc9ef2c",
+        "2efba3a51ea99c3fc7533c7f86be946b00130bf5f7ed7aa89a788f1f482bfb69",
+        "b80cebb153c657f00dc05b1ce1fd10afb3e41ab888d906a6ac089512cb44189b",
+        "151da6818eb31a60137158d013f5bbdb34c1728af8a4562361c19527c919cc8f",
+        "63aeb19f134864798a6dbd4e10cf8edf2d0df7d577676c7439148abc6f5b30e4",
+        "ddb2784bffe49172bc51e6cd6d6593069e29405fe2b8fdcd731af041d204de04",
+        "7dd56436e7fec2f207c8baf9460db345578c6f0c789078e62370d3edb95619b3",
+        "9ff5e85c9c52299e9e9135d5cc7e565931bf310162cd4772a7ecfbc078626f0a",
+        "ded8da3dda7be425ef99606708c0eccf452b9d0d0ba73fee08b2e6a55dcb83fb"
+      ],
+      "pdf_sha256": "e28dd68ff28491047bb2d747a8b70ddb384ede2e0e93a222d30174a4477e92ad"
+    },
+    "chapter-11-training-sample": {
+      "pages": 5,
+      "changed_pages": [],
+      "unchanged_pages": 5,
+      "final_page_pixel_sha256": [
+        "b35095688817667c7650c177c9e34ae044df61fb1a0cdd7a463d414082bf7567",
+        "bf42fcacd81341918d0390f08147ae4c09eeeb8a2ecaec22fa59b6331c00013a",
+        "a5f0c02151f8d20a4e531df2dd1e7197477fef497fa40c7006653bc6ed9cbed5",
+        "a3930810c7a05b578f0f836229964554d929d348f2259fd83ef78eb52972fb9c",
+        "47e8e6ce62939b94435e2fbb7fe0b857e484b25d89506f537f3037310e2d5b39"
+      ],
+      "pdf_sha256": "ddba08337161cd635fa747df9e8bc764b0c9ec3f79bcfb684c506ef0827f4a02"
+    }
+  },
+  "visual_review_note": "已放大查看最终讲义物理页8：周期链端点、弹簧连接、环形标签和图注清楚，未见重叠或裁切。其余36页与上一修订像素一致。"
+}

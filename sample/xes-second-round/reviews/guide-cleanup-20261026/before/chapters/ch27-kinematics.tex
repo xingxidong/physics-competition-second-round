@@ -1,0 +1,88 @@
+\begin{definitionbox}{本章的研究方法}
+一道相对论题先要确定事件、参考系与测量方式。某处钟的读数、同步钟网的坐标时间、光到达观察者的时刻，是三个不同的量。先把条件写成事件间的坐标关系，再决定用洛伦兹变换、固有时积分，还是总四动量守恒。
+
+本章默认平直时空、惯性坐标和理想钟。加速粒子仍可放在惯性坐标中研究；只有沿其轨迹逐点建立的瞬时静止系，不能当作覆盖全程的同一个惯性系。所有质量 $m$ 均指不变质量，$E$ 指包含静能的总能量。除数值题另作说明外，保留 $c$。
+\end{definitionbox}
+\section{事件、洛伦兹变换与固有量}
+\subsection{从光信号同步到坐标变换}
+惯性系中的时间由分布在各处的同步钟记录。用A钟发光、B钟反射、A钟接收这三个事件同步时，令B反射时的读数为A发射与接收读数的平均值。这样给出的坐标时间已经扣除了传播延迟；不能再将“远处看见钟慢”直接解释为时间延缓。
+
+设 $S'$ 以 $v$ 沿 $S$ 的 $+x$ 方向运动，两原点在事件O重合，各坐标轴平行。记 $\beta=v/c$、$\gamma=(1-\beta^2)^{-1/2}$。时空均匀性要求变换为线性，$S'$ 原点满足 $x=vt$，故先写 $x'=a(x-vt)$、$t'=bt+dx$。由向左右传播的光均满足 $x'=\pm ct'$，得 $b=a,d=-av/c^2$。逆变换只需将相对速度反号，同一把尺、同一种钟要求两次变换复合为恒等变换，于是 $a^2(1-\beta^2)=1$。取与 $v=0$ 连续相接的正根，得到
+\begin{equation}
+ x'=\gamma(x-vt),\qquad ct'=\gamma(ct-\beta x),\qquad y'=y,\quad z'=z.
+ \label{r2ch27:eq:boost}
+\end{equation}
+逆变换为 $x=\gamma(x'+vt')$、$ct=\gamma(ct'+\beta x')$。低速极限恢复 $x'\simeq x-vt$，但在研究极小的钟差时，即使 $v/c$ 很小，也未必能忽略 $vx/c^2$。
+\SRfig{axes}{\SRaxes{.45}{O：原点重合\\P：同一物理事件}}{时空轴与光线。图中 $x,ct$ 采用同一比例尺，光线斜率为 $\pm1$。}
+图~\ref{r2ch27:fig:axes} 的 $ct'$ 轴是 $x'=0$，即 $x=\beta ct$；$x'$ 轴是 $t'=0$，即 $ct=\beta x$。斜轴的刻度由变换标定，不能向斜轴作欧氏垂线读数，也不能把纸面上两点的欧氏距离当作时空间隔。
+
+\subsection{间隔分类决定哪些参考系存在}
+将式~\eqref{r2ch27:eq:boost} 代入，交叉项相消，得
+\begin{equation}
+ \Delta s^2=c^2\Delta t^2-|\Delta\vect r|^2
+ =c^2\Delta t'^2-|\Delta\vect r'|^2.
+ \label{r2ch27:eq:interval}
+\end{equation}
+若 $\Delta s^2>0$，两事件类时；沿位移方向以 $\vect v=\Delta\vect r/\Delta t$ 换系可使其同地，这个速度小于 $c$。该系的时间差为 $\sqrt{\Delta s^2}/c$。若 $\Delta s^2<0$，两事件类空；先把$x$轴选为沿$\Delta\vect r$，
+再用 $v=c^2\Delta t/\Delta x$ 使其同时，但不存在使其同地的惯性系。类空事件的先后次序可以反转；它们之间不存在不超光速的因果信号，因此没有因果矛盾。类光事件满足 $\Delta s^2=0$，非重合时没有静止系，光子也没有可使用的“自身参考系”。
+
+这里保持的是同一对事件的间隔。把在两个系中分别同时测杆两端得到的两对事件代入同一间隔，是长度题最常见的对象错换。
+
+\subsection{固有时沿世界线累积，长度在同一时刻测量}
+粒子在惯性系 $S$ 中速度为 $\vect u(t)$，理想钟沿轨迹的读数满足
+\begin{equation}
+ \dd\tau=\sqrt{1-u^2/c^2}\,\dd t,\qquad
+ \tau_B-\tau_A=\int_A^B\sqrt{1-u(t)^2/c^2}\,\dd t.
+ \label{r2ch27:eq:proper-time}
+\end{equation}
+只有速率不变时，才可把 $\gamma_u$ 提出积分，写成 $\Delta t=\gamma_u\Delta\tau$。直线往返时去、回段属于不同共动惯性系；重逢钟差由两条世界线各自的积分比较，不能将两个“运动钟慢”的判断直接拼接。有限时长的加速段也须纳入积分。
+\SRfig{twin}{\SRtrip{.6}{A：出发\\B：折返\\C：重逢}}{地面钟沿AC，旅行钟沿ABC；比较的起点、终点完全相同。}
+图~\ref{r2ch27:fig:twin} 中旅行钟的折线是忽略折返时间的极限。若地面每程计时 $T$，旅行钟累计 $2T\sqrt{1-\beta^2}$，而地面钟累计 $2T$。差异来自路径，不能归因于两钟最后相对速度不同，因为重逢时可将它们放在一起直接比较。
+
+静止于 $S'$ 的杆固有长度为 $L_0$。实验室测长必须用 $S$ 中同时的两端事件，即 $\Delta t=0$。杆端坐标固定，故这些事件虽然在 $S'$ 不同时，仍有 $\Delta x'=L_0$。由式~\eqref{r2ch27:eq:boost} 得
+\[
+ L=L_0/\gamma,\qquad \Delta t'=-vL_0/c^2.
+\]
+后一式中的 $\Delta t'$ 是实验室同时取样的两端在杆系的时间差。若反而取杆系同时的两事件，得到的是 $\Delta t=\gamma vL_0/c^2$，并不是实验室测长所用的一对事件。斜杆只收缩平行分量，设其静止方向与 $x$ 轴夹角为 $\theta_0$，则 $L_x=L_0\cos\theta_0/\gamma,L_y=L_0\sin\theta_0$；这是坐标测量的方向，不是相机拍照后的视觉方向。
+
+相对论没有瞬时传递作用的绝对刚体。若要求加速杆各局部共动系测得的相邻固有距离保持不变，即玻恩刚性，杆上不同位置必须采用不同的固有加速度。不能简单给所有点同一个实验室加速度，同时又假定杆的固有长度永远不变。
+
+\section{速度、光行差与多普勒效应}
+\subsection{位移与时间须由同一段世界线变换}
+将式~\eqref{r2ch27:eq:boost} 微分，并用同一个 $\dd t'$ 作分母，得
+\begin{equation}
+ u'_x=\frac{u_x-v}{1-vu_x/c^2},\qquad
+ \vect u'_\perp=\frac{\vect u_\perp}{\gamma(1-vu_x/c^2)}.
+ \label{r2ch27:eq:velocity}
+\end{equation}
+由于有质量粒子 $|u_x|<c$、$|v|<c$，分母为正，未来向的时间顺序不会反转。直接代入可验证 $1-u'^2/c^2=(1-u^2/c^2)/[\gamma^2(1-vu_x/c^2)^2]$；所以亚光速轨迹仍亚光速，真空光线仍为光线。相应的洛伦兹因子满足 $\gamma_{u'}=\gamma\gamma_u(1-vu_x/c^2)$，这也可从四速度的时间分量变换直接得到。
+
+共线速度引入快度 $\eta=\operatorname{artanh}(u/c)$，于是 $u/c=\tanh\eta$、$\gamma_u=\cosh\eta$、$\gamma_u u/c=\sinh\eta$。换系公式成为 $\eta' =\eta-\eta_v$。这是后面多次共线反冲可以相加快度的原因；非共线推促还会改变空间轴之间的关系，不能把两个三维速度直接相加。
+
+\subsection{光的方向变换与相位不变}
+真空光在 $S$ 中沿单位方向 $\vect n$ 传播，$\theta$ 为传播方向与 $+x$ 的夹角。将 $u_x=c\cos\theta,u_y=c\sin\theta$ 代入式~\eqref{r2ch27:eq:velocity}，得
+\begin{equation}
+ \cos\theta'=\frac{\cos\theta-\beta}{1-\beta\cos\theta},\qquad
+ \sin\theta'=\frac{\sin\theta}{\gamma(1-\beta\cos\theta)}.
+ \label{r2ch27:eq:aberration}
+\end{equation}
+角度须由正弦、余弦共同判象限。恒星的天空方位指向光的来处，等于 $-\vect n$，不能把天空方位角直接当作这里的传播角。
+\SRfig{aberration}{\SRrays{60}{\vect n}{\vect n'}{S'\text{ 沿 }+x\text{ 运动}}}{光线的传播方向与观察者指向光源的方向相反；换系时须始终使用同一种定义。}
+平面波的相位为 $\phi=\omega t-\vect k\cdot\vect r$。同一事件处哪个波峰经过，是与坐标无关的物理标记，故相位为四标量。用逆变换展开相位并分别比较 $t',x'$ 的系数，得
+\[
+ \omega'=\gamma(\omega-vk_x),\qquad
+ k'_x=\gamma(k_x-v\omega/c^2),\quad \vect k'_\perp=\vect k_\perp.
+\]
+对于真空光 $\omega=ck$，于是
+\begin{equation}
+ \frac{\omega'}{\omega}=\gamma(1-\beta\cos\theta).
+ \label{r2ch27:eq:doppler}
+\end{equation}
+图~\ref{r2ch27:fig:aberration} 中朝 $+x$ 传播的光被同向运动的观察者追赶，$\omega'/\omega=\sqrt{(1-\beta)/(1+\beta)}<1$；反向传播则蓝移。在 $S$ 中横向传播时比值为 $\gamma$，在 $S'$ 中横向传播时比值却为 $1/\gamma$。两种横向条件不是同一条光线。
+
+一般的发射者、接收者速度分别为 $\vect u_e,\vect u_r$，在共同惯性系内连接发射与接收事件的光方向为 $\vect n$。每只钟测得的频率正比于波四矢量与其四速度的内积，因此
+\begin{equation}
+ \frac{\nu_r}{\nu_e}=\frac{\gamma_r(1-\vect n\cdot\vect u_r/c)}{\gamma_e(1-\vect n\cdot\vect u_e/c)}.
+ \label{r2ch27:eq:signal}
+\end{equation}
+这里 $\vect n$ 指向接收者\emph{未来的接收位置}；对于横向追逐问题，它通常不同于发射瞬间两物体的连线方向。有限脉冲若含明显加速或方向变化，应逐个波峰或用相位计算，不能用一个瞬时比例代替全段。

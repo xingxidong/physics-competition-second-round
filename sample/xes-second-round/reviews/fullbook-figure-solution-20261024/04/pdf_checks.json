@@ -1,0 +1,409 @@
+{
+  "lecture": {
+    "status": "passed",
+    "pages": 55,
+    "figure_count": 55,
+    "figures": [
+      {
+        "number": 1,
+        "page": 6,
+        "caption": "图4.1：平衡圆心在𝑥= 0，两根弹簧在该位形均为自然长。"
+      },
+      {
+        "number": 2,
+        "page": 7,
+        "caption": "图4.2：弹簧力通过圆心；质心位于右侧时，静摩擦力向右以提供自转力矩。"
+      },
+      {
+        "number": 3,
+        "page": 8,
+        "caption": "图4.3：相同固有频率、相同初位移且静止释放；阻尼比分别为0.2, 1, 1.8，三条平衡线为显示而错开"
+      },
+      {
+        "number": 4,
+        "page": 8,
+        "caption": "图4.4：小阻尼振动及指数衰减包络"
+      },
+      {
+        "number": 5,
+        "page": 9,
+        "caption": "图4.5：欠阻尼振动在相平面中螺旋趋向平衡点"
+      },
+      {
+        "number": 6,
+        "page": 10,
+        "caption": "图4.6：三个品质因数下的位移幅频曲线和相频曲线；相位取位移相对驱动力的滞后"
+      },
+      {
+        "number": 7,
+        "page": 11,
+        "caption": "图4.7：洛伦兹型具有较慢的翼部，高斯型衰减更快"
+      },
+      {
+        "number": 8,
+        "page": 15,
+        "caption": "图4.8：方波驱动与接近正弦的稳态位移；Ω = 𝜔0、𝛽/𝜔0 = 0.10，下图保留第1、3、5 次谐波"
+      },
+      {
+        "number": 9,
+        "page": 15,
+        "caption": "图4.9：弹性回复、线性阻尼与简谐驱动同时作用；位移从静态平衡位置计。"
+      },
+      {
+        "number": 10,
+        "page": 16,
+        "caption": "图4.10：完整解由零初态建立；虚线是弱阻尼近似包络。"
+      },
+      {
+        "number": 11,
+        "page": 18,
+        "caption": "图4.11：相同单摆通过轻弹簧发生弱耦合"
+      },
+      {
+        "number": 12,
+        "page": 18,
+        "caption": "图4.12：等长等质量双摆及两广义角坐标"
+      },
+      {
+        "number": 13,
+        "page": 20,
+        "caption": "图4.13：苯分子的球棍结构与六质点环近似"
+      },
+      {
+        "number": 14,
+        "page": 21,
+        "caption": "图4.14：正六边形的六重轴垂直于纸面；三条过顶点和三条过边中点的二重轴位于纸面内"
+      },
+      {
+        "number": 15,
+        "page": 22,
+        "caption": "图4.15：循环变换联系的一对二重简并振动模式"
+      },
+      {
+        "number": 16,
+        "page": 23,
+        "caption": "图4.16：苯分子的30 个振动模式；简并模式逐个并列，位移方向与相对大小按各振型分别表示"
+      },
+      {
+        "number": 17,
+        "page": 27,
+        "caption": "图4.17：六质点标量环的六个正交实模式；上排为零模及第一组简并模，下排为第二组简并模及交替反相"
+      },
+      {
+        "number": 18,
+        "page": 28,
+        "caption": "图4.18：图中画平衡位置，两个位移都以向右为正。"
+      },
+      {
+        "number": 19,
+        "page": 29,
+        "caption": "图4.19：中间弹簧的形变量为两个位移之差。"
+      },
+      {
+        "number": 20,
+        "page": 31,
+        "caption": "图4.20：小球由正侧转折点静止释放；三次项使左右势能不对称。"
+      },
+      {
+        "number": 21,
+        "page": 31,
+        "caption": "图4.21：三次势能项使势阱左右不对称；图中只画局部允许范围。"
+      },
+      {
+        "number": 22,
+        "page": 32,
+        "caption": "图4.22：最近邻弹簧耦合的单原子一维链"
+      },
+      {
+        "number": 23,
+        "page": 32,
+        "caption": "图4.23：单原子链第一布里渊区内的色散关系"
+      },
+      {
+        "number": 24,
+        "page": 33,
+        "caption": "图4.24：每个原胞含质量𝑀, 𝑚两个原子的双原子链"
+      },
+      {
+        "number": 25,
+        "page": 34,
+        "caption": "图4.25：质量比𝑀/𝑚= 4 的精确色散曲线及允许频带，阴影间隙内没有传播模"
+      },
+      {
+        "number": 26,
+        "page": 37,
+        "caption": "图4.26：上下图采用不同缩尺；上方载波的波长为6𝑎，下方标出原子间距。"
+      },
+      {
+        "number": 27,
+        "page": 38,
+        "caption": "图4.27：色散使波峰速度和窄带包络速度不同。"
+      },
+      {
+        "number": 28,
+        "page": 38,
+        "caption": "图4.28：两物块由只能受拉的弹性绳连接"
+      },
+      {
+        "number": 29,
+        "page": 39,
+        "caption": "图4.29：瓦特飞球调速器的几何变量与转动方向"
+      },
+      {
+        "number": 30,
+        "page": 39,
+        "caption": "图4.30：零原长弹簧悬挂软链，𝑦为离地悬垂长度"
+      },
+      {
+        "number": 31,
+        "page": 40,
+        "caption": "图4.31：两个可分离斜劈与水平轻弹性杆的对称运动"
+      },
+      {
+        "number": 32,
+        "page": 40,
+        "caption": "图4.32：三等电荷的稳定平衡构型与内部振动坐标"
+      },
+      {
+        "number": 33,
+        "page": 41,
+        "caption": "图4.33：坐标原点固定在平衡位置；小球瞬时位置为(𝑥, 𝑦)，向下为𝑦正向"
+      },
+      {
+        "number": 34,
+        "page": 41,
+        "caption": "图4.34：质点从𝐴/2 向右运动，要求第一次到达左侧目标位置。"
+      },
+      {
+        "number": 35,
+        "page": 41,
+        "caption": "图4.35：干摩擦振子的受力方向随速度改变"
+      },
+      {
+        "number": 36,
+        "page": 42,
+        "caption": "图4.36：取第一个同侧位移峰为计时起点，两个标记处瞬时速度均为零。"
+      },
+      {
+        "number": 37,
+        "page": 42,
+        "caption": "图4.37：弹性回复、线性阻尼与简谐驱动同时作用；位移从静态平衡位置计。"
+      },
+      {
+        "number": 38,
+        "page": 42,
+        "caption": "图4.38：平衡时弹簧水平，两个摆球质量不同"
+      },
+      {
+        "number": 39,
+        "page": 43,
+        "caption": "图4.39：固定边界下的三质点链"
+      },
+      {
+        "number": 40,
+        "page": 43,
+        "caption": "图4.40：一个原胞含一重一轻两个质点，相邻异类质点的间距是𝑎/2。"
+      },
+      {
+        "number": 41,
+        "page": 43,
+        "caption": "图4.41：最低点取零角，转折点取𝜃max；重力作用于小球。"
+      },
+      {
+        "number": 42,
+        "page": 44,
+        "caption": "图4.42：三段运动的速度连续；绳松弛后左块先停止，不能把原回复方程延用到碰撞。"
+      },
+      {
+        "number": 43,
+        "page": 45,
+        "caption": "图4.43：两种有效势在同一平衡位置取零；固定角动量的曲率更大。"
+      },
+      {
+        "number": 44,
+        "page": 46,
+        "caption": "图4.44：慢变振幅按1/(1 + 𝜏) 衰减；图中半幅时刻由同一平均能量方程给出。"
+      },
+      {
+        "number": 45,
+        "page": 47,
+        "caption": "图4.45：支持力的极值顺序与模型的有效时间区间"
+      },
+      {
+        "number": 46,
+        "page": 49,
+        "caption": "图4.46：一个面内振动方向与非简并的面外振动方向"
+      },
+      {
+        "number": 47,
+        "page": 49,
+        "caption": "图4.47：伸长与摆动共用同一弹簧；先保留几何长度，再按坐标阶数展开。"
+      },
+      {
+        "number": 48,
+        "page": 50,
+        "caption": "图4.48：状态沿相圆顺时针运动，位置和速度共同确定相位"
+      },
+      {
+        "number": 49,
+        "page": 50,
+        "caption": "图4.49：四段各持续半个简谐周期；只有转折点才能用静摩擦条件判定是否停住。"
+      },
+      {
+        "number": 50,
+        "page": 51,
+        "caption": "图4.50：衰减轨迹在相平面内向原点盘旋；同相峰值间的能量比可以精确求出。"
+      },
+      {
+        "number": 51,
+        "page": 52,
+        "caption": "图4.51：同取𝑢= 𝜔/𝜔0、𝛽= 𝜔0/2；位移峰与功率峰的位置不同。"
+      },
+      {
+        "number": 52,
+        "page": 52,
+        "caption": "图4.52：箭头表示角位移振幅和符号；反相模中轻球振幅是重球的两倍。"
+      },
+      {
+        "number": 53,
+        "page": 54,
+        "caption": "图4.53：三个模态的相对振幅与相位"
+      },
+      {
+        "number": 54,
+        "page": 54,
+        "caption": "图4.54：𝑀= 4𝑚的两支色散曲线；浅色开区间没有传播模，区边点仍属于相应带边。"
+      },
+      {
+        "number": 55,
+        "page": 55,
+        "caption": "图4.55：能量线与势能曲线交于两个转折点；周期积分须正确处理端点。"
+      }
+    ],
+    "pdf_sha256": "c1fbb303293221a7543e6551fd007484084dfd8776ae3b6ac24c4fac21e6712f",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch04-benzene-trace.tex": "456592ce2d2c0b25a3817d40ca8bae4caad5d4cc27ae09e5fb825c491db24e56",
+      "chapters/ch04-damped-detail.tex": "3f1cd37bdaf5f409f602bb8e6823892419d8fd9f6f4aaa94b01ccb02105793f2",
+      "chapters/ch04-diagrams.tex": "f2fb5cf1b426eac3ef2d441c4ba3c5e8e40c2015673829b5e893cd2f5c164618",
+      "chapters/ch04-examples.tex": "27abe3f70f8a22c0f9b330f9efa103be2f709e5daf5c1d874d015c67991707f2",
+      "chapters/ch04-extra-practice.tex": "bf7e656ae719cb62816462e69cc53020563b691fc9c09bef27d1d4cf9bb9e0f0",
+      "chapters/ch04-extra-solutions.tex": "506be8139babb0d3c4d1224b2a210859d41d3bc22a4c60c8c5ed73a0aad9a302",
+      "chapters/ch04-harmonic-detail.tex": "d5273f9395cfe27823c2a1ecc33192e346ae6faba9e12329851f7d3f72db41a0",
+      "chapters/ch04-lattice-detail.tex": "57a6510e278c7e68b97de473573e8c3642d11c4dea8844427b0e0e061aa5d156",
+      "chapters/ch04-modes-detail.tex": "8996c560a0da5124cf49b482c4a6ff171b54b9f197102999d2d4953eec203374",
+      "chapters/ch04-nonlinear-detail.tex": "9144235b570b8eb6e5cd351a13f9169803f2aca65ccc1c2cc2b94cea8f93e3f7",
+      "chapters/ch04-practice.tex": "3e137bc18efed8d397b52b5f771504ca2de609e4fc9cdeeac845f847d5f35c6a",
+      "chapters/ch04-review-figures.tex": "dac349eb64fbdde21dfc10229a1e5c250e1bc67cfe81cad67f01d9aa058adc7e",
+      "chapters/ch04-solutions.tex": "c4e6f458a5f66306e18971a449862c6f28af10f1d26129f66948b37b06251113",
+      "chapters/ch04-theory.tex": "25e374523a67793e0f4d75e07fc5884d08e15a56100339022569aa315bfc12e7",
+      "chapters/ch04.tex": "67097b9de065e4ad13aa3bb377e4009c70f3cdb160537525f4fe991ab5bd6f20",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  },
+  "training": {
+    "status": "passed",
+    "pages": 7,
+    "figure_count": 14,
+    "figures": [
+      {
+        "number": 1,
+        "page": 2,
+        "caption": "图4.1：两物块由只能受拉的弹性绳连接"
+      },
+      {
+        "number": 2,
+        "page": 2,
+        "caption": "图4.2：瓦特飞球调速器的几何变量与转动方向"
+      },
+      {
+        "number": 3,
+        "page": 3,
+        "caption": "图4.3：零原长弹簧悬挂软链，𝑦为离地悬垂长度"
+      },
+      {
+        "number": 4,
+        "page": 3,
+        "caption": "图4.4：两个可分离斜劈与水平轻弹性杆的对称运动"
+      },
+      {
+        "number": 5,
+        "page": 4,
+        "caption": "图4.5：三等电荷的稳定平衡构型与内部振动坐标"
+      },
+      {
+        "number": 6,
+        "page": 4,
+        "caption": "图4.6：坐标原点固定在平衡位置；小球瞬时位置为(𝑥, 𝑦)，向下为𝑦正向"
+      },
+      {
+        "number": 7,
+        "page": 5,
+        "caption": "图4.7：质点从𝐴/2 向右运动，要求第一次到达左侧目标位置。"
+      },
+      {
+        "number": 8,
+        "page": 5,
+        "caption": "图4.8：干摩擦振子的受力方向随速度改变"
+      },
+      {
+        "number": 9,
+        "page": 5,
+        "caption": "图4.9：取第一个同侧位移峰为计时起点，两个标记处瞬时速度均为零。"
+      },
+      {
+        "number": 10,
+        "page": 6,
+        "caption": "图4.10：弹性回复、线性阻尼与简谐驱动同时作用；位移从静态平衡位置计。"
+      },
+      {
+        "number": 11,
+        "page": 6,
+        "caption": "图4.11：平衡时弹簧水平，两个摆球质量不同"
+      },
+      {
+        "number": 12,
+        "page": 6,
+        "caption": "图4.12：固定边界下的三质点链"
+      },
+      {
+        "number": 13,
+        "page": 7,
+        "caption": "图4.13：一个原胞含一重一轻两个质点，相邻异类质点的间距是𝑎/2。"
+      },
+      {
+        "number": 14,
+        "page": 7,
+        "caption": "图4.14：最低点取零角，转折点取𝜃max；重力作用于小球。"
+      }
+    ],
+    "pdf_sha256": "357142d93e4b696298b787153728e59738fbaec303b74f8f3f70a80f5548d819",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch04-benzene-trace.tex": "456592ce2d2c0b25a3817d40ca8bae4caad5d4cc27ae09e5fb825c491db24e56",
+      "chapters/ch04-damped-detail.tex": "3f1cd37bdaf5f409f602bb8e6823892419d8fd9f6f4aaa94b01ccb02105793f2",
+      "chapters/ch04-diagrams.tex": "f2fb5cf1b426eac3ef2d441c4ba3c5e8e40c2015673829b5e893cd2f5c164618",
+      "chapters/ch04-examples.tex": "27abe3f70f8a22c0f9b330f9efa103be2f709e5daf5c1d874d015c67991707f2",
+      "chapters/ch04-extra-practice.tex": "bf7e656ae719cb62816462e69cc53020563b691fc9c09bef27d1d4cf9bb9e0f0",
+      "chapters/ch04-extra-solutions.tex": "506be8139babb0d3c4d1224b2a210859d41d3bc22a4c60c8c5ed73a0aad9a302",
+      "chapters/ch04-harmonic-detail.tex": "d5273f9395cfe27823c2a1ecc33192e346ae6faba9e12329851f7d3f72db41a0",
+      "chapters/ch04-lattice-detail.tex": "57a6510e278c7e68b97de473573e8c3642d11c4dea8844427b0e0e061aa5d156",
+      "chapters/ch04-modes-detail.tex": "8996c560a0da5124cf49b482c4a6ff171b54b9f197102999d2d4953eec203374",
+      "chapters/ch04-nonlinear-detail.tex": "9144235b570b8eb6e5cd351a13f9169803f2aca65ccc1c2cc2b94cea8f93e3f7",
+      "chapters/ch04-practice.tex": "3e137bc18efed8d397b52b5f771504ca2de609e4fc9cdeeac845f847d5f35c6a",
+      "chapters/ch04-review-figures.tex": "dac349eb64fbdde21dfc10229a1e5c250e1bc67cfe81cad67f01d9aa058adc7e",
+      "chapters/ch04-solutions.tex": "c4e6f458a5f66306e18971a449862c6f28af10f1d26129f66948b37b06251113",
+      "chapters/ch04-theory.tex": "25e374523a67793e0f4d75e07fc5884d08e15a56100339022569aa315bfc12e7",
+      "chapters/ch04.tex": "67097b9de065e4ad13aa3bb377e4009c70f3cdb160537525f4fe991ab5bd6f20",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  }
+}

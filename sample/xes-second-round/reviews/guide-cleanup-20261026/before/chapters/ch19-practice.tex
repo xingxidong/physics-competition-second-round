@@ -1,0 +1,124 @@
+\section{分层训练}
+\begin{definitionbox}{从场的约束走向传播与耗散}
+调和规范函数先把势的表示与真实场区别开，偏振波和光脉冲再用实际能流、动量给出可测结果。导体反射与吸收要求同一支路同时满足衰减、边界和功率守恒；电容的有限传播修正则展示场的空间变化如何改变电路近似。交叉场转向、耦合偶极辐射和激光增益进一步把场与物质运动或粒子数演化联立，所用的小参数与端态条件必须在推导中保留。各层次题目由这些共同关系相互联系，结果也应在相应极限下衔接。
+\end{definitionbox}
+
+波的复振幅统一用$\e^{-\ii\omega t}$约定。无另说明时忽略辐射反作用对外给轨道的影响，但在需要辐射耗散的题中显式计入相应能量收支。
+\begin{practicebox}{C｜圆形电容的有限传播修正}
+\FullNineteenBindNextFigure{full:c19:q:pr:capacitor}
+
+\label{r2ch19:pr:capacitor}
+真空圆形平板电容板半径$a$、间距$d\ll a$，轴对称单色电流角频率$\omega$，$x=\omega a/c\ll1$，但需保留首个频率修正。忽略边缘场，采用板间$E_z(r,t)$、$B_\varphi(r,t)$的轴对称场模型，$Q(t)$为单极板总电荷、$I(t)=\dot Q$。证明储能可写成$W=Q^2/(2C_{\rm eff})+L_{\rm eff}I^2/2$，求$C_{\rm eff},L_{\rm eff}$及各自首个非零频率修正。电容与电感在此按两部分场能定义，$W$为能量。
+\ChNineteenDynamicCap
+\end{practicebox}
+\begin{practicebox}{B｜加速旋转带电圆柱壳的能流}
+\FullNineteenBindNextFigure{full:c19:q:pr:shell}
+
+\label{r2ch19:pr:shell}
+半径$a$、长$l\gg a$的薄圆柱壳均匀带面电荷$\sigma_q$，从静止起以恒角加速度$\beta$绕轴转动。忽略端部和迟滞的准静态阶。求壳内外的电场、磁场和坡印廷矢量，讨论能量密度的变化与壳表面电流做功之间的关系。说明哪些结论只适用于远离接通最初传播阶段的近区。
+\ChNineteenShell
+\end{practicebox}
+\begin{practicebox}{B｜电磁波正入射到良导体}
+\FullNineteenBindNextFigure{full:c19:q:pr:reflection}
+
+\label{r2ch19:pr:reflection}
+真空波沿$+z$传播，$\vect E_i=E_0\cos(\omega t-kz)\uvec x$、$k=\omega/c$，从$z<0$入射到占据$z>0$的良导体。取领先的完美导体极限，求表面电流密度和单位面积的平均受力。再说明有限表面阻抗$Z_s$怎样修正反射振幅。
+\ChNineteenReflection
+\end{practicebox}
+\begin{practicebox}{C｜交叉电磁场中的经典与相对论转向}
+\FullNineteenBindNextFigure{full:c19:q:pr:cross}
+
+\label{r2ch19:pr:cross}
+采用右手坐标，$x$向右、$y$向下、$z$指向纸内。均匀场$\vect E=E\uvec y$、$\vect B=B\uvec z$，$E,B>0$。粒子电荷$q\ne0$、静质量$m$，从原点以$v_0\uvec x$出发。（1）经典模型中求$v_x$反号的条件、首个转向点坐标与速度。（2）$0<v_0<c$时用相对论讨论是否转向，能转向则求该点速度，不能则讨论$v_x(t)$的定性变化。单独指出速度触零但不反号的临界情况。
+\ChNineteenCrossFields
+\end{practicebox}
+\begin{practicebox}{C｜双星四极辐射与啁啾质量}
+\FullNineteenBindNextFigure{full:c19:q:pr:chirp}
+
+\label{r2ch19:pr:chirp}
+引力波研究把辐射与天体轨道演化联系起来。庞加莱在1905年的电动力学讨论中考虑了以光速传播的引力影响，爱因斯坦后来在广义相对论框架内建立引力波理论。Hulse与Taylor在1974年发现的脉冲双星提供了重要的间接检验，他们获1993年诺贝尔物理学奖；LIGO于2015年记录双黑洞合并信号，Rainer Weiss、Barry C. Barish和Kip S. Thorne获2017年诺贝尔物理学奖。激光干涉测量记录的频率变化，可以约束双星的质量组合。
+
+给定弱场、慢速圆轨道的四极辐射规则，电磁模型的功率为
+\[P_{\rm em}=\frac{32}{5}\frac{q^2\Omega^6R^4}{4\pi\varepsilon_0c^5}.\]
+对应的引力系数为$G$，质量四极矩的幅度需先相干相加。双星质量$m_1,m_2$、相距$R$。（1）求总引力辐射功率。（2）用牛顿圆轨道能量与辐射损失求频率变化，定义
+$\mathcal M=(m_1m_2)^\alpha/(m_1+m_2)^\beta$，令轨道频率$f=\Omega/(2\pi)$，确定
+$(G\mathcal M/c^3)^\gamma=\lambda\dot f/f^\delta$
+中的$\alpha,\beta,\gamma,\delta,\lambda$。若改用引力波主频，系数怎样改变？
+\ChNineteenBinary
+\end{practicebox}
+\begin{practicebox}{C｜两个可转动电偶极子与辐射}
+\FullNineteenBindNextFigure{full:c19:q:pr:dipoles}
+
+\label{r2ch19:pr:dipoles}
+两电偶极子各由电荷$\pm q$、每个质量$m$的质点相距$l$刚性连接而成，杆中心固定、可在同一平面内自由转动。两中心相距$R\gg l$，初始两偶极均接近沿中心连线同向，角位移$\theta_{10},\theta_{20}\ll1$，初始角速度零。求无辐射近似下两角随时间的关系；再在$R\ll c/\omega$的长波、弱辐射条件下讨论模态振幅的衰减，解释同相与反相模态的区别。
+\ChNineteenCoupledDipoles
+\end{practicebox}
+\begin{practicebox}{C｜爱因斯坦系数、粒子数反转与激光}
+\FullNineteenBindNextFigure{full:c19:q:pr:laser}
+
+\label{r2ch19:pr:laser}
+两能级$E_1<E_2$，$E_2-E_1=h\nu$，原子数密度$n_1,n_2$。自发发射速率为$An_2$，受激发射为$Bn_2n_\nu$，吸收为$C_an_1n_\nu$，$n_\nu$为单色光子数密度，给定$C_a=B$。本模型不考虑能级展宽。
+
+（a）无外光时求上能级平均寿命$\tau_2$。（b）热平衡$n_2/n_1=\e^{-h\nu/(k_BT)}$，求平衡$n_\nu$，注意这里的$B$按光子数密度定义。
+
+为得到强相干光，需要受激发射超过吸收，即$n_2>n_1$。现用外部泵浦使单位时间单位体积$D$个原子进入$E_2$，$E_1$再以寿命$\tau_1$衰变到基态$E_g$；忽略其他过程。（c）求弱光下的反转条件。（d）光速近似$c$、光强$I=h\nu c n_\nu$，求稳态下$\dd I=G(I)I\dd z$中的增益系数，包含光对粒子数的饱和影响。
+\ChNineteenLaser
+现将均匀泵浦介质置于长$L_c$的谐振腔，两端光强反射率分别为$1$和$0<R_m<1$，忽略散射、其他损耗、相位干涉与泵浦饱和。两反向束的光子数密度相加进入受激跃迁率。光从反射率$R_m$的镜面输出。（e）求产生非零激光的阈值长度。（f）求该模型允许的稳态输出光强与$L_c$的关系，并检查能量不能无限指数增长。
+\end{practicebox}
+\begin{practicebox}{A｜调和规范函数}
+\FullNineteenBindNextFigure{full:c19:q:pr:gauge}
+
+\label{r2ch19:pr:gauge}
+静磁矢势满足$\nabla\cdot\vect A=0$。分别取$\chi=xy$与$\chi=x^2+y^2-2z^2$，检验$\vect A+\nabla\chi$是否保留磁场与库仑条件。若还要求全部新增势在无穷远衰减，这两个变换是否满足？说明微分条件与边界条件的作用。
+
+\FullNineteenGaugeQ
+\end{practicebox}
+\begin{practicebox}{B｜椭圆偏振平面波的场与强度}
+\FullNineteenBindNextFigure{full:c19:q:pr:polarization}
+
+\label{r2ch19:pr:polarization}
+真空波沿$+z$传播，$E_x=A\cos(\omega t-kz)$、$E_y=B_1\sin(\omega t-kz)$，$A,B_1>0$。求磁场、平均能量密度、平均能流与动量密度，判断$A=B_1$时的偏振。
+
+\FullNineteenPolarQ
+\end{practicebox}
+\begin{practicebox}{B｜良导体半空间的吸收功率}
+\FullNineteenBindNextFigure{full:c19:q:pr:skin}
+
+\label{r2ch19:pr:skin}
+良导体$\sigma,\mu$为实常数，表面切向磁场峰值$H_s$，平面波向内部衰减。求电场、磁场的深度依赖及单位面积总焦耳热功率，核对表面坡印廷流。采用$\sigma\gg\omega\varepsilon$。
+
+\FullNineteenSkinPowerQ
+\end{practicebox}
+\begin{practicebox}{A｜光脉冲的能量与动量}
+\FullNineteenBindNextFigure{full:c19:q:pr:pulse}
+
+\label{r2ch19:pr:pulse}
+真空平行光脉冲能量$U$，正入射到面积足以截获全部脉冲的平板，作用时间$\Delta t$。分别求完全吸收、完全反射时的总冲量与平均力。若只截获一半能量，结果怎样改变？
+
+\FullNineteenPulseQ
+\end{practicebox}
+\begin{practicebox}{B｜带电谐振子的弱辐射阻尼}
+\FullNineteenBindNextFigure{full:c19:q:pr:damping}
+
+\label{r2ch19:pr:damping}
+电荷$q$、质量$m$的粒子受恢复力$-m\omega_0^2x$，初始振幅$a_0$，速度远小于$c$。只保留电偶极辐射，辐射每周期造成的能量损失很小。由拉莫尔功率求振幅衰减率、能量衰减率和近似品质因数，不讨论高阶辐射反作用的快速非物理解。
+
+\FullNineteenDampingQ
+\end{practicebox}
+\begin{practicebox}{B｜斜入射完美反射面的压力}
+\FullNineteenBindNextFigure{full:c19:q:pr:oblique}
+
+\label{r2ch19:pr:oblique}
+真空平面波平均强度$I$，与平板法向夹角$\theta$，被完美镜面反射。求单位实际平板面积受到的平均法向压力，并说明法向动量与截获功率中的两个投影因子。
+
+\FullNineteenObliqueQ
+\end{practicebox}
+\begin{practicebox}{C｜带阻尼束缚电子的复介电常数}
+\FullNineteenBindNextFigure{full:c19:q:pr:lorentz}
+
+\label{r2ch19:pr:lorentz}
+材料中单位体积$n$个电荷$q$、质量$m$的独立束缚粒子满足
+$\ddot x+\gamma\dot x+\omega_0^2x=qE/m$，$\gamma>0$。外场复振幅用$\e^{-\ii\omega t}$。求电极化、复介电常数及其虚部，验证平均吸收功率等于机械阻尼耗散。忽略局域场修正。
+
+\FullNineteenLorentzQ
+\end{practicebox}

@@ -1,0 +1,188 @@
+% All technical figures remain editable TikZ/PGFPlots sources.
+\newcommand{\OCfigure}[3]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering#2\par\bookcaption{#3\label{#1}}\end{minipage}\par\smallskip}
+\tikzset{ocray/.style={thick,DeepBlue,postaction={decorate},decoration={markings,mark=at position .62 with {\arrow{Latex}}}},oclabel/.style={font=\small,align=left},ocmedium/.style={fill=PaleBlue,draw=none}}
+\newcommand{\OCSpectrum}{\begin{tikzpicture}[x=.48cm,y=1cm,font=\scriptsize]
+\draw[axis](0,0)--(25,0)node[right]{$\lambda_0$/m};
+\foreach \v/\s in {0/{10^{-16}},4/{10^{-12}},8/{10^{-8}},12/{10^{-4}},16/{10^0},20/{10^4},24/{10^8}}{\draw(\v,.08)--(\v,-.08);\node[below]at(\v,-.08){$\s$};}
+\foreach \v/\s in {0/{3\!\times\!10^{24}},4/{3\!\times\!10^{20}},8/{3\!\times\!10^{16}},12/{3\!\times\!10^{12}},16/{3\!\times\!10^8},20/{3\!\times\!10^4},24/{3}}\node[above]at(\v,1.05){$\s$};
+\draw[axis](24,1)--(0,1)node[left]{$\nu$/Hz};
+\foreach \x/\w/\s in {0/4/{伽马射线},4/3/{X射线},7/2.579784/{紫外},9.875061/4.124939/{红外},14/3/{微波},17/7/{无线电波}}{\draw[fill=SoftGray](\x,.22)rectangle(\x+\w,.72);\node at(\x+.5*\w,.47){\s};}
+\draw[fill=DeepBlue](9.579784,.2)rectangle(9.875061,.75);\draw[guide](9.579784,.18)--(5,-1.0)(9.875061,.18)--(17,-1.0);
+\foreach \l/\r/\c in {380/450/violet,450/495/blue,495/570/green,570/590/yellow,590/620/orange,620/750/red}\fill[\c!75]({5+12*(\l-380)/370},-1.5)rectangle({5+12*(\r-380)/370},-1.0);
+\foreach \l/\yy in {380/-1.52,450/-1.52,495/-1.52,570/-1.52,590/-2.0,620/-1.52,750/-1.52}{\draw({5+12*(\l-380)/370},-1.5)--({5+12*(\l-380)/370},\yy);\node[below]at({5+12*(\l-380)/370},\yy){\l};}\node at(11,-2.8){可见波段放大：真空波长/nm};
+\end{tikzpicture}}
+\newcommand{\OCEMWave}{\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+\draw[axis](-.2,0)--(8,0)node[right]{$z,\vect k$};\draw[axis](0,-1.4)--(0,1.6)node[above]{$\vect E,x$};\draw[axis](0,0)--(-.8,-.8)node[left]{$\vect B,y$};
+\draw[curve,domain=0:7.4,samples=100]plot(\x,{sin(100*\x)});
+\foreach \x in {.5,1,1.5,2,2.5,3,3.5,4,4.5,5,5.5,6,6.5,7}{\draw[component](\x,0)--(\x,{sin(100*\x)});\draw[TextGray,->](\x,0)--({\x-.38*sin(100*\x)},{-.38*sin(100*\x)});}
+\node[align=left]at(10.2,.1){$\vect E\perp\vect B\perp\vect k$\\$\vect E\times\vect B\parallel\vect k$};
+\end{tikzpicture}}
+\newcommand{\OCWavefronts}{\begin{tikzpicture}[scale=.85,font=\small]
+\begin{scope}\foreach \x in {0,.55,1.1}{\draw[thick,Blue](\x,-1)--(\x,1);}\foreach \y in {-.7,0,.7}\draw[ocray](-.2,\y)--(2,\y);\node at(.8,-1.55){平面：$I$恒定};\end{scope}
+\begin{scope}[shift={(4,0)}]\foreach \r in {.6,1.1,1.6}{\draw[thick,Blue](\r,0)arc(0:80:\r);\draw[guide](0,0)--(\r,0);}\foreach \a in {10,40,70}\draw[ocray](0,0)--(\a:2);\draw[thick](0,-.4)--(0,1.9);\node at(.9,-1.55){柱面：$I\propto1/r$};\end{scope}
+\begin{scope}[shift={(9,0)}]\foreach \r in {.65,1.05,1.45}{\draw[Blue](0,0)circle(\r);\draw[Blue,dashed](0,0)ellipse({\r} and {.25*\r});}\foreach \a in {0,60,120,180,240,300}\draw[ocray](0,0)--(\a:1.9);\node at(0,-2.2){球面：$I\propto1/r^2$};\end{scope}
+\end{tikzpicture}}
+% Angles are drawn from the normal; the normal points into the lower half-plane.
+\newcommand{\OCInterface}[6]{\begin{tikzpicture}[font=\small]
+\fill[ocmedium](-2.8,-2.15)rectangle(3,0);\draw[thick](-2.8,0)--(3,0);\draw[guide](0,-2.25)--(0,2.3);\node[left]at(-2.4,1.5){$#1$};\node[left]at(-2.4,-1.3){$#2$};
+\coordinate(O)at(0,0);\coordinate(A)at({-2.2*sin(#3)},{2.2*cos(#3)});\coordinate(R)at({2.2*sin(#3)},{2.2*cos(#3)});\coordinate(T)at({2.2*sin(#4)},{-2.2*cos(#4)});
+\draw[ocray](A)--(O);\draw[ocray](O)--(R);\ifnum#6=2\draw[guide](O)--(T);\node[right]at(T){$\ii\kappa$};\else\draw[ocray](O)--(T);\node[below right]at(T){$\vect k_t$};\fi\fill(O)circle(1.3pt);\node[below left]at(O){$O$};\node[above left]at(A){$\vect k_i$};\node[above right]at(R){$\vect k_r$};
+\ifdim#3pt>0pt\draw(90:.7)arc(90:{90+#3}:.7);\node at({-0.95*sin(#3/2)},{.95*cos(#3/2)}){$i$};\fi\ifnum#6=2\else\ifdim#4pt>0pt\draw(270:.7)arc(270:{270+#4}:.7);\node at({.95*sin(#4/2)},{-.95*cos(#4/2)}){$t$};\fi\fi
+\node[oclabel,text width=5.7cm,anchor=west]at(3.65,.4){#5};
+\ifnum#6>0
+\ifdim#3pt>0pt\draw[component](.4,.1)--(1.5,.1)node[midway,above]{$k_\parallel$};\else\node[above right]at(.3,.1){$k_\parallel=0$};\fi\node at(-1,-.75){$\odot\ \vect e_s$};\draw[component]({1.4*sin(#3)},{1.4*cos(#3)})--({1.4*sin(#3)-.6*cos(#3)},{1.4*cos(#3)+.6*sin(#3)})node[above]{$\vect e_{p,r}$};\ifnum#6=1\draw[component]({1.4*sin(#4)},{-1.4*cos(#4)})--({1.4*sin(#4)+.6*cos(#4)},{-1.4*cos(#4)+.6*sin(#4)})node[right]{$\vect e_{p,t}$};\fi
+\fi
+\end{tikzpicture}}
+\newcommand{\OCFresnelCurves}{\begin{tikzpicture}
+\pgfmathdeclarefunction{ors}{3}{\pgfmathparse{(##2*cos(##1)-sqrt(max(.00000001,##3^2-##2^2*sin(##1)^2)))/(##2*cos(##1)+sqrt(max(.00000001,##3^2-##2^2*sin(##1)^2)))}}
+\pgfmathdeclarefunction{orp}{3}{\pgfmathparse{(##3^2*cos(##1)-##2*sqrt(max(.00000001,##3^2-##2^2*sin(##1)^2)))/(##3^2*cos(##1)+##2*sqrt(max(.00000001,##3^2-##2^2*sin(##1)^2)))}}
+\foreach \xx/\n/\m/\dom/\title in {0/1/1.5/89.9/{空气入玻璃},6.7/1.5/1/41.809/{玻璃入空气}}{
+\begin{axis}[at={(\xx cm,0)},width=6.55cm,height=4.6cm,xmin=0,xmax=90,ymin=0,ymax=1.04,xlabel={$i/(^\circ)$},ylabel={$R,T$},title={\title},samples=95,domain=0:\dom,legend style={font=\tiny,at={(.03,.03)},anchor=south west},tick label style={font=\scriptsize}]
+\addplot[DeepBlue,thick]{ors(x,\n,\m)^2};\addlegendentry{$R_s$}
+\addplot[TextGray,thick]{orp(x,\n,\m)^2};\addlegendentry{$R_p$}
+\addplot[DeepBlue,dashed]{1-ors(x,\n,\m)^2};\addlegendentry{$T_s$}
+\addplot[TextGray,dashed]{1-orp(x,\n,\m)^2};\addlegendentry{$T_p$}
+\ifdim\xx pt>0pt\draw[guide](axis cs:41.81,0)--(axis cs:41.81,1);\draw[thick](axis cs:41.81,1)--(axis cs:90,1);\draw(axis cs:41.81,0)--(axis cs:90,0);\node at(axis cs:65,.6){\scriptsize 全反射};\fi
+\draw[guide](axis cs:{atan(\m/\n)},0)--(axis cs:{atan(\m/\n)},1);
+\end{axis}
+\begin{axis}[at={(\xx cm,-5cm)},width=6.55cm,height=4.6cm,xmin=0,xmax=90,ymin=-1.05,ymax=3.1,xlabel={$i/(^\circ)$},ylabel={$r,t$},samples=95,domain=0:\dom,legend style={font=\tiny,at={(.03,.97)},anchor=north west},tick label style={font=\scriptsize}]
+\addplot[DeepBlue,thick]{ors(x,\n,\m)};\addlegendentry{$r_s$}
+\addplot[TextGray,thick]{orp(x,\n,\m)};\addlegendentry{$r_p$}
+\addplot[DeepBlue,dashed]{1+ors(x,\n,\m)};\addlegendentry{$t_s$}
+\addplot[TextGray,dashed]{\n/\m*(1+orp(x,\n,\m))};\addlegendentry{$t_p$}
+\ifdim\xx pt>0pt\draw[guide](axis cs:41.81,-1)--(axis cs:41.81,3);\node[align=center]at(axis cs:66,1.4){\scriptsize 复振幅\\\scriptsize 不作实数延长};\fi
+\end{axis}}
+\end{tikzpicture}}
+\newcommand{\OCEvanescent}{\begin{tikzpicture}[font=\small]
+\fill[ocmedium](-3,-1.7)rectangle(3,0);\draw[thick](-3,0)--(3,0);\draw[guide](0,-1.7)--(0,2);\draw[ocray](-2,1.5)--(0,0)--(2,1.5);\node at(-2.4,1.8){$n_1$};\node at(-2.3,-1.2){$n_2<n_1$};
+\foreach \ocdepth in {.25,.65,1.1}{\draw[Blue,domain=-2:2,samples=60]plot(\x,{-\ocdepth+.14*exp(-\ocdepth)*sin(180*\x)});}
+\draw[component](.3,-.5)--(2.4,-.5)node[right]{$k_x$};\node at(.55,-1.75){$k_z=\ii\kappa$，场向下衰减};
+\begin{scope}[shift={(5.5,0)}]\draw[axis](0,0)--(4,0)node[right]{$z$};\draw[axis](0,0)--(0,2)node[above]{$|E|/|E(0)|$};\draw[curve,domain=0:3.4,samples=60]plot(\x,{1.7*exp(-\x)});\node[left]at(0,1.7){$1$};\draw[guide](1,0)--(1,{1.7/exp(1)});\node[below]at(1,0){$1/\kappa$};\end{scope}
+\end{tikzpicture}}
+\newcommand{\OCGH}{\begin{tikzpicture}[font=\small]
+\fill[ocmedium](-3,-.65)rectangle(4,0);\draw[thick](-3,0)--(4,0);\draw[ocray](-2,2)--(0,0);\draw[guide](0,0)--(2,2);\draw[ocray](1.2,0)--(3.2,2);\draw[guide](0,-.4)--(0,1.1)(1.2,-.4)--(1.2,.8);\node[below left]at(0,0){$O$};\node[below right]at(1.2,0){$O'$};\draw[<->](0,-.4)--(1.2,-.4)node[midway,below]{$D$};\node[align=left]at(7.8,1){虚线：几何反射中心\\实线：有限光束中心\\$D=-\partial\phi/\partial k_x$};
+\end{tikzpicture}}
+\newcommand{\OCVariation}{\begin{tikzpicture}[font=\small]
+\coordinate(A)at(0,0);\coordinate(B)at(5,2);\draw[ocray](A)to[out=0,in=200](B);\draw[TextGray,dashed](A)to[out=45,in=250](B);\foreach \x/\y/\dy in {1/.15/.5,2/.55/.5,3/1/.3,4/1.55/-.2}\draw[component](\x,\y)--(\x,\y+\dy);\fill(A)circle(1.5pt)(B)circle(1.5pt);\node[below]at(A){$A$};\node[above]at(B){$B$};\node at(2.7,.4){$\Gamma$};\node at(2.8,1.6){$\Gamma_\varepsilon$};\node[align=left]at(9,1){$\delta\vect r=\varepsilon\vect\eta$\\端点位移为零\\$\delta\mathcal L=0$检验内部变化};
+\end{tikzpicture}}
+\newcommand{\OCCurvature}{\begin{tikzpicture}[font=\small]
+\draw[ocray,domain=-2:2,samples=70]plot(\x,{.175*\x*\x+.35*\x});\coordinate(P)at(0,0);\fill(P)circle(1.5pt);\node[below]at(P){$P$};\draw[vector](P)--(2,.7)node[right]{$\vect t$};\draw[vector](P)--(-.7,2)node[above]{$\vect n_\perp$};\draw[vector](P)--(.5,2.099286)node[above]{$\nabla n$};\draw[guide](.5,2.099286)--(-.6,1.714286)(.5,2.099286)--(1.1,.385);\node[align=left]at(7.3,.7){$n\,\dd\vect t/\dd s=\nabla_\perp n$\\$1/\mathcal R=|\nabla_\perp n|/n$};
+\end{tikzpicture}}
+% Dimensionless plots: all scales and the profile used are stated in the caption.
+\newcommand{\OCGraded}[6][-.2]{\begin{tikzpicture}[font=\small,x=1.2cm,y=.85cm]
+\draw[axis](-.15,0)--(#3+.35,0)node[right]{$X$};\draw[axis](0,#1)--(0,#4+.3)node[above]{$Y$};\draw[ocray,domain=0:#3,samples=90]plot(\x,{#2})coordinate(OCEnd);\node[below left]at(0,0){$O$};
+\node[align=left,text width=5.8cm,anchor=west]at(#3+.8,.7*#4){#5};
+\ifnum#6>0\draw[guide](OCEnd)--(OCEnd|-0,0);\fill(OCEnd)circle(1.5pt);\node[above]at(OCEnd){$P$};\draw[component](.5,.1)--(1.5,.1)node[midway,below]{$p=nt_x$};\fi
+\end{tikzpicture}}
+\newcommand{\OCMechanics}{\begin{tikzpicture}[font=\small]
+\draw[axis](0,0)--(4,0)node[right]{$y$};\draw[axis](0,0)--(0,2)node[above]{$n$};\draw[curve,domain=0:3.5]plot(\x,{.6+.3*\x});\draw[axis](6,0)--(10,0)node[right]{$y$};\draw[axis](6,-1.9)--(6,.4)node[above]{$V$};\draw[curve,domain=0:3.5]plot({6+\x},{-(.6+.3*\x)^2/2});\node at(8,-2.3){$V=-n^2/2$};\draw[vector](4.5,-.1)--(5.3,-.1);\node at(2,-.7){折射率升高};\node[above]at(8,.4){辅助能量$\mathcal E=0$};
+\end{tikzpicture}}
+\newcommand{\OCRadial}[3]{\begin{tikzpicture}[font=\small,scale=1.1]
+\ifnum#1=1\draw[guide](0,0)circle(2);\fi\fill(0,0)circle(1.4pt);\ifnum#1=4\node[below right]at(0,0){$O$};\else\node[below]at(0,0){$O$};\fi\draw[axis](-2.2,0)--(2.3,0);
+\ifcase#1\or
+\draw[ocray,domain=0:360,samples=140]plot({.64*cos(\x)/(1+.6*cos(\x))},{.64*sin(\x)/(1+.6*cos(\x))});\node[above right]at(.4,0){近点};\node[above left]at(-1.6,0){远点};\draw[guide](0,0)--(120:{.64/(1+.6*cos(120))})node[midway,left]{$r$};
+\or
+\draw[thick](0,0)circle(1.5);\coordinate(P)at(1.5,0);\coordinate(Q)at(-1.5,0);\node[right]at(P){$P$};\fill(P)circle(1.5pt);
+\ifnum#3>0
+\foreach \c in {-.7,.7,1.5}{\draw[ocray,domain=1.5:-1.5,samples=90]plot(\x,{\c-sign(\c)*sqrt(2.25+\c*\c-\x*\x)});}\draw[ocray](P)--(Q);\fill(Q)circle(1.5pt);\node[left]at(Q){$Q$};
+\else\draw[vector](P)--(.7,.35);\draw[vector](P)--(.7,-.5);\fi
+\or
+\draw[thick](0,0)circle(1.5);\foreach \b in {-1.2,-.6,0,.6,1.2}{\pgfmathsetmacro{\ex}{-sqrt(2.25-\b*\b)}\draw[ocray](-2.5,\b)--(\ex,\b);\ifnum#3>0\draw[ocray,domain=0:90,samples=70]plot({\ex*cos(\x)+1.5*sin(\x)},{\b*cos(\x)});\fi}\node[right]at(1.5,0){$F$};
+\or
+\draw[ocray,domain=0:300,samples=120]plot({.25*exp(.004*\x)*cos(\x)},{.25*exp(.004*\x)*sin(\x)});\coordinate(SP)at(240:{.25*exp(.004*240)});\draw[guide](0,0)--(SP)node[midway,left]{$r$};\draw[guide](SP)--++(240:.7);\draw[component](SP)--++({240+atan(pi/.72)}:.6);\draw($(SP)+(240:.3)$)arc(240:{240+atan(pi/.72)}:.3);\node at($(SP)+(280:.6)$){$\psi$};\node at(-.2,1.5){$\psi=\text{常数}$};
+\fi
+\node[align=left,text width=6cm,anchor=west]at(3,.6){#2};
+\end{tikzpicture}}
+\newcommand{\OCSaddle}{\begin{tikzpicture}\begin{axis}[width=7cm,height=4.8cm,view={45}{28},xlabel={$u$},ylabel={$v$},zlabel={$\delta\mathcal L$},tick label style={font=\scriptsize},domain=-1:1,y domain=-1:1,samples=14,colormap={ocmap}{color=(PaleBlue) color=(DeepBlue)}]\addplot3[surf,shader=interp,opacity=.85]{x*x-y*y};\addplot3[only marks,mark=*,mark size=2pt]coordinates{(0,0,0)};\end{axis}\end{tikzpicture}}
+\newcommand{\OCFermat}[2]{\begin{tikzpicture}[font=\small,scale=.7]
+\fill[ocmedium](-.4,-4.2)rectangle(5.7,0);\draw[thick](-.4,0)--(5.7,0);
+\coordinate(A)at(0,3);\coordinate(B)at(5,-4);\coordinate(P)at(2.9058,0);
+\draw[ocray](A)--(P)--(B);\draw[guide](0,0)--(A)(5,0)--(B)(2.9058,-1)--(2.9058,1);
+\node[above]at(A){$A$};\node[below]at(B){$B$};
+\ifnum#2>0\node[below left]at(P){$P(x,0)$};\else\node[above right]at(P){$P(x,0)$};\fi
+\node[left]at(0,1.5){$h_1$};\node[right]at(5,-2){$h_2$};
+\draw[<->](0,3.7)--(5,3.7)node[midway,above]{$D$};
+\node[align=left,text width=5.6cm,anchor=west]at(6.6,.5){#1};
+\ifnum#2>0\draw[component](2.9058,.65)--(3.4,.65)node[midway,above]{$\delta x$};
+\draw[guide](3.4,0)--(3.4,.65);\draw[guide](A)--(3.4,0)--(B);\fi
+\end{tikzpicture}}
+\newcommand{\OCLayers}[2]{\begin{tikzpicture}[font=\small,scale=.87]
+\fill[ocmedium](-.3,0)rectangle(5.2,1);\draw[thick](-.3,1)--(5.2,1)(-.3,0)--(5.2,0);
+\ifnum#2=2
+ \coordinate(A)at(0,2.2);\coordinate(Pone)at(1.2,1);\coordinate(Ptwo)at(2.512784923,0);
+ \draw[ocray](A)--(Pone)--(Ptwo)--(3.825569847,1);
+ \node at(2.4,-.65){无传播透射波};
+ \node[above left]at(.65,1.55){$45^\circ$};
+ \draw[TextGray]($(Pone)+(0,-.48)$)arc[start angle=-90,end angle=-37.297953151,radius=.48];
+ \node[anchor=east]at(1.02,.25){$52.70^\circ$};
+ \draw[guide](1.07,.35)--(1.38,.57);
+\else
+ \coordinate(A)at(0,2);\coordinate(Pone)at(1.45389552,1);\coordinate(Ptwo)at(2.11121757,0);
+ \draw[ocray](A)--(Pone)--(Ptwo)--(4,-2);
+ \node[below right]at(4,-2){$B$};
+\fi
+\node[above left]at(A){$A$};\node[above right]at(Pone){$P_1$};\node[below left]at(Ptwo){$P_2$};
+\draw[guide]($(Pone)+(0,-.55)$)--($(Pone)+(0,.55)$);
+\draw[guide]($(Ptwo)+(0,-.55)$)--($(Ptwo)+(0,.55)$);
+\node at(4.6,1.7){$n_1$};\node at(4.6,.5){$n_2$};\node at(4.6,-.6){$n_3$};
+\node[align=left,text width=5.8cm,anchor=west]at(6.2,.5){#1};
+\ifnum#2>0
+\draw[component]($(Pone)+(.15,.35)$)--++(1,0)node[right]{$p$};
+\draw[component]($(Ptwo)+(.15,-.35)$)--++(1,0)node[right]{$p$};\fi
+\end{tikzpicture}}
+\newcommand{\OCFocusFamily}{\begin{tikzpicture}[font=\small,x=3.5cm,y=3cm]
+\draw[axis](-.04,0)--(1.85,0)node[right]{$gx$};
+\draw[axis](0,-.23)--(0,.88)node[above]{$gy$};
+\draw[guide]({pi/2},-.2)--({pi/2},.82);
+\node[above]at({pi/2},.82){近轴焦面};
+\draw[ocray,domain=0:1.75,samples=100]plot(\x,{.3*cos(deg(\x/sqrt(1-.3^2)))});
+\draw[ocray,domain=0:1.35,samples=100]plot(\x,{.7*cos(deg(\x/sqrt(1-.7^2)))});
+\fill({pi*sqrt(1-.3^2)/2},0)circle(1.1pt)node[below right]{$P_{.3}$};
+\fill({pi*sqrt(1-.7^2)/2},0)circle(1.1pt)node[below left]{$P_{.7}$};
+\node[right]at(.15,.69){$gb=.7$};\node[right]at(.08,.34){$gb=.3$};
+\node[anchor=west,align=left,text width=5.2cm]at(2,.4){共用物理坐标，不按各自$b$重缩放\\[3pt]$gx_f=(\pi/2)\sqrt{1-g^2b^2}$\\[3pt]离轴越远，首次过轴越早};
+\end{tikzpicture}}
+\newcommand{\OCPerturbation}[2]{\begin{tikzpicture}[font=\small]
+\draw[ocray](0,0)--(4,0);\draw[TextGray,dashed,domain=0:4,samples=70]plot(\x,{.65*sin(45*\x)});\fill(0,0)circle(1.5pt)(4,0)circle(1.5pt);\node[below]at(0,0){$A$};\node[below]at(4,0){$B$};\draw[<->](0,-.5)--(4,-.5)node[midway,below]{$L$};\node at(2,1){$y=\varepsilon\sin(\pi x/L)$};\ifnum#2>0\draw[Blue,dashdotted,domain=0:4,samples=80]plot(\x,{.45*sin(90*\x)});\fi\node[align=left,text width=6cm,anchor=west]at(5.3,.4){#1};
+\end{tikzpicture}}
+\newcommand{\OCWavePlane}[2]{\begin{tikzpicture}[font=\small]
+\draw[axis](0,0)--(4,0)node[right]{$x$};\draw[axis](0,0)--(0,3)node[above]{$y$};\foreach \c in {1,2,3,4,5}\draw[Blue]({max(0,(\c-4)/1.2)},{min(2.5,\c/1.6)})--({\c/1.2},0);\draw[vector](.4,.3)--(2.2,2.7)node[right]{$\vect k$};\node[align=left,text width=6cm,anchor=west]at(5,.9){#1};\ifnum#2>0\draw[component](.4,.3)--(2.2,.3)node[midway,below]{$1.2$};\draw[component](2.2,.3)--(2.2,2.7)node[midway,right]{$1.6$};\fi
+\end{tikzpicture}}
+\newcommand{\OCReciprocal}[2]{\begin{tikzpicture}[scale=.6,font=\small]
+\draw[axis](0,-1)--(0,6.5)node[above]{$y$};\draw[axis](-.4,0)--(5,0)node[right]{$x$};\draw[fill=PaleBlue,fill opacity=.5](0,0)rectangle(4,5);\draw[ocray](0,-1)--(0,0);\draw[ocray,domain=0:22.619865,samples=65]plot({13*(1-cos(\x))},{13*sin(\x)});\draw[ocray](1,5)--(2,6.732);\node[above left]at(1,5){$A$};\draw[guide](1,4.2)--(1,6.5);\node at(1.35,6.2){$\alpha$};\node at(4.6,2.5){$d$};\node[align=left,text width=6.5cm,anchor=west]at(6,3){#1};\ifnum#2>0\node[below]at(2,-.7){$(x-R)^2+y^2=R^2$};\fi
+\end{tikzpicture}}
+\newcommand{\OCPowerSeries}[1]{\begin{tikzpicture}[font=\small]
+\node[draw,fill=PaleBlue,minimum width=2cm,minimum height=.8cm](a)at(0,0){入射功率1};\node[draw,minimum width=2.2cm,minimum height=.8cm](b)at(3.4,0){首次$(1-R)^2$};\node[draw,minimum width=2.2cm,minimum height=.8cm](c)at(7,0){后续乘$R^2$};\draw[vector](a)--(b);\draw[vector](b)--(c);\node[align=left,text width=11cm]at(3.5,-1.1){#1};
+\end{tikzpicture}}
+\newcommand{\OCFiber}[2]{\begin{tikzpicture}[x=.65cm,y=1.3cm,font=\small]
+\fill[ocmedium](0,0)rectangle(10,.6);\draw[thick](0,0)--(10,0)(0,.6)--(10,.6)(0,0)--(0,.6);\draw[ocray](-2,-.227)--(0,.2)--(2.846,.6)--(7.115,0)--(10,.405);\node at(7,.9){包层$n_c$};\node at(1.1,.12){芯$n_f$};\node at(-1,.5){$n_a$};\draw[guide](-2,.2)--(1,.2);\node[align=left,text width=5cm,anchor=west]at(11,.35){#1};\ifnum#2>0\draw[guide](2.846,.15)--(2.846,1.1);\node at(3.7,1.1){$i>i_c$};\fi
+\end{tikzpicture}}
+\newcommand{\OCPrism}[3]{\begin{tikzpicture}[font=\small,scale=.9]
+\pgfmathsetmacro{\ocbottom}{2-1.5/tan(#1/2)}\pgfmathsetmacro{\ocy}{2-.8/tan(#1/2)}\pgfmathsetmacro{\ocinc}{asin(#2*sin(#1/2))}\pgfmathsetmacro{\ocd}{\ocinc-#1/2}
+\draw[fill=PaleBlue](-1.5,\ocbottom)--(0,2)--(1.5,\ocbottom)--cycle;\draw[ocray]({-.8-1.7*cos(\ocd)},{\ocy-1.7*sin(\ocd)})--(-.8,\ocy)--(.8,\ocy)--({.8+1.7*cos(\ocd)},{\ocy-1.7*sin(\ocd)});\draw[guide](-.8,\ocy)--++({-cos(#1/2)},{sin(#1/2)})(.8,\ocy)--++({cos(#1/2)},{sin(#1/2)});\draw({-90-#1/2}:.6)++(0,2)arc({-90-#1/2}:{-90+#1/2}:.6);\node at(0,1.15){$A$};\node at(0,\ocbottom+.35){$n$};\node[align=left,text width=6.7cm,anchor=west]at(3,0){#3};
+\end{tikzpicture}}
+\newcommand{\OCMirror}[2]{\begin{tikzpicture}[font=\small]
+\draw[guide](-3.5,0)--(3.2,0);\draw[very thick](-1,0)--(1,0);\coordinate(A)at(-3,2);\coordinate(B)at(2,1);\coordinate(P)at({1/3},0);\draw[ocray](A)--(P)--(B);\node[above]at(A){$A(-3,2)$};\node[above]at(B){$B(2,1)$};\node[below]at(-1,0){$-1$};\node[below]at(1,0){$1$};\node[above]at(P){$P$};\ifnum#2>0\draw[guide](A)--(2,-1)--(B);\node[below]at(2,-1){$B'(2,-1)$};\fi\node[align=left,text width=5cm,anchor=west]at(4,.7){#1};
+\end{tikzpicture}}
+\newcommand{\OCJones}[4]{\begin{tikzpicture}[font=\small,x=.8cm,y=.8cm]
+\foreach \z/\sgn/\lab in {0/1/{入射},5/-1/{反射}}{\begin{scope}[shift={(\z,0)}]\draw[axis](-1.8,0)--(1.9,0)node[right]{$s$};\draw[axis](0,-1.5)--(0,1.6)node[above]{$p$};\draw[ocray,domain=0:360,samples=100]plot({#2*cos(\x)},{#3*cos(\x-\sgn*#1)});\node at(0,-1.9){\lab};\end{scope}}\node[align=left,text width=4cm,anchor=west]at(7.6,.2){#4};
+\end{tikzpicture}}
+\newcommand{\OCWindow}[2]{\begin{tikzpicture}[font=\small]
+\foreach \x/\col/\txt in {0/Blue!15/{较亮},3.3/Ink!70/{较暗}}{\draw[fill=SoftGray](\x,0)rectangle(2.4+\x,2.5);\draw[fill=\col](\x+.55,.4)rectangle(\x+1.8,2.1);\draw(\x+1.18,.4)--(\x+1.18,2.1);\node at(\x+1.2,-.35){\txt};}\node[align=left,text width=5.2cm,anchor=west]at(6.5,1.1){#1};\ifnum#2>0\draw[vector](.8,2.9)--(1.6,2.9)node[midway,above]{$s$};\draw[vector](4.4,2.5)--(4.4,3.1)node[right]{$p$};\fi
+\end{tikzpicture}}
+\newcommand{\OCWaveguide}[2]{\begin{tikzpicture}[font=\small]
+\fill[ocmedium](0,0)rectangle(6.4,.6);\draw[thick](0,0)--(6.4,0)(0,.6)--(6.4,.6);\draw[ocray](.1,.6)--(3.1,0)--(6.1,.6);\draw[guide](6.1,-.15)--(6.1,1.3);\node[left]at(0,.3){$n_1$};\node at(1,1.2){$n_2$};\node at(1,-.55){$n_0$};\draw[<->](.5,0)--(.5,.6)node[midway,left]{$d$};\draw(6.1,.32)arc(270:191.309932:.28);\node at(5.75,.22){$\theta$};\ifnum#2>0\draw[component](2.4,1)--(3.8,1)node[right]{$\beta$};\node at(3,-1.3){$2hd+\phi_0+\phi_2=2\pi m$};\else\draw[guide](6.1,.6)--(6.8,1.4)(3.1,0)--(3.8,-.8);\fi\node[align=left,text width=4.9cm,anchor=west]at(7.3,.45){#1};
+\end{tikzpicture}}
+\newcommand{\OCTwoBeams}[2]{\begin{tikzpicture}[font=\small]
+\draw[axis](-2.8,0)--(3,0)node[right]{$z$};\draw[axis](0,-1.8)--(0,2)node[above]{$y$};\draw[ocray](-2.4,-1.2)--(0,0)--(2.4,1.2);\draw[ocray](-2.4,.8)--(0,0)--(2.4,-.8);\node[below]at(-2.2,-1.25){$\vect k_1$};\node[above]at(-2.2,.8){$\vect k_2$};\node at(-.5,1.55){屏$z=0$};\node at(1.7,-1.45){$\otimes\ x$};\node[align=left,text width=5.7cm,anchor=west]at(4,.5){#1};\ifnum#2>0\draw[component](.3,-.7)--(.3,.9)node[midway,right]{$\Delta k_y$};\fi
+\end{tikzpicture}}
+\newcommand{\OCRainbow}[2]{\begin{tikzpicture}[font=\small]
+\pgfmathsetmacro{\oci}{acos(sqrt((1.333^2-1)/3))}\pgfmathsetmacro{\ocr}{asin(sin(\oci)/1.333)}
+\draw[fill=PaleBlue](0,0)circle(1.7);\coordinate(A)at({180-\oci}:1.7);\coordinate(B)at({2*\ocr-\oci}:1.7);\coordinate(C)at({-180+4*\ocr-\oci}:1.7);\draw[ocray](-3,{1.7*sin(\oci)})--(A)--(B)--(C)--++({1.7*cos(-180+4*\ocr-2*\oci)},{1.7*sin(-180+4*\ocr-2*\oci)});\draw[guide](A)--(0,0)--(B)(0,0)--(C);\node[above left]at(A){$A$};\node[right]at(B){$B$};\node[below right]at(C){$C$};\node[above]at(0,0){$O$};\node[align=left,text width=6.8cm,anchor=west]at(3.2,.5){#1};\ifnum#2>0\node[align=left,anchor=west]at(3.2,-1.3){$D=\pi+2i-4r$\\$\chi=\pi-D$};\fi
+\end{tikzpicture}}
+\newcommand{\OCSlab}[2]{\begin{tikzpicture}[font=\small]
+\fill[ocmedium](0,0)rectangle(5.4,1.7);\draw[thick](0,0)--(5.4,0)(0,1.7)--(5.4,1.7);\draw[ocray](-.5,2.7)--(1,1.7)--(2.133333,0)--(3.266667,1.7)--(4.4,0)--(5.6,-.8);\node at(4.8,1){$n$};\node at(4,2.4){$n_a$};\node at(1,-.5){$n_a$};\draw[<->](.2,0)--(.2,1.7)node[midway,left]{$d$};\node[align=left,text width=5.7cm,anchor=west]at(6.4,.7){#1};\ifnum#2>0\node at(2.8,-1.15){相邻透射束功率比$R^2$};\fi
+\end{tikzpicture}}
+\newcommand{\OCCircularAtmosphere}[2]{\begin{tikzpicture}[font=\small]
+\begin{scope}[shift={(0,-2.5)}]\draw[thick](140:3)arc(140:40:3);\draw[ocray](135:3.12)arc(135:45:3.12);\end{scope}\draw[guide](0,-1.7)--(0,1.5);\node at(0,-1.4){地心方向};\draw[vector](.4,1.5)--(.4,.7)node[right]{$\nabla n$};\node at(-1.2,.2){$R$};\node[align=left,text width=6.6cm,anchor=west]at(3,.3){#1};\ifnum#2>0\node at(0,-2.1){$n/R=-\dd n/\dd r$};\fi
+\end{tikzpicture}}

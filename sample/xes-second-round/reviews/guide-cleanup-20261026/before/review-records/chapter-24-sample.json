@@ -1,0 +1,78 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "chapter": 24,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 12,
+    "practices": 30,
+    "solutions": 42,
+    "figures": 106,
+    "training_figures": 30
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch24-amplitude.tex": "0785529a2120874b7b9d527032e406a674263809ba8c488d5ad887e79e20f1ab",
+    "chapters/ch24-coherence.tex": "0f85591883f7a50179e32c11978c4b3558a92a7748a563aa3c64ae35dc4bc44d",
+    "chapters/ch24-diagrams.tex": "618739c9a4f5dc347f38d82772cb2646e9b57b5359f42949a11cf8fe6bbc8f69",
+    "chapters/ch24-examples.tex": "f2b3794b4ef890964d7f1f0ce213fe9948525b0f9796e848c8bda21f9ef294cb",
+    "chapters/ch24-polarization.tex": "9537776d736eff78e705a38d0d8d8d388642d61a978dffd18a6011c7c69d1d7d",
+    "chapters/ch24-practice.tex": "03c782de1a0bd1a794a5602d88e9bbaacb01cfa0fcf74198c79b8ee030787756",
+    "chapters/ch24-review-band-data.tex": "3a779a193876b988be9813738e664f0e5c32d20f2f3f2e0d4631096809174299",
+    "chapters/ch24-review-figures.tex": "42eafb3e0a731dcd2231b48581a30e02b5e688b3dbd719b537afc2db5036ddce",
+    "chapters/ch24-solutions.tex": "c63443aab4ffbd9f7881c4e1c5e7037545d18ea0a64791a5e374924ce5425bfc",
+    "chapters/ch24-wavefront.tex": "cc1b69c5f142bf419792b82fc4bbfe4bf057a22c9ec1e936cbd1dc9a82669d4e",
+    "chapters/ch24-waves.tex": "537f5d15020cc78d8d4ec152cdb9e739d1d7cbadd4388759569f0abdc54953ec",
+    "chapters/ch24.tex": "ab4c53d65325ef71e5256dfbbbae3041e0bedb61afa45c429cad1c6ecc89a7dc",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第24章_光的干涉与偏振_含详解.pdf",
+      "sha256": "dd12e93d6880fa493685f6638153caae6a1a29266b110133a40ac5dfb9dcdfe7",
+      "pages": 54,
+      "figures": 106,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第24章_光的干涉与偏振_无解答.pdf",
+      "sha256": "acd0376b4a30f9b88153f13d0f8e6347c7d84f282d373f544f8c7bf258022f1d",
+      "pages": 13,
+      "figures": 30,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第24章_可编辑TeX与TikZ源码.zip",
+    "sha256": "7f1cebf2ef3b4d6f6fa7fad8aded96816795eb593258154b9c163ba3e7a67ed0",
+    "files": 17,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/24/independent_checks.json"
+  },
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/chapter-24-sample.json",
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/24/visual_editorial_review.json": "829cf840920645080347b8efd864d0c22eef256eed3f109facd060fb73432625",
+    "reviews/fullbook-figure-solution-20261024/24/pdf_checks.json": "804ce0f9c2cf488772a1473bc4175c12d8c1bcc74ad9668608c4b6b615961312",
+    "reviews/fullbook-figure-solution-20261024/24/independent_checks.json": "c712834510d6e44d7fd8c98a523e6bfacea74afc2b157cae3c7ae05f0f285038",
+    "reviews/fullbook-figure-solution-20261024/packages/24-package.json": "18b62249a3fc912a7b3168515b47c503c1413e75938034abd03963b986bf40e2"
+  },
+  "visual_review": "reviews/fullbook-figure-solution-20261024/24/visual_editorial_review.json",
+  "unresolved_findings": [],
+  "release_status": "ready",
+  "review_scope": "统一相干载频符号，展开恢复峰、半球光程微分、层矩阵及三角相位积分；重画真实波面、薄膜、等倾环和通带。",
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/24/visual_editorial_review.json"
+}

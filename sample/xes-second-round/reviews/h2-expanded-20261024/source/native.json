@@ -1,0 +1,82 @@
+[
+  {
+    "page": 67,
+    "text": "第\n2\n讲\n热学\n2.1\n热力学\n2.1.1\n热力学定律\n热力学(thermodynamics) 至今已是几乎被公理化的话题. 从历史的角度看, 热力学定律(thermodynamic\nlaws) 的建立是人们认识与发展这个体系的里程碑. 撇开热力学第零定律, 其他的热力学定律都因为不同的\n诠释方法对物理概念的‘‘基础性’’ 有不同的观点1, 导致也都存在不同的表述, 例如一个悲观的人恐怕会这么\n描述它们:\n第一定律: 很抱歉, 不可能造出效率大于100% 的热机(第一类永动机).\n第二定律: 很抱歉, 不可能造出效率等于100% 的热机(第二类永动机), 除非绝对零度可以达到.\n第三定律: 很抱歉, 绝对零度不可以达到.\n要理清历史上各个版本的表述之间的逻辑关系是一件足以让乐观的人变得悲观的艰巨工作. 我们这一\n节不妨摆脱掉热力学定律们的沉重包袱, 以轻快愉悦的方式来引出各个物理概念, 用几个重要的结论来串\n起整个热力学的体系, 最后将说明其适用性的问题.\n我们的研究对象, 可能是易拉罐里的可乐, 大气电离层的一个气团, 磁场中的超导铁块等等任意的宏观\n对象, 称之为体系(system), 而与之对立的就是外界(external). 体系处在平衡态(equilibrium state) 中, 它包\n括体系内部各个子体系之间的平衡和体系与外界之间的平衡. 体系是物质的, 从而它应当具有一个总的能\n量, 称之为内能(internal energy). 也应当由不同的组分构成, 对于粒子用粒子数(particle number) 来描述,\n对于辐射, 则不存在粒子数的概念. 内能和态参量都称为态参量(state variable). 对于态参量, 有:\n定理2.1.1\n宏观态(macrostate) 的一个完整描述参数组可用于确定所有态参量A:\nA = A(U, {Xα}, Ni)\n其中, U 是体系内能, Ni 是第i 组分的分子数, {Xα} 是体系宏观广义坐标集合, 如体积, 长度, 总电\n偶极矩, 总磁矩等. 下文将以单一体积V 作为典型情况, 即A = A(U, V, Ni).\n所谓完整在这里的含义为, 参数取所有可能值时到体系所有可能的状态之间是一个双射(bijection): 不\n存在不能被描述的状态, 每一组参数描述一个单一的状态(不同于微观态), 不同的参数表示不同的状态. 体\n系所有可能的状态构成的空间称为状态空间(state space).\n静态的状态空间总是平庸的, 如果外界的条件发生变化, 有可能导致体系偏离平衡态而经过一个过\n程(process) 重新达到平衡态. 如果只有初末状态为平衡态, 就称为非准静态过程(non quasistatic process).\n1例如温度和熵哪个物理量更基本?\n67\n"
+  },
+  {
+    "page": 68,
+    "text": "2.1\n热力学\n第2 讲\n热学\n如果过程中每一个态均为平衡态, 即由状态空间的一条光滑曲线连接初末态, 那么就称为准静态过程(quasi-\nstatic process). 准静态过程是可逆的.\n一个体系被视作均匀的, 无论是把这个体系分出一个子体系, 或是把体系作为子体系与其他相同的体\n系合并, 都会造成广延量(extensive quantity) 和强度量(intensive quantity) 的区别: 强度量仅仅描述物质各\n处均匀不变的特行而广延量则正比于物质的多少. 作为完整的态参量组U, N, V 是一个广延参数组. 这说\n明如果A 是广延量, 其函数关系需要满足:\nA(λU, λN, λV) = λA(U, V, N)\n如果a 是强度量, 其函数关系需要满足:\na(λU, λN, λV) = a(U, V, N)\n一般用大小写区分, T 作为强度量是特例.\n子系平均:\nA\nN = a\n系统集合(set of systems): 比广延性更进一步的属性为加性(additive): 总内能, 总体积, 总粒子数:\nU =\nX\ni\nUi\nV =\nX\ni\nVi\nN =\nX\ni\nNi\n特别地大量相同的系统构成的系统集合称为系综(ensemble).\n孤立(isolated):\nU = Const.\nV = Const.\nN = Const.\n系统集合发生一个准静态过程, 当且仅当其中的每一个系统发生准静态过程.\n定理2.1.2\n关于系统的所有热力学性质由一个加性态函数熵(entropy) 完全决定:\nS = S(U, V, N)\n熵随内能单调递增, 且对于孤立的系统集合, 准静态过程就是总熵不变的过程, 非准静态过程末\n态熵必然大于初态熵.\n定义2.1.1\n熵的三个偏导数写作:\nµ ∂S\n∂U\n¶\nV,N\n= 1\nT\n,\nµ ∂S\n∂V\n¶\nU,N\n= p\nT\n,\nµ ∂S\n∂N\n¶\nU,V\n= −µ\nT\n称T, p, µ 分别为温度(temperature), 压强(pressure), 化学势(chemical potential). 从而有:\ndS = dU\nT + pdV\nT\n−µdN\nT\n诠释物理意义:\ndS = dQ1\nT1\n+ −dQ1\nT2\n> 0\n⇒\nT1 < T2\n68\n学而思培优\n"
+  },
+  {
+    "page": 69,
+    "text": "第2 讲\n热学\n2.1\n热力学\ndS = p1dV1\nT\n+ −p2dV1\nT\n> 0\n⇒\np1 > p2\ndS = −µ1dN1\nT\n−−µ2dN1\nT\n> 0\n⇒\nµ1 < µ2\n例2.1.1\n如何解释p1 < p2, T1 < T2 情况下有可能反而出现小压强的体积增加对应熵增过程?\n例2.1.2\n欧拉齐次函数定理(Euler’s homogeneous function theorem): 证明一个多元函数对任意乘子λ 和变量\n{xi} 若满足A(λxi) = λkA(xi), 则:\nA = 1\nk\nX\ni\nxi\n∂A\n∂xi\n例2.1.3\n单原子分子的玻尔兹曼统计给出萨克-特多鲁特方程(Sackur-Tetrode equation):\nS\nNk = ln\n· V\nN\nµ4πm\n3h2\nU\nN\n¶3/2¸\n+ 5\n2\n以N, V, T 为自变量得到U, S, p, µ 的表达式.\ndU = TdS −pdV +µdN\nµ∂U\n∂S\n¶\nV,N\n= T\nµ∂U\n∂V\n¶\nS,N\n= −p\nµ ∂U\n∂N\n¶\nS,V\n= µ\n两组全微分称作熵基本关系(entropic fundamental relation) 和能量基本关系(energetic fundamental\nrelation).\n但内能和熵都不是可以直接测量的量, 好在我们可以通过积分来确定他们. 其中还需要利用到以下定\n理代表的好处:\n定理2.1.3\n熵接近零时内能对熵的变化率趋于零:\nlim\nS→0\nµ∂U\n∂S\n¶\nV,N\n= 0\n实际上就是, 当温度趋近于零时熵一致趋近于零. 而内能取最小值. 这个值称作零点能(zero-point en-\nergy), 即:\nU(S, V, N) = U0(V, N)+\nZ S\n0\nTdS\n通过广延量的性质:\nU(S, V, N0) = N0U\nµ S\nN0\n, V\nN0\n, 1\n¶\n= N0u(s, v)\n以后用小写字母表示单粒子的热力学量.\n学而思培优\n69\n"
+  },
+  {
+    "page": 70,
+    "text": "2.1\n热力学\n第2 讲\n热学\n例2.1.4\n证明化学势关系与吉布斯-杜亥姆关系(Gibbs-Duhem relation):\nµ = u −Ts+ pv\n,\nU = TS −pV +µN\n现在限制粒子数不变, 引入若干其他热力学量与特性参量:\n考虑对内能全微分做勒让德变换, 定义焓(enthalpy):\ndU = TdS −pdV\nH = U + pV\n⇒\ndH = TdS +Vdp\n那么可以定义两个热容:\nµ∂U\n∂T\n¶\np\n+ p\nµ∂V\n∂T\n¶\np\n= T\nµ ∂S\n∂T\n¶\np\n=\nµ∂H\n∂T\n¶\np\nCp = T\nµ ∂S\n∂T\n¶\np\n=\nµ∂H\n∂T\n¶\np\nCV = T\nµ ∂S\n∂T\n¶\nV\n=\nµ∂U\n∂T\n¶\nV\n定义膨胀系数, 压强系数, 等温压缩系数, 绝热压缩系数:\nα = 1\nV\nµ∂V\n∂T\n¶\np\nβ = 1\np\nµ ∂p\n∂T\n¶\nV\nκT = −1\nV\nµ∂V\n∂p\n¶\nT\nκS = −1\nV\nµ∂V\n∂p\n¶\nS\n我们指出一个重要性质:\n定理2.1.4\n能态定理(energy-function-state-equation theorem):\nµ∂U\n∂V\n¶\nT\n+ p = T\nµ ∂p\n∂T\n¶\nV\nPROOF:\n用能量基本关系的微分:\ndU = TdS −pdV\n用角标表示求偏导, 则上式说明:\nT = US\n,\np = −UV\n显然以下两个算符等式成立:\nµ∂(·)\n∂T\n¶\nV\n=\n¡ ∂(·)\n∂S\n¢\nV\n¡ ∂T\n∂S\n¢\nV\n= (·)S\nUSS\n70\n学而思培优\n"
+  },
+  {
+    "page": 71,
+    "text": "第2 讲\n热学\n2.1\n热力学\nµ∂(·)\n∂V\n¶\nT\n=\nµ∂(·)\n∂V\n¶\nS\n+\nµ∂(·)\n∂S\n¶\nV\nµ ∂S\n∂V\n¶\nT\n=\nµ∂(·)\n∂V\n¶\nS\n−\n¡ ∂T\n∂V\n¢\nS\n¡ ∂T\n∂S\n¢\nV\nµ∂(·)\n∂S\n¶\nV\n= (·)V −USV(·)S\nUSS\n代入前式, 即证:\nUV −USVUS\nUSS\n−UV = US · (−UV)S\nUSS\n这显然是对的.\nQUOD ERAT DEMONSTRANDUM\n例2.1.5\n证明: α, β, κT 三者并不独立而是满足:\nα = βκT p\n例2.1.6\n证明: Cp, CV, κT, κS 四者并不独立而是满足:\nCp\nCV\n= κT\nκS\n例2.1.7\n证明: Cp, CV, α, β 四者并不独立而是满足:\nCp −CV = αβpV T\n学而思培优\n71\n"
+  },
+  {
+    "page": 72,
+    "text": "2.1\n热力学\n第2 讲\n热学\n2.1.2\n热力学函数\n定义2.1.2\n五个常用热力学函数:\n热力学函数\n定义\n全微分\n特征\n内能\ninternal energy\nU = U\ndU = TdS −pdV +µdN\n最基础的物理量\n焓\nenthalpy\nH = U + pV\ndH = TdS +Vdp +µdN\n常用于等压环境\n自由能\nfree energy\nF = U −TS\ndF = −SdT −pdV +µdN\n自变量最本质\n常用于等温环境\n与正则配分函数有联系\n吉布斯势\nGibbs potential\nG = U −TS + pV\ndG = −SdT +Vdp +µdN\n自变量除N 都是强度量\n常用于等温等压环境\n巨势\ngrand potential\nΓ = −U + TS +µN\n= pV\ndΓ = −SdT −pdV −Ndµ\n与巨配分函数有联系\n表2.1: 常见热力学函数\n定理2.1.5\n麦克斯韦关系(Maxwell relations):\n+\nµ ∂T\n∂V\n¶\nS\n=\n−\nµ∂P\n∂S\n¶\nV\n=\n∂2U\n∂S∂V\n+\nµ∂T\n∂P\n¶\nS\n=\n+\nµ∂V\n∂S\n¶\nP\n=\n∂2H\n∂S∂P\n+\nµ ∂S\n∂V\n¶\nT\n=\n+\nµ∂P\n∂T\n¶\nV\n=\n−∂2F\n∂T∂V\n−\nµ∂S\n∂P\n¶\nT\n=\n+\nµ∂V\n∂T\n¶\nP\n=\n∂2G\n∂T∂P\n记忆:\nT\np\nV\nS\nF\nG\nH\nU\n72\n学而思培优\n"
+  },
+  {
+    "page": 73,
+    "text": "第2 讲\n热学\n2.1\n热力学\n例2.1.8\n证明吉布斯-亥姆霍兹方程(Gibbs-Helmholtz equation):\nÃ\n∂\n¡ G\nT\n¢\n∂T\n!\np\n= −H\nT2\n例2.1.9\n水的表面张力的性质与成因一直是困扰表面物理学家与化学家的历史问题. 液态水与水蒸气两相平衡\n时表面体系是为数不多的仅有二自由度的热力学体系, 它仅由一个广延量: 面积A 与一个强度量: 温\n度T 决定(另一个这样的体系是光子气).\n表面张力的一个特点是: 其表面张力系数γ 不依赖于表面的面积大小而仅仅依赖于温度. 历史上\nEötvös 第一次用表面能与分子间相互作用的观点解释这个现象并指出Eötvös 经验定律:\nγ = kn−2\n3 (Tc −T)\n其中k 是与玻尔兹曼常数同量级的常数, n 则是液态的分子数密度, Tc 为气液相变共存的临界\n点. 上式在远离临界点的状态适用, 并给出在临界点处由于两相区别消失而不存在表面张力现象的正\n确预测. 而如果考虑在临界点附近的行为, 则Guggenheim-Katayama 公式给出了更准确的描述:\nγ = kn−2\n3 Tc(1−T\nTc\n)α\n其中临界指数α 一般为1 ∼2 之间, 对于有机液体其值一般为11\n9 .\n回答下列问题:\nI. 计算已知表面张力与温度关系γ(T) 时, 温度为T, 面积为A 的表面层所含的内能.\nII. 等温地拉伸液膜, 对于满足Eötvös 公式的液体, 问面积增大∆A 时外力做多少功, 液膜从外界吸\n收多少热?\nIII. 对满足Guggenheim-Katayama 公式的液体, 保持液体与液膜整体形状不变地加热液体, 液膜吸\n热还是放热? 如果得出放热的结果, 这是否意味着负热容的不稳定系统?\n例2.1.10\n国际物理奥林匹克竞赛(IPhO) 由原捷克斯洛伐克, 匈牙利和波兰物理学家发起, 第一届于1967 年在\n波兰首都华沙举行, 准备工作可谓艰辛, 克服了种种困难. 此题向勇敢的开拓者们致敬a!\n第一届IPhO 中有一道题引起了争议. 我们先研究一个可以具体计算的体系.\n由N 个经典分子(即非全同量子气体或相对论气体) 构成的近独立体系(即理想气体) 处于重力\n场g 下的温度为T 的热平衡. 分子可以自由运动的高度为0 ≤z ≤H, 在这之外为容器壁, 阻挡分子进\n入. 每个分子质量为m, 能量自由度为f , 记kV = f\n2 k, k 为玻尔兹曼常数, 并记β = 1\nkT .\nI. 写出恒定重力条件下气体分子的内能U(g,T) 与其热容Cg = (∂U\n∂T )g.\nII. 计算增加或减少重力对体系热容的影响(\n∂Cg\n∂g )T, 并计算在极端情况下g = 0 与g →+∞的热容\n学而思培优\n73\n"
+  },
+  {
+    "page": 74,
+    "text": "2.1\n热力学\n第2 讲\n热学\nCg.\nIPhO 原题意如下: 如图, 平地板上放个球, 天花板下挂个球. 绳, 地板变形与热力学效应均可以忽\n略. 现在两球均维持在室温. 让两球吸收相同的热量, 问两球的温度升高的大小关系. 原题认为(a). A 球\n吸热加重力做功转化为内部热运动能量, 而B 球吸热一部分用来反抗重力做功, 使得内部能量增量变\n小; (b). 内部热运动能量增加体现为内能U 的增加; (c). 内能增加多少即反映了温度的升高多少. 结合\n三个推理, 原题得到了A 球温度升高更多的结论.\nIII. 构造循环过程, 用热力学第二定律否定以上结论. 并指出以上推理过程中哪一步不严谨.\nIV. 定义‘‘质心高度热膨胀系数”α = 1\nz( ∂z\n∂T )g 为在一定重力场g 与一定悬挂条件下, 两球质心高度随温\n度的相对变化率. 用热力学方法推导(\n∂Cg\n∂g )T 对α 的依赖关系.\nV. 证明之前的重力场中的气体体系符合以上这个关系. 并讨论IPhO 的这道考题的结论.\naCzesław ´Scisłowski, Rostislav Kostial, Rudolf Kunfalvi et al.\n74\n学而思培优\n"
+  },
+  {
+    "page": 75,
+    "text": "第2 讲\n热学\n2.1\n热力学\n2.1.3\n相平衡与相变\n定理2.1.6\n证明范德瓦耳斯流体(Van der Waals ﬂuid):\nµ\np + N2a\nV 2\n¶\n(V −Nb) = NkT\n存在临界点, 找到其pc, Vc, kTc, 并通过定义v = V/Vc, π = p/pc, t = T/Tc 找到对比物态方程(corresponding\nstates).\n相变平衡:\nT1 = T2\n,\np1 = p2\n,\nµ1 = µ2\n一级相变: 化学势的各阶偏微商不相等:\ns = −\nµ ∂µ\n∂T\n¶\np\n,\nv = −\nµ ∂µ\n∂p\n¶\nT\n而二级相变则其偏微商也连续, 但是二阶偏微商突变.\n定理2.1.7\n克拉伯龙关系(Clapeyron relation)\ndp\ndT = ∆s\n∆v\n在二级相变情况下:\ndp\ndT = ∆cp\nTv∆α = ∆α\n∆κT\n例2.1.11\n已知正常-超导相变临界磁场-温度关系为:\nH = H0\nµ\n1−T2\nT2\nc\n¶\n证明其正常相转变为超导相的潜热. 并计算在二级相变点的比热突变.\n二级相变的微观本质为序参量的对称性自发破缺. 例如海森堡模型:\nU = −ℏγB ·\nX\ni\nSi −I\nnn\nX\ni,j\nSi · S j\n其中nn 表示对近邻(nearest neighbor) 求和. 考虑外斯模型(Weiss model), 即平均场理论, 近邻数为n:\nU = −ℏγ\nµ\nB + nI\nℏγ〈S〉\n¶\n·\nX\ni\nSi = −ℏγB′ N1 −N2\n2\n,\nN = N1 + N2\nS = Nk\nµ\n−N1\nN ln N1\nN −N2\nN ln N2\nN\n¶\nF = U −TS\n,\nµ ∂F\n∂N1\n¶\nT\n= 0\n学而思培优\n75\n"
+  },
+  {
+    "page": 76,
+    "text": "2.1\n热力学\n第2 讲\n热学\n⇒\nN1 = N2e\nℏγB′\nNkT\n〈S〉= 1\n2 th ℏγB′\n2kT\n磁化强度:\nM = Nℏγ〈S〉\n得到方程:\nM = Nℏγ\n2\nth ℏγ\n2kT\nµ\nB +\nnI\nNℏγ2 M\n¶\n对称性自发破缺发生在B = 0 →M ̸= 0 时.\n例2.1.12\n证明这相当于温度低于临界温度:\nT ≤Tc = nℏJ\n4k\n例2.1.13\n得到顺磁铁磁相变曲线方程:\nT\nTc\n=\n2M/M0\nln\n³\n1+M/M0\n1−M/M0\n´\n计算M0 并定性绘出其图像. 确定临界点处的某临界指数.\n例2.1.14\n计算弱场下的磁化率, 证明下面的居里-外斯定律(Curie-Weiss law):\n1\nχ = k(T −Tc)\n确定系数k.\n朗道理论:\nF = F0 + F1φ+ F2φ2 +···\n若有一定的对称性φ →−φ 下F 不变, 平移零点:\nF = F2φ2 + F4φ4 +···\n如果F2 小于零, F 极值点为:\nφ0 = 0\n,\nφ± = ±\ns\n−F2\n2F4\n而零极点附近F2 变号. 简单的命:\nF2 = a(T −Tc)\n,\nF4 = b\n熵:\nS = −\nµ∂F\n∂T\n¶\nφ\n= S0 −aφ2\n76\n学而思培优\n"
+  },
+  {
+    "page": 77,
+    "text": "第2 讲\n热学\n2.1\n热力学\nS+ = S0\n,\nS−= S0 + a2\n2b(T −Tc)\nC+ = C0\n,\nC−= C0 + a2T\n2b\n故热容有突变:\n∆C = a2Tc\n2b\n例2.1.15\n证明: F2 > 0, F4 < 0, F6 > 0 时将会为系统提供一级相变的可能.\n朗道-金兹堡理论(Landau-Ginzburg theory):\nF = Fn +α|ψ|2 + β\n2 |ψ|4 + 1\n2m\n¯¯(−iℏ∇−2eA)ψ\n¯¯2 + |B|2\n2µ0\n学而思培优\n77\n"
+  },
+  {
+    "page": 78,
+    "text": "2.2\n统计力学\n第2 讲\n热学\n2.2\n统计力学\n2.2.1\n基本模型\n考虑一个具有时间平移不变性的拉格朗日系统:\nL = L(qα, ˙qα)\n拉格朗日方程为:\npα = ∂L\n∂˙qα\n,\n˙pα = ∂L\n∂qα\n做勒让德变换得到哈密顿量(Hamiltonian):\nH =\nX\nα\npα ˙qα −L = H(qα, pα)\n那么对应的哈密顿方程变为:\n˙qα = ∂H\n∂pα\n,\n˙pα = −∂H\n∂qα\n我们把广义动量也视作一种坐标(动量坐标), 与原来的广义坐标一同构成相坐标与相空间(phase space)2:\n(ξ1, ξ2 ···ξf , ξf +1, ξf +2 ···ξ2f ) = (q1, q2 ··· q f , p1, p2 ··· p f )\n定义一个辛矩阵(sympletic matrix):\n[J] =\n\"\n[0]f ×f\n[1]f ×f\n−[1]f ×f\n[0]f ×f\n#\n哈密顿方程简写为:\n[ ˙ξ] = [J] ∂H\n∂[ξ]\nor\n˙ξi =\nX\nj\nJi j\n∂H\n∂ξj\n讨论系综(ensemble), 即大量在相空间中按照物理的轨道运动的代表点(representative points), 在相空\n间中形成一个随时间变化的非均匀密度:\nρ = ρ(ξi, t)\n,\ni = 1, 2···2f\n系综两种意义: 玻尔兹曼系综与吉布斯系综.\n相空间的体积dΩ, 为了与量子力学协调, 我们定义为:\ndΩ= d2f ξ\nhf\n其中h 为普朗克常数. 在量子力学意义下, 这个体积恰好就会等于体积中包含的量子态的数目. 那么代\n表点的总数为\nN =\nZ\nΩ\nρdΩ=\nZ\nΩ\nρ d2f ξ\nhf\n那么就有如下定理:\n定理2.2.1\n刘维尔定理(Liouville’s theorem):\nDρ\nDt = 0\n2称作相流形也许更准确. 它是位形空间上的余切丛的‘‘黏合”.\n78\n学而思培优\n"
+  },
+  {
+    "page": 79,
+    "text": "第2 讲\n热学\n2.2\n统计力学\n证明课上讲.\n历史上玻尔兹曼在研究动理论(kinetic theory) 时引入了一个著名的函数:\nHBoltzmann =\nZ\nΩ\nρlnρdΩ\n他通过一些过程假设证明了著名的H−定理(H-theorem):\ndH\ndt ≤0\n今天我们实际上把它的相反数定义为系综熵(entropy of ensemble):\nS =\nZ\nΩ\n−ρlnρdΩ\n下面定义微正则系综(micro canonical ensemble), 首先引入相空间两个等能量面之间的体积:\nω(N, E, V) =\nZ\n∆E\ndΩ\n,\nE ≤H(ξi) ≤E +∆E\n微正则系综的代表点密度分布符合等概率原理(equal probability principle). 我们还额外要求它归一化\n(即除以代表点总数/N, ρ 理解为概率而不是密度):\nρ(ξi) =\n\n\n\n\n\n1\nω\n(E ≤H(ξi) ≤E +∆E)\n0\n(H(ξi) < E or H(ξi) > E +∆E)\n引入以下等能量体的体积会为后来的表述带来方便:\nΩ(N, E, V) =\nZ\nH(ξi)≤E\ndΩ\n那么\nω(N, E, V) =\nµ∂Ω\n∂E\n¶\nN,V\n∆E\n动力学量的系综平均:\nA(ξi) =\nZ\nΩ\nA(ξi)ρ(ξi)dΩ\n特别地, 哈密顿量的平均就是一开始取定的能量:\nH =\nZ\nΩ\nHρdΩ= E\n而熵也是代表点密度负对数的平均, 由于密度均匀, 得到:\nS = −klnρ = −k\nZ\nΩ\nρlnρdΩ= klnω\n例2.2.1\n证明, 在两个等能量面之间的分布, 以微正则系综, 即等概率原理为熵最大.\n用微正则系综已经可以确定宏观热力学量的部分微观意义:\n温度: 最概然原理下的参数:\nω = ω1(N1, E1, V1)ω2(N2, E2, V2)\nE1 + E2 = E\n学而思培优\n79\n"
+  },
+  {
+    "page": 80,
+    "text": "2.2\n统计力学\n第2 讲\n热学\n∂S\n∂E1\n= 0\n⇔\n∂ω\n∂E1\n= 0\n1\nkTi\n= 1\nωi\n∂ωi\n∂E (Ni, Ei, Vi) = ∂lnωi\n∂E\n(Ni, Ei, Vi)\n⇔\n1\nTi\n= ∂Si\n∂Ei\n(Ni, Ei, Vi)\n⇒\nT1 = T2\ndE = dQ = TdS\n压强: 熵, 能量, 体积之间的三重关系.\nE1 + E2 = E\n,\nV1 +V2 = V\ndS = 0\n⇔\ndω = 0\ndSi(Ni, Ei, Vi) =\nµ ∂Si\n∂Ei\n¶\nVi,Ni\ndEi +\nµ∂Si\n∂Vi\n¶\nEi,Ni\ndVi\nµ∂Si\n∂Vi\n¶\nEi,Ni\n= pi\nTi\n1\nT1\n= 1\nT2\n,\np1\nT1\n= p2\nT2\np1 = p2\ndE = TdS −pdV\n化学势: 熵, 能量, 粒子数之间的三重关系.\nE1 + E2 = E\n,\nN1 + N2 = V\ndS = 0\n⇔\ndω = 0\ndSi(Ni, Ei, Vi) =\nµ ∂Si\n∂Ei\n¶\nVi,Ni\ndEi +\nµ ∂Si\n∂Ni\n¶\nEi,Vi\ndNi\nµ ∂Si\n∂Ni\n¶\nEi,Ni\n= −µi\nTi\n1\nT1\n= 1\nT2\n,\nµ1\nT1\n= µ2\nT2\nµ1 = µ2\ndE = TdS +µdN\n全都可以变时:\ndE = TdS −pdV +µdN\n80\n学而思培优\n"
+  },
+  {
+    "page": 81,
+    "text": "第2 讲\n热学\n2.2\n统计力学\n体系与大热库(heat bath) 接触:\ndΩT = ωTdET =\nZ\nE\nωB(ET −E)dET ·(ω(E)dE)\ndN = ρ0dΩT =\nZ\nρ0ωB(ET −E)dET ·ω(E)dE\n上式说明在子相空间等能量面上的密度投影函数为:\ndN =\nZ\nρ(E)dΩ\nρ(E) = ρ0ωB(ET −E)dET\n设热库温度T, 用此前ω 对E 导数展开:\nlnωB(ET −E) ≈lnωB(ET)−1\nkT E\n⇒\nωB(ET −E) ≈ωB(ET)e−E\nkT\n从而:\nρ(E) = Ce−E\nkT\n这就是玻尔兹曼因子(Boltzmann factor).\n体系与大粒子库(particle storage) 接触:\ndΩT = ωTdET =\nZ\nE\nX\nN\nωB(ET −E, NT −N)ω(E, N)dETdE\ndN = ρ0dΩ=\nZ\nE\nX\nN\nρ0ωB(ET −E, NT −N)ω(E, N)dETdE\n做一下投影, 相当于对不同N 下的不同相空间代表点进行求和.\ndN =\nX\nN\nZ\nE\nρ(E, N)dΩN\nρ(E, N) = ρ0ωB(ET −E, NT −N)ω(E, N)dET\n同样地展开:\nωB(ET −E, NT −N) ≈ωB(ET)e−E\nkT + µN\nkT\n从而:\nρ(E, N) = Ce−E−µN\nkT\n这就是吉布斯因子(Gibbs factor).\n除了装备有等概率原理的微正则系综模型, 我们还有在相空间内代表点密度正比于玻尔兹曼因子的正\n则系综模型(canonical ensemble model) 和相空间分为N = 1, 2··· 个粒子对应的相空间且每一个相空间存\n在一个受N 调制的吉布斯因子的密度的巨正则系综模型(grand canonical ensemble model):\ncanonical ensemble :\nN =\nZ\nΩ\nρdΩ=\nZ\nΩ\nρ d2f ξ\nhf\n,\nE = H(ξi)\n,\nρ = Ce−E\nkT\ngrand canonical ensemble :\nN =\nX\nN\nZ\nΩ\nρNdΩ=\nZ\nΩ\nρN\nd2f ξ\nhf\n,\nE = HN(ξ(N),i)\n,\nρ = Ce−E−µN\nkT\n下面考虑优美地计算平均的方式:\n学而思培优\n81\n"
+  },
+  {
+    "page": 82,
+    "text": "2.2\n统计力学\n第2 讲\n热学\n定义2.2.1\n配分函数(partition function) 与巨配分函数(grand partition function):\nZ(N, V, T) =\nZ\nΩ\ne−E(N,V)\nkT dΩ\nΞ(µ, V, T) =\nX\nN\nZ(N, V, T)e\nµN\nkT =\nX\nN\nZ\nΩ\ne−E(N,V)−µN\nkT\ndΩ\n就可以得到以下结果:\nU = kT2\nµ∂lnZ\n∂T\n¶\nV,N\n,\nF = −kT lnZ\n事实上F = F(N, V, T) 具有完备性了:\nµ ∂F\n∂N\n¶\nV,T\n= µ\n,\nµ ∂F\n∂V\n¶\nN,T\n= −p\n,\nµ∂F\n∂T\n¶\nN,V\n= −S\n巨配分函数:\nΓ = kT lnΞ\n例2.2.2\n用巨配分函数写出计算N, p, S 的直接表达式.\n82\n学而思培优\n"
+  },
+  {
+    "page": 83,
+    "text": "第2 讲\n热学\n2.2\n统计力学\n2.2.2\n经典统计结论\n气体: 近独立系统: 玻尔兹曼系综. 子系配分函数:\nz(V, T) =\nZ ∞\n0\ng(ε)e−ε/kTdε\n例2.2.3\n证明对于三维, 二维, 一维经典和相对论性无内禀自由度粒子态密度为:\ng(ε) = (2m)\n3\n2 V\n4π2ℏ3 ε\n1\n2\n,\ng(ε) = mS\n2πℏ2\n,\ng(ε) = (m/2)\n1\n2 L\nπℏ\nε−1\n2\ng(ε) =\nV\n2π2ℏ3c3 ε2\n,\ng(ε) =\nA\n2π2ℏ2c2 ε\n,\ng(ε) =\nL\nπℏc\n例2.2.4\n计算无内禀自由度粒子气体子系配分函数. 并证明经典和相对论性气体分别有内能和物态方程:\nE = 3kT\n2\n,\nE = 3kT\npV = 2\n3E\n,\npV = 1\n3E\n粒子全同性将最终导致广延性:\nZ =\nX\nNi\nN1!N2!···Nk!\n(N1 + N2 +···Nk)! zN1\n1 zN2\n2 ··· zNk\nk\n如果态简并度低, 忽略分子的对数:\nZ = 1\nN!\nX\nNi\nzN1\n1 zN2\n2 ··· zNk\nk = 1\nN! zN\n⇒\nlnZ ≈N ln ez\nN\n例2.2.5\n证明这个理论下单原子理想气体的熵具有形式:\nS = 3\n2 NklnT + Nkln V\nN + Nks0\n,\ns0 = 3\n2 ln mk\n2πℏ2 + 5\n2\n例2.2.6\n计算N 个全同单自由度谐振子体系的配分函数.\n学而思培优\n83\n"
+  },
+  {
+    "page": 84,
+    "text": "2.2\n统计力学\n第2 讲\n热学\n例2.2.7\n计算N 个全同三自由度刚体转子体系的配分函数.\n例2.2.8\n计算N 个全同在匀强电场中的刚性偶极子(无动能) 体系的配分函数. 计算弱场极化率.\n84\n学而思培优\n"
+  },
+  {
+    "page": 85,
+    "text": "第2 讲\n热学\n2.2\n统计力学\n2.2.3\n玻色统计与费米统计\n子系态密度:\nk =\nZ εk\n0\ng(ε)dε\n现在变成了态:\nε1, ε2 ···εk\n每个态上有占据数:\nn1, n2 ···nk\nV 依然在εi 中, 而:\nE =\nX\ni\nniεi\n,\nN =\nX\ni\nni\n考虑能量子系εi, 由于粒子数不固定, 现在必然要考虑巨配分函数:\nΞi =\nX\nni\n¡\ne−(εi−µ)/kT¢ni\n从而整个体系的巨配分函数:\nΞ =\nY\ni\nΞi\n费米子ni = 0, 1. 玻色子ni = 0, 1···∞.\n从而求得:\n例2.2.9\n费米分布与玻色分布:\n〈n〉=\n1\ne(ε−µ)/kT ±1\n巨势:\npV = ±kT\nX\ni\nln\n¡\n1±e−(ε−µ)/kT¢\n理想费米气: 内禀简并度为g, 则零温下化学势降至费米能量:\nεF = ℏ2\n2m\nµ6π2N\ngV\n¶ 2\n3\n简并压:\npF = 2NεF\n5V\n例2.2.10\n证明金属电子在低温下贡献热容:\nCV = π2\n2 Nk · kT\nεF\n理想玻色气体: 玻色-爱因斯坦凝聚(Bose-Einstein condensation, BEC), 采用理想化假设:\nN = N0 + Ne = N0 +\nZ ∞\n0\n〈n〉g(ε)dε\nN0 =\n1\ne−µ/kT −1\n,\n〈n〉=\n1\ne(ε−µ)/kT −1\n学而思培优\n85\n"
+  },
+  {
+    "page": 86,
+    "text": "2.2\n统计力学\n第2 讲\n热学\n极限行为:\nµN0 = −kT\n如果是经典气体:\nNe = CT\n3\n2\n⇒\nN0 = N\nÃ\n1−\nµ T\nTc\n¶ 3\n2 !\n例2.2.11\n定性画出BEC 的热容随温度变化的曲线.\n例2.2.12\n为了方便起见, 我们取自然单位制c = 1, ℏ= 1, k = 1.\nI. 首先考虑经典理想气体, 它由全同的质量为m 的粒子组成. 单位体积内粒子数为n. 它占据体积\n为V, 处于温度为T 的热平衡. 该体系服从Maxwell-Boltzmann 分布, 单态占据数f (ϵ) = e−ϵ−µ\nT 求\n该体系的化学势µ 与内能U, 压强p. 过程中引入热波长λ =\nr π\nmT 可以极大地简化运算.\nII. 现在考虑全同Fermi 子与Bose 子构成的近独立体系. 根据Fermi-Dirac 统计与Bose-Einstein 统\n计, 其单态占据数分别为f (ϵ) =\n1\ne\nϵ−µ\nT ±1\n. 区别于以往的考虑高粒子数密度n 的‘‘强简并’’ 状态所\n展现出来的奇特性质, 我们考虑n 十分小的稀薄气体的‘‘弱简并’’ 极限. 量化这一个极限: 用n 与\n体系其他状态参量的关系给出何种情形下n 可以视为足够小.\nIII. 给出这种极限下气体的化学势µ, 内能U 与压强p.\nIV. 通过以上结论(应是一个一阶近似), 说明在极限情形下两者与MB 分布实无区别, 而在近似条件\n下其物态方程恰好与Van der Waals 方程(p + a N2\nV 2 )V = NT 等价, 并给出a 值, 说明它只和温度\n有关. 最后评价这种数学等价性意味着我们可以如何看待全同Fermi 子与Bose 子的特性?\n86\n学而思培优\n"
+  }
+]

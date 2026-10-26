@@ -1,0 +1,42 @@
+\Hspace{12\baselineskip}
+\begin{examplebox}{半圆柱机棚的升力}
+半圆柱机棚截面为$x^2+y^2=R^2,\ y\ge0$，沿$z$方向均匀。
+外部常密度理想空气的定常速度势为
+$\Psi=-v_0(r+R^2/r)\cos\theta$。
+远场压强$p_\infty$，机棚内部均匀静压$p_i$。
+求单位长度升力，并给出$p_i=p_\infty$时结果。忽略空气重力和环流。
+\Hfig{e17q}{
+ \draw[thick](-1.5,0)arc(180:0:1.5);\draw[thick](-2,0)--(2,0);
+ \draw[->,DeepBlue](3,1.3)--(2,1.3)node[midway,above]{$v_0$};
+ \draw[dashed](0,0)--(1.06,1.06)node[midway,above left]{$R$};
+ \node at(0,.45){$p_i$};\node at(3,-.2){外部$p(r,\theta)$};
+}{题图：外压必须与内压共同进入机棚的合力。}
+\end{examplebox}
+\begin{solution}
+图\ref{h1:fig:e17q}中
+$v_r=-v_0(1-R^2/r^2)\cos\theta$，
+$v_\theta=v_0(1+R^2/r^2)\sin\theta$。
+表面$r=R$满足不穿透，切向速度为$2v_0\sin\theta$。
+由全场伯努利式，
+\[
+ p_s=p_\infty+\frac{\rho v_0^2}{2}(1-4\sin^2\theta).
+\]
+表面外法向竖直分量为$\sin\theta$，单位长度面积元$R\dd\theta$，所以
+\[
+ F_y=R\int_0^\pi(p_i-p_s)\sin\theta\,\dd\theta
+ =2R(p_i-p_\infty)+\frac53\rho v_0^2R.
+\]
+\Hfig{e17s}{
+ \draw[thick](-1.5,0)arc(180:0:1.5);
+ \foreach \a in{15,60,90,120,165}{
+ \pgfmathsetmacro{\radend}{1.5+.15*(4*sin(\a)^2-1)}
+ \draw[->,DeepBlue]({1.5*cos(\a)},{1.5*sin(\a)})--({\radend*cos(\a)},{\radend*sin(\a)});}
+ \draw[->](0,.3)--(0,1)node[right]{$F_y$};
+ \node at(3.6,.5){积分权重：$R\sin\theta\,\dd\theta$};
+}{解图：以$p_i=p_\infty$为例，近端部压差向内，主要区域向外；按竖直投影积分。}
+取$p_i=p_\infty$，图\ref{h1:fig:e17s}的净升力为$\tfrac53\rho v_0^2R$每单位长度。
+用$\int_0^\pi\sin\theta\,\dd\theta=2$、
+$\int_0^\pi\sin^3\theta\,\dd\theta=4/3$可独立核实系数。
+若没有内压或内部流动条件，单凭外部速度势不足以唯一确定结构所受净力。
+实际棚顶的分离和湍流会改变压力分布，本题结论属于已给定的势流模型。
+\end{solution}

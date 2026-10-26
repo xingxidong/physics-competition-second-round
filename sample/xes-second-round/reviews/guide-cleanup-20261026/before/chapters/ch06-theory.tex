@@ -1,0 +1,278 @@
+\section{刚体的物理描述}
+\label{r2ch06:sec:description}
+
+描述物质时，连续介质观念把密度看成空间中的连续函数；原子观念则从离散粒子出发。若将这些质点之间的距离约束为不变，就得到刚体模型。同一质量分布可以用离散质点求和，也可以在连续近似下用密度积分。求和与积分虽然形式不同，动量、角动量和功的基本定律并未改变。
+
+质点模型突出物体的平动，连续介质模型允许物体内部发生形变；刚体（rigid body）则处在两者之间：任意两质元间的距离始终不变。它能很好地描述尺寸不可忽略、形变又足够小的物体。严格刚体要求作用瞬时传遍全体，与相对论中的有限传播速度并不相容，因此它是低速、弱形变条件下的理想模型。
+
+设参考时刻 $t_0$ 刚体占据区域 $\Omega_0$，物质点的参考位置为 $\vect R_0$，密度为 $\rho(\vect R_0)$。总质量及运动映射写成
+\begin{equation}
+ m=\int_{\Omega_0}\rho(\vect R_0)\,\dd^3R_0=\int_{\Omega_0}\dd m,
+ \qquad \vect r=\vect f(\vect R_0,t).
+ \label{r2ch06:eq:001}
+\end{equation}
+刚性要求映射保持任意两点距离，也保持体积元和附着在物质元上的密度：
+\begin{equation}
+ |\vect f(\vect R_0,t)-\vect f(\vect R'_0,t)|=|\vect R_0-\vect R'_0|,
+ \qquad \dd^3r=\dd^3R_0,\qquad \dd m=\text{常量}.
+ \label{r2ch06:eq:002}
+\end{equation}
+图~\ref{r2ch06:fig:001} 把同一体积元在两个时刻的位置对应画出；阴影只表示物体所占区域，不表示形变。
+\figRigidMap
+
+计算刚体动力学时，应同时给出总质量和质量相对所选原点的分布；仅知道总质量，还不能确定它的转动响应。零阶矩、一级矩和二级矩分别为
+\begin{equation}
+ M^{(0)}=m,\qquad
+ M_i^{(1)}=mr_{C,i}=\int r_i\,\dd m,\qquad
+ M_{ij}^{(2)}=\int r_ir_j\,\dd m.
+ \label{r2ch06:eq:003}
+\end{equation}
+一级矩确定质心 $C$。二级矩是对称张量，它包含后面计算转动惯量所需的全部信息。它们依赖原点；原点平移后必须同时使用平行轴关系，不能把关于不同点的矩混用。
+\[
+ \vect r_C=\frac{\int\vect r\,\dd m}{\int\dd m},\qquad
+ M_{ij}^{(2)}=M_{ji}^{(2)}.
+\]
+九个二级矩分量只有六个独立量。质量分布在刚体系中不变，但在实验室坐标中，其各分量仍会随姿态改变；“物体没变”不等于“矩阵分量不变”。给定外力系的合力与合力矩后，牛顿刚体方程只需零、一、二级质量矩。若外场不均匀而要从密度求外力矩，场的空间变化还可能使更高阶质量矩进入。多极展开以及引力辐射会涉及高阶矩，已经超出本章的刚体近似，不能由上述结论认为一切物理问题都只需二级矩。
+
+\subsection{固连标架、角速度与基点法}
+\label{r2ch06:sec:kinematics}
+
+在参考时刻选定的三条正交轴 $\vect e_i$ 随刚体变为 $\vect\varepsilon_i$。基点选定以后，这组轴确定了一个固连参考系；这组固连轴可按物体的几何或计算需要选取。选择不同，坐标分量的表达会改变，但所描述的刚体运动相同。在刚体上固连一组正交单位矢量 $\vect\varepsilon_i(t)$。刚体转动时存在唯一角速度 $\vect\omega$，使三根轴同时满足
+\begin{equation}
+ \dot{\vect\varepsilon}_i=\vect\omega\times\vect\varepsilon_i,
+ \qquad i=1,2,3.
+ \label{r2ch06:eq:004}
+\end{equation}
+为什么三个单位矢量对应同一个角速度？令正交矩阵 $Q$ 的列为 $\vect\varepsilon_i$，则 $Q^{\mathsf T}Q=1$。求导可知 $\dot Q Q^{\mathsf T}$ 是反对称矩阵；三维反对称矩阵恰有三个独立分量，可唯一表示为叉乘算子 $\vect\omega\times$。因此角速度属于整个刚体，而不属于某一条固连轴。
+
+任取刚体上的基点 $B$，设研究点 $P$ 相对它的固连位矢为 $\vect R=\vect r_P-\vect r_B$。因为 $\dot{\vect R}=\vect\omega\times\vect R$，连续求导得到
+\begin{equation}
+ \vect v_P=\vect v_B+\vect\omega\times\vect R,
+ \qquad
+ \vect a_P=\vect a_B+\dot{\vect\omega}\times\vect R
+ +\vect\omega\times(\vect\omega\times\vect R).
+ \label{r2ch06:eq:005}
+\end{equation}
+第一项是基点的平移贡献，第二项是切向加速度，第三项是向心加速度。由于 $P$ 在刚体系中固定，不存在相对速度，所以没有科里奥利项；若研究沿刚体滑槽运动的珠子，则珠子并非该刚体的物质点，必须另加相对加速度与科里奥利项。
+
+图~\ref{r2ch06:fig:002} 中 $\vect r_P=\vect r_B+\vect R$，三根矢量首尾关系与式~\eqref{r2ch06:eq:005} 使用的是同一基点，避免把原点 $O$、质心 $C$ 和任意基点混成一个点。
+\figBasePoint
+
+作用于 $P$ 点的力 $\vect F$ 对固定原点和质心的力矩分别为
+\begin{equation}
+ \vect M_O=\vect r_P\times\vect F,
+ \qquad \vect M_C=(\vect r_P-\vect r_C)\times\vect F.
+ \label{r2ch06:eq:006}
+\end{equation}
+把外力记为 $\vect F_i$，相对质心的位置记为 $\vect\rho_i=\vect r_i-\vect r_C$。
+内力相消给出 $\sum_i\vect F_i=\dot{\vect p}=m\vect a_C$。速度场又给出
+$\vect v_i=\vect v_C+\vect\omega\times\vect\rho_i$，因此外力总功率可以展开为
+\[
+ \sum_i\vect v_i\cdot\vect F_i
+ =\vect v_C\cdot\sum_i\vect F_i
+ +\sum_i(\vect v_i-\vect v_C)\cdot\vect F_i.
+\]
+理想刚性内力的总功率为零，左边等于总动能变化率；右边第一项等于质心平动动能的变化率，
+相减后余下相对质心的转动动能变化率。这说明平动和转动的能量关系由同一个总功率定理分出。
+
+对惯性系固定原点 $O$，总角动量分解为
+$\vect L_O=\vect r_C\times m\vect v_C+\vect L_C$。其中轨道项的导数是
+$\vect r_C\times m\vect a_C$，因为 $\vect v_C\times m\vect v_C=0$。
+外力矩也相应分解为
+$\vect M_O=\vect r_C\times\sum_i\vect F_i+\sum_i\vect\rho_i\times\vect F_i$。
+把质心方程代入，两边的轨道项抵消，得到关于质心的角动量定理。于是质心平动、相对质心的功率和转动分别满足
+\begin{equation}
+\begin{aligned}
+ \sum_i\vect F_i&=m\vect a_C,\\
+ \sum_i(\vect v_i-\vect v_C)\cdot\vect F_i&=\dot T_C,\\
+ \sum_i\vect\rho_i\times\vect F_i&=\dot{\vect L}_C.
+\end{aligned}
+\label{r2ch06:eq:007}
+\end{equation}
+质心本身可以加速，仍可使用最后一式，因为 $\int\vect\rho\dd m=0$；这一抵消原因对任意运动原点并不成立。
+
+其中相对质心的转动动能和角动量为
+\begin{equation}
+ T_C=\frac12\int[\vect\omega\times(\vect r-\vect r_C)]^2\,\dd m,
+ \qquad
+ \vect L_C=\int(\vect r-\vect r_C)\times
+ [\vect\omega\times(\vect r-\vect r_C)]\,\dd m.
+ \label{r2ch06:eq:008}
+\end{equation}
+式~\eqref{r2ch06:eq:007} 的最后一式之所以能直接写在质心处，是因为质心的运输项自动为零；对一般运动点取矩则要保留附加项。
+
+\section{平面平行运动}
+\label{r2ch06:sec:planar}
+
+贴在黑板上运动的板擦、平桌上滑动并转向的薄板以及沿直线滚动的车轮，都可以作平面平行运动。若刚体的每个质元都在彼此平行的平面内运动，称为平面平行运动。它由质心的两个坐标和绕垂直平面的转角 $\theta$ 唯一确定，共有三个自由度。约定逆时针为正，$\omega=\dot\theta$、$\beta=\ddot\theta$。
+
+选运动平面为 $xy$ 平面，$z$ 正向垂直纸面向外。今后“对点取矩”实际是取过该点、平行 $z$ 轴的分量，角速度、角加速度和力矩均可用带符号标量表示。若厚刚体存在平面内的角动量分量，维持平面运动的约束会提供相应力矩；省略它们只是在解平面自由度，不能据此断言这些约束力矩为零。
+
+对垂直运动平面、过点 $P$ 的轴，转动惯量定义为
+\begin{equation}
+ I_P=\int \rho_P^2\,\dd m
+ =\int[(x-x_P)^2+(y-y_P)^2]\,\dd m.
+ \label{r2ch06:eq:009}
+\end{equation}
+惯量的量纲为质量乘长度平方。它只由质元到轴的垂直距离决定，与质元沿轴的坐标无关；平面问题中 $I=M_{xx}^{(2)}+M_{yy}^{(2)}$。选轴时要区分：空间固定轴、固连于物体的轴、以及既不固定在空间也不固定在物体上的几何动轴。对一个正在平移的物体，空间固定轴的惯量也可能变化；只有物体确实绕自身固定轴转动时，相应惯量才恒定。固连轴的惯量恒定，但不等于可以无条件使用定轴转动定律。
+
+\subsection{瞬心、动能和角动量}
+若瞬时转动中心为 $Q$，所有质点此刻的速度都等于绕 $Q$ 的纯转动速度，故
+\begin{equation}
+ T=\frac12I_Q\omega^2.
+ \label{r2ch06:eq:010}
+\end{equation}
+有限瞬心要求 $\omega\ne0$。由 $\vect v_C=\vect\omega\times(\vect r_C-\vect r_Q)$，得
+\[
+ \vect r_Q=\vect r_C+\frac{\uvec k\times\vect v_C}{\omega}.
+\]
+作图时，可把两个已知非平行速度的垂线相交来找瞬心。纯平移而速度非零时没有有限瞬心，不能把 $\omega=0$ 直接代入这个公式。
+
+但 $Q$ 往往不是刚体上的固定点，$I_Q$ 可以随时间变化。对质心作柯尼希分解则始终安全：
+\begin{equation}
+ T=\frac12mv_C^2+\frac12I_C\omega^2,\qquad
+ J_P=[(\vect r_C-\vect r_P)\times m\vect v_C]_z+I_C\omega.
+ \label{r2ch06:eq:011}
+\end{equation}
+这里 $J_P$ 是对 $P$ 轴的角动量 $z$ 分量，定义为
+\[
+ J_P=\uvec k\cdot\int(\vect r-\vect r_P)\times\vect v\,\dd m.
+\]
+即使 $P$ 在运动，积分中的速度仍为惯性系中的 $\vect v$，不能自行换成 $\vect v-\vect v_P$，否则定义已经改变。展开 $\vect r=\vect r_C+\vect R$、$\vect v=\vect v_C+\vect\omega\times\vect R$，所有含 $\int\vect R\dd m$ 的交叉项消失，得到式~\eqref{r2ch06:eq:011}。这就是质心轨道角动量与自旋角动量的分解。动能展开同样因质心条件而没有交叉项；改用普通固连点时通常仍有交叉项。但若该点在惯性系中确实静止，直接算绕它的纯转动动能 $I\omega^2/2$ 仍然正确。
+当 $P$ 是固定点，或 $P=C$，可直接把角动量定理写成不含运输项的形式。对轨迹为 $\vect r_P(t)$ 的一般动点，运输定理为
+\begin{equation}
+ \frac{\dd\vect L_P}{\dd t}=\vect M_P-\vect v_P\times m\vect v_C.
+ \label{r2ch06:eq:012}
+\end{equation}
+把定义直接求导即可看见附加项的来源：位矢的导数是 $\vect v-\vect v_P$，其中 $\int\vect v\times\vect v\dd m=0$，剩下 $-\vect v_P\times\int\vect v\dd m$。固定点的 $\vect v_P=0$，质心处的 $\vect v_P=\vect v_C$，这两种情况运输项均消失；其他点也可能因两速度平行而恰好消失，但须具体验证。
+
+处理瞬心问题时，运输项对应的是所选取矩点的移动，应将它与当前位置的材料点运动分别计算。瞬心位置处的刚体速度虽为零，瞬心轨迹本身的速度 $\vect v_P$ 却一般不为零，两者不能混同。
+
+平面刚体的三个动力学方程可选为
+\begin{equation}
+ \sum_iF_{x,i}=ma_{C,x},\qquad
+ \sum_iF_{y,i}=ma_{C,y},\qquad
+ \sum_iM_{C,i}=I_C\beta.
+ \label{r2ch06:eq:013}
+\end{equation}
+前两式管质心平动，第三式管相对质心的转动。若改对固定轴取矩，也可使用角动量定理；若对运动轴取矩，则必须先检查式~\eqref{r2ch06:eq:012} 的运输项。
+
+三个方程加上几何约束才构成完整模型。自由薄板需要确定 $x_C(t),y_C(t),\theta(t)$ 三个函数；若有铰链、细绳或接触面，还会多出约束力未知量，同时约束减少独立运动自由度。方程数不能只按“有三个运动自由度”来机械计数，还必须让每个新增反力对应明确的约束。例如纯滚动圆盘在斜面上仍需求摩擦力与支持力，法向加速度条件和滚动约束必须与三条动力学方程同时使用。
+
+再把动能的无交叉项结论写成一次完整展开。对任意固连点 $B$，令 $\vect R_B=\vect r-\vect r_B$，则
+\[
+ T=\frac12mv_B^2+\vect v_B\cdot\left(\vect\omega\times\int\vect R_B\dd m\right)
+ +\frac12\int|\vect\omega\times\vect R_B|^2\dd m.
+\]
+中间一项不自动为零。取 $B=C$ 时由质心定义为零，取实际固定点时由 $\vect v_B=0$ 为零；两种原因不同。瞬心处速度虽然在这一刻为零，也可以用它计算这一刻动能，却不能把下一时刻的转动惯量或取矩点当作没有变化。因此，用瞬心计算某一时刻的动能，和把瞬心当成固定转轴列运动方程，是两个需要分别检查条件的做法。取矩点在后续时刻是否移动，不能由当前速度为零判断。
+
+同样，在有限瞬心 $Q$ 处把 $\vect v=\omega\uvec k\times\vect\rho_Q$ 代入角动量定义，可得
+\[
+ J_Q=\int[\vect\rho_Q\times(\omega\uvec k\times\vect\rho_Q)]_z\dd m
+ =I_Q\omega.
+\]
+这是一条瞬时运动学恒等式，而 $\dot J_Q=M_Q$ 是带有取矩点条件的动力学命题；前者成立并不保证后者成立。对选轴的判断应在求时间导数之前完成。
+
+\subsection{惯量计算、平行轴与纯滚动}
+设 $\vect d=\overrightarrow{PC}$，任一质元对 $P$ 的位矢为 $\vect d+\vect R$。对平行轴展开平方，交叉项因 $\int\vect R\dd m=0$ 消失，得到
+\[
+ I_P=I_C+md_\perp^2.
+\]
+该式要求其中一根轴经过质心；任意两根非质心轴之间不能直接加上 $md^2$。薄板的三根轴若过同一点，且 $x,y$ 在板面内，则 $I_z=I_x+I_y$，因为逐个质元都有 $x^2+y^2$。空间厚物体不适用这个垂直轴定理。
+
+惯量表中的数值都可从积分得到。均匀细杆长 $\ell$，有 $I_C=(m/\ell)\int_{-\ell/2}^{\ell/2}x^2\dd x=m\ell^2/12$；薄圆盘按同心圆环分层，$\dd m=2mr\dd r/a^2$，所以 $I_z=\int_0^a r^2\dd m=ma^2/2$。由薄板对称性可得任一直径轴的惯量 $ma^2/4$。均匀实心球按球壳分层，薄球壳轴惯量为 $2\dd m\,r^2/3$，再积分得 $I=2ma^2/5$。薄环为 $ma^2$，不能与圆盘或球混用。
+
+圆形物体沿固定直线纯滚动时，接触处物质点瞬时速度为零，因而 $v_C=a\omega$（符号由方向约定）。对持续成立的直线滚动约束求导才可得 $a_C=a\dot\omega$；刚体上当前接触点的加速度并不为零，匀速滚动时它仍有向上的向心加速度。静摩擦大小由动力学求解，随后检验 $|f|\le\mu_sN$；不能一开始就写 $f=\mu_sN$。固定地面上纯滚动的接触力功率为零，但静摩擦对质心平动和相对质心转动可以分别作相反的功率贡献。滑动时则 $\mathcal P_f=\vect f\cdot\vect u<0$，这里 $\vect u$ 是接触处滑动速度，不是质心速度。
+
+碰撞历时很短时，重力冲量通常可忽略，接触冲量却不能忽略。对合适的碰撞点取矩可消去该接触冲量；铰链冲量若不通过所选点，依然贡献角冲量。完全非弹性碰撞不可列机械能守恒，而恢复系数只约束接触点法向相对速度。这些判断必须先于代入惯量公式。
+
+\section{空间刚体运动}
+\label{r2ch06:sec:spatial}
+
+空间自由刚体有三个平移自由度与三个姿态自由度。以下角动量和动能的转动部分，均以质心为原点，或针对惯性系中固定的刚体点；不把任意运动原点的角动量直接等同于惯量张量乘角速度。
+
+空间转动中，$\vect L$ 通常不与 $\vect\omega$ 平行。为了避免把“惯量”误当成所有方向通用的一个数，先观察从角速度到角动量的映射：
+\[
+ \vect L(\lambda_1\vect\omega_1+\lambda_2\vect\omega_2)
+ =\int\vect r\times[(\lambda_1\vect\omega_1+\lambda_2\vect\omega_2)\times\vect r]\dd m
+ =\lambda_1\vect L(\vect\omega_1)+\lambda_2\vect L(\vect\omega_2).
+\]
+它是线性的。分别令角速度沿三个基矢，所得三个角动量列向量就组成该映射的矩阵；一般角速度为三种单位角速度的线性叠加，角动量也按同样系数相加。这里的单位角速度只是构建线性映射的数学操作，不改变实际转动的量纲。
+
+定义二级质量矩张量
+$\mathsf M=\int\vect r\vect r^{\mathsf T}\dd m$，则惯量张量为
+\begin{equation}
+ \mathsf I=\int(r^2\mathsf 1-\vect r\vect r^{\mathsf T})\,\dd m
+ =\operatorname{tr}(\mathsf M)\mathsf 1-\mathsf M.
+ \label{r2ch06:eq:014}
+\end{equation}
+三重矢积的展开不能省掉符号：
+\[
+ \vect r\times(\vect\omega\times\vect r)
+ =r^2\vect\omega-(\vect r\cdot\vect\omega)\vect r,
+ \qquad
+ L_i=\Bigl(\sum_k M_{kk}^{(2)}\Bigr)\omega_i
+       -\sum_jM_{ij}^{(2)}\omega_j.
+\]
+例如 $L_x=(M_{yy}^{(2)}+M_{zz}^{(2)})\omega_x-M_{xy}^{(2)}\omega_y-M_{xz}^{(2)}\omega_z$；交换下标可写出另外两行。对角元表示到对应轴的距离平方积分，非对角元来自减去投影的部分。
+由三重矢积直接得到
+\begin{equation}
+ \vect L=\mathsf I\vect\omega,\qquad
+ T=\frac12\vect\omega\cdot\mathsf I\vect\omega.
+ \label{r2ch06:eq:015}
+\end{equation}
+在任意直角坐标系中
+\begin{equation}
+ \begin{pmatrix}L_x\\L_y\\L_z\end{pmatrix}
+ =\begin{pmatrix}
+ I_{xx}&I_{xy}&I_{xz}\\
+ I_{xy}&I_{yy}&I_{yz}\\
+ I_{xz}&I_{yz}&I_{zz}
+ \end{pmatrix}
+ \begin{pmatrix}\omega_x\\\omega_y\\\omega_z\end{pmatrix},
+ \quad
+ I_{xx}=M_{yy}+M_{zz},\quad I_{xy}=-M_{xy}.
+ \label{r2ch06:eq:016}
+\end{equation}
+惯量张量是实对称张量；非对角元的负号来自 $r^2\mathsf 1-\vect r\vect r^{\mathsf T}$。若使用“惯量积” $\int xy\dd m$ 的正号定义，就要在惯量矩阵的非对角位置另加负号，不能把两套约定混写。
+
+矩阵是映射在一组坐标中的表示，张量则表示映射本身。若把矢量分量变换为 $\vect\omega'=Q^{\mathsf T}\vect\omega$、$\vect L'=Q^{\mathsf T}\vect L$，同一个物体的惯量矩阵变为 $\mathsf I'=Q^{\mathsf T}\mathsf I Q$。坐标换了、分量换了，但同一个真实角速度对应的真实角动量没有变。绕单位向量 $\uvec n$ 的轴惯量为 $I_n=\uvec n\cdot\mathsf I\uvec n$，它给出角动量沿该轴的分量 $L_n=I_n\omega$，而未必给出角动量矢量的模长。
+
+也可用并矢把坐标无关的张量写成
+\begin{equation}
+ \mathsf I=\sum_{i,j}I_{ij}\,\vect e_i\vect e_j,\qquad
+ (\vect e_i\vect e_j)\cdot\vect e_k
+ =\vect e_i(\vect e_j\cdot\vect e_k).
+ \label{r2ch06:eq:017}
+\end{equation}
+并矢的次序不可交换：$\vect e_x\vect e_y$ 把输入矢量的 $y$ 分量送到 $x$ 方向，而 $\vect e_y\vect e_x$ 把 $x$ 分量送到 $y$ 方向。两者不是同一个算子，虽然惯量张量中它们的系数相等。利用分配律，把式~\eqref{r2ch06:eq:017} 点乘 $\sum_k\omega_k\vect e_k$，内积 $\vect e_j\cdot\vect e_k=\delta_{jk}$ 只留下 $\sum_{ij}I_{ij}\omega_j\vect e_i$，恰好恢复矩阵乘法。并矢写法同时标明输入方向和输出方向。计算时按这两个方向作点乘，就能复原矩阵乘法的各项，也能直接检查指标的次序。
+
+实对称矩阵必可正交对角化，因此对任意定点都存在三条互相垂直的主轴。在主轴系中
+\begin{equation}
+ \mathsf I=\operatorname{diag}(I_1,I_2,I_3),\qquad
+ \vect L=(I_1\omega_1,I_2\omega_2,I_3\omega_3),\qquad
+ T=\frac12\sum_{i=1}^3I_i\omega_i^2.
+ \label{r2ch06:eq:018}
+\end{equation}
+主轴是惯量张量的特征方向。取角速度沿一条主轴时，角动量必与它平行；主惯量相等的子空间中，任意方向都可作主轴，因此主轴并不总是唯一。具有镜面对称的均匀物体，可用奇函数积分判定对应惯量积为零；例如三个互相垂直的对称面交线就是一组主轴。若没有这种对称性，应求矩阵特征值，不能仅凭几何长短轴猜测质量主轴。
+
+对于非负质量分布，$\vect a\cdot\mathsf I\vect a=\int|\vect a\times\vect r|^2\dd m\ge0$。非退化三维物体的主惯量为正，理想细杆绕自身的轴则可为零。三个主惯量还满足三角不等式，例如 $I_1+I_2-I_3=2\int r_3^2\dd m\ge0$，可用来检查算出的结果是否可能对应真实质量分布。
+
+\subsection{从主轴分量到欧拉方程}
+若主轴系固连刚体，惯性系与刚体系对任意矢量的导数满足
+\[
+ \left(\frac{\dd\vect A}{\dd t}\right)_{\rm inertial}
+ =\left(\frac{\dd\vect A}{\dd t}\right)_{\rm body}+\vect\omega\times\vect A.
+\]
+将它用于 $\vect L$，得到欧拉动力学方程
+\begin{equation}
+ \begin{aligned}
+ I_1\dot\omega_1+(I_3-I_2)\omega_2\omega_3&=M_1,\\
+ I_2\dot\omega_2+(I_1-I_3)\omega_3\omega_1&=M_2,\\
+ I_3\dot\omega_3+(I_2-I_1)\omega_1\omega_2&=M_3.
+ \end{aligned}
+ \label{r2ch06:eq:019}
+\end{equation}
+式~\eqref{r2ch06:eq:019} 说明：即使外力矩只有一个分量，不同主轴方向的角速度仍可能通过二次项耦合。无外力矩时，惯性系中 $\vect L$ 恒定，但刚体系中的各 $\omega_i$ 仍可变化。不能把 $\dot{\vect L}=0$ 误读成三个随体分量分别恒定。若是轴对称体 $I_1=I_2$，第三式在 $M_3=0$ 时给出 $\omega_3$ 恒定，前两式仍描述横向分量的耦合。用惯性系守恒量与刚体系欧拉方程互相核验，常比单独记忆进动公式可靠。
+
+当 $\vect\omega$ 沿某条主轴（或位于等主惯量的子空间）时，$\vect L\parallel\vect\omega$ 才恢复质点式的直观图像。

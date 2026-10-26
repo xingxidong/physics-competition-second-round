@@ -1,0 +1,256 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "E1 constant water-relative speed 0",
+      "relative_error": 0.0,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "E1 constant water-relative speed 0.573775310549247",
+      "relative_error": 7.008615909853688e-13,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "E1 constant water-relative speed 1.721325931647741",
+      "relative_error": 3.0670577189084723e-12,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "E1 endpoint and excursion",
+      "relative_error": 1.016961745378433e-16,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "E4 interception",
+      "relative_error": 0.0,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "E2 acceleration",
+      "relative_error": 1.2721837767634633e-09,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "E3 Cartesian acceleration from implicit arc length",
+      "relative_error": 4.984612288395687e-08,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "E5 rotating slot",
+      "relative_error": 2.0669937632590204e-08,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "E6 ladder acceleration",
+      "relative_error": 9.61508611591781e-09,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "E7 hoist acceleration",
+      "relative_error": 1.241299692484263e-07,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "E8 material point -1",
+      "relative_error": 7.871307772244762e-09,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "E8 material point 1",
+      "relative_error": 3.2795618073085584e-09,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "E9 envelope tangency",
+      "relative_error": 1.4947465831372017e-16,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "E9 limited-angle maximum 0.2",
+      "relative_error": 0.0,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "E9 limited-angle minimum 0.2",
+      "relative_error": 0.0,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "E9 limited-angle maximum 1",
+      "relative_error": 0.0,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "E9 limited-angle minimum 1",
+      "relative_error": 0.0,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "E9 limited-angle maximum 1.4",
+      "relative_error": 2.649006841696347e-10,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "E9 limited-angle minimum 1.4",
+      "relative_error": 0.0,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "E9 limited-angle maximum 2",
+      "relative_error": 0.0,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "E9 limited-angle minimum 2",
+      "relative_error": 0.0,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "E9 limited-angle maximum 2.2",
+      "relative_error": 0.0,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "E9 limited-angle minimum 2.2",
+      "relative_error": 0.0,
+      "tolerance": 1e-07
+    },
+    {
+      "check": "E9 plotted first junction",
+      "relative_error": 0.0,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "E9 plotted second junction",
+      "relative_error": 0.0,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "n01 acceleration",
+      "relative_error": 3.007747384486948e-10,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "n02 tangent and normal projection",
+      "relative_error": 9.607622865776547e-09,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "n03 landing and relative separation",
+      "relative_error": 0.0,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "n04 perpendicular closest vector",
+      "relative_error": 1.0685896612017132e-15,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "n04 minimum distance",
+      "relative_error": 5.17836803560554e-17,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "n05 light spot acceleration",
+      "relative_error": 2.9919308395458e-09,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "n06 moving intersection acceleration",
+      "relative_error": 2.451537184891738e-08,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "n07 travel time angle 0",
+      "relative_error": 0.0,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "n07 travel time angle 0.4",
+      "relative_error": 0.0,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "n07 travel time angle 1.1",
+      "relative_error": 1.7763568394002506e-16,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "n07 travel time angle 1.5707963267948966",
+      "relative_error": 8.881784197001253e-17,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "n08 curvature theta 0.2",
+      "relative_error": 5.8034539390370336e-09,
+      "tolerance": 5e-05
+    },
+    {
+      "check": "n08 curvature theta 1.1",
+      "relative_error": 1.3757067889980691e-08,
+      "tolerance": 5e-05
+    },
+    {
+      "check": "n08 curvature theta 3.141592653589793",
+      "relative_error": 2.144123932774822e-08,
+      "tolerance": 5e-05
+    },
+    {
+      "check": "n08 curvature theta 5.8",
+      "relative_error": 1.3821388163246467e-07,
+      "tolerance": 5e-05
+    },
+    {
+      "check": "n09 double rotation acceleration",
+      "relative_error": 9.174588340841724e-09,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "n10 two constraints",
+      "relative_error": 2.741711256098857e-07,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "o12 tangent angle derivatives",
+      "relative_error": 2.772344117293555e-08,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "o12 material D acceleration",
+      "relative_error": 1.3322676295501878e-07,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "o08 cone branch -1",
+      "relative_error": 0.0,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "o08 cone branch 1",
+      "relative_error": 0.0,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "o09 screw-axis velocity",
+      "relative_error": 8.326672684688673e-17,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "spiral point on curve",
+      "relative_error": 1.669964245872425e-06,
+      "tolerance": 1e-05
+    },
+    {
+      "check": "closest-distance foot lies on trajectory",
+      "relative_error": 0.0,
+      "tolerance": 2e-05
+    },
+    {
+      "check": "closest-distance perpendicular dot",
+      "relative_error": 0.0,
+      "tolerance": 2e-05
+    }
+  ],
+  "scope": "Selected derivatives, geometric constraints and difficult retained problems; supplements manual derivations, not full-book acceptance."
+}

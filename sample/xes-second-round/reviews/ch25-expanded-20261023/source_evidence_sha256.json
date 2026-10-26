@@ -1,0 +1,16 @@
+{
+  "status": "bound",
+  "primary_sha256": "7d47436e2942ee0a77afb18a8ea9abf4fa3d6e22831466ce6b19935b0fd9251c",
+  "reviewed_sources": {
+    "source/spring-131.png": "7694ed79edaf8660dc16a3b17605a194456bcb19353d248170d693c1c3173e3a",
+    "source/spring-131.txt": "024a2f6099f52ade127380a305b846fcf210717a70744505a9b9466c18989f1a",
+    "source/spring-132.png": "530231ab0e2ecded1e364cbe71120bc8896878c8770f0214b2a229825a8ced2c",
+    "source/spring-132.txt": "d1564062c1d87bc7a91d3453efde542e6399a86c8ed02cbd425fc3ae1040909b",
+    "source/spring-213.png": "0842176d25837c74b36ba1772e8d5d8ee558420c9847d4959269adc8d7b73e87",
+    "source/spring-213.txt": "0baff50583aedf14ad2a94f1c699e4c3a6383530dc33ceda1dc41df00667aa8b",
+    "source/spring-214.png": "ff9b2afb03f16409372c8d820b503040de0f897d249b614cc07ac3948431309f",
+    "source/spring-214.txt": "9accec4def49bcd0a7834be3415a429314813b9a509d17f3a204b07d5c3709d0",
+    "source/spring-213-six-masks.png": "fca8beed08ca85f978101af9c7028321f3d25defcd1d64bb38d939320e9f57af",
+    "source/spring-213-mask-F-detail.png": "8b23f8dfe0e2008125d6b04fa6b7e78966d521037089c7b6fe64435abed8da32"
+  }
+}

@@ -1,0 +1,50 @@
+\Kspace{11\baselineskip}
+\begin{examplebox}{外斯平均场中的临界温度}
+每个格点有$s_i=\pm1$，磁矩为$\mu_s s_i$。
+哈密顿量为
+$\mathcal H=-\mu_sB\sum_i s_i-J\sum_{\langle ij\rangle}s_is_j$，
+$J>0$，每对最近邻仅计一次，每点有$q$个近邻。
+用平均场求零场自发磁化出现的条件，区分单点有效场与总相互作用能。
+\Kfig{e05q}{
+\fill(0,0)circle(3pt)node[below right]{$i$};
+\foreach \a in{0,60,...,300}{\draw[TextGray](0,0)--(\a:1.25);\fill(\a:1.25)circle(2pt);}
+\draw[->,DeepBlue](0,.1)--(0,.9)node[right]{$s_i$};
+\node[align=left]at(4.6,.4){近邻均值$m=\langle s\rangle$\\有效能量$-\!(\mu_sB+qJm)s_i$};
+}{中央自旋受到近邻平均作用，有效场能量包含$qJm$。}
+\end{examplebox}
+\begin{solution}
+图\ref{h2:fig:e05q}中的每个近邻以$m$代替，单点能量差为
+$2(\mu_sB+qJm)$，故
+\[
+ z_i=2\cosh[\beta(\mu_sB+qJm)],\qquad
+ m=\tanh[\beta(\mu_sB+qJm)].
+\]
+零场时$m=0$始终是解，非零解是否存在须考察右侧在原点的斜率。
+若$\beta qJ\le1$，利用$|\tanh x|<|x|$可知除了零解没有其他解；
+若$\beta qJ>1$，原点斜率超过1，曲线饱和后必与$m$直线再次相交。
+因此
+\[
+ T_c=\frac{qJ}{k},\qquad T<T_c\ \hbox{时有非零自发解}.
+\]
+在恰好$T=T_c$时，平衡自发磁化仍为零；临界点是非零解开始出现的边界。
+\Kfig{e05s}{
+\draw[->](-2,0)--(2.3,0)node[right]{$m$};
+\draw[->](0,-1.6)--(0,1.8)node[above]{$\tanh(qJm/kT)$};
+\draw[dashed](-1.5,-1.5)--(1.65,1.65)node[above right]{$m$};
+\draw[DeepBlue,thick,domain=-1.9:1.9,samples=80]plot({\x},{tanh(1.6*\x)});
+\node at(-1.2,1.4){$T<T_c$};
+}{解图：零场自洽曲线与直线的三个交点，两个外侧交点对应稳定磁化。}
+图\ref{h2:fig:e05s}的稳定性可由平均场自由能每点
+\[
+ f(m)=\frac12qJm^2-kT\ln[2\cosh\beta(\mu_sB+qJm)]
+\]
+检查。求导得$f'(m)=qJ[m-\tanh\beta(\mu_sB+qJm)]$，
+所以$f'=0$恢复自洽关系。
+再求导，$f''=qJ[1-\beta qJ\,\operatorname{sech}^2\beta(\mu_sB+qJm)]$，
+零场原点的值为$qJ(1-T_c/T)$，在$T_c$变号。
+其中$qJm^2/2$用于消除相互作用的重复计数；
+若把$-qJm\sum_i s_i$直接当作总交换能，会产生二倍系数错误。
+若用$S_i=\pm1/2$且交换常数写为$I$，有$J=I/4$，
+临界温度相应为$qI/(4k)$；不同自旋规范下不能只照抄常数。
+\end{solution}
+

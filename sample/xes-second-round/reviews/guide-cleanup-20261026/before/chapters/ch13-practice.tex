@@ -1,0 +1,142 @@
+\section*{分层训练}\addcontentsline{toc}{section}{分层训练}
+\begin{definitionbox}{由概率权重解释物理结果}
+球面均匀方向与有符号速度平方这两类题，分别体现面积测度和多分支雅可比的作用。它们确定密度后，区间概率和平均值才有共同的积分依据。粒子计数、相关测量与能量涨落进一步把单次取样连接到宏观精度；逸流题则改变取样权重，不能沿用容器内随机选粒子的分布。后面的非二次势能、负温度、拉链和能隙变化题，将积分边界、允许微观态和能级变化共同纳入计算。A、B、C层的区别在于这些条件结合的深度，各题都需说明所用分布如何来自题设。
+\end{definitionbox}
+
+\begin{practicebox}{A｜边缘概率相同是否意味着独立}
+\FullThirteenBindNextFigure{full:c13:q:pr:01}
+\label{r2ch13:pr:01}
+有3个红球、2个蓝球，连续取两球且不放回。求四种有序颜色组合的联合概率、两次各自取红的概率，以及已知第二次为红时第一次为红的概率。判断独立性。
+
+\FullThirteenPrOneQ
+\end{practicebox}
+\begin{practicebox}{A｜球面均匀方向}
+\FullThirteenBindNextFigure{full:c13:q:pr:02}
+\label{r2ch13:pr:02}
+速度方向在球面上均匀，令 $\mu=\cos\theta$，$\theta$ 为与正 $z$ 轴的夹角。求 $\mu$ 的密度、$\langle\mu\rangle$、$\langle\mu^2\rangle$，及落入 $0\leq\theta\leq\pi/3$ 锥体的概率。
+
+\FullThirteenSphereQ
+\end{practicebox}
+\begin{practicebox}{A｜均匀速度的平方能量}
+\FullThirteenBindNextFigure{full:c13:q:pr:03}
+\label{r2ch13:pr:03}
+单粒子有符号速度 $V$ 在 $[-a,a]$ 均匀，质量为 $m$。求动能 $E=mV^2/2$ 的密度、允许范围和平均值，并检查归一性。
+
+\FullThirteenUniformQ
+\end{practicebox}
+\begin{practicebox}{B｜相关测量的平均精度}
+\FullThirteenBindNextFigure{full:c13:q:pr:04}
+\label{r2ch13:pr:04}
+100次等精度测量的标准差均为4个测量单位，任意两次测量的相关系数均为0.020。求样本平均的方差和标准差，与独立测量比较。若同样的正相关模型维持到更大的测量次数，标准差是否会趋零？
+
+\FullThirteenCorrelatedQ
+\end{practicebox}
+\begin{practicebox}{B｜区间粒子计数的涨落}
+\FullThirteenBindNextFigure{full:c13:q:pr:05}
+\label{r2ch13:pr:05}
+$10^6$ 个近独立粒子，每个落在指定速度区间的概率为0.300。求区间粒子数的平均、方差、标准差和相对均方根涨落。
+
+\FullThirteenCountQ
+\end{practicebox}
+\begin{practicebox}{B｜具有相同边缘分布的相关变量}
+\FullThirteenBindNextFigure{full:c13:q:pr:06}
+\label{r2ch13:pr:06}
+二元变量 $X,Y\in\{0,1\}$ 的联合概率矩阵为 $\begin{pmatrix}0.4&0.1\\0.1&0.4\end{pmatrix}$。求各边缘信息熵、联合熵及互信息。说明互信息为正的含义。
+
+\FullThirteenJointQ
+\end{practicebox}
+\begin{practicebox}{A｜提高分辨率增加多少信息}
+\FullThirteenBindNextFigure{full:c13:q:pr:07}
+\label{r2ch13:pr:07}
+两个结果原概率均为 $1/2$。把第一个结果细分为概率0.300和0.200的两个结果，第二个保持不变。求细分前后信息熵及增加量，并用条件熵公式核验。
+
+\FullThirteenRefineQ
+\end{practicebox}
+\begin{practicebox}{A｜固定有限状态数的最大熵}
+\FullThirteenBindNextFigure{full:c13:q:pr:08}
+\label{r2ch13:pr:08}
+一个变量只能取5个可分辨状态，没有其他约束。证明其信息熵最大为 $\ln5$，给出达到最大值的概率。若其中某状态的概率严格为零，它能达到这个上限吗？有限次观测中未见该状态，能否据此断定其概率为零？
+
+\FullThirteenFiveQ
+\end{practicebox}
+\begin{practicebox}{B｜内能涨落和粒子数}
+\FullThirteenBindNextFigure{full:c13:q:pr:09}
+\label{r2ch13:pr:09}
+单原子经典理想气体与温度为 $T$ 的热库接触，粒子数及容积固定。由正则配分函数或单粒子能量矩推导 $\operatorname{Var}(E)=kT^2C_V$，求 $N=10^4$ 和 $N=10^{23}$ 时内能的相对均方根涨落。
+
+\FullThirteenFluctuationQ
+\end{practicebox}
+\begin{practicebox}{B｜麦克斯韦尾部}
+\FullThirteenBindNextFigure{full:c13:q:pr:10}
+\label{r2ch13:pr:10}
+经典平衡气体中，求速率大于两倍最概然速率的分子比例。互补误差函数定义为 $\operatorname{erfc}(x)=(2/\sqrt\pi)\int_x^\infty\e^{-t^2}\dd t$，可用 $\operatorname{erfc}(2)=0.00467773$。说明为何不能用端点的概率密度代替尾部积分。
+
+\FullThirteenTailQ
+\end{practicebox}
+\begin{practicebox}{B｜二维平动的速率分布}
+\FullThirteenBindNextFigure{full:c13:q:pr:11}
+\label{r2ch13:pr:11}
+粒子只在平面内自由运动，两速度分量为独立高斯变量，方差均为 $kT/m$。推导二维速率密度及最概然速率、平均速率、方均根速率，并求平均平动能。
+
+\FullThirteenPlaneQ
+\end{practicebox}
+\begin{practicebox}{B｜氦与氩的混合气体}
+\FullThirteenBindNextFigure{full:c13:q:pr:12}
+\label{r2ch13:pr:12}
+同一容器内氦与氩均为经典理想气体，温度300 K、粒子数相同，摩尔质量分别取4.00和40.0 g/mol。求两者分压比、方均根速率比和平均平动能比。混合气体的速率密度应如何组成？
+
+\FullThirteenMixtureQ
+\end{practicebox}
+\begin{practicebox}{B｜双向逸流的净质量流率}
+\FullThirteenBindNextFigure{full:c13:q:pr:13}
+\label{r2ch13:pr:13}
+两大容器都装300 K氮气，压强分别为120和80.0 mPa，以面积 $0.0200\,\mathrm{mm^2}$ 的薄壁小孔连通，始终满足逸流条件。取 $M=28.0\,\mathrm{g/mol}$，求初始从高压侧流向低压侧的净质量流率。
+
+\FullThirteenTwoWayQ
+\end{practicebox}
+\begin{practicebox}{B｜固定能量振子的时间取样}
+\FullThirteenBindNextFigure{full:c13:q:pr:14}
+\label{r2ch13:pr:14}
+经典一维谐振子固定能量、振幅为 $A$。在一个周期内随机均匀选择时刻，求位置密度、$\langle q^2\rangle$ 和 $|q|<A/2$ 的概率。解释它为何不是热库平衡中的高斯位置密度。
+\FullThirteenOscillatorQ
+\end{practicebox}
+\begin{practicebox}{B｜有偏随机游走}
+\FullThirteenBindNextFigure{full:c13:q:pr:15}
+\label{r2ch13:pr:15}
+原子在一维晶格中每次独立跳一步，右跳概率0.600、左跳概率0.400，晶格间距2.00 nm。初始位置为零，400步后求平均位置和位置的均方根涨落。
+\chThirteenWalk
+\end{practicebox}
+\begin{practicebox}{B｜有限高度的等温气柱}
+\FullThirteenBindNextFigure{full:c13:q:pr:16}
+\label{r2ch13:pr:16}
+稀薄等温气体位于横截面固定的竖直柱中，高度范围 $0\leq z\leq L$，重力加速度固定。令 $H=kT/(mg)$，求高度的归一化密度和平均高度。计算 $L=2H$ 时 $\langle z\rangle/H$，并检查 $L\ll H$ 和 $L\gg H$ 两个极限。
+
+\FullThirteenFiniteColumnQ
+\end{practicebox}
+\begin{practicebox}{C｜三次势能能否均分}
+\FullThirteenBindNextFigure{full:c13:q:pr:17}
+\label{r2ch13:pr:17}
+经典一维粒子坐标 $q\geq0$，哈密顿量为 $h=p^2/(2m)+aq^3$，$a>0$，与温度 $T$ 的热库接触。用积分求平均势能、平均总能量及热容。不能直接给每项都分配 $kT/2$。
+
+\FullThirteenCubicQ
+\end{practicebox}
+\begin{practicebox}{C｜两能级热容与负温度条件}
+\FullThirteenBindNextFigure{full:c13:q:pr:18}
+\label{r2ch13:pr:18}
+$N$ 个独立定域粒子每个具有两个非简并能级 $0,\Delta$，$\Delta/k=400\,\mathrm K$。在200 K时求激发比例、$C/(Nk)$ 与 $S/(Nk)$。若孤立体系有 $3N/4$ 个粒子处于激发态，用大 $N$ 近似求温度；它与普通正温度热库接触时，热量最初向哪边流？
+
+\FullThirteenTwoLevelQ
+\end{practicebox}
+\begin{practicebox}{C｜只允许从一端打开的拉链}
+\FullThirteenBindNextFigure{full:c13:q:pr:19}
+\label{r2ch13:pr:19}
+五节拉链只可从一端依次打开。打开 $n$ 节的状态能量为 $n\varepsilon$，$n=0,1,\ldots,5$，每个 $n$ 仅一个微观状态。求配分函数和平均打开节数，在 $\varepsilon/(kT)=\ln2$ 时计算数值，并求无限高温极限。
+\chThirteenZipper
+\end{practicebox}
+\begin{practicebox}{C｜等温增加两能级的能隙}
+\FullThirteenBindNextFigure{full:c13:q:pr:20}
+\label{r2ch13:pr:20}
+$N$ 个独立非简并两能级粒子保持与温度 $T$ 的热库平衡，基态能量固定为零，能隙由 $\Delta_1=kT$ 准静态增加至 $\Delta_2=2kT$。分别求 $\Delta U$、$W_{\rm on}$、$Q$、$\Delta S$，核验第一定律和可逆热量关系。
+
+\FullThirteenGapQ
+\end{practicebox}

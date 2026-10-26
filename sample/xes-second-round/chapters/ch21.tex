@@ -1,0 +1,26 @@
+\chapter{光波与光线}\label{r2ch21:chapter}
+\input{chapters/ch21-diagrams.tex}
+\input{chapters/ch21-review-figures.tex}
+\begingroup
+\tcbset{lines before break=4}
+\RenewDocumentEnvironment{practicebox}{m}{\refstepcounter{practice}\begin{tcolorbox}[enhanced,breakable,colback=white,colframe=RuleGray,boxrule=.5pt,arc=0mm,title={练~\thepractice\quad #1},fonttitle=\bfseries,coltitle=Ink,colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]}{\end{tcolorbox}}
+% Reset body colour explicitly after breakable question boxes and page breaks.
+\RenewDocumentEnvironment{solution}{+b}{%
+  \par\nobreak\smallskip\begingroup\small\color{Ink}\noindent
+  {\bfseries\color{DeepBlue}解答}\quad #1\par\endgroup\smallskip
+}{}
+\ifdefined\rTwoExercisesOnly
+\input{chapters/ch21-practice.tex}
+\else
+\input{chapters/ch21-waves.tex}
+\input{chapters/ch21-interface.tex}
+\input{chapters/ch21-rays.tex}
+\input{chapters/ch21-interpretation.tex}
+\input{chapters/ch21-examples.tex}
+
+\input{chapters/ch21-practice.tex}
+
+\input{chapters/ch21-solutions.tex}
+\fi
+\endgroup
+\let\bookcaption\FullTwentyOneOriginalCaption

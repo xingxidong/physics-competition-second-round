@@ -1,0 +1,81 @@
+\Espace{12\baselineskip}
+\begin{examplebox}{点偶极子与孤立中性导体球}
+半径$R$的孤立导体球净电量为零，外部点偶极子位于$r_0=d\,n$，$d>R$。
+其固定偶极矩为$p$，与向外径向$n$夹角$\theta$。
+求有效相互作用能、平移力及力矩。
+\Efig{e04q}{
+\draw[fill=PaleBlue](0,0)circle(1); \node at(0,-.4){净电量$0$};
+\draw[->](0,0)--(3.8,0)node[right]{$n$};
+\Edipole{3}{0}\node[below]at(1.5,-.25){$d$};
+\node[above left]at(-.7,.7){$R$};
+}{偶极子的位置、固定方向与球的净电量约束必须同时给出。}
+\end{examplebox}
+\begin{solution}
+记$p_r=p\cdot n,\ p_t=p-p_rn,\ s=d^2-R^2$。
+图\ref{h4:fig:e04q}不能直接套接地球结果，因为导体须保持中性。
+先写单位点源的像势
+$-(R/d)/|r-b|$，其中$b=R^2r_0/d^2$。
+点偶极源相当于对源位置作用$p\cdot\nabla_{r_0}$。
+分别微分像强度和像点位置，有
+$(p\cdot\nabla)(-R/d)=Rp_r/d^2$，
+$(p\cdot\nabla)b=R^2(p-2p_rn)/d^2$。
+前者产生像电荷，后者乘原像强度产生像偶极，
+所以在$b=R^2n/d$处有
+\[
+ q'=\frac{R p_r}{d^2},\qquad
+ p'=\frac{R^3}{d^3}(2p_rn-p).
+\]
+再在球心加$q_0=-q'$，使总像电量为零；球面仍等势，只是等势值不必为零。
+\Efig{e04s1}{
+\draw[fill=PaleBlue](0,0)circle(1);
+\draw[->](0,0)--(3.7,0);
+\fill(0,0)circle(1.5pt)node[below left]{$q_0=-q'$};
+\fill(.55,0)circle(1.5pt);\draw[->,DeepBlue](.55,0)--(.95,-.55);
+\node[above]at(.55,.25){$q',p'$};
+\Edipole{3}{0}\node[below]at(2,-.4){距离$d-R^2/d$};
+}{解图一：球心补偿电荷维持中性，它也参与反作用场。}
+将图\ref{h4:fig:e04s1}的三个像源在$r_0$产生的场相加，得到
+\[
+ E_{\rm ind}(r_0)=\frac1{4\pi\epsilon_0}(C_r p_rn+C_t p_t),\quad
+ C_r=\frac{R(d^2+R^2)}{s^3}-\frac R{d^4},\quad C_t=\frac{R^3}{s^3}.
+\]
+逐项看，像点到偶极的距离为$\ell=s/d$。
+像电荷给$Rp_r n/s^2$，像偶极给
+$R^3(2p_rn+p_t)/s^3$，球心补偿电荷给$-Rp_rn/d^4$，
+三项均带公共系数$1/(4\pi\epsilon_0)$。
+合并径向项时$s+2R^2=d^2+R^2$，正好得到$C_r$；
+横向只留下$C_t$。
+建立偶极矩的过程中$E_{\rm ind}$也按比例增加，所以
+\[
+ U=-\frac12p\cdot E_{\rm ind}
+ =-\frac1{8\pi\epsilon_0}[C_t p^2+(C_r-C_t)p_r^2].
+\]
+求平移力时保持$p$在空间中固定，$n$却随位置变化。
+利用$\nabla(p\cdot n)=p_t/d$，得完整矢量力
+\[
+ F=\frac1{8\pi\epsilon_0}
+ \left\{[C_t'p^2+(C_r'-C_t')p_r^2]n+
+ \frac{2(C_r-C_t)p_r}{d}\,p_t\right\}.
+\]
+这里撇号是对$d$求导，
+$C_t'=-6R^3d/s^4$、
+$C_r'=4R/d^5-4Rd(d^2+2R^2)/s^4$。
+一般方向还存在切向力，不能只写径向能量导数。
+力矩直接由$p\times E_{\rm ind}$给
+$\tau=(C_r-C_t)p_r(p\times n)/(4\pi\epsilon_0)$。
+
+\Efig{e04s2}{
+\draw[->](0,-1.2)--(0,.2)node[above]{$U$};
+\draw[->](0,0)--(4.5,0)node[right]{$\theta$};
+\draw[DeepBlue,thick,domain=0:4,samples=75]plot({\x},{-.35-.65*cos(45*\x)^2});
+\node[below]at(0,-1.1){$0$};\node[above]at(2,0){$\pi/2$};
+\node[below]at(4,-1.1){$\pi$};
+}{解图二：固定距离时，径向平行或反平行是稳定取向，横向是不稳定取向。}
+图\ref{h4:fig:e04s2}利用$C_r>C_t>0$。
+远处$C_r\simeq4R^3/d^6,C_t\simeq R^3/d^6$，
+于是$U\simeq-R^3[p^2+3p_r^2]/(8\pi\epsilon_0d^6)$，
+与极化率$4\pi\epsilon_0R^3$的小球受偶极场诱导的能量$-\alpha E^2/2$一致。
+有效能量中的$1/2$不意味着力矩也减半；
+旋转或平移时感应源随之改变，必须对完整有效能量求导。
+\end{solution}
+

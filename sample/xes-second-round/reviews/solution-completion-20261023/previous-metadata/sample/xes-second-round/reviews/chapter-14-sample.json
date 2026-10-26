@@ -1,0 +1,130 @@
+{
+  "status": "sample_reviewed",
+  "completed_on": "2026-10-13",
+  "scope": "第10—19章当前源稿通读、定点修正、复算及两版版面复核；原始资料范围沿用前次记录，非全书正式发布。",
+  "artifacts": {
+    "chapter-14-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第14章_静电场_含详解.pdf",
+      "sha256": "162e86f576b2b67f1715589032a595f514228c310e8022c37e926d1ad867e5ca",
+      "pages": 51,
+      "figures": 41,
+      "status": "sample_reviewed"
+    },
+    "chapter-14-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第14章_静电场_无解答.pdf",
+      "sha256": "d9f1546ff4c423a36bfceb3fc2b5d5459b075eee7147763c556ec1bb4a1f6a8d",
+      "pages": 7,
+      "figures": 8,
+      "status": "sample_reviewed"
+    }
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch14-charge.tex": "2b0cf6f4f89f6b0c402fb966cc4d148117156248ecf59d945a9a3c4b5b9d0b6e",
+    "chapters/ch14-diagrams.tex": "fa294fe95a3bf2ddf6e90573161cdf8d5c3eb4c860ea3693ff685eec76929e98",
+    "chapters/ch14-dipoles.tex": "045bee28c41e533854dbb85548659a2368c9319dfe4a4f43626d5f9c08e98615",
+    "chapters/ch14-energy.tex": "628a2f9685e90edadddbbaebe8a368a3aac5e051422de5d6d748a1c12cc67af2",
+    "chapters/ch14-examples.tex": "e7e81b81a2a5f22ddbfbe195291d9cfd32606ecfcaa13939d621604625b31a53",
+    "chapters/ch14-fieldmath.tex": "d1ca1f47e95460a1479fc2013d1e9a9c1a7f468af693644b6016f52427c6ca43",
+    "chapters/ch14-gausspotential.tex": "9cf760386cbe02d5a4cedc673587fbc2c5e352f08b0ab31b55878b829fea0dbf",
+    "chapters/ch14-guide.tex": "5ab95a46cff3190cc443c16e6cc09f8339b4b0e7ae45748f6da95cf30f3d6726",
+    "chapters/ch14-polarization.tex": "c0a11d36e656caa07a2bad45e3c37e8c029007685e9b9505cd4244b28b904a88",
+    "chapters/ch14-practice.tex": "23d27f2a9f0d57dc72da04a55747a2cd375ac735ce968922b65f8d9d9212bc9b",
+    "chapters/ch14-solutions.tex": "cac47441f643775359e98c1c88b61e63161f7e722da32ad980310807751ef786",
+    "chapters/ch14-symmetric.tex": "f7f9427a1891b5b36e48f97a54bb4764715eee0ebe4e8e3c717a295bccdaf1d0",
+    "chapters/ch14.tex": "bd694b80b87c0fff1d5f7552ae750eb42e3e5fc3b1a75d8a7fce99f2b3f2c813",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "counts": {
+    "examples": 10,
+    "practices": 25,
+    "solutions": 35,
+    "figures": 41
+  },
+  "source_review_scope": {
+    "historical_review": {
+      "path": "reviews/ch10-19-quality-review-20261013/previous/ch14/review.json",
+      "sha256": "eb16d85ac83c0b80a0e45bbfe38af4508447f03f40bc4ae4cc776cfd2faf8b57",
+      "role": "本轮修订前的源资料审查范围、原文落点与历史证据"
+    },
+    "current_revision": {
+      "record": "reviews/ch10-19-quality-review-20261013/content_checks.json",
+      "source_tex_sha256": {
+        "ch14-charge.tex": "2b0cf6f4f89f6b0c402fb966cc4d148117156248ecf59d945a9a3c4b5b9d0b6e",
+        "ch14-diagrams.tex": "fa294fe95a3bf2ddf6e90573161cdf8d5c3eb4c860ea3693ff685eec76929e98",
+        "ch14-dipoles.tex": "045bee28c41e533854dbb85548659a2368c9319dfe4a4f43626d5f9c08e98615",
+        "ch14-energy.tex": "628a2f9685e90edadddbbaebe8a368a3aac5e051422de5d6d748a1c12cc67af2",
+        "ch14-examples.tex": "e7e81b81a2a5f22ddbfbe195291d9cfd32606ecfcaa13939d621604625b31a53",
+        "ch14-fieldmath.tex": "d1ca1f47e95460a1479fc2013d1e9a9c1a7f468af693644b6016f52427c6ca43",
+        "ch14-gausspotential.tex": "9cf760386cbe02d5a4cedc673587fbc2c5e352f08b0ab31b55878b829fea0dbf",
+        "ch14-guide.tex": "5ab95a46cff3190cc443c16e6cc09f8339b4b0e7ae45748f6da95cf30f3d6726",
+        "ch14-polarization.tex": "c0a11d36e656caa07a2bad45e3c37e8c029007685e9b9505cd4244b28b904a88",
+        "ch14-practice.tex": "23d27f2a9f0d57dc72da04a55747a2cd375ac735ce968922b65f8d9d9212bc9b",
+        "ch14-solutions.tex": "cac47441f643775359e98c1c88b61e63161f7e722da32ad980310807751ef786",
+        "ch14-symmetric.tex": "f7f9427a1891b5b36e48f97a54bb4764715eee0ebe4e8e3c717a295bccdaf1d0",
+        "ch14.tex": "bd694b80b87c0fff1d5f7552ae750eb42e3e5fc3b1a75d8a7fce99f2b3f2c813"
+      }
+    },
+    "limits": "当前十章源稿全部审读；原始扫描资料完整性范围详见历史审阅，未宣称本轮逐页重审全部原件。"
+  },
+  "independent_physics_checks": 91,
+  "visual_review": {
+    "status": "passed",
+    "reviewed_on": "2026-10-13",
+    "artifact_sha256": {
+      "chapter-14-sample": "162e86f576b2b67f1715589032a595f514228c310e8022c37e926d1ad867e5ca",
+      "chapter-14-training-sample": "d9f1546ff4c423a36bfceb3fc2b5d5459b075eee7147763c556ec1bb4a1f6a8d"
+    },
+    "pages_checked": {
+      "lecture": 51,
+      "training": 7
+    },
+    "figures_checked": 41,
+    "method": "两版全部页面图集目视检查；含详解版全部编号图的图示图集检查；关键公式和修改图放大检查。最后文字、分页调整引起变化的80页再次检查，第16章最终p_F标签调整另行复核。",
+    "high_resolution_pages": [],
+    "high_resolution_figures": [],
+    "evidence_sha256": {
+      "reviews/ch10-19-quality-review-20261013/ch14/render/chapter-14-sample-contact-01.jpg": "3ae83af8ec0352d05453895a3497d3624f3748e19f55be86f998ccca9d990363",
+      "reviews/ch10-19-quality-review-20261013/ch14/render/chapter-14-sample-contact-02.jpg": "b8a1384df8c2203d5f6708b0328505650a969366cd2cf8b5e6e65f78bb7368a0",
+      "reviews/ch10-19-quality-review-20261013/ch14/render/chapter-14-sample-contact-03.jpg": "0d5df8cc5b8f5efea7c563629ea9ca3957fcfdb52ce951332a7af7bd2747ebbc",
+      "reviews/ch10-19-quality-review-20261013/ch14/render/chapter-14-sample-contact-04.jpg": "dd5554ac5b82ffa3d702097b314507efe8047aaeeea0a3b80bd714f3abf37acf",
+      "reviews/ch10-19-quality-review-20261013/ch14/render/chapter-14-sample-contact-05.jpg": "318ffa6ed61be0cf06b2155dcea946cf38ef39827dfa6b66179b39e6cbcc445d",
+      "reviews/ch10-19-quality-review-20261013/ch14/render/chapter-14-sample-contact-06.jpg": "4b16ba93000e9bd8276f4f558ce0f789501dc8e55d49d133934d2bf4853317f4",
+      "reviews/ch10-19-quality-review-20261013/ch14/render/chapter-14-training-sample-contact-01.jpg": "2ee9dd4fcd25cc0befc969958299c7bad0b8554e49f7abf5f7e6b06f067297e9",
+      "reviews/ch10-19-quality-review-20261013/ch14/render/figures-contact-01.jpg": "c99490fd8f4863eee29fe8cddaa87e597b1d6aceeb2b6760f255b97f909a198d",
+      "reviews/ch10-19-quality-review-20261013/ch14/render/figures-contact-02.jpg": "039e8e2e0042092af158cbb26d5ad40780098314e98ed1ee99cfe8d3981493dd",
+      "reviews/ch10-19-quality-review-20261013/ch14/render/figures-contact-03.jpg": "160da91fdba406b9e001504e80db812bd2d0170bfc9034611d2d616cb04fa65a",
+      "reviews/ch10-19-quality-review-20261013/ch14/render/figures-contact-04.jpg": "2be141810331617ea904182cc483a46393de3302d87376dbb4eb4655c5f165e2",
+      "reviews/ch10-19-quality-review-20261013/ch14/render/figures-contact-05.jpg": "bc467269ca73a37cd272bf3e0ec74c05a750fbe445d5fef15fa4d9e8a09ca14b",
+      "reviews/ch10-19-quality-review-20261013/ch14/render/figures-contact-06.jpg": "54007fa14566118a4b74e9ee07e6b2ee225afd0fd73b45416ceeff619a162cab"
+    },
+    "unresolved_findings": []
+  },
+  "unresolved_findings": [],
+  "language_style": "沿用humanizer-zh技术讲义语气，不声明AI检测率。",
+  "compiler": "既有多文件工程XeLaTeX，各两遍成功构建；交付PDF另经结构、字体、引用与渲染检查。",
+  "evidence_sha256": {
+    "reviews/ch10-19-quality-review-20261013/README.md": "d70c1da88d4e5415c0ea9cbdef1dbd51d7ab9ce085f9333182f34d302dc49a49",
+    "reviews/ch10-19-quality-review-20261013/before.json": "1b18665305ef75073d277898bf9066ec55d6244ebef259c07415784f8645ffe9",
+    "reviews/ch10-19-quality-review-20261013/findings.md": "2aeea0dd191cfc627cc2f9c4dbb1c9b966ebc2e954a097655200a7a55880447e",
+    "reviews/ch10-19-quality-review-20261013/content_checks.json": "e8e9fb18c6f76ad77d2e37fcb8fc90d9959afd70f81f4ca98b5fc20ff754ac8a",
+    "reviews/ch10-19-quality-review-20261013/math_checks.json": "65c45053aed2b6cdabe4681f5fe91a71af72defc96abd52be9b3fc3bcea62ccc",
+    "reviews/ch10-19-quality-review-20261013/pdf_checks.json": "76f679ba5c7b4e13c5b4e7d596ff295bc915a3b9c5f471ec39c99c69a2c4fa7b",
+    "reviews/ch10-19-quality-review-20261013/visual_review.json": "32825d238268ce90d34cbe9e39af9fecc04efecf9ca2c7bbff1583d0b4a46d63",
+    "reviews/ch10-19-quality-review-20261013/language_edits.json": "ee9f15f5eeae1e23cb3cf05e06918fea97260bf2f7ec514b6ca8544d73bdc74c",
+    "reviews/ch10-19-quality-review-20261013/learning_routes.json": "5969515f84a33edcae985ece4094294b44c5b3d703a65e412c5808137f1d4a39",
+    "reviews/ch10-19-quality-review-20261013/check_math.py": "4e5e9b56aa0d32519aa7ddba9f0dd53bbe1d3e0f86837756358be526a4a04cf9",
+    "reviews/ch10-19-quality-review-20261013/check_content.py": "8ef5484b1ebc46e78f0869b05507cfbdedb4f096970b36ce6091fb37ce0101bb",
+    "reviews/ch10-19-quality-review-20261013/inspect_pdfs.py": "ad0a35a05197762c7f2da5899f9d8faf31cd7135ee8957719d98102ea853a3b0",
+    "reviews/ch10-19-quality-review-20261013/prepare_delivery_records.py": "eda3d90db3eea24a55e7398cc4aaaf56621d2e2653d9a5bd0e485d875222b4f3",
+    "reviews/ch10-19-quality-review-20261013/finalize_revision.py": "67f08ce5d1561662af7f056f4f31ec129b4758aa8fc64b6e3c389ac838dc75e1"
+  },
+  "revision": "quality-review-20261013",
+  "previous_review": {
+    "path": "reviews/ch10-19-quality-review-20261013/previous/ch14/review.json",
+    "sha256": "eb16d85ac83c0b80a0e45bbfe38af4508447f03f40bc4ae4cc776cfd2faf8b57",
+    "role": "本轮修订前的源资料审查范围、原文落点与历史证据"
+  },
+  "notes": "明确偶极转动约束，补远场余项的量纲因子。 补学习和训练路线，按用户要求统一使用规范物理术语。"
+}

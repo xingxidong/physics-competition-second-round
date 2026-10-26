@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。",
+  "editorial_decision": "展开橡胶自由能、突变外载及反应选根；按同组参数重画循环、回热和制冷图，统一功热路径与温度刻度。",
+  "pdfs": {
+    "lecture": {
+      "pages": 66,
+      "figures": 86,
+      "sha256": "b53d86db3c4599962d2d7087b12f4e7cae15083323bbb5f3aed2acd9f700a9fc"
+    },
+    "training": {
+      "pages": 8,
+      "figures": 20,
+      "sha256": "a44527d7e3ac6300ec5dc31ac0116999b606ff338ebb65ccfc2ed1c8aaf242d1"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/10/pdf_checks.json": "0ca7c53fcdf02a4feeda1879dd060dea32b6276274fc4ed464f53e9eb6a25e02",
+    "reviews/fullbook-figure-solution-20261024/ch10-independent-checks.json": "6801f48e743e2df18d4f26b478ec9e59c0971d2d3be0201b673b6a291be27d01",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/10/render/lecture-figures-01.jpg": "ddfc3d5541f26ae1f2c0a7f8322b91c07089e38fca433ab7d28a78b24d6b5bd2",
+    "reviews/fullbook-figure-solution-20261024/10/render/lecture-figures-02.jpg": "c2a48c455980e6b1a4b2304af5a029b0299062eb21a2f2510565a580e859c766",
+    "reviews/fullbook-figure-solution-20261024/10/render/lecture-figures-03.jpg": "a3eb9a2fc47d3af1555298719f0b359936bd511fd0200e63817162fde2ef4e44",
+    "reviews/fullbook-figure-solution-20261024/10/render/lecture-figures-04.jpg": "e96c47fb5406f2b13d16d13eb9c58ff161db2ba2095392853c1cb762d731a66b",
+    "reviews/fullbook-figure-solution-20261024/10/render/lecture-figures-05.jpg": "df06d6e457e0654f0c469281e412a65c033fa0ce6c822f4d8751e938f6da10de",
+    "reviews/fullbook-figure-solution-20261024/10/render/lecture-figures-06.jpg": "11a6a4734fb7dbfed325969b8df5c06ccaa6526f47dccb105e8c90b2a32948bb",
+    "reviews/fullbook-figure-solution-20261024/10/render/lecture-figures-07.jpg": "aa6c17102e1185de9294d9aef7c7554eeb46ba60bf629e53b9d0923c1778f831",
+    "reviews/fullbook-figure-solution-20261024/10/render/lecture-figures-08.jpg": "8c47b70054322460480a115707f9cf12719666a7a2e4a3ffdafb2fd0a7ba745e",
+    "reviews/fullbook-figure-solution-20261024/10/render/lecture-pages-01.jpg": "3ce7ba7e6c34a47c76c8c599a9056ea23ceca65c09e2da42f92bb7cfe6b569ea",
+    "reviews/fullbook-figure-solution-20261024/10/render/lecture-pages-02.jpg": "a02251ffc23ef2319263ce3c972de26e07f4bbbd265c1b8a34a4d4e78dc01142",
+    "reviews/fullbook-figure-solution-20261024/10/render/lecture-pages-03.jpg": "b4a4181e775c764a47f521f6012f23708feb39746cd0077420c55c2949ec6992",
+    "reviews/fullbook-figure-solution-20261024/10/render/lecture-pages-04.jpg": "ee30af65241b17abc9731712be3548a79465572bb450d597182dfbda7670c1bb",
+    "reviews/fullbook-figure-solution-20261024/10/render/lecture-pages-05.jpg": "fe3b4e00ac9e9e9faa69c3220a3ccf5c33d7aeaac11001970ecf59bf07b51653",
+    "reviews/fullbook-figure-solution-20261024/10/render/lecture-pages-06.jpg": "aae22bbcd8d2d8ab22e4ddb2591f1718634b087651e36e4166cdf78c0a53e051",
+    "reviews/fullbook-figure-solution-20261024/10/render/lecture-pages-07.jpg": "07eef4a335835e6425c5eb8174e95d5c3e5846182462c919e6ad0e48eb06bf0d",
+    "reviews/fullbook-figure-solution-20261024/10/render/lecture-pages-08.jpg": "bdd9cca7c17acdfd63348689b709dee09028876b9dd3ed74c7399853a0247499",
+    "reviews/fullbook-figure-solution-20261024/10/render/lecture-pages-09.jpg": "d94510ea36b2ba949f72e3399fa6d2084a9a04dfcff828f456cd62081ce6f5ca",
+    "reviews/fullbook-figure-solution-20261024/10/render/training-pages-01.jpg": "0d2c9c04b10ba30e51b49a253bd30d2ddcd59716f05da6a6db28726a591a9ff5",
+    "reviews/fullbook-figure-solution-20261024/10/render/training-pages-02.jpg": "ba8ca8857e0a84da51d493ba55f872cf618b982ba3c006f673e50dab3183889d"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

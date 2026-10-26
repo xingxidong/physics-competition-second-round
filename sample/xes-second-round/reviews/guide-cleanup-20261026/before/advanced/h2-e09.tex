@@ -1,0 +1,49 @@
+\Kspace{11\baselineskip}
+\begin{examplebox}{固定位置的独立量子振子与经典极限}
+$N$个固定在不同位置、频率同为$\omega$的一维独立谐振子，
+能级$E_n=\hbar\omega(n+\tfrac12)$。
+求$Z,U,C_V$，再直接做经典相空间积分检验高温极限。
+是否需要除以$N!$？
+\Kfig{e09q}{
+\foreach \x in{0,2.4,4.8}{
+\draw[thick](\x,0)--(\x,.8);
+\draw[spring](\x,.4)--(\x+1,.4);
+\fill(\x+1.15,.4)circle(3pt);
+}
+\node[below]at(.6,-.2){位置1};\node[below]at(3,-.2){位置2};\node[below]at(5.4,-.2){位置$N$};
+\node[above]at(3,1.1){各振子能量可独立变化，中心不能交换};
+}{独立振子绑定在各自位置，不是同一势阱中可交换的自由粒子。}
+\end{examplebox}
+\begin{solution}
+图\ref{h2:fig:e09q}的微观态由每个位置的量子数$(n_1,\ldots,n_N)$指定。
+各位置标签是物理可区分的，因而直接乘积，不除$N!$。
+令$x=\beta\hbar\omega$，几何级数给
+\[
+ z_{\rm osc}=\frac{\e^{-x/2}}{1-\e^{-x}}
+ =\frac1{2\sinh(x/2)},\qquad Z=z_{\rm osc}^N.
+\]
+由$-\partial_\beta\ln Z$与固定$\omega$的温度偏导得到
+\[
+ U=N\hbar\omega\left(\frac12+\frac1{\e^x-1}\right),\qquad
+ C_V=Nk\,\frac{x^2\e^x}{(\e^x-1)^2}.
+\]
+低温时$U\to N\hbar\omega/2$，$C_V\sim Nkx^2\e^{-x}\to0$。
+\Kfig{e09s}{
+\Kaxes{kT/(\hbar\omega)}{C_V/(Nk)}
+\draw[dashed](0,1.6)--(4,1.6);\node[left]at(0,1.6){$1$};
+\draw[DeepBlue,thick](0,0)..controls(.3,0)and(.5,.55)..(.9,1)
+..controls(1.5,1.45)and(2.8,1.55)..(4,1.58);
+\node[below]at(2,-.45){量子冻结逐渐解除};
+}{解图：热容由零升向经典值$Nk$，零点能不贡献固定频率热容。}
+图\ref{h2:fig:e09s}的高温极限也可不依赖量子求和验证：
+\[
+ z_{\rm cl}=\frac1h\int_{-\infty}^\infty\dd p\,\dd q\,
+ \e^{-\beta[p^2/(2m)+m\omega^2q^2/2]}
+ =\frac{2\pi}{\beta h\omega}=\frac{kT}{\hbar\omega}.
+\]
+因此$U_{\rm cl}=NkT,C_{\rm cl}=Nk$，两项二次能量各贡献$NkT/2$。
+量子式在$x\ll1$时确实给出$z_{\rm osc}\sim1/x$。
+若改为$N$个全同玻色粒子共同占据一个谐振子势阱，
+微观态应按占据数计数，不能使用这里的独立格点振子模型。
+\end{solution}
+

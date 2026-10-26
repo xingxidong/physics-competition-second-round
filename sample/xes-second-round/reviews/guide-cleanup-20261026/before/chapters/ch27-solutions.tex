@@ -1,0 +1,522 @@
+\section{训练提示与详细解答}
+\subsection*{练27.1｜先用间隔判断可实现的条件}
+\begin{solution}
+图~\ref{r2ch27:fig:p01q} 的甲满足 $c\Delta t=600\,$m，故 $\Delta s^2=600^2-300^2>0$，是类时。沿 $+x$ 以 $v=\Delta x/\Delta t=.500c$ 换系，可使两事件同地。剩余时间差为
+\[
+ \Delta\tau=\sqrt{(2.00\,\mu\mathrm s)^2-(1.00\,\mu\mathrm s)^2}=\sqrt3\,\mu\mathrm s.
+\]
+乙满足 $c\Delta t=300\,$m，小于 $900\,$m，是类空。使其同时需 $v=c^2\Delta t/\Delta x=c/3$，剩余距离 $\ell=\sqrt{900^2-300^2}=600\sqrt2\,$m。
+\SRfig{p01s}{\begin{tikzpicture}[font=\footnotesize]\node[draw,align=center]at(0,0){甲：同地系\\$\Delta x'=0$\\$\Delta t'=\sqrt3\,\mu$s};\node[draw,align=center]at(6,0){乙：同时系\\$\Delta t'=0$\\$\Delta x'=600\sqrt2\,$m};\draw[component](1.5,0)--(4.3,0)node[midway,above]{两类条件};\end{tikzpicture}}{练27.1的解图：类时可令空间差为零，类空可令时间差为零。}
+图~\ref{r2ch27:fig:p01s} 中两个所求速度都小于 $c$。若对甲求同时系会得到 $2c$，对乙求同地系会得到 $3c$，均不合法。这正是应先分类再代公式的理由。
+\end{solution}
+
+\subsection*{练27.2｜寿命指数中使用固有时}
+\begin{solution}
+实验室 $\gamma=5/3$。图~\ref{r2ch27:fig:p02q} 的飞行时间为 $t=600/(.800c)=2.50\,\mu$s，粒子钟走时 $\tau=t/\gamma=1.50\,\mu$s。因而
+\[
+ \frac N{N_0}=\exp\left[-\frac{600}{\gamma v\tau_0}\right]=\e^{-.750}=.47237.
+\]
+在粒子系中，地面上产生点与探测器的固有间隔为 $600\,$m，两标记以 $-.800c$ 运动，同时测得间距为 $360\,$m。探测器到达粒子需 $t'=360/(.800c)=1.50\,\mu$s，指数完全相同。
+\SRfig{p02s}{\begin{tikzpicture}[font=\footnotesize]\fill(0,0)circle(2.5pt);\node[below]at(0,0){粒子静止};\draw[thick](4,-.5)--(4,.5);\draw[vector](3.7,.9)--(2,.9)node[midway,above]{$-.800c$};\draw[<->](0,-.8)--(4,-.8)node[midway,below]{$360\,$m};\node[above]at(4,.5){探测器};\end{tikzpicture}}{练27.2的解图：粒子系使用收缩后的两地标距离，而非将600m再除以粒子系速度。}
+图~\ref{r2ch27:fig:p02s} 比较的是同一对产生、到达事件，存活比例必须与参考系无关。$\gamma\tau_0$ 是实验室平均寿命，不是到该时刻全部粒子都衰变。
+\end{solution}
+
+\subsection*{练27.3｜相交确定事件，往返定义雷达坐标}
+\begin{solution}
+图~\ref{r2ch27:fig:p03q} 中去程光线为 $x=ct$，镜的世界线为 $x=L+vt$。两线在反射事件B相交，故 $t_B=L/(c-v)$、$x_B=cL/(c-v)$。反射后光线满足 $x=x_B-c(t-t_B)$，回到 $x=0$ 的事件C为
+\[
+ t_C=t_B+x_B/c=\frac{2L}{c-v}.
+\]
+观察者静止于实验室，雷达时间是发射、接收钟读数的平均值，雷达距离是往返光时的一半乘 $c$，因此 $t_{\rm rad}=t_C/2=t_B$、$R_{\rm rad}=ct_C/2=x_B$。
+\SRfig{p03s}{\begin{tikzpicture}[font=\footnotesize,scale=.8]\draw[axis](-.3,0)--(4.8,0)node[right]{$x$};\draw[axis](0,-.2)--(0,5)node[above]{$ct$};\draw[DeepBlue,thick](0,0)--(2.2,2.2)--(0,4.4);\draw[TextGray,thick](1.1,0)--(3.5,4.8);\fill(2.2,2.2)circle(2pt);\node[right]at(2.2,2.2){B};\node[left]at(0,4.4){C};\node[left]at(0,0){A};\draw[guide](0,2.2)--(2.2,2.2);\end{tikzpicture}}{练27.3的解图：往返时间均相对同一原点钟，B的雷达坐标等于该静止惯性系坐标。}
+图~\ref{r2ch27:fig:p03s} 的 $L$ 是发射时的镜距，不是反射时的镜距。$v\to0$ 时返回 $2L/c$；$v\to c$ 时反射与返回时间发散，说明光越来越难追上镜子。雷达坐标使用的是往返信号，不是把接收时刻直接当作反射时刻。
+\end{solution}
+
+\subsection*{练27.4｜速度合成后再展开}
+\begin{solution}
+图~\ref{r2ch27:fig:p04q} 的两条光路在介质系速度为 $u'_\pm=\pm c/n$。用逆速度变换，得到实验室带符号速度
+\[
+ u_\pm=\frac{\pm c/n+v}{1\pm v/(nc)}
+ =\pm\frac cn+v\left(1-\frac1{n^2}\right)+\order(v^2/c).
+\]
+逆流光的速度在 $v<c/n$ 时为负；其速率是 $c/n-v(1-1/n^2)$，不要把这个正速率又当作 $u_-$ 代入带符号公式。
+\SRfig{p04s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](-4,0)--(4.6,0)node[right]{$u$};\draw[vector](0,.5)--(3,.5)node[right]{$u_+\simeq c/n+fv$};\draw[vector](0,-.5)--(-2.4,-.5)node[left]{$u_-\simeq-c/n+fv$};\node at(0,-1.4){$f=1-1/n^2$};\end{tikzpicture}}{练27.4的解图：一阶修正对两条带符号速度都是 $+fv$，不是一个加、一个减。}
+图~\ref{r2ch27:fig:p04s} 的系数是无色散介质的相速度拖曳系数。$n\to1$ 时修正消失，真空光速保持 $\pm c$。若介质色散明显，换系改变所取频率，需同时变换波四矢量并使用该频率处的本构关系；对于脉冲还需用群速度，不能无条件沿用这个 $n$。
+\end{solution}
+
+\subsection*{练27.5｜零静质量粒子也可构成有质量系统}
+\begin{solution}
+沿图~\ref{r2ch27:fig:p05q} 的 $x$ 轴取较强光子的方向。总能量 $3\varepsilon$，总动量为
+\[
+ \vect P_\Sigma=\frac\varepsilon c\left(\frac52,\frac{\sqrt3}2,0\right),
+ \qquad P_\Sigma c=\sqrt7\,\varepsilon.
+\]
+所以 $Mc^2=\sqrt{9-7}\varepsilon=\sqrt2\varepsilon$，$V_{\rm cm}=\sqrt7c/3$，方向与 $+x$ 的夹角为 $\arctan(\sqrt3/5)=19.107^\circ$。
+\SRfig{p05s}{\begin{tikzpicture}[font=\footnotesize,scale=.9]\draw[axis](-.2,0)--(4,0)node[right]{$x$};\draw[vector](0,0)--(2.5,.866)node[right]{$\vect P_\Sigma$};\draw[guide](2.5,0)--(2.5,.866);\node[below]at(1.25,0){$5\varepsilon/(2c)$};\node[right]at(2.5,.35){$\sqrt3\varepsilon/(2c)$};\end{tikzpicture}}{练27.5的解图：动量中心系速度与总动量平行，其方向不是入射夹角的平分线。}
+图~\ref{r2ch27:fig:p05s} 中两光子能量不同，故总动量偏向较强光子。若同向，则 $P_\Sigma c=E_\Sigma=3\varepsilon$、$M=0$，形式上的 $c^2P/E=c$ 不代表合法静止系；系统不存在总三动量为零的惯性系。
+\end{solution}
+
+\subsection*{练27.6｜从总四动量反演母粒子}
+\begin{solution}
+设较弱光子能量为 $\varepsilon$。图~\ref{r2ch27:fig:p06q} 给 $E_\Sigma=10\varepsilon$、$P_\Sigma=8\varepsilon/c$，故母粒子的 $u=c^2P/E=.800c$、$\gamma=5/3$。不变质量为
+\[
+ Mc^2=\sqrt{(10\varepsilon)^2-(8\varepsilon)^2}=6\varepsilon
+ =.600E_\Sigma.
+\]
+这等价于两个反向光子的 $M^2c^4=4E_+E_-$，不能用 $M=(E_++E_-)/c^2$，因为它们在实验室的总动量不为零。
+\SRfig{p06s}{\begin{tikzpicture}[font=\footnotesize]\fill(0,0)circle(2pt);\draw[vector](0,0)--(2.7,0)node[right]{$3\varepsilon$};\draw[vector](0,0)--(-2.7,0)node[left]{$3\varepsilon$};\node at(0,-.9){母粒子系：总动量为零};\end{tikzpicture}}{练27.6的解图：换到母粒子系，两光子各有能量 $Mc^2/2=3\varepsilon$。}
+图~\ref{r2ch27:fig:p06s} 可用纵向多普勒因子检验：从母粒子系到实验室，前向乘3，后向乘 $1/3$，恰好变成 $9\varepsilon$ 和 $\varepsilon$。两个光子仍各自无静质量。
+\end{solution}
+
+\subsection*{练27.7｜磁场弯曲动量而不改变能量}
+\begin{solution}
+由 $E=K+mc^2$ 得 $pc=\sqrt{K(K+2mc^2)}$。图~\ref{r2ch27:fig:p07q} 中动量方向匀速转动，$|\dot{\vect p}|=pu/R$；洛伦兹力为 $quB$，所以
+\[
+ R=\frac p{qB}=\frac{\sqrt{K(K+2mc^2)}}{qBc},\quad
+ \omega_c=\frac uR=\frac{qB}{\gamma m},\quad T=\frac{2\pi\gamma m}{qB}.
+\]
+当 $K=mc^2$ 时 $\gamma=2$，故 $R=\sqrt3mc/(qB)$、$\omega_c=qB/(2m)$。非相对论半径公式形式上给 $\sqrt2mc/(qB)$，比正确值小，半径比为 $\sqrt{3/2}$；周期则应为非相对论值的两倍。
+\SRfig{p07s}{\begin{tikzpicture}[font=\footnotesize]\draw[DeepBlue,thick](0,0)circle(1.7);\draw[guide](0,0)circle(1.388);\node[align=left,anchor=west]at(3,.5){实线：$R=\sqrt3mc/(qB)$\\虚线：非相对论形式外推\\$T=4\pi m/(qB)$};\end{tikzpicture}}{练27.7的解图：相同动能下，相对论动量更大，磁偏转半径也更大。}
+图~\ref{r2ch27:fig:p07s} 的虚线仅用于比较错误外推；此时非相对论速度公式会给 $\sqrt2c$，已自行表明适用范围失效。辐射若不可忽略，能量和半径随时间下降，不再是这里的定半径圆周运动。
+\end{solution}
+
+\subsection*{练27.8｜物质端点、相位边界和镜筒分别处理}
+\begin{solution}
+(a) 杆的端点在 $S$ 固定，在 $S'$ 同时取样，只有平行分量收缩。由图~\ref{r2ch27:fig:p08q} 左侧的静止方向，得
+\[
+ l'_x=l\cos\theta/\gamma,\quad l'_y=l\sin\theta,\quad
+ l'_1=l\sqrt{\cos^2\theta/\gamma^2+\sin^2\theta},\quad
+ \tan\theta'_1=\gamma\tan\theta.
+\]
+方向仍需按两个分量判象限。(b) 光脉冲的两边界为 $ct-\vect n\cdot\vect r=C_1,C_2$，$|C_2-C_1|=l$。换系后左边为 $\gamma(1-\beta\cos\theta)(ct'-\vect n'\cdot\vect r')$，故
+\[
+ l'_2=\frac{l}{\gamma(1-\beta\cos\theta)},\quad
+ \cos\theta'_2=\frac{\cos\theta-\beta}{1-\beta\cos\theta},\quad
+ \sin\theta'_2=\frac{\sin\theta}{\gamma(1-\beta\cos\theta)}.
+\]
+它不是把一根光速运动的刚杆代入长度收缩：脉冲边界是等相位面，既无固有长度，也无光子的静止系。
+\SRfig{p08s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](-.4,0)--(4.5,0)node[right]{$x$};\draw[vector](0,0)--(2.4,2.4)node[above left=3pt]{$c\vect n$};\draw[component](0,0)--(1.5,0)node[below]{$v\uvec x$};\draw[vector](1.5,0)--(2.4,2.4)node[midway,right=4pt]{$c\vect n-v\uvec x$};\node[align=left,anchor=west]at(5,1.2){镜筒口到筒底平行此相对位移\\换到镜筒系后平行 $\vect n'$};\end{tikzpicture}}{练27.8的解图：先在恒星系作光与镜筒的相对位移，再变换实物轴。}
+(c) 图~\ref{r2ch27:fig:p08sky} 中光从筒口到筒底的时间设为 $\Delta t$。筒底也移过 $v\Delta t\uvec x$，所以同一时刻筒口到筒底的轴向必须平行 $\vect n-\beta\uvec x$。若用图中的天空角表示，$\tan\alpha=\sin\theta_{\rm sky}/(\cos\theta_{\rm sky}+\beta)$，并按分量判象限。这只是两个轨迹的位移差，不表示光在该惯性系的实际速度小于 $c$。
+
+(d) 图~\ref{r2ch27:fig:p08s} 的镜筒在 $S$ 运动，转回其静止系，纵向轴分量需放大 $\gamma$，横向不变。因而该轴在 $S'$ 平行 $(\gamma(n_x-\beta),n_y,n_z)$，与(b)求出的 $\vect n'$ 平行。望远镜朝天空的方向取反号，恰与光来向重合。光行差与杆的坐标方向变化不同，但二者共同保证光能通过镜筒。
+\end{solution}
+
+\subsection*{练27.9｜角元、能量和时间各贡献一个因子}
+\begin{solution}
+(a) 令 $\theta$ 为实验室的光传播角，$D=[\gamma(1-\beta\cos\theta)]^{-1}$。源系固有时间 $\dd\tau$ 中落入 $\dd\Omega_0$ 的能量为 $P_0\dd\tau\dd\Omega_0/(4\pi)$。换系后光子能量乘 $D$，角元变为 $\dd\Omega=D^{-2}\dd\Omega_0$，发射坐标时间为 $\gamma\dd\tau$。所以
+\[
+ \frac{\dd P_{\rm em}}{\dd\Omega}=\frac{P_0D^3}{4\pi\gamma}.
+\]
+图~\ref{r2ch27:fig:p09q} 中两个波峰到同一远探测器的路程差为 $-v\cos\theta\dd t$，到达间隔又缩短为 $(1-\beta\cos\theta)\dd t$；按到达时间得到 $\dd P_{\rm arr}/\dd\Omega=P_0D^4/(4\pi)$。单位接收面积还需除以传播距离平方并乘投影因子。
+\SRfig{p09s}{\begin{tikzpicture}[font=\footnotesize]\node[draw,align=center]at(0,0){能量：$D$\\角元倒数：$D^2$};\node[draw,align=center]at(4,0){发射时间：$1/\gamma$\\到达时间：$D$};\node[draw,align=center]at(8,0){$D^3/\gamma$\\或 $D^4$};\draw[component](1.3,0)--(2.5,0);\draw[component](5.4,0)--(6.6,0);\end{tikzpicture}}{练27.9的解图：功率角分布的不同幂次来自明确不同的计时。}
+图~\ref{r2ch27:fig:p09s} 把能量、角元和计时三种因子分开。对发射功率积分检验，令$\mu=\cos\theta$：
+\[
+ \int D^3\dd\Omega
+ =\frac{2\pi}{\gamma^3}\int_{-1}^{1}\frac{\dd\mu}{(1-\beta\mu)^3}
+ =\frac{\pi}{\beta\gamma^3}
+ \left[(1-\beta)^{-2}-(1+\beta)^{-2}\right]
+ =4\pi\gamma .
+\]
+$\beta=0$时取连续极限。因此总发射功率仍为 $P_0$。不能将 $D^4$ 的积分当作同一发射时间内的总功率。
+
+(b) 天空方位 $\vect s=-\vect n$。光行差给 $s'_x=(s_x+\beta)/(1+\beta s_x)$。对其微分，$\dd\Omega'=\dd\Omega/[\gamma^2(1+\beta\cos\theta)^2]$，再用逆式消去 $\theta$，得到
+\[
+ n'_\Omega(\theta')=\frac{n_\Omega}{\gamma^2(1-\beta\cos\theta')^2}.
+\]
+所以朝运动前方的天空恒星更集中，后方更稀疏；对全部天空积分仍为 $N$。这是方向映射，不包括按亮度阈值新增可见星数的效应。
+
+若另按 $t'=0$ 的\emph{瞬时几何位置}定义方向，静止恒星坐标满足 $x'=x/\gamma,y'=y,z'=z$。为求这个几何角元，令原方向极角为$\theta$、变换后为$\theta'$。
+位置压缩给$\tan\theta'=\gamma\tan\theta$，
+反解为$\mu=\cos\theta=\gamma\mu'/\sqrt{1+(\gamma^2-1)\mu'^2}$。
+微分得
+$\dd\mu/\dd\mu'=\gamma/[1+(\gamma^2-1)\mu'^2]^{3/2}$。
+方位角不变、星数不变，故$n'_\Omega=n_\Omega\,\dd\mu/\dd\mu'$，给
+\[
+ n'_{\Omega,\rm geom}(\theta')=
+ \frac{\gamma n_\Omega}{(\gamma^2\cos^2\theta'+\sin^2\theta')^{3/2}}.
+\]
+它在前、后两极都较稀、横向较密，区别于光学天空图。前者按当前同时位置取样，后者由过去发射并在当前到达的光决定；有限光速下二者不是同一组事件。
+\end{solution}
+
+\subsection*{练27.10｜加速杆必须说明如何保持长度}
+\begin{solution}
+(a) 图~\ref{r2ch27:fig:p10q} 的 $L$ 是头尾固有距离。在 $a_0L/c^2\ll1$ 的主阶，实验室同时杆长为 $L_{\rm lab}\simeq L/\gamma_u$。用 $\dot\gamma_u=\gamma_u^3ua/c^2$ 得
+\[
+ -\frac{\dd L_{\rm lab}}{\dd t}\simeq\gamma_u\frac{Lau}{c^2},
+ \qquad \lambda=1,\quad\mu=1,\quad\nu=1.
+\]
+此处是局域短杆近似，不能在有限长杆任意非刚性加速时直接写这一步。(b) 质点极限用四加速度或微分速度变换，$a_0=\gamma_u^3a$；沿运动方向由 $F=m\gamma_u^3a=ma_0$，得 $F_0/F=1$。
+
+(c) 对恒定尾端固有加速度，取随杆坐标 $\xi\in[0,L]$、尾钟时间 $\eta$，惯性坐标为
+\[
+ ct=(c^2/a_0+\xi)\sinh(a_0\eta/c),\qquad
+ x=(c^2/a_0+\xi)\cosh(a_0\eta/c)-c^2/a_0.
+\]
+代入惯性间隔得 $\dd s^2=(1+a_0\xi/c^2)^2c^2\dd\eta^2-\dd\xi^2$。各 $\xi$ 的固有加速度为 $a_0/(1+a_0\xi/c^2)$，头端较小，故可保持固有长度。
+\SRfig{p10s}{\begin{tikzpicture}[font=\footnotesize,scale=.8]\draw[axis](-.2,0)--(6.5,0)node[right]{$x+c^2/a_0$};\draw[axis](0,-.2)--(0,4.5)node[above]{$ct$};\draw[DeepBlue,thick,domain=0:1.2,samples=61]plot({2*cosh(\x)},{2*sinh(\x)});\draw[TextGray,thick,domain=0:1,samples=61]plot({3*cosh(\x)},{3*sinh(\x)});\draw[vector](2,0)--(3.25,1.25);\node[below]at(2,0){尾};\node[below]at(3,0){头};\node[align=left,anchor=west]at(5.5,3.5){两条双曲线\\光线斜率为1};\end{tikzpicture}}{练27.10的解图：头、尾世界线不同；发射的光追赶加速中的头端。}
+沿图~\ref{r2ch27:fig:p10s} 的前行光线 $\dd s^2=0$，所以 $\dd\xi/\dd\eta=c(1+a_0\xi/c^2)$。从尾到头的坐标传播时间为 $(c/a_0)\ln(1+a_0L/c^2)$，与发射时刻无关。相邻波峰的 $\Delta\eta$ 保持不变，而头钟间隔为 $(1+a_0L/c^2)\Delta\eta$，故
+\[
+ \frac{\nu_2}{\nu_1}=\frac1{1+a_0L/c^2}
+ \simeq1-\frac{a_0L}{c^2}=1-\frac{\gamma_u^3aL}{c^2}.
+\]
+头端接收红移。近似要求加速度在一次传播时间内近乎不变；精确比值针对整个传输期间保持上述恒固有加速度的玻恩刚性杆。只给一瞬间的实验室加速度而不指定后续加速史，不能确定有限距离信号的精确频比。
+\end{solution}
+
+\subsection*{练27.11｜开放区域的电荷不作不变标量}
+\begin{solution}
+(a) 电子获得动能 $eE_0L$。记X处 $\Gamma=1+eE_0L/(mc^2)$、$p=mc\sqrt{\Gamma^2-1}$、$u=p/(\Gamma m)$。半圆半径 $D/2=p/(eB)$，故 $B=2p/(eD)$。上下电场段动量变化大小均为 $p$，停留时间 $t_E=p/(eE_0)$；圆弧段速率不变，$t_B=\pi D/(2u)$。稳态中粒子数等于注入率乘停留时间，得到
+\[
+ Q_{\text{下}}=Q_{\text{上}}=-It_E,\qquad Q_B=-It_B.
+\]
+入口的速度趋于零使线密度增大，但 $\int\dd x/u(x)$ 在端点可积，存留电荷有限。
+
+(b) 令换系速度为 $u\uvec x$、$\beta=u/c$、$\gamma=\Gamma$。由图~\ref{r2ch27:fig:p11q}，X、Y、Z处实验室速度依次为 $(u,0),(0,u),(-u,0)$，所以
+\[
+ \vect u'_X=0,\qquad
+ \vect u'_Y=(-u,u/\Gamma,0),\qquad
+ \vect u'_Z=\left(-\frac{2u}{1+\beta^2},0,0\right).
+\]
+三个速度均亚光速。注意Y在轨道最右端，其速度向上，不是向右。
+\SRfig{p11s}{\SRaccelerator{$X':\ (0,0)$\\$Y':\ (-u,u/\Gamma)$\\$Z':\ (-2u/(1+\beta^2),0)$}}{练27.11的解图：点名对应相同位置事件，速度分量按同一换系分别计算。}
+在 $t'=\mathrm{const}$ 切片中，稳态的实验室密度仍只依赖空间。电流变换与体积雅可比给 $\rho'=\Gamma(\rho-uj_x/c^2)$、$\dd V'=\dd V/\Gamma$，因此对各装置世界管截面
+\[
+ Q'=\int(\rho-uj_x/c^2)\dd V.
+\]
+沿电子束，$\int j_x\dd V=-I\int\dd x$。图~\ref{r2ch27:fig:p11s} 中下路位移 $+L$，上路 $-L$，半圆净 $x$ 位移为零，故
+\[
+ Q'_{\text{下}}=-I(t_E-uL/c^2),\quad
+ Q'_{\text{上}}=-I(t_E+uL/c^2),\quad Q'_B=-It_B.
+\]
+总和与实验室此三段之和相同，是因为完整路径净 $x$ 位移为零；各段不相同则因为它们是开放区域，换切片后所含粒子不同。并非电子电荷本身发生改变。
+
+最后由测试粒子的力反求场。对任意测试速度 $\vect w$，有 $\dd t'=\Gamma(1-uw_x/c^2)\dd t$、$\dd p_x'=\Gamma(\dd p_x-u\dd E/c^2)$、$\dd p_y'=\dd p_y$。电场区 $F_x=qE_x,\dot E=qE_xw_x$，代入后 $F'_x=qE_x,F'_y=F'_z=0$ 对任意速度成立，所以 $\vect E'=-E_0\uvec x,\vect B'=0$。
+
+磁场区 $F_x=qBw_y,F_y=-qBw_x,\dot E=0$。将速度也改写成撇号量，可得 $F'_x=q\Gamma Bw'_y$、$F'_y=-q\Gamma B(w'_x+u)$。比较 $q(\vect E'+\vect w'\times\vect B')$ 的速度无关项和一次项，得到
+\[
+ \vect E'=-\Gamma uB\uvec y,\qquad \vect B'=\Gamma B\uvec z.
+\]
+这一步由四动量微分与速度变换推出，没有先套电磁场变换式。其电场方向还可由X处检验：电子在 $S'$ 瞬时静止却向上加速，故电场必须向下。
+\end{solution}
+
+\subsection*{练27.12｜先分清磁弯道功率和光程压缩}
+\begin{solution}
+(a) 设核足够重，电子轨道能量 $\mathcal E=-e^2/(8\pi\varepsilon_0r)$，向心加速度 $a=e^2/(4\pi\varepsilon_0mr^2)$。将加速度代入拉莫尔功率，用 $\dot{\mathcal E}=-P$，得
+\[
+ \frac{e^2}{8\pi\varepsilon_0r^2}\dot r
+ =-\frac{e^6}{96\pi^3\varepsilon_0^3m^2c^3r^4},\qquad
+ \dot r=-\frac{e^4}{12\pi^2\varepsilon_0^2m^2c^3r^2}.
+\]
+从 $a_H$ 积到零，$t_H=4\pi^2\varepsilon_0^2m^2c^3a_H^3/e^4=a_H^3/(4r_e^2c)\simeq1.56\times10^{-11}\,$s，$r_e=e^2/(4\pi\varepsilon_0mc^2)$。最后接近零半径时经典、非相对论、缓慢圆轨道假设都会失效；该数量级用于揭示经典原子不稳定，不能当作真实氢原子寿命。
+
+(b) 用电子总能量求 $\gamma=3500/.5110=6849$、$p=mc\sqrt{\gamma^2-1}$、$R=p/(eB)\simeq9.186\,$m。磁弯道中单电子瞬时功率
+\[
+ P_e=\frac{e^2\gamma^4u^4}{6\pi\varepsilon_0c^3R^2}
+ \simeq1.203\times10^{-6}\ \mathrm W.
+\]
+环中总电子数为 $N_e=IL_r/(eu)$，但只有比例 $2\pi R/L_r$ 的电子在辐射弯道。图~\ref{r2ch27:fig:p12q} 的每个光口平均功率为
+\[
+ P_{\rm port}=\frac1N\frac{IL_r}{eu}\frac{2\pi R}{L_r}P_e
+ =\frac{2\pi RI}{Neu}P_e\simeq2.167\times10^4\ \mathrm W.
+\]
+每电子每圈辐射约 $1.445\,$MeV，总功率约 $4.335\times10^5\,$W。环长在相乘后消去；若把全环电子都当作始终受磁场弯曲，会多算直线段的辐射。这里还默认加速腔补回损失，维持给定稳态能量。
+\SRfig{p12s}{\begin{tikzpicture}[font=\footnotesize,scale=.85]\coordinate(O)at(0,0);\draw[DeepBlue,thick](0,0)arc(-90:-50:3);\draw[DeepBlue,thick](0,0)arc(-90:-130:3);\draw[guide](-2,0)--(5.5,0);\draw[component](-1.026,.181)--(5,0);\draw[component](1.026,.181)--(5,0);\node at(5.5,-.35){远观察者};\node[below]at(0,0){切点};\node[above]at(0,1.4){发射方向扫过 $-\alpha$ 至 $+\alpha$};\end{tikzpicture}}{练27.12的解图：发射间隔内电子前进，使后一个信号的传播距离更短；角度已放大。}
+(c) 取 $\alpha=1/\gamma$。图~\ref{r2ch27:fig:p12s} 两边缘发射事件的时间差为 $2R\alpha/u$，沿视线前进的位移为 $2R\sin\alpha$。扣除光程后
+\[
+ \Delta T=\frac{2R}{c}\left(\frac\alpha\beta-\sin\alpha\right)
+ \simeq\frac{4R}{3c\gamma^3}\simeq1.271\times10^{-19}\ \mathrm s.
+\]
+主阶来自 $\alpha(1/\beta-1)\simeq1/(2\gamma^3)$ 与 $\alpha^3/6\simeq1/(6\gamma^3)$ 两项。只把扫角时间 $2R/(\gamma u)$ 当作接收时间，会漏掉决定性的光程压缩。不同“脉冲宽度”定义的系数可不同，本题系数对应明确给定的半角边界。
+\end{solution}
+
+\subsection*{练27.13｜同一实验室时刻截取运动标记列}
+\begin{solution}
+(a) 图~\ref{r2ch27:fig:p13q} 中，在 $S'$ 看这列标记沿 $x'$ 放置、整体以 $v_2$ 向 $+y'$ 运动，横向运动不改变它沿 $x'$ 的长度。取两标记在 $S$ 同时的事件，长度收缩给 $\Delta x'=\gamma_1\Delta x$，同时性给 $\Delta t'=-v_1\Delta x'/c^2$。标记的横向位置差为 $\Delta y=\Delta y'=v_2\Delta t'$，故
+\[
+ \tan\theta=\frac{\Delta y}{\Delta x}=-\gamma_1\frac{v_1v_2}{c^2}.
+\]
+向右的标记在实验室同时截取时位于更低处，符号为负。这里使用了长度、同时性结论，但没有作矩阵相乘。
+\SRfig{p13s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](-.3,0)--(5,0)node[right]{$x$};\draw[axis](0,-2)--(0,1)node[above]{$y$};\draw[DeepBlue,very thick](0,0)--(4,-1.2);\draw[guide](4,0)--(4,-1.2);\node[right]at(4,-1.2){$t=0$的标记列};\node[below]at(2,-1.7){$\tan\theta=-\gamma_1\beta_1\beta_2$};\end{tikzpicture}}{练27.13的解图：画的是同时空间快照中的实物方向，而不是抽象四维坐标轴的欧氏转角。}
+(b) 两次变换依次给 $ct'=\gamma_1(ct-\beta_1x)$、$y'=y$，以及 $y''=\gamma_2(y'-\beta_2ct')$。标记列满足 $y''=0$，所以 $y=\beta_2\gamma_1(ct-\beta_1x)$。在 $t=0$ 截面正好得到图~\ref{r2ch27:fig:p13s} 的斜率。
+
+若改取抽象坐标轴 $ct''=0,y''=0$，则 $ct'=0,y'=0$，它在 $S$ 的空间投影仍沿 $x$；那是一组不同时的事件，不能拿来代替实物杆的同时快照。本题的实物倾角也不能不加定义就称作与某个标准合成推促相比的维格纳转角。
+\end{solution}
+
+\subsection*{练27.14｜发射损失反冲能，吸收还需提供反冲能}
+\begin{solution}
+(a) 图~\ref{r2ch27:fig:p14q} 中N的初质量为 $M+\Delta/c^2$，末质量为 $M$，在初始静止系用两体衰变公式得
+\[
+ \varepsilon_{\rm em}=\frac{(Mc^2+\Delta)^2-M^2c^4}{2(Mc^2+\Delta)}
+ =\Delta\frac{2Mc^2+\Delta}{2(Mc^2+\Delta)}
+ \simeq\Delta-\frac{\Delta^2}{2Mc^2}.
+\]
+对于初始静止的N'，吸收前四动量平方为 $M^2c^2+2M\varepsilon_{\rm abs}$，末质量为 $M+\Delta'/c^2$，所以
+\[
+ \varepsilon_{\rm abs}=\Delta'+\frac{\Delta'^2}{2Mc^2}.
+\]
+发射光能小于能级差，吸收所需光能却大于能级差，两个反冲项方向相反。
+\SRfig{p14s}{\SRmossbauer{发射：$\Delta-\Delta^2/(2Mc^2)$\\吸收：$\Delta'+\Delta'^2/(2Mc^2)$}}{练27.14的解图：靠近运动产生蓝移，补偿能级差和两端反冲造成的共振缺口。}
+(b) 图~\ref{r2ch27:fig:p14s} 中光向右、吸收核向左，吸收核系光能为 $\gamma_v(1+v/c)\varepsilon_{\rm em}$。令 $R=\varepsilon_{\rm abs}/\varepsilon_{\rm em}$，则
+\[
+ \frac vc=\frac{R^2-1}{R^2+1}.
+\]
+若 $R<1$，所需带符号速度相当于远离，不能仍称接近。小反冲、小失谐的主阶为
+\[
+ \frac vc\simeq\frac{\sigma'-\sigma}{\sigma}+\frac{h\sigma}{Mc},\qquad
+ \sigma_{\rm em}\simeq\sigma-\frac{h\sigma^2}{2Mc}.
+\]
+忽略二阶的失谐与反冲乘积。反过来若给定 $v,\sigma$，则 $\sigma'\simeq\sigma(1+v/c)-h\sigma^2/(Mc)$。即使 $\sigma'=\sigma$，自由核也需补偿两次反冲能，不能简单令 $v=0$。
+
+(c) 若晶格以无声子方式整体反冲，有效反冲质量远大于单核质量，应以相应整体质量估算反冲能，两项反冲均可极小。真实晶体还涉及声子激发概率、线宽及环境导致的能级差；这些不由运动学单独给出。题中自由核质量 $M$ 的公式说明反冲机制，不可把它本身当成无反冲穆斯堡尔过程。
+\end{solution}
+
+\subsection*{练27.15｜内线不在质量壳，外线仍严格守恒}
+\begin{solution}
+(a) 图~\ref{r2ch27:fig:p15q} 左侧是相互作用拓扑，不是四段可观测的经典电子轨道。若自由光子真实产生未来向的正负电子对，初态四动量平方为零，末态至少为 $4m_e^2c^2$，不可能守恒。更一般地，同一质量壳上的有质量电子若吸收非零真空光子，$(P+K)^2=P^2+2P\cdot K>P^2$；因此电子线在吸收前后不可能都保持同一质量壳。至少部分内线必须离壳，即为虚内线。虚内线并不意味着顶点可以违反能量动量守恒。
+
+(b) 令 $\varepsilon_0=h\nu_0,k_0=\varepsilon_0/(\hbar c)$。两入射方向为相对 $+x$ 的 $\pm60^\circ$，总能量 $2\varepsilon_0$、总动量 $\varepsilon_0\uvec x/c$。一个出射光子能量 $\varepsilon$、传播角 $\theta$，另一个的质量壳要求
+\[
+ (2\varepsilon_0-\varepsilon)^2
+ -|\varepsilon_0\uvec x-\varepsilon\vect n|^2=0,
+\]
+所以
+\[
+ \nu(\theta)=\frac{3\nu_0}{2(2-\cos\theta)},\quad
+ \nu_{\min}=\nu_0/2,\quad\nu_{\max}=3\nu_0/2.
+\]
+两端分别对应后向、前向出射；另一光子频率始终为 $2\nu_0-\nu>0$。
+\SRfig{p15s}{\begin{tikzpicture}[font=\footnotesize,scale=.95]\draw[axis](-1,0)--(3,0)node[right]{$k_x/k_0$};\draw[axis](0,-1.4)--(0,1.6)node[above]{$k_\perp/k_0$};\draw[DeepBlue,thick](.5,0)ellipse(1 and .8660254);\fill(0,0)circle(1.7pt)(1,0)circle(1.7pt);\node[above left]at(0,0){O};\node[below]at(1,0){K};\node[below left]at(-.5,-.12){$-1/2$};\node[below right]at(1.5,-.12){$3/2$};\node[align=left,anchor=west]at(4.2,.7){中心：$k_0/2$\\半长轴：$k_0$\\半短轴：$\sqrt3k_0/2$};\end{tikzpicture}}{练27.15的解图：两出射波矢首尾相接，总矢量固定，模长之和也固定。}
+由 $\vect k_3+\vect k_4=k_0\uvec x$ 和 $k_3+k_4=2k_0$，出射端点满足 $|\vect k|+|k_0\uvec x-\vect k|=2k_0$。三维为绕 $x$ 的旋转椭球，入射平面的截线为图~\ref{r2ch27:fig:p15s} 的椭圆，方程
+\[
+ \frac{(k_x-k_0/2)^2}{k_0^2}+\frac{k_y^2+k_z^2}{3k_0^2/4}=1.
+\]
+这是允许运动学范围，不表示各点散射概率相同；概率还取决于相互作用振幅。
+\end{solution}
+
+\subsection*{练27.16｜追逐轨迹和信号光路是两条不同曲线}
+\begin{solution}
+(a) 沿图~\ref{r2ch27:fig:p16q} 的瞬时连线DR，令单位矢量为 $\vect e_r=(\cos\theta,\sin\theta)$。图~\ref{r2ch27:fig:p16path} 的曲线来自D始终沿该方向运动。相对速度为 $v\uvec x-v\vect e_r$，沿连线和平行角方向分解：$\dot r=v(\cos\theta-1)$、$r\dot\theta=-v\sin\theta$。相除后$\dd\ln r/\dd\theta=(1-\cos\theta)/\sin\theta=\tan(\theta/2)$。
+积分得$\ln r=-2\ln\cos(\theta/2)+C$；
+初始$\theta=\pi/2,r=L$确定$\e^C=L/2$，所以
+\[
+ r=\frac{L}{2\cos^2(\theta/2)}=\frac{L}{1+\cos\theta}.
+\]
+初始 $\theta=\pi/2$ 时 $r=L$；$\theta\to0$ 时 $r\to L/2$，且 $\dot\theta\to0$，只能在无限长时间中渐近，不会追上。
+
+(b) D的速率恒定，只有垂直其速度的加速度，大小 $a=v|\dot\theta|=v^2\sin\theta/r$。式~\eqref{r2ch27:eq:force-components} 给
+\[
+ F=\frac{\gamma_vm v^2}{L}\sin\theta(1+\cos\theta).
+\]
+力沿使方向角减小的法向，$\vect F=F(\sin\theta,-\cos\theta)$，与速度垂直而不做功。不能使用纵向的 $\gamma^3$ 因子。
+\SRfig{p16s}{\SRpursuit{$r=L/(1+\cos\theta)$\\$\vect F\perp\vect u_D$\\信号沿DB，不沿DR}}{练27.16的解图：R继续前进到B；其接收事件由光速方程求出。}
+(c) 设从发射到接收的实验室时间为 $T$，$\beta=v/c$。图~\ref{r2ch27:fig:p16s} 中连接向量为 $r\vect e_r+vT\uvec x$，所以 $c^2T^2=r^2+2rvT\cos\theta+v^2T^2$。记 $D_\theta=\sqrt{1-\beta^2\sin^2\theta}$，正根给
+\[
+ \frac r{cT}=D_\theta-\beta\cos\theta,\qquad
+ n_x=\cos\theta(D_\theta-\beta\cos\theta)+\beta,\quad
+ n_y=\sin\theta(D_\theta-\beta\cos\theta).
+\]
+两物体速率相同，式~\eqref{r2ch27:eq:signal} 中的洛伦兹因子相消。由 $\vect n\cdot\vect e_r=D_\theta$，最终
+\[
+ \frac{\nu_R}{\nu_0}=\frac{1-\beta n_x}{1-\beta D_\theta}
+ =\frac{D_\theta(D_\theta-\beta\cos\theta)}{1-\beta D_\theta}.
+\]
+分母为正。$\theta\to0$ 时频比趋于1，符合等速平行运动的极限；$v\to0$ 时也趋于1。用瞬时连线直接代作 $\vect n$，会把追逐方向误当成实际光传播方向。
+\end{solution}
+
+\subsection*{练27.17｜同时变换正负载流组分}
+\begin{solution}
+(a) 图~\ref{r2ch27:fig:p17q} 在 $y=a$ 处磁场为 $B_z=\mu_0I/(2\pi a)>0$，电场为零，所以 $\vect F=-qvB_z\uvec y$。若 $q>0$ 则指向导线，负电荷方向反转。
+
+(b) 设正电荷线密度 $\lambda_+>0$、电子 $\lambda_-=-\lambda_+$，电子速度 $-u_e$，故 $I=\lambda_+u_e$。换系速度取 $w$，分别有 $\lambda'_+=\gamma_w\lambda_+$、$I'_+=-\gamma_ww\lambda_+$，以及 $\lambda'_- =\gamma_w(-\lambda_+-wI/c^2)$、$I'_- =\gamma_w(I+w\lambda_+)$。相加得
+\[
+ \lambda'=-\gamma_wwI/c^2,\qquad I'=\gamma_w I,
+ \qquad v'_q=\frac{v-w}{1-vw/c^2}.
+\]
+高斯、安培定律给 $E'_y=-\gamma_wwB_z$、$B'_z=\gamma_wB_z$。点电荷一般仍在运动，故
+\[
+ F'_y=q(E'_y-v'_qB'_z)=-q\gamma_wB_z(w+v'_q)
+ =-\frac{qvB_z}{\gamma_w(1-vw/c^2)}.
+\]
+特别取 $w=v$，点电荷静止，得到 $\vect F'=q\vect E'=-q\gamma_vvB_z\uvec y=\gamma_v\vect F$。横向力本来就不在两系中相等，不能因数值不同宣称物理矛盾。
+\SRfig{p17s}{\begin{tikzpicture}[font=\footnotesize,scale=.85]\draw[very thick](-3,0)--(4,0);\draw[vector](-2,.3)--(0,.3)node[midway,above]{$I'=\gamma_vI$};\fill(1,2)circle(2pt);\node[above]at(1,2){$q,\ v'_q=0$};\draw[vector](1,1.8)--(1,.6)node[midway,right]{$\vect E'$};\draw[<->](-2.7,0)--(-2.7,2)node[midway,left]{$a$};\node at(3,1){$\odot B'_z$};\draw[axis](-3,-.5)--(4,-.5)node[right]{$x'$};\node[align=left,anchor=west]at(5,1){$S'$：取 $w=v>0$\\$\lambda'=-\gamma_vvI/c^2$\\$\vect F'=q\vect E'$};\end{tikzpicture}}{练27.17的解图：电荷在新系静止，受电力而不受磁力；受力方向与实验室磁力一致。}
+(c) 对一般的 $\lambda,I$，同一几何有 $E_y=\lambda/(2\pi\varepsilon_0a)$、$B_z=\mu_0I/(2\pi a)$。分别用 $\lambda'=\gamma_w(\lambda-wI/c^2)$、$I'=\gamma_w(I-w\lambda)$，并用 $\varepsilon_0\mu_0c^2=1$，得到
+\[
+ E'_y=\gamma_w(E_y-wB_z),\qquad
+ B'_z=\gamma_w(B_z-wE_y/c^2).
+\]
+旋转坐标、交换横向方向可写为 $\vect E'_\perp=\gamma_w(\vect E_\perp+\vect w\times\vect B)$、$\vect B'_\perp=\gamma_w(\vect B_\perp-\vect w\times\vect E/c^2)$；平行分量不变。图~\ref{r2ch27:fig:p17s} 的导线只直接验证了这一对横向分量，推广依赖场变换的线性、空间对称性与同一洛伦兹力规律，而非假称一根导线穷尽了所有可能场。
+\end{solution}
+
+\subsection*{练27.18｜逐步反冲相加的是快度}
+\begin{solution}
+图~\ref{r2ch27:fig:p18q} 中每条分支都是一次两体衰变。记 $\mu=m+Q/c^2$，题设规定 $M_n=n\mu$（$n\ge2$）、$M_1=m$。每步在母核自身静止系中，余核的总能量为
+\[
+ E_{n-1}^*=\frac{M_n^2+M_{n-1}^2-m^2}{2M_n}c^2.
+\]
+令余核反冲快度为 $\chi_n\ge0$，则
+\[
+ \cosh\chi_n=\frac{E_{n-1}^*}{M_{n-1}c^2}
+ =\frac{M_n^2+M_{n-1}^2-m^2}{2M_nM_{n-1}}.
+\]
+每一步都满足 $M_n>M_{n-1}+m$，因而存在实的正反冲。若当前余核已向右运动，下一步把逸出核子在该母核系中向左发射，就使余核的反冲继续向右，实验室快度增加 $\chi_n$。
+\SRfig{p18s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](-.3,0)--(8,0)node[right]{$x$};\foreach\x/\lab in {0/{\chi_{20}},2.3/{\chi_{19}},4.6/{\cdots},6.5/{\chi_2}}{\draw[vector](\x,.5)--++(1.2,0);\node[above]at(\x+.6,.6){$\lab$};}\node at(3.7,-.8){所有余核反冲共线同向，$\eta_f=\sum_{n=2}^{20}\chi_n$};\end{tikzpicture}}{练27.18的解图：每次向前增加快度，释放核子在当时母核系中向后。}
+还需证明这种取向给最大值。若一步反冲与母核运动夹角为 $\alpha$，实验室余核洛伦兹因子为
+\[
+ \cosh\eta\cosh\chi_n+\sinh\eta\sinh\chi_n\cos\alpha.
+\]
+在给定 $\eta,\chi_n$ 下，$\cos\alpha=1$ 最大，且以后可达的最大快度随当前快度单调增加。故逐步同向可得到全局最大：
+\[
+ \boxed{\frac{u_{\max}}c=\tanh\!\left[\sum_{n=2}^{20}
+ \operatorname{arcosh}\frac{M_n^2+M_{n-1}^2-m^2}{2M_nM_{n-1}}\right]}.
+\]
+若需直接代数值，可取 $\delta=m/\mu$，则 $\cosh\chi_2=1/\delta$；对 $n\ge3$，$\cosh\chi_n=1+(1-\delta^2)/[2n(n-1)]$。这十九项都是有限、明确的函数。
+
+图~\ref{r2ch27:fig:p18s} 的最后一步 $M_2\to m+m$ 释放 $2Q$，前十八步每步释放 $Q$，总放能为 $20Q$，等于初始静能超过20个自由核子的部分。若改用每个\emph{连接}吸能 $Q$ 的另一模型，质量应为 $nm+(n-1)Q/c^2$，那将给出不同答案；不能在本题中途偷换平均结合能的定义。$Q\to0$ 时所有快度趋零，结果也趋零；任何有限 $Q$ 下 $u_{\max}<c$。
+\end{solution}
+
+\subsection*{练27.19｜面电流含有随边界运动的法向部分}
+\begin{solution}
+(a) 图~\ref{r2ch27:fig:p19q} 左侧净面电荷为零，$\vect E_0=0$。正电流沿截面切线、大小 $K_0=\sigma_0u$ 恒定，等效无限长螺线管电流面。由安培边界条件及外场为零，内场为 $\vect B_0=\mu_0K_0\uvec z$。变到题设 $S$，运动方向的半轴变为 $a/\gamma_v$，要等于横向半轴 $b$，故
+\[
+ \gamma_v=a/b,\qquad v=c\sqrt{1-b^2/a^2}.
+\]
+此时柱面在 $S$ 沿 $+x$ 运动。
+
+(b) 用当前圆的极角 $\theta$ 参数化同一柱面点：$x_0=a\cos\theta,y_0=b\sin\theta$。记 $h(\theta)=\sqrt{a^2\sin^2\theta+b^2\cos^2\theta}$，则原面电流为
+\[
+ (K_{0x},K_{0y})=\frac{K_0}{h}(-a\sin\theta,b\cos\theta).
+\]
+不能直接把这个二维面密度当作体密度变换后就停止，还须计入法向厚度雅可比。以 $F_0=x_0^2/a^2+y_0^2/b^2-1$ 表示面，薄层分布为 $\delta(F_0)|\nabla_0F_0|$；在 $S$ 同时切片上 $F_0=((x-vt)^2+y^2)/b^2-1$。两梯度模之比为 $h/a$。
+
+对 $\rho_0=0$ 的薄层四电流作速度 $-v$ 推促，再乘该因子，得到总面电荷、总面电流
+\begin{align*}
+ \sigma(\theta)&=-\gamma_v\frac{vK_0}{c^2}\sin\theta,\\
+ K_x(\theta)&=-\gamma_vK_0\sin\theta,\qquad
+ K_y(\theta)=\frac{K_0}{\gamma_v}\cos\theta.
+\end{align*}
+\SRfig{p19s}{\begin{tikzpicture}[font=\footnotesize,scale=.9]\draw[DeepBlue,thick](0,0)circle(1.6);\draw[axis](-2.1,0)--(3,0)node[right]{$x-vt$};\draw[axis](0,-2)--(0,2.2)node[above]{$y$};\node[above]at(0,1.7){$\sigma<0$};\node[below]at(0,-1.7){$\sigma>0$};\draw[vector](.4,.2)--(.4,1.1)node[right]{$\vect E$};\node at(-.6,.3){$\odot B_z$};\node[align=left,anchor=west]at(3.5,.5){$\vect K_{\rm rel}=K_0\vect e_\theta/\gamma_v$\\$\vect K=\vect K_{\rm rel}+\sigma v\uvec x$};\end{tikzpicture}}{练27.19的解图：上负下正形成向上电场；总面电流包含柱面平移带来的对流部分。}
+相对于柱面的传导电流为
+\[
+ \vect K_{\rm rel}=\vect K-\sigma v\uvec x
+ =\frac{K_0}{\gamma_v}(-\sin\theta,\cos\theta).
+\]
+它严格沿圆的切线。总电流一般有法向分量 $\vect K\cdot\vect n=\sigma v\cos\theta$，与运动电荷面一致，不应错误地强迫总电流也纯切向。
+
+(c) 图~\ref{r2ch27:fig:p19s} 中外部电场为零，高斯边界条件 $\vect n\cdot(\vect E_{\rm out}-\vect E_{\rm in})=\sigma/\varepsilon_0$ 给
+\[
+ \vect E_{\rm in}=\gamma_vvB_0\uvec y.
+\]
+在圆柱顶部 $\theta=\pi/2$，边界运动沿切线，法向速度为零；安培小回路直接给 $B_{\rm in}=\mu_0\gamma_vK_0=\gamma_vB_0$，方向 $+z$。在一般位置不能漏掉运动不连续面引起的位移电流。设 $\Delta\vect E=\vect E_{\rm out}-\vect E_{\rm in}$、$v_n=v\cos\theta$，由麦克斯韦方程的分布项得
+\[
+ \vect n\times(\vect B_{\rm out}-\vect B_{\rm in})
+ =\mu_0\vect K-\frac{v_n}{c^2}\Delta\vect E.
+\]
+代入本题结果，$x$ 分量为 $-\gamma_vB_0\sin\theta$；$y$ 分量为 $[B_0/\gamma_v+\gamma_v(v^2/c^2)B_0]\cos\theta=\gamma_vB_0\cos\theta$，与均匀内场一致。这样不用预设场变换式即可得到两内场，且 $E=vB$ 的方向和大小均得到核对。
+\end{solution}
+
+\subsection*{练27.20｜生成阈值与衰变端点分两步计算}
+\begin{solution}
+(a) 图~\ref{r2ch27:fig:p20q} 的中子在实验室静止。先以 MeV 表示各质量的静能，避免混用 $m$ 与 $mc^2$。中微子无质量，初态不变能量平方为 $(m_nc^2)^2+2m_nc^2E_\nu$；阈值末态不变能量为 $(m_\tau+m_p)c^2$。因此
+\[
+ E_{\nu,\rm th}=\frac{(1777+938.2)^2-939.6^2}{2\times939.6}\ \mathrm{MeV}
+ =3453\ \mathrm{MeV}=3.453\ \mathrm{GeV}.
+\]
+这不是仅需 $1777\,$MeV 的静能增加；实验室末态必须整体运动。此时 $\tau$ 的总能量、动量为
+\[
+ E_\tau=\frac{m_\tau}{m_\tau+m_p}(E_\nu+m_nc^2)=2875.001\ \mathrm{MeV},
+ \qquad p_\tau c=\frac{m_\tau}{m_\tau+m_p}E_\nu=2260.067\ \mathrm{MeV}.
+\]
+得 $\beta_\tau=.786110$、$\gamma_\tau=1.617896$。
+\SRfig{p20s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](-.3,0)--(5,0)node[right]{$x$};\draw[vector](0,0)--(4,0)node[midway,below]{$p_\tau$};\draw[vector](0,0)--(2.6,1.5)node[above]{$\vect p_e$};\draw[component](2.6,1.5)--(4,0)node[midway,right]{$\vect p_{\nu\nu}$};\node[align=left,anchor=west]at(5.5,1){端点：$(P_\tau-P_e)^2=0$\\两个中微子同向};\end{tikzpicture}}{练27.20的解图：剩余中微子对在端点合为类光系统，不是分别静止的两个粒子。}
+(b) 记电子总能量为 $E_e$，两中微子总四动量为 $Q=P_\tau-P_e$。它们未来向、质量可忽略，故 $Q^2\ge0$。在图~\ref{r2ch27:fig:p20s} 的 $30^\circ$ 方向，条件为
+\[
+ E_\tau E_e-p_\tau c\sqrt{E_e^2-m_e^2c^4}\cos30^\circ
+ \le\frac{m_\tau^2c^4+m_e^2c^4}{2}.
+\]
+端点取等号。令 $A=E_\tau,B=p_\tau c\cos30^\circ,C=(m_\tau^2c^4+m_e^2c^4)/2$。
+端点方程为$AE_e-C=B\sqrt{E_e^2-m_e^2c^4}$。
+平方并整理，得到
+$(A^2-B^2)E_e^2-2ACE_e+C^2+B^2m_e^2c^4=0$。
+其判别式的四分之一为$B^2[C^2-m_e^2c^4(A^2-B^2)]$；
+本题$B>0$，取较大根为
+\[
+ E_{e,\max}=\frac{AC+B\sqrt{C^2-m_e^2c^4(A^2-B^2)}}{A^2-B^2}.
+\]
+代回未平方方程确认正分支，并检查 $E_\tau-E_e>0$，得 $E_{e,\max}=1720.40994\,$MeV。若忽略电子质量，直接有
+\[
+ E_{e,\max}\simeq\frac{m_\tau^2c^4}{2(E_\tau-p_\tau c\cos30^\circ)}
+ =1720.40996\ \mathrm{MeV}.
+\]
+两者差约 $2\times10^{-5}\,$MeV，远小于四位有效数字精度，所以答案为 $1.720\,$GeV。该端点是运动学上界，边界处的相空间权重可以为零；不能由端点公式推断观测谱在这里最高。
+\end{solution}
+
+\subsection*{练27.21｜同步差与钟走时给出两种互倒积分}
+\begin{solution}
+(a) 由 $p=\gamma mv$、$\dd s=v\dd t$，沿图~\ref{r2ch27:fig:p21q} 一圈的固有时为
+\[
+ T_1=\oint\frac{\dd t}{\gamma}=m\int_0^S\frac{\dd s}{p(s)}.
+\]
+动量给定为弧长函数，且严格正，积分包含每个速度变化段，不能只使用周期平均速度。
+
+(b) 必须同时考虑钟流的空间梯度和随粒子的走时。用 $\mathcal T(t,s)$ 表示切开接缝后的钟读数场，在所考察实验室时刻记 $A=\partial_t\mathcal T,B=\partial_s\mathcal T$。钟随流运动，沿粒子有 $A+vB=1/\gamma$。当地瞬时静止系的同时条件为 $\dd t=v\dd s/c^2$，同步要求沿此方向 $\dd\mathcal T=0$，即 $B+Av/c^2=0$。联立得
+\[
+ A=\gamma,\qquad B=-\gamma v/c^2=-p/(mc^2),
+ \qquad T_2=\frac1{mc^2}\int_0^S p(s)\dd s.
+\]
+若只将相对论同时差乘以单只钟的 $1/\gamma$，会漏掉钟流在固定空间点的对流贡献，得到错误因子。
+\SRfig{p21s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](0,0)--(6.5,0)node[right]{$s$};\draw[axis](0,-2.2)--(0,.5)node[above]{$\mathcal T(t_*,s)$};\draw[DeepBlue,thick](0,0)to[out=-15,in=160](5.5,-1.8);\draw[<->](5.9,0)--(5.9,-1.8)node[midway,right]{$T_2$};\node[below]at(0,0){$0^+$};\node[below]at(5.5,0){$S^-$};\end{tikzpicture}}{练27.21的解图：在同一实验室切片上，局域同步钟读数沿流向下降，闭合点存在接缝。}
+图~\ref{r2ch27:fig:p21s} 只表示指定时刻的局域校准。一般变速流不可能让这个读数场在以后永久保持相同稳态梯度，因为 $\partial_sA=\partial_s\gamma$ 与 $\partial_tB$ 未必相容；题目不附加这一不可能的全时同步要求。
+
+(c) 柯西不等式给 $(\int p\dd s)(\int\dd s/p)\ge S^2$，等号要求 $p(s)$ 恒定。简单闭合平面曲线的等周不等式 $S^2\ge4\pi A$，等号要求圆。因此
+\[
+ T_1T_2\ge\frac{S^2}{c^2}\ge\frac{4\pi A}{c^2},
+\]
+两步同时取等号当且仅当轨迹为圆、速率恒定。质量消去、量纲为时间平方，均符合预期。若允许自交曲线或带符号面积，须重新指定等周不等式中的面积定义，不能原样沿用结论。
+\end{solution}
+
+\subsection*{练27.22｜夹角决定可用于造质量的能量}
+\begin{solution}
+两光子总四动量平方给不变能量 $E_*^2=2E\epsilon(1-\cos\psi)$。阈值末态电子、正电子在动量中心系都静止，故 $E_*=2m_ec^2$，得到
+\[
+ E_{\rm th}=\frac{2m_e^2c^4}{\epsilon(1-\cos\psi)}.
+\]
+正碰 $\psi=\pi$ 时，$E_{\rm th}=m_e^2c^4/\epsilon=2.611\times10^{11}\,$eV。$60^\circ$ 时 $1-\cos\psi=1/2$，阈值为正碰的4倍，即 $1.044\times10^{12}\,$eV。
+\SRfig{p22s}{\begin{tikzpicture}[font=\footnotesize]\node[draw,align=center]at(0,0){正碰\\$E\epsilon=m_e^2c^4$};\node[draw,align=center]at(5,0){$60^\circ$ 入射\\$E\epsilon=4m_e^2c^4$};\node[align=center]at(2.5,-1.3){同向：总四动量类光，不能产生有质量粒子对};\end{tikzpicture}}{练27.22的解图：相同软光子能量下，正碰最有效，同向永远无运动学阈值。}
+图~\ref{r2ch27:fig:p22q} 中角度是两个传播方向间的夹角。若将相遇图上两条位置射线之间的补角误作传播角，会将正碰算成同向。图~\ref{r2ch27:fig:p22s} 的同向极限为无有限阈能，而非能量足够高就一定可以。
+\end{solution}
+
+\subsection*{练27.23｜发射光能也携带动量}
+\begin{solution}
+图~\ref{r2ch27:fig:p23q} 中火箭向前、光束向后。在火箭瞬时静止系，发光前质量为 $M$，发光后为 $M+\dd M$（$\dd M<0$），火箭向前增加微小快度 $\dd\eta$。发射向后光能为 $\dd E_\gamma>0$。对一阶小量列能量、动量：
+\[
+ \dd E_\gamma=-c^2\dd M,\qquad Mc\dd\eta=\dd E_\gamma/c,
+ \quad \dd\eta=-\dd M/M.
+\]
+微小后退光束承接了与火箭相反的动量，故不能只列一个能量等式。共线快度相加，积分得到
+\[
+ \eta=\ln(M_0/M),\quad
+ \frac uc=\tanh\eta=\frac{M_0^2-M^2}{M_0^2+M^2},\quad
+ \gamma=\frac12\left(\frac{M_0}M+\frac M{M_0}\right).
+\]
+\SRfig{p23s}{\begin{tikzpicture}[font=\footnotesize]\node[draw,align=center](initial)at(0,0){初态\\$E=M_0c^2,\ P=0$};\node[draw,align=center](rocket)at(5.5,1){火箭\\$E_R=\frac12(M_0+M^2/M_0)c^2$};\node[draw,align=center](light)at(5.5,-1){后向光\\$E_\gamma=\frac12(M_0-M^2/M_0)c^2$};\draw[component](initial.east)--(rocket.west);\draw[component](initial.east)--(light.west);\end{tikzpicture}}{练27.23的解图：两份末态能量之和等于初能量，火箭和光的总动量相消。}
+实验室中累计光能由完整系统守恒得 $E_{\gamma,\rm lab}=M_0c^2-\gamma Mc^2=(M_0^2-M^2)c^2/(2M_0)$，方向全部为后向；火箭动量 $\gamma Mu=E_{\gamma,\rm lab}/c$，与图~\ref{r2ch27:fig:p23s} 一致。
+
+若错把静能损失 $(M_0-M)c^2$ 全部赋给火箭动能，会漏掉实际已经离开系统的光能。$M\to M_0$ 时速度趋零，$M\to0$ 时速度趋近 $c$；任意正的剩余质量都不会达到光速。公式是连续、准直、无其他损失的理想上限。
+\end{solution}
+
+\subsection*{练27.24｜先保留镜的反冲，再取重镜极限}
+\begin{solution}
+图~\ref{r2ch27:fig:p24q} 中初态镜四动量为 $P=(E/c,p\uvec x)$，入光为 $K=(\varepsilon/c,\varepsilon\uvec x/c)$，返光为 $K_r=(\varepsilon_r/c,-\varepsilon_r\uvec x/c)$。末镜 $P_f=P+K-K_r$，同一不变质量要求 $P_f^2=P^2$。展开得
+\[
+ \varepsilon(E-pc)-\varepsilon_r(E+pc)-2\varepsilon\varepsilon_r=0,
+\]
+所以
+\[
+ \boxed{\varepsilon_r=\frac{\varepsilon(E-pc)}{E+pc+2\varepsilon}},\quad
+ E_f=E+\varepsilon-\varepsilon_r,\quad
+ p_f=p+\frac{\varepsilon+\varepsilon_r}{c}.
+\]
+\SRfig{p24s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](-.3,0)--(7.5,0)node[right]{$p_x$};\draw[vector](0,.7)--(2.4,.7)node[midway,above]{$p$};\draw[component](2.4,.7)--(5.8,.7)node[midway,above]{$(\varepsilon+\varepsilon_r)/c$};\draw[vector](0,-.5)--(5.8,-.5)node[midway,below]{$p_f$};\end{tikzpicture}}{练27.24的解图：光反向后，给镜的动量是两份光动量大小之和。}
+式中 $E-pc>0$，返光能量为正。将结果代回 $E_f^2-p_f^2c^2=M^2c^4$ 可检验质量壳。$M\to\infty$ 且初速度 $u$ 固定时，$2\varepsilon/(E+pc)\to0$，恢复 $\varepsilon_r/\varepsilon=(E-pc)/(E+pc)=(1-u/c)/(1+u/c)$，即例27.4的双重多普勒结果。
+
+若 $u=0$，则 $E=Mc^2,p=0$，$\varepsilon_r=\varepsilon/[1+2\varepsilon/(Mc^2)]$，是自由重粒子 $180^\circ$ 反向散射的反冲公式。图~\ref{r2ch27:fig:p24s} 说明即使镜初始静止，返光也并非严格等能；只有反冲能可忽略时才近似等频。对退行镜，$u>0$ 与反冲均进一步降低返光能量。
+\end{solution}

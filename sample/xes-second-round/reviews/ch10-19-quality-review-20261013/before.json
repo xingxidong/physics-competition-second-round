@@ -1,0 +1,402 @@
+{
+  "10": {
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch10-cycles.tex": "aeaa505ad0db6dbcdc7d418b8ef98c3f23e2d9a6e5a08d1fbf5a0920ba6157f3",
+      "chapters/ch10-diagrams.tex": "01595de3bc2eaa727158c9736a5955d16dc676f21771fbf6ab8421ae7b072ebd",
+      "chapters/ch10-entropy-calculation.tex": "3ae40b2239f94eeb3766921c00cf7ffb46d169bc2f4c435cfa5e88ca0740975a",
+      "chapters/ch10-entropy.tex": "30c554db5150622f08b079cc83ed890a60f42314f00d796c6949e28c26ced798",
+      "chapters/ch10-examples.tex": "0e6d62329b3fb89eef707fe1e66e38b767b39974b9f0748c9651ba3e01363bc2",
+      "chapters/ch10-potentials.tex": "46ea97b533763c65ad478b2d664dc197b0e7dd2ed2d9ff608cc8468b75d594f1",
+      "chapters/ch10-practice.tex": "6f8e79daf3a46073dde469214ae5f76e56c1a71cf2578265733cdcdee8513c96",
+      "chapters/ch10-second-law.tex": "daeaa077f678448ca6347fbb50d4115e36584ac6e2000d65e1c345b726876a99",
+      "chapters/ch10-solutions.tex": "0bb66fb434e2bc578c905aa4e8d5e36dc36e57647d02e1bb7708fb86bf990b53",
+      "chapters/ch10-transport.tex": "bc8a19d2c42abce99b97cdf857e359f876daf18c05a9559e3e9aed82183c401a",
+      "chapters/ch10.tex": "4bce7b267003c951cdd0853662fd10e41535a3eb20da5d7dc9ad7193f1ed1c90",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "artifacts": {
+      "chapter-10-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第10章_热力学第二定律_含详解.pdf",
+        "sha256": "ca7489f37c54b56866211b2cd49c841f330b4969d9a7724a36a1e3f49f5054a5",
+        "pages": 49,
+        "status": "sample_reviewed"
+      },
+      "chapter-10-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第10章_热力学第二定律_无解答.pdf",
+        "sha256": "34be1f05d3a7d83c13caddc8f49e706527cb523eb954b37e2690d23a922de09e",
+        "pages": 6,
+        "status": "sample_reviewed"
+      }
+    },
+    "counts": {
+      "examples": 10,
+      "practices": 20,
+      "solutions": 30,
+      "figures": 37
+    }
+  },
+  "11": {
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch11-classical.tex": "8493fbf92901f872a5d44904354bdecc8981b768bc41ad1d55e334f10961e709",
+      "chapters/ch11-diagrams.tex": "cb87527599b1e5c7afb4f3860bf585a2dfa80adf7151ca97691b68c01f201a5e",
+      "chapters/ch11-electrons.tex": "a84f9d8ca45f1d357acc791a74b04ecf4021f7aeafd044d5f5c059c2ba09907d",
+      "chapters/ch11-examples.tex": "b7661bbb7a95c1fb8494c5ac302f185b1bf100692dbf6ed74698e7687ad2b1e4",
+      "chapters/ch11-extreme.tex": "a1d6815a95650b5100b12f849df490de17ff0a4fdc53eb966b8022d632028c36",
+      "chapters/ch11-liquids.tex": "4d9e6b4dd9210614d35d5ae4cc843f2f447ebc1a2db183d2531508a995c8c6a6",
+      "chapters/ch11-practice.tex": "dea20ba1024287b0a5335355562bf9e96f4168459a24961b701eb0134ff0361c",
+      "chapters/ch11-quantum.tex": "e13b0b0947f56153fff2fabeaf4c0d5d9414f61ed4a8340e7157b3d364d62d80",
+      "chapters/ch11-solutions.tex": "ba6a947af1b82a852aaab79d5b64aad194b216e96d4a5227242f910a9d25840f",
+      "chapters/ch11-surface.tex": "4d6760a80f2313c1ba1acb1a9f12d6010ec644aa9d2f618727b54a2822bc8b26",
+      "chapters/ch11.tex": "521805bc981decfa928c7f9b11e5467b7a87d282d6fc77200d3d0a3052ba701d",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "artifacts": {
+      "chapter-11-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第11章_液体与固体的性质_含详解.pdf",
+        "sha256": "41b3425735554432211ddba1ac3c6d9d6a50948a4dcd038a925cdd890f2f6d72",
+        "pages": 32,
+        "figures": 29,
+        "status": "sample_reviewed"
+      },
+      "chapter-11-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第11章_液体与固体的性质_无解答.pdf",
+        "sha256": "e552bdef38297ec2b8c533ccf2a6f70d2dbade5b641b233979eaf0d35034534a",
+        "pages": 5,
+        "figures": 5,
+        "status": "sample_reviewed"
+      }
+    },
+    "counts": {
+      "examples": 8,
+      "practices": 18,
+      "solutions": 26,
+      "figures": 29
+    }
+  },
+  "12": {
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch12-clapeyron.tex": "9842eed38f16d98075068ad39c9f9309ffa41b21f5b6af5f12435115f73bc1c0",
+      "chapters/ch12-diagrams.tex": "13d2e086dbb7b0ca5f8dbec4378612da758cfc4591fb5f469d14ea2ff785b12d",
+      "chapters/ch12-energy.tex": "b11d6c52e8d0f0d509fd0586b091d30d522fd2313563f8921a7602c6445e8a16",
+      "chapters/ch12-equilibrium.tex": "d064275398849703c98cd8c640a24d2dfdf16b7933ceac9123e67ad5e0ec1cda",
+      "chapters/ch12-examples.tex": "9dbfcb1b103d70112913179307230e9b491c1b20419f31ffd6ea79923274802d",
+      "chapters/ch12-practice.tex": "51b79b1e27a3f9ded69234dcd09c2c282ec937521c7baecfdbfd87eb8bab9291",
+      "chapters/ch12-real.tex": "27d1a61432a19a94249a510d5e1d1619277709af513661c46ff4d7b688b21433",
+      "chapters/ch12-solutions.tex": "a5b4334e28a9daa661a36bdf616805445858b3ed19da71eea02f37c0d1a017eb",
+      "chapters/ch12-vapor.tex": "2e81c2922282686f33f726a326c0c587aff7123c62f71f7a492efedd506a7923",
+      "chapters/ch12.tex": "48e98abe3f27038e7751f4158332d2ee56b2b5ba48b58cf959d7b2d1dea9cde0",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "artifacts": {
+      "chapter-12-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第12章_相与相变_含详解.pdf",
+        "sha256": "04475ba6c6ef0caa903b20722b36aeaeb038fd3d8a3ea675f89d5f2bbf19ff5e",
+        "pages": 28,
+        "figures": 26,
+        "status": "sample_reviewed"
+      },
+      "chapter-12-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第12章_相与相变_无解答.pdf",
+        "sha256": "83940f6eb9b42b86e7bbf2540685510ccb7b3f97c09c91ab794c3225acfc6330",
+        "pages": 5,
+        "figures": 5,
+        "status": "sample_reviewed"
+      }
+    },
+    "counts": {
+      "examples": 8,
+      "practices": 18,
+      "solutions": 26,
+      "figures": 26
+    }
+  },
+  "13": {
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch13-diagrams.tex": "20324fc00d84c3365a87f76c49dd2ea9d015c2770772eb4a26201ed53c108c85",
+      "chapters/ch13-ensemble.tex": "c2fe1a6a8b3a4ecedcd3ec2a0ca0308b74d62a623840f5e42f699ed2dcb473bf",
+      "chapters/ch13-entropy.tex": "8b69a091be6ebc7ba3ac5e610b2c6d4dd47368c36fc7ef79f1f15ceb67e6d5b4",
+      "chapters/ch13-equipartition.tex": "d4087f07030ccac1803835c6c7b296fe1522a7047a55ec814b9ae74a6b5cf074",
+      "chapters/ch13-examples.tex": "6b0782c140a8d5c41c8bf886408d3740ac79b3cf9b75b540210013e9612d4ed5",
+      "chapters/ch13-maxwell.tex": "82fb4988f065e1ec4b912bb58297317c3adbae22c4d0cb8d1d3098ada12bafeb",
+      "chapters/ch13-moments.tex": "7ddcaa5572ed6b320667b038fe58c3f4821d1387e8195822a3b20ef5afe71fa6",
+      "chapters/ch13-practice.tex": "fdeb6fbd1bc4d2a163ff27cecad5c2de8385b81d00d37c2c4bbfd92ab7fcdb9a",
+      "chapters/ch13-probability.tex": "050fd2ee16292a8034be498411b2d73d603a352fca339ee2330e4cdc9c40b70e",
+      "chapters/ch13-solutions.tex": "c2ddb7ccdf4d2a387197ad0d53ddf0571a98281ba23df2c9590d90bcf87f55ae",
+      "chapters/ch13-workheat.tex": "40e547db1595371654aa50a83ca4bb1656d5e9b7722af2fed57e567edb88a415",
+      "chapters/ch13.tex": "deb24ffa29d4f3c034d4ac076cbf669abb6d58f540c4d1a645ef0840819ef8c1",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "artifacts": {
+      "chapter-13-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第13章_统计物理_含详解.pdf",
+        "sha256": "d24db37fb0c44dc0f9df9b320007f77d9dee6b78a72cc7b1a4e97f6af7775c2b",
+        "pages": 32,
+        "figures": 26,
+        "status": "sample_reviewed"
+      },
+      "chapter-13-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第13章_统计物理_无解答.pdf",
+        "sha256": "b6144389a0434c4ed4b17b806829810ee7e2bef94c7636977c98599db4cff1bb",
+        "pages": 4,
+        "figures": 3,
+        "status": "sample_reviewed"
+      }
+    },
+    "counts": {
+      "examples": 10,
+      "practices": 20,
+      "solutions": 30,
+      "figures": 26
+    }
+  },
+  "14": {
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch14-charge.tex": "2b0cf6f4f89f6b0c402fb966cc4d148117156248ecf59d945a9a3c4b5b9d0b6e",
+      "chapters/ch14-diagrams.tex": "fa294fe95a3bf2ddf6e90573161cdf8d5c3eb4c860ea3693ff685eec76929e98",
+      "chapters/ch14-dipoles.tex": "045bee28c41e533854dbb85548659a2368c9319dfe4a4f43626d5f9c08e98615",
+      "chapters/ch14-energy.tex": "628a2f9685e90edadddbbaebe8a368a3aac5e051422de5d6d748a1c12cc67af2",
+      "chapters/ch14-examples.tex": "ef481340de613022c07e89a896ec3908516f7c06ca0ef945301ab4dc05ceabbb",
+      "chapters/ch14-fieldmath.tex": "d1ca1f47e95460a1479fc2013d1e9a9c1a7f468af693644b6016f52427c6ca43",
+      "chapters/ch14-gausspotential.tex": "9cf760386cbe02d5a4cedc673587fbc2c5e352f08b0ab31b55878b829fea0dbf",
+      "chapters/ch14-polarization.tex": "c0a11d36e656caa07a2bad45e3c37e8c029007685e9b9505cd4244b28b904a88",
+      "chapters/ch14-practice.tex": "bca663be8ba1dde6c6c6b575b944badaa9f82111bd8dfe846c13f453bc49a5bb",
+      "chapters/ch14-solutions.tex": "cac47441f643775359e98c1c88b61e63161f7e722da32ad980310807751ef786",
+      "chapters/ch14-symmetric.tex": "f7f9427a1891b5b36e48f97a54bb4764715eee0ebe4e8e3c717a295bccdaf1d0",
+      "chapters/ch14.tex": "5bf94061610521971b53edd017ef0061e302903dc26788437637056e398a933f",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "artifacts": {
+      "chapter-14-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第14章_静电场_含详解.pdf",
+        "sha256": "ab75ea493692a8edd17061a22ddee74cd238802a57257521fb1bf6fe29d9e34d",
+        "pages": 51,
+        "figures": 41,
+        "status": "sample_reviewed"
+      },
+      "chapter-14-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第14章_静电场_无解答.pdf",
+        "sha256": "ebb5dd2590547c5509989ae3b9d6d259091fffe930562920bd9fa3f291b0b7a8",
+        "pages": 6,
+        "figures": 8,
+        "status": "sample_reviewed"
+      }
+    },
+    "counts": {
+      "examples": 10,
+      "practices": 25,
+      "solutions": 35,
+      "figures": 41
+    }
+  },
+  "15": {
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch15-diagrams.tex": "8c317d87d47c8ab754d3fc782bc07d484ffc9f8e27ab06cdaa2458acc3494e31",
+      "chapters/ch15-dielectric.tex": "84b9a8314637cd74bdad53c38e47559abbea8e3ed886a2ff7e05c0fe1d8d7f99",
+      "chapters/ch15-energy.tex": "a1ca637cf5ae134f6750646292ac86ec892103856b8fe13926f726a1db54fd28",
+      "chapters/ch15-equilibrium.tex": "0678c6bae1d61b2d428b505ba5e79f003efedfd16850979b07644c7e9d7d67eb",
+      "chapters/ch15-examples.tex": "eae761b35e34b4392931c4bc735bdaa61c592641cfed980ec6f76d38388fe385",
+      "chapters/ch15-harmonic-diagram.tex": "d601a42fddbf12d575b9c57a7f93c4ac11068b51e70a082292dded3fea28ebd1",
+      "chapters/ch15-harmonics.tex": "763acbc2102bb8afef54b9914122f5bd191f9cddd100e980a30b8771b43f45c5",
+      "chapters/ch15-images.tex": "d22a3bde6ca2ba05f3efc33de8d302bfe4a7c4727b8378118b844b21828c39eb",
+      "chapters/ch15-microscopic.tex": "09d56a2932eac772b1a07a622fac01f96704f6e03f26f480db707059ff7acc49",
+      "chapters/ch15-practice.tex": "97cb31eb03e8d224041ba1bac091b9a0d7635da6766c98ba5e3a6e6100ea23a4",
+      "chapters/ch15-problem-diagrams.tex": "19c597780ddfc1b4bf43dd17366b7ec958a6b14bf7fe95b3f289370154d0fca0",
+      "chapters/ch15-solutions.tex": "e24d98a71903cba788eed63cf58a56aae62a5bb20ad7e35628e7908e2cfb01e2",
+      "chapters/ch15.tex": "f425fcbd96da0c5ac9e05410e09fe218ea1d16b2e23de0c1f6d91216dd5a5e26",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "artifacts": {
+      "chapter-15-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第15章_导体与介质_含详解.pdf",
+        "sha256": "4d3732aac717434187f5e4b0f8869d85fb4614d2e32189270e50e95417385781",
+        "pages": 48,
+        "figures": 28,
+        "status": "sample_reviewed"
+      },
+      "chapter-15-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第15章_导体与介质_无解答.pdf",
+        "sha256": "88706076a7b0f939a43ea41c7e73bd550d237bf7d413a03c3db64398fa6520e3",
+        "pages": 7,
+        "figures": 7,
+        "status": "sample_reviewed"
+      }
+    },
+    "counts": {
+      "examples": 12,
+      "practices": 30,
+      "solutions": 42,
+      "figures": 28
+    }
+  },
+  "16": {
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch16-diagrams.tex": "56ee484dc6952958e1d0ba6dd26bd85e6a013d0339dd113763ec3fcfd7e7c95c",
+      "chapters/ch16-elements-diagram.tex": "aedcc3b42bd34e4f13b34a6d6fa58b9a6f4227aeed0ec7b7a9f781b6d27976ab",
+      "chapters/ch16-examples.tex": "d820c563e31cde422ef2b799772dc5110bd01163a52e1a1e887f7770717beac0",
+      "chapters/ch16-fractal-diagram.tex": "801b8eb824f1394f840c68ee57690ebae0a680a2f0bdec79cd41c863fd3a7649",
+      "chapters/ch16-laws.tex": "be26c6139991a6fc60b9757a5c609bdba87d9a3d5d3901b1734618ae4a8baa2b",
+      "chapters/ch16-microscopic.tex": "f80deb9cb999e383e0dde513b1e6b540f3fd7d98c0e9f158d0a8574f64490caa",
+      "chapters/ch16-practice.tex": "0a340f4b7d5229184dba0f36a3f58a509f5d986fa3a8395527f0f4d80eb03171",
+      "chapters/ch16-problem-diagrams.tex": "c6a0798b322e8d36873300ad3b4ec7e77a993d317463eee1d7d75716e680b3cf",
+      "chapters/ch16-rhombic-diagram.tex": "af4032afd2ceb27f3ffbcef118c5db0bc3c060df6971af8a4152b0d7e1b77d7a",
+      "chapters/ch16-solutions.tex": "63b0d85d03c98e639f9cdd874d5cb4be8a220ef3937bcef8fcbb045c99d9a04f",
+      "chapters/ch16-surface-diagram.tex": "75202dbdaa8256c265b597971b468f7d77e512fa5dd452a36fc78f49ef021794",
+      "chapters/ch16-theorems.tex": "7d52db806a4cccf71970b727f91eb90a7af4484471a90abec23eb30f25cb1fcc",
+      "chapters/ch16-topology.tex": "1faea874744783abae4ed3cae5b789ae1df84fa10ef491e8f6b200881465c820",
+      "chapters/ch16.tex": "d17118b8fb2e312a9189690c8cf552bf0549dffdbc92ddb03cdb882ac2ca7858",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "artifacts": {
+      "chapter-16-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第16章_稳恒电流_含详解.pdf",
+        "sha256": "dbd77ea629f7dd237cd72eafcc4c4a8e22f33cc167f20bb7e2f21e8e7e65e0ad",
+        "pages": 37,
+        "figures": 37,
+        "status": "sample_reviewed"
+      },
+      "chapter-16-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第16章_稳恒电流_无解答.pdf",
+        "sha256": "59ca9e4068bfc97eed44b50aa73dae229d6c9bdae91b694d15f0cda93c429932",
+        "pages": 8,
+        "figures": 12,
+        "status": "sample_reviewed"
+      }
+    },
+    "counts": {
+      "examples": 9,
+      "practices": 20,
+      "solutions": 29,
+      "figures": 37
+    }
+  },
+  "17": {
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch17-currents.tex": "0067ba4c4ae2b3a1cc9f0951c319a5d109f54cf6cbd0fd4e302b8e33d8c7bc99",
+      "chapters/ch17-diagrams.tex": "1c1cc70a8ff233468e0197292b051c40cbb6bbb26f53eeb45f9766117bd3dfe4",
+      "chapters/ch17-examples.tex": "f4cf564d0af9130e3e0b58accd07683045f2a1e90ed026215003e078519ab846",
+      "chapters/ch17-fields.tex": "e1029555699c57320ac44941f52abdd74c802be037877a0a78f297332939e2c2",
+      "chapters/ch17-media.tex": "1e14bc4b4a23c840d2161530260952695523df387d803aed951436f7d44af2a5",
+      "chapters/ch17-mobius-diagram.tex": "54f292a1b1c309d1b52a3bc28a7323dc7bc7a9737e147c5f37542d28c43a8278",
+      "chapters/ch17-practice.tex": "02acf772c977ea6fa0f841de3fd127ed7101b7aaf23828312bad992de2aac285",
+      "chapters/ch17-problem-diagrams.tex": "170b98a8fd66fd4c2085752d653854c40266415a3342e2827db5de2d87ca3362",
+      "chapters/ch17-solutions.tex": "cab89c9dd4261424b7ed0b1ebd1264327f93145bc9291e98eb3cddfedaa21b1e",
+      "chapters/ch17-systems.tex": "521a01ec8b8e68daae1b2f82cbb6888abb269edf890a82e5f0de68cc5b46f548",
+      "chapters/ch17.tex": "fe50047b60f1d2c70a6b32222a3816ed6902d74f5f5f39361d5e149ce6234af9",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "artifacts": {
+      "chapter-17-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第17章_静磁场_含详解.pdf",
+        "sha256": "128a38e6f40351514150f78e03720c531a22ab12df5dab8831a8ba762a5f9915",
+        "pages": 27,
+        "figures": 21,
+        "status": "sample_reviewed"
+      },
+      "chapter-17-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第17章_静磁场_无解答.pdf",
+        "sha256": "1a028f66929e549219a3ba2c7def21f8b2c9a2f0fdca54bfdca4b5bcd281e4cb",
+        "pages": 6,
+        "figures": 8,
+        "status": "sample_reviewed"
+      }
+    },
+    "counts": {
+      "examples": 8,
+      "practices": 14,
+      "solutions": 22,
+      "figures": 21
+    }
+  },
+  "18": {
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch18-diagrams.tex": "66d08e3c9ffcba2aa3228615b0d62a9e3705101c8ac2c9eb92b5e90e52efc2da",
+      "chapters/ch18-examples.tex": "baccce88a5e9a7ace688c3529f773f0715bca5ae2c2730e575c2bd7d1964451b",
+      "chapters/ch18-inductance.tex": "bf640cc2f5dc2df4fc738e476e6ddf37e8ce803c0a2e2a0f604f3397f5daeb05",
+      "chapters/ch18-induction.tex": "71e65bbe26cd346cbd079b9988cca0fcdab30b964725c59b4ff7ef311072d696",
+      "chapters/ch18-practice.tex": "b7db2c3732dd342d12403c25135288a90b57bc3dd6a567b10192a4264acb20b2",
+      "chapters/ch18-solutions.tex": "bed1ddb099a3115bd010975ffe6d614c7c1bc7e25905f7317eb84d326d743adc",
+      "chapters/ch18.tex": "0b87876a62ee628005886f8e04bdfab0c310d9b9ac98170af57f32f21295a94c",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "artifacts": {
+      "chapter-18-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第18章_电磁感应_含详解.pdf",
+        "sha256": "dba786e8fd634d72a1744dafaaac9dd3012a4928d37d90327d07c1eaa7333ba6",
+        "pages": 21,
+        "figures": 16,
+        "status": "sample_reviewed"
+      },
+      "chapter-18-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第18章_电磁感应_无解答.pdf",
+        "sha256": "b3f7b74ea54d89ea0be9f877a024cffb0f05d71ad7a0e6db5e74d924350e4285",
+        "pages": 7,
+        "figures": 10,
+        "status": "sample_reviewed"
+      }
+    },
+    "counts": {
+      "examples": 8,
+      "practices": 14,
+      "solutions": 22,
+      "figures": 16
+    }
+  },
+  "19": {
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch19-diagrams.tex": "f0861e4954379969c3f8b66bab95ef68f828a3f1378dfa5e1f962b4da99c33d0",
+      "chapters/ch19-dynamics.tex": "3da457ed7233d5e465788d731c6279f92070781d6ece581d68295d4d375c8172",
+      "chapters/ch19-energy.tex": "18cf12ba02a8140befe5090aca90b25dd834fdda7c37a04c73e30b9618671197",
+      "chapters/ch19-equations.tex": "88c17f0c88b48bb045af25a34b857ef56a38f46e7ec202681117e1ac5bf6d88c",
+      "chapters/ch19-examples.tex": "9961d9da01e7de6a12ba9b849cb8d7ff879e5d073e65732f7093c8ad2187f5d6",
+      "chapters/ch19-potentials.tex": "a3d11b77e80f27366310d59e70efe21cdd7022e025e687c00a9bc6767e03baca",
+      "chapters/ch19-practice.tex": "1388ff2a64902ca83ea3c8abea6c68f0840e9060ec9f006a9837add5a4ed6116",
+      "chapters/ch19-radiation.tex": "4472aa0fdd90d4df16af4a0034483d5f39ec26e4490e28caaf26dddf6c1f9b29",
+      "chapters/ch19-solutions.tex": "16433f86dc6b02e5e7fda37396b592d7c7a06e7860cb266436275af8888b815b",
+      "chapters/ch19-waves.tex": "6b49ed00d432750b72122714d1dd6adbda057f4f631977d75c798cde622a16f4",
+      "chapters/ch19.tex": "a282aae2230fcb05dca9d7befbc831850a45fa1ad257dc08a0090d7af2c5704f",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "artifacts": {
+      "chapter-19-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第19章_麦克斯韦方程与电磁波_含详解.pdf",
+        "sha256": "d86c28f2199bd30710d7889744631fca21616a82fa6ff11342f3f0dbb5f131ef",
+        "pages": 27,
+        "figures": 15,
+        "status": "sample_reviewed"
+      },
+      "chapter-19-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第19章_麦克斯韦方程与电磁波_无解答.pdf",
+        "sha256": "f517572a0bdb3a447e6b5567ed40731a3f1ebb225ae2856d6adeb1cb3391ac3f",
+        "pages": 6,
+        "figures": 7,
+        "status": "sample_reviewed"
+      }
+    },
+    "counts": {
+      "examples": 8,
+      "practices": 14,
+      "solutions": 22,
+      "figures": 15
+    }
+  }
+}

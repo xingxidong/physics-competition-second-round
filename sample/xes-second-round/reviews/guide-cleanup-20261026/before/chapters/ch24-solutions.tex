@@ -1,0 +1,576 @@
+\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<10\baselineskip\newpage\fi
+\section{训练提示与详细解答}
+\FullTwentyFourSolutionHeading{练24.1}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:01}
+题设图~\ref{full:c24:q:pr:01}中，下路具有额外正初相，零相位差位置应以几何相位抵消它。
+
+图~\ref{r2ch24:fig:p01q} 中下路减上路相位为
+$\Delta\phi=2\pi dx/(\lambda L)+\pi/2$。
+$\beta=\lambda L/d=2.50\,$mm，零相位差点 $x_0=-\beta/4=-.625\,$mm。原中心 $\Delta\phi=\pi/2$，所以 $I(0)=2I_0$。图~\ref{r2ch24:fig:p01s} 的偏移为负方向；不能把初相误记为插板的光程增加而改变符号。
+\IPfig{p01s}{\IPfringe{1}{90}{$2\pi x/\beta$}}{练24.1：横轴按条纹周期归一；最近的零相位差明纹在$2\pi x/\beta=-\pi/2$，即$x=-\beta/4$。}
+图中的负横坐标保留了这条明纹的位置。令$\Delta\phi=0$直接得到$x=-\lambda L/(4d)$；令$\Delta\phi=2\pi m$则得到所有明纹$x_m=(m-\tfrac14)\beta$，间距仍为$\beta$。
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.2}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:02}
+题设图~\ref{full:c24:q:pr:02}中，条纹法向沿两个波矢之差，周期要由横向相位梯度求出。
+
+图~\ref{r2ch24:fig:p02q} 中两横向波矢为 $\pm k\sin\theta$，故相位差随 $x$ 的变化率大小为 $2k\sin\theta$。
+\[
+ \beta=\frac{2\pi}{2k\sin\theta}
+ =\frac{\lambda}{2\sin\theta}
+ \simeq\frac{\lambda}{2\theta}=.600000\ \mathrm{mm}.
+\]
+精确值约为 $.600000025\,$mm，近似相对误差约 $\theta^2/6=4.17\times10^{-8}$。图~\ref{r2ch24:fig:p02s} 中一个完整强度周期对应相位差 $2\pi$，不是 $\pi$。
+\IPfig{p02s}{\IPuncertainty{$\beta=\lambda/(2\sin\theta)$}{$2k\sin\theta\cdot\beta=2\pi$}}{练24.2：横向波矢差直接给出条纹周期。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.3}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:03}
+题设图~\ref{full:c24:q:pr:03}中，完全相干已知，可见度降低才可仅用两路强度不等来反演。
+
+令 $q=\sqrt{I_2/I_1}\le1$。图~\ref{r2ch24:fig:p03q} 对应
+$2q/(1+q^2)=.6$，即 $3q^2-10q+3=0$。允许根为 $q=1/3$，故 $I_2/I_1=1/9$；另一根 $q=3$ 违反题给大小顺序。若相干度未知，
+$V=2q|\gamma|/(1+q^2)$，同一个 $.6$ 可由多种 $q,|\gamma|$ 组成，不能唯一反演。图~\ref{r2ch24:fig:p03s} 中强度取为 $9:1$ 时即可产生本题对比。
+\IPfig{p03s}{\IPvisibilitysum}{练24.3：用同一振幅尺度作同相相加与反相相减，先得到$4,2$，再平方得到$16,4$。}
+图中反相时第二振幅箭头向左，第一束仍有幅值2的残余。因此$V=(16-4)/(16+4)=.6$，并非完全相消；强度比$9:1$与振幅比$3:1$不能互换。
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.4}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:04}
+题设图~\ref{full:c24:q:pr:04}中，两次反射分别发生在低到高和高到低折射率界面。
+
+图~\ref{r2ch24:fig:p04q} 中上面由空气向膜反射，附加相位 $\pi$；下面由膜向空气反射，相位不反转，故
+$2nt=(m+\tfrac12)\lambda$ 为明纹，$2nt=m\lambda$ 为暗纹。
+\[
+ t_{\min,\mathrm{bright}}=\frac{\lambda}{4n}=112.78\ \mathrm{nm},\qquad
+ t_{\min,\mathrm{dark}>0}=\frac{\lambda}{2n}=225.56\ \mathrm{nm}.
+\]
+图~\ref{r2ch24:fig:p04s} 中最薄明膜厚度只补偿两反射的相位差；各路振幅和多次反射决定实际反射率。
+\IPfig{p04s}{\IPNormalFilm{$1$}{$1.33,\ t=112.78\,$nm}{$1$}}{练24.4：膜内往返相位 $\pi$ 与反射差相位 $\pi$ 合成整数周期。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.5}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:05}
+题设图~\ref{full:c24:q:pr:05}中，厚度从接触线线性增加，端点是否计入已经由题目固定。
+
+由图~\ref{r2ch24:fig:p05q} 的几何斜率，
+$\alpha\simeq h/L=1.00\times10^{-3}$，$\beta=\lambda/(2\alpha)=.250\,$mm。
+端点的暗纹级次为 $m=2h/\lambda=80$，包括接触线 $m=0$ 和垫片处 $m=80$，共81条暗纹、80个周期。图~\ref{r2ch24:fig:p05s} 中若端点实际被垫片遮挡，实验可见数还要删去该端点；这与理想题给计数规则不同。
+\IPfig{p05s}{\IPwedge{$h$}{$m=0,1,\ldots,80$；81条暗纹}}{练24.5：级次差与条纹条数相差一。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.6}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:06}
+题设图~\ref{full:c24:q:pr:06}中，自然光先经第一片才成为确定的线偏振，后两次再作场投影。
+
+图~\ref{r2ch24:fig:p06q} 中第一片后 $I_1=I_0/2$，再依次投影得
+$I_{\rm out}=(I_0/2)\cos^230^\circ\cos^260^\circ=3I_0/32$。
+中间片角为 $\theta$ 时，
+$I_{\rm out}=(I_0/2)\cos^2\theta\sin^2\theta
+=(I_0/8)\sin^22\theta$，在 $45^\circ$ 时最大，为 $I_0/8$。图~\ref{r2ch24:fig:p06s} 说明中间片重新选择了方向，不能把末片只与首片比较后就断言始终不透光。
+\IPfig{p06s}{\IPtrain{$0^\circ$}{$45^\circ$}{$90^\circ$}}{练24.6：最优相邻投影角均为 $45^\circ$。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.7}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:07}
+题设图~\ref{full:c24:q:pr:07}中，快轴沿$x$，慢轴的相位增加量按本章时间约定为正。
+
+图~\ref{r2ch24:fig:p07q} 中，慢轴相对快轴多出的相位为 $\delta=2\pi(n_s-n_f)t/\lambda$。最薄四分之一波片取 $\delta=\pi/2$，故 $t=\lambda/[4(n_s-n_f)]=15.278\,\mu$m。入射场在两轴上等幅，经过波片只改变慢轴相位，得到 $\vect U_{\rm out}=(1,\ii)^{\mathsf T}/\sqrt2$。沿方向 $\theta$ 的线检偏片透射振幅为 $(\cos\theta+\ii\sin\theta)/\sqrt2$，模平方为 $(\cos^2\theta+\sin^2\theta)/2=1/2$，所以 $60^\circ$ 处也为 $1/2$。图~\ref{r2ch24:fig:p07s} 的电场在固定点随时间从 $+x$ 向 $+y$ 转动；不必依靠未注明观察方向的旋向名称。
+\IPfig{p07s}{\IPellipse{1}{1}{90}{$(1,\ii)/\sqrt2$\\任意线检偏透过 $1/2$}}{练24.7：图按归一化轨迹绘制，实际 Jones 矢量另有 $1/\sqrt2$ 因子。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.8}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:08}
+题设图~\ref{full:c24:q:pr:08}中，测量长度跨十个完整周期，固定的周期数与连续读数误差应分开。
+
+图~\ref{r2ch24:fig:p08q} 的长度含10个周期，故
+$\lambda=d\ell/(10L)=500.0\,$nm。固定计数10不带连续读数误差，取对数微分有 $\dd\lambda/\lambda=\dd d/d+\dd\ell/\ell-\dd L/L$。对独立小误差，交叉协方差为零；方差取平方和，负号也须平方，因此
+\[
+ \frac{\sigma_\lambda}{\lambda}
+ =\sqrt{\left(\frac{.0004}{.4000}\right)^2+
+ \left(\frac{.10}{25.00}\right)^2+
+ \left(\frac{.002}{2.000}\right)^2}
+ =.0042426,\qquad \sigma_\lambda=2.12\ \mathrm{nm}.
+\]
+可报告 $(500.0\pm2.1)\,$nm。图~\ref{r2ch24:fig:p08s} 中若端点定位的绝对误差近似固定，跨更多周期能减小 $\sigma_\ell/\ell$，但不能消除标尺刻度和 $d,L$ 的系统误差。
+\IPfig{p08s}{\IPuncertainty{$\lambda=d\ell/(10L)$}{$\sigma_\lambda=2.12\,$nm；独立误差用平方和}}{练24.8：多周期测量降低端点定位误差的相对影响。}
+\end{solution}
+
+\FullTwentyFourSolutionHeading{练24.9}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:09}
+题设图~\ref{full:c24:q:pr:09}中，发光区位于球心，各出射径向线都沿球面法线入射。
+
+图~\ref{r2ch24:fig:p09q} 中径向光与球面法线重合，裸界面强度反射率
+\[
+ R_{\rm bare}=\left(\frac{3.4-1}{3.4+1}\right)^2=.29752.
+\]
+近法向单层无吸收消反射须满足
+$n_f^2=n_sn_0$ 和 $2n_ft=\lambda/2$，故
+$n_f=\sqrt{3.4}=1.8439$，$t=126.09\,$nm。发光从高折射率向外传播，两界面反射系数均为正；膜内半波往返相位使两反射振幅相反。图~\ref{r2ch24:fig:p09s} 中只有同时满足振幅和相位条件，才有完全相消；有限角度偏心、吸收或实际材料不匹配时需重算。
+\IPfig{p09s}{\IPcancel[1]}{练24.9：设计 $n_f$ 后两反射振幅等大，四分之一波厚度使其相反。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.10}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:10}
+题设图~\ref{full:c24:q:pr:10}中，整数环数与视场边缘相位不同，额外的边缘标定决定级次是否唯一。
+
+图~\ref{r2ch24:fig:p10q} 中“吞20环”表示中心相位减少20个周期，因此 $m_f=m_i-20$。设 $a=1-\cos\theta_{\max}$，中心亮点不计、边缘不指定时，环数满足
+\[
+ 20\le m_i a<21,\qquad
+ 10\le(m_i-20)a<11.
+\]
+两区间有共同 $a$ 的整数 $m_i$ 为 $39,40,\ldots,44$，所以原信息不能严格唯一确定中心级次。常用把环数当连续量的近似会给 $m_i\simeq40$，其结果须说明近似性质。
+
+若补充初末边缘都恰为亮环且边缘计入，则
+$m_i a=20$、$(m_i-20)a=10$，严格得到
+$m_i=40$、$m_f=20$、$\cos\theta_{\max}=1/2$。末态第五亮环级次 $m=15$，所以
+\[
+ \theta_5=\arccos(15/20)=41.4096^\circ.
+\]
+图~\ref{r2ch24:fig:p10s} 中该角并不小，不能再用 $\cos\theta\simeq1-\theta^2/2$ 代替精确余弦；视场 $60^\circ$ 也说明此题数值不宜解释成普通小视场望远镜的典型实验。
+
+(b) 镜移一个条纹周期为 $\lambda/2$，分辨 $1/8$ 周期给
+$\delta d=\lambda/16=39.55\,$nm。常用谱宽量级
+$\ell_c\sim\lambda^2/\Delta\lambda=.40044\,$m，单臂镜移量程尺度约为
+$\ell_c/2=.20022\,$m。精确量程还需谱型、谱宽定义、要求的最低可见度及可用的绝对级次标定；相干包络不是硬截止。例如若该宽度为 Lorentz 频谱等效半高全宽，采用 $1/\e$ 可见度，镜移范围尺度还需除以 $\pi$。
+\IPfig{p10s}{\IPLargeRings}{练24.10：末态中心级次20，边缘级次10，第五环级次15；环半径按精确的 $r/f=\tan\theta$ 绘制。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.11}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:11}
+题设图~\ref{full:c24:q:pr:11}中，镜像间距由两镜方向决定，实际共同照明区还受镜面口径限制。
+
+按图~\ref{r2ch24:fig:p11q} 作两镜像，两反射镜夹角为 $\alpha$，源的两个镜像方向相差 $2\alpha$。它们到镜交线的距离均约为 $B$，故虚源间距为 $2B\sin\alpha\simeq2B\alpha$。把虚源作为杨氏双源，再用虚源平面到屏的距离求周期，得到
+$d_v\simeq2B\alpha=.400\,$mm，虚像到屏 $B+C=1.00\,$m，
+$\beta=\lambda(B+C)/d_v=1.25\,$mm。$\alpha$ 加倍时虚源距近似加倍，周期减半为 $.625\,$mm。图~\ref{r2ch24:fig:p11s} 中实际反射束只占有限区域，缺少镜面长度、位置和遮挡信息，不能计算可见条纹总数。
+\IPfig{p11s}{\IPuncertainty{$\alpha\to2\alpha,\quad\beta\to\beta/2$}{可见总数还受公共照明范围限制}}{练24.11：相位周期和几何照明边界分别求取。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.12}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:12}
+题设图~\ref{full:c24:q:pr:12}中，移动源会同时改变虚源间距和虚源到屏的传播距离。
+
+图~\ref{r2ch24:fig:p12q} 中 $\delta=(n-1)\alpha=.0100$。源到棱镜距离为 $B$ 时，两束反向延长到源平面的偏移各为 $B\delta$，所以 $d_v=2B\delta$；虚源平面到屏为 $B+C$。因此 $\beta=\lambda(B+C)/(2B\delta)$。另一方面，经过顶棱的两边缘光线到屏的偏移各为 $C\delta$，所以公共宽度 $W=2C\delta$。分别代入两次源位置，得
+初态 $d_v=2B\delta=2.00\,$mm，
+$\beta=\lambda(B+C)/d_v=.250\,$mm，$W=2C\delta=18.0\,$mm。
+移源后 $d_v'=4.00\,$mm、$B'+C=1.10\,$m，
+$\beta'=.1375\,$mm，$W'=18.0\,$mm。图~\ref{r2ch24:fig:p12s} 中共同区边缘来自棱镜顶棱对应的光线，小角薄棱镜模型下只随 $C\delta$ 变；如果实际口径有限，该结论需另行检查。
+\IPfig{p12s}{\IPbiprism{$.200\,$m}{$.900\,$m}{$4.00\,$mm}}{练24.12：新周期 $.1375\,$mm，共同区宽度仍为 $18.0\,$mm。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.13}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:13}
+题设图~\ref{full:c24:q:pr:13}中，两半镜的主轴分离，中间像的位置由每片的局部轴共同决定。
+
+图~\ref{r2ch24:fig:p13q} 中由 $1/s+1/v=1/f$ 得 $v=30.0\,$cm。半片轴位置为 $x_\ell=\pm a/2$；各自的像坐标为
+$x'=x_\ell+(-v/s)(-x_\ell)=x_\ell(1+v/s)$，故
+$d_v=a(1+v/s)=av/f=1.50\,$mm。像平面到屏 $L_v=.600\,$m，得 $\beta=\lambda L_v/d_v=.240\,$mm。图~\ref{r2ch24:fig:p13s} 的像距从半片所在平面量起，周期的传播距离则从两实像平面量起。
+\IPfig{p13s}{\IPbillet}{练24.13：两实像相距 $1.50\,$mm，越过实像后作为两个相干发散源。}
+沿图中上路$S\to K_+\to S_1\to P$看，$S_1$只是光线的交会点，光线穿过它后保持直行，并未再次折射。下路同理。两束由同一源分出，像后相位差随屏坐标的变化率为$2\pi d_v/(\lambda L_v)$；这里的$L_v$从$S_1S_2$所在像平面量到屏，不是从半片平面量到屏。题设的60.0cm因此直接用于条纹周期，若误加像距30.0cm会得到另一答案。
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.14}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:14}
+题设图~\ref{full:c24:q:pr:14}中，级次已独立标定，平方半径差消去中心气隙后仍须代回求它。
+
+先写图~\ref{r2ch24:fig:p14q} 的空气层厚度 $t(r)=t_0+r^2/(2R)$。反射暗纹满足 $2t=m\lambda$，故 $r_m^2=R(m\lambda-2t_0)$。用第9级减第4级消去 $t_0$，再将 $R$ 回代第4级，得
+\[
+ R=\frac{r_9^2-r_4^2}{5\lambda}
+ =\frac{(4.84-1.44)\times10^{-6}}{2.50\times10^{-6}}
+ =1.360\ \mathrm m,\qquad
+ t_0=\frac12\left(4\lambda-\frac{r_4^2}{R}\right)
+ =.47059\,\mu\mathrm m.
+\]
+填液后暗纹式为 $2nt_0+nr_m^2/R=m\lambda$，所以
+$r_{m+5}^2-r_m^2=5\lambda R/n$，为原值的 $3/4$，即
+$2.550\,$mm$^2$。图~\ref{r2ch24:fig:p14s} 中级次相差5不意味着同一两条原暗环保持原位置；换介质后需用新光程重新确定每条环。
+\IPfig{p14s}{\IPNewtonData{1}}{练24.14：空气中首暗环为 $m=2$；充液后应重新按 $2nt=m\lambda$ 确定各环，平方半径差缩为 $3/4$。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.15}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:15}
+题设图~\ref{full:c24:q:pr:15}中，改变波长使膜内往返相位偏离设计值，多次反射仍然存在。
+
+图~\ref{r2ch24:fig:p15q} 中 $n_f=\sqrt{2.25}=1.50$，
+$t=600/(4\times1.5)=100.0\,$nm。此时两界面 $r_{01}=r_{12}=-.200$。在450 nm，
+$\beta=2\pi n_ft/\lambda=2\pi/3$，所以
+\[
+ R=\left|\frac{-.2-.2\e^{4\pi\ii/3}}
+ {1+.04\e^{4\pi\ii/3}}\right|^2
+ =\frac{.0400}{.9616}=.041597.
+\]
+图~\ref{r2ch24:fig:p15s} 中反射不再完全抵消。分母来自膜内多次反射，不能把两束光近似的分子单独当作严格反射率。
+\IPfig{p15s}{\IPNormalFilm{$1$}{$n_f=1.5,\ n_ft=150.0\,$nm}{$2.25$}}{练24.15：450 nm时反射率约 $4.160\%$，往返相位按右侧两次传播因子累计。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.16}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:16}
+题设图~\ref{full:c24:q:pr:16}中，两个外凸柱面的局部间隙相加，两个曲率分别控制横、竖半轴。
+
+图~\ref{r2ch24:fig:p16q} 的两个外凸表面在接触点两侧分离，气隙两项相加。一次相位反转时反射暗纹 $2t=m\lambda$，于是
+\[
+ \frac{x^2}{R_1}+\frac{y^2}{R_2}=m\lambda
+ \quad(m=0,1,\ldots).
+\]
+$m>0$ 为同心椭圆，半轴分别为
+$a_m=\sqrt{m\lambda R_1}$、$b_m=\sqrt{m\lambda R_2}$；亮纹将 $m$ 换为 $m+1/2$。第一级暗纹
+$a_1=.22361\,$mm、$b_1=.44721\,$mm。图~\ref{r2ch24:fig:p16s} 的中心为零级暗点。若改成凹凸相对的曲率相减，才可能出现双曲线；那已经改变本题曲面条件。
+\IPfig{p16s}{\IPellipticrings}{练24.16：$R_2=4R_1$，故各暗环竖直半轴$b_m=2a_m$；中心$O$是零级暗点，半轴平方随级次线性增长。}
+由图中横轴截距令$y=0$，得$a_m^2=m\lambda R_1$；由竖轴截距令$x=0$，得$b_m^2=m\lambda R_2$。因此长轴应沿$y$方向，而不是随意按绘图长边指定；$b_m/a_m=\sqrt{R_2/R_1}=2$也提供了独立于级次的形状检验。
+\end{solution}
+
+\FullTwentyFourSolutionHeading{练24.17}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:17}
+题设图~\ref{full:c24:q:pr:17}中，气室在一臂中被往返经过，相位变化包含两段相同的折射率增量。
+
+图~\ref{r2ch24:fig:p17q} 中气室在一臂往返两次，故
+$100\lambda=2\ell\Delta n$，得
+$\Delta n=6.328\times10^{-4}$。改为只经过一次，光程变化减半，只扫过50周期。图~\ref{r2ch24:fig:p17s} 把该因子直接归于路径，不能在所有“气室测折射率”题中固定加一个二。
+\IPfig{p17s}{\IPuncertainty{$2\ell\Delta n=100\lambda$}{往返100周期；单程50周期}}{练24.17：同一介质改变在不同光路中的相位变化不同。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.18}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:18}
+题设图~\ref{full:c24:q:pr:18}中，腔内传播使用$n t$，反射率$R$则定义为单面强度比。
+
+图~\ref{r2ch24:fig:p18q} 的相邻束往返相位为 $\delta=4\pi\nu nt/c$，相邻透射振幅比为 $R\e^{\ii\delta}$。与例24.11同样求和后，$\mathcal T=[1+F\sin^2(\delta/2)]^{-1}$、$F=4R/(1-R)^2$。共振相隔 $2\pi$，故频率间隔为 $c/(2nt)$；半高点满足 $\sin^2[(\delta-2\pi m)/2]=1/F$，两半高点的相位全宽为 $4\arcsin(1/\sqrt F)$。因此
+\[
+ \Delta\nu_{\rm FWHM}=\frac{c}{\pi nt}\arcsin\frac1{\sqrt F},\qquad
+ \mathscr F=\frac{\Delta\nu_{\rm FSR}}{\Delta\nu_{\rm FWHM}}
+ =\frac\pi{2\arcsin(1/\sqrt F)}.
+\]
+代入数值得
+\[
+ F=\frac{4(.8)}{(.2)^2}=80,\quad
+ \Delta\nu_{\rm FSR}=\frac c{2nt}=99.93082\ \mathrm{GHz},\quad
+ \mathscr F=\frac{\pi}{2\arcsin(1/\sqrt{80})}=14.0203 .
+\]
+600 nm 时 $m=2nt/\lambda=5000$。图~\ref{r2ch24:fig:p18s} 中用 $F$ 代入半高条件时 $\sin^2(\delta/2)=1/F$，不是 $1/R$。若介质有色散，FSR中的 $n$ 应改成相应群折射率。
+\IPfig{p18s}{\IPairy}{练24.18：实线 $R=.8$ 的精细度为 $14.0203$；图横轴是相位周期。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.19}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:19}
+题设图~\ref{full:c24:q:pr:19}中，两条谱线彼此不相干，各自分到两臂后的干涉强度仍要相加。
+
+图~\ref{r2ch24:fig:p19q} 中每条谱线各自在两路干涉，两套强度相加。两线功率相等，归一化互相干函数为
+\[
+ \gamma(\tau)=\frac{\e^{-2\pi\ii\nu_1\tau}+\e^{-2\pi\ii\nu_2\tau}}2
+ =\e^{-2\pi\ii\bar\nu\tau}\cos(\pi\Delta\nu\tau).
+\]
+可见度使用其模。再乘两路强度不等的因子 $2\sqrt{I_1I_2}/(I_1+I_2)=.8$，并令 $\tau=\Delta\ell/c$，得到
+\[
+ V(\Delta\ell)=.8\left|\cos\frac{\pi\Delta\nu\Delta\ell}{c}\right|.
+\]
+首零点 $\Delta\ell=c/(2\Delta\nu)=.14989623\,$m，
+第一次恢复到 $.8$ 为 $\Delta\ell=c/\Delta\nu=.29979246\,$m。
+图~\ref{r2ch24:fig:p19s} 中恢复是两套条纹重新同相；其间并非光完全消失，而是平均条纹调制度为零。
+\IPfig{p19s}{\IPRecovery{.8}{1}{0}}{练24.19的实际恢复曲线。首零点$\tau=.5$ns对应光程差$.149896$ m，首恢复峰$\tau=1$ns对应$.299792$ m；零点处消失的是条纹调制。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.20}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:20}
+题设图~\ref{full:c24:q:pr:20}中，源元平均和像素平均作用在不同变量上，需分别计算其调制因子。
+
+图~\ref{r2ch24:fig:p20q} 中均匀非相干线源的每一点独立产生一套条纹。源横坐标记为 $s$，其额外相位为 $2\pi sd/(\lambda R)$；应对复干涉项平均，而非先对每点的可见度平均：
+\[
+ \gamma_s=\frac1b\int_{-b/2}^{b/2}\e^{2\pi\ii sd/(\lambda R)}\dd s
+ =\operatorname{sinc}\frac{\pi bd}{\lambda R}.
+\]
+本题参数使自变量为 $\pi/2$，所以 $V_s=2/\pi=.63662$。第一相干零点对应自变量为 $\pi$，故 $d_0=\lambda R/b=.500\,$mm。
+
+宽度 $p$ 的像素又在像面作一次平均，$p^{-1}\int_{-p/2}^{p/2}\cos[2\pi(x+u)/\beta]\dd u=\cos(2\pi x/\beta)\operatorname{sinc}(\pi p/\beta)$。本题 $p=\beta/2$，所以 $V_{\rm pix}=2/\pi$，最终 $V=V_sV_{\rm pix}=4/\pi^2=.40528$。图~\ref{r2ch24:fig:p20s} 的对比下降由两次不同的平均造成；若只测最终对比，不能把它全部归于源的相干性。
+\IPfig{p20s}{\IPfringe{.4052847}{0}{$2\pi x/\beta$}}{练24.20：均匀源平均和半周期像素平均共同降低记录对比；横轴按$2\pi x/\beta$归一。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.21}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:21}
+题设图~\ref{full:c24:q:pr:21}中，波片与检偏片按实际传播次序作用，投影后被消去的场不会自行恢复。
+
+图~\ref{r2ch24:fig:p21q} 中半波片把线偏振方向变为
+$2(22.5^\circ)-0^\circ=45^\circ$，强度保持 $I_0$。随后投影到 $y$，得
+$I_{\rm out}=I_0\sin^245^\circ=I_0/2$，输出沿 $y$。
+若交换次序，首个 $y$ 检偏片使 $x$ 入射场为零，后面的无损波片无法重新产生光，输出为零。图~\ref{r2ch24:fig:p21s} 对应
+$P_yH\vect U_x\ne HP_y\vect U_x$，非交换性来自真实投影顺序。
+\IPfig{p21s}{\IPtrain{$x$入射}{$P_y:\ 0$}{$H:\ 0$}}{练24.21：交换后第一片已完全消光。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.22}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:22}
+题设图~\ref{full:c24:q:pr:22}中，两路振幅先分别投影，最大对比要求它们在探测方向上等大。
+
+图~\ref{r2ch24:fig:p22q} 中投影振幅为
+$2\sqrt{I_0}\cos\theta$ 和 $\sqrt{I_0}\sin\theta$。完全相干时要得 $V=1$，必须等大：
+$\tan\theta=2$，即 $\theta=63.4349^\circ$。
+这时每路投影强度均为 $4I_0/5$，平均强度为 $8I_0/5$，极大 $16I_0/5$，极小 $0$。
+$\theta=45^\circ$ 时两投影强度为 $2I_0$、$I_0/2$，平均强度 $5I_0/2$、$V=.8$。图~\ref{r2ch24:fig:p22s} 表明更高对比可以以降低平均光通量为代价，不能只用对比评价信号强弱。
+\IPfig{p22s}{\IPfringe{1}{0}{$\phi$}}{练24.22：最佳投影使两路各为 $.8I_0$，对比为一。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.23}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:23}
+题设图~\ref{full:c24:q:pr:23}中，原矩阵非对角元为纯虚数，旋转线检偏片不能直接读出这一分量。
+
+图~\ref{r2ch24:fig:p23q} 的矩阵迹为 $4I_0$，其无量纲特征方程为 $(2-\lambda)^2-1=0$，所以本征值为 $3I_0,I_0$，故
+$\mathcal P=(3-1)/(3+1)=.5$。直接线检偏给 $I(\theta)=2I_0$，与总强度 $4I_0$ 的自然光相同，测不出非零虚部。
+加 $W=\operatorname{diag}(1,\ii)$ 后
+\[
+ J'=WJW^\dagger=I_0\begin{pmatrix}2&1\\1&2\end{pmatrix},\qquad
+ I'(\theta)=I_0(2+\sin2\theta).
+\]
+最大方向为 $45^\circ$，强度 $3I_0$；最小方向为 $135^\circ$，强度 $I_0$。图~\ref{r2ch24:fig:p23s} 中波片仅转换投影信息，总偏振度没有增加。
+\IPfig{p23s}{\IPfringe{.5}{-90}{$2\theta$}}{练24.23：波片后出现可测的线检偏调制。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.24}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:24}
+题设图~\ref{full:c24:q:pr:24}中，波片前后的最大透光方向共同约束原矩阵的复非对角元。
+
+先写任意线检偏方向的强度：$I(\theta)=J_{xx}\cos^2\theta+J_{yy}\sin^2\theta+2\operatorname{Re}J_{xy}\sin\theta\cos\theta$。原光在 $\theta=0$ 取最大值，驻点条件 $I'(0)=2\operatorname{Re}J_{xy}=0$，且题给 $I_x>I_y$ 保证该方向为最大。因此图~\ref{r2ch24:fig:p24q} 中有
+$J_{xx}=1.5I_0$、$J_{yy}=I_0$、$\operatorname{Re}J_{xy}=0$。写
+$J_{xy}=\ii bI_0$。经 $W=\operatorname{diag}(\ii,1)$ 后
+$J'_{xy}=-bI_0$，于是波片后的投影为 $I'(\theta)/I_0=5/4+(1/4)\cos2\theta-b\sin2\theta$。这里 $I'$ 表示新状态强度；对角度求导，最大方向 $30^\circ$ 应满足 $-(1/2)\sin60^\circ-2b\cos60^\circ=0$，即
+\[
+ \tan(2\cdot30^\circ)=\frac{2(-b)}{1.5-1}=-4b,\quad
+ b=-\frac{\sqrt3}{4}.
+\]
+解得的 $b<0$ 使角度二阶导数在 $30^\circ$ 为 $-2I_0<0$，确为最大而非最小。故 $J_{xy}=-\ii\sqrt3 I_0/4$。题定义的复相干度取相反的共轭顺序，所以
+\[
+ \gamma_{xy}=\frac{J_{yx}}{\sqrt{I_xI_y}}
+ =\frac{\ii}{2\sqrt2},\qquad |\gamma_{xy}|=.35355.
+\]
+新线检偏分布为
+\[
+ I'(\theta)=I_0\left(\frac54+\frac14\cos2\theta+
+ \frac{\sqrt3}{4}\sin2\theta\right)
+ =I_0\left[\frac54+\frac12\cos2(\theta-30^\circ)\right].
+\]
+图~\ref{r2ch24:fig:p24s} 的最大、最小分别为 $1.75I_0$、$.75I_0$。原矩阵 $\det(J/I_0)=21/16>0$，偏振度为 $.4$，并未被波片改变。复相干度的符号若换定义会共轭，模和强度预测应相同。
+\IPfig{p24s}{\IPanalyzer}{练24.24：波片后最大透光轴为 $+30^\circ$，投影曲线周期为 $180^\circ$。}
+\end{solution}
+
+\FullTwentyFourSolutionHeading{练24.25}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:25}
+题设图~\ref{full:c24:q:pr:25}中，每条谱线都有有限宽度，恢复峰还受到衰减包络斜率的影响。
+
+由图~\ref{r2ch24:fig:p25q}，强度比因子 $.8$、偏振重合因子
+$|\cos60^\circ|=.5$。记两线间隔 $\Delta\nu_s=2.00\,$GHz、单线宽
+$\Delta\nu_l=20.0\,$MHz，则
+\[
+ V(\tau)=.4\e^{-\pi\Delta\nu_l|\tau|}
+ |\cos(\pi\Delta\nu_s\tau)|.
+\]
+首零点为 $\tau=1/(2\Delta\nu_s)$，光程差
+$c/(2\Delta\nu_s)=.0749481\,$m。在 $\tau=1/\Delta\nu_s=.50000\,$ns，
+$V=.4\e^{-.01\pi}=.387629$，小于零延迟的 $.4$。
+
+图~\ref{r2ch24:fig:p25s} 中恢复峰受下降包络影响。在正延迟且余弦不为零的一段上，对可见度取对数求导，得
+\[
+ \frac{\dd\ln V}{\dd\tau}
+ =-\pi\Delta\nu_l-\pi\Delta\nu_s\tan(\pi\Delta\nu_s\tau).
+\]
+令一阶导数为零，恢复峰的条件与相应二阶导数为
+\[
+ \tan(\pi\Delta\nu_s\tau)=-\frac{\Delta\nu_l}{\Delta\nu_s},
+ \qquad
+ \frac{\dd^2\ln V}{\dd\tau^2}
+ =-(\pi\Delta\nu_s)^2\sec^2(\pi\Delta\nu_s\tau)<0.
+\]
+二阶导数为负，故驻点确为局部极大。取邻近一个周期的分支，
+\[
+ \tau_{\rm pk}=\frac{1-\pi^{-1}\arctan(\Delta\nu_l/\Delta\nu_s)}
+ {\Delta\nu_s}=.4984085\ \mathrm{ns},
+ \qquad V_{\rm pk}=.387648 .
+\]
+忽略线宽时峰才恰好位于 $.50000\,$ns。求可见度要取余弦的绝对值，负相干实部表示条纹相位翻转，不能报负可见度。
+\IPfig{p25s}{\IPRecovery{.4}{2}{.02}}{练24.25：实际可见度随延迟的变化。指数包络使首个恢复峰提前到约$.49841\,$ns，峰值也随之降低。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.26}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:26}
+题设图~\ref{full:c24:q:pr:26}中，合成相位规定无歧义范围，单波长相位则用于选定整数级次后的精读。
+
+图~\ref{r2ch24:fig:p26q} 中合成相位为
+$\Delta\Phi=2\pi\Delta\ell(1/\lambda_1-1/\lambda_2)$，故
+\[
+ \Lambda=\frac{\lambda_1\lambda_2}{\lambda_2-\lambda_1}
+ =360600\ \mathrm{nm}=.360600\ \mathrm{mm},
+ \quad
+ \Delta\ell=\frac{\Lambda}{2\pi}\frac{20\pi}{601}
+ =6000\ \mathrm{nm}=6.000\,\mu\mathrm m .
+\]
+它与第一波长的第10整数级一致。独立相位误差给
+\[
+ \sigma_{\ell,\mathrm{coarse}}=
+ \frac{\Lambda}{2\pi}\sqrt2(.00100)=81.164\ \mathrm{nm},\qquad
+ \sigma_{\ell,\mathrm{fine}}=
+ \frac{\lambda_1}{2\pi}(.00100)=.095493\ \mathrm{nm}.
+\]
+图~\ref{r2ch24:fig:p26s} 中 $3\sigma_{\rm coarse}=243.49\,$nm，小于相邻600 nm级次的半间距300 nm，在题给高斯小误差与标定正确的条件下满足该三倍标准差选择判据。合成读数扩大无歧义区间却放大相位噪声，精度来自随后选定级次的单波长细读；两误差有共享相位时不能在最终融合中再假设完全独立。
+\IPfig{p26s}{\IPuncertainty{$3\sigma_{\rm coarse}<\lambda_1/2$}{粗读选第10级；细读标准差 $.095493\,$nm}}{练24.26：合成波长负责量程，单波长负责精读。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.27}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:27}
+题设图~\ref{full:c24:q:pr:27}中，反射点法线同时决定落点、额外光程和反射场的偏振方向。
+
+图~\ref{r2ch24:fig:p27q} 中单位法线
+$\vect n=(\cos\theta\cos\varphi,\cos\theta\sin\varphi,\sin\theta)$，
+入射方向 $\vect k_i=-\uvec z$。反射方向
+\[
+ \vect k_r=\vect k_i-2(\vect k_i\cdot\vect n)\vect n
+ =(\sin2\theta\cos\varphi,\sin2\theta\sin\varphi,-\cos2\theta).
+\]
+只有 $\theta<\pi/4$ 时反射束向下落到平面。由 $z_Q=R\sin\theta$，
+径向落点
+\[
+ \rho=R\cos\theta+R\sin\theta\tan2\theta
+ =\frac{R\cos\theta}{\cos2\theta}.
+\]
+(a) 相对于同一入射参考波前的直接光，传播光程增量为
+$\Delta\ell=R\sin\theta(1/\cos2\theta-1)$。它等于从$Q$到平面的反射路长$R\sin\theta/\cos2\theta$减去直接光还需向下走的高度$R\sin\theta$。为将其换成落点处相位梯度，分别求导：
+\[
+ \frac{\dd\rho}{\dd\theta}
+ =\frac{R\sin\theta(1+2\cos^2\theta)}{\cos^22\theta},\qquad
+ \frac{\dd\Delta\ell}{\dd\theta}
+ =\frac{R\sin\theta(1+2\cos^2\theta)}{\cos^22\theta}\sin2\theta.
+\]
+在$0<\theta<\pi/4$内，前一导数非零，故相除得到
+\[
+ \frac{\dd\Delta\ell}{\dd\rho}=\sin2\theta,\qquad
+ \beta_{\rm local}=\frac{\lambda}{\sin2\theta}.
+\]
+此为局部周期：一个周期内 $\theta$ 的变化须足够小，且远离几何奇点。一个位置无干涉极小并不改变这个相位周期。
+
+(b) 理想导体反射可取反射偏振单位矢量
+$\vect e_r=-\vect e_i+2(\vect e_i\cdot\vect n)\vect n$，
+$\vect e_i=\uvec y$。故同一实验室坐标下
+\[
+ p=|\vect e_i\cdot\vect e_r|
+ =|1-2\cos^2\theta\sin^2\varphi|,\qquad
+ V(\theta,\varphi)=
+ \frac{2\sqrt{I_iI_r}}{I_i+I_r}
+ |1-2\cos^2\theta\sin^2\varphi|.
+\]
+图~\ref{r2ch24:fig:p27s} 中 $\varphi=0$ 时偏振因子为一，转动后并非总按 $|\cos\varphi|$ 下降；它可降为零后重新增加。等强时 $V=p$，近 $\theta=0$ 时
+$p\simeq|\cos2\varphi|$。几何反射会改变光束截面积，不能保证 $I_i=I_r$，故“该处必有完全黑暗的高对比条纹”还需要强度匹配条件。
+
+以上使用题中明确的局部电场平方响应模型。若改测斜入射光对特定平面探测器的吸收功率，还需该探测器对入射方向、法向能流及偏振的响应；大交角时不能把一个未说明的平面功率读数直接当成这里的 $|E|^2$。
+\IPfig{p27s}{\IPBumpPolarization}{练24.27：固定 $\theta=30^\circ$，方位角改变两束偏振的内积；等强时蓝线也给可见度。题图的子午面对应本图 $\varphi=0$。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.28}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:28}
+题设图~\ref{full:c24:q:pr:28}中，首层之前和末层之后的相位在中心均为公共项，层间只有$N-1$段。
+
+先在题图中区分三类平面：$P_0$只有轴上一条单缝，$P_1$至$P_N$才是双缝，$O$是末后的屏中心。前、后两段距离分别为$L_0,L_1$；双缝层之间只有$N-1$段距离$L$，故内部转移矩阵应取$T^{N-1}$，不能误取$T^N$。
+图~\ref{r2ch24:fig:p28q} 中令每层选缝位置 $x_j=s_jD/2$，$s_j=\pm1$。相邻层同侧的横向距离为零，异侧为 $D$，故相对异侧相位为
+\[
+ \kappa=\frac{kD^2}{2L}=\frac{\pi D^2}{\lambda L},\qquad
+ q=\e^{\ii\kappa},\qquad
+ T=\begin{pmatrix}1&q\\q&1\end{pmatrix}.
+\]
+两外端 $P_0$ 到首层、末层到 $O$ 的相位均不随选上缝还是下缝改变，只给公共相位；每条路径的模按题给模型相同。首层的两缝各得到同一个输入振幅，末端也把两缝振幅相加，所以路径和为$(1,1)T^{N-1}(1,1)^{\mathsf T}$。直接相乘有$T(1,1)^{\mathsf T}=(1+q)(1,1)^{\mathsf T}$，而$(1,1)(1,1)^{\mathsf T}=2$；逐层作用后得到$2(1+q)^{N-1}$。因此相对于全改单缝的振幅，
+\[
+ \frac U{U_0}=2(1+q)^{N-1}\times(\text{公共单位模相位}),
+ \qquad
+ \boxed{\frac{I(O)}{I_0}=4^N
+ \cos^{2N-2}\!\left(\frac{\pi D^2}{2\lambda L}\right)}.
+\]
+(a) 代 $N=2020$ 即得中心强度；$L_0,L_1$ 在该中心归一化强度中不出现，不是把它们忘记，而是对称路径的共同相位消去了。
+
+(b) 记 $K=D^2/(2L)=1600.0\,$nm，最大值要求 $K/\lambda=m$ 为整数。$380\le\lambda/\mathrm{nm}\le780$ 只允许 $m=3,4$，即
+$\lambda_3=533.33\,$nm、$\lambda_4=400.00\,$nm，最大值为形式上的 $4^{2020}I_0$。
+
+(c) 令
+$\epsilon=\pi^{-1}\arccos(2^{-1/4038})=.0058976945$。半高条件为
+$|K/\lambda-m|\le\epsilon$，所以
+\[
+ \frac K{m+\epsilon}\le\lambda\le\frac K{m-\epsilon}.
+\]
+可见区内的波段为 $[399.41,400.59]\,$nm 与
+$[532.29,534.38]\,$nm。图~\ref{r2ch24:fig:p28s} 将两个通带分开，宽度差异来自波长与波数的非线性换算。
+
+(d) 末段到屏上 $x$ 的相位多出 $-ks_NDx/(2L_1)$，因此在仍取相等幅度的傍轴模型下
+\[
+ I_\lambda(x)=4^NI_{0,\lambda}
+ \cos^{4038}\!\left(\frac{\pi K}{\lambda}\right)
+ \cos^2\!\left(\frac{\pi Dx}{\lambda L_1}\right).
+\]
+对白光应对该式按源功率谱和探测响应积分，不能把不同波长的电场相加。两个窄通带主要为紫端约400 nm与绿光约533 nm，中心颜色取决于二者的实际权重，不必为白色。其主周期分别为 $.050000\,$mm、$.066667\,$mm，理想线心的共同明纹每 $.20000\,$mm重合一次。各谱族的屏上级次可写 $x_j=j\lambda L_1/D$；双缝链选谱整数 $m=3,4$ 与屏上条纹序号 $j$ 是不同的级次。通带仍有宽度，离轴很高阶的条纹会因谱平均而降低可见度；仅给源为白光不能唯一指定最末可见阶数。
+
+$I_0$ 是穿过2020层单缝后的极微弱基准，不是原光源总功率。有限缝宽的每层传播系数、通光损耗和空间能流归一化均包含在现实模型中；$4^{2020}$ 只表示此离散等幅归一化模型相对于该基准的形式比值，不能用它宣称被动器件放大能量。
+\IPfig{p28s}{\IPbands}{练24.28：理想双缝链形成两窄通带，白光图样为各通带强度叠加。}
+\end{solution}
+\FullTwentyFourSolutionHeading{练24.29}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:29}
+题设图~\ref{full:c24:q:pr:29}中，双棱镜横向周期拼接，一级位置由周期决定，主峰宽度还取决于阵列总宽。
+
+图~\ref{r2ch24:fig:p29q} 明确采用横向周期阵列。薄透镜焦距
+\[
+ f=\frac{R}{2(n'-1)}=.3000\ \mathrm m .
+\]
+设单元宽度 $d$，一级角 $\theta_1\simeq\lambda/d$，所以
+$d=\lambda/\theta_1=57.30\,\mu$m（四位有效数字，题设采用傍轴角）。
+单缝距透镜 $a>f$，屏距 $b=fa/(a-f)>f$。阵列紧贴透镜时，源到透镜的二次相位、透镜相位和透镜到像屏的二次相位相消，剩余横向相邻单元相位差为 $kdx/b$。
+对 $N$ 个同宽同相单元，阵列因子为
+\[
+ \frac{\sin^2(N\psi/2)}{\sin^2(\psi/2)},\qquad
+ \psi=\frac{2\pi dx}{\lambda b}.
+\]
+一级在 $x_1=b\theta_1$，两侧最近零点间宽度
+$w=2b\lambda/(Nd)=2b\theta_1/N$。由于 $b>f$，
+\[
+ N>\frac{2f\theta_1}{.100\,\mathrm{mm}}=52.3599,
+\]
+故此布局中至少53个；52个在任何实物实像距离下都达不到宽度要求。取
+$a=30.00\,$m，则 $b=.3030\,$m，$N=53$，
+$w=.09979\,$mm，满足题设。总阵列宽度为 $Nd\simeq3.037\,$mm。
+
+图~\ref{r2ch24:fig:p29s} 中单块双棱镜的薄棱镜偏向角
+$\delta_p=(n-1)\alpha=4.363\times10^{-5}\,$rad，并不等于阵列的一级角。每个单元的厚度起伏带来周期相位调制，即使 $\delta_p\ll\theta_1$，其一级傅里叶系数仍可非零；本题所需一级位置由周期 $d$ 决定。以对称三角相位模型估计，单元中心相对边缘相位幅度
+$\mu=k\delta_p d/2\simeq.01571$。令单元内归一坐标$u\in[-1/2,1/2]$，相位取$\mu(1-2|u|)$，其一级振幅系数为
+\[
+ c_1=\int_{-1/2}^{1/2}\e^{\ii\mu(1-2|u|)}\e^{-2\pi\ii u}\dd u
+ \simeq\ii\mu\int_{-1/2}^{1/2}(1-2|u|)\cos2\pi u\dd u
+ =\frac{2\ii\mu}{\pi^2}.
+\]
+这里常数项在一个完整周期上的一级积分为零，正弦项因奇对称消去。因此一级强度效率约$|c_1|^2=4\mu^2/\pi^4\simeq1.01\times10^{-5}$。信号很弱，但峰宽的阵列因子仍成立。
+
+把所有双棱镜沿光轴堆叠并不会自动产生 $2^N$ 个等幅等相位源。需要另查光束重叠、可达路径及额外相位。本题给出的53是上述横向周期拼接、实物实像实现的最少数；若不限定单元横宽、拼接方式及光路，原始器件清单不足以对一切可能布局证明同一个全局最少数。这里给出可复现的构造及其范围，避免把假设的倍增当成已实现光路。
+\IPfig{p29s}{\IPArrayResult}{练24.29：一套满足薄透镜成像与一级相位匹配的构造；物、像侧横向按同一尺度画，轴向按两臂分别缩放。}
+\end{solution}
+
+\FullTwentyFourSolutionHeading{练24.30}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:pr:30}
+题设图~\ref{full:c24:q:pr:30}中，正负级次的横向波数和频移同时反号，两路差频决定拍信号周期。
+
+(a) 图~\ref{r2ch24:fig:p30q} 中移动透射率可展开为
+\[
+ t(x-vt)=\sum_m c_m
+ \e^{\ii(2\pi m/d)(x-vt)}.
+\]
+与入射时间因子 $\e^{-2\pi\ii\nu_0t}$ 相乘，第 $m$ 分量的频率为
+$\nu_m=\nu_0+mv/d$，故 $\Delta\nu_m=mv/d$。本章把正级次定义为横向波矢增加 $+2\pi m/d$ 的分量，若改变级次正方向，频移符号也一起改变。这个推导保留非相对论平移薄元件模型，不以静止光栅的出射角公式强行证明运动后的角度精确不变。
+
+(b) 圆盘半径为 $r$ 的照明处，$d=2\pi r/N$、$v=r\Omega$，所以
+$\nu_\pm=\nu_0\pm N\Omega/(2\pi)$。两路拍频为
+\[
+ f_{\rm beat}=|\nu_+-\nu_-|=\frac{N|\Omega|}{\pi},\qquad
+ \Delta\Phi=2N\Theta .
+\]
+静止时调相消，叠加光强可写成
+$I\propto1-\cos(2N\Theta)=2\sin^2(N\Theta)$。图~\ref{r2ch24:fig:p30s} 中单向转动累计完整强度周期数
+\[
+ B=\frac{N|\Theta|}{\pi}
+\]
+（不足一周期的端点部分需要相位细分读数）。转一整圈给 $2N$ 个周期；若计每个零交叉或两个边沿，电子计数还可能再多一个二，必须与题定义一致。单通道余弦不能区分正反方向；转向判断需要正交相位双通道或其他方向标记，不能仅依赖绝对拍频。
+\IPfig{p30s}{\IPBeatAngle}{练24.30：转角每增加 $\pi/N$，强度完成一个周期；单通道曲线关于反向转动对称。}
+\end{solution}

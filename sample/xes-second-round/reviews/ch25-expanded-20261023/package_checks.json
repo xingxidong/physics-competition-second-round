@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "path": "第25章_可编辑TeX与TikZ源码.zip",
+  "files": 21,
+  "sha256": "c99c554366ef36257e6ce06a9274c2ce9870e79b7513e780a5d4a63ef7a58a3b",
+  "source_manifest": {
+    "chapters/ch25-apertures.tex": "5beab9b25ae1d34e6494ea6e98f630c4e1ed85a8276dc0d68d74f55c67eb64f6",
+    "chapters/ch25-diagrams.tex": "312434e99c27409dcc33bda2c828d69ff45ea8b718080480f6f1d1c517a7d7f3",
+    "chapters/ch25-examples.tex": "127304287281407dc08a1c4d8fe5b0ef3feb8d78bc3d66dfc62845cf3944d33b",
+    "chapters/ch25-grating.tex": "d93397d4900d26daae26df59e6e91cead938fe9757c80b98d4c21265724d1006",
+    "chapters/ch25-integral.tex": "c38921e8c318062af0470c592c6ee111c5511d572f24290109a976cc85145e52",
+    "chapters/ch25-practice.tex": "edc250e260144faaac61019ed15c925d168624104b27d99901b46b6314396f8c",
+    "chapters/ch25-solutions.tex": "28bf59e64d68a70c261dd640e4bf6c8bc1335d217d0b0d82dfa2135a0ae43f6a",
+    "chapters/ch25-zones.tex": "27f9f5cc0b360105e3d27139eb87cd84b573966f8d9f5bceb62d6e269e613461",
+    "chapters/ch25.tex": "6e47d56d8f5ddd768afa76591d559cf86b9e4fcbf6c01c0f70a4fe4b0065b5c8",
+    "assets/ch25/airy.dat": "740095c77aa58f8635ede3ce93799af618a2dc9f503e439ac86537ae50798eab",
+    "assets/ch25/edge.dat": "25c77365574b17fc475ab2f91f73b70aa53f48e5b60eaf76aae107ff74ddfec1",
+    "assets/ch25/generate_data.py": "04e2e584b690e97c2b92345e1d041d0f78e37f6506f21b2b0d2ef6d9e88f1161",
+    "assets/ch25/phase-grating.dat": "860337132d9bdfe1b4610890a72d608755bf1a2591f1be68af093e0372a37f29",
+    "assets/ch25/rayleigh.dat": "3a340537d97cce829b37deeb6d38c2e361416c8f481b29063b8980e2459551b0",
+    "assets/ch25/slit.dat": "7f483dbeeb5a41ae9d830b57bfec39cc072d6e8d42b89cb44d1f73c0e87753c6",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "main.tex": "a503aa1f64bda25776a7f380ac666033df5918c673b1862f74f05de5db440dac",
+    "training.tex": "a4710abf6dfa5bbec70c40b0baba065d03f2ce2a1d670cfba83dee9f75c3717b",
+    "README.md": "7adafe366c09a4b0ed75428bae1cfa4d0a3542ae9d0fc55e29a3fe149c873aea"
+  }
+}

@@ -1,0 +1,47 @@
++126 +                           热学 热力学 统计物理
+
+如果蜂一0,则当表面绝热增加时,温度将降低. 因为由能量守恒有
+
+d(Au) = dQ+r(T)dA
+其中 A 为表面积. 又因为绝热有 dQ一0,所以,(v一rdA十Adw一0,即
+
+=     du,
+(ud +A Spe dT
+
+iS
+
+(ag SE
+es
+
+已知右<o,则一c= —T SE>0, LAWS 0, BELL
+(Ten <°
+4.14 (1) AUT SSA DL A AR MOR PN Oy MEE SE
+龙方程
+dp ig
+dT TIVv一V)
+式中,9 为单个粒子的汽化热,V， 及 Vv 分别表示单个粒子的液体及六气的体积;
+(2) 假定莱气遵循理想气体规律,它的密度远小于液体的密度,证明
+peer
+式中,汽化热 与温度了无关.
+解 1) 根据热力学公式
+du =— SAT + Vdp
+BGT EER RCO AA
+—S,dT+V.dp =—SydT+Vydp
+ne
+
+而%=T(Sv一S.),代入上式得
+
+a
+aT TW VD
+此即克劳修斯-克拉珀龙方程.
+
+(2) 将蒸气看作理想气体,有
+pVv = kT
+
+由于蒸气的密度远小于液体的密度,因此我们可以将克劳修斯-克拉珀龙方程中的 Vi 略
+去不计,得
+
+1dp_ gq
+pal kr
+
+解之得

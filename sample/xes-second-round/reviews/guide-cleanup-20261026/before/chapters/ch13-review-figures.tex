@@ -1,0 +1,147 @@
+% 可编辑TikZ：题图给定取样与条件，解答内图显示所用测度、区域和过程。
+\newcommand{\FullThirteenBindNextFigure}[1]{\gdef\FullThirteenPendingLabel{#1}\xdef\FullThirteenExpectedNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullThirteenOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullThirteenOriginalCaption{#1\ifdefined\FullThirteenPendingLabel\ifnum\value{figure}=\FullThirteenExpectedNumber\relax\label{\FullThirteenPendingLabel}\fi\fi}}
+\newcommand{\FullThirteenFigure}[2]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\ifdefined\rTwoExercisesOnly\begin{tikzpicture}[font=\small,x=.85cm,y=.85cm]#1\end{tikzpicture}\else\begin{tikzpicture}[font=\small]#1\end{tikzpicture}\fi\bookcaption{#2}\end{minipage}\par\smallskip}
+\newcommand{\FullThirteenBag}[2]{\FullThirteenFigure{
+\draw[thick,rounded corners](0,0)rectangle(4,2);\node[align=center]at(2,1){红球#1个，蓝球#2个\\每个球等机会};\draw[vector](4.4,1)--(6,1)node[midway,above]{第一次};\draw[vector](6.7,1)--(8.3,1)node[midway,above]{第二次};\node at(6.5,-.2){连续取球，中间不放回};
+}{颜色事件按取出顺序区分；第一次取出的球不再参与第二次取样}}
+\newcommand{\FullThirteenExOneQ}{\FullThirteenBag{4}{2}}
+\newcommand{\FullThirteenPrOneQ}{\FullThirteenBag{3}{2}}
+\newcommand{\FullThirteenPrOneS}{\FullThirteenFigure{
+\foreach\x/\y/\t in{0/1/.3,2/1/.3,0/0/.3,2/0/.1}{\draw[fill=PaleBlue](\x,\y)rectangle++(2,1);\node at(\x+1,\y+.5){$\t$};}\node[left]at(0,1.5){首次红};\node[left]at(0,.5){首次蓝};\node[above]at(1,2){第二次红};\node[above]at(3,2){第二次蓝};\node[right]at(4.3,1.5){行和.6};\node[right]at(4.3,.5){行和.4};\node[below]at(1,0){列和.6};\node[below]at(3,0){列和.4};\draw[Blue,thick](-.04,-.04)rectangle(2.04,2.04);
+}{已知第二次为红时只保留蓝框一列；联合格点除以该列总概率得到条件概率}}
+\newcommand{\FullThirteenGaussianQ}{\FullThirteenFigure{
+\begin{axis}[width=9cm,height=4cm,axis lines=left,xmin=-3,xmax=3,ymin=0,ymax=.5,xlabel={$X$},ylabel={$f_X(X)$}]
+\addplot[Blue,thick,domain=-3:3,samples=100]{exp(-x*x/2)/sqrt(2*pi)};\node at(axis cs:0,.46){$E=X^2/2$};\end{axis}
+}{有符号速度服从标准高斯分布；能量变换把正负取值映射到同一结果}}
+\newcommand{\FullThirteenDiceQ}{\FullThirteenFigure{
+\begin{axis}[width=9cm,height=4cm,ybar,bar width=12pt,axis lines=left,xmin=.4,xmax=6.6,ymin=0,ymax=.48,xtick={1,2,3,4,5,6},xlabel={点数},ylabel={概率}]
+\addplot[fill=PaleBlue,draw=Blue]coordinates{(1,.4)(2,.2)(3,.1)(4,.1)(5,.1)(6,.1)};\end{axis}
+}{六个可分辨结果的已知权重；按奇偶观察是将其中若干结果合并}}
+\newcommand{\FullThirteenOxygenQ}{\FullThirteenFigure{
+\draw[axis](0,0)--(7,0)node[right]{$v/v_{\rm mp}$};\foreach\x/\t in{0/0,2/1,4/2}{\draw(\x,.1)--(\x,-.1)node[below]{$\t$};}\fill[PaleBlue](2,.2)rectangle(4,1.2);\node at(3,.7){计数区间};\node[align=center]at(3,2){氧气300 K，$M=32.0\,\mathrm{g/mol}$\\总分子数 $10^8$，分布权重待求};
+}{题设只指定速率区间；所求比例必须由平衡速率密度积分得到}}
+\newcommand{\FullThirteenHole}[3]{\FullThirteenFigure{
+\draw[thick](-3,-1.5)rectangle(3,1.5);\draw[very thick](0,-1.5)--(0,-.16)(0,.16)--(0,1.5);\node[align=center]at(-1.6,.6){#1\\$T=300\,\mathrm K$};\node[align=center]at(1.6,.6){#2};\node[below,align=center]at(0,-1.7){#3\\薄壁孔内无碰撞，孔径远小于平均自由程};
+}{小孔两侧的宏观条件给定；穿孔样本由指向孔口的法向速度加权}}
+\newcommand{\FullThirteenEffusionQ}{\FullThirteenHole{氮气 $p=.100\,\mathrm{Pa}$}{真空}{$A=.0100\,\mathrm{mm^2},\quad M=28.0\,\mathrm{g/mol}$}}
+\newcommand{\FullThirteenTwoWayQ}{\FullThirteenHole{氮气120 mPa}{氮气80.0 mPa}{$A=.0200\,\mathrm{mm^2},\quad M=28.0\,\mathrm{g/mol}$}}
+\newcommand{\FullThirteenGravityQ}{\FullThirteenFigure{
+\draw[thick](0,4)--(0,0)--(3,0)--(3,4);\draw[axis](0,0)--(0,4.7)node[above]{$z$};\draw[guide](0,2.5)--(3,2.5)node[right]{5.00 km};\node[left]at(0,0){$0$};\draw[vector](5.5,3)--(5.5,1.5)node[midway,right]{$g$};\node at(1.5,1){等温氮气};\node at(1.5,-.7){$T=290\,\mathrm K$，横截面固定};\node at(1.5,4.4){气柱向上延伸};
+}{高度零点取底部；等温条件和重力势能共同决定位置的统计权重}}
+\newcommand{\FullThirteenDegenerateQ}{\chThirteenLevels}
+\newcommand{\FullThirteenFrequencyQ}{\FullThirteenFigure{
+\foreach\x/\w in{0/\omega_0,5/2\omega_0}{\draw[thick](\x,0)--(\x+3,0);\draw[decorate,decoration={coil,aspect=.5,segment length=4pt}](\x,.8)--(\x+1.6,.8);\draw[fill=PaleBlue](\x+1.6,.4)rectangle(\x+2.4,1.2);\node at(\x+1.5,1.8){频率 $\w$};}\draw[vector](3.2,.8)--(4.7,.8);\node at(1.5,-.7){初温300 K};\node at(6.5,-.7){末温由路径决定};\node at(4,2.6){1.00 mol经典独立振子：可逆绝热或等温};
+}{频率的同一变化可沿不同热学路径完成；题图只指定两个频率端点}}
+\newcommand{\FullThirteenThreeStatesQ}{\FullThirteenFigure{
+\foreach\x/\h/\lab in{0/0/0,3/1/\varepsilon,6/2/2\varepsilon}{\draw[thick](\x,\h)--(\x+1.5,\h)node[right]{$\lab$};}\node at(3.5,3){三个非简并状态，$p_0+p_1+p_2=1$};\node at(3.5,-.8){已知 $p_1+2p_2=1/2$，概率分布待定};
+}{能级确定允许结果，平均能量提供附加约束；概率本身尚未给定}}
+\newcommand{\FullThirteenPhotonQ}{\FullThirteenFigure{
+\draw[thick](0,0)rectangle(7,3);\draw[very thick](7,0)--(7,1.2)(7,1.8)--(7,3);\node[align=center]at(3.5,1.6){各向同性光场\\$u=4.00\times10^{-6}\,\mathrm{J/m^3}$};\node[right,align=left]at(7.3,1.5){小孔\\$A=.0100\,\mathrm{m^2}$};\node at(3.5,-.7){另比较同面积壁面的完全反射与单纯吸收};
+}{能量密度描述整个方向分布；孔口能流和壁面动量流需分别作角积分}}
+\newcommand{\FullThirteenSphereQ}{\FullThirteenFigure{
+\draw[thick](0,0)circle(1.7);\draw[guide](-1.7,0)arc(180:360:1.7 and .3);\draw[axis](0,-1.9)--(0,2.4)node[above]{$z$};\draw[vector](0,0)--(1.47224,.85)node[right]{$\vect v$};\draw[thin](0,.65)arc(90:30:.65);\node at(.4,.7){$\theta$};\node[align=left,right]at(2.4,.4){球面面积均匀取样\\$\mu=\cos\theta$\\目标锥体 $0\leq\theta\leq\pi/3$};
+}{球面方向与正轴的夹角是极角；目标锥体的边界取极角六十度}}
+\newcommand{\FullThirteenSphereS}{\FullThirteenFigure{
+\draw[axis](-2.6,0)--(2.8,0)node[right]{$\mu$};\draw[axis](0,0)--(0,1.7)node[above]{$f_\mu$};\fill[PaleBlue](1,0)rectangle(2,1);\draw[Blue,thick](-2,1)--(2,1);\foreach\x/\t in{-2/-1,1/{1/2},2/1}{\node[below]at(\x,0){$\t$};}\node[above left]at(0,1){$1/2$};\node[right,align=left]at(3,1){阴影宽度 $1/2$\\高度 $1/2$\\概率 $1/4$};
+}{方向余弦在负一至一上均匀；锥体成为右端的一个区间}}
+\newcommand{\FullThirteenUniformQ}{\FullThirteenFigure{
+\draw[axis](-3,0)--(3,0)node[right]{$V$};\draw[axis](0,0)--(0,2)node[above]{$f_V$};\draw[Blue,thick](-2,0)--(-2,1)--(2,1)--(2,0);\node[above left]at(0,1){$1/(2a)$};\node[below]at(-2,0){$-a$};\node[below]at(2,0){$a$};\node at(0,2.7){$E=mV^2/2$，$m,a>0$};
+}{速度在有限对称区间均匀；能量的允许范围由两个速度端点共同决定}}
+\newcommand{\FullThirteenUniformS}{\FullThirteenFigure{
+\begin{axis}[width=8cm,height=4cm,axis lines=left,xmin=0,xmax=1.2,ymin=0,ymax=3,xlabel={$E/E_{\max}$},ylabel={$E_{\max}f_E$}]
+\addplot[Blue,thick,domain=.03:1,samples=100]{1/(2*sqrt(x))};\draw[guide](axis cs:1,0)--(axis cs:1,.5);\node at(axis cs:.75,2.3){$E_{\max}=ma^2/2$};\end{axis}
+}{两支相加后得到有限能区上的反平方根密度；零端奇点可积，区间外密度为零}}
+\newcommand{\FullThirteenCorrelatedQ}{\FullThirteenFigure{
+\foreach\x/\t in{0/1,2/2,4/\cdots,6/100}{\node[draw,fill=PaleBlue](a\x)at(\x,0){$X_{\t}$};}\draw[<->](0,1)--(6,1)node[midway,above]{任意两次相关系数 $\rho=.020$};\node at(3,-1){各次标准差4；样本平均 $\bar X=(X_1+\cdots+X_{100})/100$};
+}{样本平均汇集一百次测量；两次之间共有的波动进入交叉项}}
+\newcommand{\FullThirteenCorrelatedS}{\FullThirteenFigure{
+\draw[thick](0,0)rectangle(3,3);\draw[Blue,line width=6pt](.15,2.85)--(2.85,.15);\node at(1.5,3.6){$100\times100$协方差矩阵};\node[right,align=left]at(3.6,2){对角：100项，每项16\\非对角：9900项，每项.32\\所有项之和除以 $100^2$};\node at(1.5,-.6){蓝色表示对角项};
+}{平均值的方差包含全部协方差；非对角的有序项数为一百乘九十九}}
+\newcommand{\FullThirteenCountQ}{\FullThirteenFigure{
+\draw[thick](0,0)rectangle(6,2.5);\draw[fill=PaleBlue](3.3,.1)rectangle(5.9,2.4);\node at(1.5,1.7){全体 $10^6$ 粒子};\node at(4.6,1.7){指定速度区间};\node[align=center]at(4.6,.9){单粒子概率\\.300};\node at(3,-.7){近独立抽样；区间内瞬时计数 $N_A$ 待求};
+}{图中分组表示是否落入区间，不把瞬时计数预先等同于平均数量}}
+\newcommand{\FullThirteenCountS}{\FullThirteenFigure{
+\node[draw,fill=PaleBlue](a)at(0,0){一个粒子};\node[draw](b)at(4,1){$I_i=1$};\node[draw](c)at(4,-1){$I_i=0$};\draw[vector](a)--node[above]{$p=.300$}(b);\draw[vector](a)--node[below]{$1-p=.700$}(c);\node[align=center]at(2,-2.2){$N_A=\sum_iI_i$\\独立和：均值相加，方差相加};
+}{每个粒子贡献一个零一指示变量；求和把单次伯努利模型连接到总计数}}
+\newcommand{\FullThirteenJointData}[1]{\FullThirteenFigure{
+\foreach\x/\y/\t in{0/1/.4,2/1/.1,0/0/.1,2/0/.4}{\draw[fill=PaleBlue](\x,\y)rectangle++(2,1);\node at(\x+1,\y+.5){$\t$};}\node[left]at(0,1.5){$X=0$};\node[left]at(0,.5){$X=1$};\node[above]at(1,2){$Y=0$};\node[above]at(3,2){$Y=1$};
+\ifnum#1=1\node[right]at(4.3,1.5){行和.5};\node[right]at(4.3,.5){行和.5};\node[below]at(1,0){列和.5};\node[below]at(3,0){列和.5};\node at(2,-1){独立比较分布：每格均为.25};\fi
+}{给定联合概率矩阵按行列对应两个变量；边缘概率须对另一变量求和}}
+\newcommand{\FullThirteenJointQ}{\FullThirteenJointData{0}}
+\newcommand{\FullThirteenJointS}{\FullThirteenJointData{1}}
+\newcommand{\FullThirteenRefine}[1]{\FullThirteenFigure{
+\node[draw](a)at(0,0){原结果A：.5};\node[draw](b)at(0,-1.5){原结果B：.5};\node[draw](c)at(5,.8){新结果A1：.3};\node[draw](d)at(5,-.8){新结果A2：.2};\draw[vector](a)--(c);\draw[vector](a)--(d);\draw[vector](b)--(4,-1.5)node[right]{B保持不变};\ifnum#1=1\node at(3,2){A组内：$q_1=.6,\ q_2=.4$};\fi
+}{只细分一个原结果；新增信息以进入该组的概率加权}}
+\newcommand{\FullThirteenRefineQ}{\FullThirteenRefine{0}}
+\newcommand{\FullThirteenRefineS}{\FullThirteenRefine{1}}
+\newcommand{\FullThirteenFiveQ}{\FullThirteenFigure{
+\foreach\x in{1,2,3,4,5}{\node[draw,fill=PaleBlue]at(1.5*\x,0){状态\x};}\node at(4.5,1.2){$p_1+p_2+p_3+p_4+p_5=1$};\node at(4.5,-1.2){只有状态数约束；一次未观测到与真实概率零分别判断};
+}{五个可分辨状态定义允许空间；仅给状态数尚未指定各自概率}}
+\newcommand{\FullThirteenFiveS}{\FullThirteenFigure{
+\begin{axis}[width=8cm,height=4cm,ybar,bar width=13pt,axis lines=left,xmin=.4,xmax=5.6,ymin=0,ymax=.3,xtick={1,2,3,4,5},xlabel={状态},ylabel={最大熵概率}]
+\addplot[fill=PaleBlue,draw=Blue]coordinates{(1,.2)(2,.2)(3,.2)(4,.2)(5,.2)};\end{axis}
+}{只有归一性约束时，五状态等概率达到全局熵上限}}
+\newcommand{\FullThirteenFluctuationQ}{\FullThirteenFigure{
+\draw[thick,fill=PaleBlue](0,0)rectangle(7,2.5);\node at(5.1,1.7){温度 $T$ 的热库};\draw[thick,fill=white](.4,.4)rectangle(3.5,2.1);\node[align=center]at(1.95,1.2){单原子理想气体\\$N,V$固定};\draw[<->,Blue,thick](3.5,.8)--(5.5,.8);\node at(4.9,.3){能量交换};\node at(3.5,-.7){比较 $N=10^4$ 与 $10^{23}$ 的相对涨落};
+}{封闭小系统保持粒子数和容积，但可通过热接触交换能量}}
+\newcommand{\FullThirteenFluctuationS}{\FullThirteenFigure{
+\begin{axis}[width=8.7cm,height=4cm,axis lines=left,xmin=4,xmax=23,ymin=-12.5,ymax=-1.5,xlabel={$\log_{10}N$},ylabel={$\log_{10}(\sigma_E/U)$},xtick={4,10,16,23}]
+\addplot[Blue,thick,domain=4:23]{.5*ln(2/3)/ln(10)-x/2};\addplot[only marks]coordinates{(4,-2.088046)(23,-11.588046)};\end{axis}
+}{正则相对能量涨落按粒子数平方根反比减小；双对数图斜率为负二分之一}}
+\newcommand{\FullThirteenTailQ}{\FullThirteenFigure{
+\draw[axis](0,0)--(7,0)node[right]{$v/v_{\rm mp}$};\draw(3,.1)--(3,-.1)node[below]{$2$};\draw[vector,Blue](3,.8)--(6,.8)node[midway,above]{超过阈值的全部速率};\node at(3,2){经典气体平衡态；目标为无上界的尾部区间};
+}{题设阈值规定积分下限，未规定一个有限宽度的小区间}}
+\newcommand{\FullThirteenPlaneQ}{\FullThirteenFigure{
+\draw[axis](-2.4,0)--(2.8,0)node[right]{$v_x$};\draw[axis](0,-1.7)--(0,2.2)node[above]{$v_y$};\draw[vector](0,0)--(1.6,1.1)node[above right]{$v$};\node[right,align=left]at(3.3,.5){两个独立高斯分量\\各自方差 $kT/m$\\运动限制于平面};
+}{平面速度矢量的模为速率；积分测度由二维速度空间决定}}
+\newcommand{\FullThirteenPlaneS}{\FullThirteenFigure{
+\fill[PaleBlue](0,0)circle(1.7);\fill[white](0,0)circle(1.4);\draw[thick](0,0)circle(1.4);\draw[thick](0,0)circle(1.7);\draw[axis](-2,0)--(2.3,0)node[right]{$v_x$};\draw[axis](0,-2)--(0,2.3)node[above]{$v_y$};\draw[vector](0,0)--(-.98995,.98995)node[midway,below left]{$v$};\draw[<->](1.4,.3)--(1.7,.3);\node[right,align=left]at(3,.5){圆环面积 $2\pi v\dd v$\\$F_2(v)=2av\e^{-av^2}$\\$a=m/(2kT)$};
+}{二维密度乘圆环面积得到速率密度；不能替换为三维球壳因子}}
+\newcommand{\FullThirteenMixtureQ}{\FullThirteenFigure{
+\draw[thick](0,0)rectangle(7,2.6);\foreach\x/\y in{1/.6,2/1.8,3/.6,4/1.8,5/.6,6/1.8}{\draw[Blue,fill=PaleBlue](\x,\y)circle(.12);}\foreach\x/\y in{1/1.8,2/.6,3/1.8,4/.6,5/1.8,6/.6}{\draw[fill=PaleGold](\x,\y)circle(.2);}\node at(3.5,3.2){同容器、同温300 K、粒子数相同};\node at(3.5,-.7){小圆：氦4.00 g/mol；大圆：氩40.0 g/mol};
+}{两组分共享温度和容积；圆点大小只区分类别，不表示真实分子半径}}
+\newcommand{\FullThirteenMixtureS}{\FullThirteenFigure{
+\begin{axis}[width=9cm,height=4cm,axis lines=left,xmin=0,xmax=6,ymin=0,ymax=1,xlabel={$x=v/v_{{\rm mp},{\rm Ar}}$},ylabel={同一速率坐标下的密度},legend style={at={(.98,.98)},anchor=north east,draw=none,font=\small}]
+\addplot[TextGray,thick,domain=0:6,samples=120]{4/sqrt(pi)*x*x*exp(-x*x)};\addlegendentry{氩}
+\addplot[Blue,thick,domain=0:6,samples=120]{4/sqrt(pi)*x*x/(10^1.5)*exp(-x*x/10)};\addlegendentry{氦}
+\addplot[DeepBlue,dashed,domain=0:6,samples=120]{2/sqrt(pi)*x*x*(exp(-x*x)+exp(-x*x/10)/(10^1.5))};\addlegendentry{等数混合}
+\end{axis}
+}{混合密度以粒子数分数加权；同一速率坐标下轻组分的曲线更宽}}
+\newcommand{\FullThirteenOscillatorQ}{\FullThirteenFigure{
+\draw[axis](-3,0)--(3,0)node[right]{$q$};\draw[decorate,decoration={coil,aspect=.5,segment length=4pt}](-2.7,1)--(-.4,1);\draw[fill=PaleBlue](-.4,.6)rectangle(.4,1.4);\foreach\x/\lab in{-2/-A,0/0,2/A}{\node[below]at(\x,0){$\lab$};}\node at(0,2.3){固定能量；一个周期内均匀选时刻};\draw[<->,Blue](-1,-1)--(1,-1)node[midway,below]{$|q|<A/2$};
+}{振幅固定而时间均匀；位置分布需由轨道运动速度导出}}
+\newcommand{\FullThirteenOscillatorS}{\chThirteenOscillator}
+\newcommand{\FullThirteenWalkS}{\FullThirteenFigure{
+\draw[axis](-.5,0)--(7,0)node[right]{$x/\mathrm{nm}$};\draw[Blue,thick](0,1)--(4,1)node[midway,above]{平均漂移160 nm};\draw[<->](3.020205,-.7)--(4.979795,-.7);\node[below]at(4,-.7){$\langle X\rangle\pm\sigma_X$};\draw[guide](4,-1)--(4,1.5);\node[below]at(0,0){$0$};\node[below]at(4,0){$160$};\node at(3,2){涨落39.1918 nm；横轴一单位40 nm};
+}{漂移相对于初始位置计算，涨落相对于平均位置计算；图中双向线段长为两倍标准差}}
+\newcommand{\FullThirteenFiniteColumnQ}{\FullThirteenFigure{
+\draw[thick](0,0)rectangle(3,3.5);\draw[axis](0,0)--(0,4.2)node[above]{$z$};\node[left]at(0,0){$0$};\node[left]at(0,3.5){$L$};\draw[vector](4,3)--(4,1.5)node[midway,right]{$g$};\node[align=center]at(1.5,1.7){等温稀薄气体\\横截面固定};\node at(1.5,-.8){$H=kT/(mg)$；顶部限制 $z\leq L$};
+}{有限顶面截断位置积分；半无限气柱的归一因子不能直接沿用}}
+\newcommand{\FullThirteenFiniteColumnS}{\FullThirteenFigure{
+\begin{axis}[width=8.5cm,height=4cm,axis lines=left,xmin=0,xmax=2.3,ymin=0,ymax=1.3,xlabel={$z/H$},ylabel={$Hf_z(z)$}]
+\addplot[Blue,thick,domain=0:2,samples=80]{exp(-x)/(1-exp(-2))};\addplot[guide]coordinates{(2,0)(2,.156518)};\addplot[TextGray,dashed]coordinates{(.686965,0)(.686965,.9)};\node at(axis cs:1.3,1.1){$L=2H$};\end{axis}
+}{截断后的指数分布重新归一化；虚线标平均高度约为零点六八七倍尺度高度}}
+\newcommand{\FullThirteenCubicQ}{\FullThirteenFigure{
+\begin{axis}[width=8cm,height=4cm,axis lines=left,xmin=0,xmax=1.5,ymin=0,ymax=2.5,xlabel={$q/q_0$},ylabel={$V/(aq_0^3)$}]
+\addplot[Blue,thick,domain=0:1.3,samples=90]{x*x*x};\node at(axis cs:.6,2){$q\geq0,\quad V=aq^3$};\end{axis}
+}{坐标只在半轴取值；任意正长度尺度用于显示三次势能的形状}}
+\newcommand{\FullThirteenCubicS}{\FullThirteenFigure{
+\begin{axis}[width=8cm,height=4cm,axis lines=left,xmin=0,xmax=1.7,ymin=0,ymax=1.3,xlabel={$t=(\beta a)^{1/3}q$},ylabel={归一化坐标密度}]
+\addplot[Blue,thick,domain=0:1.7,samples=100]{3/2.6789385347*exp(-x*x*x)};\node at(axis cs:.9,1.15){$\langle t^3\rangle=1/3$};\end{axis}
+}{缩放坐标使密度正比于三次指数；平均势能由三阶矩而非二次均分确定}}
+\newcommand{\FullThirteenTwoLevelQ}{\FullThirteenFigure{
+\draw[thick](0,0)--(3,0)node[right]{$0$};\draw[thick](0,2)--(3,2)node[right]{$\Delta$};\node[align=left,right]at(5,1){两个非简并能级\\$\Delta/k=400\,\mathrm K$\\正则态 $T=200\,\mathrm K$\\另比较孤立态 $q=3/4$};
+}{定域粒子的能量上下界固定；正则态与指定激发比例的孤立态分别求温度}}
+\newcommand{\FullThirteenTwoLevelS}{\FullThirteenFigure{
+\begin{axis}[width=8cm,height=4cm,axis lines=left,xmin=0,xmax=1,ymin=0,ymax=.8,xlabel={激发比例 $q$},ylabel={$S/(Nk)$},xtick={0,.5,.75,1}]
+\addplot[Blue,thick,domain=.001:.999,samples=120]{-x*ln(x)-(1-x)*ln(1-x)};\addplot[only marks]coordinates{(.75,.562335)};\draw[TextGray,dashed](axis cs:.6,.727127)--(axis cs:.9,.397544);\node at(axis cs:.76,.77){$\dd S/\dd U<0$};\end{axis}
+}{有界两能级体系在激发过半时熵随能量增加而降低；切线斜率给负温度}}
+\newcommand{\FullThirteenZipperS}{\FullThirteenFigure{
+\begin{axis}[width=8cm,height=4cm,ybar,bar width=13pt,axis lines=left,xmin=-.5,xmax=5.5,ymin=0,ymax=.6,xtick={0,1,2,3,4,5},xlabel={连续打开节数 $n$},ylabel={$p_n$}]
+\addplot[fill=PaleBlue,draw=Blue]coordinates{(0,.507936508)(1,.253968254)(2,.126984127)(3,.0634920635)(4,.03174603175)(5,.01587301587)};\end{axis}
+}{给定温度下六个允许状态的权重归一化；图中相邻概率比均为二分之一}}
+\newcommand{\FullThirteenGapQ}{\FullThirteenFigure{
+\foreach\x/\h/\lab in{0/1/kT,5/2/2kT}{\draw[thick](\x,0)--(\x+1.5,0);\draw[thick](\x,\h)--(\x+1.5,\h)node[right]{$\lab$};}\draw[vector](2.8,1)--(4.2,1)node[midway,above]{准静态};\node at(3,3){与同一温度 $T$ 的热库始终平衡};\node at(3,-.8){能级移动，占据概率由平衡条件重新确定};
+}{基态固定而能隙增加；不能只根据能隙变化判断内能和热量}}

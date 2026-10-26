@@ -1,0 +1,66 @@
+\Hspace{12\baselineskip}
+\begin{examplebox}{等边三角形板的进动与章动}
+匀质等边三角形板$OAB$质量$m$、边长$l$，在$O$处作理想定点支承。
+运动中$AB$始终水平，该约束理想且不施加竖直轴力矩。令中线$OG$与向下竖直方向夹角为$\varphi$。
+求以匀角速度$\omega$绕竖直轴进动时的非零倾角$\varphi_0$，
+及此状态附近自由章动的周期；另给外部强制恒速时的结果。
+\Hfig{e11q}{
+ \fill(0,1.8)circle(2pt)node[above]{$O$};\draw[dashed](0,1.8)--(0,-.6);
+ \draw[thick,fill=PaleBlue](0,1.8)--(1.9,.2)--(.45,.2)--cycle;
+ \node[right]at(1.9,.2){$B$};\node[left]at(.45,.2){$A$};
+ \draw[DeepBlue](0,1.8)--(1.175,.2);\fill(.783,.733)circle(2pt)node[right]{$G$};
+ \draw(0,1.15)arc(-90:-53.7:.65);\node at(.19,1.02){$\varphi$};
+ \node[anchor=west]at(2.3,1.5){$AB$水平};
+ \node[anchor=west]at(2.3,.6){$OG=d=l/\sqrt3$};
+}{题图：固定顶点、水平底边和向下的倾角定义。}
+\end{examplebox}
+\begin{solution}
+图\ref{h1:fig:e11q}的三个主轴取：$e_1$平行$AB$，$e_3$沿中线，$e_2$垂直板。
+以距顶点的中线坐标$y$积分，条宽正比$y$，所以
+$\langle y^2\rangle=h^2/2=3l^2/8$，
+$\langle x^2\rangle=l^2/24$，$h=\sqrt3l/2$。
+于是
+\[
+ I_1=\frac{3ml^2}{8},\qquad I_3=\frac{ml^2}{24},\qquad
+ I_2=I_1+I_3=\frac{5ml^2}{12}.
+\]
+设方位角为$\theta$，由于$AB$保持水平，角速度是
+$\dot\varphi\,e_1+\dot\theta\,\vect e_Z$，故
+\[
+ T=\frac12I_1\dot\varphi^2+\frac12D(\varphi)\dot\theta^2,\quad
+ D=I_2\sin^2\varphi+I_3\cos^2\varphi=I_3+I_1\sin^2\varphi .
+\]
+势能$V=-mgd\cos\varphi$。定常非零倾角满足
+$I_1\omega^2\cos\varphi_0=mgd$，即
+\[
+ \cos\varphi_0=\frac{8g}{3\sqrt3\,l\omega^2},\qquad
+ \omega^2>\frac{8g}{3\sqrt3\,l}.
+\]
+\Hfig{e11s}{
+ \draw[->](0,0)--(0,-2)node[below]{向下竖直};
+ \draw[thick,DeepBlue](0,0)--(1.2,-1.5)node[right]{$e_3$};
+ \draw(0,-.65)arc(-90:-51.3:.65)node[midway,right]{$\varphi$};
+ \node[draw,align=left,anchor=west]at(2,-1){自由章动：$J=D\dot\theta$固定\\恒速驱动：$\dot\theta=\omega$固定};
+}{解图：同一匀速状态在不同控制条件下有不同的扰动方程。}
+自由运动时保持图\ref{h1:fig:e11s}的$J$，
+$U_{\rm eff}=-mgd\cos\varphi+J^2/(2D)$。
+有$D'=2I_1\sin\varphi\cos\varphi$，
+$D''=2I_1(\cos^2\varphi-\sin^2\varphi)$，所以
+\[
+ U_{\rm eff}''=mgd\cos\varphi
+ -\frac{J^2D''}{2D^2}+\frac{J^2(D')^2}{D^3}.
+\]
+在$J=D_0\omega$、$mgd=I_1\omega^2\cos\varphi_0$处代入，
+除以章动惯量$I_1$并合并前两项，得到
+\[
+ \omega_{\rm n}^2
+ =\omega^2\sin^2\varphi_0
+ \left(1+\frac{4I_1\cos^2\varphi_0}{D_0}\right)
+ =\omega^2\sin^2\varphi_0
+ \frac{10+27\cos^2\varphi_0}{10-9\cos^2\varphi_0},\qquad
+ T_{\rm n}=\frac{2\pi}{\omega_{\rm n}}.
+\]
+若电机保持$\dot\theta=\omega$，从原$\varphi$方程线性化则
+$\omega_{\rm n,drive}^2=\omega^2\sin^2\varphi_0$。
+两结果差异来自进动转速是否随倾角响应。阈值$\varphi_0\to0$处频率趋零，不能在临界点沿用非零频率的周期近似。
+\end{solution}

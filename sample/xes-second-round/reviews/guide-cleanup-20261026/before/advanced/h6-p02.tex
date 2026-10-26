@@ -1,0 +1,25 @@
+\Qspace{12\baselineskip}
+\begin{practicebox}{A｜Hilbert空间的三角不等式}
+证明$\|a-b\|\le\|a-c\|+\|c-b\|$，并给出等号条件。
+\Qfig{p02q}{
+\fill(0,0)circle(2pt)node[left]{$a$};\fill(2,1.4)circle(2pt)node[above]{$c$};\fill(4,0)circle(2pt)node[right]{$b$};
+\draw(0,0)--(2,1.4)--(4,0);\draw[DeepBlue](0,0)--(4,0);
+}{三点的直接距离与经过中间态向量的折线路径。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+按图\ref{h6:fig:p02q}令$u=a-c,v=c-b$，则$a-b=u+v$。
+由上一题，
+$\|u+v\|^2=\|u\|^2+\|v\|^2+2\Re\langle u|v\rangle
+\le(\|u\|+\|v\|)^2$。
+两侧非负，开方得结论。
+\Qfig{p02s}{
+\draw[->](0,0)--(2,0)node[midway,above]{$v$};
+\draw[->](2,0)--(4,0)node[midway,above]{$u$};
+\node[below]at(2,0){等号：同向拼接};
+}{解图：模不等式取等还不够，内积实部也必须达到其模。}
+图\ref{h6:fig:p02s}等号要求$u,v$为同向的非负实倍数，
+或其中一者为零。若仅有复线性相关，如$u=iv$，Cauchy--Schwarz虽取等，
+实部一步仍严格，三角不等式不取等。
+因此$d(a,b)=\|a-b\|$具有度量的三角性质。
+\end{solution}\fi
+

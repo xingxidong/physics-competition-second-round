@@ -1,0 +1,40 @@
+\Espace{12\baselineskip}
+\begin{practicebox}{B｜对称无迹张量的自由分量}
+证明三维$n$阶全对称无迹张量空间维数为$2n+1$，
+包括$n=0,1$。说明为什么不能未经证明就把“迹条件数”从总数直接减去。
+\Efig{p03q}{
+\node[draw](a)at(0,0){$S^n\mathbb R^3$};
+\draw[->](a)--(3,0)node[right]{两指标缩并};
+\node[below]at(1.5,-.7){$n=2:\ 6$个对称分量，$1$个迹条件};
+}{高阶张量的迹仍是张量，必须检查迹映射的秩。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+把图\ref{h4:fig:p03q}的对称张量对应到$n$次齐次多项式
+$H(x)=T_{i_1\cdots i_n}x_{i_1}\cdots x_{i_n}$。
+$\Delta H=n(n-1)\operatorname{tr}T:x^{\otimes(n-2)}$，
+故无迹等价于调和。
+要作维数相减，先证$\Delta:\mathcal P_n\to\mathcal P_{n-2}$满射。
+在有限维齐次多项式上取正内积
+$\langle x^\alpha,x^\beta\rangle=\alpha!\delta_{\alpha\beta}$。
+直接对单项式核对得
+$\langle r^2f,g\rangle=\langle f,\Delta g\rangle$；
+乘$r^2$是单射。为说明伴随为何满射，设$h\in\mathcal P_{n-2}$
+与$\Delta$的像空间正交，则对所有$g\in\mathcal P_n$有
+$0=\langle h,\Delta g\rangle=\langle r^2h,g\rangle$。
+取$g=r^2h$便得$\|r^2h\|^2=0$，所以$h=0$。
+有限维空间中像空间没有非零正交补，即为全空间，故$\Delta$满射。
+\Efig{p03s}{
+\node[draw](a)at(0,0){$\mathcal P_n$};
+\node[draw](b)at(4,0){$\mathcal P_{n-2}$};
+\draw[->](a)--node[above]{$\Delta$满射}(b);
+\node[below]at(2,-.8){$\dim\ker\Delta=\binom{n+2}{2}-\binom n2$};
+}{解图：满射保证迹条件独立，秩零度定理才可直接相减。}
+因此图\ref{h4:fig:p03s}给$n\ge2$时
+$\dim\operatorname{STF}^n=\binom{n+2}{2}-\binom n2=2n+1$。
+$n=0,1$没有迹条件，维数分别为$1,3$，仍符合同式。
+例如二阶得$5$，三阶得$10-3=7$。
+本题计数的是全对称无迹子空间；任意无迹但不对称的张量不服从此公式。
+\end{solution}
+\fi
+

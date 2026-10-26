@@ -1,0 +1,52 @@
+\Kspace{11\baselineskip}
+\begin{examplebox}{六次朗道自由能为何容许一级相变}
+给定$F-F_0=a\phi^2+b\phi^4+c\phi^6$，$b<0,c>0$，
+让$a$随温度连续变化。求$\phi=0$与非零极小值共存的条件，
+说明为何$a>0$并不保证零序参量是唯一稳定态，并找出亚稳范围。
+\Kfig{e06q}{
+\draw[->](-2.7,0)--(2.8,0)node[right]{$\phi$};
+\draw[->](0,-.15)--(0,2.2)node[above]{$F-F_0$};
+\draw[DeepBlue,thick,domain=-1.65:1.65,samples=100]
+plot({\x},{.9*\x*\x*(\x*\x-2)*(\x*\x-2)});
+\node[above left]at(-1.4,.1){$-\phi_*$};\node[above right]at(1.4,.1){$\phi_*$};
+\node[align=left]at(5,1.1){三个等深极小值\\二次系数仍为正};
+}{共存时零序参量与两个非零序参量具有相同自由能。}
+\end{examplebox}
+\begin{solution}
+图\ref{h2:fig:e06q}要求非零点同时满足驻定和等深，
+不能仅求出$F'=0$就宣告相变发生。令$x=\phi^2>0$，
+则驻定条件与共存条件分别是
+\[
+ a+2bx+3cx^2=0,\qquad a+bx+cx^2=0.
+\]
+相减得$x_*=-b/(2c)>0$，代回得到
+\[
+ a_*=\frac{b^2}{4c}>0,\qquad
+ \phi_*=\pm\sqrt{-b/(2c)}.
+\]
+在$a=a_*$处$F-F_0=c\phi^2(\phi^2-x_*)^2\ge0$，
+所以这三个点确实是全局等深极小值。
+\Kfig{e06s}{
+\draw[->](0,0)--(5.8,0)node[right]{$a$};
+\foreach \x/\s in{.7/{0},2.7/{b^2/(4c)},4.7/{b^2/(3c)}}{
+\draw(\x,-.1)--(\x,.15);\node[below]at(\x,-.15){$\s$};}
+\draw[very thick,DeepBlue](.7,.7)--(4.7,.7);
+\node[above]at(2.7,.7){非零极小值存在};
+\draw[very thick,TextGray](.7,1.6)--(5.4,1.6);
+\node[above]at(3,1.6){零态局部稳定};
+}{解图：共存点位于两个局部稳定性界限之间；局部极小不一定是稳定相。}
+非零驻点为$x_\pm=[-b\pm\sqrt{b^2-3ac}]/(3c)$。
+在非零驻点处，把$a=-2bx-3cx^2$代入
+$F''=2a+12bx+30cx^2$，得到
+$F''=8x(b+3cx)$。
+而$b+3cx_\pm=\pm\sqrt{b^2-3ac}$，
+所以$x_+$为极小、$x_-$为极大；两根存在要求$a\le b^2/(3c)$，
+其中还须保留$x>0$的根；
+零态曲率$F''(0)=2a$要求$a>0$。
+图\ref{h2:fig:e06s}中$0<a<a_*$时非零相全局稳定、零态亚稳，
+$a_*<a<b^2/(3c)$时角色相反。
+当温度驱动$a$穿过$a_*$，$\phi$由零跳至有限值，故容许一级相变。
+若$b,c$近似不随温度变化，熵跳变为$-\!a'(T)\phi_*^2$，
+可产生非零潜热；若温度路径没有穿过共存值，仅有系数符号还不足以证明发生转变。
+\end{solution}
+

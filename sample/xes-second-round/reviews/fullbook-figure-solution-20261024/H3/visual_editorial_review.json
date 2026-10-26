@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "上轮已完成全章知识、题目、解答及全部图页的深审。本轮重跑独立检查，当前PDF与上轮已审PDF逐页像素及文字比较，图注位置变化和全部实际变动页分别复核。第26章38页最终分页25—38及更新目录已另行目视。",
+  "editorial_decision": "沿用上轮数学工具全章深审；当前正文及图与已审版本逐页核对，独立检查重跑。",
+  "pdfs": {
+    "lecture": {
+      "pages": 32,
+      "figures": 62,
+      "sha256": "37995c43f5a4aeb07e65ad266fbf49a30fe049d60ba7b8c2d86dc5b00671c675"
+    },
+    "training": {
+      "pages": 4,
+      "figures": 10,
+      "sha256": "1108382a9c6b8aa2f279096722260530f0901363c5732902746ce4281548aec3"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/H3/pdf_checks.json": "80e94014d63cce265a4b7913c6cfd92fbf0bbc760b684abcbc56bc5d008cd80a",
+    "reviews/fullbook-figure-solution-20261024/H3/physics_checks.json": "f6e44cf8ce6be1859ca486607280c3496d84e923c33e6ba42ba1bb7a11cf64e4",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/ch26-h6-deepreview-20261024/H3/visual_review.json": "852a294d1734ddc901b5ba3624d5a013f810f3ac858e0f56c5b6f2c9164a3233",
+    "reviews/ch26-h6-deepreview-20261024/H3/editorial_review.json": "fa9cae77ac9f3e9205510bbd14254661fb2c5123e482982db3b6925f77f21f95",
+    "reviews/fullbook-figure-solution-20261024/26-h6-visual-continuity.json": "4bae65a96e62e3ce4920ab2e83e12adba909ba57e6d190f6624f0fcc253e1560",
+    "reviews/fullbook-figure-solution-20261024/closing-26-h6-checks.json": "e1f2fe36004a2972fab5b48e1fa06b8431b54eaa818ca8073d50916805e33697"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

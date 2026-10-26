@@ -1,0 +1,204 @@
+{
+  "status": "reviewed",
+  "primary": {
+    "path": "参考资料/学而思资料/二轮/兴趣二阶春季.pdf",
+    "sha256": "7d47436e2942ee0a77afb18a8ea9abf4fa3d6e22831466ce6b19935b0fd9251c"
+  },
+  "original_theory": {
+    "physical_pages": [
+      143,
+      144
+    ],
+    "printed_pages": [
+      139,
+      140
+    ],
+    "mapping": [
+      {
+        "topic": "黑体总能流、Planck角频率谱、朗伯方向分布、Kirchhoff定律",
+        "source_page": 143,
+        "target": "ch28-radiation.tex",
+        "review": "由模态占据、角度投影和谱积分展开，明确频率/波长雅可比及热平衡条件。"
+      },
+      {
+        "topic": "光子能动量、玻色占据及光电效应",
+        "source_page": 143,
+        "target": "ch28-radiation.tex",
+        "review": "区分截止能量与饱和电流；光电效应中的最大动能不当作所有电子动能。"
+      },
+      {
+        "topic": "精细结构常数、库仑力学与作用量条件",
+        "source_page": 143,
+        "target": "ch28-atom.tex",
+        "review": "采用约化质量，推导半径、速度和能谱。"
+      },
+      {
+        "topic": "定态跃迁、能级与三种特征长度",
+        "source_page": 144,
+        "target": "ch28-atom.tex",
+        "review": "保留关系并纠正能级符号与长度比；解释玻尔模型的限度。"
+      },
+      {
+        "topic": "物质波、波函数概率解释和不确定关系",
+        "source_page": 144,
+        "target": "ch28-waves.tex",
+        "review": "采用自洽相位符号，补归一化、标准差、连续性方程和边界条件。"
+      }
+    ]
+  },
+  "original_questions": 7,
+  "question_mapping": [
+    {
+      "original_problem": 1,
+      "physical_pages": [
+        217
+      ],
+      "target_practice": 14,
+      "topic": "短寿命顶夸克库仑模型两小问",
+      "status": "reviewed"
+    },
+    {
+      "original_problem": 2,
+      "physical_pages": [
+        217,
+        218
+      ],
+      "target_practice": 15,
+      "topic": "一维有限费米气体四小问",
+      "status": "reviewed"
+    },
+    {
+      "original_problem": 3,
+      "physical_pages": [
+        218
+      ],
+      "target_practice": 16,
+      "topic": "无限深势阱波函数与能级",
+      "status": "reviewed"
+    },
+    {
+      "original_problem": 4,
+      "physical_pages": [
+        219
+      ],
+      "target_practice": 17,
+      "topic": "轻靶核反冲微分截面与动能",
+      "status": "reviewed"
+    },
+    {
+      "original_problem": 5,
+      "physical_pages": [
+        219,
+        220
+      ],
+      "target_practice": 18,
+      "topic": "中子重力干涉仪两出口",
+      "status": "reviewed"
+    },
+    {
+      "original_problem": 6,
+      "physical_pages": [
+        220
+      ],
+      "target_practice": 19,
+      "topic": "磁场作用量、能级和角动量",
+      "status": "reviewed"
+    },
+    {
+      "original_problem": 7,
+      "physical_pages": [
+        221
+      ],
+      "target_practice": 20,
+      "topic": "光学力学作用量类比四小问",
+      "status": "reviewed"
+    }
+  ],
+  "original_figure_objects": 2,
+  "figure_mapping": [
+    {
+      "source_page": 219,
+      "object": "实验室与质心系散射示意",
+      "target": [
+        "p17q",
+        "p17s"
+      ],
+      "retained": "保留共同入射轴、弹丸/靶核出射方向、theta_L/phi_L/theta_C/phi_C四角。补速度矢量和，原phi_L=30度未改为弹丸散射角。"
+    },
+    {
+      "source_page": 220,
+      "object": "倾转菱形中子干涉仪",
+      "target": [
+        "p18q",
+        "p18s"
+      ],
+      "retained": "保留菱形边长、两臂夹角、三晶片作用点、两个出口、底边旋转角和高度投影。明确50:50晶片振幅及离开回路的分束。"
+    }
+  ],
+  "viewed_source_pages": [
+    143,
+    144,
+    217,
+    218,
+    219,
+    220,
+    221
+  ],
+  "viewed_source_image_sha256": {
+    "source/spring-143.png": "e6de33f65904f1eccd650264173229e41c42cf3f2e29c214f2dcae86db8e3a69",
+    "source/spring-144.png": "35ac967f27e9dcfbbbfed3a4839d49478ec9d3c2783bd18efafacabbd964347a",
+    "source/spring-217.png": "09936e70cee057c54868a4336ca5a6c00a34390907fd0c7a125234db69df7bfb",
+    "source/spring-218.png": "d67ee0aca10b77bba0057553c312f6421cbfe5fc8c370461cc48864d704dfa97",
+    "source/spring-219.png": "67a3c6f29b6e18c3be8400e621fa68a8a1cb8318e3e57540623bfd57acffe08e",
+    "source/spring-220.png": "885cc2bc69985ab70e6a248e42e9d729c21a0b968f129f43072b8eda9e2e6b2d",
+    "source/spring-221.png": "7d9c061f3a8b0e0236531876e5b8120227b2885447d64a25f6f061931bf0e7dc"
+  },
+  "corrections": [
+    "原角频率辐射谱分母的4pi^3改为4pi^2，由模态计数及Stefan常数积分交叉验证。",
+    "原能级公式右端的正号纠正为负号，能量零点明确。",
+    "原alpha=a0/re关系纠正为re/a0=alpha^2，普通与约化康普顿波长区分。",
+    "势阱原题的经典粒子措辞改为非相对论量子粒子，保留原势能区间。",
+    "磁场中机械动量与正则动量改用pi和P，按P=pi+qA保持一致。",
+    "不把费马驻相路径宣称为单光子的唯一真实轨迹，区分固定能量与固定时端点。",
+    "奇数费米子自旋简并不自动视为零熵混合，全部N精确求和。",
+    "顶夸克参数按题定值作模型估算，不作为当前质量、寿命或完整强相互作用谱的测量陈述。"
+  ],
+  "external_primary_sources": [
+    {
+      "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/a565b327f85c7721b18f1074dbd69ede_MIT8_04S16_LecNotes11.pdf",
+      "use": "无限深势阱的归一化和能谱交叉核对"
+    },
+    {
+      "url": "https://www.damtp.cam.ac.uk/user/tong/aqm/aqm.pdf",
+      "use": "带电粒子哈密顿量、规范和朗道能级定义参考；本章另作作用量核验"
+    },
+    {
+      "url": "https://physics.nist.gov/cuu/pdf/all.pdf",
+      "use": "精细结构常数、玻尔半径、Rydberg常数定义交叉核对，计算题使用题给近似值"
+    },
+    {
+      "url": "https://www.nist.gov/laboratories/tools-instruments/neutron-interferometry-and-optics-facilities",
+      "use": "晶体中子干涉的分路与相位物理图景交叉核对，不引用设备现时参数"
+    }
+  ],
+  "first_round_deduplication": {
+    "path": "sample/xes-original/restructured-complete/generated/chapters/ch32.tex",
+    "sha256": "37745afbe3785b49e58df989c32c0d8a96bac41c859e5f2d66f8d492003836b4",
+    "decision": "一轮已有光电、玻尔谱与德布罗意基础。本章保留原二轮理论并深化边界、作用量、反冲、有限N和外场，不搬入一轮核衰变等额外章节。"
+  },
+  "source_tex_sha256": {
+    "ch28-atom.tex": "4bcf8a116d37a465f652e819ee5b5fcb0089723d47e8be3530ebc4a066ce9e43",
+    "ch28-diagrams.tex": "49fa6a0e51dd56c3667ebba0d1b3f057a33600a809d22709e69c64c63b28a7fd",
+    "ch28-examples.tex": "59816a46b18cc0c0f307e9778ae2b356bb4e42f447e325f55902ffc398eea6e0",
+    "ch28-practice.tex": "4e6541cb5c82ba847da0eb052d8ed017da4b11a24f798a7309560c923900b33b",
+    "ch28-radiation.tex": "fcc94260c1af0d0fe8d1829a660fd2bcc9ca5e743296c6bd6cdb30bdb7783e91",
+    "ch28-semiclassical.tex": "c790f97f44059ecb20aaf4b5595dd7331c66255044e9d33ebd7e7f5a07e137f2",
+    "ch28-solutions.tex": "f6d32f58a1dd1402940f80f36cc93f3f86d738f2f11b2545357a816ce9090537",
+    "ch28-waves.tex": "4a73911be0383f798596cb5050dc8e8da1ccfb81554160265bf9c87ed8911ed8",
+    "ch28.tex": "3eaa61b0f94bd62b4539ca7e6bae0c0822f2fe5d92ff0c82365c8415759c316b"
+  },
+  "retention_scope": "原两页理论及七道综合题逐项映射，保留核心条件和全部小问；补充使答案唯一的模型，纠正原物理和符号错误。",
+  "unresolved_findings": [],
+  "new_theory_cjk": 3251,
+  "source_theory_cjk_ocr": 442
+}

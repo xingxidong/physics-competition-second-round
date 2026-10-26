@@ -1,0 +1,156 @@
+\subsection{光子散射训练详解}
+\QUanswerheading{练28.33｜保持一组常数贯穿计算}
+\begin{solution}
+图~\ref{r2ch28:fig:p33q} 中 $1-\cos60^\circ=1/2$。由题给常数
+$\lambda_C=hc/(m_ec^2)=1.240/511.0=0.00242661\,\mathrm{nm}$，因此
+\[
+ \Delta\lambda=0.00121331\,\mathrm{nm},\qquad
+ \lambda'=0.01121331\,\mathrm{nm}.
+\]
+入射光子能量为 $E=hc/\lambda=124.0\,\mathrm{keV}$，散射后
+\[
+ E'=\frac{1.240}{0.01121331}=110.583\,\mathrm{keV},\qquad
+ K_e=E-E'=13.4171\,\mathrm{keV}.
+\]
+\QUfig{p33s}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw](a)at(0,0){$\lambda'=\lambda+\lambda_C/2$};
+\node[draw](b)at(6,0){$E'=hc/\lambda'$};
+\draw[component](a.east)--(b.west);
+\node at(3,-1){$E-E'=K_e$，再检查 $p_e^2c^2=K_e(K_e+2m_ec^2)$};
+\end{tikzpicture}}{练28.33的解图：波长差转为能量差时，必须分别取倒数后再相减。}
+图~\ref{r2ch28:fig:p33s} 的动量检查为
+\[
+ E^2+E'^2-2EE'\cos60^\circ
+ =K_e(K_e+1022.0\,\mathrm{keV}),
+\]
+两边约为 $1.3892\times10^4\,\mathrm{keV^2}$。波长差与光子动量使用的是 $p=h/\lambda$，故系数为 $h/(m_ec)$；约化波长对应角波数 $p=\hbar k$，不能在普通波长公式里直接替换。本题所有数值都由同一组 $hc,m_ec^2$ 得到，避免将不同舍入常数混用造成虚假的守恒偏差。
+\end{solution}
+
+\QUanswerheading{练28.34｜先检验余弦的取值范围}
+\begin{solution}
+图~\ref{r2ch28:fig:p34q} 规定 $E'=E/2$。代入能量式，
+\[
+ \frac2E-\frac1E=\frac{1-\cos\theta}{m_ec^2},
+ \qquad
+ \cos\theta=1-\frac{m_ec^2}{E}.
+\]
+能量为正，余弦小于1的要求自动满足；余弦不小于 $-1$ 则要求
+\[
+ E\ge\frac{m_ec^2}{2}=255.5\,\mathrm{keV}.
+\]
+\QUfig{p34s}{\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](0,0)--(6,0)node[right]{$E$};
+\draw[DeepBlue,very thick](2,0)--(5.5,0);
+\fill(2,0)circle(2pt);\node[below]at(2,0){$m_ec^2/2$};
+\node[above]at(2,.35){$\theta=\pi$};
+\node[above]at(4.7,.35){允许减半};
+\node at(1,-1.1){低于此值，无可实现角度};
+\end{tikzpicture}}{练28.34的解图：在所有出射角中先达到减半条件的是后向散射。}
+图~\ref{r2ch28:fig:p34s} 的左端点对应 $\theta=\pi$，光子向后，电子沿 $+x$ 反冲，$K_e=E/2=127.75\,\mathrm{keV}$。对更大 $E$，实现减半所需角度逐渐小于 $\pi$。提高光强只增加到达的光子数，不能改变给定单光子能量的运动学范围；若出现多光子相互作用，则已超出本题的单次模型。
+\end{solution}
+
+\QUanswerheading{练28.35｜康普顿边缘小于全能沉积}
+\begin{solution}
+图~\ref{r2ch28:fig:p35q} 中沉积能量仅为反冲电子动能，最大值发生在光子 $\theta=\pi$ 后向散射时。故
+\[
+ E'_{\min}=\frac{662.0}{1+2(662.0)/511.0}
+ =184.350\,\mathrm{keV},
+ \qquad K_{\max}=662.0-E'_{\min}=477.650\,\mathrm{keV}.
+\]
+\QUfig{p35s}{\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](0,0)--(8.8,0)node[right]{沉积能量 / keV};
+\draw[DeepBlue,very thick](.2,0)--(5.8,0);
+\fill(5.8,0)circle(2pt);\node[below]at(5.8,0){477.65};
+\draw[TextGray](8,0)--(8,1.4);\node[below]at(8,0){662.0};
+\node[above]at(3,.3){单次散射且光子逃逸的允许区间};
+\node[above]at(8,1.4){全能沉积};
+\end{tikzpicture}}{练28.35的解图：画出运动学区间与全能位置，不假设连续谱的具体计数形状。}
+图~\ref{r2ch28:fig:p35s} 两位置相差184.350 keV，正是该后向事件逃逸的光子能量。662.0 keV全能峰要求入射光子能量最终全部留在探测器内，例如光子被完全吸收，或多次散射后剩余光子再被吸收。只要按题设让散射光子直接逃逸，单次事件就不能到达全能位置。真实材料的原子束缚、分辨率和多次相互作用会影响谱形，本题只计算理想单次事件的边界。
+\end{solution}
+
+\QUanswerheading{练28.36｜每次碰撞分别增加普通波长}
+\begin{solution}
+图~\ref{r2ch28:fig:p36q} 中两次相邻光路均成90度，每次由各自初静止电子产生 $\lambda_C$ 位移。因此
+\[
+ \lambda_0=\lambda_C,\quad
+ \lambda_1=2\lambda_C,\quad
+ \lambda_2=3\lambda_C,
+\]
+这里 $\lambda_0=\lambda_C$ 来自 $E_0=m_ec^2$。相应光子能量为
+\[
+ E_1=255.5\,\mathrm{keV},\qquad
+ E_2=\frac{511.0}{3}=170.333\,\mathrm{keV}.
+\]
+电子1获得 $K_1=255.5\,\mathrm{keV}$，电子2获得
+$K_2=255.5-170.333=85.1667\,\mathrm{keV}$。
+\QUfig{p36s}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw](a)at(0,0){$E_0=511.0$};
+\node[draw](b)at(4,0){$E_1=255.5$};
+\node[draw](c)at(8,0){$E_2=170.333$};
+\draw[component](a)--(b);\draw[component](b)--(c);
+\node[below]at(2,-.5){电子1：255.5};
+\node[below]at(6,-.5){电子2：85.1667};
+\node at(4,-1.4){能量单位为keV；$\Delta\lambda_{\rm total}=2\lambda_C$};
+\end{tikzpicture}}{练28.36的解图：每一步的能量损失由该步电子获得，总过程保留两个反冲电子。}
+图~\ref{r2ch28:fig:p36s} 中总能量检查为 $K_1+K_2+E_2=511.0\,\mathrm{keV}$。总光子方向虽然回到 $+x$，但两电子已带走能量和动量；不能用只有一个初静止电子的单次零角度公式代替。一次180度散射也有总位移 $2\lambda_C$，所以其末态光子能量数值相同，但方向相反、末态粒子数和反冲分配也不同。位移相同不意味着整个事件相同。
+\end{solution}
+
+\QUanswerheading{练28.37｜自由靶的整体静质量进入反冲关系}
+\begin{solution}
+图~\ref{r2ch28:fig:p37q} 的靶初静止且内部不激发，初末靶静质量相同。将电子推导中的 $m_e$ 换成 $M$，由质量壳条件得
+\[
+ Mc^2(E-E')=EE'(1-\cos\theta).
+\]
+在90度时，$E'=EMc^2/(Mc^2+E)$，靶动能为
+\[
+ K_M=E-E'=\frac{E^2}{Mc^2+E}.
+\]
+\QUfig{p37s}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw,align=center](a)at(0,0){$M_1c^2=511.0\,\mathrm{keV}$\\$K_1=191.939\,\mathrm{eV}$};
+\node[draw,align=center](b)at(6.5,0){$M_2=100.0\,\mathrm u$\\$K_2=0.00107354\,\mathrm{eV}$};
+\node at(3.25,-1.2){同一公式，质量大时反冲能量尺度小};
+\end{tikzpicture}}{练28.37的解图：两个能量尺度相差很大，分别标单位比用同高柱图更清楚。}
+图~\ref{r2ch28:fig:p37s} 中，
+\[
+ K_1=\frac{10.00^2}{511.0+10.00}\,\mathrm{keV}
+ =0.191939\,\mathrm{keV},
+ \quad
+ K_2=\frac{10.00^2}{9.3150\times10^7+10.00}\,\mathrm{keV}
+ =1.07354\times10^{-6}\,\mathrm{keV}.
+\]
+比值 $K_1/K_2=1.78791\times10^5$。$M\to\infty$ 时，$K_M\simeq E^2/(Mc^2)\to0$、$E'\to E$，但靶仍可接受有限动量，因为同样动量对应的动能随质量增大而减小。对真实复合靶，能否保持内部状态不变以及该通道的几率，须另看其结构与相互作用；本题不由运动学推断这些概率。
+\end{solution}
+
+\QUanswerheading{练28.38｜用过量观测检验单次散射模型}
+\begin{solution}
+图~\ref{r2ch28:fig:p38q} 的两个角度应满足
+\[
+ \cot\varphi=(1+\xi)\tan(\theta/2).
+\]
+若 $E=511.0\,\mathrm{keV}$，则 $\xi=1$，$\theta=60^\circ$ 预测
+$\cot\varphi=2/\sqrt3$，即 $\varphi=40.893^\circ$，不是30度，故这组数据不符合给定模型。
+
+反过来，保持两角 $\theta=60^\circ,\varphi=30^\circ$，
+\[
+ 1+\xi=\frac{\cot30^\circ}{\tan30^\circ}=3,
+ \quad \xi=2,\quad E=1022.0\,\mathrm{keV}.
+\]
+此时
+\[
+ E'=\frac{1022.0}{1+2(1-\cos60^\circ)}
+ =511.0\,\mathrm{keV},\qquad K_e=511.0\,\mathrm{keV}.
+\]
+\QUfig{p38s}{\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](0,0)--(4.2,0)node[right]{$p_xc$};
+\draw[component](0,0)--(3,0)node[midway,above]{$766.5\,\mathrm{keV}$};
+\draw[component](3,0)--(3,-1.732)node[right]{$-442.54\,\mathrm{keV}$};
+\draw[vector](0,0)--(3,-1.732)node[midway,below left]{电子};
+\node[align=left,anchor=west]at(5,-.5){修正后入射能量：1022.0 keV\\$\varphi=30^\circ$\\$p_ec=511\sqrt3\,\mathrm{keV}$};
+\end{tikzpicture}}{练28.38的解图：按修正后的能量重建动量三角形，方向与30度反冲相容。}
+图~\ref{r2ch28:fig:p38s} 的分量为
+$p_{ex}c=1022-511\cos60^\circ=766.5\,\mathrm{keV}$、
+$p_{ey}c=-511\sin60^\circ=-442.54\,\mathrm{keV}$，其比值给
+$\tan\varphi=1/\sqrt3$。合动量大小
+$p_ec=511\sqrt3\,\mathrm{keV}$ 又满足
+$p_e^2c^2=511(511+1022)\,\mathrm{keV^2}$。能量、方向和电子质量壳条件三者一致后，这组修正观测才构成可实现的单次事件。
+\end{solution}

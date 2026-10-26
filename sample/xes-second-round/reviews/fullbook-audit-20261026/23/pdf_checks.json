@@ -1,0 +1,529 @@
+{
+  "lecture": {
+    "status": "passed",
+    "pages": 46,
+    "figure_count": 71,
+    "figures": [
+      {
+        "number": 1,
+        "page": 4,
+        "caption": "图23.1：三类锥体的CIE 2006 两度视场能量响应，以及用于比较暗视觉的𝑉′(𝜆)。各曲线分别归一化；它"
+      },
+      {
+        "number": 2,
+        "page": 4,
+        "caption": "图23.2：浦金野现象的机制图。适应状态改变时，红花与绿叶的相对明亮程度发生变化，而不是光本身的"
+      },
+      {
+        "number": 3,
+        "page": 5,
+        "caption": "图23.3：CIE 1931 两度标准观察者的色匹配函数。三条曲线采用共同的标准尺度，不分别归一化。"
+      },
+      {
+        "number": 4,
+        "page": 5,
+        "caption": "图23.4：CIE 1931 色度图：光谱色轨迹、紫色边界、等能白点𝐸与黑体轨迹。标注的光谱波长单位为nm。"
+      },
+      {
+        "number": 5,
+        "page": 7,
+        "caption": "图23.5：CIE 1931 RGB 原色三角形与完整光谱边界。实际非负三原色混合只覆盖三角形及其内部。"
+      },
+      {
+        "number": 6,
+        "page": 8,
+        "caption": "图23.6：亮视觉𝑉与暗视觉𝑉′。两者均各自归一化，峰值位置不同；不能只改变一个常数便相互替换。"
+      },
+      {
+        "number": 7,
+        "page": 10,
+        "caption": "图23.7：点源照度的两项几何因素：球面扩展给出𝑟−2，接收面的斜置给出cos 𝜃。"
+      },
+      {
+        "number": 8,
+        "page": 10,
+        "caption": "图23.8：均匀朗伯圆盘对轴上小接收面的照度。圆盘很近时应作立体角积分，不能使用点源近似。"
+      },
+      {
+        "number": 9,
+        "page": 11,
+        "caption": "图23.9：物面和像面之间的光扩展量关系。光阑可以降低总通量和照度，不会在理想模型中提高通过光线"
+      },
+      {
+        "number": 10,
+        "page": 12,
+        "caption": "图23.10：实体孔板𝑆、镜片边缘及入瞳的比较。图中通过𝑆边缘的两条轴上极限光线仍能通过镜片。"
+      },
+      {
+        "number": 11,
+        "page": 13,
+        "caption": "图23.11：像面边框对视场的限制，以及离轴光束的中心和边缘。图为一个对称共轭关系的结构示意。"
+      },
+      {
+        "number": 12,
+        "page": 14,
+        "caption": "图23.12：光束横截面与角度范围相互制约。对均匀充满的圆锥，𝐺= 𝜋𝑛2𝐴sin2 𝛼。"
+      },
+      {
+        "number": 13,
+        "page": 14,
+        "caption": "图23.13：用于仪器匹配的简化人眼模型。视角放大率、分辨角、视场和通光瞳径必须分别考虑。"
+      },
+      {
+        "number": 14,
+        "page": 15,
+        "caption": "图23.14：有限眼距的放大镜。虚像𝑃′ 在实际出射线的反向延长线上，实线没有从虚像处向透镜传播。"
+      },
+      {
+        "number": 15,
+        "page": 16,
+        "caption": "图23.15：显微镜的两级光路。光学筒长量于两焦点之间，目镜并非直接对原物体成像。"
+      },
+      {
+        "number": 16,
+        "page": 16,
+        "caption": "图23.16：开普勒式共焦望远镜的边缘光线。物镜到中间焦面的光线在目镜之前已交叉。"
+      },
+      {
+        "number": 17,
+        "page": 17,
+        "caption": "图23.17：伽利略式望远镜。虚线延伸到原物镜焦点，实际光线在到达该处之前已经折射。"
+      },
+      {
+        "number": 18,
+        "page": 18,
+        "caption": "图23.18：例23.1 的两条窄谱线与等辐射单位。"
+      },
+      {
+        "number": 19,
+        "page": 18,
+        "caption": "图23.19：光谱加权后的解图。纵轴已变为光度量，不能再将两峰高度与辐射瓦数比较。"
+      },
+      {
+        "number": 20,
+        "page": 19,
+        "caption": "图23.20：例23.2 的两个色度点。相同功率不等于相同三刺激值之和。"
+      },
+      {
+        "number": 21,
+        "page": 19,
+        "caption": "图23.21：混色解图。正确的分点权重来自𝑇𝐴, 𝑇𝐵，不是“各一瓦”这一表面相等。"
+      },
+      {
+        "number": 22,
+        "page": 20,
+        "caption": "图23.22：例23.3 的距离与入射角。应使用斜距𝑟和接收面法线。"
+      },
+      {
+        "number": 23,
+        "page": 20,
+        "caption": "图23.23：点源照度解图。距离增加与斜入射使离轴点照度同时降低。"
+      },
+      {
+        "number": 24,
+        "page": 21,
+        "caption": "图23.24：例23.4 的实体孔口。较小的实体孔径还要结合成像和物距判断。"
+      },
+      {
+        "number": 25,
+        "page": 21,
+        "caption": "图23.25：入瞳与实际边缘光线的解图。虚线表明从物方看到的孔口延拓，实体遮挡仍发生在𝑆。"
+      },
+      {
+        "number": 26,
+        "page": 22,
+        "caption": "图23.26：例23.5 中间像𝐼与两焦点之间的光学筒长。"
+      },
+      {
+        "number": 27,
+        "page": 22,
+        "caption": "图23.27：显微镜解图。物镜后的交点𝐼不是光线的折射点；光线连续穿过𝐼后才在目镜处再次折射。"
+      },
+      {
+        "number": 28,
+        "page": 23,
+        "caption": "图23.28：例23.6 的两镜与共焦条件。眼瞳也可能成为实际观测中的限制。"
+      },
+      {
+        "number": 29,
+        "page": 23,
+        "caption": "图23.29：出瞳与光束直径的解图。图中的束径缩小来自无焦变换；眼的截取发生在随后的出瞳平面。"
+      },
+      {
+        "number": 30,
+        "page": 24,
+        "caption": "图23.30：例23.7 的有限共轭参数。像方锥角由𝐷/𝑣决定。"
+      },
+      {
+        "number": 31,
+        "page": 24,
+        "caption": "图23.31：近摄照度解图。物面与像面的几何距离只作示意，定量锥角使用题给𝐷, 𝑣。"
+      },
+      {
+        "number": 32,
+        "page": 25,
+        "caption": "图23.32：例23.8 的物像标尺。测量必须对应同一对物点及其像点。"
+      },
+      {
+        "number": 33,
+        "page": 25,
+        "caption": "图23.33：倍率测量解图。这里只用对应长度之比，图上绘制的线段比例不代替读数。"
+      },
+      {
+        "number": 34,
+        "page": 26,
+        "caption": "图23.34：练23.1 区分两个功率分母。"
+      },
+      {
+        "number": 35,
+        "page": 26,
+        "caption": "图23.35：练23.2 的发光面、接收点及张角。"
+      },
+      {
+        "number": 36,
+        "page": 27,
+        "caption": "图23.36：练23.3 区分距眼的𝐷与距镜的像距。"
+      },
+      {
+        "number": 37,
+        "page": 27,
+        "caption": "图23.37：练23.4 的混色线。相同的𝑌不意味着相同的总三刺激尺度。"
+      },
+      {
+        "number": 38,
+        "page": 27,
+        "caption": "图23.38：练23.5 的固定像面与可调等效焦距。"
+      },
+      {
+        "number": 39,
+        "page": 28,
+        "caption": "图23.39：练23.6 的亮度与通光方向范围。"
+      },
+      {
+        "number": 40,
+        "page": 28,
+        "caption": "图23.40：练23.7 比较两个不同的光谱，而不是将它们同时合在一束光中。"
+      },
+      {
+        "number": 41,
+        "page": 29,
+        "caption": "图23.41：练23.8 保留镜组参数，区分焦距与结构长度。"
+      },
+      {
+        "number": 42,
+        "page": 29,
+        "caption": "图23.42：练23.9 的三镜位置与口径。场镜位于物镜中间像面。"
+      },
+      {
+        "number": 43,
+        "page": 30,
+        "caption": "图23.43：练23.10 的近点观察状态。不能沿用放松时𝐼= 𝐹𝐸的位置。"
+      },
+      {
+        "number": 44,
+        "page": 30,
+        "caption": "图23.44：练23.11 中的两个孔板分别处于离焦平面和像平面。"
+      },
+      {
+        "number": 45,
+        "page": 31,
+        "caption": "图23.45：练23.12 给定真实眼平面，必须在该平面检查光束截取。"
+      },
+      {
+        "number": 46,
+        "page": 31,
+        "caption": "图23.46：练23.13 要分开比较三个物理量。"
+      },
+      {
+        "number": 47,
+        "page": 32,
+        "caption": "图23.47：练23.14 的口径、光锥与曝光量。"
+      },
+      {
+        "number": 48,
+        "page": 32,
+        "caption": "图23.48：练23.15 的面积与角度限制。上限不保证任意给定器件均能实现。"
+      },
+      {
+        "number": 49,
+        "page": 33,
+        "caption": "图23.49：练23.16 的曲线族。若定点为±𝑐，临界时𝑎2 = 2𝑐2。"
+      },
+      {
+        "number": 50,
+        "page": 33,
+        "caption": "图23.50：练23.17 分开约束分辨、倍率和完整照明视场。图中𝐼是实际中间像面。"
+      },
+      {
+        "number": 51,
+        "page": 34,
+        "caption": "图23.51：练23.18 的物方尺度、像面采样与视场。物方的两点先对应到传感器，再与像素间隔𝑝比"
+      },
+      {
+        "number": 52,
+        "page": 34,
+        "caption": "图23.52：练23.1 的光度谱解图。"
+      },
+      {
+        "number": 53,
+        "page": 35,
+        "caption": "图23.53：练23.2 对圆盘所张立体角积分，余弦取接收面的投影。"
+      },
+      {
+        "number": 54,
+        "page": 35,
+        "caption": "图23.54：练23.3 的有限眼距解图。虚像距离必须从眼与镜分别换算。"
+      },
+      {
+        "number": 55,
+        "page": 36,
+        "caption": "图23.55：练23.4 的混色解图。与例23.2 相同的色度端点，在不同强度条件下给出不同分点。"
+      },
+      {
+        "number": 56,
+        "page": 36,
+        "caption": "图23.56：练23.5 的调焦解图。物距改变由光焦度变化补偿，不能让像面任意前后移动。"
+      },
+      {
+        "number": 57,
+        "page": 37,
+        "caption": "图23.57：练23.6 的解图。守恒的是通过光线的亮度关系，不是所有像点的照度。"
+      },
+      {
+        "number": 58,
+        "page": 37,
+        "caption": "图23.58：练23.7 的光谱解图。颜色名称与物理谱线数目属于不同层次的描述。"
+      },
+      {
+        "number": 59,
+        "page": 38,
+        "caption": "图23.59：练23.8 的实际近轴轴向光路。后组使会聚减弱，而不是先产生一个任意指定的实像。"
+      },
+      {
+        "number": 60,
+        "page": 39,
+        "caption": "图23.60：练23.9 的边缘光线与离轴主光线。场镜平面上的像位置不变，后方的光束分布发生变化。"
+      },
+      {
+        "number": 61,
+        "page": 39,
+        "caption": "图23.61：练23.10 的近点解图。虚像延长线与实际传输线分开。"
+      },
+      {
+        "number": 62,
+        "page": 40,
+        "caption": "图23.62：练23.11 的离轴边缘光线。它们在焦面交于同一点，但在离焦孔板上仍有有限束宽。"
+      },
+      {
+        "number": 63,
+        "page": 40,
+        "caption": "图23.63：练23.11 在孔板𝑆处的横截面。𝑂𝑆是孔口中心，𝐶𝑏是离轴束心；完整圆束内切孔口时达到全"
+      },
+      {
+        "number": 64,
+        "page": 41,
+        "caption": "图23.64：练23.12 的轴向边缘光线与一条离轴主光线。图中上、下边界对应原物镜的完整口径。"
+      },
+      {
+        "number": 65,
+        "page": 42,
+        "caption": "图23.65：练23.13 分别观察出射锥和像面积，避免把总光通量误当照度。"
+      },
+      {
+        "number": 66,
+        "page": 43,
+        "caption": "图23.66：练23.14 的曝光解图。倍率与光圈数的变化必须按各自对应的几何量处理。"
+      },
+      {
+        "number": 67,
+        "page": 43,
+        "caption": "图23.67：练23.15 的光扩展量解图。面积不能独立于折射率和方向范围任意缩小。"
+      },
+      {
+        "number": 68,
+        "page": 44,
+        "caption": "图23.68：练23.16 的局部几何解图。到力心的径向线与墙面法线不同，照度必须取二者夹角的余弦。"
+      },
+      {
+        "number": 69,
+        "page": 45,
+        "caption": "图23.69：练23.17 的联合设计解图。上、下边缘光线在𝐼相交，目镜将其变成同方向的出射束。"
+      },
+      {
+        "number": 70,
+        "page": 46,
+        "caption": "图23.70：练23.18 的像方局部光锥。两格使用相同显示尺度，像面积增大而角锥减小；光线画出最佳像面"
+      },
+      {
+        "number": 71,
+        "page": 46,
+        "caption": "图23.71：练23.18 的离焦局部解图。图中弥散圆的直径来自两条锥边缘光线在同一接收面上的高度差。"
+      }
+    ],
+    "pdf_sha256": "8d4e16a63885e9c5669aae6b8318975e11424f100fc24cd47cbd74c9a04d16d0",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "assets/ch23/CIE_lms_cf_2deg.csv": "f48160edf11c1a121aaaf41d4c3b7513385bfc9c60d726b88e735519f6d37b1f",
+      "assets/ch23/CIE_lms_cf_2deg.csv_metadata.json": "c488310e9f076a9e00bff69d206eae8821bd17137e6a3ba260570eae4ff91fab",
+      "assets/ch23/CIE_sle_photopic.csv": "ee5d5d17922ae645d4af52cacf6a50bdb9385749f9d2181ca312eb2b08febac2",
+      "assets/ch23/CIE_sle_photopic.csv_metadata.json": "e6786484f9c1d45b75e05156947382bf37519d1195d52571eaee8fc8d3d21840",
+      "assets/ch23/CIE_sle_scotopic.csv": "6a75d3fdbcbf5e9e9a07478511933eefeda953f3e2cc14b74459e5a099ec3759",
+      "assets/ch23/CIE_sle_scotopic.csv_metadata.json": "7addeeca8c7e4fb9594fc87c92e37caa9e5ca4f71de7fe23cb1251abdddbfeee",
+      "assets/ch23/CIE_xyz_1931_2deg.csv": "fa663e3535a7e0763a745993a1f0a192eb0275ac46ad2d1befd7626841e713c1",
+      "assets/ch23/CIE_xyz_1931_2deg.csv_metadata.json": "03abcaecf4e63d77045ef57c4514b52c8bb1a46dd18e1f93a50044a0f4f481c8",
+      "assets/ch23/cassini-paths.tex": "d3cde7cb1c8a4511c416667d6a92bdbf09e14fd5fbc4c44d42c8cff0bee1840b",
+      "assets/ch23/chromatic-fill.tex": "dd3c08e6469551a3dc46385acfb4b81d5b861bca9da8300a320d3f0d4ffbdf02",
+      "assets/ch23/cie-plot.dat": "23add4e0912bb9c3efaccafae89c1ccb211a5c630ebf89de02cc7146d3309ff7",
+      "assets/ch23/locus-path.dat": "8ab16474e15961347e037dbcf4f3340c38c6780ee54d579881ad6b43fa88cfe2",
+      "assets/ch23/planck-path.dat": "c5a61be6b9fb9540f677080308bd013d6a27ecc553c198e727fa4ece43aed7fb",
+      "assets/ch23/planck.dat": "53da7f0d08b37b696211081de2f8a95499d5b73a43b3a456dd3145fbbe0ab1fb",
+      "assets/ch23/v-table.tex": "cf8c577e943ce86cb1f2f2d951262d21e47c1a55b57faebab589867c0b32c9d2",
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch23-apertures.tex": "827fee34ee403fdc224e2c24905f495bbfc05380ef0dd43ad140964eb5c060ed",
+      "chapters/ch23-color.tex": "bf15cddb4219743653195b9db67fa0ba1cff078cce8f505836e75fd0b87a6c56",
+      "chapters/ch23-diagrams.tex": "493ae2436277a82a1d903b04603028f116e640d838711500de9dc796bb7b2ac2",
+      "chapters/ch23-examples.tex": "ef2a271c4506c4c4b230869ae981e988829ebf0c372b399a76c82fee33898732",
+      "chapters/ch23-instruments.tex": "0f542a7bc4032b5c3e5438d4b7cd7e84e3d89d28d2a2484791737202c83f0856",
+      "chapters/ch23-photometry.tex": "d99c94c8a88fccf376e5fde97263afa0cb8b8df38c13f75f7cfd1ba2d69a5fa5",
+      "chapters/ch23-practice.tex": "e623ea1a279bd5baa1db5dde6738aee912886b84942b4d135d16afe0e3b75fe7",
+      "chapters/ch23-review-figures.tex": "30603c5d6af85276ed9fc9098cbe2787c96fbcb680c2479553e2ad8ca50044bc",
+      "chapters/ch23-solutions.tex": "79505adadfed627cfa602b31afda39b358b6e1244cd565a2ef65f78f98cc3a49",
+      "chapters/ch23.tex": "a465d065821e393846bea21cf7c41716a9e4a75789ccc7c059226d9d22562cef",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  },
+  "training": {
+    "status": "passed",
+    "pages": 10,
+    "figure_count": 18,
+    "figures": [
+      {
+        "number": 1,
+        "page": 2,
+        "caption": "图23.1：练23.1 区分两个功率分母。"
+      },
+      {
+        "number": 2,
+        "page": 2,
+        "caption": "图23.2：练23.2 的发光面、接收点及张角。"
+      },
+      {
+        "number": 3,
+        "page": 3,
+        "caption": "图23.3：练23.3 区分距眼的𝐷与距镜的像距。"
+      },
+      {
+        "number": 4,
+        "page": 3,
+        "caption": "图23.4：练23.4 的混色线。相同的𝑌不意味着相同的总三刺激尺度。"
+      },
+      {
+        "number": 5,
+        "page": 4,
+        "caption": "图23.5：练23.5 的固定像面与可调等效焦距。"
+      },
+      {
+        "number": 6,
+        "page": 4,
+        "caption": "图23.6：练23.6 的亮度与通光方向范围。"
+      },
+      {
+        "number": 7,
+        "page": 5,
+        "caption": "图23.7：练23.7 比较两个不同的光谱，而不是将它们同时合在一束光中。"
+      },
+      {
+        "number": 8,
+        "page": 5,
+        "caption": "图23.8：练23.8 保留镜组参数，区分焦距与结构长度。"
+      },
+      {
+        "number": 9,
+        "page": 6,
+        "caption": "图23.9：练23.9 的三镜位置与口径。场镜位于物镜中间像面。"
+      },
+      {
+        "number": 10,
+        "page": 6,
+        "caption": "图23.10：练23.10 的近点观察状态。不能沿用放松时𝐼= 𝐹𝐸的位置。"
+      },
+      {
+        "number": 11,
+        "page": 6,
+        "caption": "图23.11：练23.11 中的两个孔板分别处于离焦平面和像平面。"
+      },
+      {
+        "number": 12,
+        "page": 7,
+        "caption": "图23.12：练23.12 给定真实眼平面，必须在该平面检查光束截取。"
+      },
+      {
+        "number": 13,
+        "page": 7,
+        "caption": "图23.13：练23.13 要分开比较三个物理量。"
+      },
+      {
+        "number": 14,
+        "page": 8,
+        "caption": "图23.14：练23.14 的口径、光锥与曝光量。"
+      },
+      {
+        "number": 15,
+        "page": 8,
+        "caption": "图23.15：练23.15 的面积与角度限制。上限不保证任意给定器件均能实现。"
+      },
+      {
+        "number": 16,
+        "page": 9,
+        "caption": "图23.16：练23.16 的曲线族。若定点为±𝑐，临界时𝑎2 = 2𝑐2。"
+      },
+      {
+        "number": 17,
+        "page": 9,
+        "caption": "图23.17：练23.17 分开约束分辨、倍率和完整照明视场。图中𝐼是实际中间像面。"
+      },
+      {
+        "number": 18,
+        "page": 10,
+        "caption": "图23.18：练23.18 的物方尺度、像面采样与视场。物方的两点先对应到传感器，再与像素间隔𝑝比"
+      }
+    ],
+    "pdf_sha256": "25161dc2dff1e31049feb4451485e7c34db5dd9cf29f85de800580339e15be89",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "assets/ch23/CIE_lms_cf_2deg.csv": "f48160edf11c1a121aaaf41d4c3b7513385bfc9c60d726b88e735519f6d37b1f",
+      "assets/ch23/CIE_lms_cf_2deg.csv_metadata.json": "c488310e9f076a9e00bff69d206eae8821bd17137e6a3ba260570eae4ff91fab",
+      "assets/ch23/CIE_sle_photopic.csv": "ee5d5d17922ae645d4af52cacf6a50bdb9385749f9d2181ca312eb2b08febac2",
+      "assets/ch23/CIE_sle_photopic.csv_metadata.json": "e6786484f9c1d45b75e05156947382bf37519d1195d52571eaee8fc8d3d21840",
+      "assets/ch23/CIE_sle_scotopic.csv": "6a75d3fdbcbf5e9e9a07478511933eefeda953f3e2cc14b74459e5a099ec3759",
+      "assets/ch23/CIE_sle_scotopic.csv_metadata.json": "7addeeca8c7e4fb9594fc87c92e37caa9e5ca4f71de7fe23cb1251abdddbfeee",
+      "assets/ch23/CIE_xyz_1931_2deg.csv": "fa663e3535a7e0763a745993a1f0a192eb0275ac46ad2d1befd7626841e713c1",
+      "assets/ch23/CIE_xyz_1931_2deg.csv_metadata.json": "03abcaecf4e63d77045ef57c4514b52c8bb1a46dd18e1f93a50044a0f4f481c8",
+      "assets/ch23/cassini-paths.tex": "d3cde7cb1c8a4511c416667d6a92bdbf09e14fd5fbc4c44d42c8cff0bee1840b",
+      "assets/ch23/chromatic-fill.tex": "dd3c08e6469551a3dc46385acfb4b81d5b861bca9da8300a320d3f0d4ffbdf02",
+      "assets/ch23/cie-plot.dat": "23add4e0912bb9c3efaccafae89c1ccb211a5c630ebf89de02cc7146d3309ff7",
+      "assets/ch23/locus-path.dat": "8ab16474e15961347e037dbcf4f3340c38c6780ee54d579881ad6b43fa88cfe2",
+      "assets/ch23/planck-path.dat": "c5a61be6b9fb9540f677080308bd013d6a27ecc553c198e727fa4ece43aed7fb",
+      "assets/ch23/planck.dat": "53da7f0d08b37b696211081de2f8a95499d5b73a43b3a456dd3145fbbe0ab1fb",
+      "assets/ch23/v-table.tex": "cf8c577e943ce86cb1f2f2d951262d21e47c1a55b57faebab589867c0b32c9d2",
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch23-apertures.tex": "827fee34ee403fdc224e2c24905f495bbfc05380ef0dd43ad140964eb5c060ed",
+      "chapters/ch23-color.tex": "bf15cddb4219743653195b9db67fa0ba1cff078cce8f505836e75fd0b87a6c56",
+      "chapters/ch23-diagrams.tex": "493ae2436277a82a1d903b04603028f116e640d838711500de9dc796bb7b2ac2",
+      "chapters/ch23-examples.tex": "ef2a271c4506c4c4b230869ae981e988829ebf0c372b399a76c82fee33898732",
+      "chapters/ch23-instruments.tex": "0f542a7bc4032b5c3e5438d4b7cd7e84e3d89d28d2a2484791737202c83f0856",
+      "chapters/ch23-photometry.tex": "d99c94c8a88fccf376e5fde97263afa0cb8b8df38c13f75f7cfd1ba2d69a5fa5",
+      "chapters/ch23-practice.tex": "e623ea1a279bd5baa1db5dde6738aee912886b84942b4d135d16afe0e3b75fe7",
+      "chapters/ch23-review-figures.tex": "30603c5d6af85276ed9fc9098cbe2787c96fbcb680c2479553e2ad8ca50044bc",
+      "chapters/ch23-solutions.tex": "79505adadfed627cfa602b31afda39b358b6e1244cd565a2ef65f78f98cc3a49",
+      "chapters/ch23.tex": "a465d065821e393846bea21cf7c41716a9e4a75789ccc7c059226d9d22562cef",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  }
+}

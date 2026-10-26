@@ -1,0 +1,51 @@
+\section{磁化、磁标势与曲面电流}
+\subsection{体磁化如何等效为电流和磁荷}
+磁化强度$M$是单位体积磁偶极矩。把局域回路矢势叠加并分部积分，
+可把有限材料写成全空间磁化$M\mathbf1_V$。
+材料外磁化为零，示性函数的梯度为$-n\delta_{\partial V}$，
+故
+\[
+ \nabla\times(M\mathbf1_V)
+ =\mathbf1_V\nabla\times M+(-n\delta_{\partial V})\times M
+ =\mathbf1_V\nabla\times M+(M\times n)\delta_{\partial V}.
+\]
+体内项和表面项因此分别给$j_b=\nabla\times M$、$K_b=M\times n$，
+$n$从材料指向真空。两侧都有磁化时，
+$K_b=(M_1-M_2)\times n$。
+因此$H=B/\mu_0-M$满足
+$\nabla\times H=j_f,\ \nabla\cdot H=-\nabla\cdot M$。
+
+\Efig{t08}{
+\draw[fill=PaleBlue](0,0)rectangle(3,1.5);
+\draw[->,DeepBlue](.6,.7)--(2,.7)node[midway,above]{$M$};
+\draw[->](2.6,1.5)--(2.6,2.2)node[above]{$n$};
+\draw(3.6,1.4)circle(.13);\fill(3.6,1.4)circle(1pt);
+\node[right]at(3.9,1.4){$K_b=M\times n$朝纸外};
+}{上表面的右手叉乘固定束缚面电流的方向。}
+图\ref{h4:fig:t08}中的面电流方向不能只靠记忆跳变号判断。
+在无自由电流且环量为零的单连通区域可写$H=-\nabla\psi$，
+$\psi$单位为安培。令$\rho_m=-\nabla\cdot M,\sigma_m=M\cdot n$，
+则$\psi$等于这些等效磁荷的$1/(4\pi R)$势。
+它们只是描述磁化的辅助源，真实$B$仍处处无散。
+\input{advanced/h4-e10.tex}
+
+自由电流周围虽也可分片引入标势，但绕电流的环量为$I$，
+所以势必须有割面或多值结构。磁偶极层与立体角的证明见练习。
+若改用$B=-\nabla\Psi$，须写$\Psi=\mu_0\psi$，两种标势不能混用单位。
+在理想迈斯纳态材料内部$B=0$，真空侧边界为$n\cdot B=0$。
+“超导”本身不总等于任意历史下的零场；本章明确使用无俘获磁通的完全抗磁理想化。
+\input{advanced/h4-e11.tex}
+\input{advanced/h4-e12.tex}
+
+\subsection{磁介质能量也要声明过程}
+线性、可逆、各向同性且无磁滞时，
+固定材料状态下建立磁场所需能量密度增量是
+$u(B)-u(0)=\int_0^B H(B')\cdot\dd B'=\frac12B\cdot H$。
+这个式子依赖线性关系；一般非线性曲线不能直接取一半端点乘积。
+若改以外场$H$控制，需变换为相应热力学势，
+其微分的磁功项与以$B$控制时不同。
+用自由能对$M$取极值时，也必须计入退磁场和外源做功。
+例如均匀磁化球的$H_{\rm in}=-M/3$，
+而长轴向圆柱的退磁因子趋近零；
+同一材料在不同形状中不能套用同一个总场响应系数。
+

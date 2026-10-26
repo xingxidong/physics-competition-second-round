@@ -1,0 +1,377 @@
+{
+  "lecture": {
+    "status": "passed",
+    "pages": 39,
+    "figure_count": 51,
+    "figures": [
+      {
+        "number": 1,
+        "page": 4,
+        "caption": "图7.1：正应变与剪应变。虚线是原微元；实线微元已平移、转正后与原状比较。"
+      },
+      {
+        "number": 2,
+        "page": 5,
+        "caption": "图7.2：同一面元上的正应力与剪应力；面法向由d𝑺指定。"
+      },
+      {
+        "number": 3,
+        "page": 6,
+        "caption": "图7.3：三类基本形变分别定义剪变模量、体弹性模量、杨氏模量与泊松比。"
+      },
+      {
+        "number": 4,
+        "page": 8,
+        "caption": "图7.4：弹性棒建模：位移梯度给出应变，应力差给出微元的纵向合力。"
+      },
+      {
+        "number": 5,
+        "page": 9,
+        "caption": "图7.5：张紧弦的微元及两个偏振方向；张力大小近似不变，方向随切线改变。"
+      },
+      {
+        "number": 6,
+        "page": 10,
+        "caption": "图7.6：曲面、边界切向与法向采用同一几何；边界逆时针时，d𝒓× ̂𝒏给出面内向外的张力方向。斜率为示"
+      },
+      {
+        "number": 7,
+        "page": 12,
+        "caption": "图7.7：初速度为零的局域位移分成两个半振幅波包；这是初值条件决定的结果。"
+      },
+      {
+        "number": 8,
+        "page": 14,
+        "caption": "图7.8：弹性体中的纵向P 波与横向S 波；箭头给出位移偏振相对传播方向的关系。"
+      },
+      {
+        "number": 9,
+        "page": 15,
+        "caption": "图7.9：变截面棒按材料坐标分段，各微元串联传递同一个轴向拉力。"
+      },
+      {
+        "number": 10,
+        "page": 17,
+        "caption": "图7.10：示例取𝑍2/𝑍1 = 3/2；蓝曲线为同一时刻的总位移，在接点位移、斜率均连续。箭头表示各行波"
+      },
+      {
+        "number": 11,
+        "page": 17,
+        "caption": "图7.11：两种无耗散端点。曲线表示相应驻波的瞬时形状，固定端为波节，自由端为波腹。"
+      },
+      {
+        "number": 12,
+        "page": 18,
+        "caption": "图7.12：两端固定的前三个振型与固定—自由的基模。末行类比闭—开声管，声压与位移的节腹互换。"
+      },
+      {
+        "number": 13,
+        "page": 19,
+        "caption": "图7.13：多普勒效应的速度均相对介质测量。下图移动反射面先作为接收者，再作为返回波的声源。"
+      },
+      {
+        "number": 14,
+        "page": 19,
+        "caption": "图7.14：单原子弹簧链的色散。长波段近似直线，接近布里渊区边界时群速度趋于零。"
+      },
+      {
+        "number": 15,
+        "page": 20,
+        "caption": "图7.15：上方定义轴向加载，下面直接给出截面积函数，避免用外形宽度代替题给面积。"
+      },
+      {
+        "number": 16,
+        "page": 20,
+        "caption": "图7.16：例题中的渐粗棒。示意图只表示截面逐渐增加，计算以给定的面积函数为准。"
+      },
+      {
+        "number": 17,
+        "page": 21,
+        "caption": "图7.17：给定的是静止初始鼓包；它并未预先选择向哪一侧传播。"
+      },
+      {
+        "number": 18,
+        "page": 21,
+        "caption": "图7.18：上图为零初速度鼓包的演化，下图为另一种单向波初态的速度分布；两种初态的能量不同。"
+      },
+      {
+        "number": 19,
+        "page": 22,
+        "caption": "图7.19：入射波由轻弦进入重弦，接头同时满足位移与横向力的连接条件。"
+      },
+      {
+        "number": 20,
+        "page": 22,
+        "caption": "图7.20：取共同时间相位𝜋/4 的总弦形；右侧波长为左侧的2/3，接点处位移及张力的横向分量连"
+      },
+      {
+        "number": 21,
+        "page": 22,
+        "caption": "图7.21：左端位移固定，右端连接可沿棒轴运动的质量；右端并非固定端。"
+      },
+      {
+        "number": 22,
+        "page": 23,
+        "caption": "图7.22：细棒末端附加质量随棒端纵振动；棒端力必须等于附加质量的质量乘加速度。"
+      },
+      {
+        "number": 23,
+        "page": 23,
+        "caption": "图7.23：共振变量必须区分质点位移与声压；端点名称本身不替代各自的数学条件。"
+      },
+      {
+        "number": 24,
+        "page": 23,
+        "caption": "图7.24：基模在同一时相的位移与声压；声压由位移空间导数取负得到，基频为100.88 Hz。"
+      },
+      {
+        "number": 25,
+        "page": 24,
+        "caption": "图7.25：反射面沿入射方向远离，返回波的传播方向与反射面速度相反。"
+      },
+      {
+        "number": 26,
+        "page": 24,
+        "caption": "图7.26：画第二次发射时的返回波前间距；两次发射之间旧波前向左、反射面向右，位移共同增大"
+      },
+      {
+        "number": 27,
+        "page": 25,
+        "caption": "图7.27：均匀弹性绳绕端点轴旋转；越靠近转轴，张力承担的外侧向心质量越多。"
+      },
+      {
+        "number": 28,
+        "page": 25,
+        "caption": "图7.28：附加点质量与弦的平衡位置；箭头表示入射、反射和透射波的传播方向，瞬时受力在解答"
+      },
+      {
+        "number": 29,
+        "page": 26,
+        "caption": "图7.29：在波源外取完整圆环微元；其内、外边界的周长不同，不能把它当成等宽直条。"
+      },
+      {
+        "number": 30,
+        "page": 26,
+        "caption": "图7.30：音叉—弦线—配重装置。曲线示意小位移驱动下的共振主形状；音叉端的近似边界须由驱"
+      },
+      {
+        "number": 31,
+        "page": 27,
+        "caption": "图7.31：演员携带光滑小滑轮，整根绳连续穿过滑轮；移动时不另加竖直支承力。"
+      },
+      {
+        "number": 32,
+        "page": 27,
+        "caption": "图7.32：底面粘住时表面材料线扭成螺线，轴线保持不动；底面极限摩擦沿周向。图中扭角放大，"
+      },
+      {
+        "number": 33,
+        "page": 27,
+        "caption": "图7.33：同一材料在轴向受压时，侧面自由者允许横向膨胀，夹具约束者产生横向反力。"
+      },
+      {
+        "number": 34,
+        "page": 28,
+        "caption": "图7.34：半无限弦的质量—弹簧端点。竖直弹簧在平衡位置附近提供−𝜅𝑦的恢复力。"
+      },
+      {
+        "number": 35,
+        "page": 28,
+        "caption": "图7.35：两行采用各自的纵向单位；𝑎是长度，𝑏是速度，不能把两条初值曲线直接相加。"
+      },
+      {
+        "number": 36,
+        "page": 29,
+        "caption": "图7.36：长波声波遇到截面积突变；图示圆管直径比为2，对应题设截面积比4。"
+      },
+      {
+        "number": 37,
+        "page": 29,
+        "caption": "图7.37：质点画在平衡位置，箭头只定义位移正向；弹簧增量伸长由相邻两个位移之差决定。"
+      },
+      {
+        "number": 38,
+        "page": 29,
+        "caption": "图7.38：两次声源速率及自身频率相同，向观察者传播的波都沿右方前进。"
+      },
+      {
+        "number": 39,
+        "page": 30,
+        "caption": "图7.39：同一材料坐标下的实际半径与张力；自由端没有张力，并不表示其半径或长度为零。"
+      },
+      {
+        "number": 40,
+        "page": 31,
+        "caption": "图7.40：取𝛼= 1、𝜔𝑡= 0 的同一快照；位移连续，斜率跃变使质量获得向下加速度，箭头只画横向合力。"
+      },
+      {
+        "number": 41,
+        "page": 32,
+        "caption": "图7.41：轴对称膜波的远场示意；右图横坐标为𝑘𝑟，只画8 ≤𝑘𝑟≤32，包络按真实半径的𝑟−1/2 衰减。"
+      },
+      {
+        "number": 42,
+        "page": 33,
+        "caption": "图7.42：每行的波腹数同为𝑛；边界不同使允许波数分别为𝑛𝜋/𝑙和(2𝑛−1)𝜋/(2𝑙)，配重谱随之改变。"
+      },
+      {
+        "number": 43,
+        "page": 34,
+        "caption": "图7.43：同一整根绳穿过演员携带的光滑滑轮。灰虚线为初态，蓝实线与橙虚线分别为不可伸长绳和零原"
+      },
+      {
+        "number": 44,
+        "page": 34,
+        "caption": "图7.44：不可伸长分支末态的准静态受力：两张力等长、沿各自绳段；重力和水平外力与它们合成零矢量。"
+      },
+      {
+        "number": 45,
+        "page": 35,
+        "caption": "图7.45：粘着阶段扭角匀速积累，阈值后按题设瞬时重置；右图圆环的摩擦力还须乘力臂𝑟才成为力矩。"
+      },
+      {
+        "number": 46,
+        "page": 36,
+        "caption": "图7.46：用小正参考应变𝜀0 归一，比较同一轴向应变下的正应力；直线斜率不同源于侧向约束，也可向受"
+      },
+      {
+        "number": 47,
+        "page": 36,
+        "caption": "图7.47：反射率为一仍允许反射相位变化；在端点动态刚度为零处𝑟= +1，端位移为入射振幅两倍。"
+      },
+      {
+        "number": 48,
+        "page": 37,
+        "caption": "图7.48：两振型采用题设的有符号位移系数归一；黑点标出第二模式位移为零的时刻，其速度一般仍不为"
+      },
+      {
+        "number": 49,
+        "page": 38,
+        "caption": "图7.49：反射声压变号，使有向流率系数为正；流率振幅首尾相加满足连续条件，能流仍沿反射波向左。"
+      },
+      {
+        "number": 50,
+        "page": 38,
+        "caption": "图7.50：在题给波长处分别作原点连线与曲线切线；二者的斜率从同一个色散关系计算。"
+      },
+      {
+        "number": 51,
+        "page": 39,
+        "caption": "图7.51：两观测频率的倒数关于1/𝑓𝑠等距，因而自身频率由调和平均给出。"
+      }
+    ],
+    "pdf_sha256": "f26950dc2c1c336d540808a0c26d7ce8b00411aeda6b7b0148b1b1aa53885ad4",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch07-boundaries-detail.tex": "41639f084110d46f243e0723874e58f9e2c3520cfd2d9244ad8ce4c79d046b1c",
+      "chapters/ch07-description-detail.tex": "cf129857c64eb07f70fd2dc3ba5d6d16177742ee8f4b7c492aa0121d94d42464",
+      "chapters/ch07-diagrams.tex": "e3698616bb02220e63db2077b5f32e54673f41668bc82d4dd8db9c020452f265",
+      "chapters/ch07-examples.tex": "c8445d07914ba35e3ebb975807786d31538d57cad245f0df85e80f2a92294bb4",
+      "chapters/ch07-extra-diagrams.tex": "94caed00125211dcbd6053e4cc2c782f29a60c0ae3945946367a1b43c017e9ee",
+      "chapters/ch07-extra-practice.tex": "2ded2e61aa3826cf539ffcf211feefad1397b2184a79464ef9e7e3db57be6888",
+      "chapters/ch07-extra-solutions.tex": "d33f5394bf39c1a21dd41ce23082d3cc178867c9d7e8771a2ad02e4f08b7e6c7",
+      "chapters/ch07-models-detail.tex": "223583d26677db089804d5180b7cd8841163bb8ddfc690350db00a7cc296cc64",
+      "chapters/ch07-practice.tex": "59f1cc37376777b416015fd26e31c46a98bdc765c54fc12d7ee8ad09810b227e",
+      "chapters/ch07-review-figures.tex": "be3bfbac4762a5dd28ce8ec74c1e15281bacd068519c21a1e59d16b0fa439ee6",
+      "chapters/ch07-solutions.tex": "ba374cbd53eb456959ddae5028e9c241809affe69dd5966a18aa635363c56652",
+      "chapters/ch07-theory.tex": "e0e051179c769521107c8e6405f47b544c9f585e021c6e0b9ff3f3541e2d4984",
+      "chapters/ch07-waves-detail.tex": "8ae00b54850084ca83659434a4d52c5b4b26c67ebd98b0261d9e01d31352aa62",
+      "chapters/ch07.tex": "a49caaea6d79ff548ec4f69193bf92e0280d8c0f00385edd29a92549c0922c72",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  },
+  "training": {
+    "status": "passed",
+    "pages": 6,
+    "figure_count": 12,
+    "figures": [
+      {
+        "number": 1,
+        "page": 2,
+        "caption": "图7.1：均匀弹性绳绕端点轴旋转；越靠近转轴，张力承担的外侧向心质量越多。"
+      },
+      {
+        "number": 2,
+        "page": 2,
+        "caption": "图7.2：附加点质量与弦的平衡位置；箭头表示入射、反射和透射波的传播方向，瞬时受力在解答中"
+      },
+      {
+        "number": 3,
+        "page": 3,
+        "caption": "图7.3：在波源外取完整圆环微元；其内、外边界的周长不同，不能把它当成等宽直条。"
+      },
+      {
+        "number": 4,
+        "page": 3,
+        "caption": "图7.4：音叉—弦线—配重装置。曲线示意小位移驱动下的共振主形状；音叉端的近似边界须由驱动"
+      },
+      {
+        "number": 5,
+        "page": 4,
+        "caption": "图7.5：演员携带光滑小滑轮，整根绳连续穿过滑轮；移动时不另加竖直支承力。"
+      },
+      {
+        "number": 6,
+        "page": 4,
+        "caption": "图7.6：底面粘住时表面材料线扭成螺线，轴线保持不动；底面极限摩擦沿周向。图中扭角放大，达"
+      },
+      {
+        "number": 7,
+        "page": 4,
+        "caption": "图7.7：同一材料在轴向受压时，侧面自由者允许横向膨胀，夹具约束者产生横向反力。"
+      },
+      {
+        "number": 8,
+        "page": 5,
+        "caption": "图7.8：半无限弦的质量—弹簧端点。竖直弹簧在平衡位置附近提供−𝜅𝑦的恢复力。"
+      },
+      {
+        "number": 9,
+        "page": 5,
+        "caption": "图7.9：两行采用各自的纵向单位；𝑎是长度，𝑏是速度，不能把两条初值曲线直接相加。"
+      },
+      {
+        "number": 10,
+        "page": 6,
+        "caption": "图7.10：长波声波遇到截面积突变；图示圆管直径比为2，对应题设截面积比4。"
+      },
+      {
+        "number": 11,
+        "page": 6,
+        "caption": "图7.11：质点画在平衡位置，箭头只定义位移正向；弹簧增量伸长由相邻两个位移之差决定。"
+      },
+      {
+        "number": 12,
+        "page": 6,
+        "caption": "图7.12：两次声源速率及自身频率相同，向观察者传播的波都沿右方前进。"
+      }
+    ],
+    "pdf_sha256": "1d38badf286e28505bbdba676fc41808f488855b33f972c6d23f559076976cbe",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch07-boundaries-detail.tex": "41639f084110d46f243e0723874e58f9e2c3520cfd2d9244ad8ce4c79d046b1c",
+      "chapters/ch07-description-detail.tex": "cf129857c64eb07f70fd2dc3ba5d6d16177742ee8f4b7c492aa0121d94d42464",
+      "chapters/ch07-diagrams.tex": "e3698616bb02220e63db2077b5f32e54673f41668bc82d4dd8db9c020452f265",
+      "chapters/ch07-examples.tex": "c8445d07914ba35e3ebb975807786d31538d57cad245f0df85e80f2a92294bb4",
+      "chapters/ch07-extra-diagrams.tex": "94caed00125211dcbd6053e4cc2c782f29a60c0ae3945946367a1b43c017e9ee",
+      "chapters/ch07-extra-practice.tex": "2ded2e61aa3826cf539ffcf211feefad1397b2184a79464ef9e7e3db57be6888",
+      "chapters/ch07-extra-solutions.tex": "d33f5394bf39c1a21dd41ce23082d3cc178867c9d7e8771a2ad02e4f08b7e6c7",
+      "chapters/ch07-models-detail.tex": "223583d26677db089804d5180b7cd8841163bb8ddfc690350db00a7cc296cc64",
+      "chapters/ch07-practice.tex": "59f1cc37376777b416015fd26e31c46a98bdc765c54fc12d7ee8ad09810b227e",
+      "chapters/ch07-review-figures.tex": "be3bfbac4762a5dd28ce8ec74c1e15281bacd068519c21a1e59d16b0fa439ee6",
+      "chapters/ch07-solutions.tex": "ba374cbd53eb456959ddae5028e9c241809affe69dd5966a18aa635363c56652",
+      "chapters/ch07-theory.tex": "e0e051179c769521107c8e6405f47b544c9f585e021c6e0b9ff3f3541e2d4984",
+      "chapters/ch07-waves-detail.tex": "8ae00b54850084ca83659434a4d52c5b4b26c67ebd98b0261d9e01d31352aa62",
+      "chapters/ch07.tex": "a49caaea6d79ff548ec4f69193bf92e0280d8c0f00385edd29a92549c0922c72",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  }
+}

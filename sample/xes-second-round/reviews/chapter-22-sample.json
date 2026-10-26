@@ -1,0 +1,76 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "guide-cleanup-20261026",
+  "chapter": 22,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 10,
+    "practices": 24,
+    "solutions": 34,
+    "figures": 82,
+    "training_figures": 24
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch22-diagrams.tex": "f4d84e67907fe6b93447eb48627c12dc6151a1f421211a1c773586c56c062783",
+    "chapters/ch22-examples.tex": "1ed9b23cd1c43fa8ec18d034d08f718bf16ffad974ad154fed80d8d4b27f4bc0",
+    "chapters/ch22-foundations.tex": "860404175ee47de759fef45cdc71bb8ec9faa6c7bdb9c78d7584c055743d439a",
+    "chapters/ch22-matrix.tex": "aed8483e6a889e174b7eff1ff5e92a88c9d14142b6df4722861e9054b4ce5673",
+    "chapters/ch22-practice.tex": "986c4ae51bd44d8878f2809c1ec6f23afe8575823a6779ab05b2ed0fe478fb05",
+    "chapters/ch22-review-figures.tex": "8673b657244c49cd1477eb1138bfb7d34559557ba1108c3cb94807a962561a2a",
+    "chapters/ch22-solutions.tex": "b4d449284e56ddba5ea270731f498eb9d2c2da829d51c3dd67877b83a7d53fde",
+    "chapters/ch22-systems.tex": "b798e74cf0a170db99e30182034466d46365018df4b92cacb4449fa3a17d9bc5",
+    "chapters/ch22.tex": "36a356e9838a1642021e9893c10d4bede638ad8b5ad8f139602feec3bb48dd4c",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第22章_光学成像_含详解.pdf",
+      "sha256": "7ef792a63f2f4004191f106e60af1060ac15d8bf0393c87adcd22370cc345bba",
+      "pages": 49,
+      "figures": 82,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第22章_光学成像_无解答.pdf",
+      "sha256": "f51f42a2c5bb7d6734d99c67184f3897862a0e073d4494cbd27253b27767c0f5",
+      "pages": 12,
+      "figures": 24,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第22章_可编辑TeX与TikZ源码.zip",
+    "sha256": "a6d84a392467bb877dfbbfa236d4af6c685640cf5ce2343e0e0d24b8545b5093",
+    "files": 14,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "题目、解答和配图源逐题一致，沿用前一版独立物理检查；本轮不记作重跑。",
+    "report": "reviews/guide-cleanup-20261026/source_audit.json"
+  },
+  "prior_review": "reviews/guide-cleanup-20261026/before/review-records/chapter-22-sample.json",
+  "evidence_sha256": {
+    "reviews/guide-cleanup-20261026/source_audit.json": "ad78d3843fe60de56e924e0ecdcf963bc7e877a04a01b575dd33811854283a83",
+    "reviews/guide-cleanup-20261026/22/pdf_checks.json": "08e70425d1153b4224c05e2de1b2be19785b010b62718ce9f6711a22875b89b9",
+    "reviews/guide-cleanup-20261026/22/layout_continuity.json": "52e6f47f6d5fee34527c1fc83f0b7cce0125eda219acc4d9bc7823d8723aab8a",
+    "reviews/guide-cleanup-20261026/visual_review.md": "50b06f037bf7c84f06656bc487d067473c1b8811604d8b3eae4f320ac84a1b90",
+    "reviews/guide-cleanup-20261026/packages/22-package.json": "4f00cf5e31d4e74c82d14707011edf27e41849099b35a965956f78a0b5b063b0"
+  },
+  "visual_review": "reviews/guide-cleanup-20261026/visual_review.md",
+  "unresolved_findings": [],
+  "release_status": "published",
+  "review_scope": "删除导学、自检与训练安排，具体物理条件并入正文；题目、解答和TikZ图源保持完整，复核当前分页与独立源码编译。",
+  "editorial_review": "reviews/guide-cleanup-20261026/REVISION.md"
+}

@@ -1,0 +1,38 @@
+{
+  "status": "derived_not_yet_reviewed",
+  "rhombic_dodecahedron_plus_center": "5/8",
+  "surface_cube_3x3": {
+    "nodes": 56,
+    "edges": 108,
+    "resistance_over_R": "847/690",
+    "unit_voltage_reduced_potentials": {
+      "a": "617/847",
+      "b": "515/847",
+      "c": "465/847",
+      "d": "79/121",
+      "e": "489/847",
+      "f": "40/77",
+      "g": "64/121"
+    },
+    "classes": {
+      "a": "001",
+      "b": "002",
+      "c": "003",
+      "d": "011",
+      "e": "012",
+      "f": "013",
+      "g": "022"
+    }
+  },
+  "self_similar_square": {
+    "terminal_adjacent_g": "7/6",
+    "terminal_diagonal_g": "7/30",
+    "adjacent_resistance_over_R": "4/7",
+    "opposite_resistance_over_R": "5/7",
+    "derived_equations": [
+      "2G^2+2GH-3G+H=0",
+      "G^2+GH-G-2H=0"
+    ]
+  },
+  "circular_ladder_A_outer0_B_inner1": "sqrt(3)/2*r*coth(N*log(2+sqrt(3))/2)-r/(2*N)"
+}

@@ -1,0 +1,871 @@
+{
+  "unit-h4-sample": {
+    "status": "passed",
+    "pages": 35,
+    "figure_count": 74,
+    "figures": [
+      {
+        "number": 1,
+        "page": 3,
+        "caption": "图H4.1：平面波的传播由相位决定，均匀振幅不表示动量为零。"
+      },
+      {
+        "number": 2,
+        "page": 4,
+        "caption": "图H4.2：解图：正频率模态的动量沿波矢，速度由色散关系的斜率确定。"
+      },
+      {
+        "number": 3,
+        "page": 4,
+        "caption": "图H4.3：局域相位和电磁势同时变化，协变导数与可测场仍相容。"
+      },
+      {
+        "number": 4,
+        "page": 5,
+        "caption": "图H4.4：分布的含义由对测试函数的作用确定，不能用一个无穷大的点值定义。"
+      },
+      {
+        "number": 5,
+        "page": 6,
+        "caption": "图H4.5：两种场均轴对称，灰箭头给定外场方向。"
+      },
+      {
+        "number": 6,
+        "page": 6,
+        "caption": "图H4.6：解图：通量函数既给场线，也给两种拓扑不同的零场结构。"
+      },
+      {
+        "number": 7,
+        "page": 7,
+        "caption": "图H4.7：长球的焦线与扁球的焦盘不同，半轴含义随形状明确给出。"
+      },
+      {
+        "number": 8,
+        "page": 7,
+        "caption": "图H4.8：解图一：等势椭球与场线双曲线构成正交坐标网。"
+      },
+      {
+        "number": 9,
+        "page": 8,
+        "caption": "图H4.9：解图二：扁球可用位于自身内部、边缘密度可积发散的焦盘等效外场。"
+      },
+      {
+        "number": 10,
+        "page": 8,
+        "caption": "图H4.10：解图三：总感应电量由单位电势辅助函数在点源位置的值决定。"
+      },
+      {
+        "number": 11,
+        "page": 9,
+        "caption": "图H4.11：低阶矩消失后，下一阶矩决定首个非零远场。"
+      },
+      {
+        "number": 12,
+        "page": 10,
+        "caption": "图H4.12：小球极限把外场表达式与点源处的分布贡献区分开。"
+      },
+      {
+        "number": 13,
+        "page": 10,
+        "caption": "图H4.13：偶极子的位置、固定方向与球的净电量约束必须同时给出。"
+      },
+      {
+        "number": 14,
+        "page": 10,
+        "caption": "图H4.14：解图一：球心补偿电荷维持中性，它也参与反作用场。"
+      },
+      {
+        "number": 15,
+        "page": 11,
+        "caption": "图H4.15：解图二：固定距离时，径向平行或反平行是稳定取向，横向是不稳定取向。"
+      },
+      {
+        "number": 16,
+        "page": 11,
+        "caption": "图H4.16：极化沿箭头排列时，终止于边界的正端形成正束缚面电荷。"
+      },
+      {
+        "number": 17,
+        "page": 12,
+        "caption": "图H4.17：相同几何球面，作为内外问题的边界时外法向相反。"
+      },
+      {
+        "number": 18,
+        "page": 12,
+        "caption": "图H4.18：源点和镜点关于边界反射，物理区域在平面上方。"
+      },
+      {
+        "number": 19,
+        "page": 13,
+        "caption": "图H4.19：解图：平面反射分别使势相消或法向导数相消。"
+      },
+      {
+        "number": 20,
+        "page": 13,
+        "caption": "图H4.20：反演像点位于球内，有限球面的区域外法向指向球心。"
+      },
+      {
+        "number": 21,
+        "page": 14,
+        "caption": "图H4.21：解图一：诺伊曼修正由反演点像和一段连续线像共同组成。"
+      },
+      {
+        "number": 22,
+        "page": 14,
+        "caption": "图H4.22：解图二：比较所有多极系数即可识别单点像是否足够。"
+      },
+      {
+        "number": 23,
+        "page": 14,
+        "caption": "图H4.23：边界关于赤道反号，所以球内势也为奇宇称。"
+      },
+      {
+        "number": 24,
+        "page": 15,
+        "caption": "图H4.24：解图：奇阶角模态匹配反号边界，中心附近以偶极型势为主。"
+      },
+      {
+        "number": 25,
+        "page": 15,
+        "caption": "图H4.25：源在整个直径分布，观察点须避开理想细线的奇性。"
+      },
+      {
+        "number": 26,
+        "page": 16,
+        "caption": "图H4.26：解图：球内场由真实线电荷和连续的球外反演像共同确定。"
+      },
+      {
+        "number": 27,
+        "page": 17,
+        "caption": "图H4.27：相同磁场能函数，在不同控制条件下的机械导数不同。"
+      },
+      {
+        "number": 28,
+        "page": 17,
+        "caption": "图H4.28：磁链的符号与每个回路的正向按右手规则配套。"
+      },
+      {
+        "number": 29,
+        "page": 18,
+        "caption": "图H4.29：解图：电源在几何变化时也做功，机械力不能只对磁场能取负导数。"
+      },
+      {
+        "number": 30,
+        "page": 18,
+        "caption": "图H4.30：上表面的右手叉乘固定束缚面电流的方向。"
+      },
+      {
+        "number": 31,
+        "page": 19,
+        "caption": "图H4.31：均匀磁化在体内无旋，但在球面形成环向束缚电流。"
+      },
+      {
+        "number": 32,
+        "page": 19,
+        "caption": "图H4.32：解图：退磁场反向，并没有使球内真实磁场反向。"
+      },
+      {
+        "number": 33,
+        "page": 19,
+        "caption": "图H4.33：圆柱必须解释为有真空孔的超导边界，电流位于孔内轴线附近。"
+      },
+      {
+        "number": 34,
+        "page": 20,
+        "caption": "图H4.34：解图：轴心线偶极的孔壁修正是一个均匀场，其系数由边界确定。"
+      },
+      {
+        "number": 35,
+        "page": 20,
+        "caption": "图H4.35：三组曲面边缘与短母线示意公共体，每一片电流都有指定的轴与幅角参考。"
+      },
+      {
+        "number": 36,
+        "page": 21,
+        "caption": "图H4.36：解图一：余弦轴向电流在内部产生均匀横向磁场。"
+      },
+      {
+        "number": 37,
+        "page": 21,
+        "caption": "图H4.37：解图二：识别统一磁化后，远场问题化为求公共体体积。"
+      },
+      {
+        "number": 38,
+        "page": 22,
+        "caption": "图H4.38：传播方向由两个横向场的右手关系确定，平均值含复共轭和1/2。"
+      },
+      {
+        "number": 39,
+        "page": 22,
+        "caption": "图H4.39：三个波在界面上的相位与切向分量共同匹配。"
+      },
+      {
+        "number": 40,
+        "page": 23,
+        "caption": "图H4.40：光学模中正负离子反向运动，位移变量与速度变量必须区分。"
+      },
+      {
+        "number": 41,
+        "page": 23,
+        "caption": "图H4.41：解图一：在相同坐标与场规范下，响应系数的对称性有能量依据。"
+      },
+      {
+        "number": 42,
+        "page": 24,
+        "caption": "图H4.42：解图二：示意参数𝜔LO/𝜔TO ="
+      },
+      {
+        "number": 43,
+        "page": 24,
+        "caption": "图H4.43：纵向场服从不同边界条件，横向场由它们的梯度恢复。"
+      },
+      {
+        "number": 44,
+        "page": 25,
+        "caption": "图H4.44：两种模态具有相同截止频率，但纵向分量及边界行为不同。"
+      },
+      {
+        "number": 45,
+        "page": 25,
+        "caption": "图H4.45：解图一：纵向复振幅的符号与节点；不是宣称各场分量在同一时刻同时取峰值。"
+      },
+      {
+        "number": 46,
+        "page": 26,
+        "caption": "图H4.46：解图二：四壁法向都指向腔内，两面相对壁的符号因此相反。"
+      },
+      {
+        "number": 47,
+        "page": 26,
+        "caption": "图H4.47：观察时刻接收到源在较早时刻发出的变化。"
+      },
+      {
+        "number": 48,
+        "page": 27,
+        "caption": "图H4.48：相对轨道的半径是两星间距𝑅，不是某颗星到质心的距离。"
+      },
+      {
+        "number": 49,
+        "page": 28,
+        "caption": "图H4.49：解图一：三次时间导数产生频率的六次方，质心约束排除质量偶极项。"
+      },
+      {
+        "number": 50,
+        "page": 28,
+        "caption": "图H4.50：解图二：轨道失能后收缩、转得更快，频率随时间上升。"
+      },
+      {
+        "number": 51,
+        "page": 28,
+        "caption": "图H4.51：高斯窄峰的积分保持不变，收缩的是宽度。"
+      },
+      {
+        "number": 52,
+        "page": 29,
+        "caption": "图H4.52：解图：整数傅里叶和给周期𝛿梳，整条直线上并非只有原点一个峰。"
+      },
+      {
+        "number": 53,
+        "page": 29,
+        "caption": "图H4.53：立体角等于任意半径球面上截得的面积除以半径平方。"
+      },
+      {
+        "number": 54,
+        "page": 29,
+        "caption": "图H4.54：解图：微小球面带的两个方向分别贡献纬圈长度和经向宽度。"
+      },
+      {
+        "number": 55,
+        "page": 29,
+        "caption": "图H4.55：高阶张量的迹仍是张量，必须检查迹映射的秩。"
+      },
+      {
+        "number": 56,
+        "page": 30,
+        "caption": "图H4.56：解图：满射保证迹条件独立，秩零度定理才可直接相减。"
+      },
+      {
+        "number": 57,
+        "page": 30,
+        "caption": "图H4.57：非均匀场中两端受力不完全抵消，匀强场中仍可有力偶。"
+      },
+      {
+        "number": 58,
+        "page": 30,
+        "caption": "图H4.58：解图：力矩趋向降低夹角能量，平移力来自外场的空间变化。"
+      },
+      {
+        "number": 59,
+        "page": 30,
+        "caption": "图H4.59：场使正负电荷相对移动，极化由恢复力与电场力平衡确定。"
+      },
+      {
+        "number": 60,
+        "page": 31,
+        "caption": "图H4.60：解图：二阶近似下的势阱保持曲率，平衡位移随场线性增加。"
+      },
+      {
+        "number": 61,
+        "page": 31,
+        "caption": "图H4.61：角度概率含球面面积元，不能给每个极角同样权重。"
+      },
+      {
+        "number": 62,
+        "page": 31,
+        "caption": "图H4.62：解图：强场极化趋于饱和值，弱场区才可使用常数极化率。"
+      },
+      {
+        "number": 63,
+        "page": 32,
+        "caption": "图H4.63：中心值由六个面的相同几何权重决定。"
+      },
+      {
+        "number": 64,
+        "page": 32,
+        "caption": "图H4.64：解图：中心对每一面的调和测度均为六分之一。"
+      },
+      {
+        "number": 65,
+        "page": 32,
+        "caption": "图H4.65：稳恒和边界衰减是证明中的实际条件。"
+      },
+      {
+        "number": 66,
+        "page": 32,
+        "caption": "图H4.66：解图：零散度来自源守恒和边界条件，不是任意矢势的普遍恒等式。"
+      },
+      {
+        "number": 67,
+        "page": 33,
+        "caption": "图H4.67：闭合超导回路保存磁链，电流随几何变化而改变。"
+      },
+      {
+        "number": 68,
+        "page": 33,
+        "caption": "图H4.68：解图：长度与电流以同一抛物规律减小，模型只取接触前的时间。"
+      },
+      {
+        "number": 69,
+        "page": 33,
+        "caption": "图H4.69：跨面的定向与环电流按右手规则配套。"
+      },
+      {
+        "number": 70,
+        "page": 34,
+        "caption": "图H4.70：解图：势的分支跳变保存安培环量，场本身在跨面处无真实不连续。"
+      },
+      {
+        "number": 71,
+        "page": 34,
+        "caption": "图H4.71：零阶余弦给常数纵向场，但还必须满足完整麦克斯韦方程。"
+      },
+      {
+        "number": 72,
+        "page": 34,
+        "caption": "图H4.72：解图：去掉纵向场后，单连通空心波导也不支持非零TEM 场。"
+      },
+      {
+        "number": 73,
+        "page": 34,
+        "caption": "图H4.73：电流使电荷重排，即使总电荷不变，偶极矩仍会变化。"
+      },
+      {
+        "number": 74,
+        "page": 35,
+        "caption": "图H4.74：解图：全体电流的体积积分决定最低阶辐射矢势，谐振时带有相位因子。"
+      }
+    ],
+    "pdf_sha256": "4bf4a452fb753c6b7bead3045ff867adf91e72622ed20dfcceced852ffd41f27",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "page_metrics": [
+      {
+        "page": 1,
+        "body_bottom_fraction": 0.399
+      },
+      {
+        "page": 2,
+        "body_bottom_fraction": 0.455
+      },
+      {
+        "page": 3,
+        "body_bottom_fraction": 0.999
+      },
+      {
+        "page": 4,
+        "body_bottom_fraction": 0.996
+      },
+      {
+        "page": 5,
+        "body_bottom_fraction": 0.821
+      },
+      {
+        "page": 6,
+        "body_bottom_fraction": 0.995
+      },
+      {
+        "page": 7,
+        "body_bottom_fraction": 0.99
+      },
+      {
+        "page": 8,
+        "body_bottom_fraction": 0.891
+      },
+      {
+        "page": 9,
+        "body_bottom_fraction": 1.0
+      },
+      {
+        "page": 10,
+        "body_bottom_fraction": 0.977
+      },
+      {
+        "page": 11,
+        "body_bottom_fraction": 0.992
+      },
+      {
+        "page": 12,
+        "body_bottom_fraction": 0.953
+      },
+      {
+        "page": 13,
+        "body_bottom_fraction": 0.903
+      },
+      {
+        "page": 14,
+        "body_bottom_fraction": 0.996
+      },
+      {
+        "page": 15,
+        "body_bottom_fraction": 0.967
+      },
+      {
+        "page": 16,
+        "body_bottom_fraction": 0.903
+      },
+      {
+        "page": 17,
+        "body_bottom_fraction": 0.988
+      },
+      {
+        "page": 18,
+        "body_bottom_fraction": 0.997
+      },
+      {
+        "page": 19,
+        "body_bottom_fraction": 0.974
+      },
+      {
+        "page": 20,
+        "body_bottom_fraction": 0.989
+      },
+      {
+        "page": 21,
+        "body_bottom_fraction": 0.997
+      },
+      {
+        "page": 22,
+        "body_bottom_fraction": 0.992
+      },
+      {
+        "page": 23,
+        "body_bottom_fraction": 0.996
+      },
+      {
+        "page": 24,
+        "body_bottom_fraction": 0.996
+      },
+      {
+        "page": 25,
+        "body_bottom_fraction": 0.959
+      },
+      {
+        "page": 26,
+        "body_bottom_fraction": 0.992
+      },
+      {
+        "page": 27,
+        "body_bottom_fraction": 1.005
+      },
+      {
+        "page": 28,
+        "body_bottom_fraction": 0.997
+      },
+      {
+        "page": 29,
+        "body_bottom_fraction": 0.996
+      },
+      {
+        "page": 30,
+        "body_bottom_fraction": 0.917
+      },
+      {
+        "page": 31,
+        "body_bottom_fraction": 0.773
+      },
+      {
+        "page": 32,
+        "body_bottom_fraction": 0.998
+      },
+      {
+        "page": 33,
+        "body_bottom_fraction": 0.951
+      },
+      {
+        "page": 34,
+        "body_bottom_fraction": 0.97
+      },
+      {
+        "page": 35,
+        "body_bottom_fraction": 0.273
+      }
+    ],
+    "white_text": [],
+    "outside_page": [],
+    "inputs": {
+      "advanced/h4-boundaries.tex": "4516e60ac1459c8fb30d1310387b1bb223be475c54be63bfd835f6440a29b046",
+      "advanced/h4-diagrams.tex": "c327578e8dbcd5b7339c917c4c346aa79d7c22ef546d75cc33fe255e6cbd0910",
+      "advanced/h4-dielectrics.tex": "f23f8e87c3b7762581fd98948bb45a8262a11292218273ee0b063301710fffff",
+      "advanced/h4-e01.tex": "0dbfba9bedfd006ed61b43b9e294b1d974e5634ec24ff1318255da1c59960119",
+      "advanced/h4-e02.tex": "bd1dbafa13dde576f6bbeef2dec627143865828431996ec6e1229e9c84a06620",
+      "advanced/h4-e03.tex": "645ccca499df3815ee5ff0e4b265ecd91b71a6cecf45321ce5ed34ab794cc86e",
+      "advanced/h4-e04.tex": "3f6347974f448e0ef9ac9a01edb3336693d700285488a6a901cba93c6b6fa7ed",
+      "advanced/h4-e05.tex": "2276c06c105068fd5171e8e7379c2a95a874857966b38a83d85c342b622bafea",
+      "advanced/h4-e06.tex": "72e880e2ce142a0e96281549f472da858e02965709163ee974ea34409a644ff3",
+      "advanced/h4-e07.tex": "1b8a42d79c45d711127c74a84249392730d398a71560361503f46055fc12b448",
+      "advanced/h4-e08.tex": "15152428f48fd57b05cbb5f2a16612cdfbc2c15a4748ec0207bd962b6892e0a8",
+      "advanced/h4-e09.tex": "84a0b9ced595a68b5c44094c2a0b156dc044ce154744f6410f474d40e1e680e5",
+      "advanced/h4-e10.tex": "106af8d25ddc0b2fcfac9036c3a95eebea50824bfba53d7dc63511f5c7d45311",
+      "advanced/h4-e11.tex": "68a96f9d451a922b8284bf215361b587df4bb90870bc504512a6489e232a57eb",
+      "advanced/h4-e12.tex": "342ce9fab8bb6cd82a4fb9c2c69ade2dfd18bee3d1c3a8a021df738e092fe39d",
+      "advanced/h4-e13.tex": "c1996fb08f0e6dfaa4e630e095f51e982f683e7071a6bd94f106a78e1410e595",
+      "advanced/h4-e14.tex": "f72ab72e2b476583043dc59b02fec7f62c2534098aae06485b05ea61dd2a86a1",
+      "advanced/h4-e15.tex": "cedf0f39864fa83404cc0fdce650265a311f7b99c3e962feb7ef3e04fd152cea",
+      "advanced/h4-electrostatics.tex": "ca3ffbe030f075dc448d4a4b276daa8976ac5f8ec7a1c09dc3597ae3b28b0e9e",
+      "advanced/h4-gauge.tex": "a00af4ce70f039165086ead2576c4705f87cd86f5cdb9c6ae89bccea66230800",
+      "advanced/h4-guides.tex": "51b12d45c864fc43119bd35ca6807eaff22849d48d2354ecae50d87003af0caf",
+      "advanced/h4-magneticmatter.tex": "d41aaa41f563263b1942701102d300b68fcc350b8767c6f57ae2ab60a5bc3653",
+      "advanced/h4-magnetostatics.tex": "7cc5a6ad84b34fe89a5f2dec729e8e38102481e60c4a3a09dc0bae88249c4dbc",
+      "advanced/h4-multipoles.tex": "ea7429248d018e87d69409e46ab4bd0cb2ad860ffe7aa6b2795c42a5fcc4627e",
+      "advanced/h4-p01.tex": "29e2877935cfbcea1368c7f1a6e45e6a95363fc16a3c789aa23daacc8bca3e13",
+      "advanced/h4-p02.tex": "eb51f2876f8b194210d7dd53a79bf9bea8d56c2bccc8eeaaaa3e2b5b1b3e1942",
+      "advanced/h4-p03.tex": "794ce2954c0d26742930befae4bed91ee7e260fd7844a56c394e2bfced5b1a36",
+      "advanced/h4-p04.tex": "82ea95bfec42c0401d19f83bf9d649fa7a454c9a71d8abcd1467a41c03caf1d0",
+      "advanced/h4-p05.tex": "376c3f58e57162b29324c51af5662d126489cd33446a97078f150ac9cc73ce3a",
+      "advanced/h4-p06.tex": "8f20a7a0aa64ffb0dbd57d8d151ffe0e3adcd69c2bf041f5ef960e6f408f036e",
+      "advanced/h4-p07.tex": "08369a213407a0fd636a043d56f3a9fedbd36897bd6dd10db7eaf85b70e6223b",
+      "advanced/h4-p08.tex": "d393e80de172da727603582f1427d7673860b47feeb9915986382bfa5cd1ea93",
+      "advanced/h4-p09.tex": "6b0a3d70f116dc74ac15e56b5493da7957b6d887dd4336ad25224044730f96b1",
+      "advanced/h4-p10.tex": "e218df8b3bfd258738579c83b17a5d03661af988279d206d2f0aa20ee4c69584",
+      "advanced/h4-p11.tex": "d0f13ea758992f0c199b79d1fdcd4eef63ba88b14f33aa4192e737c014addb08",
+      "advanced/h4-p12.tex": "0ee65d5f6c86d0edde2f35b1ba896a6dffb65d7fdda241edb1b88c179750e3b4",
+      "advanced/h4-practice.tex": "707e6e1f803ae1c3546d888acccdb89173e0816f282b7cc1a689c371863a5648",
+      "advanced/h4-radiation.tex": "532b61470412365cb1e2bb818f8b8409c612478390526a19c27c12d84818c9fb",
+      "advanced/h4-waves.tex": "5b49ec590841568ab0a10c0ffb9607efecd3b33d636248dfcbae36f402cfa741",
+      "advanced/h4.tex": "e39c2adb16b3da0de30b53d0242d10584c4cc2dab2b3776f633b56c3685f6d3f",
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "bookmarks": [
+      [
+        1,
+        "H4 电磁学",
+        3
+      ],
+      [
+        2,
+        "从作用量到电磁场方程",
+        3
+      ],
+      [
+        3,
+        "复标量场怎样携带能量、动量和守恒流",
+        3
+      ],
+      [
+        3,
+        "局域相位需要协变导数，势的变化保持场不变",
+        4
+      ],
+      [
+        2,
+        "静电场、分布与几何结构",
+        5
+      ],
+      [
+        3,
+        "点电荷是分布，势由源与边界共同确定",
+        5
+      ],
+      [
+        3,
+        "能量和互易性怎样减少重复计算",
+        6
+      ],
+      [
+        2,
+        "多极矩、偶极子与感应作用",
+        9
+      ],
+      [
+        3,
+        "远场展开为什么只保留对称无迹部分",
+        9
+      ],
+      [
+        3,
+        "点偶极场的接触项与外场力",
+        9
+      ],
+      [
+        2,
+        "电介质的极化与能量",
+        11
+      ],
+      [
+        2,
+        "格林函数、分离变量与导体电容",
+        12
+      ],
+      [
+        3,
+        "边界类型决定核的条件与唯一性",
+        12
+      ],
+      [
+        3,
+        "分离变量先匹配边界，再讨论级数",
+        14
+      ],
+      [
+        3,
+        "电容矩阵的对称性来自同一个能量积分",
+        16
+      ],
+      [
+        2,
+        "静磁场、线圈能量与多极矩",
+        17
+      ],
+      [
+        3,
+        "稳恒闭合电流怎样产生矢势",
+        17
+      ],
+      [
+        3,
+        "磁偶极项为何是第一个可能的非零项",
+        18
+      ],
+      [
+        2,
+        "磁化、磁标势与曲面电流",
+        18
+      ],
+      [
+        3,
+        "体磁化如何等效为电流和磁荷",
+        18
+      ],
+      [
+        3,
+        "磁介质能量也要声明过程",
+        21
+      ],
+      [
+        2,
+        "电磁波、界面与离子晶格",
+        21
+      ],
+      [
+        3,
+        "波动方程、能流与动量的适用范围",
+        21
+      ],
+      [
+        3,
+        "从切向连续条件推导反射、透射",
+        22
+      ],
+      [
+        2,
+        "矩形波导的模态与表面源",
+        24
+      ],
+      [
+        2,
+        "推迟势、电偶极辐射与啁啾",
+        26
+      ],
+      [
+        3,
+        "传播核的选择表达因果条件",
+        26
+      ],
+      [
+        3,
+        "引力四极扩展使用自己的辐射系数",
+        27
+      ],
+      [
+        2,
+        "分层训练与图文详解",
+        28
+      ]
+    ]
+  },
+  "unit-h4-training-sample": {
+    "status": "passed",
+    "pages": 5,
+    "figure_count": 12,
+    "figures": [
+      {
+        "number": 1,
+        "page": 2,
+        "caption": "图H4.1：高斯窄峰的积分保持不变，收缩的是宽度。"
+      },
+      {
+        "number": 2,
+        "page": 2,
+        "caption": "图H4.2：立体角等于任意半径球面上截得的面积除以半径平方。"
+      },
+      {
+        "number": 3,
+        "page": 2,
+        "caption": "图H4.3：高阶张量的迹仍是张量，必须检查迹映射的秩。"
+      },
+      {
+        "number": 4,
+        "page": 3,
+        "caption": "图H4.4：非均匀场中两端受力不完全抵消，匀强场中仍可有力偶。"
+      },
+      {
+        "number": 5,
+        "page": 3,
+        "caption": "图H4.5：场使正负电荷相对移动，极化由恢复力与电场力平衡确定。"
+      },
+      {
+        "number": 6,
+        "page": 3,
+        "caption": "图H4.6：角度概率含球面面积元，不能给每个极角同样权重。"
+      },
+      {
+        "number": 7,
+        "page": 3,
+        "caption": "图H4.7：中心值由六个面的相同几何权重决定。"
+      },
+      {
+        "number": 8,
+        "page": 4,
+        "caption": "图H4.8：稳恒和边界衰减是证明中的实际条件。"
+      },
+      {
+        "number": 9,
+        "page": 4,
+        "caption": "图H4.9：闭合超导回路保存磁链，电流随几何变化而改变。"
+      },
+      {
+        "number": 10,
+        "page": 4,
+        "caption": "图H4.10：跨面的定向与环电流按右手规则配套。"
+      },
+      {
+        "number": 11,
+        "page": 5,
+        "caption": "图H4.11：零阶余弦给常数纵向场，但还必须满足完整麦克斯韦方程。"
+      },
+      {
+        "number": 12,
+        "page": 5,
+        "caption": "图H4.12：电流使电荷重排，即使总电荷不变，偶极矩仍会变化。"
+      }
+    ],
+    "pdf_sha256": "1e21ae945b05a5c1116c1ad27819759f28a1ee640c8220d1f1b9a3b15a295f55",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "page_metrics": [
+      {
+        "page": 1,
+        "body_bottom_fraction": 0.399
+      },
+      {
+        "page": 2,
+        "body_bottom_fraction": 0.806
+      },
+      {
+        "page": 3,
+        "body_bottom_fraction": 0.888
+      },
+      {
+        "page": 4,
+        "body_bottom_fraction": 0.696
+      },
+      {
+        "page": 5,
+        "body_bottom_fraction": 0.422
+      }
+    ],
+    "white_text": [],
+    "outside_page": [],
+    "inputs": {
+      "advanced/h4-boundaries.tex": "4516e60ac1459c8fb30d1310387b1bb223be475c54be63bfd835f6440a29b046",
+      "advanced/h4-diagrams.tex": "c327578e8dbcd5b7339c917c4c346aa79d7c22ef546d75cc33fe255e6cbd0910",
+      "advanced/h4-dielectrics.tex": "f23f8e87c3b7762581fd98948bb45a8262a11292218273ee0b063301710fffff",
+      "advanced/h4-e01.tex": "0dbfba9bedfd006ed61b43b9e294b1d974e5634ec24ff1318255da1c59960119",
+      "advanced/h4-e02.tex": "bd1dbafa13dde576f6bbeef2dec627143865828431996ec6e1229e9c84a06620",
+      "advanced/h4-e03.tex": "645ccca499df3815ee5ff0e4b265ecd91b71a6cecf45321ce5ed34ab794cc86e",
+      "advanced/h4-e04.tex": "3f6347974f448e0ef9ac9a01edb3336693d700285488a6a901cba93c6b6fa7ed",
+      "advanced/h4-e05.tex": "2276c06c105068fd5171e8e7379c2a95a874857966b38a83d85c342b622bafea",
+      "advanced/h4-e06.tex": "72e880e2ce142a0e96281549f472da858e02965709163ee974ea34409a644ff3",
+      "advanced/h4-e07.tex": "1b8a42d79c45d711127c74a84249392730d398a71560361503f46055fc12b448",
+      "advanced/h4-e08.tex": "15152428f48fd57b05cbb5f2a16612cdfbc2c15a4748ec0207bd962b6892e0a8",
+      "advanced/h4-e09.tex": "84a0b9ced595a68b5c44094c2a0b156dc044ce154744f6410f474d40e1e680e5",
+      "advanced/h4-e10.tex": "106af8d25ddc0b2fcfac9036c3a95eebea50824bfba53d7dc63511f5c7d45311",
+      "advanced/h4-e11.tex": "68a96f9d451a922b8284bf215361b587df4bb90870bc504512a6489e232a57eb",
+      "advanced/h4-e12.tex": "342ce9fab8bb6cd82a4fb9c2c69ade2dfd18bee3d1c3a8a021df738e092fe39d",
+      "advanced/h4-e13.tex": "c1996fb08f0e6dfaa4e630e095f51e982f683e7071a6bd94f106a78e1410e595",
+      "advanced/h4-e14.tex": "f72ab72e2b476583043dc59b02fec7f62c2534098aae06485b05ea61dd2a86a1",
+      "advanced/h4-e15.tex": "cedf0f39864fa83404cc0fdce650265a311f7b99c3e962feb7ef3e04fd152cea",
+      "advanced/h4-electrostatics.tex": "ca3ffbe030f075dc448d4a4b276daa8976ac5f8ec7a1c09dc3597ae3b28b0e9e",
+      "advanced/h4-gauge.tex": "a00af4ce70f039165086ead2576c4705f87cd86f5cdb9c6ae89bccea66230800",
+      "advanced/h4-guides.tex": "51b12d45c864fc43119bd35ca6807eaff22849d48d2354ecae50d87003af0caf",
+      "advanced/h4-magneticmatter.tex": "d41aaa41f563263b1942701102d300b68fcc350b8767c6f57ae2ab60a5bc3653",
+      "advanced/h4-magnetostatics.tex": "7cc5a6ad84b34fe89a5f2dec729e8e38102481e60c4a3a09dc0bae88249c4dbc",
+      "advanced/h4-multipoles.tex": "ea7429248d018e87d69409e46ab4bd0cb2ad860ffe7aa6b2795c42a5fcc4627e",
+      "advanced/h4-p01.tex": "29e2877935cfbcea1368c7f1a6e45e6a95363fc16a3c789aa23daacc8bca3e13",
+      "advanced/h4-p02.tex": "eb51f2876f8b194210d7dd53a79bf9bea8d56c2bccc8eeaaaa3e2b5b1b3e1942",
+      "advanced/h4-p03.tex": "794ce2954c0d26742930befae4bed91ee7e260fd7844a56c394e2bfced5b1a36",
+      "advanced/h4-p04.tex": "82ea95bfec42c0401d19f83bf9d649fa7a454c9a71d8abcd1467a41c03caf1d0",
+      "advanced/h4-p05.tex": "376c3f58e57162b29324c51af5662d126489cd33446a97078f150ac9cc73ce3a",
+      "advanced/h4-p06.tex": "8f20a7a0aa64ffb0dbd57d8d151ffe0e3adcd69c2bf041f5ef960e6f408f036e",
+      "advanced/h4-p07.tex": "08369a213407a0fd636a043d56f3a9fedbd36897bd6dd10db7eaf85b70e6223b",
+      "advanced/h4-p08.tex": "d393e80de172da727603582f1427d7673860b47feeb9915986382bfa5cd1ea93",
+      "advanced/h4-p09.tex": "6b0a3d70f116dc74ac15e56b5493da7957b6d887dd4336ad25224044730f96b1",
+      "advanced/h4-p10.tex": "e218df8b3bfd258738579c83b17a5d03661af988279d206d2f0aa20ee4c69584",
+      "advanced/h4-p11.tex": "d0f13ea758992f0c199b79d1fdcd4eef63ba88b14f33aa4192e737c014addb08",
+      "advanced/h4-p12.tex": "0ee65d5f6c86d0edde2f35b1ba896a6dffb65d7fdda241edb1b88c179750e3b4",
+      "advanced/h4-practice.tex": "707e6e1f803ae1c3546d888acccdb89173e0816f282b7cc1a689c371863a5648",
+      "advanced/h4-radiation.tex": "532b61470412365cb1e2bb818f8b8409c612478390526a19c27c12d84818c9fb",
+      "advanced/h4-waves.tex": "5b49ec590841568ab0a10c0ffb9607efecd3b33d636248dfcbae36f402cfa741",
+      "advanced/h4.tex": "e39c2adb16b3da0de30b53d0242d10584c4cc2dab2b3776f633b56c3685f6d3f",
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "bookmarks": [
+      [
+        1,
+        "H4 电磁学",
+        2
+      ],
+      [
+        2,
+        "分层训练",
+        2
+      ]
+    ]
+  }
+}

@@ -1,0 +1,426 @@
+\section{训练提示与详细解答}
+\QUanswerheading{练28.1｜同一辐射场的三种输运量}
+\begin{solution}
+图~\ref{r2ch28:fig:p01q} 的能量密度为 $u=4\sigma T^4/c$，因此 $U=uV$、$P_{\rm hole}=cuA/4=\sigma AT^4$。壁面正反方向的动量输运共同形成压强。设光线与法线夹角为 $\theta$，各向同性平均 $\langle\cos^2\theta\rangle=1/3$，故
+\[
+ p_{\rm rad}=u/3=\frac{4\sigma T^4}{3c}.
+\]
+\QUfig{p01s}{\begin{tikzpicture}[font=\footnotesize]\node[draw](u)at(0,0){$u=4\sigma T^4/c$};\node[draw](p)at(5,1){孔口：$P=cuA/4$};\node[draw](f)at(5,-1){壁面：$p=u/3$};\draw[component](u.east)--(p.west);\draw[component](u.east)--(f.west);\end{tikzpicture}}{练28.1的解图：孔口通量和壁面压强涉及不同的角度积分。}
+固定 $V,A$，图~\ref{r2ch28:fig:p01s} 的三种结果均正比于 $T^4$，升到 $2T$ 都变为原来的16倍。$cu$ 具有功率面密度单位，$u$ 本身具有压强单位；两个因子 $1/4$、$1/3$ 不能交换。
+\end{solution}
+
+\QUanswerheading{练28.2｜变换的是一个能流区间}
+\begin{solution}
+图~\ref{r2ch28:fig:p02q} 中，$\nu=c/\lambda$，所以
+\[
+ J_\lambda=J_\nu\left|\frac{\dd\nu}{\dd\lambda}\right|
+ =J_\nu(c/\lambda)\frac c{\lambda^2},\qquad
+ J_\nu=\frac{2\pi h\nu^3}{c^2(\e^{h\nu/(k_BT)}-1)}.
+\]
+频谱取 $x=h\nu/(k_BT)$，求导令零给 $3(\e^x-1)-x\e^x=0$；波长谱取 $y=hc/(\lambda k_BT)$，由 $\lambda^{-5}$ 给 $5(\e^y-1)-y\e^y=0$。取非零根，
+\[
+ \nu_{\max}=2.82144\,k_BT/h,\quad
+ \lambda_{\max}=hc/(4.96511\,k_BT),\quad
+ \nu_{\max}\lambda_{\max}=0.56825\,c.
+\]
+\QUfig{p02s}{\begin{tikzpicture}[font=\footnotesize]\node[draw,align=center](a)at(0,0){频率区间 $\dd\nu$\\$J_\nu\dd\nu$};\node[draw,align=center](b)at(6,0){波长区间 $|\dd\lambda|$\\$J_\lambda|\dd\lambda|$};\draw[component](a.east)--(b.west)node[midway,above]{$|\dd\nu|=c|\dd\lambda|/\lambda^2$};\end{tikzpicture}}{练28.2的解图：两种区间能量相等，谱密度的峰位不必互为倒数。}
+图~\ref{r2ch28:fig:p02s} 中，非线性换变量使等宽频率带对应不等宽波长带，因而不要求 $\nu_{\max}\lambda_{\max}=c$。两者的温度标度分别为 $T$ 与 $T^{-1}$，这部分可以独立检查。
+\end{solution}
+
+\QUanswerheading{练28.3｜先消去功函数求斜率}
+\begin{solution}
+图~\ref{r2ch28:fig:p03q} 的两次截止均满足 $U_s=(h/e)\nu-W/e$。相减消去同一金属的 $W$，得
+\[
+ h/e=\frac{1.33-0.50}{(8.00-6.00)\times10^{14}}
+ =4.15\times10^{-15}\,\mathrm{V\,s}.
+\]
+代回第一组，$W/e=(4.15\times10^{-15})(6.00\times10^{14})-0.50=1.99\,\mathrm V$，所以 $W\simeq1.99\,\mathrm{eV}$，$\nu_{\rm th}=1.99/(4.15\times10^{-15})\simeq4.80\times10^{14}\,\mathrm{Hz}$。
+\QUfig{p03s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](0,0)--(5.4,0)node[right]{$\nu$};\draw[axis](0,-.5)--(0,2)node[above]{$U_s$};\draw[DeepBlue,thick](1.8,0)--(4.8,1.6);\fill(2.8,.5333)circle(2pt)(4.3,1.3333)circle(2pt);\node[below]at(1.8,0){$\nu_{\rm th}$};\node[right]at(3,1.8){斜率 $h/e$};\end{tikzpicture}}{练28.3的解图：横截距是阈频，正频率区的实验点用同一条直线联系。}
+图~\ref{r2ch28:fig:p03s} 中直线向负截止电压区的延长只表示拟合关系；低于阈频并不存在负动能光电子。数据有效位有限，不能据所得 $h/e$ 与常数表末位不同判断理论失效。
+\end{solution}
+
+\QUanswerheading{练28.4｜以约化康普顿波长为中间尺度}
+\begin{solution}
+由图~\ref{r2ch28:fig:p04q} 的三个定义，
+\[
+ a_0=\frac{\hbar}{m_ec\alpha},\quad
+ \bar\lambda_C=\frac{\hbar}{m_ec},\quad
+ r_e=\frac{\alpha\hbar}{m_ec}.
+\]
+逐项相除得 $\bar\lambda_C/a_0=\alpha$、$r_e/\bar\lambda_C=\alpha$，所以 $r_e/a_0=\alpha^2$。相反方向的比值分别是它们的倒数。
+\QUfig{p04s}{\begin{tikzpicture}[font=\footnotesize]\node[draw](a)at(0,0){$r_e$};\node[draw](b)at(3,0){$\bar\lambda_C$};\node[draw](c)at(6,0){$a_0$};\draw[component](a)--(b)node[midway,above]{$\div\alpha$};\draw[component](b)--(c)node[midway,above]{$\div\alpha$};\node at(3,-.8){$\lambda_C=2\pi\bar\lambda_C$};\end{tikzpicture}}{练28.4的解图：两个相邻比例均为 $\alpha$，跨两级的比例为 $\alpha^2$。}
+图~\ref{r2ch28:fig:p04s} 中 $\lambda_C$ 是普通波长，使用 $h$；$\bar\lambda_C$ 使用 $\hbar$。因此 $\lambda_C/a_0=2\pi\alpha$，不能无声省略 $2\pi$。
+\end{solution}
+
+\QUanswerheading{练28.5｜同位素修正保留两体惯性}
+\begin{solution}
+图~\ref{r2ch28:fig:p05q} 的核电荷相同、跃迁量子数相同，能级差正比于约化质量。因此
+\[
+ \frac{\nu_D}{\nu_H}=\frac{\mu_D}{\mu_H}
+ =\frac{2M/(2M+m_e)}{M/(M+m_e)}
+ =\frac{2(M+m_e)}{2M+m_e}
+ =1+\frac{m_e}{2M}+\order{m_e^2/M^2}.
+\]
+模型精确比为 $1837/1836.5=1.0002723$，频率略增，波长略减。
+\QUfig{p05s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](0,0)--(5.5,0)node[right]{$\lambda$};\draw[DeepBlue,thick](2,-.3)--(2,1.2)node[above]{D};\draw[TextGray,thick](3.5,-.3)--(3.5,1.2)node[above]{H};\draw[component](3.4,.5)--(2.1,.5)node[midway,above]{短波移};\end{tikzpicture}}{练28.5的解图：谱线相对位移被放大示意，真实差别约为万分之几。}
+图~\ref{r2ch28:fig:p05s} 的方向还可由极限检查：核越重，$\mu$ 越接近 $m_e$，束缚越深，相同下跃迁释放能量越大。这里只纳入核惯性，不能把实际同位素的全部细结构都归因于本项。
+\end{solution}
+
+\QUanswerheading{练28.6｜先求动量，再用晶面光程差}
+\begin{solution}
+图~\ref{r2ch28:fig:p06q} 的中子满足
+\[
+ p=\sqrt{2mE_k},\quad E_k=0.0250(1.602\times10^{-19})\,\mathrm J,\quad
+ \lambda=h/p=0.1809\,\mathrm{nm}.
+\]
+相邻晶面反射波的几何程差为 $2d\sin\theta_B$，一级相长条件为 $2d\sin\theta_B=\lambda$，故 $\theta_B=26.89^\circ$，方向偏转角为 $53.77^\circ$。
+\QUfig{p06s}{\begin{tikzpicture}[font=\footnotesize]\draw[ground](-2,0)--(2,0)(-2,-.8)--(2,-.8);\draw[DeepBlue,thick](-1.7,1)--(.6,-.8)--(2.4,.6);\draw[guide](-.68,.2)--(.6,-.8);\draw[<->](-1.7,-.8)--(-1.7,0)node[midway,left]{$d$};\node[align=left,anchor=west]at(3,0){两段额外路程之和\\$2d\sin\theta_B=\lambda$};\end{tikzpicture}}{练28.6的解图：两段额外路程各含一个晶面间距的投影。}
+图~\ref{r2ch28:fig:p06s} 的程差与光波的布拉格反射形式相同，但波长来自中子动量。$\lambda/(2d)<1$ 保证一级有解；若大于1，就不能为该入射能量指定一个实的一级布拉格角。
+\end{solution}
+
+\QUanswerheading{练28.7｜自由演化保留动量分布}
+\begin{solution}
+图~\ref{r2ch28:fig:p07q} 的概率密度正比于 $\e^{-x^2/(2s^2)}$，所以 $\langle x\rangle_0=0$、$\Delta x_0=s$。相位梯度给 $\langle p\rangle=p_0$；对高斯包络作傅里叶变换，或直接计算 $\int|(-\ii\hbar\partial_x-p_0)\psi|^2\dd x$，得 $\Delta p=\hbar/(2s)$。其乘积恰为 $\hbar/2$。
+\[
+ x(t)=x(0)+p(0)t/m,\quad
+ \langle x\rangle_t=p_0t/m,\quad
+ (\Delta x_t)^2=s^2+\frac{\hbar^2t^2}{4m^2s^2}.
+\]
+最后一步用到了初始位置、动量的对称协方差为零；一般带有二次相位的高斯态会有额外交叉项。
+\QUfig{p07s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](-3,0)--(5,0)node[right]{$x$};\draw[TextGray,thick,domain=-3:3,samples=80]plot(\x,{1.6*exp(-\x*\x/1.2)});\draw[DeepBlue,thick,domain=-2:5,samples=100]plot(\x,{(1.6/sqrt(2))*exp(-(\x-1.7)^2/2.4)});\node[above]at(0,1.6){$t=0$};\node[above]at(1.7,1.13){$t>0$};\end{tikzpicture}}{练28.7的解图：中心平移与宽度增加是两个同时发生的过程，曲线面积保持相同。}
+令图~\ref{r2ch28:fig:p07s} 的宽度满足 $\Delta x_t=\sqrt2s$，得正时刻 $t=2ms^2/\hbar$。动量分布没有因自由飞行而变宽；空间展宽来自原有不同动量分量以不同群速度传播。
+\end{solution}
+
+\QUanswerheading{练28.8｜概率需要对正弦平方积分}
+\begin{solution}
+图~\ref{r2ch28:fig:p08q} 中 $\rho=(2/L)\sin^2(\pi x/L)$，故
+\[
+ P=\frac2L\int_{L/4}^{3L/4}\sin^2(\pi x/L)\dd x
+ =\left[\frac xL-\frac{\sin(2\pi x/L)}{2\pi}\right]_{L/4}^{3L/4}
+ =\frac12+\frac1\pi=0.8183.
+\]
+\QUfig{p08s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](0,0)--(4.4,0)node[right]{$x$};\fill[PaleBlue](1,0)--plot[domain=1:3,samples=60](\x,{1.6*sin(45*\x)^2})--(3,0)--cycle;\draw[DeepBlue,thick,domain=0:4,samples=90]plot(\x,{1.6*sin(45*\x)^2});\node[below]at(1,0){$L/4$};\node[below]at(3,0){$3L/4$};\end{tikzpicture}}{练28.8的解图：中部阴影面积约占总面积的81.8\%。}
+若按均匀密度 $1/L$，图~\ref{r2ch28:fig:p08s} 同一区间的概率只有 $1/2$。基态在中心概率密度大，在硬墙处为零，因此中间一半长度包含超过一半的概率，符合所得积分。
+\end{solution}
+
+\QUanswerheading{练28.9｜从四个矩计算标准差}
+\begin{solution}
+由图~\ref{r2ch28:fig:p09q} 的对称性，$\langle x\rangle=L/2$。
+令$a=2n\pi/L$，用$2\sin^2(n\pi x/L)=1-\cos(ax)$，
+\[
+ \langle x^2\rangle=\frac1L\int_0^Lx^2\dd x
+ -\frac1L\int_0^Lx^2\cos(ax)\dd x .
+\]
+第二项的原函数为$x^2\sin(ax)/a+2x\cos(ax)/a^2-2\sin(ax)/a^3$，
+两端相减给$2L/a^2$，所以
+\[
+ \langle x^2\rangle=L^2\left(\frac13-\frac1{2n^2\pi^2}\right).
+\]
+实驻波平均动量为零，动能关系或 $\hbar^2\int|\phi'_n|^2\dd x$ 给
+$\langle p^2\rangle=(n\pi\hbar/L)^2$。于是
+\[
+ \Delta x=L\sqrt{\frac1{12}-\frac1{2n^2\pi^2}},\qquad
+ \Delta p=\frac{n\pi\hbar}{L},\qquad
+ \Delta x\Delta p=\hbar\sqrt{\frac{n^2\pi^2}{12}-\frac12}.
+\]
+\QUfig{p09s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](0,0)--(5.3,0)node[right]{$n$};\draw[axis](0,0)--(0,2.7)node[above]{$\Delta x\Delta p/\hbar$};\draw[guide](0,.5)--(5,.5)node[right]{$1/2$};\foreach \n in {1,2,3}{\fill({1.2*\n},{sqrt(\n*\n*pi*pi/12-.5)})circle(2pt);}\end{tikzpicture}}{练28.9的解图：硬墙定态不达到高斯最小不确定度，乘积随 $n$ 增大。}
+图~\ref{r2ch28:fig:p09s} 的最小值在 $n=1$，约为 $0.568\hbar>\hbar/2$。虽然 $\langle p\rangle=0$，$\langle p^2\rangle$ 并不为零；这也是静止概率密度仍有非零动能的直接检验。
+\end{solution}
+
+\QUanswerheading{练28.10｜内部能级差不等于全部光子能量}
+\begin{solution}
+图~\ref{r2ch28:fig:p10q} 中，吸收前四动量平方是 $M^2c^4+2Mc^2E_{\rm abs}$，末态质量为 $M+\Delta/c^2$，故
+\[
+ E_{\rm abs}=\frac{(Mc^2+\Delta)^2-M^2c^4}{2Mc^2}
+ =\Delta+\frac{\Delta^2}{2Mc^2}.
+\]
+激发原子静止发射时，反冲原子质量为 $M$，两体守恒给
+\[
+ E_{\rm em}=\frac{(Mc^2+\Delta)^2-M^2c^4}{2(Mc^2+\Delta)}
+ =\Delta-\frac{\Delta^2}{2Mc^2}+\order{\Delta^3/(M^2c^4)}.
+\]
+\QUfig{p10s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](0,0)--(6.3,0)node[right]{$E_\gamma$};\foreach \x/\t in {1.5/$E_{\rm em}$,3/$\Delta$,4.5/$E_{\rm abs}$}{\draw[DeepBlue,thick](\x,-.2)--(\x,.6)node[above]{\t};}\node at(3,-.8){两端均要给原子质心提供反冲动能};\end{tikzpicture}}{练28.10的解图：自由原子的发射线与吸收线分别位于内部能级差两侧。}
+图~\ref{r2ch28:fig:p10s} 的间隔在首阶为 $\Delta^2/(Mc^2)$。若取 $M\to\infty$，两者才都趋于 $\Delta$；若把质量壳保持为同一个 $M$，则不可能吸收单光子，对应本题 $\Delta=0$ 时所需光子能量也为零。
+\end{solution}
+
+\QUanswerheading{练28.11｜振幅连续后还要比较流量}
+\begin{solution}
+图~\ref{r2ch28:fig:p11q} 左、右波数为 $k=\sqrt{2mE}/\hbar$、$q=\sqrt{2m(E-V_0)}/\hbar$。取入射振幅1，写
+$\psi_L=\e^{\ii kx}+r\e^{-\ii kx}$、$\psi_R=t\e^{\ii qx}$。
+有限势阶没有$\delta$型奇异项，故$\psi$和$\psi'$在$x=0$均连续，分别给出
+$1+r=t$、$k(1-r)=qt$。将第一式代入第二式，
+$k-kr=q+qr$，即$(k+q)r=k-q$。于是
+\[
+ r=\frac{k-q}{k+q},\qquad
+ t=1+r=\frac{2k}{k+q}.
+\]
+接着计算各行波的概率流，而不是把$t$的模平方直接作为透射率。
+由$j=(\hbar/m)\operatorname{Im}(\psi^*\psi')$，
+右行波$A\e^{\ii kx}$的流为$\hbar k|A|^2/m$，左行波的符号相反，故
+\[
+ j_{\rm in}=\frac{\hbar k}{m},\qquad
+ j_{\rm ref}=-\frac{\hbar k}{m}|r|^2,\qquad
+ j_{\rm tr}=\frac{\hbar q}{m}|t|^2.
+\]
+反射率取反向流的大小与入射流之比，透射率取正向流之比，因此
+\[
+ R=\frac{|j_{\rm ref}|}{j_{\rm in}}=\frac{(k-q)^2}{(k+q)^2},\qquad
+ T=\frac{j_{\rm tr}}{j_{\rm in}}
+ =\frac qk|t|^2=\frac{4kq}{(k+q)^2}.
+\]
+\QUfig{p11s}{\begin{tikzpicture}[font=\footnotesize]\draw[ground](0,-.4)--(0,1.5);\draw[vector](-2.4,1)--(-.3,1)node[midway,above]{$j_{\rm in}=\hbar k/m$};\draw[component](-.3,0)--(-2.4,0)node[midway,below]{$|j_{\rm ref}|=Rj_{\rm in}$};\draw[vector](.3,.5)--(3,.5)node[midway,above]{$j_{\rm tr}=Tj_{\rm in}$};\end{tikzpicture}}{练28.11的解图：概率流守恒比较带速度因子的输运量。}
+由图~\ref{r2ch28:fig:p11s}，$R+T=[(k-q)^2+4kq]/(k+q)^2=1$。$V_0\to0$ 时 $R\to0,T\to1$；$E\to V_0^+$ 时 $t\to2$ 却 $T\to0$，清楚表明振幅平方不能直接当作透射概率。
+\end{solution}
+
+\QUanswerheading{练28.12｜两个界面共同决定透射}
+\begin{solution}
+按图~\ref{r2ch28:fig:p12q}，外侧波数 $k=\sqrt{2mE}/\hbar$。左、垒内、右分别写为
+$\e^{\ii kx}+r\e^{-\ii kx}$、$A\e^{\kappa x}+B\e^{-\kappa x}$、$t\e^{\ii kx}$。在 $x=0,d$ 连续匹配 $\psi,\psi'$。垒内传播可写成
+\[
+ \begin{pmatrix}\psi(d)\\\psi'(d)\end{pmatrix}
+ =\begin{pmatrix}\cosh\kappa d&\sinh(\kappa d)/\kappa\\
+ \kappa\sinh\kappa d&\cosh\kappa d\end{pmatrix}
+ \begin{pmatrix}\psi(0)\\\psi'(0)\end{pmatrix}.
+\]
+为显式消去$r$，记$c_d=\cosh\kappa d,s_d=\sinh\kappa d$，
+逆传递给
+$1+r=t\e^{ikd}(c_d-ik s_d/\kappa)$，
+$ik(1-r)=t\e^{ikd}(-\kappa s_d+ikc_d)$。
+第二式除以$ik$再与第一式相加，左侧为2，
+右侧为$t\e^{ikd}[2c_d+i(\kappa/k-k/\kappa)s_d]$。
+解出$t$，再取模平方并用
+$1+(\kappa/k-k/\kappa)^2/4=(k^2+\kappa^2)^2/(4k^2\kappa^2)$，得到
+\[
+ t=\frac{\e^{-\ii kd}}{\cosh\kappa d+
+ \ii(\kappa^2-k^2)\sinh(\kappa d)/(2k\kappa)},\qquad
+ T=\left[1+\frac{V_0^2\sinh^2\kappa d}{4E(V_0-E)}\right]^{-1}.
+\]
+\QUfig{p12s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](-1,0)--(5,0)node[right]{$x$};\draw[guide](0,0)--(0,2)(3,0)--(3,2);\draw[DeepBlue,thick,domain=0:3,samples=70]plot(\x,{1.5*exp(-.8*\x)});\draw[vector](-.9,.6)--(-.2,.6);\draw[vector](3.3,.25)--(4.5,.25);\node[below]at(0,0){$0$};\node[below]at(3,0){$d$};\node[above]at(1.5,1){禁阻区包络示意};\end{tikzpicture}}{练28.12的解图：图示包络衰减，精确匹配仍包含两个指数项。}
+两外区速度相同，所以图~\ref{r2ch28:fig:p12s} 的 $T=|t|^2$。厚垒时
+$T\simeq[16E(V_0-E)/V_0^2]\e^{-2\kappa d}$；$d\to0$ 时精确式回到1，而仅保留厚垒指数前因子通常不能通过这一检验。
+\end{solution}
+
+\QUanswerheading{练28.13｜相反动量分量的流量相减}
+\begin{solution}
+图~\ref{r2ch28:fig:p13q} 采用周期边界，$n\ne0$ 使不同方向分量在一周正交。因此
+\[
+ L(|A|^2+|B|^2)=1,\quad
+ \rho=|A|^2+|B|^2+2\operatorname{Re}(AB^*\e^{2\ii kx}),\quad
+ j=\frac{\hbar k}{m}(|A|^2-|B|^2).
+\]
+流公式可直接由 $\operatorname{Im}(\psi^*\psi')$ 展开；两个交叉项合成实数，不贡献净流。
+\QUfig{p13s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](0,0)--(6,0)node[right]{$x$};\draw[DeepBlue,thick,domain=0:5,samples=120]plot(\x,{1.5*cos(72*\x)^2});\draw[TextGray,dashed](0,.75)--(5,.75);\node[above]at(2.5,1.7){实线：$A=B$；虚线：$B=0$};\end{tikzpicture}}{练28.13的解图：相同平均密度可对应驻波起伏或均匀行波。}
+$A=B$ 时 $|A|=1/\sqrt{2L}$，图~\ref{r2ch28:fig:p13s} 的驻波密度为 $(2/L)\cos^2kx$，$j=0$；$B=0$ 时 $|A|=1/\sqrt L$，密度为 $1/L$，$j=\hbar k/(mL)$。密度静止不等于净流为零，必须看相位结构。
+\end{solution}
+
+\QUanswerheading{练28.14｜两体约化质量与寿命须同时进入判断}
+\begin{solution}
+(a) 图~\ref{r2ch28:fig:p14q} 的相对运动质量为 $\mu=m_t/2$，不能把一个顶夸克当成无限重中心。由 $\mu vr=\hbar$、$\mu v^2/r=g\hbar c/r^2$，得 $v_{\rm rel}=gc$，以及
+\[
+ r_1=\frac{\hbar c}{\mu c^2g}
+ =\frac{199}{87500(0.16)}\,\mathrm{fm}
+ =1.421\times10^{-2}\,\mathrm{fm}.
+\]
+每个粒子到质心的半径为 $r_1/2$，速度为 $gc/2=0.08c$，符合本模型非相对论估算。内部束缚能为 $B_1=\mu c^2g^2/2=1.120\,\mathrm{GeV}$。
+
+(b) 相对坐标转过一周与每个粒子转过一周的时间相同，故
+\[
+ T_1=\frac{2\pi r_1}{gc}=1.862\times10^{-24}\,\mathrm s,\qquad
+ r_n=n^2r_1,\quad v_{{\rm rel},n}=gc/n,\quad T_n=n^3T_1.
+\]
+\QUfig{p14s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](0,0)--(6.7,0)node[right]{$t$};\draw[DeepBlue,very thick](.4,.5)--(1,.5)node[right]{$\tau/2=0.20\times10^{-24}\,\mathrm s$};\draw[TextGray,very thick](.4,1.3)--(5.9,1.3)node[above]{$T_1=1.862\times10^{-24}\,\mathrm s$};\node at(3,-.7){成对存活概率：$\e^{-2t/\tau}$};\end{tikzpicture}}{练28.14的解图：形成完整周期需要两粒子同时存活，成对时间尺度比单粒子寿命更短。}
+图~\ref{r2ch28:fig:p14s} 中 $T_1/\tau=4.65$，若两衰变独立，成对平均生存时间为 $\tau/2$。按寿命宽度估计 $\Gamma_{\rm pair}\sim2\hbar/\tau\simeq3.32\,\mathrm{GeV}$，超过本模型基态束缚能及相邻能级间隔；高 $n$ 周期更长、能级差更小。因此本题参数不支持可经历许多周期、可窄线分辨的长期库仑束缚能级。这是给定势与寿命下的尺度判断，并不排除短时阈值关联，也不是对完整强相互作用谱的证明。
+\end{solution}
+
+\QUanswerheading{练28.15｜有限求和先于连续近似}
+\begin{solution}
+(a) 经典一维理想气体有 $U=Nk_BT/2$、$F=Nk_BT/L=2U/L$。绝热过程 $\dd U=-F\dd L$ 给 $\dd T/T=-2\dd L/L$，所以 $TL^2$ 不变、$FL^3$ 不变，按 $FL^\gamma$ 定义的指数为3。
+
+(b) 图~\ref{r2ch28:fig:p15q} 的硬墙条件要求 $p_jL=j\pi\hbar$，$j=1,2,\ldots$。这里 $p_j$ 为动量模的尺度，空间态是由 $\pm p_j$ 构成的驻波，单个驻波不是两个可分别再占据的状态。单粒子能量 $\epsilon_j=Cj^2/L^2$，$C=\pi^2\hbar^2/(2m)$。
+
+(c) 写 $N=2q+\delta$，$q=\lfloor N/2\rfloor$，$\delta=0$ 或1。低 $q$ 层各占两个自旋态，若 $\delta=1$ 再在第 $q+1$ 层占一个，故
+\[
+ S_N=2\sum_{j=1}^qj^2+\delta(q+1)^2
+ =\frac{q(q+1)(2q+1)}3+\delta(q+1)^2,
+\]
+\[
+ U_N=\frac{\pi^2\hbar^2}{2mL^2}S_N,\qquad
+ F_N=-\left(\frac{\partial U_N}{\partial L}\right)_{\text{占据}}
+ =\frac{\pi^2\hbar^2}{mL^3}S_N=\frac{2U_N}{L}.
+\]
+这两个式子适用于 $q=0,\delta=1$ 的单粒子情形，没有使用 $N\gg1$。
+\QUfig{p15s}{\begin{tikzpicture}[font=\footnotesize]\foreach \y/\j in {0/1,.6/2,1.2/3,1.8/4}{\draw[DeepBlue](0,\y)--(3,\y)node[right]{$j=\j$};}\node at(1,0){$\uparrow\downarrow$};\node at(1,.6){$\uparrow\downarrow$};\node at(1,1.2){$\uparrow$};\node[align=left,anchor=west]at(5,.8){奇数 $N$：最上层只占一个\\$U_N\propto L^{-2}$\\$F_N\propto L^{-3}$};\end{tikzpicture}}{练28.15的解图：未配对自旋影响基态简并，却不改变空间能级的长度标度。}
+(d) 图~\ref{r2ch28:fig:p15s} 的每个占据保持不变，$S_N$ 不变。压缩到 $L/2$ 后 $U_f=4U_i$、$F_f=8F_i$，外界做功
+\[
+ W_{\rm on}=\int_L^{L/2}(-F_N)\dd L=U_f-U_i=3U_i.
+\]
+因此量子绝热过程同样有 $FL^3$ 不变，这是每个能级都按 $L^{-2}$ 缩放的结果，不需要把气体强行看成经典热分布。奇数 $N$ 时最后一个自旋可有两重简并；选择确定纯基态时冯诺依曼熵为零，未选定自旋的等权简并混合则可有 $k_B\ln2$。零温本身不能删除这一状态说明。
+\end{solution}
+
+\QUanswerheading{练28.16｜两端零值排除连续波数}
+\begin{solution}
+图~\ref{r2ch28:fig:p16q} 的阱内满足 $-\hbar^2\phi''/(2m)=E\phi$。若 $E>0$，设 $k=\sqrt{2mE}/\hbar$，通解为 $A\sin kx+B\cos kx$。$\phi(0)=0$ 使 $B=0$；$\phi(L)=0$ 与非零态要求 $\sin kL=0$，所以 $kL=n\pi$。再由 $\int_0^L|\phi|^2\dd x=1$ 得
+\[
+ \phi_n(x)=\sqrt{2/L}\sin(n\pi x/L),\quad
+ E_n=\frac{n^2\pi^2\hbar^2}{2mL^2},\quad n=1,2,\ldots,
+ \qquad\psi_n=\phi_n\e^{-\ii E_nt/\hbar}.
+\]
+\QUfig{p16s}{\begin{tikzpicture}[font=\footnotesize]\draw[ground](0,2)--(0,0)--(4,0)--(4,2);\draw[DeepBlue,thick,domain=0:4,samples=80]plot(\x,{1.5*sin(45*\x)});\node at(2,2.2){基态：半个正弦波};\node[below]at(0,0){$0$};\node[below]at(4,0){$L$};\end{tikzpicture}}{练28.16的解图：基态已需要非零波数，阱内不可能处处为常数非零。}
+图~\ref{r2ch28:fig:p16s} 的 $n=0$ 若直接代正弦式会处处为零。单独检查 $E=0$ 的线性解 $\phi=ax+b$，两端零条件也只给零解；$E<0$ 的双曲函数解同样无法满足两端零而非零。因此上式已列出全部本征态。阱外为零，整体常相位可任意选择。
+\end{solution}
+
+\QUanswerheading{练28.17｜反冲立体角与弹丸散射立体角不同}
+\begin{solution}
+图~\ref{r2ch28:fig:p17q} 的相对运动约化质量为 $\mu=Mm/(M+m)$，相对入射速率仍为 $u$，故 $E_{\rm cm}=mu^2M/[2(M+m)]=mE_{\rm lab}/(M+m)=0.400\,\mathrm{MeV}$。记 $\kappa=2e^2/(4\pi\varepsilon_0)=2.880\,\mathrm{MeV\,fm}$。
+
+在质心系，弹丸相对入射方向转过 $\theta_C$，靶核末速度与弹丸反向；以共同的 $+x$ 轴量出射夹角，$\varphi_C=\pi-\theta_C$。把质心速度 $Mu/(M+m)$ 加回，靶核实验室速度分量正比于 $(1-\cos\theta_C,-\sin\theta_C)$，从而
+\[
+ \varphi_L=(\pi-\theta_C)/2,\qquad
+ \tan\theta_L=\frac{m\sin\theta_C}{M+m\cos\theta_C}.
+\]
+本题 $\varphi_L=30^\circ$ 对应 $\theta_C=120^\circ$，并非 $\theta_L=30^\circ$；算得 $\theta_L\simeq13.90^\circ$。
+
+库仑轨道给出冲量参数 $b=a\cot(\theta_C/2)$，$a=\kappa/(2E_{\rm cm})=3.600\,\mathrm{fm}$。利用角度关系改写为 $b=a\tan\varphi_L$。环形入射截面 $2\pi b|\dd b|$ 与反冲立体角 $2\pi\sin\varphi_L|\dd\varphi_L|$ 相除，
+\[
+ \frac{\dd\sigma}{\dd\Omega_{\rm recoil}}
+ =\frac b{\sin\varphi_L}\left|\frac{\dd b}{\dd\varphi_L}\right|
+ =\frac{a^2}{\cos^3\varphi_L}
+ =19.95\,\mathrm{fm^2/sr}=0.1995\,\mathrm{barn/sr}.
+\]
+\QUfig{p17s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](-.4,0)--(4,0)node[right]{$x$};\draw[vector](0,0)--(2.4,0)node[midway,above]{$\vect V_{\rm cm}$};\draw[component](2.4,0)--(3.6,-2.07846)node[midway,right]{$\vect v_{m,C}$};\draw[vector](0,0)--(3.6,-2.07846)node[midway,below left]{$\vect v_{m,L}$};\node[align=left,anchor=west]at(5,-.5){靶核速度首尾相加\\$\varphi_L=30^\circ$\\$\theta_C=120^\circ$};\end{tikzpicture}}{练28.17的解图：实验室反冲速度是质心平移速度与质心系靶核速度的矢量和；箭长为示意。}
+由图~\ref{r2ch28:fig:p17s} 的矢量和，靶核动能为
+\[
+ K_{\rm recoil}=\frac{4Mm}{(M+m)^2}E_{\rm lab}\cos^2\varphi_L
+ =\frac{16}{25}(2.00)(3/4)\,\mathrm{MeV}=0.960\,\mathrm{MeV}.
+\]
+其余动能留给弹丸，总和仍为 $2.00\,\mathrm{MeV}$。重弹丸的最大实验室偏角为 $\arcsin(m/M)=14.48^\circ$，也可据此排除把所给角误读为弹丸 $30^\circ$。本题使用点电荷弹性模型，未含核力及屏蔽修正。
+\end{solution}
+
+\QUanswerheading{练28.18｜先积累相位，再按出口振幅相加}
+\begin{solution}
+图~\ref{r2ch28:fig:p18q} 中取 $v=\sqrt{2E_k/m}$、$p_0=mv$。在固定总能量的空间相位中，
+\[
+ p(z)=\sqrt{2m(E_k-mgz)}
+ \simeq p_0-\frac{mgz}{v},\qquad
+ \phi=\frac1\hbar\int p(z)\dd l .
+\]
+两条斜臂 AD、BC 经过相同的高度范围、长度相同，其一阶重力贡献相消。高处水平段 DC 比低处水平段 AB 多势能 $mgH$，持续尺度为 $l/v$，所以
+\[
+ \delta=\phi_{\rm ADC}-\phi_{\rm ABC}
+ =-\frac{mgHl}{\hbar v}
+ =-\frac{mgl^2\sin\theta\sin\varphi}{\hbar}
+ \sqrt{\frac{m}{2E_k}} .
+\]
+不能把空间作用量已包含的能量效应再额外乘一个独立的传播时间相位，从而重复计算。此式为固定能量、轨迹偏移忽略的首阶结果。
+
+\QUfig{p18s}{\begin{tikzpicture}[font=\footnotesize]\draw[ground](-.5,0)--(5,0);\draw[DeepBlue,thick](0,0)--(3.5,1.5);\draw[guide](3.5,0)--(3.5,1.5);\draw[<->](4,0)--(4,1.5)node[midway,right]{$H$};\draw[TextGray](.8,0)arc(0:23.199:.8)node[midway,right]{$\varphi$};\node[above]at(1.8,.9){面内横向长度 $l\sin\theta$};\node[align=left,anchor=west]at(6,.7){DC：高度 $H$、长度 $l$\\AB：高度0、长度 $l$};\end{tikzpicture}}{练28.18的解图：绕水平底边倾转，将面内横向距离投影为高度；图为沿底边观察的截面。}
+图~\ref{r2ch28:fig:p18s} 明确了 $\theta$ 与 $\varphi$ 各进入哪个几何投影。设两路除晶片相位外为 $\e^{\ii\phi_l}$、$\e^{\ii\phi_u}$，按题定 $t,r$，端口1的两路分别经历 $trr$、$rrt$，端口2分别经历 $trt$、$rrr$，故
+\[
+ {\cal A}_1=-\frac{\e^{\ii\phi_l}+\e^{\ii\phi_u}}{2\sqrt2},
+ \qquad
+ {\cal A}_2=\frac{\ii(\e^{\ii\phi_l}-\e^{\ii\phi_u})}{2\sqrt2}.
+\]
+因此
+\[
+ I_1=\frac{1+\cos\delta}{4},\quad
+ I_2=\frac{1-\cos\delta}{4},\qquad
+ \widetilde I_1=\cos^2(\delta/2),\quad
+ \widetilde I_2=\sin^2(\delta/2).
+\]
+$I_1+I_2=1/2$，另有 $1/2$ 从中间晶片的非闭合通道离开；最后两式才是按两个出口的总量归一化。$\varphi=0$ 时端口1为 $1/2$、端口2为0；若另把中间反射器规定为无损全反射镜，绝对强度会改变，不能与本题三片50:50晶片的结果混用。
+\end{solution}
+
+\QUanswerheading{练28.19｜磁通项使机械环量不能单独量子化}
+\begin{solution}
+(a) 图~\ref{r2ch28:fig:p19q} 中 $\vect\pi=m\vect v$、$\vect P=\vect\pi-e\vect A$。回旋角频率 $\omega_c=eB/m$，半径满足 $\pi=eBR$。电子从右端向上作逆时针运动，故机械环量为 $2\pi eBR^2$，而矢势磁通项为 $-eB\pi R^2$，相减得到
+\[
+ J=\oint\vect P\cdot\dd\vect r=\pi eBR^2
+ =\frac{2\pi E_\perp}{\omega_c}=(n+\tfrac12)h.
+\]
+因此 $E_\perp=(n+\tfrac12)\hbar\omega_c$，$R^2=(2n+1)\hbar/(eB)$。若只把机械环量等于 $(n+1/2)h$，会把能量少算一半。
+\QUfig{p19s}{\begin{tikzpicture}[font=\footnotesize]\node[draw,align=center](a)at(0,0){机械环量\\$2\pi eBR^2$};\node[draw,align=center](b)at(4.2,0){磁通项\\$-eB\pi R^2$};\node[draw,align=center](c)at(8.3,0){周期作用量\\$\pi eBR^2$};\draw[component](a)--(b)node[midway,above]{$+$};\draw[component](b)--(c)node[midway,above]{$=$};\end{tikzpicture}}{练28.19的解图：量子化使用正则作用量，机械环量与磁通项必须一起计算。}
+(b) 关于导引中心C的机械角动量为 $L_{{\rm mech},C}=m\omega_cR^2=eBR^2=(2n+1)\hbar$。这给出本模型回旋部分的奇整数序列，不是“所有角动量可以任意取整数倍”的普遍规则。导引中心与原点的相对位置还影响关于原点的角动量；机械角动量也不是直接产生空间旋转的正则算符。
+
+图~\ref{r2ch28:fig:p19s} 的回旋作用量可在朗道规范中等效为一个一维谐振子作用量，从而解释 $1/2$。不能再把这条半经典定中心圆轨迹的每个经典表达式同时指定为量子态的所有精确算符本征值。在对称规范中，关于固定原点的正则 $L_z$ 仍可取整数倍 $\hbar$，其量子数与朗道指标、导引中心自由度有关。若允许纵向运动，$E=E_\perp+p_z^2/(2m)$，$p_z$ 连续；许多不同导引中心共享同一 $E_\perp$。忽略的自旋塞曼能也不能在最后凭空补进轨道作用量。
+\end{solution}
+
+\QUanswerheading{练28.20｜固定能量的路径类比不固定真实传播时间}
+\begin{solution}
+(a) 自由运动的哈密顿主函数为 $S=\vect p\cdot\vect r-Et$。与 $\phi=\vect k\cdot\vect r-\omega t$ 逐项比较，利用 $\vect p=\hbar\vect k,E=\hbar\omega$，得 $\beta=1/\hbar$。
+
+(b) 图~\ref{r2ch28:fig:p20q} 比较的是固定能量下的空间路径。对保守、各向同性的机械系统，约化作用量为 $\int p(\vect r)\dd l$，$p=\sqrt{2m(E_*-V_{\rm eff})}$。规定 $p=p_*n_{\rm opt}$ 后，
+\[
+ V_{\rm eff}(\vect r)=E_*-\frac{p_*^2}{2m}n_{\rm opt}^2(\vect r).
+\]
+若希望真空区势能为零，可取 $E_*=p_*^2/(2m)$。此等效粒子速率是 $p_*n_{\rm opt}/m$，不等于真实光在介质中的 $c/n_{\rm opt}$；类比保持路径形状，并未同时匹配传播时间或赋予真实光子静质量。
+
+\QUfig{p20s}{\begin{tikzpicture}[font=\footnotesize]\draw[DeepBlue,thick](0,0)circle(1.1);\draw[TextGray,dashed](0,0)circle(1.45);\draw[component](1.1,0)--(1.45,0)node[midway,above]{$\dd r$};\node[align=left,anchor=west]at(3,0){固定 $E$ 改变试探圆半径\\$W(r)=2\pi rp(r)$\\先驻相，再要求波函数单值};\end{tikzpicture}}{练28.20的解图：比较邻近试探圆时，动量随势能改变，不能保持动量常量。}
+(c) 图~\ref{r2ch28:fig:p20s} 的圆周约化作用量 $W=2\pi rp(r)$ 在真实圆轨道处对半径驻定，故 $p+rp'=0$。由 $p^2=2m(E-V)$ 得 $pp'=-mV'$，于是
+\[
+ \frac{p^2}{mr}=V'(r)=\frac{\kappa}{r^2},\qquad
+ \kappa=\frac{e^2}{4\pi\varepsilon_0},
+\]
+即 $mv^2/r=\kappa/r^2$。能量与半径必须同时相容；库仑圆轨道还满足 $E=-\kappa/(2r)$。
+
+(d) 再要求沿一周空间相位变化为 $2\pi n$，得到 $2\pi rp=nh$，即 $L=rp=n\hbar$。驻相决定经典路径，单值性筛选允许的半经典态，二者不互相替代。原来的 $\delta\int(\vect p\cdot\vect v-E)\dd t=0$ 采用固定时空端点；转为 $\delta\int p\dd l=0$ 时改用固定能量、允许传播时间变化的条件。光与粒子的这种对应是短波或半经典驻相结构，不能把单光子或电子宣称为总沿某一唯一可观测轨迹运动。
+\end{solution}
+
+\QUanswerheading{练28.21｜奇数占据须保留最上面一个粒子}
+\begin{solution}
+图~\ref{r2ch28:fig:p21q} 中，第1、2空间层各两个粒子，第3层一个。记 $\epsilon_1=\pi^2\hbar^2/(2mL^2)$，有
+\[
+ U=(2\cdot1^2+2\cdot2^2+3^2)\epsilon_1=19\epsilon_1,\qquad
+ F=2U/L=38\epsilon_1/L.
+\]
+最低空间激发是把第2层一个粒子升到第3层尚空的另一自旋态，能量差为 $(9-4)\epsilon_1=5\epsilon_1$；并非把第3层粒子升到第4层的 $7\epsilon_1$。
+\QUfig{p21s}{\begin{tikzpicture}[font=\footnotesize]\foreach \y/\j in {0/1,.6/2,1.4/3,2.2/4}{\draw[DeepBlue](0,\y)--(3,\y)node[right]{$j=\j$};}\node at(.8,0){$\uparrow\downarrow$};\node at(.8,.6){$\uparrow$};\node at(.8,1.4){$\uparrow$};\draw[component](2.2,.6)--(2.2,1.4)node[midway,right]{$5\epsilon_1$};\node at(1.5,1.4){$\downarrow$};\end{tikzpicture}}{练28.21的解图：第3层另一个自旋态仍可占据，因此第2层的粒子能先跃迁到那里。}
+图~\ref{r2ch28:fig:p21s} 的跃迁不违反泡利原理，总粒子数仍为五。只翻转原未配对粒子的自旋不会改变空间能量，在忽略磁场时可有零能量差；题求空间激发，故需排除此种简并变化。选择确定自旋的基态为纯态；对两个基态自旋作混合则须另行说明熵。
+\end{solution}
+
+\QUanswerheading{练28.22｜波函数单值约束正则相位}
+\begin{solution}
+图~\ref{r2ch28:fig:p22q} 中周期边界给 $\psi_n(\phi)=\e^{\ii n\phi}/\sqrt{2\pi}$，$n\in\mathbb Z$，此处按角坐标归一化。正则切向动量为 $\hbar n/R$，机械动量则为
+\[
+ \pi_\phi=\frac{\hbar n}{R}+eA_\phi
+ =\frac{\hbar}{R}\left(n+\frac{\Phi}{\Phi_0}\right),
+ \quad \Phi_0=h/e,\quad
+ E_n=\frac{\hbar^2}{2mR^2}\left(n+\frac{\Phi}{\Phi_0}\right)^2.
+\]
+\QUfig{p22s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](-.9,0)--(2.1,0)node[right]{$\Phi/\Phi_0$};\draw[axis](0,0)--(0,2.3)node[above]{$E/E_R$};\begin{scope}\clip(-.85,0)rectangle(1.75,2.05);\foreach \n in {-1,0,1}{\draw[DeepBlue,domain=-.8:1.7,samples=90]plot(\x,{(\x+\n)^2});}\end{scope}\node[right]at(2,1.4){$E_R=\hbar^2/(2mR^2)$};\end{tikzpicture}}{练28.22的解图：相邻整数指标对应平移的能量抛物线，最低能支在交点切换，图中仅截取有限能量窗口。}
+图~\ref{r2ch28:fig:p22s} 中，$\Phi\to\Phi+\Phi_0$ 可由 $n\to n-1$ 重标记，整个能谱周期为 $\Phi_0$。当 $\Phi/\Phi_0$ 为半整数时，两个相邻整数离 $-\Phi/\Phi_0$ 同样近，基态二重简并。这是理想无扰动环的结果；它来自正则相位与磁通的共同作用，不能因为环上 $B=0$ 就把 $\vect A$ 在整个非单连通区域一并删掉。
+\end{solution}
+
+\QUanswerheading{练28.23｜三角高度必须在积分中变化}
+\begin{solution}
+图~\ref{r2ch28:fig:p23q} 的禁阻作用量为
+\[
+ K=\int_0^{W/F}\frac{\sqrt{2m(W-Fx)}}{\hbar}\dd x
+ =\frac{\sqrt{2m}}{\hbar F}\int_0^W y^{1/2}\dd y
+ =\frac{2\sqrt{2m}\,W^{3/2}}{3\hbar F}.
+\]
+因此主要指数
+\[
+ T\ \text{的指数因子}=\e^{-2K}
+ =\exp\left[-\frac{4\sqrt{2m}\,W^{3/2}}{3\hbar F}\right].
+\]
+\QUfig{p23s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](0,0)--(4.6,0)node[right]{$x$};\draw[axis](0,0)--(0,2)node[above]{$\kappa(x)$};\fill[PaleBlue](0,0)--(0,1.6)--plot[domain=0:4,samples=80](\x,{1.6*sqrt(1-\x/4)})--cycle;\draw[DeepBlue,thick,domain=0:4,samples=90]plot(\x,{1.6*sqrt(1-\x/4)});\node[below]at(4,0){$W/F$};\node at(1.4,.5){$K=\int\kappa\dd x$};\end{tikzpicture}}{练28.23的解图：积分的是平方根高度，禁阻作用量不是势能三角形的几何面积。}
+同宽 $d=W/F$、高度 $W$ 的矩形垒指数为 $2d\sqrt{2mW}/\hbar$，图~\ref{r2ch28:fig:p23s} 的三角垒指数是它的 $2/3$，所以更易透过。此为主要指数估计；需要 $K\gg1$ 才有良好的强抑制尺度，远离转折点还须 $|\kappa'|\ll\kappa^2$。转折点附近需连接公式，突变入口需界面匹配，二者会影响前因子，不能由本积分唯一确定完整透射率。
+\end{solution}
+
+\QUanswerheading{练28.24｜整数平方相位决定复现}
+\begin{solution}
+图~\ref{r2ch28:fig:p24q} 的每个系数随时间乘 $\e^{-\ii n^2E_1t/\hbar}$。若波函数对任意系数都完全恢复，$n=1$ 已要求 $E_1T/\hbar$ 为 $2\pi$ 的正整数倍，而
+\[
+ T_{\rm rev}=\frac{2\pi\hbar}{E_1}
+ =\frac{4mL^2}{\pi\hbar}
+\]
+又使所有 $n$ 的相位都为1，所以是最短正通用时间。
+
+在 $T_{\rm rev}/2$，相位为 $\e^{-\ii\pi n^2}=(-1)^n$；硬墙本征函数满足 $\phi_n(L-x)=(-1)^{n+1}\phi_n(x)$，于是
+\[
+ \psi(x,T_{\rm rev}/2)=-\psi(L-x,0),\qquad
+ \rho(x,T_{\rm rev}/2)=\rho(L-x,0).
+\]
+\QUfig{p24s}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](0,0)--(5.7,0)node[right]{$x$};\draw[TextGray,thick,domain=0:5,samples=100]plot(\x,{1.4*exp(-4*(\x-1.2)^2)});\draw[DeepBlue,thick,domain=0:5,samples=100]plot(\x,{1.4*exp(-4*(\x-3.8)^2)});\draw[guide](2.5,0)--(2.5,1.8);\node[above]at(1.2,1.4){$0$};\node[above]at(3.8,1.4){$T_{\rm rev}/2$};\node[below]at(2.5,0){$L/2$};\end{tikzpicture}}{练28.24的解图：半复现时的概率为镜像，整体负相位不影响密度。}
+图~\ref{r2ch28:fig:p24s} 不要求初态关于中点对称。单一能量态的密度始终不变，某些特定叠加态也可能更早复现；这些特例不改变题目对任意初态的通用要求。
+\end{solution}

@@ -1,0 +1,37 @@
+\Qspace{14\baselineskip}
+\begin{practicebox}{C｜色散关系的静态检验与振子强度和规则}
+Lorentz响应$\chi=\omega_p^2/(\omega_0^2-\omega^2-i\Gamma\omega)$，$\Gamma>0,\omega_0>0$。
+由Kramers--Kronig关系验证
+$\chi_1(0)=\frac2\pi\int_0^\infty\chi_2(\omega)\,\dd\omega/\omega$，
+并求$\int_0^\infty\omega\chi_2(\omega)\,\dd\omega$。
+\Qfig{p10q}{
+\draw[->](0,0)--(5.3,0)node[right]{$\omega$};
+\draw[->](0,0)--(0,1.8)node[above]{$\chi_2$};
+\draw[DeepBlue]plot[smooth]coordinates{(0,0)(.8,.05)(1.5,.3)(2,1.4)(2.5,.4)(3.5,.1)(5,.02)};
+\node[below]at(2,0){$\omega_0$};
+}{吸收谱的加权积分同时约束静态响应与高频惯性系数。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+图\ref{h6:fig:p10q}实部偶、虚部奇。
+将全轴色散关系的$\omega=0$代入，正负半轴相加就得题中静态公式；
+左侧由响应原式为$\omega_p^2/\omega_0^2$。
+无需窄共振近似，该关系对所有$\Gamma>0$成立。
+\Qfig{p10s}{
+\draw[->](-2,0)--(2.5,0)node[right]{$\Re z$};
+\draw[->](0,-.2)--(0,2.2)node[above]{$\Im z$};
+\draw[DeepBlue,->](2,0)arc(0:180:2);
+\draw[DeepBlue,->](-2,0)--(2,0);
+\node at(0,1){$z\chi(z)\sim-\omega_p^2/z$};
+}{解图：用上半平面无极点的围道，圆弧贡献决定强度和规则。}
+按图\ref{h6:fig:p10s}积分$z\chi(z)$，上半平面无极点。
+大半圆上$z\chi(z)\sim-\omega_p^2/z$，故圆弧积分趋于$-i\pi\omega_p^2$，
+实轴积分为$i\pi\omega_p^2$。
+其实部为奇函数积分零，虚部为
+$2i\int_0^\infty\omega\chi_2\,\dd\omega$，因此
+\[
+ \boxed{\int_0^\infty\omega\chi_2(\omega)\,\dd\omega=\frac\pi2\omega_p^2}.
+\]
+注意不能把高频的$1/\omega^2$展开直接在靠近移动极点的实轴积分中逐项使用；
+围道证明避免了非一致展开。两个积分均为正，与被动性一致。
+\end{solution}\fi
+

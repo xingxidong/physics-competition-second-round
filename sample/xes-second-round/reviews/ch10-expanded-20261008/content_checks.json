@@ -1,0 +1,1381 @@
+{
+  "status": "passed",
+  "modules": [
+    {
+      "module": "循环、热机与热泵",
+      "source_ocr_han": 3039,
+      "current_han": 3488,
+      "target": "chapters/ch10-cycles.tex",
+      "method": "按原扫描实际节界拆分OCR辅助汉字统计；新增例题、训练及图源码不计入。逐页内容覆盖与目视图形核对另外进行，字数不单独证明还原。"
+    },
+    {
+      "module": "理想气体熵与示热图",
+      "source_ocr_han": 1204,
+      "current_han": 1588,
+      "target": "chapters/ch10-entropy.tex",
+      "method": "按原扫描实际节界拆分OCR辅助汉字统计；新增例题、训练及图源码不计入。逐页内容覆盖与目视图形核对另外进行，字数不单独证明还原。"
+    },
+    {
+      "module": "第二定律、温标与熵收支",
+      "source_ocr_han": 2142,
+      "current_han": 2725,
+      "target": "chapters/ch10-second-law.tex",
+      "method": "按原扫描实际节界拆分OCR辅助汉字统计；新增例题、训练及图源码不计入。逐页内容覆盖与目视图形核对另外进行，字数不单独证明还原。"
+    },
+    {
+      "module": "熵计算、热接触与混合",
+      "source_ocr_han": 1722,
+      "current_han": 2451,
+      "target": "chapters/ch10-entropy-calculation.tex",
+      "method": "按原扫描实际节界拆分OCR辅助汉字统计；新增例题、训练及图源码不计入。逐页内容覆盖与目视图形核对另外进行，字数不单独证明还原。"
+    },
+    {
+      "module": "热力学势、物性及化学势",
+      "source_ocr_han": 4435,
+      "current_han": 4680,
+      "target": "chapters/ch10-potentials.tex",
+      "method": "按原扫描实际节界拆分OCR辅助汉字统计；新增例题、训练及图源码不计入。逐页内容覆盖与目视图形核对另外进行，字数不单独证明还原。"
+    },
+    {
+      "module": "近平衡输运与热电效应",
+      "source_ocr_han": 3008,
+      "current_han": 3338,
+      "target": "chapters/ch10-transport.tex",
+      "method": "按原扫描实际节界拆分OCR辅助汉字统计；新增例题、训练及图源码不计入。逐页内容覆盖与目视图形核对另外进行，字数不单独证明还原。"
+    }
+  ],
+  "source_teaching_physical_pages": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "source_printed_pages": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "excluded_pages": [
+    {
+      "physical_page": 51,
+      "reason": "printed50章末空白，无教学内容"
+    }
+  ],
+  "original_examples": 0,
+  "original_practices": 0,
+  "source_objects": [
+    {
+      "physical_page": 24,
+      "printed_page": 23,
+      "description": "两类永动机、化学核结构与过程方向",
+      "locations": [
+        {
+          "file": "chapters/ch10-cycles.tex",
+          "line": 5
+        },
+        {
+          "file": "chapters/ch10-second-law.tex",
+          "line": 76
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 24,
+      "printed_page": 23,
+      "description": "工作物质、机械装置、动力和热泵循环",
+      "locations": [
+        {
+          "file": "chapters/ch10-cycles.tex",
+          "line": 9
+        },
+        {
+          "file": "chapters/ch10-diagrams.tex",
+          "line": 11
+        },
+        {
+          "file": "chapters/ch10-solutions.tex",
+          "line": 5
+        },
+        {
+          "file": "chapters/ch10-examples.tex",
+          "line": 48
+        },
+        {
+          "file": "chapters/ch10-second-law.tex",
+          "line": 17
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 25,
+      "printed_page": 24,
+      "description": "外燃/内燃、蒸汽部件、涡轮产功",
+      "locations": [
+        {
+          "file": "chapters/ch10-cycles.tex",
+          "line": 20
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 25,
+      "printed_page": 24,
+      "description": "活塞四冲程、燃气涡轮连续工作及辅助耗功",
+      "locations": [
+        {
+          "file": "chapters/ch10-cycles.tex",
+          "line": 23
+        },
+        {
+          "file": "chapters/ch10-diagrams.tex",
+          "line": 37
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 26,
+      "printed_page": 25,
+      "description": "涡喷、涡扇、涡桨、涡轴分类",
+      "locations": [
+        {
+          "file": "chapters/ch10-cycles.tex",
+          "line": 25
+        },
+        {
+          "file": "chapters/ch10-diagrams.tex",
+          "line": 30
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 26,
+      "printed_page": 25,
+      "description": "热机效率、制冷与制热系数的分母",
+      "locations": [
+        {
+          "file": "chapters/ch10-cycles.tex",
+          "line": 35
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 26,
+      "printed_page": 25,
+      "description": "压缩制冷四部件、相变与节流",
+      "locations": [
+        {
+          "file": "chapters/ch10-cycles.tex",
+          "line": 40
+        },
+        {
+          "file": "chapters/ch10-diagrams.tex",
+          "line": 50
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 27,
+      "printed_page": 26,
+      "description": "斯特林回热与蒸气压缩循环的区分",
+      "locations": [
+        {
+          "file": "chapters/ch10-practice.tex",
+          "line": 21
+        },
+        {
+          "file": "chapters/ch10-cycles.tex",
+          "line": 43
+        },
+        {
+          "file": "chapters/ch10-diagrams.tex",
+          "line": 132
+        },
+        {
+          "file": "chapters/ch10-solutions.tex",
+          "line": 44
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 27,
+      "printed_page": 26,
+      "description": "勒努瓦三段、状态温度与效率",
+      "locations": [
+        {
+          "file": "chapters/ch10-cycles.tex",
+          "line": 56
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 27,
+      "printed_page": 26,
+      "description": "奥托四段、压缩比与效率",
+      "locations": [
+        {
+          "file": "chapters/ch10-cycles.tex",
+          "line": 64
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 28,
+      "printed_page": 27,
+      "description": "柴油等压吸热、截止比与效率",
+      "locations": [
+        {
+          "file": "chapters/ch10-cycles.tex",
+          "line": 76
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 28,
+      "printed_page": 27,
+      "description": "布莱顿两等压两绝热、压强比",
+      "locations": [
+        {
+          "file": "chapters/ch10-cycles.tex",
+          "line": 84
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 29,
+      "printed_page": 28,
+      "description": "卡诺两温限、等温体积比及热功",
+      "locations": [
+        {
+          "file": "chapters/ch10-cycles.tex",
+          "line": 96
+        },
+        {
+          "file": "chapters/ch10-diagrams.tex",
+          "line": 67
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 29,
+      "printed_page": 28,
+      "description": "热量除以温度成为全微分",
+      "locations": [
+        {
+          "file": "chapters/ch10-entropy.tex",
+          "line": 7
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 29,
+      "printed_page": 28,
+      "description": "三种状态坐标下的熵及参考常数",
+      "locations": [
+        {
+          "file": "chapters/ch10-entropy.tex",
+          "line": 13
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 30,
+      "printed_page": 29,
+      "description": "热微元方向、等熵线切线、熵极值",
+      "locations": [
+        {
+          "file": "chapters/ch10-entropy.tex",
+          "line": 13
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 30,
+      "printed_page": 29,
+      "description": "相邻等熵线与高低温热量",
+      "locations": [
+        {
+          "file": "chapters/ch10-entropy.tex",
+          "line": 47
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 30,
+      "printed_page": 29,
+      "description": "示功图与示热图，开路径差内能",
+      "locations": [
+        {
+          "file": "chapters/ch10-diagrams.tex",
+          "line": 82
+        },
+        {
+          "file": "chapters/ch10-entropy.tex",
+          "line": 50
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 31,
+      "printed_page": 30,
+      "description": "气体温标、其他系统与统计基础",
+      "locations": [
+        {
+          "file": "chapters/ch10-entropy.tex",
+          "line": 54
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 31,
+      "printed_page": 30,
+      "description": "系统及外界都恢复的可逆性",
+      "locations": [
+        {
+          "file": "chapters/ch10-second-law.tex",
+          "line": 3
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 31,
+      "printed_page": 30,
+      "description": "宏观时间方向、涨落和耗散",
+      "locations": [
+        {
+          "file": "chapters/ch10-transport.tex",
+          "line": 87
+        },
+        {
+          "file": "chapters/ch10-second-law.tex",
+          "line": 7
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 31,
+      "printed_page": 30,
+      "description": "克劳修斯与开尔文表述",
+      "locations": [
+        {
+          "file": "chapters/ch10-second-law.tex",
+          "line": 9
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 32,
+      "printed_page": 31,
+      "description": "两表述互推，辅助机器完整循环",
+      "locations": [
+        {
+          "file": "chapters/ch10-second-law.tex",
+          "line": 14
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 32,
+      "printed_page": 31,
+      "description": "可逆热机比较的卡诺定理",
+      "locations": [
+        {
+          "file": "chapters/ch10-cycles.tex",
+          "line": 95
+        },
+        {
+          "file": "chapters/ch10-examples.tex",
+          "line": 24
+        },
+        {
+          "file": "chapters/ch10-second-law.tex",
+          "line": 19
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 32,
+      "printed_page": 31,
+      "description": "绝热状态的可达性图",
+      "locations": [
+        {
+          "file": "chapters/ch10-diagrams.tex",
+          "line": 86
+        },
+        {
+          "file": "chapters/ch10-second-law.tex",
+          "line": 57
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 33,
+      "printed_page": 32,
+      "description": "热力学温标、三热源乘法构造",
+      "locations": [
+        {
+          "file": "chapters/ch10-second-law.tex",
+          "line": 22
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 33,
+      "printed_page": 32,
+      "description": "参考热源辅助构造与循环积分",
+      "locations": [
+        {
+          "file": "chapters/ch10-second-law.tex",
+          "line": 36
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 33,
+      "printed_page": 32,
+      "description": "熵路径独立及不可逆比较",
+      "locations": [
+        {
+          "file": "chapters/ch10-second-law.tex",
+          "line": 43
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 34,
+      "printed_page": 33,
+      "description": "熵传递、产生、绝热和孤立熵约束",
+      "locations": [
+        {
+          "file": "chapters/ch10-second-law.tex",
+          "line": 51
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 34,
+      "printed_page": 33,
+      "description": "积分因子仅允许温标比例变换",
+      "locations": [
+        {
+          "file": "chapters/ch10-entropy-calculation.tex",
+          "line": 15
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 34,
+      "printed_page": 33,
+      "description": "摩尔体积、广延性、无量纲对数",
+      "locations": [
+        {
+          "file": "chapters/ch10-entropy.tex",
+          "line": 21
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 35,
+      "printed_page": 34,
+      "description": "固体可变热容积分、固定热容与内能参考",
+      "locations": [
+        {
+          "file": "chapters/ch10-entropy-calculation.tex",
+          "line": 22
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 35,
+      "printed_page": 34,
+      "description": "恒温热库的变化量及近似界限",
+      "locations": [
+        {
+          "file": "chapters/ch10-entropy-calculation.tex",
+          "line": 30
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 35,
+      "printed_page": 34,
+      "description": "有限温差热接触的熵产生",
+      "locations": [
+        {
+          "file": "chapters/ch10-entropy-calculation.tex",
+          "line": 36
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 35,
+      "printed_page": 34,
+      "description": "混合理想气体体积、分压与摩尔分数",
+      "locations": [
+        {
+          "file": "chapters/ch10-entropy-calculation.tex",
+          "line": 50
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 36,
+      "printed_page": 35,
+      "description": "吉布斯混合规则、混合熵及参考背景",
+      "locations": [
+        {
+          "file": "chapters/ch10-entropy-calculation.tex",
+          "line": 56
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 36,
+      "printed_page": 35,
+      "description": "同种/异种区别与吉布斯佯谬",
+      "locations": [
+        {
+          "file": "chapters/ch10-entropy-calculation.tex",
+          "line": 63
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 36,
+      "printed_page": 35,
+      "description": "正仲氢、高温近似与四态最大熵",
+      "locations": [
+        {
+          "file": "chapters/ch10-entropy-calculation.tex",
+          "line": 79
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 37,
+      "printed_page": 36,
+      "description": "四个势的定义、自然变量、共轭关系",
+      "locations": [
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 16
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 37,
+      "printed_page": 36,
+      "description": "平衡状态基本微分及非平衡适用边界",
+      "locations": [
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 8
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 38,
+      "printed_page": 37,
+      "description": "面积保持雅可比及有向坐标次序",
+      "locations": [
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 48
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 38,
+      "printed_page": 37,
+      "description": "四个麦克斯韦关系、混合偏导证明",
+      "locations": [
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 37
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 39,
+      "printed_page": 38,
+      "description": "能态关系的内能二阶导推导",
+      "locations": [
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 69
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 39,
+      "printed_page": 38,
+      "description": "能态关系的自由能推导",
+      "locations": [
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 76
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 39,
+      "printed_page": 38,
+      "description": "等温等容小循环面积推导及原条件修正",
+      "locations": [
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 78
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 40,
+      "printed_page": 39,
+      "description": "理想气体内能、有效自由度、热容可变",
+      "locations": [
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 85
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 40,
+      "printed_page": 39,
+      "description": "液膜表面自由能与内能、双面面积",
+      "locations": [
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 96
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 41,
+      "printed_page": 40,
+      "description": "表面张力曲线、过剩熵热容和临界趋势",
+      "locations": [
+        {
+          "file": "chapters/ch10-diagrams.tex",
+          "line": 111
+        },
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 101
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 41,
+      "printed_page": 40,
+      "description": "膨胀、压强、等温/等熵压缩响应",
+      "locations": [
+        {
+          "file": "chapters/ch10-practice.tex",
+          "line": 59
+        },
+        {
+          "file": "chapters/ch10-solutions.tex",
+          "line": 182
+        },
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 110
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 42,
+      "printed_page": 41,
+      "description": "任意路径与固定变量的响应换元",
+      "locations": [
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 118
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 42,
+      "printed_page": 41,
+      "description": "热容差、压缩系数比与雅可比结构",
+      "locations": [
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 129
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 42,
+      "printed_page": 41,
+      "description": "吉布斯亥姆霍兹和另外三种商偏导",
+      "locations": [
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 148
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 43,
+      "printed_page": 42,
+      "description": "最大熵、最小能与稳定二阶条件",
+      "locations": [
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 160
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 43,
+      "printed_page": 42,
+      "description": "恒温固定体积最小F及液膜面积",
+      "locations": [
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 175
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 43,
+      "printed_page": 42,
+      "description": "最大总功与环境火用",
+      "locations": [
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 170
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 44,
+      "printed_page": 43,
+      "description": "恒温恒压最小G、非体积功定义",
+      "locations": [
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 172
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 44,
+      "printed_page": 43,
+      "description": "广延性与化学势，四势粒子数项",
+      "locations": [
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 182
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 44,
+      "printed_page": 43,
+      "description": "组分/相交换和计量反应条件",
+      "locations": [
+        {
+          "file": "chapters/ch10-potentials.tex",
+          "line": 196
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 45,
+      "printed_page": 44,
+      "description": "局域平衡、线性输运及傅里叶菲克欧姆",
+      "locations": [
+        {
+          "file": "chapters/ch10-transport.tex",
+          "line": 2
+        },
+        {
+          "file": "chapters/ch10-entropy-calculation.tex",
+          "line": 86
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 46,
+      "printed_page": 45,
+      "description": "化学势梯度扩散及状态响应",
+      "locations": [
+        {
+          "file": "chapters/ch10-transport.tex",
+          "line": 11
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 46,
+      "printed_page": 45,
+      "description": "索雷与杜福尔交叉效应",
+      "locations": [
+        {
+          "file": "chapters/ch10-transport.tex",
+          "line": 18
+        },
+        {
+          "file": "chapters/ch10-diagrams.tex",
+          "line": 119
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 46,
+      "printed_page": 45,
+      "description": "电子接触电势与电化学势平衡",
+      "locations": [
+        {
+          "file": "chapters/ch10-transport.tex",
+          "line": 21
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 47,
+      "printed_page": 46,
+      "description": "塞贝克温差电动势、材料及连接条件",
+      "locations": [
+        {
+          "file": "chapters/ch10-transport.tex",
+          "line": 31
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 47,
+      "printed_page": 46,
+      "description": "珀尔帖接点吸放热、电流反向与焦耳热",
+      "locations": [
+        {
+          "file": "chapters/ch10-transport.tex",
+          "line": 39
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 47,
+      "printed_page": 46,
+      "description": "汤姆孙温度梯度效应",
+      "locations": [
+        {
+          "file": "chapters/ch10-transport.tex",
+          "line": 43
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 48,
+      "printed_page": 47,
+      "description": "局部能量守恒推出熵流和产生",
+      "locations": [
+        {
+          "file": "chapters/ch10-transport.tex",
+          "line": 55
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 48,
+      "printed_page": 47,
+      "description": "多守恒变量、通量力成对的熵收支",
+      "locations": [
+        {
+          "file": "chapters/ch10-transport.tex",
+          "line": 70
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 48,
+      "printed_page": 47,
+      "description": "线性响应矩阵和正定约束",
+      "locations": [
+        {
+          "file": "chapters/ch10-transport.tex",
+          "line": 85
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 49,
+      "printed_page": 48,
+      "description": "互易性的微观条件与磁场反向",
+      "locations": [
+        {
+          "file": "chapters/ch10-transport.tex",
+          "line": 87
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 49,
+      "printed_page": 48,
+      "description": "电化学势、能量热电流、两个力",
+      "locations": [
+        {
+          "file": "chapters/ch10-transport.tex",
+          "line": 100
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 49,
+      "printed_page": 48,
+      "description": "对称矩阵恢复欧姆塞贝克与热电流",
+      "locations": [
+        {
+          "file": "chapters/ch10-transport.tex",
+          "line": 85
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 50,
+      "printed_page": 49,
+      "description": "珀尔帖开尔文关系和熵产生消交叉项",
+      "locations": [
+        {
+          "file": "chapters/ch10-transport.tex",
+          "line": 110
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 50,
+      "printed_page": 49,
+      "description": "连续温区热平衡、汤姆孙开尔文关系",
+      "locations": [
+        {
+          "file": "chapters/ch10-transport.tex",
+          "line": 45
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    },
+    {
+      "physical_page": 50,
+      "printed_page": 49,
+      "description": "系数不连续接点的独立热收支",
+      "locations": [
+        {
+          "file": "chapters/ch10-transport.tex",
+          "line": 121
+        }
+      ],
+      "review": "原扫描逐页目视核对；自动脚本只检查当前文本落点"
+    }
+  ],
+  "source_figures": [
+    {
+      "original_figure": "2.1",
+      "physical_page": 24,
+      "target": "r2ch10:fig:001",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.2",
+      "physical_page": 25,
+      "target": "r2ch10:fig:002",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.3",
+      "physical_page": 26,
+      "target": "r2ch10:fig:003",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.4",
+      "physical_page": 26,
+      "target": "r2ch10:fig:004",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.5",
+      "physical_page": 26,
+      "target": "r2ch10:fig:005",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.6",
+      "physical_page": 27,
+      "target": "r2ch10:fig:006",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.7",
+      "physical_page": 27,
+      "target": "r2ch10:fig:007",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.8",
+      "physical_page": 28,
+      "target": "r2ch10:fig:008",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.9",
+      "physical_page": 28,
+      "target": "r2ch10:fig:009",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.10",
+      "physical_page": 29,
+      "target": "r2ch10:fig:010",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.11",
+      "physical_page": 30,
+      "target": "r2ch10:fig:011",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.12",
+      "physical_page": 30,
+      "target": "r2ch10:fig:012",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.13",
+      "physical_page": 32,
+      "target": "r2ch10:fig:013",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.14",
+      "physical_page": 32,
+      "target": "r2ch10:fig:014",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.15",
+      "physical_page": 35,
+      "target": "r2ch10:fig:015",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.16",
+      "physical_page": 36,
+      "target": "r2ch10:fig:016",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.17",
+      "physical_page": 38,
+      "target": "r2ch10:fig:017",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.18",
+      "physical_page": 39,
+      "target": "r2ch10:fig:018",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.19",
+      "physical_page": 41,
+      "target": "r2ch10:fig:019",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.20",
+      "physical_page": 46,
+      "target": "r2ch10:fig:020",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    },
+    {
+      "original_figure": "2.21",
+      "physical_page": 47,
+      "target": "r2ch10:fig:021",
+      "mode": "TikZ矢量重绘；2.2照片改为机制示意，2.3完整八面板，2.19按扫描曲线27点近似读取并保留数值刻度，非新实验数据"
+    }
+  ],
+  "secondary_references": [
+    {
+      "book": "物理学大题典 5 热学 热力学统计物理 第二版",
+      "problem": "2.3",
+      "physical_pages": [
+        76
+      ],
+      "printed_pages": [
+        36
+      ],
+      "target": "r2ch10:ex:001",
+      "use": "同几何约束不同气体卡诺功比，补两条循环完整状态闭合"
+    },
+    {
+      "book": "物理学大题典 5 热学 热力学统计物理 第二版",
+      "problem": "2.4",
+      "physical_pages": [
+        76,
+        77
+      ],
+      "printed_pages": [
+        36,
+        37
+      ],
+      "target": "r2ch10:ex:004 / r2ch10:pr:009",
+      "use": "有限热体最大功，推广为不同热容并比较直接接触"
+    },
+    {
+      "book": "物理学大题典 5 热学 热力学统计物理 第二版",
+      "problem": "2.7",
+      "physical_pages": [
+        78
+      ],
+      "printed_pages": [
+        38
+      ],
+      "target": "r2ch10:ex:003",
+      "use": "布莱顿主题，补固定温限净功最优与效率极限区别"
+    },
+    {
+      "book": "物理学大题典 5 热学 热力学统计物理 第二版",
+      "problem": "2.14",
+      "physical_pages": [
+        82
+      ],
+      "printed_pages": [
+        42
+      ],
+      "target": "r2ch10:ex:005",
+      "use": "有限热体与恒温环境最大功及损失可用功"
+    },
+    {
+      "book": "物理学大题典 5 热学 热力学统计物理 第二版",
+      "problem": "2.17",
+      "physical_pages": [
+        83,
+        84
+      ],
+      "printed_pages": [
+        43,
+        44
+      ],
+      "target": "r2ch10:pr:010",
+      "use": "内能含T的3/2次方、变热容有限物体，改用C=k√T并补严格平均不等式"
+    },
+    {
+      "book": "物理学大题典 5 热学 热力学统计物理 第二版",
+      "problem": "2.41",
+      "physical_pages": [
+        101,
+        102
+      ],
+      "printed_pages": [
+        61,
+        62
+      ],
+      "target": "r2ch10:pr:011",
+      "use": "线性温度杆熵变，补连续温区可逆提功极限"
+    },
+    {
+      "book": "物理学大题典 5 热学 热力学统计物理 第二版",
+      "problem": "2.43",
+      "physical_pages": [
+        103
+      ],
+      "printed_pages": [
+        63
+      ],
+      "target": "r2ch10:ex:006 / r2ch10:pr:012",
+      "use": "自由与半透膜混合，补同种气体及环境熵"
+    },
+    {
+      "book": "物理学大题典 5 热学 热力学统计物理 第二版",
+      "problem": "2.49",
+      "physical_pages": [
+        106
+      ],
+      "printed_pages": [
+        66
+      ],
+      "target": "r2ch10:ex:007",
+      "use": "范德瓦耳斯自由膨胀，补数值和稳定区域条件"
+    },
+    {
+      "book": "物理学大题典 5 热学 热力学统计物理 第二版",
+      "problem": "2.8",
+      "physical_pages": [
+        78,
+        79
+      ],
+      "printed_pages": [
+        38,
+        39
+      ],
+      "target": "r2ch10:pr:017",
+      "use": "热泵维持室温，补固定功率参数与动态稳定性"
+    }
+  ],
+  "counts": {
+    "examples": 10,
+    "practices": 20,
+    "solutions": 30
+  },
+  "corrections": [
+    "第二类永动机限定循环及唯一效果",
+    "涡轮膨胀产功与等焓节流区分",
+    "压缩制冷与斯特林循环区分",
+    "熵热量积分限定可逆路径或一致的边界温度",
+    "热库只有ΔS=Q/T，不强行定义S=U/T",
+    "广延熵含摩尔体积与参考项",
+    "正仲氢3:1限高温近似，四态熵为概率加权对数和",
+    "能态小循环不用不符合条件的卡诺效率",
+    "σA是表面自由能，过剩负热容不等于全体负热容",
+    "非平衡状态不能无条件用全局平衡恒等式",
+    "非体积功按边界定义，不把活塞功改称非体积功",
+    "接触电势化学势差须除电子电荷",
+    "互易性须微观条件，不由熵增单独推出",
+    "三种热电效应符号、量纲、能量和熵账本一致"
+  ],
+  "external_verification": [
+    {
+      "claim": "当前开尔文定义固定玻尔兹曼常数数值，与旧三相点单位约定区分",
+      "source": "BIPM SI base unit: kelvin",
+      "url": "https://www.bipm.org/en/si-base-units/kelvin",
+      "verified_on": "2026-10-08",
+      "target": "chapters/ch10-second-law.tex"
+    }
+  ],
+  "style": "沿用humanizer及humanizer-zh技术讲义写法，保留全部条件和推导；未做检测器测试或声明AI百分比",
+  "source_tex_sha256": {
+    "ch10-practice.tex": "6f8e79daf3a46073dde469214ae5f76e56c1a71cf2578265733cdcdee8513c96",
+    "ch10-transport.tex": "bc8a19d2c42abce99b97cdf857e359f876daf18c05a9559e3e9aed82183c401a",
+    "ch10-cycles.tex": "aeaa505ad0db6dbcdc7d418b8ef98c3f23e2d9a6e5a08d1fbf5a0920ba6157f3",
+    "ch10-diagrams.tex": "01595de3bc2eaa727158c9736a5955d16dc676f21771fbf6ab8421ae7b072ebd",
+    "ch10-solutions.tex": "0bb66fb434e2bc578c905aa4e8d5e36dc36e57647d02e1bb7708fb86bf990b53",
+    "ch10-examples.tex": "0e6d62329b3fb89eef707fe1e66e38b767b39974b9f0748c9651ba3e01363bc2",
+    "ch10-entropy-calculation.tex": "3ae40b2239f94eeb3766921c00cf7ffb46d169bc2f4c435cfa5e88ca0740975a",
+    "ch10-entropy.tex": "30c554db5150622f08b079cc83ed890a60f42314f00d796c6949e28c26ced798",
+    "ch10.tex": "4bce7b267003c951cdd0853662fd10e41535a3eb20da5d7dc9ad7193f1ed1c90",
+    "ch10-potentials.tex": "46ea97b533763c65ad478b2d664dc197b0e7dd2ed2d9ff608cc8468b75d594f1",
+    "ch10-second-law.tex": "daeaa077f678448ca6347fbb50d4115e36584ac6e2000d65e1c345b726876a99"
+  }
+}

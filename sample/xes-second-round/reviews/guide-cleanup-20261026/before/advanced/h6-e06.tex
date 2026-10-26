@@ -1,0 +1,42 @@
+\Qspace{14\baselineskip}
+\begin{examplebox}{Lorentz振子的因果响应核}
+已知$\chi(\omega)=\omega_p^2/(\omega_0^2-\omega^2-i\Gamma\omega)$，$\Gamma>0$。
+用Laplace反演求$h(t)$，使
+$P(t)=\varepsilon_0\int_{-\infty}^th(t-t')E(t')\,\dd t'$。
+分别讨论欠阻尼、临界阻尼与过阻尼，并检验起始条件。
+\Qfig{e06q}{
+\draw[->](-1,0)--(4,0)node[right]{$\Re s$};
+\draw[->](0,-1.3)--(0,1.3)node[above]{$\Im s$};
+\fill(-.8,.8)circle(2pt);\fill(-.8,-.8)circle(2pt);
+\draw[DeepBlue,->](1,-1.2)--(1,1.2);\node[right]at(1.5,.9){$\Re s=\eta>0$};
+\node[left]at(-.8,.8){$-\Gamma/2+i\Omega$};
+}{逆Laplace路径在所有极点右侧，选择静止初态的延迟响应。}
+\end{examplebox}
+\begin{solution}
+图\ref{h6:fig:e06q}采用$s=-i\omega$后，
+$H(s)=\omega_p^2/(s^2+\Gamma s+\omega_0^2)$。
+补方为$(s+\Gamma/2)^2+\Omega^2$，
+$\Omega^2=\omega_0^2-\Gamma^2/4$。
+利用$\mathcal L[e^{-\Gamma t/2}\sin\Omega t]=
+\Omega/[(s+\Gamma/2)^2+\Omega^2]$，欠阻尼时
+\[
+ h(t)=\Theta(t)\frac{\omega_p^2}{\Omega}e^{-\Gamma t/2}\sin\Omega t.
+\]
+它也可由逆变换围道的两个留数得到；$t<0$向右闭合无极点，故为零。
+\Qfig{e06s}{
+\draw[->](-.5,0)--(5,0)node[right]{$t$};\draw[->](0,-.4)--(0,1.6)node[above]{$h$};
+\draw[DeepBlue]plot[domain=0:4.5,samples=80](\x,{exp(-.5*\x)*sin(49.6196*\x)/.8660254});
+\draw[TextGray,dashed]plot[domain=0:4.5,samples=60](\x,{\x*exp(-\x)});
+\node at(3.7,1.4){实线：欠阻尼};\node at(3.7,1){虚线：临界};
+}{解图：极点合并时正弦除以频率连续变成$t$，没有发散。}
+图\ref{h6:fig:e06s}中临界$\Gamma=2\omega_0$时由$\sin\Omega t/\Omega\to t$，
+$h=\Theta(t)\omega_p^2te^{-\Gamma t/2}$。
+过阻尼令$\kappa=\sqrt{\Gamma^2/4-\omega_0^2}$，
+$h=\Theta(t)(\omega_p^2/\kappa)e^{-\Gamma t/2}\sinh\kappa t$，
+等价于两个负实极点对应的指数差。
+三种情形均有$h(0+)=0$、$h'(0+)=\omega_p^2$；
+对核方程$h''+\Gamma h'+\omega_0^2h=\omega_p^2\delta(t)$跨零积分即可核查。
+这里$h(0+)=0$来自二阶惯性方程，不是所有因果系统的普遍要求：
+例如Debye核$\Theta(t)e^{-t/\tau}/\tau$在零点右侧非零，仍完全因果。
+\end{solution}
+

@@ -1,0 +1,132 @@
+\section{偏微分方程的结构与边界模态}
+\subsection{分类只看主部，求解仍要看初边条件}
+常见线性方程包括波动方程$u_{tt}-c^2\Delta u=0$、
+热方程$u_t-\kappa\Delta u=0$、
+拉普拉斯方程$\Delta\phi=0$、
+亥姆霍兹方程$(\Delta+k^2)\phi=0$及泊松方程
+$\Delta\phi=-\rho/\epsilon_0$。
+齐次性指未知函数及其导数组成的线性算符右端为零；
+泊松源项不是未知势的线性组合时方程非齐次。
+是否齐次不决定椭圆、抛物、双曲分类，零阶项也不改变主部。
+
+对实标量二阶方程，把混合导数系数对称化，
+主部写成$A_{ij}\partial_i\partial_j u$。
+坐标的非奇异实线性变换保持其正负惯性指数。
+所有特征值同号且非零时为椭圆型；
+一个符号与其他非零特征值相反时是通常的双曲型；
+若主部只有一个零方向、其余同号，并沿零方向具有一阶演化项，
+则得到热方程那样的标准抛物型。
+多重退化或多于一个正、负方向需要另外讨论，
+不能把任何“非正定矩阵”都叫双曲型。
+薛定谔方程的时间导数系数为复数，
+其传播是色散而不是热扩散；仅看空间主部退化并不能把两者当作同一种演化。
+
+\Mfig{t10}{
+\begin{scope}
+\draw[->](-1.2,0)--(1.4,0)node[right]{$x$};\draw[->](0,0)--(0,1.7)node[above]{$t$};
+\draw[DeepBlue](-1,0)--(0,1.4)--(1,0);
+\node[below]at(0,-.4){有限传播};
+\end{scope}
+\begin{scope}[shift={(3.6,0)}]
+\draw[->](-1.3,0)--(1.4,0)node[right]{$x$};
+\draw[DeepBlue,domain=-1.2:1.2,samples=50]plot({\x},{1.2*exp(-3*\x*\x)});
+\draw[TextGray,dashed,domain=-1.2:1.2,samples=50]plot({\x},{.7*exp(-\x*\x)});
+\node[below]at(0,-.4){扩散展宽};
+\end{scope}
+\begin{scope}[shift={(7,0)}]
+\draw[thick](0,.7)circle(.75);\draw(.0,.7)circle(.35);
+\node at(0,.7){$\phi$};\node[below]at(0,-.4){由边界定内部};
+\end{scope}
+}{波动、扩散与静态边值问题有不同的信息传播方式。}
+图\ref{h3:fig:t10}提示初值条件不能互换。
+波动方程通常需要位形和速度两个初值，热方程只需一个初始温度分布；
+椭圆问题则由适当边界数据决定内部场。
+即便方程是同一个，改变边界类型也会改变本征模态。
+
+在曲线坐标中，度量决定体积元与通量面积。
+正交坐标$q_i$的尺度因子为$h_i$时，
+$\nabla u=\sum_i e_i h_i^{-1}\partial_i u$，
+$\Delta u=(h_1h_2h_3)^{-1}
+\sum_i\partial_i[(h_1h_2h_3/h_i^2)\partial_i u]$。
+因此柱坐标$(\varrho,\varphi,z)$与球坐标$(r,\theta,\varphi)$分别有
+\[
+ \Delta u=\frac1\varrho\partial_\varrho(\varrho\partial_\varrho u)
+ +\frac1{\varrho^2}\partial_\varphi^2u+\partial_z^2u,
+\]
+\[
+ \Delta u=\frac1{r^2}\partial_r(r^2\partial_ru)
+ +\frac1{r^2\sin\theta}\partial_\theta(\sin\theta\,\partial_\theta u)
+ +\frac1{r^2\sin^2\theta}\partial_\varphi^2u.
+\]
+这些尺度因子来自几何通量，不是把直角坐标里的$x$改名为$r$就能得到。
+
+\subsection{分离变量与五类弦边界}
+取一维波动方程$u_{tt}-c^2u_{xx}=0$，先猜单个乘积$u=X(x)T(t)$。
+在非零区域可分离为$X''/X=T''/(c^2T)=-\lambda$，
+再按边界确定$\lambda$，最后叠加足够多的模态。
+单个乘积并不代表所有解；完备性使模态叠加能拟合一般初值。
+为看清边界怎样选频率，先对$\lambda=k^2>0$写
+$X=A\cos kx+B\sin kx$，再把条件逐端代入。
+左端固定给$A=0$。若右端也固定，则$B\sin kL=0$，
+非零模态要求$kL=n\pi,n\ge1$；若右端自由，则
+$X'(L)=Bk\cos kL=0$，要求$kL=(n+\tfrac12)\pi,n\ge0$。
+两种情况下空间形状都为$\sin kx$，改变的是右边界选择的频率。
+
+若左端自由，$X'(0)=Bk=0$给$B=0$，空间形状改为$\cos kx$。
+右端固定使$\cos kL=0$，再次得到半整数谱；
+右端也自由使$\sin kL=0$，得到$k=n\pi/L$。
+在这一类边界下，常数解满足两端条件，所以还须另保留$\lambda=0$的零模。
+
+周期条件则把两端的位移和斜率同时接上。
+系数$(A,B)$经过长度$L$后按角$kL$旋转；
+若非零系数向量回到自身，必须有$\cos kL=1,\sin kL=0$，
+故$k=2n\pi/L$。每个$n\ge1$同时容许$\cos kx$和$\sin kx$，
+这解释了同一正本征值为什么有两个独立模态。
+周期情形$n\ge1$有两种独立方向，另有常数零模；
+两端自由时$n=0$也是常数模。零模的时间方程为$T''=0$，
+故为$A+Bt$，不能在含$1/\omega$的正弦系数中令$\omega=0$。
+
+两端固定时，令$\omega_n=cn\pi/L$，
+\[
+ u(x,t)=\sum_{n\ge1}
+ \left[f_n\cos\omega_nt+\frac{g_n}{\omega_n}\sin\omega_nt\right]\sin\frac{n\pi x}{L},
+ \quad
+ f_n=\frac2L\int_0^Lf(x)\sin\frac{n\pi x}{L}\dd x,
+\]
+$g_n$用初速度$g$作同一投影。
+在允许的正则性下，这满足位移、速度和端点条件；
+若初值在角点不兼容，要区分经典解与能量意义的解。
+
+\subsection{无限弦的特征线与达朗贝尔公式}
+令$\xi=x-ct,\eta=x+ct$，
+$u_{tt}-c^2u_{xx}=-4c^2u_{\xi\eta}$，
+所以足够光滑的解为$F(\xi)+G(\eta)$。
+由$F+G=f$与$-cF'+cG'=g$消去$F,G$，得到
+\[
+ u(x,t)=\frac{f(x-ct)+f(x+ct)}2
+ +\frac1{2c}\int_{x-ct}^{x+ct}g(s)\dd s.
+\]
+这不仅是一个可代入的公式，还给出有限传播速度：
+$(x,t)$只依赖初始线上$[x-ct,x+ct]$的位移端值与速度积分。
+\Mfig{t11}{
+\draw[->](-.4,0)--(5,0)node[right]{$s$};
+\draw[->](2.3,-.2)--(2.3,2.2)node[above]{$t$};
+\fill(2.3,1.7)circle(2pt)node[above right]{$(x,t)$};
+\draw[DeepBlue](.6,0)--(2.3,1.7)--(4,0);
+\draw[very thick,DeepBlue](.6,0)--(4,0);
+\node[below]at(.6,-.15){$x-ct$};\node[below]at(4,-.15){$x+ct$};
+\node[align=left]at(6.7,1){速度初值在底边积分\\位移初值在两端取值};
+}{达朗贝尔公式的依赖区间，边界为两条特征线。}
+图\ref{h3:fig:t11}中的传播方向也可写成$\e^{\ii(kx-\omega t)}$和
+$\e^{\ii(kx+\omega t)}$，$\omega=ck$时分别对应两个方向。
+对一个实简谐振动，$\operatorname{Re}(C\e^{-\ii\omega t})$可包含正弦与余弦；
+但一般复值解仍需保留独立的正、负频率系数。
+空间的正、负波数也不应在没有单向传播条件时删去。
+
+若分离常数为负，时间因子可能指数增长，空间因子可能双曲变化。
+对标准两端固定的正能量弦，边界与能量积分已排除负本征值；
+这不是“指数函数总不物理”的普遍结论。
+某些罗宾边界或失稳模型可以有负本征值，增长正是要研究的效应。
+无限空间的平面波本身也不是普通平方可积函数，
+却仍可作为广义模态构成有限能量波包。
+

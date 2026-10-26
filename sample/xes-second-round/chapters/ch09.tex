@@ -1,0 +1,31 @@
+\chapter{热力学第一定律}
+\label{r2ch09:chapter}
+\input{chapters/ch09-diagrams.tex}
+\input{chapters/ch09-review-figures.tex}
+\begingroup
+\RenewDocumentEnvironment{practicebox}{m}{%
+ \refstepcounter{practice}%
+ \begin{tcolorbox}[enhanced,breakable,colback=white,colframe=RuleGray,boxrule=0.5pt,arc=0mm,
+ title={练~\thepractice\quad #1},fonttitle=\bfseries,coltitle=Ink,colbacktitle=PaleGold,
+ borderline west={1.4pt}{0pt}{TextGray}]
+}{\end{tcolorbox}}
+\ifdefined\rTwoExercisesOnly
+\input{chapters/ch09-practice.tex}
+\else
+\begin{definitionbox}{本章的计算约定}
+同一份能量可以经活塞、转轴、导线或传热进入气体，最后都使内能增加，但穿过边界的方式决定它在第一定律中属于哪一项。本章以吸热和系统对外做功为正，闭口系统因而满足 $\Delta U=Q-W$。这个符号约定与具体装置相连：膨胀时活塞从气体获得能量，$W>0$；压缩时能量反向输入，$W<0$。气体状态给出内能差，活塞受力决定体积变化的路径，流入的物质还会携带能量。把这些关系结合起来，就能解释吸热却降温、绝热罐充气升温以及不同外载过程做功不同的原因。
+\end{definitionbox}
+\input{chapters/ch09-equilibrium.tex}
+\input{chapters/ch09-first-law.tex}
+\input{chapters/ch09-ideal-gas.tex}
+\input{chapters/ch09-open-system.tex}
+\input{chapters/ch09-applications.tex}
+\input{chapters/ch09-examples.tex}
+
+\input{chapters/ch09-practice.tex}
+
+\input{chapters/ch09-solutions.tex}
+\fi
+\endgroup
+
+\let\bookcaption\FullNineOriginalCaption

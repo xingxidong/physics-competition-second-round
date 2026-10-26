@@ -1,0 +1,81 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "chapter": 15,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 12,
+    "practices": 30,
+    "solutions": 42,
+    "figures": 101,
+    "training_figures": 30
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch15-diagrams.tex": "9d6e14a0930777deea00ff5593cd2eeaeecf6209940b52e10609c3d333f2978f",
+    "chapters/ch15-dielectric.tex": "84b9a8314637cd74bdad53c38e47559abbea8e3ed886a2ff7e05c0fe1d8d7f99",
+    "chapters/ch15-energy.tex": "8650127be34bb8bd5ef73d87f94c3600e1b2e80a630cfa800f450403e1c362b3",
+    "chapters/ch15-equilibrium.tex": "bd2a8959231da8acb1c349758b0626ac93855517ac40f7c08d505097757a56d6",
+    "chapters/ch15-examples.tex": "28b3f6f3d65eaf67d9fe8c78e89534c57564c601311c3f6a2acb0dfc2b495ac4",
+    "chapters/ch15-guide.tex": "4e45b0abe7ed17fc64fd46e94d228f27f0a8ec3db9d4964b15e32014421fc279",
+    "chapters/ch15-harmonic-diagram.tex": "e9617e2a8ff1ba3d11bb6317acbd219f305bb0f50bcfb21326b25b60d5b42a6f",
+    "chapters/ch15-harmonics.tex": "763acbc2102bb8afef54b9914122f5bd191f9cddd100e980a30b8771b43f45c5",
+    "chapters/ch15-images.tex": "d22a3bde6ca2ba05f3efc33de8d302bfe4a7c4727b8378118b844b21828c39eb",
+    "chapters/ch15-microscopic.tex": "09d56a2932eac772b1a07a622fac01f96704f6e03f26f480db707059ff7acc49",
+    "chapters/ch15-practice.tex": "5eda0e38debe3acba0e5ef169aebe5f7fc9253ee50826f1e5ed2fe038e51d84f",
+    "chapters/ch15-problem-diagrams.tex": "19c597780ddfc1b4bf43dd17366b7ec958a6b14bf7fe95b3f289370154d0fca0",
+    "chapters/ch15-review-figures.tex": "b70f48789d0d363d67fa9aafbd490fa3c8742c30632cb332cd165662d846d8b7",
+    "chapters/ch15-solutions.tex": "1b8079b43b159c4cbe0c2c275effb6a957649c65f644ceac8a20cd224e9a28e5",
+    "chapters/ch15.tex": "d1f950415874def22c25cf5f583c5af24524cb2b0653be66457b84ed06696d4d",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第15章_导体与介质_含详解.pdf",
+      "sha256": "e5c33e5169954e883d5d985c323b492c602c2f3bbe4ffaba3b332e09fee8cfc7",
+      "pages": 68,
+      "figures": 101,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第15章_导体与介质_无解答.pdf",
+      "sha256": "a2bec01494067fc3926ae4a7bb316157421708299e1cbe9ca5366fcc105ec8ab",
+      "pages": 12,
+      "figures": 30,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第15章_可编辑TeX与TikZ源码.zip",
+    "sha256": "c0ad9a73b8a1c9eeea02efa4acd3545cb74f96532e5e4fdb585d8db265169436",
+    "files": 20,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/ch15-independent-checks.json"
+  },
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/chapter-15-sample.json",
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/15/visual_editorial_review.json": "e29454ed7df2680713099effa386d3899e468ec180b690d16a6c4413e197b599",
+    "reviews/fullbook-figure-solution-20261024/15/pdf_checks.json": "2ae8f077b3ca9b4abc63d1124d22a1d6f533595bc8e6e99da1721eb4c68f653a",
+    "reviews/fullbook-figure-solution-20261024/ch15-independent-checks.json": "9e9872eaaa467c3198f63cc2bd0b1cdfa372c1826bfb9b2cb727518ddf832ac5",
+    "reviews/fullbook-figure-solution-20261024/packages/15-package.json": "6b29287bd8fc3771ac0b851cb0c290fce14704fbe7da339f94e96593a97d38b4"
+  },
+  "visual_review": "reviews/fullbook-figure-solution-20261024/15/visual_editorial_review.json",
+  "unresolved_findings": [],
+  "release_status": "ready",
+  "review_scope": "展开固定边界能量、恒压源功、互易积分、双极坐标和四系数消元；重算球场线通量及郎之万样点。",
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/15/visual_editorial_review.json"
+}

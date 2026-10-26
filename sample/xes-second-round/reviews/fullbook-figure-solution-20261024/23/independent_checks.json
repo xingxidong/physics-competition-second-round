@@ -1,0 +1,1320 @@
+{
+  "chapter": "23",
+  "checks": 328,
+  "passed": 328,
+  "failed": [],
+  "details": [
+    {
+      "name": "ch23-examples.tex retained question count",
+      "passed": true
+    },
+    {
+      "name": "ch23-examples.tex full question and subparts 1",
+      "passed": true
+    },
+    {
+      "name": "ch23-examples.tex full question and subparts 2",
+      "passed": true
+    },
+    {
+      "name": "ch23-examples.tex full question and subparts 3",
+      "passed": true
+    },
+    {
+      "name": "ch23-examples.tex full question and subparts 4",
+      "passed": true
+    },
+    {
+      "name": "ch23-examples.tex full question and subparts 5",
+      "passed": true
+    },
+    {
+      "name": "ch23-examples.tex full question and subparts 6",
+      "passed": true
+    },
+    {
+      "name": "ch23-examples.tex full question and subparts 7",
+      "passed": true
+    },
+    {
+      "name": "ch23-examples.tex full question and subparts 8",
+      "passed": true
+    },
+    {
+      "name": "ch23-practice.tex retained question count",
+      "passed": true
+    },
+    {
+      "name": "ch23-practice.tex full question and subparts 1",
+      "passed": true
+    },
+    {
+      "name": "ch23-practice.tex full question and subparts 2",
+      "passed": true
+    },
+    {
+      "name": "ch23-practice.tex full question and subparts 3",
+      "passed": true
+    },
+    {
+      "name": "ch23-practice.tex full question and subparts 4",
+      "passed": true
+    },
+    {
+      "name": "ch23-practice.tex full question and subparts 5",
+      "passed": true
+    },
+    {
+      "name": "ch23-practice.tex full question and subparts 6",
+      "passed": true
+    },
+    {
+      "name": "ch23-practice.tex full question and subparts 7",
+      "passed": true
+    },
+    {
+      "name": "ch23-practice.tex full question and subparts 8",
+      "passed": true
+    },
+    {
+      "name": "ch23-practice.tex full question and subparts 9",
+      "passed": true
+    },
+    {
+      "name": "ch23-practice.tex full question and subparts 10",
+      "passed": true
+    },
+    {
+      "name": "ch23-practice.tex full question and subparts 11",
+      "passed": true
+    },
+    {
+      "name": "ch23-practice.tex full question and subparts 12",
+      "passed": true
+    },
+    {
+      "name": "ch23-practice.tex full question and subparts 13",
+      "passed": true
+    },
+    {
+      "name": "ch23-practice.tex full question and subparts 14",
+      "passed": true
+    },
+    {
+      "name": "ch23-practice.tex full question and subparts 15",
+      "passed": true
+    },
+    {
+      "name": "ch23-practice.tex full question and subparts 16",
+      "passed": true
+    },
+    {
+      "name": "ch23-practice.tex full question and subparts 17",
+      "passed": true
+    },
+    {
+      "name": "ch23-practice.tex full question and subparts 18",
+      "passed": true
+    },
+    {
+      "name": "lecture completed build",
+      "passed": true
+    },
+    {
+      "name": "lecture real unique q/s figure anchors",
+      "passed": true
+    },
+    {
+      "name": "lecture resolved references",
+      "passed": true
+    },
+    {
+      "name": "training completed build",
+      "passed": true
+    },
+    {
+      "name": "training real unique q/s figure anchors",
+      "passed": true
+    },
+    {
+      "name": "training resolved references",
+      "passed": true
+    },
+    {
+      "name": "no source control characters",
+      "passed": true
+    },
+    {
+      "name": "CIE_xyz_1931_2deg.csv official md5",
+      "passed": true
+    },
+    {
+      "name": "CIE_xyz_1931_2deg.csv official sha256",
+      "passed": true
+    },
+    {
+      "name": "CIE_lms_cf_2deg.csv official md5",
+      "passed": true
+    },
+    {
+      "name": "CIE_lms_cf_2deg.csv official sha256",
+      "passed": true
+    },
+    {
+      "name": "CIE_sle_photopic.csv official md5",
+      "passed": true
+    },
+    {
+      "name": "CIE_sle_photopic.csv official sha256",
+      "passed": true
+    },
+    {
+      "name": "CIE_sle_scotopic.csv official md5",
+      "passed": true
+    },
+    {
+      "name": "CIE_sle_scotopic.csv official sha256",
+      "passed": true
+    },
+    {
+      "name": "common-scale original XYZ curves",
+      "passed": true
+    },
+    {
+      "name": "CIE Y and photopic V actual data",
+      "passed": true
+    },
+    {
+      "name": "photopic peak wavelength",
+      "passed": true
+    },
+    {
+      "name": "scotopic published rounded maximum plateau",
+      "passed": true
+    },
+    {
+      "name": "plotted actual interpolation V",
+      "passed": true
+    },
+    {
+      "name": "plotted actual interpolation Vprime",
+      "passed": true
+    },
+    {
+      "name": "plotted actual interpolation L",
+      "passed": true
+    },
+    {
+      "name": "plotted actual interpolation M",
+      "passed": true
+    },
+    {
+      "name": "plotted actual interpolation S",
+      "passed": true
+    },
+    {
+      "name": "full original 360--830 locus",
+      "passed": true
+    },
+    {
+      "name": "chromatic purple edge starts full data",
+      "passed": true
+    },
+    {
+      "name": "chromatic purple edge ends full data",
+      "passed": true
+    },
+    {
+      "name": "nonnegative XYZ alone insufficient",
+      "passed": true
+    },
+    {
+      "name": "Planck integrated XYZ 1000.0",
+      "passed": true
+    },
+    {
+      "name": "Planck integrated XYZ 1500.0",
+      "passed": true
+    },
+    {
+      "name": "Planck integrated XYZ 2000.0",
+      "passed": true
+    },
+    {
+      "name": "Planck integrated XYZ 2500.0",
+      "passed": true
+    },
+    {
+      "name": "Planck integrated XYZ 3000.0",
+      "passed": true
+    },
+    {
+      "name": "Planck integrated XYZ 3500.0",
+      "passed": true
+    },
+    {
+      "name": "Planck integrated XYZ 4000.0",
+      "passed": true
+    },
+    {
+      "name": "Planck integrated XYZ 5000.0",
+      "passed": true
+    },
+    {
+      "name": "Planck integrated XYZ 6500.0",
+      "passed": true
+    },
+    {
+      "name": "Planck integrated XYZ 8000.0",
+      "passed": true
+    },
+    {
+      "name": "Planck integrated XYZ 10000.0",
+      "passed": true
+    },
+    {
+      "name": "Planck integrated XYZ 15000.0",
+      "passed": true
+    },
+    {
+      "name": "Planck integrated XYZ 25000.0",
+      "passed": true
+    },
+    {
+      "name": "blackbody efficacy maximum",
+      "passed": true
+    },
+    {
+      "name": "blackbody peak temperature approx",
+      "passed": true
+    },
+    {
+      "name": "retained all 5-nm data entries",
+      "passed": true
+    },
+    {
+      "name": "printed V table 380",
+      "passed": true
+    },
+    {
+      "name": "printed V table 385",
+      "passed": true
+    },
+    {
+      "name": "printed V table 390",
+      "passed": true
+    },
+    {
+      "name": "printed V table 395",
+      "passed": true
+    },
+    {
+      "name": "printed V table 400",
+      "passed": true
+    },
+    {
+      "name": "printed V table 405",
+      "passed": true
+    },
+    {
+      "name": "printed V table 410",
+      "passed": true
+    },
+    {
+      "name": "printed V table 415",
+      "passed": true
+    },
+    {
+      "name": "printed V table 420",
+      "passed": true
+    },
+    {
+      "name": "printed V table 425",
+      "passed": true
+    },
+    {
+      "name": "printed V table 430",
+      "passed": true
+    },
+    {
+      "name": "printed V table 435",
+      "passed": true
+    },
+    {
+      "name": "printed V table 440",
+      "passed": true
+    },
+    {
+      "name": "printed V table 445",
+      "passed": true
+    },
+    {
+      "name": "printed V table 450",
+      "passed": true
+    },
+    {
+      "name": "printed V table 455",
+      "passed": true
+    },
+    {
+      "name": "printed V table 460",
+      "passed": true
+    },
+    {
+      "name": "printed V table 465",
+      "passed": true
+    },
+    {
+      "name": "printed V table 470",
+      "passed": true
+    },
+    {
+      "name": "printed V table 475",
+      "passed": true
+    },
+    {
+      "name": "printed V table 480",
+      "passed": true
+    },
+    {
+      "name": "printed V table 485",
+      "passed": true
+    },
+    {
+      "name": "printed V table 490",
+      "passed": true
+    },
+    {
+      "name": "printed V table 495",
+      "passed": true
+    },
+    {
+      "name": "printed V table 500",
+      "passed": true
+    },
+    {
+      "name": "printed V table 505",
+      "passed": true
+    },
+    {
+      "name": "printed V table 510",
+      "passed": true
+    },
+    {
+      "name": "printed V table 515",
+      "passed": true
+    },
+    {
+      "name": "printed V table 520",
+      "passed": true
+    },
+    {
+      "name": "printed V table 525",
+      "passed": true
+    },
+    {
+      "name": "printed V table 530",
+      "passed": true
+    },
+    {
+      "name": "printed V table 535",
+      "passed": true
+    },
+    {
+      "name": "printed V table 540",
+      "passed": true
+    },
+    {
+      "name": "printed V table 545",
+      "passed": true
+    },
+    {
+      "name": "printed V table 550",
+      "passed": true
+    },
+    {
+      "name": "printed V table 555",
+      "passed": true
+    },
+    {
+      "name": "printed V table 560",
+      "passed": true
+    },
+    {
+      "name": "printed V table 565",
+      "passed": true
+    },
+    {
+      "name": "printed V table 570",
+      "passed": true
+    },
+    {
+      "name": "printed V table 575",
+      "passed": true
+    },
+    {
+      "name": "printed V table 580",
+      "passed": true
+    },
+    {
+      "name": "printed V table 585",
+      "passed": true
+    },
+    {
+      "name": "printed V table 590",
+      "passed": true
+    },
+    {
+      "name": "printed V table 595",
+      "passed": true
+    },
+    {
+      "name": "printed V table 600",
+      "passed": true
+    },
+    {
+      "name": "printed V table 605",
+      "passed": true
+    },
+    {
+      "name": "printed V table 610",
+      "passed": true
+    },
+    {
+      "name": "printed V table 615",
+      "passed": true
+    },
+    {
+      "name": "printed V table 620",
+      "passed": true
+    },
+    {
+      "name": "printed V table 625",
+      "passed": true
+    },
+    {
+      "name": "printed V table 630",
+      "passed": true
+    },
+    {
+      "name": "printed V table 635",
+      "passed": true
+    },
+    {
+      "name": "printed V table 640",
+      "passed": true
+    },
+    {
+      "name": "printed V table 645",
+      "passed": true
+    },
+    {
+      "name": "printed V table 650",
+      "passed": true
+    },
+    {
+      "name": "printed V table 655",
+      "passed": true
+    },
+    {
+      "name": "printed V table 660",
+      "passed": true
+    },
+    {
+      "name": "printed V table 665",
+      "passed": true
+    },
+    {
+      "name": "printed V table 670",
+      "passed": true
+    },
+    {
+      "name": "printed V table 675",
+      "passed": true
+    },
+    {
+      "name": "printed V table 680",
+      "passed": true
+    },
+    {
+      "name": "printed V table 685",
+      "passed": true
+    },
+    {
+      "name": "printed V table 690",
+      "passed": true
+    },
+    {
+      "name": "printed V table 695",
+      "passed": true
+    },
+    {
+      "name": "printed V table 700",
+      "passed": true
+    },
+    {
+      "name": "printed V table 705",
+      "passed": true
+    },
+    {
+      "name": "printed V table 710",
+      "passed": true
+    },
+    {
+      "name": "printed V table 715",
+      "passed": true
+    },
+    {
+      "name": "printed V table 720",
+      "passed": true
+    },
+    {
+      "name": "printed V table 725",
+      "passed": true
+    },
+    {
+      "name": "printed V table 730",
+      "passed": true
+    },
+    {
+      "name": "printed V table 735",
+      "passed": true
+    },
+    {
+      "name": "printed V table 740",
+      "passed": true
+    },
+    {
+      "name": "printed V table 745",
+      "passed": true
+    },
+    {
+      "name": "printed V table 750",
+      "passed": true
+    },
+    {
+      "name": "printed V table 755",
+      "passed": true
+    },
+    {
+      "name": "printed V table 760",
+      "passed": true
+    },
+    {
+      "name": "printed V table 765",
+      "passed": true
+    },
+    {
+      "name": "printed V table 770",
+      "passed": true
+    },
+    {
+      "name": "printed V table 775",
+      "passed": true
+    },
+    {
+      "name": "printed V table 780",
+      "passed": true
+    },
+    {
+      "name": "CIE RGB equal primaries gives equal-energy chromaticity",
+      "passed": true
+    },
+    {
+      "name": "two spectral lines total lumens",
+      "passed": true
+    },
+    {
+      "name": "spectral source efficacy",
+      "passed": true
+    },
+    {
+      "name": "spectral point illumination",
+      "passed": true
+    },
+    {
+      "name": "electrical spectral source lumens",
+      "passed": true
+    },
+    {
+      "name": "radiant source efficacy",
+      "passed": true
+    },
+    {
+      "name": "electrical source efficacy",
+      "passed": true
+    },
+    {
+      "name": "electrical radiant efficiency",
+      "passed": true
+    },
+    {
+      "name": "actual XYZ mixture [0.4666666666666667, 0.26666666666666666]",
+      "passed": true
+    },
+    {
+      "name": "actual XYZ mixture [0.36, 0.24]",
+      "passed": true
+    },
+    {
+      "name": "point irradiance actual projected solid angle 4",
+      "passed": true
+    },
+    {
+      "name": "point irradiance actual projected solid angle 0",
+      "passed": true
+    },
+    {
+      "name": "disk direct area integral 0.2",
+      "passed": true
+    },
+    {
+      "name": "disk direction integral 0.2",
+      "passed": true
+    },
+    {
+      "name": "disk direct area integral 2",
+      "passed": true
+    },
+    {
+      "name": "disk direction integral 2",
+      "passed": true
+    },
+    {
+      "name": "disk direct area integral 0.001",
+      "passed": true
+    },
+    {
+      "name": "disk direction integral 0.001",
+      "passed": true
+    },
+    {
+      "name": "disk direct area integral 0.8",
+      "passed": true
+    },
+    {
+      "name": "disk direction integral 0.8",
+      "passed": true
+    },
+    {
+      "name": "disk one-sided flux",
+      "passed": true
+    },
+    {
+      "name": "stop entrance virtual image distance",
+      "passed": true
+    },
+    {
+      "name": "stop lens edge actual slope",
+      "passed": true
+    },
+    {
+      "name": "stop forward actual marginal intercept",
+      "passed": true
+    },
+    {
+      "name": "stop marginal rays clear lens",
+      "passed": true
+    },
+    {
+      "name": "infinity reverses limiting aperture",
+      "passed": true
+    },
+    {
+      "name": "finite-eye magnifier distance",
+      "passed": true
+    },
+    {
+      "name": "finite-eye magnifier angle",
+      "passed": true
+    },
+    {
+      "name": "relaxed magnifier angle",
+      "passed": true
+    },
+    {
+      "name": "fixed-retina focal length",
+      "passed": true
+    },
+    {
+      "name": "ideal eye dioptric change",
+      "passed": true
+    },
+    {
+      "name": "retinal angular scale",
+      "passed": true
+    },
+    {
+      "name": "eye diffraction angular minutes",
+      "passed": true
+    },
+    {
+      "name": "microscope mechanical length",
+      "passed": true
+    },
+    {
+      "name": "microscope object distance",
+      "passed": true
+    },
+    {
+      "name": "microscope full angular magnification",
+      "passed": true
+    },
+    {
+      "name": "actual relaxed microscope intermediate ray -0.065",
+      "passed": true
+    },
+    {
+      "name": "actual relaxed microscope output direction -0.065",
+      "passed": true
+    },
+    {
+      "name": "relaxed microscope stays paraxial -0.065",
+      "passed": true
+    },
+    {
+      "name": "actual relaxed microscope intermediate ray 0.065",
+      "passed": true
+    },
+    {
+      "name": "actual relaxed microscope output direction 0.065",
+      "passed": true
+    },
+    {
+      "name": "relaxed microscope stays paraxial 0.065",
+      "passed": true
+    },
+    {
+      "name": "near-point microscope intermediate",
+      "passed": true
+    },
+    {
+      "name": "near-point microscope object",
+      "passed": true
+    },
+    {
+      "name": "near-point microscope objective m",
+      "passed": true
+    },
+    {
+      "name": "near-point total magnification",
+      "passed": true
+    },
+    {
+      "name": "relaxed microscope total magnification",
+      "passed": true
+    },
+    {
+      "name": "adjustment-defined microscope depth",
+      "passed": true
+    },
+    {
+      "name": "actual near-point microscope virtual image -0.012",
+      "passed": true
+    },
+    {
+      "name": "near-point microscope stays paraxial -0.012",
+      "passed": true
+    },
+    {
+      "name": "actual near-point microscope virtual image 0.012",
+      "passed": true
+    },
+    {
+      "name": "near-point microscope stays paraxial 0.012",
+      "passed": true
+    },
+    {
+      "name": "Kepler exit distance",
+      "passed": true
+    },
+    {
+      "name": "Kepler exit diameter",
+      "passed": true
+    },
+    {
+      "name": "Kepler eye throughput",
+      "passed": true
+    },
+    {
+      "name": "Kepler used objective diameter",
+      "passed": true
+    },
+    {
+      "name": "camera remote paraxial illuminance",
+      "passed": true
+    },
+    {
+      "name": "camera finite paraxial illuminance",
+      "passed": true
+    },
+    {
+      "name": "camera exact cone integration 50",
+      "passed": true
+    },
+    {
+      "name": "camera exact cone integration 100",
+      "passed": true
+    },
+    {
+      "name": "measurement actual ratio",
+      "passed": true
+    },
+    {
+      "name": "measurement uncertainty from Jacobian",
+      "passed": true
+    },
+    {
+      "name": "telephoto full ABCD",
+      "passed": true
+    },
+    {
+      "name": "telephoto effective focal length",
+      "passed": true
+    },
+    {
+      "name": "telephoto back focal distance",
+      "passed": true
+    },
+    {
+      "name": "telephoto package-to-image length",
+      "passed": true
+    },
+    {
+      "name": "field-lens actual pupil matrix",
+      "passed": true
+    },
+    {
+      "name": "field-lens actual pupil distance",
+      "passed": true
+    },
+    {
+      "name": "field-lens off-axis output height (-2, 0)",
+      "passed": true
+    },
+    {
+      "name": "field-lens true angular amplification (-2, 0)",
+      "passed": true
+    },
+    {
+      "name": "field-lens full transmitted field (-2, 0)",
+      "passed": true
+    },
+    {
+      "name": "field-lens off-axis output height (0, 0)",
+      "passed": true
+    },
+    {
+      "name": "field-lens true angular amplification (0, 0)",
+      "passed": true
+    },
+    {
+      "name": "field-lens full transmitted field (0, 0)",
+      "passed": true
+    },
+    {
+      "name": "field-lens off-axis output height (2, 0)",
+      "passed": true
+    },
+    {
+      "name": "field-lens true angular amplification (2, 0)",
+      "passed": true
+    },
+    {
+      "name": "field-lens full transmitted field (2, 0)",
+      "passed": true
+    },
+    {
+      "name": "field-lens off-axis output height (-2, 0.03)",
+      "passed": true
+    },
+    {
+      "name": "field-lens true angular amplification (-2, 0.03)",
+      "passed": true
+    },
+    {
+      "name": "field-lens full transmitted field (-2, 0.03)",
+      "passed": true
+    },
+    {
+      "name": "field-lens off-axis output height (0, 0.03)",
+      "passed": true
+    },
+    {
+      "name": "field-lens true angular amplification (0, 0.03)",
+      "passed": true
+    },
+    {
+      "name": "field-lens full transmitted field (0, 0.03)",
+      "passed": true
+    },
+    {
+      "name": "field-lens off-axis output height (2, 0.03)",
+      "passed": true
+    },
+    {
+      "name": "field-lens true angular amplification (2, 0.03)",
+      "passed": true
+    },
+    {
+      "name": "field-lens full transmitted field (2, 0.03)",
+      "passed": true
+    },
+    {
+      "name": "field-lens off-axis output height (-2, 0.06)",
+      "passed": true
+    },
+    {
+      "name": "field-lens true angular amplification (-2, 0.06)",
+      "passed": true
+    },
+    {
+      "name": "field-lens full transmitted field (-2, 0.06)",
+      "passed": true
+    },
+    {
+      "name": "field-lens off-axis output height (0, 0.06)",
+      "passed": true
+    },
+    {
+      "name": "field-lens true angular amplification (0, 0.06)",
+      "passed": true
+    },
+    {
+      "name": "field-lens full transmitted field (0, 0.06)",
+      "passed": true
+    },
+    {
+      "name": "field-lens off-axis output height (2, 0.06)",
+      "passed": true
+    },
+    {
+      "name": "field-lens true angular amplification (2, 0.06)",
+      "passed": true
+    },
+    {
+      "name": "field-lens full transmitted field (2, 0.06)",
+      "passed": true
+    },
+    {
+      "name": "field-lens full illumination limit",
+      "passed": true
+    },
+    {
+      "name": "without field-lens illumination limit",
+      "passed": true
+    },
+    {
+      "name": "aperture actual beam center 0",
+      "passed": true
+    },
+    {
+      "name": "aperture actual beam radius 0",
+      "passed": true
+    },
+    {
+      "name": "aperture full beam versus partial 0",
+      "passed": true
+    },
+    {
+      "name": "focal field stop actual point (0, -2)",
+      "passed": true
+    },
+    {
+      "name": "focal field stop actual point (0, 0)",
+      "passed": true
+    },
+    {
+      "name": "focal field stop actual point (0, 2)",
+      "passed": true
+    },
+    {
+      "name": "aperture actual beam center 0.03",
+      "passed": true
+    },
+    {
+      "name": "aperture actual beam radius 0.03",
+      "passed": true
+    },
+    {
+      "name": "aperture full beam versus partial 0.03",
+      "passed": true
+    },
+    {
+      "name": "focal field stop actual point (0.03, -2)",
+      "passed": true
+    },
+    {
+      "name": "focal field stop actual point (0.03, 0)",
+      "passed": true
+    },
+    {
+      "name": "focal field stop actual point (0.03, 2)",
+      "passed": true
+    },
+    {
+      "name": "aperture actual beam center 0.03333333333333333",
+      "passed": true
+    },
+    {
+      "name": "aperture actual beam radius 0.03333333333333333",
+      "passed": true
+    },
+    {
+      "name": "aperture full beam versus partial 0.03333333333333333",
+      "passed": true
+    },
+    {
+      "name": "focal field stop actual point (0.03333333333333333, -2)",
+      "passed": true
+    },
+    {
+      "name": "focal field stop actual point (0.03333333333333333, 0)",
+      "passed": true
+    },
+    {
+      "name": "focal field stop actual point (0.03333333333333333, 2)",
+      "passed": true
+    },
+    {
+      "name": "aperture actual beam center 0.05",
+      "passed": true
+    },
+    {
+      "name": "aperture actual beam radius 0.05",
+      "passed": true
+    },
+    {
+      "name": "aperture full beam versus partial 0.05",
+      "passed": true
+    },
+    {
+      "name": "focal field stop actual point (0.05, -2)",
+      "passed": true
+    },
+    {
+      "name": "focal field stop actual point (0.05, 0)",
+      "passed": true
+    },
+    {
+      "name": "focal field stop actual point (0.05, 2)",
+      "passed": true
+    },
+    {
+      "name": "partial versus full field distinction",
+      "passed": true
+    },
+    {
+      "name": "Galileo complete matrix",
+      "passed": true
+    },
+    {
+      "name": "Galileo virtual pupil position",
+      "passed": true
+    },
+    {
+      "name": "Galileo virtual pupil diameter",
+      "passed": true
+    },
+    {
+      "name": "Galileo real eye throughput",
+      "passed": true
+    },
+    {
+      "name": "Galileo true eye-plane coefficient",
+      "passed": true
+    },
+    {
+      "name": "Galileo filled-eye field",
+      "passed": true
+    },
+    {
+      "name": "object moved irradiance ratio",
+      "passed": true
+    },
+    {
+      "name": "object moved image area ratio",
+      "passed": true
+    },
+    {
+      "name": "object moved total flux ratio",
+      "passed": true
+    },
+    {
+      "name": "exposure uncertainty",
+      "passed": true
+    },
+    {
+      "name": "exposure aperture compensation",
+      "passed": true
+    },
+    {
+      "name": "concentration independent angular integral",
+      "passed": true
+    },
+    {
+      "name": "concentration upper bound",
+      "passed": true
+    },
+    {
+      "name": "concentration minimum exit",
+      "passed": true
+    },
+    {
+      "name": "Cassini direct second derivative Binet",
+      "passed": true
+    },
+    {
+      "name": "Cassini actual wall constant illumination -0.6108652381980153",
+      "passed": true
+    },
+    {
+      "name": "Cassini actual wall constant illumination -0.4363323129985824",
+      "passed": true
+    },
+    {
+      "name": "Cassini actual wall constant illumination 0.0",
+      "passed": true
+    },
+    {
+      "name": "Cassini actual wall constant illumination 0.4363323129985824",
+      "passed": true
+    },
+    {
+      "name": "Cassini actual wall constant illumination 0.6108652381980153",
+      "passed": true
+    },
+    {
+      "name": "Cassini authored Q true curve",
+      "passed": true
+    },
+    {
+      "name": "all authored Cassini family points 0",
+      "passed": true
+    },
+    {
+      "name": "all authored Cassini family points 1",
+      "passed": true
+    },
+    {
+      "name": "all authored Cassini family points 2",
+      "passed": true
+    },
+    {
+      "name": "all authored Cassini family points 3",
+      "passed": true
+    },
+    {
+      "name": "all authored Cassini family points 4",
+      "passed": true
+    },
+    {
+      "name": "all authored Cassini family points 5",
+      "passed": true
+    },
+    {
+      "name": "all authored Cassini family points 6",
+      "passed": true
+    },
+    {
+      "name": "all authored Cassini family points 7",
+      "passed": true
+    },
+    {
+      "name": "all authored Cassini family points 8",
+      "passed": true
+    },
+    {
+      "name": "all authored Cassini family points 9",
+      "passed": true
+    },
+    {
+      "name": "all authored Cassini family points 10",
+      "passed": true
+    },
+    {
+      "name": "joint design objective aperture",
+      "passed": true
+    },
+    {
+      "name": "joint design eyepiece focus",
+      "passed": true
+    },
+    {
+      "name": "joint design finite objective focus",
+      "passed": true
+    },
+    {
+      "name": "joint design eyepiece aperture",
+      "passed": true
+    },
+    {
+      "name": "joint design exit pupil distance",
+      "passed": true
+    },
+    {
+      "name": "joint design actual telescope marginal output -0.033549999999999996",
+      "passed": true
+    },
+    {
+      "name": "joint design actual eyepiece height -0.033549999999999996",
+      "passed": true
+    },
+    {
+      "name": "joint design actual telescope marginal output 0",
+      "passed": true
+    },
+    {
+      "name": "joint design actual eyepiece height 0",
+      "passed": true
+    },
+    {
+      "name": "joint design actual telescope marginal output 0.033549999999999996",
+      "passed": true
+    },
+    {
+      "name": "joint design actual eyepiece height 0.033549999999999996",
+      "passed": true
+    },
+    {
+      "name": "microscope object diffraction scale",
+      "passed": true
+    },
+    {
+      "name": "minimum two-pixel sampling magnification",
+      "passed": true
+    },
+    {
+      "name": "sampled object field 10",
+      "passed": true
+    },
+    {
+      "name": "sampled image exact irradiance 10",
+      "passed": true
+    },
+    {
+      "name": "authored image cone actual sine 10",
+      "passed": true
+    },
+    {
+      "name": "sampled object field 20",
+      "passed": true
+    },
+    {
+      "name": "sampled image exact irradiance 20",
+      "passed": true
+    },
+    {
+      "name": "authored image cone actual sine 20",
+      "passed": true
+    },
+    {
+      "name": "two-pixel image one-sided defocus",
+      "passed": true
+    },
+    {
+      "name": "object defocus via longitudinal magnification",
+      "passed": true
+    }
+  ]
+}

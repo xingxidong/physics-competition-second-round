@@ -1,0 +1,713 @@
+{
+  "status": "passed",
+  "count": 120,
+  "checks": [
+    {
+      "check": "理想熵固定温度体积偏导",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "理想熵固定体积温度偏导",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "改温标积分因子混合偏导",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "柴油绝热末温消压缩比",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "柴油效率热量账本",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "奥托两段温差比",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "布莱顿最大功驻点",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "布莱顿最大功值",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "布莱顿驻点二阶导负",
+      "method": "约束、不等式或极限检查",
+      "passed": true
+    },
+    {
+      "check": "例2柴油T2",
+      "method": "独立数值复算",
+      "actual": 909.4299399062389,
+      "manuscript_value": 909.43,
+      "tolerance": 0.01
+    },
+    {
+      "check": "例2柴油T3",
+      "method": "独立数值复算",
+      "actual": 1818.8598798124779,
+      "manuscript_value": 1818.86,
+      "tolerance": 0.01
+    },
+    {
+      "check": "例2柴油T4",
+      "method": "独立数值复算",
+      "actual": 791.7047464637366,
+      "manuscript_value": 791.7,
+      "tolerance": 0.01
+    },
+    {
+      "check": "例2柴油吸热kJ",
+      "method": "独立数值复算",
+      "actual": 26.464974336641436,
+      "manuscript_value": 26.47,
+      "tolerance": 0.01
+    },
+    {
+      "check": "例2柴油放热kJ",
+      "method": "独立数值复算",
+      "actual": 10.220651833914765,
+      "manuscript_value": 10.22,
+      "tolerance": 0.01
+    },
+    {
+      "check": "例2柴油净功kJ",
+      "method": "独立数值复算",
+      "actual": 16.24432250272667,
+      "manuscript_value": 16.24,
+      "tolerance": 0.01
+    },
+    {
+      "check": "例2柴油效率",
+      "method": "独立数值复算",
+      "actual": 0.613804581712214,
+      "manuscript_value": 0.6138,
+      "tolerance": 0.0001
+    },
+    {
+      "check": "例3最优压强比",
+      "method": "独立数值复算",
+      "actual": 11.313708498984761,
+      "manuscript_value": 11.314,
+      "tolerance": 0.001
+    },
+    {
+      "check": "例3最大净功",
+      "method": "独立数值复算",
+      "actual": 8730.1857489,
+      "manuscript_value": 8730,
+      "tolerance": 0.5
+    },
+    {
+      "check": "例1高低温绝热闭合gamma5/3",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "例1第二绝热闭合gamma5/3",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "例1高低温绝热闭合gamma7/5",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "例1第二绝热闭合gamma7/5",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "例1功比",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练2卡诺V_C",
+      "method": "独立数值复算",
+      "actual": 11.313708498984761,
+      "manuscript_value": 11.314,
+      "tolerance": 0.001
+    },
+    {
+      "check": "练2卡诺V_D",
+      "method": "独立数值复算",
+      "actual": 5.656854249492381,
+      "manuscript_value": 5.657,
+      "tolerance": 0.001
+    },
+    {
+      "check": "练2卡诺吸热",
+      "method": "独立数值复算",
+      "actual": 3457.8877929226574,
+      "manuscript_value": 3457.89,
+      "tolerance": 0.01
+    },
+    {
+      "check": "练2卡诺功",
+      "method": "独立数值复算",
+      "actual": 1728.9438964613287,
+      "manuscript_value": 1728.94,
+      "tolerance": 0.01
+    },
+    {
+      "check": "练1不可能熵账本",
+      "method": "独立数值复算",
+      "actual": -0.33333333333333326,
+      "manuscript_value": -0.3333333333333333,
+      "tolerance": 1e-12
+    },
+    {
+      "check": "练3勒努瓦T3",
+      "method": "独立数值复算",
+      "actual": 1324.907416408575,
+      "manuscript_value": 1324.91,
+      "tolerance": 0.01
+    },
+    {
+      "check": "练3勒努瓦功",
+      "method": "独立数值复算",
+      "actual": 13825.4883422598,
+      "manuscript_value": 13825.49,
+      "tolerance": 0.02
+    },
+    {
+      "check": "练3效率",
+      "method": "独立数值复算",
+      "actual": 0.3167283890609499,
+      "manuscript_value": 0.31673,
+      "tolerance": 1e-05
+    },
+    {
+      "check": "练4奥托效率",
+      "method": "独立数值复算",
+      "actual": 0.6018928294465028,
+      "manuscript_value": 0.60189,
+      "tolerance": 1e-05
+    },
+    {
+      "check": "练4柴油效率",
+      "method": "独立数值复算",
+      "actual": 0.533925749137136,
+      "manuscript_value": 0.53393,
+      "tolerance": 1e-05
+    },
+    {
+      "check": "练5无回热吸热",
+      "method": "独立数值复算",
+      "actual": 7199.395971022657,
+      "manuscript_value": 7199.4,
+      "tolerance": 0.01
+    },
+    {
+      "check": "练5无回热效率",
+      "method": "独立数值复算",
+      "actual": 0.240151243718261,
+      "manuscript_value": 0.24015,
+      "tolerance": 1e-05
+    },
+    {
+      "check": "练6功积分",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练6变号根",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练6正吸热积分",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练6放热积分",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练6熵驻点",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练6熵二阶导负",
+      "method": "约束、不等式或极限检查",
+      "passed": true
+    },
+    {
+      "check": "练7温变热容熵积分",
+      "method": "独立数值复算",
+      "actual": 18.565097112844406,
+      "manuscript_value": 18.565,
+      "tolerance": 0.01
+    },
+    {
+      "check": "练8突降外载末温",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练8突降外载末体积",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练8实际功",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练8熵产生",
+      "method": "独立数值复算",
+      "actual": 1.277266094167169,
+      "manuscript_value": 1.27727,
+      "tolerance": 1e-05
+    },
+    {
+      "check": "练8可逆功大于实际功",
+      "method": "约束、不等式或极限检查",
+      "passed": true
+    },
+    {
+      "check": "例4熵守恒残差",
+      "method": "独立数值复算",
+      "actual": -9.663381206337363e-13,
+      "manuscript_value": 0,
+      "tolerance": 1e-09
+    },
+    {
+      "check": "例4终温",
+      "method": "独立数值复算",
+      "actual": 377.97631496846185,
+      "manuscript_value": 377.976,
+      "tolerance": 0.001
+    },
+    {
+      "check": "例4最大功",
+      "method": "独立数值复算",
+      "actual": 66071.05509461439,
+      "manuscript_value": 66071.055,
+      "tolerance": 0.01
+    },
+    {
+      "check": "例4直接接触熵增",
+      "method": "独立数值复算",
+      "actual": 169.8990367953973,
+      "manuscript_value": 169.899,
+      "tolerance": 0.001
+    },
+    {
+      "check": "例5最大功积分",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "例5可用功",
+      "method": "独立数值复算",
+      "actual": 92055.84583201642,
+      "manuscript_value": 92055.846,
+      "tolerance": 0.01
+    },
+    {
+      "check": "例5损失功等于T0熵产生",
+      "method": "独立数值复算",
+      "actual": 92055.84583201642,
+      "manuscript_value": 92055.846,
+      "tolerance": 0.01
+    },
+    {
+      "check": "练9最大功",
+      "method": "独立数值复算",
+      "actual": 11989.038591083314,
+      "manuscript_value": 11989.04,
+      "tolerance": 0.02
+    },
+    {
+      "check": "练9直接接触熵增",
+      "method": "独立数值复算",
+      "actual": 32.05852855783408,
+      "manuscript_value": 32.0585,
+      "tolerance": 0.001
+    },
+    {
+      "check": "练10可变热容能量积分",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练10可变热容熵积分",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练10功正定因式",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练11均温熵变",
+      "method": "独立数值复算",
+      "actual": 10.618013036803653,
+      "manuscript_value": 10.618,
+      "tolerance": 0.0001
+    },
+    {
+      "check": "练11可逆终温",
+      "method": "独立数值复算",
+      "actual": 395.7752636303021,
+      "manuscript_value": 395.775,
+      "tolerance": 0.001
+    },
+    {
+      "check": "练11最大功",
+      "method": "独立数值复算",
+      "actual": 4224.736369697894,
+      "manuscript_value": 4224.74,
+      "tolerance": 0.01
+    },
+    {
+      "check": "例6混合熵",
+      "method": "独立数值复算",
+      "actual": 15.876819774343748,
+      "manuscript_value": 15.8768,
+      "tolerance": 0.0001
+    },
+    {
+      "check": "例6可逆混合功",
+      "method": "独立数值复算",
+      "actual": 4763.045932303125,
+      "manuscript_value": 4763.046,
+      "tolerance": 0.01
+    },
+    {
+      "check": "练12不同气体混合熵",
+      "method": "独立数值复算",
+      "actual": 11.526292643075523,
+      "manuscript_value": 11.5263,
+      "tolerance": 0.0001
+    },
+    {
+      "check": "范德瓦耳斯能态偏导",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "范德瓦耳斯熵体积项",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "例7自由膨胀终温",
+      "method": "独立数值复算",
+      "actual": 298.5567317394607,
+      "manuscript_value": 298.557,
+      "tolerance": 0.001
+    },
+    {
+      "check": "例7熵增",
+      "method": "独立数值复算",
+      "actual": 5.720935468652046,
+      "manuscript_value": 5.7209,
+      "tolerance": 0.0001
+    },
+    {
+      "check": "练13能态关系",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练13Cv参考条件",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练13熵温度偏导",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练13熵体积偏导",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练13由F恢复物态式",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练14热容差",
+      "method": "独立数值复算",
+      "actual": 24.0,
+      "manuscript_value": 24,
+      "tolerance": 1e-10
+    },
+    {
+      "check": "练14等熵压缩系数",
+      "method": "独立数值复算",
+      "actual": 4.880000000000001e-10,
+      "manuscript_value": 4.88e-10,
+      "tolerance": 1e-20
+    },
+    {
+      "check": "练14等熵模量",
+      "method": "独立数值复算",
+      "actual": 2049180327.8688526,
+      "manuscript_value": 2049180000.0,
+      "tolerance": 10000.0
+    },
+    {
+      "check": "表面恒面积热容",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "表面基本关系面积项",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "例8双面面积",
+      "method": "独立数值复算",
+      "actual": 0.004,
+      "manuscript_value": 0.004,
+      "tolerance": 1e-12
+    },
+    {
+      "check": "例8热功内能闭合",
+      "method": "独立数值复算",
+      "actual": -2.710505431213761e-20,
+      "manuscript_value": 0,
+      "tolerance": 1e-12
+    },
+    {
+      "check": "练15自由能恢复拉力",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练15橡胶内能恢复",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练15热弹性基本关系",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练15等温第一定律",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练16组成二次方程",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练16小压强极限",
+      "method": "约束、不等式或极限检查",
+      "passed": true
+    },
+    {
+      "check": "练16大压强极限",
+      "method": "约束、不等式或极限检查",
+      "passed": true
+    },
+    {
+      "check": "例9反应平衡驱动力",
+      "method": "独立数值复算",
+      "actual": 0.0,
+      "manuscript_value": 0,
+      "tolerance": 1e-12
+    },
+    {
+      "check": "练17室温",
+      "method": "独立数值复算",
+      "actual": 342.80109889280516,
+      "manuscript_value": 342.801,
+      "tolerance": 0.001
+    },
+    {
+      "check": "练17供热与漏热残差",
+      "method": "独立数值复算",
+      "actual": 0.0,
+      "manuscript_value": 0,
+      "tolerance": 1e-09
+    },
+    {
+      "check": "练18斜边热积分",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练18三角净功",
+      "method": "独立数值复算",
+      "actual": 750.0,
+      "manuscript_value": 750,
+      "tolerance": 0
+    },
+    {
+      "check": "练19棒热流率",
+      "method": "独立数值复算",
+      "actual": 4.0,
+      "manuscript_value": 4,
+      "tolerance": 0
+    },
+    {
+      "check": "练19局部与整体熵率积分",
+      "method": "独立数值复算",
+      "actual": 0.003333333333333334,
+      "manuscript_value": 0.0033333333333333335,
+      "tolerance": 1e-12
+    },
+    {
+      "check": "热电矩阵欧姆塞贝克",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "热电矩阵珀尔帖热流",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "热电矩阵行列式",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "热电熵产生消交叉项",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "例10冷热端能量守恒",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "例10最大制冷量驻点",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "例10制冷率",
+      "method": "独立数值复算",
+      "actual": 46.25,
+      "manuscript_value": 46.25,
+      "tolerance": 1e-12
+    },
+    {
+      "check": "例10输入功",
+      "method": "独立数值复算",
+      "actual": 120.0,
+      "manuscript_value": 120,
+      "tolerance": 1e-12
+    },
+    {
+      "check": "例10熵产生率",
+      "method": "独立数值复算",
+      "actual": 0.3653645833333333,
+      "manuscript_value": 0.36536,
+      "tolerance": 1e-05
+    },
+    {
+      "check": "练20可行矩阵正定",
+      "method": "约束、不等式或极限检查",
+      "passed": true
+    },
+    {
+      "check": "练20不可行矩阵负行列式",
+      "method": "约束、不等式或极限检查",
+      "passed": true
+    },
+    {
+      "check": "练20负熵反例",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练20第一通量",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练20第二通量",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练20熵产生率",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "练20约束有效系数",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "等熵图曲线不变量C=17/10",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "等熵图曲线不变量C=3",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "训练直线等熵切线斜率",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "理论直线等熵切线斜率",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    },
+    {
+      "check": "制冷图n腿载流子热流向上",
+      "method": "约束、不等式或极限检查",
+      "passed": true
+    },
+    {
+      "check": "制冷图p腿载流子热流向上",
+      "method": "约束、不等式或极限检查",
+      "passed": true
+    },
+    {
+      "check": "苯图27个点温度与张力范围",
+      "method": "约束、不等式或极限检查",
+      "passed": true
+    },
+    {
+      "check": "苯图近似点严格下降",
+      "method": "约束、不等式或极限检查",
+      "passed": true
+    },
+    {
+      "check": "二类混合加正氢内部三态熵",
+      "method": "独立符号积分、微分或约束求解",
+      "residual": "0"
+    }
+  ],
+  "limits": "独立核算主要公式与30道例练的物理约束、符号、积分、数值和极限；非穷尽证明所有教材文字。图与版式另行目视核对。"
+}

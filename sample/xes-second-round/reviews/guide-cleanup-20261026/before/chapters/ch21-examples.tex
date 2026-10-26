@@ -1,0 +1,222 @@
+\section{例题与方法}\label{r2ch21:examples}
+\begin{examplebox}{用光程确定界面交点}
+\FullTwentyOneBindNextFigure{full:c21:q:ex:01}
+\label{r2ch21:ex:01}
+界面$y=0$上方$n_1=1$、下方$n_2=1.5$。点$A=(0,3\,\mathrm m)$向$B=(5\,\mathrm m,-4\,\mathrm m)$发光。求光线与界面交点的横坐标，证明所求路径在这种单次穿越路径族中给出最小光程。
+\OCfigure{r2ch21:fig:e01q}{\OCFermat{$h_1=3\,\mathrm m,h_2=4\,\mathrm m$\\$D=5\,\mathrm m,n_1=1,n_2=1.5$}{0}}{例\ref{r2ch21:ex:01}的两端点及待定交点。$x$从$A$的垂足向右量。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:ex:01}
+题设图~\ref{full:c21:q:ex:01}中，固定的是$A,B$，界面交点$P$仍可沿水平方向移动。
+
+图\ref{r2ch21:fig:e01s}只让$P$沿界面移动，两端点固定。各段均匀介质中的最短路径已是直线，所以只需研究
+\[
+ \mathcal L(x)=\sqrt{x^2+9}+1.5\sqrt{(5-x)^2+16}.
+\]
+其驻值方程为$x/\sqrt{x^2+9}=1.5(5-x)/\sqrt{(5-x)^2+16}$，即$n_1\sin i=n_2\sin t$。数值解$x=2.90580\,\mathrm m$，光程$10.94914\,\mathrm m$。不是把几何总长度最小化，而是按折射率加权。
+\OCfigure{r2ch21:fig:e01s}{\OCFermat{$\delta x$使上、下段光程变化相消\\$\mathcal L'(x)=n_1\sin i-n_2\sin t$\\$x=2.90580\,\mathrm m$}{1}}{交点变动的解图。虚折线给出相邻试探路径；沿界面位移产生两段符号相反的一阶变化。}
+进一步$\mathcal L''=9/(x^2+9)^{3/2}+24/[(5-x)^2+16]^{3/2}>0$，所以驻值唯一且为最小值。$x<0$时两段导数均为负，$x>5$时均为正，故极小点确在两垂足之间；图示支路与代数解一致。上面的数值可用Newton迭代复现：取$F=\mathcal L'$，按$x_{j+1}=x_j-F(x_j)/\mathcal L''(x_j)$，从$x_0=3$依次得到$2.90603746$、$2.90580058$，再一步为$2.90580057$ m。迭代的根仍须配合正二阶导数，才完成最小值判定。
+\end{solution}
+
+\begin{examplebox}{斜入射时的振幅与功率}
+\FullTwentyOneBindNextFigure{full:c21:q:ex:02}
+\label{r2ch21:ex:02}
+空气中的光以$45^\circ$入射$n=1.5$的无损玻璃。分别求$s,p$的反射振幅系数、反射率和透射率。自然光中两偏振入射功率相等，求总反射率，并解释正入射时$r_s,r_p$符号相反的原因。
+\OCfigure{r2ch21:fig:e02q}{\OCInterface{1}{1.5}{45}{28.1255}{$i=45^\circ$；透明非磁性介质\\分别比较$s,p$的法向能流}{0}}{例\ref{r2ch21:ex:02}的入射与折射光束。角从法线量起，未预设两偏振具有相同反射率。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:ex:02}
+题设图~\ref{full:c21:q:ex:02}中，入射、反射和折射各有自己的$p$基矢，功率须比较同一界面的法向能流。
+
+由图\ref{r2ch21:fig:e02s}的切向相位匹配，$\sin t=\sin45^\circ/1.5$，故$t=28.1255^\circ$。代入Fresnel式得到
+\[
+ r_s=-0.303337,\quad r_p=0.0920134,
+ \quad R_s=0.0920134,\quad R_p=0.00846646.
+\]
+所以$T_s=0.907987,T_p=0.991534$，自然光的$R=(R_s+R_p)/2=0.0502399$。本题恰取$45^\circ$，利用Snell关系可把$r_s$写成$-(\cos t-\sin t)/(\cos t+\sin t)$，把$r_p$写成同一比值的平方，因此这里有$r_p=r_s^2=R_s$。这是该角度下的代数关系；振幅系数$r_p$和能量反射率$R_s$的定义始终不同，一般入射角不能作此替换。
+\OCfigure{r2ch21:fig:e02s}{\OCInterface{1}{1.5}{45}{28.1255}{$s$：$R_s+T_s=1$\\$p$：$R_p+T_p=1$\\$R_{\rm natural}=5.024\%$}{1}}{解图分别标出偏振基矢与共同切向波数。功率核对按每个独立偏振通道进行。}
+正入射时$\vect e_{p,r}=-\vect e_{p,i}$，而$s$基矢未反向，因此$r_p=-r_s$。乘回基矢后，两个物理电场沿同一固定横向方向都发生相同的反相。若仅按两个标量系数的正负判断半波损失，就漏掉了图中的基矢关系。
+\end{solution}
+
+\begin{examplebox}{逐层通过还要逐层检查}
+\FullTwentyOneBindNextFigure{full:c21:q:ex:03}
+\label{r2ch21:ex:03}
+玻璃、水平水层、空气依次相邻，折射率分别为$1.5,4/3,1$。玻璃中的光向上入射玻璃—水界面，入射角为$45^\circ$。判断它能否进入水层、能否继续进入空气；求各临界比较所需的角度。图采用顺传播方向依次向下排列三层。
+\OCfigure{r2ch21:fig:e03q}{\FullTwentyOneLayersQ}{例\ref{r2ch21:ex:03}的层次示意，水—空气界面后的传播支路须由临界条件判断。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:ex:03}
+题设图~\ref{full:c21:q:ex:03}中，玻璃、水、空气依次排列，第一界面存在传播支路并不能保证第二界面也存在。
+
+图\ref{r2ch21:fig:e03s}中，两平行界面保存同一个切向量：
+\[
+ p=n_1\sin\theta_1=1.5\sin45^\circ=1.060660.
+\]
+在水层，$p<4/3$，因此$\sin\theta_2=p/(4/3)<1$，有传播折射光，其角为$\theta_2\simeq52.70^\circ$。在空气，传播折射要求$\sin\theta_3=p/1$，但本题$p>1$，故没有实折射角。等价地，水—空气临界角为$\arcsin(3/4)=48.5904^\circ$，小于水中实际角度，因此在第二界面全反射。
+\OCfigure{r2ch21:fig:e03s}{\OCLayers{$p=1.060660<4/3$：进入水层\\$p>1$：空气中无传播透射波\\水—空气界面产生倏逝场}{2}}{解图在第一界面偏离法线，水中角增大至$52.70^\circ$；在第二界面按同一角反射，未画向空气传播的折射线。}
+图中$P_1$处由较大折射率进入较小折射率，故水中的角必须大于玻璃中的$45^\circ$；在$P_2$处仍以水中法线为参照，比较$52.70^\circ>48.5904^\circ$才判定全反射。两次比较使用不同的入射介质，不能只在第一个界面检验一次临界角。
+玻璃—水界面的临界角$\arcsin(8/9)\simeq62.73^\circ$确实大于$45^\circ$。若要求整个结构有向空气的传播光，最严格条件为$1.5\sin\theta_1\le1$，即$\theta_1\le41.8103^\circ$；等号是沿末界面传播的临界极限，法向功率趋于零。
+\end{solution}
+
+\begin{examplebox}{棱镜的最小偏向与测量误差}
+\FullTwentyOneBindNextFigure{full:c21:q:ex:04}
+\label{r2ch21:ex:04}
+空气中的棱镜顶角$A=60^\circ$、折射率$n=1.5$。证明最小偏向时两次内折射角相等，求最小偏向角。若用$A$与最小偏向角反求$n$，两角各有小测量误差，应怎样传播到$n$？
+\OCfigure{r2ch21:fig:e04q}{\OCPrism{60}{1.5}{$r_1+r_2=A$\\$\delta=i_1+i_2-A$\\顶角与偏向角均有测量误差}}{例\ref{r2ch21:ex:04}的对称候选光路。是否确为极小还须检验，不能只凭图的对称性断言。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:ex:04}
+题设图~\ref{full:c21:q:ex:04}中，顶角约束把两个内部角联系为$r_1+r_2=A$，真正的最小值还需凸性检验。
+
+在图\ref{r2ch21:fig:e04s}所示透射支路上，写$i(r)=\arcsin(n\sin r)$。有$i'(r)=n\cos r/\sqrt{1-n^2\sin^2r}$，$i''(r)=n(n^2-1)\sin r/(1-n^2\sin^2r)^{3/2}>0$。所以$i(r_1)+i(A-r_1)$严格凸，且关于$r_1=A/2$对称，唯一极小点为$r_1=r_2=A/2$。
+\[
+ \delta_{\min}=2\arcsin\big(n\sin(A/2)\big)-A=37.1808^\circ.
+\]
+这一支路存在须$n\sin(A/2)<1$；等号只能作为掠射的退化极限。
+\OCfigure{r2ch21:fig:e04s}{\OCPrism{60}{1.5}{$r_1=r_2=A/2=30^\circ$\\$i_1=i_2=48.5904^\circ$\\$\delta_{\min}=37.1808^\circ$}}{解图中两侧相同的内角给出对称透射。凸性检验排除了把其他驻值误作最小值。}
+反求公式为$n=\sin[(A+\delta_{\min})/2]/\sin(A/2)$，角误差以弧度代入：
+\[
+ \frac{\dd n}{n}=\frac12\cot\frac{A+\delta_{\min}}2\,\dd\delta_{\min}
+ +\frac12\left(\cot\frac{A+\delta_{\min}}2-\cot\frac A2\right)\dd A.
+\]
+独立随机误差应将两项标准差贡献平方相加；只给误差上界时则取绝对值上界相加。近掠射的灵敏度不能用薄棱镜公式代替。
+\end{solution}
+
+\begin{examplebox}{精确抛物光线与传播时间}
+\FullTwentyOneBindNextFigure{full:c21:q:ex:05}
+\label{r2ch21:ex:05}
+$n^2(y)=n_0^2(1+a y)$，其中$a>0$，模型用于$y\ge0$。光线从原点沿$+x$发出，求轨迹、到$x=X$的光程与传播时间，并判断轨迹式是否只是一阶近似。
+\OCfigure{r2ch21:fig:e05q}{\OCGraded{0.25*\x*\x}{2.6}{2.1}{$n^2=n_0^2(1+a y)$\\初值$y(0)=y'(0)=0$}{0}}{例\ref{r2ch21:ex:05}的渐变介质与初始方向。坐标缩放为$ax,ay$，图示朝高折射率一侧弯曲。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:ex:05}
+题设图~\ref{full:c21:q:ex:05}中，初始切向沿$+x$，所以不变量$p$恰等于原点折射率$n_0$。
+
+原点水平切线给$p=n_0$。由$y''=nn'/p^2=a/2$和两个初值得$y=a x^2/4$。图\ref{r2ch21:fig:e05s}的竖直虚线标出终点，沿光路$n^2=n_0^2(1+a^2x^2/4)$，故
+\[
+ \mathcal L=\int_0^X\frac{n^2}{p}\dd x
+ =n_0\left(X+\frac{a^2X^3}{12}\right),\qquad t=\frac{\mathcal L}{c}.
+\]
+\OCfigure{r2ch21:fig:e05s}{\OCGraded{0.25*\x*\x}{2.6}{2.1}{$p=n_0$，$y''=a/2$\\$\mathcal L=\int(n^2/p)\dd x$\\终点$P$由$x=X$确定}{1}}{解图把轨迹终点与光程积分联系。切向分量$p$不变，但$n$与线元长度都随位置变化。}
+代回第一积分，$1+y'^2=1+a^2x^2/4=n^2/n_0^2$，严格相符。因此在给定折射率模型和几何光学条件下，抛物线是精确解；若仅有$n\simeq n_0(1+a y/2)$，则大范围使用本式没有依据。时间公式另外使用了无色散近似。
+\end{solution}
+
+\begin{examplebox}{近轴聚焦与振幅相关的焦距}
+\FullTwentyOneBindNextFigure{full:c21:q:ex:06}
+\label{r2ch21:ex:06}
+介质沿$x$均匀，$n^2(y)=n_0^2(1-g^2y^2)$，定义于$|gy|<1$。一束平行于$x$轴的光在$x=0$由高度$b$进入介质，且$|gb|<1$。求精确轨迹、首次与轴相交的位置，并说明细束平行光的近轴聚焦与精确结果的区别。
+\OCfigure{r2ch21:fig:e06q}{\OCGraded[-1.2]{cos(deg(\x))}{3.141593}{1.5}{$n^2=n_0^2(1-g^2y^2)$\\$y(0)=b$，$y'(0)=0$}{0}}{例\ref{r2ch21:ex:06}的一条离轴光线，取$X=gx/\sqrt{1-g^2b^2}$、$Y=y/b$。纵坐标可为负，轨迹在高折射率轴线附近振荡。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:ex:06}
+题设图~\ref{full:c21:q:ex:06}中，初始高度$b$改变当地折射率，也就改变同一介质中每条光线的$p$。
+
+初值给$p=n(b)=n_0\sqrt{1-g^2b^2}$。由式\eqref{r2ch21:eq:stratified}，$y''=-(n_0g/p)^2y$，所以
+\[
+ y=b\cos\left(\frac{g x}{\sqrt{1-g^2b^2}}\right),\qquad
+ x_f(b)=\frac{\pi}{2g}\sqrt{1-g^2b^2}.
+\]
+题图按每条光线各自的$b$缩放，不能直接用它比较焦点。图\ref{r2ch21:fig:e06s}改用共同坐标$gx,gy$，分别取$gb=.3,.7$，首次过轴点为$gx_f=1.49844,1.12177$，均在近轴极限$\pi/2$之前；第二条光线偏离轴更远，焦点也更靠前。
+\OCfigure{r2ch21:fig:e06s}{\OCFocusFamily}{共同坐标下比较两条精确光线。$P_{.3},P_{.7}$是各自首次过轴点；竖虚线为$|gb|\to0$的近轴焦面，三者不重合。}
+只有$|gb|\ll1$时，各光线近似在$x=\pi/(2g)$交汇；有限高度出现$\order(g^2b^2)$的焦点差异。全程$|y|\le|b|<1/g$，故没有越出模型定义域。$b=0$是保持在轴上的直线，不能为它指定唯一的“首次过轴点”。
+\end{solution}
+
+\begin{examplebox}{从反射相位求光束位移}
+\FullTwentyOneBindNextFigure{full:c21:q:ex:07}
+\label{r2ch21:ex:07}
+真空波长$\lambda_0=633\,\mathrm{nm}$的窄角谱光束从$n_1=1.5$玻璃以$60^\circ$入射空气。求沿界面的$s,p$古斯—汉欣位移，并给出公式在临界角附近的限制。
+\OCfigure{r2ch21:fig:e07q}{\OCGH}{例\ref{r2ch21:ex:07}的测量方向。所求是界面上的$OO'$，不是垂直反射束截面的投影。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:ex:07}
+题设图~\ref{full:c21:q:ex:07}中，所测间距沿界面，因此相位导数要对切向波数求取。
+
+图\ref{r2ch21:fig:e07s}标出的位移由相位对切向波数的导数决定。$m=2/3$，$q=\sqrt{3/4-4/9}=\sqrt{11}/6$，$k_1=2\pi n_1/\lambda_0$。于是
+\[
+ D_s=0.420899\,\mu\mathrm m,\qquad
+ \frac{D_p}{D_s}=\frac{4/9}{3/4-(4/9)(1/4)}=\frac{16}{23},
+ \quad D_p=0.292799\,\mu\mathrm m.
+\]
+\OCfigure{r2ch21:fig:e07s}{\OCInterface{1.5}{1}{60}{0}{$k_x=k_1\sin i$\\$D=-\phi'(i)/(k_1\cos i)$\\透射侧用倏逝场，非折射光线}{2}}{相位求导解图。法向参考线与沿界面的$k_x$明确了导数所用变量；下方箭头仅作衰减方向，透射侧没有传播光线。}
+可直接对复反射系数的连续相位作数值差分核验符号与数量级。$q\to0$时形式结果变大，但此时光束角谱的一部分可能低于临界角，一阶相位展开不再统一成立；实际位移与束宽及角谱形状有关。不要把本例的亚微米结果改写成与束宽无关的普遍定值。
+\end{solution}
+
+\begin{examplebox}{一条光路何时不再是局部极小}
+\FullTwentyOneBindNextFigure{full:c21:q:ex:08}
+\label{r2ch21:ex:08}
+在$n^2(y)=n_0^2(1-g^2y^2)$中，比较$A=(0,0)$与$B=(L,0)$之间的轴线光路及小变化$y=\varepsilon\sin(\pi x/L)$。求光程的二阶变化，进一步判定$L=\pi/g$的退化情形，说明为什么费马原理不能一律称为最短光程。允许使用端点为零函数的正弦级数。
+\OCfigure{r2ch21:fig:e08q}{\OCPerturbation{$n^2=n_0^2(1-g^2y^2)$\\$\varepsilon$足够小以留在定义域内}{0}}{例\ref{r2ch21:ex:08}的路径变化：两端均在轴线上，内部按给定正弦函数偏离。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:ex:08}
+题设图~\ref{full:c21:q:ex:08}中，两个端点始终在轴上，变化函数在端点为零，内部却可以任意小幅偏离。
+
+对任意$y=\varepsilon\eta(x)$，$\eta(0)=\eta(L)=0$，展开$n\sqrt{1+y'^2}$得
+\[
+ \mathcal L=n_0L+\frac{n_0\varepsilon^2}{2}
+ \int_0^L(\eta'^2-g^2\eta^2)\dd x+\order(\varepsilon^4).
+\]
+题给$\eta=\sin(\pi x/L)$产生
+\[
+ \Delta\mathcal L=\frac{n_0\varepsilon^2L}{4}
+ \left(\frac{\pi^2}{L^2}-g^2\right)+\order(\varepsilon^4).
+\]
+\OCfigure{r2ch21:fig:e08s}{\OCSaddle}{二阶判别的解图。$L>\pi/g$时最低正弦变化使光程下降，而足够高阶的变化仍使其上升，对应鞍型性质。}
+若$\eta=\sum a_j\sin(j\pi x/L)$，正交性给$\int\eta'^2\dd x\ge(\pi/L)^2\int\eta^2\dd x$。因此$L<\pi/g$时所有非零变化的二阶项为正，轴线是小变化意义的严格局部极小；$L>\pi/g$时最低变化为负，高阶变化仍可为正，这对应图\ref{r2ch21:fig:e08s}中两个变化方向的相反符号。
+
+在临界长度$L=\pi/g$，令$z=gx$、$a=g\varepsilon$，给定变化的被积函数成为
+\[
+ n\sqrt{1+y'^2}
+ =n_0\sqrt{(1-a^2\sin^2z)(1+a^2\cos^2z)}.
+\]
+逐项使用$\sqrt{1+u}=1+u/2-u^2/8+\cdots$：二阶项为$(a^2/2)\cos2z$，积分为零；四阶项为$-a^4[\sin^2z\cos^2z/2+\cos^22z/8]=-a^4/8$，因为$4\sin^2z\cos^2z+\cos^22z=1$。因此得到
+\[
+ \Delta\mathcal L=-\frac{n_0Lg^4\varepsilon^4}{8}
+ +\order(\varepsilon^6)<0
+\]
+对充分小的非零$\varepsilon$成立；二阶零值并不表示光程不变。与此同时，取$\eta=\sin(2\pi x/L)$仍有正的二阶变化，故临界长度处也已不是局部极小，而是一个退化的鞍型。任意长度下都能选足够高阶的正弦变化使光程增加，所以也不能把下降方向当作完整路径空间中的局部极大。上述分类都不改变轴线满足一阶驻值条件的事实。
+\end{solution}
+
+\begin{examplebox}{Kepler型介质中的闭合光路}
+\FullTwentyOneBindNextFigure{full:c21:q:ex:09}
+\label{r2ch21:ex:09}
+在$0<r<2a$中，$n(r)=n_0\sqrt{2a/r-1}$。给定非径向初值，$J=nr\sin\psi$。求光路的轨道方程、偏心率与允许的$J$，并计算绕完整一周的光程。可使用平方反比引力的椭圆轨道关系，但须把常量与本题对应。
+\OCfigure{r2ch21:fig:e09q}{\OCRadial{1}{$\psi$从径向量起\\$J=nr\sin\psi$\\初值不得到达$r=0$奇点}{0}}{例\ref{r2ch21:ex:09}的中心对称介质。轨道图示为一条候选椭圆，初值决定其偏心率与近点方向。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:ex:09}
+题设图~\ref{full:c21:q:ex:09}中，中心$O$是Kepler椭圆的焦点，径向转向点需同时满足原介质的有效区域。
+
+令$\mu=n_0^2a$。辅助力为$-\mu\vect r/r^3$，去掉常势$n_0^2/2$后，力学能为$-n_0^2/2$，故半长轴为$\mu/n_0^2=a$。由图\ref{r2ch21:fig:e09s}的焦点$O$和守恒$J$得到
+\[
+ r=\frac{J^2/\mu}{1+e\cos(\varphi-\varphi_0)},\qquad
+ e=\sqrt{1-\frac{J^2}{n_0^2a^2}},\qquad 0<|J|\le n_0a.
+\]
+近、远点为$a(1-e),a(1+e)$，所以非径向椭圆全在$0<r<2a$内；等号$|J|=n_0a$给半径$a$的圆。$J=0$会碰到模型奇点，不能纳入光滑周期轨道。
+\OCfigure{r2ch21:fig:e09s}{\OCRadial{1}{$r_{\min}=a(1-e)$\\$r_{\max}=a(1+e)$\\$\mathcal L_{\rm orbit}=2\pi n_0a$}{1}}{解图用两个径向转向点检验光路范围。所有非径向轨道半长轴相同，但偏心率和取向可不同。}
+辅助周期$T_\tau=2\pi\sqrt{a^3/\mu}=2\pi a/n_0$。用椭圆参数$u$，$r=a(1-e\cos u)$、$\dd\tau=(1-e\cos u)\dd u\,T_\tau/(2\pi)$，可直接得到$\int\dd\tau/r=T_\tau/a$。因此
+\[
+ \mathcal L=\oint n\dd s=\int_0^{T_\tau}n^2\dd\tau
+ =\left(\frac{2\mu}{a}-n_0^2\right)T_\tau=2\pi n_0a.
+\]
+这不是把辅助周期直接当成真实时间；无色散时真实一周时间为$2\pi n_0a/c$。
+\end{solution}
+
+\begin{examplebox}{平跑道为什么出现光学视程}
+\FullTwentyOneBindNextFigure{full:c21:q:ex:10}
+\label{r2ch21:ex:10}
+忽略地球曲率，跑道为$y=0$的平面，空气$n(y)=n_0(1+y/R)$，其中$R=6.0\times10^6\,\mathrm m$。眼睛高$h=1.7\,\mathrm m$，求地面点至眼睛的几何光学最大水平距离。解释为何极限光线在地面相切，而不能简单把曲率当作常量用于所有距离。
+\OCfigure{r2ch21:fig:e10q}{\OCGraded{cosh(\x)-1}{1.6}{1.8}{$n=n_0(1+y/R)$\\原点为地面发光点，眼高$h$\\图以$X=x/R,Y=y/R$缩放}{0}}{例\ref{r2ch21:ex:10}的极限光线形状。图示只表示轨迹结构，实际$h/R$远小于图中的高度比。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyOneBindNextFigure{full:c21:s:ex:10}
+题设图~\ref{full:c21:q:ex:10}中，地面不能穿越，极限光线应在发射点处水平相切。
+
+从地面发出且不进入地面的光线，有$0<p\le n_0$，图\ref{r2ch21:fig:e10s}的水平入射对应$p=n_0$。对固定$y>0$，$p/\sqrt{n^2-p^2}$随$p$严格增大，所以从地面升到固定眼高的水平路程在$p\to n_0$时最大。极限光线满足
+\[
+ y''=\frac{1+y/R}{R},\quad y(0)=y'(0)=0,
+ \qquad y=R[\cosh(x/R)-1].
+\]
+\OCfigure{r2ch21:fig:e10s}{\OCGraded{cosh(\x)-1}{1.6}{1.8}{$p=n_0$：地面处水平相切\\$h=R[\cosh(x_{\max}/R)-1]$\\$x_{\max}\simeq\sqrt{2Rh}$}{1}}{解图中$P$代表固定眼高处的终点；使地面方向更陡会减小水平可达距离。}
+于是$x_{\max}=R\operatorname{arcosh}(1+h/R)=4516.64\,\mathrm m$。因$h/R\ll1$，$x_{\max}=\sqrt{2Rh}[1-h/(12R)+\cdots]$；本例约4.52 km。这个极限来自折射率剖面及地面不可穿越条件，并非地球几何地平线。真实跑道上的温度梯度可能变化、湍流与地球曲率也可能影响可见性，本题只给所设平面模型的结果。
+\end{solution}

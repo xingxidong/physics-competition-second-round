@@ -1,0 +1,91 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "hoop: vector balance, common normal, independent minimum search",
+      "status": "passed",
+      "minimum_friction": 1.7614096918559585
+    },
+    {
+      "name": "cart: impulsive angular balance and both normal impulses",
+      "status": "passed",
+      "geometries": 200,
+      "friction_values_each": 40
+    },
+    {
+      "name": "helix: simultaneous translation and rotation with friction; uniform normal",
+      "status": "passed"
+    },
+    {
+      "name": "six ring: all six equations for all six plotted vectors; orthogonality; symmetry table",
+      "status": "passed"
+    },
+    {
+      "name": "periodic driving: time integration vs harmonic response and drawn curve",
+      "status": "passed",
+      "max_error": 6.472698563797508e-07,
+      "relative_amplitudes": [
+        1.0,
+        0.008309994249070472,
+        0.0016652217884872533
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "file": "chapters/ch02-practice.tex",
+      "old_han": 1810,
+      "new_han": 1828
+    },
+    {
+      "file": "chapters/ch04-diagrams.tex",
+      "old_han": 533,
+      "new_han": 574
+    },
+    {
+      "file": "chapters/ch03-diagrams.tex",
+      "old_han": 934,
+      "new_han": 952
+    },
+    {
+      "file": "chapters/ch03-practice.tex",
+      "old_han": 1657,
+      "new_han": 2121
+    },
+    {
+      "file": "chapters/ch04-practice.tex",
+      "old_han": 680,
+      "new_han": 725
+    },
+    {
+      "file": "chapters/ch04-modes-detail.tex",
+      "old_han": 3173,
+      "new_han": 3608
+    },
+    {
+      "file": "chapters/ch03-solutions.tex",
+      "old_han": 6127,
+      "new_han": 6431
+    },
+    {
+      "file": "chapters/ch04-solutions.tex",
+      "old_han": 2155,
+      "new_han": 2180
+    },
+    {
+      "file": "chapters/ch01-background.tex",
+      "old_han": 9353,
+      "new_han": 9566
+    },
+    {
+      "file": "chapters/ch02-solutions.tex",
+      "old_han": 8016,
+      "new_han": 8048
+    },
+    {
+      "file": "chapters/ch04-damped-detail.tex",
+      "old_han": 2002,
+      "new_han": 2751
+    }
+  ]
+}

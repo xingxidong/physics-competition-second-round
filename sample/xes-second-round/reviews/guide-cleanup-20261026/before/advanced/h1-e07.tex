@@ -1,0 +1,50 @@
+\Hspace{12\baselineskip}
+\begin{examplebox}{傅科型振子的极坐标约化}
+二维质点满足$T=m(\dot x^2+\dot y^2)/2$，$V=m\omega_0^2(x^2+y^2)/2$，
+另有$\vect F=m\Omega\vect e_z\times\vect v$，$\Omega$为常数。
+建立拉格朗日量，用复坐标求通解，再以极坐标和罗斯约化验证。
+说明与地球上傅科摆的对应。
+\Hfig{e07q}{
+ \Haxes\fill(1.8,.9)circle(2pt)node[right]{$P$};\draw[->](1.8,.9)--(2.4,1.5)node[right]{$\vect v$};
+ \draw[->,DeepBlue](1.8,.9)--(1.1,1.6)node[left]{$\vect F,\ \Omega>0$};
+ \node at(2,-.55){陀螺力垂直速度};
+}{题图：力为$+m\Omega\vect e_z\times\vect v$，符号决定进动方向。}
+\end{examplebox}
+\begin{solution}
+图\ref{h1:fig:e07q}的力由
+$U=m\Omega(x\dot y-y\dot x)/2$产生。
+于是$L=T-V-U$给出
+$\ddot x+\omega_0^2x=-\Omega\dot y$、
+$\ddot y+\omega_0^2y=\Omega\dot x$。用$z=x+\ii y$合并：
+\[
+ \ddot z-\ii\Omega\dot z+\omega_0^2z=0.
+\]
+令$z=\e^{\ii\Omega t/2}\zeta$，一次求导项消失，
+$\ddot\zeta+\omega_*^2\zeta=0$，$\omega_*=\sqrt{\omega_0^2+\Omega^2/4}$。
+通解为
+$z=\e^{\ii\Omega t/2}(C\cos\omega_*t+D\sin\omega_*t)$，$C,D$是由四个实初态决定的复常数。
+两圆模式的正频率为$\omega_*\pm\Omega/2$。
+\Hfig{e07s}{
+ \draw[TextGray,dashed](0,0)ellipse(1.9 and .6);
+ \draw[rotate=25,DeepBlue,thick](0,0)ellipse(1.9 and .6);
+ \draw[->](2.4,.1)arc(0:45:.55);
+ \node at(3.4,1){转动角$\Omega t/2$};
+ \node at(0,-1.2){$\zeta$：固定椭圆；$z$：旋转椭圆};
+}{解图：复变换的相位就是平面内的转角。}
+图\ref{h1:fig:e07s}的旋转椭圆也可从极坐标得到：
+\[
+ L=\frac m2(\dot r^2+r^2\dot\phi^2)
+ -\frac m2\omega_0^2r^2-\frac m2\Omega r^2\dot\phi,\quad
+ J=mr^2(\dot\phi-\Omega/2).
+\]
+相应罗斯有效势为
+$U_{\rm eff}=m\omega_*^2r^2/2+J^2/(2mr^2)$，另有不影响径向方程的常数$J\Omega/2$；
+$\dot\phi=\Omega/2+J/(mr^2)$与复解一致。
+正则$J$而非机械$mr^2\dot\phi$守恒，实际能量$m(\dot x^2+\dot y^2+\omega_0^2r^2)/2$也守恒。
+若写$D_tz=(\partial_t-\ii\Omega/2)z$，同一变换可看作消去恒定连接的一维规范变换；
+这只是坐标等价，并未引入新的动力学场。
+
+小振幅傅科摆的水平科里奥利力为$-2m\Omega_{\oplus}\sin\lambda\,\vect e_z\times\vect v$，
+对应$\Omega=-2\Omega_{\oplus}\sin\lambda$。所以摆面角速度为
+$-\Omega_{\oplus}\sin\lambda$；赤道为零，南北半球反号。
+\end{solution}

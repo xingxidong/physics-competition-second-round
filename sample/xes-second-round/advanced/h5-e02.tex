@@ -1,0 +1,46 @@
+\Ospace{14\baselineskip}
+\begin{examplebox}{线性浅滩上的波线为什么是摆线}
+岸线为$x$轴，离岸方向$y>0$，水深$h=\kappa y$。
+在浅水、缓变、无流模型中$v=\sqrt{gh}$。给定入射点$(x_0,y_0)$及波线方向，
+求向岸传播的轨迹，说明适用范围。
+\Ofig{e02q}{
+\fill[PaleGold](-.2,-.4)rectangle(5,0);\draw[thick](-.2,0)--(5,0)node[right]{岸线};
+\draw[->](0,0)--(0,2.3)node[above]{$y$};
+\draw[->,DeepBlue](1,1.8)--(2.2,1.1)node[midway,above]{$t_0$};
+\node[right]at(2.8,1.8){$h=\kappa y$};
+}{折射率在本题指等效波慢度，靠岸时波速降低。}
+\end{examplebox}
+\begin{solution}
+图\ref{h5:fig:e02q}的$x$平移对称，使$p_x=t_x/v$守恒。
+取任意常数速度作归一，写$n=C/\sqrt y$，并令$\theta$从$+y$方向量起，
+则$p_x=n\sin\theta$，$a=C^2/p_x^2=y_0/\sin^2\theta_0$。
+对于向$+x$传播的支，
+$t_x=1/\sqrt{1+y'^2}$，守恒式给
+$p_x=C/[\sqrt y\sqrt{1+y'^2}]$，两边平方后得
+$y'^2=a/y-1$，所以轨迹最高只能到$y=a$。
+令$y=a(1-\cos u)/2$，便有
+$\dd y/\dd u=(a/2)\sin u$、
+$y'=\cot(u/2)$（支的符号由传播方向选择）。
+两式相除得$\dd x/\dd u=a\sin^2(u/2)=a(1-\cos u)/2$，积分得
+\[
+ y=\frac a2(1-\cos u),\qquad
+ x=x_c+\frac a2(u-\sin u).
+\]
+由$(x_0,y_0)$和初始$\dd y/\dd x=\cot(u_0/2)$选择$u_0$，
+再定$x_c=x_0-a(u_0-\sin u_0)/2$。
+向岸支取$\pi<u<2\pi$，在$u=2\pi$到达岸线$x=x_c+\pi a$；
+若$x$方向反向，取镜像即可。
+\Ofig{e02s}{
+\draw[thick](-.3,0)--(6.6,0)node[right]{$y=0$};
+\draw[DeepBlue,thick,->]plot[domain=180:355,samples=60]
+({(\x*3.14159265/180-sin(\x))},{(1-cos(\x))});
+\draw[dashed](3.14159,0)--(3.14159,2)node[above]{$y_{\max}=a$};
+\node[below]at(5.9,-.25){$x=x_c+\pi a$};
+}{解图：摆线的一半从离岸转向点进入岸边；图中取$a=2$作尺度示意。}
+图\ref{h5:fig:e02s}的$\dd y/\dd x\to-\infty$，
+表示到岸时波线趋于岸的法线，波峰趋于平行岸线。
+$p_x=0$时$a$发散，应该独立取竖直直线，不能强行代参数式。
+浅水要求$kh\ll1$，几何波线还要求介质变化相对波长足够慢；
+在$h\to0$的岸边，破碎、耗散和有限波长会破坏理想模型，
+故“到岸点”是方程的数学极限，不是对真实破浪区的精确预报。
+\end{solution}

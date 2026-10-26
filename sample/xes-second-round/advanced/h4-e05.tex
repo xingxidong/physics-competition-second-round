@@ -1,0 +1,52 @@
+\Espace{12\baselineskip}
+\begin{examplebox}{上半空间的两类格林函数}
+在$z>0$取$\Delta'G=-4\pi\delta$、无穷远衰减。
+分别求平面$z'=0$上满足$G_D=0$与$\partial_{n'}G_N=0$的核，
+并说明其电像含义。
+\Efig{e05q}{
+\Eplane
+\fill(0,1.2)circle(2pt)node[above]{$r'=(x',y',z')$};
+\fill(0,-1.2)circle(2pt)node[below]{$\bar r'=(x',y',-z')$};
+\draw[dashed](0,-1.2)--(0,1.2);
+\fill(2,1)circle(2pt)node[right]{$r$};
+\draw[->](-1,0)--(-1,-.8)node[left]{$n'=-\hat z$};
+}{源点和镜点关于边界反射，物理区域在平面上方。}
+\end{examplebox}
+\begin{solution}
+图\ref{h4:fig:e05q}的平面点到两个源距离相等，故
+\[
+ G_D(r,r')=\frac1{|r-r'|}-\frac1{|r-\bar r'|},\qquad
+ G_N(r,r')=\frac1{|r-r'|}+\frac1{|r-\bar r'|}.
+\]
+镜点在求解区域外，不引入新的内部$\delta$源。
+在边界上两距离相等，$G_D=0$；
+两项在$z'=0$的源坐标导数分别为
+$+z/[\rho^2+z^2]^{3/2}$和$-z/[\rho^2+z^2]^{3/2}$，
+其中$\rho^2=(x-x')^2+(y-y')^2$。
+外法向导数为$-\partial_{z'}$，故$G_N$两项相消，
+$G_D$两项则相加为$-2z/(\rho^2+z^2)^{3/2}$。
+这给出了对边界与源强的直接核验。
+\Efig{e05s}{
+\begin{scope}
+\draw[thick](-1,0)--(1,0);\node at(0,.7){$+q$};\node at(0,-.7){$-q$};
+\node[below]at(0,-1.1){狄利克雷：反号像};
+\end{scope}
+\begin{scope}[xshift=4.5cm]
+\draw[thick](-1,0)--(1,0);\node at(0,.7){$+q$};\node at(0,-.7){$+q$};
+\node[below]at(0,-1.1){诺伊曼：同号像};
+\end{scope}
+}{解图：平面反射分别使势相消或法向导数相消。}
+图\ref{h4:fig:e05s}左侧对应接地导体的电像；
+右侧是数学上的零法向通量边界，不能把它也解释成接地导体。
+若上平面给定电势$f(x',y')$、内部无源，表示公式给
+\[
+ \phi(x,y,z)=\frac{z}{2\pi}\int_{\mathbb R^2}
+ \frac{f(x',y')\dd x'\dd y'}{[(x-x')^2+(y-y')^2+z^2]^{3/2}}.
+\]
+因为$\partial_{n'}G_D=-2z/(\rho^2+z^2)^{3/2}$，系数和正号均由外法向确定。
+核在平面积分为$1$，所以常数边界恢复同一常数；
+该常数解不衰减，使用无穷远衰减条件时应改取相容的局域边界数据。
+诺伊曼核则通过$\int G_Ng/(4\pi)$引入已知法向导数，
+具体允许数据仍须与所选远场行为相容。
+\end{solution}
+

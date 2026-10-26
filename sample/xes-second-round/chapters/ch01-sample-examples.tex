@@ -1,0 +1,481 @@
+\newcommand{\rOneExampleA}{%
+\begin{examplebox}{水流不均匀时，怎样到达正对岸}
+\FullOneBindNextFigure{full:c01:q:ex:new01}
+\begin{minipage}{\linewidth}
+河宽为 $d$，近岸为 $y=0$，对岸为 $y=d$，水流沿 $+x$，速率为 $w(y)=\kappa y$，$\kappa>0$。
+船相对水的速率恒为 $u>\kappa d/2$，船头与岸边的夹角在途中保持不变。
+从 $A(0,0)$ 出发，求到达正对岸 $B(0,d)$ 的航向、时间及对地轨迹，并求最大上游偏移。
+若不限制落点，最短渡河时间是多少？
+\label{r2ch01:ex:new01}
+\rOneRiver
+\end{minipage}
+
+\begin{solution}
+\FullOneBindNextFigure{full:c01:s:ex:new01}
+\FullOneRiverS
+结合题设图~\ref{full:c01:q:ex:new01}，解答图~\ref{full:c01:s:ex:new01}中，$M$ 处轨迹切线竖直，表示横向速度为零；因此应先从 $\dot x=-u\sin\beta+\kappa y$ 找到该点，再求上游偏移。
+
+
+令船头相对 $+y$ 向上游偏转 $\beta$，且 $-\pi/2<\beta<\pi/2$。
+相对水的速度恒定，但当地水速随位置变化，故
+\[
+ \dot x=-u\sin\beta+\kappa y,\qquad \dot y=u\cos\beta>0.
+\]
+先用横河坐标代替时间，得到
+\[
+ \frac{\dd x}{\dd y}=-\tan\beta+\frac{\kappa y}{u\cos\beta},
+ \qquad x(y)=-y\tan\beta+\frac{\kappa y^2}{2u\cos\beta}.
+\]
+轨迹积分的常数已由 $x(0)=0$ 取为零。再代入终点条件 $x(d)=0$，有
+\[
+ 0=-d\tan\beta+\frac{\kappa d^2}{2u\cos\beta}.
+\]
+两边乘 $u\cos\beta/d$，得到 $u\sin\beta=\kappa d/2$。
+另一方面，横河速度恒为 $u\cos\beta$，所以 $T=d/(u\cos\beta)$；
+在选定的角度区间内取正的余弦，解得
+\[
+ \boxed{\sin\beta=\frac{\kappa d}{2u}},\qquad
+ \boxed{T=\frac{d}{\sqrt{u^2-(\kappa d/2)^2}}}.
+\]
+题设保证 $\cos\beta>0$；若 $u=\kappa d/2$，只剩沿岸航向，不能在有限时间横渡。
+令 $V_y=\sqrt{u^2-(\kappa d/2)^2}$，则
+\[
+ \boxed{x(y)=\frac{\kappa}{2V_y}y(y-d),\quad0\leq y\leq d}.
+\]
+船先向上游偏，再折向下游，到达正对岸时只要求总漂移为零，并不要求沿途 $\dot x=0$。
+轨迹的最左点满足 $\dd x/\dd y=0$，在 $y=d/2$，所以最大上游偏移为
+\[
+ \boxed{-x_{\min}=\frac{\kappa d^2}{8V_y}}.
+\]
+由运动方程还可检验 $\ddot x=\kappa V_y$、$\ddot y=0$；船头恒定并不意味着对地速度恒定。
+若不限制落点，任意航向都有 $\dot y\leq u$，故 $T\geq d/u$。
+始终把船头指向正对岸方向即可取等号，此时
+\[
+ \boxed{T_{\min}=d/u},\qquad \boxed{x(d)=\kappa d^2/(2u)}.
+\]
+前一问的 $T$ 是定航向且到达 $B$ 的时间；本题没有声称它在允许任意变航向的到 $B$ 路径中最短。
+$\kappa\to0$ 时曲线变为直线、上游偏移趋于零，结果连续回到静水情形。
+\end{solution}\end{examplebox}}
+
+\newcommand{\rOneExampleB}{%
+\begin{examplebox}{从速度方向反求轨迹}
+\FullOneBindNextFigure{full:c01:q:ex:new02}
+\begin{minipage}{\linewidth}
+质点由原点出发，在固定直角坐标系中满足 $v_x=u>0$、$v_y=\Omega x$，其中 $\Omega>0$。
+求运动方程、轨迹方程、速率与加速度，并说明轨迹切线方向如何由题设确定。
+\label{r2ch01:ex:new02}
+\end{minipage}
+
+\rOneParabola
+\begin{solution}
+\FullOneBindNextFigure{full:c01:s:ex:new02}
+结合题设图~\ref{full:c01:q:ex:new02}，解答图~\ref{full:c01:s:ex:new02}中，$P$ 处的速度沿切线，切线斜率是两个速度分量的比值 $v_y/v_x$，不是单独的 $v_y$。
+
+
+先利用最简单的分量 $\dot x=u$，由初值 $x(0)=0$ 得 $x=ut$。
+代入另一分量并积分，
+\[
+ \dot y=\Omega ut,\qquad y=\frac12\Omega ut^2.
+\]
+故
+\[
+ \boxed{y=\frac{\Omega}{2u}x^2\quad(x\geq0)},\qquad
+ \boxed{v=u\sqrt{1+\Omega^2t^2}},\qquad
+ \boxed{\vect a=\Omega u\uvec e_y}.
+\]
+也可先消去时间：$\dd y/\dd x=v_y/v_x=\Omega x/u$，积分并用过原点条件，直接得到轨迹。
+这里斜率等于切线与 $+x$ 夹角的正切；把 $v_y$ 直接当作斜率会漏掉量纲为速度的 $u$。
+\rOneParabola
+最后把 $x=ut$ 代回轨迹得到同一个 $y(t)$。轨迹是抛物线，但质点从顶点向右上方运动，
+加速度向上；“抛物线”这一形状本身并不等于“向下受重力的抛体”。
+$\Omega\to0$ 时，模型连续退化为沿 $x$ 轴的匀速直线运动。
+
+\end{solution}\end{examplebox}}
+
+\newcommand{\rOneExampleC}{%
+\begin{examplebox}{已知路程规律，求曲线上的加速度}
+\FullOneBindNextFigure{full:c01:q:ex:new03}
+\begin{minipage}{\linewidth}
+轨迹为 $y=x^2/(2\ell)$，$\ell>0$。质点从顶点沿 $x>0$ 一侧运动，路程满足
+$s(t)=bt^2+ct$，$b,c>0$。求顶点处的切向、法向加速度；再给出任意位置 $x$ 的加速度分解。
+\label{r2ch01:ex:new03}
+\rOneParabola
+\end{minipage}
+
+\begin{solution}
+\FullOneBindNextFigure{full:c01:s:ex:new03}
+\FullOneCurvatureS
+结合题设图~\ref{full:c01:q:ex:new03}，解答图~\ref{full:c01:s:ex:new03}中，$\uvec\tau$ 与 $\uvec n$ 正交，故路程规律决定切向项，曲率决定法向项，两项最后按矢量相加。
+
+
+已知的是沿曲线量取的路程，故可以直接得到速率与切向加速度：
+\[
+ v=\dot s=2bt+c,\qquad a_\tau=\dot v=2b.
+\]
+轨迹的几何量需单独求取。令 $q=x/\ell$，由 $y'=q$、$y''=1/\ell$ 得
+$\rho=(1+y'^2)^{3/2}/|y''|$。
+因为质点向 $x$ 增大的方向运动，切向取 $(1,y')$ 的方向；又因 $y''>0$，曲线向上凹，
+主法向为切向逆时针转过 $90^\circ$ 的方向。分别归一化后得到
+\[
+ \rho=\ell(1+q^2)^{3/2},\qquad
+ \uvec\tau=\frac{(1,q)}{\sqrt{1+q^2}},\qquad
+ \uvec n=\frac{(-q,1)}{\sqrt{1+q^2}}.
+\]
+所以顶点 $x=0,t=0$ 处
+\[
+ \boxed{a_\tau=2b,\quad a_n=c^2/\ell},\qquad
+ \boxed{\vect a(0)=2b\uvec e_x+(c^2/\ell)\uvec e_y}.
+\]
+一般位置的结果为
+\[
+ \boxed{\vect a=2b\uvec\tau+
+ \frac{(2bt+c)^2}{\ell(1+q^2)^{3/2}}\uvec n}.
+\]
+其中 $x,t$ 不能任意独立取值。由弧长积分，
+\[
+ bt^2+ct=\int_0^x\sqrt{1+\xi^2/\ell^2}\,\dd\xi
+ =\frac\ell2\left[q\sqrt{1+q^2}+\ln(q+\sqrt{1+q^2})\right].
+\]
+弧长原函数可以用分部积分求出，无需记忆。令
+$I(q)=\int_0^q\sqrt{1+z^2}\,\dd z$，则
+\[
+ I=q\sqrt{1+q^2}-\int_0^q\frac{z^2}{\sqrt{1+z^2}}\,\dd z
+ =q\sqrt{1+q^2}-I+\int_0^q\frac{\dd z}{\sqrt{1+z^2}}.
+\]
+最后一个积分为 $\ln(q+\sqrt{1+q^2})$，因为该对数的导数正是
+$1/\sqrt{1+q^2}$，且在 $q=0$ 时为零。移项得到 $2I$，再乘 $\ell$，就是上面的弧长表达式。
+右边在 $x\geq0$ 单调增加，故给定 $t\geq0$ 可唯一确定 $x$。
+反过来，已知位置时也可先算弧长 $s(x)$，再由二次方程的非负根求时间：
+\[
+ t(x)=\frac{\sqrt{c^2+4bs(x)}-c}{2b},\qquad
+ v^2=(2bt+c)^2=c^2+4bs(x).
+\]
+因此完全用位置表示的加速度是
+\[
+ \vect a(x)=2b\uvec\tau+
+ \frac{c^2+4bs(x)}{\ell(1+x^2/\ell^2)^{3/2}}\uvec n.
+\]
+这里舍去的另一根为负，不属于从顶点出发后的运动。
+当 $b\to0$ 时速率恒定，切向加速度为零，但曲率非零，法向加速度仍存在。
+本题无需先反解复杂的 $x(t)$；轨迹几何和路程规律分别处理更直接。
+\end{solution}\end{examplebox}}
+
+\newcommand{\rOneExampleD}{%
+\begin{examplebox}{定向拦截与相对速度}
+\FullOneBindNextFigure{full:c01:q:ex:new04}
+\begin{minipage}{\linewidth}
+目标初始在 $B(L,0)$，随后以恒速 $v$ 沿 $+y$ 运动。拦截者从 $A(0,0)$ 同时出发，速率恒为 $u>v$，
+选择一个固定航向后作直线运动。求航向与相遇时间，并证明该时间在允许转弯的路径中也最短。
+\label{r2ch01:ex:new04}
+\rOneIntercept
+\end{minipage}
+
+\begin{solution}
+\FullOneBindNextFigure{full:c01:s:ex:new04}
+\FullOneInterceptS
+结合题设图~\ref{full:c01:q:ex:new04}，解答图~\ref{full:c01:s:ex:new04}中，$AC$ 为拦截者路程，$BC=vT$ 为目标位移；右侧速度相减的三角形说明相对速度的竖直分量必须消失。
+
+
+相遇位置必为 $C=(L,vT)$，拦截者的直线路程是 $\sqrt{L^2+v^2T^2}$。
+由 $uT=\sqrt{L^2+v^2T^2}$ 得
+\[
+ \boxed{T=\frac{L}{\sqrt{u^2-v^2}}},\qquad
+ \boxed{\sin\theta=v/u},\qquad 0<\theta<\pi/2.
+\]
+也可在随目标平动的系中要求相对速度正沿 $+x$：拦截者的 $y$ 分速度必须为 $v$，
+于是 $x$ 分速度为 $\sqrt{u^2-v^2}$，以此速度消除横向距离 $L$。
+对任意允许转弯的路径，长度 $uT$ 不小于端点距离，所以
+\[
+ uT\geq\sqrt{L^2+v^2T^2}\quad\Rightarrow\quad
+ T\geq L/\sqrt{u^2-v^2}.
+\]
+定向直线航行使不等式取等号。这与“每一刻都指向目标当前位置”的纯追踪规则不同；
+后者一般走曲线，所需时间更长。$v=0$ 时回到 $T=L/u$；$u\downarrow v$ 时有限时间拦截消失。
+\end{solution}\end{examplebox}}
+
+\newcommand{\rOneExampleE}{%
+\begin{examplebox}{转动导槽中的匀速滑块}
+\FullOneBindNextFigure{full:c01:q:ex:new05}
+\begin{minipage}{\linewidth}
+一条通过固定点 $O$ 的直导槽以恒定角速度 $\Omega>0$ 在平面内逆时针转动。
+滑块相对导槽从 $O$ 向外以恒速 $u>0$ 滑动。取 $t=0$ 时槽沿 $+x$，求滑块对地的轨迹、速度和加速度。
+\label{r2ch01:ex:new05}
+\rOneSpiral
+\end{minipage}
+
+\begin{solution}
+\FullOneBindNextFigure{full:c01:s:ex:new05}
+\FullOneSpiralS
+结合题设图~\ref{full:c01:q:ex:new05}，解答图~\ref{full:c01:s:ex:new05}中，向心项指回 $O$，横向项沿 $\uvec e_\theta$；这两个方向随导槽一起转动，求导时必须同时处理。
+
+
+槽内观察到的径向速率为 $\dot r=u$，故 $r=ut$；槽的角度为 $\theta=\Omega t$。
+消去时间即得阿基米德螺线 $r=(u/\Omega)\theta$，其中 $t\geq0$。
+活动基矢随槽转动，$\dot{\uvec e}_r=\Omega\uvec e_\theta$、
+$\dot{\uvec e}_\theta=-\Omega\uvec e_r$。从位矢 $\vect r=ut\uvec e_r$ 逐项求导，
+\begin{align*}
+ \vect v&=u\uvec e_r+ut\dot{\uvec e}_r,\\
+ \vect a&=u\dot{\uvec e}_r+\Omega u\uvec e_\theta
+          +\Omega ut\dot{\uvec e}_\theta.
+\end{align*}
+代入两个基矢导数，速度和加速度分别是
+\[
+ \boxed{\vect v=u\uvec e_r+\Omega ut\uvec e_\theta},\qquad
+ \boxed{\vect a=-\Omega^2ut\uvec e_r+2\Omega u\uvec e_\theta}.
+\]
+不能因“槽内匀速”就设绝对加速度为零。径向项来自牵连转动；横向有两个相等贡献：
+径向速度 $u\uvec e_r$ 的方向在改变，切向速度 $\Omega r\uvec e_\theta$ 的大小也在增加。
+具体地，前者给 $u\Omega\uvec e_\theta$，后者再给 $\Omega u\uvec e_\theta$，合成科里奥利项。
+速率和加速度大小为
+\[
+ v=u\sqrt{1+\Omega^2t^2},\qquad
+ a=\Omega u\sqrt{4+\Omega^2t^2}.
+\]
+用 $x=ut\cos\Omega t$、$y=ut\sin\Omega t$ 直接二次求导可得到同样结果。
+$t=0$ 的极点基矢按槽的方向连续延拓，直角坐标导数给 $\vect a(0)=2\Omega u\uvec e_y$，并无物理发散。
+\end{solution}\end{examplebox}}
+
+\newcommand{\rOneExampleF}{%
+\begin{examplebox}{沿墙滑杆：为何要对约束求导两次}
+\FullOneBindNextFigure{full:c01:q:ex:new06}
+\begin{minipage}{\linewidth}
+长为 $l$ 的刚杆两端分别沿水平地面和竖直墙面滑动。地面端 $A$ 到墙的距离为 $x$，
+墙面端 $B$ 的高度为 $y>0$。若 $A$ 向右以恒速 $u$ 运动，求 $B$ 的速度、加速度和杆的角速度。
+\label{r2ch01:ex:new06}
+\rOneLadder
+\end{minipage}
+
+\begin{solution}
+\FullOneBindNextFigure{full:c01:s:ex:new06}
+\FullOneLadderS
+结合题设图~\ref{full:c01:q:ex:new06}，解答图~\ref{full:c01:s:ex:new06}中，$A,B$ 的坐标组成直角三角形；$C$ 只用于判断速度瞬心，墙端加速度仍由 $x^2+y^2=l^2$ 二次求导。
+
+
+先写适用于整个运动区间的约束 $x^2+y^2=l^2$，再求导：
+\[
+ x\dot x+y\dot y=0\quad\Rightarrow\quad
+ \boxed{\dot y=-xu/y}.
+\]
+再次求导时不能只对速度求导：
+\[
+ \dot x^2+x\ddot x+\dot y^2+y\ddot y=0.
+\]
+代入 $\dot x=u$、$\ddot x=0$ 和 $\dot y=-xu/y$，得到
+\[
+ y\ddot y=-u^2-\frac{x^2u^2}{y^2}
+ =-\frac{u^2(x^2+y^2)}{y^2}=-\frac{u^2l^2}{y^2}.
+\]
+最后除以仍为正的 $y$，得到
+\[
+ \boxed{\ddot y=-\frac{u^2l^2}{y^3}}.
+\]
+设从 $+x$ 到杆方向 $A\to B$ 的有向角为 $\theta$，则
+$\overrightarrow{AB}=(-x,y)$，且
+\[
+ \vect v_B-\vect v_A=(-u,-xu/y)
+ =\omega\uvec e_z\times(-x,y).
+\]
+比较 $x$ 分量可得 $\boxed{\omega=u/y>0}$，再求导得 $\dot\omega=xu^2/y^3$。
+若只关心杆与地面锐角 $\phi$，则 $\theta=\pi-\phi$，所以 $\dot\phi=-u/y$。
+当 $y\to0$，在保持端点 $A$ 匀速的理想约束下公式发散，说明驱动条件不能以有限速度平滑维持到完全放平。
+这是约束退化，不是所有真实滑杆都会产生无限加速度。
+\end{solution}\end{examplebox}}
+
+\newcommand{\rOneExampleG}{%
+\begin{examplebox}{斜绳提升：速度比会随几何改变}
+\FullOneBindNextFigure{full:c01:q:ex:new07}
+\begin{minipage}{\linewidth}
+小车 $P$ 沿水平直线向右以恒速 $u$ 运动。固定小滑轮 $Q$ 在该直线上方高 $h$，
+一根不可伸长绳由小车斜向经过 $Q$，再竖直悬挂物块。忽略轮的半径，绳始终绷紧。
+令小车到 $Q$ 正下方的距离为 $x>0$，竖直绳长为 $y$，求物块的竖直速度和加速度。
+\label{r2ch01:ex:new07}
+\rOneHoist
+\end{minipage}
+
+\begin{solution}
+\FullOneBindNextFigure{full:c01:s:ex:new07}
+\FullOneHoistS
+结合题设图~\ref{full:c01:q:ex:new07}，解答图~\ref{full:c01:s:ex:new07}中，斜绳方向的投影给出收绳速率，竖直绳因此缩短；按题设向下为正时，物块速度取负号。
+
+
+两段变长部分相加为常量，故
+\[
+ \sqrt{x^2+h^2}+y=L,\qquad \dot x=u.
+\]
+取物块向下为正，对约束求导得
+\[
+ \boxed{\dot y=-\frac{xu}{\sqrt{x^2+h^2}}}.
+\]
+物块实际向上；随着小车远离，斜绳的水平分量增大，向上速率逐渐趋近 $u$。
+再次求导时，分子 $x$ 和分母 $\sqrt{x^2+h^2}$ 都随时间变化：
+\begin{align*}
+ \ddot y&=-u\frac{\dd}{\dd t}\left[x(x^2+h^2)^{-1/2}\right]\\
+ &=-u\left[\frac{u}{\sqrt{x^2+h^2}}-
+ \frac{x^2u}{(x^2+h^2)^{3/2}}\right].
+\end{align*}
+通分后分子中的 $x^2$ 抵消，留下 $h^2$，得到
+\[
+ \boxed{\ddot y=-\frac{u^2h^2}{(x^2+h^2)^{3/2}}}.
+\]
+如果小车并非匀速，则通式应多一项：
+\[
+ \ddot y=-\frac{x\ddot x}{\sqrt{x^2+h^2}}
+          -\frac{h^2\dot x^2}{(x^2+h^2)^{3/2}}.
+\]
+后一项完全由速度比随位置改变而来。$x=0$ 的瞬间物块速度为零，加速度却为 $-u^2/h$；
+$x\gg h$ 时 $\dot y\to-u$、$\ddot y\to0$，与几乎水平的斜绳相符。
+这些极限须仍满足 $y>0$ 和绳绷紧；绳长耗尽后原模型不再适用。
+\end{solution}\end{examplebox}}
+
+\newcommand{\rOneExampleH}{%
+\begin{examplebox}{接地点静止，为什么仍有加速度}
+\FullOneBindNextFigure{full:c01:q:ex:new08}
+\begin{minipage}{\linewidth}
+半径为 $R$ 的圆盘沿静止水平面向右纯滚，圆心的速度、加速度分别为 $U\uvec e_x$、$A\uvec e_x$。
+求此刻接地材料点 $P$ 和最高材料点 $H$ 的速度、加速度；比较几何接地点 $G$ 的运动。
+\label{r2ch01:ex:new08}
+\rOneWheel
+\end{minipage}
+
+\begin{solution}
+\FullOneBindNextFigure{full:c01:s:ex:new08}
+\FullOneWheelS
+结合题设图~\ref{full:c01:q:ex:new08}，解答图~\ref{full:c01:s:ex:new08}中，接地材料点 $P$ 与几何接地点 $G$ 此刻重合；上方点 $H$ 的两个加速度分量要与 $P$ 分别计算。
+
+
+逆时针为角速度正向，纯滚条件为 $U+R\omega_z=0$，故给出 $\vect\omega=-(U/R)\uvec e_z$、
+$\vect\beta=-(A/R)\uvec e_z$。对同一个材料点使用刚体公式
+\[
+ \vect v=\vect v_O+\vect\omega\times\vect r_{/O},\qquad
+ \vect a=\vect a_O+\vect\beta\times\vect r_{/O}
+ +\vect\omega\times(\vect\omega\times\vect r_{/O}).
+\]
+对 $P$，相对圆心的位置为 $-R\uvec e_y$。
+转动速度为 $-U\uvec e_x$，角加速度项为 $-A\uvec e_x$，
+而双重叉积项为 $-\omega^2\vect r_{P/O}=(U^2/R)\uvec e_y$，故
+\[
+ \boxed{\vect v_P=0},\qquad
+ \vect a_P=A\uvec e_x-A\uvec e_x+(U^2/R)\uvec e_y
+ =\boxed{(U^2/R)\uvec e_y}.
+\]
+两个水平项恰好抵消，但指向圆心的加速度不会消失。对 $H$，相对位置为 $+R\uvec e_y$，得
+\[
+ \boxed{\vect v_H=2U\uvec e_x},\qquad
+ \boxed{\vect a_H=2A\uvec e_x-(U^2/R)\uvec e_y}.
+\]
+几何接地点按“圆心在地面上的投影”定义，故
+$\vect v_G=U\uvec e_x$、$\vect a_G=A\uvec e_x$。
+它每时每刻对应不同的圆盘材料；不能对“当前接地材料点速度为零”直接求导而声称 $\vect a_P=0$。
+若给圆盘上的 $P$ 做油漆标记并追踪该标记，它下一瞬间就离开接触位置。
+当 $U=0$ 而 $A\ne0$ 时，当前接地材料点加速度确为零，但最高点仍有 $2A$ 的水平加速度，提供另一项检验。
+\end{solution}\end{examplebox}}
+
+\newcommand{\rOneExampleI}{%
+\begin{examplebox}{固定初速的可达边界}
+\FullOneBindNextFigure{full:c01:q:ex:new09}
+\begin{minipage}{\linewidth}
+从原点向右上方以固定初速 $v_0$ 发射质点，仰角 $0<\alpha<\pi/2$ 可调，重力加速度为 $g$。
+对给定 $x>0$，求质点能够达到的最大高度；进一步判断目标 $(x,y)$ 是否可达。若仰角只能在 $[\alpha_1,\alpha_2]\subset(0,\pi/2)$ 内取值，求固定 $x$ 处可达高度的上下边界。
+\label{r2ch01:ex:new09}
+\rOneEnvelope
+\end{minipage}
+
+\begin{solution}
+\FullOneBindNextFigure{full:c01:s:ex:new09}
+结合题设图~\ref{full:c01:q:ex:new09}，解答图~\ref{full:c01:s:ex:new09}中，粗线是发射参数取极值后得到的边界，细线对应一个固定发射角；受限情形还要检查允许参数区间。
+
+
+运动方程是 $x=v_0\cos\alpha\,t$、$y=v_0\sin\alpha\,t-gt^2/2$。
+由于 $x>0$、$\cos\alpha>0$，可用 $t=x/(v_0\cos\alpha)>0$ 消去时间。
+再用 $1/\cos^2\alpha=1+\tan^2\alpha$，令 $p=\tan\alpha>0$，得到
+\[
+ y=xp-\frac{gx^2}{2v_0^2}(1+p^2).
+\]
+在固定 $x$ 下，这是关于 $p$ 的开口向下二次式。极值条件给
+$p_*=v_0^2/(gx)>0$，所以
+\[
+ \boxed{y_{\max}(x)=\frac{v_0^2}{2g}-\frac{gx^2}{2v_0^2}}.
+\]
+目标能否到达，要把上式当作关于 $p$ 的方程。令 $K=gx^2/(2v_0^2)>0$，则
+\[
+ Kp^2-xp+(K+y)=0,\qquad \Delta=x^2-4K(K+y).
+\]
+$\Delta\geq0$ 等价于 $y\leq x^2/(4K)-K=y_{\max}(x)$，这只保证实根；还需 $p>0$。
+两根之和为 $2v_0^2/(gx)>0$，故只要有实根，就至少有一根正根。
+对应时间 $t=x\sqrt{1+p^2}/v_0>0$，因而在没有地面阻挡的理想空间中该条件充分。
+边界上两根合并；边界下通常有两种发射角，但当 $y\leq-gx^2/(2v_0^2)$ 时只剩一根严格为正，
+不能笼统声称每个内部点都有两种向上发射方案。
+若地面为 $y=0$ 且首次落地后运动终止，还须只讨论落地以前的可达点。
+取 $y=0$ 得最大水平射程 $v_0^2/g$，边界对应 $p=1$ 即 $45^\circ$，与熟知结果一致。
+
+\textbf{仰角受限时必须重新求边界。}设 $p_i=\tan\alpha_i$，$K=gx^2/(2v_0^2)$，
+记 $f_x(p)=xp-K(1+p^2)$。$p$ 只能在闭区间 $[p_1,p_2]$ 内变化。
+将函数配方：
+\[
+ f_x(p)=y_{\max}(x)-K(p-p_*)^2,\qquad p_* =\frac{v_0^2}{gx}.
+\]
+因 $K>0$，最大化高度就是在允许区间内选择离 $p_*$ 最近的 $p$。
+若 $p_*>p_2$，整个区间在顶点左侧，$f_x'(p)=2K(p_*-p)>0$，最大值在右端点 $p_2$；
+若 $p_1\leq p_*\leq p_2$，顶点本身可取，最大值在 $p_*$；
+若 $p_*<p_1$，整个区间在顶点右侧，函数递减，最大值在左端点 $p_1$。
+\rTwoOneFig{
+\foreach \shift/\vertex/\best/\title in {0/2.2/1.8/{$p_*>p_2$},3.7/1.2/1.2/{$p_1\leq p_*\leq p_2$},7.4/.2/.6/{$p_*<p_1$}}{
+\begin{scope}[xshift=\shift cm]
+\draw[axis](0,0)--(2.8,0)node[right]{$p$};
+\draw[guide](.6,0)--(.6,2);\draw[guide](1.8,0)--(1.8,2);
+\draw[TextGray,domain=0:2.5,samples=35]plot(\x,{1.8-.26*(\x-\vertex)^2});
+\draw[curve,domain=.6:1.8,samples=25]plot(\x,{1.8-.26*(\x-\vertex)^2});
+\node[point]at(\best,{1.8-.26*(\best-\vertex)^2}){};
+\draw[guide](\vertex,1.8)--(\vertex,2.15)node[above]{$p_*$};
+\node[below]at(.6,0){$p_1$};\node[below]at(1.8,0){$p_2$};
+\node at(1.25,-.75){\title};
+\end{scope}}
+}{固定 $x$ 后，把高度看成发射参数 $p$ 的函数；粗线为允许区间，实点为最高可达值对应的参数。}
+最后把顶点位置条件换成 $x$ 的条件。由于 $x,p_1,p_2$ 均为正，
+$p_*>p_2$ 等价于 $x<v_0^2/(gp_2)$，$p_*<p_1$ 等价于 $x>v_0^2/(gp_1)$。
+因此上边界对应
+\[
+ p_{\rm best}=\begin{cases}
+ p_2,&0<x<v_0^2/(gp_2),\\
+ v_0^2/(gx),&v_0^2/(gp_2)\leq x\leq v_0^2/(gp_1),\\
+ p_1,&x>v_0^2/(gp_1).
+ \end{cases}
+\]
+于是 $y_{\rm upper}=f_x(p_{\rm best})$。两端区间的上边界是极限发射角的轨迹，
+只有中间一段仍是自由抛射包络。由于 $f_x$ 为凹函数，其最小值在端点取得：
+\[
+ \boxed{y_{\rm lower}=\min\{f_x(p_1),f_x(p_2)\}}.
+\]
+具体地，$f_x(p_2)-f_x(p_1)=(p_2-p_1)[x-K(p_1+p_2)]$，
+若 $p_2>p_1$，再提取正因子 $(p_2-p_1)x$，可见差值的符号由
+$1-gx(p_1+p_2)/(2v_0^2)$ 决定。令 $x_c=2v_0^2/[g(p_1+p_2)]$，则
+\[
+ y_{\rm lower}=\begin{cases}
+ f_x(p_1),&0<x\leq x_c,\\
+ f_x(p_2),&x\geq x_c.
+ \end{cases}
+\]
+在 $x_c$ 处两个端点高度相同，所以下边界连续地交换分支。
+若 $p_1=p_2$，允许角度只有一个，上下边界都退化为同一条轨迹，不必讨论分支交换。
+连续函数将区间映为区间，因此可达条件是
+\[
+ \boxed{y_{\rm lower}(x)\leq y\leq y_{\rm upper}(x)}.
+\]
+只有检查自由包络会误收仰角范围以外的解；角度受限后，也不能再把整个下方区域都当成可达。
+\rTwoOneFig{
+\draw[axis](-.2,0)--(3,0)node[right]{$x$};\draw[axis](0,-2)--(0,1.8)node[above]{$y$};
+\fill[Blue!10] plot[domain=0:1,samples=30](\x,{2*\x-1.25*\x*\x})
+--plot[domain=1:2,samples=50](\x,{1-\x*\x/4})
+--plot[domain=2:2.2,samples=15](\x,{\x-.5*\x*\x})
+--plot[domain=2.2:1.333333,samples=25](\x,{2*\x-1.25*\x*\x})
+--plot[domain=1.333333:0,samples=40](\x,{\x-.5*\x*\x})--cycle;
+\draw[curve,domain=0:1,samples=30]plot(\x,{2*\x-1.25*\x*\x});
+\draw[curve,domain=1:2,samples=50]plot(\x,{1-\x*\x/4});
+\draw[curve,domain=2:2.2,samples=15]plot(\x,{\x-.5*\x*\x});
+\draw[TextGray,domain=0:1.333333,samples=40]plot(\x,{\x-.5*\x*\x});
+\draw[TextGray,domain=1.333333:2.2,samples=30]plot(\x,{2*\x-1.25*\x*\x});
+\draw[guide](1,0)--(1,.75);\draw[guide](2,0)--(2,-1);
+\node[align=left,right]at(3.4,.4){示例：$p_1=1,\ p_2=2$\\粗线：分段上边界\\细线：分段下边界\\阴影：可达高度区间};
+}{限制仰角后的可达区域示意，取 $v_0^2/g=2$ 个长度单位；不设地面阻挡。}
+
+\end{solution}\end{examplebox}}

@@ -1,0 +1,32 @@
+\chapter{弹性体与机械波}
+\label{r2ch07:chapter}
+\input{chapters/ch07-diagrams.tex}
+\input{chapters/ch07-extra-diagrams.tex}
+\input{chapters/ch07-review-figures.tex}
+\begingroup
+% 补齐题图后允许题框自然分页，图与图注保持同页。
+\RenewDocumentEnvironment{practicebox}{m}{%
+  \refstepcounter{practice}%
+  \begin{tcolorbox}[enhanced,breakable,colback=white,colframe=RuleGray,
+    boxrule=0.5pt,arc=0mm,title={练~\thepractice\quad #1},fonttitle=\bfseries,
+    coltitle=Ink,colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]
+}{\end{tcolorbox}}
+\ifdefined\rTwoExercisesOnly
+\input{chapters/ch07-practice.tex}
+\input{chapters/ch07-extra-practice.tex}
+\else
+\begin{definitionbox}{本章怎样学}
+弹性体中相邻材料点的位移不同，就会产生形变和内力；微元两侧内力之差使它加速，这一联系把局部振动组织成向外传播的波。材料点的运动与波形的传播是两个不同过程，分别对应位移的时间变化和相位在空间中的移动。端点装置又决定反射波怎样叠加入射波，因而同一端点可以是位移波节、声压波腹。建立这些联系以后，能量密度描述某处储存多少能量，跨截面的功率则说明能量怎样传到下一处。本章将以棒、弦和膜的具体微元及边界图贯通这些关系。
+\end{definitionbox}
+\input{chapters/ch07-theory.tex}
+\input{chapters/ch07-examples.tex}
+
+\input{chapters/ch07-practice.tex}
+\input{chapters/ch07-extra-practice.tex}
+
+\input{chapters/ch07-solutions.tex}
+\input{chapters/ch07-extra-solutions.tex}
+\fi
+\endgroup
+
+\let\bookcaption\FullSevenOriginalCaption

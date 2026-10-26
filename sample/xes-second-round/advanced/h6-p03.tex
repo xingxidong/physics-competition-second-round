@@ -1,0 +1,37 @@
+\Qspace{14\baselineskip}
+\begin{practicebox}{C｜反线性算符与左矢的定义域}
+设$J:\mathcal H\to\mathcal H^*$为Riesz反线性对应，$A:\mathcal H\to\mathcal H$反线性。
+分别判定$JA$和$JAJ^{-1}$的线性类型；
+在有限维正交基中写$A=UK$（$K$逐项共轭），给出其反线性伴随。
+\Qfig{p03q}{
+\node(a)at(0,0){$\mathcal H$};\node(b)at(2.2,0){$\mathcal H$};\node(c)at(4.4,0){$\mathcal H^*$};
+\draw[->](a)--(b)node[midway,above]{$A$};\draw[->](b)--(c)node[midway,above]{$J$};
+}{两次反线性复合为线性，但起点与终点必须写清楚。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+图\ref{h6:fig:p03q}中
+$JA(\lambda\psi+\mu\phi)=J(\lambda^*A\psi+\mu^*A\phi)
+=\lambda JA\psi+\mu JA\phi$，所以$JA:\mathcal H\to\mathcal H^*$线性。
+但它不是左矢空间上的自映射。
+\Qfig{p03s}{
+\node(a)at(0,0){$\mathcal H^*$};\node(b)at(2,0){$\mathcal H$};
+\node(c)at(4,0){$\mathcal H$};\node(d)at(6,0){$\mathcal H^*$};
+\draw[->](a)--(b)node[midway,above]{$J^{-1}$};
+\draw[->](b)--(c)node[midway,above]{$A$};\draw[->](c)--(d)node[midway,above]{$J$};
+}{解图：在左矢空间诱导的自映射包含三次反线性，因此仍反线性。}
+对图\ref{h6:fig:p03s}的$B=JAJ^{-1}$，
+标量依次共轭三次，故$B(\lambda f)=\lambda^*Bf$。
+若$A$线性，则诱导的$B$也线性。不能用前一个映射的结论替代后一个。
+
+对反线性伴随采用
+$\langle A\psi|\phi\rangle=\overline{\langle\psi|A^\dagger\phi\rangle}$。
+令$\psi,\phi$为坐标列，$A=UK$时
+$\langle A\psi|\phi\rangle=(U\psi^*)^\dagger\phi=\psi^{\mathsf T}U^\dagger\phi$。
+若取$A^\dagger\phi=(U^\dagger\phi)^*=KU^\dagger\phi$，
+则$\overline{\psi^\dagger A^\dagger\phi}
+=\psi^{\mathsf T}U^\dagger\phi$，逐项吻合定义，故$A^\dagger=KU^\dagger$。
+例如$A=K$有$A^\dagger=K$，但$K$仍不是复线性算符；
+“自伴”的反线性关系不能混同量子可观测量所需的线性自伴算符。
+本题的关键是同时注明映射类型和定义域，而非仅凭左矢符号搬动算符。
+\end{solution}\fi
+

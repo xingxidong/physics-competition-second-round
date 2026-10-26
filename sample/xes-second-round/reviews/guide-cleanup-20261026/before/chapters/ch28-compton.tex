@@ -1,0 +1,76 @@
+\subsection{康普顿散射：光子和自由电子共同满足守恒}\label{r2ch28:compton}
+光电效应中，金属提供束缚和反冲自由度；康普顿模型则研究一个光子与一个初静止、可视为自由的电子碰撞，末态仍为一个光子和一个电子。电子初始有静能 $m_ec^2$，不能只把光子的能量分给两个“无初能”产物。先忽略束缚、初始热运动和多次散射，再由能量、动量守恒确定单次碰撞允许的结果。
+
+取入射光子沿 $+x$，能量为 $E$、波长为 $\lambda$，散射光子能量为 $E'$、与 $+x$ 成角 $\theta$。电子反冲在另一侧，与 $+x$ 的夹角大小为 $\varphi$。记电子末动量为 $\vect p_e$、动能为 $K_e$，则
+\[
+ K_e=E-E',\qquad
+ p_{ex}c=E-E'\cos\theta,\qquad p_{ey}c=-E'\sin\theta.
+\]
+\QUfig{t11}{\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](-2.4,0)--(4.1,0)node[right]{$x$};
+\draw[vector](-2.2,.12)--(-.25,.12)node[midway,above]{$E/c$};
+\fill(0,0)circle(2pt);\node[below left]at(0,0){$O$};
+\draw[vector](0,0)--(1.8,2.1)node[above right]{$E'/c$};
+\draw[vector](0,0)--(2.9,-1.1)node[right]{$\vect p_e$};
+\draw[TextGray](.7,0)arc(0:49.399:.7);\node at(.9,.5){$\theta$};
+\draw[TextGray](1,0)arc(0:-20.772:1);\node at(1.35,-.25){$\varphi$};
+\node[align=left,anchor=west]at(4.5,1){电子初静止\\$\theta$：光子散射角\\$\varphi$：电子反冲角};
+\end{tikzpicture}}{两个出射角分别属于不同粒子，电子动量等于两光子动量之差；箭长仅示意。}
+图~\ref{r2ch28:fig:t11} 的上下动量分量抵消。用电子的相对论能量关系，
+\[
+ (m_ec^2+K_e)^2=m_e^2c^4+p_e^2c^2,\qquad
+ p_e^2c^2=E^2+E'^2-2EE'\cos\theta .
+\]
+将 $K_e=E-E'$ 代入并消去同类项，得到
+\begin{equation}
+ m_ec^2(E-E')=EE'(1-\cos\theta),\qquad
+ \frac1{E'}-\frac1E=\frac{1-\cos\theta}{m_ec^2}.
+ \label{r2ch28:compton-energy}
+\end{equation}
+再用 $E=hc/\lambda$，得到康普顿波长位移
+\begin{equation}
+ \lambda'-\lambda=\lambda_C(1-\cos\theta),\qquad
+ \lambda_C=\frac h{m_ec}.
+ \label{r2ch28:compton-shift}
+\end{equation}
+这里是普通康普顿波长，含 $h$；若误用 $\hbar/(m_ec)$，会少一个 $2\pi$。能量式与波长式是同一守恒关系的两种表达，并不需要另外假定电子作非相对论运动。电子动能接近静能时，仍须使用 $p_ec=\sqrt{K_e(K_e+2m_ec^2)}$，不能用 $\sqrt{2m_eK_e}$ 替代精确动量。
+
+\subsection{用角度和能量范围检查观测量}
+令无量纲入射能量 $\xi=E/(m_ec^2)$，则
+\[
+ E'=\frac E{1+\xi(1-\cos\theta)},\qquad
+ K_e=\frac{E\xi(1-\cos\theta)}{1+\xi(1-\cos\theta)}.
+\]
+对 $0\le\theta\le\pi$，$1-\cos\theta$ 从0增加到2，因而
+\[
+ \frac E{1+2\xi}\le E'\le E,\qquad
+ 0\le K_e\le K_{\max}=\frac{2E^2}{m_ec^2+2E}.
+\]
+前向极限没有能量转移；后向散射使电子获得最大动能。若探测器完全留下反冲电子的动能，却让散射光子逃逸，单次自由电子散射的沉积能量也不会超过这个上限。它是连续谱的运动学边缘，不是入射光子的全能峰。运动学只给允许范围，不给各角度的发生概率，不能据此把计数在整个范围内均匀分配。
+
+\QUfig{t12}{\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](0,0)--(5.4,0)node[right]{$\theta/\pi$};
+\draw[axis](0,0)--(0,3.2)node[above]{能量比};
+\draw(-.08,2.7)--(.08,2.7)node[left=4pt]{$1$};
+\draw(-.08,1.35)--(.08,1.35)node[left=4pt]{$1/2$};
+\foreach \x/\v in {0/0,2.5/{1/2},5/1}{\draw(\x,0)--(\x,-.1)node[below]{$\v$};}
+\draw[DeepBlue,thick,domain=0:5,samples=100]plot(\x,{2.7/(2-cos(36*\x))});
+\draw[TextGray,thick,dashed,domain=0:5,samples=100]plot(\x,{2.7*(1-1/(2-cos(36*\x)))});
+\node[align=left,anchor=west]at(6,1.6){示例 $\xi=1$\\实线：$E'/E$\\虚线：$K_e/E$};
+\end{tikzpicture}}{同一事件中两曲线相加为1；后向光子能量最小，电子反冲动能最大。}
+图~\ref{r2ch28:fig:t12} 只表示单次散射的能量关系。由图~\ref{r2ch28:fig:t11} 的动量分解，还可得到
+\[
+ \tan\varphi=\frac{E'\sin\theta}{E-E'\cos\theta},
+ \qquad
+ \cot\varphi=(1+\xi)\tan\frac\theta2
+ \quad(0<\theta<\pi).
+\]
+推导后一式时，将 $E/E'=1+\xi(1-\cos\theta)$ 代入前式，再用
+$(1-\cos\theta)/\sin\theta=\tan(\theta/2)$。电子的 $x$ 分量非负，故非零反冲始终位于前半空间；不能给电子任意指定一个向后的角度。$\theta=0$ 时电子动量为零，反冲方向本身无定义；$\theta\to0^+$ 时的角度极限为 $\pi/2$，二者应区分。$\theta=\pi$ 时，电子沿 $+x$ 反冲，$\varphi=0$。
+
+给定 $E,E'$ 时，先反求 $\cos\theta$ 并检验是否落在 $[-1,1]$，再求 $\varphi$；给定两个出射角时，则可反推出 $\xi$。这使超过所需数目的观测量成为模型检验。若数据不相容，应检查初始电子是否真静止、是否受到束缚、是否发生多次散射，或测量误差是否足以解释偏差，不宜强行修改守恒条件。
+
+\subsection{适用边界：束缚电子与运动电子}
+原子中的电子不是严格初静止自由粒子。当能量和动量转移足以使束缚与初始动量的影响相对较小时，自由电子模型才可近似描述非相干散射；低能、小转移时可能需要把原子整体反冲和内部状态纳入。若一个质量为 $M$ 的自由靶整体弹性散射而内部状态不变，式~\eqref{r2ch28:compton-energy} 中应使用 $Mc^2$。质量越大，相同角度下的波长位移越小；这不意味着散射几率由质量一个参数决定。
+
+若电子初始在运动，应在电子初始静止系应用康普顿关系，再按洛伦兹变换回到实验室系。电子沿 $+x$ 运动、光子沿 $-x$ 迎面入射时，入射光子在该静止系中被蓝移；散射后的光子若转向 $+x$，返回实验室系又被蓝移。光子可以从电子动能获得能量，这就是逆康普顿过程。约 $4\gamma^2$ 的增能因子只适用于超相对论、迎面碰撞和静止系内反冲很小等条件；不能把它用作任意出射角下的精确能量公式。章末例题给出保留反冲的计算。

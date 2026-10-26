@@ -1,0 +1,65 @@
+\Ospace{17\baselineskip}
+\begin{examplebox}{阶梯折射率光栅的完整花样及对称条件}
+$2N$个相邻单元沿$y$排列，每单元宽$a$、厚$d$，内部折射率均匀，
+第$j$元$n_j=n_0+j\alpha a$，$j=0,\ldots,2N-1$。
+真空波数$k_0$的平面光正入射，忽略反射、吸收及厚度内的横向偏折，
+经焦距$F$透镜后在焦面$Y$观察。
+求强度的位置因子$f(Y)$，并求花样关于$Y=0$对称的充要条件。
+\Ofig{e11q}{
+\foreach \j in {0,...,5}{\fill[PaleBlue]({.7*\j},0)rectangle({.7*(\j+1)},.8);
+\draw[DeepBlue]({.7*\j},0)--({.7*\j},{.3+.12*\j})--({.7*(\j+1)},{.3+.12*\j});}
+\draw[->](0,-.4)--(4.8,-.4)node[right]{$y$};
+\Olens{6}{1.1}\node[above]at(6,1.2){$F$};
+\node[above]at(2.1,1.2){$n_j$阶梯；图示六单元};
+}{单元内部相位为常数；把它换成连续斜坡会改变单元衍射包络。}
+\end{examplebox}
+\begin{solution}
+图\ref{h5:fig:e11q}中公共相位$\exp[\ii k_0(n_0-1)d]$不影响强度。
+令$\Delta=k_0\alpha ad$，相邻单元相位差固定为$\Delta$。
+焦面Fourier变量$q=k_0Y/F$，第$j$元积分为
+\[
+ \int_{ja}^{(j+1)a}\e^{\ii j\Delta-\ii qy}\dd y
+ =a\,\operatorname{sinc}(qa/2)\,
+ \e^{-\ii qa/2}\e^{\ii j(\Delta-qa)} .
+\]
+求有限几何级数，设$\beta=qa/2$，得到
+\[
+ f(Y)=\operatorname{sinc}^2\beta
+ \left[\frac{\sin[N(\Delta-2\beta)]}
+ {\sin[(\Delta-2\beta)/2]}\right]^2 .
+\]
+分母为零时取连续极限$(2N)^2$，还要乘相应单元包络；
+实际强度再乘入射强度、$a^2/(\lambda F)^2$及另一横向尺度的因子。
+\Ofig{e11s1}{
+\node[draw](a)at(0,0){单元矩形窗};
+\node[draw](b)at(4.5,0){相邻元相位$\Delta$};
+\node[below]at(0,-.6){$\operatorname{sinc}^2\beta$};
+\node[below]at(4.5,-.6){阵列峰：$qa=\Delta+2\pi m$};
+\draw[<->,DeepBlue](a)--(b);
+}{解图一：阵列因子平移，固定的矩形单元包络仍以焦点为中心。}
+图\ref{h5:fig:e11s1}表明，通常峰向一侧偏，而包络不随之整体移动，
+所以图样一般关于原焦点不对称。
+
+要找精确对称条件，可先不除几何级数：
+阵列强度为
+$2N+2\sum_{\ell=1}^{2N-1}(2N-\ell)\cos[\ell(\Delta-qa)]$。
+$Y\mapsto-Y$使$qa$变号，反对称部分包含
+$\sin(\ell\Delta)\sin(\ell qa)$。
+更明确地，阵列强度之差为
+$4\sum_{\ell=1}^{2N-1}(2N-\ell)\sin(\ell\Delta)\sin(\ell qa)$。
+若全图样为偶函数，在单元包络非零的开区间内，该有限三角多项式必恒为零；
+解析性使它处处为零，再按正弦正交性，每个系数均为零。
+特别是$\ell=1$的系数$2N-1$非零，故$\sin\Delta=0$。
+反过来$\Delta=m\pi$使每个$\sin(\ell\Delta)$均为零，足以保证对称。
+因此对$N\ge1$，整体强度为偶函数当且仅当$\sin\Delta=0$，即
+\[
+ k_0\alpha ad=m\pi,\qquad \alpha ad=m\lambda_0/2 .
+\]
+\Ofig{e11s2}{
+\foreach \j in {0,...,5}{\node[draw,minimum width=.7cm]at(\j*.9,0){\ifodd\j $-$\else $+$\fi};}
+\node[below]at(2.2,-.8){$\Delta=\pi$：各元只有实数正负号，强度必为偶函数};
+}{解图二：偶数$m$为同相阵列，奇数$m$为交替符号阵列，两者都关于焦点对称。}
+图\ref{h5:fig:e11s2}给充分性的直接检查：去掉公共相位后透射率为实数，
+Fourier场满足$U(-q)=U(q)^*$，故强度对称。
+此时不应只给$\Delta=2m\pi$，否则漏掉相邻元反相也对称的一半答案。
+\end{solution}

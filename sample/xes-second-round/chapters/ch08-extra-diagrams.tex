@@ -1,0 +1,65 @@
+\newcommand{\figUnsteady}{\rTwoFluidFig{
+ \draw[axis] (-.3,0)--(4.7,0)node[right]{$x$};\draw[axis] (0,-.2)--(0,3)node[above]{$y$};
+ \draw[curve,domain=0:4,samples=60] plot(\x,{\x*\x/8});\draw[guide] (.8,-.1)--(4,1.5);
+ \fill(2,.5)circle(2pt);\draw[vector] (2,.5)--(2.8,.9);\node[below right] at (4,1.5){$t_0$ 流线};\node[above right] at (4,2){迹线};\node[below] at (2,.5){同一位置};
+}{示意非定常均匀流：当前流线是直线，质元迹线是抛物线。}{unsteady}}
+
+\newcommand{\figRotatingBucket}{\rTwoFluidFig{
+ \fill[Blue!12] (-2.5,0)--(2.5,0)--plot[domain=2.5:-2.5,samples=70](\x,{1+(\x)^2/5})--cycle;
+ \draw[very thick] (-2.5,3)--(-2.5,0)--(2.5,0)--(2.5,3);\draw[curve,domain=-2.5:2.5,samples=70] plot(\x,{1+(\x)^2/5});\draw[guide] (-2.5,1.625)--(2.5,1.625);
+ \draw[axis] (0,-.3)--(0,3.3)node[above]{$z$};\draw[<->] (0,-.5)--(2.5,-.5)node[midway,below]{$R$};\node[right] at (2.6,2.25){$h(R)$};\node[left] at (-2.6,1.625){$H$};\node[right] at (.1,.85){$h_0$};
+}{旋转自由面为抛物面，体积守恒确定中轴高度；虚线表示平均深度。}{bucket}}
+
+\newcommand{\figVenturi}{\rTwoFluidFig{
+ \draw[curve] (-4,1.5)--(-1,1.5)--(.5,1.0)--(4,1.0);\draw[curve] (-4,0)--(-1,0)--(.5,.5)--(4,.5);\draw[vector] (-3.5,.75)--(-2.2,.75);\draw[vector] (1,.75)--(2.8,.75);
+ \draw (-2.5,.75)--(-2.5,-2.2)--(2.5,-2.2)--(2.5,.75);\draw (-2.2,.75)--(-2.2,-1.9)--(2.2,-1.9)--(2.2,.75);
+ \draw[guide](-3.5,.75)--(3.5,.75);\fill[white](-2.35,.75)circle(2.5pt);\fill[white](2.35,.75)circle(2.5pt);\draw(-2.35,.75)circle(2.5pt);\draw(2.35,.75)circle(2.5pt);
+ \fill[TextGray!30] (-2.48,-2.18)rectangle(-2.22,-1.55);\fill[TextGray!30] (-2.22,-2.18)rectangle(2.48,-1.92);\fill[TextGray!30] (2.22,-1.9)rectangle(2.48,-.9);
+ \draw[guide] (-1.8,-1.55)--(3,-1.55);\draw[guide] (1.8,-.9)--(3,-.9);\draw[<->] (3,-1.55)--(3,-.9)node[midway,right]{$h$};
+ \node[above]at(-2.5,1.5){$A_1,p_1$};\node[above]at(2,1){$A_2,p_2$};\node at(0,-2.65){压差计液体 $\rho_m>\rho$};
+}{同高的管轴静压孔接 U 形压差计，引压管穿过管壁的投影示意；高压侧重液界面较低。}{venturi}}
+
+\newcommand{\figPlateProfile}{\rTwoFluidFig{
+ \draw[ground] (-3,0)--(3,0);\draw[very thick] (-3,2)--(3,2);\draw[vector] (-.3,2.4)--(1.3,2.4)node[right]{$V$};\draw[guide] (0,0)--(0,2);
+ \draw[curve,domain=0:2,samples=50] plot({-2*\x+1.5*\x*\x},\x);
+ \foreach\y in{.3,.7,1.1,1.6,1.9}{\draw[component] (0,\y)--({-2*\y+1.5*\y*\y},\y);}
+ \node at (-2.2,.5){回流};\node at (2.1,1.5){正向流};\node at (0,-.5){示例：$G=-6\eta V/d^2$，$Q=0$};
+}{逆压差与上板拖曳共存时，平均流量可为零而局部速度不为零。}{plates}}
+
+\newcommand{\figStokesBall}{\rTwoFluidFig{
+ \fill[Blue!8](-3,-1.6)rectangle(3,1.6);\draw[curve,fill=PaleGold](0,0)circle(.6);
+ \draw[vector](0,-.6)--(0,-1.35)node[right]{$m_sg$};\draw[component](-.25,.55)--(-.25,1.2)node[left]{$F_b$};\draw[component](.25,.55)--(.25,1.4)node[right]{$F_D$};\draw[vector](1.6,.5)--(1.6,-.6)node[right]{$U$};\node at(-1.9,0){$\rho,\eta$};
+}{缓慢沉降小球的三力图；阻力取决于球相对液体的速度。}{stokes}}
+
+\newcommand{\figElbow}{\rTwoFluidFig{
+ \fill[Blue!10](-3,0)--(1,0)--(1,2.7)--(.4,2.7)--(.4,.6)--(-3,.6)--cycle;\draw[curve](-3,0)--(1,0)--(1,2.7);\draw[curve](-3,.6)--(.4,.6)--(.4,2.7);
+ \draw[guide](-2.2,-.4)rectangle(1.4,2);\draw[vector](-2.8,.95)--(-1.5,.95)node[above]{$U_1$};\draw[vector](.7,1.6)--(.7,2.6)node[right]{$U_2$};\draw[component](-2.2,.3)--(-1.3,.3)node[below=9pt]{$p_1'A_1$};
+ \draw[axis](2,-.1)--(3.1,-.1)node[right]{$x$};\draw[axis](2,-.1)--(2,1.1)node[above]{$y$};\node at(-.3,-.9){虚线为水的控制体};
+}{弯管控制体；入口压力和壁面力共同改变水流动量。}{elbow}}
+
+\newcommand{\figLinearFlow}{\rTwoFluidFig{
+ \draw[axis](-2.3,0)--(2.3,0)node[right]{$x$};\draw[axis](0,-1.4)--(0,1.7)node[above]{$y$};\draw[guide](-.6,-.6)rectangle(.6,.6);\draw[curve](-.612,-.588)--(.708,-.492)--(.612,.588)--(-.708,.492)--cycle;
+ \node[right,text width=4cm]at(3,0){$\vect v=(ax-\Omega y,\Omega x-ay)$\\拉伸与转动可同时存在。};
+}{一阶局部映射示例：$a\Delta t=0.10,\Omega\Delta t=0.08$，实线顶点由同一速度梯度计算。}{linear}}
+
+\newcommand{\figAcceleratingTank}{\rTwoFluidFig{
+ \fill[Blue!14](-2.5,0)--(2.5,0)--(2.5,.8)--(-2.5,2.2)--cycle;\draw[very thick](-2.5,2.6)--(-2.5,0)--(2.5,0)--(2.5,2.6);\draw[curve](-2.5,2.2)--(2.5,.8);\draw[guide](-2.5,1.5)--(2.5,1.5);
+ \draw[vector](.5,2.8)--(2,2.8)node[right]{$a$};\draw[component](0,1.3)--(-.6,.35)node[left]{$\vect g_{\rm eff}$};\node at(0,-.5){$L$};\node[left]at(-2.6,1.5){$H$};\node at(-2.1,-.5){$x=0$};\node at(2.2,-.5){$x=L$};
+}{向右加速水箱的有效重力向左下，自由面向右降低。}{tank}}
+
+\newcommand{\figCapillaryDrain}{\rTwoFluidFig{
+ \fill[Blue!12](-2,0)rectangle(2,1.8);\draw[very thick](-2,2.6)--(-2,0)--(-.16,0);\draw[very thick](2,2.6)--(2,0)--(.16,0);\draw[curve](-2,1.8)--(2,1.8);
+ \draw[curve](-.16,0)--(-.16,-1.9);\draw[curve](.16,0)--(.16,-1.9);\draw[<->](-2.5,0)--(-2.5,1.8)node[midway,left]{$h$};\draw[<->](.7,0)--(.7,-1.9)node[midway,right]{$l$};\node at(0,2.3){水槽截面积 $S$};\draw[vector](0,-1.9)--(0,-2.6);\node[left]at(-.2,-1.05){半径 $a$};
+}{水槽通过竖直长毛细管排液，液面高于管道入口，出口向大气开放。}{capillary}}
+
+\newcommand{\figMovingPlate}{\rTwoFluidFig{
+ \fill[Blue!12](-3,-.18)rectangle(.9,.18);\draw[vector](-2.8,0)--(-1.2,0)node[above]{$U$};\draw[very thick](1,-1.3)--(1,1.3);\draw[vector](1.3,.5)--(2.5,.5)node[right]{$V$};\draw[curve,->](.8,.1)..controls(.7,.8)and(.9,1.4)..(1,1.7);\draw[curve,->](.8,-.1)..controls(.7,-.8)and(.9,-1.4)..(1,-1.7);\node at(-1.6,-.7){射流面积 $A$};
+}{沿射流方向运动的平板；水在撞击后沿板面向两侧流走。}{moving}}
+
+\newcommand{\figSprinkler}{\rTwoFluidFig{
+ \draw[curve,line width=2pt](-2.4,0)--(2.4,0);\fill(0,0)circle(3pt);\node[below]at(0,0){轴上入口};\draw[vector](2.4,0)--(2.4,-1.1)node[right]{$w$};\draw[vector](-2.4,0)--(-2.4,1.1)node[left]{$w$};\draw[->,thick](1,.5)arc(25:150:1.1);\node at(.1,1.8){$\Omega$};\draw[<->](0,-.6)--(2.4,-.6)node[midway,below]{$R$};\node at(0,-1.6){两出口相对喷管沿逆旋转方向喷出};
+}{俯视双臂喷水器；箭头 $w$ 表示相对喷口的水速，弧箭头表示喷管转向。}{sprinkler}}
+
+\newcommand{\figConstantDrain}{\rTwoFluidFig{
+ \draw[curve,domain=.25:2.4,samples=60]plot({-(1+\x)^.25},\x);\draw[curve,domain=.25:2.4,samples=60]plot({(1+\x)^.25},\x);\draw[curve](-1.08,.25)--(-.15,.25);\draw[curve](1.08,.25)--(.15,.25);\draw[guide](-1.32,2)--(1.32,2);\draw[axis](0,.25)--(0,3)node[above]{$h$};\draw[<->](0,1.3)--(1.24,1.3)node[midway,above]{$b(h)$};\draw[vector](0,.25)--(0,-.55);\node[right,text width=3.5cm]at(2,1.3){出口面积 $a$\\水面下降速率恒为 $W$};
+}{轴对称容器的轮廓待求；自由面截面积应与深度相配合。}{constant-drain}}

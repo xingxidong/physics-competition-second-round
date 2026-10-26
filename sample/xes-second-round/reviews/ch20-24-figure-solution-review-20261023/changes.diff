@@ -1,0 +1,526 @@
+--- before/sample/xes-second-round/chapters/ch20-figures.tex
++++ after/sample/xes-second-round/chapters/ch20-figures.tex
+@@ -72,6 +72,19 @@
+ \newcommand{\ACTuning}[1]{\begin{tikzpicture}[font=\small,scale=.9]
+ \draw[thick](0,0)circle(1);\draw[thick](0,0)circle(.55);\foreach \a in {0,40,...,320}\draw(\a:.55)--(\a:1.06);\draw[->](-.9,0)arc(180:80:.9);\node at(0,1.55){$N$匝，磁路$\ell_m$};\draw[guide](2,-.4)circle(.4);\node[above]at(2,.1){截面积$A$};\node at(.4,-1.5){线径$d_w$，电阻率$\rho_w$};
+ \draw(4,-1)--(9,-1)(4,-1)--(4,2)--(4.5,2)(5.5,2)--(6.5,2)(7.5,2)--(9,2)--(9,1)(9,0)--(9,-1);\ACTwentyR{4.5}{2}{0}{R(N)}\ACTwentyL{6.5}{2}{0}{L(N)}\ACTwentyC{9}{1}{-90}{C}\draw[fill=white](4,.3)circle(.25);\node at(4,.3){$\sim$};\node[align=left,text width=5.4cm,anchor=west]at(10,.4){#1};\end{tikzpicture}}
++\newcommand{\ACNodeCurrents}{\begin{tikzpicture}[font=\small]
++\draw(0,0)--(8,0)(0,2)--(1,2)(2,2)--(4.5,2)(5.5,2)--(8,2);
++\ACTwentyR{1}{2}{0}{R}\ACTwentyR{4.5}{2}{0}{R}
++\ACTwentyC{3}{1.5}{-90}{C}\ACTwentyC{7}{1.5}{-90}{C}
++\draw(3,2)--(3,1.5)(3,.5)--(3,0)(7,2)--(7,1.5)(7,.5)--(7,0);
++\fill(3,2)circle(1.6pt)node[above]{$V_1$};\fill(7,2)circle(1.6pt)node[above]{$V_2$};
++\node[left]at(0,1){$V_{\rm in}$};\node[right]at(8,1){$V_2$};
++\draw[vector](.4,2.7)--(2.3,2.7)node[midway,above]{$I_{01}$};
++\draw[vector](3.6,2.7)--(6.4,2.7)node[midway,above]{$I_{12}$};
++\draw[vector](2.55,1.5)--(2.55,.6)node[midway,left]{$I_{C1}$};
++\draw[vector](6.55,1.5)--(6.55,.6)node[midway,left]{$I_{C2}$};
++\node[align=left,anchor=west]at(9,1.3){$I_{01}=I_{C1}+I_{12}$\\[4pt]$I_{12}=I_{C2}$};
++\end{tikzpicture}}
+ \newcommand{\ACSelectivity}{\begin{tikzpicture}[font=\small]
+ \begin{semilogyaxis}[width=7.4cm,height=4.3cm,xmin=.99,xmax=1.065,ymin=.0001,ymax=1.5,xlabel={$x=f/f_0$},ylabel={$I/I_0$},tick label style={font=\scriptsize}]
+ \addplot[DeepBlue,thick,domain=.99:.99999,samples=90]{1/sqrt(1+(40575.4*(x-1/x))^2)};\addplot[DeepBlue,thick,domain=1.00001:1.065,samples=160]{1/sqrt(1+(40575.4*(x-1/x))^2)};\addplot[only marks,mark=*]coordinates{(1,1)(1.054735,.000231131)};\end{semilogyaxis}
+--- before/sample/xes-second-round/chapters/ch20-solutions.tex
++++ after/sample/xes-second-round/chapters/ch20-solutions.tex
+@@ -58,7 +58,14 @@
+ \subsection*{练\ref{r2ch20:pr:09}}
+ \begin{solution}
+ \ACPrS{9}
+-令$x=sRC$，两节点电压为$V_1,V_2$。电流方程是$(2+x)V_1-V_2=V_{in}$、$-V_1+(1+x)V_2=0$。消去$V_1$得
++在图\ref{r2ch20:fig:p09flow}中，以底线为参考电势，电流沿箭头取正。第一节点流入电流还要供给第二级，故
++\[
++ I_{01}=\frac{V_{\rm in}-V_1}{R},\quad
++ I_{12}=\frac{V_1-V_2}{R},\quad I_{Cj}=sCV_j,
++ \qquad I_{01}=I_{C1}+I_{12},\quad I_{12}=I_{C2}.
++\]
++\ACFigure{r2ch20:fig:p09flow}{\ACNodeCurrents}{练20.9的节点电流分解。连接第二级后，节点1新增电流$I_{12}$；输出开路只表示节点2没有额外负载。}
++令$x=sRC$，将图中的两条节点关系各乘$R$，得到$(2+x)V_1-V_2=V_{\rm in}$、$-V_1+(1+x)V_2=0$。第二式给$V_1=(1+x)V_2$，代入第一式得$[(2+x)(1+x)-1]V_2=V_{\rm in}$，因此
+ \[
+  H(s)=\frac1{1+3sRC+(sRC)^2}.
+ \]
+--- before/sample/xes-second-round/chapters/ch21-diagrams.tex
++++ after/sample/xes-second-round/chapters/ch21-diagrams.tex
+@@ -94,13 +94,53 @@
+ \node[align=left,text width=6cm,anchor=west]at(3,.6){#2};
+ \end{tikzpicture}}
+ \newcommand{\OCSaddle}{\begin{tikzpicture}\begin{axis}[width=7cm,height=4.8cm,view={45}{28},xlabel={$u$},ylabel={$v$},zlabel={$\delta\mathcal L$},tick label style={font=\scriptsize},domain=-1:1,y domain=-1:1,samples=14,colormap={ocmap}{color=(PaleBlue) color=(DeepBlue)}]\addplot3[surf,shader=interp,opacity=.85]{x*x-y*y};\addplot3[only marks,mark=*,mark size=2pt]coordinates{(0,0,0)};\end{axis}\end{tikzpicture}}
+-\newcommand{\OCFermat}[2]{\begin{tikzpicture}[font=\small]
+-\fill[ocmedium](-.4,-2)rectangle(5.7,0);\draw[thick](-.4,0)--(5.7,0);\coordinate(A)at(0,1.5);\coordinate(B)at(5,-1.7);\coordinate(P)at(2.9,0);\draw[ocray](A)--(P)--(B);\draw[guide](0,0)--(A)(5,0)--(B)(2.9,-1)--(2.9,1);\node[above]at(A){$A$};\node[below]at(B){$B$};\ifnum#2>0\node[below left]at(P){$P(x,0)$};\else\node[above right]at(P){$P(x,0)$};\fi\node[left]at(0,.7){$h_1$};\node[right]at(5,-.8){$h_2$};\draw[<->](0,2)--(5,2)node[midway,above]{$D$};\node[align=left,text width=5.6cm,anchor=west]at(6.6,.5){#1};
+-\ifnum#2>0\draw[component](2.9,.55)--(3.2,.55)node[midway,above]{$\delta x$};\draw[guide](3.2,0)--(3.2,.55);\draw[guide](A)--(3.2,0)--(B);\fi
++\newcommand{\OCFermat}[2]{\begin{tikzpicture}[font=\small,scale=.7]
++\fill[ocmedium](-.4,-4.2)rectangle(5.7,0);\draw[thick](-.4,0)--(5.7,0);
++\coordinate(A)at(0,3);\coordinate(B)at(5,-4);\coordinate(P)at(2.9058,0);
++\draw[ocray](A)--(P)--(B);\draw[guide](0,0)--(A)(5,0)--(B)(2.9058,-1)--(2.9058,1);
++\node[above]at(A){$A$};\node[below]at(B){$B$};
++\ifnum#2>0\node[below left]at(P){$P(x,0)$};\else\node[above right]at(P){$P(x,0)$};\fi
++\node[left]at(0,1.5){$h_1$};\node[right]at(5,-2){$h_2$};
++\draw[<->](0,3.7)--(5,3.7)node[midway,above]{$D$};
++\node[align=left,text width=5.6cm,anchor=west]at(6.6,.5){#1};
++\ifnum#2>0\draw[component](2.9058,.65)--(3.4,.65)node[midway,above]{$\delta x$};
++\draw[guide](3.4,0)--(3.4,.65);\draw[guide](A)--(3.4,0)--(B);\fi
+ \end{tikzpicture}}
+-\newcommand{\OCLayers}[2]{\begin{tikzpicture}[font=\small]
+-\fill[ocmedium](-.3,0)rectangle(5.2,1);\draw[thick](-.3,1)--(5.2,1)(-.3,0)--(5.2,0);\draw[ocray](0,2)--(1.4,1)--(2.2,0);\ifnum#2=2\draw[ocray](2.2,0)--(3,1);\node at(2.4,-.65){无传播透射波};\else\draw[ocray](2.2,0)--(4.4,-1.7);\node[below right]at(4.4,-1.7){$B$};\fi\node[above left]at(0,2){$A$};\node[above right]at(1.4,1){$P_1$};\node[above right]at(2.2,0){$P_2$};\foreach \x/\y in {1.4/1,2.2/0}\draw[guide](\x,\y-.5)--(\x,\y+.5);\node at(4.4,1.7){$n_1$};\node at(4.4,.5){$n_2$};\node at(4.4,-.6){$n_3$};\node[align=left,text width=5.8cm,anchor=west]at(6.2,.5){#1};
+-\ifnum#2>0\draw[component](1.6,1.25)--(2.7,1.25)node[right]{$p$};\draw[component](2.4,.25)--(3.5,.25)node[right]{$p$};\fi
++\newcommand{\OCLayers}[2]{\begin{tikzpicture}[font=\small,scale=.87]
++\fill[ocmedium](-.3,0)rectangle(5.2,1);\draw[thick](-.3,1)--(5.2,1)(-.3,0)--(5.2,0);
++\ifnum#2=2
++ \coordinate(A)at(0,2.2);\coordinate(Pone)at(1.2,1);\coordinate(Ptwo)at(2.512784923,0);
++ \draw[ocray](A)--(Pone)--(Ptwo)--(3.825569847,1);
++ \node at(2.4,-.65){无传播透射波};
++ \node[above left]at(.65,1.55){$45^\circ$};
++ \draw[TextGray]($(Pone)+(0,-.48)$)arc[start angle=-90,end angle=-37.297953151,radius=.48];
++ \node[anchor=east]at(1.02,.25){$52.70^\circ$};
++ \draw[guide](1.07,.35)--(1.38,.57);
++\else
++ \coordinate(A)at(0,2);\coordinate(Pone)at(1.45389552,1);\coordinate(Ptwo)at(2.11121757,0);
++ \draw[ocray](A)--(Pone)--(Ptwo)--(4,-2);
++ \node[below right]at(4,-2){$B$};
++\fi
++\node[above left]at(A){$A$};\node[above right]at(Pone){$P_1$};\node[below left]at(Ptwo){$P_2$};
++\draw[guide]($(Pone)+(0,-.55)$)--($(Pone)+(0,.55)$);
++\draw[guide]($(Ptwo)+(0,-.55)$)--($(Ptwo)+(0,.55)$);
++\node at(4.6,1.7){$n_1$};\node at(4.6,.5){$n_2$};\node at(4.6,-.6){$n_3$};
++\node[align=left,text width=5.8cm,anchor=west]at(6.2,.5){#1};
++\ifnum#2>0
++\draw[component]($(Pone)+(.15,.35)$)--++(1,0)node[right]{$p$};
++\draw[component]($(Ptwo)+(.15,-.35)$)--++(1,0)node[right]{$p$};\fi
++\end{tikzpicture}}
++\newcommand{\OCFocusFamily}{\begin{tikzpicture}[font=\small,x=3.5cm,y=3cm]
++\draw[axis](-.04,0)--(1.85,0)node[right]{$gx$};
++\draw[axis](0,-.23)--(0,.88)node[above]{$gy$};
++\draw[guide]({pi/2},-.2)--({pi/2},.82);
++\node[above]at({pi/2},.82){近轴焦面};
++\draw[ocray,domain=0:1.75,samples=100]plot(\x,{.3*cos(deg(\x/sqrt(1-.3^2)))});
++\draw[ocray,domain=0:1.35,samples=100]plot(\x,{.7*cos(deg(\x/sqrt(1-.7^2)))});
++\fill({pi*sqrt(1-.3^2)/2},0)circle(1.1pt)node[below right]{$P_{.3}$};
++\fill({pi*sqrt(1-.7^2)/2},0)circle(1.1pt)node[below left]{$P_{.7}$};
++\node[right]at(.15,.69){$gb=.7$};\node[right]at(.08,.34){$gb=.3$};
++\node[anchor=west,align=left,text width=5.2cm]at(2,.4){共用物理坐标，不按各自$b$重缩放\\[3pt]$gx_f=(\pi/2)\sqrt{1-g^2b^2}$\\[3pt]离轴越远，首次过轴越早};
+ \end{tikzpicture}}
+ \newcommand{\OCPerturbation}[2]{\begin{tikzpicture}[font=\small]
+ \draw[ocray](0,0)--(4,0);\draw[TextGray,dashed,domain=0:4,samples=70]plot(\x,{.65*sin(45*\x)});\fill(0,0)circle(1.5pt)(4,0)circle(1.5pt);\node[below]at(0,0){$A$};\node[below]at(4,0){$B$};\draw[<->](0,-.5)--(4,-.5)node[midway,below]{$L$};\node at(2,1){$y=\varepsilon\sin(\pi x/L)$};\ifnum#2>0\draw[Blue,dashdotted,domain=0:4,samples=80]plot(\x,{.45*sin(90*\x)});\fi\node[align=left,text width=6cm,anchor=west]at(5.3,.4){#1};
+--- before/sample/xes-second-round/chapters/ch21-examples.tex
++++ after/sample/xes-second-round/chapters/ch21-examples.tex
+@@ -34,7 +34,8 @@
+ \end{examplebox}
+ \begin{solution}
+ 所有界面保存图\ref{r2ch21:fig:e03s}中的$p=n_1\sin\theta_1=1.060660$。它小于$4/3$，故能进入水层，$\theta_2=\arcsin(1.060660/(4/3))\simeq52.70^\circ$。但$p>1$，空气中没有实折射角。水—空气临界角为$\arcsin(3/4)=48.5904^\circ$，故水层中发生全反射。
+-\OCfigure{r2ch21:fig:e03s}{\OCLayers{$p=1.060660<4/3$：进入水层\\$p>1$：空气中无传播透射波\\水—空气界面产生倏逝场}{2}}{解图在第二界面转回水层。穿过第一界面不保证能穿过最后界面；平行界面共享同一切向不变量。}
++\OCfigure{r2ch21:fig:e03s}{\OCLayers{$p=1.060660<4/3$：进入水层\\$p>1$：空气中无传播透射波\\水—空气界面产生倏逝场}{2}}{解图在第一界面偏离法线，水中角增大至$52.70^\circ$；在第二界面按同一角反射，未画向空气传播的折射线。}
++图中$P_1$处由较大折射率进入较小折射率，故水中的角必须大于玻璃中的$45^\circ$；在$P_2$处仍以水中法线为参照，比较$52.70^\circ>48.5904^\circ$才判定全反射。两次比较使用不同的入射介质，不能只在第一个界面检验一次临界角。
+ 玻璃—水界面的临界角$\arcsin(8/9)\simeq62.73^\circ$确实大于$45^\circ$。若要求整个结构有向空气的传播光，最严格条件为$1.5\sin\theta_1\le1$，即$\theta_1\le41.8103^\circ$；等号是沿末界面传播的临界极限，法向功率趋于零。
+ \end{solution}
+ 
+@@ -81,8 +82,8 @@
+  y=b\cos\left(\frac{g x}{\sqrt{1-g^2b^2}}\right),\qquad
+  x_f(b)=\frac{\pi}{2g}\sqrt{1-g^2b^2}.
+ \]
+-图\ref{r2ch21:fig:e06s}中横坐标按$gx/\sqrt{1-g^2b^2}$缩放，所以第一过轴点总在$\pi/2$；还原到同一物理$x$轴后，不同$b$的交点并不相同。
+-\OCfigure{r2ch21:fig:e06s}{\OCGraded[-1.2]{cos(deg(\x))}{3.141593}{1.5}{$X=gx/\sqrt{1-g^2b^2}$，$Y=y/b$\\$y=b\cos X$\\$x_f\simeq\pi(1-g^2b^2/2)/(2g)$}{1}}{解图显示过轴后继续传播的分支；横坐标的缩放包含初始高度，不能据这张归一化图误判为严格同点聚焦。}
++题图按每条光线各自的$b$缩放，不能直接用它比较焦点。图\ref{r2ch21:fig:e06s}改用共同坐标$gx,gy$，分别取$gb=.3,.7$，首次过轴点为$gx_f=1.49844,1.12177$，均在近轴极限$\pi/2$之前；第二条光线偏离轴更远，焦点也更靠前。
++\OCfigure{r2ch21:fig:e06s}{\OCFocusFamily}{共同坐标下比较两条精确光线。$P_{.3},P_{.7}$是各自首次过轴点；竖虚线为$|gb|\to0$的近轴焦面，三者不重合。}
+ 只有$|gb|\ll1$时，各光线近似在$x=\pi/(2g)$交汇；有限高度出现$\order(g^2b^2)$的焦点差异。全程$|y|\le|b|<1/g$，故没有越出模型定义域。$b=0$是保持在轴上的直线，不能为它指定唯一的“首次过轴点”。
+ \end{solution}
+ 
+--- before/sample/xes-second-round/chapters/ch22-diagrams.tex
++++ after/sample/xes-second-round/chapters/ch22-diagrams.tex
+@@ -24,7 +24,7 @@
+ \end{tikzpicture}}
+ 
+ \newcommand{\IMAfocal}[3]{\begin{tikzpicture}[font=\scriptsize]
+-\pgfmathsetmacro{\imd}{3+(#1)*.9}
++\pgfmathsetmacro{\imd}{3+(#1)*.75}
+ \draw[axis](-1.8,0)--(6,0);
+ \draw[imlens](0,-1.1)--(0,1.1)node[above]{$L_1$};
+ \ifnum#1=1\draw[imlens](\imd,-1.1)--(\imd,1.1)node[above]{$L_2$};\else\draw[thick,DeepBlue,>-<,>=Latex](\imd,-1.1)--(\imd,1.1)node[above]{$L_2$};\fi
+@@ -39,6 +39,7 @@
+ \draw[imray](-3,0)--(0,.8);
+ \ifnum#1=1
+ \draw[imray](0,.8)--(2,1.6);\draw[guide](0,.8)--(-2,0);
++\draw[imaux](-3,0)--(0,-.8)--(2,-1.6);\draw[guide](0,-.8)--(-2,0);
+ \fill(-2,0)circle(1pt)node[below]{$P'$};
+ \fi
+ \node[align=left,anchor=north]at(-.3,-1.8){#2};
+@@ -115,6 +116,11 @@
+ \node[below] at (\imxo,0){$u$};
+ \fill (-#1*\ims,0) circle(1pt) node[below]{$F$};
+ \fill (#1*\ims,0) circle(1pt) node[below]{$F'$};
++\ifnum#4=0\ifdim#2 pt>0pt
++ \draw[imray](\imleft,\imyo)--(0,\imyo);
++ \draw[imaux](\imleft,{\imyo*\imleft/\imxo})--(0,0);
++ \draw[guide](0,\imyo)--(\imxo,\imyo)(0,0)--(\imxo,\imyo);
++\fi\fi
+ \ifnum#4=1
+  \ifdim#2 pt>0pt
+   \draw[imray] (\imleft,\imyo)--(0,\imyo);
+@@ -194,7 +200,7 @@
+ \end{tikzpicture}}
+ \newcommand{\IMThick}[2]{\begin{tikzpicture}[font=\scriptsize]
+ \draw[axis](-2,0)--(7.5,0)node[right]{$x$};
+-\draw[thick,fill=PaleBlue] (0,-1.3)..controls(-.65,-.6)and(-.65,.6)..(0,1.3)--(3,1.3)..controls(3.65,.6)and(3.65,-.6)..(3,-1.3)--cycle;
++\draw[thick,fill=PaleBlue] (.2,-1.3)..controls(-.066667,-.6)and(-.066667,.6)..(.2,1.3)--(2.8,1.3)..controls(3.066667,.6)and(3.066667,-.6)..(2.8,-1.3)--cycle;
+ \draw[guide](0,-1.6)--(0,1.6)(3,-1.6)--(3,1.6);
+ \node[below]at(0,-1.6){$V_1$};\node[below]at(3,-1.6){$V_2$};
+ \node at(1.5,1){$n_L,d$};\node at(-1,1){$n$};\node at(5,1){$n'$};
+@@ -227,13 +233,13 @@
+ \node[anchor=north,align=left]at(4.5,-1.3){#3};
+ \end{tikzpicture}}
+ \newcommand{\IMCardinal}{\begin{tikzpicture}[font=\scriptsize]
+-\draw[axis](-1,0)--(9,0);
+-\foreach \x/\name in{0/F,2/H,3/N,6/H',7/N',8/F'}{\draw[guide](\x,-.65)--(\x,1.15);\fill(\x,0)circle(1pt);\node[above]at(\x,1.15){$\name$};}
++\draw[axis](-1,0)--(10,0);
++\foreach \x/\name in{0/F,2/H,3/N,6/H',7/N',9/F'}{\draw[guide](\x,-.65)--(\x,1.15);\fill(\x,0)circle(1pt);\node[above]at(\x,1.15){$\name$};}
+ \draw[imray](-.6,.8)--(3,0);
+ \draw[imray](7,0)--(8.8,-.4);
+ \draw[imdim](2,-1)--node[below]{$(n'-n)/\Phi$}(3,-1);
+ \draw[imdim](6,-1)--node[below]{$(n'-n)/\Phi$}(7,-1);
+-\node[align=left]at(4,1.9){$HN=H'N'=(n'-n)/\Phi$；图示$n'>n,\Phi>0$};
++\node[align=left]at(4.5,1.9){图示$n'/n=3/2$：$HF=2$，$H'F'=3$\\$HN=H'N'=1=(n'-n)/\Phi$，距离采用同一显示单位};
+ \end{tikzpicture}}
+ \newcommand{\IMEqualPaths}{\begin{tikzpicture}[font=\scriptsize]
+ \fill(0,0)circle(1.3pt)node[left]{$P$};\fill(7,0)circle(1.3pt)node[right]{$P'$};
+@@ -348,7 +354,7 @@
+ \draw[imray](-1,3)--(-1,.8)--(0,.8)--(3.3,.8);
+ \draw[guide](-1.5,.3)--(-.5,1.3);
+ \draw[imlens](3.3,-.2)--(3.3,1.9)node[above]{$L_1$};
+-\draw[imlens](5.3,-.2)--(5.3,1.9)node[above]{$L_2$};
++\draw[thick,DeepBlue,>-<,>=Latex](5.3,-.2)--(5.3,1.9)node[above]{$L_2$};
+ \node[above]at(-1,3){$P$};\draw[vector](-1,2.7)--(-.5,2.7);
+ \node at(-2.8,2.4){$6\,\mathrm{cm}$};\node at(-2.4,.6){$a=6\,\mathrm{cm}$};
+ \node at(1.5,.4){$10\,\mathrm{cm}$};\node at(4.3,.4){$5\,\mathrm{cm}$};
+@@ -394,14 +400,20 @@
+ \end{tikzpicture}}
+ \newcommand{\IMOval}[2]{\begin{tikzpicture}[font=\scriptsize]
+ \draw[axis](-3.3,0)--(5.7,0);
+-\draw[thick](.2,-1.5)..controls(-.5,-.6)and(-.5,.6)..(.2,1.5);
++\draw[thick]plot[smooth]coordinates{
++(.726328,-1.5)(.5556388,-1.4)(.3990167,-1.3)(.2548586,-1.2)(.1220847,-1.1)(0,-1)
++(-.1117879,-.9)(-.2134198,-.8)(-.3048193,-.7)(-.3857198,-.6)(-.4556942,-.5)
++(-.5141929,-.4)(-.5605977,-.3)(-.5942936,-.2)(-.6147519,-.1)(-.6216139,0)
++(-.6147519,.1)(-.5942936,.2)(-.5605977,.3)(-.5141929,.4)(-.4556942,.5)
++(-.3857198,.6)(-.3048193,.7)(-.2134198,.8)(-.1117879,.9)(0,1)
++(.1220847,1.1)(.2548586,1.2)(.3990167,1.3)(.5556388,1.4)(.726328,1.5)};
+ \fill(-3,0)circle(1pt)node[below]{$P$};\fill(5,0)circle(1pt)node[below]{$P'$};
+ \fill(0,1)circle(1pt)node[above left]{$Q$};
+ \draw[imray](-3,0)--(0,1)--(5,0);
+-\draw[guide](-.6,.6)--(.7,1.45)node[right]{法线};
++\draw[guide](.45,.474)--(-.65,1.760)node[above]{法线};
+ \node at(-1.8,1.35){$n$};\node at(3.2,1.4){$n'$};
+ \ifnum#1=1\node at(1,-1.9){$n|PQ|+n'|QP'|=K$，只取满足传播方向的曲面片};\fi
+-\node[align=left,anchor=north]at(1,-2.5){#2};
++\node[align=left,anchor=north]at(1,-2.5){#2\\图取$n'/n=1.5$的一片等光程面；坐标以图示$P,Q,P'$为准};
+ \end{tikzpicture}}
+ \newcommand{\IMSkew}[2]{\begin{tikzpicture}[font=\scriptsize,x={(.8cm,.25cm)},y={(0,.85cm)},z={(.85cm,0)}]
+ \draw[axis](0,0,-2)--(0,0,5)node[right]{$z$};\draw[axis](0,0,0)--(2.8,0,0)node[right]{$x$};\draw[axis](0,0,0)--(0,2,0)node[above]{$y$};
+@@ -527,3 +539,22 @@
+ \node at(-.7,1.7){$n>n'$};\node at(3.3,1.8){$n'$};
+ \node[align=left]at(.2,-2.7){球面右侧的实际透射支路；$P'$为虚像\\$CP=-Rn'/n,\quad CP'=-Rn/n'$};
+ \end{tikzpicture}}
++
++\newcommand{\IMThickMeasured}{\begin{tikzpicture}[font=\scriptsize,x=.65cm,y=.8cm]
++\draw[axis](-2,0)--(14.2,0)node[right]{$x/\mathrm{cm}$};
++\fill[PaleBlue](0,-1.25)rectangle(3,1.25);
++\draw[thick](0,-1.25)--(0,1.65)(3,-1.25)--(3,1.65);
++\node[above left]at(0,1.65){$V_1:0$};\node[above right]at(3,1.65){$V_2:3$};
++\draw[guide]({20/19},-1.25)--({20/19},2.35);
++\draw[guide]({37/19},-1.25)--({37/19},2.35);
++\node[above left]at({20/19},2.35){$H:20/19$};
++\node[above right]at({37/19},2.35){$H':37/19$};
++\node at(1.5,-.7){$n_L=1.5$};
++\draw[imray](-2,.9)--(0,.9)--(3,.81)--({237/19},0);
++\draw[guide](3,.81)--({37/19},.9);
++\draw[guide](0,.9)--({37/19},.9);
++\fill({237/19},0)circle(1.2pt)node[above right]{$F':237/19$};
++\draw[imdim]({37/19},-1.6)--node[below]{$H'F'=200/19$}({237/19},-1.6);
++\draw[imdim](3,-2.4)--node[below]{$V_2F'=180/19$}({237/19},-2.4);
++\node[anchor=north,align=left]at(6,-3.1){近轴顶点参考面上的传播与折射；虚线表示主平面的等高对应\\实际计算顺序为$S_2\,T(d/n_L)\,S_1$，横坐标采用同一长度单位};
++\end{tikzpicture}}
+--- before/sample/xes-second-round/chapters/ch22-examples.tex
++++ after/sample/xes-second-round/chapters/ch22-examples.tex
+@@ -77,7 +77,8 @@
+ \[
+  V_2F'=\frac A\Phi=\frac{180}{19}=9.47368\,\mathrm{cm}.
+ \]
+-\IMfig{r2ch22:fig:e05s}{\IMThick{1}{$f=200/19\,\mathrm{cm}$；$V_2F'=180/19\,\mathrm{cm}$\\两个主点均在玻璃内部，位置按上式计算}}{厚透镜的解图。有效焦距从$H'$量，后顶点焦距从$V_2$量，二者差$H'V_2$。}
++\IMfig{r2ch22:fig:e05s}{\IMThickMeasured}{厚透镜的定量解图。用两个顶点参考面表示近轴计算，主平面另以虚线标出；有效焦距和后顶点焦距终点相同、起点不同。}
++沿图中的平行入射光线再验算一次：若前顶点高度为$h$，第一面后约化倾角为$-.05h$，在玻璃中传播3cm后高度变为$.9h$；第二面后倾角为$-.05h-.05(.9h)=-.095h$。因此从$V_2$到过轴点的距离为$-.9h/(-.095h)=180/19$cm，与后顶点焦距相符。图中$H'V_2=20/19$cm，故再加此段才得到有效焦距$200/19$cm。
+ 忽略厚度会给出$f_{\rm thin}=10\,\mathrm{cm}$，但这既不是本题的有效焦距，也不是后顶点焦距。把两个近似量混在同一实验拟合中，会产生方向不同的误差。
+ \end{solution}
+ 
+--- before/sample/xes-second-round/chapters/ch23-diagrams.tex
++++ after/sample/xes-second-round/chapters/ch23-diagrams.tex
+@@ -269,3 +269,21 @@
+ \foreach \h in{-2,2}{\draw[oi ray](-2,{\h-.06})--(0,\h)--(6,{.4*\h+.18})--(10,.3);}
+ \draw[oi ray](-2,-.06)--(0,0)--(10,.3);\fi
+ \node[anchor=north,align=left]at(5,-3){#2};\end{tikzpicture}}
++
++\newcommand{\OIVignetting}{\begin{tikzpicture}[font=\scriptsize,scale=1.15]
++\foreach \xx/\cc/\lab in{0/.2/{\omega=1/30},4/.3/{\omega=.05}}{
++\begin{scope}[xshift=\xx cm]
++\fill[PaleBlue](\cc,0)circle(.8);
++\draw[oi guide](\cc,0)circle(.8);
++\draw[oi stop](0,0)circle(1);
++\draw[oi axis](-1.25,0)--(1.45,0)node[right]{$y_S$};
++\fill(0,0)circle(1pt)node[below left]{$O_S$};
++\fill(\cc,0)circle(1pt)node[above]{$C_b$};
++\draw[oi dim](\cc,-1.25)--node[below]{$c=6\omega$}(0,-1.25);
++\node[above]at(0,1.25){$\lab$};
++\node[align=center,anchor=north]at(.1,-1.8){孔板半径$1$ cm，束半径$.8$ cm};
++\end{scope}}
++\node[align=center]at(0,-2.55){$c+.8=1$：完整照明的边界};
++\node[align=center]at(4,-2.55){$c+.8=1.1$：部分光线被挡};
++\node[align=center]at(2,-3.3){图为同一孔板平面的光束截面；浅蓝圆越过粗圆的部分被遮挡\\焦面边框另由$|10\omega|\le.5$检验，不能代替这一步};
++\end{tikzpicture}}
+--- before/sample/xes-second-round/chapters/ch23-solutions.tex
++++ after/sample/xes-second-round/chapters/ch23-solutions.tex
+@@ -159,6 +159,9 @@
+ \OIfig{p11s}{\OIApertures{1}{示例$\omega=.0300$ rad：$S$上的束心.18 cm、半径.8 cm，尚能全通过。}}{练23.11的离轴边缘光线。它们在焦面交于同一点，但在离焦孔板上仍有有限束宽。}
+ 图\ref{r2ch23:fig:p11s}中的整个光束通过$S$，要求$.8+6|\omega|\le1$，即$|\omega|\le1/30$ rad；焦面边框要求$|10\omega|\le.5$，即$|\omega|\le.05$ rad。因此完整照明半视场为$1/30\simeq.0333333$ rad。
+ 
++\OIfig{p11cross}{\OIVignetting}{练23.11在孔板$S$处的横截面。$O_S$是孔口中心，$C_b$是离轴束心；完整圆束内切孔口时达到全照明视场的边界。}
++图\ref{r2ch23:fig:p11cross}把轴向追迹得到的范围转换为真实圆截面：透镜半径2cm经传播变成束半径$.4\times2=.8$cm，束心偏移为$c=6|\omega|$。整束圆盘包含在孔口内要求$c+.8\le1$；只要求两圆有正面积交集则为$c<1+.8$。两种不等式分别对应完整照明与部分通光，等号外切时只剩零面积的几何接触，不计为有限通量。
++
+ 只要求非零通光时，$S$处重叠条件为$6|\omega|<1+.8$，允许到.3 rad；在本题实际范围内它并不限制几何视场。焦面边框先在$|\omega|=.05$ rad截去像点，所以几何半视场为.05 rad。二者之间出现部分渐晕。此处所有小角公式仅在给定范围内使用，不能把.3 rad继续当作高精度旁轴结论。
+ \end{solution}
+ 
+--- before/sample/xes-second-round/chapters/ch24-diagrams.tex
++++ after/sample/xes-second-round/chapters/ch24-diagrams.tex
+@@ -99,16 +99,18 @@
+ \end{tikzpicture}}
+ \newcommand{\IPbillet}{%
+ \begin{tikzpicture}[font=\footnotesize,scale=.78]
+-\draw[axis](-3,0)--(8,0)node[right]{$z$};
+-\fill(-2.5,0)circle(1.5pt)node[above]{$S$};
++\draw[axis](-2.5,0)--(10,0)node[right]{$z$};
++\fill(-1.5,0)circle(1.5pt)node[above]{$S$};
+ \draw[vector](0,.15)--(0,1.7);\draw[vector](0,-.15)--(0,-1.7);
+ \node[above]at(0,1.7){上半片};\node[below]at(0,-1.7){下半片};
+-\draw[DeepBlue](-2.5,0)--(0,1.1)--(3,.7)--(7,.166667);
+-\draw[DeepBlue](-2.5,0)--(0,-1.1)--(3,-.7)--(7,-.166667);
++\draw[DeepBlue](-1.5,0)--(0,1.05)--(3,.7)--(9,0);
++\draw[DeepBlue](-1.5,0)--(0,-1.05)--(3,-.7)--(9,0);
++\fill(0,1.05)circle(1.2pt)node[left]{$K_+$};
++\fill(0,-1.05)circle(1.2pt)node[left]{$K_-$};
+ \fill(3,.7)circle(1.4pt)node[above]{$S_1$};\fill(3,-.7)circle(1.4pt)node[below]{$S_2$};
+-\draw[ground](7,-1.8)--(7,1.8);
++\draw[ground](9,-1.8)--(9,1.8);\fill(9,0)circle(1.4pt)node[right]{$P$};
+ \draw[<->,TextGray](3.5,-.7)--(3.5,.7)node[midway,right]{$d_v$};
+-\draw[<->,TextGray](3,-1.8)--(7,-1.8)node[midway,below]{$L_v$};
++\draw[<->,TextGray](3,-1.8)--(9,-1.8)node[midway,below]{$L_v$};
+ \end{tikzpicture}}
+ \newcommand{\IPspeckle}{%
+ \begin{tikzpicture}[font=\footnotesize,scale=.8]
+@@ -135,19 +137,24 @@
+ \newcommand{\IPfilmregions}{%
+ \begin{tikzpicture}[font=\footnotesize,scale=.75]
+ \draw[ground](0,0)--(4,0)(0,.15)--(4,.7);
+-\foreach \x in {.7,1.8,3.1}{\draw[DeepBlue](\x,1.8)--(\x,.7)--(\x+.5,1.8);}
++\foreach \x in {.7,1.8,3.1}{
++\pgfmathsetmacro{\ipht}{.15+.1375*\x}
++\draw[DeepBlue](\x,1.8)--(\x,\ipht)--({\x-2*.1375*(1.8-\ipht)/(1-.1375^2)},1.8);}
+ \node at(2,-.6){等厚：比较膜面不同位置};
+ \begin{scope}[xshift=6cm]
+ \draw[ground](0,0)--(3,0)(0,-.25)--(3,-.25);
+ \draw[vector](3.4,.7)--(3.4,2.4);\draw[ground](6,.3)--(6,2.7);
+-\draw[DeepBlue](1,0)--(3.4,1.2)--(6,1.6)(1,0)--(3.4,1.9)--(6,2.2);
++\draw[DeepBlue](1,.3)--(3.4,1.02)--(6,.78)(1,-.3)--(3.4,.42)--(6,.78);
++\draw[TextGray](1,.3)--(3.4,1.5)--(6,1.3)(1,-.3)--(3.4,.9)--(6,1.3);
++\fill(6,.78)circle(1pt);\fill(6,1.3)circle(1pt);
+ \node at(3,-.6){等倾：比较不同方向};
+ \end{scope}
+ \end{tikzpicture}}
+ \newcommand{\IPwedge}[2]{%
+ \begin{tikzpicture}[font=\footnotesize,scale=.83]
+-\draw[ground](0,0)--(7,0)(0,.2)--(7,1.1);
+-\draw[<->,TextGray](6.6,.05)--(6.6,1.02)node[midway,left]{#1};
++\draw[ground](0,0)--(7,0)(0,0)--(7,1.1);
++\fill(0,0)circle(1.3pt)node[left]{$O$};
++\draw[<->,TextGray](6.6,0)--(6.6,1.037143)node[midway,left]{#1};
+ \foreach \x in {1,2,3,4,5,6}\draw[DeepBlue](\x,-.2)--(\x,-.55);
+ \node at(3.5,-1){#2};\draw[axis](0,1.6)--(7,1.6)node[right]{$x$};
+ \node at(3.4,2.2){入射方向近法向，厚度方向放大示意};
+@@ -162,7 +169,7 @@
+ \node at(0,1.9){#1};
+ \node at(0,-1.2){$t=t_0+r^2/(2R)$};
+ \begin{scope}[xshift=5.8cm]
+-\foreach \r in {.4,.75,1.05,1.3,1.52}\draw[DeepBlue](0,0)circle(\r);
++\foreach \m in {1,2,3,4,5}\draw[DeepBlue](0,0)circle({.75*sqrt(\m-.5)});
+ \node at(0,-2){#2};
+ \end{scope}
+ \end{tikzpicture}}
+@@ -202,8 +209,10 @@
+ \draw[ground](3,-1.5)--(3,1.5)node[above]{$G_2$};
+ \draw[vector](5,-1.5)--(5,1.5)node[above]{$L_2$};
+ \draw[ground](8,-1.5)--(8,1.5);
+-\draw[DeepBlue](-2.5,.9)--(1,.6)--(3,.2)--(1,-.2)--(3,-.6)--(1,-1);
+-\draw[DeepBlue](3,.2)--(5,0)--(8,-.3)(3,-.6)--(5,-.8)--(8,-.3);
++\fill(-3,.4)circle(1.3pt)node[left]{$S$};
++\draw[DeepBlue](-3,.4)--(-1,1)--(1,.6)--(3,.2)--(1,-.2)--(3,-.6)--(1,-1);
++\draw[DeepBlue](3,.2)--(5,-.2)--(8,-.6)(3,-.6)--(5,-1)--(8,-.6);
++\fill(8,-.6)circle(1.3pt)node[right]{$P$};
+ \draw[<->,TextGray](1,1.9)--(3,1.9)node[midway,above]{$t$};
+ \node at(1.9,-1.9){相邻透射束多一次腔内往返};
+ \end{tikzpicture}}
+@@ -267,9 +276,12 @@
+ \end{tikzpicture}}
+ \newcommand{\IPfringe}[3]{%
+ \begin{tikzpicture}[font=\footnotesize]
+-\draw[axis](-.25,0)--(7,0)node[right]{#3};\draw[axis](0,0)--(0,2.7)node[above]{$I/\bar I$};
+-\draw[guide](0,1)--(6.5,1);
+-\draw[DeepBlue,thick]plot[domain=0:6.3,samples=160](\x,{1+#1*cos(180*\x+#2)});
++\draw[axis](-1.9,0)--(7,0)node[right]{#3};\draw[axis](0,0)--(0,2.7)node[above]{$I/\bar I$};
++\draw[guide](-1.7,1)--(6.5,1);
++\foreach \ipx/\iplab in{-1.570796/{-\pi/2},3.141593/{\pi},6.283185/{2\pi}}{
++\draw(\ipx,.06)--(\ipx,-.06)node[below]{$\iplab$};}
++\foreach \ipy in{1,2}\draw(.06,\ipy)--(-.06,\ipy)node[left]{$\ipy$};
++\draw[DeepBlue,thick]plot[domain=-1.7:6.3,samples=180](\x,{1+#1*cos(deg(\x)+#2)});
+ \node[above right]at(4.3,2.05){$V=#1$};
+ \end{tikzpicture}}
+ \newcommand{\IPellipse}[4]{%
+@@ -277,6 +289,7 @@
+ \draw[axis](-2.3,0)--(2.6,0)node[right]{$E_x$};
+ \draw[axis](0,-1.5)--(0,1.8)node[above]{$E_y$};
+ \draw[DeepBlue,thick]plot[domain=0:360,samples=100]({#1*cos(\x)},{#2*cos(\x-#3)});
++\draw[vector]plot[domain=20:70,samples=25]({#1*cos(\x)},{#2*cos(\x-#3)});
+ \node[align=left]at(5,0){#4};
+ \end{tikzpicture}}
+ \newcommand{\IPhemisphere}{%
+@@ -303,8 +316,9 @@
+ \end{tikzpicture}}
+ \newcommand{\IPellipticrings}{%
+ \begin{tikzpicture}[font=\footnotesize,scale=.78]
+-\draw[axis](-3,0)--(3.3,0)node[right]{$x$};\draw[axis](0,-2.2)--(0,2.5)node[above]{$y$};
+-\foreach \r in {.65,1.1,1.45,1.75,2.02}\draw[DeepBlue](0,0)ellipse[x radius=\r,y radius={.75*\r}];
++\draw[axis](-2,0)--(2.2,0)node[right]{$x$};\draw[axis](0,-2.2)--(0,2.5)node[above]{$y$};
++\foreach \m in {1,2,3,4,5}\draw[DeepBlue](0,0)ellipse[x radius={.45*sqrt(\m)},y radius={.9*sqrt(\m)}];
++\fill(0,0)circle(1.2pt)node[below left]{$O$};
+ \node[align=left]at(6,.7){外接两凸柱面：两项相加\\$x^2/R_1+y^2/R_2=m\lambda$\\反射暗纹为椭圆};
+ \end{tikzpicture}}
+ \newcommand{\IPbump}{%
+@@ -324,14 +338,19 @@
+ \newcommand{\IPchain}{%
+ \begin{tikzpicture}[font=\footnotesize,scale=.8]
+ \draw[axis](-.6,0)--(11,0)node[right]{$z$};
+-\foreach \x/\name in {0/P_0,2/P_1,4/P_2,6/P_3,9/P_{2020}}{
++\draw[ground](0,-1.5)--(0,-.12)(0,.12)--(0,1.5);
++\node[above]at(0,1.6){$P_0$：单缝};
++\foreach \x/\name in {2/P_1,4/P_2,6/P_3,9/P_{2020}}{
+  \draw[ground](\x,-1.5)--(\x,-.6)(\x,-.4)--(\x,.4)(\x,.6)--(\x,1.5);
+  \node[above]at(\x,1.6){$\name$};}
+-\draw[ground](10.5,-1.5)--(10.5,1.5); \node[below right]at(10.5,0){$O$};
++\draw[ground](10.5,-1.5)--(10.5,1.5);\fill(10.5,0)circle(1.4pt); \node[below right]at(10.5,0){$O$};
+ \fill(0,0)circle(1.6pt);\node at(7.5,.8){$\cdots$};
+ \draw[DeepBlue](0,0)--(2,.5)--(4,.5)--(6,-.5);
+ \draw[TextGray,dashed](0,0)--(2,-.5)--(4,.5)--(6,.5);
++\draw[DeepBlue](9,.5)--(10.5,0)(9,-.5)--(10.5,0);
++\draw[<->,TextGray](0,-1.7)--(2,-1.7)node[midway,below]{$L_0$};
+ \draw[<->,TextGray](2,-1.7)--(4,-1.7)node[midway,below]{$L$};
++\draw[<->,TextGray](9,-1.7)--(10.5,-1.7)node[midway,below]{$L_1$};
+ \node at(5,-2.4){每层选 $x_j=\pm D/2$，保留每条路径的传播相位};
+ \end{tikzpicture}}
+ \newcommand{\IPbands}{%
+@@ -348,14 +367,14 @@
+ \draw[axis](-3,0)--(8,0)node[right]{$z$};
+ \fill(-2.5,0)circle(1.5pt)node[above]{$S$};
+ \foreach \y in {-1.5,-1,-.5,0,.5,1}{\draw[DeepBlue](0,\y)--(.2,\y+.25)--(0,\y+.5);}
+-\draw[vector](.45,-1.7)--(.45,1.7)node[above]{$L$};
++\draw[vector](0,-1.7)--(0,1.7)node[above]{$L$};
+ \draw[ground](6,-1.7)--(6,1.7)node[above]{像平面};
+ \draw[DeepBlue](-2.5,0)--(0,1.4)--(6,.9)(-2.5,0)--(0,-1.4)--(6,.9);
+ \draw[DeepBlue](0,1.4)--(6,-.9)(0,-1.4)--(6,-.9);
+ \draw[<->,TextGray](-2.5,-2)--(0,-2)node[midway,below]{$a$};
+-\draw[<->,TextGray](.45,-2)--(6,-2)node[midway,below]{$b$};
++\draw[<->,TextGray](0,-2)--(6,-2)node[midway,below]{$b$};
+ \node at(7,-.9){$-1$级};\node at(7,.9){$+1$级};
+-\node at(2.5,-2.9){$N$ 个同宽双棱镜横向周期拼接，非轴向堆叠};
++\node at(2.5,-2.9){相位单元紧贴透镜，近似在同一平面改变方向};
+ \end{tikzpicture}}
+ \newcommand{\IPmoving}{%
+ \begin{tikzpicture}[font=\footnotesize,scale=.8]
+@@ -373,6 +392,19 @@
+ \foreach \x in {0,1,...,7}\draw[TextGray](\x,-.15)--(\x,.15);
+ \draw[<->,DeepBlue](1,-.7)--(6,-.7)node[midway,below]{#1};
+ \node at(4,1.1){#2};
++\end{tikzpicture}}
++\newcommand{\IPvisibilitysum}{%
++\begin{tikzpicture}[font=\footnotesize,x=1.2cm,y=1cm]
++\draw[axis](-.3,1.3)--(4.6,1.3);
++\draw[vector](0,1.3)--(3,1.3)node[midway,above]{$A_1=3$};
++\draw[vector,TextGray](3,1.3)--(4,1.3)node[midway,above]{$A_2=1$};
++\draw[axis](-.3,-.4)--(4.6,-.4);
++\draw[vector](0,-.4)--(3,-.4)node[midway,below]{$A_1=3$};
++\draw[vector,TextGray](3,-.4)--(2,-.4)node[midway,above]{$-A_2$};
++\draw[guide](2,-.4)--(2,-1.3);
++\node[anchor=west,align=left]at(5,1.2){同相：$A_{\max}=4$\\$I_{\max}=16$};
++\node[anchor=west,align=left]at(5,-.6){反相：$A_{\min}=2$\\$I_{\min}=4$};
++\node[align=center]at(2,-1.7){振幅采用同一单位；强度单位取相应振幅单位的平方};
+ \end{tikzpicture}}
+ \newcommand{\IPanalyzer}{%
+ \begin{tikzpicture}[font=\footnotesize,scale=.85]
+@@ -401,7 +433,7 @@
+ \draw[vector](0,-1.2)--(6,.6)node[right]{$\vect k_1$};
+ \draw[vector](0,1.2)--(6,-.6)node[right]{$\vect k_2$};
+ \node at(6.2,.95){$+\theta$};\node at(6.2,-.95){$-\theta$};
+-\node at(3.7,-2.1){$\Delta k_x=2k\sin\theta$；图中夹角放大};
++\node at(3.7,-2.1){$|\Delta k_x|=2k\sin\theta$；图中夹角放大};
+ \end{tikzpicture}}
+ \newcommand{\IPthicknesssources}{%
+ \begin{tikzpicture}[font=\footnotesize,scale=.78]
+--- before/sample/xes-second-round/chapters/ch24-solutions.tex
++++ after/sample/xes-second-round/chapters/ch24-solutions.tex
+@@ -4,7 +4,8 @@
+ 图~\ref{r2ch24:fig:p01q} 中下路减上路相位为
+ $\Delta\phi=2\pi dx/(\lambda L)+\pi/2$。
+ $\beta=\lambda L/d=2.50\,$mm，零相位差点 $x_0=-\beta/4=-.625\,$mm。原中心 $\Delta\phi=\pi/2$，所以 $I(0)=2I_0$。图~\ref{r2ch24:fig:p01s} 的偏移为负方向；不能把初相误记为插板的光程增加而改变符号。
+-\IPfig{p01s}{\IPfringe{1}{90}{$x$}}{练24.1：中心位于正交相位，零相位差明纹向下移四分之一周期。}
++\IPfig{p01s}{\IPfringe{1}{90}{$2\pi x/\beta$}}{练24.1：横轴按条纹周期归一；最近的零相位差明纹在$2\pi x/\beta=-\pi/2$，即$x=-\beta/4$。}
++图中的负横坐标保留了这条明纹的位置。令$\Delta\phi=0$直接得到$x=-\lambda L/(4d)$；令$\Delta\phi=2\pi m$则得到所有明纹$x_m=(m-\tfrac14)\beta$，间距仍为$\beta$。
+ \end{solution}
+ \subsection*{练24.2}
+ \begin{solution}
+@@ -22,7 +23,8 @@
+ 令 $q=\sqrt{I_2/I_1}\le1$。图~\ref{r2ch24:fig:p03q} 对应
+ $2q/(1+q^2)=.6$，即 $3q^2-10q+3=0$。允许根为 $q=1/3$，故 $I_2/I_1=1/9$；另一根 $q=3$ 违反题给大小顺序。若相干度未知，
+ $V=2q|\gamma|/(1+q^2)$，同一个 $.6$ 可由多种 $q,|\gamma|$ 组成，不能唯一反演。图~\ref{r2ch24:fig:p03s} 中强度取为 $9:1$ 时即可产生本题对比。
+-\IPfig{p03s}{\IPuncertainty{$I_1:I_2=9:1$}{$I_{\max}:I_{\min}=16:4$}}{练24.3：开方后的振幅比为 $3:1$。}
++\IPfig{p03s}{\IPvisibilitysum}{练24.3：用同一振幅尺度作同相相加与反相相减，先得到$4,2$，再平方得到$16,4$。}
++图中反相时第二振幅箭头向左，第一束仍有幅值2的残余。因此$V=(16-4)/(16+4)=.6$，并非完全相消；强度比$9:1$与振幅比$3:1$不能互换。
+ \end{solution}
+ \subsection*{练24.4}
+ \begin{solution}
+@@ -129,6 +131,7 @@
+ $x'=x_\ell+(-v/s)(-x_\ell)=x_\ell(1+v/s)$，故
+ $d_v=a(1+v/s)=av/f=1.50\,$mm。像平面到屏 $L_v=.600\,$m，得 $\beta=\lambda L_v/d_v=.240\,$mm。图~\ref{r2ch24:fig:p13s} 的像距从半片所在平面量起，周期的传播距离则从两实像平面量起。
+ \IPfig{p13s}{\IPbillet}{练24.13：两实像相距 $1.50\,$mm，越过实像后作为两个相干发散源。}
++沿图中上路$S\to K_+\to S_1\to P$看，$S_1$只是光线的交会点，光线穿过它后保持直行，并未再次折射。下路同理。两束由同一源分出，像后相位差随屏坐标的变化率为$2\pi d_v/(\lambda L_v)$；这里的$L_v$从$S_1S_2$所在像平面量到屏，不是从半片平面量到屏。题设的60.0cm因此直接用于条纹周期，若误加像距30.0cm会得到另一答案。
+ \end{solution}
+ \subsection*{练24.14}
+ \begin{solution}
+@@ -168,7 +171,8 @@
+ $m>0$ 为同心椭圆，半轴分别为
+ $a_m=\sqrt{m\lambda R_1}$、$b_m=\sqrt{m\lambda R_2}$；亮纹将 $m$ 换为 $m+1/2$。第一级暗纹
+ $a_1=.22361\,$mm、$b_1=.44721\,$mm。图~\ref{r2ch24:fig:p16s} 的中心为零级暗点。若改成凹凸相对的曲率相减，才可能出现双曲线；那已经改变本题曲面条件。
+-\IPfig{p16s}{\IPellipticrings}{练24.16：外接凸柱面产生椭圆等厚条纹，半轴平方随级次线性增长。}
++\IPfig{p16s}{\IPellipticrings}{练24.16：$R_2=4R_1$，故各暗环竖直半轴$b_m=2a_m$；中心$O$是零级暗点，半轴平方随级次线性增长。}
++由图中横轴截距令$y=0$，得$a_m^2=m\lambda R_1$；由竖轴截距令$x=0$，得$b_m^2=m\lambda R_2$。因此长轴应沿$y$方向，而不是随意按绘图长边指定；$b_m/a_m=\sqrt{R_2/R_1}=2$也提供了独立于级次的形状检验。
+ \end{solution}
+ 
+ \subsection*{练24.17}
+@@ -209,7 +213,7 @@
+ $d_0=\lambda R/b=.500\,$mm。像素宽 $p=\beta/2$，对正弦条纹再平均得到
+ $V_{\rm pix}=|\operatorname{sinc}(\pi/2)|=2/\pi$，最终
+ $V=4/\pi^2=.40528$。图~\ref{r2ch24:fig:p20s} 的对比下降由两次不同的平均造成；若只测最终对比，不能把它全部归于源的相干性。
+-\IPfig{p20s}{\IPfringe{.4052847}{0}{$x$}}{练24.20：均匀源平均和半周期像素平均共同降低记录对比。}
++\IPfig{p20s}{\IPfringe{.4052847}{0}{$2\pi x/\beta$}}{练24.20：均匀源平均和半周期像素平均共同降低记录对比；横轴按$2\pi x/\beta$归一。}
+ \end{solution}
+ \subsection*{练24.21}
+ \begin{solution}
+@@ -351,6 +355,7 @@
+ \end{solution}
+ \subsection*{练24.28}
+ \begin{solution}
++先在题图中区分三类平面：$P_0$只有轴上一条单缝，$P_1$至$P_N$才是双缝，$O$是末后的屏中心。前、后两段距离分别为$L_0,L_1$；双缝层之间只有$N-1$段距离$L$，故内部转移矩阵应取$T^{N-1}$，不能误取$T^N$。
+ 图~\ref{r2ch24:fig:p28q} 中令每层选缝位置 $x_j=s_jD/2$，$s_j=\pm1$。相邻层同侧的横向距离为零，异侧为 $D$，故相对异侧相位为
+ \[
+  \kappa=\frac{kD^2}{2L}=\frac{\pi D^2}{\lambda L},\qquad

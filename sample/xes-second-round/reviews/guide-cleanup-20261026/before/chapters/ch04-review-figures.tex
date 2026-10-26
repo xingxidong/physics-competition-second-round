@@ -1,0 +1,175 @@
+% 全书复核补图；每个标签在实际 caption 内绑定。
+\newcommand{\FullFourBindNextFigure}[1]{\gdef\FullFourPendingFigureLabel{#1}\xdef\FullFourExpectedFigureNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullFourOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullFourOriginalCaption{#1\ifdefined\FullFourPendingFigureLabel\ifnum\value{figure}=\FullFourExpectedFigureNumber\relax\label{\FullFourPendingFigureLabel}\fi\fi}}
+\newcommand{\FullFourCylinderQ}{\chFourFig{
+\draw[ground](-4,-1)--(4,-1);\draw[ground](-4,-1)--(-4,1.2);\draw[ground](4,-1)--(4,1.2);
+\draw[curve](.6,0)circle(1);\node[point]at(.6,0){};\node[above right]at(.6,0){$m,r$};
+\draw[spring](-4,0)--(-.4,0);\draw[thick](-.4,0)--(.6,0);
+\draw[thick](.6,0)--(1.6,0);\draw[spring](1.6,0)--(4,0);
+\node[above]at(-2.4,0){$k$};\node[above]at(2.8,0){$k$};
+\draw[guide](0,-1.3)--(0,1.5);\draw[<->](0,1.4)--(.6,1.4)node[midway,above]{$x$};
+\node at(0,-1.8){弹簧通过轴承连到圆心，地面允许静摩擦};
+}{平衡圆心在 $x=0$，两根弹簧在该位形均为自然长。}}
+\newcommand{\FullFourDrivenQ}[2]{\chFourFig{
+\draw[ground](-3.5,-.6)--(3.5,-.6);\draw[ground](-3.5,-.6)--(-3.5,1.7);
+\draw[fill=PaleBlue](.6,-.6)rectangle(1.6,.4);\node at(1.1,-.1){$m$};
+\draw[spring](-3.5,1)--(-.5,1);\draw[thick](-.5,1)--(1.1,1)--(1.1,.4);
+\draw[thick](-3.5,-.1)--(-2.4,-.1) (-2.4,-.35)--(-2.4,.15) (-2.4,-.35)--(-1.4,-.35) (-2.4,.15)--(-1.4,.15);
+\draw[thick](-2,-.3)--(-2,.1);\draw[thick](-2,-.1)--(.6,-.1);
+\node[above]at(-2,1){$k=m\omega_0^2$};\node[above]at(-1.6,.28){$2m\beta$};
+\draw[vector](1.6,-.1)--(3,-.1)node[above]{$F_0\cos #1t$};
+\draw[axis](.2,-1.1)--(2.6,-1.1)node[right]{$x$};\node at(0,2){#2};
+}{弹性回复、线性阻尼与简谐驱动同时作用；位移从静态平衡位置计。}}
+\newcommand{\FullFourTwoMassQ}{\chFourFig{
+\draw[ground](-4,-.6)--(4,-.6);\draw[ground](-4,-.6)--(-4,.7);\draw[ground](4,-.6)--(4,.7);
+\foreach \p in{-1.5,1.5}{\draw[fill=PaleBlue](\p-.3,-.6)rectangle(\p+.3,.1);\node at(\p,-.25){$m$};}
+\draw[spring](-4,-.25)--(-1.8,-.25);\draw[spring](-1.2,-.25)--(1.2,-.25);\draw[spring](1.8,-.25)--(4,-.25);
+\foreach \p in{-2.8,0,2.8}{\node[above]at(\p,.2){$k$};}
+\draw[vector](-1.5,.8)--(-.5,.8)node[above]{$x_1$};\draw[vector](1.5,.8)--(2.5,.8)node[above]{$x_2$};
+\node at(0,1.7){初态：$x_1=a,\quad x_2=0,\quad\dot x_1=\dot x_2=0$};
+}{图中画平衡位置，两个位移都以向右为正。}}
+\newcommand{\FullFourAsymmetricQ}{\chFourFig{
+\draw[axis](-2,0)--(2,0)node[right]{$x/A$};\draw[axis](0,-.1)--(0,1.7)node[above]{$V/(m\omega_0^2A^2)$};
+\draw[curve,domain=-1.6:1.5,samples=80]plot(\x,{.5*(\x)^2+.2*(\x)^3/3});
+\node[point]at(1,.56667){};\node[above left]at(1,.56667){$x=A,\ \dot x=0$};
+\draw[guide](1,0)--(1,.56667);\node[align=left,right]at(2.5,.6){图取 $\alpha>0$\\只画平衡点附近的势阱};
+}{小球由正侧转折点静止释放；三次项使左右势能不对称。}}
+\newcommand{\FullFourPacketQ}{\chFourFig{
+\draw[ground](-4,-.5)--(4,-.5);
+\foreach \p in{-3,-1,1,3}{\node[point]at(\p,0){};\node[below]at(\p,-.1){$m$};}
+\foreach \p in{-3,-1,1}{\draw[spring](\p+.1,0)--(\p+1.9,0);}
+\draw[<->](-1,-1)--(1,-1)node[midway,below]{$a$};
+\draw[axis](-4,1.2)--(4.5,1.2)node[right]{$x/a$};
+\draw[curve,domain=-18:18,samples=200]plot({\x/4.5},{1.2+exp(-(\x)^2/60)*cos(deg(pi*\x/3))});
+\draw[guide,domain=-18:18,samples=80]plot({\x/4.5},{1.2+exp(-(\x)^2/60)});
+\draw[vector](1.8,2.5)--(3.3,2.5)node[right]{右行波包};
+\node at(0,3){窄带中心：$K_0a=\pi/3$};
+}{上下图采用不同缩尺；上方载波的波长为 $6a$，下方标出原子间距。}}
+\newcommand{\FullFourPhaseQ}{\chFourFig{
+\draw[axis](-3.4,0)--(3.6,0)node[right]{$x$};
+\foreach \p/\lab in{-3/-A,-1.5/{-A/2},0/0,1.5/{A/2},3/A}{\draw(\p,.08)--(\p,-.08);\node[below]at(\p,-.1){$\lab$};}
+\node[point]at(1.5,0){};\draw[vector](1.5,.7)--(2.8,.7)node[above]{$v_0>0$};
+\node[above]at(-1.5,.3){目标位置};\node at(0,1.5){初态须同时给出位置与速度方向};
+}{质点从 $A/2$ 向右运动，要求第一次到达左侧目标位置。}}
+\newcommand{\FullFourPeaksQ}{\chFourFig{
+\draw[axis](0,0)--(7.3,0)node[right]{$t/T_d$};\draw[axis](0,-1)--(0,1.35)node[above]{$x/x_0$};
+\draw[curve,domain=0:5.2,samples=260]plot({1.3*\x},{exp(-.13862944*\x)*(cos(deg(2*pi*\x))+.13862944/(2*pi)*sin(deg(2*pi*\x)))});
+\node[point]at(0,1){};\node[point]at(6.5,.5){};
+\draw[guide](6.5,0)--(6.5,.5);\node[below]at(6.5,0){$5$};\node[above right]at(6.5,.5){$x_0/2$};
+\node[align=left,right]at(7.8,.7){同侧峰间隔 $T_d$\\图示横跨五个周期};
+}{取第一个同侧位移峰为计时起点，两个标记处瞬时速度均为零。}}
+\newcommand{\FullFourDiatomicQ}{\chFourFig{
+\foreach \p in{-3,0,3}{\draw[fill=PaleBlue](\p,0)circle(.25);\node[below]at(\p,-.35){$4m$};}
+\foreach \p in{-1.5,1.5}{\draw[fill=white](\p,0)circle(.13);\node[below]at(\p,-.35){$m$};}
+\foreach \p in{-3,-1.5,0,1.5}{\draw[spring](\p+.26,0)--(\p+1.25,0);}
+\draw[<->](-3,1)--(0,1)node[midway,above]{$a$};\node at(0,1.8){相邻同类原子的间距为 $a$};
+\node at(0,-1.1){$\cdots\qquad$交替质量、所有相邻弹簧劲度为 $k\qquad\cdots$};
+}{一个原胞含一重一轻两个质点，相邻异类质点的间距是 $a/2$。}}
+\newcommand{\FullFourPendulumQ}{\chFourFig{
+\coordinate(O)at(0,2.5);\draw[ground](-1,2.5)--(1,2.5);
+\draw[guide](O)--(0,-.3);\draw[very thick](O)--(.85505,.15077)node[midway,right]{$l$};
+\node[point]at(.85505,.15077){};\node[right]at(1,.1){静止释放};
+\draw(0,1.55)arc(-90:-70:.95);\node[left]at(-.2,1.35){$\theta_{\max}$};
+\draw[component](.85505,.15077)--(.85505,-.6)node[below]{$mg$};
+\node[align=left,right]at(2,1.5){角度以弧度代入\\全周期包含四个对称的四分之一周期};
+}{最低点取零角，转折点取 $\theta_{\max}$；重力作用于小球。}}
+\newcommand{\FullFourRopeS}{\chFourFig{
+\draw[axis](0,0)--(8.6,0)node[right]{$t/\mathrm s$};\draw[axis](0,-2.4)--(0,1.1)node[above]{$v/(\mathrm{m\,s^{-1}})$};
+\draw[curve,domain=0:.468321,samples=90]plot({12*\x},{-\x+2/sqrt(5)*sin(deg(2*sqrt(5)*\x))});
+\draw[component,domain=0:.468321,samples=90]plot({12*\x},{-\x-4/sqrt(5)*sin(deg(2*sqrt(5)*\x))});
+\draw[curve](5.61985,.306276)--(6.84495,0)--(7.5398,0);
+\draw[component](5.61985,-2.017514)--(6.84495,-1.71124)--(7.5398,-1.53753);
+\foreach \p/\lab in{5.61985/t_1,6.84495/t_2,7.5398/t_{\rm c}}{\draw[guide](\p,-2.25)--(\p,.8);\node[above]at(\p,.8){$\lab$};}
+\node[above]at(3,.35){$v_M$};\node[below]at(3,-1.9){$v_m$};
+\node[align=left,right]at(9,-.7){$t_1$：绳恢复原长\\$t_2$：左块停止\\$t_{\rm c}$：两块首次相碰};
+}{三段运动的速度连续；绳松弛后左块先停止，不能把原回复方程延用到碰撞。}}
+\newcommand{\FullFourGovernorS}{\chFourFig{
+\begin{scope}[x=3cm,y=1.5cm]
+\draw[axis](.25,0)--(1.65,0)node[right]{$h/l$};\draw[axis](.3,-.1)--(.3,1.45)node[above]{$\Delta U/(mgl)$};
+\draw[curve,domain=.4:1.5,samples=100]plot(\x,{(\x-1)^2});
+\draw[component,domain=.4:1.5,samples=100]plot(\x,{-2*\x+9/(4*(1-\x*\x/4))-1});
+\draw[guide](1,0)--(1,.8);\node[below]at(1,0){$h_0/l=1$};
+\end{scope}
+\node[align=left,right]at(6.3,1.1){实线：固定 $\omega_0$\\另一曲线：固定 $J$\\图取 $M=m,\ \omega_0^2=4g/l$};
+}{两种有效势在同一平衡位置取零；固定角动量的曲率更大。}}
+\newcommand{\FullFourChainS}{\chFourFig{
+\draw[axis](0,0)--(5,0)node[right]{$\tau$};\draw[axis](0,0)--(0,2.8)node[above]{$A/A_0$};
+\draw[curve,domain=0:4.5,samples=90]plot(\x,{2.3/(1+\x)});
+\node[left]at(0,2.3){$1$};\draw[guide](0,1.15)--(1,1.15)--(1,0);\node[below]at(1,0){$1$};\node[left]at(0,1.15){$1/2$};
+\node[align=left,right]at(6,1.4){$\tau=\dfrac{2\Omega A_0}{3\pi y_0}t$\\[4pt]每周期按速度三次方耗能};
+}{慢变振幅按 $1/(1+\tau)$ 衰减；图中半幅时刻由同一平均能量方程给出。}}
+\newcommand{\FullFourExpansionS}{\chFourFig{
+\coordinate(O)at(0,3);\coordinate(P)at(.9,-.5);\draw[ground](-.6,3)--(.6,3);
+\draw[guide](O)--(0,0);\draw[spring](O)--(P);\node[point]at(0,0){};\node[below left]at(0,0){平衡点};
+\node[point]at(P){};\node[right]at(P){$m$};\node[left]at(0,1.6){$r_e$};
+\draw[guide](0,0)--(1.8,0);\draw[<->](0,-1.1)--(.9,-1.1)node[midway,below]{$x$};
+\draw[<->](1.7,0)--(1.7,-.5)node[midway,right]{$y$};
+\draw[vector](P)--(-.4,-.5)node[below]{$F_x$};\draw[vector](P)--(.9,.8)node[above right]{$F_y$};
+\node[align=left,right]at(3,1.5){$x,y>0$ 时的线性回复力\\$F_x=-mgx/r_e$\\$F_y=-ky$\\三阶势能再给出耦合修正};
+}{伸长与摆动共用同一弹簧；先保留几何长度，再按坐标阶数展开。}}
+\newcommand{\FullFourDryS}{\chFourFig{
+\begin{scope}[x=1.5cm,y=.25cm]
+\fill[PaleBlue](0,-1)rectangle(4.4,1);\draw[axis](0,0)--(4.6,0)node[right]{$\omega t/\pi$};
+\draw[axis](0,-8)--(0,9)node[above]{$x/d$};
+\draw[curve,domain=0:1,samples=45]plot(\x,{1+7*cos(deg(pi*\x))});
+\draw[curve,domain=1:2,samples=45]plot(\x,{-1-5*cos(deg(pi*(\x-1)))});
+\draw[curve,domain=2:3,samples=45]plot(\x,{1+3*cos(deg(pi*(\x-2)))});
+\draw[curve,domain=3:4,samples=45]plot(\x,{-1-cos(deg(pi*(\x-3)))});
+\foreach \p/\v/\where in{0/8/right,1/-6/below,2/4/above,3/-2/below,4/0/above}{\node[point]at(\p,\v){};\node[\where]at(\p,\v){$\v$};}
+\end{scope}
+\node[align=left,right]at(8,0){浅色带：$|kx|\le F_f$\\进入带内且速度为零后停止};
+}{四段各持续半个简谐周期；只有转折点才能用静摩擦条件判定是否停住。}}
+\newcommand{\FullFourPeakEnergyS}{\chFourFig{
+\begin{scope}[scale=1.65]
+\draw[axis](-1.2,0)--(1.4,0)node[below right]{$x/x_0$};\draw[axis](0,-1.1)--(0,1.25)node[above]{$v/(\omega_0x_0)$};
+\draw[curve,domain=0:5,samples=450]plot({exp(-.13862944*\x)*(cos(deg(2*pi*\x))+.13862944/(2*pi)*sin(deg(2*pi*\x)))},{-sqrt(4*pi*pi+.13862944*.13862944)/(2*pi)*exp(-.13862944*\x)*sin(deg(2*pi*\x))});
+\node[point]at(1,0){};\node[point]at(.5,0){};
+\draw[guide](1,0)--(1.55,.65);\node[right]at(1.55,.65){初峰};
+\draw[guide](.5,0)--(1.55,-.65);\node[right]at(1.55,-.65){第五周期峰};
+\end{scope}
+\node[align=left,right]at(5.3,1.3){两点均有 $v=0$\\位移比 $1/2$\\机械能比 $(1/2)^2=1/4$};
+}{衰减轨迹在相平面内向原点盘旋；同相峰值间的能量比可以精确求出。}}
+\newcommand{\FullFourResonanceS}{\chFourFig{
+\begin{scope}[x=1.8cm,y=1.6cm]
+\draw[axis](0,0)--(2.4,0)node[right]{$u$};\draw[axis](0,0)--(0,1.4)node[above]{$A/(F_0/k)$};
+\draw[curve,domain=0:2.2,samples=120]plot(\x,{1/sqrt((1-\x*\x)^2+\x*\x)});
+\draw[guide](.707107,0)--(.707107,1.154701);\node[below]at(.707107,0){$1/\sqrt2$};
+\end{scope}
+\begin{scope}[xshift=7cm,x=1.8cm,y=1.6cm]
+\draw[axis](0,0)--(2.4,0)node[right]{$u$};\draw[axis](0,0)--(0,1.4)node[above]{$\overline P/\overline P_{\max}$};
+\draw[curve,domain=0:2.2,samples=120]plot(\x,{\x*\x/((1-\x*\x)^2+\x*\x)});
+\draw[guide](0,.5)--(2.2,.5);\draw[guide](1,0)--(1,1);\node[below]at(1,0){$1$};
+\draw[<->](.618034,1.2)--(1.618034,1.2)node[midway,above]{$\Delta u=1$};
+\foreach \p in{.618034,1.618034}{\draw[guide](\p,.5)--(\p,1.22);}
+\end{scope}
+}{同取 $u=\omega/\omega_0$、$\beta=\omega_0/2$；位移峰与功率峰的位置不同。}}
+\newcommand{\FullFourUnequalS}{\chFourFig{
+\foreach \shift/\lab in{0/同相模,6/反相模}{\begin{scope}[xshift=\shift cm]
+\draw[ground](-.4,2.4)--(3.4,2.4);\draw(0,2.4)--(0,0) (3,2.4)--(3,0);
+\draw[spring](.15,0)--(2.8,0);\draw[fill=PaleBlue](0,0)circle(.13);\draw[fill=PaleBlue](3,0)circle(.2);
+\node[below]at(0,-.3){$m$};\node[below]at(3,-.3){$2m$};\node at(1.5,3){\lab};
+\end{scope}}
+\draw[vector](0,.7)--(.7,.7);\draw[vector](3,.7)--(3.7,.7);\node at(1.5,1.5){$(1,1)$};
+\draw[vector](6,.7)--(7.2,.7);\draw[vector](9,.7)--(8.4,.7);\node at(7.5,1.5){$(2,-1)$};
+}{箭头表示角位移振幅和符号；反相模中轻球振幅是重球的两倍。}}
+\newcommand{\FullFourDiatomicS}{\chFourFig{
+\begin{scope}[y=1.7cm]
+\fill[PaleBlue](-3.14159,.707107)rectangle(3.14159,1.414214);
+\draw[axis](-3.5,0)--(3.7,0)node[right]{$Ka$};\draw[axis](0,0)--(0,1.9)node[above]{$\omega/\sqrt{k/m}$};
+\draw[curve,domain=-3.14159:3.14159,samples=120]plot(\x,{sqrt(1.25-sqrt(25/16-(sin(deg(\x/2)))^2))});
+\draw[curve,domain=-3.14159:3.14159,samples=120]plot(\x,{sqrt(1.25+sqrt(25/16-(sin(deg(\x/2)))^2))});
+\foreach \p/\lab in{-3.14159/-\pi,3.14159/\pi}{\draw[guide](\p,0)--(\p,1.65);\node[below]at(\p,0){$\lab$};}
+\node[right]at(3.8,.707107){$1/\sqrt2$};\node[right]at(3.8,1.414214){$\sqrt2$};
+\node at(0,1.05){频率禁带};\node at(1.8,.15){声学支};\node[above]at(2,1.7){光学支};
+\end{scope}
+}{$M=4m$ 的两支色散曲线；浅色开区间没有传播模，区边点仍属于相应带边。}}
+\newcommand{\FullFourPendulumS}{\chFourFig{
+\begin{scope}[x=8cm,y=23cm]
+\draw[axis](-.46,0)--(.48,0)node[right]{$\theta$};\draw[axis](0,0)--(0,.12)node[above]{$V/(mgl)$};
+\draw[curve,domain=-.44:.44,samples=80]plot(\x,{1-cos(deg(\x))});
+\draw[component](-.349066,.060307)--(.349066,.060307);\node at(-.2,.075){$E/(mgl)$};
+\foreach \p/\lab in{-.349066/-\theta_{\max},.349066/\theta_{\max}}{\node[point]at(\p,.060307){};\draw[guide](\p,0)--(\p,.060307);\node[below]at(\p,0){$\lab$};}
+\end{scope}
+\node[align=left,right]at(5,1.6){$E-V$ 决定角速度平方\\端点速度为零\\作正弦换元后再展开};
+}{能量线与势能曲线交于两个转折点；周期积分须正确处理端点。}}

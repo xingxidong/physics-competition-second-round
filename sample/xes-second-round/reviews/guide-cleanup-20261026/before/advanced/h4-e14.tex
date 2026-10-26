@@ -1,0 +1,104 @@
+\Espace{12\baselineskip}
+\begin{examplebox}{TE$_{11}$与TM$_{11}$的场和表面源}
+真空理想导体矩形波导截面为$0<x<a,0<y<b$，沿$z$传播。
+取$\e^{\ii\beta z-\ii\omega t}$约定，$\omega>c\sqrt{(\pi/a)^2+(\pi/b)^2}$。
+分别求TE$_{11}$、TM$_{11}$的全部场分量，并求四壁的面电荷与面电流。
+\Efig{e14q}{
+\draw[fill=PaleBlue](0,0)rectangle(4,2.2);
+\draw[dashed](2,0)--(2,2.2);\draw[dashed](0,1.1)--(4,1.1);
+\node[below]at(4,0){$a$};\node[left]at(0,2.2){$b$};
+\draw[->](0,0)--(4.7,0)node[right]{$x$};
+\draw[->](0,0)--(0,2.8)node[above]{$y$};
+\node[right,align=left]at(5,1.3){$k_x=\pi/a,\ k_y=\pi/b$\\$k_c^2=k_x^2+k_y^2$};
+}{两种模态具有相同截止频率，但纵向分量及边界行为不同。}
+\end{examplebox}
+\begin{solution}
+记$C_x=\cos k_xx,S_x=\sin k_xx$，$C_y,S_y$同理。
+图\ref{h4:fig:e14q}中令
+$\psi_H=H_0C_xC_y$、$\psi_E=E_0S_xS_y$。
+以下省略公共传播因子。
+
+TE$_{11}$由$H_z=\psi_H,E_z=0$及横向恢复公式得
+\[
+\begin{aligned}
+ E_x&=-\frac{\ii\omega\mu_0k_y}{k_c^2}H_0C_xS_y,&
+ E_y&=\frac{\ii\omega\mu_0k_x}{k_c^2}H_0S_xC_y,\\
+ H_x&=-\frac{\ii\beta k_x}{k_c^2}H_0S_xC_y,&
+ H_y&=-\frac{\ii\beta k_y}{k_c^2}H_0C_xS_y.
+\end{aligned}
+\]
+TM$_{11}$则$E_z=\psi_E,H_z=0$，
+\[
+\begin{aligned}
+ E_x&=\frac{\ii\beta k_x}{k_c^2}E_0C_xS_y,&
+ E_y&=\frac{\ii\beta k_y}{k_c^2}E_0S_xC_y,\\
+ H_x&=-\frac{\ii\omega\epsilon_0 k_y}{k_c^2}E_0S_xC_y,&
+ H_y&=\frac{\ii\omega\epsilon_0 k_x}{k_c^2}E_0C_xS_y.
+\end{aligned}
+\]
+每式中的$\ii$表示纵横振幅的相位关系；实际场由共同因子乘入后取实部。
+两类均满足$\beta^2=\omega^2/c^2-k_c^2$。
+\Efig{e14s1}{
+\begin{scope}
+\draw(0,0)rectangle(3,2);\draw[dashed](1.5,0)--(1.5,2);\draw[dashed](0,1)--(3,1);
+\node at(.6,.4){$+$};\node at(2.4,.4){$-$};
+\node at(.6,1.6){$-$};\node at(2.4,1.6){$+$};
+\node[above]at(1.5,2.2){TE：$H_z\propto C_xC_y$};
+\end{scope}
+\begin{scope}[xshift=5cm]
+\draw(0,0)rectangle(3,2);\draw[DeepBlue](1.5,1)ellipse(1 and .6);
+\node at(1.5,1){$+$};\node[above]at(1.5,2.2){TM：$E_z\propto S_xS_y$};
+\node[below]at(1.5,-.25){边界全为零，内部同号};
+\end{scope}
+}{解图一：纵向复振幅的符号与节点；不是宣称各场分量在同一时刻同时取峰值。}
+图\ref{h4:fig:e14s1}左侧从左下开始的符号应由$C_xC_y$逐点判断：
+左下和右上为正，另外两区为负。
+横向场则由上述偏导决定，不能从纵向正负直接猜箭头。
+
+面源统一取从金属向腔内的$n$。
+令$x$壁$n=s_xe_x$，在$x=0$取$s_x=+1$、$x=a$取$-1$；
+$y$壁相应取$s_y$。对两类模态都可写
+\[
+\begin{array}{c|c|c}
+ \text{壁}&\sigma_s&K_s\\ \hline
+ x=0,a&\epsilon_0s_x E_x&s_x(H_y e_z-H_z e_y)\\
+ y=0,b&\epsilon_0s_y E_y&s_y(H_z e_x-H_x e_z)
+\end{array}
+\]
+在$x$壁，$C_x=s_x$，所以$s_xC_x=1$；
+在$y$壁同样有$s_yC_y=1$。把上面每个场分量真正代入，得到
+\[
+\begin{aligned}
+ \sigma_x^{\rm TE}&=-\frac{i\omega k_yH_0}{c^2k_c^2}S_y,&
+ K_x^{\rm TE}&=-H_0C_y e_y-\frac{i\beta k_yH_0}{k_c^2}S_y e_z,\\
+ \sigma_y^{\rm TE}&=\frac{i\omega k_xH_0}{c^2k_c^2}S_x,&
+ K_y^{\rm TE}&=H_0C_x e_x+\frac{i\beta k_xH_0}{k_c^2}S_x e_z,\\
+ \sigma_x^{\rm TM}&=\frac{i\epsilon_0\beta k_xE_0}{k_c^2}S_y,&
+ K_x^{\rm TM}&=\frac{i\omega\epsilon_0 k_xE_0}{k_c^2}S_y e_z,\\
+ \sigma_y^{\rm TM}&=\frac{i\epsilon_0\beta k_yE_0}{k_c^2}S_x,&
+ K_y^{\rm TM}&=\frac{i\omega\epsilon_0 k_yE_0}{k_c^2}S_x e_z.
+\end{aligned}
+\]
+下标$x$表示$x=0,a$两壁，$y$表示$y=0,b$两壁；
+这组特定11模态中，边界余弦的反号恰与法向反号抵消，
+所以每对相对壁的上述表达相同。所有量仍须乘公共传播因子并取实部。
+这组已代入的面源与显式六分量一起，
+给出四壁全部源；TM中的$H_z=0$，其壁电流沿$z$；
+TE还含由$H_z$引出的横向壁电流。
+\Efig{e14s2}{
+\draw[thick](0,0)rectangle(4,2.2);
+\draw[->,DeepBlue](0,1.1)--(.7,1.1)node[right]{$n_{x=0}$};
+\draw[->,DeepBlue](4,1.1)--(3.3,1.1)node[left]{$n_{x=a}$};
+\draw[->](2,0)--(2,.6);\draw[->](2,2.2)--(2,1.6);
+\node[right,align=left]at(5,1){$\sigma_s=\epsilon_0 n\cdot E$\\$K_s=n\times H$};
+}{解图二：四壁法向都指向腔内，两面相对壁的符号因此相反。}
+图\ref{h4:fig:e14s2}还可独立核对表面连续性。
+例如$x$壁的TE场满足
+$-\ii\omega\sigma_s+\partial_yK_y+\ii\beta K_z=0$；
+其中三项依次为
+$-\omega^2 k_yH_0S_y/(c^2k_c^2)$、
+$k_yH_0S_y$和$\beta^2k_yH_0S_y/k_c^2$；
+合并为$k_yH_0S_y[1+(\beta^2-\omega^2/c^2)/k_c^2]=0$。
+其余壁同理，说明所求面源既满足跳变，也满足电荷守恒。
+\end{solution}
+

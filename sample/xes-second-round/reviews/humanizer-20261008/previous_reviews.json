@@ -1,0 +1,476 @@
+{
+  "1": {
+    "status": "sample_reviewed",
+    "completed_on": "2026-10-04",
+    "revision": "ch01-04-model-closure-and-source-gap-repair",
+    "scope": "本轮问题修订与相应内容核验；非全书发布或全量逐字复核",
+    "artifacts": {
+      "chapter-01-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第01章_运动学_含详解.pdf",
+        "sha256": "757472a9a5b29605caa0250ad1ed0e708919089f12fd66faeab915126a30ba9c",
+        "pages": 70
+      },
+      "chapter-01-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第01章_运动学_无解答.pdf",
+        "sha256": "0aae8a8859a0ff8785b139a4ba3f25947ec1805fe6fb941fdaa00af9e4d06c69",
+        "pages": 9
+      }
+    },
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch01-background.tex": "5ba1bf426cde3e08b8b9f5b7e4b06718b5b640becb472b2724d09976d4abd61e",
+      "chapters/ch01-diagrams.tex": "22c93df454d0e4bb06608ae307ab7ae93b58c2bbf52c503ef7a925d6b7d1bdbc",
+      "chapters/ch01-introduction.tex": "0ca67a01de2e077edd133fbafd06470d15a8eb9828d7c94db0b49781ed4a4069",
+      "chapters/ch01-practice.tex": "deb07c9f9250123c4c3841fcb72c5b0190cd6e730b0b70ac8024d1d41aa45d40",
+      "chapters/ch01-restoration-figures.tex": "890f82a0c2ae4ef4aa46968c240e3151c555a564ef3661d399186991739e00f8",
+      "chapters/ch01-sample-examples.tex": "4dfa017c7c3e047cddb9dc167cae3da4706a4cf2da6f985ab76d07657f4aba06",
+      "chapters/ch01-sample-figures.tex": "9019151cf0f589e205f7e02f6dc77022edefa6abf27bccd1d38a2c5763e19ec0",
+      "chapters/ch01-solutions.tex": "9e3f065d8ddf49087bd50b6abc6932b6a53538f2b16032c398e674ceb6594089",
+      "chapters/ch01-theory.tex": "3b3b15a6fecb318950bb93efa4ea962190b0f7e6437a5a683fa3fe97bb744391",
+      "chapters/ch01-training-layout.tex": "cd9829cd5fdb96d614b446dab6f12c80bdf55bed0fe413ef8bd6c3ece8ae511b",
+      "chapters/ch01.tex": "cef5ad80c565d811ea9071f35abeff3deb780278f63602baa29a2f6c81955cc4",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "previous_review": "reviews/ch01-04-revision-20261004/previous-ch01-review.json",
+    "pedagogical_review": "将重复的场模式类比改为平面波色散和固定端弦初值的具体推导，并用两质点方程讲清内力与质心运动，保留原知识内容。",
+    "source_review_scope": {
+      "current_record": "reviews/ch01-04-revision-20261004/source_crosswalk.md",
+      "object_locations": "reviews/ch01-04-revision-20261004/source_locations.json",
+      "limits": "对象定位和文字量不能证明语义零遗漏；本轮仅对所列原页内容作针对性复核。"
+    },
+    "visual_review": {
+      "scope": "修改涉及的页面与图放大检查；全部PDF作引用、文字与日志检查",
+      "new_or_revised_figures": []
+    },
+    "unresolved_findings_in_this_revision": [],
+    "model_limits": [],
+    "native_editor_compile": "因内置编译器不能读取多文件项目style.tex和系统字体，预览编译未通过；实际PDF使用现有XeLaTeX成功编译并检查。",
+    "evidence_sha256": {
+      "reviews/ch01-04-revision-20261004/README.md": "cb81af5b6ffb5490823c5d1c9f6b4d6ab7417d1492eca3300fd6b8f6d26c7b3b",
+      "reviews/ch01-04-revision-20261004/source_crosswalk.md": "a5a7267dc5476c593308c4f092dc338694917aa9a9b53b2062e4edc01e3cab0a",
+      "reviews/ch01-04-revision-20261004/source_locations.json": "54fe867f9809666924ad7db088e0be109ab3186ef9fb8edb151161c6b2ed646f",
+      "reviews/ch01-04-revision-20261004/revision_checks.json": "69793a3ae8fd4de133e0b4c440e811bba59e8f66414007a329936d8acd9fa1b6",
+      "reviews/ch01-04-revision-20261004/ch01_pdf_checks.json": "3c3a9c09bb240749efd2b8ef9dc5e69ccb70c9e19b37f3de656be2a545a56e06",
+      "reviews/ch01-04-revision-20261004/ch01_regressions.json": "344a04ce7114478e14553af2711c6a05bc86ccffdb30aac768fc18c3d5c78dde",
+      "reviews/ch01-04-revision-20261004/check_revision.py": "43bc2bea9389c014beb9e550ba0c21d43363ebaa8457e1eb08c27f6a096efa89",
+      "reviews/ch01-04-revision-20261004/check_pdf_01.py": "0b754c8141d232818c6f312a8eabd1e0edbc7f9288bacf5209127ce7e7c8bd70"
+    }
+  },
+  "2": {
+    "status": "sample_reviewed",
+    "completed_on": "2026-10-04",
+    "revision": "ch01-04-model-closure-and-source-gap-repair",
+    "scope": "本轮问题修订与相应内容核验；非全书发布或全量逐字复核",
+    "artifacts": {
+      "chapter-02-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第02章_动力学_含详解.pdf",
+        "sha256": "bba1e3c21b55db11367e448aab6cd29f6180fbfbe40de58fc6fed2cab423ee72",
+        "pages": 54
+      },
+      "chapter-02-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第02章_动力学_无解答.pdf",
+        "sha256": "1b2c8456959e79f085e54d9c7dd43569cbd25a70770652375b6037c41ba4e40c",
+        "pages": 7
+      }
+    },
+    "inputs": {
+      "assets/ch02/newtons-cradle-provenance.md": "20d6fce7e25268678a8715fffdb6c519f03e5937684cbb4ccd96f81ed373e64d",
+      "assets/ch02/newtons-cradle.png": "fa67806ac9c1016a995f6aafd09e9093c1a14ad1a1027e5cd7cb9a2273de69fb",
+      "assets/ch02/side-step-provenance.md": "897a01cf755d31a3e479c6c6e1cabdebf1014c30a6300db658626a4c12fd1928",
+      "assets/ch02/side-step-scenario.png": "f5f9d22d4bf72ed4157f4b199171175f2cc86dc5067ef36d0131dba15a14ff41",
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch02-diagrams.tex": "403da815f7d24302e1cb8a1b187306e8d15d7328b38c1b3fe0cf5bf0db8e6981",
+      "chapters/ch02-examples.tex": "159fbcfa7958d6031d472f81949954e0ed0b7c222eb6f911baa5d8e53a4209c5",
+      "chapters/ch02-practice.tex": "eebe951094a7601bbe7ca5acb717af9ed8180bfa850e03f4392325e9b944a5de",
+      "chapters/ch02-solutions.tex": "78d8b6a6dea7da018fe6e9d67a62d03076a47bca5035626836cc8f69867c036a",
+      "chapters/ch02-theory.tex": "07e752b2d6e2cf1d6fee44b809fee7edd7b7e3ad81463af207bc00cc5cea8d96",
+      "chapters/ch02.tex": "f019c0460980c5233d928e637d9600b0ee63060d6d6b7c03e18f3f4fa688c463",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "previous_review": "reviews/ch01-04-revision-20261004/previous-ch02-review.json",
+    "pedagogical_review": "滑轮题的光滑桌面、不可伸长轻绳和滑轮半径假设前置，并说明约束求导中的方向变化。",
+    "source_review_scope": {
+      "current_record": "reviews/ch01-04-revision-20261004/source_crosswalk.md",
+      "object_locations": "reviews/ch01-04-revision-20261004/source_locations.json",
+      "limits": "对象定位和文字量不能证明语义零遗漏；本轮仅对所列原页内容作针对性复核。"
+    },
+    "visual_review": {
+      "scope": "修改涉及的页面与图放大检查；全部PDF作引用、文字与日志检查",
+      "new_or_revised_figures": []
+    },
+    "unresolved_findings_in_this_revision": [],
+    "model_limits": [],
+    "native_editor_compile": "因内置编译器不能读取多文件项目style.tex和系统字体，预览编译未通过；实际PDF使用现有XeLaTeX成功编译并检查。",
+    "evidence_sha256": {
+      "reviews/ch01-04-revision-20261004/README.md": "cb81af5b6ffb5490823c5d1c9f6b4d6ab7417d1492eca3300fd6b8f6d26c7b3b",
+      "reviews/ch01-04-revision-20261004/source_crosswalk.md": "a5a7267dc5476c593308c4f092dc338694917aa9a9b53b2062e4edc01e3cab0a",
+      "reviews/ch01-04-revision-20261004/source_locations.json": "54fe867f9809666924ad7db088e0be109ab3186ef9fb8edb151161c6b2ed646f",
+      "reviews/ch01-04-revision-20261004/revision_checks.json": "69793a3ae8fd4de133e0b4c440e811bba59e8f66414007a329936d8acd9fa1b6",
+      "reviews/ch01-04-revision-20261004/ch02_pdf_checks.json": "6b4957903b2a0e8bab7dd2e14dcdd48f2cc04c95c6320cbdf33da212c084961e",
+      "reviews/ch01-04-revision-20261004/ch02_regressions.json": "f1bf768d272530adf32b792376e65f1c62fbc00d7d34b9540afe7b191a7ddd81",
+      "reviews/ch01-04-revision-20261004/check_revision.py": "43bc2bea9389c014beb9e550ba0c21d43363ebaa8457e1eb08c27f6a096efa89",
+      "reviews/ch01-04-revision-20261004/check_pdf_02.py": "9a07a2330383d225de2b993114defc8eccf86393ff989e0dcd40daf3c93ca189"
+    }
+  },
+  "3": {
+    "status": "sample_reviewed",
+    "completed_on": "2026-10-04",
+    "revision": "ch01-04-model-closure-and-source-gap-repair",
+    "scope": "本轮问题修订与相应内容核验；非全书发布或全量逐字复核",
+    "artifacts": {
+      "chapter-03-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第03章_静力学_含详解.pdf",
+        "sha256": "47fd3ab51e73a03a30cf8e21251fe0cb414ba286452d2184d953e2b2460952f1",
+        "pages": 54
+      },
+      "chapter-03-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第03章_静力学_无解答.pdf",
+        "sha256": "57a5b29f822fddf2bab186d923d92affb200660d8834c8f3041d5b31d5ef166f",
+        "pages": 8
+      }
+    },
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch03-analytical-detail.tex": "5c1c790e9d7f67a064237ff6ca9d12e96ea245dbf95820afd13961b7281f072f",
+      "chapters/ch03-constraint-detail.tex": "f7904cb1e4fb6dbf1256e9a4ff8a04b3b6e700743e2d405917d3427b3871ee1e",
+      "chapters/ch03-diagrams.tex": "90f908d39585a81113eccbfc99eb85bf5ec1b7e820a2505b8d06e4a5f6d7d87f",
+      "chapters/ch03-examples.tex": "a840aad01ec64191499a478c7f8e12f88a3d22d27cdb1b69d320f3caf6e6fe71",
+      "chapters/ch03-force-detail.tex": "4d1d88612182a1ca131cbcb1dc0ff1edc9dd634db9987df71e41ef1ae96a5370",
+      "chapters/ch03-practice.tex": "08b650decefed0db77bf84f6f054b9d1f01339c95466b80d63712bd6ffe4621a",
+      "chapters/ch03-solutions.tex": "3098816965a270c65d2a09e864902ca370a5686738409cabc5f82e6976c905eb",
+      "chapters/ch03-statics-detail.tex": "ed7c805133eda1ab1fefb339ce27d4e4f9a8c3df2e023aae454dd272f2d3d908",
+      "chapters/ch03-theory.tex": "75c19dc3d94ed7805e676c55ed94c452acb96cf66a88f19478277a2bdb8d29a1",
+      "chapters/ch03-virtual-detail.tex": "77d6291b53ec337331816aeb11d0750397beb6940f0add60da7fc958f2f716b1",
+      "chapters/ch03.tex": "f3f750fd4b6ceca082162f55016f195d2454815e7a3425d1b8d2b6a08f0515e4",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "previous_review": "reviews/ch01-04-revision-20261004/previous-ch03-review.json",
+    "pedagogical_review": "圆环斜杆改成两问并完整求解；平板车明确锁止过程与几何范围、证明接触冲量非负；双螺旋补齐起滑、自锁与停止；水带明确绷紧范围，小圆柱补静动摩擦关系。题图同步修改。",
+    "source_review_scope": {
+      "current_record": "reviews/ch01-04-revision-20261004/source_crosswalk.md",
+      "object_locations": "reviews/ch01-04-revision-20261004/source_locations.json",
+      "limits": "对象定位和文字量不能证明语义零遗漏；本轮仅对所列原页内容作针对性复核。"
+    },
+    "visual_review": {
+      "scope": "修改涉及的页面与图放大检查；全部PDF作引用、文字与日志检查",
+      "new_or_revised_figures": [
+        24,
+        26,
+        27,
+        37
+      ]
+    },
+    "unresolved_findings_in_this_revision": [],
+    "model_limits": [
+      "练3.3数值对应补充后的固定环模型；练3.6有几何和锁止冲量理想化；练3.7为全长均匀导向；练3.9不求低初速松弛模型。"
+    ],
+    "native_editor_compile": "因内置编译器不能读取多文件项目style.tex和系统字体，预览编译未通过；实际PDF使用现有XeLaTeX成功编译并检查。",
+    "evidence_sha256": {
+      "reviews/ch01-04-revision-20261004/README.md": "cb81af5b6ffb5490823c5d1c9f6b4d6ab7417d1492eca3300fd6b8f6d26c7b3b",
+      "reviews/ch01-04-revision-20261004/source_crosswalk.md": "a5a7267dc5476c593308c4f092dc338694917aa9a9b53b2062e4edc01e3cab0a",
+      "reviews/ch01-04-revision-20261004/source_locations.json": "54fe867f9809666924ad7db088e0be109ab3186ef9fb8edb151161c6b2ed646f",
+      "reviews/ch01-04-revision-20261004/revision_checks.json": "69793a3ae8fd4de133e0b4c440e811bba59e8f66414007a329936d8acd9fa1b6",
+      "reviews/ch01-04-revision-20261004/ch03_pdf_checks.json": "077721e1da471c7f212e5421e27eec2a9df7bec31c1d26d1fa2c40f25e585858",
+      "reviews/ch01-04-revision-20261004/ch03_regressions.json": "cbcca0d544c15626f885d4f39a61f7532eb2edf616e6ecf6244936261253450e",
+      "reviews/ch01-04-revision-20261004/check_revision.py": "43bc2bea9389c014beb9e550ba0c21d43363ebaa8457e1eb08c27f6a096efa89",
+      "reviews/ch01-04-revision-20261004/check_pdf_03.py": "c6be1d7bcde94d221545d7bffee49015e438d458506eef98a98119352814e223"
+    }
+  },
+  "4": {
+    "status": "sample_reviewed",
+    "completed_on": "2026-10-04",
+    "revision": "ch01-04-model-closure-and-source-gap-repair",
+    "scope": "本轮问题修订与相应内容核验；非全书发布或全量逐字复核",
+    "artifacts": {
+      "chapter-04-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第04章_简谐振动_含详解.pdf",
+        "sha256": "21792171c0ecc0ffd8cc3310dd560d77331078db99c7b24e03dd9a0abb456ff3",
+        "pages": 51
+      },
+      "chapter-04-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第04章_简谐振动_无解答.pdf",
+        "sha256": "677a28628329e9d8a7611d7358f38c5de576287d00a96e5879bee7e7a978f050",
+        "pages": 6
+      }
+    },
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch04-benzene-trace.tex": "456592ce2d2c0b25a3817d40ca8bae4caad5d4cc27ae09e5fb825c491db24e56",
+      "chapters/ch04-damped-detail.tex": "68725d688a644df65df3ddbb1974958948f31ed5c23e49d58570433b9fbe26f8",
+      "chapters/ch04-diagrams.tex": "f2fb5cf1b426eac3ef2d441c4ba3c5e8e40c2015673829b5e893cd2f5c164618",
+      "chapters/ch04-examples.tex": "60b4710cdee8cf021dcd08535e00db7c43bc6d09f632baa4cc7f17cb115cabfb",
+      "chapters/ch04-extra-practice.tex": "69c9ce53a0f68445d02f7e016ec7ac13640a10233bedce9212a37564a03a9978",
+      "chapters/ch04-extra-solutions.tex": "41133a3d72292f170c4063e15c84f394405017000ee5f7ddecbf91658ea48ad1",
+      "chapters/ch04-harmonic-detail.tex": "d5273f9395cfe27823c2a1ecc33192e346ae6faba9e12329851f7d3f72db41a0",
+      "chapters/ch04-lattice-detail.tex": "9310c428d654dfb1354b5fac571e8965f21c642ba756e6972020bcf0a43879f5",
+      "chapters/ch04-modes-detail.tex": "757df0ad0f49058303712b5b1b1b396e944e39f8cb3024dca44be1750bc2cb6a",
+      "chapters/ch04-nonlinear-detail.tex": "9144235b570b8eb6e5cd351a13f9169803f2aca65ccc1c2cc2b94cea8f93e3f7",
+      "chapters/ch04-practice.tex": "544c07299ff5f952b5f71ad7cb175f0b5b7247614cfd4c5b9e7398b6b2be323c",
+      "chapters/ch04-solutions.tex": "cf8130b32d6d61d84c8812e27f723c4ba690e35cf72b69587911b33e88b91081",
+      "chapters/ch04-theory.tex": "9cf78ae677f2a862838aad906f85404369b210e2f0a2619d5cd7353306cc3f0d",
+      "chapters/ch04.tex": "9be04f86fbf47c5892217607f724f9c71ea86bbcc6996ff5ec272df187b8ac26",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "previous_review": "reviews/ch01-04-revision-20261004/previous-ch04-review.json",
+    "pedagogical_review": "补周期与非周期外力叠加响应、方波例子及图；补两类二重操作、全部六个正交环模图及方程核验；统一绳题阶段符号，明确软链假设。",
+    "source_review_scope": {
+      "current_record": "reviews/ch01-04-revision-20261004/source_crosswalk.md",
+      "object_locations": "reviews/ch01-04-revision-20261004/source_locations.json",
+      "limits": "对象定位和文字量不能证明语义零遗漏；本轮仅对所列原页内容作针对性复核。"
+    },
+    "visual_review": {
+      "scope": "修改涉及的页面与图放大检查；全部PDF作引用、文字与日志检查",
+      "new_or_revised_figures": [
+        7,
+        15
+      ]
+    },
+    "unresolved_findings_in_this_revision": [],
+    "model_limits": [
+      "真实苯分子30振型为原图轮廓矢量描摹，未独立重算分子谱；新增六质点标量模型的六个振型已逐一核验。"
+    ],
+    "native_editor_compile": "因内置编译器不能读取多文件项目style.tex和系统字体，预览编译未通过；实际PDF使用现有XeLaTeX成功编译并检查。",
+    "evidence_sha256": {
+      "reviews/ch01-04-revision-20261004/README.md": "cb81af5b6ffb5490823c5d1c9f6b4d6ab7417d1492eca3300fd6b8f6d26c7b3b",
+      "reviews/ch01-04-revision-20261004/source_crosswalk.md": "a5a7267dc5476c593308c4f092dc338694917aa9a9b53b2062e4edc01e3cab0a",
+      "reviews/ch01-04-revision-20261004/source_locations.json": "54fe867f9809666924ad7db088e0be109ab3186ef9fb8edb151161c6b2ed646f",
+      "reviews/ch01-04-revision-20261004/revision_checks.json": "69793a3ae8fd4de133e0b4c440e811bba59e8f66414007a329936d8acd9fa1b6",
+      "reviews/ch01-04-revision-20261004/ch04_pdf_checks.json": "1f542e08db0a9607811de57ab30e098ae22b046c24377ecdafc6efd2bef5d90c",
+      "reviews/ch01-04-revision-20261004/ch04_regressions.json": "1f4933ae2a53b6a709ae612cfb05a4645560ed86bceddc7ea1487ece6c92e98d",
+      "reviews/ch01-04-revision-20261004/check_revision.py": "43bc2bea9389c014beb9e550ba0c21d43363ebaa8457e1eb08c27f6a096efa89",
+      "reviews/ch01-04-revision-20261004/check_pdf_04.py": "090047f32067004a6ad465bf02ce71eaf5fc7db45dd865117ca1129b631ce943"
+    }
+  },
+  "5": {
+    "status": "sample_reviewed",
+    "completed_on": "2026-10-04",
+    "revision": "ch05-expanded-source-comparison-and-physics-review",
+    "scope": "第5章理论、题目、解答与图形；未发布全书",
+    "artifacts": {
+      "chapter-05-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第05章_万有引力_含详解.pdf",
+        "sha256": "54a061e740e9e4149fe26a03d5c1590cabf79baad2affe946ea7a454c1680cf3",
+        "pages": 20
+      },
+      "chapter-05-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第05章_万有引力_无解答.pdf",
+        "sha256": "052d3573348bb9a326b140b9fb52c1db9c93928bba9300326d73910e76fd143b",
+        "pages": 3
+      }
+    },
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch05-diagrams.tex": "c9aba30d1ab42fb664d91164343af0f32a0b0c0fd409f7ab4b6ddc17f0095d1c",
+      "chapters/ch05-examples.tex": "8b83980325298bc0eb93139842fa11de37ccf8b52d6ca1f8f55f4404ce4afc28",
+      "chapters/ch05-practice.tex": "37b8c1743fd4d9a7fe1c0e8f1f47f162f58b0fb1bb7dba10dcbe43d1d7a8e1c4",
+      "chapters/ch05-solutions.tex": "a41b1ee50ade80a8d1268c43046f4d760c3cc2c99dea33155f96b75a73dfa932",
+      "chapters/ch05-theory.tex": "5bfa5f5df6e000e6430cde722ce61797581265154de9dc382ac3a4580da42c95",
+      "chapters/ch05.tex": "7c889e2ed7b986a06df00cfd46a1de3530c164c4fd688ec004b03c3c3625139d",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "counts": {
+      "examples": 5,
+      "practices": 6,
+      "solutions": 11,
+      "figures": 14
+    },
+    "source_review_scope": {
+      "student_physical_pages": [
+        99,
+        100,
+        101,
+        102,
+        103,
+        104
+      ],
+      "practice_physical_pages": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "record": "reviews/ch05-expanded-20261004/content_checks.json",
+      "limits": "文字量及对象落点为辅助证据，不能证明语义零遗漏。"
+    },
+    "visual_review": "查看全部20页讲义及3页训练版的接触表，并查看14幅编号图；重点放大有效势与彗星图。",
+    "independent_physics_check_groups": 12,
+    "native_editor_compile": "内置编译器不能读取多文件工程style.tex及系统字体；已调用，未通过。实际交付PDF用现有XeLaTeX成功编译。",
+    "unresolved_findings_in_this_revision": [],
+    "evidence_sha256": {
+      "reviews/ch05-expanded-20261004/README.md": "e36c5b5ea8789dc1688f8366452d482d4cf7a04326309d4f3bc01259a2c74ba6",
+      "reviews/ch05-expanded-20261004/check_sample.py": "0cb2545937b305e05e2e1624d1187db52787d99ed8b3cdd9072d2c399d34284a",
+      "reviews/ch05-expanded-20261004/check_content.py": "958d96e21c8315c827a8efc96a7deb7171fa1b11140315c0711daf3aa56313ef",
+      "reviews/ch05-expanded-20261004/check_physics.py": "622238656f7120ddd10edc86f059594561df15bc0fa363771b9b85ce24c85d3d",
+      "reviews/ch05-expanded-20261004/build_sample.py": "71155b9314b0b166b234835d4e5f2715e6ddaa05106a4d7f38ef4577e7efb62f",
+      "reviews/ch05-expanded-20261004/pdf_checks.json": "1222da8840c27391b51e690de050b91c3eb20765a41cfe0dec3fd113280dc316",
+      "reviews/ch05-expanded-20261004/content_checks.json": "bbcf6b756cea7d2df61257b9dc246f2d3f8baf8b4321de29b65901ae50670096",
+      "reviews/ch05-expanded-20261004/physics_checks.json": "812dab3a877c3e3fbbfad52d53071440cb56702e1ba7b2e480f6954d44842989"
+    }
+  },
+  "6": {
+    "status": "sample_reviewed",
+    "completed_on": "2026-10-04",
+    "revision": "ch06-source-restoration-detailed-solutions-and-rigid-geometry",
+    "scope": "第6章审阅样章；未发布二轮全书",
+    "artifacts": {
+      "chapter-06-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第06章_刚体_含详解.pdf",
+        "sha256": "659dca32c02650e87dde1df9f020d5d5fb3056339ffd86f9eb38b46a095366c1",
+        "pages": 25
+      },
+      "chapter-06-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第06章_刚体_无解答.pdf",
+        "sha256": "0030dd05734977b52b98e1786f0a9a16922b20113fc22a2aaff3e271cd6bf48e",
+        "pages": 5
+      }
+    },
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch06-diagrams.tex": "73479ef9709c4791a1fc496aaaf902450bdb79be013bc2cd86954aa2f7cbf25f",
+      "chapters/ch06-examples.tex": "12ee75a7fa4781b31fbea83ca2cc6acee02d95150cb200c1da6063d8cde0052c",
+      "chapters/ch06-extra-practice.tex": "2879cdc08fe403706169db5379e26ca11f2c23879ae6fa1eaa634cb2707e2ec1",
+      "chapters/ch06-extra-solutions.tex": "2726697e95ff68b4c2983f2037af8f5cf810998cd8f705bbba5a3cb65775b353",
+      "chapters/ch06-practice.tex": "a3ebbe5ada94136ce3c6116d412ec340ca27f2c5d7145cb1880cbf96c491cd4e",
+      "chapters/ch06-solutions.tex": "90fdf9c42f68ed03ace0adbf2fa3f28a4b0a5793e763402cd6c6d66012d6c239",
+      "chapters/ch06-theory.tex": "5938225ac1e15ba672ab37be9576c60bca40a79d2a7e62eef069207367e8ec43",
+      "chapters/ch06.tex": "a1de99a6643d93e102d46ffd9599d55edead9ff5647493d9c80f0955519ca942",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "counts": {
+      "examples": 6,
+      "practices": 10,
+      "solutions": 16,
+      "figures": 18
+    },
+    "source_review_scope": {
+      "student_physical_pages": [
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "practice_physical_pages": [
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "blank_practice_page": 48,
+      "record": "reviews/ch06-expanded-20261004/content_checks.json",
+      "limits": "内容对象由原页阅读后登记；字数与脚本落点仅为辅助证据，不能单独证明语义无遗漏。"
+    },
+    "visual_review": "查看25页讲义及5页训练版接触表、18幅图的放大裁图；椭圆板题作整页放大复核，题干与图同页，拥挤标签已调整。",
+    "independent_physics_check_groups": 17,
+    "native_editor_compile": "已打开本章main.tex并调用内置编译；因style.tex与系统字体读取限制未通过。交付PDF由现有XeLaTeX两遍构建并检查。",
+    "unresolved_findings_in_this_revision": [],
+    "evidence_sha256": {
+      "reviews/ch06-expanded-20261004/README.md": "f59f91f829094dfc3e62a2d630613dfc1f10715e72dbc02da45bebcd07c589c3",
+      "reviews/ch06-expanded-20261004/check_content.py": "96e34603bb67da812e6fb1a5528f812c2de18b35351c57698b9e4397a1a40c06",
+      "reviews/ch06-expanded-20261004/check_physics.py": "8fe36857070502627222c2ac5864f719b703d71a4a94d03d7ed6213e30c2ba53",
+      "reviews/ch06-expanded-20261004/check_sample.py": "2adf97f31bb9eaccbe1b13876615ff92bca926b5369dcd92d62f4cb5a3ef6ec7",
+      "reviews/ch06-expanded-20261004/build_sample.py": "659ef339de38b07528ec4e415693cea669f3250b32e2e457ec1b8a678647d215",
+      "reviews/ch06-expanded-20261004/content_checks.json": "1abd186d7ab78cea964312860453989ad0d384f2ae5639dc42b10f35b35e3703",
+      "reviews/ch06-expanded-20261004/physics_checks.json": "f32a76f90fa2623a196a12bca1fcbb6ab3319297860ac2174b3fa620887559c9",
+      "reviews/ch06-expanded-20261004/pdf_checks.json": "b15b580abb208cfb4193269e071d48881878cc1fb49871fd16db5c4f607824ff"
+    }
+  },
+  "7": {
+    "status": "sample_reviewed",
+    "completed_on": "2026-10-07",
+    "revision": "ch07-elasticity-wave-restoration-and-boundary-corrections",
+    "scope": "第7章审阅样章；未发布二轮全书",
+    "artifacts": {
+      "chapter-07-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第07章_弹性体与机械波_含详解.pdf",
+        "sha256": "c427b5501e7693b19bdd1a7154bd33895f87f7f24d4dce25a7f125e73e1dda06",
+        "pages": 33
+      },
+      "chapter-07-training-sample": {
+        "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第07章_弹性体与机械波_无解答.pdf",
+        "sha256": "6f4103b242d9e2a0ebfb5787e36fad969cc2946f2defe45d13c3ff24103f2265",
+        "pages": 5
+      }
+    },
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch07-boundaries-detail.tex": "41a85d70e98c67f260ae8a7c8a79f0cb45b56d55eccb425b6265902624f3e2fa",
+      "chapters/ch07-description-detail.tex": "5dc093549c94d892643a676ec7383fb40c1c548f8e50e63aaf98fdd1eca900e4",
+      "chapters/ch07-diagrams.tex": "8fd1e6cb03d0e9f47a1a943f832f0e5ef0bf12895491c9e11366e344598867a7",
+      "chapters/ch07-examples.tex": "385a02fc619b9cf0944d8c6737f914bc893b01e8d096843d26bc6eda06b11855",
+      "chapters/ch07-extra-diagrams.tex": "eb0787ac29e33e69e857d1e85dfc93acf789c5b41132de048c0324166087a4fa",
+      "chapters/ch07-extra-practice.tex": "e909c76c275a324283e75013fde2a1c362159b5dad40c0ee1a39f4d8bf4326f7",
+      "chapters/ch07-extra-solutions.tex": "7fbf192cc02ef3bd3e6600066734cade2becdde2253304daf53577fa2fea3443",
+      "chapters/ch07-models-detail.tex": "b28f798e9369c9d0d7e12745d9b406131b199ad3f21588c143204d2d0279a7a8",
+      "chapters/ch07-practice.tex": "999c6d4d1f951b73758db48c364c29aa8502bc42824d6e757d164567642d722d",
+      "chapters/ch07-solutions.tex": "b473b36e281fc651f03c93ed7d1a94c21dd6fb73031115975b3d5f1b46ebfa88",
+      "chapters/ch07-theory.tex": "e0e051179c769521107c8e6405f47b544c9f585e021c6e0b9ff3f3541e2d4984",
+      "chapters/ch07-waves-detail.tex": "b57852a8c977db53103ac6c1796b01740190550ada2f85ed451408959088e2e4",
+      "chapters/ch07.tex": "a76d451505895547f442f1606e5496f5cc27241421ed2da9f8d4dc208fb83a21",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    },
+    "counts": {
+      "examples": 6,
+      "practices": 12,
+      "solutions": 18,
+      "figures": 26
+    },
+    "source_review_scope": {
+      "student_physical_pages": [
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122
+      ],
+      "practice_physical_pages": [
+        49,
+        50,
+        51,
+        52
+      ],
+      "excluded_pages": [],
+      "record": "reviews/ch07-expanded-20261007/content_checks.json",
+      "limits": "源页逐页目视比对；字数及脚本落点仅为辅助证据，不能单独证明语义完整。"
+    },
+    "visual_review": "查看33页讲义、5页训练册接触表和26幅图裁图；放大复核应变、模量、弦微元、P/S及驻波图，修复图注跨页与题干拆页。",
+    "independent_physics_check_groups": 17,
+    "native_editor_compile": "已打开本章源入口并调用内置编译；因多文件style.tex读取权限与系统字体访问限制未通过。交付PDF由工程已有XeLaTeX两遍构建并检查。",
+    "unresolved_findings_in_this_revision": [],
+    "evidence_sha256": {
+      "reviews/ch07-expanded-20261007/README.md": "a8e4835f15afd3fc82f31c1f6278b04c59e28fccd206a8f544ba25cdddac6439",
+      "reviews/ch07-expanded-20261007/build_sample.py": "ffa8417f7686764d1e791ff14b11af0818825681a1e08022cdb3018e396e3aa6",
+      "reviews/ch07-expanded-20261007/check_content.py": "5ae5b74f39a6f8e4450f7fdbb7188de186182fdff2dd0bc54ca7130502b13cf8",
+      "reviews/ch07-expanded-20261007/check_physics.py": "a4ce78273df513db4c860d8d3e5c043e9412db21ebbd0bdcca2e117f5708a79d",
+      "reviews/ch07-expanded-20261007/check_sample.py": "02f236e10d92ca8d6bf48c2fd84bc5d5a720b6f0059a4d3be67d6d8fe08fdf63",
+      "reviews/ch07-expanded-20261007/content_checks.json": "a8e1ace425b55b4c31a7ba47a1553f73423a5d78fe5c4a8419dd4c8877829111",
+      "reviews/ch07-expanded-20261007/pdf_checks.json": "471327fa5b419c2f9a8cdae0e45845ad42f24dfc28a76637504fa08ecc9bcf77",
+      "reviews/ch07-expanded-20261007/physics_checks.json": "9ddd718bc39e1e9e762e844aff989c9196c77c68f70fcf8ac82e6ebdfc49b95c",
+      "reviews/ch07-expanded-20261007/render/chapter-07-sample-contact-01.jpg": "f30388146257a8a80583a3e6cd9c5951393b49bb8b1aa78226b3b19906d5b85d",
+      "reviews/ch07-expanded-20261007/render/chapter-07-sample-contact-02.jpg": "4f9878132ba526ff5fc262d9876392c0be9accb1f2ea14e0b0bcdc5fbdfb707e",
+      "reviews/ch07-expanded-20261007/render/chapter-07-sample-contact-03.jpg": "b242d924fc94c52ad8fa4e7fc8e37dbc62558734c75673290915025301f9dc7b",
+      "reviews/ch07-expanded-20261007/render/chapter-07-sample-contact-04.jpg": "d722815fcc9e9524a444abc1fcf10aad03735370da4a568c91c3b88d8501c4d3",
+      "reviews/ch07-expanded-20261007/render/chapter-07-training-sample-contact-01.jpg": "f720f7e2f2e7f23b57c3a01dcf11361db220aa671c2eda13999c9939512c113d",
+      "reviews/ch07-expanded-20261007/render/figures-contact-01.jpg": "22e7a45835e69732ca84744496243bb564ea357c2a148555efb5be24243696d6",
+      "reviews/ch07-expanded-20261007/render/figures-contact-02.jpg": "838b12049b5d3e02ea9d87c359a6f0d86ebd517436c2271d76b20216249fdc71",
+      "reviews/ch07-expanded-20261007/render/figures-contact-03.jpg": "9cedc86b60fcd6342395ecadbeb8896a967ebc3a2efbd180ec5a458794e65883",
+      "reviews/ch07-expanded-20261007/render/figures-contact-04.jpg": "37729a6653402382c8006792f6e17a7b2677b9bf1a09934e199a6b4077f95847"
+    }
+  }
+}

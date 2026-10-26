@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。",
+  "editorial_decision": "展开贝塞尔储能、反相辐射积分、激光饱和传播和光压投影；修界面、反射及横波方向。",
+  "pdfs": {
+    "lecture": {
+      "pages": 38,
+      "figures": 50,
+      "sha256": "a7e61bc1d2258823bd0c59331f11224d6758793bdd53a374c02181b074403b4b"
+    },
+    "training": {
+      "pages": 7,
+      "figures": 14,
+      "sha256": "121a25757974f34eb12355a44977e9196087ef9537c72d8d8a56feee421df243"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/19/pdf_checks.json": "cc57e67c659891d301a64e7c2bd2c3603f0e78bc91460ebd33b73df94d8d5ac4",
+    "reviews/fullbook-figure-solution-20261024/ch19-independent-checks.json": "5376d28a09dd3ea8de9bebdf5c9a55c702159465b5e593bfff6174a435e7cf00",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/19/render/lecture-figures-01.jpg": "38792fdbca2782414345fee48ea53ed555cc26876cb38585f0759a0d2c15975c",
+    "reviews/fullbook-figure-solution-20261024/19/render/lecture-figures-02.jpg": "f8f51c8b790f64fb04d59f27b2ed35e810a003ed21ed2b2f7a49613e3deb26bb",
+    "reviews/fullbook-figure-solution-20261024/19/render/lecture-figures-03.jpg": "6ab2a8a7814ea2ef656b55f8b2cf7d80f542669af527a0bed4ce3944ef28dd57",
+    "reviews/fullbook-figure-solution-20261024/19/render/lecture-figures-04.jpg": "2768d81306d5bf62772f051b55ba64371cbab6516d16214c551c290448d03b4d",
+    "reviews/fullbook-figure-solution-20261024/19/render/lecture-figures-05.jpg": "24cc0d63e8e28d223e82120af3d8a0d0d8ff9b235913248840fd7e71b1290425",
+    "reviews/fullbook-figure-solution-20261024/19/render/lecture-pages-01.jpg": "bc773a4c413c2407260e18c8ce0b7675a90c61813c543b9a7a6b5b118fc2b92f",
+    "reviews/fullbook-figure-solution-20261024/19/render/lecture-pages-02.jpg": "d92c927bfbb28d5d9defc7a918a6ef2f243b9db7e2aadfbbc802e52d899dbc63",
+    "reviews/fullbook-figure-solution-20261024/19/render/lecture-pages-03.jpg": "0cdbfe8d643c74eb034e284375ba4f7538ccde81b8f0c2c413d2e944514f8e86",
+    "reviews/fullbook-figure-solution-20261024/19/render/lecture-pages-04.jpg": "3c20680b6c36d4d289d419b5359a0ed27c3be116f8c027d6de22193386d0c9d0",
+    "reviews/fullbook-figure-solution-20261024/19/render/lecture-pages-05.jpg": "29c0d644302a70daeaf048440f761f878d2bb87e7c4fd311d7390bb69ebc71ad",
+    "reviews/fullbook-figure-solution-20261024/19/render/training-pages-01.jpg": "53473e3a3a2e1e18d157b7010436b2ba58d6060bb94161a6fea408cba2f7c47d"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

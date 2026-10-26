@@ -1,0 +1,329 @@
+\section{训练题提示与详细解答}
+\subsection*{练~\ref{r2ch17:pr:skew}}
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:pr:skew}
+\FullSeventeenSkewS
+结合题设图~\ref{full:c17:q:pr:skew}与解答图~\ref{full:c17:s:pr:skew}，题图按$A\to B\to D\to C\to A$闭合，解答图把每段贡献分别标出。两斜边的$z$分量相消，两个轴向投影则按同一$-x,+y$方向相加。
+
+
+任意直线段$P\to Q$对原点的场可写成
+$\mu_0I(\vect P\times\vect Q)\int_0^1|\vect P+s(\vect Q-\vect P)|^{-3}\dd s/(4\pi)$。记$d=\sqrt{a^2+b^2}$。$AB$与$DC$分别给
+$\vect B_{AB}=\mu_0Ib\,\uvec y/(2\pi ad)$、
+$\vect B_{DC}=-\mu_0Ib\,\uvec x/(2\pi ad)$。
+
+对$B\to D$，$\vect B\times\vect D=(-ab,ab,b^2)$。两端到原点的距离相等，垂足位于线段中点；段长平方为$\ell^2=4a^2+2b^2$，垂距平方因此是$h^2=d^2-\ell^2/4=b^2/2$。以$t=s-1/2$代入，所需积分逐步化为
+\[
+ \int_0^1\frac{\dd s}{|\vect B+s(\vect D-\vect B)|^3}
+ =\int_{-1/2}^{1/2}\frac{\dd t}{(h^2+\ell^2t^2)^{3/2}}
+ =\left[\frac{t}{h^2\sqrt{h^2+\ell^2t^2}}\right]_{-1/2}^{1/2}
+ =\frac1{h^2d}=\frac2{b^2d}.
+\]
+对$C\to A$，叉乘为$(-ab,ab,-b^2)$，因子相同。两条斜边之和为$\mu_0Ia(-\uvec x+\uvec y)/(\pi bd)$，$z$分量相消；再加上$AB,DC$的贡献，得到
+\[
+ \vect B_O=\frac{\mu_0I}{2\pi\sqrt{a^2+b^2}}
+ \left(\frac ba+\frac{2a}b\right)(-\uvec x+\uvec y).
+\]
+大小为该系数乘$\sqrt2$，方向沿$(-\uvec x+\uvec y)/\sqrt2$。各段均按题给方向计算；把$CD$误按$C\to D$而不是$D\to C$，会破坏对称的方向关系。
+\end{solution}
+\subsection*{练~\ref{r2ch17:pr:wire}}
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:pr:wire}
+\FullSeventeenWireS
+结合题设图~\ref{full:c17:q:pr:wire}与解答图~\ref{full:c17:s:pr:wire}，题图把轴向电流与侧面旋转电荷分开，解答曲线也分别归一。轴向电流在柱内逐渐被安培圆包围，环向面电流则在侧面给轴向磁场一个跳变。
+
+
+第一问的$I$决定电流分布，却不决定净电荷。为明确展示一个确定解，取轴向均匀、净电荷全部位于侧面的附加模型，并略去载流子所受磁力引起的径向电荷再分布；若保留这种再分布，还须补给载流子横向平衡关系。体电流$\vect j=I\uvec z/(\pi a^2)$，驱动场$E_z=\rho_\Omega I/(\pi a^2)$。侧面净电荷密度为$\sigma_q=\lambda/(2\pi a)$，体净电荷为零。高斯柱内侧不包围净电荷，故$E_r=0$；外侧满足$2\pi r\varepsilon_0E_r=\lambda$，故$E_r=\lambda/(2\pi\varepsilon_0r)$。理想无限模型还可叠加同样的常量轴向驱动场，其具体外部实现依赖供回电路。安培圆在柱内包围$I r^2/a^2$、柱外包围$I$，分别得到
+\[
+ B_\varphi=
+ \begin{cases}\mu_0Ir/(2\pi a^2),&r<a,\\
+ \mu_0I/(2\pi r),&r>a.\end{cases}
+\]
+若没有给定$\lambda$、参考电势及周围返回导体，就不能只由$I$唯一求出全部外电场。实际有限导线的表面电荷也会因供电几何而随轴向变化。
+
+第二问的纯侧面电荷随转动产生
+$K_\varphi=\sigma_q\omega a=\lambda\omega/(2\pi)$，它等效为无限螺线管：
+$B_z=\mu_0\lambda\omega/(2\pi)$在内，外部为零。电场仍为内$E_r=0$、外$\lambda/(2\pi\varepsilon_0r)$。若导体中性，正负电荷整体同速转动且没有其他输运，净电流与这些场都为零；仅凭导体在转动不能推出一定存在宏观磁场。若考虑载流子离心平衡，还需要载流子质量、化学势或约束模型，不能用本题忽略再分布的模型回答另一种问题。
+\end{solution}
+\subsection*{练~\ref{r2ch17:pr:quasi}}
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:pr:quasi}
+\FullSeventeenQuasiS
+结合题设图~\ref{full:c17:q:pr:quasi}与解答图~\ref{full:c17:s:pr:quasi}，题图给色散和电场初始动量，解答图中的$\vect p$与$\vect v$始终同向。磁场只改变动量方向，电场只改变$p_x$，两种几何分别确定圆周半径与切线斜率。
+
+
+在均匀电场中$\dot{\vect p}=q\vect E$，功率为$q\vect E\cdot\vect v$，又有$\dot K=(\partial K/\partial\vect p)\cdot\dot{\vect p}$。对任意$\vect E$比较，得到
+\[
+ \vect v=\frac{\partial K}{\partial\vect p}
+ =\left(\frac p m+v_0\right)\frac{\vect p}p,\qquad p>0.
+\]
+速度大小大于$v_0$，$p\to0^+$时趋于$v_0$，这个模型本身没有上界；$p=0$处色散的线性$p$项不可微，方向不能由该公式唯一指定。有效材料模型只在其适用动量区间使用，不能将无上界的数学结论解释成实际超光速。
+
+物质波满足$\omega=K/\hbar$、$\vect k=\vect p/\hbar$，群速度$\nabla_{\vect k}\omega=\nabla_{\vect p}K$，与上式相同。在垂直磁场中，$\dot{\vect p}=q\vect v\times\vect B$垂直$\vect p$，所以$p,K,v$均不变。动量方向以$|q|Bv/p$旋转，轨道为半径$p/(|q|B)$的圆，
+\[
+ T=\frac{2\pi p}{|q|B(p/m+v_0)}.
+\]
+它不等于通常抛物线色散的恒定回旋周期。
+
+电场情形$p_y=p_{y0}$，$p_x=qEt$。设$K_0=K(|p_{y0}|)$，由能量$K(p)=K_0+qEx$得
+\[
+ p(x)=-mv_0+\sqrt{m^2v_0^2+2m(K_0+qEx)},\quad
+ p_x=\operatorname{sgn}(qE)\sqrt{p(x)^2-p_{y0}^2}\quad(t>0),
+\]
+\[
+ \frac{\dd y}{\dd x}=\frac{v_y}{v_x}
+ =\frac{p_{y0}}{p_x}.
+\]
+初始无$x$向动量，粒子向$\operatorname{sgn}(qE)$方向运动，允许$qEx\ge0$。$x=0$处若$p_{y0}\ne0$为竖直切线；若$p_{y0}=0$，起始点恰落在不可微处，应以非零微小初始动量或额外模型给出初始方向。
+\end{solution}
+\subsection*{练~\ref{r2ch17:pr:sphere}}
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:pr:sphere}
+\FullSeventeenBoundaryS
+结合题设图~\ref{full:c17:q:pr:sphere}与解答图~\ref{full:c17:s:pr:sphere}，题图的均匀远场提供$\cos\theta$角依赖，解答局部图把球面法向与切向分开。场强切向连续与磁感应强度法向连续分别给出一条独立系数方程。
+
+
+无自由电流区域可用$\vect H=-\nabla\psi$。记$H_0=B_0/\mu_0$，轴对称标势取
+\[
+ \psi_{\rm in}=-h r\cos\theta,\qquad
+ \psi_{\rm out}=-H_0r\cos\theta+\frac{D\cos\theta}{r^2}.
+\]
+界面切向$H$连续给$h=H_0-D/a^3$，法向$B$连续给$\mu h=\mu_0(H_0+2D/a^3)$。联解
+\[
+ h=\frac{3\mu_0}{\mu+2\mu_0}H_0,\quad
+ D=a^3\frac{\mu-\mu_0}{\mu+2\mu_0}H_0,\quad
+ \vect B_{\rm in}=\frac{3\mu}{\mu+2\mu_0}\vect B_0.
+\]
+代数消元时，先用第一条边界式写$D/a^3=H_0-h$，第二式随即成为$(\mu+2\mu_0)h=3\mu_0H_0$。磁化强度$\vect M=(\mu/\mu_0-1)h\uvec z$均匀；由已求系数可见$M=3D/a^3$，因此$\vect m=(4\pi a^3/3)\vect M=4\pi D\uvec z$。外场的分量明确为
+\[
+ H_{r,\rm out}=\left(H_0+\frac{2D}{r^3}\right)\cos\theta,
+ \qquad H_{\theta,\rm out}=\left(-H_0+\frac D{r^3}\right)\sin\theta,
+ \qquad\vect B_{\rm out}=\mu_0\vect H_{\rm out}.
+\]
+在$r=a$代入，径向项给$\mu_0(H_0+2D/a^3)=\mu h$，切向项给$-H_0+D/a^3=-h$，两条边界均得到验证。内部退磁场由$h-H_0=-D/a^3=-M/3$直接读出。$\mu=\mu_0$时磁化为零；$\mu\to\infty$时$B_{\rm in}\to3B_0$，并非无限增大，原因是球体具有退磁场。
+\end{solution}
+\subsection*{练~\ref{r2ch17:pr:coax}}
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:pr:coax}
+\FullSeventeenCoaxS
+结合题设图~\ref{full:c17:q:pr:coax}与解答图~\ref{full:c17:s:pr:coax}，题图限定粒子在$a<r<b$内，解答有效势曲线使用题给螺旋轨道的实际参数。其横向极小值是在固定$\ell,P_z$下得到，允许各速度分量随径向扰动一起改变。
+
+
+令$k=\mu_0I/(2\pi)$、$k_E=U/\ln(b/a)$，场为$\vect E=k_E\uvec r/r$、$\vect B=k\uvec\varphi/r$。直线运动的径向洛伦兹力为$q(E-v_zB)$。由$v_z=c/5$得$k_E=kc/5$，而$U=IR_L$、$\ln(b/a)=2\pi$，所以
+\[
+ R_L=\frac{\mu_0c}{5}\simeq75.3461\,\Omega.
+\]
+这个结果与粒子电荷的正负无关，正负电荷均要求电、磁力互相抵消。
+
+在超相对论近似中$\vect v=c\vect p/p$。记$s=\sin\alpha$、$h=\cos\alpha$，则$v_\varphi=cs,v_z=ch$，动量方向随螺旋转动。径向动量变化为$-pc s^2/r$，于是
+\[
+ -pc s^2=qk(c/5-ch),\qquad
+ p=\frac{qk(h-1/5)}{s^2}.
+\]
+要求$s\ne0$、$qk(h-1/5)>0$，还要$p\gg mc$且轨道半径在$a,b$之间。若取$v_z>0$，可约定$-\pi/2<\alpha<\pi/2$；$qI>0$时需$\cos\alpha>1/5$，$qI<0$时需$0<\cos\alpha<1/5$。两种旋绕方向的$s$都允许，$\alpha=0$退化为直线，不能用上式除以$s^2$。
+
+题给$s=3/5,h=4/5$要求$qI>0$，$p_0=5qk/3$。径向稳定性需要同时容许$p$、$p_\varphi$、$p_z$变化，不能只把固定螺距下的径向力求导。取
+\[
+ A_z=-k\ln(r/r_0),\qquad
+ \varphi=-\frac{kc}{5}\ln(r/r_0).
+\]
+角向正则动量$\ell=rp_\varphi$、轴向正则动量$P_z=p_z-qk\ln(r/r_0)$和能量守恒。令参考半径为平衡轨道$r_0$，则$\ell=r_0p_0s$、$P_z=p_0h$。固定这两个常量的径向哈密顿量为
+\[
+ \mathcal H=c\sqrt{p_r^2+\frac{\ell^2}{r^2}
+ +[P_z+qk\ln(r/r_0)]^2}
+ -\frac{qkc}{5}\ln(r/r_0).
+\]
+为明确计算二阶系数，记$x=qk/p_0=3/5$、$a_*=1/5$，并定义
+\[
+ F(r)=\frac{\ell^2}{r^2}+[P_z+qk\ln(r/r_0)]^2,
+ \quad \mathcal H=c\sqrt{p_r^2+F(r)}-a_*qkc\ln(r/r_0).
+\]
+在平衡点，$F_0=p_0^2$。逐项求导得
+\[
+ F'_0=\frac{2p_0^2}{r_0}(-s^2+xh),\qquad
+ F''_0=\frac{p_0^2}{r_0^2}(6s^2+2x^2-2xh).
+\]
+原径向平衡式给$xh-s^2=xa_*$，所以$\partial_r\mathcal H=cF'_0/(2p_0)-a_*qkc/r_0=0$。再求二阶导数，链式法则中的两项都须保留：
+\[
+ \mathcal H_{rr}=c\left(\frac{F''_0}{2p_0}-\frac{(F'_0)^2}{4p_0^3}\right)
+ +\frac{a_*qkc}{r_0^2}
+ =\frac{cp_0}{r_0^2}\left[2s^2+x^2(1-a_*^2)\right].
+\]
+这里最后一步再次用$xh=s^2+xa_*$消去了混合项。又有$\mathcal H_{p_rp_r}=c/p_0$、$\mathcal H_{rp_r}=0$，二次哈密顿量为$\mathcal H_0+(c/2p_0)(\delta p_r)^2+\mathcal H_{rr}(\delta r)^2/2$。哈密顿方程于是给$\delta\ddot r=-(c/p_0)\mathcal H_{rr}\delta r$，频率为
+\[
+ \Omega_r^2=\frac{c^2}{r_0^2}\left[2\left(\frac35\right)^2+
+ \left(\frac35\right)^2\left(1-\frac1{25}\right)\right]
+ =\frac{666}{625}\frac{c^2}{r_0^2}>0.
+\]
+径向是稳定小振动；速度分量的扰动随相同振动有界，角向与轴向相位还含对称性造成的中性变化。因为$t_h=2\pi r_0/(cs)=10\pi r_0/(3c)$，
+\[
+ T_r=\frac{2\pi}{\Omega_r}=\frac{5}{\sqrt{74}}t_h.
+\]
+这是题给$p\gg mc$、无辐射模型的领先结果。具有非零静质量的粒子速度不能严格等于$c$，因此这里用$c$近似速度大小，不把它当成有质量粒子的精确运动学条件。
+\end{solution}
+\subsection*{练~\ref{r2ch17:pr:grav}}
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:pr:grav}
+\FullSeventeenGravS
+结合题设图~\ref{full:c17:q:pr:grav}与解答图~\ref{full:c17:s:pr:grav}，题图的赤道位矢垂直$\vect S$，解答受力图以顺行为例标明引力与给定引磁项的方向。逆行时保留$\Omega$的负号重新代入同一径向方程。
+
+
+电流密度$\vect j=\gamma\rho_m(\vect\omega\times\vect r)$。磁矩
+$\vect m=\frac12\int\vect r\times\vect j\dd V
+=\gamma\vect S/2$，其中$\vect S=\mathcal I\vect\omega$，这一关系不要求径向质量均匀。赤道远场为
+\[
+ \vect B_{\rm eq}=-\frac{\mu_0\gamma\vect S}{8\pi r^3}
+ =-\frac{\gamma\vect S}{8\pi\varepsilon_0c^2r^3}.
+\]
+比较两种径向场的系数，在给定类比规则下
+$1/(4\pi\varepsilon_0)\to G$、电荷密度$\to$质量密度，因此
+\[
+ \vect B_{g,\rm eq}=-\frac{G\vect S}{2c^2r^3}.
+\]
+设$\vect S=S\uvec z$，有符号轨道角速度为$\Omega$，$\vect v=\Omega r\uvec\varphi$。径向方程按题给力写成
+\[
+ \Omega^2=\frac{GM}{r^3}
+ -\frac{GS}{c^2r^3}\Omega.
+\]
+若$\Omega_0=\pm\sqrt{GM/r^3}$，一阶展开给
+$\delta\Omega=-GS/(2c^2r^3)$。顺行的正角速度减小；逆行的负角速度变得更负，其角速度绝对值增大。这个系数是题目指定的类比磁场和力共同给出的结果，不等同于直接从完整广义相对论求得的全部轨道修正。系数替换、场的定义与力中的因子二必须成套使用。
+\end{solution}
+\subsection*{练~\ref{r2ch17:pr:helmholtz}}
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:pr:helmholtz}
+\FullSeventeenHelmholtzS
+结合题设图~\ref{full:c17:q:pr:helmholtz}与解答图~\ref{full:c17:s:pr:helmholtz}，题图中两线圈关于$z=0$对称，解答曲线直接用完整轴线场作比较。对称先消去奇阶项，再选择间距消去二阶项，留下的四阶项决定中心附近的误差。
+
+
+轴线场为
+\[
+ B_0(z)=\frac{\mu_0NIR^2}{2}
+ \left[(R^2+(z-d/2)^2)^{-3/2}
+ +(R^2+(z+d/2)^2)^{-3/2}\right].
+\]
+反射对称性使中心所有奇阶导数为零。一个线圈的轴线函数二阶导数正比于$4(z-z_c)^2-R^2$，所以中心$B_0''(0)=0$要求$d=R$。此时
+\[
+ B_0(0)=\left(\frac45\right)^{3/2}\frac{\mu_0NI}R,\qquad
+ \frac{B_0(z)}{B_0(0)}
+ =1-\frac{144}{125}\left(\frac zR\right)^4
+ +\order{\frac{z^6}{R^6}}.
+\]
+四阶系数可直接从二项式展开得到。令$u=z/R$，$d=R$时两项分母分别含$5/4+u^2\pm u$，归一化后
+\[
+ \frac{B_0(z)}{B_0(0)}=\frac12\sum_{\pm}
+ \left[1+\frac45(u^2\pm u)\right]^{-3/2}.
+\]
+利用$(1+t)^{-3/2}=1-3t/2+15t^2/8-35t^3/16+315t^4/128+\cdots$，两符号平均使奇次项消去，二次系数为$-\frac32\frac45+\frac{15}8\frac{16}{25}=0$；四次系数为$\frac{15}8\frac{16}{25}-\frac{35}{16}\frac{192}{125}+\frac{315}{128}\frac{256}{625}=-144/125$。二阶项消失，首个误差为四阶，所以中心附近比一般间距更均匀。离轴场须由无散、无旋条件继续展开；中心附近的小区域可近似匀强，不能外推到很大范围。
+\end{solution}
+\subsection*{练~\ref{r2ch17:pr:arc}}
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:pr:arc}
+\FullSeventeenArcS
+结合题设图~\ref{full:c17:q:pr:arc}与解答图~\ref{full:c17:s:pr:arc}，题图的两直线均沿圆心半径，解答图把圆弧单独着色。直线电流元的位矢与线元平行，圆弧各元的场则统一向纸内，只有后者进入非零积分。
+
+
+径向引线上的电流元与指向圆心的位矢平行，叉乘为零。圆弧各微元场均垂直平面，大小
+$\dd B=\mu_0I\dd l/(4\pi R^2)$，弧长为$\pi R/2$，故$B=\mu_0I/(8R)$。方向按弧上电流的右手定则；图示顺时针时指向纸内。这个零场结论只适用于引线确实沿过圆心的直线。
+\end{solution}
+\subsection*{练~\ref{r2ch17:pr:split}}
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:pr:split}
+\FullSeventeenSplitS
+结合题设图~\ref{full:c17:q:pr:split}与解答图~\ref{full:c17:s:pr:split}，题图的$P,Q$是共同端点，解答图中两支电流分别沿相反绕向走到$Q$。两弧电阻与角长成正比，相同端电压使电流乘角长相等。
+
+
+两弧电阻比为$\theta:(2\pi-\theta)$，并联电压相同，故短角弧电流$I_1=I(2\pi-\theta)/(2\pi)$，另一弧$I_2=I\theta/(2\pi)$。两弧绕圆心的方向相反，
+\[
+ B_O=\frac{\mu_0}{4\pi R}
+ [I_1\theta-I_2(2\pi-\theta)]=0.
+\]
+径向引线也不给圆心场，所以总场为零。抵消不是因为两弧电流相等，而是电流与对应弧长的乘积相等；材料不均匀或两支路内不等的附加接触电阻会破坏这种关系。两引线共用接触点上的串联电阻只改变总电压，在给定总电流$I$下不会单独改变两弧分流比。
+\end{solution}
+\subsection*{练~\ref{r2ch17:pr:rotating}}
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:pr:rotating}
+\FullSeventeenRotatingS
+结合题设图~\ref{full:c17:q:pr:rotating}与解答图~\ref{full:c17:s:pr:rotating}，题图的纬圈半径为$a\sin\theta$，解答图把宽$a\dd\theta$的纬带抽出作为小电流环。电流与环面积相乘后得到$\sin^3\theta$权重，不能用赤道面积代表所有纬带。
+
+
+面电荷密度$\sigma_q=Q/(4\pi a^2)$，面电流
+$\vect K=\sigma_q\omega a\sin\theta\,\uvec\varphi$。它与均匀磁化球的表面电流同型，等效$\vect M=\sigma_q\omega a\,\uvec z$，故
+\[
+ \vect m=\frac{Q\omega a^2}{3}\uvec z,\qquad
+ \vect B_{\rm in}=\frac23\mu_0\vect M
+ =\frac{\mu_0Q\omega}{6\pi a}\uvec z.
+\]
+内部场的系数也应从边界求出。上述等效磁化只是表示给定的球面电流，不引入额外的线性磁介质。取$\vect H=\vect B/\mu_0-\vect M$，内标势$\psi_{\rm in}=-h r\cos\theta$、外标势$\psi_{\rm out}=D\cos\theta/r^2$。切向$H$连续给$h=-D/a^3$；法向$B$连续给$h+M=2D/a^3$。联立得到$h=-M/3$，所以$B_{\rm in}=\mu_0(h+M)=2\mu_0M/3$。外部$D=Ma^3/3=m/(4\pi)$，因此整个$r>a$区域都是该磁矩的精确偶极场，并不限于远场。
+
+还可直接按图中纬带积分：纬带宽$a\dd\theta$，面电流乘带宽给$\dd I=\sigma_q\omega a^2\sin\theta\dd\theta$；每环面积$\pi a^2\sin^2\theta$，故$\dd m=\pi\sigma_q\omega a^4\sin^3\theta\dd\theta$。以$u=\cos\theta$积分，$\int_0^\pi\sin^3\theta\dd\theta=\int_{-1}^1(1-u^2)\dd u=4/3$，于是$m=4\pi\sigma_q\omega a^4/3=Q\omega a^2/3$。球面上$B_{r,\rm in}=B_{r,\rm out}=2\mu_0M\cos\theta/3$；$B_{\theta,\rm out}-B_{\theta,\rm in}=\mu_0M\sin\theta$，由$\uvec r\times\uvec\theta=\uvec\varphi$恰得$K_\varphi=M\sin\theta$。
+\end{solution}
+\subsection*{练~\ref{r2ch17:pr:nonuniform}}
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:pr:nonuniform}
+\FullSeventeenNonuniformS
+结合题设图~\ref{full:c17:q:pr:nonuniform}与解答图~\ref{full:c17:s:pr:nonuniform}，题图中的磁化随$r^2$增长，解答曲线取$C>0$展示体电流与表面电流的相反方向。两类源共同决定内场的空间变化及侧面跳变。
+
+
+柱坐标旋度给$j_{{\rm b},\varphi}=-\partial_rM_z=-2Cr$，侧面$K_{{\rm b},\varphi}=Ca^2$。内场沿轴，$\nabla\times\vect B$的方位分量为$-\partial_rB_z$，故$\partial_rB_z=2\mu_0Cr$。外部无源轴向场取为零，面电流给$B_{\rm in}(a)=\mu_0Ca^2$，于是
+$B_{\rm in}(r)=\mu_0Cr^2$、$B_{\rm out}=0$。内部$\vect H=\vect B/\mu_0-\vect M=0$，两处电流的效果全部包含在结果中；若只算表面电流，会误得到均匀内场。
+\end{solution}
+\subsection*{练~\ref{r2ch17:pr:cavity}}
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:pr:cavity}
+结合题设图~\ref{full:c17:q:pr:cavity}与解答图~\ref{full:c17:s:pr:cavity}，题图规定远处介质中的$H_0$，解答图把腔内均匀场记为$h$。两区域的磁导率对调后，法向$B$连续方程中的系数也必须随之对调。
+
+
+腔内及介质中均无自由电流，故可以写 $\vect H=-\nabla\psi$；各均匀区域又满足 $\nabla\cdot\vect B=0$，所以 $\nabla^2\psi=0$。远处均匀场沿 $z$，角依赖为 $\cos\theta$；保留中心正则的腔内项和无穷远不发散的介质扰动项，设
+$\psi_{\rm in}=-h r\cos\theta$、
+$\psi_{\rm out}=-H_0r\cos\theta+D\cos\theta/r^2$。
+径向求导给 $H_{r,\rm in}=h\cos\theta$、$H_{r,\rm out}=(H_0+2D/r^3)\cos\theta$；角向求导给 $H_{\theta,\rm in}=-h\sin\theta$、$H_{\theta,\rm out}=(-H_0+D/r^3)\sin\theta$。在图~\ref{r2ch17:fig:cavity-solution} 的球面 $r=a$ 上，无自由面电流使切向 $H$ 连续，无磁单极使法向 $B$ 连续，分别得到
+\[
+ h=H_0-\frac D{a^3},\qquad
+ \mu_0h=\mu\left(H_0+\frac{2D}{a^3}\right).
+\]
+将 $D/a^3=H_0-h$ 代入第二式，$(\mu_0+2\mu)h=3\mu H_0$，故
+\[
+ \vect H_{\rm cavity}=\frac{3\mu}{\mu_0+2\mu}\vect H_0,\quad
+ \vect B_{\rm cavity}=\frac{3\mu\mu_0}{\mu_0+2\mu}\vect H_0,\quad
+ D=a^3\frac{\mu_0-\mu}{\mu_0+2\mu}H_0.
+\]
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\footnotesize]
+\fill[PaleBlue](-3,-2)rectangle(3,2);\filldraw[fill=white](0,0)circle(1.25);
+\draw[axis](0,-1.6)--(0,2.5)node[above]{$z$};
+\draw[vector](0,-.6)--(0,.7)node[left]{$h$};
+\draw[vector](-2.4,-.7)--(-2.4,.8)node[above]{$H_0$};
+\draw[vector](2.4,-.7)--(2.4,.8)node[above]{$H_0$};
+\draw[component](0,0)--(40:1.25)node[above right]{$a$};
+\draw[TextGray](0,.45)arc(90:40:.45);\node at(65:.75){$\theta$};
+\node at(0,-.95){$\mu_0$};\node at(1.9,-1.6){$\mu$};
+\end{tikzpicture}
+\bookcaption{球形真空腔的解图：介质中的远场为 $H_0$，腔内的均匀场由两种边界条件联立确定。\label{r2ch17:fig:cavity-solution}}\end{minipage}\end{center}
+$\mu=\mu_0$时$D=0$、腔内场回到原场。若以介质远处的$\vect B_\infty=\mu\vect H_0$表示，则腔内$B/B_\infty=3\mu_0/(\mu_0+2\mu)$，不要混淆固定$H_0$与固定$B_\infty$的不同比较。
+\end{solution}
+\subsection*{练~\ref{r2ch17:pr:loops}}
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:pr:loops}
+\FullSeventeenLoopsS
+结合题设图~\ref{full:c17:q:pr:loops}与解答图~\ref{full:c17:s:pr:loops}，题图的距离远大于线圈尺寸，解答图将两条完整回路的力同时标出。同向磁矩的力相向，场能之外维持电流的电源功决定正确的机械势能。
+
+
+线圈1在轴线上距离$z$处的远场为$B_{1z}=\mu_0m_1/(2\pi z^3)$。对线圈2，
+$F_{2z}=m_2\partial_zB_{1z}=-3\mu_0m_1m_2/(2\pi z^4)$。磁矩同向时线圈2向线圈1运动，反向时排斥。线圈1的力为相反值，完整回路总力为零。固定电流的机械势能为$U=-\mu_0m_1m_2/(2\pi z^3)$，取负梯度也得同一力。
+\end{solution}
+\subsection*{练~\ref{r2ch17:pr:gap}}
+\begin{solution}
+\FullSeventeenBindNextFigure{full:c17:s:pr:gap}
+\FullSeventeenGapS
+结合题设图~\ref{full:c17:q:pr:gap}与解答图~\ref{full:c17:s:pr:gap}，题图中的窄隙与磁芯携带相同磁通，解答图把两段磁阻串联展开。每段的磁势降与能量均按各自长度和磁导率计算，不能只按长度判断气隙的作用。
+
+
+同一磁通$\Phi=BS$穿过磁芯和气隙，磁芯长度为$l-g$。安培环路
+$H_{\rm c}(l-g)+H_{\rm g}g=NI$，且$H_{\rm c}=B/\mu$、$H_{\rm g}=B/\mu_0$，因此
+\[
+ \mathcal R_m=\frac{l-g}{\mu S}+\frac g{\mu_0S},\quad
+ \Phi=\frac{NI}{\mathcal R_m},\quad
+ L=\frac{N^2}{\mathcal R_m}.
+\]
+各段能量为$W_{\rm c}=B^2S(l-g)/(2\mu)$、
+$W_{\rm g}=B^2Sg/(2\mu_0)$，和为$LI^2/2$。当$g/\mu_0\gg(l-g)/\mu$时气隙主导，即使$g\ll l$也可能成立。气隙附近真实场会外扩，本解在题给忽略漏磁和边缘场的条件下有效。
+\end{solution}

@@ -1,0 +1,35 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{C｜曲面测地线与参数选择}
+曲面$\vect r(u^1,u^2)$的线元为$\dd s^2=g_{ab}\dd u^a\dd u^b$。
+建立曲线上$u^a(t)$为测地线的方程，说明何时可把长度泛函换成能量泛函。
+\Hfig{p14q}{\draw[DeepBlue](-.5,0)..controls(1,-.5)and(2,1)..(4,.5);
+\draw[TextGray](-.5,1)..controls(1,.5)and(2,2)..(4,1.5);
+\draw[thick](0,.2)..controls(1,.2)and(2,1.2)..(3.5,1.3);
+\node at(2,2.2){曲面上的轨道$u^a(t)$};}{曲面测地线与参数选择的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h1:fig:p14q}的长度被积函数为
+$v_s=\sqrt{g_{ab}\dot u^a\dot u^b}$，对它用欧拉方程。
+若以弧长$s$或其线性变换为参数，$v_s$为常数，等价于对
+$L_g=g_{ab}\dot u^a\dot u^b/2$取驻值。
+先有$L_{g,\dot u^a}=g_{ab}\dot u^b$、
+$L_{g,u^a}=(\partial_ag_{bc})\dot u^b\dot u^c/2$。
+前者全导数为$g_{ab}\ddot u^b+(\partial_cg_{ab})\dot u^c\dot u^b$；
+将后一项对$b,c$对称化，再乘逆度规$g^{ab}$，得到
+\[
+ \ddot u^a+\Gamma^a{}_{bc}\dot u^b\dot u^c=0,\qquad
+ \Gamma^a{}_{bc}=\frac12g^{ad}
+ (\partial_bg_{dc}+\partial_cg_{db}-\partial_dg_{bc}).
+\]
+\Hfig{p14s}{\draw[thick](0,0)..controls(1,1)and(3,.3)..(4,1.2);
+\foreach \x/\y in{0/0,1/.48,2/.65,3/.82,4/1.2}{\fill(\x,\y)circle(2pt);}
+\node at(2,2){同一几何曲线，不同参数点的疏密可变};}{曲面测地线与参数选择的解图。}
+任意参数$t$下，图\ref{h1:fig:p14s}的同一曲线满足
+$\ddot u^a+\Gamma^a{}_{bc}\dot u^b\dot u^c
+=(\dd\ln v_s/\dd t)\dot u^a$。
+右侧沿切线，只反映参数非匀速。点乘速度可验证仿射参数方程保持$g_{ab}\dot u^a\dot u^b$恒定。
+平面直角坐标中$\Gamma=0$，仿射参数给匀速直线。
+测地线是局部驻长度曲线，跨过共轭点后不一定仍是两端间最短路径。
+\end{solution}
+\fi

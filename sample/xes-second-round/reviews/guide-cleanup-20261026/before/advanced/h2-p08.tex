@@ -1,0 +1,35 @@
+\Kspace{10\baselineskip}
+\begin{practicebox}{B｜自发磁化曲线与临界指数}
+沿用外斯模型$m=\tanh[(\mu_sB+qJm)/(kT)]$。
+零场下令$M=n\mu_s m$为单位体积磁矩，
+求饱和磁化$M_0$、$T/T_c$与$M/M_0$的关系，并求临界点下方的序参量指数。
+\Kfig{p08q}{\draw[->](0,0)--(3.9,0)node[right]{$T/T_c$};\draw[->](0,0)--(0,2.1)node[above]{$M/M_0$};
+\draw[DeepBlue,thick](0,1.7)..controls(1.5,1.7)and(2.6,1.2)..(2.8,0);
+\draw[DeepBlue,thick](2.8,0)--(3.7,0);\node[below]at(2.8,0){$1$};
+\node[left]at(0,1.7){$1$};}{零场选取正磁化分支；负分支由对称性得到。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h2:fig:p08q}中低温$m\to1$，故$M_0=n\mu_s$。
+对$0<m<1$，自洽式取反双曲正切：
+\[
+ \operatorname{artanh}m=\frac{T_c}{T}m,\qquad
+ \frac T{T_c}=\frac{m}{\operatorname{artanh}m}
+ =\frac{2M/M_0}{\ln[(1+M/M_0)/(1-M/M_0)]}.
+\]
+$m\to0$时$\operatorname{artanh}m=m+m^3/3+\cdots$，所以
+$T/T_c=1-m^2/3+\cdots$，得
+\[
+ M\simeq M_0\sqrt{3(1-T/T_c)}.
+\]
+平均场序参量临界指数为$1/2$。
+\Kfig{p08s}{\draw[->](0,0)--(3.7,0)node[right]{$1-T/T_c$};\draw[->](0,0)--(0,2.1)node[above]{$(M/M_0)^2$};
+\draw[DeepBlue,thick](0,0)--(2.8,1.8)node[right]{斜率3};
+\node[below]at(1.7,-.35){临界点附近的线性化检验};}{解图：磁化平方在临界点下方与温差成正比。}
+图\ref{h2:fig:p08s}是检查指数的方便方法。
+正、负磁化分支均为稳定的对称态；精确零场、有限体系中若对两分支完全对称平均，
+总平均磁化可以为零。自发磁化指先选分支或先取热力学极限再令外场趋零。
+该指数属于平均场结果，不保证描述所有维数、所有材料。
+\end{solution}
+\fi
+

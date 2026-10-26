@@ -1,0 +1,83 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "chapter": 26,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 8,
+    "practices": 18,
+    "solutions": 26,
+    "figures": 71,
+    "training_figures": 18
+  },
+  "inputs": {
+    "assets/ch26/angular.dat": "066279f621e45b23375d0015ff16092f6de3d7ec3901688c473286138d0684d8",
+    "assets/ch26/generate_data.py": "007111f477c022d047a43d98f6fb8533ab76338ec43b094ce714d566e763c3fc",
+    "assets/ch26/line.dat": "93c72037975f0e57f912bd5c5cf947acd9f33e7114c5e1c3d6524bb540923c3e",
+    "assets/ch26/lorentz.dat": "5bbae8849475b08524978c27ab09f1a23e39a322fc50ada9e3a435d3a6ee3ca7",
+    "assets/ch26/pulse.dat": "561a01a229b8fd262ef34206b5b79d0751206d153743350f6bf20586db6f1e88",
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch26-diagrams.tex": "2a2f93873333b05f035506ba403ca4ebd51d6a0a798c6bc466955e911e5d5de8",
+    "chapters/ch26-examples.tex": "d06856c823acc8911dc1578e04e542131593adfcb072bceddce8d9844ebce1f4",
+    "chapters/ch26-oscillator.tex": "adc4d552a005e18be7df0277037933f971501ceb8dce30d435f2b773a5d08e7d",
+    "chapters/ch26-practice.tex": "7616c8b76fb020c74a93c3d462d5feec89ae70ce73da161836c11fd6d164e860",
+    "chapters/ch26-radiation.tex": "e536f33d9c9efeadf1ecf100b5bab1290e4e19120ae53ee287f7bc5cb732b696",
+    "chapters/ch26-solutions.tex": "3f98efde4d8de2e4c3af067512e0cd439d2ede9992a2729d95c6193b766cc890",
+    "chapters/ch26-spectrum.tex": "95498dcc6f8702800430cf9b3e1ce32cedfa19702aaff030542faa6bdd42cce1",
+    "chapters/ch26-waves.tex": "82245e6933cda1e5af32475c9580dc940ab678faafaf49d2b072086b803bd03b",
+    "chapters/ch26.tex": "8e03518fc6cc518891c7ae04eabb37740afe45e2489c174d890df5de715721ec",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第26章_物理光学_含详解.pdf",
+      "sha256": "3f70b79cd90414dcc3f3db864e2f79c064ca7a30e6334af1290c5a127b8be459",
+      "pages": 38,
+      "figures": 71,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第26章_物理光学_无解答.pdf",
+      "sha256": "58fa25103cb0dac37167bfda14885192ffb59419f81b292d63eefa9f65481b91",
+      "pages": 7,
+      "figures": 18,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第26章_可编辑TeX与TikZ源码.zip",
+    "sha256": "58c80d395ac5cba0cfb04f44dc38ccd2b57e437d276b030b74037732bd799deb",
+    "files": 19,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/26/physics_checks.json"
+  },
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/chapter-26-sample.json",
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/26/visual_editorial_review.json": "b49e346ab1433798ed0eff5f8476ff2111230a554153271c5b007362c0b737a7",
+    "reviews/fullbook-figure-solution-20261024/26/pdf_checks.json": "db642eb6e71371d0c0a0cb90c5d0f82fa1685d116670c06a6803ee22c0fae2c1",
+    "reviews/fullbook-figure-solution-20261024/26/physics_checks.json": "ca9d28f96d7f4fb3f7d53df9291493c55239a06492c901f563f8d80c7a41341b",
+    "reviews/fullbook-figure-solution-20261024/packages/26-package.json": "8551ba40c7327a6f49661f7042cf814f24e8bb3db45b7871177d31f6bcb38d23"
+  },
+  "visual_review": "reviews/fullbook-figure-solution-20261024/26/visual_editorial_review.json",
+  "unresolved_findings": [],
+  "release_status": "ready",
+  "source_mapping": "reviews/ch26-expanded-20261023/source_audit.json",
+  "source_mapping_scope": "保留历史原件映射，本轮以知识教学审查和正文保留验证为范围。",
+  "review_scope": "沿用上轮全章深审的物理内容，本轮复核图注锚点和合编兼容，修练7、13编号孤留及分层标题分页，逐看所有重分页。",
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/26/visual_editorial_review.json",
+  "question_preservation": "reviews/ch26-h6-deepreview-20261024/preservation_checks.json"
+}

@@ -1,0 +1,312 @@
+\section{流体的运动学与受力描述}
+\label{r2ch08:sec:description}
+
+弹性体受剪切后，可以通过弹性力恢复原来的形状。流体则不同：只要持续施加剪应力，它就会不断发生形变，不能以一个固定的无应力构形作为长期参照。流体仍可抵抗体积压缩，因此“不能保持形状”和“体积任意变化”是两回事。本章先讨论连续介质的运动和受力；遇到气体压缩、温度变化或小球沉降时，再把必要的热力学条件和近似写出来。
+
+\subsection{材料点、速度场、迹线与流线}
+初始时刻给每个质元一个材料标号 $\vect R$，把它以后的位置写成
+\begin{equation}
+ \vect r=\vect f(\vect R,t),\qquad
+ \vect v(\vect r,t)=\left.\frac{\partial\vect f(\vect R,t)}{\partial t}\right|_{\vect R:\,\vect f(\vect R,t)=\vect r}.
+ \label{r2ch08:eq:001}
+\end{equation}
+固定 $\vect R$ 后，位置只随时间变化，这种跟随材料点的描述称为拉格朗日描述。固定 $\vect R=\vect R_0$ 所得到的空间曲线，就是该质元实际走过的\textbf{迹线}。漂在水中的一粒示踪微粒，经过一段时间留下的运动轨迹可用来显示迹线。
+
+若所求的是某处管道的流速、压强或通过截面的流量，逐个追踪质元并不方便。此时把空间位置 $\vect r$ 和时间 $t$ 当作自变量，给出速度场 $\vect v(\vect r,t)$，称为欧拉描述。式~\eqref{r2ch08:eq:001} 连接了两种描述：先找到当时位于 $\vect r$ 的材料点，再对它的运动求导。两种描述使用同一个物理速度，区别在于固定的是材料标号还是空间坐标。
+
+在某个固定时刻 $t_0$，作一条处处以当地速度为切向量的曲线，称为\textbf{流线}。其微分方程为
+\begin{equation}
+ \frac{\dd x}{v_x(\vect r,t_0)}=\frac{\dd y}{v_y(\vect r,t_0)}
+ =\frac{\dd z}{v_z(\vect r,t_0)}.
+ \label{r2ch08:eq:002}
+\end{equation}
+当某个速度分量为零时，不应机械地除以零；可以改用参数式 $\dd\vect r/\dd\xi=\vect v(\vect r,t_0)$。一束流线围成流管，其侧面处处与当时的速度相切。若流动定常，流管侧面没有质量穿过；非定常时重新画出的流管可能已移动，不能把某时刻的流管边界当作永久的物质边界。
+
+流线记录一个时刻的速度方向，迹线连接同一质元在不同时刻的位置。在非定常流中，质元到达新位置时速度场已经改变，迹线通常不与某一时刻的流线重合。定常流的速度场不随时间变化，质元沿着同一套流线前进，迹线便与经过该点的流线重合。图~\ref{r2ch08:fig:001} 中，两截面间的曲面由流线围成；旁边另画一条示踪质元的迹线。
+\figFlowKinematics
+
+\subsection{质量守恒、随体导数与不可压缩条件}
+\label{r2ch08:subsec:continuity}
+在空间中固定一个体积 $V$，其外法线为 $\vect n$。质量流密度为 $\vect j=\rho\vect v$；$\rho\vect v\cdot\vect n\,\dd S$ 表示单位时间从面元流出的质量。质量守恒要求
+\[
+ \frac{\partial}{\partial t}\int_V\rho\,\dd V
+ =-\oint_{\partial V}\rho\vect v\cdot\vect n\,\dd S
+ =-\int_V\nabla\cdot(\rho\vect v)\,\dd V.
+\]
+固定体积任意，故有连续性方程
+\begin{equation}
+ \boxed{\frac{\partial\rho}{\partial t}+\nabla\cdot(\rho\vect v)=0},
+ \qquad \boxed{\frac{D\rho}{Dt}+\rho\nabla\cdot\vect v=0}.
+ \label{r2ch08:eq:003}
+\end{equation}
+第二个式子由乘积求导 $\nabla\cdot(\rho\vect v)=\vect v\cdot\nabla\rho+\rho\nabla\cdot\vect v$ 得到。其中
+\begin{equation}
+ \frac D{Dt}=\frac\partial{\partial t}+\vect v\cdot\nabla,
+ \qquad \frac{Da}{Dt}=\frac{\partial a}{\partial t}
+ +v_x\frac{\partial a}{\partial x}+v_y\frac{\partial a}{\partial y}
+ +v_z\frac{\partial a}{\partial z}
+ \label{r2ch08:eq:004}
+\end{equation}
+称为随体导数。跟随质元观察标量场 $a$，既要考虑原空间点随时间的变化，也要考虑质元移到另一位置时遇到的空间变化。这两项分别称为局部变化和对流变化。例如水从上游流向下游时，即使河道各处温度都保持不变，质元仍可能从冷水区进入暖水区；此时 $\partial T/\partial t=0$，但 $DT/Dt$ 不必为零。
+
+对跟随流体运动的小体积 $\delta V$，相邻边界的速度差给出 $D(\delta V)/Dt=(\nabla\cdot\vect v)\delta V$。于是散度为正表示该质元体积膨胀，散度为负表示压缩。在没有质量交换时，体积变化和密度变化方向相反。不可压缩条件是每个质元的密度随运动不变，即 $D\rho/Dt=0$；由式~\eqref{r2ch08:eq:003} 得
+\[
+ \boxed{\nabla\cdot\vect v=0}.
+\]
+均匀、温度变化不大的液体通常可以把 $\rho$ 当作空间和时间上的同一个常数。密度分层而不发生混合的不可压缩流体，各质元的密度可以不同，故“不可压缩”本身不要求处处同密度。
+
+温度场与运动能否解耦，应根据问题判断。搅动温差较小的一杯水时，搅动方式主要决定速度场，速度场又影响热量输运；密度和黏度若几乎不变，可以先求流动，再求温度。烧水产生的自然对流、海水受温差驱动的运动则依赖浮力的密度差，不能把这一差别全部删去。小密度差有时可只在浮力项中保留，其余方程仍采用不可压缩近似。气体也并非在任何情形下都必须采用可压缩模型；流速相对声速很小、密度变化很小时，同样可以近似不可压缩。
+
+定常流要求固定空间点的场量不随时间变化。对速度场而言，就是 $\partial\vect v/\partial t=0$；涉及密度和压强时也需分别检查它们是否定常。定常流中的质元仍可加速：变截面管道中有切向加速度，弯曲流线上有法向加速度。沿流线以弧长 $s$ 和曲率半径 $\mathcal R$ 表示，质元加速度为
+\[
+ \vect a=v\frac{\dd v}{\dd s}\uvec t+\frac{v^2}{\mathcal R}\uvec n,
+\]
+其中 $\uvec n$ 指向曲率中心。把“定常”误作“加速度为零”，会漏掉许多流体题中的压强梯度。
+
+\subsection{速度梯度、局部转动与应变率}
+\label{r2ch08:subsec:deformation}
+在一点 $\vect r_0$ 附近，令 $L_{ij}=\partial v_i/\partial x_j$。这一指标约定表示第 $j$ 方向的位置变化引起第 $i$ 方向的速度变化。保留一阶项，有
+\begin{equation}
+ \vect v(\vect r_0+\delta\vect r)=\vect v(\vect r_0)
+ +\boldsymbol L\,\delta\vect r,
+ \quad \boldsymbol L=\boldsymbol D+\boldsymbol W,
+ \quad \boldsymbol D=\frac{\boldsymbol L+\boldsymbol L^{\mathsf T}}2,
+ \quad \boldsymbol W=\frac{\boldsymbol L-\boldsymbol L^{\mathsf T}}2.
+ \label{r2ch08:eq:005}
+\end{equation}
+第一项表示邻域的整体平移；反对称部分 $\boldsymbol W$ 使邻域作刚体转动；对称部分 $\boldsymbol D$ 改变相邻质元的距离和夹角，称为应变率张量。它与上一章的应变张量形式相似，但这里求导的是速度，其量纲为 $\mathrm{s^{-1}}$，描述单位时间产生多少形变。完整分量式为
+\begin{equation}
+ D_{ij}=\frac12\left(\frac{\partial v_i}{\partial x_j}+\frac{\partial v_j}{\partial x_i}\right),
+ \quad \boldsymbol D=\begin{pmatrix}
+ \partial_xv_x& (\partial_yv_x+\partial_xv_y)/2&(\partial_zv_x+\partial_xv_z)/2\\
+ (\partial_xv_y+\partial_yv_x)/2&\partial_yv_y&(\partial_zv_y+\partial_yv_z)/2\\
+ (\partial_xv_z+\partial_zv_x)/2&(\partial_yv_z+\partial_zv_y)/2&\partial_zv_z
+ \end{pmatrix}.
+ \label{r2ch08:eq:006}
+\end{equation}
+为看清为什么只有对称部分改变长度，对相邻质元的距离平方求导：
+\[
+ \frac D{Dt}|\delta\vect r|^2
+ =2\delta\vect r^{\mathsf T}\boldsymbol L\delta\vect r
+ =2\delta\vect r^{\mathsf T}\boldsymbol D\delta\vect r.
+\]
+反对称矩阵的二次型为零，所以刚体转动不改变距离。局部转动角速度为 $\boldsymbol\Omega=\tfrac12\nabla\times\vect v$，称为涡量的向量是 $\nabla\times\vect v$，两者相差因子2。简单剪切 $v_x=\dot\gamma y$ 同时包含应变率和转动；刚体转动 $\vect v=\boldsymbol\Omega\times\vect r$ 则只有反对称部分。
+
+应变率的迹为 $\operatorname{tr}\boldsymbol D=\nabla\cdot\vect v$。不可压缩流动中迹为零，但各分量不必为零。例如 $v_x=ax,v_y=-ay$ 在一个方向拉长、另一个方向缩短，体积不变而形状改变，仍会产生黏性应力和耗散。
+\figStrainRotation
+
+\subsection{压强、静力平衡与浮力}
+\label{r2ch08:subsec:hydrostatic}
+静止的普通流体不能承受持续的剪应力，否则会开始流动。若不同方向的正应力不相等，旋转切面后就会出现剪应力，因而静止流体各方向的正应力必须相等。采用“拉应力为正”的约定，应力张量及面元上的压力为
+\begin{equation}
+ \boldsymbol\sigma=-p\boldsymbol 1,
+ \qquad \dd\vect F=-p\vect n\,\dd S,
+ \qquad \frac{\dd\vect F_{\rm surf}}{\dd V}=-\nabla p.
+ \label{r2ch08:eq:007}
+\end{equation}
+这里 $\vect n$ 是所选体积的外法线，压力指向体积内部。利用高斯定理，整个边界上的压力合力为
+\[
+ \vect F=-\oint_{\partial V}p\vect n\,\dd S=-\int_V\nabla p\,\dd V.
+\]
+式中 $-\nabla p$ 是表面应力合力折算成的单位体积力，不能又在原有面压力之外重复添加它。
+
+若外体积力密度为 $\vect f$，静力平衡要求 $-\nabla p+\vect f=0$。重力场中 $\vect f=\rho\vect g$，取 $z$ 竖直向上，均匀液体满足
+\begin{equation}
+ \nabla p=\rho\vect g,\qquad p(z_2)-p(z_1)=\rho g(z_1-z_2),
+ \qquad \vect F_b=-\int_{V_{\rm displaced}}\rho\vect g\,\dd V.
+ \label{r2ch08:eq:008}
+\end{equation}
+压强随深度增大。把浸没物体的位置暂时看作被原液体占据，就可以把表面压力合力转换成该排开体积的积分，得到阿基米德原理。均匀液体的浮力大小为 $\rho gV_{\rm displaced}$；分层液体应积分各处密度，不能任取一个密度乘总体积。物体与容器底部贴合、底面没有液体作用时，不能直接把全部几何体积代入普通浮力公式。
+
+图~\ref{r2ch08:fig:002} 用一个矩形体显示面压力。上下表面都受压力，下表面压强较大；左右压力的水平分量抵消，剩余合力向上。静水中的水平等高点压强相等，也可用来连接不同支管和压差计。
+\figHydrostatic
+
+一般静力平衡式 $\nabla p=\vect f$ 还包含一个相容条件：在单连通区域内，给定体积力密度必须能够写成标量的梯度。沿闭合路径有 $\oint\vect f\cdot\dd\vect r=0$，局部则需 $\nabla\times\vect f=0$。若单位质量外力为 $-\nabla\Phi$，而密度不均匀，$\vect f=-\rho\nabla\Phi$ 的旋度仍可能非零；因此外力具有势函数并不自动保证任意密度分布都能静止。重力下静止分层的等密度面必须与等势面相配合。
+
+运动流体的应力可以分解成平均正应力与无迹部分：
+\begin{equation}
+ \boldsymbol\sigma=-p_{\rm m}\boldsymbol 1+\boldsymbol\tau',
+ \qquad p_{\rm m}=-\tfrac13\operatorname{tr}\boldsymbol\sigma,
+ \qquad \operatorname{tr}\boldsymbol\tau'=0.
+ \label{r2ch08:eq:009}
+\end{equation}
+$\boldsymbol\tau'$ 称为偏应力，它可以包含不同方向的正应力差和剪应力，分量形式为
+\[
+ \boldsymbol\tau'=\begin{pmatrix}\tau_x&\tau_{xy}&\tau_{xz}\\\tau_{xy}&\tau_y&\tau_{yz}\\\tau_{xz}&\tau_{yz}&\tau_z\end{pmatrix},\qquad\tau_x+\tau_y+\tau_z=0.
+\]
+三项正应力的共同增量可以并入平均压强，因此只有它们的差别保留在无迹张量中。无黏模型忽略黏性应力，运动中仍有 $\boldsymbol\sigma=-p\boldsymbol1$；保留黏性作用则需要给出应力与应变率的本构关系。可压缩流体中，平均机械压强 $p_{\rm m}$ 和由状态方程给出的热力学压强 $p_{\rm th}$ 未必相等，后面会明确区分；不可压缩模型中两者的这一差别消失，统一记作 $p$ 即可。
+
+\section{无黏流体的动力学}
+\label{r2ch08:sec:euler}
+
+对体积为 $\dd V$、质量为 $\rho\dd V$ 的流体微元列牛顿第二定律。质元加速度应跟随质元计算，而不能只对固定空间点的速度求时间偏导。无黏流体的欧拉方程为
+\begin{equation}
+ \boxed{\rho\frac{D\vect v}{Dt}
+ =\rho\left[\frac{\partial\vect v}{\partial t}+(\vect v\cdot\nabla)\vect v\right]
+ =-\nabla p+\vect f}.
+ \label{r2ch08:eq:010}
+\end{equation}
+它并不预先要求流动定常，也不预先要求密度恒定。令 $\vect v=0$，就回到静力平衡式。对流项含有速度乘速度的空间导数，使方程具有非线性；即使速度场不随时间变化，对流项也一般存在。求压强时，应先算完整加速度，再由欧拉方程积分，并用已知点压强确定积分常数。
+
+\subsection{流管与质量流率}
+\label{r2ch08:subsec:bernoulli}
+在定常流管上取两个截面，侧面没有流体穿出，内部质量也不积累，故流入和流出的质量流率相等。若截面上密度和速度近似均匀，且截面垂直于流向，便有
+\begin{equation}
+ \dot m=\rho_1v_1A_1=\rho_2v_2A_2,
+ \qquad \rho=\text{常量时，}\ Q=v_1A_1=v_2A_2.
+ \label{r2ch08:eq:011}
+\end{equation}
+质量流率 $\dot m$ 的单位是 $\mathrm{kg/s}$，体积流量 $Q$ 的单位是 $\mathrm{m^3/s}$。截面上不均匀时，应写 $Q=\int_A\vect v\cdot\vect n\,\dd S$、$\dot m=\int_A\rho\vect v\cdot\vect n\,\dd S$。速度 $Q/A$ 只是截面平均速度；用它计算动量流率和动能流率时，还需考虑速度剖面，不能总把非均匀流直接视作均匀流。
+\figBernoulliTube
+
+\subsection{沿流线积分与伯努利关系}
+令单位质量外力具有势函数 $\Phi$，即 $\vect f=-\rho\nabla\Phi$。在定常条件下，把欧拉方程沿流线切向 $\uvec t$ 投影。由于切向加速度为 $v\dd v/\dd s$，可得
+\begin{equation}
+ v\dd v+\frac{\dd p}{\rho}+\dd\Phi=0.
+ \label{r2ch08:eq:012}
+\end{equation}
+这里的三个微分都沿同一条流线取值。若密度由压强单值决定，即流体具有正压关系 $\rho=\rho(p)$，积分为
+\begin{equation}
+ \boxed{\frac{v^2}{2}+\int^p\frac{\dd p'}{\rho(p')}+\Phi=C_{\rm streamline}}.
+ \label{r2ch08:eq:013}
+\end{equation}
+可压缩流体不能直接把压力积分改成 $p/\rho$，因为求导时还有密度的变化。单位质量内能记作 $u$，绝热、无耗散的质元满足 $\dd u=-p\dd(1/\rho)$。于是对单位质量焓 $h=u+p/\rho$ 求导，有 $\dd h=\dd p/\rho$，伯努利式便可写成 $h+v^2/2+\Phi=C$。若存在加热、黏性耗散或激波，不能在没有能量方程的情况下沿用这一等熵推导。
+
+不可压缩流体的密度为常量，因此
+\begin{equation}
+ \boxed{p+\tfrac12\rho v^2+\rho\Phi=C_{\rm streamline}},
+ \qquad \Phi=gz\ \Longrightarrow\ p+\tfrac12\rho v^2+\rho gz=C.
+ \label{r2ch08:eq:014}
+\end{equation}
+三个量的单位都是压强；除以 $\rho g$ 后成为压强水头、速度水头和位置水头。水平流管变窄时，连续性使流速增大，伯努利式要求静压降低。若两点高度不同，压强变化还要与位置水头共同比较，不能只用“流速大，压强小”这句话作判断。
+
+也可以从矢量恒等式看出常数的适用范围。令涡量 $\boldsymbol\omega=\nabla\times\vect v$，有
+\[
+ (\vect v\cdot\nabla)\vect v=\nabla(v^2/2)-\vect v\times\boldsymbol\omega,
+ \qquad
+ \nabla\left(\frac{v^2}{2}+\frac p\rho+\Phi\right)
+ =\vect v\times\boldsymbol\omega-\frac p{\rho^2}\nabla\rho.
+\]
+点乘流线切向后，叉乘项消失，留下
+\[
+ \frac{\dd}{\dd s}\left(\frac{v^2}{2}+\frac p\rho+\Phi\right)
+ =-\frac p{\rho^2}\frac{\dd\rho}{\dd s}.
+\]
+不可压缩时右端为零；可压缩、等熵时，它等于 $-\dd u/\dd s$。这也解释了为什么可压缩问题中内能与流动必须共同考虑。若流动还无旋，则不可压缩伯努利常数在一个连通区域内相同；有旋流中通常只能沿同一流线使用。例如刚体旋转液体同一半径上的环形流线具有自己的常数，不能跨半径直接等同。
+
+使用伯努利式前，应标出两点及其压力条件：自由面和自由射流通常承受当地大气压；停滞点速度为零；管内壁面上的静压并不等于大气压。对大水槽的小孔排水，若自由面速度可忽略，两端同受大气压，便得到 $v=\sqrt{2g\Delta z}$。它是理想模型中的托里拆利定律。实际锐边孔口会有射流收缩，实际管路会有损失，通常写成 $Q=C_dA\sqrt{2g\Delta z}$；$C_d$ 必须由模型或实验给定。
+
+泵和涡轮改变机械能，黏性摩擦耗散机械能，激波又涉及压缩和不可逆性。跨越这些区域时，应另列带做功或损失的能量平衡。伯努利关系也不是动量定理：求喷嘴、弯管或棚面受力，还需计算压强合力或动量通量。
+
+\section{黏性流体的动力学}
+\label{r2ch08:sec:viscous}
+
+\subsection{牛顿黏性定律与应力的对称性}
+两平板间的流体作简单剪切，上板以速度 $V$ 运动，下板固定。若速度只有 $x$ 分量且只随 $y$ 变化，单位面积的切向力与速度梯度成正比：
+\begin{equation}
+ \tau_{xy}=\eta\frac{\partial v_x}{\partial y},
+ \qquad [\eta]=\mathrm{Pa\,s},
+ \qquad \nu=\frac\eta\rho,\quad[\nu]=\mathrm{m^2/s}.
+ \label{r2ch08:eq:015}
+\end{equation}
+$\eta$ 为动力黏度，$\nu$ 为运动黏度。上层较快时，上层对下层施加向前的力，下层对上层施加向后的力。相邻流层的黏性阻力有时称为湿摩擦。牛顿流体的这一关系没有干摩擦式的静摩擦阈值；它取决于相对形变的速率。对普通无滑移固体壁面，流体速度与壁面速度相同；液体自由面若外侧空气的黏性作用可忽略，切向应力则近似为零。
+\figNewtonViscosity
+
+一般流动还可能有 $v_y$ 随 $x$ 的变化。微元绕 $z$ 轴的力矩平衡要求 $\tau_{xy}=\tau_{yx}$，因此推广式为
+\begin{equation}
+ \tau_{xy}=\eta\left(\frac{\partial v_x}{\partial y}+\frac{\partial v_y}{\partial x}\right)
+ =2\eta D_{xy},\qquad \tau_{ij}=2\eta D_{ij}\quad(i\ne j).
+ \label{r2ch08:eq:016}
+\end{equation}
+图~\ref{r2ch08:fig:shearfaces} 显示两组互相垂直切面上的剪应力；任意删去一组，微元便承受一个没有平衡的力偶。另一个检验是刚体转动 $v_x=-\Omega y,v_y=\Omega x$：两项恰好抵消，虽然有速度梯度，但没有剪切形变，也没有牛顿黏性剪应力。
+\figShearFaces
+
+柱坐标的基矢随角度改变，导数中必须包含几何修正。沿 $\vect e_r$ 法向面的环向牵引为
+\[
+ \tau_{r\theta}=\eta\left(\frac{\partial v_\theta}{\partial r}
+ -\frac{v_\theta}{r}+\frac1r\frac{\partial v_r}{\partial\theta}\right).
+\]
+在轴对称纯旋转流中，最后一项为零。写成 $v_\theta=r\omega(r)$ 后，前两项合为 $r\dd\omega/\dd r$；刚体转动时 $\omega$ 为常量，应力为零。这种做法比把直角坐标的速度差公式直接套在圆筒上更可靠。
+
+\subsection{圆管层流与缓慢运动小球}
+半径 $R$ 的直圆管，取轴向坐标 $z$，管长 $l$，压降 $\Delta p=p_{\rm in}-p_{\rm out}>0$。充分发展、定常、轴对称层流的速度只有 $v_z(r)$。半径 $r$、长 $l$ 的液柱所受压差力为 $\Delta p\pi r^2$，侧面黏性力为 $2\pi rl\eta\dd v_z/\dd r$。平衡给出
+\[
+ \frac{\dd v_z}{\dd r}=-\frac{\Delta p}{2\eta l}r.
+\]
+以壁面无滑移条件 $v_z(R)=0$ 积分，有 $v_z(r)=\Delta p(R^2-r^2)/(4\eta l)$。半径为 $r$、宽为 $\dd r$ 的圆环面积是 $2\pi r\dd r$，因此
+\[
+ Q=\int_0^R v_z(r)2\pi r\dd r
+ =\frac{\pi\Delta p}{2\eta l}\left[\frac{R^2r^2}{2}-\frac{r^4}{4}\right]_0^R
+ =\frac{\pi R^4\Delta p}{8\eta l}.
+\]
+这就是圆管的泊肃叶关系。另一种常用的缓慢黏性流动是球绕流，其斯托克斯阻力与圆管流量分别为
+\begin{equation}
+ \boxed{Q=\frac{\pi R^4\Delta p}{8\eta l}},
+ \qquad \Delta p=\frac{8\eta Ql}{\pi R^4},
+ \qquad \boxed{F_D=6\pi\eta aU}.
+ \label{r2ch08:eq:017}
+\end{equation}
+圆管中心速度为平均速度的两倍。半径增加一倍，在同样压降下流量增加16倍；黏度或管长增加一倍，流量减半。泊肃叶关系要求牛顿流体、层流、充分发展速度剖面，入口区和弯管、局部收缩的损失不能直接算进这一个公式。
+
+截面速度不均匀还会影响动量与能量输运。令 $s=r^2/R^2$，则 $\dd A=\pi R^2\dd s$，且 $v_z=2\bar v(1-s)$。因此图中的各同心圆环给出
+\[
+ \int_Av_z^n\dd A=\pi R^2(2\bar v)^n\int_0^1(1-s)^n\dd s
+ =\frac{2^n}{n+1}\pi R^2\bar v^n.
+\]
+取 $n=2$，动量通量为 $\rho\int_Av_z^2\dd A=\tfrac43\rho Q\bar v$；取 $n=3$，动能流率为 $\tfrac12\rho\int_Av_z^3\dd A=\rho Q\bar v^2$。它们相对均匀剖面的修正系数分别为 $4/3$ 和2，不能在求管流推力或能量损失时一律用平均速度替代局部速度。
+\figPoiseuille
+
+斯托克斯公式中的 $a$ 是小球半径，$U$ 是小球相对远处流体的速率，阻力方向与相对速度相反。它适用于 $\mathrm{Re}_a=2aU/\nu\ll1$ 的缓慢运动，且球面无滑移、周围边界足够远。临近容器壁面、流动快速变化或惯性不可忽略时，需要修正。公式只给黏性阻力；求沉降时还要加上重力和浮力。稳态终速可以由三力平衡求出，瞬态若只保留球的质量，还应检查流体附加质量和历史效应是否足够小。
+
+\subsection{本构关系与纳维--斯托克斯方程}
+\label{r2ch08:subsec:navier}
+对于各向同性牛顿流体，应力与应变率的线性关系可以用热力学压强表述为
+\begin{equation}
+ \boldsymbol\sigma=-p_{\rm th}\boldsymbol1+2\eta\boldsymbol D
+ +\lambda\theta\boldsymbol1,
+ \qquad \theta=\nabla\cdot\vect v,
+ \qquad \zeta=\lambda+\frac{2\eta}{3}.
+ \label{r2ch08:eq:018}
+\end{equation}
+$\zeta$ 是体黏度。取迹可得 $p_{\rm m}=p_{\rm th}-\zeta\theta$，无迹偏应力则恒为 $\boldsymbol\tau'=2\eta(\boldsymbol D-\theta\boldsymbol1/3)$。因此“偏应力无迹”是一种应力分解的定义，不能单凭它断定真实流体的体黏度为零。斯托克斯假设额外取 $\zeta=0$，才得到 $\lambda=-2\eta/3$。不可压缩时 $\theta=0$，体黏度项无论数值如何都消失。
+
+对第 $i$ 个速度分量，黏度为常量时有
+\[
+ \partial_j(2\eta D_{ij})
+ =\eta\partial_j\partial_jv_i+\eta\partial_i(\partial_jv_j),
+ \qquad \partial_j(\lambda\theta\delta_{ij})=\lambda\partial_i\theta.
+\]
+将应力散度代入质元动量守恒，得到
+\begin{equation}
+ \boxed{\rho\left[\frac{\partial\vect v}{\partial t}+(\vect v\cdot\nabla)\vect v\right]
+ =-\nabla p_{\rm th}+\eta\nabla^2\vect v
+ +(\lambda+\eta)\nabla(\nabla\cdot\vect v)+\vect f}.
+ \label{r2ch08:eq:019}
+\end{equation}
+这就是纳维--斯托克斯方程。斯托克斯假设下，第三项系数为 $\eta/3$；不可压缩流动则化为 $\rho D\vect v/Dt=-\nabla p+\eta\nabla^2\vect v+\vect f$。若黏度随温度或位置显著改变，应保留 $\nabla\cdot\boldsymbol\sigma$ 的形式，不能把 $\eta$ 随意移到微分算符外面。
+
+运动方程还需与连续性方程、初始条件和边界条件一起使用。对于不可压缩流，压力负责使速度场保持无散；有壁面时，应给出无滑移条件；有自由面时，还需给出法向应力和界面运动条件。可压缩问题通常还要增加状态方程和能量方程。仅写出一个运动方程，未知量并没有自动闭合。
+
+用代表速度 $U$ 和长度 $L$ 比较惯性项 $\rho U^2/L$ 与黏性项 $\eta U/L^2$，其比值为雷诺数
+\[
+ \mathrm{Re}=\frac{\rho UL}{\eta}=\frac{UL}{\nu}.
+\]
+小雷诺数常可忽略对流惯性，大雷诺数的流场内部常可近似无黏，但壁面边界层、射流收缩和分离处仍可能对结果起决定作用。流动是否转变为湍流还依赖几何、扰动和边界条件，不能只凭“雷诺数很大”就保证理想伯努利计算的流量准确。
+
+牛顿黏性应力的局部耗散率为 $2\eta\boldsymbol D':\boldsymbol D'+\zeta\theta^2$，其中 $\boldsymbol D'=\boldsymbol D-\theta\boldsymbol1/3$。在 $\eta,\zeta\ge0$ 时它非负；这说明黏性使有序机械能转为内能。整体刚体转动的 $\boldsymbol D=0$，不会仅因为有旋转就产生这种耗散。对流项使一般方程难以求解，但对称性和尺度近似仍能给出平板流、圆管流和旋转层流等可解析的模型。三维不可压缩方程的整体解存在性与光滑性问题，被列入2000年公布的千禧年数学难题并设立百万美元奖金；该问题研究的是解的数学性质，并非每一道具体流体题都没有可用的解析解。\footnote{数学问题的表述见 Clay Mathematics Institute：\url{https://www.claymath.org/millennium/navier-stokes-equation/}。}
+
+\section{控制体的动量与角动量}
+\label{r2ch08:sec:control}
+伯努利式计算流速和静压，射流、弯管、喷水装置的反力则常用固定控制体。控制体允许流体穿过边界，故不能把内部瞬时那一团水当作质量不变的物体。对固定控制体 $V$，动量平衡为
+\[
+ \vect F_{\rm ext}=\frac{\partial}{\partial t}\int_V\rho\vect v\,\dd V
+ +\oint_{\partial V}\rho\vect v(\vect v\cdot\vect n)\,\dd S.
+\]
+定常、进出口均匀的单入口单出口流动，化为 $\vect F_{\rm ext}=\dot m(\vect v_{\rm out}-\vect v_{\rm in})$。外力包括重力、壁面对水的力和进出口截面上的压力；若整个装置外部都处于同一大气压，可以在闭合边界上统一用表压，以免重复计入大气压力。
+
+对固定点 $O$ 的角动量平衡相应为
+\[
+ \vect M_O=\frac{\partial}{\partial t}\int_V\rho\vect r\times\vect v\,\dd V
+ +\oint_{\partial V}\rho(\vect r\times\vect v)(\vect v\cdot\vect n)\,\dd S.
+\]
+若入口流沿轴穿入且没有预旋，入口角动量通量为零。水流出口偏离轴时，会带走角动量，装置受到反作用力矩。若控制体包含软管内的水，水的重力力矩同样属于外力矩，不能因为水在流动就忽略其重量。若控制体随装置运动，穿过边界的质量流率要按相对于边界的速度计算，动量和角动量仍按惯性系中的绝对速度计算。

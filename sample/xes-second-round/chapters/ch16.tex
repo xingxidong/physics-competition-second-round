@@ -1,0 +1,23 @@
+\chapter{稳恒电流}\label{r2ch16:chapter}
+\input{chapters/ch16-diagrams.tex}
+\input{chapters/ch16-review-figures.tex}
+\begingroup
+\RenewDocumentEnvironment{practicebox}{m}{\refstepcounter{practice}\begin{tcolorbox}[enhanced,breakable,colback=white,colframe=RuleGray,boxrule=.5pt,arc=0mm,title={练~\thepractice\quad #1},fonttitle=\bfseries,coltitle=Ink,colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]}{\end{tcolorbox}}
+\RenewDocumentEnvironment{solution}{+b}{\par\nobreak\smallskip\begingroup\small\noindent{\bfseries\color{DeepBlue}解答}\quad #1\par\endgroup\smallskip}{}
+\ifdefined\rTwoExercisesOnly
+\input{chapters/ch16-practice.tex}
+\else
+\input{chapters/ch16-guide.tex}
+\begin{definitionbox}{先确定输运模型，再确定电路约束}
+采用SI单位。以$\sigma$表示电导率、$\rho_\Omega=1/\sigma$表示电阻率，$\rho_q$表示净电荷密度。载流子电荷保留符号，电子电荷为$-e$。电路中电流方向可预设，负解表示实际方向相反；功率统一按电流流入电压正端的关联参考方向计算。交流补充采用$\e^{-\ii\omega t}$，取实部得到可测量量。
+\end{definitionbox}
+\input{chapters/ch16-microscopic.tex}
+\input{chapters/ch16-laws.tex}
+\input{chapters/ch16-topology.tex}
+\input{chapters/ch16-theorems.tex}
+\input{chapters/ch16-examples.tex}
+\input{chapters/ch16-practice.tex}
+\input{chapters/ch16-solutions.tex}
+\fi
+\endgroup
+\let\bookcaption\FullSixteenOriginalCaption

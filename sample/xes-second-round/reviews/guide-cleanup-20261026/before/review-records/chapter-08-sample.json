@@ -1,0 +1,97 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第08章_流体_含详解.pdf",
+      "sha256": "a37f777298e12944f278129a712333d55689f3b954dd255f99f2fa0f27b2b161",
+      "pages": 33,
+      "figures": 43,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第08章_流体_无解答.pdf",
+      "sha256": "6900340340b78e6ecedd5c6a63a2ca58faed4f082c0818e4953d0bc202b8f0a1",
+      "pages": 7,
+      "figures": 12,
+      "status": "verified"
+    }
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch08-diagrams.tex": "bde9a1ac6593b63e5a354539faa9b776b3b6c3d01051072676fa9714485afdcb",
+    "chapters/ch08-examples.tex": "bfe5096d8463c643a5337b02402d1afe733d91ab72028e2c38218f271d2b28e2",
+    "chapters/ch08-extra-diagrams.tex": "e16daaecad96bbc6f992a91e2dbc0ab802a490c9b1b182146645d9c5d01387d4",
+    "chapters/ch08-extra-practice.tex": "4df7bf859a64d83d785fc608508b08faf62b1c8978202572474d0bd21dc5f39c",
+    "chapters/ch08-extra-solutions.tex": "b372492036ae9252b942a8dc4e611e75c3cdb80bb8b88a316b4f469f2ee1ea25",
+    "chapters/ch08-practice.tex": "ac6a0b362bafdb04802ad379f5f7deea56e2610c46a4be17bb89edbabee61033",
+    "chapters/ch08-review-figures.tex": "76ae74bca7162b48dc1b20f7958ff7c595eaac898685989ca420e5715541d292",
+    "chapters/ch08-solutions.tex": "eec3771522c2d3fe84a7e563c8bfa0225a8a6fee56acb6715ce989dba6360371",
+    "chapters/ch08-theory.tex": "b4f197140b3cb2376c6c6e353f44a6fe33217304490f30ce77b5f7b472da7a61",
+    "chapters/ch08.tex": "059fb5c760bb05c4063cf90572149744e7f8d5567f6d751ac5e811ee17f1eb6b",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "counts": {
+    "examples": 6,
+    "practices": 12,
+    "solutions": 18,
+    "figures": 43,
+    "training_figures": 12
+  },
+  "source_review_scope": {
+    "student_physical_pages": [
+      123,
+      124,
+      125,
+      126,
+      127,
+      128
+    ],
+    "practice_physical_pages": [
+      53,
+      54,
+      55,
+      56
+    ],
+    "excluded_pages": [],
+    "record": "reviews/ch08-expanded-20261008/content_checks.json",
+    "limits": "字数和自动落点仅为辅助证据，语义及图形另以原页目视比对。"
+  },
+  "independent_physics_checks": 45,
+  "visual_review": "reviews/fullbook-figure-solution-20261024/08/visual_editorial_review.json",
+  "unresolved_findings": [],
+  "native_editor_limit": "内置编译器无法读取多文件工程，实际XeLaTeX输出已验证。",
+  "notes": "训练版排除例题、解答和圆筒角速度答案图；两版题干来自同一源。",
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/08/visual_editorial_review.json": "042f59fee34c6f3482f657e7d1e03b7c0a9e596b12672461b622fbaef6e79c81",
+    "reviews/fullbook-figure-solution-20261024/08/pdf_checks.json": "6ee866164681289c014b3a07469035c4de46018d4b3ea50e25e9426e2d560082",
+    "reviews/fullbook-figure-solution-20261024/ch08-independent-checks.json": "6d61a96ad1b9d902aa14e9b889cdced7e1255a6e9e425c2a126cc994444f8543",
+    "reviews/fullbook-figure-solution-20261024/packages/08-package.json": "f8c0250853bc85d7c2342af4aa3bc05f2d701c232ad89c15e3ddc22cda2cca98"
+  },
+  "review_scope": "展开泊肃叶积分、压差计换算、平板流、沉降指数解及毛细管方程；修圆环加权、同高取压孔与流映射。",
+  "knowledge_revised": true,
+  "release_status": "ready",
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第08章_可编辑TeX与TikZ源码.zip",
+    "sha256": "2f80bdad233b4ea50827927a513cbf381a221e36b71d44a2056fc4e74805988c",
+    "files": 15,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/08/visual_editorial_review.json",
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/ch08-independent-checks.json"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/chapter-08-sample.json"
+}

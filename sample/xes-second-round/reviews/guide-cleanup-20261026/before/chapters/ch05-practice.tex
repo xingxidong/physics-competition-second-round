@@ -1,0 +1,69 @@
+\section{配套训练：天体运动}
+\label{r2ch05:sec:practice}
+\begingroup
+\RenewDocumentEnvironment{practicebox}{m}{
+\refstepcounter{practice}
+\begin{tcolorbox}[enhanced,breakable,colback=white,colframe=RuleGray,
+boxrule=0.5pt,arc=0mm,title={练~\thepractice\quad #1},fonttitle=\bfseries,
+coltitle=Ink,colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]
+}{\end{tcolorbox}}
+\begin{practicebox}{哈雷彗星的轨道状态}
+\FullFiveBindNextFigure{full:c05:q:pr:001}
+
+哈雷彗星绕太阳沿椭圆轨道逆时针运行，周期 $T=\SI{76.1}{yr}$。1986年经过近日点 $P_0$ 时，日彗距离 $r_p=0.590\,\mathrm{AU}$；$1\,\mathrm{AU}=1.5\times10^{11}\,\mathrm m$。彗星到达 $P$ 点时，$\angle P_0SP=72^\circ$。以地球公转周期1年、轨道半长轴1 AU作标定，数值换算取1年为365.25天。求此时日彗距离、速度大小以及速度与近日点方向 $SP_0$ 的夹角，并给出与当前径向 $SP$ 的夹角。
+\label{r2ch05:pr:001}
+
+\figHalleyOrbit
+\end{practicebox}
+
+\begin{practicebox}{超新星爆炸后的双星束缚条件}
+\FullFiveBindNextFigure{full:c05:q:pr:002}
+
+双星质量分别为 $M,m$（$M>m$），相距 $r$，在引力作用下绕共同质心作圆周运动。质量较大的星发生球对称超新星爆炸，瞬时损失质量 $\Delta M$；碎片不再影响另一颗星。求余下双星不分离的条件。
+\label{r2ch05:pr:002}
+
+\FullFiveExplosionQ
+\end{practicebox}
+
+\begin{practicebox}{拉普拉斯—龙格—楞次矢量}
+\FullFiveBindNextFigure{full:c05:q:pr:003}
+
+质点 $m$ 在中心质量 $M$ 的平方反比引力下运动，动量 $\vect p=m\vect v$，角动量 $\vect L=\vect r\times\vect p$。证明
+\[
+ \vect e=\frac{\vect p\times\vect L}{GMm^2}-\frac{\vect r}{r}
+\]
+守恒，并由此证明轨道满足 $r=p_0/(1+e\cos\theta)$。
+\label{r2ch05:pr:003}
+
+\FullFiveLRLQ
+\end{practicebox}
+
+\begin{practicebox}{星际尘埃造成的两类阻力}
+\FullFiveBindNextFigure{full:c05:q:pr:004}
+
+在飞船参考系中，质量密度为 $\rho$ 的星际尘埃从无穷远以速度 $v$ 迎面而来。瞄准距离在 $b$ 到 $b+\dd b$ 的尘埃流经面积元 $\dd S=2\pi b\,\dd b$，被飞船质量 $M$ 的引力散射到 $\chi$ 至 $\chi+\dd\chi$ 的立体角 $\dd\Omega=2\pi\sin\chi\,\dd\chi$。\par
+(a) 求微分散射截面 $\dd\sigma/\dd\Omega$；\par
+(b) 飞船特征半径为 $r_s$，尘埃分布有效外尺度为 $R$，迎面撞击尘埃被完全吸收；忽略撞击截面的引力聚焦修正，并有 $GM/(r_s v^2)\ll1$、$R\gg r_s$，外部各次散射均为小角度。求直接撞击阻力与引力散射阻力。
+\label{r2ch05:pr:004}
+
+\FullFiveDustQ
+\end{practicebox}
+
+\begin{practicebox}{附加线性径向力造成的水星近日点进动}
+\FullFiveBindNextFigure{full:c05:q:pr:005}
+
+除太阳质量 $M$ 产生的平方反比引力外，其他行星对水星在其近圆轨道附近等效为微弱的径向外力 $F_1=kmr$，其中 $k>0$ 很小，水星质量为 $m$，轨道半径为 $R$。求近日点的进动角速度。
+\label{r2ch05:pr:005}
+
+\FullFivePerturbQ
+\end{practicebox}
+
+\begin{practicebox}{弱线性阻力下椭圆轨道的长期演化}
+\FullFiveBindNextFigure{full:c05:q:pr:006}
+
+质点 $m$ 在平方反比引力下沿椭圆运动，又受到很小的线性阻力 $\vect f=-\gamma\vect v$。在一段远长于轨道周期、但轨道参量改变量仍很小的时间 $\Delta t$ 内，求能量 $E$ 与角动量 $L$ 的变化，并证明在一阶周期平均近似下轨道只缩小而离心率不变。
+\label{r2ch05:pr:006}
+
+\FullFiveDragQ
+\end{practicebox}
+\endgroup

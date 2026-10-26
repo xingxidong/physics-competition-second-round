@@ -1,0 +1,514 @@
+{
+  "status": "passed",
+  "original": "参考资料/学而思资料/二轮/讲义 .pdf",
+  "physical_pages": [
+    161,
+    190
+  ],
+  "source_pages": 30,
+  "content_pages": 30,
+  "mapping": [
+    {
+      "number": "5.1.1",
+      "pages": [
+        162
+      ],
+      "target": "advanced/h5-e01.tex",
+      "coverage": "固定端点双向变分证明，另给界面端点条件"
+    },
+    {
+      "number": "5.1.2",
+      "pages": [
+        163
+      ],
+      "target": "advanced/h5-e02.tex",
+      "coverage": "浅水波摆线、初值、向岸支与近岸失效条件"
+    },
+    {
+      "number": "5.1.3",
+      "pages": [
+        163,
+        164
+      ],
+      "target": "advanced/h5-e03.tex",
+      "coverage": "Maxwell鱼眼、球面度量、共轭点及等光程"
+    },
+    {
+      "number": "5.1.4",
+      "pages": [
+        163
+      ],
+      "target": "advanced/h5-e04.tex",
+      "coverage": "全部三问：局部梯度、端面出射双曲面、薄透镜束腰；补全反射条件"
+    },
+    {
+      "number": "5.1.5",
+      "pages": [
+        174,
+        175
+      ],
+      "target": "advanced/h5-e05.tex",
+      "coverage": "厚目镜x/y、物镜焦距、两个半径和匹配孔径；明示刻线同焦与眼调焦无穷远"
+    },
+    {
+      "number": "5.1.6",
+      "pages": [
+        175
+      ],
+      "target": "advanced/h5-e06.tex",
+      "coverage": "全部三问：五镜作用、一般筒长与对称特例、角放大率及完整孔径视场条件"
+    },
+    {
+      "number": "5.2.1",
+      "pages": [
+        183
+      ],
+      "target": "advanced/h5-e07.tex",
+      "coverage": "Stokes两式与膜层r/t几何级数，区分振幅、功率"
+    },
+    {
+      "number": "5.2.2",
+      "pages": [
+        184
+      ],
+      "target": "advanced/h5-e08.tex",
+      "coverage": "周期膜Bloch迹临界、四分之一波禁带和有限周期区别"
+    },
+    {
+      "number": "5.2.3",
+      "pages": [
+        185,
+        186
+      ],
+      "target": "advanced/h5-e09.tex",
+      "coverage": "全部四问：2020双缝中心强度、可见极大、五位半高波段、白光颜色间距及谱/空间级次"
+    },
+    {
+      "number": "5.2.4",
+      "pages": [
+        186
+      ],
+      "target": "advanced/h5-e10.tex",
+      "coverage": "保留原数据并指出30°与近轴四位精度冲突、级联方式未定；另给明确一块一周期、正弦投影的修订方案及效率"
+    },
+    {
+      "number": "5.2.5",
+      "pages": [
+        188
+      ],
+      "target": "advanced/h5-e11.tex",
+      "coverage": "完整阶梯单元与阵列因子，保留2N，充要对称条件含奇数π相位"
+    }
+  ],
+  "knowledge_blocks": [
+    {
+      "target": "advanced/h5-rays.tex",
+      "source_physical_range": [
+        161,
+        163
+      ],
+      "coverage": "Fermat、光线方程、分层与中心不变量、辅助时间光力类比"
+    },
+    {
+      "target": "advanced/h5-imaging.tex",
+      "source_physical_range": [
+        164,
+        168
+      ],
+      "coverage": "实虚定义、OPD球面成像、约化倾角、薄/厚透镜与六形状"
+    },
+    {
+      "target": "advanced/h5-systems.tex",
+      "source_physical_range": [
+        169,
+        175
+      ],
+      "coverage": "主面节点、Newton关系、放大率、四种退化、射影映射与光阑"
+    },
+    {
+      "target": "advanced/h5-photometry.tex",
+      "source_physical_range": [
+        176,
+        178
+      ],
+      "coverage": "SI定标、全部辐射/光度量、CIE原始表数据、Lambert、etendue、亮度折射率条件"
+    },
+    {
+      "target": "advanced/h5-waves.tex",
+      "source_physical_range": [
+        179,
+        182
+      ],
+      "coverage": "精确球面及Hankel柱面、eikonal、标量Green孔径模型、Fresnel/Fraunhofer、Fourier与路径合成"
+    },
+    {
+      "target": "advanced/h5-interference.tex",
+      "source_physical_range": [
+        182,
+        184
+      ],
+      "coverage": "交叉项统计平均、时间/空间相干、能见度、Fresnel/Stokes及转移矩阵"
+    },
+    {
+      "target": "advanced/h5-diffraction.tex",
+      "source_physical_range": [
+        185,
+        188
+      ],
+      "coverage": "单缝/多缝因子、缺级线宽、半波带积分与相量、波前调制和成像卷积"
+    },
+    {
+      "target": "advanced/h5-polarization.tex",
+      "source_physical_range": [
+        189
+      ],
+      "coverage": "Jones、相干矩阵、Stokes与偏振度、纯混合分解、波片及时间相干区别"
+    },
+    {
+      "target": "advanced/h5-crystals.tex",
+      "source_physical_range": [
+        190
+      ],
+      "coverage": "实互易与一般Hermitian条件、Maxwell本征方程、Fresnel双曲面、单轴模、能流走离及边界"
+    }
+  ],
+  "original_figures": [
+    {
+      "source": "5.1",
+      "pages": [
+        161
+      ],
+      "targets": [
+        "t01",
+        "e01q",
+        "e01s"
+      ],
+      "coverage": "梯度、切向、法向与界面"
+    },
+    {
+      "source": "5.2—5.3",
+      "pages": [
+        164
+      ],
+      "targets": [
+        "e03q",
+        "e03s",
+        "t02"
+      ],
+      "coverage": "光线族会聚、实虚由入射出射状态定义；折轴用展开轴在正文说明"
+    },
+    {
+      "source": "5.4—5.7",
+      "pages": [
+        165,
+        166,
+        167
+      ],
+      "targets": [
+        "t02",
+        "t03",
+        "p02q",
+        "p02s"
+      ],
+      "coverage": "折射/反射符号、焦点、薄镜与两组主面"
+    },
+    {
+      "source": "5.8—5.11",
+      "pages": [
+        169,
+        170,
+        171
+      ],
+      "targets": [
+        "t03",
+        "p03q",
+        "p03s"
+      ],
+      "coverage": "特殊光线、共轭、角放大率与主点/节点；其余特殊共轭点在正文给坐标"
+    },
+    {
+      "source": "5.12—5.14",
+      "pages": [
+        171,
+        172,
+        173
+      ],
+      "targets": [
+        "t12",
+        "t13",
+        "p02s"
+      ],
+      "coverage": "六镜形状、四极限与射影形式；矩阵替代按图比例推断"
+    },
+    {
+      "source": "5.15及表5.1—5.2",
+      "pages": [
+        176,
+        177
+      ],
+      "targets": [
+        "t04"
+      ],
+      "coverage": "光度量表保留，原5nm近似光视效率表用完整1nm开放CSV和图替代并交付"
+    },
+    {
+      "source": "5.16—5.17",
+      "pages": [
+        179,
+        180
+      ],
+      "targets": [
+        "t05",
+        "t06"
+      ],
+      "coverage": "三类波前、相位展开与透镜传播图；明确Hankel渐近"
+    },
+    {
+      "source": "5.18—5.19",
+      "pages": [
+        187
+      ],
+      "targets": [
+        "t09",
+        "p09q",
+        "p09s"
+      ],
+      "coverage": "环带与相量积分"
+    },
+    {
+      "source": "各题图",
+      "pages": [
+        163,
+        175,
+        186,
+        188
+      ],
+      "targets": [
+        "e04q",
+        "e05q",
+        "e06q",
+        "e09q",
+        "e10q",
+        "e11q"
+      ],
+      "coverage": "光纤、厚目镜、潜望镜、双缝链、拟光栅及阶梯介质均用TikZ重绘"
+    }
+  ],
+  "corrections_and_conditions": [
+    {
+      "type": "correction",
+      "pages": [
+        162
+      ],
+      "detail": "光力类比辅助速率为dr/dτ=n t，原文v=n²字样与其后推导不一致；真实光速c/n可随空间变化，频率不变。"
+    },
+    {
+      "type": "condition",
+      "pages": [
+        162,
+        164
+      ],
+      "detail": "Fermat为驻值而非必为全局最短；两点间真实光线不必唯一。"
+    },
+    {
+      "type": "condition",
+      "pages": [
+        163
+      ],
+      "detail": "浅水波线只在浅水、缓变和无流模型成立，岸线端点是理想极限。"
+    },
+    {
+      "type": "completion",
+      "pages": [
+        163
+      ],
+      "detail": "螺旋光纤三问分步给精确局部曲率、全反射阈值和近轴束腰，避免把近轴透镜公式当大角度精确解。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        165
+      ],
+      "detail": "OPD二次项和离轴一次项重推；顶点不是一般光心，原傍轴小量文字倒置已改。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        170,
+        171,
+        172
+      ],
+      "detail": "角放大率应为n/(n'm)，与横向放大率成倒数；节点条件和纵向导数随统一符号修正。"
+    },
+    {
+      "type": "condition",
+      "pages": [
+        171,
+        172,
+        173
+      ],
+      "detail": "矩阵有限处理共心、无焦、单平面、平板，不把中间焦距无穷视为系统失效；两面曲率统一按传播轴取符号。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        174
+      ],
+      "detail": "轴对称射影矩阵行列式e(ai−cg)非零即可，原ac、gi逐个非零要求过强；折射率比须另用光学不变量。"
+    },
+    {
+      "type": "model_clarification",
+      "pages": [
+        174,
+        175
+      ],
+      "detail": "望远镜补明远物像落刻线且出射平行；没有这条实用假设仍有一族曲率设计。无浪费只指轴上瞳匹配。"
+    },
+    {
+      "type": "model_clarification",
+      "pages": [
+        175
+      ],
+      "detail": "潜望镜先给一般中继s,t与棱镜短段ℓ，只有对称1:1中继才取H−ℓ=f1+4f2。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        176,
+        177,
+        178
+      ],
+      "detail": "区分SI 540THz的683与555nm峰值系数，区分电功率和辐射功率；保留标准光谱而不沿用过时产品效能作定律。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        178
+      ],
+      "detail": "不同折射率中守恒L/n²，不是无条件L相等；完整Lagrange不变量用两根光线的辛面积。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        179
+      ],
+      "detail": "柱面e^{ikρ}/√ρ不是精确解；补H0^(1)及残差范围。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        181
+      ],
+      "detail": "Fresnel与Fraunhofer条件按相位误差给出，删除物屏尺寸必须大于像屏尺寸及把自由传播相位称像差的过强说法。"
+    },
+    {
+      "type": "condition",
+      "pages": [
+        182,
+        183
+      ],
+      "detail": "场总是叠加，干涉是否可见由统计平均；相干长度数值系数依赖谱形和宽度定义。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        183,
+        184
+      ],
+      "detail": "r/t为振幅，T需导纳比；删除不可能的|r'|=−|r|，用场状态矩阵及直接边界验证。"
+    },
+    {
+      "type": "condition",
+      "pages": [
+        184
+      ],
+      "detail": "无限周期禁带与有限膜完全不透射区分，n1=n2不应产生禁带。"
+    },
+    {
+      "type": "condition",
+      "pages": [
+        185
+      ],
+      "detail": "Kirchhoff为孔径近似，路径积分必须定义传播核及归一化，不把未定义泛函测度当作证明。"
+    },
+    {
+      "type": "completion",
+      "pages": [
+        185,
+        186
+      ],
+      "detail": "2020链以二分量递推求全四问，精度限定Fresnel模型；白光可见级数缺源谱及阈值，给可确定的谱级次和空间重合级次。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        186
+      ],
+      "detail": "光栅主级峰须乘单元因子；零到零角宽含2及cosθ，不能使用原jλ/(Nd)。"
+    },
+    {
+      "type": "model_repair",
+      "pages": [
+        186
+      ],
+      "detail": "双棱镜原题30°、近轴与四位精度不能同时满足；未指定拼接规则无唯一最少数。保留原题审查后明定一块一周期、正弦映射的修订模型，3000为该模型条件答案，并算出极弱一级效率。"
+    },
+    {
+      "type": "condition",
+      "pages": [
+        187
+      ],
+      "detail": "各半波带振幅只在缓变距离与倾斜因子下近似相等；局部4倍亮度不是总通量增加。"
+    },
+    {
+      "type": "completion",
+      "pages": [
+        188
+      ],
+      "detail": "阶梯光栅保留单元包络和2N阵列；对称条件为Δ∈πZ，不能漏奇数π。"
+    },
+    {
+      "type": "correction",
+      "pages": [
+        189
+      ],
+      "detail": "两个圆偏振矩阵须共轭，原左右旋重复；选J=<ee†>后全章一致，纯偏振不等于无限时间相干。"
+    },
+    {
+      "type": "condition",
+      "pages": [
+        189
+      ],
+      "detail": "非零光强下detJ=0才表示完全偏振；纯/不偏振分解按本征值而非仅旋转空间轴。"
+    },
+    {
+      "type": "condition",
+      "pages": [
+        190
+      ],
+      "detail": "无损一般要求Hermitian，实对称需额外实数及互易条件；Fresnel有分母形式不能丢退化分支，E与D横向性区分。"
+    }
+  ],
+  "primary_references": [
+    {
+      "url": "https://web.mit.edu/6.161/www/Geometric-Optics-9-07.pdf",
+      "scope": "约化倾角与ABCD、主面及仪器"
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/6-974-fundamentals-of-photonics-quantum-electronics-spring-2006/bf3bdeb971819ddc9c68719d28bb2745_classnotes.pdf",
+      "scope": "膜系、相干、近轴传播与各向异性Maxwell本征式"
+    },
+    {
+      "url": "https://www.bipm.org/en/si-base-units/candela",
+      "scope": "SI坎德拉定标"
+    },
+    {
+      "url": "https://www.nist.gov/pml/sensor-science/optical-radiation/realization-candela",
+      "scope": "683与峰值683.002的区别"
+    },
+    {
+      "url": "https://cie.co.at/datatable/cie-spectral-luminous-efficiency-photopic-vision",
+      "scope": "光视效率数据、元数据、校验与CC BY-SA 4.0"
+    }
+  ]
+}

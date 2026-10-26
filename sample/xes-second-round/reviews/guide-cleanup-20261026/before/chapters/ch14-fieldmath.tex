@@ -1,0 +1,122 @@
+\section{标量场与矢量场的微分}
+\subsection{场的局部性与测试电荷}
+场给空间中每一点指定一个物理量。静电场用矢量 $\vect E(\vect r)$ 表示，静止电荷在该处受力 $\vect F=q\vect E$。场的存在并不要求先放入测试电荷；测试电荷只是测量它的一种手段。严密的测试过程要使测试电荷足够小，从而把它对场源的扰动压到可忽略程度，而且所取的是其他电荷在测试电荷位置产生的场，不能把测试电荷自身的奇异场用于 $q\vect E$。
+
+相互作用通过场传递，完整的电磁理论具有有限传播速度。静电库仑式看起来直接联系两个相隔的电荷，是因为我们考察已经建立的、时间不变的场。在场源突然变化的问题中，远处的场不会立即随之改变。这里使用静电近似，并不把有限传播速度的物理内容取消；只是在所关心的时间尺度上略去该修正。
+
+给定分布后，由叠加得到
+\[
+ \vect E(\vect r)=k_{\rm e}\int
+ \rho(\vect r')\frac{\vect r-\vect r'}{|\vect r-\vect r'|^3}\dd V'.
+\]
+线、面分布分别把 $\rho\dd V'$ 换成 $\lambda\dd l'$、$\sigma\dd A'$。此处 $\dd A'$ 是源面上正的面积大小，尚未带法线；通量积分中的 $\dd\vect A$ 才是有向面积。区分这两个符号可避免把面电荷积分中多放一个余弦。电势与场对源电荷分布线性，但能量密度与 $E^2$ 成正比，通常不满足同样的线性叠加。
+
+\subsection{梯度与方向导数}
+压强、温度、电势等量在每一点给出一个数，称为标量场。在同一空间作坐标旋转，物理点处的标量值不因坐标标签改变；矢量的分量却要随坐标基底变换。这里的标量与矢量指三维空间变换性质，不能据此推论任意物理量在相对运动的惯性系之间也完全不变。
+
+对可微标量 $f(x,y,z)$ 作一阶展开，
+\[
+ f(\vect r+\dd\vect r)-f(\vect r)
+ =\frac{\partial f}{\partial x}\dd x
+ +\frac{\partial f}{\partial y}\dd y
+ +\frac{\partial f}{\partial z}\dd z
+ =\nabla f\cdot\dd\vect r,
+\]
+其中
+\[
+ \nabla f=\uvec x\frac{\partial f}{\partial x}
+ +\uvec y\frac{\partial f}{\partial y}
+ +\uvec z\frac{\partial f}{\partial z}.
+\]
+沿单位方向 $\uvec n$ 的方向导数是 $\uvec n\cdot\nabla f$。由点积可知，沿梯度方向 $f$ 增长最快，沿负梯度方向下降最快。等值面上任意切向位移满足 $\dd f=0$，故非零梯度垂直等值面。梯度大小的单位是 $f$ 的单位除以长度，描述单位距离上的变化幅度。
+\rTwoFourteenFigure{gradient}{梯度垂直等值线并指向数值增加的一侧；位移的切向分量不改变一阶函数值}
+
+例如 $T=T_0+ax+by$ 时，$\nabla T=a\uvec x+b\uvec y$；常系数均匀介质中的导热流 $\vect j_Q=-\kappa\nabla T$ 指向温度下降的方向。静电场 $\vect E=-\nabla\varphi$ 具有相同的负号结构。对径向函数 $f(r)$，$\nabla f=f'(r)\uvec r$；球坐标下，一般标量的梯度为
+\[
+ \nabla f=\uvec r\frac{\partial f}{\partial r}
+ +\uvec\theta\frac1r\frac{\partial f}{\partial\theta}
+ +\uvec\phi\frac1{r\sin\theta}\frac{\partial f}{\partial\phi}.
+\]
+两个角向因子来自实际弧长，分别为 $r\dd\theta$ 与 $r\sin\theta\dd\phi$。极角不是长度；只对 $\theta$ 求导而忘记除以 $r$，会使电场单位和随距离的幂次都出错。
+
+\subsection{矢量梯度是九个变化率}
+矢量场 $\vect F=F_x\uvec x+F_y\uvec y+F_z\uvec z$ 的每个分量都可以随三个坐标变化。在固定直角坐标基底下，
+\[
+ \dd\vect F=\sum_{i=x,y,z}\sum_{j=x,y,z}
+ \frac{\partial F_i}{\partial x_j}\dd x_j\uvec i,
+ \qquad \dd\vect F=J\,\dd\vect r,
+\]
+\[
+ J=\begin{pmatrix}
+ \partial_xF_x&\partial_yF_x&\partial_zF_x\\
+ \partial_xF_y&\partial_yF_y&\partial_zF_y\\
+ \partial_xF_z&\partial_yF_z&\partial_zF_z
+ \end{pmatrix}.
+\]
+例如第一行给出 $\dd F_x=(\partial_xF_x)\dd x+(\partial_yF_x)\dd y+(\partial_zF_x)\dd z$，另外两行分别给 $\dd F_y$、$\dd F_z$。若写成 $(\dd\vect r\cdot\nabla)\vect F$，结果相同。不同教材可能把矩阵的行列互换，使用时须连同收缩约定一起检查。九个分量组成二阶张量；对称部分描述局部伸缩与剪切，反对称部分与局部旋转有关。仅知道散度和旋度，不能直接知道某一点的全部九个变化率，还须结合区域内的分布和边界条件。
+
+\subsection{散度：从小体积的净通量求源强}
+对闭合面采用外法线，通量为 $\oint\vect F\cdot\dd\vect A$。流速场的通量乘时间给出穿过面的体积，电流密度的通量乘时间给出穿过面的电量。正值表示净流出，负值表示净流入。散度是体积缩小时单位体积的净通量：
+\[
+ \nabla\cdot\vect F(\vect r)
+ =\lim_{V\to0}\frac1V\oint_{\partial V}\vect F\cdot\dd\vect A.
+\]
+图中也可取以待研究位置 $\vect r$ 为球心、半径R的球体 $B(\vect r,R)$。此时 $V=4\pi R^3/3$，$R\to0$ 表示围绕同一位置缩小球体；面积元为 $\dd\vect A=\uvec n\dd A$，外法线和场矢量不必平行。
+\rTwoFourteenFigure{divcurl}{左图为闭合球面上的场矢量与面积元；右图为小圆盘的场矢量、正向线元和法线；半径R趋零时得到球心位置处的局部变化率}
+
+取边长 $\dd x,\dd y,\dd z$ 的小长方体，$x$ 方向两面的贡献是
+\[
+ [F_x(x+\dd x/2)-F_x(x-\dd x/2)]\dd y\dd z
+ =(\partial_xF_x)\dd x\dd y\dd z.
+\]
+其余两对面给出 $\partial_yF_y$、$\partial_zF_z$，除以体积得
+\[
+ \nabla\cdot\vect F=\partial_xF_x+\partial_yF_y+\partial_zF_z.
+\]
+这也是 $J$ 的迹。散度不是场矢量的模，场很大而散度为零并不矛盾：均匀场进入一个小体积的通量与离开的通量完全抵消。对 $\vect F=a\vect r$，三个方向各贡献 $a$，散度为 $3a$；对径向场 $F_r(r)\uvec r$，散度为 $r^{-2}\dd(r^2F_r)/\dd r$。后一个公式使球面面积随半径变化的因素显式保留下来。
+
+把许多小体积拼成有限区域，内部公共面的法线相反，通量逐对抵消，只剩外边界，得到散度定理
+\[
+ \int_V\nabla\cdot\vect F\dd V
+ =\oint_{\partial V}\vect F\cdot\dd\vect A.
+\]
+它的几何内容是体内源强之和等于穿过外边界的净通量。若场在区域内有点奇异，须挖去小球后再取极限，或用广义函数记下奇点贡献，不能把区域内每个普通点的散度为零误当成整体通量必为零。
+
+\subsection{旋度：从小回路的环量求局部旋转}
+沿闭合回路的积分 $\oint\vect F\cdot\dd\vect l$ 称为环量。给定单位法线 $\uvec n$，回路正向由右手关系确定，旋度在该方向的分量定义为
+\[
+ \uvec n\cdot(\nabla\times\vect F)
+ =\lim_{A\to0}\frac1A\oint_{\partial A}\vect F\cdot\dd\vect l.
+\]
+取图中半径R的小圆盘时，面积为 $\pi R^2$；圆心固定在 $\vect r$，令 $R\to0$ 即得到这一点的旋度分量。$\dd\vect l$ 沿圆周正切方向，点积只保留 $\vect F$ 的切向分量。改变圆盘法线，就能测出旋度在其他方向的分量。
+在 $xy$ 平面取小矩形，底边与顶边上 $F_x$ 的贡献相减，右边与左边上 $F_y$ 的贡献相减，得到
+\[
+ (\nabla\times\vect F)_z=\partial_xF_y-\partial_yF_x.
+\]
+循环换指标，完整表达式为
+\[
+ \nabla\times\vect F=
+ (\partial_yF_z-\partial_zF_y)\uvec x+
+ (\partial_zF_x-\partial_xF_z)\uvec y+
+ (\partial_xF_y-\partial_yF_x)\uvec z.
+\]
+例如平面刚性转动速度场 $\vect v=\omega(-y\uvec x+x\uvec y)$ 有散度零、旋度 $2\omega\uvec z$。纯径向流则可能有散度而没有旋度，两者表达不同的局部性质。旋度不是“场线看起来弯曲的程度”，沿曲线流动也可能在所研究区域内无旋。
+
+把许多小面拼成有限曲面，内部公共边的环量方向相反，保留下来的只有曲面边界，由此得Stokes定理
+\[
+ \int_A(\nabla\times\vect F)\cdot\dd\vect A
+ =\oint_{\partial A}\vect F\cdot\dd\vect l.
+\]
+定理需要场在曲面及其附近足够光滑，边界与法线方向一致。微分形式有时把散度定理与Stokes定理写成共同的边界积分规则 $\int_{\partial\Omega}\omega=\int_\Omega\dd\omega$；本章计算仍使用上述三维表达式，不要求先掌握这种抽象语言。闭合面是没有边界的面；“闭合”与拓扑中的“既开又闭”是不同概念。
+
+\subsection{计算场微分时的坐标与奇点}
+直角坐标中，三个单位矢量不随位置变化，所以可以只对分量求导。球坐标或柱坐标的基矢随方向改变，不能把直角坐标下的九个偏导数形式直接换成角坐标符号。对一个径向场，沿半径改变时主要是模的变化；沿球面移动时，模可能不变，方向却在改变。这正是径向场的散度除了径向导数，还包含面积随半径变化的原因。
+
+例如 $\vect F=f(r)\uvec r$ 的散度不是 $f'(r)$，而是 $f'(r)+2f(r)/r$。令 $f(r)=C/r^2$，两项恰好抵消，得到 $r>0$ 处散度为零。若忘记方向变化项，就会错判整个电荷以外空间都有连续源。对 $\vect F=Cr\uvec r=C\vect r$，两项相加得到 $3C$，与逐个直角分量求导一致。这两个例子可作为径向公式的即时核对。
+
+另一个需要单独检查的是积分区域是否包含奇点。对 $C\uvec r/r^2$，任何不含原点的小体积净通量为零；围住原点的球面通量却为 $4\pi C$。先挖去原点周围半径为 $a$ 的球，再用散度定理，内边界法线指向球心，它的通量为 $-4\pi C$，正好抵消外边界通量。最后取 $a\to0$，这个有限边界贡献不会消失，不能因为被挖去体积变小便把它删掉。
+
+沿路径的功与穿过面的通量也应分开。前者投影到切向并乘长度，后者投影到法向并乘面积；一个场在某条路径上不做功，不代表它穿过附近面的通量为零。绘图时分别标出 $\dd\vect l$、$\dd\vect A$，再决定使用点积、散度或旋度，往往能在写积分之前发现方向约定的错误。
+
+
+场的数学描述把每一点的物理空间与该处的取值空间区分开。一个矢量不是由三条真实伸出的杆组成，而是在那一点的坐标基底中给出三个分量；不同点的取值构成矢量场。更一般的曲面或弯曲空间要用切空间等语言，本章的空间仍为欧氏三维空间。把这些概念限制在所用模型中，便能保留梯度、散度和旋度的物理含义，也避免把坐标基底的变化误认为场源发生了变化。静止测试电荷只响应电场；运动电荷还受磁力，不能用总受力除以电量重新定义静电场。

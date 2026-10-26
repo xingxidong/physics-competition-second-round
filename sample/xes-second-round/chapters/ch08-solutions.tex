@@ -1,0 +1,260 @@
+\section{配套习题详解}
+\label{r2ch08:sec:solutions}
+
+\subsection*{练8.1\quad 双水银柱与封闭空气的耦合振动}
+\begin{solution}
+\FullEightBindNextFigure{full:c08:s:pr:001}
+结合题设图~\ref{full:c08:q:pr:001}与解答图~\ref{full:c08:s:pr:001}，题图给平衡液柱长度，解答图给内端向气柱内侧的位移；同一 $x_i$ 同时降低自由面并缩短气柱，因此重力恢复项与共同气压项必须同时计入。
+
+
+任一段水银向内移动都会压缩同一气柱，气柱压强变化又同时作用于两段水银，所以这不是两个独立的 U 形管振子。平衡压强决定气柱的等温刚度，水银的实际长度决定惯性，两者共同确定两个模态。
+
+令管截面积为 $A$，平衡液面距水平段高度为 $h=0.24\,\mathrm m$。沿任一水银柱作静水压平衡，空气压强为
+\[
+ P=p_a+\rho gh=\rho g(0.76+0.24)\,\mathrm m=\rho gL,
+ \qquad L=1.00\,\mathrm m.
+\]
+两段水银的实际总长度为 $\ell_1=0.24+0.08=0.32\,\mathrm m$、$\ell_2=0.24+0.36=0.60\,\mathrm m$，质量分别为 $\rho A\ell_1,\rho A\ell_2$。图~\ref{r2ch08:fig:ut-displacement} 将各水银内端向气柱内侧的位移记为 $x_i$。由于水银不可压缩，同一段的自由液面下降 $x_i$，高度变成 $h-x_i$，气柱长度变成 $L-x_1-x_2$。
+\figUTubeDisplacement
+等温条件给出 $pA(L-x_1-x_2)=PAL$，对小位移展开，保留一阶项：
+\begin{equation}
+ \delta p=p-P=\frac P L(x_1+x_2)=\rho g(x_1+x_2).
+ \label{r2ch08:eq:020}
+\end{equation}
+对第 $i$ 段取向气柱内侧流动为正。大气压力推动水银向内，气柱压力推动它向外，重力压差为 $\rho g(h-x_i)$。于是净驱动压差为
+\[
+ p_a-p+\rho g(h-x_i)=-\delta p-\rho gx_i.
+\]
+管壁约束改变速度方向；沿管轴积分时，管壁法向力没有沿程分量。相同截面使各处速率大小相同，整段的惯性系数为 $\rho A\ell_i$。约去 $\rho A$ 后得到
+\begin{equation}
+ \ell_1\ddot x_1+g(2x_1+x_2)=0,
+ \qquad \ell_2\ddot x_2+g(x_1+2x_2)=0.
+ \label{r2ch08:eq:021}
+\end{equation}
+令 $x_i=X_i\cos\omega t$，记 $q=\omega^2/g$，振幅方程为
+\[
+ \begin{pmatrix}2-\ell_1q&1\\1&2-\ell_2q\end{pmatrix}
+ \begin{pmatrix}X_1\\X_2\end{pmatrix}=0.
+\]
+非零振幅要求行列式为零，故
+\begin{equation}
+ \ell_1\ell_2q^2-2(\ell_1+\ell_2)q+3=0,
+ \quad 0.192\,\mathrm{m^2}q^2-1.84\,\mathrm m\,q+3=0.
+ \label{r2ch08:eq:022}
+\end{equation}
+解得 $q_-=25/(12\,\mathrm m)$、$q_+=15/(2\,\mathrm m)$，因此
+\begin{equation}
+ \boxed{\omega_-=\sqrt{\frac{25g}{12\,\mathrm m}}=4.52\,\mathrm{rad/s}},
+ \qquad \boxed{\omega_+=\sqrt{\frac{15g}{2\,\mathrm m}}=8.57\,\mathrm{rad/s}}.
+ \label{r2ch08:eq:023}
+\end{equation}
+数值取 $g=9.8\,\mathrm{m/s^2}$。由第一行，$X_2/X_1=\ell_1q-2$；低频模态为 $X_2/X_1=-4/3$，两段内端反向运动，气柱压缩较弱；高频模态为 $X_2/X_1=2/5$，两内端同向压缩气柱，恢复力较强。根号内量纲均为 $\mathrm{s^{-2}}$。
+
+若气柱作 $pV^n=\text{常量}$ 的变化，应将气压恢复项乘 $n$，刚度矩阵变成 $g\begin{pmatrix}1+n&n\\n&1+n\end{pmatrix}$。等温的 $n=1$ 与绝热的 $n=\gamma$ 会给出不同频率，因此热力学条件不可省略。
+\end{solution}
+
+\subsection*{练8.2\quad 同轴圆筒之间的旋转层流}
+\begin{solution}
+\FullEightBindNextFigure{full:c08:s:pr:002}
+结合题设图~\ref{full:c08:q:pr:002}与解答图~\ref{full:c08:s:pr:002}，题图给两侧角速度，解答右图用相同半径比画出 $\omega(r)$；由同一圆柱面上的切应力乘面积和力臂，得到不随半径改变的传递力矩。
+
+
+取一个水平截面，流体只有环向速度 $v_\theta=r\omega(r)$。轴对称意味着 $\partial_\theta=0$，没有径向或轴向流动。题给切应力在本题中化为
+\[
+ \tau_{r\theta}=\eta\left(\frac{\dd v_\theta}{\dd r}-\frac{v_\theta}{r}\right)
+ =\eta r\frac{\dd\omega}{\dd r}.
+\]
+半径 $r$、长度 $l$ 的圆柱面上，切向力为 $2\pi rl\tau_{r\theta}$，力矩为 $2\pi lr^2\tau_{r\theta}$。任意两柱面之间的流体在稳态不积累角动量，所传递力矩相同，因此
+\begin{equation}
+ r^2\tau_{r\theta}=\eta r^3\frac{\dd\omega}{\dd r}=K,
+ \qquad \omega(r)=A+\frac B{r^2}.
+ \label{r2ch08:eq:024}
+\end{equation}
+两个无滑移条件是 $A+B/R_1^2=\omega_0$、$A+B/R_2^2=0$，解得
+\[
+ A=-\frac{\omega_0R_1^2}{R_2^2-R_1^2},
+ \qquad B=\frac{\omega_0R_1^2R_2^2}{R_2^2-R_1^2}.
+\]
+所以
+\begin{equation}
+ \boxed{\omega(r)=\omega_0\frac{R_1^2(R_2^2-r^2)}{r^2(R_2^2-R_1^2)}},
+ \quad v_\theta=a\left(\frac{R_2^2}{r}-r\right),
+ \quad a=\frac{\omega_0R_1^2}{R_2^2-R_1^2}.
+ \label{r2ch08:eq:025}
+\end{equation}
+\figCouetteSolution
+$\dd\omega/\dd r<0$，黏性力矩阻碍内筒运动。维持内筒匀速所需的外加力矩大小为 $4\pi\eta l\omega_0R_1^2R_2^2/(R_2^2-R_1^2)$。这也提供了黏度测量的原理。
+
+径向速度为零并不意味着径向加速度为零。流体质元作圆周运动，$a_r=-v_\theta^2/r$；该纯旋转流的黏性应力没有径向合力。径向方程为 $-\rho v_\theta^2/r=-\dd p/\dd r$，故
+\[
+ p(r)-p_1=\rho a^2\int_{R_1}^r
+ \left(\frac{R_2^4}{r'^3}-\frac{2R_2^2}{r'}+r'\right)\dd r'.
+\]
+逐项积分得到
+\begin{equation}
+ \boxed{p(r)=p_1+\rho a^2\left[
+ \frac{r^2-R_1^2}{2}-2R_2^2\ln\frac r{R_1}
+ -\frac{R_2^4}{2}\left(\frac1{r^2}-\frac1{R_1^2}\right)\right]}.
+ \label{r2ch08:eq:026}
+\end{equation}
+求导恢复 $\rho v_\theta^2/r\ge0$，压强向外增大；代入 $r=R_1$ 恢复边界值。沿竖直方向还满足 $\partial_zp=-\rho g$，若 $p_1$ 给在高度 $z_1$，完整分布应在上式再加 $-\rho g(z-z_1)$。
+
+最后解释三个几何项。$\partial_rv_\theta$ 比较相邻圆柱面上的环向速度；$-v_\theta/r$ 扣除环向基矢随角度改变所带来的表观剪切，使刚体旋转不产生剪应力；$(1/r)\partial_\theta v_r$ 描述沿环向弧长的径向速度变化。最后一项在本题为零，是轴对称和 $v_r=0$ 的结果，不能从一般公式中删去。若 $v_\theta=\Omega r$，前两项恰好相消；若两筒间隙很窄，曲率修正相对径向速度梯度较小，便逐渐接近平板剪切模型。题设已规定形成稳态层流；实际旋转速度过大时，可能出现涡胞，不能继续套用这个剖面。
+\end{solution}
+
+\subsection*{练8.3\quad 半圆形飞机棚所受的风力}
+\begin{solution}
+\FullEightBindNextFigure{full:c08:s:pr:003}
+结合题设图~\ref{full:c08:q:pr:003}与解答图~\ref{full:c08:s:pr:003}，题图的左端开口 $A$ 对应外部停滞点，解答图的每个箭头表示内外压差；相互对称的面元抵消水平分量，却叠加竖直分量。
+
+
+速度势的符号按题设取 $\vect v=\nabla\phi$。用柱坐标求导：
+\[
+ v_r=-v_0\left(1-\frac{R^2}{r^2}\right)\cos\theta,
+ \qquad v_\theta=v_0\left(1+\frac{R^2}{r^2}\right)\sin\theta.
+\]
+远处速度指向 $-x$。在屋面 $r=R$ 上，法向速度为零，环向速度为
+\begin{equation}
+ v_r=0,\qquad v_\theta=2v_0\sin\theta.
+ \label{r2ch08:eq:027}
+\end{equation}
+外部势流无旋，可使用同一伯努利常数。无穷远压强记为 $p_\infty$，则
+\[
+ p_{\rm out}(\theta)=p_\infty+\tfrac12\rho v_0^2-2\rho v_0^2\sin^2\theta.
+\]
+门口 $A$ 对应 $\theta=\pi$，是停滞点，$p_A=p_\infty+\tfrac12\rho v_0^2$。在单一开口、棚内无持续贯通流的模型中，内部气体近似静止，忽略重力后内压均匀，并由开口与外侧相等的压强确定为 $p_{\rm in}=p_A$。故
+\begin{equation}
+ \Delta p=p_{\rm in}-p_{\rm out}=2\rho v_0^2\sin^2\theta.
+ \label{r2ch08:eq:028}
+\end{equation}
+\figHangarPressure
+屋面面积元为 $\dd S=Rl\dd\theta$，屋面外法线为 $\vect n=(\cos\theta,\sin\theta)$。内压向外，外压向内，因此对棚面作用的净力为 $\Delta p\vect n\dd S$。两个分量分别是
+\[
+ F_x=2\rho v_0^2Rl\int_0^\pi\sin^2\theta\cos\theta\,\dd\theta=0,
+\]
+\[
+ F_y=2\rho v_0^2Rl\int_0^\pi\sin^3\theta\,\dd\theta.
+\]
+用 $\sin^3\theta=\sin\theta(1-\cos^2\theta)$，令 $u=\cos\theta$，积分为 $\int_{-1}^1(1-u^2)\dd u=4/3$，故
+\begin{equation}
+ \boxed{\vect F=\frac83\rho v_0^2Rl\,\uvec y}.
+ \label{r2ch08:eq:029}
+\end{equation}
+力竖直向上，量纲为压强乘面积。此题要同时算内压和外压，仅积分外部压强会给出错误结果。若关门或改变开口位置，内压条件改变；真实风场出现分离时，给定的理想势流速度也不再准确，以上结果对应题设模型。
+\end{solution}
+
+\subsection*{练8.4\quad 圆锥形漏斗排水}
+\begin{solution}
+\FullEightBindNextFigure{full:c08:s:pr:004}
+\FullEightFunnelS
+结合题设图~\ref{full:c08:q:pr:004}与解答图~\ref{full:c08:s:pr:004}，题图中的半高水面仍有原半径的一半，解答曲线以这两个水面为端点；截面积按 $h^2$ 缩小而流量只按 $h^{1/2}$ 减小，故下降越来越快。
+
+
+设瞬时水深为 $h$，自由面半径由相似三角形给出 $b(h)=Rh/H$，面积 $A(h)=\pi R^2h^2/H^2$。孔口面积记为 $a=\pi r^2$。先按题设的理想、准定常且无收缩模型计算；在所考察的水深范围 $H/2\le h\le H$ 内，若 $r\ll R/2$，自由面下降速度远小于孔口流速。
+
+自由面和孔口同受大气压，伯努利式给出 $v=\sqrt{2gh}$。自由面下降速度为 $w=-\dot h>0$，体积守恒要求 $A(h)w=av$，因此
+\begin{equation}
+ -\frac{\pi R^2h^2}{H^2}\frac{\dd h}{\dd t}=\pi r^2\sqrt{2gh},
+ \qquad \dd t=-\frac{R^2}{r^2H^2\sqrt{2g}}h^{3/2}\dd h.
+ \label{r2ch08:eq:030}
+\end{equation}
+将负号转换为由低水面向高水面的积分：
+\[
+ t=\frac{R^2}{r^2H^2\sqrt{2g}}\int_{H/2}^{H}h^{3/2}\dd h
+ =\frac{R^2}{r^2H^2\sqrt{2g}}\frac25\left[H^{5/2}-(H/2)^{5/2}\right].
+\]
+于是
+\begin{equation}
+ \boxed{t=\frac{2R^2\sqrt H}{5r^2\sqrt{2g}}(1-2^{-5/2})}.
+ \label{r2ch08:eq:031}
+\end{equation}
+若只保留有限自由面速度修正，则 $v^2-w^2=2gh$，而 $w=(a/A)v$，得 $v=\sqrt{2gh/[1-(a/A)^2]}$；相应时间积分的被积函数比上一式多一个 $\sqrt{1-[a/A(h)]^2}$。当 $a/A\ll1$ 时，首个相对修正为该面积比的平方，说明忽略自由面速度需要面积尺度的检验。
+
+是否需考虑黏性，应同时看孔口流动尺度和几何。以孔径 $2r$ 作长度，理想孔口速率作速度尺度，
+\begin{equation}
+ \mathrm{Re}(h)=\frac{2r\sqrt{2gh}}\nu.
+ \label{r2ch08:eq:032}
+\end{equation}
+其最小值出现在 $h=H/2$。大雷诺数说明黏性相对惯性较弱，却不能保证实际流量等于 $a\sqrt{2gh}$。锐边孔口即使黏性很小，也会形成缩流；长而细的出口管还会产生沿程损失。实际若以近似恒定的流量系数 $C_d$ 表示，$Q=C_da\sqrt{2gh}$，时间为理想结果的 $1/C_d$ 倍，且 $C_d$ 不能只由雷诺数确定。题目没有给出出口厚度、形状或 $C_d$，所以理想时间可确定，实际时间只能在补充这些条件后求出。
+\end{solution}
+
+\subsection*{练8.5\quad 浅水波靠岸的摆线轨迹}
+\begin{solution}
+\FullEightBindNextFigure{full:c08:s:pr:005}
+\FullEightRayS
+结合题设图~\ref{full:c08:q:pr:005}与解答图~\ref{full:c08:s:pr:005}，题图区分水深剖面与水平传播路径，解答图在路径上的 $P$ 点分解波矢；沿岸分量保持不变，朝岸分量增大，使波包逐渐折向浅水区。
+
+
+先规定所用波动近似。线性浅水波满足 $\omega=c(y)|\vect k|$、$c(y)=\sqrt{gh}=\kappa\sqrt y$，其中 $\kappa=\sqrt{g\tan\alpha}$。在缓变水深中，用局域波数描述窄波包，群速度与相速度相同，均沿 $\vect k$。时间平移对称使 $\omega$ 保持不变；水深不随沿岸坐标 $x$ 改变，使 $k_x$ 保持不变。初始点 $y_0$ 的波速为 $c_0=\kappa\sqrt{y_0}$，初始沿 $+x$ 传播，故 $k_x=\omega/c_0$。
+
+任一点都有 $|\vect k|=\omega/c$。群速度的 $x$ 分量为 $c k_x/|\vect k|=c^2/c_0$；$y$ 分量则由总速率 $c$ 求出。波包折向浅水侧，因而选负号：
+\begin{equation}
+ \dot x=\frac{\kappa y}{\sqrt{y_0}},
+ \qquad \dot y=-\kappa\sqrt y\sqrt{1-y/y_0}.
+ \label{r2ch08:eq:033}
+\end{equation}
+初始 $k_y=0$ 时，射线方程 $\dot k_y=-|\vect k|\,\dd c/\dd y<0$ 确定了它随后朝浅水侧弯曲，故不能因初始 $\dot y=0$ 而断言波包永远平行岸线。
+
+两速度分量相除，有 $\dd x/\dd y=-\sqrt{y/(y_0-y)}$。令 $a=y_0/2$、$y=a(1+\cos\theta)$，由 $\dd y=-a\sin\theta\dd\theta$ 及 $\sqrt{(1+\cos\theta)/(1-\cos\theta)}=\cot(\theta/2)$，得到 $\dd x=a(1+\cos\theta)\dd\theta$。以 $B$ 点为 $x=0,\theta=0$，积分后
+\begin{equation}
+ \boxed{x=a(\theta+\sin\theta),\qquad y=a(1+\cos\theta),\qquad a=\frac{y_0}{2}}.
+ \label{r2ch08:eq:034}
+\end{equation}
+$\theta$ 按弧度计。这是摆线的一段：滚动圆半径为 $a$，$B$ 点是这一段的最高点，岸线对应下一个尖点。
+
+为求传播时间，代入 $\dot x=a(1+\cos\theta)\dot\theta$ 与式~\eqref{r2ch08:eq:033}，得到 $\dot\theta=\kappa/\sqrt{y_0}$。由 $\theta=0$ 到 $\pi$，理想射线模型给出
+\begin{equation}
+ \boxed{x_A=\frac{\pi y_0}{2}},\qquad
+ \boxed{t_A=\pi\sqrt{\frac{y_0}{g\tan\alpha}}}.
+ \label{r2ch08:eq:035}
+\end{equation}
+距离具有长度量纲，时间随浅坡的倾角减小而增大。浅水近似要求波长远大于当地水深，缓变射线近似又要求波长远小于水深变化的水平尺度。极近岸处后一个条件会失效，真实波包还可能反射、破碎；因此 $A$ 点和 $t_A$ 是理想模型外推到 $y=0$ 的结果，并不把实际拍岸过程视为已被精确描述。
+\end{solution}
+
+\subsection*{练8.6\quad 可绕入口转动的直角软管}
+\begin{solution}
+\FullEightBindNextFigure{full:c08:s:pr:006}
+结合题设图~\ref{full:c08:q:pr:006}与解答图~\ref{full:c08:s:pr:006}，题图定义第一段相对竖直方向的偏角，解答图在合质心处画出重力；管内水与管壁的质心位置相同，质量却必须相加后再计算重力矩。
+
+
+题给 $m$ 是空管质量，管内水不能漏算。先统一单位：$A=2.0\times10^{-4}\,\mathrm{m^2}$，$Q=3.0\times10^{-4}\,\mathrm{m^3/s}$，所以 $u=Q/A=1.5\,\mathrm{m/s}$。水的质量流率为 $\dot m=\rho Q=0.30\,\mathrm{kg/s}$。
+
+取 $x$ 向右、$y$ 向上，第一段向外的单位向量为 $\uvec e_1=(-\sin\alpha,-\cos\alpha)$，第二段为 $\uvec e_2=(\cos\alpha,-\sin\alpha)$，二者垂直。出口位置为 $l(\uvec e_1+\uvec e_2)$，出口速度为 $u\uvec e_2$，叉乘的 $z$ 分量为 $lu$。入口就在转轴上，入口角动量通量为零。因此以逆时针为正，流体带走的角动量流率为 $+\rho Qlu$；对软管和内部水的合系统，射流效应表现为顺时针力矩
+\begin{equation}
+ \tau_f=\rho Qul=\frac{\rho Q^2l}{A}=0.18\,\mathrm{N\,m}.
+ \label{r2ch08:eq:036}
+\end{equation}
+使用合系统可避开管内压力和壁面作用力。入口压力作用于转轴，力矩为零；出口的表压为零；管内水在稳定位置时的角动量不随时间改变。
+
+均匀空管两段质量各为 $m/2$；水也均匀占据两段，所以水与空管具有同一个质心。合质量为
+\[
+ M=m+2\rho Al=0.10+0.16=0.26\,\mathrm{kg}.
+\]
+两段的几何中点分别是 $(l/2)\uvec e_1$ 和 $l\uvec e_1+(l/2)\uvec e_2$，平均后
+\begin{equation}
+ \vect r_C=\frac{3l}{4}\uvec e_1+\frac l4\uvec e_2,
+ \qquad x_C=\frac l4(\cos\alpha-3\sin\alpha).
+ \label{r2ch08:eq:037}
+\end{equation}
+\figHoseTorque
+以顺时针角度 $\alpha$ 为广义正方向，重力矩为 $Mgx_C$，射流力矩为 $+\tau_f$。故平衡要求
+\begin{equation}
+ \tau_f+\frac{Mgl}{4}(\cos\alpha-3\sin\alpha)=0,
+ \qquad 3\sin\alpha-\cos\alpha=\frac{4\rho Q^2}{MgA}=\frac9{13}.
+ \label{r2ch08:eq:038}
+\end{equation}
+记 $\beta=\arctan(1/3)$，左侧等于 $\sqrt{10}\sin(\alpha-\beta)$，第一象限内的根为
+\begin{equation}
+ \boxed{\alpha=\arctan\frac13+\arcsin\frac{9}{13\sqrt{10}}\simeq31.1^\circ}.
+ \label{r2ch08:eq:039}
+\end{equation}
+在固定流量、把流体调整视作准定常的角度扰动下，净广义力矩的导数为
+\begin{equation}
+ \frac{\dd\tau_{\rm net}}{\dd\alpha}
+ =-\frac{Mgl}{4}(\sin\alpha+3\cos\alpha)<0,
+ \label{r2ch08:eq:040}
+\end{equation}
+所以小的角度增大产生反向恢复力矩，这一位置具有静态恢复性。另一三角根的导数符号相反。不计耗散时，恢复性并不意味着扰动自动衰减到静止；研究完整动态稳定性还需计入软管转动与非定常流体的耦合。
+
+若另行规定忽略管内水重，才可以用 $m$ 代替 $M$，得到 $53.1^\circ$；本题管内水质量为 $0.16\,\mathrm{kg}$，大于空管质量，故该近似没有依据。$Q\to0$ 时稳定位置趋于 $\alpha=\arctan(1/3)$，此时质心恰在转轴正下方，可作极限检验。
+\end{solution}

@@ -1,0 +1,40 @@
+% 由题块的最小空间约束自动分页，避免强制换页留下大块空白。
+\Qspace{14\baselineskip}
+\begin{practicebox}{B｜自旋进动与动力学测量}
+二态系统$H=(\hbar\Omega/2)\sigma_z$，$\Omega>0$。
+初态$|x+\rangle=(1,1)^{\rm T}/\sqrt2$。
+求任意时刻态、三分量平均自旋、测得$x+$的概率及能量分布。
+解释整体相位与相对相位的区别。
+\Qfig{p14q}{
+\draw[->](0,0)--(0,2)node[above]{$z$};
+\draw[->,DeepBlue](0,0)--(2,0)node[right]{$x,\ r(0)$};
+\draw[->](0,0)--(-1,-.6)node[left]{$y$};
+\node at(3,1.5){$H\propto\sigma_z$};
+}{Hamiltonian选定进动轴，初始Bloch方向垂直于该轴。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+图\ref{h6:fig:p14q}能量本征态为$|z\pm\rangle$，
+故
+$|\psi(t)\rangle=(e^{-i\Omega t/2},e^{i\Omega t/2})^{\rm T}/\sqrt2$。
+两分量模不变、相对相位为$\Omega t$。
+记两分量为$a,b$，则$a^*b=e^{i\Omega t}/2$。
+三个Pauli期望分别为$2\Re(a^*b)=\cos\Omega t$、
+$2\Im(a^*b)=\sin\Omega t$、$|a|^2-|b|^2=0$，
+所以$\langle\boldsymbol S\rangle=\frac\hbar2(\cos\Omega t,\sin\Omega t,0)$。
+\Qfig{p14s}{
+\draw[dashed](0,0)ellipse(1.5 and .65);
+\draw[->,DeepBlue](0,0)--(1.06,.46)node[above]{$r(t)$};
+\draw[->](1.5,0)arc(0:70:1.5 and .65);
+\draw[->](0,0)--(0,1.7)node[above]{$z$};
+\node at(3,.4){角速度$\Omega$};
+}{解图：Bloch方向绕$+z$进动，而旋量分量各带半角相位。}
+图\ref{h6:fig:p14s}给
+$p(x+)=|\langle x+|\psi(t)\rangle|^2=(1+\cos\Omega t)/2$。
+能量始终以各1/2概率取$\pm\hbar\Omega/2$，
+所以$\langle H\rangle=0$、$\Delta H=\hbar\Omega/2$不变。
+尽管能量分布不变，该叠加态仍随时间产生可测的$x$概率振荡，不能称作定态。
+任意公共因子$e^{i\eta(t)}$不改变这些概率；
+两分量的相对相位则直接进入干涉项$\cos\Omega t$。
+$t=2\pi/\Omega$时向量变成初态的负号，测量结果已恢复。
+\end{solution}\fi
+

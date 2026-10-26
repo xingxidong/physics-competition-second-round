@@ -1,0 +1,216 @@
+\newcommand{\rTwoHeatFig}[3]{\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[font=\small]#1\end{tikzpicture}\bookcaption{#2%
+\ifcsname FullNineLegacySeen#3\endcsname\else\label{r2ch09:fig:#3}%
+\expandafter\gdef\csname FullNineLegacySeen#3\endcsname{}\fi}\end{minipage}\end{center}}
+\newcommand{\figHeatEquilibrium}{\rTwoHeatFig{
+\node[draw,minimum width=2cm,minimum height=1cm] (A) at(0,0){系统 $A$};
+\node[draw,minimum width=2cm,minimum height=1cm] (B) at(6,0){系统 $B$};
+\node[draw,minimum width=2cm,minimum height=1cm] (C) at(3,-1.7){温度计 $C$};
+\draw[<->,Blue,thick](A)--node[above]{检验热平衡}(B);
+\draw[<->,Blue](A)--(C);\draw[<->,Blue](B)--(C);
+}{借助同一温度计比较两个系统的热平衡状态}{001}}
+\newcommand{\figHeatWork}{\rTwoHeatFig{
+\foreach \s/\txt in{0/膨胀，$W>0$,4/压缩，$W<0$}{\begin{scope}[xshift=\s cm]
+\draw[axis](0,0)--(2.8,0)node[right]{$V$};\draw[axis](0,0)--(0,2.1)node[above]{$p$};
+\fill[PaleBlue](.55,0)--(.55,.85)..controls(1.1,1.1)and(1.65,1.1)..(2.1,1.5)--(2.1,0)--cycle;
+\draw[curve](.55,.85)..controls(1.1,1.1)and(1.65,1.1)..(2.1,1.5);
+\draw[guide](.55,0)--(.55,.85);\draw[guide](2.1,0)--(2.1,1.5);
+\ifnum\s=0 \draw[vector](1.1,1.09)--(1.65,1.25);\else\draw[vector](1.65,1.25)--(1.1,1.09);\fi
+\node at(1.4,-.55){\txt};\end{scope}}
+\foreach \s/\txt in{0/顺时针循环，$W>0$,4/逆时针循环，$W<0$}{\begin{scope}[xshift=\s cm,yshift=-4cm]
+\draw[axis](0,0)--(2.8,0)node[right]{$V$};\draw[axis](0,0)--(0,2.1)node[above]{$p$};
+\draw[curve,fill=PaleBlue](1.35,1.05)ellipse(.85 and .65);
+\ifnum\s=0 \draw[vector](1,1.64)--(1.65,1.64);\draw[vector](1.7,.47)--(1,.47);
+\else\draw[vector](1.65,1.64)--(1,1.64);\draw[vector](1,.47)--(1.7,.47);\fi
+\node at(1.4,-.55){\txt};\end{scope}}
+}{准静态体积功的面积及循环方向，$W$ 表示系统对外做功}{002}}
+\newcommand{\figHeatStirrer}{\rTwoHeatFig{
+\draw[thick,rounded corners](0,0)rectangle(3.4,2.3);
+\draw[very thick](1.7,1.1)--(1.7,3.3);\draw[thick](1.7,1.1)ellipse(.65 and .2);
+\draw[vector](2.2,3.1)arc(10:290:.5 and .2);\node[right]at(2.5,2.8){轴输入功};
+\draw[vector](-1,1)--(-.1,1);\node[left]at(-1,1){绝热壁};\node at(1.7,.45){气体};
+}{搅拌器经轴向绝热气体输入机械能}{003}}
+\newcommand{\figHeatPatterns}{\rTwoHeatFig{
+\begin{scope}
+\foreach \x/\y in{0/0,1.04/0,2.08/0,.52/.9,1.56/.9,2.6/.9,0/1.8,1.04/1.8,2.08/1.8}{
+\draw[Blue](\x,\y)++(30:.6)--++(90:.6)--++(150:.6)--++(210:.6)--++(270:.6)--++(330:.6)--cycle;}
+\node at(1.3,-1){贝纳德胞格的俯视示意};
+\end{scope}
+\begin{scope}[xshift=4.5cm]
+\path[draw,thick,fill=white] (0,.3)--(.4,1.2)--(.8,1.8)--(.7,2.35)--(1,2.1)--(1.3,2.25)--(1.3,1.9)--(1.65,1.55)--(2.9,1.55)--(3.3,1.3)--(3.4,.55)--(3.15,.45)--(3.05,-.25)--(2.8,-.25)--(2.8,.55)--(2.1,.55)--(2,-.25)--(1.75,-.25)--(1.75,.5)--(1.3,.6)--(.95,1.35)--(.55,.25)--cycle;
+\begin{scope}\clip (0,.3)--(.4,1.2)--(.8,1.8)--(.7,2.35)--(1,2.1)--(1.3,2.25)--(1.3,1.9)--(1.65,1.55)--(2.9,1.55)--(3.3,1.3)--(3.4,.55)--(3.15,.45)--(3.05,-.25)--(2.8,-.25)--(2.8,.55)--(2.1,.55)--(2,-.25)--(1.75,-.25)--(1.75,.5)--(1.3,.6)--(.95,1.35)--(.55,.25)--cycle;
+\foreach \x in{-.1,.25,.6,.95,1.3,1.65,2,2.35,2.7,3.05}{\draw[Ink,line width=3pt](\x,-.35)..controls(\x+.35,.7)and(\x-.25,1.5)..(\x+.1,2.5);}\end{scope}
+\fill(.88,1.8)circle(.04);\node at(1.7,-1){斑马体表条纹的形态示意};
+\end{scope}
+}{对流胞格与生物条纹；外观相似不等于形成机制相同}{004}}
+\newcommand{\figHeatCollision}{\rTwoHeatFig{
+\draw[Blue,fill=PaleBlue](0,0)ellipse(.25 and .65);
+\draw[Blue](0,.65)--(4.2,.65);\draw[Blue](0,-.65)--(4.2,-.65);\draw[Blue,dashed](4.2,0)ellipse(.25 and .65);
+\draw[<->](0,-1)--(4.2,-1)node[midway,below]{$\sqrt2\,\bar v\,\Delta t$};
+\draw[<->](-.6,-.65)--(-.6,.65)node[midway,left]{$2d_{\rm mol}$};
+\foreach \x/\y in{.7/.2,1.3/-.1,2.4/.4,3.2/-.3,4.7/.9}{\fill(\x,\y)circle(.04);}
+\draw[vector](0,0)--(1.1,0);\node at(2.1,1.1){碰撞截面积 $\pi d_{\rm mol}^2$};
+}{相对运动的碰撞柱体；把另一个分子等效为质点}{005}}
+\newcommand{\figHeatAngles}{\rTwoHeatFig{
+\fill(0,0)circle(.04);\draw[axis](0,0)--(4,0)node[right]{壁面法线};
+\draw[vector](0,0)--(3,1.5)node[above]{$\vect v$};\draw[vector](0,0)--(2.9,1.95);
+\draw[guide]({3*cos(26.565)},0)ellipse(.13 and {3*sin(26.565)});\draw[guide]({3*cos(33.917)},0)ellipse(.16 and {3*sin(33.917)});
+\draw[->](.85,0)arc(0:26.565:.85)node[midway,right]{$\theta$};
+\draw[<->]({2.25*cos(26.565)},{2.25*sin(26.565)})arc(26.565:33.917:2.25);
+\node at(1.7,1.55){$\dd\theta$};
+\draw[thick](4.2,-1.4)--(4.2,2.3);\node[right]at(4.2,1){容器壁};
+}{椭圆表示绕法线一周的三维方向环带投影，完整环带立体角为 $2\pi\sin\theta\dd\theta$}{006}}
+\newcommand{\figHeatFourProcesses}{\rTwoHeatFig{
+\draw[axis](0,0)--(7.6,0)node[right]{$V$};\draw[axis](0,0)--(0,4)node[above]{$p$};
+\draw[Blue,thick](1.5,.4)--(1.5,3.6)node[above]{等容};\draw[thick](.5,2)--(5,2)node[right]{等压};
+\draw[DeepBlue,thick,domain=.9:5,samples=70]plot(\x,{3/\x});\node[right]at(5.2,.95){等温};
+\draw[Blue,dashed,thick,domain=1:4.9,samples=70]plot(\x,{2*(1.5/\x)^1.4});\node[right]at(5.2,.25){可逆绝热};\fill(1.5,2)circle(.04);
+}{过同一状态的四类准静态过程；绝热线在膨胀侧降得更快}{007}}
+\newcommand{\figHeatFreeExpansion}{\rTwoHeatFig{
+\draw[thick](0,0)rectangle(3.8,2);\draw[thick,dashed](1.6,0)--(1.6,2);
+\node at(.8,1){气体};\node at(2.7,1){真空};\node at(1.9,-.45){撤去隔板的绝热刚性容器};
+\begin{scope}[xshift=5cm]
+\draw[axis](0,0)--(3.8,0)node[right]{$V$};\draw[axis](0,0)--(0,2.8)node[above]{$p$};
+\draw[guide,domain=.75:3.5,samples=60]plot(\x,{1.8/\x});
+\fill(1,1.8)circle(.045)node[above right]{初态};\fill(3,.6)circle(.045)node[above right]{末态};
+\node at(2,3.25){虚线仅为平衡态参照};\end{scope}
+}{自由膨胀的装置及初末状态，虚线下面积不代表实际功}{008}}
+\newcommand{\figHeatExternalLoad}{\rTwoHeatFig{
+\draw[thick](0,0)--(4.8,0)--(4.8,2)--(0,2);
+\draw[fill=RuleGray](2.2,0)rectangle(2.4,2);\draw[dashed](3.5,0)--(3.5,2);
+\node at(1.05,1){气体};\node at(3.7,1.5){外压 $p_e$};
+\draw[vector](1.4,.7)--(2.1,.7)node[midway,below]{$p_bS$};
+\draw[vector](3.2,.7)--(2.5,.7)node[midway,below]{$p_eS$};
+\draw[<->](2.3,-.45)--(3.5,-.45)node[midway,below]{$\Delta x$};
+}{突然改变外载后的活塞运动；$p_b$ 为气体在活塞处的边界压强}{009}}
+\newcommand{\figHeatThrottle}{\rTwoHeatFig{
+\foreach \y in{0,2}{\begin{scope}[yshift=\y cm]
+\draw[thick](0,0)--(7,0);\draw[thick](0,1)--(7,1);\fill[pattern=dots](3.35,0)rectangle(3.65,1);
+\draw[vector](-.6,.5)--(.7,.5)node[midway,above]{$p_1$};\draw[vector](7.6,.5)--(6.4,.5)node[midway,above]{$p_2$};
+\end{scope}}
+\fill[Blue!15](.8,2.05)rectangle(2.6,2.95);\fill[DeepBlue!15](3.8,.05)rectangle(6.8,.95);
+\draw[<->](.8,3.35)--(2.6,3.35)node[midway,above]{$V_1$};\draw[guide](.8,2)--(.8,3.4);\draw[guide](2.6,2)--(2.6,3.4);
+\draw[<->](3.8,-.45)--(6.8,-.45)node[midway,below]{$V_2$};\draw[guide](3.8,0)--(3.8,-.5);\draw[guide](6.8,0)--(6.8,-.5);
+\node at(3.5,1.5){多孔塞};
+}{气团通过节流塞前后，入口压力推动气团、出口气团推动外界}{010}}
+\newcommand{\figHeatAtmosphere}{\rTwoHeatFig{
+\fill[PaleBlue](0,0)rectangle(2.6,3.2);\fill[RuleGray](0,-.25)rectangle(2.6,0);
+\draw[axis](1.3,0)--(1.3,3.5)node[above]{$z$};\node[right]at(1.4,2.6){$T(z),p(z)$};
+\draw[Blue,very thick,-{Latex[length=3mm]}](-.3,3.3)--(.8,.2);\node[left]at(-.3,3.3){太阳辐射};
+\draw[vector](.5,.05)--(.5,.8);\draw[vector](2,.05)--(2,.8);
+\begin{scope}[xshift=4.5cm]
+\draw[axis](0,0)--(3.6,0)node[right]{$T$};\draw[axis](0,0)--(0,3.5)node[above]{$z$};
+\draw[thick](3,0)--(1,3);\draw[Blue,dashed,thick](3,0)--(.55,3);\node[right]at(1,3){环境};\node[left]at(.55,3){气团};
+\node[align=center]at(2,-.7){同一高度比较\\ 气团与环境的温度};\end{scope}
+}{地表受热与大气温度分层；右图示稳定分层中的上升干气团}{011}}
+\newcommand{\figHeatFlowTube}{\rTwoHeatFig{
+\draw[thick](0,1)..controls(2,.75)and(4,1)..(6,1.5);\draw[thick](0,-1)..controls(2,-.75)and(4,-1)..(6,-1.5);
+\draw[Blue,fill=Blue!10](.2,0)ellipse(.2 and .96);\draw[Blue,fill=Blue!10](5.8,0)ellipse(.25 and 1.4);
+\foreach \y in{-.45,0,.45}{\draw[vector](.5,\y)..controls(2,\y*.8)and(4,\y*1.2)..(5.5,\y*2);}
+\node at(.2,1.5){$S_1,\rho_1,u_1$};\node at(5.8,1.85){$S_2,\rho_2,u_2$};
+\draw[vector](-.9,0)--(-.1,0)node[midway,below]{$p_1$};\draw[vector](6.9,0)--(6.1,0)node[midway,below]{$p_2$};
+}{以同一质量气团或固定流管写能量收支}{012}}
+\newcommand{\figHeatNozzle}{\rTwoHeatFig{
+\draw[thick](0,1.4)..controls(2,1.4)and(3,.45)..(5,.45);\draw[thick](0,-1.4)..controls(2,-1.4)and(3,-.45)..(5,-.45);
+\draw[axis](-.5,0)--(5.6,0)node[right]{$x$};\draw[Blue](5,0)ellipse(.12 and .45);\node[above right]at(5.1,.5){截面积 $S(x)$};
+\node at(2.4,1.8){$\rho(x),u(x),p(x),T(x)$};\draw[vector](3.4,.15)--(4.5,.15);
+}{缓变收缩管道中的准一维气流，轴线方向动量还受管壁压力影响}{013}}
+\newcommand{\figHeatSpring}{\rTwoHeatFig{
+\draw[thick](0,0)--(5,0);\draw[thick](0,2)--(5,2);\draw[thick](0,0)--(0,2);
+\draw[fill=RuleGray](2.7,0)rectangle(2.9,2);\draw[decorate,decoration={zigzag,segment length=5pt,amplitude=3pt}](2.9,1)--(5.4,1);\draw[ground](5.4,.4)--(5.4,1.6);
+\node at(.65,1){$\nu,T,V$};\node at(4.4,1.7){弹簧 $k$};\node at(4,.3){外气压 $p_e$};\draw[guide](1.35,0)--(1.35,2);\draw[<->](1.35,-.5)--(2.7,-.5)node[midway,below]{$x$};
+}{气体缓慢推动带弹簧的活塞，虚线为弹簧未受力的初始活塞位置}{014}}
+\newcommand{\figHeatPartition}{\rTwoHeatFig{
+\draw[thick](0,0)rectangle(6,2);\draw[fill=RuleGray](3,0)rectangle(3.15,2);
+\node[align=center]at(1.5,1){气室 $A$\\ $V_A,T_A$};\node[align=center]at(4.5,1){气室 $B$\\ $V_B,T_B$};
+\draw[vector](-1,1)--(-.1,1)node[midway,above]{$Q$};\node at(3,-.45){绝热、无摩擦隔板};
+}{刚性外壁中的双气室，只对左室缓慢加热}{015}}
+\newcommand{\figHeatFillTank}{\rTwoHeatFig{
+\draw[thick](0,-.35)--(2.5,-.35);\draw[thick](0,.35)--(2.5,.35);
+\draw[thick](2.5,.35)--(2.5,1.2)--(5.8,1.2)--(5.8,-1.2)--(2.5,-1.2)--(2.5,-.35);
+\draw[fill=RuleGray](1.6,-.45)rectangle(1.8,.45);\node at(1.7,.8){阀};
+\node[align=center]at(4.2,0){刚性绝热罐\\ 体积 $V_c$};\node[above]at(.2,.5){气源 $p_s,T_s$};\draw[vector](.3,0)--(1.3,0);
+}{气源向刚性绝热罐充气，系统边界上有质量和焓流入}{016}}
+\newcommand{\figHeatShield}{\rTwoHeatFig{
+\foreach \x/\t in{0/$T_h$,2/$T_1$,4/$T_2$,6/$T_c$}{\fill[RuleGray](\x,0)rectangle(\x+.1,2.2);\node[above]at(\x,2.4){\t};}
+\foreach \x in{.3,2.3,4.3}{\draw[vector](\x,1)--(\x+1.3,1);}
+\node[below]at(3,-.25){真空间隙；各薄板两面均为黑体};
+}{热板和冷板之间放置两层辐射屏}{017}}
+\newcommand{\figHeatEffusion}{\rTwoHeatFig{
+\draw[thick](0,0)rectangle(3.8,2);\draw[line width=3pt,white](3.8,.9)--(3.8,1.1);
+\foreach \x/\y in{.5/.4,1.2/1.3,2/.8,2.8/1.5,.8/1.7,3/.5}{\fill[Blue](\x,\y)circle(.05);}
+\draw[vector](3.5,1)--(5,1);\draw[vector](3.8,1)--(5,1.6);\draw[vector](3.8,1)--(5,.4);
+\node at(1.9,-.4){容器内 $N,T$};\node at(5.3,1){真空};\node[above]at(3.8,2.2){小孔面积 $a$};
+}{小孔逸出使容器失去粒子，也带走能量}{018}}
+\newcommand{\figHeatPolytrope}{\rTwoHeatFig{
+\draw[axis](0,0)--(6.8,0)node[right]{$V/V_0$};\draw[axis](0,0)--(0,3.5)node[above]{$p/p_0$};
+\draw[Blue,thick,domain=1:4,samples=70]plot(\x,{2/\x^1.2});\draw[dashed,domain=1:4,samples=70]plot(\x,{2/\x^1.4});
+\fill(1,2)circle(.04);\node[above]at(1,2){初态};\node[below]at(1,0){$1$};\node[left]at(0,2){$1$};\node[right]at(4.5,.85){$n=1.2$};\node[right]at(4.5,.25){$\gamma=1.4$};
+}{同一起点的多方膨胀和可逆绝热膨胀}{019}}
+\newcommand{\figHeatThermalNetwork}{\rTwoHeatFig{
+\node[draw,minimum width=1.5cm,minimum height=.9cm](A)at(0,0){$T_1$};\node[draw,minimum width=1.5cm,minimum height=.9cm](B)at(4,0){$T_2$};
+\draw[thick](A)--node[above]{热导 $G$}(B);\draw[vector](1.3,-.3)--(2.7,-.3)node[midway,below]{$\dot Q$};
+\node[below]at(0,-1){热容 $C_1$};\node[below]at(4,-1){热容 $C_2$};
+}{两个可视为内部均温的物体通过热导相连}{020}}
+\newcommand{\figHeatSpringPath}{\rTwoHeatFig{
+\draw[axis](0,0)--(4.5,0)node[right]{$V$};\draw[axis](0,0)--(0,3.2)node[above]{$p$};
+\draw[thick,Blue](2,1)--(4,2.5);\fill(2,1)circle(.04)node[above left]{$A$};\fill(4,2.5)circle(.04)node[right]{$B$};
+\draw[guide](2,1)--(2,0)node[below]{$V_0$};\draw[guide](4,2.5)--(4,0)node[below]{$2V_0$};\node[left]at(0,1){$p_0$};\node[left]at(0,2.5){$p_f$};
+\node[above]at(2.3,2.7){斜率 $k/S^2$};
+}{弹簧约束产生的准静态直线路径}{021}}
+\newcommand{\figHeatPartitionFinal}{\rTwoHeatFig{
+\draw[thick](0,0)rectangle(6,2);\draw[very thick](4.448154,0)--(4.448154,2);\draw[dashed](3,0)--(3,2);
+\node[align=center]at(1.6,1){$p_A=3p_0$\\ $V_A,T_A$};\node[align=center]at(5.2,1){$3p_0$\\ $V_B,T_B$};
+\draw[vector](3,2.5)--(4.448154,2.5);\node at(3,-.45){虚线是初始隔板位置};
+}{单侧加热后的末态，隔板移向未被加热的一室}{022}}
+\newcommand{\figHeatMixture}{\rTwoHeatFig{
+\draw[thick](0,0)rectangle(5,2);\draw[dashed](2.5,0)--(2.5,2);
+\node[align=center]at(1.2,1){He\\ $1\,\mathrm{mol},300\,\mathrm K$};\node[align=center]at(3.8,1){$\mathrm N_2$\\ $2\,\mathrm{mol},500\,\mathrm K$};
+\node at(2.5,-.4){绝热刚性外壁，总容积 $10\,\mathrm L$};
+}{两种初温不同的气体撤去隔板后混合}{023}}
+\newcommand{\figHeatTwoPaths}{\rTwoHeatFig{
+\draw[axis](0,0)--(4.5,0)node[right]{$V$};\draw[axis](0,0)--(0,3.5)node[above]{$p$};
+\draw[vector,Blue](1.5,1.4)--(3,1.4);\draw[vector,Blue](3,1.4)--(3,2.8);
+\draw[vector](1.5,1.4)--(1.5,2.8);\draw[vector](1.5,2.8)--(3,2.8);
+\fill(1.5,1.4)circle(.04)node[left]{$A$};\fill(3,2.8)circle(.04)node[right]{$B$};
+\node[below]at(1.5,0){$V_0$};\node[below]at(3,0){$2V_0$};\node[left]at(0,1.4){$p_0$};\node[left]at(0,2.8){$2p_0$};
+}{两条连接相同初末状态的准静态路径}{024}}
+\newcommand{\figHeatVerticalSpring}{\rTwoHeatFig{
+\draw[thick](0,0)rectangle(2.7,4);\draw[fill=RuleGray](0,1.7)rectangle(2.7,1.85);
+\draw[decorate,decoration={zigzag,segment length=4pt,amplitude=3pt}](1.35,1.85)--(1.35,4);
+\node at(1.35,.8){气体};\node at(.55,2.8){真空};\node[right]at(1.6,3.1){$k$};
+\draw[<->](3.2,0)--(3.2,1.7)node[midway,right]{$h$};\node at(1.35,-.4){气缸截面积 $S$};
+}{真空侧弹簧被气体压缩，活塞自重忽略}{025}}
+\newcommand{\figHeatSteps}{\rTwoHeatFig{
+\draw[axis](0,0)--(4,0)node[right]{$V/V_0$};\draw[axis](0,0)--(0,3.2)node[above]{$p_e/p_0$};
+\draw[thick](1,2.8)--(1,1.4)--({12/7},1.4)--({12/7},.7)--({144/49},.7);
+\foreach\x/\y in{1/2.8,1.714286/1.4,2.938776/.7}{\fill(\x,\y)circle(.04);}
+\node[left]at(0,2.8){$1$};\node[left]at(0,1.4){$1/2$};\node[left]at(0,.7){$1/4$};
+\node[below]at(1,0){$1$};\node[below]at({12/7},0){$12/7$};\node[below]at({144/49},0){$144/49$};\node[right]at(2,2.5){外载压强，两级过程};
+}{外压分两级降低，每一级结束后气体和活塞恢复静止平衡}{026}}
+\newcommand{\figHeatBallPiston}{\rTwoHeatFig{
+\begin{scope}[scale=.78]
+\draw[thick](0,0)--(0,2.8)--(.8,2.8)--(.8,4.2);\draw[thick](1.5,4.2)--(1.5,2.8)--(2.3,2.8)--(2.3,0)--(0,0);
+\draw[fill=RuleGray](.8,3.1)rectangle(1.5,3.3);\draw[vector](1.15,3.8)--(1.15,3.35);\draw[guide](1.2,3.55)--(1.85,3.55)node[right]{$mg$};
+\draw[vector](1.15,2.65)--(1.15,3.05);\node at(1.15,1.2){$p_*,V_*$};\node[right]at(1.6,4){$p_e$};
+\end{scope}
+}{竖直管中的小活塞，微小位移引起气体的绝热回复力}{027}}
+\newcommand{\figHeatRadiationShell}{\rTwoHeatFig{
+\begin{scope}[scale=.85]
+\draw[thick](0,0)circle(1.7);\draw[fill=Blue!15](0,0)circle(.8);
+\draw[vector](.9,.5)--(1.5,.85);\draw[vector](-.9,-.5)--(-1.5,-.85);
+\draw[<->](0,0)--(.8,0)node[midway,below]{$r$};\draw[<->](0,0)--(0,1.7)node[midway,left]{$R$};
+\node[right]at(1.8,1){薄黑壳 $T_s$};\draw[guide](.6,-.5)--(1.9,-1)node[right]{内球 $T$};\node at(0,-2.2){真空，外包围面温度 $T_e$};
+\end{scope}
+}{同心球形辐射屏，黑壳内外两面的辐射面积不同}{028}}
+\newcommand{\figHeatEffusionResult}{\rTwoHeatFig{
+\draw[axis](0,0)--(4.5,0)node[right]{$N/N_0$};\draw[axis](0,0)--(0,3)node[above]{$T/T_0$};
+\draw[Blue,thick,domain=.01:1,samples=80]plot({4*\x},{2.4*\x^(1/3)});\draw[guide](4,0)--(4,2.4)--(0,2.4);
+\node[below]at(4,0){$1$};\node[left]at(0,2.4){$1$};\draw[vector,domain=.65:.45,samples=30]plot({4*\x},{2.4*(\x)^(1/3)});
+}{小孔逸出过程中剩余气体沿 $T/T_0=(N/N_0)^{1/3}$ 变化}{029}}
+\newcommand{\figHeatFiniteCooling}{\rTwoHeatFig{
+\draw[axis](0,0)--(5,0)node[right]{$t/\tau$};\draw[axis](0,0)--(0,3.4)node[above]{$T/\mathrm K$};
+\draw[Blue,thick,domain=0:4.5,samples=70]plot(\x,{1.2+1.8*exp(-\x)});
+\draw[thick,domain=0:4.5,samples=70]plot(\x,{1.2-1.2*exp(-\x)});\draw[guide](0,1.2)--(4.6,1.2);
+\node[left]at(0,3){400};\node[left]at(0,1.2){340};\node[left]at(0,0){300};
+\node[above right]at(.5,2.3){$T_1$};\node[below right]at(.6,.55){$T_2$};
+}{绝热整体内两物体从两侧接近公共温度；纵轴从300 K起，以免压缩温差细节}{030}}

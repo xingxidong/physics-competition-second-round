@@ -1,0 +1,50 @@
+\Mspace{10\baselineskip}
+\begin{examplebox}{叉乘算符的对易子与乘积法则}
+定义$D_u(v)=u\times v$、$[D_u,D_v]=D_uD_v-D_vD_u$。
+证明$[D_u,D_v]=D_{u\times v}$，
+以及$D_u(v\times w)=D_u(v)\times w+v\times D_u(w)$。
+说明这为何与无穷小旋转相容。
+\Mfig{e02q}{
+\draw[->](0,0)--(1.8,0)node[right]{$v$};
+\draw[->,DeepBlue](1.8,0)--(1.8,1.2)node[above]{$D_u(v)$};
+\draw(0,0)circle(.13);\fill(0,0)circle(1pt);\node[below left]at(0,0){$u$朝外};
+\draw[->](1.1,0)arc(0:65:1.1);
+\node[align=left]at(5,.8){$v\mapsto v+\delta\theta\,D_{\hat u}v$\\转动的一阶变化};
+}{沿$u$轴的微小右手旋转，使$v$沿$u\times v$方向改变。}
+\end{examplebox}
+\begin{solution}
+图\ref{h3:fig:e02q}中的$u,v$在求复合算符时是固定参数。
+对任意测试矢量$w$，应用两次三重积公式：
+\[
+\begin{aligned}
+ \relax[D_u,D_v]w
+ &=u\times(v\times w)-v\times(u\times w)\\
+ &=v(u\cdot w)-u(v\cdot w)=(u\times v)\times w.
+\end{aligned}
+\]
+等式对所有$w$成立，所以是算符恒等式，而不仅是某个特殊方向的数值相等。
+
+对乘积法则，右侧用同一三重积公式展开为
+\[
+ (u\times v)\times w+v\times(u\times w)
+ =v(u\cdot w)-u(v\cdot w)
+ +u(v\cdot w)-w(u\cdot v),
+\]
+恰为$u\times(v\times w)$。
+相消的中间项说明必须保留两个受作用的因子，
+不能只把$D_u$加在其中一个矢量上。
+\Mfig{e02s}{
+\draw[->](0,0)--(2,0)node[right]{$u$};
+\draw[->](0,0)--(0,1.6)node[above]{$v$};
+\draw(0,0)circle(.13);\fill(0,0)circle(1pt);
+\node[below]at(1,-.4){新旋转轴为$u\times v$，朝外};
+\node[align=left]at(5,1){先后次序之差\\$D_uD_v-D_vD_u=D_{u\times v}$};
+}{解图：不同转轴的非交换性由第三个叉乘方向表示。}
+图\ref{h3:fig:e02s}并不是说有限转角之差等于一次同样大小的转动。
+若$R_u(\varepsilon)=I+\varepsilon D_u+\order(\varepsilon^2)$，
+则$R_u(\varepsilon)R_v(\eta)-R_v(\eta)R_u(\varepsilon)
+=\varepsilon\eta D_{u\times v}$到最低非零阶成立。
+乘积法则也表示同时旋转$v,w$时，$v\times w$按相同旋转变换；
+因此叉乘保持右手定向的性质与算符计算一致。
+\end{solution}
+

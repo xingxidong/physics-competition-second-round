@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。",
+  "editorial_decision": "展开费米系数、自相似网络、双层网络求和和七元消元；按真实边重数生成商图，修能带、霍尔和方向标注。",
+  "pdfs": {
+    "lecture": {
+      "pages": 49,
+      "figures": 78,
+      "sha256": "ea00819ea1ee949471c2ee614e55cf2acf77cab206899090fa93fba49d6d3d38"
+    },
+    "training": {
+      "pages": 9,
+      "figures": 21,
+      "sha256": "e0190f2e0efc4ae96174789264d2949bcf64ed6fa0897a86238cfd37ac330242"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/16/pdf_checks.json": "2218968be61cc33296bdcd299afc51708052d9fe40bffb1ea7df144cbf6b0dc6",
+    "reviews/fullbook-figure-solution-20261024/ch16-independent-checks.json": "025988c33e85a0038437df2fb205ab8aaf41f8cb8322ae34a426ee62cfc8aafa",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/16/render/lecture-figures-01.jpg": "a568ee3e3c275c9632f3b8a1968dddddf77eb0421f33bb13b2cce91232db0261",
+    "reviews/fullbook-figure-solution-20261024/16/render/lecture-figures-02.jpg": "0287a2fd99c02dd1e54ba41f2a06ef7bfb46f685a3e199116e6a4c37a839ec01",
+    "reviews/fullbook-figure-solution-20261024/16/render/lecture-figures-03.jpg": "7f3b5ce4a38d7025a33e4a275a0398dceef01ee8870c44c84318de0aee326a90",
+    "reviews/fullbook-figure-solution-20261024/16/render/lecture-figures-04.jpg": "ef93585da61003ccddd94e1ac111842811b8cce46916b60a606e0837564585be",
+    "reviews/fullbook-figure-solution-20261024/16/render/lecture-figures-05.jpg": "fd26a9747239ebf4474e71601f45a542e5cf7b5ac2bd14509ea87459b303e88a",
+    "reviews/fullbook-figure-solution-20261024/16/render/lecture-figures-06.jpg": "e6fc0e00f371874fe344dc6577f5b5c799ca132e4e95f33375175c7cf62a1950",
+    "reviews/fullbook-figure-solution-20261024/16/render/lecture-figures-07.jpg": "157e5967a589dd4b4f46dbf9f20f861ff3a743cdeee600ba730a544ee8586e4a",
+    "reviews/fullbook-figure-solution-20261024/16/render/lecture-pages-01.jpg": "b0516251a463dab57966ac792513faec882e2351101ebddd8b1569e9e1bc48c1",
+    "reviews/fullbook-figure-solution-20261024/16/render/lecture-pages-02.jpg": "013710b664405c89f79cdd5316df12b8907b026fa20155e8a4fcea38341e656d",
+    "reviews/fullbook-figure-solution-20261024/16/render/lecture-pages-03.jpg": "0b4a3b5a0e389dea970e4dafdb50f4ba64cb6da624a1dc377ca5562ce2aefdc6",
+    "reviews/fullbook-figure-solution-20261024/16/render/lecture-pages-04.jpg": "fd82eceaa0a2bee16d050d9cae27c9247adc601366e74f45465862ad2c2dc860",
+    "reviews/fullbook-figure-solution-20261024/16/render/lecture-pages-05.jpg": "d9d0c500e5eadaa3cc16152c97459cc80ec3a10967bfab98100703248cd06565",
+    "reviews/fullbook-figure-solution-20261024/16/render/lecture-pages-06.jpg": "cfe9128c537c190f541bced95fa9f729205469870c8cb022c86cc07d5b75d2c5",
+    "reviews/fullbook-figure-solution-20261024/16/render/lecture-pages-07.jpg": "13837e4a87f19446d94a7519cc7881be8f18ab03c18571a46c2f2ab4792255c9",
+    "reviews/fullbook-figure-solution-20261024/16/render/training-pages-01.jpg": "54157ea221f9291dccd339a76dc1482261ddf18f47df436004c849bb81b42816",
+    "reviews/fullbook-figure-solution-20261024/16/render/training-pages-02.jpg": "0cce4573233667df5dc82f42d3c433fd4ad72f63649cb089052ea40847b7b9e3"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

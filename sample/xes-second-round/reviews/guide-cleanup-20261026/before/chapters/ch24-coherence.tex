@@ -1,0 +1,90 @@
+\section{偏振干涉、相干性与测量}
+\subsection{相干度和偏振重合共同决定可见度}
+令两路随机标量振幅为 $u_1,u_2$，固定归一化偏振矢量为 $\vect e_1,\vect e_2$，两路再引入可控相位 $\phi$。定义
+\[
+ \gamma_{12}=\frac{\langle u_1^*u_2\rangle}{\sqrt{I_1I_2}},
+ \qquad I_j=\langle|u_j|^2\rangle,\qquad |\gamma_{12}|\le1.
+\]
+则平方律探测器记录
+\begin{equation}
+ I=I_1+I_2+
+ 2\sqrt{I_1I_2}\operatorname{Re}
+ \left[\gamma_{12}(\vect e_1^\dagger\vect e_2)\e^{\ii\phi}\right],
+ \qquad
+ V=\frac{2\sqrt{I_1I_2}}{I_1+I_2}
+ |\gamma_{12}|\,|\vect e_1^\dagger\vect e_2|.
+ \label{r2ch24:eq:visibility}
+\end{equation}
+推导只需展开总场模平方并取平均，模的界限来自柯西不等式。偏振矢量本身随机、随时间或空间变化时，不能再机械地把一个标量相干度与一个固定偏振因子相乘，应直接计算互相干矩阵的适当投影。
+
+两束互相正交偏振、即使源自同一单色光，也没有直接强度干涉项。它们经过同一检偏片后，只要投影非零，投影场可能重新干涉。检偏片改变参与探测的分量，同时减少总光强；它不能使原本相互独立的随机光源自动锁相。若两路偏振相同，但强度比为 $4:1$，即使完全相干也只有 $V=4/5$，不能把不完全消光全归因于相干性不足。
+
+\subsection{时间相干、谱宽与曝光时间}
+图~\ref{r2ch24:fig:t19} 中同一源的两路传播延迟差为 $\tau=\Delta\ell/c$（这里 $\Delta\ell$ 是光程差）。对平稳窄带场，其归一化时间相干函数与功率谱的傅里叶变换有关：
+\[
+ \gamma(\tau)=
+ \frac{\int S(\nu)\e^{-2\pi\ii\nu\tau}\dd\nu}
+      {\int S(\nu)\dd\nu}.
+\]
+符号取决于将哪一路定义为延迟路，但 $|\gamma|$ 与可见度不变。谱型决定相干函数的形状。谱宽为 $\Delta\nu$ 时，常用量级估计
+\[
+ \tau_c\sim\frac1{\Delta\nu},\qquad
+ \ell_c\sim\frac{c}{\Delta\nu}\simeq\frac{\lambda_0^2}{\Delta\lambda},
+ \qquad \Delta\lambda\ll\lambda_0.
+\]
+“相干长度”必须说明采用首个零点、$1/\e$ 宽度还是半高宽；不能把量级关系当作精确且普遍的截止。
+\IPfig{t19}{\IPcoherence}{同一光源的两路延迟与可见度包络；包络取决于源谱和所采用的宽度定义。}
+例如 Lorentz 型功率谱以频率半高全宽 $\Delta\nu$ 表示时，
+$|\gamma(\tau)|=\e^{-\pi\Delta\nu|\tau|}$，故 $1/\e$ 光程长度为 $c/(\pi\Delta\nu)$。频率强度谱为高斯、半高全宽 $\Delta\nu$ 时，
+$|\gamma|=\exp[-\pi^2\Delta\nu^2\tau^2/(4\ln2)]$。两条等强窄谱线 $\nu_0\pm\Delta\nu/2$ 则有 $|\gamma|=|\cos(\pi\Delta\nu\tau)|$，可见度会消失后再恢复，并非随延迟单调下降。
+
+两束确定频率差为 $\Delta\nu$ 的光，在中心时刻 $t_c$、曝光时间 $T$ 的矩形时间窗内平均，干涉项乘
+\[
+ \operatorname{sinc}(\pi\Delta\nu T),\qquad
+ \operatorname{sinc}x=\frac{\sin x}{x}.
+\]
+快探测器可记录拍频，长曝光相机可能只记录平均背景。探测器的时间尺度是相干条件的一部分。
+
+\subsection{空间相干与扩展光源}
+空间相干比较同一时刻、不同位置的场；时间相干比较同一位置、不同时间的场。扩展源并不在所有条件下都不相干，而是不同源点对双缝产生的相位不同，强度相加后可能冲淡条纹。
+
+取距双缝 $R$ 的均匀、互不相干线源，横向宽 $b$，双缝间距 $d$，图~\ref{r2ch24:fig:t20} 中源点坐标 $u$ 导致额外相位近似为 $2\pi du/(\lambda R)$。直接对 $u$ 积分得到
+\[
+ \gamma_s(d)=\frac1b\int_{-b/2}^{b/2}
+ \e^{2\pi\ii du/(\lambda R)}\dd u
+ =\operatorname{sinc}\left(\frac{\pi bd}{\lambda R}\right).
+\]
+首个零点 $d=\lambda R/b$，即相干基线随源的角宽 $b/R$ 增大而缩小。若讨论宽度为 $b$ 的相干狭缝发出的衍射角尺度，则写成 $\lambda/b$；两种情形的变量角色不同，须说明所指对象。
+\IPfig{t20}{\IPspatial}{扩展源上不同源元使双缝图样横向错位；可见度由这些图样的强度和决定。}
+若源谱与角分布可分离，且其他条件符合标量近似，时间与空间相干因子才可相乘。屏幕像素的空间平均也会抹平周期过小的条纹；如矩形像素宽 $p$，正弦条纹周期 $\beta$，其可见度再乘 $|\operatorname{sinc}(\pi p/\beta)|$。
+
+\subsection{有限多光束与移动器件}
+$N\ge2$ 束等振幅、相邻相差 $\psi$ 的相干光给出
+\[
+ U=U_0\sum_{j=0}^{N-1}\e^{\ii j\psi}
+ =U_0\e^{\ii(N-1)\psi/2}\frac{\sin(N\psi/2)}{\sin(\psi/2)},
+ \qquad
+ I=I_{\rm single}\frac{\sin^2(N\psi/2)}{\sin^2(\psi/2)} .
+\]
+当 $\psi=2\pi m$ 时应取极限 $I=N^2I_{\rm single}$，而不是把 $0/0$ 当作零。主极大两侧最近零点相差 $4\pi/N$，强度半高全宽与“两侧第一零点间宽度”不是同一个宽度定义。各束强度或初相不同，须保留真实系数求和。
+
+令 $\psi=2\pi m+\varepsilon$，对 $N\gg1$ 的窄主峰，在 $|\varepsilon|\ll1$ 的范围内取分母 $\sin(\varepsilon/2)\simeq\varepsilon/2$，所以
+\[
+ \frac{I}{N^2I_{\rm single}}
+ \simeq\operatorname{sinc}^2\!\left(\frac{N\varepsilon}{2}\right).
+\]
+峰两侧第一零点满足 $N\varepsilon/2=\pm\pi$，于是得到相位全宽 $4\pi/N$。如果要求屏幕上的位置宽度，应再用局部相位梯度 $\dd\psi/\dd x$ 换算；如果要求频率宽度，则用 $\dd\psi/\dd\omega$。同一个阵列的相位宽度不能直接当成具有长度或频率单位的答案。峰高按 $N^2$ 增加、相位宽度按 $1/N$ 缩小，也说明只比较峰高不足以判断整个图样的总功率。
+
+若薄光学元件的复透射率为 $t(x-vt)$，把其周期结构展开为
+$t=\sum_m c_m\e^{\ii mG(x-vt)}$，$G=2\pi/d$。乘以入射 $\e^{-\ii\omega_0t}$，第 $m$ 分量的时间因子为
+$\e^{-\ii(\omega_0+mGv)t}$，所以频移为
+$\Delta\nu_m=mv/d$。该结论来自移动结构的相位，不需要先使用光栅角度公式；传播方向及分辨率留到下一章讨论。
+
+频移和方向变化由同一个相位因子确定：第 $m$ 项的横向波数增加 $mG$，角频率增加 $mGv$，所以满足 $\Delta\omega_m=v\Delta k_{x,m}$。当结构静止或 $m=0$ 时频移为零；反转移动方向时频移反号。这是薄元件、匀速横向平移及所用透射模型下的结果。若换成沿法向运动的反射镜，应按反射的往返相位重新求频移，不能直接把上式中的周期 $d$ 任意替换成波长。
+
+\subsection{从可见条纹到相位读数的精度}
+干涉仪把路径变化转化为相位变化，但同一条强度曲线中还含有器件附加相位与偏振投影。谱宽、曝光和空间平均又会减小调制度，使相同的强度噪声对应更大的相位误差。因此计到条纹并不等于已经测得绝对光程：逐条计数通常只确定相位增量，起始的整数级次仍需标定。白光零光程位置、第二波长或连续扫描可以提供这种标定信息；若附加色散相位尚未处理，零条纹位置和合成相位也会偏离所要测量的几何路径差。
+
+两路相位有零均值高斯抖动、方差 $\sigma_\phi^2$ 时，
+$\langle\e^{\ii\delta\phi}\rangle=\e^{-\sigma_\phi^2/2}$，所以条纹可见度降低而平均相位不变。若平均强度在正交相位附近为
+$I=I_1+I_2+A\cos\phi$，$A=2\sqrt{I_1I_2}|\gamma_{12}||\vect e_1^\dagger\vect e_2|$，则微小强度噪声对应 $\sigma_\phi\simeq\sigma_I/A$。在极大或极小附近一阶斜率为零，不能仍用这条线性误差式。单程光程误差为 $\lambda\sigma_\phi/(2\pi)$，迈克耳孙镜面位移误差还要除以二。

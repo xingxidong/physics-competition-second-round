@@ -1,0 +1,242 @@
+[
+  {
+    "new_number": 1,
+    "label": "r2ch01:pr:n01",
+    "key": "n01",
+    "level": "A",
+    "title": "参数、轨迹与运动方向",
+    "source": "ATLAS:1.1.7; physical14; printed5; dimensioned/generalized and added domain/minimum checks",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 2,
+    "label": "r2ch01:pr:n02",
+    "key": "n02",
+    "level": "A",
+    "title": "匀加速圆周运动中的方向关系",
+    "source": "CHENG:练习2-12; physical44; printed32; added time and zero-speed boundary",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 3,
+    "label": "r2ch01:pr:n03",
+    "key": "n03",
+    "level": "A",
+    "title": "飞行器抛物的两种观察",
+    "source": "ATLAS:1.3.1; physical39-40; printed30-31; generalized and added direction branches",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 4,
+    "label": "r2ch01:pr:n04",
+    "key": "n04",
+    "level": "A",
+    "title": "最近距离不一定意味着相遇",
+    "source": "EDITORIAL:relative-motion diagnostic; compared with chapter1 interception and ATLAS relative-motion section",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 5,
+    "label": "r2ch01:pr:n05",
+    "key": "n05",
+    "level": "A",
+    "title": "光斑在直墙上的运动",
+    "source": "EDITORIAL:geometric-point identity; prepares contact and tangent-rod problems",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 6,
+    "label": "r2ch01:pr:n06",
+    "key": "n06",
+    "level": "A",
+    "title": "扩张圆与直线的交点",
+    "source": "EDITORIAL:implicit constraints and degenerate geometry",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 7,
+    "label": "r2ch01:pr:006",
+    "key": "o06",
+    "level": "A",
+    "title": "三个等时位置确定加速度",
+    "source": "EXISTING:r2ch01:pr:006; preserved label; source ledger retained",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 8,
+    "label": "r2ch01:pr:001",
+    "key": "o01",
+    "level": "B",
+    "title": "极坐标下的斜抛运动",
+    "source": "EXISTING:r2ch01:pr:001; preserved label; source ledger retained",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 9,
+    "label": "r2ch01:pr:003",
+    "key": "o03",
+    "level": "B",
+    "title": "线性阻力火箭与平方阻力着陆",
+    "source": "EXISTING:r2ch01:pr:003; preserved label; source ledger retained",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 10,
+    "label": "r2ch01:pr:004",
+    "key": "o04",
+    "level": "B",
+    "title": "椭圆上四种运动规律",
+    "source": "EXISTING:r2ch01:pr:004; preserved label; source ledger retained",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 11,
+    "label": "r2ch01:pr:005",
+    "key": "o05",
+    "level": "B",
+    "title": "心脏线的最大曲率半径",
+    "source": "EXISTING:r2ch01:pr:005; preserved label; source ledger retained",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 12,
+    "label": "r2ch01:pr:010",
+    "key": "o10",
+    "level": "B",
+    "title": "刚体瞬心与空间瞬心",
+    "source": "EXISTING:r2ch01:pr:010; preserved label; source ledger retained",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 13,
+    "label": "r2ch01:pr:011",
+    "key": "o11",
+    "level": "B",
+    "title": "圆柱与斜杆同时纯滚",
+    "source": "EXISTING:r2ch01:pr:011; preserved label; source ledger retained",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 14,
+    "label": "r2ch01:pr:012",
+    "key": "o12",
+    "level": "B",
+    "title": "转盘推动切杆",
+    "source": "EXISTING:r2ch01:pr:012; preserved label; source ledger retained",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 15,
+    "label": "r2ch01:pr:013",
+    "key": "o13",
+    "level": "B",
+    "title": "从卵形柱面展开的绳",
+    "source": "EXISTING:r2ch01:pr:013; preserved label; source ledger retained",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 16,
+    "label": "r2ch01:pr:014",
+    "key": "o14",
+    "level": "B",
+    "title": "曲柄—套筒—摇杆机构",
+    "source": "EXISTING:r2ch01:pr:014; preserved label; source ledger retained",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 17,
+    "label": "r2ch01:pr:n07",
+    "key": "n07",
+    "level": "B",
+    "title": "有风条件下的往返航程",
+    "source": "ATLAS:1.3.4; physical41-42; printed32-33; rederived in parallel/perpendicular components and added optimization",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 18,
+    "label": "r2ch01:pr:n08",
+    "key": "n08",
+    "level": "B",
+    "title": "旋轮线的曲率与尖点",
+    "source": "ATLAS:1.2.2; physical32-33; printed23-24; shifted phase and clarified cusp limits",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 19,
+    "label": "r2ch01:pr:n09",
+    "key": "n09",
+    "level": "B",
+    "title": "转盘上再次转动的杆",
+    "source": "CHENG:例题2-4; physical78-79; printed66-67; generalized two lengths and fixed inertial components",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 20,
+    "label": "r2ch01:pr:n10",
+    "key": "n10",
+    "level": "B",
+    "title": "两根绳与两级动滑轮",
+    "source": "EDITORIAL:two independent rope constraints; compared with original chapter rope derivation",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 21,
+    "label": "r2ch01:pr:002",
+    "key": "o02",
+    "level": "C",
+    "title": "斜坡上的炮击控制面积",
+    "source": "EXISTING:r2ch01:pr:002; preserved label; source ledger retained",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 22,
+    "label": "r2ch01:pr:007",
+    "key": "o07",
+    "level": "C",
+    "title": "匀速目标的纯追踪曲线",
+    "source": "EXISTING:r2ch01:pr:007; preserved label; source ledger retained",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 23,
+    "label": "r2ch01:pr:008",
+    "key": "o08",
+    "level": "C",
+    "title": "轮上定点滚锥的复合加速度",
+    "source": "EXISTING:r2ch01:pr:008; preserved label; source ledger retained",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  },
+  {
+    "new_number": 24,
+    "label": "r2ch01:pr:009",
+    "key": "o09",
+    "level": "C",
+    "title": "空间刚体的螺旋轴",
+    "source": "EXISTING:r2ch01:pr:009; preserved label; source ledger retained",
+    "solution": "ch01-solutions.tex",
+    "questions": "ch01-practice.tex"
+  }
+]

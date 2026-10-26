@@ -1,0 +1,74 @@
+{
+  "status": "passed",
+  "tag": "15",
+  "filename": "第15章_可编辑TeX与TikZ源码.zip",
+  "sha256": "c0ad9a73b8a1c9eeea02efa4acd3545cb74f96532e5e4fdb585d8db265169436",
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch15-diagrams.tex": "9d6e14a0930777deea00ff5593cd2eeaeecf6209940b52e10609c3d333f2978f",
+    "chapters/ch15-dielectric.tex": "84b9a8314637cd74bdad53c38e47559abbea8e3ed886a2ff7e05c0fe1d8d7f99",
+    "chapters/ch15-energy.tex": "8650127be34bb8bd5ef73d87f94c3600e1b2e80a630cfa800f450403e1c362b3",
+    "chapters/ch15-equilibrium.tex": "bd2a8959231da8acb1c349758b0626ac93855517ac40f7c08d505097757a56d6",
+    "chapters/ch15-examples.tex": "28b3f6f3d65eaf67d9fe8c78e89534c57564c601311c3f6a2acb0dfc2b495ac4",
+    "chapters/ch15-guide.tex": "4e45b0abe7ed17fc64fd46e94d228f27f0a8ec3db9d4964b15e32014421fc279",
+    "chapters/ch15-harmonic-diagram.tex": "e9617e2a8ff1ba3d11bb6317acbd219f305bb0f50bcfb21326b25b60d5b42a6f",
+    "chapters/ch15-harmonics.tex": "763acbc2102bb8afef54b9914122f5bd191f9cddd100e980a30b8771b43f45c5",
+    "chapters/ch15-images.tex": "d22a3bde6ca2ba05f3efc33de8d302bfe4a7c4727b8378118b844b21828c39eb",
+    "chapters/ch15-microscopic.tex": "09d56a2932eac772b1a07a622fac01f96704f6e03f26f480db707059ff7acc49",
+    "chapters/ch15-practice.tex": "5eda0e38debe3acba0e5ef169aebe5f7fc9253ee50826f1e5ed2fe038e51d84f",
+    "chapters/ch15-problem-diagrams.tex": "19c597780ddfc1b4bf43dd17366b7ec958a6b14bf7fe95b3f289370154d0fca0",
+    "chapters/ch15-review-figures.tex": "b70f48789d0d363d67fa9aafbd490fa3c8742c30632cb332cd165662d846d8b7",
+    "chapters/ch15-solutions.tex": "1b8079b43b159c4cbe0c2c275effb6a957649c65f644ceac8a20cd224e9a28e5",
+    "chapters/ch15.tex": "d1f950415874def22c25cf5f583c5af24524cb2b0653be66457b84ed06696d4d",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "source_manifest": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch15-diagrams.tex": "9d6e14a0930777deea00ff5593cd2eeaeecf6209940b52e10609c3d333f2978f",
+    "chapters/ch15-dielectric.tex": "84b9a8314637cd74bdad53c38e47559abbea8e3ed886a2ff7e05c0fe1d8d7f99",
+    "chapters/ch15-energy.tex": "8650127be34bb8bd5ef73d87f94c3600e1b2e80a630cfa800f450403e1c362b3",
+    "chapters/ch15-equilibrium.tex": "bd2a8959231da8acb1c349758b0626ac93855517ac40f7c08d505097757a56d6",
+    "chapters/ch15-examples.tex": "28b3f6f3d65eaf67d9fe8c78e89534c57564c601311c3f6a2acb0dfc2b495ac4",
+    "chapters/ch15-guide.tex": "4e45b0abe7ed17fc64fd46e94d228f27f0a8ec3db9d4964b15e32014421fc279",
+    "chapters/ch15-harmonic-diagram.tex": "e9617e2a8ff1ba3d11bb6317acbd219f305bb0f50bcfb21326b25b60d5b42a6f",
+    "chapters/ch15-harmonics.tex": "763acbc2102bb8afef54b9914122f5bd191f9cddd100e980a30b8771b43f45c5",
+    "chapters/ch15-images.tex": "d22a3bde6ca2ba05f3efc33de8d302bfe4a7c4727b8378118b844b21828c39eb",
+    "chapters/ch15-microscopic.tex": "09d56a2932eac772b1a07a622fac01f96704f6e03f26f480db707059ff7acc49",
+    "chapters/ch15-practice.tex": "5eda0e38debe3acba0e5ef169aebe5f7fc9253ee50826f1e5ed2fe038e51d84f",
+    "chapters/ch15-problem-diagrams.tex": "19c597780ddfc1b4bf43dd17366b7ec958a6b14bf7fe95b3f289370154d0fca0",
+    "chapters/ch15-review-figures.tex": "b70f48789d0d363d67fa9aafbd490fa3c8742c30632cb332cd165662d846d8b7",
+    "chapters/ch15-solutions.tex": "1b8079b43b159c4cbe0c2c275effb6a957649c65f644ceac8a20cd224e9a28e5",
+    "chapters/ch15.tex": "d1f950415874def22c25cf5f583c5af24524cb2b0653be66457b84ed06696d4d",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "main.tex": "4a09501a3cff4ffb5ab15319cee391574bd3d02c8cfdc9a207a9422e3b7902b0",
+    "training.tex": "8f245a1544dc5134323833b071999892d0288cb02e5c01790fcbdefd2ee87fe1",
+    "README.md": "4d57caaa5bc7c6de4ef31c12d87867ac67383bbe67df284b5ff52d8849c97eaf"
+  },
+  "entry_points": [
+    "main.tex",
+    "training.tex"
+  ],
+  "compile_checks": {
+    "main.tex": {
+      "status": "passed",
+      "pages": 68,
+      "pdf_sha256": "74f26e2cb21f1410409c0bc0137cc28f414f17446defba386cfe56f5e9c9a6bc",
+      "project_pdf_sha256": "e5c33e5169954e883d5d985c323b492c602c2f3bbe4ffaba3b332e09fee8cfc7",
+      "same_text": true,
+      "identical_rendered_pages": 68,
+      "compiler_receipt": "15-c0ad9a73b8a1-main-compiler.json",
+      "compiler_receipt_sha256": "b9bd5e333cb9d0bfa6fa4ef9db12562ea6a06cc0803b03628014bfd57ad4a894"
+    },
+    "training.tex": {
+      "status": "passed",
+      "pages": 12,
+      "pdf_sha256": "33f27db047361bb974e0a275b28ec78014cc3765c5c0cebad80e15c66664a919",
+      "project_pdf_sha256": "a2bec01494067fc3926ae4a7bb316157421708299e1cbe9ca5366fcc105ec8ab",
+      "same_text": true,
+      "identical_rendered_pages": 12,
+      "compiler_receipt": "15-c0ad9a73b8a1-training-compiler.json",
+      "compiler_receipt_sha256": "0a19348d57a8e4f8c04cd79d098667bb5f0fedfad69da806837530e4a7face24"
+    }
+  }
+}

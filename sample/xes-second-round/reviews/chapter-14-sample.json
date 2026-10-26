@@ -1,0 +1,80 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "chapter": 14,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 10,
+    "practices": 25,
+    "solutions": 35,
+    "figures": 91,
+    "training_figures": 25
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch14-charge.tex": "2b0cf6f4f89f6b0c402fb966cc4d148117156248ecf59d945a9a3c4b5b9d0b6e",
+    "chapters/ch14-diagrams.tex": "2858f59c7832fa358499829790f3efe88428c304e8528899fa35447ff40df0d0",
+    "chapters/ch14-dipoles.tex": "045bee28c41e533854dbb85548659a2368c9319dfe4a4f43626d5f9c08e98615",
+    "chapters/ch14-energy.tex": "628a2f9685e90edadddbbaebe8a368a3aac5e051422de5d6d748a1c12cc67af2",
+    "chapters/ch14-examples.tex": "3c778cd1b2311a5022f87a745cc1babc28f8f9943359679dc75384cd401c517e",
+    "chapters/ch14-fieldmath.tex": "d1ca1f47e95460a1479fc2013d1e9a9c1a7f468af693644b6016f52427c6ca43",
+    "chapters/ch14-gausspotential.tex": "9cf760386cbe02d5a4cedc673587fbc2c5e352f08b0ab31b55878b829fea0dbf",
+    "chapters/ch14-guide.tex": "d5e8c49ecc100f8da6aa37aa196257feee5edc7fecd2afbf72f241a00263a3e8",
+    "chapters/ch14-polarization.tex": "c0a11d36e656caa07a2bad45e3c37e8c029007685e9b9505cd4244b28b904a88",
+    "chapters/ch14-practice.tex": "396c8e1dd486e5bf9e81761b176da28daafd81c2b46f4c33ef93cf0de8f7661d",
+    "chapters/ch14-review-figures.tex": "ddfe8a775aabde2ad3b76c401b800598879687f2c558f2ba390e4007bc4a61f3",
+    "chapters/ch14-solutions.tex": "ec52247172c0e3cec94f7e6ef1fe57e5e4eeef861fed28984d89e495a8868bc1",
+    "chapters/ch14-symmetric.tex": "8defb46aa25674bcc6c7d672ff82e33041d4c047938cf837cb8a837c1afa15a2",
+    "chapters/ch14.tex": "04ef9227fb2aeedeb877438739dafe09c408c4ea2b86881c6ac46b7ca495fd31",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第14章_静电场_含详解.pdf",
+      "sha256": "a6e7bddc46ed7d8eaea9fa2e335c27b2c79822a9dac34808659e75817b272431",
+      "pages": 62,
+      "figures": 91,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第14章_静电场_无解答.pdf",
+      "sha256": "511737b7e1495d4ec2bf5dc72d124517795a7a9675725294c61f51b0dc199227",
+      "pages": 10,
+      "figures": 25,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第14章_可编辑TeX与TikZ源码.zip",
+    "sha256": "1227e69fb530f6dd3007c840722aa3ae43b9589bb897d3511dc360860daf141e",
+    "files": 19,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/ch14-independent-checks.json"
+  },
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/chapter-14-sample.json",
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/14/visual_editorial_review.json": "5a9ff3e432e9b76d863398145c71471bb18fe04505b53ac5bb35580298316832",
+    "reviews/fullbook-figure-solution-20261024/14/pdf_checks.json": "c978b20c14f403076d96c1a38164e9f72217b2e9a729fead4ce907a8d6a90a22",
+    "reviews/fullbook-figure-solution-20261024/ch14-independent-checks.json": "72c50e791f21a5ea5ba5d78e7efd737c7bae7ed5c8825ee9e15c55c8a52ae821",
+    "reviews/fullbook-figure-solution-20261024/packages/14-package.json": "2d89d2e3a3fc0d21a6f10dd65bcb508268605caf0f6a8d7ac4dd0ba6d79fd441"
+  },
+  "visual_review": "reviews/fullbook-figure-solution-20261024/14/visual_editorial_review.json",
+  "unresolved_findings": [],
+  "release_status": "ready",
+  "review_scope": "展开圆盘四极矩、极化外能量与三段散射；修三维投影、大圆弧及图例，完整保留过程与边界。",
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/14/visual_editorial_review.json"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "published",
+  "revision": "fullbook-figure-solution-20261024",
+  "checks": {
+    "status": "passed",
+    "chapters": 34,
+    "questions": 960,
+    "solutions": 960,
+    "source_packages": 42,
+    "compiled_entries": 76,
+    "blank_pages": 0,
+    "unresolved_findings": []
+  },
+  "release_manifest": "reviews/fullbook-figure-solution-20261024/release_manifest.json",
+  "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/全书修订版",
+  "unresolved_findings": [],
+  "final_integrity": "reviews/fullbook-figure-solution-20261024/final_integrity.json",
+  "final_integrity_sha256": "3d81a37b4c311f1ffc754f4dbce98e7ec81f80300ee4a0bc35c503e66df80d1d"
+}

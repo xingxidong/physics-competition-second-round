@@ -1,0 +1,69 @@
+{
+  "status": "verified_and_copied",
+  "artifacts": [
+    {
+      "chapter": 1,
+      "mode": "lecture",
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第01章_运动学_含详解.pdf",
+      "sha256": "757472a9a5b29605caa0250ad1ed0e708919089f12fd66faeab915126a30ba9c",
+      "pages": 70,
+      "figures": 48
+    },
+    {
+      "chapter": 1,
+      "mode": "training",
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第01章_运动学_无解答.pdf",
+      "sha256": "0aae8a8859a0ff8785b139a4ba3f25947ec1805fe6fb941fdaa00af9e4d06c69",
+      "pages": 9,
+      "figures": 13
+    },
+    {
+      "chapter": 2,
+      "mode": "lecture",
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第02章_动力学_含详解.pdf",
+      "sha256": "bba1e3c21b55db11367e448aab6cd29f6180fbfbe40de58fc6fed2cab423ee72",
+      "pages": 54,
+      "figures": 24
+    },
+    {
+      "chapter": 2,
+      "mode": "training",
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第02章_动力学_无解答.pdf",
+      "sha256": "1b2c8456959e79f085e54d9c7dd43569cbd25a70770652375b6037c41ba4e40c",
+      "pages": 7,
+      "figures": 7
+    },
+    {
+      "chapter": 3,
+      "mode": "lecture",
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第03章_静力学_含详解.pdf",
+      "sha256": "47fd3ab51e73a03a30cf8e21251fe0cb414ba286452d2184d953e2b2460952f1",
+      "pages": 54,
+      "figures": 41
+    },
+    {
+      "chapter": 3,
+      "mode": "training",
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第03章_静力学_无解答.pdf",
+      "sha256": "57a5b29f822fddf2bab186d923d92affb200660d8834c8f3041d5b31d5ef166f",
+      "pages": 8,
+      "figures": 15
+    },
+    {
+      "chapter": 4,
+      "mode": "lecture",
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第04章_简谐振动_含详解.pdf",
+      "sha256": "21792171c0ecc0ffd8cc3310dd560d77331078db99c7b24e03dd9a0abb456ff3",
+      "pages": 51,
+      "figures": 35
+    },
+    {
+      "chapter": 4,
+      "mode": "training",
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第04章_简谐振动_无解答.pdf",
+      "sha256": "677a28628329e9d8a7611d7358f38c5de576287d00a96e5879bee7e7a978f050",
+      "pages": 6,
+      "figures": 9
+    }
+  ]
+}

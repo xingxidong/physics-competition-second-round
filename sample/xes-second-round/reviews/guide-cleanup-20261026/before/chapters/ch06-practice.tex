@@ -1,0 +1,85 @@
+\section{配套习题：刚体}
+\label{r2ch06:sec:practice}
+
+\begingroup
+\RenewDocumentEnvironment{practicebox}{m}{
+\refstepcounter{practice}
+\begin{tcolorbox}[enhanced,breakable,colback=white,colframe=RuleGray,
+boxrule=0.5pt,arc=0mm,title={练~\thepractice\quad #1},fonttitle=\bfseries,
+coltitle=Ink,colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]
+}{\end{tcolorbox}}
+\begin{practicebox}{地月潮汐交换角动量}
+\FullSixBindNextFigure{full:c06:q:pr:001}
+
+地月系统因潮汐摩擦缓慢演化。设地球、月球质量分别为 $M_e,M_m$，地月距离为 $r$；地球自转角速度和月球公转角速度分别为 $\omega_e,\omega_m$。把演化视为缓慢的一系列圆轨道，忽略月球尺寸、地轴倾角和地球绕质心的轨道运动，地球自转惯量为 $I_e$。
+
+(a) 证明
+\[
+ \dot r=-\frac{2\sqrt r\,I_e}{M_m\sqrt{GM_e}}\,\dot\omega_e.
+\]
+(b) 求系统机械能变化率并讨论符号。
+\label{r2ch06:pr:001}
+
+
+\FullSixTideQ
+\end{practicebox}
+
+\begin{practicebox}{绕运动瞬心取矩为何会失效}
+\FullSixBindNextFigure{full:c06:q:pr:002}
+
+考察角速度非零、有限瞬心光滑移动的一段平面运动。刚体的瞬心相对刚体画出本体极迹，故刚体对瞬心的转动惯量 $I(t)$ 一般不是常量。记角速度为 $\omega$、对瞬心的角动量为 $L=I\omega$，外力对瞬心的合力矩为 $M$。
+
+(a) 给出 $M,I,\omega$ 的动力学关系；
+(b) 证明一般 $M\ne\dot L$ 并解释原因；
+(c) 令 $E=I\omega^2/2$，证明 $M\omega=\dot E$，说明动能定理为何仍成立。
+\label{r2ch06:pr:002}
+
+
+\FullSixPoleQ
+\end{practicebox}
+
+\begin{practicebox}{铰接棒槌的定倾角圆锥转动}
+\FullSixBindNextFigure{full:c06:q:pr:003}
+
+棒槌状刚体在 $O$ 点与竖直转轴 $AB$ 铰接，铰链不提供沿切向 $x$ 轴的力矩，机构约束 $OC$ 留在随转轴转动的竖直平面内，并以恒定角速度 $\Omega$ 绕轴作定倾角转动。质量为 $m$，质心为 $C$，$OC=r$。取过质心的主轴：$y$ 沿 $OC$，$x$ 沿环绕竖直轴的切向，$z$ 位于 $OC$ 与竖直轴组成的平面内；相应主转动惯量为 $J_{xx},J_{yy},J_{zz}$。$OC$ 与竖直向下方向夹角为 $\theta$。
+
+有人用“质心离心力与重力对 $O$ 的力矩平衡”得到
+$\cos\theta=g/(\Omega^2r)$。补全这个计算，说明它成立的条件，并给出一般结果。
+\label{r2ch06:pr:003}
+\figSteadyTop
+
+\end{practicebox}
+
+\begin{practicebox}{硬币纯滚动的圆周轨道}
+\FullSixBindNextFigure{full:c06:q:pr:004}
+
+一枚半径为 $r$ 的均匀薄硬币在水平桌面上纯滚动，硬币中心沿半径为 $R$ 的圆周以速率 $v$ 运动。硬币顶部向圆心方向倾斜一个小角 $\varphi$。求 $\varphi$ 应满足的关系。
+\label{r2ch06:pr:004}
+\figRollingCoin
+
+\end{practicebox}
+
+\begin{practicebox}{任意初始平动和转动的台球}
+\FullSixBindNextFigure{full:c06:q:pr:005}
+
+半径为 $a$、质量为 $m$ 的均匀实心台球在水平桌面上被击出，质心初速度 $\vect v_0$ 平行桌面，初角速度 $\vect\omega_0$ 方向任意。滑动摩擦系数为常量 $\mu$。讨论台球之后的运动。
+\label{r2ch06:pr:005}
+
+
+\FullSixBilliardQ
+\end{practicebox}
+
+\begin{practicebox}{质心位于焦点的非均匀椭圆板}
+\FullSixBindNextFigure{full:c06:q:pr:006}
+
+椭圆薄板半长轴、半短轴分别为 $A,B$，焦距参数 $C=\sqrt{A^2-B^2}$。希望通过非均匀面密度使质心恰在一个焦点 $F$。
+
+(a) 以 $F$ 为极点，$\varphi=0$ 指向最近顶点，令面密度只依赖 $\varphi$。构造一种可行密度，求总质量 $m$ 及绕 $F$ 的转动惯量 $J$，并用 $m,A,B$ 表示 $J$；
+
+(b) 将 $m,A,B,C$ 视为已知。板从焦点在上的倒立位置受无穷小扰动后翻滚（取扰动能量趋于零的极限），始终在水平地面上纯滚动，求到达焦点在下的正立位置时的角速度和支持力；
+
+(c) 求中间长轴水平瞬间的支持力和摩擦力。
+\label{r2ch06:pr:006}
+\figEllipseRoll
+
+\end{practicebox}

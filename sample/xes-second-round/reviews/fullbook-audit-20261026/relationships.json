@@ -1,0 +1,212 @@
+{
+  "status": "passed",
+  "inventory_sha256": "0d085db1ed9ca2a6bd79c12588159080649c4b2339a7dc3ec5764f72c41d7de0",
+  "chapters": [
+    {
+      "chapter": "01",
+      "questions": 34,
+      "solutions": 34,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "02",
+      "questions": 27,
+      "solutions": 27,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "03",
+      "questions": 23,
+      "solutions": 23,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "04",
+      "questions": 19,
+      "solutions": 19,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "05",
+      "questions": 11,
+      "solutions": 11,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "06",
+      "questions": 16,
+      "solutions": 16,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "07",
+      "questions": 18,
+      "solutions": 18,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "08",
+      "questions": 18,
+      "solutions": 18,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "09",
+      "questions": 24,
+      "solutions": 24,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "10",
+      "questions": 30,
+      "solutions": 30,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "11",
+      "questions": 26,
+      "solutions": 26,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "12",
+      "questions": 26,
+      "solutions": 26,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "13",
+      "questions": 30,
+      "solutions": 30,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "14",
+      "questions": 35,
+      "solutions": 35,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "15",
+      "questions": 42,
+      "solutions": 42,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "16",
+      "questions": 29,
+      "solutions": 29,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "17",
+      "questions": 22,
+      "solutions": 22,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "18",
+      "questions": 22,
+      "solutions": 22,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "19",
+      "questions": 22,
+      "solutions": 22,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "20",
+      "questions": 34,
+      "solutions": 34,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "21",
+      "questions": 34,
+      "solutions": 34,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "22",
+      "questions": 34,
+      "solutions": 34,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "23",
+      "questions": 26,
+      "solutions": 26,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "24",
+      "questions": 42,
+      "solutions": 42,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "25",
+      "questions": 34,
+      "solutions": 34,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "26",
+      "questions": 26,
+      "solutions": 26,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "27",
+      "questions": 34,
+      "solutions": 34,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "28",
+      "questions": 55,
+      "solutions": 55,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "H1",
+      "questions": 42,
+      "solutions": 42,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "H2",
+      "questions": 27,
+      "solutions": 27,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "H3",
+      "questions": 23,
+      "solutions": 23,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "H4",
+      "questions": 27,
+      "solutions": 27,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "H5",
+      "questions": 23,
+      "solutions": 23,
+      "question_diagram_references_match_one_to_one": true
+    },
+    {
+      "chapter": "H6",
+      "questions": 25,
+      "solutions": 25,
+      "question_diagram_references_match_one_to_one": true
+    }
+  ],
+  "matched_pairs": 960,
+  "unresolved_findings": []
+}

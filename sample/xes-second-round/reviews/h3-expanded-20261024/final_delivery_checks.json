@@ -1,0 +1,77 @@
+{
+  "status": "passed",
+  "protected_sources": 393,
+  "unchanged_previous_outputs": 83,
+  "sources": {
+    "h3-diagrams.tex": "b8964069fdc85d8405537c1808d3405ba6fb32e791e6e03b181cb04e43df645a",
+    "h3-e01.tex": "cbc3240cc9cc8df9df3372053654c7d0d943e8a107248ea2bdce17fd56650b68",
+    "h3-e02.tex": "c07501892fcec0fa959412fb967936a12cbdd2d2f1af73f6080d32bf8d5f07e9",
+    "h3-e03.tex": "95135f466b972e18514353a06b581f05c0327a7464cd0f63e83917ba81c6b543",
+    "h3-e04.tex": "d6ea066b65b21c50ccc0baa0b8f4cc207991fc158b7f849b9e00a07ed1628e9c",
+    "h3-e05.tex": "a409c525136e2c4768dcb30a56a406e73a66be9fb250629d5804c4b2f0b0364f",
+    "h3-e06.tex": "417c5e6fba763223d8933108ee62c30469be33eed24cdc82db1a4248fc2d3645",
+    "h3-e07.tex": "410641045c2264215e811569a37cccfb2d9a557786145c21f4f903656c1b461e",
+    "h3-e08.tex": "b22fea647a4b6047d01f80b3995640346df2bf62daea109423c2dd2990514ba6",
+    "h3-e09.tex": "b4848748fcd62c76b4ffe166716eeb8cab5b4f7ece813c4116cab00b812449ef",
+    "h3-e10.tex": "5e535f2bfe0f7848218993296bd1ef09197ca931d54a1bdfb684175a9e4de781",
+    "h3-e11.tex": "1f05b2822ef4bf4bc7ea5e475566cde1be7201c2251b8c9cf8d179596b68998f",
+    "h3-e12.tex": "a0a29e97013f2d650327e450672363456669405415b206e0dda22726fa24eda3",
+    "h3-e13.tex": "f2b233a28c561c59928a19e817944f511bac0716c8c40ce2a9b3621203b430b4",
+    "h3-fields.tex": "ea08e58b6a682641d80654a4a987a4b4892d1d897004ea0f93127cf96dbf8834",
+    "h3-fourier.tex": "8975a7480a64abc58d01565ceaa300b6898390f341fd6cee3cdff344b17c3821",
+    "h3-indices.tex": "d318a08e37b506d17fc9422ffda0fae9e346d3a4f72818975f491115c2b3a2b8",
+    "h3-p01.tex": "9ff241922f27efb185eb56df5bafc76ef52fc56e2b95907d101416d6947283e8",
+    "h3-p02.tex": "8e1729c928961062480d7744841a6d0011c2c61301a1b0c507ec31debdc94629",
+    "h3-p03.tex": "17b280a9bb963ab49bf7cb5fb421409e375eba3df2ec60100956f98202d05d6c",
+    "h3-p04.tex": "878987e4bf2a611a1964da0acdaa76b364842cd724f8e642cdc3d7aa655a15ba",
+    "h3-p05.tex": "bc6415db03edc4a3c5189d22ae0da1a974b0409d77b6f390ea0b6ce14c428149",
+    "h3-p06.tex": "1643faeec03fbaf2d30bd357eb51465f3454b2ffd399dbdd0bd8e6b0e9a53c86",
+    "h3-p07.tex": "1713a2d2ec8172cf683df49dec561cc5ea763166aed4dffbafbfb7855b36c17b",
+    "h3-p08.tex": "bfeb58508e0ad074f7fedbb56626bb628efccc7f47e2beceeaee653fbf04baa2",
+    "h3-p09.tex": "7e10b8e176e75deafcc200a3f806a87d6ba4f2e5327a7b7c71bb40a245e2b136",
+    "h3-p10.tex": "0ddb12d5370de9b635c37187058172a4cae0490b7bdbcf79525a11c3507eff0b",
+    "h3-pde.tex": "daf677170f54739618165595b2b362d55d425711bd35c8f1c490c28db48a2aaa",
+    "h3-polynomials.tex": "6057689203738665e614f54b571cf0405125a1d7045e0fe28b7fa8df29bc94c6",
+    "h3-practice.tex": "73e8c8bc62594e8776a443065400d53e6e5e74f88e88d5697a691b8eaee31b71",
+    "h3-spectral.tex": "3eab7e47eeb2289fe54fc93009f2ec475cfe2a234d2d87a0da4ba8107c6f9833",
+    "h3-sphere.tex": "ac908374ec0718657ed29dc8b6ba6a77e0333bc57f65f1ccb0d1b8a4bf826d95",
+    "h3-tensors.tex": "d860aadaebd6eb52f021e0232fc9fde0fc44f8a19868b1e7816cf3d4b6d23b61",
+    "h3.tex": "939382bc22e9193363a55347dbdf8b822d61788871e980242dcc42e668bd51c0"
+  },
+  "delivered": {
+    "unit-h3-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_H3_数学工具_含详解.pdf",
+      "sha256": "80bf4f7557a8ab68c978e42dec0e99362348e2b7e32a3c1d0e796916866151ff",
+      "pages": 31,
+      "figures": 62,
+      "status": "sample_reviewed"
+    },
+    "unit-h3-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_H3_数学工具_无解答.pdf",
+      "sha256": "687ecb20bebf40b81a8367f0d5684605c88933ed777224697b853e8709e7761c",
+      "pages": 4,
+      "figures": 10,
+      "status": "sample_reviewed"
+    }
+  },
+  "editable": {
+    "path": "output/pdf/二轮/审阅样章/H3_数学工具_可编辑TeX与TikZ源码.zip",
+    "sha256": "5a7f4cb08970445e9075acc1fa3cefd74eef10f570de52775824e8666ed9d5ce",
+    "files": 39,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ]
+  },
+  "evidence_sha256": {
+    "reviews/h3-expanded-20261024/content_checks.json": "f797ea463bc3701d4c14bb291375ee5d761eb6b04750e7e0809d08922ee70a81",
+    "reviews/h3-expanded-20261024/physics_checks.json": "9cd75c7059e2cde0cad1e4d7dc7d12f61aa7997593d0b272408a9fd48c6bd5cc",
+    "reviews/h3-expanded-20261024/source_audit.json": "fae67550f51a512370ddcafa1da696c93c238ba82ab200474213cb99082df6d4",
+    "reviews/h3-expanded-20261024/package_checks.json": "9db3532f2a4d717e7acf8683ca003b0445f9942d1ab7623454bc58b2f85a7047",
+    "reviews/h3-expanded-20261024/editorial_review.json": "76aaf1627e78b1d00cdb07d90ac4761dacda69039439d78939fa7a3219b4c611",
+    "reviews/h3-expanded-20261024/visual_review.json": "19dbf3de6f6fd4df887c4e04054ad571f7c876571ba508e97ce93f5558f705d5",
+    "reviews/h3-expanded-20261024/pdf_checks.json": "a6c7e1b61341aa5d1a648c9a2d49ce7aeca902b05f199c4ef30361a4f6056528",
+    "reviews/h3-expanded-20261024/bundle_compile_checks.json": "298bc02f7aafb8e9bbcc635d9c476e8fd768e618953fd0d398ec5b1f5072713e"
+  },
+  "errors": []
+}

@@ -1,0 +1,45 @@
+\Ospace{14\baselineskip}
+\begin{practicebox}{B｜圆孔轴上Fresnel亮暗}
+单位振幅平面光照明半径$a$圆孔，观察点在孔后轴上距离$z$。
+在近轴标量模型中求相对无遮屏场的复振幅与强度；
+给最初两个非零半径的亮暗条件，并解释局部增强为何不违反能量守恒。
+\Ofig{p09q}{
+\draw[fill=PaleBlue](0,0)ellipse(.35 and 1);
+\draw[->](-1.5,0)--(4.8,0);
+\fill(4,0)circle(2pt)node[below]{$P$};
+\draw[DeepBlue](0,.8)--(4,0);
+\draw[<->](0,-1.4)--(4,-1.4)node[midway,below]{$z$};
+}{各环带都到同一轴上点，径向变化主要体现在二次传播相位。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+图\ref{h5:fig:p09q}的Fresnel核在轴上为
+$\e^{\ii kz}\e^{\ii k\rho^2/(2z)}/(\ii\lambda z)$。
+作圆对称积分，
+\[
+ U_{\rm ax}=\frac{2\pi\e^{\ii kz}}{\ii\lambda z}
+ \int_0^a\rho\,\e^{\ii k\rho^2/(2z)}\dd\rho
+ =\e^{\ii kz}[1-\e^{\ii\pi a^2/(\lambda z)}].
+\]
+积分中令$v=k\rho^2/(2z)$，
+$\rho\dd\rho=(z/k)\dd v$，
+所以积分是$z(e^{ik a^2/(2z)}-1)/(ik)$；
+乘前因子时$i^2=-1$，得到上式的$1-e^{i\pi a^2/(\lambda z)}$。
+因此相对无遮屏场$U_{\rm free}=\e^{\ii kz}$，
+$I_{\rm ax}/I_{\rm free}=4\sin^2[\pi a^2/(2\lambda z)]$。
+\Ofig{p09s}{
+\draw[->,RuleGray](-.4,0)--(3.4,0)node[right]{$\Re$};
+\draw[->,RuleGray](0,-1.9)--(0,1.9)node[above]{$\Im$};
+\draw[dashed,TextGray](1.5,0)circle(1.5);
+\draw[->,thick,DeepBlue](0,0)--(1.5,0)node[midway,above]{$1$};
+\draw[->,thick,TextGray](1.5,0)--(1.5,-1.5)node[midway,right]{$-\e^{i\chi}$};
+\draw[->,thick,DeepBlue](0,0)--(1.5,-1.5)node[midway,left]{$U/U_{\rm free}$};
+\node[right,align=left]at(3.8,.4){例示$\chi=\pi/2$\\圆心为实轴上的$1$};
+}{解图：归一化振幅$1-\e^{i\chi}$的端点沿以$1$为圆心、半径为1的圆运动；图中坐标等比例放大。}
+由图\ref{h5:fig:p09s}可见，端点距原点在0与2之间变化。
+当$\chi=\pi a^2/(\lambda z)=\pi$，即$a^2=\lambda z$时，第一个亮极大为$4I_{\rm free}$，
+$a^2=2\lambda z$时第一个非零暗极小0。
+此后奇数倍亮、正偶数倍暗；半波带边界$\rho_m^2=m\lambda z$。
+局部增强来自相干重分布，应在整个观察平面上积分强度才能比较总通量。
+这里忽略了孔边矢量效应及倾斜因子，$a/z\ll1$且四次相位误差小才成立；
+不能用大孔半径极限的振荡表达式直接推断真实无遮屏极限。
+\end{solution}\fi

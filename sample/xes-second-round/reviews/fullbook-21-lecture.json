@@ -1,0 +1,170 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "guide-cleanup-20261026",
+  "scope": "删除导学、自检与训练安排；题目、解答和图源逐题一致，沿用此前物理审查。当前分页和图号另行检查，源码包实际解压编译并逐页比对。",
+  "pdf_sha256": "5b0a9da5d25530ff152684da3c73e66124d319e4c06dece86c8ebe1537ddf393",
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch21-diagrams.tex": "88d47b9493ebd4919dfca791dc9c692e21e44b9dee93c0ac4ad4bee57d35ceb5",
+    "chapters/ch21-examples.tex": "c417c9fb51b74f42c76e7226d97a10298207e6bea27d17a80b967f17d17228bc",
+    "chapters/ch21-interface.tex": "40f5220a0919f9ab6a67b05834133c4d49954e607327789e5e3aebbdfd7918bc",
+    "chapters/ch21-interpretation.tex": "b48a8aac8e72b47572d873e35b2426a60c77235cc30e0d1733244a4778381fa9",
+    "chapters/ch21-practice.tex": "ccf3f668b509d699df02bb91e7b36e9a9cfd65268b37af2d5b56a8c8fa4c87d2",
+    "chapters/ch21-rays.tex": "1a07aeeca8eb304c32eb047897c54ffed8aa3f919e82c4af8ad8ff718b757256",
+    "chapters/ch21-review-figures.tex": "34772b4bdbb911d5caa21c5bf1c061655914103a8f11c9b3e56b54e8cf37d8ff",
+    "chapters/ch21-solutions.tex": "9d1976e1991a7b20bba3e2a95e93b0b047f823d62f6222fc33431795b287a2b9",
+    "chapters/ch21-waves.tex": "f9b712f7ae3abdcad0f6803eaa4999cc909e111cd3dd268046877d42ac1a3826",
+    "chapters/ch21.tex": "4a56bd78117decc7e62ea4916f51a366995452c7b8fabd691585e537d17ca4f0",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "checks": {
+    "page_layout": {
+      "status": "passed",
+      "evidence": [
+        "reviews/guide-cleanup-20261026/21/pdf_checks.json",
+        "reviews/guide-cleanup-20261026/source_audit.json",
+        "reviews/guide-cleanup-20261026/REVISION.md",
+        "reviews/guide-cleanup-20261026/visual_review.md",
+        "reviews/guide-cleanup-20261026/21/layout_continuity.json",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-01.jpg",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-02.jpg",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-03.jpg",
+        "reviews/guide-cleanup-20261026/21/layout/training-changed-01.jpg",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-lecture.json",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-training.json"
+      ],
+      "evidence_sha256": {
+        "reviews/guide-cleanup-20261026/21/pdf_checks.json": "c207574fdbd364e49077d862d8ac0d8e2a26bbf5f4287e3d30dd0f4f94996b5b",
+        "reviews/guide-cleanup-20261026/source_audit.json": "ad78d3843fe60de56e924e0ecdcf963bc7e877a04a01b575dd33811854283a83",
+        "reviews/guide-cleanup-20261026/REVISION.md": "30ef2c6e5cceb40e2fd1e082293f9fb9a32e916cc683b696cdff5ad5f4cec22f",
+        "reviews/guide-cleanup-20261026/visual_review.md": "50b06f037bf7c84f06656bc487d067473c1b8811604d8b3eae4f320ac84a1b90",
+        "reviews/guide-cleanup-20261026/21/layout_continuity.json": "76c7fac66acfabd9adc690b48ff7a9fd3aa19f6d601d71285e2fb95135e89e66",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-01.jpg": "a3557b11f60af325b3811c7dcdaef752b19c6db422a573c0a9c1607c946fc943",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-02.jpg": "91c46cc472f0c1210d36953a8e190ea392f2fd20c4776146938402d18dceb0ab",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-03.jpg": "4a1b335f7d557dff9872dc827ff0827f1cb89d117f612f9d904a73ff1911d1c3",
+        "reviews/guide-cleanup-20261026/21/layout/training-changed-01.jpg": "158c4fbad91dfd9311c950074cea58ec9d2522c0d48f78a73940aa994217a7d6",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-lecture.json": "436c39563a5ed3178c1abba8488ab5cf501fdd6b0b08ba1fac6b3eba7dae38e4",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-training.json": "e0a8952e6cb22671dbc622df6a6344c58321161d355536030e2c312d15c14d12"
+      }
+    },
+    "figures": {
+      "status": "passed",
+      "evidence": [
+        "reviews/guide-cleanup-20261026/21/pdf_checks.json",
+        "reviews/guide-cleanup-20261026/source_audit.json",
+        "reviews/guide-cleanup-20261026/REVISION.md",
+        "reviews/guide-cleanup-20261026/visual_review.md",
+        "reviews/guide-cleanup-20261026/21/layout_continuity.json",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-01.jpg",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-02.jpg",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-03.jpg",
+        "reviews/guide-cleanup-20261026/21/layout/training-changed-01.jpg",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-lecture.json",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-training.json"
+      ],
+      "evidence_sha256": {
+        "reviews/guide-cleanup-20261026/21/pdf_checks.json": "c207574fdbd364e49077d862d8ac0d8e2a26bbf5f4287e3d30dd0f4f94996b5b",
+        "reviews/guide-cleanup-20261026/source_audit.json": "ad78d3843fe60de56e924e0ecdcf963bc7e877a04a01b575dd33811854283a83",
+        "reviews/guide-cleanup-20261026/REVISION.md": "30ef2c6e5cceb40e2fd1e082293f9fb9a32e916cc683b696cdff5ad5f4cec22f",
+        "reviews/guide-cleanup-20261026/visual_review.md": "50b06f037bf7c84f06656bc487d067473c1b8811604d8b3eae4f320ac84a1b90",
+        "reviews/guide-cleanup-20261026/21/layout_continuity.json": "76c7fac66acfabd9adc690b48ff7a9fd3aa19f6d601d71285e2fb95135e89e66",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-01.jpg": "a3557b11f60af325b3811c7dcdaef752b19c6db422a573c0a9c1607c946fc943",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-02.jpg": "91c46cc472f0c1210d36953a8e190ea392f2fd20c4776146938402d18dceb0ab",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-03.jpg": "4a1b335f7d557dff9872dc827ff0827f1cb89d117f612f9d904a73ff1911d1c3",
+        "reviews/guide-cleanup-20261026/21/layout/training-changed-01.jpg": "158c4fbad91dfd9311c950074cea58ec9d2522c0d48f78a73940aa994217a7d6",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-lecture.json": "436c39563a5ed3178c1abba8488ab5cf501fdd6b0b08ba1fac6b3eba7dae38e4",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-training.json": "e0a8952e6cb22671dbc622df6a6344c58321161d355536030e2c312d15c14d12"
+      }
+    },
+    "physics": {
+      "status": "passed",
+      "evidence": [
+        "reviews/guide-cleanup-20261026/21/pdf_checks.json",
+        "reviews/guide-cleanup-20261026/source_audit.json",
+        "reviews/guide-cleanup-20261026/REVISION.md",
+        "reviews/guide-cleanup-20261026/visual_review.md",
+        "reviews/guide-cleanup-20261026/21/layout_continuity.json",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-01.jpg",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-02.jpg",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-03.jpg",
+        "reviews/guide-cleanup-20261026/21/layout/training-changed-01.jpg",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-lecture.json",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-training.json"
+      ],
+      "evidence_sha256": {
+        "reviews/guide-cleanup-20261026/21/pdf_checks.json": "c207574fdbd364e49077d862d8ac0d8e2a26bbf5f4287e3d30dd0f4f94996b5b",
+        "reviews/guide-cleanup-20261026/source_audit.json": "ad78d3843fe60de56e924e0ecdcf963bc7e877a04a01b575dd33811854283a83",
+        "reviews/guide-cleanup-20261026/REVISION.md": "30ef2c6e5cceb40e2fd1e082293f9fb9a32e916cc683b696cdff5ad5f4cec22f",
+        "reviews/guide-cleanup-20261026/visual_review.md": "50b06f037bf7c84f06656bc487d067473c1b8811604d8b3eae4f320ac84a1b90",
+        "reviews/guide-cleanup-20261026/21/layout_continuity.json": "76c7fac66acfabd9adc690b48ff7a9fd3aa19f6d601d71285e2fb95135e89e66",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-01.jpg": "a3557b11f60af325b3811c7dcdaef752b19c6db422a573c0a9c1607c946fc943",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-02.jpg": "91c46cc472f0c1210d36953a8e190ea392f2fd20c4776146938402d18dceb0ab",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-03.jpg": "4a1b335f7d557dff9872dc827ff0827f1cb89d117f612f9d904a73ff1911d1c3",
+        "reviews/guide-cleanup-20261026/21/layout/training-changed-01.jpg": "158c4fbad91dfd9311c950074cea58ec9d2522c0d48f78a73940aa994217a7d6",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-lecture.json": "436c39563a5ed3178c1abba8488ab5cf501fdd6b0b08ba1fac6b3eba7dae38e4",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-training.json": "e0a8952e6cb22671dbc622df6a6344c58321161d355536030e2c312d15c14d12"
+      }
+    },
+    "source_completeness": {
+      "status": "passed",
+      "evidence": [
+        "reviews/guide-cleanup-20261026/21/pdf_checks.json",
+        "reviews/guide-cleanup-20261026/source_audit.json",
+        "reviews/guide-cleanup-20261026/REVISION.md",
+        "reviews/guide-cleanup-20261026/visual_review.md",
+        "reviews/guide-cleanup-20261026/21/layout_continuity.json",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-01.jpg",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-02.jpg",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-03.jpg",
+        "reviews/guide-cleanup-20261026/21/layout/training-changed-01.jpg",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-lecture.json",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-training.json"
+      ],
+      "evidence_sha256": {
+        "reviews/guide-cleanup-20261026/21/pdf_checks.json": "c207574fdbd364e49077d862d8ac0d8e2a26bbf5f4287e3d30dd0f4f94996b5b",
+        "reviews/guide-cleanup-20261026/source_audit.json": "ad78d3843fe60de56e924e0ecdcf963bc7e877a04a01b575dd33811854283a83",
+        "reviews/guide-cleanup-20261026/REVISION.md": "30ef2c6e5cceb40e2fd1e082293f9fb9a32e916cc683b696cdff5ad5f4cec22f",
+        "reviews/guide-cleanup-20261026/visual_review.md": "50b06f037bf7c84f06656bc487d067473c1b8811604d8b3eae4f320ac84a1b90",
+        "reviews/guide-cleanup-20261026/21/layout_continuity.json": "76c7fac66acfabd9adc690b48ff7a9fd3aa19f6d601d71285e2fb95135e89e66",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-01.jpg": "a3557b11f60af325b3811c7dcdaef752b19c6db422a573c0a9c1607c946fc943",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-02.jpg": "91c46cc472f0c1210d36953a8e190ea392f2fd20c4776146938402d18dceb0ab",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-03.jpg": "4a1b335f7d557dff9872dc827ff0827f1cb89d117f612f9d904a73ff1911d1c3",
+        "reviews/guide-cleanup-20261026/21/layout/training-changed-01.jpg": "158c4fbad91dfd9311c950074cea58ec9d2522c0d48f78a73940aa994217a7d6",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-lecture.json": "436c39563a5ed3178c1abba8488ab5cf501fdd6b0b08ba1fac6b3eba7dae38e4",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-training.json": "e0a8952e6cb22671dbc622df6a6344c58321161d355536030e2c312d15c14d12"
+      }
+    },
+    "pdf_structure": {
+      "status": "passed",
+      "evidence": [
+        "reviews/guide-cleanup-20261026/21/pdf_checks.json",
+        "reviews/guide-cleanup-20261026/source_audit.json",
+        "reviews/guide-cleanup-20261026/REVISION.md",
+        "reviews/guide-cleanup-20261026/visual_review.md",
+        "reviews/guide-cleanup-20261026/21/layout_continuity.json",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-01.jpg",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-02.jpg",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-03.jpg",
+        "reviews/guide-cleanup-20261026/21/layout/training-changed-01.jpg",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-lecture.json",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-training.json"
+      ],
+      "evidence_sha256": {
+        "reviews/guide-cleanup-20261026/21/pdf_checks.json": "c207574fdbd364e49077d862d8ac0d8e2a26bbf5f4287e3d30dd0f4f94996b5b",
+        "reviews/guide-cleanup-20261026/source_audit.json": "ad78d3843fe60de56e924e0ecdcf963bc7e877a04a01b575dd33811854283a83",
+        "reviews/guide-cleanup-20261026/REVISION.md": "30ef2c6e5cceb40e2fd1e082293f9fb9a32e916cc683b696cdff5ad5f4cec22f",
+        "reviews/guide-cleanup-20261026/visual_review.md": "50b06f037bf7c84f06656bc487d067473c1b8811604d8b3eae4f320ac84a1b90",
+        "reviews/guide-cleanup-20261026/21/layout_continuity.json": "76c7fac66acfabd9adc690b48ff7a9fd3aa19f6d601d71285e2fb95135e89e66",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-01.jpg": "a3557b11f60af325b3811c7dcdaef752b19c6db422a573c0a9c1607c946fc943",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-02.jpg": "91c46cc472f0c1210d36953a8e190ea392f2fd20c4776146938402d18dceb0ab",
+        "reviews/guide-cleanup-20261026/21/layout/lecture-changed-03.jpg": "4a1b335f7d557dff9872dc827ff0827f1cb89d117f612f9d904a73ff1911d1c3",
+        "reviews/guide-cleanup-20261026/21/layout/training-changed-01.jpg": "158c4fbad91dfd9311c950074cea58ec9d2522c0d48f78a73940aa994217a7d6",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-lecture.json": "436c39563a5ed3178c1abba8488ab5cf501fdd6b0b08ba1fac6b3eba7dae38e4",
+        "reviews/guide-cleanup-20261026/before/review-records/fullbook-21-training.json": "e0a8952e6cb22671dbc622df6a6344c58321161d355536030e2c312d15c14d12"
+      }
+    }
+  },
+  "unresolved_findings": []
+}

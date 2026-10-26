@@ -1,0 +1,1520 @@
+{
+  "chapter": "24",
+  "checks": 378,
+  "passed": 378,
+  "failed": [],
+  "details": [
+    {
+      "name": "ch24-examples.tex retained question count",
+      "passed": true
+    },
+    {
+      "name": "ch24-examples.tex full question and subparts 1",
+      "passed": true
+    },
+    {
+      "name": "ch24-examples.tex full question and subparts 2",
+      "passed": true
+    },
+    {
+      "name": "ch24-examples.tex full question and subparts 3",
+      "passed": true
+    },
+    {
+      "name": "ch24-examples.tex full question and subparts 4",
+      "passed": true
+    },
+    {
+      "name": "ch24-examples.tex full question and subparts 5",
+      "passed": true
+    },
+    {
+      "name": "ch24-examples.tex full question and subparts 6",
+      "passed": true
+    },
+    {
+      "name": "ch24-examples.tex full question and subparts 7",
+      "passed": true
+    },
+    {
+      "name": "ch24-examples.tex full question and subparts 8",
+      "passed": true
+    },
+    {
+      "name": "ch24-examples.tex full question and subparts 9",
+      "passed": true
+    },
+    {
+      "name": "ch24-examples.tex full question and subparts 10",
+      "passed": true
+    },
+    {
+      "name": "ch24-examples.tex full question and subparts 11",
+      "passed": true
+    },
+    {
+      "name": "ch24-examples.tex full question and subparts 12",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex retained question count",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 1",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 2",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 3",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 4",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 5",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 6",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 7",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 8",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 9",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 10",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 11",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 12",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 13",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 14",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 15",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 16",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 17",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 18",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 19",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 20",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 21",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 22",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 23",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 24",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 25",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 26",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 27",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 28",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 29",
+      "passed": true
+    },
+    {
+      "name": "ch24-practice.tex full question and subparts 30",
+      "passed": true
+    },
+    {
+      "name": "lecture completed build",
+      "passed": true
+    },
+    {
+      "name": "lecture real unique q/s figure anchors",
+      "passed": true
+    },
+    {
+      "name": "lecture resolved references",
+      "passed": true
+    },
+    {
+      "name": "training completed build",
+      "passed": true
+    },
+    {
+      "name": "training real unique q/s figure anchors",
+      "passed": true
+    },
+    {
+      "name": "training resolved references",
+      "passed": true
+    },
+    {
+      "name": "no source control characters",
+      "passed": true
+    },
+    {
+      "name": "actual two complex fields -3.141592653589793",
+      "passed": true
+    },
+    {
+      "name": "actual two complex fields -2.6179938779914944",
+      "passed": true
+    },
+    {
+      "name": "actual two complex fields -2.0943951023931957",
+      "passed": true
+    },
+    {
+      "name": "actual two complex fields -1.5707963267948966",
+      "passed": true
+    },
+    {
+      "name": "actual two complex fields -1.0471975511965979",
+      "passed": true
+    },
+    {
+      "name": "actual two complex fields -0.5235987755982991",
+      "passed": true
+    },
+    {
+      "name": "actual two complex fields 0.0",
+      "passed": true
+    },
+    {
+      "name": "actual two complex fields 0.5235987755982987",
+      "passed": true
+    },
+    {
+      "name": "actual two complex fields 1.0471975511965974",
+      "passed": true
+    },
+    {
+      "name": "actual two complex fields 1.5707963267948966",
+      "passed": true
+    },
+    {
+      "name": "actual two complex fields 2.094395102393195",
+      "passed": true
+    },
+    {
+      "name": "actual two complex fields 2.617993877991494",
+      "passed": true
+    },
+    {
+      "name": "actual two complex fields 3.141592653589793",
+      "passed": true
+    },
+    {
+      "name": "example unequal fields intensity",
+      "passed": true
+    },
+    {
+      "name": "example unequal fields visibility",
+      "passed": true
+    },
+    {
+      "name": "Young plate fringe period",
+      "passed": true
+    },
+    {
+      "name": "Young plate zero order upward",
+      "passed": true
+    },
+    {
+      "name": "Young center retained absolute order",
+      "passed": true
+    },
+    {
+      "name": "Young extra initial phase shift",
+      "passed": true
+    },
+    {
+      "name": "Young true path difference versus paraxial 0.036",
+      "passed": true
+    },
+    {
+      "name": "Young true path difference versus paraxial -0.000625",
+      "passed": true
+    },
+    {
+      "name": "Young true path difference versus paraxial 0.001",
+      "passed": true
+    },
+    {
+      "name": "crossing waves exact period",
+      "passed": true
+    },
+    {
+      "name": "visibility intensity inverse",
+      "passed": true
+    },
+    {
+      "name": "biprism source/period/overlap (0.2, 0.8)",
+      "passed": true
+    },
+    {
+      "name": "biprism source/period/overlap (0.1, 0.9)",
+      "passed": true
+    },
+    {
+      "name": "biprism source/period/overlap (0.2, 0.9)",
+      "passed": true
+    },
+    {
+      "name": "biprism common bright-order count",
+      "passed": true
+    },
+    {
+      "name": "mirror interferometer virtual separation",
+      "passed": true
+    },
+    {
+      "name": "mirror interferometer period",
+      "passed": true
+    },
+    {
+      "name": "authored real mirror source 0.02",
+      "passed": true
+    },
+    {
+      "name": "authored real mirror bounce 0.02",
+      "passed": true
+    },
+    {
+      "name": "mirror actual vector reflection 0.02",
+      "passed": true
+    },
+    {
+      "name": "authored real mirror source -0.02",
+      "passed": true
+    },
+    {
+      "name": "authored real mirror bounce -0.02",
+      "passed": true
+    },
+    {
+      "name": "mirror actual vector reflection -0.02",
+      "passed": true
+    },
+    {
+      "name": "actual all film reflection paths (1, 1.38, 1.5, 0)",
+      "passed": true
+    },
+    {
+      "name": "actual all film reflection paths (1, 1.38, 1.5, 0.31)",
+      "passed": true
+    },
+    {
+      "name": "actual all film reflection paths (1, 1.38, 1.5, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "actual all film reflection paths (1, 1.38, 1.5, 2.0943951023931953)",
+      "passed": true
+    },
+    {
+      "name": "zero thickness film recovers bare interface 1.5",
+      "passed": true
+    },
+    {
+      "name": "actual all film reflection paths (1, 1.5, 2.25, 0)",
+      "passed": true
+    },
+    {
+      "name": "actual all film reflection paths (1, 1.5, 2.25, 0.31)",
+      "passed": true
+    },
+    {
+      "name": "actual all film reflection paths (1, 1.5, 2.25, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "actual all film reflection paths (1, 1.5, 2.25, 2.0943951023931953)",
+      "passed": true
+    },
+    {
+      "name": "zero thickness film recovers bare interface 2.25",
+      "passed": true
+    },
+    {
+      "name": "actual all film reflection paths (3.4, np.float64(1.8439088914585775), 1, 0)",
+      "passed": true
+    },
+    {
+      "name": "actual all film reflection paths (3.4, np.float64(1.8439088914585775), 1, 0.31)",
+      "passed": true
+    },
+    {
+      "name": "actual all film reflection paths (3.4, np.float64(1.8439088914585775), 1, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "actual all film reflection paths (3.4, np.float64(1.8439088914585775), 1, 2.0943951023931953)",
+      "passed": true
+    },
+    {
+      "name": "zero thickness film recovers bare interface 1",
+      "passed": true
+    },
+    {
+      "name": "actual all film reflection paths (1, 1.33, 1, 0)",
+      "passed": true
+    },
+    {
+      "name": "actual all film reflection paths (1, 1.33, 1, 0.31)",
+      "passed": true
+    },
+    {
+      "name": "actual all film reflection paths (1, 1.33, 1, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "actual all film reflection paths (1, 1.33, 1, 2.0943951023931953)",
+      "passed": true
+    },
+    {
+      "name": "zero thickness film recovers bare interface 1",
+      "passed": true
+    },
+    {
+      "name": "nonideal quarterwave reflectance",
+      "passed": true
+    },
+    {
+      "name": "nonideal film thickness nm",
+      "passed": true
+    },
+    {
+      "name": "ideal AR air to glass",
+      "passed": true
+    },
+    {
+      "name": "ideal semiconductor AR",
+      "passed": true
+    },
+    {
+      "name": "semiconductor bare reflection",
+      "passed": true
+    },
+    {
+      "name": "semiconductor AR thickness",
+      "passed": true
+    },
+    {
+      "name": "off-design film reflectance",
+      "passed": true
+    },
+    {
+      "name": "actual Snell film normal/tangent geometry",
+      "passed": true
+    },
+    {
+      "name": "same output wavefront truly perpendicular",
+      "passed": true
+    },
+    {
+      "name": "soap bright minimum nm",
+      "passed": true
+    },
+    {
+      "name": "soap nonzero dark minimum nm",
+      "passed": true
+    },
+    {
+      "name": "wedge local angle",
+      "passed": true
+    },
+    {
+      "name": "wedge count with both boundaries",
+      "passed": true
+    },
+    {
+      "name": "Newton first dark radius mm",
+      "passed": true
+    },
+    {
+      "name": "Newton sixth dark radius mm",
+      "passed": true
+    },
+    {
+      "name": "Newton measured radius",
+      "passed": true
+    },
+    {
+      "name": "Newton measured central gap",
+      "passed": true
+    },
+    {
+      "name": "Newton liquid squared-radius separation",
+      "passed": true
+    },
+    {
+      "name": "split-lens image distance",
+      "passed": true
+    },
+    {
+      "name": "split-lens image separation",
+      "passed": true
+    },
+    {
+      "name": "split-lens fringe period",
+      "passed": true
+    },
+    {
+      "name": "orthogonal cylinder horizontal dark semiaxis",
+      "passed": true
+    },
+    {
+      "name": "orthogonal cylinder vertical dark semiaxis",
+      "passed": true
+    },
+    {
+      "name": "actual tangent-cylinder nonnegative gap (-0.6, -0.6)",
+      "passed": true
+    },
+    {
+      "name": "actual tangent-cylinder nonnegative gap (-0.6, 0)",
+      "passed": true
+    },
+    {
+      "name": "actual tangent-cylinder nonnegative gap (-0.6, 0.6)",
+      "passed": true
+    },
+    {
+      "name": "actual tangent-cylinder nonnegative gap (0, -0.6)",
+      "passed": true
+    },
+    {
+      "name": "actual tangent-cylinder nonnegative gap (0, 0)",
+      "passed": true
+    },
+    {
+      "name": "actual tangent-cylinder nonnegative gap (0, 0.6)",
+      "passed": true
+    },
+    {
+      "name": "actual tangent-cylinder nonnegative gap (0.6, -0.6)",
+      "passed": true
+    },
+    {
+      "name": "actual tangent-cylinder nonnegative gap (0.6, 0)",
+      "passed": true
+    },
+    {
+      "name": "actual tangent-cylinder nonnegative gap (0.6, 0.6)",
+      "passed": true
+    },
+    {
+      "name": "Michelson twenty central fringes",
+      "passed": true
+    },
+    {
+      "name": "Michelson fifth ring exact angle",
+      "passed": true
+    },
+    {
+      "name": "integer ring count all allowed initial orders",
+      "passed": true
+    },
+    {
+      "name": "specified two edge rings fix initial order",
+      "passed": true
+    },
+    {
+      "name": "large-angle fifth final ring",
+      "passed": true
+    },
+    {
+      "name": "Michelson eighth-fringe displacement nm",
+      "passed": true
+    },
+    {
+      "name": "spectral single-arm range scale",
+      "passed": true
+    },
+    {
+      "name": "two-pass gas index change",
+      "passed": true
+    },
+    {
+      "name": "Airy actual half-maximum root 0.9",
+      "passed": true
+    },
+    {
+      "name": "Airy two different frequency-width routes 0.9",
+      "passed": true
+    },
+    {
+      "name": "Airy composed resonant field unit transmission 0.9",
+      "passed": true
+    },
+    {
+      "name": "Airy actual half-maximum root 0.8",
+      "passed": true
+    },
+    {
+      "name": "Airy two different frequency-width routes 0.8",
+      "passed": true
+    },
+    {
+      "name": "Airy composed resonant field unit transmission 0.8",
+      "passed": true
+    },
+    {
+      "name": "Airy actual half-maximum root 0.2",
+      "passed": true
+    },
+    {
+      "name": "Airy two different frequency-width routes 0.2",
+      "passed": true
+    },
+    {
+      "name": "Airy composed resonant field unit transmission 0.2",
+      "passed": true
+    },
+    {
+      "name": "dielectric cavity integer order",
+      "passed": true
+    },
+    {
+      "name": "waveplate actual unitarity (0, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "waveplate actual unitarity (0, 3.141592653589793)",
+      "passed": true
+    },
+    {
+      "name": "waveplate actual unitarity (0, 1.3)",
+      "passed": true
+    },
+    {
+      "name": "waveplate actual unitarity (22.5, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "waveplate actual unitarity (22.5, 3.141592653589793)",
+      "passed": true
+    },
+    {
+      "name": "waveplate actual unitarity (22.5, 1.3)",
+      "passed": true
+    },
+    {
+      "name": "waveplate actual unitarity (30, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "waveplate actual unitarity (30, 3.141592653589793)",
+      "passed": true
+    },
+    {
+      "name": "waveplate actual unitarity (30, 1.3)",
+      "passed": true
+    },
+    {
+      "name": "waveplate actual unitarity (45, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "waveplate actual unitarity (45, 3.141592653589793)",
+      "passed": true
+    },
+    {
+      "name": "waveplate actual unitarity (45, 1.3)",
+      "passed": true
+    },
+    {
+      "name": "waveplate actual unitarity (73, 1.5707963267948966)",
+      "passed": true
+    },
+    {
+      "name": "waveplate actual unitarity (73, 3.141592653589793)",
+      "passed": true
+    },
+    {
+      "name": "waveplate actual unitarity (73, 1.3)",
+      "passed": true
+    },
+    {
+      "name": "inclined quarterwave Jones output",
+      "passed": true
+    },
+    {
+      "name": "inclined quarterwave component powers",
+      "passed": true
+    },
+    {
+      "name": "inclined quarterwave complex cross term",
+      "passed": true
+    },
+    {
+      "name": "polarization ellipse axis ratio",
+      "passed": true
+    },
+    {
+      "name": "polarization ellipse long axis angle",
+      "passed": true
+    },
+    {
+      "name": "actual lab component phase difference degrees",
+      "passed": true
+    },
+    {
+      "name": "partially polarized eigenvalues",
+      "passed": true
+    },
+    {
+      "name": "phase-compensated real cross term",
+      "passed": true
+    },
+    {
+      "name": "direct linear analyzer maximum",
+      "passed": true
+    },
+    {
+      "name": "direct linear analyzer minimum",
+      "passed": true
+    },
+    {
+      "name": "orthogonal fields direct absence of interference 0",
+      "passed": true
+    },
+    {
+      "name": "common analyzer interference 0",
+      "passed": true
+    },
+    {
+      "name": "orthogonal fields direct absence of interference 0.8",
+      "passed": true
+    },
+    {
+      "name": "common analyzer interference 0.8",
+      "passed": true
+    },
+    {
+      "name": "orthogonal fields direct absence of interference 3.141592653589793",
+      "passed": true
+    },
+    {
+      "name": "common analyzer interference 3.141592653589793",
+      "passed": true
+    },
+    {
+      "name": "orthogonal fields direct absence of interference 6.283185307179586",
+      "passed": true
+    },
+    {
+      "name": "common analyzer interference 6.283185307179586",
+      "passed": true
+    },
+    {
+      "name": "three natural-light polarizers",
+      "passed": true
+    },
+    {
+      "name": "optimized middle polarizer",
+      "passed": true
+    },
+    {
+      "name": "minimal quarterwave thickness um",
+      "passed": true
+    },
+    {
+      "name": "circular analyzer at 60 degrees",
+      "passed": true
+    },
+    {
+      "name": "ten-period wavelength nm",
+      "passed": true
+    },
+    {
+      "name": "wavelength independent uncertainty nm",
+      "passed": true
+    },
+    {
+      "name": "half-wave followed by analyzer",
+      "passed": true
+    },
+    {
+      "name": "reversed analyzer followed by half-wave",
+      "passed": true
+    },
+    {
+      "name": "unequal orthogonal projected powers 63.43494882292202",
+      "passed": true
+    },
+    {
+      "name": "unequal orthogonal projected powers 45",
+      "passed": true
+    },
+    {
+      "name": "imaginary J converted to linear correlation",
+      "passed": true
+    },
+    {
+      "name": "reconstructed component coherence",
+      "passed": true
+    },
+    {
+      "name": "reconstructed polarization invariant",
+      "passed": true
+    },
+    {
+      "name": "reconstructed maximum direction",
+      "passed": true
+    },
+    {
+      "name": "Lorentz direct Fourier integral 0.1",
+      "passed": true
+    },
+    {
+      "name": "Lorentz direct Fourier integral 0.5",
+      "passed": true
+    },
+    {
+      "name": "Lorentz direct Fourier integral 1",
+      "passed": true
+    },
+    {
+      "name": "Lorentz direct Fourier integral 2",
+      "passed": true
+    },
+    {
+      "name": "Lorentz measured visibility",
+      "passed": true
+    },
+    {
+      "name": "Lorentz 1/e optical length",
+      "passed": true
+    },
+    {
+      "name": "double-line first zero optical length",
+      "passed": true
+    },
+    {
+      "name": "double-line first recovery optical length",
+      "passed": true
+    },
+    {
+      "name": "uniform source actual average",
+      "passed": true
+    },
+    {
+      "name": "finite pixel actual average",
+      "passed": true
+    },
+    {
+      "name": "source times pixel contrast",
+      "passed": true
+    },
+    {
+      "name": "damped recovery actual peak time ns",
+      "passed": true
+    },
+    {
+      "name": "damped recovery actual maximum",
+      "passed": true
+    },
+    {
+      "name": "damped recovery true local maximum",
+      "passed": true
+    },
+    {
+      "name": "synthetic wavelength nm",
+      "passed": true
+    },
+    {
+      "name": "synthetic phase selected length nm",
+      "passed": true
+    },
+    {
+      "name": "synthetic coarse standard deviation nm",
+      "passed": true
+    },
+    {
+      "name": "single-wavelength fine standard deviation nm",
+      "passed": true
+    },
+    {
+      "name": "synthetic three-sigma order test",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.08726646259971647), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.08726646259971647), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.08726646259971647), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.08726646259971647), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.08726646259971647), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.08726646259971647), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.08726646259971647), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.08726646259971647), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.08726646259971647), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.08726646259971647), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.08726646259971647), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.08726646259971647), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.08726646259971647), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.08726646259971647), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.08726646259971647), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.08726646259971647), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.08726646259971647), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.08726646259971647), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.08726646259971647), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.08726646259971647), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.08726646259971647), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.08726646259971647), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.08726646259971647), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.08726646259971647), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.08726646259971647), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump direct optical path derivative 0.08726646259971647",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.2617993877991494), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.2617993877991494), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.2617993877991494), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.2617993877991494), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.2617993877991494), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.2617993877991494), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.2617993877991494), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.2617993877991494), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.2617993877991494), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.2617993877991494), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.2617993877991494), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.2617993877991494), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.2617993877991494), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.2617993877991494), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.2617993877991494), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.2617993877991494), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.2617993877991494), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.2617993877991494), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.2617993877991494), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.2617993877991494), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.2617993877991494), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.2617993877991494), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.2617993877991494), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.2617993877991494), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.2617993877991494), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump direct optical path derivative 0.2617993877991494",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.5235987755982988), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.5235987755982988), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.5235987755982988), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.5235987755982988), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.5235987755982988), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.5235987755982988), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.5235987755982988), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.5235987755982988), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.5235987755982988), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.5235987755982988), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.5235987755982988), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.5235987755982988), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.5235987755982988), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.5235987755982988), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.5235987755982988), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.5235987755982988), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.5235987755982988), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.5235987755982988), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.5235987755982988), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.5235987755982988), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.5235987755982988), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.5235987755982988), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.5235987755982988), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.5235987755982988), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.5235987755982988), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump direct optical path derivative 0.5235987755982988",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.6981317007977318), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.6981317007977318), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.6981317007977318), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.6981317007977318), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.6981317007977318), np.float64(0.0))",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.6981317007977318), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.6981317007977318), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.6981317007977318), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.6981317007977318), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.6981317007977318), np.float64(0.5235987755982988))",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.6981317007977318), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.6981317007977318), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.6981317007977318), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.6981317007977318), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.6981317007977318), np.float64(1.0471975511965976))",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.6981317007977318), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.6981317007977318), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.6981317007977318), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.6981317007977318), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.6981317007977318), np.float64(1.5707963267948966))",
+      "passed": true
+    },
+    {
+      "name": "bump actual zero-height intersection (np.float64(0.6981317007977318), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump actual radial endpoint (np.float64(0.6981317007977318), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field transverse (np.float64(0.6981317007977318), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump reflected field unit norm (np.float64(0.6981317007977318), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump polarization actual overlap (np.float64(0.6981317007977318), np.float64(2.356194490192345))",
+      "passed": true
+    },
+    {
+      "name": "bump direct optical path derivative 0.6981317007977318",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (2, 0.1)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (2, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (2, 2.2)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (2, 3.141592653589793)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (3, 0.1)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (3, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (3, 2.2)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (3, 3.141592653589793)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (4, 0.1)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (4, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (4, 2.2)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (4, 3.141592653589793)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (5, 0.1)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (5, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (5, 2.2)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (5, 3.141592653589793)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (6, 0.1)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (6, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (6, 2.2)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (6, 3.141592653589793)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (7, 0.1)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (7, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (7, 2.2)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (7, 3.141592653589793)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (8, 0.1)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (8, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (8, 2.2)",
+      "passed": true
+    },
+    {
+      "name": "all discrete paths explicitly summed (8, 3.141592653589793)",
+      "passed": true
+    },
+    {
+      "name": "normalized N2020 matrix actual half-height (3, np.float64(532.286911467484))",
+      "passed": true
+    },
+    {
+      "name": "normalized N2020 matrix actual half-height (3, 533.3333333333334)",
+      "passed": true
+    },
+    {
+      "name": "normalized N2020 matrix actual half-height (3, np.float64(534.3838776211094))",
+      "passed": true
+    },
+    {
+      "name": "normalized N2020 matrix actual half-height (4, np.float64(399.411098838404))",
+      "passed": true
+    },
+    {
+      "name": "normalized N2020 matrix actual half-height (4, 400.0)",
+      "passed": true
+    },
+    {
+      "name": "normalized N2020 matrix actual half-height (4, np.float64(400.59064030540577))",
+      "passed": true
+    },
+    {
+      "name": "editable real band sample count",
+      "passed": true
+    },
+    {
+      "name": "every authored band sample matches path sum",
+      "passed": true
+    },
+    {
+      "name": "chain visible line orders",
+      "passed": true
+    },
+    {
+      "name": "two line-center spatial periods mm",
+      "passed": true
+    },
+    {
+      "name": "first line-center common bright period mm",
+      "passed": true
+    },
+    {
+      "name": "periodic biprism restricted minimum count",
+      "passed": true
+    },
+    {
+      "name": "periodic biprism realized width",
+      "passed": true
+    },
+    {
+      "name": "triangular weak-phase Fourier coefficient power",
+      "passed": true
+    },
+    {
+      "name": "two moving diffraction orders complete beat cycles 0.13",
+      "passed": true
+    },
+    {
+      "name": "two moving diffraction orders complete beat cycles 0.5",
+      "passed": true
+    },
+    {
+      "name": "two moving diffraction orders complete beat cycles 1.0",
+      "passed": true
+    },
+    {
+      "name": "Gaussian phase actual stochastic mean 0.1",
+      "passed": true
+    },
+    {
+      "name": "Gaussian phase actual stochastic mean 0.6680472308365775",
+      "passed": true
+    },
+    {
+      "name": "Gaussian phase actual stochastic mean 1.2",
+      "passed": true
+    },
+    {
+      "name": "phase jitter optical length nm",
+      "passed": true
+    },
+    {
+      "name": "quadrature read phase uncertainty",
+      "passed": true
+    },
+    {
+      "name": "quadrature Michelson displacement uncertainty nm",
+      "passed": true
+    }
+  ]
+}

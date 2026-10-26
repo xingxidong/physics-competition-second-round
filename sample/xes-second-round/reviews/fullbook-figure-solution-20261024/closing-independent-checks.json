@@ -1,0 +1,170 @@
+[
+  {
+    "script": "check_ch01_ch02.py",
+    "passed": true,
+    "last_output": [
+      "passed 153 checks"
+    ]
+  },
+  {
+    "script": "check_ch03.py",
+    "passed": true,
+    "last_output": [
+      "passed 128 checks"
+    ]
+  },
+  {
+    "script": "check_ch04.py",
+    "passed": true,
+    "last_output": [
+      "passed 66 checks"
+    ]
+  },
+  {
+    "script": "check_ch05.py",
+    "passed": true,
+    "last_output": [
+      "passed 81 checks"
+    ]
+  },
+  {
+    "script": "check_ch06.py",
+    "passed": true,
+    "last_output": [
+      "passed 117 checks"
+    ]
+  },
+  {
+    "script": "check_ch07.py",
+    "passed": true,
+    "last_output": [
+      "passed 114 checks"
+    ]
+  },
+  {
+    "script": "check_ch08.py",
+    "passed": true,
+    "last_output": [
+      "passed 130 of 130 checks"
+    ]
+  },
+  {
+    "script": "check_ch09.py",
+    "passed": true,
+    "last_output": [
+      "passed 105 of 105 checks"
+    ]
+  },
+  {
+    "script": "check_ch10.py",
+    "passed": true,
+    "last_output": [
+      "passed 128 of 128 checks"
+    ]
+  },
+  {
+    "script": "check_ch11.py",
+    "passed": true,
+    "last_output": [
+      "passed 169 of 169 checks"
+    ]
+  },
+  {
+    "script": "check_ch12.py",
+    "passed": true,
+    "last_output": [
+      "passed 128 of 128 checks"
+    ]
+  },
+  {
+    "script": "check_ch13.py",
+    "passed": true,
+    "last_output": [
+      "passed 140 of 140 checks"
+    ]
+  },
+  {
+    "script": "check_ch14.py",
+    "passed": true,
+    "last_output": [
+      "passed 188 of 188 checks"
+    ]
+  },
+  {
+    "script": "check_ch15.py",
+    "passed": true,
+    "last_output": [
+      "passed 302 of 302 checks"
+    ]
+  },
+  {
+    "script": "check_ch16.py",
+    "passed": true,
+    "last_output": [
+      "passed 275 of 275 checks"
+    ]
+  },
+  {
+    "script": "check_ch17.py",
+    "passed": true,
+    "last_output": [
+      "passed 260 of 260 checks"
+    ]
+  },
+  {
+    "script": "check_ch18.py",
+    "passed": true,
+    "last_output": [
+      "passed 257 of 257 checks"
+    ]
+  },
+  {
+    "script": "check_ch19.py",
+    "passed": true,
+    "last_output": [
+      "passed 194 of 194 checks"
+    ]
+  },
+  {
+    "script": "check_ch20.py",
+    "passed": true,
+    "last_output": [
+      "passed 301 of 301 checks"
+    ]
+  },
+  {
+    "script": "check_ch21.py",
+    "passed": true,
+    "last_output": [
+      "passed 436 of 436 checks"
+    ]
+  },
+  {
+    "script": "check_ch22.py",
+    "passed": true,
+    "last_output": [
+      "{\"chapter\": \"22\", \"checks\": 621, \"passed\": 621, \"failed\": []}"
+    ]
+  },
+  {
+    "script": "check_ch23.py",
+    "passed": true,
+    "last_output": [
+      "{\"chapter\": \"23\", \"checks\": 328, \"passed\": 328, \"failed\": []}"
+    ]
+  },
+  {
+    "script": "check_ch24.py",
+    "passed": true,
+    "last_output": [
+      "{\"chapter\": \"24\", \"checks\": 378, \"passed\": 378, \"failed\": []}"
+    ]
+  },
+  {
+    "script": "check_ch25.py",
+    "passed": true,
+    "last_output": [
+      "{\"chapter\": \"25\", \"checks\": 446, \"passed\": 446, \"failed\": []}"
+    ]
+  }
+]

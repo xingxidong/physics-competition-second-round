@@ -1,0 +1,39 @@
+\Espace{12\baselineskip}
+\begin{examplebox}{均匀磁化球的内外场}
+半径$a$的球在真空中具有给定均匀磁化$M=M_0\hat z$，无自由电流。
+求球内外的$H,B$，并检查边界电流及法向连续条件。
+\Efig{e10q}{
+\Esphere\draw[->,DeepBlue,thick](0,-.6)--(0,.7)node[left]{$M$};
+\draw[->](.7,.7)--(1.4,1.4)node[right]{$n$};
+\node[right]at(2,.1){$K_b=M\times n=M_0\sin\theta\,e_\varphi$};
+}{均匀磁化在体内无旋，但在球面形成环向束缚电流。}
+\end{examplebox}
+\begin{solution}
+图\ref{h4:fig:e10q}中$\rho_m=-\nabla\cdot M=0$，
+等效面磁荷为$\sigma_m=M_0\cos\theta$，只有$l=1$角模态。
+取$\psi_{\rm in}=Ar\cos\theta$、$\psi_{\rm out}=B\cos\theta/r^2$。
+无自由面电流给$H_t$连续，即势连续，故$B=Aa^3$。
+真实磁场$B=\mu_0(H+M)$在球内、$B=\mu_0H$在球外；
+$n\cdot(B_{\rm out}-B_{\rm in})=0$给$2A=M_0-A$，
+所以$A=M_0/3$。
+\Efig{e10s}{
+\draw[fill=PaleBlue](0,0)circle(1.2);
+\draw[->,DeepBlue,thick](-.35,-.5)--(-.35,.65)node[above]{$B_{\rm in}$};
+\draw[->,TextGray](.45,.65)--(.45,-.45)node[below]{$H_{\rm in}$};
+\node[right,align=left]at(2.1,.5){$H_{\rm in}=-M/3$\\$B_{\rm in}=2\mu_0M/3$\\外部等效$m=4\pi a^3M/3$};
+}{解图：退磁场反向，并没有使球内真实磁场反向。}
+图\ref{h4:fig:e10s}给最终结果
+\[
+ H_{\rm in}=-M/3,\quad B_{\rm in}=2\mu_0M/3,\qquad
+ B_{\rm out}=\frac{\mu_0}{4\pi r^3}[3(m\cdot\hat r)\hat r-m],
+ \quad m=\frac{4\pi a^3}{3}M.
+\]
+在表面$B_r$两侧均为$2\mu_0M_0\cos\theta/3$；
+$B_\theta$之差为$\mu_0M_0\sin\theta$，
+于是$n\times(B_{\rm out}-B_{\rm in})/\mu_0=K_b$，
+同时检验了符号和$2/3$因子。
+本题给定$M$，不需要再解材料本构关系。
+若球有线性磁化率且置于匀强外场$H_0$，
+才须另解$M=\chi_m(H_0-M/3)$。
+\end{solution}
+

@@ -1,0 +1,456 @@
+{
+  "lecture": {
+    "status": "passed",
+    "pages": 44,
+    "figure_count": 64,
+    "figures": [
+      {
+        "number": 1,
+        "page": 4,
+        "caption": "图9.1：借助同一温度计比较两个系统的热平衡状态"
+      },
+      {
+        "number": 2,
+        "page": 7,
+        "caption": "图9.2：准静态体积功的面积及循环方向，𝑊表示系统对外做功"
+      },
+      {
+        "number": 3,
+        "page": 8,
+        "caption": "图9.3：搅拌器经轴向绝热气体输入机械能"
+      },
+      {
+        "number": 4,
+        "page": 8,
+        "caption": "图9.4：对流胞格与生物条纹；外观相似不等于形成机制相同"
+      },
+      {
+        "number": 5,
+        "page": 9,
+        "caption": "图9.5：相对运动的碰撞柱体；把另一个分子等效为质点"
+      },
+      {
+        "number": 6,
+        "page": 11,
+        "caption": "图9.6：椭圆表示绕法线一周的三维方向环带投影，完整环带立体角为2𝜋sin 𝜃d𝜃"
+      },
+      {
+        "number": 7,
+        "page": 13,
+        "caption": "图9.7：过同一状态的四类准静态过程；绝热线在膨胀侧降得更快"
+      },
+      {
+        "number": 8,
+        "page": 15,
+        "caption": "图9.8：自由膨胀的装置及初末状态，虚线下面积不代表实际功"
+      },
+      {
+        "number": 9,
+        "page": 15,
+        "caption": "图9.9：突然改变外载后的活塞运动；𝑝𝑏为气体在活塞处的边界压强"
+      },
+      {
+        "number": 10,
+        "page": 16,
+        "caption": "图9.10：气团通过节流塞前后，入口压力推动气团、出口气团推动外界"
+      },
+      {
+        "number": 11,
+        "page": 17,
+        "caption": "图9.11：地表受热与大气温度分层；右图示稳定分层中的上升干气团"
+      },
+      {
+        "number": 12,
+        "page": 19,
+        "caption": "图9.12：以同一质量气团或固定流管写能量收支"
+      },
+      {
+        "number": 13,
+        "page": 19,
+        "caption": "图9.13：缓变收缩管道中的准一维气流，轴线方向动量还受管壁压力影响"
+      },
+      {
+        "number": 14,
+        "page": 21,
+        "caption": "图9.14：气体缓慢推动带弹簧的活塞，虚线为弹簧未受力的初始活塞位置"
+      },
+      {
+        "number": 15,
+        "page": 21,
+        "caption": "图9.15：刚性外壁中的双气室，只对左室缓慢加热"
+      },
+      {
+        "number": 16,
+        "page": 22,
+        "caption": "图9.16：两个可视为内部均温的物体通过热导相连"
+      },
+      {
+        "number": 17,
+        "page": 22,
+        "caption": "图9.17：气体缓慢推动带弹簧的活塞，虚线为弹簧未受力的初始活塞位置"
+      },
+      {
+        "number": 18,
+        "page": 23,
+        "caption": "图9.18：弹簧约束产生的准静态直线路径"
+      },
+      {
+        "number": 19,
+        "page": 23,
+        "caption": "图9.19：刚性外壁中的双气室，只对左室缓慢加热"
+      },
+      {
+        "number": 20,
+        "page": 24,
+        "caption": "图9.20：单侧加热后的末态，隔板移向未被加热的一室"
+      },
+      {
+        "number": 21,
+        "page": 24,
+        "caption": "图9.21：两项向内外载必须一起计入外界做功；中间活塞可加速。"
+      },
+      {
+        "number": 22,
+        "page": 24,
+        "caption": "图9.22：横线表示恒定外载，两个圆点才是初末气体平衡态；未把中间过程画成准静态路径。"
+      },
+      {
+        "number": 23,
+        "page": 25,
+        "caption": "图9.23：两种初温不同的气体撤去隔板后混合"
+      },
+      {
+        "number": 24,
+        "page": 25,
+        "caption": "图9.24：末态撤板后两组分混合；粒子符号只表示摩尔数比例，不代表分子几何大小。"
+      },
+      {
+        "number": 25,
+        "page": 26,
+        "caption": "图9.25：题设只指定实线多方路径；温度和热量的符号由第一定律求出。"
+      },
+      {
+        "number": 26,
+        "page": 26,
+        "caption": "图9.26：同一起点的多方膨胀和可逆绝热膨胀"
+      },
+      {
+        "number": 27,
+        "page": 27,
+        "caption": "图9.27：气源向刚性绝热罐充气，系统边界上有质量和焓流入"
+      },
+      {
+        "number": 28,
+        "page": 27,
+        "caption": "图9.28：气源向刚性绝热罐充气，系统边界上有质量和焓流入"
+      },
+      {
+        "number": 29,
+        "page": 28,
+        "caption": "图9.29：出口马赫数使用当地静温定义；气源状态给出本流动的停滞状态。"
+      },
+      {
+        "number": 30,
+        "page": 28,
+        "caption": "图9.30：两轴用同一气源焓归一化；出口点的焓份额为1/1.128。"
+      },
+      {
+        "number": 31,
+        "page": 29,
+        "caption": "图9.31：热板和冷板之间放置两层辐射屏"
+      },
+      {
+        "number": 32,
+        "page": 29,
+        "caption": "图9.32：均分的是𝑇4 的差，因而三间隙净辐射热流相同，温度本身不等差。"
+      },
+      {
+        "number": 33,
+        "page": 30,
+        "caption": "图9.33：两条连接相同初末状态的准静态路径"
+      },
+      {
+        "number": 34,
+        "page": 30,
+        "caption": "图9.34：分子的实验室速度为两种运动之和；有序流动动能单独列出。"
+      },
+      {
+        "number": 35,
+        "page": 30,
+        "caption": "图9.35：给定曲线决定内能积分；同一温区的等容和绝热过程需分别求热与功。"
+      },
+      {
+        "number": 36,
+        "page": 31,
+        "caption": "图9.36：小孔逸出使容器失去粒子，也带走能量"
+      },
+      {
+        "number": 37,
+        "page": 31,
+        "caption": "图9.37：两种气体已混在同一室内；活塞压缩的是共同体积。"
+      },
+      {
+        "number": 38,
+        "page": 31,
+        "caption": "图9.38：外压分两级降低，每一级结束后气体和活塞恢复静止平衡"
+      },
+      {
+        "number": 39,
+        "page": 32,
+        "caption": "图9.39：输入轴功与电功的路径不同，两者都穿过所示整体边界。"
+      },
+      {
+        "number": 40,
+        "page": 32,
+        "caption": "图9.40：真空侧弹簧被气体压缩，活塞自重忽略"
+      },
+      {
+        "number": 41,
+        "page": 32,
+        "caption": "图9.41：两个可视为内部均温的物体通过热导相连"
+      },
+      {
+        "number": 42,
+        "page": 33,
+        "caption": "图9.42：球的储能按体积计算，辐射功率按表面积计算。"
+      },
+      {
+        "number": 43,
+        "page": 33,
+        "caption": "图9.43：环境递减率由两个实际温度点确定，横轴低温区间省略；气团的温度响应须另外求出。"
+      },
+      {
+        "number": 44,
+        "page": 33,
+        "caption": "图9.44：两处均为小幅收缩，图中形变放大；两种初始马赫数须分别代入动力学关系。"
+      },
+      {
+        "number": 45,
+        "page": 34,
+        "caption": "图9.45：来流的静压与迎流口的停滞压不同；比较两种估计时须采用同一误差分母。"
+      },
+      {
+        "number": 46,
+        "page": 34,
+        "caption": "图9.46：初始罐内已有物质和内能；输入焓只乘新增物质量。"
+      },
+      {
+        "number": 47,
+        "page": 34,
+        "caption": "图9.47：竖直管中的小活塞，微小位移引起气体的绝热回复力"
+      },
+      {
+        "number": 48,
+        "page": 35,
+        "caption": "图9.48：同心球形辐射屏，黑壳内外两面的辐射面积不同"
+      },
+      {
+        "number": 49,
+        "page": 35,
+        "caption": "图9.49：两路径间阴影矩形给出功差；纵横刻度均按真实倍数绘制。"
+      },
+      {
+        "number": 50,
+        "page": 36,
+        "caption": "图9.50：总能量保持不变，停止前后的区别在整体动能与随机平动内能的分配。"
+      },
+      {
+        "number": 51,
+        "page": 36,
+        "caption": "图9.51：曲线由变热容的积分关系生成，末体积不是某个固定绝热指数的幂律结果。"
+      },
+      {
+        "number": 52,
+        "page": 37,
+        "caption": "图9.52：小孔逸出过程中剩余气体沿𝑇/𝑇0 = (𝑁/𝑁0)1/3 变化"
+      },
+      {
+        "number": 53,
+        "page": 37,
+        "caption": "图9.53：各组分具有共同温升；分压依摩尔分数分配，不使用两个互不相容的温度。"
+      },
+      {
+        "number": 54,
+        "page": 38,
+        "caption": "图9.54：同一初态和末压下，阶段越细，终温越低，整体对外功越大。"
+      },
+      {
+        "number": 55,
+        "page": 39,
+        "caption": "图9.55：箭头都指向包括内部部件的整体；温升由同一份总内能增加决定。"
+      },
+      {
+        "number": 56,
+        "page": 39,
+        "caption": "图9.56：先由同一高度的力学平衡连接温度与弹簧压缩，再将输入能量分配到两项储能。"
+      },
+      {
+        "number": 57,
+        "page": 40,
+        "caption": "图9.57：绝热整体内两物体从两侧接近公共温度；纵轴从300 K 起，以免压缩温差细节"
+      },
+      {
+        "number": 58,
+        "page": 40,
+        "caption": "图9.58：半径加倍使冷却时间尺度加倍；同一温度处的小球降温速率与半径成反比。"
+      },
+      {
+        "number": 59,
+        "page": 41,
+        "caption": "图9.59：曲线只表示忽略混合和阻力的局部小振动；周期对应一个完整余弦周期。"
+      },
+      {
+        "number": 60,
+        "page": 41,
+        "caption": "图9.60：把同一收缩量分别映射到速度、压强和温度；每行的三项还须满足连续性。"
+      },
+      {
+        "number": 61,
+        "page": 42,
+        "caption": "图9.61：纵轴画较小的压强增量以显示差别；题目所问相对误差仍以完整停滞压强为分母。"
+      },
+      {
+        "number": 62,
+        "page": 43,
+        "caption": "图9.62：入口能量包括推动功；罐内储能用内能，入口输运用焓。"
+      },
+      {
+        "number": 63,
+        "page": 43,
+        "caption": "图9.63：活塞上移使压强降低，新增合力向下；恒外压和重力已在平衡式中相消。"
+      },
+      {
+        "number": 64,
+        "page": 44,
+        "caption": "图9.64：用内球和外壳各自的辐射面积连接同一净功率，不能把两个间隙当作等面积平板。"
+      }
+    ],
+    "pdf_sha256": "7940addaff7ed8644fff8ea9830df5074da4bfec92d7c3f27f4aeeeb15183fd0",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch09-applications.tex": "637c4f16328bd6757234d85a930663ab3c42c532c5e383a21170a50278131bf6",
+      "chapters/ch09-diagrams.tex": "4dbc7ea16b72a4c417f83abc8802e27bb84d0a91ba42fde1db223ee40c7d8db2",
+      "chapters/ch09-equilibrium.tex": "102c242d628b8ac56da4a6aa1350b7ac42261b1e0192027d4cef3a1b0aa2007a",
+      "chapters/ch09-examples.tex": "6d49e5fe222bf16429fbb3cb1c33887e349304a8f216fb4c105137b8fea7786c",
+      "chapters/ch09-first-law.tex": "acb8dc3745bc92d51fd1c7ee569a34ed7527e107513a364417af93c478f504cb",
+      "chapters/ch09-ideal-gas.tex": "6f5064d1727ce10c93caef5ff7b6819bb5a50d2456eb7fb57515c57ea2925396",
+      "chapters/ch09-open-system.tex": "729c6f61debcd43e6ac59c97abbe231438b53f373ba8e879e671648b22c19402",
+      "chapters/ch09-practice.tex": "5a28bce7f2e11f698c1a3feb17ffe978af48c53861aa60940b3831045696ddb5",
+      "chapters/ch09-review-figures.tex": "f226251d7b41568d9b72f0febf62470d311da72eaabbc06d63fd4c560211556c",
+      "chapters/ch09-solutions.tex": "76e5adcdd57f941fbbc6646a0b08b213bd6808c5d6801da33a62df49754ac062",
+      "chapters/ch09.tex": "1e33f2571e7563d0005eb7c9847eed03b9240fc1f2c2b11e5260309356960cfa",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  },
+  "training": {
+    "status": "passed",
+    "pages": 7,
+    "figure_count": 16,
+    "figures": [
+      {
+        "number": 1,
+        "page": 2,
+        "caption": "图9.1：两条连接相同初末状态的准静态路径"
+      },
+      {
+        "number": 2,
+        "page": 2,
+        "caption": "图9.2：分子的实验室速度为两种运动之和；有序流动动能单独列出。"
+      },
+      {
+        "number": 3,
+        "page": 3,
+        "caption": "图9.3：给定曲线决定内能积分；同一温区的等容和绝热过程需分别求热与功。"
+      },
+      {
+        "number": 4,
+        "page": 3,
+        "caption": "图9.4：小孔逸出使容器失去粒子，也带走能量"
+      },
+      {
+        "number": 5,
+        "page": 3,
+        "caption": "图9.5：两种气体已混在同一室内；活塞压缩的是共同体积。"
+      },
+      {
+        "number": 6,
+        "page": 4,
+        "caption": "图9.6：外压分两级降低，每一级结束后气体和活塞恢复静止平衡"
+      },
+      {
+        "number": 7,
+        "page": 4,
+        "caption": "图9.7：输入轴功与电功的路径不同，两者都穿过所示整体边界。"
+      },
+      {
+        "number": 8,
+        "page": 5,
+        "caption": "图9.8：真空侧弹簧被气体压缩，活塞自重忽略"
+      },
+      {
+        "number": 9,
+        "page": 5,
+        "caption": "图9.9：两个可视为内部均温的物体通过热导相连"
+      },
+      {
+        "number": 10,
+        "page": 5,
+        "caption": "图9.10：球的储能按体积计算，辐射功率按表面积计算。"
+      },
+      {
+        "number": 11,
+        "page": 6,
+        "caption": "图9.11：环境递减率由两个实际温度点确定，横轴低温区间省略；气团的温度响应须另外求出。"
+      },
+      {
+        "number": 12,
+        "page": 6,
+        "caption": "图9.12：两处均为小幅收缩，图中形变放大；两种初始马赫数须分别代入动力学关系。"
+      },
+      {
+        "number": 13,
+        "page": 6,
+        "caption": "图9.13：来流的静压与迎流口的停滞压不同；比较两种估计时须采用同一误差分母。"
+      },
+      {
+        "number": 14,
+        "page": 7,
+        "caption": "图9.14：初始罐内已有物质和内能；输入焓只乘新增物质量。"
+      },
+      {
+        "number": 15,
+        "page": 7,
+        "caption": "图9.15：竖直管中的小活塞，微小位移引起气体的绝热回复力"
+      },
+      {
+        "number": 16,
+        "page": 7,
+        "caption": "图9.16：同心球形辐射屏，黑壳内外两面的辐射面积不同"
+      }
+    ],
+    "pdf_sha256": "c11aa72789d04222c90a80b6f0799e0422bdbb3c90d0c55e23e999323022e680",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch09-applications.tex": "637c4f16328bd6757234d85a930663ab3c42c532c5e383a21170a50278131bf6",
+      "chapters/ch09-diagrams.tex": "4dbc7ea16b72a4c417f83abc8802e27bb84d0a91ba42fde1db223ee40c7d8db2",
+      "chapters/ch09-equilibrium.tex": "102c242d628b8ac56da4a6aa1350b7ac42261b1e0192027d4cef3a1b0aa2007a",
+      "chapters/ch09-examples.tex": "6d49e5fe222bf16429fbb3cb1c33887e349304a8f216fb4c105137b8fea7786c",
+      "chapters/ch09-first-law.tex": "acb8dc3745bc92d51fd1c7ee569a34ed7527e107513a364417af93c478f504cb",
+      "chapters/ch09-ideal-gas.tex": "6f5064d1727ce10c93caef5ff7b6819bb5a50d2456eb7fb57515c57ea2925396",
+      "chapters/ch09-open-system.tex": "729c6f61debcd43e6ac59c97abbe231438b53f373ba8e879e671648b22c19402",
+      "chapters/ch09-practice.tex": "5a28bce7f2e11f698c1a3feb17ffe978af48c53861aa60940b3831045696ddb5",
+      "chapters/ch09-review-figures.tex": "f226251d7b41568d9b72f0febf62470d311da72eaabbc06d63fd4c560211556c",
+      "chapters/ch09-solutions.tex": "76e5adcdd57f941fbbc6646a0b08b213bd6808c5d6801da33a62df49754ac062",
+      "chapters/ch09.tex": "1e33f2571e7563d0005eb7c9847eed03b9240fc1f2c2b11e5260309356960cfa",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+% Editable vector diagrams; source correspondence is recorded in the review ledger.
+\newcommand{\ChFifteenSolutionDraw}[3]{%
+\begingroup\let\ChFifteenSavedCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\ChFifteenSavedCaption{#3\label{#1}}}#2\endgroup}
+\newcommand{\ChFifteenBreakdown}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \j/\lab in {0/{周期性束缚势},1/{外场势能},2/{叠加后的倾斜势垒}}{
+\begin{scope}[xshift=4.65*\j cm]
+\draw[axis](-.2,0)--(3.8,0)node[right]{$x$};\draw[axis](0,-1)--(0,1.1)node[above]{$U$};
+\node[below,align=center]at(1.8,-1.1){\small\lab};
+\ifnum\j=0\draw[curve,domain=0:3.5,samples=90]plot(\x,{.22*cos(360*\x)+.5});\fi
+\ifnum\j=1\draw[curve](0,.8)--(3.5,-.8);\node[above]at(2.3,.4){$qE_x>0$};\fi
+\ifnum\j=2\draw[curve,domain=0:3.5,samples=90]plot(\x,{.22*cos(360*\x)+.8-.46*\x});\draw[vector](.6,.6)--(2.4,-.25);\fi
+\end{scope}}
+\end{tikzpicture}\bookcaption{周期性势能与外场的线性势能叠加。沿下坡方向的势垒降低；曲线为机制示意，具体击穿还取决于碰撞、材料和场强。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenDomains}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.9]
+\begin{scope}\filldraw[fill=RuleGray,draw=Ink]plot[smooth cycle]coordinates{(-1,-1)(-1.2,.6)(-.4,1.1)(.8,.7)(1,-.8)(.1,-1.2)};\node at(0,0){金属};\node at(0,1.65){非金属外部};\node at(0,-1.8){实体导体};\end{scope}
+\begin{scope}[xshift=4.8cm]\filldraw[fill=RuleGray,even odd rule](0,0)circle(1.35)(0,0)circle(.8);\node at(0,0){空腔};\node at(0,1.7){金属壳};\node at(0,-1.8){腔内属于非金属区域};\end{scope}
+\begin{scope}[xshift=10cm]\filldraw[fill=RuleGray,even odd rule](0,0)circle(1.35)(0,0)circle(.9);\filldraw[fill=RuleGray](0,0)ellipse(.35 and .55);\node[right]at(1.5,.4){金属};\draw[guide](1.5,.3)--(.95,.3);\node at(0,-1.8){腔中另有孤立导体};\end{scope}
+\end{tikzpicture}\bookcaption{金属材料内部与几何内部应区别。封闭空腔和壳内的间隙仍是需要求场的区域。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenSurface}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\foreach \j/\title in {0/{总场},1/{局部面元自场},2/{其余电荷的场}}{
+\begin{scope}[xshift=4.8*\j cm]
+\fill[RuleGray](-1.2,-1.1)rectangle(0,1.1);\draw[ground](0,-1.1)--(0,1.1);\node at(-.6,1.5){\small\title};
+\ifnum\j=0 \node at(-.7,0){$0$};\foreach\y in {-.7,0,.7}\draw[vector](0,\y)--(1.3,\y);\node[below]at(.8,-1.2){$\sigma/\varepsilon_0$};\fi
+\ifnum\j=1 \foreach\y in {-.7,0,.7}{\draw[vector](0,\y)--(.8,\y);\draw[vector](0,\y)--(-.8,\y);}\node[below]at(0,-1.2){两侧 $\pm\sigma/(2\varepsilon_0)$};\fi
+\ifnum\j=2 \foreach\y in {-.7,0,.7}\draw[vector](-1,\y)--(1,\y);\node[below]at(0,-1.2){两侧均为 $\sigma/(2\varepsilon_0)$};\fi
+\end{scope}}
+\node at(2.5,0){$=$};\node at(7.3,0){$+$};
+\end{tikzpicture}\bookcaption{正面电荷附近的场分解。局部面元自场在两侧反向，其余电荷的场连续；两侧总场平均给出计算受力所需的场。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenBoundary}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\draw[guide](-.3,-.2)rectangle(5.6,3.4);\node at(2.7,3){外问题 $D\to\infty$};
+\foreach\x/\y/\txt in {1/1.9/{$V_1$},4.3/2/{$V_2$},1.3/.5/{$Q_1$},3.6/.6/{$Q_2$}}{\filldraw[fill=RuleGray](\x,\y)ellipse(.65 and .4);\node at(\x,\y){\txt};}
+\node at(2.7,1.45){$\rho(\vect r)$};
+\begin{scope}[xshift=7cm]\filldraw[fill=RuleGray](-.3,-.2)rectangle(5.6,3.4);\filldraw[fill=white](2.65,1.6)ellipse(2.55 and 1.4);\filldraw[fill=RuleGray](1.5,1.4)ellipse(.65 and .45);\node at(1.5,1.4){$V_1$};\filldraw[fill=RuleGray](3.9,.9)ellipse(.55 and .4);\node at(3.9,.9){$Q_1$};\node at(3.7,2){$\rho(\vect r)$};\node at(2.7,3.7){内问题：腔壁 $V_0=0$};\end{scope}
+\end{tikzpicture}\bookcaption{规定电势的边界和规定总电荷的等势边界可以并存。封闭内问题可选包围腔壁为电势参考。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenPlates}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\foreach\x/\i in {0/1,3/2,6/3,10/n}{\filldraw[fill=RuleGray](\x,0)rectangle(\x+.15,2.8);\node[above]at(\x,3){板 $\i$};\node[below]at(\x,.0){$\sigma_{\i}$};}
+\node at(8,1.4){$\cdots$};\node at(1.5,1.4){$D_{12}$};\node at(4.5,1.4){$D_{23}$};\node[left]at(-.3,1.4){左外侧};\node[right]at(10.5,1.4){右外侧};
+\node[rotate=90]at(-.25,2){$\sigma_{1L}$};\node[rotate=90]at(.45,2){$\sigma_{1R}$};\node[rotate=90]at(2.65,2){$\sigma_{2L}$};\node[rotate=90]at(3.5,2){$\sigma_{2R}$};\draw[axis](0,-.9)--(10.5,-.9)node[right]{$x$};
+\end{tikzpicture}\bookcaption{各板的左右表面须分开计量。相邻表面电荷相反，但最外两面还取决于远处是否有额外背景场。}
+\begin{tikzpicture}
+\foreach\x/\lab in {0/{$D_{12}$},4/{$D_{23}$},8/{$D_{n-1,n}$}}{
+\draw[ground](\x,0)--(\x,1.4)(\x+.3,0)--(\x+.3,1.4);\draw(\x-1,.7)--(\x,.7)(\x+.3,.7)--(\x+1.5,.7);\node[above]at(\x+.15,1.5){\lab};\draw[component](\x+.15,1.25)--(\x+.15,.9);}
+\draw(1.5,.7)--(3,.7);\fill(2.25,.7)circle(1.5pt);\draw(2.25,.7)--(2.25,-.25);\node[below]at(2.25,-.25){连通导体节点};\node at(6.4,.7){$\cdots$};
+\end{tikzpicture}\bookcaption{将板间场区对应到电容支路，金属部分对应到等势节点。额外连接或带电栅极须通过节点电荷约束处理。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenShells}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.9]
+\filldraw[fill=RuleGray](0,0)circle(.5);
+\foreach\r in {1.1,1.8,2.5}{\path[fill=RuleGray,even odd rule](0,0)circle(\r)(0,0)circle({\r-.12});\draw(0,0)circle(\r)(0,0)circle({\r-.12});}
+\node at(0,0){$Q_0$};\draw[component](0,0)--(45:1.1)node[above right]{$a$};\draw[component](0,0)--(-20:1.8)node[right]{$b$};\node at(0,-3){球壳／柱壳横截面};
+\begin{scope}[xshift=7cm]\draw[axis](0,0)--(4.2,0)node[right]{$r$};\draw[axis](0,0)--(0,2.8)node[above]{$E_r$};\draw[curve,domain=.7:1.5,samples=35]plot(\x,{1.1/(\x*\x)});\draw[curve](0,0)--(.7,0)(1.5,0)--(3.8,0);\draw[guide](.7,0)--(.7,2.5)(1.5,0)--(1.5,1);\node[below]at(.7,0){$a$};\node[below]at(1.5,0){$b$};\node[align=center]at(2.7,1.9){球间隙：$E\propto r^{-2}$\\柱间隙：$E\propto r^{-1}$};\end{scope}
+\end{tikzpicture}\bookcaption{同心导体表面与各非金属间隙。右图以带相反电荷的两端球电容为例，金属及外侧区域的场为零。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenPlaneImage}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\fill[RuleGray](-2,-.6)rectangle(2,0);\draw[ground](-2,0)--(2,0);\draw[axis](0,-.3)--(0,2.5)node[above]{$z$};\fill[DeepBlue](0,1.65)circle(2pt)node[right]{$q,\vect R$};\draw[<->](.65,0)--(.65,1.65)node[midway,right]{$h$};\foreach\x in {-1.7,-1.2,-.6,0,.6,1.2,1.7}\node at(\x,-.18){$-$};\node at(0,-1){实际接地平面，$\sigma(s)$};
+\begin{scope}[xshift=7cm]\draw[guide](-2,0)--(2,0)node[right]{$\varphi=0$};\draw[axis](0,-2.1)--(0,2.5)node[above]{$z$};\fill[DeepBlue](0,1.65)circle(2pt)node[right]{$q$};\fill[Ink](0,-1.65)circle(2pt)node[right]{$-q,\vect R^*$};\draw[guide](0,1.65)--(1.6,0)--(0,-1.65);\node at(0,-2.6){辅助电荷模型（仅上半空间有效）};\end{scope}
+\end{tikzpicture}\bookcaption{平面反射保持边界点到真实电荷与像电荷的距离相等。真实导体内没有像点电荷。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenSphereImage}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[scale=.82]
+\filldraw[fill=RuleGray](0,0)circle(1.35);\draw[axis](-1.5,0)--(3.3,0);\fill(0,0)circle(1.5pt)node[below]{$O$};\fill[DeepBlue](2.7,0)circle(2pt)node[above]{$q$};\fill(.675,0)circle(2pt)node[above]{$q^*$};\draw[component](0,0)--(110:1.35)node[above]{$a$};\node at(.7,-1.9){外问题 $R>a$};
+\begin{scope}[xshift=5.8cm]\draw(0,0)circle(1.35);\coordinate(O)at(0,0);\coordinate(P)at(.675,0);\coordinate(Q)at(2.7,0);\coordinate(T)at(65:1.35);\draw(O)--(Q)--(T)--(P)--(O)--(T);\node[below]at(O){$O$};\node[below]at(P){$R^*$};\node[right]at(Q){$R$};\node[above]at(T){球面点};\node at(.7,-1.9){$RR^*=a^2$};\end{scope}
+\begin{scope}[xshift=11.5cm]\fill[RuleGray](-1.7,-1.7)rectangle(3.2,1.7);\filldraw[fill=white](0,0)circle(1.35);\draw[axis](-1.5,0)--(3.1,0);\fill(.675,0)circle(2pt)node[above]{$q$};\fill[DeepBlue](2.7,0)circle(2pt)node[above]{$q^*$};\node at(.7,-1.9){内问题 $R<a$};\end{scope}
+\end{tikzpicture}\bookcaption{球面反演的三幅对应图：球外源、反演几何、空腔内源。两种问题均把像点放在实际求解域之外。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenExpansion}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\draw[guide](0,0)circle(2);\draw[axis](0,0)--(4.4,0)node[right]{$z$};\fill[DeepBlue](2,0)circle(2pt)node[below]{$q,\ R$};\fill(0,0)circle(1.5pt)node[below]{$O$};\draw[component](0,0)--(35:1.2)node[above]{$r<R$};\draw[component](0,0)--(35:4)node[above]{$r>R$};\draw[guide](2,0)--(35:1.2)(2,0)--(35:4);\draw(.55,0)arc(0:35:.55)node[right]{$\theta$};\node[align=left]at(7,1){内区：$r^l/R^{l+1}$\\外区：$R^l/r^{l+1}$\\边界：$r=R$};
+\end{tikzpicture}\bookcaption{同一个点电荷势在内区展开成正规项，在外区展开成非正规项。展开参数是较小半径除以较大半径。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenLangevin}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[x=.65cm,y=3cm]
+\draw[axis](0,0)--(9,0)node[right]{$x=p_0E_{\rm loc}/k_{\rm B}T$};\draw[axis](0,0)--(0,1.3)node[above]{$L(x)$};\draw[guide](0,1)--(8.5,1)node[right]{$1$};\draw[guide](0,0)--(3.6,1.2)node[above]{$x/3$};\draw[curve]plot[smooth]coordinates{(0.00000,0.000000) (0.06589,0.021957) (0.13178,0.043877) (0.19767,0.065720) (0.26357,0.087451) (0.32946,0.109033) (0.39535,0.130430) (0.46124,0.151609) (0.52713,0.172539) (0.59302,0.193190) (0.65891,0.213533) (0.72481,0.233543) (0.79070,0.253196) (0.85659,0.272472) (0.92248,0.291352) (0.98837,0.309820) (1.05426,0.327863) (1.12016,0.345468) (1.18605,0.362628) (1.25194,0.379336) (1.31783,0.395587) (1.38372,0.411378) (1.44961,0.426710) (1.51550,0.441583) (1.58140,0.456000) (1.64729,0.469965) (1.71318,0.483484) (1.77907,0.496563) (1.84496,0.509210) (1.91085,0.521434) (1.97674,0.533244) (2.04264,0.544649) (2.10853,0.555660) (2.17442,0.566289) (2.24031,0.576546) (2.30620,0.586442) (2.37209,0.595988) (2.43798,0.605198) (2.50388,0.614081) (2.56977,0.622650) (2.63566,0.630915) (2.70155,0.638888) (2.76744,0.646580) (2.83333,0.654002) (2.89922,0.661163) (2.96512,0.668075) (3.03101,0.674747) (3.09690,0.681189) (3.16279,0.687410) (3.22868,0.693419) (3.29457,0.699225) (3.36047,0.704836) (3.42636,0.710260) (3.49225,0.715505) (3.55814,0.720579) (3.62403,0.725488) (3.68992,0.730240) (3.75581,0.734840) (3.82171,0.739296) (3.88760,0.743612) (3.95349,0.747795) (4.01938,0.751851) (4.08527,0.755784) (4.15116,0.759600) (4.21705,0.763302) (4.28295,0.766897) (4.34884,0.770387) (4.41473,0.773778) (4.48062,0.777073) (4.54651,0.780276) (4.61240,0.783390) (4.67829,0.786420) (4.74419,0.789367) (4.81008,0.792236) (4.87597,0.795029) (4.94186,0.797749) (5.00775,0.800399) (5.07364,0.802981) (5.13953,0.805499) (5.20543,0.807953) (5.27132,0.810347) (5.33721,0.812682) (5.40310,0.814962) (5.46899,0.817186) (5.53488,0.819359) (5.60078,0.821481) (5.66667,0.823553) (5.73256,0.825579) (5.79845,0.827558) (5.86434,0.829494) (5.93023,0.831387) (5.99612,0.833238) (6.06202,0.835049) (6.12791,0.836822) (6.19380,0.838557) (6.25969,0.840255) (6.32558,0.841918) (6.39147,0.843547) (6.45736,0.845143) (6.52326,0.846707) (6.58915,0.848239) (6.65504,0.849741) (6.72093,0.851214) (6.78682,0.852658) (6.85271,0.854075) (6.91860,0.855464) (6.98450,0.856827) (7.05039,0.858165) (7.11628,0.859478) (7.18217,0.860767) (7.24806,0.862033) (7.31395,0.863276) (7.37984,0.864497) (7.44574,0.865696) (7.51163,0.866874) (7.57752,0.868031) (7.64341,0.869169) (7.70930,0.870287) (7.77519,0.871386) (7.84109,0.872467) (7.90698,0.873530) (7.97287,0.874575) (8.03876,0.875603) (8.10465,0.876614) (8.17054,0.877609) (8.23643,0.878588) (8.30233,0.879552) (8.36822,0.880500) (8.43411,0.881434) (8.50000,0.882353)};\draw(3,0)--(3,-.025)node[below]{$3$};\node at(6,.55){$\coth x-1/x$};
+\end{tikzpicture}\bookcaption{郎之万函数在原点的斜率为$1/3$，强场时趋于一。原点切线与饱和上限不能混作全范围的线性关系。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenDepolarization}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\filldraw[fill=PaleBlue](0,-1.5)rectangle(1.2,1.5);\foreach\y in {-1.1,-.5,.1,.7,1.3}{\node[left]at(0,\y){$-$};\node[right]at(1.2,\y){$+$};\draw[component](-1.3,\y)--(2.6,\y);}\draw[vector](.1,0)--(1.1,0)node[midway,above]{$\vect P$};\node at(.6,-2){$\vect E_b=-\vect P/\varepsilon_0$};\node at(2.8,1.2){$\vect E_0$};
+\begin{scope}[xshift=7cm]\filldraw[fill=PaleBlue](0,0)circle(1.5);\foreach\y in {-1,-.5,0,.5,1}\draw[component](-2.4,\y)--(2.4,\y);\foreach\a in {-60,-30,0,30,60}{\node at(\a:1.65){$+$};\node at({180-\a}:1.65){$-$};}\draw[vector](-.6,0)--(.7,0)node[midway,above]{$\vect P$};\node at(0,-2){$\vect E_b=-\vect P/(3\varepsilon_0)$};\end{scope}
+\end{tikzpicture}\bookcaption{垂直板面的外场与球体外场均沿右方。箭头画的是外加场，束缚面电荷形成的退极化场朝左；球面密度按$\cos\theta$变化。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenInterface}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\fill[PaleBlue](-3,-1.8)rectangle(3,0);\draw[ground](-3,0)--(3,0);\node at(-2,1){介质1};\node at(-2,-1){介质2};\draw[axis](0,1.4)--(0,-1.6)node[below]{$\uvec n$};\draw[vector](0,.8)--(1.6,.8)node[right]{$E_{1t}$};\draw[vector](0,-.8)--(1.6,-.8)node[right]{$E_{2t}$};\draw[vector](-.5,1.2)--(-.5,.2)node[midway,left]{$D_{1n}$};\draw[vector](-.5,-.2)--(-.5,-1.2)node[midway,left]{$D_{2n}$};\node[align=left]at(6,0){$D_{2n}-D_{1n}=\sigma_f$\\$E_{2t}=E_{1t}$};
+\end{tikzpicture}\bookcaption{两侧法向分量使用同一个从介质1指向介质2的方向。自由面电荷决定法向电位移的跳变。}\end{minipage}\end{center}}
+\newcommand{\ChFifteenLayered}{%
+\begin{center}\begin{minipage}{\linewidth}\centering\begin{tikzpicture}
+\filldraw[fill=RuleGray](-.3,-.18)rectangle(6.3,0);\filldraw[fill=RuleGray](-.3,3)rectangle(6.3,3.18);
+\filldraw[fill=PaleBlue](0,2.1)rectangle(3,3);\filldraw[fill=PaleGold](0,1.1)rectangle(3,2.1);\filldraw[fill=PaleBlue](0,0)rectangle(3,1.1);
+\node at(1.5,2.65){$\varepsilon_1,\ d_1$};\node at(1.5,1.65){$\varepsilon_2,\ d_2$};\node at(1.5,.65){$\varepsilon_3,\ d_3$};\node at(4.5,1.8){真空 $\varepsilon_0$};\node[above]at(1.5,3.25){面积 $S$};\node[above]at(4.5,3.25){面积 $S'$};\draw[vector](2.55,2.9)--(2.55,2.25);\draw[vector](2.55,1.95)--(2.55,1.3);\draw[vector](2.55,.95)--(2.55,.2);\draw[vector](5.3,2.7)--(5.3,.3)node[midway,right]{$E'$};\draw[<->](6.7,0)--(6.7,3)node[midway,right]{$d$};\node[align=left]at(10,1.5){$E_1d_1+E_2d_2+E_3d_3$\\$=E'd=U$};
+\end{tikzpicture}\bookcaption{三层支路与旁边真空支路并联。厚度、电场方向和两支路面积分别标明；边缘的弯曲场在理想电容近似中忽略。}\end{minipage}\end{center}}
+
+\input{chapters/ch15-harmonic-diagram.tex}
+
+\input{chapters/ch15-problem-diagrams.tex}

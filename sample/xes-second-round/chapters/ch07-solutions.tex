@@ -1,0 +1,265 @@
+\section{习题详解}
+\label{r2ch07:sec:solutions}
+
+\subsection*{练~\ref{r2ch07:pr:001}：用材料坐标描述旋转弹性绳}
+\begin{solution}
+\FullSevenBindNextFigure{full:c07:s:pr:001}
+\FullSevenRopeS
+结合题设图~\ref{full:c07:q:pr:001}与解答图~\ref{full:c07:s:pr:001}，题图中的 $X$ 给材料点编号，解答两条曲线都沿同一个原长坐标绘制；外端张力为零对应 $r^{\prime}(L_0)=1$，实际半径却是所求伸长后的 $L$。
+
+
+伸长后材料点间距改变，质量微元却保持不变。用未伸长绳上的 $X\in[0,L_0]$ 编号，稳定时到轴的距离为 $r(X)$。质量微元为 $\dd m=(M/L_0)\dd X$，而实际长度微元为 $\dd r=r'\dd X$。质量密度均匀是相对原长而言，伸长后不能仍用 $M/L_0$ 乘实际长度。
+
+整根绳静态伸长 $\Delta L$ 时 $T=k\Delta L$，故局部应变相同的微元刚度为 $kL_0/\dd X$，张力为 $T=kL_0(r'-1)$。对图~\ref{r2ch07:fig:008} 的微元，内端向内的张力与外端向外的张力之差提供向心力：
+\[
+ T(X+\dd X)-T(X)=-\frac M{L_0}\omega^2r(X)\dd X.
+\]
+将本构关系代入、约去 $\dd X$，得
+\begin{equation}
+ r''+q^2r=0,\qquad
+ a=\omega\sqrt{\frac Mk},\qquad q=\frac a{L_0}.
+ \label{r2ch07:eq:026}
+\end{equation}
+固定端是 $r(0)=0$；外端没有外侧绳的拉力，是 $T(L_0)=0$，即 $r'(L_0)=1$，不是 $r(L_0)=0$。通解的余弦系数先由第一条件消去，正弦系数再由第二条件确定，得到
+\[
+ r(X)=\frac{\sin(qX)}{q\cos a},\qquad
+ r'(X)=\frac{\cos(qX)}{\cos a},\qquad
+ T(X)=kL_0\left[\frac{\cos(qX)}{\cos a}-1\right].
+\]
+因此
+\begin{equation}
+ \boxed{L=L_0\frac{\tan a}{a}},\qquad 0\le a<\frac\pi2.
+ \label{r2ch07:eq:027}
+\end{equation}
+在这个分支上 $r'>0$，$T\ge0$，张力从轴端向自由端逐渐减小。$a=0$ 按极限取 $L=L_0$。形式上接近 $\pi/2$ 时长度发散，实际材料早已超出线弹性范围；若题目要求小应变，还须 $\sec a-1\ll1$，不能把数学奇点当成现实断裂的精确预言。
+
+把形变与速度用于同一份材料微元，再沿原长相加。局部伸长为 $(r'-1)\dd X$，势能微元为 $\tfrac12kL_0(r'-1)^2\dd X$；速度为 $\omega r(X)$，所以
+\[
+ U=\frac{kL_0}{2}\int_0^{L_0}(r'-1)^2\dd X,\qquad
+ K=\frac{M\omega^2}{2L_0}\int_0^{L_0}r^2\dd X.
+\]
+为避免积分跳步，令 $s=qX$，先计算
+\[
+ \int_0^{L_0}\cos(qX)\dd X=L_0\frac{\sin a}{a},\quad
+ \int_0^{L_0}\cos^2(qX)\dd X
+ =L_0\left(\frac12+\frac{\sin2a}{4a}\right),
+\]
+而正弦平方积分把中间加号改成减号。展开 $(r'-1)^2$ 的三项，代入以上积分并用 $\sin2a=2\sin a\cos a$ 化简：
+\begin{equation}
+ \boxed{U=\frac{kL_0^2}{2}
+ \left(1+\frac1{2\cos^2a}-\frac{3\tan a}{2a}\right)},\qquad
+ \boxed{K=\frac{kL_0^2}{4\cos^2a}
+ \left(1-\frac{\sin2a}{2a}\right)}.
+ \label{r2ch07:eq:028}
+\end{equation}
+小 $a$ 时 $L/L_0=1+a^2/3+\cdots$，$U=kL_0^2a^4/15+\cdots$，$K=kL_0^2a^2/6+\cdots=M\omega^2L_0^2/6+\cdots$。最后一式正好恢复不伸长均匀细杆绕端点转动的动能；势能从伸长量的平方即 $a^4$ 阶开始，两个检查相互独立。
+\end{solution}
+
+\subsection*{练~\ref{r2ch07:pr:002}：点质量造成斜率跃变}
+\begin{solution}
+\FullSevenBindNextFigure{full:c07:s:pr:002}
+\FullSevenPointS
+结合题设图~\ref{full:c07:q:pr:002}与解答图~\ref{full:c07:s:pr:002}，题图只定义三个传播方向，解答图才画同一时刻的真实弦形；质点两侧位移相同而斜率不同，二者之差进入横向合力。
+
+
+无质点的弦段满足 $y_{tt}=(T/\mu)y_{xx}$，所以
+\begin{equation}
+ c=\sqrt{\frac T\mu},\qquad k=\frac\omega c,\qquad
+ Z=\sqrt{T\mu},\qquad \alpha=\frac{m\omega}{2Z}.
+ \label{r2ch07:eq:029}
+\end{equation}
+采用统一的 $\e^{\ii\omega t}$ 时间约定，左侧复位移为 $(A\e^{-\ii kx}+B\e^{\ii kx})\e^{\ii\omega t}$，右侧为 $C\e^{\ii(\omega t-kx)}$，最终取实部。接点只有一个横位移，因此 $A+B=C$。图~\ref{r2ch07:fig:009} 的质点可运动，不能给它再加 $y(0,t)=0$。
+
+小斜率下右侧弦的竖直力为 $Ty_x(0^+)$，左侧为 $-Ty_x(0^-)$。分别求导：
+\[
+ y_x(0^+)=-\ii kC\,\e^{\ii\omega t},\qquad
+ y_x(0^-)=\ii k(B-A)\e^{\ii\omega t}.
+\]
+合力振幅为 $-\ii kT(C+B-A)=-2\ii kTB$。令它等于 $-m\omega^2C$，联立位移条件可得
+\begin{equation}
+ -m\omega^2C=-2\ii kTB,\qquad
+ \boxed{\frac BA=\frac{-\ii\alpha}{1+\ii\alpha}},\qquad
+ \boxed{\frac CA=\frac1{1+\ii\alpha}}.
+ \label{r2ch07:eq:030}
+\end{equation}
+这里 $B,C$ 包含相位，不能把复数直接当作实振幅。两侧介质相同，每列简谐行波的平均功率绝对值都是 $\tfrac12Z\omega^2$ 乘振幅模平方，故
+\begin{equation}
+ \boxed{\mathcal R=\frac{\alpha^2}{1+\alpha^2}},\qquad
+ \boxed{\mathcal T=\frac1{1+\alpha^2}},\qquad
+ \mathcal R+\mathcal T=1.
+ \label{r2ch07:eq:031}
+\end{equation}
+质量每周期暂存和释放动能，平均不吸收能量，因而两能量系数之和为一。$m\omega\to0$ 时 $B/A\to0,C/A\to1$；$m\omega\to\infty$ 时 $B/A\to-1,C/A\to0$，恢复固定端的反相全反射。若质点真被支架固定，无论 $m$ 多大都会是后一边界，已不是本题。
+\end{solution}
+
+\subsection*{练~\ref{r2ch07:pr:003}：柱面波的振幅与近似误差}
+\begin{solution}
+\FullSevenBindNextFigure{full:c07:s:pr:003}
+结合题设图~\ref{full:c07:q:pr:003}与解答图~\ref{full:c07:s:pr:003}，题图的完整圆环包含不同周长的内、外边界，解答图只在波源外的远场显示包络；对环带列力保留 $1/r$ 项，才能判断这一包络的误差。
+
+
+\figRadialMembrane
+远离波源、局部可以看成平面行波时，单位长度波前的平均功率正比于 $\omega^2A^2$。圆周长度为 $2\pi r$，总功率不随 $r$ 变，所以 $rA^2$ 为常量，猜得 $A=C/\sqrt r$。局部平面膜波的速度应为 $c=\sqrt{\Sigma/\mu_s}$。这两项是远场猜测，必须再代回方程。
+
+检验猜测需要对完整环带列力。半径 $r$、宽 $\dd r$ 的环带质量为 $2\pi r\mu_s\dd r$。外圆周竖直力是 $2\pi(r+\dd r)\Sigma z_r(r+\dd r)$；内圆周对环带的方向相反，是 $-2\pi r\Sigma z_r(r)$。相减并保留一阶量，
+\[
+ F_z=2\pi\Sigma\,\partial_r(rz_r)\dd r.
+\]
+环带已经是整圈，不应再重复附加一个“切向力修正”。牛顿定律得到
+\begin{equation}
+ \boxed{z_{tt}=c^2\left(z_{rr}+\frac1r z_r\right)},\qquad
+ c^2=\frac{\Sigma}{\mu_s}.
+ \label{r2ch07:eq:032}
+\end{equation}
+图~\ref{r2ch07:fig:010} 的包络只画波源外的远场。对复候选函数 $\widetilde z=C r^{-1/2}\e^{\ii(\omega t-kr)}$，逐次求导为
+\[
+ \widetilde z_r=\left(-\frac1{2r}-\ii k\right)\widetilde z,\qquad
+ \widetilde z_{rr}=\left(\frac3{4r^2}+\frac{\ii k}{r}-k^2\right)\widetilde z.
+\]
+加上 $\widetilde z_r/r$，虚数项恰好抵消：
+\begin{equation}
+ \widetilde z_{rr}+\frac1r\widetilde z_r
+ =\left(-k^2+\frac1{4r^2}\right)\widetilde z.
+ \label{r2ch07:eq:033}
+\end{equation}
+若取 $\omega=ck$，方程左侧减右侧仍有 $-c^2\widetilde z/(4r^2)$，相对主要项的误差量级为 $1/[4(kr)^2]$。故只有 $kr\gg1$ 时可近似写
+\[
+ \boxed{z\simeq\frac C{\sqrt r}\cos(\omega t-kr+\phi)},\qquad
+ \boxed{\omega/k\simeq c}.
+\]
+不能把 $\omega^2=c^2[k^2-1/(4r^2)]$ 误读成实际介质有随位置变化的色散关系；它恰好说明常数 $\omega,k$ 的候选式不能处处精确成立。
+
+精确的单频径向方程是 $R''+R'/r+k^2R=0$。在 $\e^{\ii\omega t}$ 约定下，向外辐射解用第二类汉克尔函数 $H_0^{(2)}(kr)$，其大 $kr$ 渐近形式才是上述包络。若无点源且要求中心有限，需用有限的 $J_0(kr)$ 组合，通常同时含入射与出射成分；若中心本来放了理想点源，解在那里可以有源点奇性。因而中心条件由激发装置决定，远场式本身不能规定中心行为。
+\end{solution}
+
+\subsection*{练~\ref{r2ch07:pr:004}：先确定音叉端的机械边界}
+\begin{solution}
+\FullSevenBindNextFigure{full:c07:s:pr:004}
+\FullSevenSonometerS
+结合题设图~\ref{full:c07:q:pr:004}与解答图~\ref{full:c07:s:pr:004}，题图的音叉端需要另定驱动模型，解答两列曲线用相同波腹数比较两种端点；它们分别产生整数谱和奇数谱，而非同一个谱的单位换算。
+
+
+\textbf{(a) 连接方式决定边界。}波节、波腹是振幅分布的性质。“由音叉驱动”只说明有外部激发，没有说明音叉规定端点位移还是近似施加力。两种极限的共振条件不同，不能仅凭名称选一个。
+
+\textbf{(b) 小位移驱动。}令左端 $y(0,t)=a\cos\omega t$，右端 $y(l,t)=0$。稳态无耗散方程给
+\[
+ y(x,t)=a\frac{\sin[k(l-x)]}{\sin kl}\cos\omega t.
+\]
+当 $kl$ 接近 $n\pi$，内部幅度远大于 $a$，整体主振型接近两端波节，左端位移只是相对于内部振幅很小，并非真的恒为零。实际阻尼使共振峰有限，理想式在精确共振处不应当作有限稳态解。由主振型条件
+\begin{equation}
+ k_nl\simeq n\pi,\qquad
+ \lambda_n\simeq\frac{2l}{n},\qquad c_n\simeq\frac{2fl}{n}
+ \quad(n=1,2,3)
+ \label{r2ch07:eq:034}
+\end{equation}
+与 $T=mg=\mu c_n^2$，得到
+\[
+ \mu=0.15\times\frac{10^{-3}}{10^{-2}}
+ =0.015\,\mathrm{kg/m},\qquad
+ \boxed{m_n\simeq\frac{4\mu f^2l^2}{gn^2}}.
+\]
+因此一个、两个、三个波腹分别对应 $(15.31,3.827,1.701)\,\mathrm{kg}$，图~\ref{r2ch07:fig:011} 的曲线示意这一驱动极限。
+
+\textbf{(c) 低阻抗驱动。}若驱动端受弦的作用很容易移动，可以近似取 $y_x(0,t)=0$，于是主振型左端波腹、右端波节。第 $n$ 个模式含 $n$ 个波腹，有 $k_nl=(2n-1)\pi/2$，所以
+\begin{equation}
+ \lambda_n=\frac{4l}{2n-1},\qquad
+ \boxed{m_n=\frac{16\mu f^2l^2}{g(2n-1)^2}},\qquad
+ (m_1,m_2,m_3)\simeq(61.22,6.803,2.449)\,\mathrm{kg}.
+ \label{r2ch07:eq:035}
+\end{equation}
+两组数分别来自整数谱和奇数谱，对应不同的驱动端边界条件。它们的差别需要从端点响应解释，单位换算不会改变谱的类型。真实装置的音叉质量、刚度和接法可以使边界介于两种极限之间；本题的数据本身不足以唯一确定实际共振配重。
+\end{solution}
+
+
+\subsection*{练~\ref{r2ch07:pr:005}：整根绳与滑轮的约束}
+\begin{solution}
+\FullSevenBindNextFigure{full:c07:s:pr:005}
+结合题设图~\ref{full:c07:q:pr:005}与解答图~\ref{full:c07:s:pr:005}，题图中的向下 $y$ 坐标与解答状态图保持一致；另一个受力图~\ref{r2ch07:fig:acrobat-forces}取不可伸长分支末态，两侧等张力合成后由重力和水平控制力平衡。
+
+
+\figChSevenAcrobatStates
+\figChSevenAcrobatForces
+两绳段长为 $\ell_1=\sqrt{(x+4l)^2+y^2}$、$\ell_2=\sqrt{(x-4l)^2+y^2}$。绳均匀且穿过光滑无质量滑轮，两侧张力相同；竖直平衡是
+\[
+ T\left(\frac y{\ell_1}+\frac y{\ell_2}\right)=G.
+\]
+水平控制力与绳的水平合力反向。它在准静态过程中只负责沿平衡路径改变 $x$，竖直方向不能再添加未说明的支承力。
+
+\textbf{(a) 不可伸长。}初态两段各长 $5l$，故总长 $10l$。两定点距离 $8l$，演员轨迹是半长轴 $5l$、半短轴 $3l$ 的下半椭圆：
+\begin{equation}
+ \frac{x^2}{25l^2}+\frac{y^2}{9l^2}=1,\quad y>0,\qquad
+ x=3l\ \Longrightarrow\ \boxed{y=\frac{12}{5}l}.
+ \label{r2ch07:eq:036}
+\end{equation}
+也可以直接由两段长度求解。令 $Y=y/l>0$，则
+\[
+ \begin{aligned}
+ \sqrt{49+Y^2}+\sqrt{1+Y^2}&=10,\\
+ 50+2Y^2+2\sqrt{(49+Y^2)(1+Y^2)}&=100,\\
+ (49+Y^2)(1+Y^2)&=(25-Y^2)^2,\\
+ 100Y^2&=576.
+ \end{aligned}
+\]
+由 $Y>0$ 取 $Y=12/5$，代回原式也成立，没有引入增根。演员上升 $3l-12l/5=3l/5$，总势能只有重力势能变化，因此
+\begin{equation}
+ \boxed{W_a=\frac35Gl}.
+ \label{r2ch07:eq:037}
+\end{equation}
+绳的各部分约束力可以分别做功，但对演员和理想绳滑轮整体不引入耗散；用整体能量比逐点算控制力方便。
+
+\textbf{(b) 连续零原长弹性绳。}题目给的是整根绳的 $T=k(\ell_1+\ell_2)$，势能为 $U=\tfrac12k(\ell_1+\ell_2)^2$。初态 $T=10kl$，两侧各有竖直比例 $3/5$，所以 $G=(6/5)T=12kl$，即 $k=G/(12l)$。这个 $k$ 不是每一支独立弹簧的刚度；材料能在滑轮两侧重新分配，也不能分别令 $T_1=k\ell_1,T_2=k\ell_2$。
+
+代入任意位置的竖直平衡，得到
+\begin{equation}
+ G=k\,y\,\frac{(\ell_1+\ell_2)^2}{\ell_1\ell_2},\qquad
+ k=\frac G{12l}.
+ \label{r2ch07:eq:038}
+\end{equation}
+末态令 $Y=y/l>0$、$a=\sqrt{49+Y^2}$、$b=\sqrt{1+Y^2}$，方程变成
+\[
+ \frac{Y(a+b)^2}{ab}=12.
+\]
+例如代入 $Y=2.25$ 与 $2.27$，左侧分别约为 $11.972$ 与 $12.040$，根在两者之间。继续二分或牛顿迭代得 $Y=2.258209\ldots$，$a+b=9.824955\ldots$。平衡也可以由总势能 $V=\tfrac12k(\ell_1+\ell_2)^2-Gy$ 对 $y$ 求导为零得到；此根的二阶导数为正，属于可沿准静态路径保持的稳定平衡。末位置是 $(3l,2.258209l)$。
+
+控制力做的功等于弹性与重力势能的总增量：
+\begin{equation}
+ \begin{aligned}
+ W_b&=\frac k2\big[(\ell_1+\ell_2)^2-(10l)^2\big]+G(3l-y)\\
+ &=Gl\left[\frac{(a+b)^2-100}{24}+3-Y\right]
+ \simeq\boxed{0.597197Gl}.
+ \end{aligned}
+ \label{r2ch07:eq:039}
+\end{equation}
+重力势能增加约 $0.741791Gl$，弹性势能减少约 $0.144594Gl$，所以控制力的功小于单独的重力势能增量。这个符号检查解释了为什么不能照搬不可伸长绳的答案。零原长胡克绳是理想本构模型；给现实绳一个非零自然长度后，结果会依赖该长度。
+\end{solution}
+
+\subsection*{练~\ref{r2ch07:pr:006}：粘着积累与瞬时重置}
+\begin{solution}
+\FullSevenBindNextFigure{full:c07:s:pr:006}
+\FullSevenDoorS
+结合题设图~\ref{full:c07:q:pr:006}与解答图~\ref{full:c07:s:pr:006}，题图的表面材料线记录相对扭转，解答左图记录它达到阈值后的重置；右图的底面环带既有面积因子又有力臂，必须对半径积分。
+
+
+粘着阶段底端不动，顶端匀速转动。距轴 $r$ 的竖直材料线，上下端相对切向位移为 $r\varphi$，因此 $\gamma=r\varphi/h$，$\tau=Gr\varphi/h$。环形截面面积是 $2\pi r\dd r$，其剪力还须乘力臂 $r$ 才得到力矩：
+\begin{equation}
+ \begin{aligned}
+ M_{\rm el}&=\int_0^R\frac{Gr\varphi}{h}(2\pi r\dd r)r
+ =\frac{G\pi R^4}{2h}\varphi,\\
+ M_{\rm f,max}&=\int_0^R\mu\frac{N}{\pi R^2}(2\pi r\dd r)r
+ =\frac23\mu NR.
+ \end{aligned}
+ \label{r2ch07:eq:040}
+\end{equation}
+式中的 $J_p=\pi R^4/2$ 是极惯性矩，量纲为长度四次方。若把所有摩擦力都放在半径 $R$，会误得 $\mu NR$；正确积分体现了内侧接触区域的力臂较小。
+
+图~\ref{r2ch07:fig:013} 的整体粘滑模型在两个力矩相等时重置扭角。于是临界扭角 $\varphi_c=4\mu Nh/(3\pi GR^3)$。每次重置后从零开始，顶端角速度恒为 $\omega$，故粘着持续 $\Delta t=\varphi_c/\omega$。重复角频率为
+\begin{equation}
+ \boxed{\Omega=\frac{2\pi}{\Delta t}
+ =\frac{3\pi^2GR^3}{2\mu Nh}\,\omega
+ \simeq2.4674\times10^4\omega}.
+ \label{r2ch07:eq:041}
+\end{equation}
+数值中 $R=h=10^{-2}\,\mathrm m$，$G=5.0\times10^8\,\mathrm{Pa}$，临界角约 $2.55\times10^{-4}\,\mathrm{rad}$。系数 $GR^3/(Nh)$ 无量纲，$\Omega,\omega$ 的单位均为 $\mathrm{rad/s}$。
+
+这一周期由外部驱动和阈值重置共同决定，不能用 $\sqrt{k/I}$ 的固有频率公式替代。实际接触可能从外缘局部滑动开始，滑后也可能留下残余扭角；若不规定整体阈值与重置方式，仅说“滑移很快”并不足以唯一计算重复频率。题设的整体模型把这些过程合并为一次理想重置。
+\end{solution}

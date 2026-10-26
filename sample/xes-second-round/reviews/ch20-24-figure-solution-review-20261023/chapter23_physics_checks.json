@@ -1,0 +1,974 @@
+{
+  "status": "passed",
+  "count": 171,
+  "checks": [
+    {
+      "name": "official data MD5 CIE_xyz_1931_2deg.csv",
+      "status": "passed"
+    },
+    {
+      "name": "official data MD5 CIE_lms_cf_2deg.csv",
+      "status": "passed"
+    },
+    {
+      "name": "official data MD5 CIE_sle_photopic.csv",
+      "status": "passed"
+    },
+    {
+      "name": "official data MD5 CIE_sle_scotopic.csv",
+      "status": "passed"
+    },
+    {
+      "name": "CMF y equals photopic V, all wavelengths",
+      "actual": 0.0,
+      "expected": 0.0,
+      "status": "passed"
+    },
+    {
+      "name": "photopic peak wavelength",
+      "actual": 555.0,
+      "expected": 555.0,
+      "status": "passed"
+    },
+    {
+      "name": "scotopic rounded peak plateau includes 507 nm",
+      "status": "passed"
+    },
+    {
+      "name": "V(450)",
+      "actual": 0.038,
+      "expected": 0.038,
+      "status": "passed"
+    },
+    {
+      "name": "V(650)",
+      "actual": 0.107,
+      "expected": 0.107,
+      "status": "passed"
+    },
+    {
+      "name": "spectral locus physical normalized coordinates",
+      "status": "passed"
+    },
+    {
+      "name": "RGB transform invertible",
+      "status": "passed"
+    },
+    {
+      "name": "RGB equal coefficients gives equal XYZ in normalization",
+      "status": "passed"
+    },
+    {
+      "name": "RGB white Z equals X",
+      "status": "passed"
+    },
+    {
+      "name": "blackbody 6500 K efficacy",
+      "actual": 95.36314282342894,
+      "expected": 95.3631428234,
+      "status": "passed"
+    },
+    {
+      "name": "blackbody maximum near 6600 K",
+      "status": "passed"
+    },
+    {
+      "name": "SI reference vacuum wavelength nm",
+      "actual": 555.1712185185185,
+      "expected": 555.1712185185185,
+      "status": "passed"
+    },
+    {
+      "name": "e01 luminous flux",
+      "actual": 1.5852430000000002,
+      "expected": 1.585243,
+      "status": "passed"
+    },
+    {
+      "name": "e01 radiant efficacy",
+      "actual": 317.0486,
+      "expected": 317.0486,
+      "status": "passed"
+    },
+    {
+      "name": "e01 isotropic intensity",
+      "actual": 0.12614962972591273,
+      "expected": 0.12615,
+      "status": "passed"
+    },
+    {
+      "name": "e01 illuminance",
+      "actual": 0.01576870371573909,
+      "expected": 0.0157687,
+      "status": "passed"
+    },
+    {
+      "name": "p01 flux",
+      "actual": 0.7868160000000001,
+      "expected": 0.786816,
+      "status": "passed"
+    },
+    {
+      "name": "p01 radiant efficacy",
+      "actual": 157.3632,
+      "expected": 157.3632,
+      "status": "passed"
+    },
+    {
+      "name": "p01 electrical efficacy",
+      "actual": 39.3408,
+      "expected": 39.3408,
+      "status": "passed"
+    },
+    {
+      "name": "p01 radiant efficiency",
+      "actual": 0.25,
+      "expected": 0.25,
+      "status": "passed"
+    },
+    {
+      "name": "e02 x",
+      "actual": 0.4666666666666666,
+      "expected": 0.4666666666666667,
+      "status": "passed"
+    },
+    {
+      "name": "e02 y",
+      "actual": 0.26666666666666666,
+      "expected": 0.26666666666666666,
+      "status": "passed"
+    },
+    {
+      "name": "e02 B weight",
+      "actual": 0.6666666666666666,
+      "expected": 0.6666666666666667,
+      "status": "passed"
+    },
+    {
+      "name": "p04 X",
+      "actual": 3.0,
+      "expected": 3.0,
+      "status": "passed"
+    },
+    {
+      "name": "p04 Y",
+      "actual": 2.0,
+      "expected": 2.0,
+      "status": "passed"
+    },
+    {
+      "name": "p04 Z",
+      "actual": 3.3333333333333335,
+      "expected": 3.3333333333333335,
+      "status": "passed"
+    },
+    {
+      "name": "p04 x",
+      "actual": 0.36,
+      "expected": 0.36,
+      "status": "passed"
+    },
+    {
+      "name": "p04 y",
+      "actual": 0.24,
+      "expected": 0.24,
+      "status": "passed"
+    },
+    {
+      "name": "Lambert hemispheric integral",
+      "actual": 3.1415926277512294,
+      "expected": 3.141592653589793,
+      "status": "passed"
+    },
+    {
+      "name": "p02 disk angular integral",
+      "actual": 125.6637060535457,
+      "expected": 125.66370614359172,
+      "status": "passed"
+    },
+    {
+      "name": "p02 total flux",
+      "actual": 19.73920880217872,
+      "expected": 19.739208802178716,
+      "status": "passed"
+    },
+    {
+      "name": "p02 far field limit coefficient",
+      "actual": 6.283185307179588,
+      "expected": 6.283185307179586,
+      "status": "passed"
+    },
+    {
+      "name": "p02 near field limit",
+      "actual": 628.3185307179587,
+      "expected": 628.3185307179587,
+      "status": "passed"
+    },
+    {
+      "name": "e03 slant range",
+      "actual": 5.0,
+      "expected": 5.0,
+      "status": "passed"
+    },
+    {
+      "name": "e03 receiving cosine",
+      "actual": 0.6,
+      "expected": 0.6,
+      "status": "passed"
+    },
+    {
+      "name": "e03 off-axis illumination",
+      "actual": 1.92,
+      "expected": 1.92,
+      "status": "passed"
+    },
+    {
+      "name": "e03 on-axis illumination",
+      "actual": 8.88888888888889,
+      "expected": 8.88888888888889,
+      "status": "passed"
+    },
+    {
+      "name": "e04 reverse image distance",
+      "actual": -15.0,
+      "expected": -15.0,
+      "status": "passed"
+    },
+    {
+      "name": "e04 entrance pupil diameter",
+      "actual": 5.0,
+      "expected": 5.0,
+      "status": "passed"
+    },
+    {
+      "name": "e04 pupil half-angle",
+      "actual": 0.05555555555555555,
+      "expected": 0.05555555555555555,
+      "status": "passed"
+    },
+    {
+      "name": "e04 finite-object aperture stop",
+      "status": "passed"
+    },
+    {
+      "name": "e04 lens slope",
+      "status": "passed"
+    },
+    {
+      "name": "e04 stop edge height",
+      "status": "passed"
+    },
+    {
+      "name": "e04 real image height",
+      "status": "passed"
+    },
+    {
+      "name": "e04 infinity stop switches to objective",
+      "status": "passed"
+    },
+    {
+      "name": "p03 Gaussian conjugate",
+      "status": "passed"
+    },
+    {
+      "name": "p03 finite M",
+      "actual": 5.6,
+      "expected": 5.6,
+      "status": "passed"
+    },
+    {
+      "name": "p03 relaxed M",
+      "actual": 5.0,
+      "expected": 5.0,
+      "status": "passed"
+    },
+    {
+      "name": "p05 near focal length mm",
+      "actual": 15.917602996254681,
+      "expected": 15.917602996254681,
+      "status": "passed"
+    },
+    {
+      "name": "p05 power change",
+      "actual": 4.0,
+      "expected": 4.0,
+      "status": "passed"
+    },
+    {
+      "name": "p05 retinal separation micrometre",
+      "actual": 4.945099547317267,
+      "expected": 4.94509954732,
+      "status": "passed"
+    },
+    {
+      "name": "p05 diffraction angle",
+      "actual": 0.0001342,
+      "expected": 0.0001342,
+      "status": "passed"
+    },
+    {
+      "name": "p05 diffraction smaller than given visual angle",
+      "status": "passed"
+    },
+    {
+      "name": "e05 mechanical distance",
+      "actual": 19.3,
+      "expected": 19.3,
+      "status": "passed"
+    },
+    {
+      "name": "e05 object distance",
+      "actual": 0.84,
+      "expected": 0.84,
+      "status": "passed"
+    },
+    {
+      "name": "e05 objective magnification",
+      "actual": -20.0,
+      "expected": -20.0,
+      "status": "passed"
+    },
+    {
+      "name": "e05 total angular M",
+      "actual": -200.0,
+      "expected": -200.0,
+      "status": "passed"
+    },
+    {
+      "name": "p10 eyepiece object distance",
+      "actual": 18.51851851851852,
+      "expected": 18.51851851851852,
+      "status": "passed"
+    },
+    {
+      "name": "p10 objective image distance",
+      "actual": 156.4814814814815,
+      "expected": 156.4814814814815,
+      "status": "passed"
+    },
+    {
+      "name": "p10 object distance",
+      "actual": 2.025893071205946,
+      "expected": 2.025893071205946,
+      "status": "passed"
+    },
+    {
+      "name": "p10 objective M",
+      "actual": -77.24074074074075,
+      "expected": -77.24074074074075,
+      "status": "passed"
+    },
+    {
+      "name": "p10 total near angular M",
+      "actual": -1042.75,
+      "expected": -1042.75,
+      "status": "passed"
+    },
+    {
+      "name": "p10 relaxed angular M",
+      "actual": -956.25,
+      "expected": -956.25,
+      "status": "passed"
+    },
+    {
+      "name": "p10 common near approximation",
+      "actual": -1032.75,
+      "expected": -1032.75,
+      "status": "passed"
+    },
+    {
+      "name": "p10 adjustment object interval micrometre",
+      "actual": 0.25071964372738625,
+      "expected": 0.250719643727386,
+      "status": "passed"
+    },
+    {
+      "name": "p10 finite image coordinate relative E",
+      "status": "passed"
+    },
+    {
+      "name": "e06 afocal C",
+      "status": "passed"
+    },
+    {
+      "name": "e06 angular M",
+      "actual": -4.0,
+      "expected": -4.0,
+      "status": "passed"
+    },
+    {
+      "name": "e06 pupil image distance",
+      "actual": 18.75,
+      "expected": 18.75,
+      "status": "passed"
+    },
+    {
+      "name": "e06 pupil diameter",
+      "actual": 1.5,
+      "expected": 1.5,
+      "status": "passed"
+    },
+    {
+      "name": "e06 eye fraction",
+      "actual": 0.1111111111111111,
+      "expected": 0.1111111111111111,
+      "status": "passed"
+    },
+    {
+      "name": "e06 effective objective",
+      "actual": 2.0,
+      "expected": 2.0,
+      "status": "passed"
+    },
+    {
+      "name": "p12 afocal C",
+      "status": "passed"
+    },
+    {
+      "name": "p12 angular M",
+      "actual": 6.0,
+      "expected": 6.0,
+      "status": "passed"
+    },
+    {
+      "name": "p12 lateral M",
+      "actual": 0.16666666666666666,
+      "expected": 0.16666666666666666,
+      "status": "passed"
+    },
+    {
+      "name": "p12 pupil q",
+      "actual": -4.166666666666667,
+      "expected": -4.166666666666667,
+      "status": "passed"
+    },
+    {
+      "name": "p12 virtual pupil global x",
+      "actual": 20.833333333333332,
+      "expected": 20.833333333333332,
+      "status": "passed"
+    },
+    {
+      "name": "p12 pupil diameter",
+      "actual": 0.6666666666666666,
+      "expected": 0.6666666666666666,
+      "status": "passed"
+    },
+    {
+      "name": "p12 eye fraction",
+      "actual": 0.3600000000000001,
+      "expected": 0.36,
+      "status": "passed"
+    },
+    {
+      "name": "p12 eye field coefficient",
+      "actual": 37.0,
+      "expected": 37.0,
+      "status": "passed"
+    },
+    {
+      "name": "p12 eye-filled half field",
+      "actual": 0.003603603603603603,
+      "expected": 0.0036036036036036037,
+      "status": "passed"
+    },
+    {
+      "name": "p08 determinant",
+      "status": "passed"
+    },
+    {
+      "name": "p08 effective focal length",
+      "actual": 211.11111111111111,
+      "expected": 211.11111111111111,
+      "status": "passed"
+    },
+    {
+      "name": "p08 back focal distance",
+      "actual": 44.44444444444444,
+      "expected": 44.44444444444444,
+      "status": "passed"
+    },
+    {
+      "name": "p08 front to image",
+      "actual": 104.44444444444444,
+      "expected": 104.44444444444444,
+      "status": "passed"
+    },
+    {
+      "name": "p08 axial ray reaches final focus",
+      "status": "passed"
+    },
+    {
+      "name": "p09 total angular M",
+      "actual": -5.0,
+      "expected": -5.0,
+      "status": "passed"
+    },
+    {
+      "name": "p09 system afocal",
+      "status": "passed"
+    },
+    {
+      "name": "p09 determinant",
+      "status": "passed"
+    },
+    {
+      "name": "p09 exit pupil distance",
+      "actual": 0.4,
+      "expected": 0.4,
+      "status": "passed"
+    },
+    {
+      "name": "p09 pupil imaging B",
+      "status": "passed"
+    },
+    {
+      "name": "p09 exit pupil diameter",
+      "actual": 0.8,
+      "expected": 0.8,
+      "status": "passed"
+    },
+    {
+      "name": "p09 no-field-lens pupil distance",
+      "actual": 2.4,
+      "expected": 2.4,
+      "status": "passed"
+    },
+    {
+      "name": "p09 output direction independent of aperture 0",
+      "actual": 0.0,
+      "expected": 0.0,
+      "status": "passed"
+    },
+    {
+      "name": "p09 output direction independent of aperture 0.03",
+      "actual": 0.0,
+      "expected": 0.0,
+      "status": "passed"
+    },
+    {
+      "name": "p09 output direction independent of aperture 0.06",
+      "actual": 0.0,
+      "expected": 0.0,
+      "status": "passed"
+    },
+    {
+      "name": "p09 full field with field lens",
+      "actual": 0.06,
+      "expected": 0.06,
+      "status": "passed"
+    },
+    {
+      "name": "p09 full field without field lens",
+      "actual": 0.016666666666666663,
+      "expected": 0.016666666666666666,
+      "status": "passed"
+    },
+    {
+      "name": "p09 field improvement",
+      "actual": 3.6,
+      "expected": 3.6,
+      "status": "passed"
+    },
+    {
+      "name": "p11 axial allowed h at S",
+      "actual": 2.5,
+      "expected": 2.5,
+      "status": "passed"
+    },
+    {
+      "name": "p11 complete half-field",
+      "actual": 0.033333333333333326,
+      "expected": 0.03333333333333333,
+      "status": "passed"
+    },
+    {
+      "name": "p11 geometrical half-field",
+      "actual": 0.05,
+      "expected": 0.05,
+      "status": "passed"
+    },
+    {
+      "name": "p11 field edge still partly transmitted",
+      "status": "passed"
+    },
+    {
+      "name": "e07 nominal N",
+      "actual": 4.0,
+      "expected": 4.0,
+      "status": "passed"
+    },
+    {
+      "name": "e07 parax far E",
+      "actual": 3.926990816987241,
+      "expected": 3.9269908169872414,
+      "status": "passed"
+    },
+    {
+      "name": "e07 parax macro E",
+      "actual": 0.9817477042468102,
+      "expected": 0.9817477042468103,
+      "status": "passed"
+    },
+    {
+      "name": "e07 exact far E",
+      "actual": 3.866575573648976,
+      "expected": 3.866575573648976,
+      "status": "passed"
+    },
+    {
+      "name": "e07 exact macro E",
+      "actual": 0.9779276742691962,
+      "expected": 0.9779276742691962,
+      "status": "passed"
+    },
+    {
+      "name": "p13 near v",
+      "actual": 5.128205128205129,
+      "expected": 5.128205128205129,
+      "status": "passed"
+    },
+    {
+      "name": "p13 far v",
+      "actual": 5.063291139240507,
+      "expected": 5.063291139240507,
+      "status": "passed"
+    },
+    {
+      "name": "p13 E ratio",
+      "actual": 1.0258053911900065,
+      "expected": 1.0258053911900065,
+      "status": "passed"
+    },
+    {
+      "name": "p13 image area ratio",
+      "actual": 0.24371094375901298,
+      "expected": 0.24371094375901298,
+      "status": "passed"
+    },
+    {
+      "name": "p13 total flux ratio",
+      "actual": 0.25,
+      "expected": 0.25,
+      "status": "passed"
+    },
+    {
+      "name": "p14 relative uncertainty",
+      "actual": 0.06480740698407861,
+      "expected": 0.0648074069840786,
+      "status": "passed"
+    },
+    {
+      "name": "p14 exposure time ratio",
+      "actual": 4.0,
+      "expected": 4.0,
+      "status": "passed"
+    },
+    {
+      "name": "e08 M",
+      "actual": 20.0,
+      "expected": 20.0,
+      "status": "passed"
+    },
+    {
+      "name": "e08 sigma",
+      "actual": 0.1414213562373095,
+      "expected": 0.1414213562373095,
+      "status": "passed"
+    },
+    {
+      "name": "e08 calibration floor",
+      "actual": 0.09999999999999999,
+      "expected": 0.1,
+      "status": "passed"
+    },
+    {
+      "name": "p15 concentration limit",
+      "actual": 74.61773432443432,
+      "expected": 74.6177343241,
+      "status": "passed"
+    },
+    {
+      "name": "p15 minimum area",
+      "actual": 0.1340163982535369,
+      "expected": 0.134016398254,
+      "status": "passed"
+    },
+    {
+      "name": "p15 radiance index ratio",
+      "actual": 2.25,
+      "expected": 2.25,
+      "status": "passed"
+    },
+    {
+      "name": "p16 Binet inverse seventh force",
+      "status": "passed"
+    },
+    {
+      "name": "p16 constant illumination phi=0",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "passed"
+    },
+    {
+      "name": "p16 constant illumination phi=0.1",
+      "actual": 1.0,
+      "expected": 1.0,
+      "status": "passed"
+    },
+    {
+      "name": "p16 constant illumination phi=0.3",
+      "actual": 0.9999999999999999,
+      "expected": 1.0,
+      "status": "passed"
+    },
+    {
+      "name": "p16 constant illumination phi=0.6",
+      "actual": 1.0000000000000002,
+      "expected": 1.0,
+      "status": "passed"
+    },
+    {
+      "name": "p16 illustrated point on curve",
+      "actual": 0.6427876097042033,
+      "expected": 0.6427876088203216,
+      "status": "passed"
+    },
+    {
+      "name": "p17 visual minimum M",
+      "actual": 29.088820866572156,
+      "expected": 29.08882086657216,
+      "status": "passed"
+    },
+    {
+      "name": "p17 fE metres",
+      "actual": 0.0206056595819879,
+      "expected": 0.0206056595819879,
+      "status": "passed"
+    },
+    {
+      "name": "p17 vO metres",
+      "actual": 0.5993943404180121,
+      "expected": 0.5993943404180121,
+      "status": "passed"
+    },
+    {
+      "name": "p17 fO metres",
+      "actual": 0.5958230110111034,
+      "expected": 0.5958230110111034,
+      "status": "passed"
+    },
+    {
+      "name": "p17 D objective metres",
+      "actual": 0.06709999999999999,
+      "expected": 0.0671,
+      "status": "passed"
+    },
+    {
+      "name": "p17 finite focal sum is not physical separation",
+      "status": "passed"
+    },
+    {
+      "name": "p17 D eyepiece metres",
+      "actual": 0.008506728083196694,
+      "expected": 0.008506728083196694,
+      "status": "passed"
+    },
+    {
+      "name": "p17 pupil q metres",
+      "actual": 0.02131402997886663,
+      "expected": 0.02131402997886663,
+      "status": "passed"
+    },
+    {
+      "name": "p17 D pupil metres",
+      "actual": 0.0023067280831966944,
+      "expected": 0.002306728083196694,
+      "status": "passed"
+    },
+    {
+      "name": "p17 clear eyepiece w,h (-0.005, -0.033549999999999996)",
+      "status": "passed"
+    },
+    {
+      "name": "p17 clear eyepiece w,h (-0.005, 0)",
+      "status": "passed"
+    },
+    {
+      "name": "p17 clear eyepiece w,h (-0.005, 0.033549999999999996)",
+      "status": "passed"
+    },
+    {
+      "name": "p17 parallel output spread -0.005",
+      "actual": 8.326672684688674e-17,
+      "expected": 0.0,
+      "status": "passed"
+    },
+    {
+      "name": "p17 pupil bundle centre -0.005",
+      "actual": 2.168404344971009e-19,
+      "expected": 0.0,
+      "status": "passed"
+    },
+    {
+      "name": "p17 clear eyepiece w,h (0, -0.033549999999999996)",
+      "status": "passed"
+    },
+    {
+      "name": "p17 clear eyepiece w,h (0, 0)",
+      "status": "passed"
+    },
+    {
+      "name": "p17 clear eyepiece w,h (0, 0.033549999999999996)",
+      "status": "passed"
+    },
+    {
+      "name": "p17 parallel output spread 0",
+      "actual": 4.163336342344337e-17,
+      "expected": 0.0,
+      "status": "passed"
+    },
+    {
+      "name": "p17 pupil bundle centre 0",
+      "actual": 0.0,
+      "expected": 0.0,
+      "status": "passed"
+    },
+    {
+      "name": "p17 clear eyepiece w,h (0.005, -0.033549999999999996)",
+      "status": "passed"
+    },
+    {
+      "name": "p17 clear eyepiece w,h (0.005, 0)",
+      "status": "passed"
+    },
+    {
+      "name": "p17 clear eyepiece w,h (0.005, 0.033549999999999996)",
+      "status": "passed"
+    },
+    {
+      "name": "p17 parallel output spread 0.005",
+      "actual": 8.326672684688674e-17,
+      "expected": 0.0,
+      "status": "passed"
+    },
+    {
+      "name": "p17 pupil bundle centre 0.005",
+      "actual": -2.168404344971009e-19,
+      "expected": 0.0,
+      "status": "passed"
+    },
+    {
+      "name": "p17 tiny target output separation",
+      "actual": 0.0002908882086657216,
+      "expected": 0.0002908882086657216,
+      "status": "passed"
+    },
+    {
+      "name": "p18 optical resolution metres",
+      "actual": 1.342e-06,
+      "expected": 1.342e-06,
+      "status": "passed"
+    },
+    {
+      "name": "p18 minimum sampling M",
+      "actual": 5.141579731743666,
+      "expected": 5.141579731743666,
+      "status": "passed"
+    },
+    {
+      "name": "p18 field 10",
+      "actual": 0.00069,
+      "expected": 0.00069,
+      "status": "passed"
+    },
+    {
+      "name": "p18 illuminance 10",
+      "actual": 1.570796326794897,
+      "expected": 1.5707963267948966,
+      "status": "passed"
+    },
+    {
+      "name": "p18 two-pixel criterion 10",
+      "status": "passed"
+    },
+    {
+      "name": "p18 field 20",
+      "actual": 0.000345,
+      "expected": 0.000345,
+      "status": "passed"
+    },
+    {
+      "name": "p18 illuminance 20",
+      "actual": 0.39269908169872425,
+      "expected": 0.39269908169872414,
+      "status": "passed"
+    },
+    {
+      "name": "p18 two-pixel criterion 20",
+      "status": "passed"
+    },
+    {
+      "name": "p18 image single-side focus micrometre",
+      "actual": 137.9568682596122,
+      "expected": 137.9568682606,
+      "status": "passed"
+    },
+    {
+      "name": "p18 object single-side focus micrometre",
+      "actual": 1.3795686825961222,
+      "expected": 1.379568682606,
+      "status": "passed"
+    },
+    {
+      "name": "micro diagram intermediate height 3/10",
+      "status": "passed"
+    },
+    {
+      "name": "micro diagram intermediate height 0",
+      "status": "passed"
+    },
+    {
+      "name": "micro diagram relaxed parallel output",
+      "status": "passed"
+    },
+    {
+      "name": "micro near diagram virtual intersection 3/100",
+      "status": "passed"
+    },
+    {
+      "name": "micro near diagram virtual intersection 0",
+      "status": "passed"
+    }
+  ],
+  "source_tex_sha256": {
+    "ch23-color.tex": "bf15cddb4219743653195b9db67fa0ba1cff078cce8f505836e75fd0b87a6c56",
+    "ch23-solutions.tex": "8964a22fe2d72ab95a48fb6a574ce65b269ea83a0db4ee0ff777522a29159c0c",
+    "ch23.tex": "7e59d3143fc0e7eca01b9b5acbdcc1b2654382ff8dda59457aa921d78b935b60",
+    "ch23-instruments.tex": "0f542a7bc4032b5c3e5438d4b7cd7e84e3d89d28d2a2484791737202c83f0856",
+    "ch23-examples.tex": "2b6264970b75d767392320ebd55de4ae21ce0c6103b68151cd35a80e61b1edd0",
+    "ch23-diagrams.tex": "d4982cf9db199cea7f7c30c1df4fbb534ca0876fa7247dd700188964392f70d2",
+    "ch23-apertures.tex": "7d7b5f2a83de108e8ca83d9cd30e9b66790771d1b704c31b718420f947daeca7",
+    "ch23-practice.tex": "9fe92e58e55c85b9e0b8c88469dc72f9e21920ddaa468a636f3026ec12cf2474",
+    "ch23-photometry.tex": "2aca6c04a8941255ed50a91e888d3b04cb330788000734689a75968333f83e19"
+  },
+  "assets_sha256": {
+    "assets/ch23/CIE_lms_cf_2deg.csv": "f48160edf11c1a121aaaf41d4c3b7513385bfc9c60d726b88e735519f6d37b1f",
+    "assets/ch23/CIE_lms_cf_2deg.csv_metadata.json": "c488310e9f076a9e00bff69d206eae8821bd17137e6a3ba260570eae4ff91fab",
+    "assets/ch23/CIE_sle_photopic.csv": "ee5d5d17922ae645d4af52cacf6a50bdb9385749f9d2181ca312eb2b08febac2",
+    "assets/ch23/CIE_sle_photopic.csv_metadata.json": "e6786484f9c1d45b75e05156947382bf37519d1195d52571eaee8fc8d3d21840",
+    "assets/ch23/CIE_sle_scotopic.csv": "6a75d3fdbcbf5e9e9a07478511933eefeda953f3e2cc14b74459e5a099ec3759",
+    "assets/ch23/CIE_sle_scotopic.csv_metadata.json": "7addeeca8c7e4fb9594fc87c92e37caa9e5ca4f71de7fe23cb1251abdddbfeee",
+    "assets/ch23/CIE_xyz_1931_2deg.csv": "fa663e3535a7e0763a745993a1f0a192eb0275ac46ad2d1befd7626841e713c1",
+    "assets/ch23/CIE_xyz_1931_2deg.csv_metadata.json": "03abcaecf4e63d77045ef57c4514b52c8bb1a46dd18e1f93a50044a0f4f481c8",
+    "assets/ch23/README.md": "72dbea993b026de996d42b1644351b5ac0f27bca698eb5e5a716fa3f522fd1c6",
+    "assets/ch23/cassini-paths.tex": "d3cde7cb1c8a4511c416667d6a92bdbf09e14fd5fbc4c44d42c8cff0bee1840b",
+    "assets/ch23/chromatic-fill.tex": "dd3c08e6469551a3dc46385acfb4b81d5b861bca9da8300a320d3f0d4ffbdf02",
+    "assets/ch23/cie-plot.dat": "23add4e0912bb9c3efaccafae89c1ccb211a5c630ebf89de02cc7146d3309ff7",
+    "assets/ch23/locus-path.dat": "f37376f5b9a603048e2c93edcec2e8d8c54e7925f419b410f0f0c740770e05bc",
+    "assets/ch23/planck-path.dat": "c5a61be6b9fb9540f677080308bd013d6a27ecc553c198e727fa4ece43aed7fb",
+    "assets/ch23/planck.dat": "53da7f0d08b37b696211081de2f8a95499d5b73a43b3a456dd3145fbbe0ab1fb",
+    "assets/ch23/v-table.tex": "cf8c577e943ce86cb1f2f2d951262d21e47c1a55b57faebab589867c0b32c9d2"
+  },
+  "limits": "仅核验所列公式、标准数据、数值、极限和近轴图形；不宣称消除实际仪器像差或将近轴结果外推为任意大孔径精确理论。"
+}

@@ -1,0 +1,204 @@
+\section{例题与详细解答}
+\begin{examplebox}{恒速导杆的电压与功率}
+\FullEighteenBindNextFigure{full:c18:q:ex:01}
+\label{r2ch18:ex:01}
+
+长$l$导杆以$v$沿水平导轨匀速运动，匀强磁场$B$垂直回路，全回路电阻$R$、自感可忽略。求电流、磁阻力和外力功率。
+\FullEighteenRodNoLQ
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:ex:01}
+\FullEighteenRodS
+结合题设图~\ref{full:c18:q:ex:01}与解答图~\ref{full:c18:s:ex:01}，题图把磁场法向定为向纸外，解答图另画实际顺时针电流。沿逆时针回路计算得到的负号，与杆上向下电流及向左磁力是同一个方向关系。
+
+
+以图中向纸外的磁场为正法向，配对的回路正向为逆时针，沿右侧导杆向上。杆向右运动时$\vect u\times\vect B$向下，因此沿正向的驱动为$\mathcal E=-Blv$；同样地，$\Phi_B=Blx$给$-\dot\Phi_B=-Blv$。电阻回路的有向电流为$-Blv/R$，实际电流顺时针，在杆上向下。
+
+为只讨论大小，另记$I_{\rm d}=Blv/R>0$为杆上向下的电流。安培力$I_{\rm d}(-l\uvec y)\times B\uvec z=-I_{\rm d}lB\uvec x$，所以外力须向右且大小为$F_{\rm ext}=I_{\rm d}lB=B^2l^2v/R$。其功率$F_{\rm ext}v=I_{\rm d}(Blv)=I_{\rm d}^2R$，与热功率相等。若有自感，仍沿所选逆时针方向写$L\dot I+RI=-Blv$，电流由初值连续建立；乘$I$后得到输入功率同时支付$RI^2$和$\dd(LI^2/2)/\dd t$。
+\end{solution}\end{examplebox}
+\begin{examplebox}{面积与磁场同时变化}
+\FullEighteenBindNextFigure{full:c18:q:ex:02}
+\label{r2ch18:ex:02}
+
+圆形回路半径$a(t)=a_0(1+\eta t)$，垂直磁场$B(t)=B_0\e^{-\beta t}$，正向法向沿磁场。求总电动势及两部分，$\eta,\beta>0$。
+
+\FullEighteenChangingQ
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:ex:02}
+结合题设图~\ref{full:c18:q:ex:02}与解答图~\ref{full:c18:s:ex:02}，两图采用相同逆时针正向，虚线与实线分别表示较早、较晚的边界。解答图把面积扩大和磁场减弱分开，二者进入磁通总导数时的符号相反。
+
+
+图~\ref{r2ch18:fig:changing-loop-solution} 以 $+z$ 为正法向，回路正向按右手定则逆时针。磁通为 $\Phi_B=\pi a^2B=\pi a_0^2(1+\eta t)^2B_0\e^{-\beta t}$。对随时间变化的面积和场强都求导，
+\[
+ \mathcal E=-\frac{\dd\Phi_B}{\dd t}
+ =-\pi a^2\dot B-2\pi a\dot a B.
+\]
+其中固定边界时的第一项为感生电动势，材料运动贡献第二项。用 $\dot B=-\beta B$、$\dot a/a=\eta/(1+\eta t)$，得
+\[
+ \mathcal E_{\rm ind}=\beta\pi a^2B,\qquad
+ \mathcal E_{\rm mot}=-2\pi a\dot a B,
+ \quad\mathcal E=\pi a^2B\left(\beta-\frac{2\eta}{1+\eta t}\right).
+\]
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\footnotesize]
+\draw[TextGray,dashed](0,0)circle(1);\draw[DeepBlue,thick](0,0)circle(1.8);
+\draw[vector](1.8,0)--(2.6,0)node[right]{$\dot a>0$};
+\draw[component](0,0)--(50:1.8)node[midway,left]{$a(t)$};
+\draw[vector](0,1.8)arc(90:150:1.8)node[left]{回路正向};
+\node at(0,-.3){$\odot\,B(t)$};\node[align=left]at(4,1.2){场减弱：正贡献\\面积增大：负贡献};
+\end{tikzpicture}
+\bookcaption{面积和磁场同时变化的解图：虚线是较早时刻的边界，两个磁通变化效应必须相加。\label{r2ch18:fig:changing-loop-solution}}\end{minipage}\end{center}
+磁场减弱给正电动势，面积增大给负电动势。由括号置零得到 $t_*=2/\beta-1/\eta$；若 $\beta<2\eta$，则 $t_*>0$，总电动势由负转正；若 $\beta=2\eta$，只在初始为零；若 $\beta>2\eta$，在 $t\ge0$ 始终为正。把磁通的总导数写全，是检验两项符号最直接的方法。
+\end{solution}\end{examplebox}
+\begin{examplebox}{长螺线管外的涡旋电场}
+\FullEighteenBindNextFigure{full:c18:q:ex:03}
+\label{r2ch18:ex:03}
+
+半径$a$、匝密度$n$的长螺线管电流为$I(t)$，外部磁场可忽略。求内外感生电场，并求$r=2a$处一固定圆环的电动势。
+
+\FullEighteenSolenoidQ
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:ex:03}
+结合题设图~\ref{full:c18:q:ex:03}与解答图~\ref{full:c18:s:ex:03}，题图的测试圆环包围整个螺线管截面，解答图则给出场增强时的顺时针电场。圆环半径进入环量长度，螺线管半径进入非零磁通面积，二者不能混同。
+
+
+长螺线管内场为 $B_z=\mu_0nI$。图~\ref{r2ch18:fig:solenoid-emf-solution} 中感生场沿圆周，取与 $+z$ 法向对应的正绕向。对半径 $r$ 的固定圆周用法拉第定律：
+\[
+ 2\pi rE_\varphi=-\frac{\dd}{\dd t}
+ \begin{cases}\pi r^2B_z,&r<a,\\\pi a^2B_z,&r>a.\end{cases}
+\]
+内回路只包围半径 $r$ 的场区，外回路则只能截获螺线管截面的通量，故
+\[
+ E_\varphi=\begin{cases}-\mu_0nr\dot I/2,&r<a,\\
+ -\mu_0na^2\dot I/(2r),&r>a.\end{cases}
+\]
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\footnotesize]
+\filldraw[fill=PaleBlue](0,0)circle(1);\draw[TextGray,dashed](0,0)circle(2);
+\draw[component](0,0)--(140:1)node[above left]{$a$};
+\draw[component](0,0)--(25:2)node[above right]{$r=2a$};
+\draw[vector](2,0)arc(0:-55:2)node[right]{$E_\varphi<0$};
+\node at(0,0){$\odot\,B_z$};\node at(0,-2.45){图示 $\dot I>0$，外回路通量面积仍为 $\pi a^2$};
+\end{tikzpicture}
+\bookcaption{螺线管感生电场的解图：蓝色区域有磁场，虚线回路围住它，电场可以存在于磁场可忽略的外区。\label{r2ch18:fig:solenoid-emf-solution}}\end{minipage}\end{center}
+在 $r=a$ 两个分支连续。在 $r=2a$，环量 $2\pi(2a)E_\varphi=-\mu_0n\pi a^2\dot I$。外部 $\partial_tB=0$ 并不意味着当地电场为零：外区圆环围住不能缩去的有变磁通区域，局部旋度为零不能推出该环量为零。
+\end{solution}\end{examplebox}
+\begin{examplebox}{圆盘的单极感应}
+\FullEighteenBindNextFigure{full:c18:q:ex:04}
+\label{r2ch18:ex:04}
+
+圆盘半径$a$在轴向场$B$中旋转，$\vect\omega$与$\vect B$同向，开路时求圆缘对轴心的电势差。
+\FullEighteenDiskQ
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:ex:04}
+\FullEighteenDiskS
+结合题设图~\ref{full:c18:q:ex:04}与解答图~\ref{full:c18:s:ex:04}，题图保持轴心与圆缘开路，解答图中的局部运动速度、径向磁驱动和静电场逐项对应。开路平衡消去总驱动力，却留下可测的端点电势差。
+
+
+半径$r$处$\vect u=\omega r\uvec\varphi$，$\vect u\times\vect B=\omega rB\uvec r$。开路平衡时$\vect E=-\vect u\times\vect B$，故
+$\varphi(a)-\varphi(0)=\int_0^a\omega Br\dd r=B\omega a^2/2$。圆缘电势较高。电刷接负载后，必须沿运动圆盘的径向路径积分，固定的外连线不贡献动生项；几何回路不变不能取消圆盘材料的运动效应。
+\end{solution}\end{examplebox}
+\begin{examplebox}{RL接通的磁能与输入功}
+\FullEighteenBindNextFigure{full:c18:q:ex:05}
+\label{r2ch18:ex:05}
+
+理想电感$L$与电阻$R$串联，从零电流接直流源$\mathcal E_0$。求$I(t)$及截至时间$t$的源输入、磁能和热。
+
+\FullEighteenRLQ
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:ex:05}
+\FullEighteenRLS
+结合题设图~\ref{full:c18:q:ex:05}与解答图~\ref{full:c18:s:ex:05}，题图中的同一串联电流同时决定电阻热和电感磁能，解答图按同一能量尺度绘出三条曲线。输入功要对电流积分，焦耳热要对电流平方积分。
+
+
+令$\tau=L/R$、$I_\infty=\mathcal E_0/R$，方程$\dot I+I/\tau=I_\infty/\tau$乘以积分因子$\e^{t/\tau}$，再从$0$积至$t$，得$I\e^{t/\tau}=I_\infty(\e^{t/\tau}-1)$，即$I=I_\infty(1-\e^{-t/\tau})$。源输入由$\int_0^t\mathcal E_0I(s)\dd s$计算，磁能由$LI(t)^2/2$计算，分别得到
+$W_s=\mathcal E_0^2[t-\tau(1-\e^{-t/\tau})]/R$，磁能
+$W_B=LI_\infty^2(1-\e^{-t/\tau})^2/2$，
+热量需要对整个电流历程的平方积分，而不是把终点功率乘时间：$Q_J=R I_\infty^2\int_0^t[1-2\e^{-s/\tau}+\e^{-2s/\tau}]\dd s$。三项逐项积分给出
+\[
+ Q_J=\frac{\mathcal E_0^2}{R}
+ \left[t-2\tau(1-\e^{-t/\tau})
+ +\frac{\tau}{2}(1-\e^{-2t/\tau})\right].
+\]
+相加$Q_J+W_B=W_s$。恒压源长期供电，热和输入功都随时间增长，只有磁能趋于有限值；不能把全程输入功一概写成有限的$LI_\infty^2$。
+\end{solution}\end{examplebox}
+\begin{examplebox}{两个相隔很远的小圆线圈的互感}
+\FullEighteenBindNextFigure{full:c18:q:ex:06}
+\label{r2ch18:ex:06}
+
+半径$a,b$的同轴小线圈相距$z\gg a,b$，各一匝。按同向磁矩定义正电流，线圈1电流$I_1$不变，线圈2以速度$\dot z$离开。求互感及线圈2的感应电动势。
+
+\FullEighteenMutualQ
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:ex:06}
+\FullEighteenMutualS
+结合题设图~\ref{full:c18:q:ex:06}与解答图~\ref{full:c18:s:ex:06}，题图给同向磁矩和增大的轴线间距，解答图把线圈2截获的小面积磁通单独标出。互感的几何导数给动生项，若源电流改变才另加互感的时间驱动项。
+
+
+线圈1磁矩为$I_1\pi a^2$，线圈2附近轴线场约为$\mu_0I_1a^2/(2z^3)$，磁通为它乘$\pi b^2$，所以
+$M(z)\simeq\mu_0\pi a^2b^2/(2z^3)$。电动势
+$\mathcal E_2=-\dd(MI_1)/\dd t
+=3\mu_0\pi a^2b^2I_1\dot z/(2z^4)$。
+距离增大时原正通量下降，所以感应驱动为正。交换两线圈半径结果不变，符合互易性；若$I_1$也变化，还须增加$-M\dot I_1$。
+\end{solution}\end{examplebox}
+\begin{examplebox}{电容端口的戴维南暂态}
+\FullEighteenBindNextFigure{full:c18:q:ex:07}
+\label{r2ch18:ex:07}
+
+电容$C$初始电压$U_0$，经等效源$\mathcal E_{\rm th}$、电阻$R_{\rm th}>0$充放电。求电压、电流及终值。
+
+\FullEighteenCapQ
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:ex:07}
+结合题设图~\ref{full:c18:q:ex:07}与解答图~\ref{full:c18:s:ex:07}，题图与解答图采用相同的电容上极板正向。流入正极板的电流为$C\dot U_C$，其正负由旧电压与新源电压的差决定。
+
+
+采用图~\ref{r2ch18:fig:thevenin-solution} 中的关联方向：电流流入电容的正端，所以 $I_C=C\dot U_C$。回路电压方程为 $\mathcal E_{\rm th}=R_{\rm th}I_C+U_C$，联立得
+\[
+ \dot U_C+\frac{U_C}{R_{\rm th}C}=\frac{\mathcal E_{\rm th}}{R_{\rm th}C}.
+\]
+令 $\tau=R_{\rm th}C$、$w=U_C-\mathcal E_{\rm th}$，方程化为 $\dot w=-w/\tau$，积分为 $w=K\e^{-t/\tau}$。初值 $U_C(0)=U_0$ 给 $K=U_0-\mathcal E_{\rm th}$，故
+\[
+ U_C=\mathcal E_{\rm th}+(U_0-\mathcal E_{\rm th})\e^{-t/\tau},\qquad
+ I_C=\frac{\mathcal E_{\rm th}-U_0}{R_{\rm th}}\e^{-t/\tau}.
+\]
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\footnotesize]
+\draw(0,0)--(0,2)--(2,2)--(4,2)--(4,0)--(0,0);
+\draw[fill=white](0,1)circle(.42);\node at(0,1){$\mathcal E_{\rm th}$};
+\draw[fill=white](1.1,1.8)rectangle(2.6,2.2);\node at(1.85,2){$R_{\rm th}$};
+\draw[white,line width=6pt](4,.7)--(4,1.3);\draw[thick](3.55,1.25)--(4.45,1.25)(3.55,.75)--(4.45,.75);
+\node[right]at(4.55,1){$C,\ U_C$};\node at(3.4,1.45){$+$};
+\draw[vector](2.9,2.45)--(4,2.45)node[midway,above]{$I_C$};
+\end{tikzpicture}
+\bookcaption{电容暂态的等效回路：电流正向流入图中电容正端，充电和放电由同一有符号解描述。\label{r2ch18:fig:thevenin-solution}}\end{minipage}\end{center}
+代入 $t=0$，电压恢复 $U_0$；令 $t\to\infty$，电压趋于 $\mathcal E_{\rm th}$、电流趋于零，均符合图中直流开路终态。电容电压从初值连续过渡，电流可以瞬时改变。若 $U_0>\mathcal E_{\rm th}$，电流为负，电容向网络放电；保留符号可以统一充电、放电两种情况。
+\end{solution}\end{examplebox}
+\begin{examplebox}{带电薄圆柱壳加速旋转的近区场}
+\FullEighteenBindNextFigure{full:c18:q:ex:08}
+\label{r2ch18:ex:08}
+
+半径$a$、很长圆柱薄壳有给定均匀面电荷密度$\sigma_q$，角速度$\omega=kt$。求壳内磁场、感生电场及长度$l$中的两种场能。使用准静态近区近似，忽略端部。
+
+\FullEighteenCylinderQ
+\begin{solution}
+\FullEighteenBindNextFigure{full:c18:s:ex:08}
+\FullEighteenCylinderS
+结合题设图~\ref{full:c18:q:ex:08}与解答图~\ref{full:c18:s:ex:08}，题图限定只求壳内区域，解答图以环带表示积分测度。轴向场均匀，环向电场却正比于半径，因此两种能量使用不同的径向权重。
+
+
+面电流$K_\varphi=\sigma_q\omega a$，壳内
+$B_z=\mu_0\sigma_qkat$，壳外轴向场为零。固定圆形回路给壳内
+$E_\varphi=-\mu_0\sigma_qka r/2$。内部静电场为零，故
+\[
+ W_B=\frac{\pi\mu_0\sigma_q^2k^2a^4lt^2}{2},\qquad
+ W_E=\frac{\pi\varepsilon_0\mu_0^2\sigma_q^2k^2a^6l}{16}.
+\]
+磁场在截面上均匀，所以$W_B=[B_z^2/(2\mu_0)]\pi a^2l$。感生电场随$r$线性增加，须保留半径权重：
+\[
+ W_E=\int_0^a\frac{\varepsilon_0}{2}
+ \left(\frac{\mu_0\sigma_qka r}{2}\right)^2 2\pi r l\,\dd r
+ =\frac{\pi\varepsilon_0\mu_0^2\sigma_q^2k^2a^2l}{4}
+ \left[\frac{r^4}{4}\right]_0^a.
+\]
+代入上限即得所列电场能，两能量相除并用$\varepsilon_0\mu_0=c^{-2}$，得$W_E/W_B=a^2/(8c^2t^2)$。这是$t\gg a/c$时的近区尺度结论；不能把瞬时建立整个无限长场的近似外推到接通后的任意短时。外部还存在壳电荷的径向静电场，本问只积分壳内区域。
+\end{solution}\end{examplebox}

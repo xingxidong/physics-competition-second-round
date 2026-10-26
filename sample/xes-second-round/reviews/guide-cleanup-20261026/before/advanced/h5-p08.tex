@@ -1,0 +1,36 @@
+\Ospace{14\baselineskip}
+\begin{practicebox}{B｜光栅缺级、线宽与分辨本领}
+均匀照明的$N=600$缝光栅，周期$d=3\,\mu$m、缝宽$a=1\,\mu$m。
+对$\lambda=500$ nm，求缺级条件、二级方向及零到零角宽，
+并按Rayleigh标准求二级的近邻谱线分辨间隔。
+\Ofig{p08q}{
+\foreach \x in {0,1.5,3,4.5,6}{\fill[PaleBlue](\x,0)rectangle(\x+.5,1);}
+\draw[<->](0,-.4)--(1.5,-.4)node[midway,below]{$d$};
+\draw[<->](0,1.3)--(.5,1.3)node[midway,above]{$a$};
+\node[right]at(7.1,.5){$N=600$};
+}{周期和缝宽对应两种不同的相位差，缺级是两个条件重合。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+图\ref{h5:fig:p08q}的主级满足$d\sin\theta=j\lambda$，
+单缝零点满足$a\sin\theta=\ell\lambda$，$\ell\ne0$。
+两式同时成立需$j=(d/a)\ell=3\ell$；
+所以非零的3倍级缺失，零级不能列入缺级。
+二级有$\sin\theta_2=1/3$，$\theta_2\simeq19.471^\circ$，包络在此不为零。
+\Ofig{p08s}{
+\draw[->](0,0)--(6.4,0)node[right]{$j$};
+\foreach \x/\lab in {1/0,2/1,3/2,4/3,5/4}{\node[below]at(\x,0){$\lab$};}
+\foreach \x in {1,2,3,5}{\draw[DeepBlue](\x,0)--(\x,.9);}
+\draw[TextGray](3.8,.1)--(4.2,.5);\draw[TextGray](3.8,.5)--(4.2,.1);
+\node[above]at(4,1){缺级};
+}{解图：结构因子有三级峰，但被单元零点消去；示意峰高未按实际包络比例。}
+图\ref{h5:fig:p08s}二级最近的结构零点相差
+$\delta\theta_{\rm zz}=2\lambda/(Nd\cos\theta_2)
+\simeq5.893\times10^{-4}$ rad。
+Rayleigh标准使用中心到最近零点的一半宽度，
+两谱线的角分离为$j\Delta\lambda/(d\cos\theta_j)$。
+令其等于$\lambda/(Nd\cos\theta_j)$，
+得到$\lambda/\Delta\lambda=jN=1200$，
+所以$\Delta\lambda\simeq0.4167$ nm。
+这个标准只适用于该级未缺失、相邻线强度和线形可比较的理想情形；
+不能把零到零全宽再当分辨所需角距而多乘2。
+\end{solution}\fi

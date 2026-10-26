@@ -1,0 +1,219 @@
+{
+  "status": "passed",
+  "examples": 8,
+  "practices": 18,
+  "solutions": 26,
+  "figures": 69,
+  "practice_levels": {
+    "A": 5,
+    "B": 10,
+    "C": 3
+  },
+  "coverage": [
+    {
+      "item": "e01",
+      "question_figure": "e01q",
+      "solution_figure": "e01s",
+      "solution_reference": true
+    },
+    {
+      "item": "e02",
+      "question_figure": "e02q",
+      "solution_figure": "e02s",
+      "solution_reference": true
+    },
+    {
+      "item": "e03",
+      "question_figure": "e03q",
+      "solution_figure": "e03s",
+      "solution_reference": true
+    },
+    {
+      "item": "e04",
+      "question_figure": "e04q",
+      "solution_figure": "e04s",
+      "solution_reference": true
+    },
+    {
+      "item": "e05",
+      "question_figure": "e05q",
+      "solution_figure": "e05s",
+      "solution_reference": true
+    },
+    {
+      "item": "e06",
+      "question_figure": "e06q",
+      "solution_figure": "e06s",
+      "solution_reference": true
+    },
+    {
+      "item": "e07",
+      "question_figure": "e07q",
+      "solution_figure": "e07s",
+      "solution_reference": true
+    },
+    {
+      "item": "e08",
+      "question_figure": "e08q",
+      "solution_figure": "e08s",
+      "solution_reference": true
+    },
+    {
+      "item": "p01",
+      "question_figure": "p01q",
+      "solution_figure": "p01s",
+      "solution_reference": true
+    },
+    {
+      "item": "p02",
+      "question_figure": "p02q",
+      "solution_figure": "p02s",
+      "solution_reference": true
+    },
+    {
+      "item": "p03",
+      "question_figure": "p03q",
+      "solution_figure": "p03s",
+      "solution_reference": true
+    },
+    {
+      "item": "p04",
+      "question_figure": "p04q",
+      "solution_figure": "p04s",
+      "solution_reference": true
+    },
+    {
+      "item": "p05",
+      "question_figure": "p05q",
+      "solution_figure": "p05s",
+      "solution_reference": true
+    },
+    {
+      "item": "p06",
+      "question_figure": "p06q",
+      "solution_figure": "p06s",
+      "solution_reference": true
+    },
+    {
+      "item": "p07",
+      "question_figure": "p07q",
+      "solution_figure": "p07s",
+      "solution_reference": true
+    },
+    {
+      "item": "p08",
+      "question_figure": "p08q",
+      "solution_figure": "p08s",
+      "solution_reference": true
+    },
+    {
+      "item": "p09",
+      "question_figure": "p09q",
+      "solution_figure": "p09s",
+      "solution_reference": true
+    },
+    {
+      "item": "p10",
+      "question_figure": "p10q",
+      "solution_figure": "p10s",
+      "solution_reference": true
+    },
+    {
+      "item": "p11",
+      "question_figure": "p11q",
+      "solution_figure": "p11s",
+      "solution_reference": true
+    },
+    {
+      "item": "p12",
+      "question_figure": "p12q",
+      "solution_figure": "p12s",
+      "solution_reference": true
+    },
+    {
+      "item": "p13",
+      "question_figure": "p13q",
+      "solution_figure": "p13s",
+      "solution_reference": true
+    },
+    {
+      "item": "p14",
+      "question_figure": "p14q",
+      "solution_figure": "p14s",
+      "solution_reference": true
+    },
+    {
+      "item": "p15",
+      "question_figure": "p15q",
+      "solution_figure": "p15s",
+      "solution_reference": true
+    },
+    {
+      "item": "p16",
+      "question_figure": "p16q",
+      "solution_figure": "p16s",
+      "solution_reference": true
+    },
+    {
+      "item": "p17",
+      "question_figure": "p17q",
+      "solution_figure": "p17s",
+      "solution_reference": true
+    },
+    {
+      "item": "p18",
+      "question_figure": "p18q",
+      "solution_figure": "p18s",
+      "solution_reference": true
+    }
+  ],
+  "source_tex_sha256": {
+    "ch23-color.tex": "bf15cddb4219743653195b9db67fa0ba1cff078cce8f505836e75fd0b87a6c56",
+    "ch23-solutions.tex": "0f6b22604f079ddc3911e7de87445d9ef12d153dfff3cdedd4f3604be990996b",
+    "ch23.tex": "7e59d3143fc0e7eca01b9b5acbdcc1b2654382ff8dda59457aa921d78b935b60",
+    "ch23-instruments.tex": "0f542a7bc4032b5c3e5438d4b7cd7e84e3d89d28d2a2484791737202c83f0856",
+    "ch23-examples.tex": "2b6264970b75d767392320ebd55de4ae21ce0c6103b68151cd35a80e61b1edd0",
+    "ch23-diagrams.tex": "8ae11a638fa971ecee194777e6c5b34ea117a6a63c807c83d01e6b3fc3fe93cf",
+    "ch23-apertures.tex": "7d7b5f2a83de108e8ca83d9cd30e9b66790771d1b704c31b718420f947daeca7",
+    "ch23-practice.tex": "9fe92e58e55c85b9e0b8c88469dc72f9e21920ddaa468a636f3026ec12cf2474",
+    "ch23-photometry.tex": "2aca6c04a8941255ed50a91e888d3b04cb330788000734689a75968333f83e19"
+  },
+  "assets_sha256": {
+    "assets/ch23/CIE_lms_cf_2deg.csv": "f48160edf11c1a121aaaf41d4c3b7513385bfc9c60d726b88e735519f6d37b1f",
+    "assets/ch23/CIE_lms_cf_2deg.csv_metadata.json": "c488310e9f076a9e00bff69d206eae8821bd17137e6a3ba260570eae4ff91fab",
+    "assets/ch23/CIE_sle_photopic.csv": "ee5d5d17922ae645d4af52cacf6a50bdb9385749f9d2181ca312eb2b08febac2",
+    "assets/ch23/CIE_sle_photopic.csv_metadata.json": "e6786484f9c1d45b75e05156947382bf37519d1195d52571eaee8fc8d3d21840",
+    "assets/ch23/CIE_sle_scotopic.csv": "6a75d3fdbcbf5e9e9a07478511933eefeda953f3e2cc14b74459e5a099ec3759",
+    "assets/ch23/CIE_sle_scotopic.csv_metadata.json": "7addeeca8c7e4fb9594fc87c92e37caa9e5ca4f71de7fe23cb1251abdddbfeee",
+    "assets/ch23/CIE_xyz_1931_2deg.csv": "fa663e3535a7e0763a745993a1f0a192eb0275ac46ad2d1befd7626841e713c1",
+    "assets/ch23/CIE_xyz_1931_2deg.csv_metadata.json": "03abcaecf4e63d77045ef57c4514b52c8bb1a46dd18e1f93a50044a0f4f481c8",
+    "assets/ch23/README.md": "72dbea993b026de996d42b1644351b5ac0f27bca698eb5e5a716fa3f522fd1c6",
+    "assets/ch23/cassini-paths.tex": "d3cde7cb1c8a4511c416667d6a92bdbf09e14fd5fbc4c44d42c8cff0bee1840b",
+    "assets/ch23/chromatic-fill.tex": "dd3c08e6469551a3dc46385acfb4b81d5b861bca9da8300a320d3f0d4ffbdf02",
+    "assets/ch23/cie-plot.dat": "23add4e0912bb9c3efaccafae89c1ccb211a5c630ebf89de02cc7146d3309ff7",
+    "assets/ch23/locus-path.dat": "f37376f5b9a603048e2c93edcec2e8d8c54e7925f419b410f0f0c740770e05bc",
+    "assets/ch23/planck-path.dat": "c5a61be6b9fb9540f677080308bd013d6a27ecc553c198e727fa4ece43aed7fb",
+    "assets/ch23/planck.dat": "53da7f0d08b37b696211081de2f8a95499d5b73a43b3a456dd3145fbbe0ab1fb",
+    "assets/ch23/v-table.tex": "cf8c577e943ce86cb1f2f2d951262d21e47c1a55b57faebab589867c0b32c9d2"
+  },
+  "forbidden_terms": 0,
+  "theory_chinese_characters": {
+    "ch23-color.tex": 2187,
+    "ch23-photometry.tex": 1696,
+    "ch23-apertures.tex": 1625,
+    "ch23-instruments.tex": 2033
+  },
+  "original_theory_ocr_chinese_characters": {
+    "100": 903,
+    "101": 676,
+    "102": 398,
+    "103": 781,
+    "104": 761,
+    "105": 98,
+    "106": 758,
+    "107": 269,
+    "108": 42
+  },
+  "V_table_entries": 81,
+  "quantity_limit": "字符数仅为辅助下限，不能代替原理论、原题及图形的逐项核对。"
+}

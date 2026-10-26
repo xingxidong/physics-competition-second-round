@@ -1,0 +1,29 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{C｜六点环的全部简正模}
+六个等质量$m$的点按环排列。每点只有一个标量位移$u_j$，
+相邻耦合势为$\kappa(u_{j+1}-u_j)^2/2$，$u_{j+6}=u_j$。
+求全部频率、实模态、简并度与零模。此模型的$\kappa$是已给定的有效二次耦合。
+\Hfig{p07q}{\foreach \j in{0,...,5}{\fill({1.3*cos(60*\j)},{1.3*sin(60*\j)})circle(2pt)node[above right]{$\j$};}
+\draw(1.3,0)--(.65,1.126)--(-.65,1.126)--(-1.3,0)--(-.65,-1.126)--(.65,-1.126)--cycle;
+\node[anchor=west]at(2.1,0){每点一个$u_j$，总计6自由度};}{六点环的全部简正模的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h1:fig:p07q}的方程为
+$m\ddot u_j=\kappa(u_{j+1}+u_{j-1}-2u_j)$。
+令$u_j=a\e^{\ii(2\pi nj/6-\omega t)}$，得
+$\omega_n^2=4\kappa\sin^2(\pi n/6)/m$。
+$n=0,1,\ldots,5$对应
+$0,\kappa/m,3\kappa/m,4\kappa/m,3\kappa/m,\kappa/m$。
+\Hfig{p07s}{\draw[->](0,0)--(5,0)node[right]{$n$};
+\foreach \x/\y in{0/0,1/.5,2/1.5,3/2,4/1.5,5/.5}{\fill(\x,\y)circle(2pt);}
+\node at(2.5,2.7){$\omega_n^2m/\kappa:\ 0,1,3,4,3,1$};}{六点环的全部简正模的解图。}
+图\ref{h1:fig:p07s}的$n$与$6-n$组成一对实余弦、正弦模：
+$e_{n,c}(j)=\cos(2\pi nj/6)/\sqrt3$、
+$e_{n,s}(j)=\sin(2\pi nj/6)/\sqrt3$，$n=1,2$。
+另两模为$e_0=1/\sqrt6$与$e_3=(-1)^j/\sqrt6$。
+它们在$\sum_j$内积下正交，频率简并度依次为$1,2,2,1$，合计6。
+零模表示所有标量位移相等，运动可为常量加匀速项。
+若把$u_j$解释为自由原子环的任意二维或三维位移，须重新建立中心力与弯曲势；不能把这6模冒充全部$12$或$18$个几何自由度。
+\end{solution}
+\fi

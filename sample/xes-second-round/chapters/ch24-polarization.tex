@@ -1,0 +1,94 @@
+\section{偏振态、偏振片与波片}
+\subsection{Jones 矢量与偏振椭圆}
+对沿 $+z$ 传播的完全偏振光，在同一横向坐标基底写
+\[
+ \vect U=\begin{pmatrix}a\\b\e^{\ii\eta}\end{pmatrix},\qquad
+ E_x=a\cos\omega t,\qquad E_y=b\cos(\omega t-\eta),
+ \qquad a,b\ge0.
+\]
+忽略共同相位后，$\eta=\arg U_y-\arg U_x$。消去时间得到
+\[
+ \left(\frac{E_x}{a}\right)^2+
+ \left(\frac{E_y}{b}\right)^2-
+ 2\frac{E_xE_y}{ab}\cos\eta=\sin^2\eta .
+\]
+$\eta=0,\pi$ 或某一分量为零时轨迹退化为直线；$\eta=\pm\pi/2$ 且 $a=b$ 时为圆，其余一般为椭圆。$\eta=\pm\pi/2$ 且 $a\ne b$ 只是主轴平行坐标轴的特殊椭圆，不代表一般椭圆的全部形式。
+\IPfig{t16}{\IPellipses}{固定空间点的电场端点轨迹；圆的两个箭头分别表示从 $+x$ 向 $\pm y$ 的初始转动。}
+图~\ref{r2ch24:fig:t16} 的转动方向直接按电场随时间变化定义。若使用“左旋”“右旋”，还要说明观察者是顺着还是迎着传播方向看；本章计算优先给 Jones 矢量和时间方向。
+
+将 $\vect U$ 乘同一常数相位不改变单束光的偏振椭圆，但会改变它与另一束光的干涉相位。因此研究单束偏振态时可略去的整体相位，在两路干涉中未必能略去。反射后传播方向改变时，应先把矢量变到同一实验室坐标系或同一探测基底，再取内积。
+
+\subsection{理想偏振片筛选的是场分量}
+透光轴单位矢量 $\vect p=(\cos\theta,\sin\theta)^{\mathsf T}$，理想偏振片的 Jones 矩阵为
+\[
+ P(\theta)=\vect p\vect p^{\mathsf T}
+ =\begin{pmatrix}
+ \cos^2\theta&\sin\theta\cos\theta\\
+ \sin\theta\cos\theta&\sin^2\theta
+ \end{pmatrix}.
+\]
+出射场为 $\vect U'=P\vect U$，透射强度为
+\[
+ I(\theta)=|\vect p^{\mathsf T}\vect U|^2.
+\]
+线偏振入射光方向为 $\theta_0$ 时，得到马吕斯定律
+$I=I_{\rm in}\cos^2(\theta-\theta_0)$。自然光通过第一片理想偏振片后强度减半；这是对统计上各向同性横向场的平均，不是把某一固定的未知线偏振方向直接代入马吕斯定律。
+
+多片器件从右到左按传播次序相乘，如 $\vect U_{\rm out}=P_2WP_1\vect U_{\rm in}$。一般 $P_2WP_1\ne WP_2P_1$，器件顺序有物理意义。圆偏振光通过任意线偏振片都透过一半，但“旋转线偏振片后强度恒定”也可能来自自然光，不能据此唯一鉴别。
+
+\subsection{快轴、慢轴与相位延迟}
+无损波片的本征轴为互相垂直的快轴 $\vect f$ 与慢轴 $\vect s$，慢轴折射率较大。取快轴空间相位为公共参考，
+\[
+ W=\vect f\vect f^{\mathsf T}+\e^{\ii\delta}\vect s\vect s^{\mathsf T},
+ \qquad
+ \delta=\frac{2\pi}{\lambda}(n_s-n_f)t .
+\]
+相位随 $z$ 增长；用本章 $\e^{-\ii\omega t}$ 时间约定，较大的空间相位对应时间上的延迟。若快轴沿 $x$，则 $W=\operatorname{diag}(1,\e^{\ii\delta})$。这是一个无损酉变换，$|\vect U'|^2=|\vect U|^2$。
+\IPfig{t17}{\IPtrain{$P_1$}{$W(\alpha,\delta)$}{$P_2$}}{先投影、再延迟、再投影；在波片自身快慢轴中分别求分量最直接。}
+四分之一波片满足 $\delta=\pi/2\pmod{2\pi}$。仅当入射线偏振方向与快慢轴成 $45^\circ$，两本征分量等大，才变为圆偏振。其他入射方向一般变为椭圆偏振；沿本征轴入射仍为线偏振。半波片 $\delta=\pi\pmod{2\pi}$，入射线偏振角为 $\theta$、快轴角为 $\alpha$ 时，出射线偏振方向为 $2\alpha-\theta$（模 $\pi$）。圆偏振经半波片变为相反时间转向。
+
+波片的厚度与设计波长有关，$\delta$ 也依赖双折射色散。低阶波片通常比很厚的高阶波片对波长和温度变化更不敏感。单轴晶体中的相速度、能流方向及折射率随传播方向的规律不等同于普通各向同性折射；本章只使用已经确定了横向本征轴及相位折射率的波片模型。
+
+\subsection{部分偏振：用相干矩阵表达统计场}
+固定横向基底中定义
+\begin{equation}
+ J=\langle\vect U\vect U^\dagger\rangle
+  =\begin{pmatrix}
+  I_x&C\\C^*&I_y
+  \end{pmatrix},\quad
+ C=\langle U_xU_y^*\rangle,\quad
+ I=\operatorname{tr}J .
+ \label{r2ch24:eq:matrix}
+\end{equation}
+$J$ 为厄米半正定矩阵，故 $I_x,I_y\ge0$、$|C|^2\le I_xI_y$。本章把 $J_{xy}$ 定义为 $\langle U_xU_y^*\rangle$；若另一本书把复共轭放在第一个因子上，其矩阵是这里的转置，相位虚部的符号也随之改变。
+
+完全线偏振方向 $\theta$ 时，
+$J=I\begin{pmatrix}\cos^2\theta&\sin\theta\cos\theta\\
+\sin\theta\cos\theta&\sin^2\theta\end{pmatrix}$；
+两种相反转向的圆偏振对应
+\[
+ J_\pm=\frac I2\begin{pmatrix}1&\mp\ii\\ \pm\ii&1\end{pmatrix},
+\]
+两矩阵的虚部必须相反。自然光在任意正交横向基底下为 $J=(I/2)\boldsymbol 1$，而主轴沿坐标轴的完全椭圆偏振可为
+$\begin{pmatrix}I_x&-\ii\sqrt{I_xI_y}\\
+\ii\sqrt{I_xI_y}&I_y\end{pmatrix}$ 或其共轭。
+
+非零光束完全偏振的充要条件为 $\det J=0$，即 $J$ 秩为一；一般部分偏振光的偏振度为
+\[
+ \mathcal P=\sqrt{1-\frac{4\det J}{(\operatorname{tr}J)^2}}
+ =\frac{\lambda_+-\lambda_-}{\lambda_++\lambda_-},
+\]
+其中 $\lambda_\pm$ 为 $J$ 的两非负本征值。矩阵可唯一分解为一份自然光 $\lambda_-\boldsymbol1$ 与一份完全偏振光
+$(\lambda_+-\lambda_-)\vect e_+\vect e_+^\dagger$（简并时完全偏振部分为零）。
+\IPfig{t18}{\IPmatrix}{偏振片只测 $J$ 的投影；波片可把原来测不到的相位信息转成投影强度。}
+图~\ref{r2ch24:fig:t18} 中旋转线偏振片测得
+\[
+ I(\theta)=\frac{I_x+I_y}{2}
+ +\frac{I_x-I_y}{2}\cos2\theta+\operatorname{Re}C\sin2\theta .
+\]
+它不能单独测出 $\operatorname{Im}C$。因此
+$(I_{\max}^{\rm lin}-I_{\min}^{\rm lin})/
+ (I_{\max}^{\rm lin}+I_{\min}^{\rm lin})$
+只是线偏振部分的可测对比，未必等于总偏振度。通过实坐标旋转，可把 $\operatorname{Re}C$ 消去，使矩阵变成对角元为线检偏最大、最小值、非对角元为纯虚数的主轴形式；要完全对角化一般还需波片对应的酉变换。
+
+若器件 Jones 矩阵为 $M$，则 $J'=MJM^\dagger$。无损波片不改变偏振度，理想偏振片会改变偏振度并损失能量。自然光和完全偏振光都可以是窄带或宽带；$\det J=0$ 描述同一点两横向分量的相关性，不能推出光束任意两点、任意延迟下的相干度都为一。

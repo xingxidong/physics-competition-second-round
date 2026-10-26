@@ -1,0 +1,42 @@
+\Kspace{10\baselineskip}
+\begin{practicebox}{B｜从正则配分函数重建理想气体熵}
+对三维单原子稀薄理想气体，取配分函数
+\[
+ Z_N=\frac{(V/\lambda_T^3)^N}{N!}.
+\]
+在大$N$极限证明熵为
+\[
+ S=Nk\left[\ln\frac{V}{N\lambda_T^3}+\frac52\right],
+\]
+并写出分离$\ln T$后的常数项。解释$N!$的作用。
+\Kfig{p12q}{\draw(0,0)rectangle(4,1.5);\draw[dashed](2,0)--(2,1.5);
+\foreach \x in{.5,1.4,2.5,3.4}{\fill(\x,.75)circle(2pt);}
+\node[above]at(2,1.7){同种粒子的虚构标签不产生新态};
+\draw[<->,DeepBlue](1.4,.4)--(2.5,.4);}{交换相同粒子的标签，不能把同一个物理态重复计数。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h2:fig:p12q}解释了为何经典极限仍保留全同性因子。
+使用斯特林公式，
+$\ln Z_N\simeq N[\ln(V/(N\lambda_T^3))+1]$。
+由$U=3NkT/2$和$S=k(\ln Z_N+\beta U)$，得到
+\[
+ S=Nk\left[\ln\frac V{N\lambda_T^3}+\frac52\right]
+ =\frac32Nk\ln T+Nk\ln\frac VN+Nks_0,
+\]
+\[
+ s_0=\frac32\ln\frac{mk}{2\pi\hbar^2}+\frac52.
+\]
+后一种分拆只是合并对数的简写；
+每个有量纲量的对数不能脱离其他项单独解释，完整自变量才无量纲。
+\Kfig{p12s}{\draw[thick](0,0)rectangle(1.6,1);\node at(.8,.5){$S$};
+\draw[thick](2.2,0)rectangle(3.8,1);\node at(3,.5){$S$};
+\draw[->](4.2,.5)--(5,.5);\draw[thick](5.4,0)rectangle(7.5,1);\node at(6.45,.5){$2S$};
+\node[below]at(3.8,-.2){同状态同种气体合并，无宏观混合熵};}{解图：在相同密度与温度下复制、合并，同种气体的熵保持可加。}
+图\ref{h2:fig:p12s}中$V,N$同时加倍，括号内保持不变，因此总熵加倍。
+若省去$N!$，熵中会出现$Nk\ln V$而缺少$-Nk\ln N$，
+导致同种气体移去隔板也出现虚假的宏观混合熵。
+有限$N$的斯特林余项不严格广延，这里讨论的是热力学极限的主项。
+\end{solution}
+\fi
+

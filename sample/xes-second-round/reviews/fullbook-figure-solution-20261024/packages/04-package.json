@@ -1,0 +1,74 @@
+{
+  "status": "passed",
+  "tag": "04",
+  "filename": "第04章_可编辑TeX与TikZ源码.zip",
+  "sha256": "a36bad94fd48bdfb2e1201c5c8e0245f048016d54f8809db474085942589bc27",
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch04-benzene-trace.tex": "456592ce2d2c0b25a3817d40ca8bae4caad5d4cc27ae09e5fb825c491db24e56",
+    "chapters/ch04-damped-detail.tex": "3f1cd37bdaf5f409f602bb8e6823892419d8fd9f6f4aaa94b01ccb02105793f2",
+    "chapters/ch04-diagrams.tex": "f2fb5cf1b426eac3ef2d441c4ba3c5e8e40c2015673829b5e893cd2f5c164618",
+    "chapters/ch04-examples.tex": "27abe3f70f8a22c0f9b330f9efa103be2f709e5daf5c1d874d015c67991707f2",
+    "chapters/ch04-extra-practice.tex": "bf7e656ae719cb62816462e69cc53020563b691fc9c09bef27d1d4cf9bb9e0f0",
+    "chapters/ch04-extra-solutions.tex": "506be8139babb0d3c4d1224b2a210859d41d3bc22a4c60c8c5ed73a0aad9a302",
+    "chapters/ch04-harmonic-detail.tex": "d5273f9395cfe27823c2a1ecc33192e346ae6faba9e12329851f7d3f72db41a0",
+    "chapters/ch04-lattice-detail.tex": "57a6510e278c7e68b97de473573e8c3642d11c4dea8844427b0e0e061aa5d156",
+    "chapters/ch04-modes-detail.tex": "8996c560a0da5124cf49b482c4a6ff171b54b9f197102999d2d4953eec203374",
+    "chapters/ch04-nonlinear-detail.tex": "9144235b570b8eb6e5cd351a13f9169803f2aca65ccc1c2cc2b94cea8f93e3f7",
+    "chapters/ch04-practice.tex": "3e137bc18efed8d397b52b5f771504ca2de609e4fc9cdeeac845f847d5f35c6a",
+    "chapters/ch04-review-figures.tex": "dac349eb64fbdde21dfc10229a1e5c250e1bc67cfe81cad67f01d9aa058adc7e",
+    "chapters/ch04-solutions.tex": "c4e6f458a5f66306e18971a449862c6f28af10f1d26129f66948b37b06251113",
+    "chapters/ch04-theory.tex": "25e374523a67793e0f4d75e07fc5884d08e15a56100339022569aa315bfc12e7",
+    "chapters/ch04.tex": "67097b9de065e4ad13aa3bb377e4009c70f3cdb160537525f4fe991ab5bd6f20",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "source_manifest": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch04-benzene-trace.tex": "456592ce2d2c0b25a3817d40ca8bae4caad5d4cc27ae09e5fb825c491db24e56",
+    "chapters/ch04-damped-detail.tex": "3f1cd37bdaf5f409f602bb8e6823892419d8fd9f6f4aaa94b01ccb02105793f2",
+    "chapters/ch04-diagrams.tex": "f2fb5cf1b426eac3ef2d441c4ba3c5e8e40c2015673829b5e893cd2f5c164618",
+    "chapters/ch04-examples.tex": "27abe3f70f8a22c0f9b330f9efa103be2f709e5daf5c1d874d015c67991707f2",
+    "chapters/ch04-extra-practice.tex": "bf7e656ae719cb62816462e69cc53020563b691fc9c09bef27d1d4cf9bb9e0f0",
+    "chapters/ch04-extra-solutions.tex": "506be8139babb0d3c4d1224b2a210859d41d3bc22a4c60c8c5ed73a0aad9a302",
+    "chapters/ch04-harmonic-detail.tex": "d5273f9395cfe27823c2a1ecc33192e346ae6faba9e12329851f7d3f72db41a0",
+    "chapters/ch04-lattice-detail.tex": "57a6510e278c7e68b97de473573e8c3642d11c4dea8844427b0e0e061aa5d156",
+    "chapters/ch04-modes-detail.tex": "8996c560a0da5124cf49b482c4a6ff171b54b9f197102999d2d4953eec203374",
+    "chapters/ch04-nonlinear-detail.tex": "9144235b570b8eb6e5cd351a13f9169803f2aca65ccc1c2cc2b94cea8f93e3f7",
+    "chapters/ch04-practice.tex": "3e137bc18efed8d397b52b5f771504ca2de609e4fc9cdeeac845f847d5f35c6a",
+    "chapters/ch04-review-figures.tex": "dac349eb64fbdde21dfc10229a1e5c250e1bc67cfe81cad67f01d9aa058adc7e",
+    "chapters/ch04-solutions.tex": "c4e6f458a5f66306e18971a449862c6f28af10f1d26129f66948b37b06251113",
+    "chapters/ch04-theory.tex": "25e374523a67793e0f4d75e07fc5884d08e15a56100339022569aa315bfc12e7",
+    "chapters/ch04.tex": "67097b9de065e4ad13aa3bb377e4009c70f3cdb160537525f4fe991ab5bd6f20",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "main.tex": "82a4614a924d151cac423d03e688ac59da1a3433dc210625528d3abe009511cb",
+    "training.tex": "9ea1b29a37b60c4d472464da4c24aa84c2b1a713774f4b5dc53af3c0d9a10e0f",
+    "README.md": "4d57caaa5bc7c6de4ef31c12d87867ac67383bbe67df284b5ff52d8849c97eaf"
+  },
+  "entry_points": [
+    "main.tex",
+    "training.tex"
+  ],
+  "compile_checks": {
+    "main.tex": {
+      "status": "passed",
+      "pages": 55,
+      "pdf_sha256": "3521b686441d27e898dfe753fcb15caf48e2eb9178aae8751946a3ec2bc4d2b4",
+      "project_pdf_sha256": "c1fbb303293221a7543e6551fd007484084dfd8776ae3b6ac24c4fac21e6712f",
+      "same_text": true,
+      "identical_rendered_pages": 55,
+      "compiler_receipt": "04-a36bad94fd48-main-compiler.json",
+      "compiler_receipt_sha256": "44ec243d64f6d29594355a97644118a1440d7fd45d28aeec75286cd860f055dd"
+    },
+    "training.tex": {
+      "status": "passed",
+      "pages": 7,
+      "pdf_sha256": "7b027534e1d25b6cdc27c23ddea8723b80abc2bfe6e4f90acad9c3670cbde76e",
+      "project_pdf_sha256": "357142d93e4b696298b787153728e59738fbaec303b74f8f3f70a80f5548d819",
+      "same_text": true,
+      "identical_rendered_pages": 7,
+      "compiler_receipt": "04-a36bad94fd48-training-compiler.json",
+      "compiler_receipt_sha256": "a0d56c521088073385fc7f0709d1b5dce76f5db275d0d81178e0a1ee6b134f2f"
+    }
+  }
+}

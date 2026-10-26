@@ -1,0 +1,141 @@
+{
+  "status": "sample_reviewed",
+  "completed_on": "2026-10-13",
+  "counts": {
+    "examples": 12,
+    "practices": 30,
+    "solutions": 42,
+    "figures": 28
+  },
+  "independent_physics_checks": 51,
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch15-diagrams.tex": "8c317d87d47c8ab754d3fc782bc07d484ffc9f8e27ab06cdaa2458acc3494e31",
+    "chapters/ch15-dielectric.tex": "84b9a8314637cd74bdad53c38e47559abbea8e3ed886a2ff7e05c0fe1d8d7f99",
+    "chapters/ch15-energy.tex": "8650127be34bb8bd5ef73d87f94c3600e1b2e80a630cfa800f450403e1c362b3",
+    "chapters/ch15-equilibrium.tex": "f11f8617ee0b5b4a329cf348a9d995d8db350e0d0a07d0b1f8234679c6dc608a",
+    "chapters/ch15-examples.tex": "f25ca8fd8f06f959730adf580fe06dbf4efbd59158cba03fcc69193b06831675",
+    "chapters/ch15-guide.tex": "1797cf64ddc7cc58582fe699d0bdb74fc3f61313dfe83135bcba9144aeebbf10",
+    "chapters/ch15-harmonic-diagram.tex": "d601a42fddbf12d575b9c57a7f93c4ac11068b51e70a082292dded3fea28ebd1",
+    "chapters/ch15-harmonics.tex": "763acbc2102bb8afef54b9914122f5bd191f9cddd100e980a30b8771b43f45c5",
+    "chapters/ch15-images.tex": "d22a3bde6ca2ba05f3efc33de8d302bfe4a7c4727b8378118b844b21828c39eb",
+    "chapters/ch15-microscopic.tex": "09d56a2932eac772b1a07a622fac01f96704f6e03f26f480db707059ff7acc49",
+    "chapters/ch15-practice.tex": "26d940c9318130b6e360daabe1355d3906159f4b9364a3671bd340aa597028de",
+    "chapters/ch15-problem-diagrams.tex": "19c597780ddfc1b4bf43dd17366b7ec958a6b14bf7fe95b3f289370154d0fca0",
+    "chapters/ch15-solutions.tex": "d1b9fabb51ee88d537467fb711914c78987ae0fd2c108598d89d87a314a097e2",
+    "chapters/ch15.tex": "8a0fe4b883d07d8d15aa2f72eeceed62197471135f23c1dec5e0c2f587448023",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "artifacts": {
+    "chapter-15-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第15章_导体与介质_含详解.pdf",
+      "sha256": "e51e46ba20a5bcbbb6009938131aa59b80c24915511ac7918f093d0df523bb55",
+      "pages": 48,
+      "figures": 28,
+      "status": "sample_reviewed"
+    },
+    "chapter-15-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第15章_导体与介质_无解答.pdf",
+      "sha256": "19b9c6505f9cef256149c621c00ffd0c5a721724e912ec8ca06cdef9158545f1",
+      "pages": 7,
+      "figures": 7,
+      "status": "sample_reviewed"
+    }
+  },
+  "source_review_scope": {
+    "historical_review": {
+      "path": "reviews/ch10-19-quality-review-20261013/previous/ch15/review.json",
+      "sha256": "801437d7dc9b4c6a734e4d82be3a2a1f26c93373288056f31031429c2b760af4",
+      "role": "本轮修订前的源资料审查范围、原文落点与历史证据"
+    },
+    "current_revision": {
+      "record": "reviews/ch10-19-quality-review-20261013/content_checks.json",
+      "source_tex_sha256": {
+        "ch15-diagrams.tex": "8c317d87d47c8ab754d3fc782bc07d484ffc9f8e27ab06cdaa2458acc3494e31",
+        "ch15-dielectric.tex": "84b9a8314637cd74bdad53c38e47559abbea8e3ed886a2ff7e05c0fe1d8d7f99",
+        "ch15-energy.tex": "8650127be34bb8bd5ef73d87f94c3600e1b2e80a630cfa800f450403e1c362b3",
+        "ch15-equilibrium.tex": "f11f8617ee0b5b4a329cf348a9d995d8db350e0d0a07d0b1f8234679c6dc608a",
+        "ch15-examples.tex": "f25ca8fd8f06f959730adf580fe06dbf4efbd59158cba03fcc69193b06831675",
+        "ch15-guide.tex": "1797cf64ddc7cc58582fe699d0bdb74fc3f61313dfe83135bcba9144aeebbf10",
+        "ch15-harmonic-diagram.tex": "d601a42fddbf12d575b9c57a7f93c4ac11068b51e70a082292dded3fea28ebd1",
+        "ch15-harmonics.tex": "763acbc2102bb8afef54b9914122f5bd191f9cddd100e980a30b8771b43f45c5",
+        "ch15-images.tex": "d22a3bde6ca2ba05f3efc33de8d302bfe4a7c4727b8378118b844b21828c39eb",
+        "ch15-microscopic.tex": "09d56a2932eac772b1a07a622fac01f96704f6e03f26f480db707059ff7acc49",
+        "ch15-practice.tex": "26d940c9318130b6e360daabe1355d3906159f4b9364a3671bd340aa597028de",
+        "ch15-problem-diagrams.tex": "19c597780ddfc1b4bf43dd17366b7ec958a6b14bf7fe95b3f289370154d0fca0",
+        "ch15-solutions.tex": "d1b9fabb51ee88d537467fb711914c78987ae0fd2c108598d89d87a314a097e2",
+        "ch15.tex": "8a0fe4b883d07d8d15aa2f72eeceed62197471135f23c1dec5e0c2f587448023"
+      }
+    },
+    "limits": "当前十章源稿全部审读；原始扫描资料完整性范围详见历史审阅，未宣称本轮逐页重审全部原件。"
+  },
+  "visual_review": {
+    "status": "passed",
+    "reviewed_on": "2026-10-13",
+    "artifact_sha256": {
+      "chapter-15-sample": "e51e46ba20a5bcbbb6009938131aa59b80c24915511ac7918f093d0df523bb55",
+      "chapter-15-training-sample": "19b9c6505f9cef256149c621c00ffd0c5a721724e912ec8ca06cdef9158545f1"
+    },
+    "pages_checked": {
+      "lecture": 48,
+      "training": 7
+    },
+    "figures_checked": 28,
+    "method": "两版全部页面图集目视检查；含详解版全部编号图的图示图集检查；关键公式和修改图放大检查。最后文字、分页调整引起变化的80页再次检查，第16章最终p_F标签调整另行复核。",
+    "high_resolution_pages": [
+      46
+    ],
+    "high_resolution_figures": [],
+    "evidence_sha256": {
+      "reviews/ch10-19-quality-review-20261013/ch15/render/chapter-15-sample-contact-01.jpg": "01b04d0b847f04b0d2574163523f060a474ea548ac588cedb0d3e6077af1ab39",
+      "reviews/ch10-19-quality-review-20261013/ch15/render/chapter-15-sample-contact-02.jpg": "3cdcfdbc189ed6abc43d81c531ab7cf468a8694010b3f6e297f55825f1c9963d",
+      "reviews/ch10-19-quality-review-20261013/ch15/render/chapter-15-sample-contact-03.jpg": "c18eb5138c37f4dbf1a2ff45c873c8ae1cfa449d72fbb3d07691995f7f53eb3a",
+      "reviews/ch10-19-quality-review-20261013/ch15/render/chapter-15-sample-contact-04.jpg": "ba8e19a23369218e6e97dced504a5f7dacfdb0b5af7b61a448f3a98c71bbdd22",
+      "reviews/ch10-19-quality-review-20261013/ch15/render/chapter-15-sample-contact-05.jpg": "bc0ddfe17127b3aae026e731bdcdd7e28fa89adb4bf76d09333e5e2520a196fe",
+      "reviews/ch10-19-quality-review-20261013/ch15/render/chapter-15-sample-contact-06.jpg": "90057411d2b977dd51fba8083b0368c24cabf3ca98a171442ff85741a4bd757e",
+      "reviews/ch10-19-quality-review-20261013/ch15/render/chapter-15-training-sample-contact-01.jpg": "f9d10126a2a6428e9c1a96160cbbdfe68c6746578c8170ad1b944a95fd4f8c0d",
+      "reviews/ch10-19-quality-review-20261013/ch15/render/figures-contact-01.jpg": "799669b3e0af7cef747fd5203f8983b4b9c1bc397d924d4ef8c03fffa604458b",
+      "reviews/ch10-19-quality-review-20261013/ch15/render/figures-contact-02.jpg": "1d483275ade6711898e9638bed403b5e4a5048994bcc0b7057d0fc85d149fb02",
+      "reviews/ch10-19-quality-review-20261013/ch15/render/figures-contact-03.jpg": "852cd1d9e724e058a171f7ad8235c073632fd1a313b00e58f9b0a2e4a37c8c3f",
+      "reviews/ch10-19-quality-review-20261013/ch15/render/figures-contact-04.jpg": "8b2ab344eedbea12601093dfeb075fc5eb9a8c97111a94eb784d67e2d9a3c26d",
+      "reviews/ch10-19-quality-review-20261013/ch15/render/chapter-15-sample-detail-46.png": "73eada57a9580d298032bb968bdabb372d2d9b728ee9ebd97f2eceb5d01c5443"
+    },
+    "unresolved_findings": []
+  },
+  "unresolved_findings": [],
+  "evidence_sha256": {
+    "reviews/ch10-19-quality-review-20261013/README.md": "d70c1da88d4e5415c0ea9cbdef1dbd51d7ab9ce085f9333182f34d302dc49a49",
+    "reviews/ch10-19-quality-review-20261013/before.json": "1b18665305ef75073d277898bf9066ec55d6244ebef259c07415784f8645ffe9",
+    "reviews/ch10-19-quality-review-20261013/findings.md": "2aeea0dd191cfc627cc2f9c4dbb1c9b966ebc2e954a097655200a7a55880447e",
+    "reviews/ch10-19-quality-review-20261013/content_checks.json": "e8e9fb18c6f76ad77d2e37fcb8fc90d9959afd70f81f4ca98b5fc20ff754ac8a",
+    "reviews/ch10-19-quality-review-20261013/math_checks.json": "65c45053aed2b6cdabe4681f5fe91a71af72defc96abd52be9b3fc3bcea62ccc",
+    "reviews/ch10-19-quality-review-20261013/pdf_checks.json": "76f679ba5c7b4e13c5b4e7d596ff295bc915a3b9c5f471ec39c99c69a2c4fa7b",
+    "reviews/ch10-19-quality-review-20261013/visual_review.json": "32825d238268ce90d34cbe9e39af9fecc04efecf9ca2c7bbff1583d0b4a46d63",
+    "reviews/ch10-19-quality-review-20261013/language_edits.json": "ee9f15f5eeae1e23cb3cf05e06918fea97260bf2f7ec514b6ca8544d73bdc74c",
+    "reviews/ch10-19-quality-review-20261013/learning_routes.json": "5969515f84a33edcae985ece4094294b44c5b3d703a65e412c5808137f1d4a39",
+    "reviews/ch10-19-quality-review-20261013/check_math.py": "4e5e9b56aa0d32519aa7ddba9f0dd53bbe1d3e0f86837756358be526a4a04cf9",
+    "reviews/ch10-19-quality-review-20261013/check_content.py": "8ef5484b1ebc46e78f0869b05507cfbdedb4f096970b36ce6091fb37ce0101bb",
+    "reviews/ch10-19-quality-review-20261013/inspect_pdfs.py": "ad0a35a05197762c7f2da5899f9d8faf31cd7135ee8957719d98102ea853a3b0",
+    "reviews/ch10-19-quality-review-20261013/prepare_delivery_records.py": "eda3d90db3eea24a55e7398cc4aaaf56621d2e2653d9a5bd0e485d875222b4f3",
+    "reviews/ch10-19-quality-review-20261013/finalize_revision.py": "67f08ce5d1561662af7f056f4f31ec129b4758aa8fc64b6e3c389ac838dc75e1"
+  },
+  "compiler": "Existing multi-file XeLaTeX project; two successful passes per edition.",
+  "limits": "Chapter15 samples only; original RC transient exercise is now completed in Chapter18 practice18.8.",
+  "resolved_deferred_source_items": [
+    {
+      "original_physical_page": 156,
+      "completed_in": "18.8",
+      "review_manifest": "reviews/chapter-18-sample.json",
+      "status": "complete"
+    }
+  ],
+  "revision": "quality-review-20261013",
+  "scope": "第10—19章当前源稿通读、定点修正、复算及两版版面复核；原始资料范围沿用前次记录，非全书正式发布。",
+  "previous_review": {
+    "path": "reviews/ch10-19-quality-review-20261013/previous/ch15/review.json",
+    "sha256": "801437d7dc9b4c6a734e4d82be3a2a1f26c93373288056f31031429c2b760af4",
+    "role": "本轮修订前的源资料审查范围、原文落点与历史证据"
+  },
+  "notes": "统一电容记号，明确切向力和力矩方向并检验抵消。 补学习和训练路线，按用户要求统一使用规范物理术语。"
+}

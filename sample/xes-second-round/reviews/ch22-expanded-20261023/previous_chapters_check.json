@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "unchanged": {
+    "sample/xes-second-round/style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "sample/xes-second-round/chapters/ch21-interpretation.tex": "b48a8aac8e72b47572d873e35b2426a60c77235cc30e0d1733244a4778381fa9",
+    "sample/xes-second-round/chapters/ch20-diagrams.tex": "71f66cb78d3f6339b05b964d348feec31fd0766cfcb46c7c4a408b12880239b4",
+    "sample/xes-second-round/chapters/ch21-practice.tex": "c9abc30cf8eab994a8dc5fdbba895df949a6a80ba928b48f0b2a9506e5310ecf",
+    "sample/xes-second-round/chapters/ch20-solutions.tex": "908ed17241a663884789e900bc25c736304219bba68c3b5ead791044d9f7d09f",
+    "sample/xes-second-round/chapters/ch21-diagrams.tex": "ed2fcbdf18c0ea6b95d53cb4c2768a2138e144005212a195753262356d9e192a",
+    "sample/xes-second-round/chapters/ch20-power.tex": "ad2547f00f7dddc8ccafa6ce8a4376d7e84120cec1df674f5f30963fe1f9ecdd",
+    "sample/xes-second-round/chapters/ch20-guide.tex": "0282f0359a123aab8ff99ec06a5791085add7631acc6bef49867b1f753194eec",
+    "sample/xes-second-round/chapters/ch21.tex": "654b95d5dd2d0ea3d6030f48e6a236093ab78165868a6dd47af59972b13bf37c",
+    "sample/xes-second-round/chapters/ch20.tex": "1aef449919a160e5753294493b9e53607b0f33e2266c7c158a02ebf2023ebfae",
+    "sample/xes-second-round/chapters/ch20-practice.tex": "e01d5eff33d375a17274f37dc6ad777fcc0dcbbb09c4d53333aea0a91fb09c6e",
+    "sample/xes-second-round/chapters/ch21-interface.tex": "b0939172e580b6729caf88af0d7cff530d49132593c5c4db2d114500ab4c62d5",
+    "sample/xes-second-round/chapters/ch21-rays.tex": "1ed79b4f8907e11ae55e5d742fd6809856f0dd7d3d4916668ceb8ad0925cec52",
+    "sample/xes-second-round/chapters/ch20-examples.tex": "b766c81fd356cca64dfd2295148bb52708a8f61d82f4d671f18004aba9f7ce1f",
+    "sample/xes-second-round/chapters/ch20-figures.tex": "d8ade5ae4104d788409a318a7da00d7cd021ea7a267d27de39ed89d144177824",
+    "sample/xes-second-round/chapters/ch20-figure-cards.tex": "889911ace0b998ed353de6c7623e872331f8f2a575f8cff149cc241dc2afe71d",
+    "sample/xes-second-round/chapters/ch21-examples.tex": "550b0aa45cedc39c4d0d7abd52347fa9dfbe66ea365c94b995c103b54532a11c",
+    "sample/xes-second-round/chapters/ch20-signals.tex": "b65a271f0992586c5caae95353895b12b786636eb5f0e5ba40262faaf9327b17",
+    "sample/xes-second-round/chapters/ch20-networks.tex": "de802e9d3403aef8823d0abc0b0c87c37e339924d21dd4bf17a2dbcaa4334398",
+    "sample/xes-second-round/chapters/ch21-waves.tex": "d0de27d32b9022ce2d9da392117f530786c86f2d532a6bee746471a1f2e7b8cb",
+    "sample/xes-second-round/chapters/ch20-transients.tex": "6d3ee5960f75dbabd40b7274c81d23801f7700c3ec14fbd3c79d21cffa165238",
+    "sample/xes-second-round/chapters/ch21-solutions.tex": "55dad32e316a08fa7b7a9a68fe6e0a3dd273b1e6b55d7012d134c3081ec3bb51",
+    "sample/xes-second-round/chapters/ch20-resonance.tex": "5762f75f807f6c5fef286f37662fb90fbf3867ef4555ee922917f97abe277cc5",
+    "sample/xes-second-round/reviews/chapter-20-sample.json": "3498ac121b70922e8d47e72a9a58ea5238b3fa24b35603a3834ea625d789ca8c",
+    "sample/xes-second-round/reviews/chapter-21-sample.json": "0d8b82bc8cd020bf0449b3f49bcc3f45a6828ce495fa3915123d6043cc040472"
+  },
+  "chapter_states_unchanged_except": [
+    22
+  ],
+  "release_status": "not_ready"
+}

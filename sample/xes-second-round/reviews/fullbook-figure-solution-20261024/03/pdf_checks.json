@@ -1,0 +1,463 @@
+{
+  "lecture": {
+    "status": "passed",
+    "pages": 61,
+    "figure_count": 63,
+    "figures": [
+      {
+        "number": 1,
+        "page": 3,
+        "caption": "图3.1：单边约束在等号成立时作用，离开边界后解除"
+      },
+      {
+        "number": 2,
+        "page": 4,
+        "caption": "图3.2：独轮车的转动角与地面朝向是两个不同的坐标"
+      },
+      {
+        "number": 3,
+        "page": 5,
+        "caption": "图3.3：欧拉角依次绕固定轴𝑧、节线𝑁和固连轴𝑍转动"
+      },
+      {
+        "number": 4,
+        "page": 5,
+        "caption": "图3.4：面约束减少一个自由度，空间曲线约束减少两个自由度"
+      },
+      {
+        "number": 5,
+        "page": 5,
+        "caption": "图3.5：三物体由同一根闭合轻绳约束"
+      },
+      {
+        "number": 6,
+        "page": 6,
+        "caption": "图3.6：力矩是转角自由度对应的广义力"
+      },
+      {
+        "number": 7,
+        "page": 7,
+        "caption": "图3.7：两根连续轻绳构成的复合滑轮；上绳右端连接动滑轮轴"
+      },
+      {
+        "number": 8,
+        "page": 12,
+        "caption": "图3.8：同一根绳的绕法；只有左轮下方质量随动滑轮一起运动。"
+      },
+      {
+        "number": 9,
+        "page": 12,
+        "caption": "图3.9：左：同一根绳有两段随动滑轮升降；右：分别对两个质量作受力分析。"
+      },
+      {
+        "number": 10,
+        "page": 13,
+        "caption": "图3.10：分布、共点与一般空间力系"
+      },
+      {
+        "number": 11,
+        "page": 14,
+        "caption": "图3.11：二力平衡作用于同一物体，作用与反作用分属两个物体"
+      },
+      {
+        "number": 12,
+        "page": 14,
+        "caption": "图3.12：沿作用线滑移，以及不平行共面二力的合成"
+      },
+      {
+        "number": 13,
+        "page": 14,
+        "caption": "图3.13：力偶及其力偶矩"
+      },
+      {
+        "number": 14,
+        "page": 14,
+        "caption": "图3.14：加速车厢中桌子的等效力偶分解"
+      },
+      {
+        "number": 15,
+        "page": 15,
+        "caption": "图3.15：不同方向的力偶矩按矢量相加；箭头表示矩矢量而非普通力"
+      },
+      {
+        "number": 16,
+        "page": 15,
+        "caption": "图3.16：力平移到简化中心时附加一个力偶"
+      },
+      {
+        "number": 17,
+        "page": 15,
+        "caption": "图3.17：三力平衡的汇交条件与力三角形"
+      },
+      {
+        "number": 18,
+        "page": 19,
+        "caption": "图3.18：载荷箭头长度与𝑥成正比；零点在铰支座𝐴处。"
+      },
+      {
+        "number": 19,
+        "page": 19,
+        "caption": "图3.19：分布载荷的面积给出合力；其一阶矩决定等效作用线。"
+      },
+      {
+        "number": 20,
+        "page": 23,
+        "caption": "图3.20：梯脚在左，墙在右；倾角从水平向梯身量起。"
+      },
+      {
+        "number": 21,
+        "page": 23,
+        "caption": "图3.21：墙只提供水平法向力；地面摩擦指向墙，阻止梯脚向外滑。"
+      },
+      {
+        "number": 22,
+        "page": 24,
+        "caption": "图3.22：同一时刻比较实路径与邻近允许运动得到虚位移"
+      },
+      {
+        "number": 23,
+        "page": 26,
+        "caption": "图3.23：两杆同长，底端𝐵可滑动；水平弹簧与向下恒力共同决定平衡。"
+      },
+      {
+        "number": 24,
+        "page": 26,
+        "caption": "图3.24：端点距离与顶点高度都由同一角度控制，虚位移必须同时满足两杆定长。"
+      },
+      {
+        "number": 25,
+        "page": 32,
+        "caption": "图3.25：圆环在此刻的平面内画成圆；竖直直径同时是外部驱动的转轴。"
+      },
+      {
+        "number": 26,
+        "page": 33,
+        "caption": "图3.26：沿环运动和随环转动共同组成真实速度；驱动装置可以向珠子输入能量。"
+      },
+      {
+        "number": 27,
+        "page": 34,
+        "caption": "图3.27：两圆柱与地面、墙面的接触关系"
+      },
+      {
+        "number": 28,
+        "page": 34,
+        "caption": "图3.28：铰接桁架：9 个节点、15 根杆及两处竖直外载"
+      },
+      {
+        "number": 29,
+        "page": 35,
+        "caption": "图3.29：竖直圆环与环面外斜杆：𝐴𝑃垂直于圆环平面，𝐵为杆𝐴𝐶的中点"
+      },
+      {
+        "number": 30,
+        "page": 35,
+        "caption": "图3.30：方箱和两个小球的初始位置"
+      },
+      {
+        "number": 31,
+        "page": 36,
+        "caption": "图3.31：竖直位形的轴截面；锥顶𝐴在孔面下方，孔半径为𝑟，锥的总高为ℎ。"
+      },
+      {
+        "number": 32,
+        "page": 36,
+        "caption": "图3.32：触地瞬间的侧视几何：把手末端距车轴3𝑙/2，图取𝑟/𝑙= 0.20"
+      },
+      {
+        "number": 33,
+        "page": 37,
+        "caption": "图3.33：沿全长均匀导向的双螺旋线；虚线框表示导向装置，𝜆= 𝑀/𝐿"
+      },
+      {
+        "number": 34,
+        "page": 37,
+        "caption": "图3.34：对称两支中取一支建模；另一支关于筒心中心对称"
+      },
+      {
+        "number": 35,
+        "page": 38,
+        "caption": "图3.35：卷盘向右运动，水带在底部瞬时静止并留在固定端一侧"
+      },
+      {
+        "number": 36,
+        "page": 38,
+        "caption": "图3.36：三元能量图的坐标定义；等边三角形内一点到三边的距离和恒定。"
+      },
+      {
+        "number": 37,
+        "page": 38,
+        "caption": "图3.37：小圆柱在固定大圆柱外侧由顶端滚下"
+      },
+      {
+        "number": 38,
+        "page": 39,
+        "caption": "图3.38：初始冲量与随后两杆相对转动的几何"
+      },
+      {
+        "number": 39,
+        "page": 39,
+        "caption": "图3.39：三脚架的空间位置、右手坐标与水平投影"
+      },
+      {
+        "number": 40,
+        "page": 40,
+        "caption": "图3.40：小圆环从左端释放，两个转角都以逆时针为正"
+      },
+      {
+        "number": 41,
+        "page": 40,
+        "caption": "图3.41：左壁固定，右壁缓慢外移的陡壁势阱"
+      },
+      {
+        "number": 42,
+        "page": 41,
+        "caption": "图3.42：小虫沿悬挂均匀杆缓慢爬行"
+      },
+      {
+        "number": 43,
+        "page": 41,
+        "caption": "图3.43：两个可极化原子的耦合振子模型；𝑥1, 𝑥2 均以向右为正"
+      },
+      {
+        "number": 44,
+        "page": 41,
+        "caption": "图3.44：色散关系只以动量大小𝑝≥0 为自变量；原点处沿射线的右斜率为𝑐。"
+      },
+      {
+        "number": 45,
+        "page": 42,
+        "caption": "图3.45：隔离圆柱𝐵；两处切向力矩相互抵消，法向力均沿接触公法线。"
+      },
+      {
+        "number": 46,
+        "page": 43,
+        "caption": "图3.46：两个关键节点的隔离图；杆力先按受拉画出，解得𝑎< 0 后应将相应箭头反向。"
+      },
+      {
+        "number": 47,
+        "page": 45,
+        "caption": "图3.47：接触法向分量固定；在所有满足杆平衡的接触力中，最短者给出最小摩擦比。"
+      },
+      {
+        "number": 48,
+        "page": 45,
+        "caption": "图3.48：自由平移箱内的摆球和弹簧球均向加速度反向偏移"
+      },
+      {
+        "number": 49,
+        "page": 47,
+        "caption": "图3.49：圆锥倾斜的允许几何；稳定性须由质心高度的变化计算"
+      },
+      {
+        "number": 50,
+        "page": 47,
+        "caption": "图3.50：碰撞阶段轮轴锁死；两处向上的法向冲量与向左的摩擦冲量共同改变全车动量。"
+      },
+      {
+        "number": 51,
+        "page": 48,
+        "caption": "图3.51：两阶段的时间轴分别缩放；第一图两条线相交后改用新的减速度，不能把第一段直线延伸到停止。"
+      },
+      {
+        "number": 52,
+        "page": 50,
+        "caption": "图3.52：在展开的柱面上分解重力、法向力和摩擦；𝑁是全长均匀导向模型的总法向大小。"
+      },
+      {
+        "number": 53,
+        "page": 51,
+        "caption": "图3.53：先用切点的活动基矢表示位置，再在离筒后改用固定绳端𝑄, 𝑄′；两个阶段的几何约束不同。"
+      },
+      {
+        "number": 54,
+        "page": 53,
+        "caption": "图3.54：取初态边界𝑣2"
+      },
+      {
+        "number": 55,
+        "page": 55,
+        "caption": "图3.55：三体衰变的三元能量图：边界均由三动量共线给出"
+      },
+      {
+        "number": 56,
+        "page": 55,
+        "caption": "图3.56：法向向外、摩擦沿坡向上；滑动后先由平动求𝑣2，再把同一个𝑁代入自转方程。"
+      },
+      {
+        "number": 57,
+        "page": 56,
+        "caption": "图3.57：左图是最短距离位形；右图的有效势𝐿2/[2𝐼(𝜙)] 与能量线相交时，夹角变化率为零。"
+      },
+      {
+        "number": 58,
+        "page": 57,
+        "caption": "图3.58：顶铰力与地面反力分别作用于杆两端；杆自身有重力，不能直接把它当作二力杆。"
+      },
+      {
+        "number": 59,
+        "page": 58,
+        "caption": "图3.59：练3.14 的速度分解：图画在最低点，同一个切向约束在任意位置都成立。"
+      },
+      {
+        "number": 60,
+        "page": 59,
+        "caption": "图3.60：冻结壁的位置后，方阱中的相轨道围成一个矩形"
+      },
+      {
+        "number": 61,
+        "page": 59,
+        "caption": "图3.61：冻结缓变参数后的相轨道；末态摆角半轴缩小、动量半轴增大，面积2𝜋𝐸/𝜔保持不变。"
+      },
+      {
+        "number": 62,
+        "page": 60,
+        "caption": "图3.62：位移同向的模式变软，位移反向的模式变硬；两个零点能相加后的一阶频移相消。"
+      },
+      {
+        "number": 63,
+        "page": 61,
+        "caption": "图3.63：左图取𝑞𝐵> 0；右图在动量平面中保持𝑝𝑦，轨迹斜率为𝑝𝑦/𝑝𝑥。"
+      }
+    ],
+    "pdf_sha256": "5f37294d2d306a0d63f7a3efa7b8a4759ddded0d398adc857013c8a205988142",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch03-analytical-detail.tex": "09aa760c6ee4667b0669232577994ead896d1b3e62236da739cec5c4cf22bf5d",
+      "chapters/ch03-constraint-detail.tex": "a08d1a6f8e5f4e741a6c5d492ecd98c87ebd99de45bc5d2b2748aed87560231e",
+      "chapters/ch03-diagrams.tex": "cb3ff0eaa3024b49a50baead8c6db8342ac0086bf9705df17bd7836de9ec34de",
+      "chapters/ch03-examples.tex": "2709386d7b0b0870d336bb2429b96cb5d4c3f499a204f4b404758c73a90d1adc",
+      "chapters/ch03-force-detail.tex": "4035b34e510d4e98da212b39cd163fe330450482b4cf54fd5cf7464a5cad392c",
+      "chapters/ch03-practice.tex": "1c31a0a880541747990f3cb7accf151e599ba959a922d8c6cc5a127f920d914e",
+      "chapters/ch03-review-figures.tex": "669668964d33370ff79bea7e184e17ac4903e1fb4be3031bd326c8e6a6551d5a",
+      "chapters/ch03-solutions.tex": "ef6d4bb3ccb81977da7603ef6645533e485d67cc698948f1e837adf314a49b65",
+      "chapters/ch03-statics-detail.tex": "97f865cfdaed832942b416c703d4f923f766d5e45aa2475adedd93c1ac5baf36",
+      "chapters/ch03-theory.tex": "d1afa9163b57af42671593a1397b3f121106cabc5c4851f0b3f7e35107a669f3",
+      "chapters/ch03-virtual-detail.tex": "62e5a2c606e1b456d8590de4657657d978bcef25fd86ce236e20876d0cf562f3",
+      "chapters/ch03.tex": "441fd157b175b66fe57db249b6a7390fadbda13fbc83ed29d84eb7052fece563",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  },
+  "training": {
+    "status": "passed",
+    "pages": 9,
+    "figure_count": 18,
+    "figures": [
+      {
+        "number": 1,
+        "page": 2,
+        "caption": "图3.1：两圆柱与地面、墙面的接触关系"
+      },
+      {
+        "number": 2,
+        "page": 2,
+        "caption": "图3.2：铰接桁架：9 个节点、15 根杆及两处竖直外载"
+      },
+      {
+        "number": 3,
+        "page": 3,
+        "caption": "图3.3：竖直圆环与环面外斜杆：𝐴𝑃垂直于圆环平面，𝐵为杆𝐴𝐶的中点"
+      },
+      {
+        "number": 4,
+        "page": 3,
+        "caption": "图3.4：方箱和两个小球的初始位置"
+      },
+      {
+        "number": 5,
+        "page": 4,
+        "caption": "图3.5：竖直位形的轴截面；锥顶𝐴在孔面下方，孔半径为𝑟，锥的总高为ℎ。"
+      },
+      {
+        "number": 6,
+        "page": 4,
+        "caption": "图3.6：触地瞬间的侧视几何：把手末端距车轴3𝑙/2，图取𝑟/𝑙= 0.20"
+      },
+      {
+        "number": 7,
+        "page": 5,
+        "caption": "图3.7：沿全长均匀导向的双螺旋线；虚线框表示导向装置，𝜆= 𝑀/𝐿"
+      },
+      {
+        "number": 8,
+        "page": 5,
+        "caption": "图3.8：对称两支中取一支建模；另一支关于筒心中心对称"
+      },
+      {
+        "number": 9,
+        "page": 6,
+        "caption": "图3.9：卷盘向右运动，水带在底部瞬时静止并留在固定端一侧"
+      },
+      {
+        "number": 10,
+        "page": 6,
+        "caption": "图3.10：三元能量图的坐标定义；等边三角形内一点到三边的距离和恒定。"
+      },
+      {
+        "number": 11,
+        "page": 6,
+        "caption": "图3.11：小圆柱在固定大圆柱外侧由顶端滚下"
+      },
+      {
+        "number": 12,
+        "page": 7,
+        "caption": "图3.12：初始冲量与随后两杆相对转动的几何"
+      },
+      {
+        "number": 13,
+        "page": 7,
+        "caption": "图3.13：三脚架的空间位置、右手坐标与水平投影"
+      },
+      {
+        "number": 14,
+        "page": 8,
+        "caption": "图3.14：小圆环从左端释放，两个转角都以逆时针为正"
+      },
+      {
+        "number": 15,
+        "page": 8,
+        "caption": "图3.15：左壁固定，右壁缓慢外移的陡壁势阱"
+      },
+      {
+        "number": 16,
+        "page": 9,
+        "caption": "图3.16：小虫沿悬挂均匀杆缓慢爬行"
+      },
+      {
+        "number": 17,
+        "page": 9,
+        "caption": "图3.17：两个可极化原子的耦合振子模型；𝑥1, 𝑥2 均以向右为正"
+      },
+      {
+        "number": 18,
+        "page": 9,
+        "caption": "图3.18：色散关系只以动量大小𝑝≥0 为自变量；原点处沿射线的右斜率为𝑐。"
+      }
+    ],
+    "pdf_sha256": "c233f904a1890f9ed6043fd1427f0caa316f29078d9e9734c82ba8f7f9df0751",
+    "errors": [],
+    "blank_pages": [],
+    "sparse_candidates": [],
+    "inputs": {
+      "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+      "chapters/ch03-analytical-detail.tex": "09aa760c6ee4667b0669232577994ead896d1b3e62236da739cec5c4cf22bf5d",
+      "chapters/ch03-constraint-detail.tex": "a08d1a6f8e5f4e741a6c5d492ecd98c87ebd99de45bc5d2b2748aed87560231e",
+      "chapters/ch03-diagrams.tex": "cb3ff0eaa3024b49a50baead8c6db8342ac0086bf9705df17bd7836de9ec34de",
+      "chapters/ch03-examples.tex": "2709386d7b0b0870d336bb2429b96cb5d4c3f499a204f4b404758c73a90d1adc",
+      "chapters/ch03-force-detail.tex": "4035b34e510d4e98da212b39cd163fe330450482b4cf54fd5cf7464a5cad392c",
+      "chapters/ch03-practice.tex": "1c31a0a880541747990f3cb7accf151e599ba959a922d8c6cc5a127f920d914e",
+      "chapters/ch03-review-figures.tex": "669668964d33370ff79bea7e184e17ac4903e1fb4be3031bd326c8e6a6551d5a",
+      "chapters/ch03-solutions.tex": "ef6d4bb3ccb81977da7603ef6645533e485d67cc698948f1e837adf314a49b65",
+      "chapters/ch03-statics-detail.tex": "97f865cfdaed832942b416c703d4f923f766d5e45aa2475adedd93c1ac5baf36",
+      "chapters/ch03-theory.tex": "d1afa9163b57af42671593a1397b3f121106cabc5c4851f0b3f7e35107a669f3",
+      "chapters/ch03-virtual-detail.tex": "62e5a2c606e1b456d8590de4657657d978bcef25fd86ce236e20876d0cf562f3",
+      "chapters/ch03.tex": "441fd157b175b66fe57db249b6a7390fadbda13fbc83ed29d84eb7052fece563",
+      "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+      "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+    }
+  }
+}

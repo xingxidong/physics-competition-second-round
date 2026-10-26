@@ -1,0 +1,79 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "chapter": 10,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 10,
+    "practices": 20,
+    "solutions": 30,
+    "figures": 86,
+    "training_figures": 20
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch10-cycles.tex": "3aec1cbd59c9f347b765702ee8d9f69afb9f5a5c58571c0bca806f54113e95c7",
+    "chapters/ch10-diagrams.tex": "3f1f9baac0831ea03a753d87c1bd585a328a86cbb03d745bf3b180d2928ca67d",
+    "chapters/ch10-entropy-calculation.tex": "84b243998764fb83b4c966de364b3ccfc7fc243f67eacc3a8428e2a5bc4b59f3",
+    "chapters/ch10-entropy.tex": "e9ac55c1a1b1eae2852ba2d90faeeac8d4de48effbe2c0ece556aaa098532ed8",
+    "chapters/ch10-examples.tex": "e5889bc969da332124a76f8b14ccf90b743010823b4579e80adaddd7b6dc0492",
+    "chapters/ch10-guide.tex": "1404a993bc7dbf19f4f9beb5b7db96f594e007462f5984d77f707abe5a8a8861",
+    "chapters/ch10-potentials.tex": "5043e0898c223f35dcb9bb5f38727bce6c582eb1bef0828c9c668f7d0f7e1f0c",
+    "chapters/ch10-practice.tex": "06ce987d88857c149d6a547c6e017752c72ab4ef48b68a1f95dda49970ee3d38",
+    "chapters/ch10-review-figures.tex": "9352fd54f76ae331c72ef034dba2241705222247ebf1ebab6bce9df89879beeb",
+    "chapters/ch10-second-law.tex": "b40c895c2aa62f7865db4e0d9b2a01e698ffc4ed3d6e2d4be61eff023a14b291",
+    "chapters/ch10-solutions.tex": "b65234c8f0c89dc31141c67683ce5f1bc3886f7915a9f9eb8abb05966cf15b54",
+    "chapters/ch10-transport.tex": "bc8a19d2c42abce99b97cdf857e359f876daf18c05a9559e3e9aed82183c401a",
+    "chapters/ch10.tex": "8d9977ca8cf323233be23a8771b40f90b8368eaa159862c894fdf81cd9806016",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第10章_热力学第二定律_含详解.pdf",
+      "sha256": "b53d86db3c4599962d2d7087b12f4e7cae15083323bbb5f3aed2acd9f700a9fc",
+      "pages": 66,
+      "figures": 86,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第10章_热力学第二定律_无解答.pdf",
+      "sha256": "a44527d7e3ac6300ec5dc31ac0116999b606ff338ebb65ccfc2ed1c8aaf242d1",
+      "pages": 8,
+      "figures": 20,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第10章_可编辑TeX与TikZ源码.zip",
+    "sha256": "17724934ab4d02e7b3c16315e9b0ac34f105915491787cfa78fe8b21d3068e70",
+    "files": 18,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/ch10-independent-checks.json"
+  },
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/chapter-10-sample.json",
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/10/visual_editorial_review.json": "e298e7abe1fef92f097040ea2e2b306d56c56c3c5051a1f1a2fbcb5194e1e33f",
+    "reviews/fullbook-figure-solution-20261024/10/pdf_checks.json": "0ca7c53fcdf02a4feeda1879dd060dea32b6276274fc4ed464f53e9eb6a25e02",
+    "reviews/fullbook-figure-solution-20261024/ch10-independent-checks.json": "6801f48e743e2df18d4f26b478ec9e59c0971d2d3be0201b673b6a291be27d01",
+    "reviews/fullbook-figure-solution-20261024/packages/10-package.json": "e04f3d12322f36d7fa5264de8fbad4fc94aa716fbc75729d7b06c5aa15746ea0"
+  },
+  "visual_review": "reviews/fullbook-figure-solution-20261024/10/visual_editorial_review.json",
+  "unresolved_findings": [],
+  "release_status": "ready",
+  "review_scope": "展开橡胶自由能、突变外载及反应选根；按同组参数重画循环、回热和制冷图，统一功热路径与温度刻度。",
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/10/visual_editorial_review.json"
+}

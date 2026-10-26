@@ -1,0 +1,30 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{B｜剪切应变与单位圆}
+二维线性应变为
+$\varepsilon=\left(\begin{smallmatrix}0&\gamma/2\\\gamma/2&0\end{smallmatrix}\right)$，$|\gamma|\ll1$。
+求单位圆变形后的曲线到一阶精度，并对角化应变。
+若选纯对称变形$F=1+\varepsilon$，写出该特定映射的精确椭圆；
+说明为何只给线性应变不能确定所有二阶效应。
+\Hfig{p17q}{\Hstrain}{剪切应变与单位圆的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h1:fig:p17q}的小简单剪切可取$X=x+\gamma y,Y=y$。
+单位圆映成$(X-\gamma Y)^2+Y^2=1$，一阶为
+$X^2+Y^2-2\gamma XY=1+\order{\gamma^2}$。
+应变本征方向为
+$\vect e_+=(1,1)/\sqrt2,\ \vect e_-=(1,-1)/\sqrt2$，
+本征应变为$+\gamma/2,-\gamma/2$。
+\Hfig{p17s}{\draw[TextGray,dashed](0,0)circle(1.1);
+\draw[rotate=45,DeepBlue,thick](0,0)ellipse(1.4 and .8);
+\draw[->](-1.3,-1.3)--(1.3,1.3)node[above]{$e_+$};
+\draw[->](-1.2,1.2)--(1.2,-1.2)node[right]{$e_-$};
+\node at(3.8,0){伸长与压缩沿$\pm45^\circ$};}{剪切应变与单位圆的解图。}
+在图\ref{h1:fig:p17s}的主坐标
+$U=(X+Y)/\sqrt2,\ V=(X-Y)/\sqrt2$中，选择$F=1+\varepsilon$时有精确式
+$U^2/(1+\gamma/2)^2+V^2/(1-\gamma/2)^2=1$。
+它与简单剪切椭圆仅在一阶相同，因后者还有无穷小转动部分。
+有限格林应变含$H^{\mathsf T}H/2$；
+只给$\varepsilon=\operatorname{sym}H$就丢失了这些二阶信息，不能由一阶张量宣称唯一的有限变形。
+\end{solution}
+\fi

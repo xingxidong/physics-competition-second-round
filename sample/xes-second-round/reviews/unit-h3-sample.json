@@ -1,0 +1,112 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "advanced_unit": "H3",
+  "title": "数学工具",
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "counts": {
+    "examples": 13,
+    "practices": 10,
+    "solutions": 23,
+    "figures": 62,
+    "training_figures": 10,
+    "levels": {
+      "A": 2,
+      "B": 6,
+      "C": 2
+    }
+  },
+  "inputs": {
+    "advanced/h3-diagrams.tex": "afbfe3b9ec6569c7dafb58e7268e9725fb8d2515ce072f6b6394e643d45f33dc",
+    "advanced/h3-e01.tex": "c4f91531b42231bf5726494b92356f147dc02698a6d32019459cd2f3735d81f3",
+    "advanced/h3-e02.tex": "c07501892fcec0fa959412fb967936a12cbdd2d2f1af73f6080d32bf8d5f07e9",
+    "advanced/h3-e03.tex": "a7e75508c92b3dc7e1846e8f902e91e6fcd55eef9bd71a922777aa3bc9b5f7f6",
+    "advanced/h3-e04.tex": "0f5bffa28280491d6476c224e9b87a19cb7a9a62f86fe5e09325b4208ccb54ad",
+    "advanced/h3-e05.tex": "a409c525136e2c4768dcb30a56a406e73a66be9fb250629d5804c4b2f0b0364f",
+    "advanced/h3-e06.tex": "417c5e6fba763223d8933108ee62c30469be33eed24cdc82db1a4248fc2d3645",
+    "advanced/h3-e07.tex": "9de5fa7976b7db133409ad3d29e0853ae9f142f27115673ebc59249318e29def",
+    "advanced/h3-e08.tex": "581511f4998490a34ea847f5c2d13f3271e27248b61f8c80cbfaf350fade5924",
+    "advanced/h3-e09.tex": "b4848748fcd62c76b4ffe166716eeb8cab5b4f7ece813c4116cab00b812449ef",
+    "advanced/h3-e10.tex": "dc55b7b1807a2941a8355b3210694c90397fad20f8e652455dca7604a04b1d61",
+    "advanced/h3-e11.tex": "fe3eefa57dc6726bfa8625605357f4505c2fb02aabb3d1b96f9cdb4f894f164c",
+    "advanced/h3-e12.tex": "86d897c7a41afc9f8e921af1eda72650acf70332a75649bf1ecf814ff83e13cb",
+    "advanced/h3-e13.tex": "f2b233a28c561c59928a19e817944f511bac0716c8c40ce2a9b3621203b430b4",
+    "advanced/h3-fields.tex": "74c030072d12e73016b940890cacabd60a37b5fe6ecc164dad0febdd6824f528",
+    "advanced/h3-fourier.tex": "8975a7480a64abc58d01565ceaa300b6898390f341fd6cee3cdff344b17c3821",
+    "advanced/h3-indices.tex": "d318a08e37b506d17fc9422ffda0fae9e346d3a4f72818975f491115c2b3a2b8",
+    "advanced/h3-p01.tex": "9ff241922f27efb185eb56df5bafc76ef52fc56e2b95907d101416d6947283e8",
+    "advanced/h3-p02.tex": "8e1729c928961062480d7744841a6d0011c2c61301a1b0c507ec31debdc94629",
+    "advanced/h3-p03.tex": "17b280a9bb963ab49bf7cb5fb421409e375eba3df2ec60100956f98202d05d6c",
+    "advanced/h3-p04.tex": "cceb88901494cfdc752fec8c2937d9913ffaac5be01fc14da8ce294d7f61c770",
+    "advanced/h3-p05.tex": "c2d55cdbfabab88b597d28f41d04d275ab95f7e3e389389276813edda78ef8ac",
+    "advanced/h3-p06.tex": "5adff67aec4ec890d3fb846a7b586cee35ef702eeb80cb4d0a0c6b1b33cc2c4d",
+    "advanced/h3-p07.tex": "c2da9a64843f67973bbe5c654b8cbfd6bc981fe76e404a01cc4b306ab6ffc4b8",
+    "advanced/h3-p08.tex": "bfeb58508e0ad074f7fedbb56626bb628efccc7f47e2beceeaee653fbf04baa2",
+    "advanced/h3-p09.tex": "7e10b8e176e75deafcc200a3f806a87d6ba4f2e5327a7b7c71bb40a245e2b136",
+    "advanced/h3-p10.tex": "1a0d9d77b66803da6fef023c1e07d44de00c2397c4b09d51627370535ae53197",
+    "advanced/h3-pde.tex": "8df82595a72756e1af0c64cc2381a55bfda9cef0a16a505f1d45d987c8d2bb1a",
+    "advanced/h3-polynomials.tex": "96bbb4b371a69eb9ac127a98c2025cf2232732cc68919b3c6ca0aed9426461f2",
+    "advanced/h3-practice.tex": "73e8c8bc62594e8776a443065400d53e6e5e74f88e88d5697a691b8eaee31b71",
+    "advanced/h3-spectral.tex": "ac0ab91e8acc2220f54e1a69239afcc50fea985788df40edce9bf8511296cdb2",
+    "advanced/h3-sphere.tex": "ac908374ec0718657ed29dc8b6ba6a77e0333bc57f65f1ccb0d1b8a4bf826d95",
+    "advanced/h3-tensors.tex": "d860aadaebd6eb52f021e0232fc9fde0fc44f8a19868b1e7816cf3d4b6d23b61",
+    "advanced/h3.tex": "939382bc22e9193363a55347dbdf8b822d61788871e980242dcc42e668bd51c0",
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_H3_数学工具_含详解.pdf",
+      "sha256": "37995c43f5a4aeb07e65ad266fbf49a30fe049d60ba7b8c2d86dc5b00671c675",
+      "pages": 32,
+      "figures": 62,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_H3_数学工具_无解答.pdf",
+      "sha256": "1108382a9c6b8aa2f279096722260530f0901363c5732902746ce4281548aec3",
+      "pages": 4,
+      "figures": 10,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/H3_数学工具_可编辑TeX与TikZ源码.zip",
+    "sha256": "964e1ee672c395bc348be0f5dd8f1e50ed2d36e60e3a230f4b549d4b00c02aee",
+    "files": 39,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "source_mapping": {
+    "path": "reviews/h3-expanded-20261024/source_audit.json",
+    "problems": 23,
+    "source_pages": 44
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/H3/visual_editorial_review.json": "a8267b3fed2ec8ef2ddb137f7cab1ef098c72810999f7379be77eec22f8ddbcf",
+    "reviews/fullbook-figure-solution-20261024/H3/pdf_checks.json": "80e94014d63cce265a4b7913c6cfd92fbf0bbc760b684abcbc56bc5d008cd80a",
+    "reviews/fullbook-figure-solution-20261024/H3/physics_checks.json": "f6e44cf8ce6be1859ca486607280c3496d84e923c33e6ba42ba1bb7a11cf64e4",
+    "reviews/fullbook-figure-solution-20261024/packages/H3-package.json": "2a85b73e96bd0482321d5de2a61ee17a0b18f8627a33ce36de2736f5f5faadcf"
+  },
+  "unresolved_findings": [],
+  "release_status": "ready",
+  "review_scope": "沿用上轮数学工具全章深审；当前正文及图与已审版本逐页核对，独立检查重跑。",
+  "knowledge_revised": true,
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/unit-h3-sample.json",
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/H3/physics_checks.json"
+  },
+  "visual_review": "reviews/fullbook-figure-solution-20261024/H3/visual_editorial_review.json",
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/H3/visual_editorial_review.json",
+  "question_preservation": "reviews/ch26-h6-deepreview-20261024/preservation_checks.json",
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  }
+}

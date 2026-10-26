@@ -1,0 +1,468 @@
+{
+  "status": "passed",
+  "count": 90,
+  "checks": [
+    {
+      "name": "Fresnel power conservation n1=1 n2=1.5 s",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Fresnel power conservation n1=1 n2=1.5 p",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Fresnel power conservation n1=1.2 n2=1.8 s",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Fresnel power conservation n1=1.2 n2=1.8 p",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Fresnel power conservation n1=1.5 n2=1 s",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Fresnel power conservation n1=1.5 n2=1 p",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "example2 direct s boundary solve",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "example2 direct p boundary solve",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "practice2 normal incidence coefficients",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "example3 first layer propagates and last layer evanescent",
+      "method": "boundary or existence check",
+      "passed": true
+    },
+    {
+      "name": "critical reverse glass water",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Brewster zero from linear boundary system 1/1.5",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Brewster zero from linear boundary system 1.5/1",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Brewster zero from linear boundary system 1/1.6",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "example1 crossing numerical root",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "example1 optical length",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "example1 convexity on and beyond footpoints",
+      "method": "boundary or existence check",
+      "passed": true
+    },
+    {
+      "name": "prism error derivative delta",
+      "method": "symbolic algebra and differentiation",
+      "passed": true
+    },
+    {
+      "name": "prism error derivative apex",
+      "method": "symbolic algebra and differentiation",
+      "passed": true
+    },
+    {
+      "name": "minimum deviation numeric",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "minimum deviation dispersion derivative",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "example5 ray equation trajectory",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "example5 ray equation action",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "example5 ray stayed in prescribed region",
+      "method": "boundary or existence check",
+      "passed": true
+    },
+    {
+      "name": "example6 exact first-axis crossing b=0.1",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "example6 exact first-axis crossing b=0.5",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "example6 exact first-axis crossing b=0.8",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "GH s derivative of solved complex reflection",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "GH p derivative of solved complex reflection",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Fermat second variation L=2.0 mode=1",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Fermat second variation L=2.0 mode=2",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Fermat second variation L=4.0 mode=1",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Fermat second variation L=4.0 mode=2",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Kepler complete orbit position momentum",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Kepler full-cycle action",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Kepler conserved angular momentum",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "runway direct quadrature vs acosh",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "practice1 phase gradient norm",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "practice4 analyzer brightness contrast",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "practice5 evanescent dispersion",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "practice6 turning height",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "practice7 unfolded crossing",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "practice8 circle and output Snell",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "practice9 layer endpoint closure",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "practice9 crossing x2",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "rainbow stationary derivative n=1.329",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "rainbow angular position n=1.329",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "rainbow local minimum n=1.329",
+      "method": "boundary or existence check",
+      "passed": true
+    },
+    {
+      "name": "rainbow stationary derivative n=1.343",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "rainbow angular position n=1.343",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "rainbow local minimum n=1.343",
+      "method": "boundary or existence check",
+      "passed": true
+    },
+    {
+      "name": "incoherent full transmission from finite summation",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "incoherent reflection independent sum",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "atmosphere required density ratio",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "window analyzer ratio",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "conjugate ellipse arbitrary amplitude ratio 0.5",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "conjugate ellipse arbitrary amplitude ratio 1",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "conjugate ellipse arbitrary amplitude ratio 2",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "inverse parabola index through ray invariant",
+      "method": "symbolic algebra and differentiation",
+      "passed": true
+    },
+    {
+      "name": "turning trajectory endpoints",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "fiber aperture Snell and critical closure",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "two-surface Brewster s transmission",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "two-surface Brewster polarization degree",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "log spiral optical action quadrature",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray focus b=-0.8",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Luneburg full plane-to-focus action b=-0.8",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray focus b=-0.3",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Luneburg full plane-to-focus action b=-0.3",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray focus b=0",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Luneburg full plane-to-focus action b=0",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Luneburg ray focus b=0.6",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "Luneburg full plane-to-focus action b=0.6",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "fish eye ray conjugate angle=120",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "fish eye first-pass action angle=120",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "fish eye ray conjugate angle=150",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "fish eye first-pass action angle=150",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "fish eye ray conjugate angle=180",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "fish eye first-pass action angle=180",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "fish eye ray conjugate angle=225",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "fish eye first-pass action angle=225",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "waveguide TE cutoff",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "waveguide TE independent derivative matching",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "waveguide TM cutoff",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "waveguide TM independent derivative matching",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "noncollinear circular vector overlap 0.2/0.3",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "vector interference full field 0.2/0.3",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "noncollinear circular vector overlap 0.0/0.0",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "vector interference full field 0.0/0.0",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "noncollinear circular vector overlap 0.7/0.4",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    },
+    {
+      "name": "vector interference full field 0.7/0.4",
+      "method": "independent equations, quadrature or ODE",
+      "passed": true
+    }
+  ],
+  "source_tex_sha256": {
+    "ch21-interpretation.tex": "b48a8aac8e72b47572d873e35b2426a60c77235cc30e0d1733244a4778381fa9",
+    "ch21-practice.tex": "c9abc30cf8eab994a8dc5fdbba895df949a6a80ba928b48f0b2a9506e5310ecf",
+    "ch21-diagrams.tex": "ed2fcbdf18c0ea6b95d53cb4c2768a2138e144005212a195753262356d9e192a",
+    "ch21.tex": "654b95d5dd2d0ea3d6030f48e6a236093ab78165868a6dd47af59972b13bf37c",
+    "ch21-interface.tex": "b0939172e580b6729caf88af0d7cff530d49132593c5c4db2d114500ab4c62d5",
+    "ch21-rays.tex": "1ed79b4f8907e11ae55e5d742fd6809856f0dd7d3d4916668ceb8ad0925cec52",
+    "ch21-examples.tex": "550b0aa45cedc39c4d0d7abd52347fa9dfbe66ea365c94b995c103b54532a11c",
+    "ch21-waves.tex": "d0de27d32b9022ce2d9da392117f530786c86f2d532a6bee746471a1f2e7b8cb",
+    "ch21-solutions.tex": "55dad32e316a08fa7b7a9a68fe6e0a3dd273b1e6b55d7012d134c3081ec3bb51"
+  },
+  "limits": "核验针对文中明确的几何光学、透明界面与相干探测模型；不代表对所有实际光学装置的误差保证。"
+}

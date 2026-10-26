@@ -1,0 +1,46 @@
+\Qspace{14\baselineskip}
+\begin{practicebox}{B｜Gaussian波包与自由扩展}
+初态
+$\psi(x,0)=(2\pi s^2)^{-1/4}
+\exp[-(x-x_0)^2/(4s^2)+ip_0x/\hbar]$，$s>0$。
+求$\langle X\rangle,\Delta X,\langle P\rangle,\Delta P$，
+再求自由演化下的位置均值和方差，解释最小不确定度。
+\Qfig{p11q}{
+\draw[->](-.5,0)--(5,0)node[right]{$x$};
+\draw[DeepBlue]plot[domain=0:4.5,samples=60](\x,{1.3*exp(-(\x-2)^2)});
+\draw[dashed](2,0)--(2,1.5)node[above]{$x_0$};
+\draw[<->](1,.2)--(3,.2)node[midway,above,fill=white,inner sep=1pt]{$2s$};
+}{图示概率密度的宽度；载波相位控制平均动量。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+图\ref{h6:fig:p11q}模方是均值$x_0$、标准差$s$的Gaussian，
+故$\langle X\rangle=x_0,\Delta X=s$。
+微分得
+$P\psi=[p_0+i\hbar(x-x_0)/(2s^2)]\psi$，
+从而$\langle P\rangle=p_0$、
+$(\Delta P)^2=\|(P-p_0)\psi\|^2=\hbar^2/(4s^2)$。
+所以$\Delta X\Delta P=\hbar/2$。
+\Qfig{p11s}{
+\draw[->](0,0)--(6,0)node[right]{$x$};
+\draw[TextGray,dashed]plot[domain=0:5.5,samples=60](\x,{1.4*exp(-2*(\x-1.5)^2)});
+\draw[DeepBlue]plot[domain=0:5.5,samples=60](\x,{.76681158*exp(-.6*(\x-3.2)^2)});
+\node at(1,1.8){$t=0$};\node at(4,1.4){$t>0$};
+}{解图：波包中心匀速移动，宽度增加，面积保持归一化。}
+自由Hamiltonian给$P(t)=P(0)$、
+$X(t)=X(0)+P(0)t/m$。
+此初态的对称协方差
+$\frac12\langle\{\delta X,\delta P\}\rangle
+=\Re\langle\delta X\psi|\delta P\psi\rangle
+=\Re[i\hbar\langle(x-x_0)^2\rangle/(2s^2)]=0$。
+展开$(\delta X+t\delta P/m)^2$，方差等于
+$s^2+2(t/m)\operatorname{Cov}(X,P)+(t/m)^2(\Delta P)^2$，所以
+\[
+ \langle X(t)\rangle=x_0+p_0t/m,\qquad
+ (\Delta X(t))^2=s^2+\frac{\hbar^2t^2}{4m^2s^2}.
+\]
+图\ref{h6:fig:p11s}的扩展来自不同动量分量的相位演化，而非外力。
+$t\ne0$时$\Delta X\Delta P>\hbar/2$，
+但Schrödinger强化不等式计入随时间产生的协方差后仍取等；
+“初始最小”不等于两个标准差的乘积永远最小。
+\end{solution}\fi
+

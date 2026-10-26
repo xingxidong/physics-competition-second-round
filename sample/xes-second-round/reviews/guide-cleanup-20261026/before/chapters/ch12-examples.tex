@@ -1,0 +1,261 @@
+\section{例题与逐步解答}
+\begin{examplebox}{冰是否全部熔化}
+\FullTwelveBindNextFigure{full:c12:q:ex:01}
+\label{r2ch12:ex:01}
+把 $0.20\,\mathrm{kg}$、$-10\,{}^\circ\mathrm C$ 的冰投入 $0.50\,\mathrm{kg}$、$40\,{}^\circ\mathrm C$ 的水中。系统处于常压，容器保温且热容忽略。取 $c_s=2100\,\mathrm{J/(kg\cdot K)}$、$c_l=4180\,\mathrm{J/(kg\cdot K)}$、$L_f=334\,\mathrm{kJ/kg}$，求平衡末态。
+
+\FullTwelveIceQ
+\end{examplebox}
+\begin{solution}
+\FullTwelveBindNextFigure{full:c12:s:ex:01}
+结合题设图~\ref{full:c12:q:ex:01}与解答图~\ref{full:c12:s:ex:01}，题图把冰与温水的质量、初温分开，解答图以同一个能量尺度标出冰升温和熔化的边界；超过全部熔化所需的热量后，余热才给合并后的全部水升温。
+
+
+先暂取温水冷却到熔点，计算最多可提供的热量：
+\[
+ Q_w=0.50\times4180\times40=83.60\,\mathrm{kJ}.
+\]
+冰升到熔点需要 $Q_1=0.20\times2100\times10=4.20\,\mathrm{kJ}$；冰全部熔化还需 $Q_2=0.20\times334=66.80\,\mathrm{kJ}$。两项共 $71.00\,\mathrm{kJ}$，小于可供热量。因此末态没有冰，温度高于熔点。剩余能量为 $83.60-71.00=12.60\,\mathrm{kJ}$，它用于使已经合并的 $0.70\,\mathrm{kg}$ 水从熔点升温。
+\rTwoTwelveCalorimetry
+\[
+ (0.50+0.20)c_l t_f=12.60\times10^3,
+ \qquad t_f=4.31\,{}^\circ\mathrm C.
+\]
+亦可直接检查端态能量：$0.50c_l(40-t_f)=0.20c_s(10)+0.20L_f+0.20c_lt_f$，得到同一结果。末温位于 $0$ 与 $40\,{}^\circ\mathrm C$ 之间，与完全熔化的阶段假设相符；不能让剩余热量只加热原先那部分温水。
+\end{solution}
+
+\begin{examplebox}{共存活塞缸的膨胀}
+\FullTwelveBindNextFigure{full:c12:q:ex:02}
+\label{r2ch12:ex:02}
+活塞缸内有 $2.00\,\mathrm{mol}$ 某纯物质，在 $350\,\mathrm K$ 与 $50.0\,\mathrm{kPa}$ 下气液共存。液相摩尔体积 $v_l=18.0\,\mathrm{cm^3/mol}$，气相近似理想，摩尔汽化潜热 $l=40.0\,\mathrm{kJ/mol}$。与恒温热源接触，外压保持不变，容积从 $20.0\,\mathrm L$ 准静态增至 $40.0\,\mathrm L$。求两端气相摩尔分数、汽化量、吸热及内能变化。
+
+\FullTwelvePistonQ
+\end{examplebox}
+\begin{solution}
+\FullTwelveBindNextFigure{full:c12:s:ex:02}
+结合题设图~\ref{full:c12:q:ex:02}与解答图~\ref{full:c12:s:ex:02}，题图的外载和热源固定共同压强、温度，解答图中的活塞高度按总体积加倍而液量减少；两端的平均摩尔体积先进入杠杆关系，差值再给汽化量。
+
+
+先统一单位并计算共存端点：
+\[
+ v_l=1.80\times10^{-5}\,\mathrm{m^3/mol},\qquad
+ v_g=\frac{RT}{p}=\frac{8.31446\times350}{5.00\times10^4}
+ =0.0582012\,\mathrm{m^3/mol}.
+\]
+两端平均摩尔体积分别为 $V_1/\nu=0.0100$ 和 $V_2/\nu=0.0200\,\mathrm{m^3/mol}$，都在 $v_l$ 与 $v_g$ 之间，故两端确实气液共存。由式\eqref{r2ch12:eq:lever}，
+\[
+ x_1=\frac{0.0100-0.0000180}{0.0582012-0.0000180}=0.17156,
+ \quad x_2=0.34343.
+\]
+汽化量是气相摩尔数的增量：
+\[
+ \Delta\nu_g=2(x_2-x_1)=0.34374\,\mathrm{mol}
+ =\frac{0.0400-0.0200}{v_g-v_l}.
+\]
+\rTwoTwelvePiston
+恒温恒压共存相变的热量为 $Q=l\Delta\nu_g=13.750\,\mathrm{kJ}$。对外功为 $W_{\rm out}=p(V_2-V_1)=1.000\,\mathrm{kJ}$，因此
+\[
+ \Delta U=Q-W_{\rm out}=12.750\,\mathrm{kJ}.
+\]
+功的正号符合膨胀过程，内能增量小于吸收热量。这里改变相比例所需的体积由活塞移动提供；若缸壁刚性且温度仍固定，就不能保持这些条件而再任意改变汽化量。
+\end{solution}
+
+\begin{examplebox}{定容湿空气的露点与凝结量}
+\FullTwelveBindNextFigure{full:c12:q:ex:03}
+\label{r2ch12:ex:03}
+刚性密闭容器的气体空间为 $20.0\,\mathrm L$，初温 $300\,\mathrm K$、相对湿度 $60.0\%$，初始没有液水。给定本题蒸气压模型
+\[
+ p_{\rm sat}(T)=3000\exp\left[-\frac{44000}{R}
+ \left(\frac1T-\frac1{300}\right)\right]\,\mathrm{Pa}.
+\]
+缓慢冷却至 $280\,\mathrm K$，忽略凝结液体的体积，取水的摩尔质量 $M=18.0\,\mathrm{g/mol}$。求开始凝结的温度和末态凝结质量。
+
+\FullTwelveDewQ
+\end{examplebox}
+\begin{solution}
+\FullTwelveBindNextFigure{full:c12:s:ex:03}
+\FullTwelveDewS
+结合题设图~\ref{full:c12:q:ex:03}与解答图~\ref{full:c12:s:ex:03}，题图为固定容积的密闭空气，解答图中只有标为定容的路径属于实际凝结前过程；达到交点后，剩余水汽沿饱和条件变化，差额成为液水。
+
+
+初始水汽分压为 $p_{v0}=0.600\times3000=1800\,\mathrm{Pa}$。凝结前 $\nu_v$ 与 $V$ 都不变，故 $p_v=1800T/300$。露点应使这条直线与饱和曲线相交，见图\ref{r2ch12:fig:dew}，而非把水汽分压保持为 $1800\,\mathrm{Pa}$。取对数得到一元方程
+\[
+ F(T)=-\frac{44000}{R}\left(\frac1T-\frac1{300}\right)
+       -\ln\left(0.600\frac T{300}\right)=0.
+\]
+其导数为 $F'(T)=44000/(RT^2)-1/T$，在280至300 K区间内为正，因而此区间的交点至多有一个。取 $T^{(0)}=291\,\mathrm K$，有 $F(T^{(0)})=-0.00428066$。用牛顿式逐次求解，第一步为
+\[
+T^{(1)}=291-\frac{-0.00428066}{44000/(R\times291^2)-1/291}
+=291.072484\,\mathrm K.
+\]
+回代后 $F(T^{(1)})=-1.0970\times10^{-6}$，再作同一步骤得 $T^{(2)}=291.072502\,\mathrm K$，残差约 $-7.2\times10^{-14}$。因此 $T_d=291.07\,\mathrm K$，即约 $17.92\,{}^\circ\mathrm C$。该温度低于初温且高于末温，因此途中确实发生凝结。
+
+初始水汽质量由理想气体方程算出：
+\[
+ m_{v0}=\frac{0.0180\times1800\times0.0200}{R\times300}
+ =0.25979\,\mathrm g.
+\]
+末温处饱和蒸气压为 $p_{\rm sat}(280)=850.97\,\mathrm{Pa}$，剩余蒸气质量为
+\[
+ m_{vf}=\frac{0.0180\times850.97\times0.0200}{R\times280}
+ =0.13159\,\mathrm g.
+\]
+故凝结质量 $m_{\rm cond}=0.25979-0.13159=0.12820\,\mathrm g$。末态水汽与凝结液体共存，水汽分压由饱和条件决定；干空气粒子数仍不变，它的分压另外按 $T$ 成正比变化。
+\end{solution}
+
+\begin{examplebox}{压力使冰的熔点怎样变化}
+\FullTwelveBindNextFigure{full:c12:q:ex:04}
+\label{r2ch12:ex:04}
+在 $T_0=273.15\,\mathrm K$ 附近，取冰、水的摩尔体积分别为 $19.65$ 与 $18.00\,\mathrm{cm^3/mol}$，摩尔熔化热为 $6.010\,\mathrm{kJ/mol}$。若压强在原值上增加 $2.00\,\mathrm{MPa}$，把上述物性视为常量，估计熔点变化。
+
+\FullTwelveIcePressureQ
+\end{examplebox}
+\begin{solution}
+\FullTwelveBindNextFigure{full:c12:s:ex:04}
+\FullTwelveIcePressureS
+结合题设图~\ref{full:c12:q:ex:04}与解答图~\ref{full:c12:s:ex:04}，题图用同一外压维持固液平衡，解答图的负斜率来自液水摩尔体积小于冰；熔化方向的体积差和潜热方向同时带入克拉珀龙关系。
+
+
+相变方向取冰变为液水，因此 $l_f>0$，而
+\[
+ \Delta v=v_l-v_s=(18.00-19.65)\times10^{-6}
+ =-1.65\times10^{-6}\,\mathrm{m^3/mol}.
+\]
+由克拉珀龙方程的倒数，
+\[
+ \frac{\dd T}{\dd p}=\frac{T_0\Delta v}{l_f}
+ =\frac{273.15(-1.65\times10^{-6})}{6010}
+ =-7.499\times10^{-8}\,\mathrm{K/Pa}.
+\]
+所以 $\Delta T\simeq-7.499\times10^{-8}\times2.00\times10^6=-0.150\,\mathrm K$。压强升高使熔点降低，末熔点约为 $-0.150\,{}^\circ\mathrm C$。量纲检查中，$T\Delta v/l_f$ 是 $\mathrm{K\cdot m^3/J}=\mathrm{K/Pa}$；体积差的负号直接决定温度变化方向。估计只限于小变化，不能外推到高压冰相结构已经改变的区域。
+\end{solution}
+
+\begin{examplebox}{高山压力锅的限压条件}
+\FullTwelveBindNextFigure{full:c12:q:ex:05}
+\label{r2ch12:ex:05}
+某压力锅在海平面完全排出空气后，限压阀使锅内外压差保持 $142\,\mathrm{kPa}$。当地大气压为 $101\,\mathrm{kPa}$。将同一个锅移到大气压 $53.0\,\mathrm{kPa}$ 的高山上，仍充分排出空气。用 $p_0=101.325\,\mathrm{kPa}$、$T_0=373.15\,\mathrm K$、常量摩尔汽化热 $l=40.65\,\mathrm{kJ/mol}$ 的近似，求高山上开锅沸腾的温度，并与未加压时比较。
+
+\FullTwelveCookerQ
+\end{examplebox}
+\begin{solution}
+\FullTwelveBindNextFigure{full:c12:s:ex:05}
+结合题设图~\ref{full:c12:q:ex:05}与解答图~\ref{full:c12:s:ex:05}，题图给的是高山外压与阀的固定压差，解答图仍以锅内外两个边界定义表压；二者相加才得到用于纯蒸气沸腾条件的绝对压强。
+
+
+阀限定的是表压，故高山锅内绝对压强为 $p_b=53.0+142=195\,\mathrm{kPa}$，而不是海平面的 $243\,\mathrm{kPa}$。锅内近似纯蒸气，忽略液深与曲率项时，沸腾条件是 $p_{\rm sat}(T_b)=p_b$。
+\rTwoTwelveCooker
+从式\eqref{r2ch12:eq:CC}先解出未知温度，
+\[
+ \frac1{T_b}=\frac1{T_0}-\frac Rl\ln\frac{p_b}{p_0},\qquad
+ T_b=\left[\frac1{373.15}-\frac{8.31446}{40650}
+                     \ln\frac{195}{101.325}\right]^{-1}
+ =392.78\,\mathrm K.
+\]
+即 $119.63\,{}^\circ\mathrm C$。不用压力锅时应取 $p_b=53.0\,\mathrm{kPa}$，相同近似给出 $T_b\simeq355.6\,\mathrm K$，约 $82.4\,{}^\circ\mathrm C$。后一个数是常潜热模型估计，不能当成精确水蒸气表数据。两次代入中，压强比均使用相同单位；残留空气会提供一部分总压强，不能继续把整个 $195\,\mathrm{kPa}$ 都算作水汽分压。
+\end{solution}
+
+\begin{examplebox}{等压的三个根怎样选出共存端点}
+\FullTwelveBindNextFigure{full:c12:q:ex:06}
+\label{r2ch12:ex:06}
+某范德瓦尔斯模型的约化温度为 $\tau=0.850$，状态方程为 $\pi=8\tau/(3x-1)-3/x^2$。求共存压强 $\pi_*$ 与液、气端点 $x_l,x_g$，说明中间交点的意义。可以数值求解，但须列出全部平衡方程和检验方式。
+
+\FullTwelveMaxwellQ
+\end{examplebox}
+\begin{solution}
+\FullTwelveBindNextFigure{full:c12:s:ex:06}
+\FullTwelveMaxwellS
+结合题设图~\ref{full:c12:q:ex:06}与解答图~\ref{full:c12:s:ex:06}，题图的回折曲线只给数学状态方程，解答图的水平线还必须使完整的正负面积相消；最外两根是共存端点，中根是机械不稳定的均匀态。
+
+
+三个未知量不能只由两个端点等压的方程决定，还要要求化学势相等。完整方程是
+\[
+ \pi(x_l)=\pi_*,\quad\pi(x_g)=\pi_*,\quad
+ \int_{x_l}^{x_g}[\pi(x)-\pi_*]\dd x=0.
+\]
+原函数可直接求出：
+\[
+ J(x)=\frac{8\tau}{3}\ln(3x-1)+\frac3x,
+ \qquad J'(x)=\pi(x).
+\]
+因此第三条方程为 $J(x_g)-J(x_l)-\pi_*(x_g-x_l)=0$。若直接求三个未知量，数值算法可能停在 $x_l=x_g$ 的平凡解；求共存必须保留两个不同的稳定外根。一种可复现的办法是先试压强 $P$：解 $3Px^3-(P+8\tau)x^2+9x-3=0$，取最小、最大实根为 $x_l(P),x_g(P)$，再计算
+\[
+ A(P)=J(x_g)-J(x_l)-P(x_g-x_l).
+\]
+在存在三个实根的区间内，由端点满足 $\pi(x_l)=\pi(x_g)=P$，求导时移动端点的贡献抵消，得到 $A'(P)=-(x_g-x_l)<0$。例如试算 $P=0.400$ 得 $A=+0.332751$，而 $P=0.600$ 得 $A=-0.199474$，所以共存压强位于二者之间，且由单调性知根唯一。每次取中间压强、重新求两外根并判断面积符号，就可二分逼近。
+
+也可从 $P_0=0.500$ 使用牛顿式 $P_{n+1}=P_n+A(P_n)/(x_g-x_l)$。此时 $x_l=0.55375570,x_g=3.17557240,A(P_0)=0.01166934$，第一步明确为
+\[
+P_1=0.500+\frac{0.01166934}{3.17557240-0.55375570}=0.50445086.
+\]
+在 $P_1$ 重新解三次方程，面积残差变为 $1.05014\times10^{-4}$；下一步给 $P_2=0.504491646$，面积残差为 $8.76\times10^{-9}$。继续一小步便得到
+\[
+ x_l=0.55336046,\qquad x_g=3.12763929,\qquad
+ \pi_*=0.50449165.
+\]
+将等压方程乘以 $x^2(3x-1)$，得到可独立复核的三次方程
+\[
+ 3\pi_*x^3-(\pi_*+8\tau)x^2+9x-3=0.
+\]
+三个根为 $0.55336046,1.14530521,3.12763929$。两外根是共存端点，图\ref{r2ch12:fig:maxwell}中的中根处于正斜率区，对应机械不稳定的均匀状态。对外根计算 $\pi'(x)=-24\tau/(3x-1)^2+6/x^3$，两者均为负；面积式的残差在数值精度内为零。
+
+实际气液混合态的平均摩尔体积可处于两个外根之间，但不是位于中间曲线上的均匀状态。若平均值为 $\bar x=1$，气相比例为 $(1-x_l)/(x_g-x_l)\simeq0.17350$；它由相比例确定，与中间数学根的位置无关。
+\end{solution}
+
+\begin{examplebox}{百分之一过饱和的成核尺度}
+\FullTwelveBindNextFigure{full:c12:q:ex:07}
+\label{r2ch12:ex:07}
+在 $300\,\mathrm K$，某蒸气对平液面的过饱和度为 $\mathcal S=1.010$。取液体表面张力 $\sigma=0.0720\,\mathrm{N/m}$、摩尔体积 $v_l=18.0\,\mathrm{cm^3/mol}$。采用球形液滴、理想蒸气和恒表面张力模型，求临界半径及均匀成核势垒，并说明何种液滴趋向长大。
+
+\FullTwelveNucleationQ
+\end{examplebox}
+\begin{solution}
+\FullTwelveBindNextFigure{full:c12:s:ex:07}
+\FullTwelveNucleationS
+结合题设图~\ref{full:c12:q:ex:07}与解答图~\ref{full:c12:s:ex:07}，题图的小液滴同时引入界面与凝聚体积，解答图中表面项先占优势、体积项随后占优势；曲线顶点对应临界半径，越过后增大才降低自由能。
+
+
+气相每摩尔相对于平液面共存状态的化学势高出 $RT\ln\mathcal S$。凝结 $\nu_l=4\pi r^3/(3v_l)$ 摩尔物质，体积自由能降低 $\nu_l RT\ln\mathcal S$，但要付出表面自由能 $4\pi r^2\sigma$。故
+\[
+ \Delta G=4\pi r^2\sigma-\frac{4\pi r^3}{3v_l}RT\ln\mathcal S.
+\]
+对半径求导，有 $\Delta G'=8\pi\sigma r-4\pi r^2RT\ln\mathcal S/v_l=4\pi r[2\sigma-rRT\ln\mathcal S/v_l]$。排除无液滴的边界 $r=0$，方括号为零给出 $r_*=2\sigma v_l/(RT\ln\mathcal S)$。再求导得 $\Delta G''=8\pi\sigma-8\pi rRT\ln\mathcal S/v_l$，在 $r_*$ 代入 $r_*RT\ln\mathcal S/v_l=2\sigma$，得到 $\Delta G''(r_*)=-8\pi\sigma<0$，所以这点是势垒顶点。代入题设数据，
+\[
+ \Delta g=\frac{RT\ln1.010}{v_l}=1.379\times10^6\,\mathrm{J/m^3},
+ \qquad r_*=1.044\times10^{-7}\,\mathrm m=104.4\,\mathrm{nm}.
+\]
+再代入极值，$\Delta G_*=16\pi\sigma^3/(3\Delta g^2)=3.289\times10^{-15}\,\mathrm J$。与 $k_BT=4.142\times10^{-21}\,\mathrm J$ 比较，势垒约为 $7.94\times10^5 k_BT$，在这个理想模型中均匀成核很困难。
+
+由图\ref{r2ch12:fig:nucleation}可见，$r<r_*$ 时液滴增大反而使自由能上升，液滴有蒸发趋势；$r>r_*$ 时增大使自由能下降，有凝结长大趋势。也可用开尔文关系验证 $p_{\rm eq}(r_*)/p_{\rm sat}=\mathcal S$。实际有凝结核时势垒会改变，本题没有算出凝结速率，也没有断言真实空气一定达到这一均匀成核条件。
+\end{solution}
+
+\begin{examplebox}{由两条蒸气压线恢复三相数据}
+\FullTwelveBindNextFigure{full:c12:q:ex:08}
+\label{r2ch12:ex:08}
+某物质的固、液两相蒸气压在一段温区内满足
+\[
+ \ln\frac{p_s}{1\,\mathrm{mmHg}}=23.03-\frac{3754\,\mathrm K}{T},\qquad
+ \ln\frac{p_l}{1\,\mathrm{mmHg}}=19.49-\frac{3063\,\mathrm K}{T}.
+\]
+假定蒸气理想、凝聚相体积可忽略，求三相点温度、压强，以及该模型在三相点的摩尔汽化热、升华热和熔化热。
+
+\FullTwelveTripleQ
+\end{examplebox}
+\begin{solution}
+\FullTwelveBindNextFigure{full:c12:s:ex:08}
+结合题设图~\ref{full:c12:q:ex:08}与解答图~\ref{full:c12:s:ex:08}，题图让固相、液相分别与同一蒸气交换物质，解答图中的两条直线使用相同压强基准；交点给三相状态，各自斜率再给同一端态下的潜热。
+
+
+三相点的固、液化学势相等，并与同一蒸气相平衡，故两条蒸气压相等。由于压强单位相同，可以直接令右端相等：
+\[
+ 23.03-\frac{3754}{T_t}=19.49-\frac{3063}{T_t},
+ \quad T_t=\frac{3754-3063}{23.03-19.49}=195.20\,\mathrm K.
+\]
+代入任一条曲线，$\ln[p_t/(1\,\mathrm{mmHg})]=3.7982$，所以 $p_t=44.62\,\mathrm{mmHg}$，约 $5.95\,\mathrm{kPa}$。图中横轴用了 $1000\,\mathrm K/T$，读斜率时应留意这个比例因子。
+\rTwoTwelveTripleLog
+一般若 $\ln(p/p_{\rm ref})=A-B/T$，则 $\dd\ln p/\dd T=B/T^2$。与克劳修斯--克拉珀龙式比较，得到 $l=RB$，因此
+\[
+ l_{l\to g}=R(3063\,\mathrm K)=25.467\,\mathrm{kJ/mol},\qquad
+ l_{s\to g}=R(3754\,\mathrm K)=31.212\,\mathrm{kJ/mol}.
+\]
+在同一个三相点，从固态直接到气态的焓差等于经过液态的两个焓差之和，故 $l_{s\to l}=31.212-25.467=5.745\,\mathrm{kJ/mol}>0$。对数曲线的系数隐含常潜热近似，以上结果属于给定温区模型；没有把这两条直线延伸到所有温度。
+\end{solution}

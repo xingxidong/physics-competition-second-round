@@ -1,0 +1,39 @@
+\Espace{12\baselineskip}
+\begin{practicebox}{B｜自由电流环与多值磁标势}
+证明闭合细电流环在不穿过回路的区域可用磁偶极层等效。
+取右手定向跨面$S$、电流$I$，定义
+$\Omega(r)=\int_S n'\cdot(r-r')\,\dd S'/|r-r'|^3$，
+求$H=-\nabla\psi$中的$\psi$，并说明割面作用。
+\Efig{p10q}{
+\draw[fill=PaleBlue](0,0)ellipse(1.4 and .55);
+\draw[->,DeepBlue](1.4,0)arc(0:120:1.4 and .55);
+\draw[->](0,0)--(0,1.4)node[above]{$n',I$};
+\fill(2.5,1)circle(2pt)node[right]{$r$};
+\draw[dashed](0,0)--(2.5,1);
+}{跨面的定向与环电流按右手规则配套。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+将图\ref{h4:fig:p10q}跨面分割成小片，每片周界载同一电流$I$，
+相邻小片的公共边电流反向抵消，只剩外周界。
+每个小片磁矩为$I n'\dd S'$，其标势为
+$I n'\cdot(r-r')\dd S'/(4\pi R^3)$。
+取分割极限，得到$\psi=I\Omega/(4\pi)$，
+因此$H=-I\nabla\Omega/(4\pi)$、$B=\mu_0H$。
+这个正号与题定$\Omega$的$R=r-r'$方向一致。
+\Efig{p10s}{
+\draw[fill=PaleBlue](-1.5,0)rectangle(1.5,.12);
+\node[above]at(0,.5){上侧：$\Omega$};
+\node[below]at(0,-.5){下侧：相差$4\pi$};
+\draw[->,DeepBlue](2,-.5)--(2,.7);
+\node[right]at(2,.1){割面跳量$|\Delta\psi|=|I|$};
+}{解图：势的分支跳变保存安培环量，场本身在跨面处无真实不连续。}
+图\ref{h4:fig:p10s}中跨面$\Omega$跳变$4\pi$，所以$\psi$有$I$的分支差。
+远场$\Omega\simeq S n'\cdot r/r^3$，恢复$m=ISn'$的偶极标势。
+绕电流环链结的闭路有$\oint H\cdot\dd l=I$，
+故不能宣称整个穿孔区域都存在全局单值势。
+若改定义$B=-\nabla\Psi$，则$\Psi=\mu_0I\Omega/(4\pi)$；
+定义$\Omega$时反转$R$也会同时反转该式的符号。
+\end{solution}
+\fi
+

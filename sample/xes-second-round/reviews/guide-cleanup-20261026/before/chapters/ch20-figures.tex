@@ -1,0 +1,95 @@
+% Question and solution figures. All sources remain editable TikZ/PGFPlots.
+\newcommand{\ACFigure}[3]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering#2\par\bookcaption{#3\label{#1}}\end{minipage}\par\smallskip}
+\newcommand{\ACExisting}[1]{\begingroup\renewcommand{\bookcaption}[1]{}#1\endgroup}
+\newcommand{\ACNote}[1]{\node[align=left,text width=6.6cm,anchor=west]at(6,.9){#1};}
+\newcommand{\ACSimpleLoad}[1]{\begin{tikzpicture}[font=\small]
+\draw(0,0)--(4,0)(0,0)--(0,2.5)--(4,2.5)--(4,1.8)(4,.8)--(4,0);\ACTwentyR{4}{1.8}{-90}{Z}\draw[fill=white](0,1.2)circle(.3);\node at(0,1.2){$\sim$};\node[left]at(-.35,1.2){$\underline U$};\draw[vector](1,2.8)--(2,2.8)node[midway,above]{$\underline I$};\ACNote{#1}\end{tikzpicture}}
+\newcommand{\ACSeries}[4]{\begin{tikzpicture}[font=\small]
+\draw(0,0)--(4,0)(0,0)--(0,3)--(1,3)(2,3)--(2.5,3)(3.2,3)--(4,3)--(4,2.6);
+\draw[fill=white](0,1.3)circle(.3);\node at(0,1.3){$\sim$};\node[left]at(-.35,1.3){$#4$};
+\ifnum#1>3\draw(2.5,3)--(3.1,3.25);\fill(3.2,3)circle(1pt);\node[above]at(2.8,3.3){$t=0$};\else\draw(2.5,3)--(3.2,3);\fi
+\ifnum#1=2\ACTwentyC{1}{3}{0}{C}\ACTwentyR{4}{2.6}{-90}{R}\draw(4,1.6)--(4,0)(4,3)--(4.7,3)(4,0)--(4.7,0);\fill(4.7,3)circle(1.1pt)(4.7,0)circle(1.1pt);\node[right]at(4.7,1.4){$\underline U_o$};
+\else\ACTwentyR{1}{3}{0}{R}
+\ifnum#1=3\ACTwentyC{4}{2.6}{-90}{C}\draw(4,1.6)--(4,0);
+\else\ACTwentyL{4}{2.6}{-90}{L}\draw(4,1.6)--(4,1.2);
+\ifnum#1=1\ACTwentyC{4}{1.2}{-90}{C}\draw(4,.2)--(4,0);\else\ifnum#1=5\ACTwentyC{4}{1.2}{-90}{C}\draw(4,.2)--(4,0);\else\draw(4,1.2)--(4,0);\fi\fi\fi\fi
+\draw[vector](.35,3.45)--(1.25,3.45)node[midway,above]{$#3$};\ACNote{#2}
+\end{tikzpicture}}
+\newcommand{\ACPort}[4]{\begin{tikzpicture}[font=\small]
+\draw(0,0)--(4.7,0)(0,0)--(0,2.4)--(1,2.4)(2,2.4)--(4.7,2.4)--(4.7,1.7)(4.7,.7)--(4.7,0);
+\draw[fill=white](0,1.15)circle(.3);\node at(0,1.15){$\sim$};\node[left]at(-.35,1.15){$#1$};\ACTwentyR{1}{2.4}{0}{Z_s}\ACTwentyR{4.7}{1.7}{-90}{Z_L}
+\draw[vector](2.3,2.75)--(3.5,2.75)node[midway,above]{$\underline I$};\node[below]at(2,-.3){$#2$};\node[right]at(4.7,.35){$#3$};\ACNote{#4}
+\end{tikzpicture}}
+\newcommand{\ACParallel}[3]{\begin{tikzpicture}[font=\small]
+\draw(0,0)--(5.7,0)(0,0)--(0,2.5)--(5.7,2.5);\draw[fill=white](0,1.2)circle(.3);\node at(0,1.2){$\sim$};\node[left]at(-.35,1.2){$#3$};
+\ACTwentyR{1.9}{1.8}{-90}{R}\ACTwentyL{3.8}{1.8}{-90}{L}\ACTwentyC{5.7}{1.8}{-90}{C}
+\foreach \x in {1.9,3.8,5.7}{\draw(\x,2.5)--(\x,1.8)(\x,.8)--(\x,0);\fill(\x,2.5)circle(1pt);}
+\ifnum#2>0\foreach \x/\s in {1.4/I_R,3.3/I_L,5.2/I_C}\draw[vector](\x,1.9)--(\x,1.05)node[left]{$\underline{\s}$};\fi\node[align=left,text width=6.6cm,anchor=west]at(7,.9){#1};
+\end{tikzpicture}}
+\newcommand{\ACLossyCap}[1]{\begin{tikzpicture}[font=\small]
+\draw(0,0)--(3,0)(0,2.2)--(3,2.2);\ACTwentyR{1}{1.6}{-90}{1/G}\ACTwentyC{3}{1.6}{-90}{C_p}\foreach \x in {1,3}\draw(\x,2.2)--(\x,1.6)(\x,.6)--(\x,0);
+\draw[<->,thick](4,1.1)--(5,1.1);\draw(6,0)--(9.7,0)(6,2.2)--(6.5,2.2)(7.5,2.2)--(8.2,2.2)(9.2,2.2)--(9.7,2.2)--(9.7,0);\ACTwentyR{6.5}{2.2}{0}{R_s}\ACTwentyC{8.2}{2.2}{0}{C_s}\foreach \p in {(0,0),(0,2.2),(6,0),(6,2.2)}\fill\p circle(1.2pt);
+\node[align=center]at(4.8,-.8){#1};\node at(1.6,3.2){并联模型};\node at(8,3.2){串联模型};
+\end{tikzpicture}}
+\newcommand{\ACLossyCoil}[1]{\begin{tikzpicture}[font=\small]
+\draw(0,0)--(4,0)(0,0)--(0,3)--(4,3)(2,3)--(2,2.5)(4,3)--(4,2.5);\ACTwentyC{2}{2.5}{-90}{C}\draw(2,1.5)--(2,0);\ACTwentyR{4}{2.5}{-90}{r}\ACTwentyL{4}{1.5}{-90}{L}\draw(4,.5)--(4,0);\draw[fill=white](0,1.3)circle(.3);\node at(0,1.3){$\sim$};\node[left]at(-.35,1.3){$\underline U$};\ACNote{#1}
+\end{tikzpicture}}
+\newcommand{\ACPhases}[5]{\begin{tikzpicture}[font=\small]
+\draw[axis](-.3,0)--(3,0)node[right]{Re};\draw[axis](0,-2.1)--(0,2.8)node[above]{Im};
+\draw[vector](0,0)--(#1:2)node[above left]{$#3$};\draw[vector,TextGray](0,0)--(#2:2)node[below right]{$#4$};\draw[guide](0,0)circle(2);\ACNote{#5}
+\end{tikzpicture}}
+\newcommand{\ACPlot}[8]{\begin{tikzpicture}[font=\small]
+\begin{axis}[width=7.3cm,height=4.25cm,xmin=0,xmax=#3,ymin=#4,ymax=#5,xlabel={#6},ylabel={#7},tick label style={font=\scriptsize},samples=161,domain=0:#3]
+\addplot[DeepBlue,thick]{#1};\if\relax\detokenize{#2}\relax\else\addplot[TextGray,dashed,thick]{#2};\fi
+\end{axis}\node[align=left,text width=6cm,anchor=west]at(7.5,1.1){#8};\end{tikzpicture}}
+\newcommand{\ACPowerLoads}[1]{\begin{tikzpicture}[font=\small]
+\draw(0,0)--(5,0)(0,0)--(0,2.6)--(5,2.6);\draw[fill=white](0,1.2)circle(.3);\node at(0,1.2){$\sim$};\node[left]at(-.35,1.2){$100\,\mathrm V$};\ACTwentyR{2.4}{1.8}{-90}{Z_1}\ACTwentyR{5}{1.8}{-90}{Z_2}\foreach \x in {2.4,5}\draw(\x,2.6)--(\x,1.8)(\x,.8)--(\x,0);\ACNote{#1}
+\end{tikzpicture}}
+\newcommand{\ACPowerSum}{\begin{tikzpicture}[font=\small,x=.55cm,y=.55cm]
+\draw[axis](0,0)--(9,0)node[right]{$P/(100\,\mathrm W)$};\draw[axis](0,0)--(0,5)node[above]{$Q_{\rm r}/(100\,\mathrm{var})$};\draw[vector](0,0)--(3,4)node[midway,left]{$\mathcal S_1$};\draw[vector,TextGray](3,4)--(8,2)node[midway,above]{$\mathcal S_2$};\draw[vector](0,0)--(8,2)node[midway,below]{$\mathcal S$};\node[align=left,anchor=west]at(10,2.6){$P=300+500$\\$Q_{\rm r}=400-200$\\先加复功率，再求模};
+\end{tikzpicture}}
+\newcommand{\ACSeriesDots}[1]{\begin{tikzpicture}[font=\small]
+\foreach \y/\side/\name in {2/4/{增磁},0/5/{减磁}}{\draw(0,\y)--(1,\y)(2,\y)--(4,\y)(5,\y)--(6,\y);\ACTwentyL{1}{\y}{0}{L_1}\ACTwentyL{4}{\y}{0}{L_2}\fill(1,\y+.25)circle(1.6pt)(\side,\y+.25)circle(1.6pt);\draw[vector](2.5,\y+.4)--(3.5,\y+.4)node[midway,above]{$i$};\node[left]at(0,\y){\name};}\node[align=left,text width=5.8cm,anchor=west]at(7,1){#1};
+\end{tikzpicture}}
+\newcommand{\ACUnknown}[1]{\begin{tikzpicture}[font=\small]
+\draw(1,0)rectangle(4,2.7);\draw(0,.6)--(1,.6)(0,2.1)--(1,2.1);\node at(2.5,1.35){$R,L,C$};\node[left]at(0,1.35){测量端口};\node[align=left,text width=6cm,anchor=west]at(5,1.35){#1};\end{tikzpicture}}
+\newcommand{\ACIdentified}[1]{\begin{tikzpicture}[font=\small]
+\draw(0,0)--(4.5,0)(0,3)--(4.5,3);\ACTwentyR{1.8}{2.2}{-90}{R}\draw(1.8,3)--(1.8,2.2)(1.8,1.2)--(1.8,0);\ACTwentyL{4.5}{2.5}{-90}{L}\ACTwentyC{4.5}{1.3}{-90}{C}\draw(4.5,3)--(4.5,2.5)(4.5,1.5)--(4.5,1.3)(4.5,.3)--(4.5,0);\node[left]at(0,1.4){$\underline U$};\ACNote{#1}\end{tikzpicture}}
+\newcommand{\ACTransformer}[1]{\begin{tikzpicture}[font=\small]
+\draw(0,0)--(3.4,0)(0,0)--(0,2.6)--(.7,2.6)(1.7,2.6)--(3.4,2.6)--(3.4,2.1)(3.4,1.1)--(3.4,0);\ACTwentyR{.7}{2.6}{0}{R_s}\ACTwentyL{3.4}{2.1}{-90}{N_1}\draw[fill=white](0,1.3)circle(.3);\node at(0,1.3){$\sim$};\node[left]at(-.3,1.3){$E$};\ACTwentyL{4.8}{2.1}{-90}{N_2}\draw(4.8,2.1)--(4.8,2.6)--(7,2.6)--(7,1.8)(7,.8)--(7,0)--(4.8,0)--(4.8,1.1);\ACTwentyR{7}{1.8}{-90}{Z_L}\draw[double](4.1,.7)--(4.1,2.5);\fill(3.2,2.2)circle(1.5pt)(5,2.2)circle(1.5pt);\node[align=left,text width=5cm,anchor=west]at(8.3,1.2){#1};
+\end{tikzpicture}}
+\newcommand{\ACHarmonics}[1]{\begin{tikzpicture}[font=\small]
+\draw[axis](0,0)--(5,0)node[right]{$\Omega/\omega$};\draw[axis](0,0)--(0,2.8)node[above]{有效值};\draw[vector](1,0)--(1,2.2)node[above]{$U$};\draw[vector,TextGray](1.5,0)--(1.5,1.4)node[above]{$I_1$};\draw[vector,TextGray](3,0)--(3,.8)node[above]{$I_3$};\node[below]at(1.25,0){1};\node[below]at(3,0){3};\ACNote{#1}
+\end{tikzpicture}}
+\newcommand{\ACInitialPhase}{\begin{tikzpicture}[font=\small]
+\draw[axis](-2.1,0)--(2.3,0)node[right]{$\cos\beta$};\draw[axis](0,-2.1)--(0,2.3)node[above]{$\sin\beta$};\draw[guide](0,0)circle(1.6);\foreach \a in {90,270}\fill[DeepBlue](\a:1.6)circle(2.3pt);\foreach \a in {0,180}\draw[thick,TextGray](\a:1.6)circle(3pt);
+\node[align=left,text width=7cm,anchor=west]at(3.6,.8){实点：$q_s(0)=0$要求$\cos\beta=0$\\空圈：$\dot q_s(0)=0$要求$\sin\beta=0$\\两组没有交点，不能同时消除两个初值修正};
+\end{tikzpicture}}
+\newcommand{\ACCompensation}[1]{\begin{tikzpicture}[font=\small,scale=.85]
+\draw(0,0)--(4,0)(0,0)--(0,2.5)--(4,2.5);\ACTwentyR{2}{1.8}{-90}{Z}\ACTwentyC{4}{1.8}{-90}{C_p}\foreach \x in {2,4}\draw(\x,2.5)--(\x,1.8)(\x,.8)--(\x,0);\draw[fill=white](0,1.2)circle(.28);\node at(0,1.2){$\sim$};\node[left]at(-.3,1.2){$U$};\node at(2,-.55){并联：原负载仍跨接$U$};
+\begin{scope}[shift={(7,0)}]\draw(0,0)--(4,0)(0,0)--(0,2.5)--(1,2.5)(2,2.5)--(4,2.5)--(4,1.8)(4,.8)--(4,0);\ACTwentyC{1}{2.5}{0}{C_s}\ACTwentyR{4}{1.8}{-90}{Z}\draw[fill=white](0,1.2)circle(.28);\node at(0,1.2){$\sim$};\node[left]at(-.3,1.2){$U$};\node at(2,-.55){串联：$U_Z$随$C_s$改变};\end{scope}
+\node[align=center,text width=14cm]at(5.5,-1.55){#1};\end{tikzpicture}}
+\newcommand{\ACTuning}[1]{\begin{tikzpicture}[font=\small,scale=.9]
+\draw[thick](0,0)circle(1);\draw[thick](0,0)circle(.55);\foreach \a in {0,40,...,320}\draw(\a:.55)--(\a:1.06);\draw[->](-.9,0)arc(180:80:.9);\node at(0,1.55){$N$匝，磁路$\ell_m$};\draw[guide](2,-.4)circle(.4);\node[above]at(2,.1){截面积$A$};\node at(.4,-1.5){线径$d_w$，电阻率$\rho_w$};
+\draw(4,-1)--(9,-1)(4,-1)--(4,2)--(4.5,2)(5.5,2)--(6.5,2)(7.5,2)--(9,2)--(9,1)(9,0)--(9,-1);\ACTwentyR{4.5}{2}{0}{R(N)}\ACTwentyL{6.5}{2}{0}{L(N)}\ACTwentyC{9}{1}{-90}{C}\draw[fill=white](4,.3)circle(.25);\node at(4,.3){$\sim$};\node[align=left,text width=5.4cm,anchor=west]at(10,.4){#1};\end{tikzpicture}}
+\newcommand{\ACNodeCurrents}{\begin{tikzpicture}[font=\small]
+\draw(0,0)--(8,0)(0,2)--(1,2)(2,2)--(4.5,2)(5.5,2)--(8,2);
+\ACTwentyR{1}{2}{0}{R}\ACTwentyR{4.5}{2}{0}{R}
+\ACTwentyC{3}{1.5}{-90}{C}\ACTwentyC{7}{1.5}{-90}{C}
+\draw(3,2)--(3,1.5)(3,.5)--(3,0)(7,2)--(7,1.5)(7,.5)--(7,0);
+\fill(3,2)circle(1.6pt)node[above]{$V_1$};\fill(7,2)circle(1.6pt)node[above]{$V_2$};
+\node[left]at(0,1){$V_{\rm in}$};\node[right]at(8,1){$V_2$};
+\draw[vector](.4,2.7)--(2.3,2.7)node[midway,above]{$I_{01}$};
+\draw[vector](3.6,2.7)--(6.4,2.7)node[midway,above]{$I_{12}$};
+\draw[vector](2.55,1.5)--(2.55,.6)node[midway,left]{$I_{C1}$};
+\draw[vector](6.55,1.5)--(6.55,.6)node[midway,left]{$I_{C2}$};
+\node[align=left,anchor=west]at(9,1.3){$I_{01}=I_{C1}+I_{12}$\\[4pt]$I_{12}=I_{C2}$};
+\end{tikzpicture}}
+\newcommand{\ACSelectivity}{\begin{tikzpicture}[font=\small]
+\begin{semilogyaxis}[width=7.4cm,height=4.3cm,xmin=.99,xmax=1.065,ymin=.0001,ymax=1.5,xlabel={$x=f/f_0$},ylabel={$I/I_0$},tick label style={font=\scriptsize}]
+\addplot[DeepBlue,thick,domain=.99:.99999,samples=90]{1/sqrt(1+(40575.4*(x-1/x))^2)};\addplot[DeepBlue,thick,domain=1.00001:1.065,samples=160]{1/sqrt(1+(40575.4*(x-1/x))^2)};\addplot[only marks,mark=*]coordinates{(1,1)(1.054735,.000231131)};\end{semilogyaxis}
+\node[align=left,text width=6cm,anchor=west]at(7.5,1.1){$N=65$，$f_0=1151\,\mathrm{kHz}$\\$1214/1151\simeq1.05474$\\图采用题设直流电阻损耗模型\\实际高频损耗会改变曲线};\end{tikzpicture}}
+\newcommand{\ACSlitAnalysis}{\begin{tikzpicture}[font=\small]
+\begin{scope}[x=5cm,y=2cm]\draw[axis](0,0)--(1.12,0)node[right]{$x/\ell$};\draw[axis](0,-.65)--(0,1.02)node[above]{$i/I$};\draw[thick,DeepBlue](0,.2)--(.35,.55);\draw[thick,DeepBlue](.35,-.45)--(1,.2);\draw[guide](.35,-.45)--(.35,.55);\draw[vector](.35,.55)--(.35,.9)node[above]{电刷抽走$I$};\node[below]at(.35,-.45){$x_b/\ell=\xi$};\node[below]at(1,0){1};\end{scope}
+\node[align=left,text width=7cm,anchor=west]at(6.5,.5){两段斜率均为$I/\ell$\\电刷处跳变$-I$\\$\bar i=-C_g\dot u+I(\xi-1/2)$\\$u=R_g\bar i+L_g\dot{\bar i}$};
+\end{tikzpicture}}

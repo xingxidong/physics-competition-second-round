@@ -1,0 +1,193 @@
+% 全书复核补图；0 为题设，1 为解答中补充的过程或结果。
+\newcommand{\FullTwoBindNextFigure}[1]{\gdef\FullTwoPendingFigureLabel{#1}\xdef\FullTwoExpectedFigureNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullTwoOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullTwoOriginalCaption{#1\ifdefined\FullTwoPendingFigureLabel\ifnum\value{figure}=\FullTwoExpectedFigureNumber\relax\label{\FullTwoPendingFigureLabel}\fi\fi}}
+\newcommand{\FullTwoCarQ}{\chTwoFig{
+\draw[ground](-.4,2)--(3,2);\draw[thick](1.5,2)--(.7,.55);
+\draw[guide](1.5,2)--(1.5,.3);\node[point,label=below:$m$]at(.7,.55){};
+\draw(1.5,1.4)arc(270:241.11:.6);\node at(1.27,1.13){$\theta$};
+\draw[vector](2.5,1.2)--(3.7,1.2)node[right]{$a$};
+}{已相对车厢静止的悬球；车厢和球的对地加速度均向右。}}
+\newcommand{\FullTwoBoardQ}{\chTwoFig{
+\draw[ground](-.4,0)--(5.2,0);\draw[fill=SoftGray](0,.08)rectangle(4.4,.45);
+\draw[fill=PaleBlue](.7,.45)rectangle(1.5,1);\node at(1.1,.72){$m$};\node at(3.3,.26){$M$};
+\draw[vector](1.6,.8)--(2.8,.8)node[right]{$u$};\node[above]at(3.5,1.1){木板初始静止};
+\node at(2,-.45){块板间粗糙，地面光滑};
+}{初始速度属于小物块；板在随后摩擦作用下也会运动。}}
+\newcommand{\FullTwoPullQ}{\chTwoFig{
+\draw[guide](0,0)circle(1.4);\node[point,label=below:$O$]at(0,0){};
+\draw[thick](0,0)--(1.4,0);\node[point,label=below:$m$]at(1.4,0){};
+\draw[vector](1.4,0)--(1.4,1)node[right]{$v_0$};\node[below]at(.7,0){$r_0$};
+\begin{scope}[xshift=4cm]\draw[ground](-.8,1.1)--(2.2,1.1);
+\draw[thick](0,-.6)--(0,1.1)--(1.7,1.1);\node[point,label=above:$m$]at(1.7,1.1){};
+\draw[vector](0,-.5)--(0,-1.3)node[right]{拉绳};\node[left]at(0,1.1){$O$};\end{scope}
+}{左为初始俯视图，右为穿孔拉绳侧视图；拉力方向始终通过固定小孔。}}
+\newcommand{\FullTwoLoopQ}{\chTwoFig{
+\draw[curve](0,1.3)circle(1.3);\coordinate(P)at(1.12583,.65);
+\draw[guide](0,1.3)--(0,0);\draw[thick](0,1.3)--(P)node[midway,above]{$R$};
+\node[point,label=right:$P$]at(P){};\node[below]at(0,0){$A$};\node[above]at(0,2.6){最高点};
+\draw[vector](0,0)--(1,0)node[below]{$v_0$};\draw(0,.8)arc(270:330:.5);\node at(.45,.78){$\theta$};
+}{从最低点 $A$ 出发，角度从向下半径量起；质点位于轨道内侧。}}
+\newcommand{\FullTwoQuarticQ}{\chTwoFig{
+\draw[axis](-2,0)--(2.2,0)node[right]{$x$};\draw[axis](0,-.15)--(0,2.4)node[above]{$V$};
+\draw[curve,domain=-1.25:1.25,samples=70]plot(\x,{.7*(\x)^4});
+\draw[guide](-1.5,1.45152)--(1.5,1.45152)node[right]{$E$};
+\node[below]at(-1.2,0){$-A$};\node[below]at(1.2,0){$A$};\node[right]at(.8,.25){$V=\kappa x^4/4$};
+}{势能曲线与能量直线确定两个转折点；时间平均还取决于各处运动快慢。}}
+\newcommand{\FullTwoRodQ}{\chTwoFig{
+\draw[very thick](0,0)--(0,-2);\draw[fill=white](0,0)circle(.12);\node[above]at(0,0){$O$};
+\node[right]at(0,-1){$M,\ l$};\node[right]at(0,-2){$A$};
+\node[point,label=below:$m$]at(-1.6,-2){};\draw[vector](-1.4,-2)--(-.2,-2)node[midway,above]{$u$};
+\node[align=left,right]at(2,-.9){水平桌面俯视\\轴 $O$ 固定};
+}{入射速度垂直细杆，撞击位置为杆端 $A$，两物体随后黏合。}}
+\newcommand{\FullTwoWalk}[1]{\chTwoFig{
+\draw[axis](-2.5,0)--(2.8,0)node[right]{$x$};\node[point,label=below:$x_i$]at(0,0){};
+\draw[vector](0,.35)--(1.5,.35)node[midway,above]{$p$};
+\draw[component](0,.35)--(-1.5,.35)node[midway,above]{$1-p$};
+\node[below]at(1.5,0){$x_i+1$};\node[below]at(-1.5,0){$x_i-1$};
+\ifnum#1=1
+\begin{scope}[xshift=6.7cm]
+\draw[axis](-1.9,0)--(1.9,0)node[right]{$X$};
+\foreach \x/\y/\lab in {-1.5/.2/-4,-.75/.8/-2,0/1.2/0,.75/.8/2,1.5/.2/4}{\draw[very thick,Blue](\x,0)--(\x,\y);\node[below]at(\x,0){$\lab$};}
+\node at(0,1.65){$n=4,\ p=1/2$};\end{scope}\fi
+}{一步的两种结果；\ifnum#1=1 右图示例的离散分布表明均值为零仍有非零涨落。\else 各步按相同概率独立选择。\fi}}
+\newcommand{\FullTwoFreePath}[1]{\chTwoFig{
+\begin{scope}[x={(1.1cm,0cm)},y={(-.5cm,-.35cm)},z={(0cm,1cm)}]
+\draw[axis](0,0,0)--(2.4,0,0)node[right]{$x$};\draw[axis](0,0,0)--(0,2,0)node[left]{$y$};\draw[axis](0,0,0)--(0,0,2)node[above]{$z$};
+\draw[curve,->](0,0,0)--(1,0,0)--(1,1,0)--(1,1,1)--(0,1,1);
+\draw[vector](0,0,0)--(0,1,1)node[above left]{$\vect r$};\node[above]at(.5,0,0){$\lambda$};
+\end{scope}
+\ifnum#1=1\node[align=left,right]at(3,.7){每步：$\langle\vect s_i\rangle=0$\\独立步：$\langle\vect s_i\cdot\vect s_j\rangle=0$\\对角项：$\langle s_i^2\rangle=\lambda^2$};\fi
+}{等长三维步的一个路径示例；端到端位移为矢量和，路径总长为各步长度之和。}}
+\newcommand{\FullTwoCycloidQ}{\chTwoFig{
+\draw[axis](-3.5,0)--(3.8,0)node[right]{$x/a$};\draw[axis](0,-2.4)--(0,.65)node[above]{$y/a$};
+\draw[curve,domain=-90:90,samples=120]plot({2*\x*pi/180+sin(2*\x)},{-1-cos(2*\x)});
+\node[point,label=above:起点]at(pi,0){};\node[below]at(0,-2){最低点};
+\draw[vector](2.5708,-1)--(2.05,-1.5208);\node[right]at(2.4,-1.5){下滑};
+}{取右侧尖端为起点、最低点为 $\theta=0$；下滑时参数 $\theta$ 逐渐减小。}}
+\newcommand{\FullTwoCoriolis}[1]{\chTwoFig{
+\draw[axis](0,0)--(2.8,0)node[right]{东 $x$};\draw[axis](0,0)--(-1.2,-.8)node[left]{北 $y$};\draw[axis](0,0)--(0,2.6)node[above]{上 $z$};
+\draw[vector](0,0)--(-.65,1.6)node[above left]{$\vect\Omega$};
+\node[point,label=right:释放点]at(0,1.9){};\draw[component](0,1.8)--(0,.7)node[left]{$\vect v^{(0)}$};
+\draw[ground](-.7,-1.7)--(3.3,-1.7);\node[left]at(0,-1.7){$z=-h$};
+\ifnum#1=1
+\draw[curve,domain=0:1,samples=35]plot({1.2*\x^3},{1.9-3.6*\x*\x});
+\draw[<->](0,-1.35)--(1.2,-1.35)node[midway,above]{$\Delta x>0$};
+\node[align=left,right]at(3.2,1){北半球示意\\一阶向东\\二阶偏向赤道};\fi
+}{北半球的局部东、北、上坐标示意；\ifnum#1=1 水平偏移放大绘制，曲线表示投影。\else $\vect\Omega$ 位于北向与上向组成的平面内。\fi}}
+\newcommand{\FullTwoMagnetic}[1]{\chTwoFig{
+\draw[axis](-1.8,0)--(2.5,0)node[right]{$x$};\draw[axis](0,-1.5)--(0,1.8)node[above]{$y$};
+\draw[guide](0,0)ellipse(1.3 and .85);\node[below left]at(0,0){$O$};
+\draw[component](.65,.35)--(1.35,.73)node[right]{$-\nabla V$};
+\node at(-1.2,1.2){$\odot\,\vect B$};
+\ifnum#1=1
+\begin{scope}[xshift=5.2cm]
+\draw[guide](0,0)circle(.9);\coordinate(P)at(.9,0);\node[point]at(P){};
+\draw[vector](P)--(.9,-1.05)node[right]{$\vect v$};
+\draw[component](P)--(1.7,0)node[above]{$Kr$};\draw[vector](P)--(-.35,0)node[above]{$qvB$};
+\node at(0,1.5){$I=J=K,\ qB>0$};\node at(0,-1.55){两个圆模均顺时针};\end{scope}\fi
+}{电势能在原点取极大值；\ifnum#1=1 磁力转弯作用可以维持圆模，但仍须检验全部扰动的特征根。\else 电场力离开原点，磁场垂直运动平面。\fi}}
+\newcommand{\FullTwoWindingQ}{\chTwoFig{
+\draw[curve](0,0)circle(.45);\coordinate(P)at(.0675,.44491);\coordinate(B)at(3,0);
+\draw[thick](P)--(B);\draw[guide](0,0)--(P)node[midway,left]{$a$};\draw[guide](0,0)--(B)node[midway,below]{$r_0$};
+\node[below left]at(0,0){$O$};\node[above]at(P){$P$};\node[point,label=right:$B$]at(B){};
+\draw[vector](B)--(3,1.1)node[right]{$v_0$};\node[align=left,right]at(4,.3){接触后锁定\\$a/r_0\ll1$};
+}{自由绳段是圆柱切线 $PB$；图中柱半径作了放大，初始速度近似沿绕心圆的切向。}}
+\newcommand{\FullTwoChain}[1]{\chTwoFig{
+\draw[ground](-.6,1.7)--(2.7,1.7);\draw[ground](3.1,1.7)--(4,1.7);
+\draw[thick](2.9,1.6)--(2.9,-1.1);
+\foreach \y in {1.3,.5,-.3,-1.1}{\node[point]at(2.9,\y){};}
+\foreach \x in {.3,1,1.7,2.3}{\node[point]at(\x,1.8){};}
+\node[right]at(3.05,.2){已运动的 $n$ 球};\draw[vector](2.55,.3)--(2.55,-.6)node[left]{$u_n$};
+\draw[<->](2.1,-.3)--(2.1,.5)node[midway,left]{$l$};
+\ifnum#1=1\node[align=left]at(-.3,-.3){并入前：$nm,\ u_n$\\新球：$m,\ 0$\\并入后：$(n+1)m,\ v_{n+1}$};\fi
+}{孔口的下一小球原先没有竖直速度；拉直绳时发生短促的非弹性并入。}}
+\newcommand{\FullTwoTideS}{\chTwoFig{
+\draw[guide](0,0)circle(.9);\draw[curve](0,0)ellipse(1.3 and .9);
+\node[point,label=below:$E$]at(0,0){};\node[point,label=below:$O$]at(.5,0){};
+\node[point,label=right:月球]at(4,0){};\draw[guide](-1.6,0)--(4,0);
+\draw[vector](.95,0)--(1.5,0);\draw[vector](-.95,0)--(-1.5,0);
+\draw[<->](0,-.5)--(.5,-.5)node[midway,below]{$l$};\node[above]at(2,.15){$L$};
+\node at(.1,1.5){图中潮汐形变与 $EO$ 均放大};
+}{地心处月球势与离心势的一次项抵消；余下的二次项使近月、背月两侧相对侧面升高。}}
+\newcommand{\FullTwoSpringQ}{\chTwoFig{
+\node[point,label=below:$m$]at(0,0){};\node[point,label=below:$m$]at(3,0){};
+\draw[decorate,decoration={coil,segment length=5pt,amplitude=3pt}](.1,0)--(2.9,0);
+\draw[vector](3,.1)--(3,1.4)node[right]{$I$};\draw[<->](0,-.55)--(3,-.55)node[midway,below]{$l$};
+\node at(1.5,.5){初始原长，均静止};
+}{横向冲量只加在右球；碰后质心平动与两球相对运动要分别处理。}}
+\newcommand{\FullTwoThreshold}[1]{\chTwoFig{
+\node[point,label=below:{$a:\ {}^4\mathrm{He}$}]at(-1.1,.3){};
+\draw[vector](-.9,.3)--(.4,.3)node[midway,above]{$p$};\node[point,label=below:{$A:\ {}^7\mathrm{Li}$}]at(1,.3){};
+\node at(2.3,.3){$\longrightarrow$};
+\node[point,label=below:{$b:\ {}^{10}\mathrm B$}]at(3.6,.3){};\node[point,label=below:{$n$}]at(5,.3){};
+\ifnum#1=1\draw[vector](3.6,.5)--(4.2,.5)node[above]{$V_C$};\draw[vector](5,.5)--(5.6,.5)node[above]{$V_C$};
+\node at(2.7,-.85){阈值处末态没有相对动能，但保留质心平动};\else\node at(2.7,-.85){反应需要吸收能量 $Q>0$};\fi
+}{初末态核反应示意；动量不能在反应过程中消失。}}
+\newcommand{\FullTwoKepler}[1]{\chTwoFig{
+\draw[curve](0,0)ellipse(2 and 1.2);\coordinate(S)at(-1.6,0);\coordinate(P)at(-1,1.03923);
+\node[point,label=below:$S$]at(S){};\node[point,label=above:$P$]at(P){};\draw[guide](S)--(P)node[midway,right]{$r$};
+\draw[vector](P)--(-1.7,.79674)node[left]{$\vect v$};
+\ifnum#1=1\draw[component](P)--(-1.35,.43301)node[right]{$\vect F$};
+\node[align=left,right]at(2.8,.3){完整一周后\\$\vect r,\vect v$ 回到初值\\$\langle\dot{\mathcal G}\rangle=0$};\fi
+}{中心天体位于焦点 $S$；\ifnum#1=1 引力沿 $PS$，时间平均取一个完整周期。\else 椭圆几何本身不表示真近点角均匀增加。\fi}}
+\newcommand{\FullTwoGas}[1]{\chTwoFig{
+\node[point,label=below:$i$]at(0,0){};\node[point,label=below:$j$]at(2.8,0){};
+\draw[guide](0,0)--(2.8,0)node[midway,below]{$r$};
+\draw[vector](0,0)--(.7,0)node[above]{$\vect F_{ji}$};\draw[vector](2.8,0)--(2.1,0)node[above]{$\vect F_{ij}$};
+\ifnum#1=1\begin{scope}[xshift=5.5cm]
+\fill[Blue!10,even odd rule](0,0)circle(1.25)(0,0)circle(1.05);
+\draw[guide](0,0)circle(1.05);\draw[guide](0,0)circle(1.25);\node[point]at(0,0){};
+\draw[component](0,0)--(.74246,.74246)node[midway,left]{$r$};
+\node[right]at(1.4,.5){$4\pi r^2\dd r$};\end{scope}\fi
+}{分子吸引力成对反向；\ifnum#1=1 球壳体积给出均匀模型的径向取样权重。\else 力的大小由 $u'(r)$ 决定。\fi}}
+\newcommand{\FullTwoDipole}[1]{\chTwoFig{
+\draw[axis](0,-1)--(.9,-1)node[right]{$x$};\node[below left]at(0,-1){$O$};
+\coordinate(C)at(3,1);\coordinate(M)at(1.5,1);\coordinate(P)at(4.5,1);
+\draw[thick](M)--(P);\node[point,label=above:{$-q,m$}]at(M){};\node[point,label=below:{$+q,m$}]at(P){};
+\draw[vector](0,-1)--(C)node[midway,above left]{$\vect R$};
+\draw[component](1.5,2.8)--(4.5,2.8)node[midway,above]{$\vect l$};\node[above]at(C){$C$};
+\node at(6,2.2){$\odot\,\vect B$};
+\ifnum#1=1
+\draw[vector](M)--(1.5,-.3)node[right]{$\vect v_-$};\draw[vector](P)--(4.5,2.15)node[right]{$\vect v_+$};
+\draw[component](M)--(2.4,1)node[below]{$\vect F_-$};\draw[component](P)--(5.4,1)node[above]{$\vect F_+$};
+\node at(3,-1.5){示例：质心瞬时静止、杆逆时针转动};\fi
+}{杆矢量由负球指向正球；\ifnum#1=1 两球速度相反、磁力却可同向，合力不一定为零。\else 两端位置为 $\vect R\pm\vect l/2$。\fi}}
+\newcommand{\FullTwoCollisionChain}[1]{\chTwoFig{
+\ifnum#1=0
+\draw[axis](-.3,0)--(6.3,0)node[right]{$x$};
+\foreach \x/\lab in {0/0,1.5/1,3/i,5.5/n}{\draw[fill=PaleBlue](\x,.35)circle(.25);\node[below]at(\x,.05){$m_{\lab}$};}
+\draw[vector](0,.85)--(1,.85)node[above]{$v$};\node at(4.25,.35){$\cdots$};
+\else
+\draw[axis](0,0)--(4.8,0)node[right]{$i$};\draw[axis](0,-.2)--(0,2.4)node[above]{$\ln(m_i/m_0)$};
+\draw[curve](0,0)--(4,1.6);\foreach \i in {0,1,2,3,4}{\node[point]at(\i,{.4*\i}){};}
+\node[below]at(4,0){$n$};\draw[guide](4,0)--(4,1.6)--(0,1.6);
+\node[align=left,right]at(5,1){最优相邻质量比相同\\图取 $m_n>m_0$};\fi
+}{\ifnum#1=0 一维依次正碰的初始状态，除 $m_0$ 外都静止。\else 对数质量沿编号成直线，相邻质量因而构成几何级数。\fi}}
+\newcommand{\FullTwoHexagonS}{\chTwoFig{
+\draw[very thick](.7,1.21244)--(-.7,1.21244)--(-1.4,0)--(-.7,-1.21244)--(.7,-1.21244)--(1.4,0)--cycle;
+\draw[vector](0,-1.21244)--(0,-.2)node[right]{$v$};\draw[vector](0,1.21244)--(0,1.5)node[above]{$v'$};
+\draw[component](1.4,0)--(2.35,0)node[below]{$U_m$};\draw[component](1.4,0)--(1.4,.67)node[right]{$V_m$};
+\draw[guide](2.35,0)--(2.35,.67)--(1.4,.67);\draw[vector](1.4,0)--(2.35,.67);
+\node[align=left,right]at(3.2,.1){$V_m=(v+v')/2$\\$U_m=\sqrt3(v-v')/2$};
+}{杆长约束规定中层铰点的两速度分量；上下水平杆的质心则作竖直平移。}}
+\newcommand{\FullTwoDecay}[1]{\chTwoFig{
+\ifnum#1=0
+\draw[axis](-1.8,0)--(2.5,0)node[right]{$x^*$};\node[point,label=below:{$\pi$ 静止}]at(0,0){};
+\draw[vector](0,0)--(1.3,.9)node[above]{$\mu:\ p^*$};\draw[component](0,0)--(-1.3,-.9)node[below]{$\nu:\ p^*$};
+\draw(.5,0)arc(0:34.7:.5);\node at(.8,.2){$\alpha$};
+\node[align=left,right]at(3,.3){实验室中母粒子沿 $+x$\\动量为 $p_\pi$};
+\else
+\draw[axis](-.2,0)--(4.2,0)node[right]{$p_x/\gamma$};\draw[axis](0,-1.05)--(0,1.3)node[above]{$p_\perp$};
+\draw[curve](2.6,0)circle(.7);\coordinate(T)at(2.41154,.67415);
+\draw[vector](0,0)--(T);\draw[guide](2.6,0)--(T);\node[point,label=above:$T$]at(T){};
+\node[below]at(2.6,0){$\beta E_\mu^*/c$};\node[right]at(3.45,.8){半径 $p^*$};
+\node at(2,-1.2){射线斜率 $p_\perp/(p_x/\gamma)=\gamma\tan\theta$};\fi
+}{\ifnum#1=0 母粒子静止系中两末态动量等大反向；角度以母粒子实验室运动方向为参考。\else 纵轴未缩放、横轴除以 $\gamma$ 后的动量圆；从原点作切线得到最大实验室偏角。\fi}}
+\newcommand{\FullTwoFrequentS}{\chTwoFig{
+\draw[axis](-.2,0)--(3.3,0)node[right]{$X=\sqrt m\,v_m$};\draw[axis](0,-.2)--(0,2.9)node[above]{$Y=\sqrt M\,V$};
+\draw[curve](0,0)circle(2.1);\coordinate(P)at(2.1,0);\coordinate(Q)at(1.48492,1.48492);
+\draw[guide](0,0)--(Q);\node[point,label=below:$P_0$]at(P){};\node[point,label=above right:$P_1$]at(Q){};
+\draw[->,Blue](.7,0)arc(0:45:.7);\node at(1.05,.4){$2\alpha$};
+\node[align=left,right]at(4,1){示意转角作了放大\\一次块碰加一次撞墙\\在加权速度平面作旋转};
+}{能量守恒对应定半径圆；两次反射组合为转角 $2\alpha$，次数由累计转角估计。}}

@@ -1,0 +1,77 @@
+\section{静电场、分布与几何结构}
+\subsection{点电荷是分布，势由源与边界共同确定}
+测试函数$f$可取光滑且有紧支撑。点电荷的作用是
+$\langle q\delta_{\vect a},f\rangle=qf(\vect a)$；
+分布导数定义为$\langle\partial_iT,f\rangle=-\langle T,\partial_i f\rangle$。
+负号来自分部积分。若$-\!q$位于$-\vect a/2$、$+\!q$位于$\vect a/2$，
+则对测试函数作用为$q[f(\vect a/2)-f(-\vect a/2)]\to\vect p\cdot\nabla f(0)$，
+故其点偶极极限是$\rho=-\vect p\cdot\nabla\delta$，$\vect p=q\vect a$。
+
+\Efig{t02}{
+\draw[->](-2,0)--(2,0)node[right]{$x$};
+\draw[DeepBlue,thick,domain=-1.6:1.6,samples=65]plot({\x},{sqrt(5/pi)*exp(-5*\x*\x)});
+\node[above]at(0,1.5){单位面积的窄峰};
+\draw[->](2.7,.6)--(3.7,.6);
+\node[draw,align=center]at(5,.6){与$f$积分\\极限为$f(0)$};
+}{分布的含义由对测试函数的作用确定，不能用一个无穷大的点值定义。}
+图\ref{h4:fig:t02}对应的高斯、洛伦兹及振荡核在练习中证明。
+平移满足$\int\delta(x-a)f(x)\dd x=f(a)$；
+缩放满足$\delta(ax)=\delta(x)/|a|$。周期傅里叶和对应周期梳状分布，
+与整条直线上的一个$\delta$必须区别。
+
+全空间中源局域、势在无穷远为零时，
+$\Delta\phi=-\rho/\epsilon_0$结合$\Delta(1/r)=-4\pi\delta$给
+\[
+ \phi(\vect r)=\frac1{4\pi\epsilon_0}\int
+ \frac{\rho(\vect r')}{|\vect r-\vect r'|}\dd V',\quad
+ \vect E=\frac1{4\pi\epsilon_0}\int
+ \frac{\rho(\vect r')(\vect r-\vect r')}{|\vect r-\vect r'|^3}\dd V'.
+\]
+体、面、线及点源分别用$\rho\dd V,\sigma\dd S,\lambda\dd l,q$代替电量元。
+$\oint E\cdot\dd l=0$给路径无关性，$\oint E\cdot n\dd S=Q/\epsilon_0$给通量。
+对一般区域，还需加满足边界数据的调和函数。
+“无旋就有全局单值势”要求相应区域条件；包围被去除的奇线时应另查环量。
+
+亥姆霍兹分解的全空间版本可由
+$\vect W(\vect r)=\int\vect F(\vect r')/(4\pi|\vect r-\vect r'|)\dd V'$
+推得：$\Delta W=-F$，由
+$\Delta W=\nabla\nabla\cdot W-\nabla\times\nabla\times W$，得到
+$\vect F=-\nabla\Phi+\nabla\times\vect A$，其中
+$\Phi=\nabla\cdot W,\ A=\nabla\times W$。
+把导数移到源变量，在有限区域内部可写成
+\[
+\begin{aligned}
+ \Phi(r)&=\frac1{4\pi}\left[
+ \int_V\frac{\nabla'\cdot F}{R}\dd V'
+ -\oint_{\partial V}\frac{n'\cdot F}{R}\dd S'\right],\\
+ A(r)&=\frac1{4\pi}\left[
+ \int_V\frac{\nabla'\times F}{R}\dd V'
+ -\oint_{\partial V}\frac{n'\times F}{R}\dd S'\right].
+\end{aligned}
+\]
+这可视为把$F$在区域外延拓为零，界面跳变贡献了两个面项。
+有限区域的边界数据正是不能只给散度和旋度就确定场的原因。
+例如常矢量的散度和旋度都为零，仍可由边界选出非零场。
+
+点电荷向面元发出的有向立体角为
+$\dd\Omega=\hat R\cdot n\,\dd S/R^2$，故$\dd\Phi_E=q\,\dd\Omega/(4\pi\epsilon_0)$。
+球面坐标上的$\sin\theta$来自面元的纬圈收缩，练习将积分得到圆锥的立体角。
+\input{advanced/h4-e02.tex}
+
+\subsection{能量和互易性怎样减少重复计算}
+逐渐把电量从无穷远移入，线性叠加给$U=\frac12\int\rho\phi$。
+$1/2$只防止内部电荷对被重复计算；给定外场与独立源的相互作用能没有这个因子。
+把$\rho=-\epsilon_0\Delta\phi$代入并分部积分：
+\[
+ U=\frac{\epsilon_0}{2}\int|\nabla\phi|^2\dd V
+ -\frac{\epsilon_0}{2}\oint\phi\,\partial_n\phi\,\dd S.
+\]
+在全空间且边界项消失时，才化为$U=\epsilon_0\int E^2/2$。
+理想点电荷自身能量发散；计算粒子间作用时应除去不依赖位置的自能。
+两组局域源共用相同边界约定时，库仑核的对称性给
+$\int\rho_1\phi_2=\int\rho_2\phi_1$。
+因此$U_{12}=\int\rho_1\phi_2$，也等于电场交叉项
+$\epsilon_0\int E_1\cdot E_2$。这条互易关系还会把难求的感应总电量
+变成一个单位电势辅助问题。
+\input{advanced/h4-e03.tex}
+

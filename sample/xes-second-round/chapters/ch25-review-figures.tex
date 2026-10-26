@@ -1,0 +1,72 @@
+% Editable reviewed diagrams and real figure anchors.
+\newcommand{\FullTwentyFiveBindNextFigure}[1]{\gdef\FullTwentyFivePendingLabel{#1}\xdef\FullTwentyFiveExpectedNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullTwentyFiveOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullTwentyFiveOriginalCaption{#1\ifdefined\FullTwentyFivePendingLabel\ifnum\value{figure}=\FullTwentyFiveExpectedNumber\relax\label{\FullTwentyFivePendingLabel}\fi\fi}}
+\newcommand{\FullTwentyFiveSolutionHeading}[1]{\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<10\baselineskip\newpage\fi\subsection*{#1}}
+\newcommand{\DFOrderFan}[6]{\begin{tikzpicture}[font=\small,scale=.83]
+\draw[axis](-.5,0)--(4.7,0)node[right]{$+z$};
+\draw[axis](0,-3.7)--(0,3.7)node[above]{$+\xi$};
+\draw[TextGray,dotted](0,-3.3)arc(-90:90:3.3);
+\foreach\m in{#5,...,#6}{
+\pgfmathsetmacro{\dfS}{sin(#3)+\m*(#2)/(#1)}
+\pgfmathtruncatemacro{\dfGone}{(#4)>0 && abs(\m)>0 && abs(\m*(#4)-round(\m*(#4)))<.001}
+\typeout{REVIEW25ORDER #1/#2/#3/#4/\m/\dfGone}
+\ifnum\dfGone=1
+\draw[TextGray,dashed](0,0)--({3.3*sqrt(1-(\dfS)^2)},{3.3*\dfS})node[right]{$\times\,m=\m$};
+\else
+\draw[DeepBlue](0,0)--({3.3*sqrt(1-(\dfS)^2)},{3.3*\dfS});
+\fill[DeepBlue]({3.3*sqrt(1-(\dfS)^2)},{3.3*\dfS})circle(1.3pt);
+\pgfmathtruncatemacro{\dfLabel}{\m==0 || abs(\m)==2 || \m==#5 || \m==#6}
+\ifnum\dfLabel=1\node[above right,fill=white,inner sep=1pt]at({3.3*sqrt(1-(\dfS)^2)},{3.3*\dfS}){$m=\m$};\fi\fi}
+\draw[vector]({-1.8*cos(#3)},{-1.8*sin(#3)})--(0,0);
+\node[anchor=west,align=left]at(5.2,1.7){$d=#1\,\mu\mathrm m,\ \lambda=#2\,\mu\mathrm m$\\$i=#3^\circ$；\ifdim#4pt=0pt 窄缝极限\else$a/d=#4$\fi\\$\sin\theta_m=\sin i+m\lambda/d$};
+\node[anchor=west,align=left]at(5.2,-1.2){蓝线：非零阵列主级\\灰虚线与$\times$：包络消去的级次\\方向按真实有向角画，半圆只作标尺};
+\end{tikzpicture}}
+\newcommand{\DFBraggAngle}[2]{\begin{tikzpicture}[font=\small,scale=.9]
+\pgfmathsetmacro{\dfC}{cos(#1)}\pgfmathsetmacro{\dfS}{sin(#1)}
+\draw[ground](-3.5,0)--(3.8,0)(-3.5,-1.2)--(3.8,-1.2);
+\draw[vector]({-3*\dfC},{3*\dfS})--(0,0);\draw[vector](0,0)--({3*\dfC},{3*\dfS});
+\draw[vector]({-3*\dfC},{-1.2+3*\dfS})--(0,-1.2);\draw[vector](0,-1.2)--({3*\dfC},{-1.2+3*\dfS});
+\draw[TextGray,dashed]({-1.2*\dfS*\dfC},{-1.2*(\dfC)^2})--(0,0)--({1.2*\dfS*\dfC},{-1.2*(\dfC)^2});
+\draw[<->,TextGray](3.3,-1.2)--(3.3,0)node[midway,right]{#2};
+\draw[TextGray](.9,0)arc(0:#1:.9);\node[above right]at(.9,.15){$\theta_B=#1^\circ$};
+\node[anchor=north,align=center]at(0,-1.8){虚线垂直于相应光束，标出共同入射、出射波面\\两段额外路程各为$d\sin\theta_B$，合为$2d\sin\theta_B$};
+\end{tikzpicture}}
+\newcommand{\DFApertureGrowth}{\begin{tikzpicture}[font=\small]
+\begin{axis}[width=10.5cm,height=4.9cm,xmin=-2,xmax=2,ymin=0,ymax=4.4,xlabel={$w=N_0(\beta-m\pi)/\pi,\ N_0=10$},ylabel={$I/I_{\rm pk,10}$},legend style={at={(.98,.98)},anchor=north east,font=\small}]
+\addplot[TextGray,dashed,thick,domain=-2:2,samples=401]{(abs(x)<.000001 ? 1 : (sin(180*x)/(pi*x))^2)};\addlegendentry{$N=10$}
+\addplot[DeepBlue,thick,domain=-2:2,samples=401]{4*(abs(x)<.000001 ? 1 : (sin(360*x)/(2*pi*x))^2)};\addlegendentry{$N=20$}
+\end{axis}\end{tikzpicture}}
+\newcommand{\DFSampling}[2]{\begin{tikzpicture}[font=\small,x=.45cm,y=2.5cm]
+\draw[axis](0,0)--({4*(#1)+1},0)node[right]{$x/\mu\mathrm m$};
+\draw[axis](0,0)--(0,1.35)node[above]{相对强度};
+\draw[DeepBlue,thick,domain=0:{4*(#1)},samples=241]plot(\x,{.6+.4*cos(360*\x/(#2))});
+\foreach\j in{0,...,4}{
+\draw[TextGray,dotted]({\j*(#1)},0)--({\j*(#1)},1.05);
+\fill[DeepBlue]({\j*(#1)},{.6+.4*cos(360*\j*(#1)/(#2))})circle(1.6pt);
+\node[below]at({\j*(#1)},0){\pgfmathparse{\j*(#1)}\pgfmathprintnumber{\pgfmathresult}};}
+\draw[<->,TextGray](0,1.16)--(#1,1.16)node[midway,above]{$p=#1\,\mu\mathrm m$};
+\end{tikzpicture}}
+\newcommand{\DFPhasePlate}{\begin{tikzpicture}[font=\small,scale=.82]
+\fill[PaleBlue](0,0)circle(1.5);
+\foreach\j in{10,8,6,4,2}{\fill[DeepBlue!22](0,0)circle({1.5*sqrt(\j/10)});\fill[PaleBlue](0,0)circle({1.5*sqrt((\j-1)/10)});}
+\draw[DeepBlue](0,0)circle(1.5);
+\node[align=center,anchor=north]at(0,-1.9){正视结构：两类环带都透光\\环数示意；边界按平方半径等距};
+\begin{scope}[xshift=5.2cm]
+\draw[axis](-.2,0)--(5.2,0)node[right]{$w$};
+\draw[axis](0,-.2)--(0,2)node[above]{相位};
+\foreach\j in{0,1,2}{\draw[DeepBlue,thick](1.6*\j,0)--({1.6*\j+.8},0)--({1.6*\j+.8},1.3)--({1.6*(\j+1)},1.3);}
+\node[left]at(0,1.3){$\delta$};\node[below]at(.8,0){$1/2$};\node[below]at(1.6,0){$1$};
+\node[align=center,anchor=north]at(2.2,-1.0){$t(w)=1$或$\e^{\ii\delta}$\\任何一带都有$|t|=1$};
+\end{scope}\end{tikzpicture}}
+\newcommand{\DFDoubleEnvelope}{\begin{tikzpicture}[font=\small]
+\begin{axis}[width=10.8cm,height=4.8cm,xmin=-5.3,xmax=5.3,ymin=0,ymax=1.1,xlabel={$w=d\sin\theta/\lambda$},ylabel={$I/[4I_1(0)]$},xtick={-5,-4,...,5},samples=1601,legend style={at={(.98,.98)},anchor=north east,font=\scriptsize}]
+\addplot[TextGray,dashed,domain=-5.3:5.3]{(abs(x)<.000001 ? 1 : (sin(180*x/5)/(pi*x/5))^2)};\addlegendentry{单缝包络}
+\addplot[DeepBlue,thick,domain=-5.3:5.3]{(abs(x)<.000001 ? 1 : (sin(180*x/5)/(pi*x/5))^2)*cos(180*x)^2};\addlegendentry{双缝完整强度}
+\end{axis}\end{tikzpicture}}
+\newcommand{\DFBarAmplitude}{\begin{tikzpicture}[font=\small]
+\begin{axis}[width=10.8cm,height=5cm,xmin=-4,xmax=4,ymin=-4,ymax=11,xlabel={$w=qa/(2\pi)$},ylabel={去掉共同因子的振幅$\,\mathcal A/a$},samples=1601,legend style={at={(.98,.98)},anchor=north east,font=\scriptsize}]
+\addplot[TextGray,dashed,domain=-4:4]{(abs(x)<.000001 ? 10 : sin(1800*x)/(pi*x))};\addlegendentry{全宽$B=10a$的自由场}
+\addplot[DeepBlue,thick,domain=-4:4]{(abs(x)<.000001 ? 9 : sin(1800*x)/(pi*x)-sin(180*x)/(pi*x))};\addlegendentry{遮条后的透射场}
+\addplot[Blue,dotted,thick,domain=-4:4]{(abs(x)<.000001 ? 1 : sin(180*x)/(pi*x))};\addlegendentry{互补狭缝场}
+\end{axis}\end{tikzpicture}}

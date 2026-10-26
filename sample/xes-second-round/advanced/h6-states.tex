@@ -1,0 +1,43 @@
+\section{态空间与测量：从内积到概率}
+\subsection{右矢、左矢及归一化}
+复Hilbert空间是完备的复内积空间。这里采用物理约定：
+$\langle a|\lambda b+\mu c\rangle=\lambda\langle a|b\rangle+\mu\langle a|c\rangle$，
+而第一变量反线性；共轭对称和正定性给出
+$\|a\|=\sqrt{\langle a|a\rangle}$、$d(a,b)=\|a-b\|$。
+完备性表示空间内任意Cauchy列都在空间内收敛，保证极限波包仍可作为态向量处理。
+零向量不能归一化，非零向量则以$\psi/\|\psi\|$表示。
+归一化向量相差整体相位表示同一个纯态；未归一化时，相差任意非零复倍数也表示同一射线。
+\Qfig{t10}{
+\draw[->](0,0)--(4,0)node[right]{$|1\rangle$};
+\draw[->](0,0)--(0,2.2)node[above]{$|2\rangle$};
+\draw[->,DeepBlue,thick](0,0)--(2.8,1.5)node[right]{$|\psi\rangle$};
+\draw[dashed](2.8,1.5)--(2.8,0)node[below]{$c_1$};
+\draw[dashed](2.8,1.5)--(0,1.5)node[left]{$c_2$};
+}{正交基中的投影系数是复振幅；图只示意实系数切片。}
+与$|a\rangle$对应的左矢是连续线性泛函
+$\langle a|:\mathcal H\to\mathbb C$，作用为$|b\rangle\mapsto\langle a|b\rangle$。
+Riesz对应$J:|a\rangle\mapsto\langle a|$本身反线性。
+在正交归一基中$|\psi\rangle=\sum_nc_n|n\rangle$，
+$\langle\psi|=\sum_nc_n^*\langle n|$，因此$\|\psi\|^2=\sum_n|c_n|^2$。
+图\ref{h6:fig:t10}的坐标变换必须同时变换基与系数；物理态不会因为更换坐标而改变。
+训练1、2从正定性证明两个基本不等式，训练3进一步区分反线性映射的不同定义域。
+
+\subsection{谱分解决定测量规则}
+对有限维自伴矩阵$A$，可选一组正交归一本征矢，按不同本征值合并得到
+$A=\sum_a aP_a$，$P_aP_b=\delta_{ab}P_a$、$\sum_aP_a=I$。
+归一化输入态的结果概率为$p(a)=\langle\psi|P_a|\psi\rangle$；
+若选择了该结果且$p(a)>0$，输出态为$P_a|\psi\rangle/\sqrt{p(a)}$。
+若存在简并，投影到整个本征子空间，不能擅自选择其中一根基矢。
+\Qfig{t11}{
+\node[draw] (p)at(0,0){$|\psi\rangle$};
+\node[draw] (a)at(3,.8){$P_a|\psi\rangle/\sqrt{p(a)}$};
+\node[draw] (b)at(3,-.8){$P_b|\psi\rangle/\sqrt{p(b)}$};
+\draw[->](p)--(a)node[midway,above]{$p(a)$};
+\draw[->](p)--(b)node[midway,below]{$p(b)$};
+}{选择测量结果时需要重新归一化；未选择结果时不能用一根输出态代替全部分支。}
+期望值由概率加权得
+$\langle A\rangle=\langle\psi|A|\psi\rangle=\sum_{a,b}c_a^*A_{ab}c_b$，
+其中求和实际遍历$a,b$两个基指标；为避免与本征值符号混用，也可写$c^\dagger Ac$。
+两个态间的矩阵元是$\langle\phi|A|\psi\rangle=d^\dagger Ac$，
+一般为复数，不能与期望值或概率混用。概率取振幅模平方，并视具体测量或演化指定相应算符。
+

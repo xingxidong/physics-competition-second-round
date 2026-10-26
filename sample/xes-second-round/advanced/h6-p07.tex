@@ -1,0 +1,36 @@
+\Qspace{16\baselineskip}
+\begin{practicebox}{B｜二态投影、Pauli矩阵与升降算符}
+设$|+\rangle=(1,0)^{\rm T},|-\rangle=(0,1)^{\rm T}$。
+求$P_\pm=|\pm\rangle\langle\pm|$及$\sigma_x,\sigma_y,\sigma_z$的全部本征值、本征矢，
+判断可观测性。定义$\sigma_\pm=(\sigma_x\pm i\sigma_y)/2$，
+画出其作用并讨论本征态与完备性。
+\Qfig{p07q}{
+\draw(0,0)--(2,0)node[right]{$|-\rangle$};\draw(0,1.5)--(2,1.5)node[right]{$|+\rangle$};
+\draw[->,DeepBlue](.5,.1)--(.5,1.4)node[midway,left]{$\sigma_+$};
+\draw[->](1.5,1.4)--(1.5,.1)node[midway,right]{$\sigma_-$};
+}{升降算符在二态空间中只连接两条能态线，线的高度仅作标记。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+$P_+=\operatorname{diag}(1,0)$、$P_-=\operatorname{diag}(0,1)$。
+二者均有本征值1、0，全部本征矢就是$|+\rangle,|-\rangle$，
+相应归属互换；本征基完备，且自伴，能作为是非测量。
+Pauli矩阵$\sigma_i^2=I$、$\operatorname{tr}\sigma_i=0$，故本征值为$\pm1$。
+$\sigma_x$对应$(1,\pm1)^{\rm T}/\sqrt2$，
+$\sigma_y$对应$(1,\pm i)^{\rm T}/\sqrt2$，
+$\sigma_z$对应$|\pm\rangle$，每对均正交归一。
+\Qfig{p07s}{
+\node[draw](u)at(0,1.2){$|+\rangle$};\node[draw](d)at(0,0){$|-\rangle$};
+\node(z)at(3,1.2){零向量};\node(z2)at(3,0){零向量};
+\draw[->](u)--(z)node[midway,above]{$\sigma_+$};\draw[->](d)--(z2)node[midway,below]{$\sigma_-$};
+}{解图：被湮灭的非零态仍是本征矢，本征值为零；零向量本身不是态。}
+按图\ref{h6:fig:p07q}，
+$\sigma_+=\begin{psmallmatrix}0&1\\0&0\end{psmallmatrix}$、
+$\sigma_-=\begin{psmallmatrix}0&0\\1&0\end{psmallmatrix}$，
+二者互为伴随而各自不自伴。
+$\sigma_+^2=\sigma_-^2=0$迫使任何本征值均为0。
+图\ref{h6:fig:p07s}中$\sigma_+$的本征空间为$\operatorname{span}|+\rangle$，
+$\sigma_-$的为$\operatorname{span}|-\rangle$。
+它们有非零本征矢，却没有完整本征基；不能说“完全没有本征态”。
+图中连接的非零升降作用系数为1，因此定义中的$1/2$与矩阵必须相符。
+\end{solution}\fi
+

@@ -1,0 +1,471 @@
+% All chapter 24 figures are editable TikZ; no raster illustrations.
+\NewDocumentCommand{\IPfig}{mmm}{%
+ \par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}
+ \centering\small\color{Ink}#2\par
+ \bookcaption{#3\label{r2ch24:fig:#1}}
+ \end{minipage}\par\smallskip}
+\newcommand{\IPaxes}{\draw[axis](-.3,0)--(4,0)node[right]{$x$};\draw[axis](0,-.25)--(0,2.6)node[above]{$y$};}
+\newcommand{\IPwaves}{%
+\begin{tikzpicture}[scale=.78,font=\footnotesize]
+\foreach \x/\t in {0/平面波,4/柱面波,8/球面波}{
+ \begin{scope}[xshift=\x cm]\node at(1,-.6){\t};
+ \draw[axis](1,-.2)--(1,2.7);
+ \end{scope}}
+\foreach \y in {.3,1,1.7,2.4}\draw[DeepBlue,thick](-.2,\y)--(2.2,\y);
+\begin{scope}[xshift=5cm]
+\draw[ground](0,-.1)--(0,.25);
+\foreach \r in {.65,1.2,1.75,2.3}\draw[DeepBlue,thick]({-.65*\r},{.76*\r})arc[start angle=131,end angle=49,radius=\r];
+\draw[guide](-1.5,2.3)--(0,0)--(1.5,2.3);
+\node at(0,1.3){$\rho^{-1/2}$};
+\end{scope}
+\begin{scope}[xshift=9cm]
+\fill(0,0)circle(1.5pt);
+\foreach \r in {.65,1.2,1.75,2.3}\draw[DeepBlue,thick]({-.65*\r},{.76*\r})arc[start angle=131,end angle=49,radius=\r];
+\draw[guide](-1.5,2.3)--(0,0)--(1.5,2.3);
+\node at(0,1.3){$r^{-1}$};
+\end{scope}
+\end{tikzpicture}}
+\newcommand{\IPpropagation}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\draw[axis](-.5,0)--(9,0)node[right]{$z$};
+\draw[TextGray](0,-1.2)--(0,2.5)node[above]{源平面};
+\draw[TextGray](7,-1.2)--(7,2.5)node[above]{观察平面};
+\coordinate(Q)at(0,.6);\coordinate(P)at(7,1.8);
+\fill(Q)circle(1.5pt)node[left]{$Q(X,Y)$};\fill(P)circle(1.5pt)node[right]{$P(x,y)$};
+\draw[vector](Q)--(P)node[midway,above]{$R$};
+\draw[guide](0,.6)--(7,.6);\draw[<->,TextGray](7.6,.6)--(7.6,1.8)node[midway,right]{$\rho_\perp$};
+\draw[<->,TextGray](0,-.8)--(7,-.8)node[midway,below]{$L$};
+\end{tikzpicture}}
+\newcommand{\IPphasors}[3]{%
+\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\draw[axis](-.3,0)--(6.2,0)node[right]{实部};\draw[axis](0,-.3)--(0,3)node[above]{虚部};
+\draw[vector](0,0)--(3,0)node[midway,below]{#1};
+\draw[vector](3,0)--(4,1.7320508)node[midway,right]{#2};
+\draw[vector](0,0)--(4,1.7320508)node[midway,above left]{$U_1+U_2$};
+\draw[TextGray](3.6,0)arc(0:60:.6)node[pos=.6,right]{#3};
+\end{tikzpicture}}
+\newcommand{\IPdrawyoung}[4]{%
+\begin{tikzpicture}[font=\footnotesize,scale=.82]
+\draw[axis](-2,0)--(8,0)node[right]{$z$};
+\fill(-1.5,0)circle(1.5pt)node[above]{$S$};
+\draw[ground](0,-2)--(0,-.85)(0,-.65)--(0,.65)(0,.85)--(0,2);
+\coordinate(A)at(0,.75);\coordinate(B)at(0,-.75);\coordinate(P)at(7,1.25);
+\node[left]at(A){$S_1$};\node[left]at(B){$S_2$};
+\draw[DeepBlue](-1.5,0)--(A)(-1.5,0)--(B);
+\draw[vector](A)--(P);\draw[vector](B)--(P);
+\draw[ground](7,-2)--(7,2.2); \fill(P)circle(1.5pt)node[right]{#3};
+\draw[<->,TextGray](.45,-.75)--(.45,.75)node[midway,right]{#1};
+\draw[<->,TextGray](0,-1.7)--(7,-1.7)node[midway,below]{#2};
+#4
+\end{tikzpicture}}
+\newcommand{\IPyoung}[3]{\IPdrawyoung{#1}{#2}{#3}{}}
+\newcommand{\IPyoungplate}[3]{\IPdrawyoung{#1}{#2}{#3}{%
+\draw[fill=PaleBlue,draw=DeepBlue](-.55,.30)rectangle(-.40,1.1);
+\node[above]at(-.48,1.15){$n,t$};}}
+\newcommand{\IPmirror}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\draw[ground](-3,.24)--(0,0)--(4,.32);
+\fill(-2,.8)circle(1.5pt)node[above]{$S$};
+\fill(-1.990404,-1.119232)circle(1.2pt)node[below]{$S'_1$};
+\fill(-2.006397,-.479488)circle(1.2pt)node[left]{$S'_2$};
+\draw[guide](-1.990404,-1.119232)--(.706717,.056537)(-2.006397,-.479488)--(-.565374,.045230);
+\draw[DeepBlue](-2,.8)--(.706717,.056537)--(7,2.8);
+\draw[DeepBlue](-2,.8)--(-.565374,.045230)--(7,2.8);
+\draw[ground](7,-.6)--(7,3.2);\fill(7,2.8)circle(1.5pt)node[right]{$P$};
+\node at(3.7,.05){镜面小夹角 $\alpha$};\node at(3.2,-1.3){反射线与虚像延长线共线；纵向相对横向放大4倍};
+\end{tikzpicture}}
+\newcommand{\IPbiprism}[3]{%
+\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\draw[axis](-3,0)--(8,0)node[right]{$z$};
+\draw[fill=PaleBlue](0,-1.5)--(.4,0)--(0,1.5)--cycle;
+\fill(-2,0)circle(1.5pt)node[below]{$S$};
+\fill(-2,.9)circle(1.2pt)node[above]{$S'_1$};\fill(-2,-.9)circle(1.2pt)node[left]{$S'_2$};
+\draw[guide](-2,.9)--(0,.7)(-2,-.9)--(0,-.7);
+\draw[DeepBlue](-2,0)--(0,.7)--(7,0)(-2,0)--(0,-.7)--(7,0);
+\draw[ground](7,-1.7)--(7,1.7);
+\draw[<->,TextGray](-2,-1.4)--(0,-1.4)node[midway,below]{#1};
+\draw[<->,TextGray](.4,-1.7)--(7,-1.7)node[midway,below]{#2};
+\draw[<->,TextGray](-2.8,-.9)--(-2.8,.9)node[midway,left]{#3};
+\node[align=center]at(4,1.3){两束向中央偏转\\重叠区内才有条纹};
+\node[align=center,anchor=north]at(2.5,-2.4){近轴光路的结构图，纵向相对横向放大\\虚源、棱镜折点和出射段的延长线共线};
+\end{tikzpicture}}
+\newcommand{\IPlloyd}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.82]
+\draw[ground](0,0)--(7,0);\draw[ground](7,0)--(7,2.5);
+\fill(-1,1)circle(1.5pt)node[left]{$S$};\fill(-1,-1)circle(1.5pt)node[left]{$S'$};
+\draw[vector](-1,1)--(7,1.5);\draw[DeepBlue](-1,1)--(2.2,0)--(7,1.5);
+\draw[guide](-1,-1)--(2.2,0);\node[right]at(7,1.5){$P$};
+\draw[<->,TextGray](-1.8,-1)--(-1.8,1)node[midway,left]{$2a$};
+\node at(3.6,-.8){反射束额外相位需计入};
+\end{tikzpicture}}
+\newcommand{\IPbillet}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.78]
+\draw[axis](-2.5,0)--(10,0)node[right]{$z$};
+\fill(-1.5,0)circle(1.5pt)node[above]{$S$};
+\draw[vector](0,.15)--(0,1.7);\draw[vector](0,-.15)--(0,-1.7);
+\node[above]at(0,1.7){上半片};\node[below]at(0,-1.7){下半片};
+\draw[DeepBlue](-1.5,0)--(0,1.05)--(3,.7)--(9,0);
+\draw[DeepBlue](-1.5,0)--(0,-1.05)--(3,-.7)--(9,0);
+\fill(0,1.05)circle(1.2pt)node[left]{$K_+$};
+\fill(0,-1.05)circle(1.2pt)node[left]{$K_-$};
+\fill(3,.7)circle(1.4pt)node[above]{$S_1$};\fill(3,-.7)circle(1.4pt)node[below]{$S_2$};
+\draw[ground](9,-1.8)--(9,1.8);\fill(9,0)circle(1.4pt)node[right]{$P$};
+\draw[<->,TextGray](3.5,-.7)--(3.5,.7)node[midway,right]{$d_v$};
+\draw[<->,TextGray](3,-1.8)--(9,-1.8)node[midway,below]{$L_v$};
+\draw[guide](-.6,.233333)--(2,.233333)(-.6,-.233333)--(2,-.233333);
+\fill[TextGray](0,.233333)circle(1pt)(0,-.233333)circle(1pt);
+\draw[<->,TextGray](-.6,-.233333)--(-.6,.233333)node[midway,left]{$a$};
+\node[align=center,anchor=north]at(4,-2.5){两半片光轴相距$a$；透镜后的线段通过实像$S_1,S_2$继续传播\\图取$u=15\,\mathrm{cm},v=30\,\mathrm{cm},a=.500\,\mathrm{mm}$，纵横分别缩放};
+\end{tikzpicture}}
+\newcommand{\IPspeckle}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\draw[ground](-2,0)--(7,0);
+\fill(0,.7)circle(2pt)node[above]{$Q$};\fill(0,-.7)circle(1.4pt)node[below]{$Q'$};
+\fill(6,2)circle(1.5pt)node[right]{$P$};
+\draw[vector](-2,2)--(0,.7);\draw[vector](0,.7)--(6,2);
+\draw[DeepBlue](0,.7)--(1.555556,0)--(6,2);\draw[guide](0,-.7)--(1.555556,0);
+\node at(3.4,-.7){镜面与单个散射元的等效像};
+\end{tikzpicture}}
+\newcommand{\IPfilm}[3]{%
+\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\fill[PaleBlue](-3,-1.1)rectangle(4,0);
+\draw[ground](-3,0)--(4,0)(-3,-1.1)--(4,-1.1);
+\node[left]at(-3,.65){#1};\node[left]at(-3,-.55){#2};\node[left]at(-3,-1.6){#3};
+\draw[vector](-2,2)--(0,0);\draw[vector](0,0)--(2,2);
+\draw[DeepBlue](0,0)--(1,-1.1)--(2,0);
+\draw[vector](2,0)--(4,2);
+\draw[guide](0,-.9)--(0,.9);\draw[guide](2,0)--(1,1);
+\draw[TextGray](.3,-.33)arc(-48:-90:.44)node[pos=.5,below right]{$r$};
+\node[above]at(-1.4,1.2){入射};\node[above]at(3,1.3){同向出射};
+\node[align=center]at(.5,-1.9){比较同一出射波前\\$\Delta\ell=2n_1t\cos r$};
+\end{tikzpicture}}
+\newcommand{\IPfilmregions}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.75]
+\draw[ground](0,0)--(4,0)(0,.15)--(4,.7);
+\foreach \x in {.7,1.8,3.1}{
+\pgfmathsetmacro{\ipht}{.15+.1375*\x}
+\draw[DeepBlue](\x,1.8)--(\x,\ipht)--({\x-2*.1375*(1.8-\ipht)/(1-.1375^2)},1.8);}
+\node at(2,-.6){等厚：比较膜面不同位置};
+\begin{scope}[xshift=6cm]
+\draw[ground](0,0)--(3,0)(0,-.25)--(3,-.25);
+\draw[vector](3.4,.7)--(3.4,2.4);\draw[ground](6,.3)--(6,2.7);
+\draw[DeepBlue](1,.3)--(3.4,1.02)--(6,.78)(1,-.3)--(3.4,.42)--(6,.78);
+\draw[TextGray](1,.3)--(3.4,1.5)--(6,1.3)(1,-.3)--(3.4,.9)--(6,1.3);
+\fill(6,.78)circle(1pt);\fill(6,1.3)circle(1pt);
+\node at(3,-.6){等倾：比较不同方向};
+\end{scope}
+\end{tikzpicture}}
+\newcommand{\IPwedge}[2]{%
+\begin{tikzpicture}[font=\footnotesize,scale=.83]
+\draw[ground](0,0)--(7,0)(0,0)--(7,1.1);
+\fill(0,0)circle(1.3pt)node[left]{$O$};
+\draw[<->,TextGray](6.6,0)--(6.6,1.037143)node[midway,left]{#1};
+\foreach \x in {1,2,3,4,5,6}\draw[DeepBlue](\x,-.2)--(\x,-.55);
+\node at(3.5,-1){#2};\draw[axis](0,1.6)--(7,1.6)node[right]{$x$};
+\node at(3.4,2.2){入射方向近法向，厚度方向放大示意};
+\end{tikzpicture}}
+\newcommand{\IPnewton}[2]{%
+\begin{tikzpicture}[font=\footnotesize,scale=.75]
+\draw[ground](-3,0)--(3,0);
+\draw[DeepBlue,thick]plot[domain=-2.8:2.8,samples=50](\x,{.18+.13*\x*\x});
+\draw[guide](0,-.4)--(0,1.3);
+\draw[guide](2,.7)--(2,-.35);
+\draw[<->,TextGray](0,-.35)--(2,-.35)node[midway,below]{$r$};
+\node at(0,1.9){#1};
+\node at(0,-1.2){$t=t_0+r^2/(2R)$};
+\begin{scope}[xshift=5.8cm]
+\foreach \m in {1,2,3,4,5,6}\draw[DeepBlue](0,0)circle({.75*sqrt(\m-.5)});
+\node at(0,-2){#2};
+\end{scope}
+\end{tikzpicture}}
+\newcommand{\IPmichelson}[2]{%
+\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\draw[axis](-3,0)--(4,0);\draw[axis](0,-2.2)--(0,3.2);
+\draw[very thick,DeepBlue](-.6,-.6)--(.6,.6)node[above right]{$G_1$};
+\draw[ground](3,-.8)--(3,.8)node[above]{#2};
+\draw[ground](-.8,2.5)--(.8,2.5)node[above right]{#1};
+\draw[thick,TextGray](1.2,-.4)--(1.8,.2)node[right]{$G_2$};
+\draw[vector](-2.7,.1)--(-.3,.1);\draw[vector](.1,.3)--(.1,2.4);
+\draw[vector](.3,-.1)--(2.8,-.1);\draw[vector](-.12,2.3)--(-.12,-1.8);
+\draw[vector](2.8,.12)--(.12,.12);
+\draw[vector](.12,.12)--(.12,-1.8);
+\node[left]at(-2.7,.1){$S$};\node[below]at(0,-2.1){探测端};
+\node[above]at(1.5,.5){$\ell_2$};\node[left]at(-.2,1.4){$\ell_1$};
+\end{tikzpicture}}
+\newcommand{\IPrings}[1]{%
+\begin{tikzpicture}[font=\footnotesize,scale=.77]
+\draw[axis](0,0)--(5.5,0);
+\draw[vector](2,-1.6)--(2,1.6)node[above]{$L$};
+\draw[ground](5,-1.8)--(5,1.8)node[above]{后焦面};
+\draw[DeepBlue](0,.6)--(2,1.1)--(5,.75)(0,-.6)--(2,-.1)--(5,.75);
+\draw[DeepBlue](0,1)--(2,.5)--(5,-.75)(0,.2)--(2,-.3)--(5,-.75);
+\node at(2.4,-2.25){#1};
+\begin{scope}[xshift=8cm]
+\foreach \r in {.4,.75,1.04,1.28,1.5,1.7}\draw[DeepBlue](0,0)circle(\r);
+\draw[guide](-1.8,0)--(1.8,0);\fill(0,0)circle(1.4pt);
+\node[align=center]at(0,-2.8){右图仅示环状结构，半径不作定量\\实际需用$r_m/f=\tan\theta_m$逐级计算};
+\end{scope}
+\end{tikzpicture}}
+\newcommand{\IPfabry}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.78]
+\draw[axis](-3,0)--(9,0);
+\draw[vector](-1,-1.5)--(-1,1.5)node[above]{$L_1$};
+\draw[ground](1,-1.5)--(1,1.5)node[above]{$G_1$};
+\draw[ground](3,-1.5)--(3,1.5)node[above]{$G_2$};
+\draw[vector](5,-1.5)--(5,1.5)node[above]{$L_2$};
+\draw[ground](8,-1.5)--(8,1.5);
+\fill(-3,.4)circle(1.3pt)node[left]{$S$};
+\draw[DeepBlue](-3,.4)--(-1,1)--(1,.6)--(3,.2)--(1,-.2)--(3,-.6)--(1,-1);
+\draw[DeepBlue](3,.2)--(5,-.2)--(8,-.6)(3,-.6)--(5,-1)--(8,-.6);
+\fill(8,-.6)circle(1.3pt)node[right]{$P$};
+\draw[<->,TextGray](1,1.9)--(3,1.9)node[midway,above]{$t$};
+\node at(1.9,-1.9){相邻透射束多一次腔内往返};
+\end{tikzpicture}}
+\newcommand{\IPcavitysteps}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\draw[ground](0,-1.1)--(0,2.25)node[above]{$G_1$};
+\draw[ground](4,-1.1)--(4,2.25)node[above]{$G_2$};
+\draw[vector](-1.7,2.055)--(0,1.8);
+\draw[vector](0,1.8)--(4,1.2);
+\draw[vector](4,1.2)--(0,.6);
+\draw[vector](0,.6)--(4,0);
+\draw[vector](4,1.2)--(6.5,.825)node[right]{$U_0$};
+\draw[vector](4,0)--(6.5,-.375)node[right]{$U_1=R\e^{\ii\delta}U_0$};
+\node[fill=white,inner sep=2pt]at(2,.6){多一次往返};
+\draw[<->,TextGray](0,-1.35)--(4,-1.35)node[midway,below]{$t$};
+\node[align=center]at(3,-2.1){正入射：$\Delta\ell=2nt$，$\delta=4\pi\nu nt/c$};
+\end{tikzpicture}}
+\newcommand{\IPairy}{%
+\begin{tikzpicture}[font=\footnotesize]
+\begin{axis}[width=10cm,height=4.6cm,xlabel={$\delta/(2\pi)$},ylabel={$\mathcal T$},xmin=-.55,xmax=.55,ymin=0,ymax=1.15,legend style={at={(.98,.98)},anchor=north east,font=\scriptsize},samples=241]
+\addplot[DeepBlue,thick,domain=-.55:.55]{1/(1+80*sin(180*x)^2)};\addlegendentry{$R=.8,\ F=80$}
+\addplot[TextGray,dashed,domain=-.55:.55]{1/(1+1.25*sin(180*x)^2)};\addlegendentry{$R=.2,\ F=1.25$}
+\end{axis}
+\end{tikzpicture}}
+\newcommand{\IPellipses}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.78]
+\foreach \x in {0,3.5,7,10.5}{
+\draw[axis](\x-1,0)--(\x+1.2,0);\draw[axis](\x,-1.1)--(\x,1.3);}
+\draw[vector](-.8,-.6)--(.8,.6);\node at(0,-1.65){线偏振};
+\draw[DeepBlue,thick]plot[domain=0:360,samples=80]({3.5+cos(\x)},{.6*cos(\x-60)});
+\node at(3.5,-1.65){一般椭圆};
+\draw[DeepBlue](7,0)circle(.85);\draw[vector](7.85,0)arc(0:65:.85);
+\node at(7,-1.65){$(1,\ii)/\sqrt2$};
+\draw[DeepBlue](10.5,0)circle(.85);\draw[vector](11.35,0)arc(0:-65:.85);
+\node at(10.5,-1.65){$(1,-\ii)/\sqrt2$};
+\end{tikzpicture}}
+\newcommand{\IPtrain}[3]{%
+\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\draw[vector](-1,0)--(8,0)node[right]{$+z$};
+\foreach \x/\t in {0/{#1},3/{#2},6/{#3}}{
+ \draw[fill=PaleBlue](\x-.12,-1)rectangle(\x+.12,1);
+ \node[above]at(\x,1.25){\t};}
+\node[below]at(1.5,-.3){$\vect U_1$};\node[below]at(4.5,-.3){$\vect U_2$};
+\end{tikzpicture}}
+\newcommand{\IPmatrix}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\node[draw=RuleGray,align=center,minimum width=2.2cm,minimum height=1.4cm]at(0,0){统计场\\$J$};
+\draw[vector](1.3,0)--(3,0);
+\node[draw=RuleGray,align=center,minimum width=2.2cm,minimum height=1.4cm]at(4.3,0){波片\\$J'=WJW^\dagger$};
+\draw[vector](5.6,0)--(7.2,0);
+\node[draw=RuleGray,align=center,minimum width=2.2cm,minimum height=1.4cm]at(8.7,0){线检偏\\$I_\theta=\vect p^{\mathsf T}J'\vect p$};
+\node at(4.3,-1.5){改变可测投影；无损波片保持总强度与偏振度};
+\end{tikzpicture}}
+\newcommand{\IPcoherence}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\draw[DeepBlue,thick](0,1)--(2,1)--(2,2)--(5,2)--(5,1)--(7,1);
+\draw[DeepBlue,thick](2,1)--(2,0)--(4,0)--(4,1)--(7,1);
+\node[left]at(0,1){同一源};\node[right]at(7,1){重合探测};
+\node at(3.5,2.5){延迟路：$\tau$};\node at(3.1,-.5){参考路};
+\begin{scope}[xshift=9cm]
+\draw[axis](-1.7,0)--(1.9,0)node[right]{$\tau$};\draw[axis](0,0)--(0,1.7)node[above]{$|\gamma|$};
+\draw[DeepBlue,thick]plot[domain=-1.5:1.5,samples=121](\x,{exp(-1.7*abs(\x))});
+\draw(.06,1)--(-.06,1)node[left]{$1$};
+\end{scope}
+\end{tikzpicture}}
+\newcommand{\IPspatial}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\draw[ground](0,-1.7)--(0,1.7); \node[above]at(0,1.7){线源宽 $b$};
+\fill(0,1)circle(1.6pt)node[left]{$u$};
+\fill(5,.8)circle(1.6pt)node[right]{$S_1$};\fill(5,-.8)circle(1.6pt)node[right]{$S_2$};
+\draw[DeepBlue](0,1)--(5,.8)(0,1)--(5,-.8);
+\draw[guide](0,-1)--(5,.8)(0,-1)--(5,-.8);
+\draw[<->,TextGray](0,-2)--(5,-2)node[midway,below]{$R$};
+\draw[<->,TextGray](6,-.8)--(6,.8)node[midway,right]{$d$};
+\node[align=center]at(9,0){每个源元产生\\一套有位移的条纹\\再把各套强度相加};
+\end{tikzpicture}}
+\newcommand{\IPfringe}[3]{%
+\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](-1.9,0)--(7,0)node[right]{#3};\draw[axis](0,0)--(0,2.7)node[above]{$I/\bar I$};
+\draw[guide](-1.7,1)--(6.5,1);
+\foreach \ipx/\iplab in{-1.570796/{-\pi/2},3.141593/{\pi},6.283185/{2\pi}}{
+\draw(\ipx,.06)--(\ipx,-.06)node[below]{$\iplab$};}
+\foreach \ipy in{1,2}\draw(.06,\ipy)--(-.06,\ipy)node[left]{$\ipy$};
+\draw[DeepBlue,thick]plot[domain=-1.7:6.3,samples=180](\x,{1+#1*cos(deg(\x)+#2)});
+\node[above right]at(4.3,2.05){$V=#1$};
+\end{tikzpicture}}
+\newcommand{\IPellipse}[4]{%
+\begin{tikzpicture}[font=\footnotesize,scale=.9]
+\draw[axis](-2.3,0)--(2.6,0)node[right]{$E_x$};
+\draw[axis](0,-1.5)--(0,1.8)node[above]{$E_y$};
+\draw[DeepBlue,thick]plot[domain=0:360,samples=100]({#1*cos(\x)},{#2*cos(\x-#3)});
+\draw[vector]plot[domain=20:70,samples=25]({#1*cos(\x)},{#2*cos(\x-#3)});
+\node[align=left]at(5,0){#4};
+\end{tikzpicture}}
+\newcommand{\IPhemisphere}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\fill[PaleBlue](-2,0)arc(180:0:2)--cycle;
+\draw[ground](-2.6,0)--(2.6,0);\draw[DeepBlue,thick](-2,0)arc(180:0:2);
+\draw[TextGray](-2.12,0)arc(180:0:2.12);
+\fill(0,0)circle(2pt)node[below]{$S$};
+\foreach \a in {35,70,110,145}\draw[vector](0,0)--(\a:2.7);
+\node at(0,1){$n_s=3.4$};\node[right]at(2.4,1.8){$n_0=1$};
+\node[align=left]at(5,-.1){膜 $n_f,t$\\法向入射\\$\lambda=930\,$nm};
+\end{tikzpicture}}
+\newcommand{\IPcylinders}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.78]
+\fill[PaleBlue](-3,-.6)--(3,.6)--(3,1)--(-3,-.2)--cycle;
+\draw[DeepBlue,thick](-3,-.6)--(3,.6)(-3,-.2)--(3,1);
+\fill[PaleGold](-1,-2)--(1,2)--(.6,2.2)--(-1.4,-1.8)--cycle;
+\draw[TextGray,thick](-1,-2)--(1,2)(-1.4,-1.8)--(.6,2.2);
+\draw[axis](0,0)--(4,.8)node[right]{$y$};\draw[axis](0,0)--(-1.7,-2.7)node[below]{$x$};\draw[axis](0,0)--(0,3)node[above]{$z$};
+\fill(0,0)circle(1.4pt)node[below right]{$O$};
+\draw[vector](.6,3)--(.6,1.4);
+\node[align=left]at(5,2){两柱面相切于 $O$\\局部气隙 $t(x,y)$};
+\node at(4,-1){$R_1,\ R_2$};
+\end{tikzpicture}}
+\newcommand{\IPellipticrings}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.78]
+\draw[axis](-2,0)--(2.2,0)node[right]{$x$};\draw[axis](0,-2.2)--(0,2.5)node[above]{$y$};
+\foreach \m in {1,2,3,4,5}\draw[DeepBlue](0,0)ellipse[x radius={.45*sqrt(\m)},y radius={.9*sqrt(\m)}];
+\fill(0,0)circle(1.2pt)node[below left]{$O$};
+\node[align=left]at(6,.7){外接两凸柱面：两项相加\\$x^2/R_1+y^2/R_2=m\lambda$\\反射暗纹为椭圆};
+\end{tikzpicture}}
+\newcommand{\IPbump}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\fill[PaleBlue](-2,0)arc(180:0:2)--cycle;\draw[ground](-3,0)--(6,0);
+\draw[DeepBlue,thick](-2,0)arc(180:0:2);
+\coordinate(Q)at(1.732,1);\coordinate(P)at(3.464,0);
+\draw[vector](1.732,3)--(Q);\draw[vector](Q)--(P);
+\draw[vector](3.464,3)--(P);
+\draw[guide](0,0)--(2.5,1.443);
+\draw[TextGray](.8,0)arc(0:30:.8)node[midway,right]{$\theta$};
+\fill(Q)circle(1.5pt);
+\node at(1.1,1.2){$Q$};\draw[TextGray,thin](1.32,1.15)--(Q);
+\node[below right]at(P){$P$};\node at(-.5,1){$R$};
+\node[align=left]at(6,2){径向位置 $x=R\cos\theta/\cos2\theta$\\该图取 $\varphi=0$\\$0<\theta<\pi/4$};
+\end{tikzpicture}}
+\newcommand{\IPchain}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\draw[axis](-.6,0)--(11,0)node[right]{$z$};
+\draw[ground](0,-1.5)--(0,-.12)(0,.12)--(0,1.5);
+\node[above]at(0,1.6){$P_0$：单缝};
+\foreach \x/\name in {2/P_1,4/P_2,6/P_3,9/P_{2020}}{
+ \draw[ground](\x,-1.5)--(\x,-.6)(\x,-.4)--(\x,.4)(\x,.6)--(\x,1.5);
+ \node[above]at(\x,1.6){$\name$};}
+\draw[ground](10.5,-1.5)--(10.5,1.5);\fill(10.5,0)circle(1.4pt); \node[below right]at(10.5,0){$O$};
+\fill(0,0)circle(1.6pt);\node at(7.5,.8){$\cdots$};
+\draw[DeepBlue](0,0)--(2,.5)--(4,.5)--(6,-.5);
+\draw[TextGray,dashed](0,0)--(2,-.5)--(4,.5)--(6,.5);
+\draw[DeepBlue](9,.5)--(10.5,0)(9,-.5)--(10.5,0);
+\draw[<->,TextGray](0,-1.7)--(2,-1.7)node[midway,below]{$L_0$};
+\draw[<->,TextGray](2,-1.7)--(4,-1.7)node[midway,below]{$L$};
+\draw[<->,TextGray](9,-1.7)--(10.5,-1.7)node[midway,below]{$L_1$};
+\node at(5,-2.4){每层选 $x_j=\pm D/2$，保留每条路径的传播相位};
+\end{tikzpicture}}
+\newcommand{\IPbands}{%
+\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](0,0)--(9,0)node[right]{$\lambda/$nm};\draw[axis](0,0)--(0,2.5)node[above]{$I(O)/I_{\max}$};
+\draw[DeepBlue,thick](1,0)--(1,2.1)node[above]{$400$};
+\draw[DeepBlue,thick](5,0)--(5,2.1)node[above]{$533.33$};
+\draw[<->,TextGray](.6,.55)--(1.4,.55);\draw[<->,TextGray](4.4,.55)--(5.6,.55);
+\node at(2.4,1.2){窄通带};\node at(7,1.2){白光不等于全谱通过};
+\node at(4.5,-.65){图中通带宽度放大示意，数值由不等式求出};
+\end{tikzpicture}}
+\newcommand{\IParray}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\draw[axis](-3,0)--(8,0)node[right]{$z$};
+\fill(-2.5,0)circle(1.5pt)node[above]{$S$};
+\foreach \y in {-1.5,-1,-.5,0,.5,1}{\draw[DeepBlue](0,\y)--(.2,\y+.25)--(0,\y+.5);}
+\draw[vector](0,-1.7)--(0,1.7)node[above]{$L$};
+\draw[ground](6,-1.7)--(6,1.7)node[above]{像平面};
+\draw[DeepBlue](-2.5,0)--(0,1.4)--(6,.9)(-2.5,0)--(0,-1.4)--(6,.9);
+\draw[DeepBlue](0,1.4)--(6,-.9)(0,-1.4)--(6,-.9);
+\draw[<->,TextGray](-2.5,-2)--(0,-2)node[midway,below]{$a$};
+\draw[<->,TextGray](0,-2)--(6,-2)node[midway,below]{$b$};
+\node at(7,-.9){$-1$级};\node at(7,.9){$+1$级};
+\node[align=center]at(2.5,-2.9){相位单元紧贴透镜，近似在同一平面改变方向\\器件位置结构示意；物侧、像侧轴向分别缩放，刻画单元数省略};
+\end{tikzpicture}}
+\newcommand{\IPmoving}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.8]
+\draw[DeepBlue,thick](0,0)circle(1.6);
+\foreach \a in {0,12,...,348}\draw[TextGray](\a:1.25)--(\a:1.6);
+\draw[vector](1.9,0)arc(0:75:1.9)node[midway,right]{$\Omega$};
+\draw[vector](-4,0)--(-1.7,0)node[midway,above]{$\nu_0$};
+\draw[vector](1.6,0)--(5,1.2)node[right]{$+1:\ \nu_0+f_g$};
+\draw[vector](1.6,0)--(5,-1.2)node[right]{$-1:\ \nu_0-f_g$};
+\node at(0,-2.2){圆周共 $N$ 道刻线，$f_g=N\Omega/(2\pi)$};
+\end{tikzpicture}}
+\newcommand{\IPuncertainty}[2]{%
+\begin{tikzpicture}[font=\footnotesize,scale=.9]
+\draw[axis](0,0)--(8,0)node[right]{$x$};
+\foreach \x in {0,1,...,7}\draw[TextGray](\x,-.15)--(\x,.15);
+\draw[<->,DeepBlue](1,-.7)--(6,-.7)node[midway,below]{#1};
+\node at(4,1.1){#2};
+\end{tikzpicture}}
+\newcommand{\IPvisibilitysum}{%
+\begin{tikzpicture}[font=\footnotesize,x=1.2cm,y=1cm]
+\draw[axis](-.3,1.3)--(4.6,1.3);
+\draw[vector](0,1.3)--(3,1.3)node[midway,above]{$A_1=3$};
+\draw[vector,TextGray](3,1.3)--(4,1.3)node[midway,above]{$A_2=1$};
+\draw[axis](-.3,-.4)--(4.6,-.4);
+\draw[vector](0,-.4)--(3,-.4)node[midway,below]{$A_1=3$};
+\draw[vector,TextGray](3,-.4)--(2,-.4)node[midway,above]{$-A_2$};
+\draw[guide](2,-.4)--(2,-1.3);
+\node[anchor=west,align=left]at(5,1.2){同相：$A_{\max}=4$\\$I_{\max}=16$};
+\node[anchor=west,align=left]at(5,-.6){反相：$A_{\min}=2$\\$I_{\min}=4$};
+\node[align=center]at(2,-1.7){振幅采用同一单位；强度单位取相应振幅单位的平方};
+\end{tikzpicture}}
+\newcommand{\IPanalyzer}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.85]
+\draw[axis](-1.7,0)--(2,0)node[right]{$x$};\draw[axis](0,-1.5)--(0,1.8)node[above]{$y$};
+\draw[vector](0,0)--(1.4,.81)node[right]{$\vect p$};
+\draw[TextGray](.6,0)arc(0:30:.6)node[midway,right]{$\theta$};
+\node[align=left]at(5,0){$U_\theta=U_x\cos\theta+U_y\sin\theta$\\[4pt]$I_\theta=\langle|U_\theta|^2\rangle$};
+\end{tikzpicture}}
+\newcommand{\IPcancel}[1][0]{%
+\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](-.5,0)--(6.5,0);
+\draw[vector](0,.4)--(4,.4)node[midway,above]{$|r_{01}|$};
+\ifnum#1=1
+\draw[vector](4,-.4)--(0,-.4)node[midway,below]{$|r_{12}|=|r_{01}|$};
+\node at(2,-1.2){合振幅为零};
+\else
+\draw[vector](4,-.4)--(1,-.4)node[midway,below]{$|r_{12}|$};
+\draw[vector](0,-1.2)--(1,-1.2)node[right]{残余振幅};
+\fi
+\node at(3,1.3){相位相反；长度相等才完全相消};
+\end{tikzpicture}}
+\newcommand{\IPcrossbeams}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.9]
+\draw[axis](0,0)--(7,0)node[right]{$z$};
+\draw[axis](5,-1.7)--(5,1.9)node[above]{$x$};
+\draw[vector](0,-1.2)--(6,.6)node[right]{$\vect k_1$};
+\draw[vector](0,1.2)--(6,-.6)node[right]{$\vect k_2$};
+\node at(6.2,.95){$+\theta$};\node at(6.2,-.95){$-\theta$};
+\node at(3.7,-2.1){$|\Delta k_x|=2k\sin\theta$；图中夹角放大};
+\end{tikzpicture}}
+\newcommand{\IPthicknesssources}{%
+\begin{tikzpicture}[font=\footnotesize,scale=.78]
+\draw[ground](-2,0)--(2,0);\draw[TextGray](-2,-.2)--(2,-.2);
+\fill(0,2.4)circle(1.5pt)node[above]{点源 $Q$};
+\draw[DeepBlue](0,2.4)--(-.8,0)--(-1.6,2.4)(0,2.4)--(.8,0)--(1.6,2.4);
+\node at(0,-.8){不同出射位置可分别观察};
+\begin{scope}[xshift=7cm]
+\draw[ground](-2,0)--(2,0);\draw[TextGray](-2,-.2)--(2,-.2);
+\foreach \x in {-1,0,1}{\fill(\x,2.4)circle(1.3pt);\draw[DeepBlue](\x,2.4)--(0,0);}
+\draw[vector](0,0)--(1.7,2.1);
+\node[above]at(0,2.6){扩展源：源元强度相加};
+\node at(0,-.8){膜面附近分辨同一厚度位置};
+\end{scope}
+\end{tikzpicture}}

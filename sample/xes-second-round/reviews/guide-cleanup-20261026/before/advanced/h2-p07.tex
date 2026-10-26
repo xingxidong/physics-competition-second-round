@@ -1,0 +1,39 @@
+\Kspace{10\baselineskip}
+\begin{practicebox}{A｜吉布斯--亥姆霍兹关系}
+固定粒子数，证明
+$\left[\partial(G/T)/\partial T\right]_p=-H/T^2$。
+若两态差$\Delta H$在$T_1$至$T_2$之间近似恒定，求$\Delta G(T_2)/T_2$
+与$\Delta G(T_1)/T_1$的关系。
+\Kfig{p07q}{\draw[->](0,0)--(3.8,0)node[right]{$T$};\draw[->](0,0)--(0,2.1)node[above]{$G/T$};
+\draw[DeepBlue,thick](.4,1.9)..controls(1.4,.8)..(3.3,.5);
+\fill(1.4,1.05)circle(2pt);\node[right]at(1.5,1.4){定压路径};
+\node[below]at(2,-.35){图示$H>0$的情形};}{除以温度后的自由能斜率由焓决定。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h2:fig:p07q}中沿定压路径有$(\partial G/\partial T)_p=-S$。
+用商的导数并保留固定量，得到
+\[
+ \left(\frac{\partial(G/T)}{\partial T}\right)_p
+ =\frac{-TS-G}{T^2}=-\frac{H}{T^2},
+\]
+其中最后一步使用$G=H-TS$。
+对同一压强下两态的差取同样导数：
+$\dd(\Delta G/T)/\dd T=-\Delta H/T^2$。
+若$\Delta H$可视为常数，积分给
+\[
+ \frac{\Delta G(T_2)}{T_2}-\frac{\Delta G(T_1)}{T_1}
+ =\Delta H\left(\frac1{T_2}-\frac1{T_1}\right).
+\]
+\Kfig{p07s}{\draw[->](0,0)--(3.8,0)node[right]{$1/T$};\draw[->](0,0)--(0,2.1)node[above]{$\Delta G/T$};
+\draw[DeepBlue,thick](.3,.3)--(3.2,1.7);
+\node[above,rotate=25]at(2,1.2){斜率$\Delta H$};}{解图：焓差近似恒定时，$\Delta G/T$对逆温度近似线性。}
+图\ref{h2:fig:p07s}的斜率正负由$\Delta H$决定。
+若跨越相变，或热容差使焓差随温度显著变化，就必须保留完整积分
+\[
+ -\int_{T_1}^{T_2}\frac{\Delta H(T)}{T^2}\dd T,
+\]
+不能用单个常数替代整个区间。
+\end{solution}
+\fi
+

@@ -1,0 +1,325 @@
+\section{例题与详细解答}
+\begin{examplebox}{有限棒的场与电势}
+\FullFourteenBindNextFigure{full:c14:q:ex:01}
+\label{r2ch14:ex:01}
+一条绝缘细棒沿 $x$ 轴从 $-L$ 到 $L$，均匀线电荷密度为 $\lambda>0$。求点 $P(0,a,0)$（$a>0$）的电场和电势，取无穷远势为零。讨论远场与 $L\to\infty$ 的极限。
+\rTwoFourteenFigure{rod}{源元到场点的矢量决定分量；对称源元消去沿棒分量}
+\begin{solution}
+\FullFourteenBindNextFigure{full:c14:s:ex:01}
+\FullFourteenRodS
+结合题设图~\ref{full:c14:q:ex:01}与解答图~\ref{full:c14:s:ex:01}，题图的相对矢径从棒元指向P，解答图将同一对称源元的场放在P相加；横向分量先抵消，纵向分量的投影因子再留入积分。
+
+
+源元 $\dd q=\lambda\dd x$ 到P的相对矢量为 $-x\uvec x+a\uvec y$，距离为 $\sqrt{x^2+a^2}$。沿棒分量的被积函数为奇函数，积分为零；垂直分量为
+\[
+ E_y=k_{\rm e}\lambda\int_{-L}^L\frac{a\dd x}{(x^2+a^2)^{3/2}}
+ =k_{\rm e}\lambda\left[\frac{x}{a\sqrt{x^2+a^2}}\right]_{-L}^L
+ =\frac{2k_{\rm e}\lambda L}{a\sqrt{L^2+a^2}}.
+\]
+故 $\vect E=E_y\uvec y$。电势无需分解方向，
+\[
+ \varphi=k_{\rm e}\lambda\int_{-L}^L\frac{\dd x}{\sqrt{x^2+a^2}}
+ =2k_{\rm e}\lambda\operatorname{arsinh}\frac La
+ =2k_{\rm e}\lambda\ln\frac{L+\sqrt{L^2+a^2}}a.
+\]
+对 $a$ 求负导数即恢复 $E_y$，也可核对积分符号。若 $a\gg L$，$\operatorname{arsinh}(L/a)\simeq L/a$，所以 $\varphi\simeq k_{\rm e}(2L\lambda)/a$、$E_y\simeq k_{\rm e}(2L\lambda)/a^2$，回到总电量 $Q=2L\lambda$ 的点电荷远场。
+
+保持 $a,\lambda$ 不变，$L\to\infty$ 时 $E_y\to2k_{\rm e}\lambda/a=\lambda/(2\pi\varepsilon_0a)$，而 $\varphi$ 按 $2k_{\rm e}\lambda\ln(2L/a)$ 发散。取同一无限线的两个距离 $a,a_0$，发散常数相减，得到 $\varphi(a)-\varphi(a_0)=-2k_{\rm e}\lambda\ln(a/a_0)$。场有有限极限与无穷远参考势不存在可以同时成立。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{非均匀带电球的场、势与自能}
+\FullFourteenBindNextFigure{full:c14:q:ex:02}
+\label{r2ch14:ex:02}
+半径R的绝缘球内 $\rho(r)=\rho_0r/R$，球外无电荷，$\rho_0>0$。求总电量、空间电场和电势，并用两种方法求自能。
+
+\FullFourteenGradedQ
+\begin{solution}
+\FullFourteenBindNextFigure{full:c14:s:ex:02}
+结合题设图~\ref{full:c14:q:ex:02}与解答图~\ref{full:c14:s:ex:02}，题图给密度随半径增加的球，解答图显示场在球内按半径平方增加；内高斯面只包围一部分电荷，球面势值还须接上外区积分。
+
+
+先累计半径r以内电量，而非把最终总电量用于所有内高斯面：
+\[
+ Q(r)=4\pi\int_0^r\rho_0\frac sR s^2\dd s
+ =\frac{\pi\rho_0r^4}{R},\qquad Q=\pi\rho_0R^3.
+\]
+由球对称性，$E_r=Q(r)/(4\pi\varepsilon_0r^2)$，所以
+\[
+ E_r=\begin{cases}k_{\rm e}Qr^2/R^4,&r<R,\\k_{\rm e}Q/r^2,&r>R.\end{cases}
+\]
+内外场在R连续。选 $\varphi(\infty)=0$，外势为 $k_{\rm e}Q/r$；内势从球面接入，
+\[
+ \varphi(r)=\frac{k_{\rm e}Q}R+
+    \int_r^R\frac{k_{\rm e}Qs^2}{R^4}\dd s
+ =\frac{k_{\rm e}Q}R\left(\frac43-\frac{r^3}{3R^3}\right),\quad r<R.
+\]
+从内到外组装时，$Q(r)=Q(r/R)^4$，$\dd Q=4Qr^3\dd r/R^4$，故
+\[
+ U=\int_0^Rk_{\rm e}\frac{Q(r)}r\dd Q(r)
+ =\frac{4k_{\rm e}Q^2}{R^8}\int_0^Rr^6\dd r
+ =\frac47\frac{k_{\rm e}Q^2}R.
+\]
+场能法中，外部积分给 $k_{\rm e}Q^2/(2R)$；内部给
+\[
+ U_{\rm in}=\frac{\varepsilon_0}2\int_0^R
+ \frac{k_{\rm e}^2Q^2r^4}{R^8}4\pi r^2\dd r
+ =\frac1{14}\frac{k_{\rm e}Q^2}R.
+\]
+利用 $4\pi\varepsilon_0k_{\rm e}=1$，两项之和为 $4k_{\rm e}Q^2/(7R)$。内部能量占总量八分之一，外部占八分之七。两方法的分段区间不同，总量一致。
+\rTwoFourteenFigure{graded}{密度随半径增加时，内场按半径平方增加；球面接入平方反比外场}
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{均匀圆盘的轴线场与远场}
+\FullFourteenBindNextFigure{full:c14:q:ex:03}
+\label{r2ch14:ex:03}
+半径R的薄圆盘均匀带电，总电量 $Q>0$。求轴线上 $z\ne0$ 的势和场，说明靠近盘面与远离圆盘的极限，并给出远场势的首个非点电荷修正。
+\rTwoFourteenFigure{disk}{圆盘分成同心圆环；每环的电量是面密度乘环形面积}
+\begin{solution}
+\FullFourteenBindNextFigure{full:c14:s:ex:03}
+\FullFourteenDiskS
+结合题设图~\ref{full:c14:q:ex:03}与解答图~\ref{full:c14:s:ex:03}，题图把圆盘分成同心薄环，解答图分别保留轴线两侧；势的绝对值项使电势连续，却在负导数中产生单侧场的符号和跃变。
+
+
+$\sigma=Q/(\pi R^2)$。半径s、宽度 $\dd s$ 的环电量为 $2\pi\sigma s\dd s$，到轴点等距。先积电势，
+\[
+ \varphi(z)=2\pi k_{\rm e}\sigma\int_0^R
+           \frac{s\dd s}{\sqrt{s^2+z^2}}
+ =\frac\sigma{2\varepsilon_0}
+     (\sqrt{R^2+z^2}-|z|).
+\]
+绝对值来自积分下限 $\sqrt{z^2}$，不能直接写成z。求负导数，
+\[
+ E_z(z)=\frac\sigma{2\varepsilon_0}
+  \left(\operatorname{sgn}z-\frac z{\sqrt{R^2+z^2}}\right).
+\]
+$z\to0^\pm$ 时两侧场为 $\pm\sigma/(2\varepsilon_0)$，势为 $\sigma R/(2\varepsilon_0)$；轴线上没有边缘奇点，盘面仍有法向跃变。
+
+对 $|z|\gg R$，展开平方根，
+\[
+ \sqrt{R^2+z^2}-|z|
+ =\frac{R^2}{2|z|}-\frac{R^4}{8|z|^3}+O(R^6/|z|^5),
+\]
+于是 $\varphi=k_{\rm e}Q|z|^{-1}[1-R^2/(4z^2)+\cdots]$。没有偶极项，因为分布关于盘心反演对称。若还要离轴远场，二阶多极展开给
+\[
+ \varphi(r,\theta)=\frac{k_{\rm e}Q}r
+   -\frac{k_{\rm e}QR^2}{4r^3}P_2(\cos\theta)+O(k_{\rm e}QR^4/r^5),
+ \quad P_2(u)=\frac{3u^2-1}2.
+\]
+为求出一般方向的系数，取场点位于方位角零的半平面，源元位于盘内 $(s,\psi)$，则 $\uvec r\cdot\vect r'=s\sin\theta\cos\psi$。同一圆环上 $\langle\cos^2\psi\rangle=1/2$，故二阶核的环平均为
+\[
+ \frac{\langle3(\uvec r\cdot\vect r')^2-s^2\rangle_\psi}{2r^3}
+ =\frac{s^2}{2r^3}\left(\frac32\sin^2\theta-1\right)
+ =-\frac{s^2}{2r^3}P_2(\cos\theta).
+\]
+径向积分给 $\int s^2\dd q=2\pi\sigma\int_0^R s^3\dd s=QR^2/2$，所以修正项正是 $-k_{\rm e}QR^2P_2/(4r^3)$。令 $\theta=0$，回到刚才的轴线修正，构成核对。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{偏心球形空腔的均匀场}
+\FullFourteenBindNextFigure{full:c14:q:ex:04}
+\label{r2ch14:ex:04}
+半径R的绝缘球原有均匀体密度 $\rho>0$。挖去半径a的球形空腔，腔心C相对原球心O的矢量为 $\vect d$，满足 $d+a<R$。求空腔内场与势，并求放入其中、仍不扰动源的小电荷q所受力。
+\FullFourteenCavityQ
+\begin{solution}
+\FullFourteenBindNextFigure{full:c14:s:ex:04}
+\FullFourteenCavityS
+结合题设图~\ref{full:c14:q:ex:04}与解答图~\ref{full:c14:s:ex:04}，题图只标两球心和空腔边界，解答图中的均匀场来自正、负密度球的叠加；腔内每一点同时位于两球内部，线性位置项相消。
+
+
+把被挖去部分补成密度 $-\rho$ 的虚拟球。空腔内P同时位于两个完整球内部，其相对C的矢径为 $\vect r-\vect d$，故
+\[
+ \vect E=\frac\rho{3\varepsilon_0}\vect r
+       -\frac\rho{3\varepsilon_0}(\vect r-\vect d)
+       =\frac\rho{3\varepsilon_0}\vect d.
+\]
+它与P的位置无关，方向从O指向C。不是因为空腔没有电荷就自然没有场；两个球场的线性项相消后留下了常量。
+
+两完整球均按无穷远参考求势。原球内势为 $\rho(3R^2-r^2)/(6\varepsilon_0)$，负球内势为 $-\rho[3a^2-|\vect r-\vect d|^2]/(6\varepsilon_0)$。相加得
+\[
+ \varphi(\vect r)=\frac\rho{6\varepsilon_0}
+   [3(R^2-a^2)+d^2-2\vect r\cdot\vect d].
+\]
+负梯度恢复上面的均匀场，小电荷受力 $\vect F=q\rho\vect d/(3\varepsilon_0)$。若 $d=0$，腔内场消失，势却为 $\rho(R^2-a^2)/(2\varepsilon_0)$。若把绝缘球换成可自由重排电荷的导体，源密度已改变，不能继续使用这套叠加分布。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{球壳电压力的三种核对}
+\FullFourteenBindNextFigure{full:c14:q:ex:05}
+\label{r2ch14:ex:05}
+均匀薄球壳半径R、总电量Q固定，允许极缓慢的均匀径向形变。求扩张的广义力和球面电压力，并求半径从R增至2R时静电力做的功。
+
+\FullFourteenExpansionQ
+\begin{solution}
+\FullFourteenBindNextFigure{full:c14:s:ex:05}
+结合题设图~\ref{full:c14:q:ex:05}与解答图~\ref{full:c14:s:ex:05}，题图的两个半径对应同一个总电量，解答图中的向外压力作用在整个球面；统一径向位移乘面积后才与自能对半径的变化对应。
+
+
+球壳自能 $U=k_{\rm e}Q^2/(2R)$，固定Q对R求负导数，
+\[
+ F_R=\frac{k_{\rm e}Q^2}{2R^2},\qquad
+ p_E=\frac{F_R}{4\pi R^2}
+     =\frac{Q^2}{32\pi^2\varepsilon_0R^4}.
+\]
+压力的单位为帕斯卡，广义力的单位为牛顿。第二条路线用 $\sigma=Q/(4\pi R^2)$、表面去自身场 $E_{\rm pv}=Q/(8\pi\varepsilon_0R^2)$，得到 $p_E=\sigma E_{\rm pv}=\sigma^2/(2\varepsilon_0)$，与前式相同。第三条路线取极小面积元，力作功 $p_E\dd A\dd R$，对整球面求和为 $p_E4\pi R^2\dd R=-\dd U$，核对了广义力与局部压力之间的面积因子。
+
+从R到2R静电力做功为初末场能之差，
+\[
+ W_E=U(R)-U(2R)=\frac{k_{\rm e}Q^2}{4R}>0.
+\]
+维持准静态扩张的外力做相反的功。若Q不保持固定，需要把电荷交换和电源功纳入，不能沿用这个固定Q的导数。
+\rTwoFourteenFigure{pressure}{表面受力采用去自身贡献的场；均匀径向位移对应整个球面的虚功}
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{永久偶极与诱导偶极的能量区别}
+\FullFourteenBindNextFigure{full:c14:q:ex:06}
+\label{r2ch14:ex:06}
+给定外势 $\varphi(x,y)=-E_0x-g(x^2-y^2)/2$，$E_0,g>0$。在 $y=0$ 附近放置尺寸很小的中性物体。分别求固定偶极矩 $\vect p=p\uvec x$ 的永久偶极，以及极化率为 $\alpha>0$ 的各向同性诱导偶极所受力。说明两种能量的来源。
+
+\FullFourteenResponseQ
+\begin{solution}
+\FullFourteenBindNextFigure{full:c14:s:ex:06}
+\FullFourteenResponseS
+结合题设图~\ref{full:c14:q:ex:06}与解答图~\ref{full:c14:s:ex:06}，题图给相同外势，解答图分别用两种物体各自的力尺度归一；永久偶极的大小固定，诱导偶极必须先把内部极化自由度极小化。
+
+
+先求真实外场 $\vect E=(E_0+gx)\uvec x-gy\uvec y$，其散度与旋度均为零。不能把 $E_x=E_0+gx$ 随意扩展为全空间只有一个分量的场，那样会引入不同的源密度。
+
+永久偶极内部不变，外场能为 $U_p=-p(E_0+gx)$，故 $F_x=pg$、$F_y=0$，力矩在 $y=0$ 为零。若有取向角 $\theta$，耦合能变成 $-p(E_0+gx)\cos\theta$，力矩使它趋于顺着局部场。
+
+诱导偶极的完整能量包含内部建立极化的代价：$U=\vect p^{\,2}/(2\alpha)-\vect p\cdot\vect E$。对p极小化后 $\vect p=\alpha\vect E$，代回得 $U_{\rm eff}=-\alpha E^2/2$，所以
+\[
+ \vect F=\frac\alpha2\nabla[(E_0+gx)^2+g^2y^2]
+ =\alpha g(E_0+gx)\uvec x+\alpha g^2y\uvec y.
+\]
+在 $y=0$，$F_x=\alpha g(E_0+gx)$，但横向微小偏离产生向外的力 $F_y$，不能把零横向力等同于稳定。将p直接代入 $-\vect p\cdot\vect E$ 后求导会多出二倍，漏掉的正是内部极化能。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{两个倾斜偶极的力、力矩与小振动}
+\FullFourteenBindNextFigure{full:c14:q:ex:07}
+\label{r2ch14:ex:07}
+两个等大点偶极矩p相距z，连心线为 $\uvec z$。下方A的方向取在 $xz$ 平面内、与正z轴成 $\theta$；上方B保持相同极角，绕z轴转过方位角 $\phi$。求相互作用能、B受力的z分量，以及保持B不绕z轴转动所需的外力矩。另固定两中心和A的取向，令B的偶极矩始终位于$xz$平面，只允许它绕过自身中心、平行$y$轴的固定轴转动，绕该轴的转动惯量为I，求稳定取向附近的小振动周期。
+\rTwoFourteenFigure{dipolepair}{左为xz投影，右为横向投影；示例真实极角四十五度、方位角差五十度，B的xz投影长度不代表偶极矩大小}
+\begin{solution}
+\FullFourteenBindNextFigure{full:c14:s:ex:07}
+\FullFourteenTiltedS
+结合题设图~\ref{full:c14:q:ex:07}与解答图~\ref{full:c14:s:ex:07}，题图以两个投影视图区分真实极角和方位角，解答图先求A在B的场再确定B的稳定取向；小振动只改变允许转轴上的偏角，不能继续保持原极角。
+
+
+一般偶极相互作用能为
+\[
+ U_{AB}=\frac{k_{\rm e}}{z^3}
+  [\vect p_A\cdot\vect p_B-3p_{Az}p_{Bz}].
+\]
+代入 $\vect p_A=p(\sin\theta,0,\cos\theta)$，$\vect p_B=p(\sin\theta\cos\phi,\sin\theta\sin\phi,\cos\theta)$，得
+\[
+ U_{AB}=\frac{k_{\rm e}p^2}{z^3}
+ (\sin^2\theta\cos\phi-2\cos^2\theta).
+\]
+在取向固定下求 $F_z=-\partial U/\partial z$，结果为 $3k_{\rm e}p^2(\sin^2\theta\cos\phi-2\cos^2\theta)/z^4$。其正负决定沿连心线的分量是排斥还是吸引；一般还可能有横向力，不能把这一分量说成全部合力。
+
+内电力矩的z分量为 $-\partial U/\partial\phi=k_{\rm e}p^2\sin^2\theta\sin\phi/z^3$，所以保持不转的外力矩取相反数。对后一个自由转动问题，极角不再保持为 $\theta$，应使用A在B处的场，
+\[
+ \vect E_A=\frac{k_{\rm e}p}{z^3}
+       (-\sin\theta\uvec x+2\cos\theta\uvec z),
+ \quad E_A=\frac{k_{\rm e}p}{z^3}\sqrt{1+3\cos^2\theta}.
+\]
+B与该场平行时稳定。令偏角为 $\eta$，$U=-pE_A\cos\eta=-pE_A+pE_A\eta^2/2+O(\eta^4)$，于是 $I\ddot\eta=-pE_A\eta$，
+\[
+ T=2\pi\sqrt{\frac{Iz^3}{k_{\rm e}p^2\sqrt{1+3\cos^2\theta}}}.
+\]
+反平行取向对应负曲率，不产生稳定小振动。指定转轴与I以后周期才有确定意义，不能只由偶极矩和中心距离推出秒数。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{均匀极化球的能量与场平均}
+\FullFourteenBindNextFigure{full:c14:q:ex:08}
+\label{r2ch14:ex:08}
+半径R的球具有给定均匀极化 $\vect P=P\uvec z$，球外真空且无其他电荷。求束缚电荷总量、偶极矩和完整静电自能，核对球内平均场。
+
+\FullFourteenPolarizedQ
+\begin{solution}
+\FullFourteenBindNextFigure{full:c14:s:ex:08}
+\FullFourteenPolarizedEnergyS
+结合题设图~\ref{full:c14:q:ex:08}与解答图~\ref{full:c14:s:ex:08}，题图固定均匀极化而未预先给电荷，解答图中的退极化场和外部偶极场属于同一分布；束缚电荷的角投影决定偶极矩，完整能量还包括球外部分。
+
+
+体密度 $\rho_b=0$，表面密度 $\sigma_b=P\cos\theta$。其总电量 $2\pi PR^2\int_0^\pi\cos\theta\sin\theta\dd\theta=0$，而
+\[
+ p_z=2\pi PR^3\int_0^\pi\cos^2\theta\sin\theta\dd\theta
+ =\frac43\pi PR^3.
+\]
+球面势为 $\varphi(R,\theta)=PR\cos\theta/(3\varepsilon_0)$，所以
+\[
+ U=\frac12\int_{r=R}\sigma_b\varphi\dd A
+  =\frac{\pi P^2R^3}{3\varepsilon_0}
+       \int_0^\pi\cos^2\theta\sin\theta\dd\theta
+  =\frac{2\pi P^2R^3}{9\varepsilon_0}
+  =\frac{P^2V}{6\varepsilon_0}.
+\]
+球内场均匀，内部场能为 $P^2V/(18\varepsilon_0)$，占总能三分之一。图~\ref{full:c14:polar-energy}把同一个总能按球内、球外分开。外部偶极场满足 $E^2=k_{\rm e}^2p^2(1+3\cos^2\theta)/r^6$，角积分为 $2\pi\int_0^\pi(1+3\cos^2\theta)\sin\theta\dd\theta=8\pi$，径向积分为 $\int_R^\infty r^{-4}\dd r=1/(3R^3)$。乘以场能密度系数 $\varepsilon_0k_{\rm e}^2p^2/2$，得 $U_{\rm out}=k_{\rm e}p^2/(3R^3)=P^2V/(9\varepsilon_0)$，占三分之二。
+
+球外无其他源，平均场分解给 $\overline{\vect E}=-\vect p/(3\varepsilon_0V)=-\vect P/(3\varepsilon_0)$，与均匀内部场一致。局域球腔公式会移去球内平均极化贡献，不能把移去后的腔场零误认成真实球内宏观场零。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{圆环与半无限带电线的相互作用}
+\FullFourteenBindNextFigure{full:c14:q:ex:09}
+\label{r2ch14:ex:09}
+半径R的均匀带电环总电量Q，沿其正轴线从环心到无穷远放置线密度 $\lambda$ 的绝缘细线。求线受到的合力及环受到的力，并讨论总相互作用能是否有限。
+\rTwoFourteenFigure{ringline}{半无限线上的每一源元受圆环轴向场；积分力与积分势的收敛性不同}
+\begin{solution}
+\FullFourteenBindNextFigure{full:c14:s:ex:09}
+\FullFourteenRingLineS
+结合题设图~\ref{full:c14:q:ex:09}与解答图~\ref{full:c14:s:ex:09}，题图的半无限线沿圆环轴线延伸，解答图比较同一积分区间的两个核；力核比势核多衰减一次幂，因此合力有限而完全分离参考的交叉能不有限。
+
+
+线元电量为 $\lambda\dd z$，环在该处的场是 $k_{\rm e}Qz/(R^2+z^2)^{3/2}$。因此
+\[
+ F_{{\rm line},z}=k_{\rm e}Q\lambda\int_0^\infty
+      \frac{z\dd z}{(R^2+z^2)^{3/2}}
+ =k_{\rm e}Q\lambda\left[-\frac1{\sqrt{R^2+z^2}}\right]_0^\infty
+ =\frac{k_{\rm e}Q\lambda}R.
+\]
+环受力为 $-k_{\rm e}Q\lambda\uvec z/R$。异号时两力同时反向。环附近的线端给主要贡献，远处力核按 $1/z^2$ 衰减，积分收敛。
+
+若先把线截到长度L，相互作用能为
+\[
+ U_L=k_{\rm e}Q\lambda\int_0^L\frac{\dd z}{\sqrt{R^2+z^2}}
+ =k_{\rm e}Q\lambda\operatorname{arsinh}(L/R).
+\]
+它随 $L\to\infty$ 按对数发散，故把这条无限分布相对于完全分离的总能直接赋成有限数不成立。有限合力来自随轴向位移改变的能量差或直接力积分，不能以总能发散为理由断定力也发散。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{反向偶极在匀强场中的分界场线}
+\FullFourteenBindNextFigure{full:c14:q:ex:10}
+\label{r2ch14:ex:10}
+原点放一个点偶极 $\vect p=-p\uvec z$，叠加均匀外场 $E_0\uvec z$，$p,E_0>0$。求两种场线区域之间的分界面形状、场零点，以及分界面上的场方向。
+
+\FullFourteenOpposedQ
+\begin{solution}
+\FullFourteenBindNextFigure{full:c14:s:ex:10}
+结合题设图~\ref{full:c14:q:ex:10}与解答图~\ref{full:c14:s:ex:10}，题图只固定偶极与外场相反的方向，解答图的球面由通量函数零值确定；球面法向分量消失后，切向分量仍把场线由南极引向北极。
+
+
+先在原点以外叠加分量，
+\[
+ E_r=(E_0-2k_{\rm e}p/r^3)\cos\theta,\qquad
+ E_\theta=-(E_0+k_{\rm e}p/r^3)\sin\theta.
+\]
+对轴对称无源场，引入通量函数 $\Psi$，使 $E_r=(r^2\sin\theta)^{-1}\partial_\theta\Psi$、$E_\theta=-(r\sin\theta)^{-1}\partial_r\Psi$。积分可取
+\[
+ \Psi=\left(\frac{E_0r^2}2-\frac{k_{\rm e}p}r\right)\sin^2\theta.
+\]
+直接求两偏导恢复场，场线满足 $\Psi$ 为常数。通过轴上场零点的分界线取 $\Psi=0$，除轴线外有
+\[
+ r=r_0=\left(\frac{2k_{\rm e}p}{E_0}\right)^{1/3}.
+\]
+所以分界面是球面，而不是随意画出的椭球。在球面上 $E_r=0$、$E_\theta=-3E_0\sin\theta/2$，场沿面由南极趋向北极；两极处两个分量同时为零。其内部场线连接理想偶极的正负奇端，外部场线连接远处外场，不是有非零场的闭合静电环路。
+\rTwoFourteenFigure{separatrix}{轴对称通量函数确定球形分界面；两极为场零点，分界面上电场沿切向}
+\end{solution}
+\end{examplebox}

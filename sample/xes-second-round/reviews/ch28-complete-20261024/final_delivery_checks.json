@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-24",
+  "source_tex_sha256": {
+    "ch28-atom.tex": "4bcf8a116d37a465f652e819ee5b5fcb0089723d47e8be3530ebc4a066ce9e43",
+    "ch28-compton-examples.tex": "6a09c51b15a68da338522f8b8cfd6e1dba19c492b836cecea37892ea1ae1feac",
+    "ch28-compton-practice.tex": "63a033c0dbdf8d45fa7ffdc9d40bf40c121c9acbaf212a8ca2faed18afe1d9e9",
+    "ch28-compton-solutions.tex": "904047ad1a793b13fd7c255fd529bead371436e7fca2685894f3cac4b7d610cf",
+    "ch28-compton.tex": "191607abfd83e0c826cc5ef69a1024134f0db9649aba792fa1e7e16ab8cfc1ca",
+    "ch28-diagrams.tex": "49fa6a0e51dd56c3667ebba0d1b3f057a33600a809d22709e69c64c63b28a7fd",
+    "ch28-examples.tex": "59816a46b18cc0c0f307e9778ae2b356bb4e42f447e325f55902ffc398eea6e0",
+    "ch28-nuclear-examples.tex": "60c28093207c2b7dc6f062997cb0195b44502b0963339436c92eb3e2af8e0a00",
+    "ch28-nuclear-practice.tex": "c9cf92517343eea215ab26782247d74d78ef601c3963824f56584834162c0335",
+    "ch28-nuclear-solutions.tex": "1da9efeca13e775cf049b4a41d39f11fbe128129ec280643e82e35a80062419d",
+    "ch28-nuclear.tex": "a2569363791ea38aa4066e69bddd101eacd1d806ec9edda8d2c6e4086fd49051",
+    "ch28-practice.tex": "4e6541cb5c82ba847da0eb052d8ed017da4b11a24f798a7309560c923900b33b",
+    "ch28-radiation.tex": "fcc94260c1af0d0fe8d1829a660fd2bcc9ca5e743296c6bd6cdb30bdb7783e91",
+    "ch28-semiclassical.tex": "c790f97f44059ecb20aaf4b5595dd7331c66255044e9d33ebd7e7f5a07e137f2",
+    "ch28-solutions.tex": "f6d32f58a1dd1402940f80f36cc93f3f86d738f2f11b2545357a816ce9090537",
+    "ch28-waves.tex": "4a73911be0383f798596cb5050dc8e8da1ccfb81554160265bf9c87ed8911ed8",
+    "ch28.tex": "cc26b9aeca2fbb3cb068f17417202acd603fd1a676eb0690cd2c72874dccc079"
+  },
+  "pdf_sha256": {
+    "chapter-28-sample": "fb6bc74036c41c2e955951e1647a6303a39061cd588e0a76d2c7b45e2f802183",
+    "chapter-28-training-sample": "c2f829ff076e33d6feda07c5c2897e53ad77704657496af6e6b410107ec9f14c"
+  },
+  "editable_zip_sha256": "9f57a5e52548ef3ad7b075a2480923ba82d268c11da8a773dea704ca42a2d9e1",
+  "metadata_sha256": "2a9da315d77f70284c375b19450cbe3b028966e70778c749a9ecf6f6bb76e796",
+  "chapter_status_sha256": "e5de4574768d5c422ca0f511f48c92823057ebd944210746ca116c496e6becd6",
+  "evidence_sha256": {
+    "reviews/ch28-complete-20261024/source_audit.json": "e3d19d2cedc6cbadfca0285d175ec70df2e04117c9182f14f067de7c5d9dad1c",
+    "reviews/ch28-complete-20261024/editorial_review.json": "91c65fc541a92275a628dd7dea341850f4a11643eece632655b5af3621f29461",
+    "reviews/ch28-complete-20261024/content_checks.json": "35aa1d1507575f98c512c96817c4cdbaa88bb05eb0dd0ab385549b1ebc8ccaea",
+    "reviews/ch28-complete-20261024/physics_checks.json": "d7a38e4513a27f42266808c2cf8c2ba6d16df7c098147300f90f561b37ababeb",
+    "reviews/ch28-complete-20261024/pdf_checks.json": "e4894f027ce8d0bff85e4bde20f41d388628bdeff45e36cf4f3a93e1b1688f8a",
+    "reviews/ch28-complete-20261024/visual_review.json": "3b766070787286b552fb56675906a4b2585d6818f7ff6cabe67f3bc2ccaff611",
+    "reviews/ch28-complete-20261024/package_checks.json": "9372f3ce7395ae96737e7a8d8b5d14f888c8b0119d836189465cf5b5c40f5424",
+    "reviews/ch28-complete-20261024/bundle_compile_checks.json": "4d92cdb3eec111da73891e34ff2588d9eacc8008a525549ecf3603b0c176188b"
+  },
+  "document_sha256": {
+    "README.md": "aa8d324ba1f71e1b7fe409789eceab4787a593ca83e90164237a610773aaf7a7",
+    "sample/xes-second-round/README.md": "53cbdf3bee341172c545e06ae92603ee2135d6b6d8629b7739f50b5c181112d9",
+    "output/pdf/二轮/审阅样章/README.md": "28a47df0146d34e4e3d9617710171464b8a7c801db20d0db1a2e45fbf6aa6e30",
+    "output/pdf/二轮/审阅样章/第28章交付清单.md": "a54d0373ccfc6a13606f69eb654fcd7d5611a2665752dc8b815af585e75f0be5",
+    "sample/xes-second-round/reviews/ch28-complete-20261024/README.md": "652b80b4d20433bbba8fc05d9ffd302039167a1e7829fd4e2f3245501f77b1e7"
+  },
+  "protected_source_files": 327,
+  "unchanged_other_outputs": 66,
+  "previous_chapter28_outputs_backed_up": 3,
+  "previous_chapter28_modules_unchanged": 12,
+  "other_chapters_unchanged": true,
+  "book_and_style_unchanged": true,
+  "lecture_pages_added": 10,
+  "training_pages_added": 2,
+  "release_status": "not_ready",
+  "unresolved_findings": []
+}

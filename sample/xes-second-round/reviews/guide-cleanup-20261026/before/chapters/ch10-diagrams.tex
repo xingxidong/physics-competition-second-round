@@ -1,0 +1,196 @@
+\newcommand{\rTwoEntropyFig}[3]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[font=\small]#1\end{tikzpicture}\bookcaption{#2\ifcsname FullTenLegacySeen#3\endcsname\else\label{r2ch10:fig:#3}\expandafter\gdef\csname FullTenLegacySeen#3\endcsname{1}\fi}\end{minipage}\par\smallskip}
+\newcommand{\rTwoEntropyAxes}{\draw[axis](0,0)--(4.2,0)node[right]{$V$};\draw[axis](0,0)--(0,3.6)node[above]{$p$};}
+\newcommand{\figEntropyEngine}{\rTwoEntropyFig{
+\node[draw,fill=PaleGold,minimum width=3cm](H)at(0,2){热源 $T_H$};\node[draw,circle,minimum size=1.4cm](E)at(0,0){热机};\node[draw,fill=PaleBlue,minimum width=3cm](L)at(0,-2){冷源 $T_L$};
+\draw[vector](H)--node[right]{$Q_H$}(E);\draw[vector](E)--node[right]{$Q_L$}(L);\draw[vector](E)--(3,0)node[right]{$W=Q_H-Q_L$};
+}{两热源循环热机的热量与功，箭头表示能量流向}{001}}
+\newcommand{\figEntropyTurbine}{\rTwoEntropyFig{
+\foreach \x/\t/\n in{0/给水泵/A,2.5/锅炉/B,5/涡轮/C,7.5/冷凝器/D}{\node[draw,minimum width=1.6cm,minimum height=1cm](\n)at(\x,0){\t};}
+\draw[vector](A)--(B);\draw[vector](B)--(C);\draw[vector](C)--(D);\draw[->,thick](D.south)--(7.5,-1.2)--(0,-1.2)--(A.south);
+\draw[vector](2.5,1.6)--(B)node[pos=0,above]{供热};\draw[vector](C)--(5,1.6)node[above]{轴输出功};\draw[vector](D)--(9.5,0)node[right]{排热};\draw[vector](-1.6,0)--(A)node[pos=0,left]{泵功};
+\node at(3.6,-1.65){液态水返回，工作物质反复循环};
+\begin{scope}[yshift=-4.2cm]
+\draw[very thick](.5,0)--(7.2,0);
+\foreach \x in{2,3,4,5}{\draw[thick,Blue](\x-.12,-.75)--(\x+.12,.75);\draw[thick,Blue](\x+.12,-.75)--(\x-.12,.75);}
+\draw[thick](1.2,-1)--(6,-1);\draw[thick](1.2,1)--(6,1);
+\draw[vector](.1,.6)--(1.4,.6);\node[above]at(.6,.7){蒸汽进入};
+\draw[vector](5.7,.6)--(7,.6);\node[above]at(6.8,.7){膨胀排出};
+\draw[->,thick](7,.45)arc(80:350:.32 and .5);
+\node[right]at(7.4,0){轴转动};\node at(3.5,-1.5){叶片受流体作用，带动转子与轴输出功};
+\end{scope}
+}{蒸汽动力装置与汽轮机转子叶片的功能示意；蒸汽膨胀向轴输出功}{002}}
+\newcommand{\figEntropyEngines}{\rTwoEntropyFig{
+\foreach \x/\t/\y/\num in{0/进气/.65/1,2.5/压缩/1.2/2,5/做功/.65/3,7.5/排气/1.2/4}{\begin{scope}[xshift=\x cm]
+\draw[thick](0,0)--(0,1.9)--(1.6,1.9)--(1.6,0);\draw[fill=PaleBlue](0,\y)rectangle(1.6,\y+.15);\draw[thick](.8,\y)--(.8,-.25);\node at(.8,2.5){\t};
+\ifnum\num=1 \draw[vector](-.55,2.15)--(.2,1.6);\draw[vector](.8,.4)--(.8,-.3);\fi
+\ifnum\num=2 \draw[vector](.8,-.3)--(.8,.6);\fi
+\ifnum\num=3 \fill[PaleGold](.15,1.1)rectangle(1.45,1.75);\node at(.8,1.45){燃烧};\draw[vector](.8,.4)--(.8,-.3);\fi
+\ifnum\num=4 \draw[vector](1.4,1.65)--(2.05,2.2);\draw[vector](.8,-.3)--(.8,.6);\fi
+\end{scope}}
+\foreach \x/\t/\n in{0/涡喷/1,2.5/涡扇/2,5/涡桨/3,7.5/涡轴/4}{\begin{scope}[xshift=\x cm,yshift=-2.3cm]
+\draw[thick](0,0)--(1.65,0)--(1.95,.25)--(1.65,.5)--(0,.5)--cycle;\draw[Blue](.35,0)--(.55,.5);\draw[Blue](1.1,0)--(.95,.5);\node[font=\scriptsize]at(.76,.25){燃};
+\draw[vector](-.65,.25)--(-.1,.25);\draw[vector](1.85,.25)--(2.3,.25);
+\ifnum\n=2 \draw[Blue,thick](-.2,-.25)--(-.2,.75);\draw[guide](-.35,-.3)--(1.65,-.3);\draw[guide](-.35,.8)--(1.65,.8);\fi
+\ifnum\n=3 \draw[thick](-.55,-.55)--(-.55,1.05);\draw[thick](-.55,.25)--(.35,.25);\fi
+\ifnum\n=4 \draw[thick](.55,.25)--(.55,-.65)--(1.65,-.65);\draw[vector](1.65,-.65)--(2.1,-.65);\fi
+\node at(.85,-1.05){\t};\end{scope}}
+}{四冲程的四个阶段及四类涡轮发动机的功能示意；下排共同含压缩、燃烧与膨胀部件}{003}}
+\newcommand{\figEntropyPump}{\rTwoEntropyFig{
+\node[draw](A)at(0,1.5){蒸发器（冷端）};\node[draw](B)at(5,1.5){压缩机};\node[draw](C)at(5,-.5){冷凝器（热端）};\node[draw](D)at(0,-.5){膨胀阀};
+\draw[vector](A)--(B);\draw[vector](B)--(C);\draw[vector](C)--(D);\draw[vector](D)--(A);
+\draw[vector](-2,1.5)--(A)node[pos=0,left]{$Q_L$};\draw[vector](5,3)--(B)node[pos=0,above]{$W_{\rm in}$};\draw[vector](C)--(8,-.5)node[right]{$Q_H$};
+}{热泵的四个部件，冷热端按吸热与排热功能区分}{004}}
+\newcommand{\figEntropyVaporCycle}{\rTwoEntropyFig{
+\draw[axis](0,0)--(6,0)node[right]{$v$};\draw[axis](0,0)--(0,3.4)node[above]{$p$};
+\draw[guide](1,.3)..controls(1.15,3.9)and(2.4,3.8)..(5.1,.3);\node at(2.9,2.9){两相区};
+\draw[->,thick,Blue](4.65,.75)..controls(4.5,1.4)and(3.8,2)..(3.25,2.3)node[above right]{2};
+\draw[->,thick,Blue](3.25,2.3)--(1.25,2.3)node[left]{3};\draw[->,thick,Blue](1.25,2.3)..controls(1.3,1.3)and(1.7,1)..(2.1,.75)node[below]{4};
+\draw[->,thick,Blue](2.1,.75)--(4.65,.75)node[right]{1};
+\node[align=center]at(7,2.3){$1\to2$ 压缩\\$2\to3$ 冷凝};\node[align=center]at(7,.75){$3\to4$ 节流\\$4\to1$ 蒸发};
+}{蒸气压缩制冷循环的压强—比体积示意；穹顶内需另用干度描述}{005}}
+\newcommand{\figEntropyLenoir}{\rTwoEntropyFig{\rTwoEntropyAxes
+\pgfmathsetmacro{\FullTenLenoirEnd}{6.4^(1/1.4)}
+\draw[vector](1,.5)--(1,3.2);\draw[vector,domain=1:\FullTenLenoirEnd,samples=80]plot(\x,{3.2/(\x)^1.4});\draw[vector](\FullTenLenoirEnd,.5)--(1,.5);
+\node[left]at(1,.5){1};\node[left]at(1,3.2){2};\node[right]at(\FullTenLenoirEnd,.5){3};\node at(2.7,2.3){可逆绝热};\node at(2.2,.15){等压放热};
+}{勒努瓦循环的代表构形，取 $\gamma=1.4$；绝热曲线与两端状态满足同一个 $pV^\gamma$}{006}}
+\newcommand{\figEntropyOtto}{\rTwoEntropyFig{\rTwoEntropyAxes
+\pgfmathsetmacro{\FullTenOttoPtwo}{.55*(3.6/1.4)^1.4}\pgfmathsetmacro{\FullTenOttoPfour}{3.2*(1.4/3.6)^1.4}
+\draw[vector,domain=3.6:1.4,samples=80]plot(\x,{.55*(3.6/\x)^1.4});\draw[vector](1.4,\FullTenOttoPtwo)--(1.4,3.2);\draw[vector,domain=1.4:3.6,samples=80]plot(\x,{3.2*(1.4/\x)^1.4});\draw[vector](3.6,\FullTenOttoPfour)--(3.6,.55);
+\node[below right]at(3.6,.55){1};\node[left]at(1.4,\FullTenOttoPtwo){2};\node[left]at(1.4,3.2){3};\node[above right]at(3.6,\FullTenOttoPfour){4};\node at(2.9,2.8){等容换热};
+}{奥托循环的代表构形，取 $\gamma=1.4$；两条真实绝热线连接同一对体积}{007}}
+\newcommand{\figEntropyDiesel}{\rTwoEntropyFig{\rTwoEntropyAxes
+\pgfmathsetmacro{\FullTenDieselPone}{2.9*(.8/3.6)^1.4}\pgfmathsetmacro{\FullTenDieselPfour}{2.9*(1.65/3.6)^1.4}
+\draw[vector,domain=3.6:.8,samples=80]plot(\x,{2.9*(.8/\x)^1.4});\draw[vector](.8,2.9)--(1.65,2.9);\draw[vector,domain=1.65:3.6,samples=80]plot(\x,{2.9*(1.65/\x)^1.4});\draw[vector](3.6,\FullTenDieselPfour)--(3.6,\FullTenDieselPone);
+\node[below right]at(3.6,\FullTenDieselPone){1};\node[left]at(.8,2.9){2};\node[above right]at(1.65,2.9){3};\node[above right]at(3.6,\FullTenDieselPfour){4};\draw[guide](.8,0)--(.8,2.9);\draw[guide](1.65,0)--(1.65,2.9);\node[below]at(.8,0){$V_2$};\node[below]at(1.65,0){$aV_2$};
+}{柴油循环的代表构形，取 $\gamma=1.4$；等压吸热的截止比为 $a=V_3/V_2$}{008}}
+\newcommand{\figEntropyBrayton}{\rTwoEntropyFig{\rTwoEntropyAxes
+\pgfmathsetmacro{\FullTenBraytonVtwo}{1.6*(.65/2.8)^(1/1.4)}\pgfmathsetmacro{\FullTenBraytonVfour}{1.25*(2.8/.65)^(1/1.4)}
+\draw[vector,domain=1.6:\FullTenBraytonVtwo,samples=80]plot(\x,{.65*(1.6/\x)^1.4});\draw[vector](\FullTenBraytonVtwo,2.8)--(1.25,2.8);\draw[vector,domain=1.25:\FullTenBraytonVfour,samples=80]plot(\x,{2.8*(1.25/\x)^1.4});\draw[vector](\FullTenBraytonVfour,.65)--(1.6,.65);
+\node[below]at(1.6,.65){1};\node[above left]at(\FullTenBraytonVtwo,2.8){2};\node[above right]at(1.25,2.8){3};\node[right]at(\FullTenBraytonVfour,.65){4};\node[left]at(0,.65){$p_L$};\node[left]at(0,2.8){$p_H$};\draw[guide](0,2.8)--(\FullTenBraytonVtwo,2.8);
+}{布莱顿循环的代表构形，取 $\gamma=1.4$；两段等压过程与两条绝热线在同一组状态点闭合}{009}}
+\newcommand{\figEntropyCarnot}{\rTwoEntropyFig{\rTwoEntropyAxes
+\pgfmathsetmacro{\FullTenCarnotVone}{.6*2^1.5}\pgfmathsetmacro{\FullTenCarnotVfour}{1.2*2^1.5}
+\draw[vector,domain=\FullTenCarnotVone:.6,samples=80]plot(\x,{3*(.6/\x)^(5/3)});\draw[vector,domain=.6:1.2,samples=60]plot(\x,{1.8/\x});\draw[vector,domain=1.2:\FullTenCarnotVfour,samples=80]plot(\x,{1.5*(1.2/\x)^(5/3)});\draw[vector,domain=\FullTenCarnotVfour:\FullTenCarnotVone,samples=60]plot(\x,{.9/\x});
+\node[below left]at(\FullTenCarnotVone,{.9/\FullTenCarnotVone}){1};\node[above left]at(.6,3){2};\node[above right]at(1.2,1.5){3};\node[below right]at(\FullTenCarnotVfour,{.9/\FullTenCarnotVfour}){4};\node at(2.5,2.7){$T_H=2T_L$};
+}{卡诺循环的代表构形，取 $\gamma=5/3$；$2\to3$ 高温等温、$4\to1$ 低温等温，两条绝热线严格连接其端点}{010}}
+\newcommand{\figEntropyDirection}{\rTwoEntropyFig{
+\begin{scope}\rTwoEntropyAxes
+\draw[guide,domain=1.8:4,samples=60]plot(\x,{1.54167*(3.08333/\x)^1.4});\draw[Blue,thick](1.2,2.86)--(4,.9);\fill(3.08333,1.54167)circle(.04);\node[above right]at(3.08333,1.54167){切点};\draw[vector](1.5,2.65)--(1.9,2.37);\draw[vector](3.4,1.32)--(3.9,.97);\node at(1.6,3.4){先吸热};\node at(3.5,2.35){后放热};
+\end{scope}
+\begin{scope}[xshift=5.4cm]\rTwoEntropyAxes
+\foreach \c in{2.7,3.0}{\draw[guide,domain=1.1:3.8,samples=60]plot(\x,{\c/(\x)^1.4});}
+\pgfmathsetmacro{\FullTenHeatHighStart}{(2.7/2.4)^2.5}\pgfmathsetmacro{\FullTenHeatHighEnd}{(3/2.4)^2.5}
+\pgfmathsetmacro{\FullTenHeatLowStart}{(2.7/1.8)^2.5}\pgfmathsetmacro{\FullTenHeatLowEnd}{(3/1.8)^2.5}
+\draw[vector,domain=\FullTenHeatHighStart:\FullTenHeatHighEnd,samples=40]plot(\x,{2.4/\x});\draw[vector,domain=\FullTenHeatLowStart:\FullTenHeatLowEnd,samples=40]plot(\x,{1.8/\x});\node at(2.7,2.75){$T_H\Delta S$};\node at(2.6,1.2){$T_L\Delta S$};\node at(2,-.65){同一熵差，两段等温吸热};
+\end{scope}
+}{左图箭头位于切点前后；右图用真实等温段跨越同一对等熵线，热量分别为 $T_H\Delta S,T_L\Delta S$}{011}}
+\newcommand{\figEntropyIndicators}{\rTwoEntropyFig{
+\begin{scope}\rTwoEntropyAxes\fill[PaleBlue](1,0)--plot[domain=1:3.5,samples=70](\x,{1.5/(\x)^.5})--(3.5,0)--cycle;\draw[vector,domain=1:3.5,samples=70]plot(\x,{1.5/(\x)^.5});\node at(2,3.2){$W=\int p\dd V$};\node[below]at(1,0){$V_1$};\node[below]at(3.5,0){$V_2$};\end{scope}
+\begin{scope}[xshift=5.4cm]\draw[axis](0,0)--(4.2,0)node[right]{$S$};\draw[axis](0,0)--(0,3.6)node[above]{$T$};\fill[PaleGold](.6,0)--plot[domain=1:3.5,samples=70,variable=\v]( {.6+1.75*ln(\v)},{1.5*(\v)^.5})--({.6+1.75*ln(3.5)},0)--cycle;\draw[vector,domain=1:3.5,samples=70,variable=\v]plot({.6+1.75*ln(\v)},{1.5*(\v)^.5});\node at(2,3.2){$Q_{\rm rev}=\int T\dd S$};\node[below]at(.6,0){$S_1$};\node[below]at({.6+1.75*ln(3.5)},0){$S_2$};\end{scope}
+}{同一理想气体的 $pV^{1/2}=\text{常量}$ 路径，取 $\gamma=5/3$；两图分别绘出功和可逆热量，其差为内能变化}{012}}
+\newcommand{\figEntropyAdiabats}{\rTwoEntropyFig{\rTwoEntropyAxes
+\foreach \c/\t in{1.7/$S_1$,3.0/$S_2>S_1$}{\draw[Blue,domain=.9:3.8,samples=50]plot(\x,{\c/(\x^1.4)});}\draw[thin](3.8,.263)--(4.15,.4);\node[right]at(4.15,.4){$S_1$};\draw[thin](3.8,.463)--(4.15,.95);\node[right]at(4.15,.95){$S_2>S_1$};
+\fill(1.3,1.17767)circle(.04)node[below left]{$A$};\draw[vector](1.3,1.17767)--(2.6,1.4);\node at(2.45,2.6){绝热允许向高熵侧};
+}{绝热闭口过程的末态熵不降低；箭头只连接平衡态，不代表实际中间路径}{013}}
+\newcommand{\figEntropyEquivalence}{\rTwoEntropyFig{
+\node[draw](H)at(1.5,2.3){高温热源};\node[draw](L)at(1.5,-1.5){低温热源};\node[draw](A)at(0,.4){正向热机 $A$};\node[draw](B)at(3,.4){反向可逆机 $B$};
+\draw[vector](H)--(A);\draw[vector](A)--(L);\draw[vector](L)--(B);\draw[vector](B)--(H);\draw[vector](A)--node[above]{$W$}(B);
+\begin{scope}[xshift=6cm]\rTwoEntropyAxes\draw[Blue,thick](1.9,1.6)ellipse(1.15 and 1);\draw[vector](1.5,2.5)--(2.2,2.5);\draw[vector](2.2,.7)--(1.5,.7);\node at(2,-.55){同温限比较正反循环};\end{scope}
+}{热机与反向可逆机的组合；净功消去后检查冷热源的净变化}{014}}
+\newcommand{\figEntropyHeatTransfer}{\rTwoEntropyFig{
+\node[draw,fill=PaleGold,minimum width=3cm](H)at(0,0){热体 $T_h$};\node[draw,fill=PaleBlue,minimum width=3cm](L)at(6,0){冷体 $T_c$};\draw[vector](H)--node[above]{$Q>0$}(L);\node at(0,-1){$\Delta S_h=-Q/T_h$};\node at(6,-1){$\Delta S_c=Q/T_c$};\node at(3,-2){$\Delta S_{\rm total}=Q(1/T_c-1/T_h)>0$};
+}{有限温差直接传热产生熵，图中温度在该微小热交换中近似不变}{015}}
+\newcommand{\figEntropyMix}{\rTwoEntropyFig{
+\draw[thick](0,0)rectangle(3.6,1.8);\draw[thick](1.2,0)--(1.2,1.8);\node at(.6,1){$A$};\node at(2.4,1){$B$};\node at(.6,.4){$V_A$};\node at(2.4,.4){$V_B$};
+\draw[vector](4,1)--(5,1);\draw[thick](5.5,0)rectangle(9.1,1.8);\node at(7.3,1){$A+B$};\node at(7.3,.4){$V_A+V_B$};\node at(4.5,-.6){撤去隔板，外壁绝热且刚性};
+}{不同理想气体自由混合；每一组分占据整个末态体积}{016}}
+\newcommand{\figEntropyMapping}{\rTwoEntropyFig{
+\begin{scope}\rTwoEntropyAxes\draw[fill=PaleBlue,thick](1,1)rectangle(3,2.4);\draw[vector](1.5,2.4)--(2.2,2.4);\node at(2,1.7){$\dd p\,\dd V$};\end{scope}
+\draw[vector](4.7,1.7)--(5.4,1.7);
+\begin{scope}[xshift=6cm]\draw[axis](0,0)--(4.2,0)node[right]{$S$};\draw[axis](0,0)--(0,3.6)node[above]{$T$};\draw[fill=PaleGold,thick](1,1)--(2.8,1.2)--(3.3,{1.2+29/18})--(1.5,{1+29/18})--cycle;\draw[vector](1.8,{1+29/18+.3/9})--(2.5,{1+29/18+1/9});\node at(2.15,1.9){$\dd A_{TS}$};\end{scope}
+}{有向面积映射；右图两边向量为 $(1.8,0.2)$ 与 $(0.5,29/18)$，行列式与左图面积同为2.8，斜边长度乘积不代表面积}{017}}
+\newcommand{\figEntropyEnergyTheorem}{\rTwoEntropyFig{
+\begin{scope}\rTwoEntropyAxes
+\fill[PaleGold]plot[domain=1.5:3,samples=50](\x,{3/\x})--plot[domain=3:1.5,samples=50](\x,{2/\x})--cycle;
+\draw[->,Blue,thick,domain=1.5:3,samples=50]plot(\x,{3/\x});\draw[->,Blue,thick](3,1)--(3,{2/3});\draw[->,Blue,thick,domain=3:1.5,samples=50]plot(\x,{2/\x});\draw[->,Blue,thick](1.5,{4/3})--(1.5,2);
+\node at(2.8,2.3){$T_H$};\node at(2.8,.35){$T_L$};\node[below]at(1.5,0){$V_1$};\node[below]at(3,0){$V_2$};\end{scope}
+\begin{scope}[xshift=5.4cm]\draw[axis](0,0)--(3.4,0)node[right]{$S$};\draw[axis](0,0)--(0,3.6)node[above]{$T$};
+\fill[PaleGold]plot[domain=2:3,samples=50]({.6+1.5*ln(\x/2)},\x)--({.6+1.5*ln(1.5)+ln(2)},3)--plot[domain=3:2,samples=50]({.6+ln(2)+1.5*ln(\x/2)},\x)--cycle;
+\draw[->,Blue,thick,domain=2:3,samples=50]plot({.6+1.5*ln(\x/2)},\x);\draw[->,Blue,thick]({.6+1.5*ln(1.5)},3)--({.6+1.5*ln(1.5)+ln(2)},3);
+\draw[->,Blue,thick,domain=3:2,samples=50]plot({.6+ln(2)+1.5*ln(\x/2)},\x);\draw[->,Blue,thick]({.6+ln(2)},2)--(.6,2);
+\node[left]at(0,2){$T_L$};\node[left]at(0,3){$T_H$};\node at(2.55,1.3){等容边为曲线};\end{scope}
+}{同一理想气体循环的两种表示；取 $\nu R=1,C_V=3/2,T_L=2,T_H=3,V_2/V_1=2$ 的代表尺度，两有向面积均为 $\ln2$；等容段也交换热}{018}}
+\newcommand{\figEntropySurface}{\rTwoEntropyFig{
+\begin{axis}[width=8cm,height=5cm,xmin=280,xmax=560,ymin=0,ymax=32,
+ xlabel={$T\ (\mathrm K)$},ylabel={$\sigma\ (\mathrm{mN/m})$},
+ xtick={280,320,360,400,440,480,520,560},ytick={0,5,10,15,20,25,30},grid=both,
+ minor tick num=1,grid style={RuleGray},tick label style={font=\scriptsize}]
+\addplot[Blue,thick,domain=280:560,samples=100]{70*(1-x/560)^(11/9)};
+\end{axis}
+}{给定示意模型 $\sigma=70(1-T/560)^{11/9}\,\mathrm{mN/m}$ 的温度曲线；用于讨论导数的符号，不作为特定液体的实测数据}{019}}
+\newcommand{\figEntropyCrossTransport}{\rTwoEntropyFig{
+\foreach \y/\a/\b/\txt in{0/热端/冷端/索雷：温差可维持不同的组分比例,-2.5/富含组分A/富含组分B/杜福尔：组分梯度伴随附加热流}{\begin{scope}[yshift=\y cm]
+\draw[thick](0,0)rectangle(7.5,1);\node[left]at(0,.5){\a};\node[right]at(7.5,.5){\b};
+\foreach \x in{.4,.9,1.4,1.9,2.4}{\fill[Blue](\x,.3)circle(.055);\fill[Blue](\x,.72)circle(.055);}
+\foreach \x in{3.4,4.4,5.4,6.4,7.1}{\draw[DeepBlue](\x,.3)circle(.055);\draw[DeepBlue](\x,.72)circle(.055);}
+\draw[DeepBlue](.5,.52)circle(.055);\draw[DeepBlue](1.5,.52)circle(.055);\fill[Blue](6,.52)circle(.055);\fill[Blue](7,.52)circle(.055);\draw[vector](2.3,.5)--(5.3,.5)node[midway,above,fill=white]{热流};\node at(3.75,-.55){\txt};\end{scope}}
+\node at(3.75,1.6){上图为稳态：$J_N=0$，组分扩散与热扩散抵消};
+}{两类粒子用实点和空圈区分；下图箭头表示由组分梯度贡献的附加热流，交叉效应的方向由物性系数决定}{020}}
+\newcommand{\figEntropyThermoelectric}{\rTwoEntropyFig{
+\begin{scope}\draw[thick](0,2)--(0,0);\draw[thick](3,0)--(3,2)--(0,2);\draw[Blue,line width=4pt](0,0)--(0,2);\draw[DeepBlue,line width=4pt](3,0)--(3,2);\node[left]at(0,1){$A$};\node[right]at(3,1){$B$};\node[draw,fill=PaleGold]at(1.5,2){$T_h$};\node[draw,fill=PaleBlue]at(1.5,0){$T_c$};\node[draw,circle](M)at(1.5,-1){$V$};\draw(0,0)--(0,-1)--(M.west);\draw(M.east)--(3,-1)--(3,0);\node at(1.5,-1.85){开路测热电动势};\end{scope}
+\begin{scope}[xshift=6cm]\draw[fill=PaleGold](-.4,2)rectangle(3.4,2.45);\draw[fill=PaleBlue](-.4,0)rectangle(3.4,.45);\draw[fill=Blue!25](.25,.45)rectangle(1,2);\draw[fill=DeepBlue!25](2,.45)rectangle(2.75,2);\node at(.625,1.3){$n$};\node at(2.375,1.3){$p$};\draw[thick](.6,2.2)--(2.4,2.2);\draw[vector](.6,.45)--(.6,-.65);\draw[vector](2.4,-.65)--(2.4,.45);\node at(1.5,2.9){热端排热};\node at(1.5,-1.05){直流供电，冷端吸热};\end{scope}
+}{塞贝克开路测量与珀尔帖制冷；右图取 $\alpha_n<0,\alpha_p>0$，箭头为常规电流；两端热板与支腿热接触且电绝缘，电连接由图中导线给出}{021}}
+\newcommand{\figEntropyRegenerator}{\rTwoEntropyFig{
+\draw[axis](0,0)--(5.2,0)node[right]{$S$};\draw[axis](0,0)--(0,3.4)node[above]{$T$};\draw[->,Blue,thick](2.7,2.6)--(4.1,2.6);\draw[->,Blue,thick,domain=2.6:1.3,samples=60]plot({4.1+2.1/ln(2)*ln(\x/2.6)},\x);\draw[->,Blue,thick](2,1.3)--(.6,1.3);\draw[->,Blue,thick,domain=1.3:2.6,samples=60]plot({2.7+2.1/ln(2)*ln(\x/2.6)},\x);\node[left]at(0,2.6){$T_H$};\node[left]at(0,1.3){$T_L$};\node[draw,align=center]at(7,1.7){回热器\\等容冷却储热\\等容加热取回};
+}{斯特林循环的示热图；取单原子气体、温比与等温体积比均为2，两条等容边满足相同的 $\Delta S=C_V\ln(T_H/T_L)$；完全回热时等容热在装置内部交换}{022}}
+\newcommand{\figEntropyFiniteReservoirs}{\rTwoEntropyFig{
+\node[draw,fill=PaleGold,align=center](A)at(0,1){有限热体\\$C_1,T_1$};\node[draw,circle](E)at(3,1){热机};\node[draw,fill=PaleBlue,align=center](B)at(6,1){有限冷体\\$C_2,T_2$};\draw[vector](A)--(E);\draw[vector](E)--(B);\draw[vector](E)--(3,-.8)node[below]{$W$};\node at(3,2.5){反复调节微小可逆循环，直至同温};
+}{两个有限热容物体可逆交换热并输出功；终温由整体熵守恒确定}{023}}
+\newcommand{\figEntropyEntropyBalance}{\rTwoEntropyFig{
+\node[draw,minimum width=3cm,minimum height=1.8cm,align=center](A)at(3,0){系统\\$\Delta S=S_e+S_{\rm gen}$};\draw[vector](0,0)--(A)node[pos=0,left]{$S_e=\int\delta Q/T_b$};\node at(3,-1.6){内部熵产生 $S_{\rm gen}\ge0$};\draw[vector](A)--(6,0)node[right]{功流不直接携带熵};
+}{闭口系统的熵传递与内部产生；开放系统还须加入物质带入带出的熵}{024}}
+\newcommand{\figEntropyMaxWork}{\rTwoEntropyFig{
+\node[draw,minimum width=2.8cm,minimum height=1.2cm](S)at(0,0){变化的系统};\node[draw,align=center](E)at(5,1.2){恒温恒压环境\\$T_0,p_0$};\draw[<->,thick](S)--node[above]{$Q,\ p_0\Delta V$}(E);\draw[vector](S)--(5,-1)node[right]{$W_u\le B_i-B_f$};\node at(1.9,-2){$B=U+p_0V-T_0S$，环境参数固定};
+}{与给定环境交换热与排挤功后的有用功上限}{026}}
+\newcommand{\figEntropyChemical}{\rTwoEntropyFig{
+\node[draw,minimum width=2.5cm,align=center](A)at(0,0){相 $A$\\$\mu_A$};\node[draw,minimum width=2.5cm,align=center](B)at(6,0){相 $B$\\$\mu_B$};\draw[vector](A)--node[above]{同种粒子 $\dd N$}(B);\node at(3,-1.3){$\dd G=(\mu_B-\mu_A)\dd N$};\node at(3,-2){同温同压平衡时 $\mu_A=\mu_B$};
+}{同种粒子在两相间转移；化学反应则要求计量加权的化学势和为零}{027}}
+\newcommand{\figEntropySemipermeable}{\rTwoEntropyFig{
+\draw[thick](0,0)rectangle(8,2);\draw[Blue,thick,dashed](2,0)--(2,2);\draw[DeepBlue,thick,dashed](5,0)--(5,2);\node at(1,1){$A$};\node at(3.5,1){$A+B$};\node at(6.5,1){$B$};\draw[vector](2,-.4)--(.7,-.4);\draw[vector](5,-.4)--(6.4,-.4);\node[align=center]at(2,2.75){透过 $A$\\阻挡 $B$};\node[align=center]at(5,2.75){透过 $B$\\阻挡 $A$};\node at(4,-1){左膜受 $B$ 向左推，右膜受 $A$ 向右推};
+}{可逆等温混合的中间构形；两膜从同一初始位置向外移动，分别提取所阻挡组分的膨胀功}{028}}
+\newcommand{\figEntropyVanDerWaals}{\rTwoEntropyFig{
+\draw[thick](0,0)rectangle(3.5,1.8);\draw[dashed](1.75,0)--(1.75,1.8);\node at(.875,.9){气体};\node at(2.625,.9){真空};\draw[vector](4,.9)--(5,.9);\draw[thick](5.5,0)rectangle(9,1.8);\node[align=center]at(7.25,.9){体积加倍\\温度降低};\node at(4.5,-.7){$C_V\Delta T=a\nu^2(1/V_2-1/V_1)$};
+}{范德瓦耳斯气体自由膨胀；在稳定单相区内用内能守恒求末温}{025}}
+\newcommand{\figEntropyFilm}{\rTwoEntropyFig{
+\draw[thick](0,0)--(0,2)--(4,2);\draw[thick](0,0)--(4,0);\fill[PaleBlue](0,.05)rectangle(2.5,1.95);\draw[very thick](2.5,0)--(2.5,2);\draw[dashed](3.5,0)--(3.5,2);\draw[vector](2.5,1)--(4.6,1)node[right]{$F=2\sigma l$};\draw[<->](-.5,0)--(-.5,2)node[midway,left]{$l$};\draw[<->](2.5,-.5)--(3.5,-.5)node[midway,below]{$\Delta x$};
+}{双面液膜等温拉伸；总面积增加 $\Delta A=2l\Delta x$}{029}}
+\newcommand{\figEntropyCooler}{\rTwoEntropyFig{
+\draw[axis](0,0)--(4.7,0)node[right]{$I/I_*$};\draw[axis](0,-.9)--(0,3.3)node[above]{$\dot Q_c/\mathrm W$};\draw[Blue,thick,domain=0:4.2,samples=80]plot(\x,{-.5+2.8125*\x-.703125*\x*\x});\draw[guide](2,0)--(2,2.3125)--(0,2.3125);\node[below]at(2,0){$1$};\node[left]at(0,2.3125){$46.25$};\node[left]at(0,-.5){$-10$};\node at(2.6,2.85){最大制冷量};\node at(2,-1.2){$I_*=7.5\,\mathrm A$};
+}{例10的定端温制冷曲线；零电流时漏热10 W，超过最优电流后焦耳热使制冷量下降}{030}}
+\newcommand{\figEntropyLine}{\rTwoEntropyFig{\draw[axis](0,0)--(4.2,0)node[right]{$V/V_0$};\draw[axis](0,0)--(0,3.6)node[above]{$p/p_0$};
+\draw[->,Blue,thick](1,3)--(3,1);\draw[guide,domain=1.6:3.7,samples=60]plot(\x,{(5/3)*((7/3)/\x)^1.4});\fill(2.33333,1.66667)circle(.05)node[above right]{$M$};\node[left]at(1,3){$A$};\node[right]at(3,1){$B$};\node at(2,.55){$p/p_0=4-V/V_0$};
+}{理想气体的可逆直线路径，虚线为等熵曲线}{031}}
+\newcommand{\figEntropyRod}{\rTwoEntropyFig{
+\draw[axis](0,0)--(5,0)node[right]{$x$};\draw[axis](0,0)--(0,3.2)node[above]{$T/\mathrm K$};\draw[Blue,thick](0,1.5)--(4,2.5);\draw[DeepBlue,dashed,thick](0,2)--(4,2);\node[right]at(4,2.5){初始};\node[right]at(4,2){最终};\node[below left]at(0,0){$0$};\node[below]at(4,0){$L$};\node[left]at(0,1.5){$300$};\node[left]at(0,2){$400$};\node[left]at(0,2.5){$500$};
+}{绝热杆初始线性温度分布及无功输出时的最终均温态}{032}}
+\newcommand{\figEntropyTriangle}{\rTwoEntropyFig{
+\draw[axis](0,0)--(5.5,0)node[right]{$S$};\draw[axis](0,0)--(0,3.6)node[above]{$T$};\draw[->,Blue,thick](1,1.5)--(1,3);\draw[->,Blue,thick](1,3)--(4,1.5);\draw[->,Blue,thick](4,1.5)--(1,1.5);\node[below left]at(1,1.5){$A$};\node[above left]at(1,3){$B$};\node[below right]at(4,1.5){$C$};\node[left]at(0,1.5){$T_L=300\,\mathrm K$};\node[left]at(0,3){$T_H=600\,\mathrm K$};\draw[<->](1,-.5)--(4,-.5)node[midway,below]{$\Delta S=5\,\mathrm{J/K}$};
+}{示热图中的三角循环；斜边吸热温度连续变化}{033}}
+\newcommand{\figEntropyRubber}{\rTwoEntropyFig{
+\draw[thick](0,0)--(0,2);\draw[decorate,decoration={zigzag,segment length=7pt,amplitude=3pt},thick](0,1)--(4,1);\draw[vector](4,1)--(5.6,1)node[right]{$X$};\draw[<->](0,0)--(4,0)node[midway,below]{$L$};\node at(2,2){$X=k(1+T/T_0)(L-L_0)$};
+}{橡胶的热弹性模型；外界拉力对橡胶输入功 $X\dd L$}{034}}
+\newcommand{\figEntropyGasComparison}{\rTwoEntropyFig{
+\foreach \y/\t/\vb/\vd in{0/单原子/$8V_0$/$8V_0$,-4.2/双原子/$2V_0$/$32V_0$}{\begin{scope}[yshift=\y cm]
+\node at(2.5,2.15){\t};\node[draw](A)at(0,1){$A:V_0$};\node[draw](B)at(5,1){$B:$\vb};\node[draw](C)at(5,-.5){$C:64V_0$};\node[draw](D)at(0,-.5){$D:$\vd};
+\draw[vector](A)--node[above]{$4T_0$ 等温膨胀}(B);\draw[vector](B)--node[right]{绝热}(C);\draw[vector](C)--node[below]{$T_0$ 等温压缩}(D);\draw[vector](D)--node[left]{绝热}(A);\end{scope}}
+}{相同温限与指定体积下，两种气体的卡诺状态闭合；每周功随等温体积比改变}{035}}
+\newcommand{\figEntropyLoadStates}{\rTwoEntropyFig{
+\node[draw,align=center](A)at(0,0){共同初态\\$p_0,V_0,T_0$};
+\node[draw,align=center](B)at(6,1.25){突然降低外载\\$p_f=p_0/2$\\$V_f=12V_0/7,\ T_f=6T_0/7$};
+\node[draw,align=center](C)at(6,-1.5){可逆绝热膨胀\\$p_r=p_0/2$\\$V_r=2^{5/7}V_0,\ T_r=2^{-2/7}T_0$};
+\draw[vector](A)--node[above,sloped]{$S_{\rm gen}>0$}(B);\draw[vector](A)--node[below,sloped]{$S_{\rm gen}=0$}(C);
+}{同末压对应不同温度和体积；非准静态过程不能沿可逆绝热线求末态}{036}}
+
+\newcommand{\figEntropyRodInitial}{\rTwoEntropyFig{
+\draw[axis](0,0)--(5,0)node[right]{$x$};\draw[axis](0,0)--(0,3.2)node[above]{$T/\mathrm K$};\draw[Blue,thick](0,1.5)--(4,2.5);\node[right]at(4,2.5){初始分布};\node[below left]at(0,0){$0$};\node[below]at(4,0){$L$};\node[left]at(0,1.5){$300$};\node[left]at(0,2.5){$500$};
+}{绝热杆的初始温度沿长度线性变化，侧面与端面均不交换热}{037}}

@@ -1,0 +1,44 @@
+{
+  "status": "reviewed",
+  "reviewer": "assistant",
+  "method": "逐页查看最终整页图集，逐图查看编号图集；放大核查相量、双缝、谱线分辨、泊松圆盘、孔径平移与六屏F边界。",
+  "artifacts": {
+    "chapter-25-sample": {
+      "pdf_sha256": "43de47857655a259dc9a98cbf96871e146c2e19b7385e84c43e5699272779d24",
+      "reviewed_page_range_inclusive": [
+        1,
+        40
+      ],
+      "reviewed_figure_range_inclusive": [
+        1,
+        91
+      ]
+    },
+    "chapter-25-training-sample": {
+      "pdf_sha256": "4d98ef728f2a8f5ef1b1d39aa3faa8fc1710809465bb96508bd3d212d0c5d457",
+      "reviewed_page_range_inclusive": [
+        1,
+        10
+      ],
+      "reviewed_figure_range_inclusive": [
+        1,
+        24
+      ]
+    }
+  },
+  "corrected_findings": [
+    "连续相量文字移开实轴",
+    "逐带螺旋终点说明移开曲线",
+    "分辨例题绘出两谱线峰距",
+    "双缝题改为精确两缝",
+    "圆孔第一暗环与箭头一致",
+    "平面波照明不画成有限点源",
+    "阶梯相位题焦面坐标统一Y",
+    "布拉格d尺寸箭头不标光程方程",
+    "孔径位移的解图标焦面q相位",
+    "不透明盘用以原点为中心的单位相量圆",
+    "六屏F保留外侧遮挡",
+    "避免理论末检查框单独占页"
+  ],
+  "unresolved_findings": []
+}

@@ -1,0 +1,192 @@
+[
+  {
+    "kind": "pdf",
+    "chapter": "26",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/chapter-26-sample/main.pdf",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第26章_物理光学_含详解.pdf",
+    "sha256": "36093b7d5d98111d76875200a3d74284dee9de4bf288fd83262676933d3a137d"
+  },
+  {
+    "kind": "pdf",
+    "chapter": "26",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/chapter-26-training-sample/main.pdf",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第26章_物理光学_无解答.pdf",
+    "sha256": "17c3e0a5ab8a6595b9c419b19a6c91a732f6fb4d9c341f5f7fa226384c512f2b"
+  },
+  {
+    "kind": "zip",
+    "chapter": "26",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/reviews/ch26-h6-deepreview-20261024/26/第26章_可编辑TeX与TikZ源码.zip",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/第26章_可编辑TeX与TikZ源码.zip",
+    "sha256": "75054973c9c1570881ecf4b320711376355ba1671def36c8a86dd60eccbdd319"
+  },
+  {
+    "kind": "pdf",
+    "chapter": "27",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/chapter-27-sample/main.pdf",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第27章_相对论_含详解.pdf",
+    "sha256": "401d024151a0d69e74ec2ba76b1000c743629c1b65f13eef418bb214ef5ba13d"
+  },
+  {
+    "kind": "pdf",
+    "chapter": "27",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/chapter-27-training-sample/main.pdf",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第27章_相对论_无解答.pdf",
+    "sha256": "3e585520c2eab73cd6688644b1e8a0cfc3adb98170861d0b0f00aa6ea4a4cf18"
+  },
+  {
+    "kind": "zip",
+    "chapter": "27",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/reviews/ch26-h6-deepreview-20261024/27/第27章_可编辑TeX与TikZ源码.zip",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/第27章_可编辑TeX与TikZ源码.zip",
+    "sha256": "5a996817329731c9e06019c162e4591079383bc92fd59858ecc9d3212f544cd2"
+  },
+  {
+    "kind": "pdf",
+    "chapter": "28",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/chapter-28-sample/main.pdf",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第28章_量子论_含详解.pdf",
+    "sha256": "8a0192ef5a4096992383f3f0fe9f744e3e3dd2e95aa720209a8d447a5dbe04d6"
+  },
+  {
+    "kind": "pdf",
+    "chapter": "28",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/chapter-28-training-sample/main.pdf",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第28章_量子论_无解答.pdf",
+    "sha256": "b7d7dcc5dd6a3145bfbdffbffba820f2dbeb7c82ea3b3357c4da606a53dbbde3"
+  },
+  {
+    "kind": "zip",
+    "chapter": "28",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/reviews/ch26-h6-deepreview-20261024/28/第28章_可编辑TeX与TikZ源码.zip",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/第28章_可编辑TeX与TikZ源码.zip",
+    "sha256": "5f9c478725fb9501b2669c894dc3c7db55cff90e5676cf272e5ec780917d30fc"
+  },
+  {
+    "kind": "pdf",
+    "chapter": "H1",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/unit-h1-sample/main.pdf",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_H1_力学_含详解.pdf",
+    "sha256": "9e1d1dccf0440249dcdf30925459fad6a678647021ae87438e3ad21a9006c427"
+  },
+  {
+    "kind": "pdf",
+    "chapter": "H1",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/unit-h1-training-sample/main.pdf",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_H1_力学_无解答.pdf",
+    "sha256": "ff94a32209b473f65dd8da7d27a9f88b325cc2b33bd02f3c9da1ec9180fc3337"
+  },
+  {
+    "kind": "zip",
+    "chapter": "H1",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/reviews/ch26-h6-deepreview-20261024/H1/H1_力学_可编辑TeX与TikZ源码.zip",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/H1_力学_可编辑TeX与TikZ源码.zip",
+    "sha256": "aa6d4094b04c89b76913781ffc415ff7d83d17f8f016d03b3af2b0900a2ff243"
+  },
+  {
+    "kind": "pdf",
+    "chapter": "H2",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/unit-h2-sample/main.pdf",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_H2_热学_含详解.pdf",
+    "sha256": "daf69f4621eed2537a002613ffd2a02f2c861a27e9876de998644794ea7be824"
+  },
+  {
+    "kind": "pdf",
+    "chapter": "H2",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/unit-h2-training-sample/main.pdf",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_H2_热学_无解答.pdf",
+    "sha256": "1c660ddd374030cd251651535ef175a442ce164dc87cdb2e1ac87cec960b3a85"
+  },
+  {
+    "kind": "zip",
+    "chapter": "H2",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/reviews/ch26-h6-deepreview-20261024/H2/H2_热学_可编辑TeX与TikZ源码.zip",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/H2_热学_可编辑TeX与TikZ源码.zip",
+    "sha256": "7563d2d9a5b37aded2a8b142882f37650f6d349d2de3d4e507e42247fdfc5f9f"
+  },
+  {
+    "kind": "pdf",
+    "chapter": "H3",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/unit-h3-sample/main.pdf",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_H3_数学工具_含详解.pdf",
+    "sha256": "fb239f2beed77a319d4e98cd7fe5e074e8cc7b4cc97cd15c92db7b5283512ba3"
+  },
+  {
+    "kind": "pdf",
+    "chapter": "H3",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/unit-h3-training-sample/main.pdf",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_H3_数学工具_无解答.pdf",
+    "sha256": "500ecf04e10a1e6882a94d69979fe6012be71c251a626342f35c20bff3c3fdd5"
+  },
+  {
+    "kind": "zip",
+    "chapter": "H3",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/reviews/ch26-h6-deepreview-20261024/H3/H3_数学工具_可编辑TeX与TikZ源码.zip",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/H3_数学工具_可编辑TeX与TikZ源码.zip",
+    "sha256": "f34e96000df06f35bedd99af4e6b392e1ea53ae07fdc0d45ec4ccd4b06936ebe"
+  },
+  {
+    "kind": "pdf",
+    "chapter": "H4",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/unit-h4-sample/main.pdf",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_H4_电磁学_含详解.pdf",
+    "sha256": "4bf4a452fb753c6b7bead3045ff867adf91e72622ed20dfcceced852ffd41f27"
+  },
+  {
+    "kind": "pdf",
+    "chapter": "H4",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/unit-h4-training-sample/main.pdf",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_H4_电磁学_无解答.pdf",
+    "sha256": "1e21ae945b05a5c1116c1ad27819759f28a1ee640c8220d1f1b9a3b15a295f55"
+  },
+  {
+    "kind": "zip",
+    "chapter": "H4",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/reviews/ch26-h6-deepreview-20261024/H4/H4_电磁学_可编辑TeX与TikZ源码.zip",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/H4_电磁学_可编辑TeX与TikZ源码.zip",
+    "sha256": "e6c618cb699ea76f4584122fc69bd5adb3990aeba58f8b9cd0332522d6ba466f"
+  },
+  {
+    "kind": "pdf",
+    "chapter": "H5",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/unit-h5-sample/main.pdf",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_H5_光学_含详解.pdf",
+    "sha256": "6e0dde75270900debe831aeeb0e0b303f7a85132ba980cd734548d0a0fc485e4"
+  },
+  {
+    "kind": "pdf",
+    "chapter": "H5",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/unit-h5-training-sample/main.pdf",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_H5_光学_无解答.pdf",
+    "sha256": "6553e6e9d33ecd1bc252f3726b3ef91c42caf496a91ef01ac1520e1d4641fdf0"
+  },
+  {
+    "kind": "zip",
+    "chapter": "H5",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/reviews/ch26-h6-deepreview-20261024/H5/H5_光学_可编辑TeX与TikZ源码.zip",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/H5_光学_可编辑TeX与TikZ源码.zip",
+    "sha256": "87b610ac49ce8d49040342706638c657d098d6d442c29efcbb521e7c40384625"
+  },
+  {
+    "kind": "pdf",
+    "chapter": "H6",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/unit-h6-sample/main.pdf",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_H6_近代物理_含详解.pdf",
+    "sha256": "de4a7c14f1a09f3d278b23c22de33f87c5a2887e370d1d594efa4d8fd0ac15d0"
+  },
+  {
+    "kind": "pdf",
+    "chapter": "H6",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/unit-h6-training-sample/main.pdf",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_H6_近代物理_无解答.pdf",
+    "sha256": "e3e1d365955d0b39c5fe73937f053aac98bd41bb23e2958278fa26d112de1c3f"
+  },
+  {
+    "kind": "zip",
+    "chapter": "H6",
+    "source": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/reviews/ch26-h6-deepreview-20261024/H6/H6_近代物理_可编辑TeX与TikZ源码.zip",
+    "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/H6_近代物理_可编辑TeX与TikZ源码.zip",
+    "sha256": "e29ba745d5b19d674bae767613e749fb2c3daee4c5137e73429f7d1f6dd3a127"
+  }
+]
+

@@ -1,0 +1,356 @@
+
+\section{配套训练详解}
+\subsection*{练~\ref{r2ch06:pr:001}　地月潮汐交换角动量}
+\begin{solution}
+\FullSixBindNextFigure{full:c06:s:pr:001}
+结合题设图~\ref{full:c06:q:pr:001}与解答图~\ref{full:c06:s:pr:001}，题图中圆轨道半径 $r$ 以地球为中心，解答图中的两项相反力矩表示内部交换；月球圆轨道的角动量与能量必须随 $r$ 一起改变。
+
+
+图~\ref{r2ch06:fig:003} 中潮汐内力矩把角动量从地球自转传给月球公转，但对孤立的地月系统不产生外力矩。圆轨道满足
+$\omega_m^2r^3=GM_e$，月球轨道角动量为
+$L_m=M_mr^2\omega_m=M_m\sqrt{GM_er}$。因此
+\begin{equation}
+ L=I_e\omega_e+M_m\sqrt{GM_er}=\text{常量},
+ \qquad
+ I_e\dot\omega_e+\frac{M_m\sqrt{GM_e}}{2\sqrt r}\dot r=0.
+ \label{r2ch06:eq:020}
+\end{equation}
+整理即得
+\begin{equation}
+ \boxed{\dot r=-\frac{2\sqrt r\,I_e}{M_m\sqrt{GM_e}}\dot\omega_e}.
+ \label{r2ch06:eq:021}
+\end{equation}
+地球自转变慢时 $\dot\omega_e<0$，故 $\dot r>0$：月球逐渐远离地球。
+
+体系机械能是地球自转能与月球圆轨道机械能之和：
+\[
+ E=\frac12I_e\omega_e^2-\frac{GM_eM_m}{2r}.
+\]
+求导并使用式~\eqref{r2ch06:eq:021}，
+\begin{equation}
+ \boxed{\dot E=I_e\omega_e\dot\omega_e
+ +\frac{GM_eM_m}{2r^2}\dot r
+ =I_e(\omega_e-\omega_m)\dot\omega_e}.
+ \label{r2ch06:eq:022}
+\end{equation}
+当前 $\omega_e>\omega_m$ 且 $\dot\omega_e<0$，故 $\dot E<0$。减少的机械能转化为潮汐形变中的内能。若 $\omega_e<\omega_m$，潮汐力矩方向反转，使 $\dot\omega_e>0$，乘积仍不大于零；同步状态 $\omega_e=\omega_m$ 时该简化模型的瞬时耗散率为零。能否最终达到稳定同步轨道，还取决于系统总角动量和演化边界，不能由这一个功率式单独断定。式~\eqref{r2ch06:eq:022} 的量纲为转动惯量乘角速度平方除以时间，即功率。
+\rTwoChSixEarthMoon
+
+\end{solution}
+
+\subsection*{练~\ref{r2ch06:pr:002}　绕运动瞬心取矩为何会失效}
+\begin{solution}
+\FullSixBindNextFigure{full:c06:s:pr:002}
+结合题设图~\ref{full:c06:q:pr:002}与解答图~\ref{full:c06:s:pr:002}，题图标出两个时刻的几何瞬心位置，解答图把位置迁移速度与刚体在该位置的零速度分别标示；动力学运输项使用前者。
+
+
+图~\ref{r2ch06:fig:004} 中瞬心 $Q$ 只是“此刻速度为零的位置”，并非固定的物质点。刚体此刻的速度场是 $\vect v=\vect\omega\times\vect\rho_Q$，所以外力功率仍可对 $Q$ 取矩：$\mathcal P=M\omega$。另一方面
+\begin{equation}
+ \dot E=\frac{\dd}{\dd t}\left(\frac12I\omega^2\right)
+ =I\omega\dot\omega+\frac12\dot I\omega^2.
+ \label{r2ch06:eq:023}
+\end{equation}
+由功率定理 $M\omega=\dot E$，在本题限定的 $\omega\ne0$ 区间得到
+\begin{equation}
+ \boxed{M=I\dot\omega+\frac12\dot I\,\omega}.
+ \label{r2ch06:eq:024}
+\end{equation}
+若运动过渡到纯平移，有限瞬心可能趋向无穷远，$I$ 也可能发散，不能直接把 $\omega=0$ 代入。只有瞬心与相应量均有光滑有限极限时，才可另行讨论连续延拓。可是
+\begin{equation}
+ \dot L=\frac{\dd}{\dd t}(I\omega)
+ =I\dot\omega+\dot I\omega,\qquad
+ \boxed{M-\dot L=-\frac12\dot I\omega}.
+ \label{r2ch06:eq:025}
+\end{equation}
+还可不用功率定理独立验证。设 $\vect d=\vect r_C-\vect r_Q$，有
+\[
+ I=I_C+md^2,\quad \dot I=2m\vect d\cdot(\vect v_C-\vect v_Q)
+ =-2m\vect d\cdot\vect v_Q,
+\]
+因为 $\vect v_C=\omega\uvec k\times\vect d$ 与 $\vect d$ 垂直。于是
+\[
+ [\vect v_Q\times m\vect v_C]_z
+ =m\omega\vect v_Q\cdot\vect d=-\tfrac12\dot I\omega.
+\]
+代入 $\dot L=M-[\vect v_Q\times m\vect v_C]_z$，确实恢复式~\eqref{r2ch06:eq:025}。这说明两种方法对同一个动轴定义是一致的。
+因此只有 $\dot I=0$ 等特殊情形才有 $M=\dot L$。错误的根源是把运动的几何瞬心当成固定轴，漏掉了式~\eqref{r2ch06:eq:012} 中的运输项。功率关系却只使用每个质点在该瞬间的真实速度，瞬心速度场确为纯转动，所以
+\begin{equation}
+ \boxed{M\omega=\dot E}
+ \label{r2ch06:eq:026}
+\end{equation}
+始终成立。若 $I$ 为常量，式~\eqref{r2ch06:eq:024} 同时退化成 $M=I\dot\omega$，与熟悉的定轴转动一致。
+\figInstantPole
+
+\end{solution}
+
+\subsection*{练~\ref{r2ch06:pr:003}　铰接棒槌的定倾角圆锥转动}
+\begin{solution}
+\FullSixBindNextFigure{full:c06:s:pr:003}
+\FullSixTopS
+结合题设图~\ref{full:c06:q:pr:003}与解答图~\ref{full:c06:s:pr:003}，题图给出 $OC$ 与竖直轴的几何，解答矢量三角形中的负 $y$ 分量与正 $z$ 分量合成竖直角速度；两个主惯量要先从 $C$ 平移到 $O$。
+
+
+图~\ref{r2ch06:fig:005} 明确区分竖直轴、$OC$ 和三条主轴。朴素计算在随轴转动的参考系中把全部质量集中到 $C$：离心力大小为 $m\Omega^2r\sin\theta$，它和重力对 $O$ 的力矩分别为
+\begin{equation}
+ M_{\rm cf}=m\Omega^2r^2\sin\theta\cos\theta,\qquad
+ M_g=mgr\sin\theta.
+ \label{r2ch06:eq:027}
+\end{equation}
+令两者相等并取 $\sin\theta\ne0$，确实得到 $\cos\theta=g/(\Omega^2r)$。
+
+一般刚体不能用一个质点代替。以 $O$ 为定点，平行轴定理给
+\[
+ I_y^{(O)}=J_{yy},\qquad
+ I_z^{(O)}=J_{zz}+mr^2,\qquad
+ I_x^{(O)}=J_{xx}+mr^2.
+\]
+在图示主轴系中，竖直角速度在 $y,z$ 方向的分量分别为
+$-\Omega\cos\theta$ 与 $\Omega\sin\theta$。令 $D=mr^2+J_{zz}-J_{yy}$。在采用右手主轴、$x$ 沿环绕切向的约定下，$\omega_y=-\Omega\cos\theta$、$\omega_z=\Omega\sin\theta$，重力对 $O$ 的 $x$ 分量为 $-mgr\sin\theta$。因此欧拉方程给
+\[
+ (I_z^{(O)}-I_y^{(O)})\omega_y\omega_z=-mgr\sin\theta.
+\]
+两侧负号相消后再除以非零的 $\sin\theta$，才能求非竖直分支；$\theta=0,\pi$ 的竖直分支须单独保留。稳态时角动量随刚体以 $\Omega$ 绕竖直轴转动，或等价地把这些分量代入欧拉方程~\eqref{r2ch06:eq:019} 的 $x$ 分量，得到
+\begin{equation}
+ mgr\sin\theta
+ =\Omega^2\bigl(I_z^{(O)}-I_y^{(O)}\bigr)
+ \sin\theta\cos\theta,\qquad
+ \boxed{\cos\theta=\frac{mgr}
+ {\Omega^2(mr^2+J_{zz}-J_{yy})}}.
+ \label{r2ch06:eq:028}
+\end{equation}
+这个结果也可从所有质元的离心力积分复算。设角度改变时机构保持 $\Omega$ 不变，等效势为
+\[
+ U_{\rm eff}(\theta)=-mgr\cos\theta
+ -\frac12\Omega^2\left(I_y^{(O)}\cos^2\theta+I_z^{(O)}\sin^2\theta\right).
+\]
+$U'_{\rm eff}=\sin\theta(mgr-\Omega^2D\cos\theta)$，与上述方程相同。若只允许在该竖直平面内摆动，角度扰动的惯量为 $I_x^{(O)}$；在非竖直分支 $U''_{\rm eff}=\Omega^2D\sin^2\theta$，故 $D>0$ 时这一自由度稳定。它不等于证明解除机构约束后的所有空间扰动都稳定。
+
+所以朴素结果成立的条件是 $J_{zz}=J_{yy}$；点质量模型只是其中一个特例。非竖直稳态还要求右式绝对值不大于 $1$，且分母符号允许相应方向的 $\cos\theta$。$J_{xx}$ 不进入稳态角度，但会影响偏离稳态后的章动和稳定性，不能据此认为它对整个运动无关。
+
+\end{solution}
+
+\subsection*{练~\ref{r2ch06:pr:004}　硬币纯滚动的圆周轨道}
+\begin{solution}
+\FullSixBindNextFigure{full:c06:s:pr:004}
+\FullSixCoinS
+结合题设图~\ref{full:c06:q:pr:004}与解答图~\ref{full:c06:s:pr:004}，题图区分硬币半径与质心轨道半径，解答侧视图取切向入纸面；接触力矩改变角动量方向，不能只把向心合力与重力合成为一条沿硬币面的线。
+
+
+图~\ref{r2ch06:fig:006}(a) 用横截面定义内倾角，(b) 用俯视图定义中心轨道，避免把硬币半径 $r$ 与轨道半径 $R$ 混为一条线。令轨道角速度 $\Omega=v/R$，硬币对称轴为 $\uvec n$。均匀薄圆盘关于对称轴和直径的转动惯量分别为
+$I_3=mr^2/2$、$I_1=mr^2/4$。
+
+在质心处取 $\uvec e_r$ 水平向外、$\uvec e_t$ 沿运动方向、$\uvec k$ 竖直向上。把从接触点指向质心的单位直径方向记为
+\[
+ \uvec d=-\sin\varphi\,\uvec e_r+\cos\varphi\,\uvec k,
+ \qquad \uvec n=\cos\varphi\,\uvec e_r+\sin\varphi\,\uvec k.
+\]
+因此 $\uvec n\times\uvec d=-\uvec e_t$。接触点相对质心的位置是 $-r\uvec d$。
+角速度可分成绕竖直轴的进动 $\Omega\uvec k$ 和绕 $\uvec n$ 的自转。若自转参数为 $s$，则 $\vect\omega=\Omega\uvec k+s\uvec n$。由
+\[
+ 0=\vect v_P=v\uvec e_t+\vect\omega\times(-r\uvec d)
+ =[v+r(\Omega\sin\varphi+s)]\uvec e_t
+\]
+得 $s=-v/r-\Omega\sin\varphi$。这里 $s$ 与角速度在对称轴上的总投影不是同一个量。
+纯滚动条件使角速度在 $\uvec n$ 方向的总分量为 $-v/r$。因此
+\begin{equation}
+ \vect L_C=I_1\Omega\uvec k
+ +\left(-I_3\frac vr-I_1\Omega\sin\varphi\right)\uvec n.
+ \label{r2ch06:eq:029}
+\end{equation}
+稳态时 $\uvec n$ 以 $\Omega$ 绕竖直轴转动。由于 $\dot{\uvec n}=\Omega\cos\varphi\,\uvec e_t$，故
+\[
+ \dot{\vect L}_C=-\left(I_3\frac vr+I_1\Omega\sin\varphi\right)
+ \Omega\cos\varphi\,\uvec e_t.
+\]
+质心作等高圆周运动，地面支持力 $N=mg$，静摩擦合力为 $\vect f=-mv^2\uvec e_r/R$，所以
+\[
+ \vect M_C=(-r\uvec d)\times(mg\uvec k-mv^2\uvec e_r/R)
+ =mr\left(\frac{v^2}{R}\cos\varphi-g\sin\varphi\right)\uvec e_t.
+\]
+把两式相等，先除以 $mr\cos\varphi$，再代入 $\Omega=v/R$，得到一般关系
+\begin{equation}
+ g\tan\varphi
+ =\frac{v^2}{R}\left(1+\frac{I_3}{mr^2}\right)
+ +\frac{I_1}{mr^2}\frac{rv^2}{R^2}\sin\varphi.
+ \label{r2ch06:eq:030}
+\end{equation}
+代入均匀薄圆盘的惯量，
+\begin{equation}
+ g\tan\varphi=\frac{3v^2}{2R}+\frac{rv^2}{4R^2}\sin\varphi.
+ \label{r2ch06:eq:031}
+\end{equation}
+在 $\varphi\ll1$ 下保留一阶量，
+\begin{equation}
+ \boxed{\displaystyle
+ \varphi\simeq\frac{3v^2/(2R)}{g-rv^2/(4R^2)}};
+ \qquad R\gg r\ \text{时}\quad
+ \boxed{\varphi\simeq\frac{3v^2}{2gR}}.
+ \label{r2ch06:eq:032}
+\end{equation}
+在小倾角分支，还须分母为正且所算 $|\varphi|\ll1$；分母接近零时小角度展开本身失效，不能解释为有限条件下倾角无限大。内倾角随 $v^2/R$ 增大，方向与向心加速度一致。若桌面摩擦不足以提供所需接触力，纯滚动稳态本身不会实现；具体要求 $\mu_s\ge v^2/(gR)$；式~\eqref{r2ch06:eq:032} 不能单独保证不打滑。
+
+\end{solution}
+
+\subsection*{练~\ref{r2ch06:pr:005}　任意初始平动和转动的台球}
+\begin{solution}
+\FullSixBindNextFigure{full:c06:s:pr:005}
+结合题设图~\ref{full:c06:q:pr:005}与解答图~\ref{full:c06:s:pr:005}，题图允许任意角速度方向，解答图把质心速度与接触处转动速度相加得到 $\vect u$；摩擦与 $\vect u$ 反向，通常不与 $\vect v$ 反向。
+
+
+令 $\uvec k$ 竖直向上。图~\ref{r2ch06:fig:007} 中接触点相对桌面的滑动速度为
+\begin{equation}
+ \vect u=\vect v-a\vect\omega\times\uvec k,\qquad
+ \vect f=-\mu mg\frac{\vect u}{u}.
+ \label{r2ch06:eq:033}
+\end{equation}
+竖直自转分量 $\omega_k=\vect\omega\cdot\uvec k$ 不进入 $\vect u$，接触摩擦对竖直轴也没有力矩，所以 $\omega_k$ 始终不变。滑动阶段
+\[
+ m\dot{\vect v}=\vect f,\qquad
+ I\dot{\vect\omega}=(-a\uvec k)\times\vect f,\qquad
+ I=\frac25ma^2.
+\]
+注意水平力满足 $(\uvec k\times\vect f)\times\uvec k=\vect f$，故
+\[
+ \dot{\vect u}=\frac{\vect f}{m}-a\dot{\vect\omega}\times\uvec k
+ =\left(\frac1m+\frac{a^2}{I}\right)\vect f.
+\]
+由此得到
+\begin{equation}
+ \dot{\vect u}=-\mu g\left(1+\frac{ma^2}{I}\right)\frac{\vect u}{u}
+ =-\frac72\mu g\frac{\vect u}{u}.
+ \label{r2ch06:eq:034}
+\end{equation}
+所以 $\vect u$ 的方向固定、大小匀速减小；摩擦方向在整个滑动阶段不变。若 $u_0\ne0$，进入纯滚动所需时间为
+\begin{equation}
+ \boxed{t_* =\frac{u_0}{\mu g(1+ma^2/I)}
+ =\frac{2u_0}{7\mu g}},\qquad
+ \vect u_0=\vect v_0-a\vect\omega_0\times\uvec k.
+ \label{r2ch06:eq:035}
+\end{equation}
+令 $\uvec s=\vect u_0/u_0$。滑动期间的完整时间表达为
+\[
+ \vect v(t)=\vect v_0-\mu gt\uvec s,\qquad
+ \vect\omega(t)=\vect\omega_0+\frac{5\mu gt}{2a}\uvec k\times\uvec s,
+ \qquad
+ \vect r_C(t)=\vect r_C(0)+\vect v_0t-\frac12\mu gt^2\uvec s.
+\]
+在 $0<t<t_*$ 内，质心受方向恒定的加速度，轨迹一般是抛物线段；只有 $\vect u_0\parallel\vect v_0$ 时才是直线。积分运动方程得滚动开始时
+\begin{equation}
+ \boxed{\vect v_* =\vect v_0-\frac27\vect u_0},
+ \qquad
+ \boxed{\vect\omega_* =\vect\omega_0
+ +\frac{5}{7a}\uvec k\times\vect u_0}.
+ \label{r2ch06:eq:036}
+\end{equation}
+直接代回可验证 $\vect v_*-a\vect\omega_*\times\uvec k=0$。此后若忽略滚动阻力，摩擦降为零，$\vect v_*,\vect\omega_*$ 保持不变；初始若 $u_0=0$，台球从一开始就在纯滚动。损失的机械能可从接触功率积分，而不能只算平动动能：
+\[
+ \Delta T=-\int_0^{t_*}\mu mg\left(u_0-\frac72\mu gt\right)\dd t
+ =-\frac17mu_0^2.
+\]
+若 $\vect v_*=0$，最后可只剩竖直自转，甚至完全静止。所谓竖直自转不衰减依赖理想点接触与忽略扭转摩擦；真实接触斑会产生自旋阻力矩。若 $\mu=0$ 而 $u_0\ne0$，滑动不会消失，此时不能使用含 $1/\mu$ 的过渡时间。
+同一摩擦冲量同时改变质心速度和自转角速度。求出两者以后，应将它们代回动量与角动量的冲量方程，检查是否对应同一个冲量。
+\figBilliardSlip
+
+\end{solution}
+
+\subsection*{练~\ref{r2ch06:pr:006}　质心位于焦点的非均匀椭圆板}
+\begin{solution}
+\FullSixBindNextFigure{full:c06:s:pr:006}
+\FullSixEllipseS
+结合题设图~\ref{full:c06:q:pr:006}与解答图~\ref{full:c06:s:pr:006}，题图的 $F$ 是质心而 $O$ 是几何中心，解答图中三种 $QF$ 距离分别进入瞬心惯量；水平构形的斜边 $A$ 与竖直高度 $B$ 必须区别。
+
+
+图~\ref{r2ch06:fig:008}(a) 中椭圆边界相对焦点的极径为
+\[
+ R(\varphi)=\frac{p}{1+e\cos\varphi},\qquad
+ e=\frac CA,\qquad p=\frac{B^2}{A}.
+\]
+质心位于 $F$ 要求 $\int\vect r\,\dd m=0$。取
+\begin{equation}
+ \boxed{\sigma(\varphi)=\sigma_0(1+e\cos\varphi)^3},
+ \label{r2ch06:eq:037}
+\end{equation}
+则一级矩的角向被积函数正比于
+$\sigma R^3\uvec e_r=\sigma_0p^3\uvec e_r$，积分一周为零；且 $e<1$ 保证密度处处为正。质量和绕 $F$ 的转动惯量分别为
+\begin{equation}
+ \begin{aligned}
+ m&=\frac12\int_0^{2\pi}\sigma R^2\,\dd\varphi
+ =\pi\sigma_0p^2,\\
+ J&=\frac14\int_0^{2\pi}\sigma R^4\,\dd\varphi
+ =\frac{\pi\sigma_0p^4}{2\sqrt{1-e^2}}
+ =\boxed{\frac{mB^3}{2A}}.
+ \end{aligned}
+ \label{r2ch06:eq:038}
+\end{equation}
+这里的角积分可把一周改写为 $(-\pi,\pi)$，令 $t=\tan(\varphi/2)$，于是
+\[
+ \int_0^{2\pi}\frac{\dd\varphi}{1+e\cos\varphi}
+ =\int_{-\infty}^{\infty}\frac{2\dd t}{(1+e)+(1-e)t^2}
+ =\frac{2\pi}{\sqrt{1-e^2}}.
+\]
+$J$ 的量纲是 $mB^2$，与结果一致。
+
+图~\ref{r2ch06:fig:008} 把倒立、水平、正立三个时刻分开。严格处于倒立、角速度严格为零且没有扰动时，理想方程允许它一直停留，故题目采用趋于零的扰动能量极限；能量关系不等于从精确不稳定平衡点在有限时间自行出发。倒立和正立时焦点高度分别为 $A+C$、$A-C$，下降量为 $2C$。正立瞬时接触点到 $F$ 的距离为 $A-C$，由机械能守恒
+\begin{equation}
+ 2mgC=\frac12\bigl[J+m(A-C)^2\bigr]\omega_u^2,\qquad
+ \boxed{\omega_u^2=\frac{4mgC}{J+m(A-C)^2}}.
+ \label{r2ch06:eq:039}
+\end{equation}
+为求支持力，在固定坐标中取 $X$ 向右、$Y$ 向上，令 $\theta$ 从正立位置向倒立位置计角，质心相对几何中心 $O$ 的矢量为 $(-C\sin\theta,-C\cos\theta)$。选取从 $\theta\simeq\pi$ 向 $0$ 运动的分支，实际滚动方向向左。椭圆中心高度及焦点高度为
+\[
+ h(\theta)=\sqrt{A^2\cos^2\theta+B^2\sin^2\theta},\qquad
+ y_F=h(\theta)-C\cos\theta.
+\]
+求中心高度时，应在椭圆边界上寻找竖直坐标的最小值，保留长、短半轴和转角的实际几何关系。把边界相对中心的点参数化为
+\[
+ \vect r(\eta)=A\cos\eta(\sin\theta,\cos\theta)
+             +B\sin\eta(\cos\theta,-\sin\theta).
+\]
+其竖直分量的最小值为 $-\sqrt{A^2\cos^2\theta+B^2\sin^2\theta}=-h$，故中心高度必须是 $h$。在最低点，$\cos\eta=-A\cos\theta/h$、$\sin\eta=B\sin\theta/h$，代入水平分量得 $-(A^2-B^2)\sin\theta\cos\theta/h=h'$。于是接触点 $Q$ 相对几何中心的坐标为$\overrightarrow{OQ}=(h',-h)$。因此
+\[
+ \overrightarrow{QF}=(-y_F',y_F),\quad
+ I_Q=K(\theta)=J+m\bigl(y_F^2+y_F'^2\bigr).
+\]
+纯滚动给 $\dot X_F=y_F\dot\theta$、$\dot Y_F=y_F'\dot\theta$，所以
+\[
+ a_X=y_F\ddot\theta+y_F'\dot\theta^2,\qquad
+ a_Y=y_F'\ddot\theta+y_F''\dot\theta^2.
+\]
+当前接触处的材料点在下一瞬间会离开地面，其加速度不受零值条件约束。这里应对持续成立的几何约束求导，不能只看接触瞬间的速度。由能量对时间求导，或用单自由度拉格朗日方程，得
+\[
+ K\ddot\theta+\frac12K'\dot\theta^2+mgy_F'=0.
+\]
+上述通式同时给出任意姿态的 $\omega^2=2mg(A+C-y_F)/K$、角加速度及接触力。
+
+在 $\theta=0$，$y_F'=0$、$y_F''=C(A-C)/A$，且由对称性 $\ddot\theta=0$。所以
+\begin{equation}
+ \boxed{N_u=mg+m\frac{C(A-C)}A\,\omega_u^2}.
+ \label{r2ch06:eq:040}
+\end{equation}
+支持力大于 $mg$，因为质心正经过轨迹最低点并具有向上的法向加速度。
+
+长轴水平时 $\theta=\pi/2$，焦点高度为 $B$，接触点到焦点的距离为 $A$。由能量守恒
+\begin{equation}
+ \boxed{\omega_h^2=\frac{2mg(A+C-B)}{J+mA^2}}.
+ \label{r2ch06:eq:041}
+\end{equation}
+水平位置 $y_F=B$、$y_F'=C$、$y_F''=C^2/B$，因而 $QF=\sqrt{B^2+C^2}=A$，不是只取高度 $B$。记 $K=J+mA^2$。纯滚动约束下 $T=K(\theta)\dot\theta^2/2$，在水平位置
+$K'=2mCA^2/B$、$y_F'=C$。拉格朗日方程给出
+\begin{equation}
+ \boxed{\alpha_h=\ddot\theta
+ =-\frac{mC}{K}\left(g+\frac{A^2}{B}\omega_h^2\right)}.
+ \label{r2ch06:eq:042}
+\end{equation}
+把向左的实际滚动方向改记为水平正向（故 $a_x=-a_X$），在该瞬间
+$a_x=-C\omega_h^2-B\alpha_h$、
+$a_y=C^2\omega_h^2/B+C\alpha_h$。于是地面对板的摩擦力和支持力为
+\begin{equation}
+ \boxed{f=mC\frac{mBg-J\omega_h^2}{J+mA^2}},
+ \qquad
+ \boxed{N=mg+\frac{mC^2}{J+mA^2}
+ \left(\frac{J\omega_h^2}{B}-mg\right)}.
+ \label{r2ch06:eq:043}
+\end{equation}
+$f$ 是带符号结果；若括号为负，实际摩擦方向与所取正向相反。纯滚动还要求 $N>0$ 且 $|f|\le\mu_sN$，并且整段运动都要满足相应接触条件，否则题设的无滑动运动无法维持。圆板极限 $C=0$ 时重心没有下降，扰动能量趋于零也使各速度趋于零，支持力回到 $mg$。
+
+\end{solution}

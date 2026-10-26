@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "path": "第26章_可编辑TeX与TikZ源码.zip",
+  "sha256": "75054973c9c1570881ecf4b320711376355ba1671def36c8a86dd60eccbdd319",
+  "files": 20,
+  "source_manifest": {
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch26-diagrams.tex": "7b1ffe9586b5bede1a7976003c8fb43cd0b8c0b5471bbf040f4ec1fb11b8a6f0",
+    "chapters/ch26-examples.tex": "d06856c823acc8911dc1578e04e542131593adfcb072bceddce8d9844ebce1f4",
+    "chapters/ch26-oscillator.tex": "adc4d552a005e18be7df0277037933f971501ceb8dce30d435f2b773a5d08e7d",
+    "chapters/ch26-practice.tex": "7616c8b76fb020c74a93c3d462d5feec89ae70ce73da161836c11fd6d164e860",
+    "chapters/ch26-radiation.tex": "e536f33d9c9efeadf1ecf100b5bab1290e4e19120ae53ee287f7bc5cb732b696",
+    "chapters/ch26-solutions.tex": "6af0499e6cb85f4afe4602f4f5822381dd2930819e4a8403295b8dea606a1bf3",
+    "chapters/ch26-spectrum.tex": "95498dcc6f8702800430cf9b3e1ce32cedfa19702aaff030542faa6bdd42cce1",
+    "chapters/ch26-waves.tex": "82245e6933cda1e5af32475c9580dc940ab678faafaf49d2b072086b803bd03b",
+    "chapters/ch26.tex": "aeed3b059da4fa2bcb19d9ac384b5814e2c43b877df9645da08db351b09edcc5",
+    "assets/ch26/angular.dat": "066279f621e45b23375d0015ff16092f6de3d7ec3901688c473286138d0684d8",
+    "assets/ch26/generate_data.py": "007111f477c022d047a43d98f6fb8533ab76338ec43b094ce714d566e763c3fc",
+    "assets/ch26/line.dat": "93c72037975f0e57f912bd5c5cf947acd9f33e7114c5e1c3d6524bb540923c3e",
+    "assets/ch26/lorentz.dat": "5bbae8849475b08524978c27ab09f1a23e39a322fc50ada9e3a435d3a6ee3ca7",
+    "assets/ch26/pulse.dat": "561a01a229b8fd262ef34206b5b79d0751206d153743350f6bf20586db6f1e88",
+    "main.tex": "ca9e1cf951c50e875f9e179a8f9ea018c5c233b5935f6ea28b36a5cb180f3239",
+    "training.tex": "7aac4911729345ef3fee0d8a56174e6b3c3ec8dd486d2a874b09d57ae3b84fb7",
+    "README.md": "55fd913e7544d489f0de4b59f45e957769d83bc4aa1807227cc43192fcf56d86",
+    "source-manifest.json": "9c761a4a3defcef403068c8eb3b982e85e36bce4c59fe15952bb229cf6367fb2"
+  },
+  "entry_points": [
+    "main.tex",
+    "training.tex"
+  ]
+}

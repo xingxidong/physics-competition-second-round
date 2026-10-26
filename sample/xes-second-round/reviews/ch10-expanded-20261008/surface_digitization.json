@@ -1,0 +1,231 @@
+{
+  "source": "兴趣二阶寒假班.pdf",
+  "physical_page": 41,
+  "original_figure": "2.19",
+  "source_png_sha256": "65bc2b6727a83240ba7ce25437ddcb6e735d5f276b8f1e1c21ca3afc599d1f5d",
+  "axes_pixels": {
+    "x280": 113,
+    "x560": 343,
+    "y0": 564,
+    "y30": 382
+  },
+  "points": [
+    {
+      "pixel": [
+        123.3529411764706,
+        388.0
+      ],
+      "temperature_K": 292.6,
+      "surface_tension_mN_m": 29.011
+    },
+    {
+      "pixel": [
+        131.72222222222223,
+        396.1111111111111
+      ],
+      "temperature_K": 302.79,
+      "surface_tension_mN_m": 27.674
+    },
+    {
+      "pixel": [
+        140.21052631578948,
+        404.36842105263156
+      ],
+      "temperature_K": 313.13,
+      "surface_tension_mN_m": 26.313
+    },
+    {
+      "pixel": [
+        148.35294117647058,
+        412.0
+      ],
+      "temperature_K": 323.04,
+      "surface_tension_mN_m": 25.055
+    },
+    {
+      "pixel": [
+        156.72222222222223,
+        419.8888888888889
+      ],
+      "temperature_K": 333.23,
+      "surface_tension_mN_m": 23.755
+    },
+    {
+      "pixel": [
+        164.5,
+        427.5
+      ],
+      "temperature_K": 342.7,
+      "surface_tension_mN_m": 22.5
+    },
+    {
+      "pixel": [
+        173.0,
+        435.5
+      ],
+      "temperature_K": 353.04,
+      "surface_tension_mN_m": 21.181
+    },
+    {
+      "pixel": [
+        181.27777777777777,
+        443.1111111111111
+      ],
+      "temperature_K": 363.12,
+      "surface_tension_mN_m": 19.927
+    },
+    {
+      "pixel": [
+        189.35294117647058,
+        450.0
+      ],
+      "temperature_K": 372.95,
+      "surface_tension_mN_m": 18.791
+    },
+    {
+      "pixel": [
+        197.72222222222223,
+        457.8888888888889
+      ],
+      "temperature_K": 383.14,
+      "surface_tension_mN_m": 17.491
+    },
+    {
+      "pixel": [
+        205.27777777777777,
+        465.1111111111111
+      ],
+      "temperature_K": 392.34,
+      "surface_tension_mN_m": 16.3
+    },
+    {
+      "pixel": [
+        213.6315789473684,
+        472.7894736842105
+      ],
+      "temperature_K": 402.51,
+      "surface_tension_mN_m": 15.035
+    },
+    {
+      "pixel": [
+        222.0,
+        479.7894736842105
+      ],
+      "temperature_K": 412.7,
+      "surface_tension_mN_m": 13.881
+    },
+    {
+      "pixel": [
+        230.27777777777777,
+        486.8888888888889
+      ],
+      "temperature_K": 422.77,
+      "surface_tension_mN_m": 12.711
+    },
+    {
+      "pixel": [
+        238.1578947368421,
+        493.1578947368421
+      ],
+      "temperature_K": 432.37,
+      "surface_tension_mN_m": 11.677
+    },
+    {
+      "pixel": [
+        246.27777777777777,
+        500.1111111111111
+      ],
+      "temperature_K": 442.25,
+      "surface_tension_mN_m": 10.531
+    },
+    {
+      "pixel": [
+        254.88888888888889,
+        506.72222222222223
+      ],
+      "temperature_K": 452.73,
+      "surface_tension_mN_m": 9.441
+    },
+    {
+      "pixel": [
+        263.1578947368421,
+        512.9473684210526
+      ],
+      "temperature_K": 462.8,
+      "surface_tension_mN_m": 8.415
+    },
+    {
+      "pixel": [
+        271.5882352941176,
+        519.1176470588235
+      ],
+      "temperature_K": 473.06,
+      "surface_tension_mN_m": 7.398
+    },
+    {
+      "pixel": [
+        279.1111111111111,
+        525.7222222222222
+      ],
+      "temperature_K": 482.22,
+      "surface_tension_mN_m": 6.31
+    },
+    {
+      "pixel": [
+        287.72222222222223,
+        531.1111111111111
+      ],
+      "temperature_K": 492.71,
+      "surface_tension_mN_m": 5.421
+    },
+    {
+      "pixel": [
+        295.7,
+        536.9
+      ],
+      "temperature_K": 502.42,
+      "surface_tension_mN_m": 4.467
+    },
+    {
+      "pixel": [
+        304.10526315789474,
+        542.578947368421
+      ],
+      "temperature_K": 512.65,
+      "surface_tension_mN_m": 3.531
+    },
+    {
+      "pixel": [
+        312.5,
+        548.0
+      ],
+      "temperature_K": 522.87,
+      "surface_tension_mN_m": 2.637
+    },
+    {
+      "pixel": [
+        320.22222222222223,
+        553.0555555555555
+      ],
+      "temperature_K": 532.27,
+      "surface_tension_mN_m": 1.804
+    },
+    {
+      "pixel": [
+        328.4117647058824,
+        557.1176470588235
+      ],
+      "temperature_K": 542.24,
+      "surface_tension_mN_m": 1.134
+    },
+    {
+      "pixel": [
+        337.0,
+        561.5
+      ],
+      "temperature_K": 552.7,
+      "surface_tension_mN_m": 0.412
+    }
+  ],
+  "precision": "从扫描点中心读取的近似坐标，约±1.3K、±0.17mN/m；未获取独立实验数据或原始测量误差。"
+}

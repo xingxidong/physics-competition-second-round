@@ -1,0 +1,54 @@
+\Espace{12\baselineskip}
+\begin{examplebox}{匀强电场与同向、反向偶极子的场线}
+真空匀强场为$E_0\hat z$。原点放点偶极子$p=s p_0\hat z$，
+$s=+1$或$-1$，$p_0>0$。求$r>0$内的电场线方程，
+并标出非源点处的零场位置。
+\Efig{e02q}{
+\begin{scope}\Eaxis\draw[->,DeepBlue,thick](0,-.5)--(0,.6)node[right]{$p$};
+\foreach \x in {-1.3,1.3}{\draw[->,TextGray](\x,-1)--(\x,1);}
+\node[below]at(0,-1.9){同向$s=+1$};\end{scope}
+\begin{scope}[xshift=6cm]\Eaxis\draw[->,DeepBlue,thick](0,.6)--(0,-.5)node[right]{$p$};
+\foreach \x in {-1.3,1.3}{\draw[->,TextGray](\x,-1)--(\x,1);}
+\node[below]at(0,-1.9){反向$s=-1$};\end{scope}
+}{两种场均轴对称，灰箭头给定外场方向。}
+\end{examplebox}
+\begin{solution}
+令$\kappa=p_0/(4\pi\epsilon_0)$，$\theta$从$+z$轴量起。
+图\ref{h4:fig:e02q}两种情形可统一为
+\[
+ E_r=(E_0+2s\kappa/r^3)\cos\theta,\qquad
+ E_\theta=(-E_0+s\kappa/r^3)\sin\theta,\qquad E_\varphi=0.
+\]
+场线在固定$\varphi$的子午面内，满足$\dd r/(r\dd\theta)=E_r/E_\theta$。
+为避免在零场点直接除以零，构造轴对称通量函数
+\[
+ \Psi(r,\theta)=\left(\frac{E_0r^2}{2}+\frac{s\kappa}{r}\right)\sin^2\theta.
+\]
+它满足$\partial_\theta\Psi=r^2\sin\theta E_r$、
+$\partial_r\Psi=-r\sin\theta E_\theta$，
+故沿场方向$\dd\Psi=0$，所求是$\Psi=C,\varphi=\varphi_0$。
+$C$的不同值给不同场线，方向再由$E$确定。
+
+\Efig{e02s}{
+\begin{scope}
+\draw[dashed](0,0)ellipse(1.1 and .3);\draw[->](0,-1.4)--(0,1.5)node[above]{$z$};
+\fill(-1.1,0)circle(2pt);\fill(1.1,0)circle(2pt);
+\node[below,align=center]at(0,-1.6){同向：赤道零场环\\$r=(\kappa/E_0)^{1/3}$};
+\end{scope}
+\begin{scope}[xshift=5.5cm]
+\draw[DeepBlue](0,0)circle(1.1);\draw[->](0,-1.5)--(0,1.5)node[above]{$z$};
+\fill(0,1.1)circle(2pt);\fill(0,-1.1)circle(2pt);
+\draw[->,DeepBlue](1.1,0)arc(0:55:1.1);
+\node[below,align=center]at(0,-1.6){反向：$\Psi=0$球面分界\\两极为零场点};
+\end{scope}
+}{解图：通量函数既给场线，也给两种拓扑不同的零场结构。}
+图\ref{h4:fig:e02s}左侧由$E_\theta=0$给$r^3=\kappa/E_0$，
+再由$E_r=0$给$\theta=\pi/2$，绕轴是一整条环。
+右侧只有轴上可能为零，$r^3=2\kappa/E_0$，对应两个极点。
+这时$r=(2\kappa/E_0)^{1/3}$整球面满足$\Psi=0$且$E_r=0$，
+场在球面上沿子午线切向流动，只有两极场强为零。
+不能把“某个分量为零”误认作整点零场。
+当$E_0\to0$时方程退为$r\propto\sin^2\theta$的偶极场线；
+远处则趋向与$z$轴平行，分别检查了近源和远处极限。
+\end{solution}
+

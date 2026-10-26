@@ -1,0 +1,473 @@
+{
+  "status": "passed",
+  "count": 85,
+  "checks": [
+    {
+      "name": "Klein Gordon plane wave dispersion",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Scalar Hamiltonian and momentum ratios",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Local phase covariance time derivative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Local phase covariance spatial derivative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gauge invariance E and B including time dependent gauge",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Noether continuity on superposed KG modes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Particle canonical momentum yields induction plus Lorentz term",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Helmholtz decomposition differential identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gaussian delta normalization all widths",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Gaussian delta action has correct narrow limit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Sinc kernel action on Gaussian equals finite Fourier window",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Integer Fourier modes orthogonality in comb construction",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Dipole distribution sign by finite signed charges",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Dipole plus uniform field stream function sign 1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Dipole plus uniform field stream function sign -1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Aligned dipole null ring and anti aligned axial zeros",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Cone solid angle independent spherical integration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Finite line potential by independent Coulomb integration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Spheroid surface density integrates Q: aeq=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Spheroid surface density integrates Q: aeq=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Oblate focal disk off axis potential",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Prolate and oblate capacitance sphere limits",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Thin disk capacitance limit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Grounded spheroid reciprocal charge limits",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "STF harmonic dimension from exact rank n=0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "STF harmonic dimension from exact rank n=1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "STF harmonic dimension from exact rank n=2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "STF harmonic dimension from exact rank n=3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "STF harmonic dimension from exact rank n=4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "STF harmonic dimension from exact rank n=5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "STF harmonic dimension from exact rank n=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Third Cartesian multipole components from kernel derivatives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Fourth Cartesian multipole trace cancellation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Neutral sphere dipole energy from finite charges",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Neutral sphere full force from finite charge images",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Neutral sphere torque from finite charge images",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Neutral sphere images obey zero total charge",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Neutral dipole far field factor four versus one",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Half space Dirichlet value and Neumann derivative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Half space Poisson kernel integrates one",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Sphere Dirichlet kernel zero at many boundary angles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Sphere Neumann line image equals multipole series",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Sphere Neumann normal derivative zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Sphere Neumann reciprocity numerical",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Split sphere potential from independent Poisson integral",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Grounded diameter line integral versus full series",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Cube center harmonic weights",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Concentric conductor capacitance Gram energy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Closed loop total current and antisymmetric moment",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Magnetic moment circle area",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Loop solid angle gradient gives exact axial Biot Savart",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Fixed current and flux force signs agree at same state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Superconducting coil exact flux and total energy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Magnetized sphere B normal and bound current jumps",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Superconducting hole finite pair exact B normal zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Free wire pair dipole limit direction",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Cavity line dipole boundary and uniform correction",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Steinmetz three patches exactly M cross n",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Three cylinder volume by independent wedge integral",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Two cylinder volume by independent cross sections",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Steinmetz magnetic moment independent surface integral",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Huang first equation from ionic local force",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Huang polarization equation self consistency",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Huang dielectric factorization and LST",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Crystal kinetic coordinate from reduced mass",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Fresnel boundary amplitudes and power conservation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "TM tangential convention gives Brewster zero",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Good conductor positive decay branch",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Vacuum stress divergence yields electric volume force",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "TE11 full Maxwell curls and divergences",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "TE11 four walls tangential E and normal B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "TE11 four surface charge current continuity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "TE11 positive Poynting power exact integration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "TM11 full Maxwell curls and divergences",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "TM11 four walls tangential E and normal B",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "TM11 four surface charge current continuity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "TM11 positive Poynting power exact integration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "TE00 Stokes obstruction",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Waveguide group and phase velocities product c squared",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Outgoing Helmholtz radial kernel solves away source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Dipole radiation angular integral",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Larmor instantaneous to harmonic average factor",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Binary tracefree quadrupole exact derivative coefficient",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Orbital chirp coefficient from energy loss and Kepler law",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Orbital versus gravitational wave frequency factor two",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "source_tex_sha256": {
+    "h4-boundaries.tex": "4516e60ac1459c8fb30d1310387b1bb223be475c54be63bfd835f6440a29b046",
+    "h4-diagrams.tex": "c327578e8dbcd5b7339c917c4c346aa79d7c22ef546d75cc33fe255e6cbd0910",
+    "h4-dielectrics.tex": "f23f8e87c3b7762581fd98948bb45a8262a11292218273ee0b063301710fffff",
+    "h4-e01.tex": "0dbfba9bedfd006ed61b43b9e294b1d974e5634ec24ff1318255da1c59960119",
+    "h4-e02.tex": "bd1dbafa13dde576f6bbeef2dec627143865828431996ec6e1229e9c84a06620",
+    "h4-e03.tex": "645ccca499df3815ee5ff0e4b265ecd91b71a6cecf45321ce5ed34ab794cc86e",
+    "h4-e04.tex": "3f6347974f448e0ef9ac9a01edb3336693d700285488a6a901cba93c6b6fa7ed",
+    "h4-e05.tex": "2276c06c105068fd5171e8e7379c2a95a874857966b38a83d85c342b622bafea",
+    "h4-e06.tex": "72e880e2ce142a0e96281549f472da858e02965709163ee974ea34409a644ff3",
+    "h4-e07.tex": "1b8a42d79c45d711127c74a84249392730d398a71560361503f46055fc12b448",
+    "h4-e08.tex": "15152428f48fd57b05cbb5f2a16612cdfbc2c15a4748ec0207bd962b6892e0a8",
+    "h4-e09.tex": "84a0b9ced595a68b5c44094c2a0b156dc044ce154744f6410f474d40e1e680e5",
+    "h4-e10.tex": "106af8d25ddc0b2fcfac9036c3a95eebea50824bfba53d7dc63511f5c7d45311",
+    "h4-e11.tex": "68a96f9d451a922b8284bf215361b587df4bb90870bc504512a6489e232a57eb",
+    "h4-e12.tex": "342ce9fab8bb6cd82a4fb9c2c69ade2dfd18bee3d1c3a8a021df738e092fe39d",
+    "h4-e13.tex": "c1996fb08f0e6dfaa4e630e095f51e982f683e7071a6bd94f106a78e1410e595",
+    "h4-e14.tex": "f72ab72e2b476583043dc59b02fec7f62c2534098aae06485b05ea61dd2a86a1",
+    "h4-e15.tex": "cedf0f39864fa83404cc0fdce650265a311f7b99c3e962feb7ef3e04fd152cea",
+    "h4-electrostatics.tex": "ca3ffbe030f075dc448d4a4b276daa8976ac5f8ec7a1c09dc3597ae3b28b0e9e",
+    "h4-gauge.tex": "a00af4ce70f039165086ead2576c4705f87cd86f5cdb9c6ae89bccea66230800",
+    "h4-guides.tex": "51b12d45c864fc43119bd35ca6807eaff22849d48d2354ecae50d87003af0caf",
+    "h4-magneticmatter.tex": "d41aaa41f563263b1942701102d300b68fcc350b8767c6f57ae2ab60a5bc3653",
+    "h4-magnetostatics.tex": "7cc5a6ad84b34fe89a5f2dec729e8e38102481e60c4a3a09dc0bae88249c4dbc",
+    "h4-multipoles.tex": "ea7429248d018e87d69409e46ab4bd0cb2ad860ffe7aa6b2795c42a5fcc4627e",
+    "h4-p01.tex": "29e2877935cfbcea1368c7f1a6e45e6a95363fc16a3c789aa23daacc8bca3e13",
+    "h4-p02.tex": "eb51f2876f8b194210d7dd53a79bf9bea8d56c2bccc8eeaaaa3e2b5b1b3e1942",
+    "h4-p03.tex": "794ce2954c0d26742930befae4bed91ee7e260fd7844a56c394e2bfced5b1a36",
+    "h4-p04.tex": "82ea95bfec42c0401d19f83bf9d649fa7a454c9a71d8abcd1467a41c03caf1d0",
+    "h4-p05.tex": "376c3f58e57162b29324c51af5662d126489cd33446a97078f150ac9cc73ce3a",
+    "h4-p06.tex": "8f20a7a0aa64ffb0dbd57d8d151ffe0e3adcd69c2bf041f5ef960e6f408f036e",
+    "h4-p07.tex": "08369a213407a0fd636a043d56f3a9fedbd36897bd6dd10db7eaf85b70e6223b",
+    "h4-p08.tex": "d393e80de172da727603582f1427d7673860b47feeb9915986382bfa5cd1ea93",
+    "h4-p09.tex": "6b0a3d70f116dc74ac15e56b5493da7957b6d887dd4336ad25224044730f96b1",
+    "h4-p10.tex": "e218df8b3bfd258738579c83b17a5d03661af988279d206d2f0aa20ee4c69584",
+    "h4-p11.tex": "d0f13ea758992f0c199b79d1fdcd4eef63ba88b14f33aa4192e737c014addb08",
+    "h4-p12.tex": "0ee65d5f6c86d0edde2f35b1ba896a6dffb65d7fdda241edb1b88c179750e3b4",
+    "h4-practice.tex": "707e6e1f803ae1c3546d888acccdb89173e0816f282b7cc1a689c371863a5648",
+    "h4-radiation.tex": "532b61470412365cb1e2bb818f8b8409c612478390526a19c27c12d84818c9fb",
+    "h4-waves.tex": "5b49ec590841568ab0a10c0ffb9607efecd3b33d636248dfcbae36f402cfa741",
+    "h4.tex": "e39c2adb16b3da0de30b53d0242d10584c4cc2dab2b3776f633b56c3685f6d3f"
+  }
+}

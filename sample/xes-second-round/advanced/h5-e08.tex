@@ -1,0 +1,58 @@
+\Ospace{15\baselineskip}
+\begin{examplebox}{交错膜的Bloch通带与禁带}
+折射率$n_1,n_2$、厚度$d_1,d_2$的透明非磁层无限交错，
+正入射。求传播与指数衰减的临界条件，并分析四分之一波厚度时的中心禁带。
+再说明有限层数的透射与无限周期结果的区别。
+\Ofig{e08q}{
+\foreach \j in {0,1,2}{\fill[PaleBlue](2*\j,0)rectangle(2*\j+.8,1.4);
+\fill[PaleGold](2*\j+.8,0)rectangle(2*\j+2,1.4);}
+\draw[->](-.6,.7)--(6.7,.7);
+\node[below]at(.4,-.1){$n_1d_1$};\node[below]at(1.4,-.1){$n_2d_2$};
+\draw[<->](0,1.8)--(2,1.8)node[midway,above]{$\Lambda=d_1+d_2$};
+}{一个周期的传递矩阵即可决定无限介质的Bloch指数。}
+\end{examplebox}
+\begin{solution}
+图\ref{h5:fig:e08q}取状态$(E,H)$，一个周期矩阵$P=P_2P_1$，
+$\det P=1$。Bloch条件$P\,v=\e^{\ii K\Lambda}v$，
+故
+\[
+ \cos K\Lambda=F=
+ \cos\delta_1\cos\delta_2-
+ \frac12\left(\frac{Y_1}{Y_2}+\frac{Y_2}{Y_1}\right)
+ \sin\delta_1\sin\delta_2,\quad
+ \delta_j=\frac{\omega n_jd_j}{c}.
+\]
+无损时$F$实。$|F|<1$对应实$K$的通带；$|F|>1$给一增长、一衰减的Bloch支，
+半无限被动介质选向内衰减支；$F=\pm1$是带边。
+这里禁止的是无限体中的实波数传播，不是说任意有限膜的透射严格为零。
+
+四分之一波设计$n_1d_1=n_2d_2=\lambda_0/4$，
+在$\lambda_0$有$\delta_1=\delta_2=\pi/2$，
+$F=-\tfrac12(n_1/n_2+n_2/n_1)\le-1$。
+只有$n_1\ne n_2$才严格落在禁带。
+\Ofig{e08s}{
+\draw[->](0,0)--(6,0)node[right]{$\omega$};
+\draw[->](0,-1.7)--(0,1.4)node[above]{$F$};
+\draw[dashed](0,-1)--(5.6,-1)node[right]{$-1$};
+\draw[dashed](0,1)--(5.6,1)node[right]{$+1$};
+\draw[DeepBlue,thick]plot[domain=0:5.5,samples=100](\x,{1-2.25*sin(30*\x)^2});
+\draw(3,.07)--(3,-.07)node[above=3pt]{$\omega_0$};
+\node at(3.5,-1.6){$F<-1$：取衰减支};
+}{解图：取$n_1/n_2=2$且光学厚度相等，绘制精确迹函数$F=1-\tfrac94\sin^2[\pi\omega/(2\omega_0)]$。低频端从$F=1$进入通带。}
+若两层光学厚度相等，令$\delta=\pi\omega/(2\omega_0)$，
+$F=1-(1+\zeta)\sin^2\delta$，
+$\zeta=(n_1/n_2+n_2/n_1)/2$。
+第一禁带边缘由$F=-1$给$\sin^2\delta=2/(1+\zeta)$。
+记$r_c=|n_1-n_2|/(n_1+n_2)$，
+则$2/(1+\zeta)=4n_1n_2/(n_1+n_2)^2=1-r_c^2$。
+令$\varphi=\arcsin r_c$，两带边为$\delta_\pm=\pi/2\pm\varphi$。
+由$\omega/\omega_0=2\delta/\pi$，两边相减得相对频宽
+\[
+ \frac{\Delta\omega}{\omega_0}
+ =\frac4\pi\arcsin\left|\frac{n_1-n_2}{n_1+n_2}\right|.
+\]
+图\ref{h5:fig:e08s}的通禁带还可用多周期矩阵验证。
+有限$N$周期应计算$P^N$再与入、出射导纳匹配；
+会有带边干涉、有限透射和端面失配。若$n_1=n_2$，
+$F=\cos(\delta_1+\delta_2)$，禁带消失，提供均匀介质极限检查。
+\end{solution}

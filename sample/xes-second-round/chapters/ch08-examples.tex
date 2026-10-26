@@ -1,0 +1,162 @@
+\section{方法例题}
+\label{r2ch08:sec:examples}
+
+\begin{examplebox}{非定常速度场中的流线与迹线}
+\FullEightBindNextFigure{full:c08:q:ex:001}
+
+二维流场为 $v_x=U,v_y=at$，其中 $U,a>0$ 为常量。求时刻 $t_0$ 的流线和从原点在 $t=0$ 出发的质元迹线，判断是否不可压缩，并求该质元加速度。
+\label{r2ch08:ex:001}
+
+\FullEightUnsteadyQ
+\begin{solution}
+\FullEightBindNextFigure{full:c08:s:ex:001}
+结合题设图~\ref{full:c08:q:ex:001}与解答图~\ref{full:c08:s:ex:001}，题图的箭头只属于固定时刻，解答图在同一个点比较直线与抛物线；直线给当前方向，曲线则累积了此前随时间改变的速度。
+
+
+画流线时先固定时间，$\dd y/\dd x=at_0/U$，积分为 $y=(at_0/U)x+C$，它是一族平行直线。求迹线时则必须让时间前进：$\dot x=U,\dot y=at$，以初始位置为原点积分，得 $x=Ut,y=at^2/2$；消去时间为 $y=ax^2/(2U^2)$。流线为直线，迹线为抛物线，不能互换。
+\figUnsteady
+所有速度分量都与位置无关，所以 $\nabla\cdot\vect v=0$，不可压缩条件成立。对流加速度为零，局部加速度为 $(0,a)$，故 $D\vect v/Dt=a\uvec y$。若流体无黏、忽略外力，欧拉方程还要求 $\partial_xp=0,\partial_yp=-\rho a$，压强可写为 $p=p_*(t)-\rho ay$。不可压缩和非定常可以同时成立；不可压缩并不要求流线固定。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{旋转液体的自由面与伯努利常数}
+\FullEightBindNextFigure{full:c08:q:ex:002}
+
+半径 $R$ 的圆柱容器内装有平均深度为 $H$ 的均匀液体。容器绕竖直轴以角速度 $\Omega$ 匀速转动，液体已随容器作刚体转动，自由面上压强为 $p_a$。求自由面形状和内部压强，并说明能否在不同半径间直接使用同一个伯努利常数。假设整个底部仍被液体覆盖。
+\label{r2ch08:ex:002}
+
+\FullEightBucketQ
+\begin{solution}
+\FullEightBindNextFigure{full:c08:s:ex:002}
+结合题设图~\ref{full:c08:q:ex:002}与解答图~\ref{full:c08:s:ex:002}，题图的水平面确定体积，解答图中的旋转后液面确定压强边界；平均深度要用圆环面积 $2\pi r\,\dd r$ 加权，不能对直径剖面作线平均。
+
+
+质元的环向速度为 $v_\theta=\Omega r$，径向加速度为 $-\Omega^2r$，竖直加速度为零。于是 $\partial_rp=\rho\Omega^2r,\partial_zp=-\rho g$，积分为 $p=C+\rho\Omega^2r^2/2-\rho gz$。在自由面 $z=h(r)$ 上 $p=p_a$，所以
+\[
+ h(r)=h_0+\frac{\Omega^2r^2}{2g}.
+\]
+旋转前后的液体体积相同：$\int_0^R2\pi rh(r)\dd r=\pi R^2H$。将上式代入，得 $h_0+\Omega^2R^2/(4g)=H$，故
+\[
+ \boxed{h(r)=H+\frac{\Omega^2}{2g}\left(r^2-\frac{R^2}{2}\right)},
+ \qquad \boxed{p(r,z)=p_a+\rho g[h(r)-z]}.
+\]
+\figRotatingBucket
+底部全部湿润的条件是 $h_0=H-\Omega^2R^2/(4g)>0$；容器还需足够高，避免边缘溢出。这些条件不满足时，体积约束的积分区域必须改变。
+
+同一条环形流线上，$r,z,v,p$ 都保持不变，伯努利量自然恒定；跨半径时 $v^2/2+p/\rho+gz=C/\rho+\Omega^2r^2$，随 $r$ 改变。因为 $\nabla\times\vect v=2\Omega\uvec z\ne0$，不能把各流线的常数等同。刚体转动的应变率为零，已达到这一状态的液体也不会仅因转动而产生剪切黏性耗散。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{文丘里管与压差计}
+\FullEightBindNextFigure{full:c08:q:ex:003}
+
+水平文丘里管两截面面积为 $A_1>A_2$，流体密度为 $\rho$，流动定常、无黏且截面速度均匀。同一高度的两个静压孔接到装有密度 $\rho_m>\rho$ 的液体的 U 形压差计上，压差计两界面高度差为 $h$。求体积流量。若截面1另接皮托管，其停滞压与静压的差是多少？
+\label{r2ch08:ex:003}
+
+\FullEightVenturiQ
+\begin{solution}
+\FullEightBindNextFigure{full:c08:s:ex:003}
+结合题设图~\ref{full:c08:q:ex:003}与解答图~\ref{full:c08:s:ex:003}，题图把同高静压孔和迎流皮托口分开，解答图的两根引压管也连接在同一管轴高度；两重液界面的高度差经过轻液柱修正后才是静压差。
+
+
+在解答图中把两个取压孔高度记为 $z_0$，左、右重液界面高度记为 $z_L,z_R$，其中 $h=z_R-z_L>0$。从静压孔沿静止轻液柱向下，有
+\[
+ p_L=p_1+\rho g(z_0-z_L),\qquad p_R=p_2+\rho g(z_0-z_R).
+\]
+同一重液中 $p_L-p_R=\rho_mg(z_R-z_L)$，而前两式相减给出 $p_L-p_R=p_1-p_2+\rho gh$。两者相等，故 $p_1-p_2=(\rho_m-\rho)gh$，不能直接写成 $\rho_mgh$。
+\figVenturi
+连续性给 $v_1=Q/A_1,v_2=Q/A_2$；两截面等高，伯努利式给
+\[
+ p_1-p_2=\frac\rho2Q^2\left(\frac1{A_2^2}-\frac1{A_1^2}\right).
+\]
+所以
+\[
+ \boxed{Q=\frac{A_1A_2}{\sqrt{A_1^2-A_2^2}}
+ \sqrt{\frac{2(\rho_m-\rho)gh}{\rho}}}.
+\]
+根号内量纲为速度平方，前面的面积因子量纲为面积。面积差越小，相同流量所引起的压差越小，因而两截面几乎相等时测量会对误差敏感。
+
+皮托管把同一流线上的流体近似减速到零，因此 $p_{\rm stop}-p_1=\rho v_1^2/2=\rho Q^2/(2A_1^2)$。静压孔测当地静压，皮托管正对来流的口测停滞压，两者所代表的量应先分清。实际装置还需标定流量系数，不能把理想公式当作任何管路的精确结果。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{平板间的压差流与拖曳流}
+\FullEightBindNextFigure{full:c08:q:ex:004}
+
+两平板间距 $d$、宽度 $b\gg d$，下板静止，上板沿 $+x$ 方向以速度 $V>0$ 运动。不可压缩牛顿流体作定常、充分发展的单向层流，轴向压强梯度为 $\dd p/\dd x=-G$，$G$ 可正可负。求速度分布和流量，并求逆压差使下板附近出现回流的条件。
+\label{r2ch08:ex:004}
+
+\FullEightPlateQ
+\begin{solution}
+\FullEightBindNextFigure{full:c08:s:ex:004}
+结合题设图~\ref{full:c08:q:ex:004}与解答图~\ref{full:c08:s:ex:004}，题图规定上下板的速度，解答图画出净流量为零时的一个真实剖面；负向箭头与正向箭头的面积积分相消，并不要求每一层静止。
+
+
+单向且充分发展意味着 $\vect v=(v(y),0,0)$，对流项为零。轴向运动方程化为 $0=G+\eta v''(y)$，积分得到 $v'(y)=-Gy/\eta+C_1$、$v(y)=-Gy^2/(2\eta)+C_1y+C_2$。下板条件 $v(0)=0$ 给 $C_2=0$；上板条件 $v(d)=V$ 给 $C_1=V/d+Gd/(2\eta)$，所以
+\[
+ \boxed{v(y)=\frac{V}{d}y+\frac{G}{2\eta}y(d-y)}.
+\]
+第一项由上板拖动，第二项由压差推动；它们可以相加，是这一约化方程线性的结果。不是一般非线性流场都能如此叠加。截面积分为
+\[
+ \boxed{Q=b\int_0^dv(y)\dd y=b\left(\frac{Vd}{2}+\frac{Gd^3}{12\eta}\right)}.
+\]
+\figPlateProfile
+若 $G<0$，逆压差阻碍正向流动。靠近下板，$v(y)=[V/d+Gd/(2\eta)]y+O(y^2)$，所以出现负速度的条件为 $G<-2\eta V/d^2$。平均流量为零却要求 $G=-6\eta V/d^2$，比局部回流阈值更强。此时上部向前、下部向后，净流量为零而各层仍在运动。
+
+下板附近剪应力为 $\eta v'(0)=\eta V/d+Gd/2$；在回流阈值它先变为零，再改变方向。这与局部速度剖面吻合。代入 $G=0$ 得线性剪切流；代入 $V=0$ 得平板间的抛物线压差流，均满足边界条件。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{小球沉降的终速与接近终速的过程}
+\FullEightBindNextFigure{full:c08:q:ex:005}
+
+半径 $a$、密度 $\rho_s$ 的小球从静止开始，在密度 $\rho<\rho_s$、黏度 $\eta$ 的液体中下落。球距壁面很远，雷诺数很小。求终速；再在 $\rho_s\gg\rho$、忽略流体附加质量及非定常历史效应的准稳态阻力模型中，求速度与下落距离随时间的变化。
+\label{r2ch08:ex:005}
+
+\FullEightBallQ
+\begin{solution}
+\FullEightBindNextFigure{full:c08:s:ex:005}
+结合题设图~\ref{full:c08:q:ex:005}与解答图~\ref{full:c08:s:ex:005}，题图中的释放点对应 $t=0$，解答受力图则适用于下沉中的一般时刻；向上的阻力随速率增长，直到与重力减浮力平衡。
+
+
+取向下为正，球的体积为 $V_s=4\pi a^3/3$，质量为 $m_s=\rho_sV_s$。重力向下、浮力和阻力向上，所以 $m_s\dot U=(\rho_s-\rho)V_sg-6\pi\eta aU$。终速时左端为零，得到
+\[
+ \boxed{U_\infty=\frac{2a^2(\rho_s-\rho)g}{9\eta}}.
+\]
+\figStokesBall
+令 $\tau=m_s/(6\pi\eta a)=2\rho_sa^2/(9\eta)$，运动方程成为 $\dot U+(U/\tau)=U_\infty/\tau$。乘积分因子 $e^{t/\tau}$，有 $\dd(Ue^{t/\tau})/\dd t=(U_\infty/\tau)e^{t/\tau}$。从0积到 $t$ 并使用 $U(0)=0$，得到 $Ue^{t/\tau}=U_\infty(e^{t/\tau}-1)$；再由 $s(t)=\int_0^tU(t')\dd t'$ 积分，得
+\[
+ \boxed{U(t)=U_\infty(1-e^{-t/\tau})},
+ \qquad \boxed{s(t)=U_\infty[t-\tau(1-e^{-t/\tau})]}.
+\]
+短时 $U\simeq U_\infty t/\tau=(1-\rho/\rho_s)gt$，符合只由重力减浮力产生的初始加速度；长时速度趋于终速，位移逐渐接近匀速直线。
+
+求得终速后，要反查 $2aU_\infty/\nu\ll1$。球半径增加会同时增大终速和雷诺数，故斯托克斯模型不能任意放大使用。上述瞬态曲线采用准稳态阻力；极初始时刻的真实流体尚在调整，若球密度与液体密度相近，附加质量和历史效应不能由这条指数曲线准确描述。
+\end{solution}
+\end{examplebox}
+
+\begin{examplebox}{直角弯管的支承反力}
+\FullEightBindNextFigure{full:c08:q:ex:006}
+
+水平直角弯管将密度 $\rho$ 的流体从 $+x$ 方向转向 $+y$ 方向，入口和出口面积为 $A_1,A_2$，体积流量为 $Q$，出口对大气敞开。忽略重力和损失，进出口速度均匀。求入口表压 $p_1'$ 和流体对弯管的水平合力。
+\label{r2ch08:ex:006}
+
+\FullEightElbowQ
+\begin{solution}
+\FullEightBindNextFigure{full:c08:s:ex:006}
+结合题设图~\ref{full:c08:q:ex:006}与解答图~\ref{full:c08:s:ex:006}，题图规定俯视下的两个流向，解答图圈出管内水；入口压力与壁面力一同进入水的动量方程，再反向才得到水对管的力。
+
+
+先由连续性确定 $U_1=Q/A_1,U_2=Q/A_2$。伯努利关系给 $p_1'=\rho(U_2^2-U_1^2)/2$；如果出口面积比入口大，入口表压也可以为负，这不等于绝对压强为负。
+\figElbow
+以管内水为固定控制体，壁面对水的合力记为 $\vect F_w$。入口压力向 $+x$，出口表压为零，因此动量定理为
+\[
+ \vect F_w+p_1'A_1\uvec x=\rho Q(U_2\uvec y-U_1\uvec x).
+\]
+水对管壁的力与 $\vect F_w$ 相反，故
+\[
+ \boxed{\vect F_{\rm water\to pipe}=(p_1'A_1+\rho QU_1)\uvec x-\rho QU_2\uvec y}.
+\]
+其中 $\rho QU$ 是动量通量，单位为力。维持弯管静止的支承反力与该力相反。若 $A_1=A_2=A$，入口表压为零，合力简化为 $\rho Q^2(\uvec x-\uvec y)/A$，大小为 $\sqrt2\rho Q^2/A$。若只用水速改变的动量项而漏掉入口压力项，面积不等时就会求错支承力。
+\end{solution}
+\end{examplebox}

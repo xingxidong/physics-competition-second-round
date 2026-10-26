@@ -1,0 +1,118 @@
+\section{流体：局部守恒、涡量与黏滞边界}
+\subsection{欧拉描述、随体导数与质量守恒}
+流体可用质元位置$\vect r(\vect a,t)$的拉格朗日描述，也可用固定空间点上的
+$\rho(\vect r,t),\vect v(\vect r,t)$的欧拉描述；两种描述都能使用，选择取决于问题。
+沿运动质元应用链式法则，得到
+\[
+ \frac D{Dt}=\partial_t+\vect v\cdot\nabla.
+\]
+固定区域内的质量变化等于边界流入，使用散度定理得
+\[
+ \partial_t\rho+\nabla\cdot(\rho\vect v)=0,\qquad
+ \frac{D\rho}{Dt}=-\rho\nabla\cdot\vect v.
+\]
+不可压缩的基本运动学条件是$D\rho/Dt=0$，因而$\nabla\cdot\vect v=0$；
+它允许随质元保持的空间密度差。若再假设初始均匀，才有$\rho$为全局常数。
+流线是瞬时速度场的切线，迹线是质元经历的路径，仅在定常流动中二者重合。
+
+记$G_{ij}=\partial_jv_i$，拆成
+$D=(G+G^{\mathsf T})/2$与$W=(G-G^{\mathsf T})/2$，
+再定义偏应变率$D'=D-(\nabla\cdot\vect v)1/3$。
+其迹严格为零。涡量$\vect\omega=\nabla\times\vect v$满足
+$W\vect a=(\vect\omega/2)\times\vect a$，所以局部刚性转动角速度是涡量的一半。
+简单剪切$v_x=\dot\gamma y$同时有应变与旋转，不能用涡量把它全看成刚性旋转。
+
+\subsection{动量、热学与本构方程如何闭合}
+从质元动量平衡得到
+\[
+ \rho\frac{D\vect v}{Dt}=\nabla\cdot\sigma+\rho\vect b,\qquad
+ \partial_t(\rho v_i)+\partial_j(\rho v_iv_j-\sigma_{ij})=\rho b_i .
+\]
+惯例把压强$p>0$定义为压缩，所以理想流体$\sigma=-p\,1$，
+欧拉方程为$\rho D\vect v/Dt=-\nabla p+\rho\vect b$。
+密度场、速度场、热状态与压强相互联系，质量方程和动量方程之外还需能量方程及状态方程。
+守恒方程与材料本构是不同层次，不能把所有关系统称本构。
+
+对比内能$u$、热通量$\vect q$，无化学源时的局部热学关系为
+\[
+ \rho\frac{Du}{Dt}=-p\nabla\cdot\vect v+\tau:D-\nabla\cdot\vect q+\rho r,
+ \quad \sigma=-p\,1+\tau.
+\]
+其中$r$为单位质量加热率。动量方程点乘$\vect v$与此式相加，
+令$w=\rho(u+v^2/2)$，便得到
+\[
+ \partial_tw+\nabla\cdot[(w+p)\vect v-\tau\cdot\vect v+\vect q]
+ =\rho\vect b\cdot\vect v+\rho r .
+\]
+压强功把内能与宏观动能联系起来；忽略黏性、热流及热源时，右侧仅剩外力功。
+等熵关系$\dd u=-p\,\dd(1/\rho)$来自热力学，不是质量守恒的另一种写法。
+不可压缩使压缩功消失，但黏性发热仍可存在，温度也仍可能通过黏度影响流动。
+
+\subsection{环流、正压条件与伯努利积分}
+正压流体满足$\rho=\rho(p)$或$p=p(\rho)$；一般状态方程$\rho(p,T)$本身并不意味着正压。
+若$\vect b=-\nabla\Phi$为保守体力、流体无黏性且正压，
+定义$h(p)=\int\dd p/\rho(p)$，欧拉方程变为
+$D\vect v/Dt=-\nabla(h+\Phi)$。
+对随流体运动的闭曲线求环流导数，线元本身的变化给额外全微分
+$\oint\dd(v^2/2)=0$，于是$\dd\oint\vect v\cdot\dd\vect l/\dd t=0$。
+环路必须是同一批质元构成的物质环路；有激波、黏性或斜压源时不沿用此结论。
+
+取欧拉方程旋度并用
+$(\vect v\cdot\nabla)\vect v=\nabla(v^2/2)-\vect v\times\vect\omega$，
+得到一般无黏性涡量方程
+\[
+ \frac{D\vect\omega}{Dt}
+ =(\vect\omega\cdot\nabla)\vect v-(\nabla\cdot\vect v)\vect\omega
+ +\frac{\nabla\rho\times\nabla p}{\rho^2}.
+\]
+正压时最后一项为零，且
+$D(\vect\omega/\rho)/Dt=(\vect\omega/\rho\cdot\nabla)\vect v$。
+这揭示涡线的拉伸与密度压缩的不同作用。局部无旋场可写$\vect v=\nabla\Psi$；
+多连通区域还需环流条件，不能只看旋度为零。
+
+对无旋正压流，积分欧拉方程得
+$\partial_t\Psi+v^2/2+h+\Phi=C(t)$。
+定常流中即使有旋，点乘速度也给同一条流线上
+$v^2/2+h+\Phi=\text{常数}$。若等熵，$h=u+p/\rho$；常密度时可取$h=p/\rho$。
+图\ref{h1:fig:t07}的不同流线在有旋场中不必有同一常数。
+\Hfig{t07}{
+ \draw[->,DeepBlue](0,0)..controls(1,.5)and(3,-.3)..(4,.3);
+ \draw[->,DeepBlue](0,1)..controls(1,1.5)and(3,.7)..(4,1.3);
+ \node at(2,2){同一流线：$B$恒定};\node at(2,-.6){不同流线：须另外检验无旋条件};
+}{伯努利积分沿流线使用；其常数的范围有明确条件。}
+无环流、无分离、对称势流的圆柱或球绕流，积分压力得到零阻力。
+这类达朗贝尔佯谬说明无黏性滑移边界遗漏了边界层与尾迹机制，不代表真实流体没有阻力。
+\input{advanced/h1-e17.tex}
+\subsection{牛顿黏性、纳维—斯托克斯与尺度}
+各向同性牛顿流体在线性应变率下取
+\[
+ \sigma=-p\,1+2\eta D'+\zeta(\nabla\cdot\vect v)1 .
+\]
+$\eta$为动力黏度，$\nu=\eta/\rho$为运动黏度，
+$\zeta$是体积黏度；需$\eta,\zeta\ge0$才保证
+$\tau:D=2\eta D':D'+\zeta(\nabla\cdot\vect v)^2\ge0$。
+若系数为常数，
+\[
+ \rho D\vect v/Dt=-\nabla p+\eta\nabla^2\vect v
+ +(\zeta+\eta/3)\nabla(\nabla\cdot\vect v)+\rho\vect b .
+\]
+常密度不可压缩时最后的梯度散度项消失，压强则作为保证无散的约束量确定。
+图\ref{h1:fig:t08}的简单剪切给$\sigma_{xy}=\eta\,\dd v_x/\dd y$；
+互易的$\sigma_{yx}$保证局部角动量平衡，并不表示同一面上有两个相反力。
+\Hfig{t08}{\Hflow\node at(6,1){$\tau=\eta U/H$};}{两平板间的线性剪切；速度梯度进入切应力。}
+黏性边界一般取无滑移$\vect v=\vect V_{\rm wall}$，理想势流只要求不穿透。
+二者不能在同一边界上随意互换。用速度$U$、长度$L$比较惯性与黏性，
+雷诺数$\mathrm{Re}=\rho UL/\eta$；$\mathrm{Re}\ll1$时可忽略对流惯性，
+但“流动定常”并不自动意味着惯性为零。
+
+在长直圆管中设$v_z=v(r)$，轴向压强梯度为常数，边界$v(R)=0$。
+方程$\eta(r^{-1}(rv')')=\dd p/\dd z=-\Delta p/L$。
+乘$r$积分，得$rv'=-\Delta p\,r^2/(2\eta L)+C_1$；
+轴心速度有限排除$\ln r$项，故$C_1=0$。
+再积分并用$v(R)=0$，得到
+$v(r)=\Delta p(R^2-r^2)/(4\eta L)$，
+$Q=\pi R^4\Delta p/(8\eta L)$。
+层流充分发展、无滑移及端部可忽略是这个泊肃叶关系的条件。
+半径$a$小球的斯托克斯阻力$6\pi\eta aU$则来自三维爬流边值问题；
+其适用条件是$\rho Ua/\eta\ll1$，不能直接套给长圆柱或狭缝活塞。
+\input{advanced/h1-e18.tex}

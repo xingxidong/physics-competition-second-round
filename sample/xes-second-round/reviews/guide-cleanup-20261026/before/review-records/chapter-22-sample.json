@@ -1,0 +1,75 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "chapter": 22,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 10,
+    "practices": 24,
+    "solutions": 34,
+    "figures": 82,
+    "training_figures": 24
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch22-diagrams.tex": "f4d84e67907fe6b93447eb48627c12dc6151a1f421211a1c773586c56c062783",
+    "chapters/ch22-examples.tex": "1ed9b23cd1c43fa8ec18d034d08f718bf16ffad974ad154fed80d8d4b27f4bc0",
+    "chapters/ch22-foundations.tex": "e54c1ae573678fa75679991359684cd0eb26505f87698e16745aee340cf83fd3",
+    "chapters/ch22-matrix.tex": "aed8483e6a889e174b7eff1ff5e92a88c9d14142b6df4722861e9054b4ce5673",
+    "chapters/ch22-practice.tex": "50ff6dbd4f0299d7d3e78dc40ab812826a55261c7988896fbebe9bef9b2a694d",
+    "chapters/ch22-review-figures.tex": "8673b657244c49cd1477eb1138bfb7d34559557ba1108c3cb94807a962561a2a",
+    "chapters/ch22-solutions.tex": "99bc92273e6ae46785813ed96cd8ab44b714249a1591e50372fdaf905649e9de",
+    "chapters/ch22-systems.tex": "b798e74cf0a170db99e30182034466d46365018df4b92cacb4449fa3a17d9bc5",
+    "chapters/ch22.tex": "36a356e9838a1642021e9893c10d4bede638ad8b5ad8f139602feec3bb48dd4c",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第22章_光学成像_含详解.pdf",
+      "sha256": "f1299cc99d45637868979582f5e9ac298f040672fa5afcc3fe7cc00ba7cf5d09",
+      "pages": 50,
+      "figures": 82,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第22章_光学成像_无解答.pdf",
+      "sha256": "8f18f30100eae7293bc07838adef791482bea5f54ffdc1e6d6992c2783168bcc",
+      "pages": 12,
+      "figures": 24,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第22章_可编辑TeX与TikZ源码.zip",
+    "sha256": "8b90cf3ad5990c666b487a36586689d212d9d10825e5f99ebe04ba66460f49a7",
+    "files": 14,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/22/independent_checks.json"
+  },
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/chapter-22-sample.json",
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/22/visual_editorial_review.json": "b6f1b79ee00d237b27f0c3ebb1b31f208d9a24f432838d62edf3ef388d08ff28",
+    "reviews/fullbook-figure-solution-20261024/22/pdf_checks.json": "bcb5b899e632bfa8b143e2adbeccba66994da1bd3dc46b1211f3bd97260e2191",
+    "reviews/fullbook-figure-solution-20261024/22/independent_checks.json": "7642cbfaa51648cb0489d4b3a7ff1731eeaf23d471c8e519870f3fead6e64e12",
+    "reviews/fullbook-figure-solution-20261024/packages/22-package.json": "1c0ed2c35e6a27f61fa349da95104305485af9077e3d75517a1798754d80f7fe"
+  },
+  "visual_review": "reviews/fullbook-figure-solution-20261024/22/visual_editorial_review.json",
+  "unresolved_findings": [],
+  "release_status": "ready",
+  "review_scope": "更正浸水功率比与焦距比混用，展开系统矩阵、两位置条件、变倍消元及曲面项；重画实际反射和相位光路。",
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/22/visual_editorial_review.json"
+}

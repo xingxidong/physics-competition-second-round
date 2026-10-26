@@ -1,0 +1,67 @@
+\Kspace{11\baselineskip}
+\begin{examplebox}{固定粒子数的低温费米气体热容}
+三维非相对论理想费米气体的态密度$g(\epsilon)=C\sqrt\epsilon$，
+零温费米能量为$\epsilon_F$。在$kT\ll\epsilon_F$、$N,V$固定时，
+求$\mu(T)$与$U(T)$到$T^2$阶，并求$C_V$的首项。
+\Kfig{e11q}{
+\draw[->](0,0)--(4.4,0)node[right]{$\epsilon$};
+\draw[->](0,0)--(0,2)node[above]{$f(\epsilon)$};
+\draw[dashed](0,1.5)--(2,1.5)--(2,0);
+\draw[DeepBlue,thick,domain=0:4,samples=90]plot({\x},{1.5/(1+exp(3.5*(\x-2)))});
+\draw[<->](1.6,1.85)--(2.4,1.85)node[midway,above]{$\sim kT$};
+\node[below]at(2,0){$\epsilon_F$};
+}{加热只显著改变费米面附近的占据，但化学势也随温度调整。}
+\end{examplebox}
+\begin{solution}
+图\ref{h2:fig:e11q}的台阶被宽度$kT$的平滑区替代。
+对在$\mu$附近光滑的函数$\varphi$，
+把$\epsilon=\mu+kTx$后，将费米分布减去零温台阶，得到
+\[
+ \int_0^\infty\varphi(\epsilon)f(\epsilon)\dd\epsilon
+ =\int_0^\mu\varphi(\epsilon)\dd\epsilon
+ +\frac{\pi^2}{6}(kT)^2\varphi'(\mu)+\order(T^4).
+\]
+具体地，在本段令$f(x)=1/(\e^x+1)$，则差分函数$f(x)-\Theta(-x)$是奇函数，
+$\varphi(\mu+kTx)=\varphi(\mu)+kTx\varphi'(\mu)+\cdots$中的常数项积分为零，
+一次项给$2(kT)^2\varphi'(\mu)\int_0^\infty x/(\e^x+1)\dd x$。
+展开$(\e^x+1)^{-1}=\sum_{\ell\ge1}(-1)^{\ell-1}\e^{-\ell x}$，
+该积分为$\sum_{\ell\ge1}(-1)^{\ell-1}/\ell^2
+=(1-2^{-1})\zeta(2)=\pi^2/12$，于是得到$\pi^2/6$；
+
+下边界改为负无穷的误差在$\mu/(kT)\gg1$时指数小。
+将$\varphi=g=C\sqrt\epsilon$用于粒子数，得到
+\[
+ N=\frac23C\mu^{3/2}+\frac{\pi^2}{12}C(kT)^2\mu^{-1/2},
+ \qquad
+ \mu=\epsilon_F\left[1-\frac{\pi^2}{12}
+ \left(\frac{kT}{\epsilon_F}\right)^2+\order(T^4)\right].
+\]
+这里余项中的$T$阶数以固定能标$\epsilon_F/k$无量纲化理解。
+\Kfig{e11s}{
+\draw[->](0,0)--(4.2,0)node[right]{$T$};
+\draw[->](0,0)--(0,2)node[above]{$C_V$};
+\draw[DeepBlue,thick](0,0)--(3.3,1.6);
+\node[above,rotate=25]at(2.2,1.15){$\frac{\pi^2Nk^2}{2\epsilon_F}T$};
+\node[below]at(2,-.35){仅在$T\ll T_F=\epsilon_F/k$适用};
+}{解图：可激发能层的厚度正比于温度，使电子热容线性趋于零。}
+对能量改取$\varphi=\epsilon g=C\epsilon^{3/2}$：
+\[
+ U=\frac25C\mu^{5/2}+\frac{\pi^2}{4}C(kT)^2\mu^{1/2}.
+\]
+必须把刚求得的$\mu(T)$代入，而不是直接固定$\mu=\epsilon_F$。
+若记$\delta\mu=-\pi^2(kT)^2/(12\epsilon_F)$，
+第一项的变化为$C\epsilon_F^{3/2}\delta\mu
+=-\pi^2C(kT)^2\epsilon_F^{1/2}/12$；
+与第二项的$+\pi^2C(kT)^2\epsilon_F^{1/2}/4$相加，
+净值为$+\pi^2C(kT)^2\epsilon_F^{1/2}/6$。
+再用$C\epsilon_F^{3/2}=3N/2$，得到
+\[
+ U=\frac35N\epsilon_F+\frac{\pi^2}{4}
+ \frac{N(kT)^2}{\epsilon_F}+\order(T^4),\qquad
+ C_V=\frac{\pi^2}{2}Nk\,\frac{kT}{\epsilon_F}+\order(T^3).
+\]
+图\ref{h2:fig:e11s}的斜率因而确定。
+金属测得的总热容还包括晶格等贡献，这里只计算近独立电子部分。
+忽略固定粒子数引起的化学势移动，会把$T^2$能量系数算大。
+\end{solution}
+

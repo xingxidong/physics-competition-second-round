@@ -1,0 +1,45 @@
+\Hspace{10\baselineskip}
+\begin{examplebox}{显含时间的振子与长时间能量变化}
+先把$L=m\dot q^2/2-kq^2/2$化成单位惯性系数的形式。再研究
+$L=\e^{2\gamma t}(m\dot q^2-kq^2)/2$，$\gamma>0,\omega^2=k/m$：
+求运动方程、$H,\dot H$；用$Q=\e^{\gamma t}q$寻找守恒量；
+对固定的有限初态，证明$\gamma\to0^+$时$H(1/\gamma)-H(0)\to0$。
+\Hfig{e04q}{
+ \draw[->,TextGray](-.2,0)--(4.2,0)node[right]{$t$};
+ \draw[->,TextGray](0,-.2)--(0,2.3)node[above]{$q$};
+ \draw[DeepBlue,thick,domain=.2:3.8,samples=80]plot(\x,{1+exp(-.35*\x)*cos(220*\x)});
+ \node at(2,2.5){振幅衰减；$H$是否守恒须另算};
+}{题图：原坐标的衰减轨道示意，纵轴平移仅为画图。}
+\end{examplebox}
+\begin{solution}
+无时变系数时令$\chi=\sqrt m\,q$，得到$L=(\dot\chi^2-\omega^2\chi^2)/2$。
+含时间因子时，
+\[
+ \ddot q+2\gamma\dot q+\omega^2q=0,\quad
+ H=\frac m2\e^{2\gamma t}(\dot q^2+\omega^2q^2),\quad
+ \dot H=m\gamma\e^{2\gamma t}(\dot q^2-\omega^2q^2).
+\]
+$H$既不恒定，也不是必定单调增加。图\ref{h1:fig:e04q}不能代替这个判断。
+令$Q=\e^{\gamma t}q$，则
+\[
+ L=\frac m2[\dot Q^2-(\omega^2-\gamma^2)Q^2]
+       -\frac{\dd}{\dd t}\left(\frac{m\gamma Q^2}{2}\right).
+\]
+总导数不改变固定端点运动方程，故
+$I=m[\dot Q^2+(\omega^2-\gamma^2)Q^2]/2$守恒。
+\Hfig{e04s}{
+ \draw[->](0,0)--(3.7,0)node[right]{$Q$};\draw[->](0,-1)--(0,1.4)node[above]{$\dot Q$};
+ \draw[DeepBlue,thick](0,0)ellipse(2.5 and .9);
+ \node at(2.8,1.6){$I=\text{常数},\quad\gamma<\omega$};
+}{解图：新变量的相轨道为椭圆，提供统一的长时间界。}
+当$0<\gamma<\omega/2$时，图\ref{h1:fig:e04s}的椭圆给出
+$|Q|,|\dot Q|$的与时间无关的上界；固定初态下$I$也有与小$\gamma$无关的上界。
+而
+\[
+ H=I+m\gamma^2Q^2-m\gamma Q\dot Q .
+\]
+所以对所有$t$均有$|H(t)-I|\le C\gamma$，从而
+$|H(1/\gamma)-H(0)|\le2C\gamma\to0$。
+这里需要统一界；仅凭$\dot H=\order{\gamma}$积分到$1/\gamma$，只能得到$\order{1}$，不足以完成证明。
+若$\gamma\ge\omega$，$I$仍守恒但不再给椭圆界；它不影响所问的小$\gamma$极限。
+\end{solution}

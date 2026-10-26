@@ -1,0 +1,67 @@
+\section{傅里叶变换、外源与扩散核}
+\subsection{先固定变换规范，再使用狄拉克分布}
+采用$d$维酉规范
+\[
+ \widehat f(k)=\frac1{(2\pi)^{d/2}}\int_{\mathbb R^d}f(x)\e^{-\ii k\cdot x}\dd^dx,
+ \qquad
+ f(x)=\frac1{(2\pi)^{d/2}}\int_{\mathbb R^d}\widehat f(k)\e^{\ii k\cdot x}\dd^dk.
+\]
+先对施瓦茨类快速衰减光滑函数使用这些积分；
+之后可以通过$L^2$完备性延拓，或通过分布解释非衰减模态。
+前向指数也可选正号，但逆变换必须同时改变，系数不能只改一半。
+
+所谓$\int\e^{\ii kx}\dd k=2\pi\delta(x)$是分布恒等式，
+不是通常收敛积分。
+把高斯因子$\e^{-\varepsilon k^2}$放入一维积分：
+\[
+ K_\varepsilon(x)=\frac1{2\pi}
+ \int_{\mathbb R}\e^{-\varepsilon k^2+\ii kx}\dd k
+ =\frac1{\sqrt{4\pi\varepsilon}}
+ \e^{-x^2/(4\varepsilon)}.
+\]
+它非负、积分为1，宽度趋零。
+对测试函数$\varphi$换元$x=2\sqrt\varepsilon\,s$，
+由支配收敛得到$\int K_\varepsilon\varphi\dd x\to\varphi(0)$，
+这才是$K_\varepsilon\to\delta$的含义。
+\Mfig{t12}{
+\draw[->](-2,0)--(2.3,0)node[right]{$x$};
+\draw[->](0,-.15)--(0,2.3)node[above]{$K_\varepsilon(x)$};
+\draw[DeepBlue,thick,domain=-1.5:1.5,samples=80]plot({\x},{1.9*exp(-7*\x*\x)});
+\draw[TextGray,dashed,domain=-1.8:1.8,samples=80]plot({\x},{.95*exp(-1.75*\x*\x)});
+\node[above left]at(0,1.8){较小$\varepsilon$};
+\node[right]at(1.3,.6){较大$\varepsilon$};
+}{两条高斯核面积相同；狄拉克分布通过作用于测试函数定义。}
+图\ref{h3:fig:t12}的横坐标示意以峰心为$x=0$，曲线高度增加与宽度缩小互相补偿。
+$\delta$不能定义成“原点无限大、其余为零”的普通函数：
+这样的逐点描述既不能确定积分值，也不能合法用于变量替换。
+相反，$\int\delta(x-a)\varphi(x)\dd x=\varphi(a)$直接确定它的作用，
+并可推出$\delta(ax)=\delta(x)/|a|$。
+
+连续傅里叶展开与离散正交级数的能量关系一致。
+重复变换给$\mathcal F^2f(x)=f(-x)$，再做两次才回到$f$；
+逆变换是$\mathcal F^{-1}$，一般不等于$\mathcal F$。
+空间导数对应$\widehat{\partial_jf}=\ii k_j\widehat f$，
+拉普拉斯对应$-|k|^2\widehat f$，因此偏微分方程在谱空间常化为常微分方程。
+\input{advanced/h3-e09.tex}
+
+\subsection{非齐次数据先消除，再投影}
+齐次边界的模态在端点处全为零，
+所以仅叠加这样的模态不可能直接产生一个非零端点位移。
+应先找一个简单函数承载边界值，把未知量减去它；
+代价是方程和初值通常出现新的源项。
+这项源项不可略去，尤其边界随时间变化时，二阶时间导数会进入驱动。
+\input{advanced/h3-e10.tex}
+有了齐次边界后，每个模态都满足一个受迫振子方程。
+它的卷积响应核与零初值因果响应相同，
+从而把时间变化的外力与初始自由振动清楚分开。
+\input{advanced/h3-e11.tex}
+
+\subsection{热核、平滑与时间方向}
+热方程变换后是
+$\partial_t\widehat u+\kappa k^2\widehat u=0$，
+每个高波数模态按$\e^{-\kappa k^2t}$更快衰减。
+这解释热传导的平滑作用，也解释反向推算初温的困难：
+若反向乘$\e^{+\kappa k^2t}$，微小高频测量误差会被巨大放大。
+正向适定的扩散问题，不能简单当成稳定的反向演化使用。
+\input{advanced/h3-e12.tex}
+

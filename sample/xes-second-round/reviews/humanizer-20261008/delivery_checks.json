@@ -1,0 +1,99 @@
+{
+  "status": "passed",
+  "outputs": {
+    "chapter-01-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第01章_运动学_含详解.pdf",
+      "sha256": "49c899c47fa11ed1be36902920e5991e9cf8cee84a9ccdc143b475a2063f9a12",
+      "pages": 70,
+      "status": "sample_reviewed"
+    },
+    "chapter-01-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第01章_运动学_无解答.pdf",
+      "sha256": "ceb7abc2a0034575c4965291d29cd82f21037de7a5572e466059628757407e4d",
+      "pages": 9,
+      "status": "sample_reviewed"
+    },
+    "chapter-02-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第02章_动力学_含详解.pdf",
+      "sha256": "e7e615b38dab84273b5161bbaa8b3be2a7b740f8b2d09518feb06cfbf07b6172",
+      "pages": 55,
+      "status": "sample_reviewed"
+    },
+    "chapter-02-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第02章_动力学_无解答.pdf",
+      "sha256": "67a95b793a498af4519b3e9d7d8f6b94d65ecb9170875d04381a156ffcb7c4b1",
+      "pages": 7,
+      "status": "sample_reviewed"
+    },
+    "chapter-03-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第03章_静力学_含详解.pdf",
+      "sha256": "6b1da5ae6d495f75747e6f075d400178ea60ef42e513e71e69512654faf3738f",
+      "pages": 54,
+      "status": "sample_reviewed"
+    },
+    "chapter-03-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第03章_静力学_无解答.pdf",
+      "sha256": "e46077f962a25a83a76bc97670b4a938424936b3c5c6f42d208cf83901d0cad3",
+      "pages": 8,
+      "status": "sample_reviewed"
+    },
+    "chapter-04-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第04章_简谐振动_含详解.pdf",
+      "sha256": "7977e91c4ea40a74d510b049c000b4ea09d41a68b1d7368b51c7c1e9937742fe",
+      "pages": 51,
+      "status": "sample_reviewed"
+    },
+    "chapter-04-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第04章_简谐振动_无解答.pdf",
+      "sha256": "acd2ae0ae211ad36fa1f3001b4bd10841dd79948226d80b4dc701509c72b54e4",
+      "pages": 6,
+      "status": "sample_reviewed"
+    },
+    "chapter-05-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第05章_万有引力_含详解.pdf",
+      "sha256": "914fbeef79aace71956b4c50920cddf02fec9bd3e870a07b8d508fe0f1ec65c2",
+      "pages": 20,
+      "status": "sample_reviewed"
+    },
+    "chapter-05-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第05章_万有引力_无解答.pdf",
+      "sha256": "d3ec30a1063f23e0593500a8e0a7fdc37e7e9c2e3f25c62f1b1b8243e7c72f62",
+      "pages": 3,
+      "status": "sample_reviewed"
+    },
+    "chapter-06-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第06章_刚体_含详解.pdf",
+      "sha256": "4e3cd041056192e9c52fdf697a27d80492463e16e552d69f035d5c91e9fbddde",
+      "pages": 26,
+      "status": "sample_reviewed"
+    },
+    "chapter-06-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第06章_刚体_无解答.pdf",
+      "sha256": "4fd748d43b9cf9e15a66c038db84bf9832e798a16fed4cd68481683ffcc9e3dc",
+      "pages": 5,
+      "status": "sample_reviewed"
+    },
+    "chapter-07-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第07章_弹性体与机械波_含详解.pdf",
+      "sha256": "07b45aa10d535a198f32a1f68b9c08f4dd6f88e91d118556e17713e6ead9affd",
+      "pages": 33,
+      "status": "sample_reviewed"
+    },
+    "chapter-07-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第07章_弹性体与机械波_无解答.pdf",
+      "sha256": "10c19aa91dada06b6d8fc30620f272cf628439e9bbfdd984794ae3dc31659011",
+      "pages": 5,
+      "status": "sample_reviewed"
+    },
+    "chapter-08-humanized-draft": {
+      "path": "output/pdf/二轮/审阅样章/第08章_流体_文字修订底稿_待审阅.pdf",
+      "sha256": "f818aa279b074c3aeacfe07cfb1a9ec1d8d4d9068f163308a78e4d64d85d06e4",
+      "pages": 11,
+      "status": "review_pending"
+    }
+  },
+  "source_files_current": true,
+  "review_records_current": true,
+  "training_text_unchanged": true,
+  "chapter8_status": "review_pending"
+}

@@ -1,0 +1,43 @@
+\Hspace{12\baselineskip}
+\begin{examplebox}{同轴圆筒间的黏滞力矩}
+高$H$的两个长同轴圆筒半径$R_1<R_2$，分别以有符号角速度$\omega_1,\omega_2$转动。
+筒间充满不可压缩牛顿流体，黏度$\eta$。忽略端部，假设轴对称定常纯周向层流。
+求速度分布和维持转动所需的外力矩，检验总功率。
+\Hfig{e18q}{
+ \draw(0,0)circle(.8);\draw(0,0)circle(1.5);
+ \draw[<->](0,0)--(.8,0)node[midway,above]{$R_1$};
+ \draw[<->](0,0)--(-1.5,0)node[midway,above]{$R_2$};
+ \draw[->](.3,.9)arc(70:240:.55);\node at(3,1){$\omega_1,\omega_2$同取逆时针为正};
+}{题图：无滑移给出两壁上的周向速度。}
+\end{examplebox}
+\begin{solution}
+图\ref{h1:fig:e18q}中$v_r=v_z=0$。周向方程为
+$v_\theta''+v_\theta'/r-v_\theta/r^2=0$，解为$Ar+B/r$。
+由$v_\theta(R_i)=\omega_iR_i$，
+\[
+ A=\frac{\omega_2R_2^2-\omega_1R_1^2}{R_2^2-R_1^2},\qquad
+ B=\frac{(\omega_1-\omega_2)R_1^2R_2^2}{R_2^2-R_1^2}.
+\]
+径向动量还要求$\dd p/\dd r=\rho v_\theta^2/r$；
+纯周向定常并不意味着所有惯性项均为零。
+切应力$\sigma_{r\theta}=\eta(v_\theta'-v_\theta/r)=-2\eta B/r^2$。
+\Hfig{e18s}{
+ \draw[->](0,0)--(4.5,0)node[right]{$r$};
+ \draw[->](0,-1.4)--(0,.7)node[above]{$r^2\sigma_{r\theta}$};
+ \draw[DeepBlue,thick](.6,-.7)--(3.8,-.7);
+ \node at(2.2,-1.2){$r^2\sigma_{r\theta}=-2\eta B$};
+ \node at(2.2,1.3){$\omega_1>\omega_2$时，$B>0$};
+}{解图：力矩通量与半径无关；图示内筒转得较快时的负切应力。}
+圆柱面面积为$2\pi rH$，再乘力臂$r$。
+图\ref{h1:fig:e18s}给出维持转动的外力矩
+\[
+ \mathcal M_1=4\pi\eta HB,\qquad
+ \mathcal M_2=-4\pi\eta HB .
+\]
+例如$\omega_1>\omega_2$时，电机须向内筒供正力矩，向外筒供负力矩。
+总功率
+$P=4\pi\eta H(\omega_1-\omega_2)^2R_1^2R_2^2/(R_2^2-R_1^2)\ge0$，
+与体积分$2\eta D:D$一致。
+$\omega_1=\omega_2$时是无剪切刚体转动，力矩为零，即使两筒都在运动。
+若层流不稳定或端部不可忽略，给定的轴对称模型需重新检查。
+\end{solution}

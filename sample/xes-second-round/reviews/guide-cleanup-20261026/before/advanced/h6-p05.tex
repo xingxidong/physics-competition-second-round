@@ -1,0 +1,36 @@
+\Qspace{14\baselineskip}
+\begin{practicebox}{B｜连续谱的完备性与平移本征值}
+推导$X,P$的广义本征态及完备关系，证明
+$T_\epsilon|p\rangle=e^{i\epsilon p/\hbar}|p\rangle$。
+说明为什么$T_\epsilon$通常不代表可观测量，以及区间投影的本征子空间。
+\Qfig{p05q}{
+\draw[->](-.2,0)--(5.2,0)node[right]{$x$};
+\draw[DeepBlue]plot[domain=0:5,samples=100](\x,{.6*sin(180*\x)});
+\node at(2.5,1.1){$\langle x|p\rangle\propto e^{ipx/\hbar}$};
+}{动量本征态是遍布全空间的平面波，图仅示意其实部。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+$X|x_0\rangle=x_0|x_0\rangle$给
+$\langle x|x_0\rangle=\delta(x-x_0)$。
+$P|p\rangle=p|p\rangle$给
+$-i\hbar\partial_x\langle x|p\rangle=p\langle x|p\rangle$，
+故图\ref{h6:fig:p05q}的核为$e^{ipx/\hbar}/\sqrt{2\pi\hbar}$。
+由Fourier的$\delta$恒等式得到
+$\langle p|p'\rangle=\delta(p-p')$，
+$\int|x\rangle\langle x|\,\dd x=\int|p\rangle\langle p|\,\dd p=I$。
+特别地动量完备关系必须积分$\dd p$。
+\Qfig{p05s}{
+\draw[->](-.5,0)--(5.5,0)node[right]{$x$};
+\fill[PaleBlue](1,0)rectangle(3.5,1);
+\node at(2.2,.5){本征值1};\node at(4.7,.5){本征值0};
+\node[below]at(1,0){$a$};\node[below]at(3.5,0){$b$};
+}{解图：区间内支持与区间外支持构成两个完整正交子空间。}
+将$x$换成$x+\epsilon$，平面波多出$e^{i\epsilon p/\hbar}$，
+因此$T_\epsilon$的广义本征值位于单位圆而非实轴，一般不自伴。
+在全实线它也没有非零$L^2$本征函数：平移本征关系要求模方在每个周期相同，
+非零时在无限多个周期上的积分发散。
+图\ref{h6:fig:p05s}的区间投影却是真正自伴算符，
+本征值1的空间为区间内支持的全部$L^2$函数，0的空间为区间外支持的全部函数，
+两者直和就是全空间。由此可见，不能声称投影的本征态“不完备所以不可观测”。
+\end{solution}\fi
+

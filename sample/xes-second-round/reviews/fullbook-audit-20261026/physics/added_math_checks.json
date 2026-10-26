@@ -1,0 +1,817 @@
+{
+  "status": "passed",
+  "count": 106,
+  "by_chapter": {
+    "26": 7,
+    "27": 4,
+    "28": 6,
+    "H1": 6,
+    "H2": 6,
+    "H3": 6,
+    "H4": 30,
+    "H5": 19,
+    "H6": 22
+  },
+  "source_tex_sha256": {
+    "chapters/ch26-diagrams.tex": "2a2f93873333b05f035506ba403ca4ebd51d6a0a798c6bc466955e911e5d5de8",
+    "chapters/ch26-examples.tex": "d06856c823acc8911dc1578e04e542131593adfcb072bceddce8d9844ebce1f4",
+    "chapters/ch26-oscillator.tex": "adc4d552a005e18be7df0277037933f971501ceb8dce30d435f2b773a5d08e7d",
+    "chapters/ch26-practice.tex": "74dc1f506fd7379cc93036820a0a2be87f266548620133268f47165fb159c5fe",
+    "chapters/ch26-radiation.tex": "e536f33d9c9efeadf1ecf100b5bab1290e4e19120ae53ee287f7bc5cb732b696",
+    "chapters/ch26-solutions.tex": "20ca1afc631c9c600ccc357cb2eda1dcaa487c77c52a0ea1fc7a604c9d4caf3f",
+    "chapters/ch26-spectrum.tex": "95498dcc6f8702800430cf9b3e1ce32cedfa19702aaff030542faa6bdd42cce1",
+    "chapters/ch26-waves.tex": "82245e6933cda1e5af32475c9580dc940ab678faafaf49d2b072086b803bd03b",
+    "chapters/ch26.tex": "8e03518fc6cc518891c7ae04eabb37740afe45e2489c174d890df5de715721ec",
+    "chapters/ch27-collisions.tex": "21ea0b9eb15f3dfe93831b1ced479544e5e117dbb9c360809614f605c09d5ad3",
+    "chapters/ch27-continuum.tex": "85f153d40a074f2a5c21760fb1d7d5a7c29ffbb63cafa135fe8ee3de4a47476e",
+    "chapters/ch27-diagrams.tex": "965de3f2d12c935b9b4b6a8d7523d79b4d83bd3ba97c65f7e6c2d13c85a59b5f",
+    "chapters/ch27-dynamics.tex": "16e0eab23baf53a888c283b190369ffdfee16d3c559435a797029b364748d55b",
+    "chapters/ch27-examples.tex": "87db592ceabd54a045eaa5e594b8a28e00486d8107a2c322c3db3b22ea791f0c",
+    "chapters/ch27-kinematics.tex": "87bdd21db859b7d0ae37c07b74625a098ccd5503562a05180d64df8a47073a72",
+    "chapters/ch27-practice.tex": "abe7c9d53f8c3293cc43c58950d8c4f2d1a1844fcf994fb063c53e6454afcfcd",
+    "chapters/ch27-solutions.tex": "858b4845c78b490e93a0e723b772af82e5f8b3c6bbbde178f1d769c242106f9a",
+    "chapters/ch27.tex": "31e9bfe6c65941004d0abe69b0b8f3b6f84f86d63c5abd407404c8935aa20b8c",
+    "chapters/ch28-atom.tex": "4bcf8a116d37a465f652e819ee5b5fcb0089723d47e8be3530ebc4a066ce9e43",
+    "chapters/ch28-compton-examples.tex": "1d0aae2cbe7f786b2a78cdb6dee3c3f17ca6c4a4d53878d9d6a419f046831d65",
+    "chapters/ch28-compton-practice.tex": "8be1375f7e1819706df7834bf8973d487d54eb12b85be3afa69182153ed3b409",
+    "chapters/ch28-compton-solutions.tex": "904047ad1a793b13fd7c255fd529bead371436e7fca2685894f3cac4b7d610cf",
+    "chapters/ch28-compton.tex": "38ab71dea470fa0781be5b183a9496a02b91f6128168fdf9312e38783c24c847",
+    "chapters/ch28-diagrams.tex": "1bcbbdfa6f77b6fd7b86f24c27d4a2b721055c6a81c7a313a32d9045109d49f3",
+    "chapters/ch28-examples.tex": "2f4e644979487b736e345ef85fa00f3e5db9602cdcbb2d6d74a5cdcb98a38c22",
+    "chapters/ch28-nuclear-examples.tex": "60c28093207c2b7dc6f062997cb0195b44502b0963339436c92eb3e2af8e0a00",
+    "chapters/ch28-nuclear-practice.tex": "5fa58601d7c45ef4cb77641ee86f5e80ee82d50e77cec004643afd6a36badf17",
+    "chapters/ch28-nuclear-solutions.tex": "1da9efeca13e775cf049b4a41d39f11fbe128129ec280643e82e35a80062419d",
+    "chapters/ch28-nuclear.tex": "8c2d10e432d287e8c5dd44328ffe7d9aeb62a0f09d821eb1dcce58fdb91c0289",
+    "chapters/ch28-practice.tex": "27489a5cff54234e66bd2c2a9a423677deb9765389efab94229487f12e7af01e",
+    "chapters/ch28-radiation.tex": "a97296ea5d9208ff1cf6076f84f265d2137a46370e72555938082a61abfd00ca",
+    "chapters/ch28-semiclassical.tex": "c790f97f44059ecb20aaf4b5595dd7331c66255044e9d33ebd7e7f5a07e137f2",
+    "chapters/ch28-solutions.tex": "fc470c895c8632cc1b77309d6709fc8287ff631cdb590870aa45951e466fcab8",
+    "chapters/ch28-waves.tex": "335ed5824a172266f3e9b0b3a199d6f2aae286b6207857e132271a878480f9b0",
+    "chapters/ch28.tex": "cc26b9aeca2fbb3cb068f17417202acd603fd1a676eb0690cd2c72874dccc079",
+    "advanced/h1-analytical.tex": "24e738c3f989a6e998c78525a53edaa9d177d16b6ff5a86147927ad68e1b268f",
+    "advanced/h1-diagrams.tex": "3973a16f5e54df3f43ddff72c62e320c0469fc4091682d1168894bdf6a20489c",
+    "advanced/h1-e01.tex": "85465a3c16a4e583478545a2489857b51eba0c9eb3bd908e5045eafe1f7af9d2",
+    "advanced/h1-e02.tex": "e27fac730c5b10e042a9211398d2377a7864839b7af3d4a1519b7e143a4a0e75",
+    "advanced/h1-e03.tex": "fa0bbdf859b1648bef3b769489ba6c724b900ae9fed34efd83dbf4902eba5287",
+    "advanced/h1-e04.tex": "e39326c9c8e08b757ed4bb4a1beb05b93e7839acb56fe4532ee737b7e3eb0779",
+    "advanced/h1-e05.tex": "0eece46882874990afc5296e798683364243de36298dad4d47d36c06e52c15eb",
+    "advanced/h1-e06.tex": "c8035d7c4c755048c6b32b5238ffdb8b1036a90e19c7125bb4e4e9d1c82ceb9b",
+    "advanced/h1-e07.tex": "26ee882c1a67103400856889add0a25be1f68f60d4efaca1bdefe8cf8f7c2d09",
+    "advanced/h1-e08.tex": "1861d743c592694bf6d21da2228df0177ab84bf5d217369b7b2b4bf6c5c70f4d",
+    "advanced/h1-e09.tex": "b786cffeecf64262eca7b1eba21923b5b2a68006cbc2ad439853c34c58fc46ae",
+    "advanced/h1-e10.tex": "abbe2a8b7f8fe9a0f76447286435cbd0ebb8d1642ddaec8f37300818807d6281",
+    "advanced/h1-e11.tex": "e06b6079eec2fb6cb601c2dcb948833a041b70c84c7fb501e03fd0b386c2cee1",
+    "advanced/h1-e12.tex": "6a7cdaeb5b61e73b0d41882a24a9b9b964716d04694c4b2d97e3ad97c769c130",
+    "advanced/h1-e13.tex": "7f917a29e21f3e73a3b50555476fbeecb12954cde9d14e8ff26a9bdf123da19b",
+    "advanced/h1-e14.tex": "b5338de970148d7e080cd5fb2ea5fc460bf286ec760296be5bfe426ea0a4d01a",
+    "advanced/h1-e15.tex": "a7d434bd656086dadbb846c530104e7bc0c7ea1110909aa415fa3ea45c55a757",
+    "advanced/h1-e16.tex": "6378b359306d7f59436c5b02cb503eb7efd06c8f9242187a249f2ebd54abf050",
+    "advanced/h1-e17.tex": "7b39d2b5d06f2d9882d00a66c1c24db7e0f8cbd1423c944ca293bf35c5c42ae2",
+    "advanced/h1-e18.tex": "0c29558d4ca60acb328a70551791efe479b8135b2126febdbb8dd7682e3917f3",
+    "advanced/h1-elastic.tex": "41f3bf81395c81a9e99e564e63568b41f3339684afe68484d5aca1a113ff0e31",
+    "advanced/h1-fluid.tex": "9b7bd76e4f6482b1c00bc50c6af27d7443a43bd0bc882b88a41342277497cba1",
+    "advanced/h1-p01.tex": "d20bad8e3df5e10be13bdf86d0f2707719d65bffa9d662fd29fbaccf52adb621",
+    "advanced/h1-p02.tex": "a1726ab5c6785b30b4c06489d82e261822f397f24769a00c96a15f981d37b4a3",
+    "advanced/h1-p03.tex": "b0c351d6e2aa76a14458542fda1b74801780ec430c529f4849246b10bb54dd47",
+    "advanced/h1-p04.tex": "996f81d6f368c96bfd42c1c9b0f829a664b267cab69b87159fafcb8cbf576c4d",
+    "advanced/h1-p05.tex": "6da289bb53af4ddb23a7bdecdd8012a1050ea8d84728b80ab53694f30005a7c7",
+    "advanced/h1-p06.tex": "763ea6a6d72107ddbfcb91ff3597dea2f12e4337fd763d81c658a9181d589f53",
+    "advanced/h1-p07.tex": "5e5e750c3203c40bbd5ac2d69005cabf4eb3db1800c487539bbf3345ef0b747b",
+    "advanced/h1-p08.tex": "3e134b6f666f07461a112bcdfbf1c65b46cbd8eb12027a27b2f632193c2a3487",
+    "advanced/h1-p09.tex": "d3688ca5fe9ab894228e9dc3e8eb45d803947d94c13509c39d74c8c9c090d195",
+    "advanced/h1-p10.tex": "b42332e9ed66eb3b89da726e4453e1b8eb851aba88ac81ba280335ed524fa25d",
+    "advanced/h1-p11.tex": "a6bfeafad7e48e052356d856c0a52a96f37fa66eb54e453a90b5d5ec80534b3a",
+    "advanced/h1-p12.tex": "39a78a8900aa31adf08c8e5448e4ecccbf9a60723264e23635a450892910d216",
+    "advanced/h1-p13.tex": "20fb47c498cce1142b8ef1e70e39920beb28e08115d5caa953d3d6f716f6b708",
+    "advanced/h1-p14.tex": "2bb52b830897cc292e74e4e2e7278a9cea22601aa949640086ca9677ceec8cf8",
+    "advanced/h1-p15.tex": "8f557abdf65473691e6989623db4bb2820b98447bdcbbcfa5bc5091f1aba7847",
+    "advanced/h1-p16.tex": "f6821b5384556e41a903dcb755056bfb9604da5bd6be07b5f9470df4f3052ff1",
+    "advanced/h1-p17.tex": "ecd8c19265559a7a71dbe8926f361344923fa3046a3cba379b9478b171d6e52f",
+    "advanced/h1-p18.tex": "726c38313321d7dce1e2445ab1e01b86d915069ef167e8336760f1bb7d0f0bab",
+    "advanced/h1-p19.tex": "0e77145050bac37a01dd7e4f6d65fedc4c6763f23ec2ae6e5b8f53f89a8ec0c1",
+    "advanced/h1-p20.tex": "21f3b1f1600b5c34b14df215b71904150c5bfaa08d3e0f8afd475b1c36c554fe",
+    "advanced/h1-p21.tex": "329c319d22e42e71cf578d5a4939a48c4f10ad8440ff638d3354eed7d2fb931b",
+    "advanced/h1-p22.tex": "9d330fc59da777cd6b8f262ecdf3c90bdec17c500b37d4c9abf033609c5993e6",
+    "advanced/h1-p23.tex": "9505e637c6f885100477ab6303779f97f5801ac02a647c2db61269006799956f",
+    "advanced/h1-p24.tex": "d405805bfb65c97a48334f515011c51e1ae95ea96440325ba2e75cd134a2621e",
+    "advanced/h1-practice.tex": "38c4ebb1948987faa78632bf12ac6a1717b9cb7e1b16aca76188b930f4e75bfc",
+    "advanced/h1-rigid.tex": "a116845ac2b8f7e2529e04c573ce4d604c30120d34f99a4bb80e1e285e89106f",
+    "advanced/h1-variation.tex": "911dd06a53e80bf6c1d8c0d46879755a4420cb5c791e51e524c975a0dc6e3cdd",
+    "advanced/h1.tex": "6f277e4568621b060fd3f1a2749f2b0cc13e810efb6f539febd201bccb237b97",
+    "advanced/h2-classical.tex": "ca39d8db4685aaf9291786e08246c1b5aec1d564c58691868b6f6de5a0dec6a0",
+    "advanced/h2-diagrams.tex": "e993f1f68b66d4d8875b2ef1c9d32bd4a8aafc6caed5b7b1cbe10a2491558723",
+    "advanced/h2-e01.tex": "42f870f422938df9c2d16d7e1d31ddea3b145eba997f7832c8d37c86280941a3",
+    "advanced/h2-e02.tex": "146040a70a95c0fa6a03b902bc3c54cbf1111dab499b4c2faddcdc18b41c49f5",
+    "advanced/h2-e03.tex": "2db0b011dab855ff7ade422ccabe89baa0db3791a2cb06d64513954459b0a3c6",
+    "advanced/h2-e04.tex": "01543a265d7cc3704df9573a1ca4d79eb06c002c7e2fd170fd9fb234618e4423",
+    "advanced/h2-e05.tex": "6bf583e4e5ea703692ee3474b3415a31d5eaa91896ad810ed6ce5a1e4f632de2",
+    "advanced/h2-e06.tex": "3ec0d0b2af3a5a4da1d9122cb59559481b235fbde35d442078bf5997ad95cbe3",
+    "advanced/h2-e07.tex": "e0c96b282a1c8e1309b36f549d856e05ef22f70486b96e0c5605baa898e3045c",
+    "advanced/h2-e08.tex": "8e8facfab5482af1f42c60714c8b52ba2df29a236cbf5861885ccc96818b1e95",
+    "advanced/h2-e09.tex": "ac8438433b7c9f147a5661f1698c4e42df433fc9787b924ad6469df46a3ad2fc",
+    "advanced/h2-e10.tex": "ba1e1965b20640437edf2d79e6f10b627a31e9ef7f50bbc74dd2b7f04124840c",
+    "advanced/h2-e11.tex": "0e070399a79326fca75eb3a2a43bc7d7fef6d41d6444e098d6e6710fa3ca6871",
+    "advanced/h2-e12.tex": "554bb83eb2763ec7132f1874323ac1f4cd01a864b6b3d931937eace159b6c97c",
+    "advanced/h2-ensembles.tex": "3b46f3b344bd79c5c16996e31c858219f297ed99a3b52bd4d5e9853508211450",
+    "advanced/h2-foundations.tex": "4371e85d2d26d4c3885c1a80a78d3b2bdff25d8b9190370900893bd0ec4bfe6b",
+    "advanced/h2-functions.tex": "ee59b271e6072c1908181b69245bcbe9b6a03e8eb92e9c7529cd80a844bf3027",
+    "advanced/h2-p01.tex": "446cbc620b2e64f96cbf54b4eb1d837b3cb30b9a2b852d91f62d005015c63432",
+    "advanced/h2-p02.tex": "0036097ad3734366cdbf3d955d586be6362c078a1efe6ab14e2716dfaa234630",
+    "advanced/h2-p03.tex": "350c8aa2c620cbeb5d3bea2198012ed57db8a75b30b402629238e2e6acb2f0d9",
+    "advanced/h2-p04.tex": "531d0e79eedc0992d5b55c91642768906de25e0251be15fbbba65bf3848ccd0c",
+    "advanced/h2-p05.tex": "7812a09a8c7a50890b5abf2cdbec7697a54293bbcf0791e87033fb19a2795845",
+    "advanced/h2-p06.tex": "19bc60cf9a62a8f29140e199852e6c0e93f73777691ce447200b820a373c99af",
+    "advanced/h2-p07.tex": "e05b1e30c543ee41f1ac946223e1001da2b5a387eebd659cefe04f2de9959ef5",
+    "advanced/h2-p08.tex": "2ef0bfb2b5385f419385ababc18f58154650179818af707587122e29afb07e97",
+    "advanced/h2-p09.tex": "287fb0be4587c02e0f7aeb704803fe641d205098ef24bc83abe1bed205780e20",
+    "advanced/h2-p10.tex": "eff6e09a3c23c5f9d9fd2d9636a40cbd4d350e97678e20ae2b2078bcffecd1ac",
+    "advanced/h2-p11.tex": "a7789537f4a53a5a488eb7458e4bc7406ded4f8ea8a560006c6fd5026fd857f2",
+    "advanced/h2-p12.tex": "88a0fecaee4bf201747a4c2bebf8cce8f3504a271b070d5d6914aaaf83617600",
+    "advanced/h2-p13.tex": "69f9888976abe3d0694e993a030abea7bcc147332d6c6afa385a2492bf56f8ae",
+    "advanced/h2-p14.tex": "c093319d9d0ea4e425a07504e458b64631e1d9878e4222d455b386b2b2824741",
+    "advanced/h2-p15.tex": "dcc4a86640994a239d27e3c2d72ed33fd53c96cff64682a9c74282df9ac25402",
+    "advanced/h2-phase.tex": "240ab3cd1012f29070e819b62a9490f184e92ce58df9d7722bdffa71032f1c83",
+    "advanced/h2-practice.tex": "34916b838f2214927d605146024690ef9505ba08c433abd21df8c01ae845d79e",
+    "advanced/h2-quantum.tex": "13191799a58119bc7dd524a469029c552dd73e5c26c712bd950370496a0b3db2",
+    "advanced/h2-special.tex": "35b4e256768ee1dcf1e1064ad13c13c5cbc5157a6e3a553a467ffc6edddc3cdf",
+    "advanced/h2.tex": "5d6118fcfe79b3bee51f15c8e6dafdc0e9e614c59c13a56fec2db710fe45d718",
+    "advanced/h3-diagrams.tex": "afbfe3b9ec6569c7dafb58e7268e9725fb8d2515ce072f6b6394e643d45f33dc",
+    "advanced/h3-e01.tex": "c4f91531b42231bf5726494b92356f147dc02698a6d32019459cd2f3735d81f3",
+    "advanced/h3-e02.tex": "c07501892fcec0fa959412fb967936a12cbdd2d2f1af73f6080d32bf8d5f07e9",
+    "advanced/h3-e03.tex": "a7e75508c92b3dc7e1846e8f902e91e6fcd55eef9bd71a922777aa3bc9b5f7f6",
+    "advanced/h3-e04.tex": "0f5bffa28280491d6476c224e9b87a19cb7a9a62f86fe5e09325b4208ccb54ad",
+    "advanced/h3-e05.tex": "a409c525136e2c4768dcb30a56a406e73a66be9fb250629d5804c4b2f0b0364f",
+    "advanced/h3-e06.tex": "417c5e6fba763223d8933108ee62c30469be33eed24cdc82db1a4248fc2d3645",
+    "advanced/h3-e07.tex": "9de5fa7976b7db133409ad3d29e0853ae9f142f27115673ebc59249318e29def",
+    "advanced/h3-e08.tex": "581511f4998490a34ea847f5c2d13f3271e27248b61f8c80cbfaf350fade5924",
+    "advanced/h3-e09.tex": "b4848748fcd62c76b4ffe166716eeb8cab5b4f7ece813c4116cab00b812449ef",
+    "advanced/h3-e10.tex": "dc55b7b1807a2941a8355b3210694c90397fad20f8e652455dca7604a04b1d61",
+    "advanced/h3-e11.tex": "fe3eefa57dc6726bfa8625605357f4505c2fb02aabb3d1b96f9cdb4f894f164c",
+    "advanced/h3-e12.tex": "86d897c7a41afc9f8e921af1eda72650acf70332a75649bf1ecf814ff83e13cb",
+    "advanced/h3-e13.tex": "f2b233a28c561c59928a19e817944f511bac0716c8c40ce2a9b3621203b430b4",
+    "advanced/h3-fields.tex": "74c030072d12e73016b940890cacabd60a37b5fe6ecc164dad0febdd6824f528",
+    "advanced/h3-fourier.tex": "8975a7480a64abc58d01565ceaa300b6898390f341fd6cee3cdff344b17c3821",
+    "advanced/h3-indices.tex": "d318a08e37b506d17fc9422ffda0fae9e346d3a4f72818975f491115c2b3a2b8",
+    "advanced/h3-p01.tex": "9ff241922f27efb185eb56df5bafc76ef52fc56e2b95907d101416d6947283e8",
+    "advanced/h3-p02.tex": "8e1729c928961062480d7744841a6d0011c2c61301a1b0c507ec31debdc94629",
+    "advanced/h3-p03.tex": "17b280a9bb963ab49bf7cb5fb421409e375eba3df2ec60100956f98202d05d6c",
+    "advanced/h3-p04.tex": "cceb88901494cfdc752fec8c2937d9913ffaac5be01fc14da8ce294d7f61c770",
+    "advanced/h3-p05.tex": "c2d55cdbfabab88b597d28f41d04d275ab95f7e3e389389276813edda78ef8ac",
+    "advanced/h3-p06.tex": "5adff67aec4ec890d3fb846a7b586cee35ef702eeb80cb4d0a0c6b1b33cc2c4d",
+    "advanced/h3-p07.tex": "c2da9a64843f67973bbe5c654b8cbfd6bc981fe76e404a01cc4b306ab6ffc4b8",
+    "advanced/h3-p08.tex": "bfeb58508e0ad074f7fedbb56626bb628efccc7f47e2beceeaee653fbf04baa2",
+    "advanced/h3-p09.tex": "7e10b8e176e75deafcc200a3f806a87d6ba4f2e5327a7b7c71bb40a245e2b136",
+    "advanced/h3-p10.tex": "1a0d9d77b66803da6fef023c1e07d44de00c2397c4b09d51627370535ae53197",
+    "advanced/h3-pde.tex": "8df82595a72756e1af0c64cc2381a55bfda9cef0a16a505f1d45d987c8d2bb1a",
+    "advanced/h3-polynomials.tex": "96bbb4b371a69eb9ac127a98c2025cf2232732cc68919b3c6ca0aed9426461f2",
+    "advanced/h3-practice.tex": "73e8c8bc62594e8776a443065400d53e6e5e74f88e88d5697a691b8eaee31b71",
+    "advanced/h3-spectral.tex": "ac0ab91e8acc2220f54e1a69239afcc50fea985788df40edce9bf8511296cdb2",
+    "advanced/h3-sphere.tex": "ac908374ec0718657ed29dc8b6ba6a77e0333bc57f65f1ccb0d1b8a4bf826d95",
+    "advanced/h3-tensors.tex": "d860aadaebd6eb52f021e0232fc9fde0fc44f8a19868b1e7816cf3d4b6d23b61",
+    "advanced/h3.tex": "939382bc22e9193363a55347dbdf8b822d61788871e980242dcc42e668bd51c0",
+    "advanced/h4-boundaries.tex": "4516e60ac1459c8fb30d1310387b1bb223be475c54be63bfd835f6440a29b046",
+    "advanced/h4-diagrams.tex": "37f1e41676c55c37deacec7ed165d79ae9e67bf7115f8ea7814efd6d27ad2383",
+    "advanced/h4-dielectrics.tex": "f23f8e87c3b7762581fd98948bb45a8262a11292218273ee0b063301710fffff",
+    "advanced/h4-e01.tex": "0dbfba9bedfd006ed61b43b9e294b1d974e5634ec24ff1318255da1c59960119",
+    "advanced/h4-e02.tex": "bd1dbafa13dde576f6bbeef2dec627143865828431996ec6e1229e9c84a06620",
+    "advanced/h4-e03.tex": "645ccca499df3815ee5ff0e4b265ecd91b71a6cecf45321ce5ed34ab794cc86e",
+    "advanced/h4-e04.tex": "3f6347974f448e0ef9ac9a01edb3336693d700285488a6a901cba93c6b6fa7ed",
+    "advanced/h4-e05.tex": "2276c06c105068fd5171e8e7379c2a95a874857966b38a83d85c342b622bafea",
+    "advanced/h4-e06.tex": "72e880e2ce142a0e96281549f472da858e02965709163ee974ea34409a644ff3",
+    "advanced/h4-e07.tex": "1b8a42d79c45d711127c74a84249392730d398a71560361503f46055fc12b448",
+    "advanced/h4-e08.tex": "15152428f48fd57b05cbb5f2a16612cdfbc2c15a4748ec0207bd962b6892e0a8",
+    "advanced/h4-e09.tex": "84a0b9ced595a68b5c44094c2a0b156dc044ce154744f6410f474d40e1e680e5",
+    "advanced/h4-e10.tex": "106af8d25ddc0b2fcfac9036c3a95eebea50824bfba53d7dc63511f5c7d45311",
+    "advanced/h4-e11.tex": "68a96f9d451a922b8284bf215361b587df4bb90870bc504512a6489e232a57eb",
+    "advanced/h4-e12.tex": "342ce9fab8bb6cd82a4fb9c2c69ade2dfd18bee3d1c3a8a021df738e092fe39d",
+    "advanced/h4-e13.tex": "c1996fb08f0e6dfaa4e630e095f51e982f683e7071a6bd94f106a78e1410e595",
+    "advanced/h4-e14.tex": "f72ab72e2b476583043dc59b02fec7f62c2534098aae06485b05ea61dd2a86a1",
+    "advanced/h4-e15.tex": "cedf0f39864fa83404cc0fdce650265a311f7b99c3e962feb7ef3e04fd152cea",
+    "advanced/h4-electrostatics.tex": "ca3ffbe030f075dc448d4a4b276daa8976ac5f8ec7a1c09dc3597ae3b28b0e9e",
+    "advanced/h4-gauge.tex": "a00af4ce70f039165086ead2576c4705f87cd86f5cdb9c6ae89bccea66230800",
+    "advanced/h4-guides.tex": "51b12d45c864fc43119bd35ca6807eaff22849d48d2354ecae50d87003af0caf",
+    "advanced/h4-magneticmatter.tex": "d41aaa41f563263b1942701102d300b68fcc350b8767c6f57ae2ab60a5bc3653",
+    "advanced/h4-magnetostatics.tex": "7cc5a6ad84b34fe89a5f2dec729e8e38102481e60c4a3a09dc0bae88249c4dbc",
+    "advanced/h4-multipoles.tex": "ea7429248d018e87d69409e46ab4bd0cb2ad860ffe7aa6b2795c42a5fcc4627e",
+    "advanced/h4-p01.tex": "29e2877935cfbcea1368c7f1a6e45e6a95363fc16a3c789aa23daacc8bca3e13",
+    "advanced/h4-p02.tex": "eb51f2876f8b194210d7dd53a79bf9bea8d56c2bccc8eeaaaa3e2b5b1b3e1942",
+    "advanced/h4-p03.tex": "794ce2954c0d26742930befae4bed91ee7e260fd7844a56c394e2bfced5b1a36",
+    "advanced/h4-p04.tex": "82ea95bfec42c0401d19f83bf9d649fa7a454c9a71d8abcd1467a41c03caf1d0",
+    "advanced/h4-p05.tex": "376c3f58e57162b29324c51af5662d126489cd33446a97078f150ac9cc73ce3a",
+    "advanced/h4-p06.tex": "8f20a7a0aa64ffb0dbd57d8d151ffe0e3adcd69c2bf041f5ef960e6f408f036e",
+    "advanced/h4-p07.tex": "08369a213407a0fd636a043d56f3a9fedbd36897bd6dd10db7eaf85b70e6223b",
+    "advanced/h4-p08.tex": "d393e80de172da727603582f1427d7673860b47feeb9915986382bfa5cd1ea93",
+    "advanced/h4-p09.tex": "6b0a3d70f116dc74ac15e56b5493da7957b6d887dd4336ad25224044730f96b1",
+    "advanced/h4-p10.tex": "e218df8b3bfd258738579c83b17a5d03661af988279d206d2f0aa20ee4c69584",
+    "advanced/h4-p11.tex": "d0f13ea758992f0c199b79d1fdcd4eef63ba88b14f33aa4192e737c014addb08",
+    "advanced/h4-p12.tex": "0ee65d5f6c86d0edde2f35b1ba896a6dffb65d7fdda241edb1b88c179750e3b4",
+    "advanced/h4-practice.tex": "707e6e1f803ae1c3546d888acccdb89173e0816f282b7cc1a689c371863a5648",
+    "advanced/h4-radiation.tex": "532b61470412365cb1e2bb818f8b8409c612478390526a19c27c12d84818c9fb",
+    "advanced/h4-waves.tex": "5b49ec590841568ab0a10c0ffb9607efecd3b33d636248dfcbae36f402cfa741",
+    "advanced/h4.tex": "e39c2adb16b3da0de30b53d0242d10584c4cc2dab2b3776f633b56c3685f6d3f",
+    "advanced/h5-crystals.tex": "822b49ef777bd16451ea00c6cf7528bb86854cd7290d66fd92c5cdd55159a2ab",
+    "advanced/h5-diagrams.tex": "dd4c28c9642363c27647164be15d810348393516340d78f2b961ef55811769f3",
+    "advanced/h5-diffraction.tex": "ee37d761607ef662d110b965903602444c06e17dc8aeeff9e24fd58cd9a03cc3",
+    "advanced/h5-e01.tex": "a630ee8a01dad72947d5ccc74e3a45041659bfeb7459f5daf70c89260cbc973b",
+    "advanced/h5-e02.tex": "0d19e87870cd36daf07c32ec72d2f89b2d5c38aa00979678b1fe9f2bf67ea4cf",
+    "advanced/h5-e03.tex": "1b115adb9f7abc76ee641459f36546514d7fe3992c916d09a78adb7013fa45ef",
+    "advanced/h5-e04.tex": "220d090144295c6406d08d68c46d0be4388fe61e3d99dbbafbafbe82176b83db",
+    "advanced/h5-e05.tex": "71a35c1a601f886ecfa355fea09f9c199203022e195705ec47f92ddc0034d259",
+    "advanced/h5-e06.tex": "106162dae263bedc621a6fa1c1192a3ece6b240c1eece86c577f524e32c4234b",
+    "advanced/h5-e07.tex": "79e9081bd8e41bafe374d59cf268063ea9e15a547bc329dd97c5d5c750aaed31",
+    "advanced/h5-e08.tex": "7a57bebdd40ac1ddded93419a131f089a241ea42468fdd8ff8a61bd63408eabe",
+    "advanced/h5-e09.tex": "a37d6fa1eae4f4860f1edd0ab6bf7a4ea2eed1ee33781d3e7d0e907b66e82c28",
+    "advanced/h5-e10.tex": "7284bc7da2038553861edf535320389e6f41102345ca4cd13e10abbf479c32f6",
+    "advanced/h5-e11.tex": "56fe68be6ba45554779ef31afa8a7c218d662842d7ea71661c02a13ca9ba435a",
+    "advanced/h5-imaging.tex": "dcdbce01513e9d194c872b8173826d86947aa1c2b42e88d00b2443f09bedcec2",
+    "advanced/h5-interference.tex": "35c270819d057434565a7f76404b5b9977562f512176cfcfca40e9e8753d91ad",
+    "advanced/h5-p01.tex": "def0b45115bc415fa2bc846350011a8ef4d89b0b13b186e3f5a7f62b68e6172f",
+    "advanced/h5-p02.tex": "2c4b5cacfb45b4082d5d10afb4cfae7287079c652ff6203ba179442fd3c70ce8",
+    "advanced/h5-p03.tex": "472babaf39e1093341e23875733b833c63ba4df692a3616a4f0e11a690a9ef54",
+    "advanced/h5-p04.tex": "c4cac5622fb08490897aa38fcbd45e32f68cb02d1bec8b796cb2a24d2830bc59",
+    "advanced/h5-p05.tex": "654bd6b06066494184718f5bee7d30e498136712e1951c28769e630c7fb6f5c4",
+    "advanced/h5-p06.tex": "8a6c2c54d51eac18faca170f9a941891c4442c8bdab9cf11d61f8f17a77640c4",
+    "advanced/h5-p07.tex": "7bd915397a5a1776c2c4d5692f00bfe554f13bffbced3a7108f1aa544bb42770",
+    "advanced/h5-p08.tex": "e853df848e728450ef2ae53593c7d35ef05cf49a0af71b1dc40232437d018730",
+    "advanced/h5-p09.tex": "e502afcdd46e6b1b7138a0a96a999b8ef32e98134f4f26a47e486b6fdd731a93",
+    "advanced/h5-p10.tex": "572128031e5bef36e68d7408fcb8239c15ae975261f3a636d983726239f1891f",
+    "advanced/h5-p11.tex": "8b991ddaf002daef1cf746e0ebab3facaabb8da56e6ff452919ec18fc6200f87",
+    "advanced/h5-p12.tex": "4f0c02c7e00d70503c8c240b057dd2c9ddd5892b75602ef8db9d6838395fe46a",
+    "advanced/h5-photometry.tex": "6a65064a190383bbb32995a929bfab244ea769f8e9bcd1d666c8e7de28188fac",
+    "advanced/h5-polarization.tex": "6b77b8a4d13ce9e6885ab76e27e363c870349714f8853d6c2feeb6ce198dfd29",
+    "advanced/h5-practice.tex": "bfe1a804501a4a592e40b9c859bfefe622be2617ec7fb944b42c7d798bf512d0",
+    "advanced/h5-rays.tex": "98db1c2d565c0f72971dcb55fcd8a14226f30723f906f0304d0b56447e7b26ce",
+    "advanced/h5-systems.tex": "8b126b9f83f607c6fcda5120aa8b24fee03b7efa01ace1b08d6b211a674e4fb9",
+    "advanced/h5-waves.tex": "b01e24df777ba10db5d3a0f7842a41b887e001ac3926bce48c850a2106e86f12",
+    "advanced/h5.tex": "877caff814a0b886fc432d1cbddfaca3d00cbf7829f5e6d7008395e6fdf3297b",
+    "advanced/h6-diagrams.tex": "a8400a665fe8fa2ffeadb39a48a07fc506219212c4dbdf59243e1a4e139cd107",
+    "advanced/h6-dynamics.tex": "f650fea0ffbed9abcf9054885feaacf10c99fe623e067bc41f0ede8898974cea",
+    "advanced/h6-e01.tex": "b04362b8aa841dd6b603d05bb9e531ad711d6788b85085432678659871c9be3f",
+    "advanced/h6-e02.tex": "d2f9e51c66b0b53450c3b0483a928110818032ef2a23c868d836a9cd17d55bc9",
+    "advanced/h6-e03.tex": "607e2aa81a8d2e5b5dc087eb72cd95fdf56667555d5cebb237b2da3db321c3b6",
+    "advanced/h6-e04.tex": "2015147af45133d8b2f2179d19e1ed8567bc7f1a2397810c39f2e0432a8f4a2a",
+    "advanced/h6-e05.tex": "6bb901fe940c50a8d7edc09a91f69b8732e8973d13cfb356c7623e85d7eef6d7",
+    "advanced/h6-e06.tex": "a2ba60f858162734bccc4cbad69c7b42161559c8e1435a44a2e8e580d8c76719",
+    "advanced/h6-e07.tex": "7bc3d62bb258dfc581ad876c22c5764307a77574681c61471ed956ded3163fd0",
+    "advanced/h6-e08.tex": "202b2c94dacee72c7f6e3f75c8268834d6fdb124433127db269538bd8126639f",
+    "advanced/h6-e09.tex": "8fe2b884c92c2b5f50dec79adc9cb4c2fa5a0b27d8f0f50ff9cc861cf34a6394",
+    "advanced/h6-e10.tex": "2656d9a42ce594d9760df9d086e2d35129776215f16bdf9aae0d56586794b3ae",
+    "advanced/h6-e11.tex": "ff1f945fb65f5dc5bfcf1329a4c0758acf2865042d71a9ee972f80313bd0049f",
+    "advanced/h6-oned.tex": "e55ef74d20795c7136b5cd4dd6795286fe46bfcd35a6e4f3ee0f88357a8f9ec5",
+    "advanced/h6-operators.tex": "776319a14cd59ebb1e8d1337752a0681d0dbec8a4a787808d61f24afbb2c663d",
+    "advanced/h6-p01.tex": "59cfd3e0011e2898915d612a2a9148b537266843b586ef0504e7aa6ff15cc69b",
+    "advanced/h6-p02.tex": "0230772702b85546b0f187e444d943c8606c4fdab879ae803542c7ce95f7f3d6",
+    "advanced/h6-p03.tex": "4c86345cc176f1ffbcc25343f6f9dfea44a38b1e1941fa386aa3a202ae770c89",
+    "advanced/h6-p04.tex": "6a3ebc619ae10b22a6e657f670bfbe8dcc8e5683d4cfa2ce309d41fccd7d977d",
+    "advanced/h6-p05.tex": "469a95d6bccbd7d69d02e917de99eb2fe548211a733dc9a8cca1b336e355b4a4",
+    "advanced/h6-p06.tex": "7439c319bb3364861528e3b2944d9bf95cc87e2d0a3dbaba10d0b01925c066de",
+    "advanced/h6-p07.tex": "1268c99b9f600518ed14d49c933c026d991209cca43b4c8e0ea0551757e4e0a2",
+    "advanced/h6-p08.tex": "ac7b6c50fa3dca60a7de39f71e18d7795d35735532258856d555284b5827162d",
+    "advanced/h6-p09.tex": "d04c61fdfd17a301cbb04a3f6490970ef7555827e4b8fbebb97b23fd600518cf",
+    "advanced/h6-p10.tex": "11f2ce3db3cc777d8774f2f74a3b179b946411b39b21702bb8a0118d0eccd37d",
+    "advanced/h6-p11.tex": "582c67ace577a2da24d655b00daf2508fd50d3535b755cb305055a1de5703efe",
+    "advanced/h6-p12.tex": "37a17307eee55e8f5e33380666d1ee125967d38068b9d70351624f0979e7237d",
+    "advanced/h6-p13.tex": "fabf0dd428effdc86c1593be0acfb7a476f8088d683e22be3ef5668dd923b975",
+    "advanced/h6-p14.tex": "33da96f67ba68a564c7665d4557fab08c96ea753d4474eb6dc6cf189d6615fa9",
+    "advanced/h6-photons.tex": "6cfde5200acd1367221845a57f6f654396b838401cfb15eb0304d256c2cd905d",
+    "advanced/h6-practice.tex": "d8b4a5e6977cae17c2e3fdda2da8d323d32d78cf53d2e9b6c6b3348c04be5122",
+    "advanced/h6-response.tex": "69c2952ddd7edf2a0052e72347b73c6c9d5a27e4053c8c76c525d12c552f780b",
+    "advanced/h6-schrodinger.tex": "55abf29aa2ce4d4e37077625e680e5675a12e85e7d79b11e02b9fda978f5fe99",
+    "advanced/h6-spacetime.tex": "2136c095dd15dd0803c46f0fe713a1f18f5c58423710a0b044ab2ca25d65867c",
+    "advanced/h6-spin.tex": "f21ef9c589d9905a076b8a9c03e2b3cf779c2bfea181cb3c4afdc1d0b05cc0eb",
+    "advanced/h6-states.tex": "bb81e8bbe284a5180ca8b5ba131f6c20dce938cdb4283bfe2272aa02ece7bc9a",
+    "advanced/h6.tex": "660eed720ff77175620fdeae3c11222f922f4feb9e2ad341249b9eb967c887c8"
+  },
+  "checks": [
+    {
+      "chapter": "26",
+      "name": "local field N=0.2",
+      "passed": true
+    },
+    {
+      "chapter": "26",
+      "name": "local field N=0.7",
+      "passed": true
+    },
+    {
+      "chapter": "26",
+      "name": "local field N=1.1",
+      "passed": true
+    },
+    {
+      "chapter": "26",
+      "name": "optical torque sign=-1",
+      "passed": true
+    },
+    {
+      "chapter": "26",
+      "name": "absorbed power sign=-1",
+      "passed": true
+    },
+    {
+      "chapter": "26",
+      "name": "optical torque sign=1",
+      "passed": true
+    },
+    {
+      "chapter": "26",
+      "name": "absorbed power sign=1",
+      "passed": true
+    },
+    {
+      "chapter": "27",
+      "name": "full angular power beta=0",
+      "passed": true
+    },
+    {
+      "chapter": "27",
+      "name": "full angular power beta=0.2",
+      "passed": true
+    },
+    {
+      "chapter": "27",
+      "name": "full angular power beta=0.6",
+      "passed": true
+    },
+    {
+      "chapter": "27",
+      "name": "full angular power beta=0.9",
+      "passed": true
+    },
+    {
+      "chapter": "28",
+      "name": "polynomial well norm",
+      "passed": true
+    },
+    {
+      "chapter": "28",
+      "name": "polynomial derivative integral",
+      "passed": true
+    },
+    {
+      "chapter": "28",
+      "name": "sudden expansion first overlap",
+      "passed": true
+    },
+    {
+      "chapter": "28",
+      "name": "Gaussian area a=0.3",
+      "passed": true
+    },
+    {
+      "chapter": "28",
+      "name": "Gaussian area a=2",
+      "passed": true
+    },
+    {
+      "chapter": "28",
+      "name": "Gaussian area a=6",
+      "passed": true
+    },
+    {
+      "chapter": "H1",
+      "name": "Routh reduction exact identity",
+      "passed": true
+    },
+    {
+      "chapter": "H1",
+      "name": "reduced kinetic positivity 0.3",
+      "passed": true
+    },
+    {
+      "chapter": "H1",
+      "name": "reduced kinetic positivity 1.1",
+      "passed": true
+    },
+    {
+      "chapter": "H1",
+      "name": "reduced kinetic positivity 2.4",
+      "passed": true
+    },
+    {
+      "chapter": "H1",
+      "name": "Poiseuille radial flux R=0.4",
+      "passed": true
+    },
+    {
+      "chapter": "H1",
+      "name": "Poiseuille radial flux R=1.2",
+      "passed": true
+    },
+    {
+      "chapter": "H2",
+      "name": "BEC Cv from state curve z=0.1",
+      "passed": true
+    },
+    {
+      "chapter": "H2",
+      "name": "BEC Cv from state curve z=0.4",
+      "passed": true
+    },
+    {
+      "chapter": "H2",
+      "name": "BEC Cv from state curve z=0.8",
+      "passed": true
+    },
+    {
+      "chapter": "H2",
+      "name": "BEC Cv from state curve z=0.97",
+      "passed": true
+    },
+    {
+      "chapter": "H2",
+      "name": "BEC finite critical heat capacity",
+      "passed": true
+    },
+    {
+      "chapter": "H2",
+      "name": "Sommerfeld second odd moment",
+      "passed": true
+    },
+    {
+      "chapter": "H3",
+      "name": "normalized delta Gaussian a=3",
+      "passed": true
+    },
+    {
+      "chapter": "H3",
+      "name": "normalized delta Gaussian a=0.75",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "normalized delta Gaussian a=5",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "normalized delta Gaussian a=4",
+      "passed": true
+    },
+    {
+      "chapter": "H3",
+      "name": "Legendre Rodrigues norm n=1",
+      "passed": true
+    },
+    {
+      "chapter": "H3",
+      "name": "Legendre Rodrigues norm n=2",
+      "passed": true
+    },
+    {
+      "chapter": "H3",
+      "name": "Legendre Rodrigues norm n=3",
+      "passed": true
+    },
+    {
+      "chapter": "H3",
+      "name": "Legendre Rodrigues norm n=4",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TE Faraday component 0",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TE Ampere component 0",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TE Faraday component 1",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TE Ampere component 1",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TE Faraday component 2",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TE Ampere component 2",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TE tangential E axis=X edge=0",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TE wall continuity axis=X edge=0",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TE tangential E axis=X edge=pi/kx",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TE wall continuity axis=X edge=pi/kx",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TE tangential E axis=Y edge=0",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TE wall continuity axis=Y edge=0",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TE tangential E axis=Y edge=pi/ky",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TE wall continuity axis=Y edge=pi/ky",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TM Faraday component 0",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TM Ampere component 0",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TM Faraday component 1",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TM Ampere component 1",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TM Faraday component 2",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TM Ampere component 2",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TM tangential E axis=X edge=0",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TM wall continuity axis=X edge=0",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TM tangential E axis=X edge=pi/kx",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TM wall continuity axis=X edge=pi/kx",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TM tangential E axis=Y edge=0",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TM wall continuity axis=Y edge=0",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TM tangential E axis=Y edge=pi/ky",
+      "passed": true
+    },
+    {
+      "chapter": "H4",
+      "name": "TM wall continuity axis=Y edge=pi/ky",
+      "passed": true
+    },
+    {
+      "chapter": "H5",
+      "name": "two-ray invariant 0.2",
+      "passed": true
+    },
+    {
+      "chapter": "H5",
+      "name": "single ray product counterexample 0.2",
+      "passed": true
+    },
+    {
+      "chapter": "H5",
+      "name": "two-ray invariant 1.2",
+      "passed": true
+    },
+    {
+      "chapter": "H5",
+      "name": "single ray product counterexample 1.2",
+      "passed": true
+    },
+    {
+      "chapter": "H5",
+      "name": "two-ray invariant 0.6",
+      "passed": true
+    },
+    {
+      "chapter": "H5",
+      "name": "single ray product counterexample 0.6",
+      "passed": true
+    },
+    {
+      "chapter": "H5",
+      "name": "Bloch quarterwave trace 0.2,0.3",
+      "passed": true
+    },
+    {
+      "chapter": "H5",
+      "name": "Bloch quarterwave trace 0.2,0.8",
+      "passed": true
+    },
+    {
+      "chapter": "H5",
+      "name": "Bloch quarterwave trace 0.2,1.6",
+      "passed": true
+    },
+    {
+      "chapter": "H5",
+      "name": "Bloch quarterwave trace 0.6,0.3",
+      "passed": true
+    },
+    {
+      "chapter": "H5",
+      "name": "Bloch quarterwave trace 0.6,0.8",
+      "passed": true
+    },
+    {
+      "chapter": "H5",
+      "name": "Bloch quarterwave trace 0.6,1.6",
+      "passed": true
+    },
+    {
+      "chapter": "H5",
+      "name": "Bloch quarterwave trace 1.2,0.3",
+      "passed": true
+    },
+    {
+      "chapter": "H5",
+      "name": "Bloch quarterwave trace 1.2,0.8",
+      "passed": true
+    },
+    {
+      "chapter": "H5",
+      "name": "Bloch quarterwave trace 1.2,1.6",
+      "passed": true
+    },
+    {
+      "chapter": "H5",
+      "name": "Fresnel phasor circle chi=0.2",
+      "passed": true
+    },
+    {
+      "chapter": "H5",
+      "name": "Fresnel phasor circle chi=1.5707963267948966",
+      "passed": true
+    },
+    {
+      "chapter": "H5",
+      "name": "Fresnel phasor circle chi=3.141592653589793",
+      "passed": true
+    },
+    {
+      "chapter": "H5",
+      "name": "Fresnel phasor circle chi=4.0",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "ellipse delta surface Jacobian theta=0.2",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "boosted surface charge theta=0.2",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "boosted surface current theta=0.2",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "relative surface current theta=0.2",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "moving Ampere wall theta=0.2",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "moving Faraday wall theta=0.2",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "ellipse delta surface Jacobian theta=1.1",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "boosted surface charge theta=1.1",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "boosted surface current theta=1.1",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "relative surface current theta=1.1",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "moving Ampere wall theta=1.1",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "moving Faraday wall theta=1.1",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "ellipse delta surface Jacobian theta=2.4",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "boosted surface charge theta=2.4",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "boosted surface current theta=2.4",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "relative surface current theta=2.4",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "moving Ampere wall theta=2.4",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "moving Faraday wall theta=2.4",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "blackbody angular pressure 0.4",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "blackbody hemisphere flux 0.4",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "blackbody angular pressure 1.5",
+      "passed": true
+    },
+    {
+      "chapter": "H6",
+      "name": "blackbody hemisphere flux 1.5",
+      "passed": true
+    }
+  ]
+}

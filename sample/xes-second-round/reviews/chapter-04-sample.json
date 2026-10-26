@@ -1,0 +1,82 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "guide-cleanup-20261026",
+  "chapter": 4,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 5,
+    "practices": 14,
+    "solutions": 19,
+    "figures": 55,
+    "training_figures": 14
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch04-benzene-trace.tex": "456592ce2d2c0b25a3817d40ca8bae4caad5d4cc27ae09e5fb825c491db24e56",
+    "chapters/ch04-damped-detail.tex": "3f1cd37bdaf5f409f602bb8e6823892419d8fd9f6f4aaa94b01ccb02105793f2",
+    "chapters/ch04-diagrams.tex": "f2fb5cf1b426eac3ef2d441c4ba3c5e8e40c2015673829b5e893cd2f5c164618",
+    "chapters/ch04-examples.tex": "27abe3f70f8a22c0f9b330f9efa103be2f709e5daf5c1d874d015c67991707f2",
+    "chapters/ch04-extra-practice.tex": "bf7e656ae719cb62816462e69cc53020563b691fc9c09bef27d1d4cf9bb9e0f0",
+    "chapters/ch04-extra-solutions.tex": "506be8139babb0d3c4d1224b2a210859d41d3bc22a4c60c8c5ed73a0aad9a302",
+    "chapters/ch04-harmonic-detail.tex": "d5273f9395cfe27823c2a1ecc33192e346ae6faba9e12329851f7d3f72db41a0",
+    "chapters/ch04-lattice-detail.tex": "57a6510e278c7e68b97de473573e8c3642d11c4dea8844427b0e0e061aa5d156",
+    "chapters/ch04-modes-detail.tex": "8996c560a0da5124cf49b482c4a6ff171b54b9f197102999d2d4953eec203374",
+    "chapters/ch04-nonlinear-detail.tex": "9144235b570b8eb6e5cd351a13f9169803f2aca65ccc1c2cc2b94cea8f93e3f7",
+    "chapters/ch04-practice.tex": "3e137bc18efed8d397b52b5f771504ca2de609e4fc9cdeeac845f847d5f35c6a",
+    "chapters/ch04-review-figures.tex": "dac349eb64fbdde21dfc10229a1e5c250e1bc67cfe81cad67f01d9aa058adc7e",
+    "chapters/ch04-solutions.tex": "c4e6f458a5f66306e18971a449862c6f28af10f1d26129f66948b37b06251113",
+    "chapters/ch04-theory.tex": "25e374523a67793e0f4d75e07fc5884d08e15a56100339022569aa315bfc12e7",
+    "chapters/ch04.tex": "13f5fb1255321e7d2cc61a2ed1203bf77bb863e73b6817a0c204d10b7bcb50d0",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第04章_简谐振动_含详解.pdf",
+      "sha256": "d9820bc99532037ed9297f495b523e0a294738308cebdaf49023406c487e6b49",
+      "pages": 55,
+      "figures": 55,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第04章_简谐振动_无解答.pdf",
+      "sha256": "6f485efdf587da06bbb42cd43716b9cf2486a0e4633e6514b442d05c272df350",
+      "pages": 7,
+      "figures": 14,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第04章_可编辑TeX与TikZ源码.zip",
+    "sha256": "2a53205741d1b31670d6464bfad637675f06481524397629623a2122826376de",
+    "files": 20,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "题目、解答和配图源逐题一致，沿用前一版独立物理检查；本轮不记作重跑。",
+    "report": "reviews/guide-cleanup-20261026/source_audit.json"
+  },
+  "prior_review": "reviews/guide-cleanup-20261026/before/review-records/chapter-04-sample.json",
+  "evidence_sha256": {
+    "reviews/guide-cleanup-20261026/source_audit.json": "ad78d3843fe60de56e924e0ecdcf963bc7e877a04a01b575dd33811854283a83",
+    "reviews/guide-cleanup-20261026/04/pdf_checks.json": "1b208af91636cc8fc398fb6615fdd50383821f50aaf63cc505546b078dd9bc32",
+    "reviews/guide-cleanup-20261026/04/layout_continuity.json": "59b4989dada5768894e141cf5b69a640440462493470a7938a470462e516e826",
+    "reviews/guide-cleanup-20261026/visual_review.md": "50b06f037bf7c84f06656bc487d067473c1b8811604d8b3eae4f320ac84a1b90",
+    "reviews/guide-cleanup-20261026/packages/04-package.json": "588e9310edd6a7530f21e826899552cf7dfc4ea2268aeb518b29d3c5f1429641"
+  },
+  "visual_review": "reviews/guide-cleanup-20261026/visual_review.md",
+  "unresolved_findings": [],
+  "release_status": "published",
+  "review_scope": "删除导学、自检与训练安排，具体物理条件并入正文；题目、解答和TikZ图源保持完整，复核当前分页与独立源码编译。",
+  "editorial_review": "reviews/guide-cleanup-20261026/REVISION.md"
+}

@@ -1,0 +1,74 @@
+{
+  "status": "passed",
+  "outputs": {
+    "chapter-23-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第23章_光学仪器_含详解.pdf",
+      "sha256": "af4f1fa4c47baabe9091d7bd579e273a8baa80624280299041a3061cd8bee3da",
+      "pages": 44,
+      "figures": 69,
+      "status": "sample_reviewed"
+    },
+    "chapter-23-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第23章_光学仪器_无解答.pdf",
+      "sha256": "b42773a8b82747de62f6fa446a70f57484aa051ac4c4abb9890d7543181ed5e4",
+      "pages": 10,
+      "figures": 18,
+      "status": "sample_reviewed"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/审阅样章/第23章_可编辑TeX与TikZ源码.zip",
+    "sha256": "66c5c121cef9ac3718f70c84a4c0f11a728348f6d43186140d0724d295623988"
+  },
+  "manifest": {
+    "path": "sample/xes-second-round/reviews/chapter-23-sample.json",
+    "sha256": "7772c7c038547df05cacc922b7c70fcdb31aa63f7b5e5555ade18f95e55978be"
+  },
+  "evidence_sha256": {
+    "reviews/ch23-expanded-20261023/initial_state.json": "6fc0f01312133c73356352e10276bdaff7f08ddfab82d227636a44b8c10061a8",
+    "reviews/ch23-expanded-20261023/source_audit.json": "098459434b790bcecae680aded8c90d0eb55c676fd6ea85cd46251114b7d5e29",
+    "reviews/ch23-expanded-20261023/physics_checks.json": "4266e64f720b483b51ef8dc34cbd9f6ffb5f9c2ce7d99a060c1ec1834a5f79b4",
+    "reviews/ch23-expanded-20261023/content_checks.json": "0ef077a0b700f7cb4a837fa62b794c5b887c82b11de64ee003c32318a0541d5f",
+    "reviews/ch23-expanded-20261023/pdf_checks.json": "e19af7388c6d2aee48a097b3e4b84794f12f3e6603e5b38290d6c298ff7b3aec",
+    "reviews/ch23-expanded-20261023/visual_review.json": "b8ff44aee8362d1ad3d6a26be5e710c24e1d131cd88e4228884145301e54b20f",
+    "reviews/ch23-expanded-20261023/visual_evidence_sha256.json": "7b5b98daa95a3dba03e1b3d8c756bdce36eda8b850fe8cded0f37d1029b487d6",
+    "reviews/ch23-expanded-20261023/package_checks.json": "4618975736295e393a68ab9a3724920962808583e4392c89a33485b184f27c1c",
+    "reviews/ch23-expanded-20261023/previous_chapters_check.json": "ba7b06f3904b0aa26a435ef0fd733f776a49a54655aba2a56fe0cd82d6f9b593",
+    "reviews/ch23-expanded-20261023/README.md": "0a58112dd0221b70ca8afb1f009a3b5ff2164b1fcd03d0cfeb7aa59ca55d63a8",
+    "reviews/ch23-expanded-20261023/SOURCE-README.md": "1d2d5824f688dada0c2826bf456220e80569cf2a7f06257bb87e331f53249270",
+    "reviews/ch23-expanded-20261023/build_ch23.py": "2ddfb97c317f9d3a1a7730896a0e9e371ed85a857abe27e3d7ecfd8523b7335e",
+    "reviews/ch23-expanded-20261023/check_content.py": "bae6eef38d36a8db76d4478ae46337a5bd03bdcfdcf4460e94702ab8fd11a121",
+    "reviews/ch23-expanded-20261023/check_physics.py": "1923b32e7e4ec4aca97a7802bf1f376a948d4e312560ad3977ff72335c042038",
+    "reviews/ch23-expanded-20261023/check_pdf.py": "b9cfef10150db8fae52456d570be8866d8361f5cbdecab59c5ce036644f6f9c9",
+    "reviews/ch23-expanded-20261023/package_sources.py": "533c1404a3ee6a006f1fddf7a670232280ca8555ea25312ddd6057f2df037666",
+    "reviews/ch23-expanded-20261023/prepare_review.py": "6e57734b3630d780f766e1274cd17f6b76cd09b4aee65ad6626242def39920a4",
+    "reviews/ch23-expanded-20261023/ocr_sources.py": "0b5332cba8d1caabe3e90b59001ba30ccc0ef751b02ed6ea7f334af193a800a9",
+    "reviews/ch23-expanded-20261023/prepare_data.py": "e70f1a6ec1b8154ddaa14e6aec408e7c2ff2a1d0107eb806003d2e5e94717e59",
+    "reviews/ch23-expanded-20261023/data_sources.json": "e682216ee06dc1c61266ea6002a99bce899a5610a43b21e9eb361b39bd60c7c2",
+    "reviews/ch23-expanded-20261023/check_bundle.py": "24a2316b319003d0f5140eca188de8eb43637c4ec1152c2663491c2b92ff1bf0",
+    "reviews/ch23-expanded-20261023/bundle_compile_checks.json": "b3fb4eac95c6adf7cd7b798d3447fe7b24e50dcf0bc16a9096677882e35cae49",
+    "reviews/ch23-expanded-20261023/record_delivery.py": "9a79844dea8ab11bff83ed9dbfd25bb78659db81f180a2a7d8f0c4efde4691ec"
+  },
+  "chapter_status_sha256": "617c876be49ab6bbac38723a52d4c256f0c0671fee2d62af8e7fd854ca4290e7",
+  "checked_links": [
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第23章_光学仪器_含详解.pdf",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第23章_光学仪器_无解答.pdf",
+    "output/pdf/二轮/审阅样章/第23章_可编辑TeX与TikZ源码.zip",
+    "sample/xes-second-round/reviews/ch23-expanded-20261023/README.md",
+    "sample/xes-second-round/reviews/ch23-expanded-20261023/source_audit.json",
+    "sample/xes-second-round/reviews/ch23-expanded-20261023/data_sources.json",
+    "sample/xes-second-round/assets/ch23/README.md",
+    "sample/xes-second-round/reviews/ch23-expanded-20261023/physics_checks.json",
+    "sample/xes-second-round/reviews/ch23-expanded-20261023/content_checks.json",
+    "sample/xes-second-round/reviews/ch23-expanded-20261023/pdf_checks.json",
+    "sample/xes-second-round/reviews/ch23-expanded-20261023/visual_review.json",
+    "sample/xes-second-round/reviews/ch23-expanded-20261023/package_checks.json",
+    "sample/xes-second-round/reviews/ch23-expanded-20261023/bundle_compile_checks.json",
+    "sample/xes-second-round/reviews/chapter-23-sample.json",
+    "sample/xes-second-round/reviews/ch23-expanded-20261023/final_delivery_checks.json",
+    "output/pdf/二轮/审阅样章/第23章交付清单.md"
+  ],
+  "shared_style_unchanged": true,
+  "previous_chapters_unchanged": true,
+  "release_status": "not_ready"
+}

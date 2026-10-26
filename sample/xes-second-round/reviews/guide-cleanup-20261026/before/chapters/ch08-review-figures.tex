@@ -1,0 +1,100 @@
+% 本轮逐题补图；caption 内绑定图号，保留可编辑 TikZ。
+\newcommand{\FullEightBindNextFigure}[1]{\gdef\FullEightPendingFigureLabel{#1}%
+\xdef\FullEightExpectedFigureNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullEightOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullEightOriginalCaption{#1%
+\ifdefined\FullEightPendingFigureLabel
+\ifnum\value{figure}=\FullEightExpectedFigureNumber\relax
+\label{\FullEightPendingFigureLabel}\fi\fi}}
+\newcommand{\FullEightFig}[2]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\small,>=Latex]#1\end{tikzpicture}\bookcaption{#2}\end{minipage}\par\smallskip}
+\newcommand{\FullEightUnsteadyQ}{\FullEightFig{
+\draw[axis](-.4,0)--(5,0)node[right]{$x$};\draw[axis](0,-.3)--(0,2.5)node[above]{$y$};
+\foreach \x in {1,2.5,4}{\foreach \y in {.4,1.3}{\draw[vector](\x,\y)--++(.65,.4);}}
+\fill(0,0)circle(2pt);\node[below left]at(0,0){$O$};\node at(2.5,3.2){同一时刻 $t_0$ 的速度处处相同};
+\node at(2.5,-.75){$v_x=U,\quad v_y=at_0$；质元从 $O$ 于 $t=0$ 出发};
+}{箭头定义一个时刻的速度场；随后追踪质元时，箭头的竖直分量随时间增加。}}
+\newcommand{\FullEightBucketQ}{\FullEightFig{
+\draw[very thick](-2,2.8)--(-2,0)--(2,0)--(2,2.8);\fill[Blue!10](-2,0)rectangle(2,1.4);\draw[curve](-2,1.4)--(2,1.4);
+\draw[axis](0,-.3)--(0,3.2)node[above]{$z$};\draw[<->](-2.5,0)--(-2.5,1.4)node[midway,left]{$H$};
+\draw[<->](0,-.55)--(2,-.55)node[midway,below]{$R$};\draw[->,thick](.6,2.6)arc(0:270:.6 and .2);\node[right]at(.8,2.8){$\Omega$};
+\node[right,text width=3cm]at(2.8,1.2){初始体积 $\pi R^2H$\\最终液体随桶转动};
+}{初始水平面只用于确定液体体积；旋转后的自由面须由径向和竖直压强梯度求出。}}
+\newcommand{\FullEightVenturiQ}{\FullEightFig{
+\draw[curve](-3.7,1)--(-1,1)--(.7,.45)--(3.6,.45);\draw[curve](-3.7,-1)--(-1,-1)--(.7,-.45)--(3.6,-.45);
+\draw[guide](-4,0)--(4,0);\fill(-2.5,0)circle(2pt);\fill(2,0)circle(2pt);
+\node[above]at(-2.5,1){截面1：$A_1,p_1$};\node[above]at(2,.55){截面2：$A_2,p_2$};
+\draw[vector](-3.2,0)--(-1.8,0)node[midway,below]{$v_1$};\draw[vector](1,0)--(3.3,0)node[midway,below]{$v_2$};
+\draw[guide](-2.5,-.1)--(-2.5,-1.8)--(2,-1.8)--(2,-.1);\node[fill=white]at(-.25,-1.8){同高静压孔接 U 形压差计};
+\draw[thick](-3,2.3)--(-2.4,2.3)--(-2.4,1.7);\draw[vector](-3.7,2.3)--(-3.1,2.3);\node[right]at(-2.1,2.3){皮托管开口迎流，测 $p_{\rm stop}$};
+}{管轴取压孔等高；上方单独示意迎流皮托口，以区别静压与停滞压。}}
+\newcommand{\FullEightPlateQ}{\FullEightFig{
+\fill[Blue!8](-3,0)rectangle(3,1.8);\draw[ground](-3,0)--(3,0);\draw[very thick](-3,1.8)--(3,1.8);
+\draw[vector](-.5,2.2)--(1,2.2)node[right]{$V$};\draw[axis](-3.6,0)--(-3.6,2.2)node[above]{$y$};
+\draw[axis](-2.5,-.6)--(-.8,-.6)node[right]{$x$};\draw[<->](3.5,0)--(3.5,1.8)node[midway,right]{$d$};
+\node at(0,.9){$\eta,\ \rho,\quad \partial_xp=-G$};\node at(0,-1.15){纸面外宽 $b\gg d$；$G$ 的符号尚未指定};
+}{上下板规定两个无滑移边界；压差项的方向须由所求速度剖面判断。}}
+\newcommand{\FullEightBallQ}{\FullEightFig{
+\fill[Blue!8](-2.5,-1.7)rectangle(2.5,1.8);\draw[curve,fill=PaleGold](0,.5)circle(.6);
+\draw[<->](0,.5)--(.6,.5)node[midway,above]{$a$};\node at(0,-.5){$\rho_s>\rho$};\node at(-1.8,1.2){$\rho,\eta$};
+\draw[axis](3,1.5)--(3,-1.5)node[below]{$s$};\node[right]at(3,1.5){$s=0$};\node at(0,-2.2){$U(0)=0$；容器壁面足够远};
+}{小球从静止释放；向下坐标只规定运动方向，受力分解放在解答图中。}}
+\newcommand{\FullEightElbowQ}{\FullEightFig{
+\draw[curve,line width=7pt,Blue!20](-3,0)--(0,0)--(0,2.6);\draw[curve](-3,-.3)--(.3,-.3)--(.3,2.6);\draw[curve](-3,.3)--(-.3,.3)--(-.3,2.6);
+\draw[vector](-2.6,0)--(-1.4,0)node[above]{$U_1$};\draw[vector](0,1.3)--(0,2.3)node[right]{$U_2$};
+\node[left]at(-3,0){$A_1,p_1$};\node[above]at(0,2.7){$A_2,p_a$};\draw[axis](1,-.4)--(2.4,-.4)node[right]{$x$};\draw[axis](1,-.4)--(1,1)node[above]{$y$};
+\node at(-.4,-1){俯视：两截面同高，面积均为符号量};
+}{弯管将水平流向转过直角；图面上的竖向为水平的 $y$ 方向。}}
+\newcommand{\FullEightFunnelS}{\FullEightFig{
+\draw[axis](-.2,0)--(4.7,0)node[right]{$t/t_{1/2}$};\draw[axis](0,0)--(0,2.5)node[above]{$h/H$};
+\draw[curve,domain=.5:1,samples=70,variable=\u]plot({4*(1-(\u)^2.5)/(1-(.5)^2.5)},{2*\u});
+\draw[guide](4,0)--(4,1)--(0,1);\node[below]at(0,0){$0$};\node[below]at(4,0){$1$};\node[left]at(0,1){$1/2$};\node[left]at(0,2){$1$};
+\node[right,text width=3.8cm]at(5,1.4){$A(h)=\pi R^2h^2/H^2$\\$Q(h)=\pi r^2\sqrt{2gh}$\\$-\dot h=Q/A\propto h^{-3/2}$};
+}{漏斗越排越快地降液面；曲线只画本题的 $H$ 到 $H/2$ 区间。}}
+\newcommand{\FullEightRayS}{\FullEightFig{
+\draw[axis](-.3,0)--(5.3,0)node[right]{$x/y_0$};\draw[axis](0,-.2)--(0,3.5)node[above]{$y/y_0$};
+\draw[curve,domain=0:180,samples=100,variable=\t]plot({1.5*(rad(\t)+sin(\t))},{1.5*(1+cos(\t))});
+\fill(0,3)circle(2pt);\node[left]at(0,3){$B:1$};\fill({1.5*pi},0)circle(2pt);\node[below]at({1.5*pi},0){$A:\pi/2$};
+\coordinate(P)at({1.5*(pi/2+1)},1.5);\fill(P)circle(2pt);\node[above left]at(P){$P$};\draw[vector](P)--++(.65,-.65)node[right]{$\vect k$};
+\draw[component](P)--++(.65,0)node[pos=.8,above]{$k_x$};\draw[component]($(P)+(.65,0)$)--++(0,-.65);
+\node[right,text width=3cm]at(5.7,1.8){$\omega,\ k_x$ 守恒\\$c(y)=\kappa\sqrt y$\\$\vect v_g\parallel\vect k$};
+}{在 $\theta=\pi/2$ 的点 $P$，波矢与射线相切且指向浅水侧；$k_x$ 保持初值。}}
+\newcommand{\FullEightLinearS}{\FullEightFig{
+\begin{scope}[xshift=-2.6cm]\draw[guide](-.7,-.7)rectangle(.7,.7);\draw[curve](-1,-.49)rectangle(1,.49);
+\draw[vector](1,0)--(1.6,0);\draw[vector](-1,0)--(-1.6,0);\draw[vector](0,1.2)--(0,.55);\draw[vector](0,-1.2)--(0,-.55);\node at(0,-1.7){$D_{xx}=a,\ D_{yy}=-a$};\end{scope}
+\begin{scope}[xshift=2.6cm]\draw[guide](-.7,-.7)rectangle(.7,.7);\draw[curve,rotate=20](-.7,-.7)rectangle(.7,.7);\draw[->,thick](1,0)arc(0:130:1);\node at(0,-1.7){$\omega_z=2\Omega,\quad D_{ij}=0$};\end{scope}
+\node at(0,-2.4){局部形变与刚体转动分开；耗散只含 $4\eta a^2$};
+}{两部分各自保持面积；旋转改变方向，伸缩改变形状，二者对耗散的贡献不同。}}
+\newcommand{\FullEightTankS}{\FullEightFig{
+\draw[very thick](-2.5,2.7)--(-2.5,0)--(2.5,0)--(2.5,2.7);\draw[curve](-2.5,2.2)--(2.5,.8);
+\fill[orange!18](-2.5,2.2)--(-2.5,0)--(-3.6,0)--cycle;\fill[orange!18](2.5,.8)--(2.5,0)--(2.9,0)--cycle;
+\draw[component](-2.5,.7)--(-3.7,.7)node[left]{$F_L$};\draw[component](2.5,.27)--(3.5,.27)node[right]{$F_R$};
+\draw[<->](-4.5,0)--(-4.5,2.2)node[midway,left]{$h_L$};\draw[<->](4.5,0)--(4.5,.8)node[midway,right]{$h_R$};
+\node at(0,-.65){水对两壁的力；反作用后水受 $F_L-F_R=Ma$};
+}{外侧三角形表示各端壁表压随深度线性增加；左右端壁受水推力方向相反。}}
+\newcommand{\FullEightCapillaryS}{\FullEightFig{
+\draw[axis](-2.5,1.5)--(-2.5,-2.4)node[below]{$z\ \text{向下}$};\draw[guide](-2.3,.8)--(1.5,.8);\draw[guide](-2.3,-1.8)--(1.5,-1.8);
+\draw[curve](-.6,.8)--(-.6,-1.8);\draw[curve](.6,.8)--(.6,-1.8);\draw[<->](1,.8)--(1,-1.8)node[midway,right]{$l$};
+\foreach\x in{-.5,-.25,0,.25,.5}{\draw[vector](\x,.25)--++(0,{-1.2*(1-(\x/.6)^2)});}
+\node[above]at(0,1){入口 $p_a+\rho gh$};\node[below]at(0,-1.9){出口 $p_a$};
+\node[right,text width=4cm]at(2,-.4){$-\partial_zp+\rho g$\\$=\rho g(h+l)/l$\\压强降与重力共同驱动};
+}{竖直长管的抛物线流速由有效压差决定；图中 $z=0$ 取管道入口。}}
+\newcommand{\FullEightMovingS}{\FullEightFig{
+\draw[guide](-1.3,-1.3)rectangle(1.6,1.3);\draw[very thick](.8,-1)--(.8,1);\draw[vector](-3,0)--(-1.5,0)node[midway,above]{$U$};
+\draw[vector](1.9,.6)--(3.2,.6)node[right]{$V$};\draw[component](-1.2,-.8)--(.1,-.8)node[midway,below]{$U-V$};
+\draw[curve,->](.4,.1)..controls(.3,.8)and(.55,1.1)..(.8,1.25);\draw[curve,->](.4,-.1)..controls(.3,-.8)and(.55,-1.1)..(.8,-1.25);
+\node at(0,1.9){虚线控制体随板向右运动};\node at(0,-2){$\dot m_{\rm hit}=\rho A(U-V),\qquad \Delta v_x=V-U$};
+}{穿过移动边界用相对速度 $U-V$；进出水的动量变化仍使用绝对速度。}}
+\newcommand{\FullEightSprinklerS}{\FullEightFig{
+\draw[axis](-1.5,0)--(1.7,0)node[right]{$r$};\draw[axis](0,-1.8)--(0,2)node[above]{$+\vect e_\theta$};\fill(0,0)circle(2pt);\node[below right]at(0,0){右喷口，$r=R$};
+\draw[vector](0,0)--(0,1.15)node[left]{$\Omega R$};\draw[component](.8,1.15)--(.8,-1.15)node[right]{$-w$};\draw[guide](0,1.15)--(.8,1.15);
+\draw[vector](-.65,0)--(-.65,-1.15)node[left]{$v_{\theta,\rm out}$};
+\node[right,text width=4cm]at(3,.1){$v_{\theta,\rm out}=\Omega R-w$\\图示 $\Omega R<w$：\\水带走负角动量，\\装置受到正驱动力矩。};
+}{速度首尾相加得到绝对出口速度；两个对称喷口的角动量通量同号。}}
+\newcommand{\FullEightDrainS}{\FullEightFig{
+\draw[curve,domain=0:3,samples=70,variable=\u]plot({-(1+\u)^.25},\u);\draw[curve,domain=0:3,samples=70,variable=\u]plot({(1+\u)^.25},\u);
+\draw[axis](0,-.3)--(0,3.5)node[above]{$2gh/W^2$};\draw[guide](-1.316,2)--(1.316,2);
+\draw[<->](0,2)--(1.316,2)node[midway,above]{$b(h)$};\draw[<->](-1,-1.3)--(1,-1.3)node[midway,below]{$2\sqrt{a/\pi}$};
+\draw[vector](.5,2)--(.5,1.3)node[right]{$W$};\draw[vector](0,0)--(0,-.9)node[right]{$v$};
+\node[right,text width=4.2cm]at(2.3,1.4){横向单位 $\sqrt{a/\pi}$\\令 $u=2gh/W^2$，则\\$b/\sqrt{a/\pi}=(1+u)^{1/4}$\\底部极限 $S(0)=a$};
+}{保留自由面速度后的轮廓在底部趋于有限出口面积；未把小孔近似外推到零半径。}}

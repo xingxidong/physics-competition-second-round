@@ -1,0 +1,95 @@
+\newcommand{\FullEighteenCubeS}{\FullEighteenFigure{
+\begin{scope}[xshift=0.0cm]
+\node at(0,3){初始立方体};
+\coordinate(A)at(0.0000000,-1.2470766);
+\coordinate(B)at(1.5232892,-0.1544133);
+\coordinate(C)at(0.7838367,0.9382500);
+\coordinate(D)at(-0.7394525,-0.1544133);
+\coordinate(E)at(-0.7838367,-0.9382500);
+\coordinate(F)at(0.7394525,0.1544133);
+\coordinate(G)at(0.0000000,1.2470766);
+\coordinate(H)at(-1.5232892,0.1544133);
+\draw[thick](A)--(B);
+\draw[thick](A)--(D);
+\draw[thick](A)--(E);
+\draw[thick](B)--(C);
+\draw[thick](B)--(F);
+\draw[thick](C)--(D);
+\draw[thick](C)--(G);
+\draw[thick](D)--(H);
+\draw[thick](E)--(F);
+\draw[thick](E)--(H);
+\draw[thick](F)--(G);
+\draw[thick](G)--(H);
+\fill(A)circle(.035)node[above left]{$A$};
+\fill(B)circle(.035)node[below right]{$B$};
+\fill(C)circle(.035)node[below right]{$C$};
+\fill(D)circle(.035)node[above left]{$D$};
+\fill(E)circle(.035)node[below right]{$E$};
+\fill(F)circle(.035)node[above left]{$F$};
+\fill(G)circle(.035)node[above left]{$G$};
+\fill(H)circle(.035)node[below right]{$H$};
+\node at(0,-3){$\rho/l=\sqrt{2/3},\quad h/l=1/\sqrt3$};
+\end{scope}
+\begin{scope}[xshift=4.8cm]
+\node at(0,3){最长体对角线};
+\coordinate(A)at(0.0000000,-2.1600000);
+\coordinate(B)at(0.0000000,-0.7200000);
+\coordinate(C)at(0.0000000,0.7200000);
+\coordinate(D)at(0.0000000,-0.7200000);
+\coordinate(E)at(0.0000000,-0.7200000);
+\coordinate(F)at(0.0000000,0.7200000);
+\coordinate(G)at(0.0000000,2.1600000);
+\coordinate(H)at(0.0000000,0.7200000);
+\draw[thick](A)--(B);
+\draw[thick](A)--(D);
+\draw[thick](A)--(E);
+\draw[thick](B)--(C);
+\draw[thick](B)--(F);
+\draw[thick](C)--(D);
+\draw[thick](C)--(G);
+\draw[thick](D)--(H);
+\draw[thick](E)--(F);
+\draw[thick](E)--(H);
+\draw[thick](F)--(G);
+\draw[thick](G)--(H);
+\fill(A)circle(.035)node[left]{$A$};
+\fill(B)circle(.035)node[right]{$B,E,D$};
+\fill(F)circle(.035)node[right]{$H,F,C$};
+\fill(G)circle(.035)node[left]{$G$};
+\node at(0,-3){$\rho/l=0,\quad h/l=1$};
+\end{scope}
+\begin{scope}[xshift=9.6cm]
+\node at(0,3){端点重合};
+\coordinate(A)at(0.0000000,0.0000000);
+\coordinate(B)at(1.8656406,0.3200000);
+\coordinate(C)at(0.9600000,0.6400000);
+\coordinate(D)at(-0.9056406,0.3200000);
+\coordinate(E)at(-0.9600000,-0.6400000);
+\coordinate(F)at(0.9056406,-0.3200000);
+\coordinate(G)at(0.0000000,-0.0000000);
+\coordinate(H)at(-1.8656406,-0.3200000);
+\draw[thick](A)--(B);
+\draw[thick](A)--(D);
+\draw[thick](A)--(E);
+\draw[thick](B)--(C);
+\draw[thick](B)--(F);
+\draw[thick](C)--(D);
+\draw[thick](C)--(G);
+\draw[thick](D)--(H);
+\draw[thick](E)--(F);
+\draw[thick](E)--(H);
+\draw[thick](F)--(G);
+\draw[thick](G)--(H);
+\fill(A)circle(.04)node[below left]{$A,G$};
+\fill(B)circle(.035)node[above right]{$B$};
+\fill(C)circle(.035)node[above right]{$C$};
+\fill(D)circle(.035)node[above right]{$D$};
+\fill(E)circle(.035)node[above right]{$E$};
+\fill(F)circle(.035)node[above right]{$F$};
+\fill(H)circle(.035)node[above right]{$H$};
+\node at(0,-3){$\rho/l=1,\quad h/l=0$};
+\end{scope}
+}{同一个八节点、十二杆网络的真实线性形变投影；终态有重合的杆或节点，电路身份仍分别保留}}
+\renewcommand{\ChEighteenCubeReduction}{\FullEighteenCubeS}
+

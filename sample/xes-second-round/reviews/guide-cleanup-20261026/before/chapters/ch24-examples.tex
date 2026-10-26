@@ -1,0 +1,284 @@
+\section{例题与方法}
+\begin{examplebox}{相位差、强度不等与暗纹残余}
+\FullTwentyFourBindNextFigure{full:c24:q:ex:01}
+
+同频同偏振两束光的单独强度为 $9I_0$、$4I_0$，相位差为 $\pi/3$。求合强度、相位扫描时的极值和可见度。若交换两路，结果如何？
+\IPfig{e01q}{\IPphasors{$3\sqrt{I_0}$}{$2\sqrt{I_0}$}{$\pi/3$}}{例24.1：两相量长度比为 $3:2$，相位夹角为 $\pi/3$。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:ex:01}
+题设图~\ref{full:c24:q:ex:01}中，相量长度对应场振幅，给定强度须先开方再作矢量和。
+
+图~\ref{r2ch24:fig:e01q} 的相量长度要先由强度开方。把第一束相位取为零，则两束振幅可写为 $3\sqrt{I_0}$ 与 $2\sqrt{I_0}\e^{\ii\phi}$。先加振幅再取模平方，
+\[
+ |3+2\e^{\ii\phi}|^2I_0=(13+12\cos\phi)I_0.
+\]
+代入 $\phi=\pi/3$ 得
+\[
+ I=(9+4+2\cdot3\cdot2\cos\tfrac\pi3)I_0=19I_0.
+\]
+同相时 $I_{\max}=25I_0$，反相时 $I_{\min}=I_0$，所以 $V=24/26=12/13$。交换两路把 $\Delta\phi$ 变为 $-\Delta\phi$，余弦不变。图~\ref{r2ch24:fig:e01s} 中最小值非零来自强度不等，即使两路完全相干也如此。
+\IPfig{e01s}{\IPfringe{.9230769}{0}{$\Delta\phi$}}{例24.1的扫描曲线：平均强度 $13I_0$，振幅 $12I_0$，谷值 $I_0$。}
+\end{solution}
+
+\begin{examplebox}{插板以后零级明纹向哪里移动}
+\FullTwentyFourBindNextFigure{full:c24:q:ex:02}
+
+杨氏双缝间距 $d=.300\,$mm，屏距 $L=1.80\,$m，$\lambda=600\,$nm。上缝 $S_1$ 前插入 $n=1.50$、$t=12.0\,\mu$m 的平行板。求周期、零级明纹位移及中心点新级次，忽略板边缘和振幅改变。
+\IPfig{e02q}{\IPyoungplate{$.300\,$mm}{$1.80\,$m}{$P(x)$}}{例24.2：$x$ 向上为正，上路插板，下路为空气。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:ex:02}
+题设图~\ref{full:c24:q:ex:02}中，只有上路插板，按下路减上路约定，它对总光程差的贡献为负。
+
+图~\ref{r2ch24:fig:e02q} 取上缝坐标为 $+d/2$、下缝为 $-d/2$，屏上 $x$ 向上。两路几何长度相减并作近轴展开，
+\[
+ \ell_2-\ell_1=\sqrt{L^2+(x+d/2)^2}-\sqrt{L^2+(x-d/2)^2}
+ \simeq\frac{dx}{L}.
+\]
+上路插板增加光程 $(n-1)t$，所以\emph{下路减上路}的总光程差为 $\Delta\ell=dx/L-(n-1)t$。相邻明纹满足光程差增加 $\lambda$，零级明纹则满足 $\Delta\ell=0$，因此
+\[
+ \beta=\frac{\lambda L}{d}=3.60\ \mathrm{mm},\qquad
+ x_0=\frac{L(n-1)t}{d}=+36.0\ \mathrm{mm}=10\beta .
+\]
+零级向插板的上缝方向移动。原中心 $x=0$ 的光程差为 $-6.00\,\mu$m，即 $m=-10$，仍为明纹。图~\ref{r2ch24:fig:e02s} 表示平移后的级次；只看中心仍亮，无法断言插板没有产生相位变化。
+\IPfig{e02s}{\IPuncertainty{$0\longrightarrow x_0=36.0\,$mm}{$x=0:\ m=-10;\qquad x=x_0:\ m=0$}}{例24.2的条纹整体平移；周期保持 $3.60\,$mm。}
+\end{solution}
+
+\begin{examplebox}{双棱镜的周期与可见范围}
+\FullTwentyFourBindNextFigure{full:c24:q:ex:03}
+
+薄双棱镜每半块小劈角 $\alpha=.0100\,$rad，$n=1.50$；点光源距棱镜 $B=.200\,$m，屏在其后 $C=.800\,$m，$\lambda=600\,$nm。棱镜横向口径足够大。求虚光源间距、条纹周期、公共照明宽度及其内的明纹数。
+\IPfig{e03q}{\IPbiprism{$.200\,$m}{$.800\,$m}{$d_v$}}{例24.3：两半棱镜向光轴偏转；只统计公共照明区内的明纹。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:ex:03}
+题设图~\ref{full:c24:q:ex:03}中，两虚源决定周期，而顶棱对应的两条边缘光线决定公共照明区。
+
+由图~\ref{r2ch24:fig:e03q}，薄棱镜使每半束朝轴线偏转 $\delta=(n-1)\alpha=.00500$。把出射束反向延长到源平面，每个虚源偏离原源 $B\delta$，故两虚源间距 $d_v=2B\delta=2.00\,$mm，虚源到屏的距离为 $B+C=1.00\,$m。公共区的两边缘由经过棱镜顶棱的光线确定：它们在屏上分别位于 $\pm C\delta$；不是位于 $\pm(B+C)\delta$。于是
+\[
+ \beta=\frac{\lambda(B+C)}{d_v}=.300\ \mathrm{mm},\qquad
+ W=2C\delta=8.00\ \mathrm{mm}.
+\]
+公共区为 $|x|<4.00\,$mm，明纹 $x_m=m\beta$，故 $|m|<13.333$，共 $27$ 条。图~\ref{r2ch24:fig:e03s} 把照明边界和周期分开标出；$W/\beta$ 是周期数尺度，并非直接等于亮线条数。
+\IPfig{e03s}{\IPuncertainty{$-4.00<x/\mathrm{mm}<4.00$}{$\beta=.300\,$mm；$m=-13,-12,\ldots,13$}}{例24.3：几何边界限定可观察级次。}
+\end{solution}
+
+\begin{examplebox}{四分之一波膜是否一定完全增透}
+\FullTwentyFourBindNextFigure{full:c24:q:ex:04}
+
+空气中玻璃基底 $n_s=1.50$，覆折射率 $n_f=1.38$ 的无吸收膜，法向入射设计波长 $550\,$nm。求最薄减反射膜厚和剩余反射率；若能任意选择膜材料，完全消反射应取什么折射率？
+\IPfig{e04q}{\IPNormalFilm{$1$}{$1.38,t$}{$1.50$}}{例24.4的正入射界面与两路传播次序。两个反射振幅都为负，相位相消还须同时满足振幅相等。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:ex:04}
+题设图~\ref{full:c24:q:ex:04}中，两界面反射具有相同相位符号，膜内往返相位还须与振幅条件一起计算。
+
+图~\ref{r2ch24:fig:e04q} 的两反射均为低折射率向高折射率，不多出相对的 $\pi$；需要膜内往返相位为 $\pi$，故
+$t=\lambda/(4n_f)=99.64\,$nm。为计算残余反射率，还须保留膜内所有往返。记 $r_{ij}=(n_i-n_j)/(n_i+n_j)$、单程相位 $\beta=2\pi n_ft/\lambda$，第一路为 $r_{01}$，其余各路组成等比数列。由 $r_{10}=-r_{01}$、$t_{01}t_{10}=1-r_{01}^2$ 得
+\[
+ r=r_{01}+\frac{(1-r_{01}^2)r_{12}\e^{2\ii\beta}}
+ {1+r_{01}r_{12}\e^{2\ii\beta}}
+ =\frac{r_{01}+r_{12}\e^{2\ii\beta}}{1+r_{01}r_{12}\e^{2\ii\beta}}.
+\]
+在四分之一波厚度处 $\e^{2\ii\beta}=-1$，代入两个界面系数并化简，得
+\[
+ R_{\min}=\left(\frac{n_0n_s-n_f^2}{n_0n_s+n_f^2}\right)^2
+ =\left(\frac{1.50-1.9044}{1.50+1.9044}\right)^2
+ \simeq .01411.
+\]
+原裸玻璃 $R=.0400$，膜使反射降至约 $1.411\%$，尚未为零。图~\ref{r2ch24:fig:e04s} 中完全消反射要求 $n_f=\sqrt{1.5}=1.2247$，再配相应四分之一波厚度。
+\IPfig{e04s}{\IPcancel}{例24.4：反向相量长度不等时仍有残余；相量图只表示两路相消条件。}
+\end{solution}
+
+\begin{examplebox}{中心不接触的牛顿环}
+\FullTwentyFourBindNextFigure{full:c24:q:ex:05}
+
+反射牛顿环采用 $\lambda=600\,$nm，曲率半径 $R=1.00\,$m，中心空气层厚 $t_0=.150\,\mu$m，发生一次相位反转。求中心明暗、第一条非零半径暗环及第六级暗环半径，并说明如何消去未知 $t_0$。
+\IPfig{e05q}{\IPnewton{$r$}{$t_0=.150\,\mu$m}}{例24.5：中心有气隙，暗环的级次不能从中心暗点开始数。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:ex:05}
+题设图~\ref{full:c24:q:ex:05}中，中心已有有限气隙，环的绝对级次不能从接触暗点开始数。
+
+图~\ref{r2ch24:fig:e05q} 中，球面几何给出 $R^2=(R-h)^2+r^2$，因此在 $r\ll R$ 时 $h\simeq r^2/(2R)$，空气层厚度为 $t=t_0+r^2/(2R)$。两反射束有一次相位反转，总相位差为 $4\pi t/\lambda+\pi$。中心 $2t_0=\lambda/2$，总相位为 $2\pi$，故是明纹；反相暗纹满足 $2t=m\lambda$，于是
+\[
+ r_m^2=R(m\lambda-2t_0),\quad
+ r_1=\sqrt{.300\times10^{-6}}=.5477\ \mathrm{mm},\quad
+ r_6=\sqrt{3.30\times10^{-6}}=1.8166\ \mathrm{mm}.
+\]
+$m=0$ 不产生实半径。图~\ref{r2ch24:fig:e05s} 中两暗环平方半径之差为
+$r_6^2-r_1^2=5\lambda R$，故可由该差反求 $R$，不需要先知道 $t_0$。
+\IPfig{e05s}{\IPnewton{$r_6^2-r_1^2=5\lambda R$}{中心亮，首暗为 $m=1$}}{例24.5：通过平方半径差消去中心厚度。}
+\end{solution}
+
+\begin{examplebox}{迈克耳孙镜面移动与固定级次环}
+\FullTwentyFourBindNextFigure{full:c24:q:ex:06}
+
+相位已标定的空气迈克耳孙干涉仪满足 $2d\cos\theta=m\lambda$，$\lambda=600\,$nm，初态中心级次为 $1000$。使 $d$ 减少 $6.00\,\mu$m。求中心扫过的条纹数、末态中心级次，以及末态从中心向外数第五条亮环的角半径。
+\IPfig{e06q}{\IPmichelson{$M_1:\ \Delta d=-6.00\,\mu$m}{$M_2$}}{例24.6：中心初始为整数级；第五条亮环不包含中心亮点。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:ex:06}
+题设图~\ref{full:c24:q:ex:06}中，镜面移动改变往返光程，向外的亮环级次随倾角增加而降低。
+
+图~\ref{r2ch24:fig:e06q} 中减少的往返光程为 $12.0\,\mu$m，故扫过 $N=20$ 个周期，末态中心级次 $m_0=980$。向外第五环为 $m=975$，
+\[
+ \cos\theta_5=\frac{975}{980},\qquad
+ \theta_5=\arccos(975/980)\simeq .10106\ \mathrm{rad}.
+\]
+图~\ref{r2ch24:fig:e06s} 中更外侧的环级次更低。小角近似 $\theta_5\simeq\sqrt{2\cdot5/980}$ 可作核查，但精确计算先保留余弦。
+\IPfig{e06s}{\IPrings{$m_0=980,\quad m_5=975$}}{例24.6：固定厚度下从中心向外级次逐次减少。}
+\end{solution}
+
+\begin{examplebox}{斜放四分之一波片的输出椭圆}
+\FullTwentyFourBindNextFigure{full:c24:q:ex:07}
+
+单位强度的 $x$ 线偏振光通过理想四分之一波片，快轴与 $x$ 轴夹角为 $30^\circ$，慢轴相位比快轴多 $\pi/2$。求输出 Jones 矢量、$x,y$ 分量强度和偏振椭圆主轴方向。
+\IPfig{e07q}{\IPtrain{$x$线偏振}{$\alpha=30^\circ,\ \delta=\pi/2$}{观察}}{例24.7：先在快慢轴上分解，再变回实验室坐标。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:ex:07}
+题设图~\ref{full:c24:q:ex:07}中，快慢轴旋转到实验室基底后，两分量相位差一般不再是直角。
+
+图~\ref{r2ch24:fig:e07q} 中 $\vect f=(\sqrt3/2,1/2)^{\mathsf T}$，
+$\vect s=(-1/2,\sqrt3/2)^{\mathsf T}$，所以
+\[
+ \vect U'=(\vect f\vect f^{\mathsf T}+\ii\vect s\vect s^{\mathsf T})
+ \begin{pmatrix}1\\0\end{pmatrix}
+ =\frac14\begin{pmatrix}3+\ii\\\sqrt3(1-\ii)\end{pmatrix}.
+\]
+$I_x=5/8$、$I_y=3/8$，总强度仍为 $1$。有
+$C=U_xU_y^*=\sqrt3/8+\ii\sqrt3/4$。线检偏投影满足 $I(\psi)=I_x\cos^2\psi+I_y\sin^2\psi+2\operatorname{Re}C\sin\psi\cos\psi$，令其对 $\psi$ 的导数为零，得
+$\tan2\psi=2\operatorname{Re}C/(I_x-I_y)=\sqrt3$。结合最大投影方向，主长轴为 $\psi=30^\circ$；椭圆短长轴比为 $1/\sqrt3$。图~\ref{r2ch24:fig:e07s} 的相位差约为 $-63.435^\circ$，不是 $\pm90^\circ$，这说明回到实验室基底后不能仍套主轴椭圆形式。
+\IPfig{e07s}{\IPellipse{.7905694}{.6123724}{-63.43495}{总强度 $1$\\主长轴 $30^\circ$\\短长轴比 $1/\sqrt3$}}{例24.7：输出为倾斜椭圆，波片未改变能量。}
+\end{solution}
+
+\begin{examplebox}{线检偏可见的对比不等于总偏振度}
+\FullTwentyFourBindNextFigure{full:c24:q:ex:08}
+
+部分偏振光的相干矩阵为
+$J=I_0\begin{pmatrix}3&1-\ii\\1+\ii&2\end{pmatrix}$。
+求总强度、偏振度、旋转线检偏片能测得的最大最小强度，并解释差别。
+\IPfig{e08q}{\IPmatrix}{例24.8：矩阵按 $J_{xy}=\langle U_xU_y^*\rangle$ 定义。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:ex:08}
+题设图~\ref{full:c24:q:ex:08}中，线检偏只测得相干矩阵的实投影，虚部需要借助相位片转成可测分量。
+
+图~\ref{r2ch24:fig:e08q} 的总强度是矩阵迹 $I=5I_0$，行列式为 $\det(J/I_0)=6-|1-\ii|^2=4$。设本征值为 $\lambda I_0$，特征方程 $\lambda^2-5\lambda+4=0$ 给出4与1。因此可以把状态分解为强度 $2I_0$ 的非偏振部分和强度 $3I_0$ 的完全偏振部分，偏振度为 $\mathcal P=3/5$。
+
+线检偏片轴为 $\vect a=(\cos\theta,\sin\theta)^{\mathsf T}$，透射强度为 $\vect a^{\mathsf T}J\vect a$。展开后交叉项只含 $\operatorname{Re}J_{xy}$，得到
+\[
+ I(\theta)=I_0\left(\frac52+\frac12\cos2\theta+\sin2\theta\right),
+ \qquad I_{\max,\min}^{\rm lin}=\frac{5\pm\sqrt5}{2}I_0.
+\]
+其对比为 $\sqrt5/5<3/5$，因为 $\operatorname{Im}C=-I_0$ 尚未转入可测的线投影。若先用相位片 $W=\operatorname{diag}(1,\e^{-\ii\pi/4})$，则 $J'_{xy}=\sqrt2I_0$ 为实数，再旋转线检偏片可测到 $4I_0$ 与 $I_0$。图~\ref{r2ch24:fig:e08s} 给出相位片后投影，偏振度始终为 $.6$。
+\IPfig{e08s}{\IPfringe{.6}{0}{$2(\theta-\theta_{\max})$}}{例24.8：补偿相位后可测到全部偏振对比。}
+\end{solution}
+
+\begin{examplebox}{正交偏振以后能否恢复干涉}
+\FullTwentyFourBindNextFigure{full:c24:q:ex:09}
+
+等强相干两路分别为 $x$、$y$ 线偏振，单路强度均为 $I_0$，相位差可调为 $\phi$。先求直接叠加强度，再求通过同一 $45^\circ$ 检偏片后的强度与可见度。
+\IPfig{e09q}{\IPtrain{$x,y$两路}{可调 $\phi$}{$P(45^\circ)$}}{例24.9：检偏片同时作用于两路重合光。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:ex:09}
+题设图~\ref{full:c24:q:ex:09}中，两路原本正交，共同检偏片投影后才具有同方向场分量。
+
+图~\ref{r2ch24:fig:e09q} 中正交矢量内积为零，直接探测为 $2I_0$，不随 $\phi$ 变。经检偏片，两路投影振幅均为 $\sqrt{I_0/2}$，方向相同，所以
+\[
+ I_{\rm out}=I_0(1+\cos\phi),\qquad V=1,\qquad
+ I_{\max}=2I_0,\quad I_{\min}=0.
+\]
+图~\ref{r2ch24:fig:e09s} 中扫描相位后的平均强度为 $I_0$，比入射总强度少一半。恢复条纹是改变探测投影；若两路本来独立不相干，检偏后余弦项仍被平均为零。
+\IPfig{e09s}{\IPfringe{1}{0}{$\phi$}}{例24.9：共同投影恢复相位敏感性，代价是平均透射能量降低。}
+\end{solution}
+
+\begin{examplebox}{相干长度需要说明宽度定义}
+\FullTwentyFourBindNextFigure{full:c24:q:ex:10}
+
+中心波长 $600\,$nm 的 Lorentz 型功率谱，其波长半高全宽为 $.00200\,$nm。两路等强同偏振，光程差 $.0300\,$m。求可见度及以 $1/\e$ 定义的相干光程长度，采用窄带近似。
+\IPfig{e10q}{\IPcoherence}{例24.10：给出的是功率谱半高全宽，不是场振幅谱宽。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:ex:10}
+题设图~\ref{full:c24:q:ex:10}中，谱宽采用功率谱的半高全宽，需按该谱型求延迟相关函数。
+
+图~\ref{r2ch24:fig:e10q} 中延迟为 $\tau=\Delta\ell/c$。把窄带Lorentz功率谱归一化为
+\[
+ p(\nu)=\frac{a}{\pi[(\nu-\nu_0)^2+a^2]},\qquad
+ a=\frac{\Delta\nu}{2},\qquad \int p(\nu)\dd\nu=1.
+\]
+在 $\Delta\nu\ll\nu_0$ 时可将峰附近积分延拓到整个实轴。按本章$\gamma(\tau)=\int p(\nu)\e^{-2\pi\ii\nu\tau}\dd\nu$的定义，先令$\nu=\nu_0+u$，提出载频因子，再对偶对称Lorentz峰求变换，得到$\gamma(\tau)=\e^{-2\pi\ii\nu_0\tau}\e^{-2\pi a|\tau|}$。两路等强且同偏振，故 $V=|\gamma|=\e^{-\pi\Delta\nu|\tau|}$。再由 $\nu=c/\lambda$ 在中心波长线性展开，$\Delta\nu\simeq c\Delta\lambda/\lambda_0^2$，因此
+\[
+ V=\exp\!\left(-\frac{\pi\Delta\lambda|\Delta\ell|}{\lambda_0^2}\right)
+ =\e^{-\pi/6}=.59238,\qquad
+ \ell_{1/e}=\frac{\lambda_0^2}{\pi\Delta\lambda}=.057296\ \mathrm m.
+\]
+若只报 $\lambda_0^2/\Delta\lambda=.180\,$m，得到的是常用量级尺度，不能作为本题 $1/\e$ 长度。迈克耳孙一臂镜移与光程差相差因子二，故相应镜移为 $28.648\,$mm。图~\ref{r2ch24:fig:e10s} 标示的是光程，未混入镜移。
+\IPfig{e10s}{\IPuncertainty{$\ell_{1/e}=57.296\,$mm}{$V(.0300\,\mathrm m)=.59238$}}{例24.10：谱型、宽度和路径定义共同确定数值系数。}
+\end{solution}
+
+\begin{examplebox}{对称腔的峰宽}
+\FullTwentyFourBindNextFigure{full:c24:q:ex:11}
+
+无色散空气对称法布里—珀罗腔厚 $t=5.00\,$mm，单面强度反射率 $R=.900$，无吸收。求 $F$、自由光谱范围、精确精细度和频率半高全宽。
+\IPfig{e11q}{\IPfabry}{例24.11：$R$ 为强度反射率，腔内相邻透射束振幅比模为 $R$。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:ex:11}
+题设图~\ref{full:c24:q:ex:11}中，相邻透射项只相差一次完整往返，两次反射振幅相乘给出因子$R$。
+
+图~\ref{r2ch24:fig:e11q} 中，相邻透射束相差一次腔内往返。每次往返有两次反射，振幅比的模为 $\sqrt R\sqrt R=R$；正入射相位差为 $\delta=4\pi\nu t/c$。令首束相对入射振幅为 $1-R$，忽略共同相位，则总振幅为等比数列
+\[
+ \frac{U_t}{U_i}=(1-R)\sum_{j=0}^{\infty}(R\e^{\ii\delta})^j
+ =\frac{1-R}{1-R\e^{\ii\delta}}.
+\]
+\IPfig{e11paths}{\IPcavitysteps}{例24.11的路径解图：首束与多一次往返的相邻透射束相差因子 $R\e^{\ii\delta}$；图示微小斜角用于分开光路，本题计算取正入射。}
+按图~\ref{r2ch24:fig:e11paths} 求和并取模平方，得到Airy强度函数
+\[
+ \mathcal T=\frac{(1-R)^2}{1+R^2-2R\cos\delta}
+ =\frac1{1+F\sin^2(\delta/2)},\qquad
+ F=\frac{4R}{(1-R)^2}.
+\]
+相邻共振满足 $\delta$ 相差 $2\pi$，故 $\Delta\nu_{\rm FSR}=c/(2t)$。在某一共振 $\delta=2\pi m$ 两侧，半高条件为 $F\sin^2[(\delta-2\pi m)/2]=1$，所以每侧相位半宽为 $2\arcsin(1/\sqrt F)$，\emph{全宽}为其二倍。换成频率，
+\[
+ \Delta\nu_{\rm FWHM}=\frac{c}{4\pi t}\,4\arcsin\frac1{\sqrt F},\qquad
+ \mathscr F=\frac{\Delta\nu_{\rm FSR}}{\Delta\nu_{\rm FWHM}}
+ =\frac\pi{2\arcsin(1/\sqrt F)}.
+\]
+代入 $R=.900$、$t=5.00\,$mm，得
+\[
+ F=360,\quad \Delta\nu_{\rm FSR}=\frac c{2t}=29.97925\ \mathrm{GHz},\quad
+ \mathscr F=\frac{\pi}{2\arcsin(1/\sqrt{360})}\simeq29.790.
+\]
+$\Delta\nu_{\rm FWHM}=\Delta\nu_{\rm FSR}/\mathscr F\simeq1.0063\,$GHz。高反射率近似 $\pi\sqrt R/(1-R)$ 与之很接近，但这里可以直接保留反正弦。图~\ref{r2ch24:fig:e11s} 中半高是相对于共振峰值 $1$ 的 $.5$，并非相对谷值和峰值中点。
+\IPfig{e11s}{\IPairy[.9]}{例24.11的实际$R=.9$透射峰。左图比较完整周期，右图在同一共振附近标出$\mathcal T=.5$的两个交点与全宽。}
+\end{solution}
+
+\begin{examplebox}{可见度下降与位移读数误差}
+\FullTwentyFourBindNextFigure{full:c24:q:ex:12}
+
+$\lambda=600\,$nm 的两路等强、同偏振、完全时间相干。每路平均强度为 $I_0$。唯一导致可见度下降的因素是零均值高斯相位抖动，测得 $V=.800$。求相位抖动标准差及等效单程光程标准差。若在平均正交相位读数，强度噪声标准差为 $.0200I_0$，求小信号相位误差与迈克耳孙镜面位移误差。
+\IPfig{e12q}{\IPfringe{.8}{90}{$\delta\phi$}}{例24.12：横轴是相对正交工作点$\phi=\pi/2$的小相位增量$\delta\phi$，图中零点处具有最大斜率。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFourBindNextFigure{full:c24:s:ex:12}
+题设图~\ref{full:c24:q:ex:12}中，正交相位的斜率把平均强度噪声换成读数误差，物理抖动另由可见度决定。
+
+设抖动为 $\epsilon\sim N(0,\sigma_\phi^2)$。图~\ref{r2ch24:fig:e12q} 的瞬时干涉项为 $2I_0\cos(\phi+\epsilon)$；高斯平均满足 $\langle\e^{\ii\epsilon}\rangle=\exp(-\sigma_\phi^2/2)$，虚部因对称性为零。因此平均曲线为 $\overline I=2I_0[1+V\cos\phi]$、$V=\e^{-\sigma_\phi^2/2}$，余弦振幅为 $A=2I_0V=1.60I_0$。反解得
+\[
+ \sigma_\phi=\sqrt{-2\ln .8}=.66805\ \mathrm{rad},\qquad
+ \sigma_\ell=\frac{\lambda\sigma_\phi}{2\pi}=63.794\ \mathrm{nm}.
+\]
+这里是抖动的光程尺度；对应镜移尺度为其一半。对已平均的曲线求导，正交相位处 $|\dd\overline I/\dd\phi|=A$，故独立小读数噪声用线性误差传播 $\sigma_{\phi,\rm read}=\sigma_I/A$。迈克耳孙镜移 $d$ 改变往返光程 $2d$，所以 $\dd\phi/\dd d=4\pi/\lambda$。于是
+\[
+ \sigma_{\phi,\rm read}=\frac{.0200I_0}{1.60I_0}=.01250,\qquad
+ \sigma_{d,\rm read}=\frac{\lambda\sigma_{\phi,\rm read}}{4\pi}
+ =.59683\ \mathrm{nm}.
+\]
+图~\ref{r2ch24:fig:e12s} 区分物理相位抖动与经平均后的读数噪声；未给相关时间与平均次数时，不能把二者再次随意合成为同一个实验精度。
+\IPfig{e12s}{\IPuncertainty{$\sigma_{d,\rm read}=.59683\,$nm}{光程换算用 $2\pi/\lambda$，往返镜移再乘 $2$}}{例24.12：转换系数来自光路，噪声项则须来自明确统计模型。}
+\end{solution}

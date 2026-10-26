@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-24",
+  "scope": "H6",
+  "method": "人工查看全部最新整页缩略图与编号图局部放大图；对较密标签与修订图单独核对。",
+  "pdfs": {
+    "unit-h6-sample": {
+      "pdf_sha256": "de4a7c14f1a09f3d278b23c22de33f87c5a2887e370d1d594efa4d8fd0ac15d0",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "figures_reviewed": 65,
+      "blank_pages": [],
+      "unresolved_overlaps_or_clipping": []
+    },
+    "unit-h6-training-sample": {
+      "pdf_sha256": "e3e1d365955d0b39c5fe73937f053aac98bd41bb23e2958278fa26d112de1c3f",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "figures_reviewed": 14,
+      "blank_pages": [],
+      "unresolved_overlaps_or_clipping": []
+    }
+  },
+  "checked": [
+    "题干、解答与图内的点、变量、角度、方向和边界一致",
+    "每题均有TikZ题图与解答内图，解答引用图号",
+    "文字、公式、标签未出框或重叠",
+    "封面、目录和末页自然留白；无空白页、答题预留页或人为填充页"
+  ],
+  "revisions": [
+    "逐项计算自旋期望值，清楚区分筛选、记录与相干复合；移除练H6.14前的强制换页，65幅图与全部33页复查通过。"
+  ],
+  "render_manifest": "render_manifest.json",
+  "unresolved_findings": []
+}
+

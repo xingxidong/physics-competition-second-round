@@ -1,0 +1,568 @@
+% Editable TikZ diagrams. All lengths in numerical helpers share one horizontal scale.
+\newcommand{\IMfig}[3]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering #2\par\bookcaption{#3\label{#1}}\end{minipage}\par\smallskip}
+
+\newcommand{\IMPrincipalRays}{\begin{tikzpicture}[font=\scriptsize,scale=.72]
+\draw[axis](-4.8,0)--(8.7,0);
+\foreach \xx/\lab in{-2/F,0/H,2/H',5/F'}{\draw[guide](\xx,-1.4)--(\xx,1.5);\node[above]at(\xx,1.5){$\lab$};}
+\draw[vector](-4,0)--(-4,.8)node[above]{$P$};
+\draw[component](8,0)--(8,-.8)node[below]{$P'$};
+\draw[imray](-4,.8)--(0,.8);\draw[guide](0,.8)--(2,.8);\draw[imray](2,.8)--(8,-.8);
+\draw[imaux](-4,.8)--(0,-.8);\draw[guide](0,-.8)--(2,-.8);\draw[imaux](2,-.8)--(8,-.8);
+\draw[imray](-4,.8)--(0,0);\draw[guide](0,0)--(2,0);\draw[imray](2,0)--(8,-.8);
+\node[align=left]at(2,-2.2){$F$与$F'$分别决定平行入射、平行出射的共轭线\\$H,H'$之间只作等高对应，虚线不是系统内部真实光路};
+\end{tikzpicture}}
+\newcommand{\IMCentralProjection}{\begin{tikzpicture}[font=\scriptsize]
+\draw[axis](0,0)--(5,0)node[right]{$X$};
+\draw[axis](0,0)--(0,2.7)node[above]{$Z$};
+\draw[axis](0,0)--(-.8,-.6)node[below]{$Y$};
+\draw[fill=PaleBlue,draw=RuleGray](1.1,.8)--(3.8,.8)--(4.6,1.5)--(1.9,1.5)--cycle;
+\node[above]at(4.1,1.5){$Z=1$};
+\draw[imray](0,0)--(3.6,2.4);
+\fill(1.8,1.2)circle(1.2pt)node[above left]{$Q$};
+\fill(3.6,2.4)circle(1.2pt)node[right]{$P=(X,Y,Z)$};
+\node[align=left,anchor=west]at(5.4,1.1){齐次坐标投影\\$Q=(X/Z,Y/Z,1)$\\图为三维投影示意};
+\end{tikzpicture}}
+
+\newcommand{\IMAfocal}[3]{\begin{tikzpicture}[font=\scriptsize]
+\pgfmathsetmacro{\imd}{3+(#1)*.75}
+\draw[axis](-1.8,0)--(6,0);
+\draw[imlens](0,-1.1)--(0,1.1)node[above]{$L_1$};
+\ifnum#1=1\draw[imlens](\imd,-1.1)--(\imd,1.1)node[above]{$L_2$};\else\draw[thick,DeepBlue,>-<,>=Latex](\imd,-1.1)--(\imd,1.1)node[above]{$L_2$};\fi
+\foreach \hh in{-.6,.6}{\draw[imray](-1.7,\hh)--(0,\hh);
+\ifnum#2=1\draw[imray](0,\hh)--(\imd,{\hh*(1-\imd/3)})--(5.7,{\hh*(1-\imd/3)});\fi}
+\draw[imdim](0,-1.5)--node[below]{$d=f_1+f_2$}(\imd,-1.5);
+\node[anchor=north,align=left]at(2,-2){#3\\平行入射束的两条边缘线；物点在无穷远};
+\end{tikzpicture}}
+\newcommand{\IMPlane}[2]{\begin{tikzpicture}[font=\scriptsize]
+\draw[axis](-4,0)--(3,0)node[right]{$x$};\draw[thick](0,-1.2)--(0,1.6);
+\fill(-3,0)circle(1pt)node[below]{$P$};\node at(-2,1.3){$n$};\node at(1.5,1.3){$n'$};
+\draw[imray](-3,0)--(0,.8);
+\ifnum#1=1
+\draw[imray](0,.8)--(2,1.6);\draw[guide](0,.8)--(-2,0);
+\draw[imaux](-3,0)--(0,-.8)--(2,-1.6);\draw[guide](0,-.8)--(-2,0);
+\fill(-2,0)circle(1pt)node[below]{$P'$};
+\fi
+\node[align=left,anchor=north]at(-.3,-1.8){#2};
+\end{tikzpicture}}
+\newcommand{\IMConeScaled}[1]{\begin{tikzpicture}[font=\scriptsize]
+\draw[axis](-3.5,0)--(5.5,0);
+\draw[thick](0,-.7)--(0,1.2)node[above]{$H$};
+\draw[thick](3,-.7)--(3,1.2)node[above]{$H'$};
+\foreach \hh in{.2,.8}{\draw[imray](-3,.7)--(0,\hh);\draw[imray](3,\hh)--(4,-.35);}
+\draw[vector](-3,0)--(-3,.7)node[above]{$y$};
+\draw[component](4,0)--(4,-.35)node[below]{$y'=-y/2$};
+\node[anchor=north,align=left]at(.8,-1.3){#1\\图中两段角宽比为$-3$，主平面之间不画实体光路};
+\end{tikzpicture}}
+
+\newcommand{\IMSpherical}[7]{\begin{tikzpicture}[font=\scriptsize]
+\pgfmathsetmacro{\imphi}{((#2)-(#1))/(#3)}
+\pgfmathsetmacro{\imv}{(#2)/(\imphi+(#1)/(#4))}
+\pgfmathsetmacro{\imm}{(#1)*\imv/((#2)*(#4))}
+\pgfmathsetmacro{\ims}{8/(max(0,\imv)-min(0,\imv,#4)+3)}
+\pgfmathsetmacro{\imy}{1/max(1,abs((#5)*\imm))}
+\pgfmathsetmacro{\imyo}{(#5)*\imy}
+\pgfmathsetmacro{\imleft}{min(#4,\imv)*\ims-.4}
+\pgfmathsetmacro{\imright}{max(0,\imv)*\ims+.7}
+\draw[axis](\imleft,0)--(\imright,0)node[right]{$x$};
+\draw[thick,domain=-1.5:1.5,samples=81]plot({sign(#3)*(4-sqrt(16-\x*\x))},\x);
+\node[above]at(0,1.5){$V$};
+\draw[vector]({#4*\ims},0)--({#4*\ims},\imyo)node[above]{$P$};
+\node at(-.8,1.35){$n=#1$};\node at(1.2,1.35){$n'=#2$};
+\ifnum#6=1
+ \ifdim\imv pt>0pt
+  \draw[imray]({#4*\ims},\imyo)--(0,\imyo)--({\imv*\ims},{\imm*\imyo});
+  \draw[imaux]({#4*\ims},\imyo)--(0,0)--({\imv*\ims},{\imm*\imyo});
+ \else
+  \draw[imray]({#4*\ims},\imyo)--(0,\imyo)--(1.3,{\imyo-\imphi*\imyo*1.3/((#2)*\ims)});
+  \draw[imaux]({#4*\ims},\imyo)--(0,0)--(1.3,{#1*\imyo*1.3/((#2)*(#4)*\ims)});
+  \draw[guide](0,\imyo)--({\imv*\ims},{\imm*\imyo})(0,0)--({\imv*\ims},{\imm*\imyo});
+ \fi
+ \draw[component]({\imv*\ims},0)--({\imv*\ims},{\imm*\imyo})node[anchor=north west]{$P'$};
+\fi
+\node[anchor=north,align=left]at({(\imleft+\imright)/2},-1.9){#7\\按近轴顶点参考面作图，纵横显示尺度分别归一};
+\end{tikzpicture}}
+\newcommand{\IMExactSphere}[2]{\begin{tikzpicture}[font=\scriptsize,x=.075cm,y=.9cm]
+\draw[axis](-35,0)--(103,0)node[right]{$x/\mathrm{cm}$};
+\draw[thick]plot[domain=0:2.5,samples=50]({10-sqrt(100-\x*\x)},\x);
+\fill(-30,0)circle(1.3pt)node[below]{$P(-30,0)$};
+\foreach \h/\xq/\vv in{1/.0501256/88.0806359,2/.2020410/82.7262090}{
+ \draw[imray](-30,0)--(\xq,\h);
+ \ifnum#1=1\draw[imray](\xq,\h)--(\vv,0);\fi
+}
+\draw[guide](90,-.35)--(90,2.2)node[above]{高斯像$90$};
+\ifnum#1=1
+\draw[guide](82.7262,-.6)--(82.7262,0);\node[below]at(76,-.6){$h=2:\ 82.7262$};
+\draw[guide](88.0806,-1.2)--(88.0806,0);\node[below]at(88,-1.2){$h=1:\ 88.0806$};
+\fi
+\node[anchor=north,align=left]at(30,-2){#2\\曲面交点按真实球面计算；横纵显示尺度不同};
+\end{tikzpicture}}
+\tikzset{imray/.style={thick,DeepBlue,-{Latex[length=1.7mm]}},imaux/.style={thick,TextGray,-{Latex[length=1.7mm]}},imlens/.style={thick,DeepBlue,<->},imdim/.style={<->,thin,TextGray}}
+\newcommand{\IMnote}[1]{\node[anchor=west,align=left,font=\scriptsize,text width=4.9cm] at (5.2,1.0){#1};}
+% Single thin lens: f, signed object coordinate u, height, show solution, annotation.
+\newcommand{\IMSingle}[5]{\begin{tikzpicture}[font=\scriptsize]
+\pgfmathsetmacro{\imv}{(#1)*(#2)/((#2)+(#1))}
+\pgfmathsetmacro{\imm}{\imv/(#2)}
+\pgfmathsetmacro{\ims}{7.8/(max(0,#2,\imv,#1)-min(0,#2,\imv,-#1)+2)}
+\pgfmathsetmacro{\imy}{1/max(1,abs(\imm*(#3)),abs(#3))}
+\pgfmathsetmacro{\imxo}{(#2)*\ims}
+\pgfmathsetmacro{\imxi}{\imv*\ims}
+\pgfmathsetmacro{\imyo}{(#3)*\imy}
+\pgfmathsetmacro{\imyi}{\imm*\imyo}
+\pgfmathsetmacro{\imleft}{min(\imxo,\imxi,-abs(#1)*\ims)-.45}
+\pgfmathsetmacro{\imright}{max(\imxo,\imxi,abs(#1)*\ims)+.65}
+\draw[axis] (\imleft,0)--(\imright,0) node[right]{$x$};
+\ifdim#1 pt>0pt\draw[imlens] (0,-1.5)--(0,1.5) node[above]{$L$};\else\draw[thick,DeepBlue,>-<,>=Latex] (0,-1.5)--(0,1.5) node[above]{$L$};\fi
+\draw[vector] (\imxo,0)--(\imxo,\imyo) node[above]{$P$};
+\node[below] at (\imxo,0){$u$};
+\fill (-#1*\ims,0) circle(1pt) node[below]{$F$};
+\fill (#1*\ims,0) circle(1pt) node[below]{$F'$};
+\ifnum#4=0\ifdim#2 pt>0pt
+ \draw[imray](\imleft,\imyo)--(0,\imyo);
+ \draw[imaux](\imleft,{\imyo*\imleft/\imxo})--(0,0);
+ \draw[guide](0,\imyo)--(\imxo,\imyo)(0,0)--(\imxo,\imyo);
+\fi\fi
+\ifnum#4=1
+ \ifdim#2 pt>0pt
+  \draw[imray] (\imleft,\imyo)--(0,\imyo);
+  \draw[imaux] (\imleft,{\imyo*\imleft/\imxo})--(0,0);
+  \draw[guide] (0,\imyo)--(\imxo,\imyo) (0,0)--(\imxo,\imyo);
+ \fi
+ \ifdim\imv pt>0pt
+ \ifdim#2 pt>0pt
+  \draw[imray] (0,\imyo)--(\imxi,\imyi);
+  \draw[imaux] (0,0)--(\imxi,\imyi);
+ \else
+  \draw[imray] (\imxo,\imyo)--(0,\imyo)--(\imxi,\imyi);
+  \draw[imaux] (\imxo,\imyo)--(0,0)--(\imxi,\imyi);
+ \fi
+ \else
+  \pgfmathsetmacro{\imend}{max(.7,abs(#1)*\ims)}
+  \pgfmathsetmacro{\imendya}{\imyo*(1-\imend/((#1)*\ims))}
+  \pgfmathsetmacro{\imendyb}{\imyo*\imend/\imxo}
+  \ifdim#2 pt>0pt
+   \draw[imray] (0,\imyo)--(\imend,\imendya);
+   \draw[imaux] (0,0)--(\imend,\imendyb);
+  \else
+   \draw[imray] (\imxo,\imyo)--(0,\imyo)--(\imend,\imendya);
+   \draw[imaux] (\imxo,\imyo)--(0,0)--(\imend,\imendyb);
+  \fi
+  \draw[guide] (0,\imyo)--(\imxi,\imyi) (0,0)--(\imxi,\imyi);
+ \fi
+ \draw[component] (\imxi,0)--(\imxi,\imyi) node[anchor=north west]{$P'$};
+ \node[below] at (\imxi,0){$v$};
+\fi
+\node[align=left,anchor=north,font=\scriptsize] at ({(\imleft+\imright)/2},-1.9){#5};
+\end{tikzpicture}}
+% Two thin lenses, f1 f2 d u height solution.
+\newcommand{\IMTwo}[7]{\begin{tikzpicture}[font=\scriptsize]
+\pgfmathsetmacro{\ima}{1-(#3)/(#1)}
+\pgfmathsetmacro{\imc}{-1/(#1)-1/(#2)+(#3)/((#1)*(#2))}
+\pgfmathsetmacro{\imd}{1-(#3)/(#2)}
+\pgfmathsetmacro{\imm}{1/(\imd-\imc*(#4))}
+\pgfmathsetmacro{\imv}{-((#3)-\ima*(#4))*\imm}
+\pgfmathsetmacro{\imx}{(#3)+\imv}
+\pgfmathsetmacro{\ims}{8.1/(max(#3,\imx,0)-min(#4,\imx,0)+3)}
+\pgfmathsetmacro{\imy}{1/max(1,abs((#5)*\imm),abs((#5)*\ima),abs((#5)*(#3)/(#4)))}
+\pgfmathsetmacro{\imyo}{(#5)*\imy}
+\pgfmathsetmacro{\imleft}{min(#4,\imx)*\ims-.4}
+\pgfmathsetmacro{\imright}{max(#3,\imx)*\ims+.6}
+\draw[axis] (\imleft,0)--(\imright,0) node[right]{$x$};
+\ifdim#1 pt>0pt\draw[imlens] (0,-1.3)--(0,1.3) node[above]{$L_1$};\else\draw[thick,DeepBlue,>-<,>=Latex] (0,-1.3)--(0,1.3) node[above]{$L_1$};\fi
+\ifdim#2 pt>0pt\draw[imlens] ({#3*\ims},-1.3)--({#3*\ims},1.3) node[above]{$L_2$};\else\draw[thick,DeepBlue,>-<,>=Latex] ({#3*\ims},-1.3)--({#3*\ims},1.3) node[above]{$L_2$};\fi
+\draw[vector] ({#4*\ims},0)--({#4*\ims},\imyo) node[above]{$P$};
+\draw[imdim] (0,-1.65)--node[below]{$d$}({#3*\ims},-1.65);
+\ifnum#6=1
+ \pgfmathsetmacro{\imend}{#3+max(\imv,3)}
+ \pgfmathsetmacro{\imha}{\ima*\imyo}
+ \pgfmathsetmacro{\imhb}{#3*\imyo/(#4)}
+ \draw[imray] ({#4*\ims},\imyo)--(0,\imyo)--({#3*\ims},\imha)--({\imend*\ims},{\imha+(\imend-#3)*(-\imyo/(#1)-\imha/(#2))});
+ \draw[imaux] ({#4*\ims},\imyo)--(0,0)--({#3*\ims},\imhb)--({\imend*\ims},{\imhb+(\imend-#3)*(\imyo/(#4)-\imhb/(#2))});
+ \ifdim\imv pt<0pt \draw[guide] ({#3*\ims},\imha)--({\imx*\ims},{\imm*\imyo}) ({#3*\ims},\imhb)--({\imx*\ims},{\imm*\imyo});\fi
+ \draw[component] ({\imx*\ims},0)--({\imx*\ims},{\imm*\imyo});
+ \pgfmathsetmacro{\imyi}{\imm*\imyo}
+ \ifdim\imyi pt>0pt\node[above right]at({\imx*\ims},\imyi){$P'$};\else\node[below right]at({\imx*\ims},\imyi){$P'$};\fi
+\fi
+\node[anchor=north,align=left] at ({(\imleft+\imright)/2},-2.15){#7};
+\end{tikzpicture}}
+\newcommand{\IMSurface}[3]{\begin{tikzpicture}[font=\scriptsize,scale=.83]
+\draw[axis] (-4,0)--(5.2,0) node[right]{$x$};
+\draw[thick] (0,-1.5) parabola bend(-.25,0) (0,1.5);
+\node at(-2.5,1.4){$n$};\node at(3.7,1.4){$n'$};
+\fill (-.25,0) circle(1pt) node[below]{$V$};
+\fill (2.7,0) circle(1pt) node[below]{$C$};
+\fill (0,.8) circle(1pt) node[above left]{$Q(h)$};
+\draw[guide] (0,.8)--(2.7,0);
+\ifnum#2=1
+ \draw[imray] (-3,1.1)--(0,.8)--(4.1,-.55);
+ \draw[imaux] (-3,1.1)--(-.25,0)--(4.1,-.55);
+ \node[above] at(-3,1.1){$P$};\node[below] at(4.1,-.55){$P'$};
+\else
+ \draw[imray] (-3,.3)--(0,.8);
+ \draw[imaux] (0,.8)--(3.3,.45);
+ \node[above] at(-3,.3){$P$};\node[above] at(3.3,.45){待定出射线};
+\fi
+\node[align=left,anchor=north] at(.6,-1.9){#1\\#3};
+\end{tikzpicture}}
+\newcommand{\IMThick}[2]{\begin{tikzpicture}[font=\scriptsize]
+\draw[axis](-2,0)--(7.5,0)node[right]{$x$};
+\draw[thick,fill=PaleBlue] (.2,-1.3)..controls(-.066667,-.6)and(-.066667,.6)..(.2,1.3)--(2.8,1.3)..controls(3.066667,.6)and(3.066667,-.6)..(2.8,-1.3)--cycle;
+\draw[guide](0,-1.6)--(0,1.6)(3,-1.6)--(3,1.6);
+\node[below]at(0,-1.6){$V_1$};\node[below]at(3,-1.6){$V_2$};
+\node at(1.5,1){$n_L,d$};\node at(-1,1){$n$};\node at(5,1){$n'$};
+\draw[imdim](0,-2.1)--node[below]{$d$}(3,-2.1);
+\ifnum#1=1
+ \draw[guide](.6,-1.3)--(.6,1.6)node[above]{$H$};
+ \draw[guide](2.4,-1.3)--(2.4,1.6)node[above]{$H'$};
+ \draw[imray](-1.7,.6)--(0,.6)--(3,.42)--(6,0);
+ \draw[guide](3,.42)--(2.4,.42);
+ \fill(6,0)circle(1pt)node[below]{$F'$};
+\else
+ \draw[imray](-1.7,.7)--(0,.7);
+\fi
+\node[align=left,anchor=north]at(2.4,-2.6){#2\\曲面外形及主平面位置为示意；具体位置按题中矩阵确定};
+\end{tikzpicture}}
+\newcommand{\IMChain}[3]{\begin{tikzpicture}[font=\scriptsize]
+\draw[axis](-.6,0)--(9.6,0);
+\foreach \x/\name in{0/P,2.6/V_1,6.2/V_2,9/P'}{\draw[guide](\x,-.9)--(\x,1.3);\node[below]at(\x,-.9){$\name$};}
+\draw[thick,fill=PaleBlue](2.6,-.65)rectangle(6.2,.8);
+\node at(4.4,.35){#1};
+\draw[imray](0,.7)--(2.6,.25);
+\ifnum#2=1
+ \draw[imray](6.2,.25)--(9,-.35);
+ \draw[imaux](0,.7)--(2.6,-.25);
+ \draw[imaux](6.2,-.25)--(9,-.35);
+ \fill(9,-.35)circle(1pt);
+\else \draw[imray](6.2,.25)--(9,.7);\fi
+\node[above]at(1.3,1.1){物方传播};
+\node[above]at(7.8,1.1){像方传播};
+\node[anchor=north,align=left]at(4.5,-1.3){#3};
+\end{tikzpicture}}
+\newcommand{\IMCardinal}{\begin{tikzpicture}[font=\scriptsize]
+\draw[axis](-1,0)--(10,0);
+\foreach \x/\name in{0/F,2/H,3/N,6/H',7/N',9/F'}{\draw[guide](\x,-.65)--(\x,1.15);\fill(\x,0)circle(1pt);\node[above]at(\x,1.15){$\name$};}
+\draw[imray](-.6,.8)--(3,0);
+\draw[imray](7,0)--(8.8,-.4);
+\draw[imdim](2,-1)--node[below]{$(n'-n)/\Phi$}(3,-1);
+\draw[imdim](6,-1)--node[below]{$(n'-n)/\Phi$}(7,-1);
+\node[align=left]at(4.5,1.9){图示$n'/n=3/2$：$HF=2$，$H'F'=3$\\$HN=H'N'=1=(n'-n)/\Phi$，距离采用同一显示单位};
+\end{tikzpicture}}
+\newcommand{\IMEqualPaths}{\begin{tikzpicture}[font=\scriptsize]
+\fill(0,0)circle(1.3pt)node[left]{$P$};\fill(7,0)circle(1.3pt)node[right]{$P'$};
+\foreach \h in{-1,0,1}{\draw[imray](0,0)..controls(2,\h)and(5,\h)..(7,0);}
+\node at(3.5,1.4){连续光线族：$\mathcal L(P,P')$相同};
+\node at(3.5,-1.5){曲线为一般非均匀系统中的示意；均匀区内光线是直线};
+\end{tikzpicture}}
+\newcommand{\IMRealVirtual}{\begin{tikzpicture}[font=\scriptsize,scale=.8]
+\foreach \xx/\title in{0/实物：入射发散,5.5/虚物：入射会聚}{
+\begin{scope}[shift={(\xx,0)}]\draw[thick](3,-1)--(3,1.2);\node[above]at(2.3,1.4){\title};\end{scope}}
+\draw[imray](0,0)--(3,.8);\draw[imray](0,0)--(3,-.8);\fill(0,0)circle(1pt)node[below]{$P$};
+\draw[imray](5.5,.8)--(8.5,.2);\draw[imray](5.5,-.8)--(8.5,-.2);
+\draw[guide](8.5,.2)--(9.5,0)(8.5,-.2)--(9.5,0);\node[right]at(9.5,0){$P$};
+\begin{scope}[yshift=-3cm]
+\draw[thick](0,-1)--(0,1);\draw[imray](0,.8)--(3,0);\draw[imray](0,-.8)--(3,0);\node[right]at(3,0){实像};
+\draw[thick](5.5,-1)--(5.5,1);\draw[imray](5.5,.3)--(8.5,1);\draw[imray](5.5,-.3)--(8.5,-1);
+\draw[guide](5.5,.3)--(4.2,0)(5.5,-.3)--(4.2,0);\node[left]at(4.2,0){虚像};
+\end{scope}
+\end{tikzpicture}}
+\newcommand{\IMCones}{\begin{tikzpicture}[font=\scriptsize]
+\draw[axis](-.5,0)--(8.7,0);
+\draw[thick](3,-1)--(3,1.5)(5,-1)--(5,1.5);
+\draw[imray](0,.6)--(3,.1);\draw[imaux](0,.6)--(3,1.1);
+\draw[imray](5,.1)--(8,-.6);\draw[imaux](5,1.1)--(8,-.6);
+\draw[vector](0,0)--(0,.6)node[above]{$y$};\draw[component](8,0)--(8,-.6)node[below]{$y'$};
+\node at(1.1,.85){$\delta\theta$};\node at(7,.75){$\delta\theta'$};
+\node[above]at(3,1.5){$H$};\node[above]at(5,1.5){$H'$};
+\node at(4,-1.5){$n\,y\,\delta\theta=n'\,y'\,\delta\theta'$，各量带符号};
+\end{tikzpicture}}
+\newcommand{\IMLensShapes}{\begin{tikzpicture}[font=\scriptsize,scale=.9]
+\foreach \xx/\name/\kind in{0/双凸/0,2/平凸/1,4/正弯月/2,6/负弯月/3,8/平凹/4,10/双凹/5}{
+\begin{scope}[shift={(\xx,0)}]
+\ifcase\kind
+\draw[thick](0,-1)..controls(-.6,-.3)and(-.6,.3)..(0,1)..controls(.6,.3)and(.6,-.3)..cycle;
+\or\draw[thick](0,-1)--(0,1)..controls(.8,.3)and(.8,-.3)..cycle;
+\or\draw[thick](-.2,-1)..controls(-.8,0)..(-.2,1)--(.1,1)..controls(-.3,0)..(.1,-1)--cycle;
+\or\draw[thick](-.2,-1)..controls(-.8,0)..(-.2,1)--(.3,1)..controls(-.7,0)..(.3,-1)--cycle;
+\or\draw[thick](-.3,-1)--(-.3,1)--(.4,1)..controls(-.1,0)..(.4,-1)--cycle;
+\or\draw[thick](-.5,-1)..controls(0,0)..(-.5,1)--(.5,1)..controls(0,0)..(.5,-1)--cycle;
+\fi\node[below]at(0,-1.2){\name};
+\end{scope}}
+\node at(5,1.6){形状名称不单独决定光焦度；还须给出曲率、厚度和外界介质};
+\end{tikzpicture}}
+\newcommand{\IMSpecialThick}{\begin{tikzpicture}[font=\scriptsize]
+\begin{scope}
+\draw[axis](-.5,0)--(4.2,0);
+\draw[thick]plot[domain=-.8:.8]({2-sqrt(4-\x*\x)},\x);
+\draw[thick]plot[domain=-.8:.8]({2+sqrt(1.69-\x*\x)},\x);
+\draw[thick](.167,.8)--(3.025,.8)(.167,-.8)--(3.025,-.8);
+\fill(2,0)circle(1pt)node[below]{$C=H=H'$};
+\draw[imray](-.4,.6)--(2,0)--(4,-.5);
+\node at(1.9,1.3){同心两球面};
+\end{scope}
+\begin{scope}[xshift=6cm]
+\draw[axis](-.5,0)--(4.2,0);
+\fill[PaleBlue](0,-.8)rectangle(3.2,.8);
+\draw[thick,DeepBlue](0,-.8)--(0,.8)(3.2,-.8)--(3.2,.8);
+\draw[imray](-.4,.35)--(0,.35)--(3.2,-.35)--(4.1,-.35);
+\fill(1.6,0)circle(1pt)node[above]{$F_1'=F_2$};
+\node at(1.9,1.3){共焦：$\Phi=0$};
+\node[align=center]at(1.6,-1.35){两面均按顶点参考面表示\\$d/n_L=1/\Phi_1+1/\Phi_2$};
+\end{scope}
+\begin{scope}[yshift=-3.7cm]
+\draw[axis](-.5,0)--(4.4,0);
+\draw[thick](.2,-.8)--(.2,.8)--(3,.8)..controls(3.4,0)..(3,-.8)--cycle;
+\draw[guide](3.2,-1)--(3.2,1);
+\node[above]at(3.2,1){$H'=V_2$};
+\draw[imray](-.4,.4)--(.2,.4)--(3.2,.4)--(4.2,0);
+\node at(1.9,1.5){第一面平面};
+\end{scope}
+\begin{scope}[shift={(6,-3.7)}]
+\draw[axis](-.5,0)--(4.4,0);
+\draw[thick,fill=PaleBlue](.5,-.8)rectangle(2.9,.8);
+\draw[imray](-.5,-.5)--(.5,-.25)--(2.9,.15)--(4.3,.5);
+\draw[guide](.5,-.25)--(4.3,.7);
+\node at(1.9,1.3){两面平行平板};
+\node at(1.9,-1.3){$\delta=d(1-n/n_L)$};
+\end{scope}
+\end{tikzpicture}}
+\newcommand{\IMProjective}{\begin{tikzpicture}[font=\scriptsize]
+\draw[axis](-.5,0)--(4,0)node[right]{$X$};
+\draw[axis](0,-.4)--(0,2)node[above]{$Y$};
+\draw[thick](-.2,.2)--(3.3,1.55);
+\foreach \x/\y/\name in{.3/.393/P,1.4/.817/Q,2.5/1.24/R}{\fill(\x,\y)circle(1.3pt)node[above]{$\name$};}
+\draw[imray](4.5,.9)--(5.7,.9);
+\draw[axis](6,-.3)--(10,-.3)node[right]{$X'$};
+\draw[axis](6,-.5)--(6,2)node[above]{$Y'$};
+\draw[thick](6.3,1.6)--(9.6,.1);
+\foreach \x/\y/\name in{6.8/1.373/P',7.7/.964/Q',9/.373/R'}{\fill(\x,\y)circle(1.3pt)node[above]{$\name$};}
+\node at(5,-1){$(X',Y')=((aX+c)/(gX+i),\,eY/(gX+i))$};
+\end{tikzpicture}}
+\newcommand{\IMGraph}[4]{\begin{tikzpicture}[font=\scriptsize]
+\begin{axis}[width=8.7cm,height=4.4cm,axis lines=middle,xlabel={$#1$},ylabel={$#2$},domain=#3,samples=100,grid=major,tick label style={font=\scriptsize}]
+\addplot[DeepBlue,thick]{#4};
+\end{axis}\end{tikzpicture}}
+\newcommand{\IMHemisphere}[2]{\begin{tikzpicture}[font=\scriptsize]
+\draw[axis](-3.8,0)--(3.2,0);
+\draw[thick,fill=PaleBlue](0,-1.5)arc(-90:90:1.5)--cycle;
+\node[above]at(.7,1.4){$n$};\node[below]at(0,-.1){$O$};
+\draw[very thick](-2.6,0)--(-1.3,0);
+\node[above]at(-2.6,0){$A_1$};\node[above]at(-1.3,0){$A_2$};
+\node at(-3.5,.5){$E$};\draw[imdim](-2.6,-.65)--node[below]{$l$}(-1.3,-.65);
+\ifnum#1=1
+ \draw[very thick,DeepBlue](.6,-.3)--(1.2,-.3);
+ \draw[very thick,TextGray](.4,-.8)--(.6,-.8);
+ \draw[guide](.6,-.8)--(.6,-.3) (1.2,-.3)--(1.8,-.3) (.6,-.8)--(1.8,-.8);
+ \node[anchor=west]at(1.85,-.3){平面反射像};
+ \node[anchor=west]at(1.85,-.8){曲面反射支路像};
+\else \draw[imray](-1.3,.15)--(0,.4)--(1.3,.55);\draw[imaux](1.3,.55)--(0,.5)--(-2.9,.7);\fi
+\node[align=left,anchor=north]at(0,-2){#2};
+\end{tikzpicture}}
+\newcommand{\IMPrism}[2]{\begin{tikzpicture}[font=\scriptsize,scale=.9]
+\draw[thick,fill=PaleBlue](-2,1.8)--(0,1.8)--(0,-.2)--cycle;
+\draw[imray](-1,3.8)--(-1,.8)--(0,.8)--({10/3},.8);
+\draw[guide](-1.5,.3)--(-.5,1.3);
+\draw[imlens]({10/3},-.2)--({10/3},1.9)node[above]{$L_1$};
+\draw[thick,DeepBlue,>-<,>=Latex](5,-.2)--(5,1.9)node[above]{$L_2$};
+\node[above]at(-1,3.8){$P$};\draw[vector](-1,3.8)--({-2/3},3.8);
+\node at(-2.8,2.8){$6\,\mathrm{cm}$};\node at(-2.4,.6){$a=6\,\mathrm{cm}$};
+\node at(1.5,.4){$10\,\mathrm{cm}$};\node at({25/6},.4){$5\,\mathrm{cm}$};
+\ifnum#1=1
+ \draw[imaux](3.3,1.25)--(5.3,1.25)--(6.7,1.65);
+ \draw[guide](5.3,1.25)--(2.5,.45);
+ \draw[component](2.5,.8)--(2.5,.45)node[below]{$P'$};
+ \node at(2.1,-1.1){展开光程距离：$6+6/1.5+10=20\,\mathrm{cm}$};
+\fi
+\node[align=left,anchor=north]at(2,-1.65){#2};
+\end{tikzpicture}}
+\newcommand{\IMMirror}[2]{\begin{tikzpicture}[font=\scriptsize,x=.3cm,y=.65cm]
+\draw[axis](-12,0)--(14,0);
+\draw[vector](-10,0)--(-10,1)node[above]{$P$};
+\draw[imlens](0,-2.2)--(0,2.2)node[above]{$L$};
+\draw[thick](11.7,-2.1)..controls(12.3,0)..(11.7,2.1)node[above]{$M$};
+\draw[imray](-10,1)--(0,1)--(12,-1.4);
+\draw[imaux](-10,1)--(0,0)--(12,-1.2);
+\ifnum#1=1
+ \draw[imray](12,-1.4)--(0,1)--({-50/7},1);
+ \draw[imaux](12,-1.2)--(0,{12/7})--({-50/7},1);
+ \draw[component]({-50/7},0)--({-50/7},1)node[above right]{$P'$};
+ \node[align=left]at(3,3.2){$d_1=fs/(s-f)$\\$d_2=f+R$};
+\fi
+\draw[imdim](-10,-2.7)--node[below]{$s$}(0,-2.7);
+\draw[imdim](0,-2.7)--node[below]{$d$}(12,-2.7);
+\node[align=left,anchor=north]at(1,-3.3){#2\\图中采用一个代表配置；折点为近轴顶点参考面\\返回轴向左增加，横向仍以上为正};
+\end{tikzpicture}}
+\newcommand{\IMFour}[2]{\begin{tikzpicture}[font=\scriptsize]
+\draw[axis](-2,0)--(10.2,0);
+\draw[vector](-1.5,0)--(-1.5,.8)node[above]{$Q$};
+\foreach \x/\name in{0/L_1,6.5/L_4}{\draw[imlens](\x,-1)--(\x,1)node[above]{$\name$};}
+ \foreach \x/\name in{1.3/L_2,5.2/L_3}{\draw[thick,DeepBlue,>-<,>=Latex](\x,-1)--(\x,1)node[above]{$\name$};}
+\draw[thick](9.5,-1.2)--(9.5,1.2)node[above]{$P$};
+\ifnum#1=0
+\foreach \a/\b/\lab in{0/1.3/2.5,1.3/5.2/27.5,5.2/6.5/5,6.5/9.5/26}{\draw[imdim](\a,-1.6)--node[below]{$\lab\,\mathrm{cm}$}(\b,-1.6);}
+\else
+\draw[imray](-1.5,.8)--(0,.45)--(1.3,.4)--(5.2,.7)--(6.5,.5)--(9.5,-.2);
+\draw[imaux](-1.5,.8)--(0,-.2)--(1.3,-.23)--(5.2,-.8)--(6.5,-.7)--(9.5,-.2);
+\node at(4.4,-1.65){实际求解以$L_1$为$x=0$，图中间距未按比例};
+\fi
+\node[align=left,anchor=north]at(4,-2.2){#2};
+\end{tikzpicture}}
+\newcommand{\IMOval}[2]{\begin{tikzpicture}[font=\scriptsize]
+\draw[axis](-3.3,0)--(5.7,0);
+\draw[thick]plot[smooth]coordinates{
+(.726328,-1.5)(.5556388,-1.4)(.3990167,-1.3)(.2548586,-1.2)(.1220847,-1.1)(0,-1)
+(-.1117879,-.9)(-.2134198,-.8)(-.3048193,-.7)(-.3857198,-.6)(-.4556942,-.5)
+(-.5141929,-.4)(-.5605977,-.3)(-.5942936,-.2)(-.6147519,-.1)(-.6216139,0)
+(-.6147519,.1)(-.5942936,.2)(-.5605977,.3)(-.5141929,.4)(-.4556942,.5)
+(-.3857198,.6)(-.3048193,.7)(-.2134198,.8)(-.1117879,.9)(0,1)
+(.1220847,1.1)(.2548586,1.2)(.3990167,1.3)(.5556388,1.4)(.726328,1.5)};
+\fill(-3,0)circle(1pt)node[below]{$P$};\fill(5,0)circle(1pt)node[below]{$P'$};
+\fill(0,1)circle(1pt)node[above left]{$Q$};
+\draw[imray](-3,0)--(0,1)--(5,0);
+\draw[guide](.45,.474)--(-.65,1.760)node[above]{法线};
+\node at(-1.8,1.35){$n$};\node at(3.2,1.4){$n'$};
+\ifnum#1=1\node at(1,-1.9){$n|PQ|+n'|QP'|=K$，只取满足传播方向的曲面片};\fi
+\node[align=left,anchor=north]at(1,-2.5){#2\\图取$n'/n=1.5$的一片等光程面；坐标以图示$P,Q,P'$为准};
+\end{tikzpicture}}
+\newcommand{\IMSkew}[2]{\begin{tikzpicture}[font=\scriptsize,x={(.8cm,.25cm)},y={(0,.85cm)},z={(.85cm,0)}]
+\draw[axis](0,0,-2)--(0,0,5)node[right]{$z$};\draw[axis](0,0,0)--(2.8,0,0)node[right]{$x$};\draw[axis](0,0,0)--(0,2,0)node[above]{$y$};
+\draw[fill=PaleBlue,draw=RuleGray](-.8,-.6,0)--(2.8,-.6,0)--(2.8,1.6,0)--(-.8,1.6,0)--cycle;
+\draw[imray](1,0,-2)--(2,1,0)--(0,1,4);
+\fill(2,1,0)circle(1.2pt)node[above]{$K$};\node[below]at(1,0,-2){$A$};\node[above]at(0,1,4){$B$};
+\ifnum#1=1
+ \draw[guide](.5,-.5,-3)--(0,0,-3);
+ \draw[guide](.5,-.5,-3)--(1,0,-2);
+ \node[below]at(.5,-.5,-3){$P_{\min}$};
+ \fill(.5,-.5,-3)circle(1pt);
+ \draw[imray](0,1,4)--(-1,1,6)node[right]{$Q'$};
+\fi
+\node[anchor=north,align=left]at(1,-1.65,1){#2\\三维图为投影，数值坐标以题干为准};
+\end{tikzpicture}}
+\newcommand{\IMDaylight}[2]{\begin{tikzpicture}[font=\scriptsize,scale=.88]
+\draw[ground](-.5,-.1)--(10,-.1);\draw[thick](8,-.1)--(8,3.5)node[above]{墙};
+\draw[very thick,white](8,.70)--(8,1.30);
+\draw[imdim](8.45,.712)--node[right]{$W$}(8.45,1.288);
+\draw[thick](3.95,1.435)--(6.05,.565)node[below]{$M$};
+\foreach \yy in{-.65,.65}{
+\pgfmathsetmacro{\xxa}{2.2+\yy/sqrt(2)}
+\pgfmathsetmacro{\yya}{3.8+\yy/sqrt(2)}
+\pgfmathsetmacro{\xxb}{3.382151+\yy*.4427188724/sqrt(2)}
+\pgfmathsetmacro{\yyb}{2.617849+\yy*.4427188724/sqrt(2)}
+\pgfmathsetmacro{\xxm}{5+(1+sqrt(2))*.4427188724*\yy}
+\pgfmathsetmacro{\yym}{1-.4427188724*\yy}
+\draw[imray]({\xxa-1.3/sqrt(2)},{\yya+1.3/sqrt(2)})--(\xxa,\yya);
+\ifnum#1=1
+\draw[imray](\xxa,\yya)--(\xxb,\yyb)--(\xxm,\yym)--(9.1,\yym);
+\fi}
+\draw[imlens](1.61,3.21)--(2.79,4.39)node[above]{$L_1$};
+\draw[thick,DeepBlue,>-<,>=Latex](3.03,2.27)--(3.73,2.97)node[above]{$L_2$};
+\draw[guide](2.2,3.8)--(5,1)--(9.1,1);
+\draw[imdim](9.5,-.1)--node[right]{$H$}(9.5,1);
+\node at(.9,3.7){$45^\circ$};
+\ifnum#1=0
+\node[align=left,anchor=west,text width=3.0cm]at(6.3,4.8){两透镜的间隔、焦距待定\\压束后再由$M$转为水平};
+\fi
+\node[anchor=north,align=left]at(4.4,-.7){#2};
+\end{tikzpicture}}
+\newcommand{\IMMoving}[2]{\begin{tikzpicture}[font=\scriptsize]
+\fill[PaleBlue](-1,0)rectangle(7,-1.7);\draw[thick](-1,0)--(7,0);
+\draw[axis](2,-1.6)--(2,2)node[above]{法线};
+\draw[imray](-.7,1.7)--(2,0)--(3.3,-1.4);
+\draw[vector](4,-.7)--(6,-.7)node[right]{$v$};
+\node at(4.8,-1.3){静止系折射率$n$};
+\node at(1.25,.95){$\theta_i$};\node at(2.55,-.6){$\theta_t$};
+\ifnum#1=1\node[align=left]at(-.2,-2.5){$\omega'=\gamma\omega(1-\beta\sin\theta_i)$\\$\theta_t$为相位波矢方向，运动介质中通常不同于能流方向};\fi
+\node[anchor=north,align=left]at(2.5,-3.25){#2};
+\end{tikzpicture}}
+
+\newcommand{\IMPlate}[2]{\begin{tikzpicture}[font=\scriptsize]
+\draw[axis](-1.5,0)--(8.5,0)node[right]{$x$};
+\draw[fill=PaleBlue,thick](0,-1.2)rectangle(1.8,1.2);
+\node[above]at(.9,1.2){$n_L,d$};
+\draw[imray](-1.2,.96)--(0,.8)--(1.8,.64);
+\ifnum#1=1
+\draw[imray](1.8,.64)--(6.6,0);
+\draw[guide](0,.8)--(6,0);
+\fill(6,0)circle(1pt)node[below]{$F_0$};
+\fill(6.6,0)circle(1pt)node[above right]{$F$};
+\draw[imdim](6,-.6)--node[below]{$\delta$}(6.6,-.6);
+\fi
+\node[anchor=north,align=left]at(3.2,-1.7){#2\\光线方向与位置关系为示意，精确位移按约化厚度计算};
+\end{tikzpicture}}
+\newcommand{\IMPlano}[2]{\begin{tikzpicture}[font=\scriptsize]
+\draw[axis](-1.5,0)--(7.6,0);
+\draw[thick,fill=PaleBlue](0,-1.2)--(0,1.2)--(2.7,1.2)..controls(3.1,.5)and(3.1,-.5)..(2.7,-1.2)--cycle;
+\node[below]at(0,-1.35){$V_1$};\node[below]at(3,-1.35){$V_2$};\node at(1.5,.9){$n=1.5$};
+\draw[guide](3,-1.2)--(3,1.6);
+\ifnum#1=1
+\draw[guide](2,-1.2)--(2,1.6)node[above]{$H$};
+\node[above]at(3,1.6){$H'=V_2$};
+\draw[imray](-1,.5)--(0,.5)--(3,.5)--(7,0);
+\fill(7,0)circle(1pt)node[below]{$F'$};
+\fi
+\node[anchor=north,align=left]at(3,-1.9){#2\\近轴顶点参考面上的光线延拓，曲面外形示意};
+\end{tikzpicture}}
+\newcommand{\IMBall}{\begin{tikzpicture}[font=\scriptsize]
+\draw[axis](-2.4,0)--(5.4,0);
+\draw[thick,fill=PaleBlue](1.5,0)circle(1.5);
+\fill(1.5,0)circle(1.2pt)node[below]{$C$};
+\node[below]at(0,-.2){$V_1$};\node[below]at(3,-.2){$V_2$};
+\draw[imray](-1.5,.9)--(1.5,0)--(4.5,-.9);
+\node at(1.5,1.9){共同球心：两面法线通过$C$};
+\draw[imdim](0,-2)--node[below]{$2r=4\,\mathrm{cm}$}(3,-2);
+\end{tikzpicture}}
+\newcommand{\IMFourTrace}{\begin{tikzpicture}[font=\scriptsize,x=.085cm,y=.4cm]
+\draw[axis](-40,0)--(65,0);
+\foreach \xx/\name in{0/L_1,2.5/L_2,30/L_3,35/L_4}{\draw[thick] (\xx,-3.7)--(\xx,3.7);\node[above]at(\xx,{4+mod(\xx,3)}){$\name$};}
+\draw[very thick](61,-3.5)--(61,3.5)node[above]{$P$};
+\draw[vector]({-1664/45},0)--({-1664/45},2)node[above]{$Q$};
+\foreach \hh/\sl in{2/0,0/{-90/1664}}{
+ \pgfmathsetmacro{\hTwo}{\hh+2.5*(\sl-\hh/(8320/433))}
+ \pgfmathsetmacro{\sTwo}{\sl-\hh/(8320/433)+\hTwo/15}
+ \pgfmathsetmacro{\hThree}{\hTwo+27.5*\sTwo}
+ \pgfmathsetmacro{\sThree}{\sTwo+\hThree/15}
+ \pgfmathsetmacro{\hFour}{\hThree+5*\sThree}
+ \draw[imray]({-1664/45},2)--(0,\hh)--(2.5,\hTwo)--(30,\hThree)--(35,\hFour)--(61,-.5);
+}
+\draw[component](61,0)--(61,-.5);
+\node[anchor=north,align=left]at(13,-5){初始配置的实际近轴光线；纵横尺度分别缩放\\每个折点依次用$\theta^+=\theta^--y/f_j$计算};
+\end{tikzpicture}}
+\newcommand{\IMParallelOut}{\begin{tikzpicture}[font=\scriptsize]
+\draw[axis](-3.5,0)--(6.4,0);
+\fill(-3,.7)circle(1.1pt)node[above]{$P$};
+\draw[thick,fill=PaleBlue](0,-.8)rectangle(2.5,1.2);
+\node at(1.25,.25){$M$};
+\draw[imray](-3,.7)--(0,.8);\draw[imaux](-3,.7)--(0,-.3);
+\draw[imray](2.5,.8)--(6,.55);\draw[imaux](2.5,-.3)--(6,-.55);
+\node[align=left]at(1.6,-1.5){$D-Cu=0$；所有出射线$\theta_{\rm out}=Cy_P$\\有限焦距系统也能对某个有限物点形成无穷远像};
+\end{tikzpicture}}
+
+\newcommand{\IMAplanatic}{\begin{tikzpicture}[font=\scriptsize,scale=.85]
+\draw[axis](-3.7,0)--(4,0); \draw[thick](0,0)circle(2);
+\fill(0,0)circle(1pt)node[below]{$C$};
+\fill({-4/3},0)circle(1pt)node[below]{$P$};
+\fill(-3,0)circle(1pt)node[below]{$P'$};
+\fill(1.812616,.845237)circle(1pt)node[above]{$Q$};
+\draw[imray]({-4/3},0)--(1.812616,.845237)--(3.8,1.19428015);
+\draw[guide](-3,0)--(1.812616,.845237);
+\draw[guide](0,0)--(2.446,1.1407)node[above left]{法线};
+\node at(-.7,1.7){$n>n'$};\node at(3.3,1.8){$n'$};
+\node[align=left]at(.2,-2.7){球面右侧的实际透射支路；$P'$为虚像\\$CP=-Rn'/n,\quad CP'=-Rn/n'$};
+\end{tikzpicture}}
+
+\newcommand{\IMThickMeasured}{\begin{tikzpicture}[font=\scriptsize,x=.65cm,y=.8cm]
+\draw[axis](-2,0)--(14.2,0)node[right]{$x/\mathrm{cm}$};
+\fill[PaleBlue](0,-1.25)rectangle(3,1.25);
+\draw[thick](0,-1.25)--(0,1.65)(3,-1.25)--(3,1.65);
+\node[above left]at(0,1.65){$V_1:0$};\node[above right]at(3,1.65){$V_2:3$};
+\draw[guide]({20/19},-1.25)--({20/19},2.35);
+\draw[guide]({37/19},-1.25)--({37/19},2.35);
+\node[above left]at({20/19},2.35){$H:20/19$};
+\node[above right]at({37/19},2.35){$H':37/19$};
+\node at(1.5,-.7){$n_L=1.5$};
+\draw[imray](-2,.9)--(0,.9)--(3,.81)--({237/19},0);
+\draw[guide](3,.81)--({37/19},.9);
+\draw[guide](0,.9)--({37/19},.9);
+\fill({237/19},0)circle(1.2pt)node[above right]{$F':237/19$};
+\draw[imdim]({37/19},-1.6)--node[below]{$H'F'=200/19$}({237/19},-1.6);
+\draw[imdim](3,-2.4)--node[below]{$V_2F'=180/19$}({237/19},-2.4);
+\node[anchor=north,align=left]at(6,-3.1){近轴顶点参考面上的传播与折射；虚线表示主平面的等高对应\\实际计算顺序为$S_2\,T(d/n_L)\,S_1$，横坐标采用同一长度单位};
+\end{tikzpicture}}

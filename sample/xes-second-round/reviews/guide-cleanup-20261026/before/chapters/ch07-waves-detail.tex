@@ -1,0 +1,116 @@
+\section{波动方程的解、偏振与体波}
+\label{r2ch07:sec:waves}
+
+偏微分方程约束一个多变量函数及其各阶偏导数。例如 $\xi(x,t)$ 同时有 $\xi_x,\xi_t,\xi_{xx},\xi_{xt}$ 等导数，求解必须同时满足方程、初始条件和边界条件。仅检验一个简谐函数符合方程，还不能认定它就是装置的实际运动。线性齐次方程的解可以叠加；非齐次方程则是一个特解加齐次方程通解。对于本章的理想均匀模型，最常用的方程为
+\begin{equation}
+ \xi_{tt}=c^2\xi_{xx}.
+ \label{r2ch07:eq:019}
+\end{equation}
+它是二阶、常系数、线性齐次偏微分方程。这里先在无限长介质中求解，有限长度的端点条件随后施加。波函数写为复数形式只是为了便于求导，实际位移始终取实部。
+
+\subsection{分离变量法：找到简谐行波的基}
+\label{r2ch07:subsec:oned}
+
+设 $\xi=X(x)Q(t)$，代入后除以 $XQ$，得 $Q''/Q=c^2X''/X$。左侧只随 $t$ 变，右侧只随 $x$ 变；若等式对所有独立的 $x,t$ 都成立，两者必须是常数。对振荡模式取常数为 $-\omega^2$，于是
+\[
+ Q''+\omega^2Q=0,\qquad X''+k^2X=0,\qquad k=\omega/c.
+\]
+时间因子可以用 $\e^{\ii\omega t}$，空间因子可以用 $\e^{-\ii kx}$ 和 $\e^{\ii kx}$。分别取实部便得到向右、向左传播的简谐波。沿等相位线 $\omega t-kx=\text{常数}$ 求导，得到 $\dd x/\dd t=c$；对加号则为 $-c$。因此可用等相位点的运动方向判断波向哪里传播；改用另一种时间因子约定时，也应重新按这个条件核对符号。
+
+不同频率、振幅和相位的简谐波可以叠加，傅里叶展开就是把一般波形写成这些模式之和。有限弦上的分离变量还要求空间因子满足端点条件，因而允许的 $k$ 可能离散。对无界介质，单独一个无限延伸的正弦波没有有限总能量，但可以作为构成局域波包的基本模式。零频率的常量、线性静态解需另按边界条件处理，不能因选择了振荡分离常数而将它们排除。
+
+\subsection{特征变量与初值：直接得到任意波形}
+
+令 $s=x-ct,q=x+ct$。链式法则给出 $\partial_x=\partial_s+\partial_q$，$\partial_t=-c\partial_s+c\partial_q$，所以 $\partial_t^2-c^2\partial_x^2=-4c^2\partial_s\partial_q$。方程变成 $\xi_{sq}=0$，先对一个变量积分，再对另一个变量积分得
+\begin{equation}
+ \boxed{\xi(x,t)=f(x-ct)+g(x+ct)}.
+ \label{r2ch07:eq:020}
+\end{equation}
+在函数足够光滑的条件下，两项行波的任意组合给出完整通解；具体的两项函数再由初始条件和边界条件确定。$f$ 的图形向右平移，$g$ 向左平移，介质中的每个材料点只在原位置附近振动，并不随整个波形一起跑到远处。
+
+初始位移为 $\xi(x,0)=h(x)$，初始速度为 $\xi_t(x,0)=w(x)$，则 $f+g=h$、$-cf'+cg'=w$。联立、积分得到初值形式
+\[
+ \boxed{\xi(x,t)=\frac{h(x-ct)+h(x+ct)}2
+ +\frac1{2c}\int_{x-ct}^{x+ct}w(s)\dd s}.
+\]
+初速度为零的局域鼓包会分成两个振幅减半的反向波包，见图~\ref{r2ch07:fig:pulses}。若想只激发右行波，还须选 $w(x)=-ch'(x)$。给定初始位移但未给初速度，运动并未完全确定。积分区间还说明，时刻 $t$ 在 $x$ 的响应只受初态区间 $[x-ct,x+ct]$ 内的扰动影响。
+\figChSevenPulses
+
+理想模型的 $\omega=ck$ 表明所有频率的相速度相同，波形可保持不变；实际棒的横向惯性、弦的弯曲刚度或材料的微观结构都可能带来色散。均匀与无色散是模型性质，不是所有机械波的普遍事实。
+
+\subsection{传播维数、波矢与偏振}
+\label{r2ch07:subsec:multidim}
+
+弦的两个横振分量可写为 $(\xi,\eta)=(A,B)\e^{\ii(\omega t-kx)}$。这里 $A,B$ 是复振幅，模给出振幅，幅角给出初相位。若只有 $A$ 非零，振动沿 $\xi$；只有 $B$ 非零，振动沿 $\eta$。两分量同相或反相，材料点轨迹是直线；相差 $\pi/2$ 且模相等，轨迹是圆；其余非退化情况一般是椭圆。横波的传播方向与偏振方向属于不同的几何信息。
+
+膜允许二维传播。把平面波代入膜方程，得到 $\omega^2=c^2(k_x^2+k_y^2)$；等相位线 $k_xx+k_yy=\text{常数}$ 的法向就是传播方向。更一般地写成
+\begin{equation}
+ \zeta=A\e^{\ii(\omega t-\vect k\cdot\vect r)},\qquad
+ \vect u=\vect A\e^{\ii(\omega t-\vect k\cdot\vect r)},\qquad
+ k=|\vect k|=\frac{2\pi}{\lambda_{\rm wave}}.
+ \label{r2ch07:eq:021}
+\end{equation}
+波矢的模对应波长、方向对应相位传播方向。$\omega$ 对应周期，振幅的模与能量强度有关，复振幅的幅角给相位。对于矢量位移还须说明振动方向；因此二维传播的单分量膜波，与一维传播的双分量弦波不是同一种自由度计数。多个方向的平面波叠加还可以构成圆形波前，但单个平面波并不是圆形波。
+
+\subsection{三维介质中的P波和S波}
+\label{r2ch07:subsec:bodywaves}
+
+在适当边界或衰减条件下，亥姆霍兹分解把位移场分为无散部分和无旋部分：
+\begin{equation}
+ \vect u=\vect u_S+\vect u_P,\qquad
+ \nabla\cdot\vect u_S=0,\qquad \nabla\times\vect u_P=0.
+ \label{r2ch07:eq:022}
+\end{equation}
+无散表示不产生一阶体积变化，无旋表示局部转动为零；“无散”不要求旋度一定非零，“无旋”也不要求散度处处非零。在有界区域中，分解的唯一性还与边界条件有关，不能省掉数学前提。对均匀无体力介质，把两部分分别代入纳维—柯西方程，并使用 $\nabla^2\vect u=\nabla(\nabla\cdot\vect u)-\nabla\times(\nabla\times\vect u)$。
+
+对于无散部分，梯度散度项为零，故 $\rho\vect u_{S,tt}=G\nabla^2\vect u_S$。代入平面波，同时检验无散条件，得到
+\begin{equation}
+ c_S=\sqrt{\frac G\rho},\qquad \omega=c_Sk,\qquad
+ \vect k\cdot\vect A_S=0.
+ \label{r2ch07:eq:023}
+\end{equation}
+位移与波矢垂直，这是剪切横波。有两个互相独立的横向偏振方向，可以选作一个完整横向基。对于无旋部分，旋度项为零，$\nabla(\nabla\cdot\vect u_P)=\nabla^2\vect u_P$，得
+\begin{equation}
+ c_P=\sqrt{\frac{\lambda+2G}{\rho}}=\sqrt{\frac{K+4G/3}{\rho}},\qquad
+ \omega=c_Pk,\qquad \vect k\times\vect A_P=0.
+ \label{r2ch07:eq:024}
+\end{equation}
+位移平行波矢，这是压缩纵波。其余条件相同时只有一个纵向偏振。总共三个偏振分支，但纵、横波速不同；同一频率下各分支的波数也不同。图~\ref{r2ch07:fig:007} 画的是材料点位移方向，不要把横波的弯曲波形当成实际空间传播路径。
+\figBodyWaves
+
+稳定材料中 $K,G>0$，于是 $c_P^2-c_S^2=(K+G/3)/\rho>0$。地震学中纵波先到，称P波；横波后到，称S波。用剪切波能否在某层内部传播，可以判断该层有无维持剪切形变的刚度。地幔与液态外核分界附近，液体的体剪切波不再传播。不过一般斜入射可发生P、S波模式转换，不能只由 $G\simeq0$ 就把所有入射S波的能量一概判为完全反射。
+
+\subsection{声速：为什么采用绝热体弹性模量}
+
+液体和普通气体的静态剪变模量近似为零，纵向声速由体弹性模量决定，为 $c=\sqrt{K/\rho}$。声波中的局部压缩很快，若一个周期内气团与周围交换的热量可以忽略，应采用近似绝热关系，而不是整团气体与热源充分平衡时的等温关系。
+\begin{equation}
+ pV^\gamma=\text{常数}\ \Longrightarrow\
+ \frac{\dd p}{p}=-\gamma\frac{\dd V}{V},\qquad
+ K=-V\frac{\dd p}{\dd V}=\gamma p,\qquad
+ \boxed{c_{\rm sound}=\sqrt{\frac{\gamma p}{\rho}}
+ =\sqrt{\frac{\gamma RT}{M_{\rm mol}}}}.
+ \label{r2ch07:eq:025}
+\end{equation}
+最后一步使用理想气体密度 $\rho=pM_{\rm mol}/(RT)$。$M_{\rm mol}$ 是摩尔质量，不是弦的线密度；温度须用开尔文。在这组近似下声速随温度变化，而在固定温度下不直接随平衡压强变化。是否绝热应由振动周期和热扩散时间比较确定，不能把任意缓慢压缩也视为声波过程。
+
+若误用等温关系，会得到 $K=p$，声速比绝热值小 $\sqrt\gamma$ 倍。这是牛顿早期声速理论与后来拉普拉斯修正的关键区别。以 $T=293\,\mathrm K$、$M_{\rm mol}=0.029\,\mathrm{kg/mol}$、$\gamma=1.40$ 估算，等温值约 $290\,\mathrm{m/s}$，绝热值约 $343\,\mathrm{m/s}$。量纲上 $K/\rho$ 为 $\mathrm{m^2/s^2}$，而声学中的介质点振动速度仍由振幅和频率决定，通常远小于声速。
+\subsection{把波函数还原为可观测的运动}
+简谐右行波 $y=a\cos(\omega t-kx+\phi)$ 中，材料点横向速度为 $-\omega a\sin(\omega t-kx+\phi)$，加速度为 $-\omega^2y$，空间斜率为 $ka\sin(\omega t-kx+\phi)$。三个量的振幅分别是 $\omega a,\omega^2a,ka$。因此小斜率要求 $ka\ll1$，不是简单地要求振幅数值小于一。振幅应与波长相比；同样一毫米的位移，在很短波长下也可能不满足线性近似。相速度 $c=\omega/k$ 与材料速度振幅 $\omega a$ 的比为 $1/(ka)$，在小斜率情况下通常远大于一。
+
+复数表示也可直接检验。例如把 $A=|A|\e^{\ii\phi}$ 代入 $A\e^{\ii(\omega t-kx)}$，实部就是上述余弦。求导时乘上的 $\ii$ 表示相位旋转，并非位移增加了不可测量的虚数部分。两个同频分量相加应先作复振幅加法，再取模；只有相位相同时，振幅的绝对值才可直接相加。能量通常含振幅平方，若不先处理相位，干涉处就容易算错。
+
+取横振的两个实分量 $\xi=a\cos\theta,\eta=b\cos(\theta+\delta)$，其中 $\theta=\omega t-kx$。当 $\sin\delta\ne0$ 时消去时间相位，得到
+\[
+ \left(\frac{\xi}{a}\right)^2+\left(\frac{\eta}{b}\right)^2
+ -2\frac{\xi\eta}{ab}\cos\delta=\sin^2\delta.
+\]
+这是偏振椭圆。$\delta=\pm\pi/2$ 时轴沿两坐标方向；再令 $a=b$ 才是圆。$\delta=0$ 或 $\pi$ 时椭圆退化为直线。圆偏振的旋向必须同时说明观看方向；沿传播方向与迎着传播方向观察，会把顺、逆时针互换。
+
+平面体波的位移形式还可不借助分解定理直接求。把 $\vect u=\vect A\e^{\ii(\omega t-\vect k\cdot\vect r)}$ 代入纳维—柯西方程，约去指数并整理为
+\[
+ \rho\omega^2\vect A
+ =Gk^2\vect A+(\lambda+G)\vect k(\vect k\cdot\vect A).
+\]
+把 $\vect A$ 分成平行与垂直 $\vect k$ 的部分，平行部分的本征值是 $(\lambda+2G)k^2$，两个垂直方向的本征值都是 $Gk^2$。这一步再次得到两类波速，并解释了横向两重偏振。单频、单波矢模式不能随意同时含非零的纵横分量，因为两类分量一般要求不同频率；同频纵横叠加时则有不同波数。
+
+在地震传播中，地幔与液态外核约在地下 $2900\,\mathrm{km}$ 深处相接，常称古登堡不连续面。通过波速、到时与波影区反推内部结构，是把局部传播模型用于观测的例子。液体内部是否支持体剪切波，由材料的剪切刚度判断；界面能否发生模式转换，还要联立两侧介质的边界条件。这两项判断涉及的条件不同，应分别进行。声速的绝热修正也具有同样的思路，先明确材料响应和时间尺度，再选择本构系数，不能仅凭方程形式相似把不同物理条件合并。

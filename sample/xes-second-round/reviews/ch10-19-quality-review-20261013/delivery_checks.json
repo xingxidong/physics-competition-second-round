@@ -1,0 +1,189 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-13",
+  "artifacts": {
+    "chapter-10-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第10章_热力学第二定律_含详解.pdf",
+      "sha256": "2c33dc667ae3e4950f0bfc5b1dcd708b8bdd039cf79a91aed4ff2a80235efb88",
+      "pages": 51,
+      "figures": 37,
+      "status": "sample_reviewed"
+    },
+    "chapter-10-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第10章_热力学第二定律_无解答.pdf",
+      "sha256": "c42ce0f3fc843d2e84b37cf5c2a6c68b32f2711dd3996985367b2a0eca60414e",
+      "pages": 6,
+      "figures": 4,
+      "status": "sample_reviewed"
+    },
+    "chapter-11-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第11章_液体与固体的性质_含详解.pdf",
+      "sha256": "79f03abef71b6e5c321801685581cc6931714bfb587e58395582152fe697ba6c",
+      "pages": 32,
+      "figures": 29,
+      "status": "sample_reviewed"
+    },
+    "chapter-11-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第11章_液体与固体的性质_无解答.pdf",
+      "sha256": "108832f35feb9ae289e1f7967ca81af16921dedb2ac1633c792d8ff05414bfc5",
+      "pages": 5,
+      "figures": 5,
+      "status": "sample_reviewed"
+    },
+    "chapter-12-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第12章_相与相变_含详解.pdf",
+      "sha256": "3bd41d00b9a2fcdfcc25200c5ddd78032a103c3e71ccaf1dd7c5b443cce73f76",
+      "pages": 28,
+      "figures": 26,
+      "status": "sample_reviewed"
+    },
+    "chapter-12-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第12章_相与相变_无解答.pdf",
+      "sha256": "d003450dd2c203d0912b366b1c0615ce652de1c06379f46d501281d3d8e9595e",
+      "pages": 5,
+      "figures": 5,
+      "status": "sample_reviewed"
+    },
+    "chapter-13-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第13章_统计物理_含详解.pdf",
+      "sha256": "4356857341eec152b13758a234f78bd39f0cb540102bd0068bca27d4c35727b3",
+      "pages": 33,
+      "figures": 26,
+      "status": "sample_reviewed"
+    },
+    "chapter-13-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第13章_统计物理_无解答.pdf",
+      "sha256": "eea7f6cb763cce7f2b008527c227c12eea17c4f8ec3c18ae4da19ecf25bd53e3",
+      "pages": 5,
+      "figures": 3,
+      "status": "sample_reviewed"
+    },
+    "chapter-14-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第14章_静电场_含详解.pdf",
+      "sha256": "162e86f576b2b67f1715589032a595f514228c310e8022c37e926d1ad867e5ca",
+      "pages": 51,
+      "figures": 41,
+      "status": "sample_reviewed"
+    },
+    "chapter-14-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第14章_静电场_无解答.pdf",
+      "sha256": "d9f1546ff4c423a36bfceb3fc2b5d5459b075eee7147763c556ec1bb4a1f6a8d",
+      "pages": 7,
+      "figures": 8,
+      "status": "sample_reviewed"
+    },
+    "chapter-15-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第15章_导体与介质_含详解.pdf",
+      "sha256": "e51e46ba20a5bcbbb6009938131aa59b80c24915511ac7918f093d0df523bb55",
+      "pages": 48,
+      "figures": 28,
+      "status": "sample_reviewed"
+    },
+    "chapter-15-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第15章_导体与介质_无解答.pdf",
+      "sha256": "19b9c6505f9cef256149c621c00ffd0c5a721724e912ec8ca06cdef9158545f1",
+      "pages": 7,
+      "figures": 7,
+      "status": "sample_reviewed"
+    },
+    "chapter-16-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第16章_稳恒电流_含详解.pdf",
+      "sha256": "194a743a3d77c4f43c8454714d05e6d74c2768937b8f89aeec9ba2e75f5a4ccd",
+      "pages": 37,
+      "figures": 37,
+      "status": "sample_reviewed"
+    },
+    "chapter-16-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第16章_稳恒电流_无解答.pdf",
+      "sha256": "0f45a33fa90ff3520811c9689110a679d21166385980553a3d1a98e38a8b07d5",
+      "pages": 8,
+      "figures": 12,
+      "status": "sample_reviewed"
+    },
+    "chapter-17-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第17章_静磁场_含详解.pdf",
+      "sha256": "f6316650d062a17c23cb883b33cf57bafc34ff085262de93b77d40f149d2d495",
+      "pages": 28,
+      "figures": 21,
+      "status": "sample_reviewed"
+    },
+    "chapter-17-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第17章_静磁场_无解答.pdf",
+      "sha256": "dc1c87729e8a9f001fde1407c30506f1d1297a34b03b433f865d1698098eaad0",
+      "pages": 6,
+      "figures": 8,
+      "status": "sample_reviewed"
+    },
+    "chapter-18-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第18章_电磁感应_含详解.pdf",
+      "sha256": "98552e89e8a2b4e5c79a6d0e18594ccd26aadc35c1b6f739df8a3c2e14399454",
+      "pages": 21,
+      "figures": 16,
+      "status": "sample_reviewed"
+    },
+    "chapter-18-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第18章_电磁感应_无解答.pdf",
+      "sha256": "5bda2c3ddfc5da172af980255bbca1fb557ad9e5f5d2885d6c7e0c78480ff0e1",
+      "pages": 7,
+      "figures": 10,
+      "status": "sample_reviewed"
+    },
+    "chapter-19-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第19章_麦克斯韦方程与电磁波_含详解.pdf",
+      "sha256": "0f09f7280a542c9a4efa1bf1180320fa22f3682c80f2694bfc46764142672173",
+      "pages": 28,
+      "figures": 15,
+      "status": "sample_reviewed"
+    },
+    "chapter-19-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第19章_麦克斯韦方程与电磁波_无解答.pdf",
+      "sha256": "826f054fe84997fda5facc611d86568fac4cb23c5c295960711593e5e20a58a9",
+      "pages": 6,
+      "figures": 7,
+      "status": "sample_reviewed"
+    }
+  },
+  "total_pages": 419,
+  "total_figures": 276,
+  "counts": {
+    "examples": 91,
+    "practices": 193,
+    "solutions": 284
+  },
+  "regression_checks": 719,
+  "new_targeted_checks": 68,
+  "ledger_metaphors_removed_in_source_and_pdf": true,
+  "language_edits": 14,
+  "review_sha256": {
+    "10": "38a6c79d60bf19b6a6ae16fafd60dc63f04311aab2c33f7c35bd8d7f9c52874c",
+    "11": "7923a0723fdbc0cee9a5f5a51538eb1c624055fa4db289cf31fc147a452798cc",
+    "12": "366cf32e26fce17b36cd0570ea7245ede7fff141f6e90c9bde7f34e986aa7fe5",
+    "13": "b346079af09ca7192d3d83581e4fb8c5ff8ef210fb663f0496519c5c7e1758d9",
+    "14": "2b7e45b0ae95f3bb84521090bb7f03a8e3b2cedb22549d4afcfe2a147d2f2f18",
+    "15": "2b6268e3f504d80ff657dc346568140f61ef1c82e54514edc3e7f58b6985fe0f",
+    "16": "939741d4142e260a3b0df9e68f3ac49c3c0cbad243511a1fc0db4583e10543aa",
+    "17": "4a6fc9f5c4c74ebe5e1444d143b2975aca9be189cb2f449362d3ffc7dba7841c",
+    "18": "e5018fa12897224d0e6cb6e9ac9d8be992ae5830c537d23061ee185e1ecf499a",
+    "19": "4f09b3f48ef75db785175a67e34b88379bd2a67513893094227d8725c7f5fa52"
+  },
+  "chapter_status_sha256": "43414a03e917c3e081238d5c0485e3c5d05d81a983fd59f0fcd2d3cda8ce3179",
+  "other_chapter_states_preserved": true,
+  "shared_style_and_build_preserved": true,
+  "formal_release_status": "not_ready",
+  "evidence_sha256": {
+    "reviews/ch10-19-quality-review-20261013/README.md": "d70c1da88d4e5415c0ea9cbdef1dbd51d7ab9ce085f9333182f34d302dc49a49",
+    "reviews/ch10-19-quality-review-20261013/before.json": "1b18665305ef75073d277898bf9066ec55d6244ebef259c07415784f8645ffe9",
+    "reviews/ch10-19-quality-review-20261013/findings.md": "2aeea0dd191cfc627cc2f9c4dbb1c9b966ebc2e954a097655200a7a55880447e",
+    "reviews/ch10-19-quality-review-20261013/content_checks.json": "e8e9fb18c6f76ad77d2e37fcb8fc90d9959afd70f81f4ca98b5fc20ff754ac8a",
+    "reviews/ch10-19-quality-review-20261013/math_checks.json": "65c45053aed2b6cdabe4681f5fe91a71af72defc96abd52be9b3fc3bcea62ccc",
+    "reviews/ch10-19-quality-review-20261013/pdf_checks.json": "76f679ba5c7b4e13c5b4e7d596ff295bc915a3b9c5f471ec39c99c69a2c4fa7b",
+    "reviews/ch10-19-quality-review-20261013/visual_review.json": "32825d238268ce90d34cbe9e39af9fecc04efecf9ca2c7bbff1583d0b4a46d63",
+    "reviews/ch10-19-quality-review-20261013/language_edits.json": "ee9f15f5eeae1e23cb3cf05e06918fea97260bf2f7ec514b6ca8544d73bdc74c",
+    "reviews/ch10-19-quality-review-20261013/learning_routes.json": "5969515f84a33edcae985ece4094294b44c5b3d703a65e412c5808137f1d4a39",
+    "reviews/ch10-19-quality-review-20261013/check_math.py": "4e5e9b56aa0d32519aa7ddba9f0dd53bbe1d3e0f86837756358be526a4a04cf9",
+    "reviews/ch10-19-quality-review-20261013/check_content.py": "8ef5484b1ebc46e78f0869b05507cfbdedb4f096970b36ce6091fb37ce0101bb",
+    "reviews/ch10-19-quality-review-20261013/inspect_pdfs.py": "ad0a35a05197762c7f2da5899f9d8faf31cd7135ee8957719d98102ea853a3b0",
+    "reviews/ch10-19-quality-review-20261013/prepare_delivery_records.py": "eda3d90db3eea24a55e7398cc4aaaf56621d2e2653d9a5bd0e485d875222b4f3",
+    "reviews/ch10-19-quality-review-20261013/finalize_revision.py": "67f08ce5d1561662af7f056f4f31ec129b4758aa8fc64b6e3c389ac838dc75e1"
+  }
+}

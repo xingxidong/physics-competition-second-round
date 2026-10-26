@@ -1,0 +1,270 @@
+{
+  "status": "passed",
+  "count": 66,
+  "checks": [
+    {
+      "name": "all nineteen questions retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch04:pr:001 exact original wording and subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch04:pr:002 exact original wording and subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch04:pr:003 exact original wording and subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch04:pr:004 exact original wording and subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch04:pr:005 exact original wording and subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch04:pr:006 exact original wording and subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch04:ex:001 exact original wording and subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch04:ex:002 exact original wording and subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch04:ex:003 exact original wording and subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch04:ex:004 exact original wording and subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch04:ex:005 exact original wording and subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch04:pr:007 exact original wording and subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch04:pr:008 exact original wording and subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch04:pr:009 exact original wording and subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch04:pr:010 exact original wording and subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch04:pr:011 exact original wording and subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch04:pr:012 exact original wording and subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch04:pr:013 exact original wording and subparts retained",
+      "passed": true
+    },
+    {
+      "name": "r2ch04:pr:014 exact original wording and subparts retained",
+      "passed": true
+    },
+    {
+      "name": "lecture labels bind independent actual figure anchors",
+      "passed": true
+    },
+    {
+      "name": "lecture references resolve",
+      "passed": true
+    },
+    {
+      "name": "training labels bind independent actual figure anchors",
+      "passed": true
+    },
+    {
+      "name": "training references resolve",
+      "passed": true
+    },
+    {
+      "name": "resonant build satisfies full ODE",
+      "passed": true
+    },
+    {
+      "name": "resonant build satisfies both zero initial data",
+      "passed": true
+    },
+    {
+      "name": "pure rolling translational and rotational equations agree",
+      "passed": true
+    },
+    {
+      "name": "governor common equilibrium",
+      "passed": true
+    },
+    {
+      "name": "governor fixed-speed stiffness",
+      "passed": true
+    },
+    {
+      "name": "governor fixed-momentum stiffness",
+      "passed": true
+    },
+    {
+      "name": "chain energy loss on drop",
+      "passed": true
+    },
+    {
+      "name": "chain energy loss on pickup",
+      "passed": true
+    },
+    {
+      "name": "chain cubic velocity average",
+      "passed": true
+    },
+    {
+      "name": "wedge integrated geometry at phase 1 pi",
+      "passed": true
+    },
+    {
+      "name": "wedge integrated geometry at phase 2 pi",
+      "passed": true
+    },
+    {
+      "name": "wedge integrated geometry at phase 3 pi",
+      "passed": true
+    },
+    {
+      "name": "wedge integrated geometry at phase 4 pi",
+      "passed": true
+    },
+    {
+      "name": "wedge second maximum rod length",
+      "passed": true
+    },
+    {
+      "name": "wedge first ground contact at specified second minimum",
+      "passed": true
+    },
+    {
+      "name": "Coulomb sphere has three rotation zero modes and three stated internal modes",
+      "passed": true
+    },
+    {
+      "name": "spring pendulum horizontal quadratic",
+      "passed": true
+    },
+    {
+      "name": "spring pendulum vertical quadratic",
+      "passed": true
+    },
+    {
+      "name": "spring pendulum x cubed",
+      "passed": true
+    },
+    {
+      "name": "spring pendulum x squared y",
+      "passed": true
+    },
+    {
+      "name": "spring pendulum x y squared",
+      "passed": true
+    },
+    {
+      "name": "spring pendulum y cubed",
+      "passed": true
+    },
+    {
+      "name": "asymmetric first-order waveform has no zero/first-order ODE residual",
+      "passed": true
+    },
+    {
+      "name": "asymmetric waveform keeps initial amplitude and zero speed",
+      "passed": true
+    },
+    {
+      "name": "phase first arrival uses increasing phase",
+      "passed": true
+    },
+    {
+      "name": "dry-friction turning sequence and loss",
+      "passed": true
+    },
+    {
+      "name": "peak logarithmic decrement and exact same-phase energy",
+      "passed": true
+    },
+    {
+      "name": "displacement resonance maximum",
+      "passed": true
+    },
+    {
+      "name": "power half heights and exact full width",
+      "passed": true
+    },
+    {
+      "name": "unequal pendula generalized eigensystem",
+      "passed": true
+    },
+    {
+      "name": "unequal pendula initial projection",
+      "passed": true
+    },
+    {
+      "name": "fixed three-mass chain frequencies",
+      "passed": true
+    },
+    {
+      "name": "fixed chain initial projection",
+      "passed": true
+    },
+    {
+      "name": "diatomic Bloch eigenvalues K a=0.0",
+      "passed": true
+    },
+    {
+      "name": "diatomic Bloch eigenvalues K a=0.4",
+      "passed": true
+    },
+    {
+      "name": "diatomic Bloch eigenvalues K a=1.0471975511965976",
+      "passed": true
+    },
+    {
+      "name": "diatomic Bloch eigenvalues K a=3.141592653589793",
+      "passed": true
+    },
+    {
+      "name": "pendulum exact period vs first correction theta=0.05",
+      "passed": true
+    },
+    {
+      "name": "pendulum exact period vs first correction theta=0.1",
+      "passed": true
+    },
+    {
+      "name": "pendulum exact period vs first correction theta=0.17453292519943295",
+      "passed": true
+    },
+    {
+      "name": "pendulum exact period vs first correction theta=0.3490658503988659",
+      "passed": true
+    },
+    {
+      "name": "continuum rod correspondence preserves area and dimensions",
+      "passed": true
+    }
+  ]
+}

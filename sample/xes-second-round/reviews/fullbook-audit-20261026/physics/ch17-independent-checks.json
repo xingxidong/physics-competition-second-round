@@ -1,0 +1,1047 @@
+{
+  "chapter": "17",
+  "total": 260,
+  "passed": 260,
+  "checks": [
+    {
+      "name": "all twenty-two questions retained",
+      "passed": true
+    },
+    {
+      "name": "ex:01 original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "ex:02 original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "ex:03 original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "ex:04 original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "ex:05 original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "ex:06 original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "ex:07 original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "ex:08 original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "pr:skew original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "pr:wire original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "pr:quasi original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "pr:sphere original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "pr:coax original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "pr:grav original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "pr:helmholtz original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "pr:arc original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "pr:split original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "pr:rotating original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "pr:nonuniform original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "pr:cavity original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "pr:loops original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "pr:gap original wording and subquestions retained",
+      "passed": true
+    },
+    {
+      "name": "lecture actual unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "lecture references resolved",
+      "passed": true
+    },
+    {
+      "name": "training actual unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "training references resolved",
+      "passed": true
+    },
+    {
+      "name": "finite straight wire integral (0.5, 1)",
+      "passed": true
+    },
+    {
+      "name": "finite straight wire integral (1, 1)",
+      "passed": true
+    },
+    {
+      "name": "finite straight wire integral (3, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "skew loop full Biot Savart (0.5, 1)",
+      "passed": true
+    },
+    {
+      "name": "skew loop z cancellation (0.5, 1)",
+      "passed": true
+    },
+    {
+      "name": "skew loop full Biot Savart (2, 0.8)",
+      "passed": true
+    },
+    {
+      "name": "skew loop z cancellation (2, 0.8)",
+      "passed": true
+    },
+    {
+      "name": "skew loop full Biot Savart (1, 1)",
+      "passed": true
+    },
+    {
+      "name": "skew loop z cancellation (1, 1)",
+      "passed": true
+    },
+    {
+      "name": "ring axis integral 0",
+      "passed": true
+    },
+    {
+      "name": "ring axis integral 0.5",
+      "passed": true
+    },
+    {
+      "name": "ring axis integral 1",
+      "passed": true
+    },
+    {
+      "name": "ring axis integral 2",
+      "passed": true
+    },
+    {
+      "name": "ring near axis radial 0.005",
+      "passed": true
+    },
+    {
+      "name": "ring near axis quadratic axial 0.005",
+      "passed": true
+    },
+    {
+      "name": "ring near axis radial 0.01",
+      "passed": true
+    },
+    {
+      "name": "ring near axis quadratic axial 0.01",
+      "passed": true
+    },
+    {
+      "name": "ring near axis radial 0.02",
+      "passed": true
+    },
+    {
+      "name": "ring near axis quadratic axial 0.02",
+      "passed": true
+    },
+    {
+      "name": "coax magnetic energy 0.5",
+      "passed": true
+    },
+    {
+      "name": "coax electric energy 0.5",
+      "passed": true
+    },
+    {
+      "name": "coax distributed LC identity 0.5",
+      "passed": true
+    },
+    {
+      "name": "coax magnetic energy 1",
+      "passed": true
+    },
+    {
+      "name": "coax electric energy 1",
+      "passed": true
+    },
+    {
+      "name": "coax distributed LC identity 1",
+      "passed": true
+    },
+    {
+      "name": "solid cylinder internal inductance",
+      "passed": true
+    },
+    {
+      "name": "magnetic barrier canonical momentum -2",
+      "passed": true
+    },
+    {
+      "name": "magnetic barrier circle -2",
+      "passed": true
+    },
+    {
+      "name": "magnetic barrier speed -2",
+      "passed": true
+    },
+    {
+      "name": "magnetic barrier maximum depth -2",
+      "passed": true
+    },
+    {
+      "name": "magnetic barrier canonical momentum 1",
+      "passed": true
+    },
+    {
+      "name": "magnetic barrier circle 1",
+      "passed": true
+    },
+    {
+      "name": "magnetic barrier speed 1",
+      "passed": true
+    },
+    {
+      "name": "magnetic barrier maximum depth 1",
+      "passed": true
+    },
+    {
+      "name": "uniform current cylinder field 0.2",
+      "passed": true
+    },
+    {
+      "name": "rotating side charge current 0.2",
+      "passed": true
+    },
+    {
+      "name": "uniform current cylinder field 0.7",
+      "passed": true
+    },
+    {
+      "name": "rotating side charge current 0.7",
+      "passed": true
+    },
+    {
+      "name": "uniform current cylinder field 1.2",
+      "passed": true
+    },
+    {
+      "name": "rotating side charge current 1.2",
+      "passed": true
+    },
+    {
+      "name": "quasiparticle group speed derivative",
+      "passed": true
+    },
+    {
+      "name": "quasi circle angular advance 1",
+      "passed": true
+    },
+    {
+      "name": "quasi circle angular advance 3",
+      "passed": true
+    },
+    {
+      "name": "quasi electric momentum inversion 0.5",
+      "passed": true
+    },
+    {
+      "name": "quasi electric tangent 0.5",
+      "passed": true
+    },
+    {
+      "name": "quasi electric momentum inversion 2",
+      "passed": true
+    },
+    {
+      "name": "quasi electric tangent 2",
+      "passed": true
+    },
+    {
+      "name": "quasi electric momentum inversion -1",
+      "passed": true
+    },
+    {
+      "name": "quasi electric tangent -1",
+      "passed": true
+    },
+    {
+      "name": "sphere interior coefficient 0.2",
+      "passed": true
+    },
+    {
+      "name": "sphere exterior coefficient 0.2",
+      "passed": true
+    },
+    {
+      "name": "sphere demagnetizing field 0.2",
+      "passed": true
+    },
+    {
+      "name": "sphere normal B (0.2, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "sphere tangential H (0.2, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "sphere normal B (0.2, 1.2)",
+      "passed": true
+    },
+    {
+      "name": "sphere tangential H (0.2, 1.2)",
+      "passed": true
+    },
+    {
+      "name": "cavity interior 0.2",
+      "passed": true
+    },
+    {
+      "name": "cavity exterior 0.2",
+      "passed": true
+    },
+    {
+      "name": "cavity normal B (0.2, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "cavity normal B (0.2, 1.2)",
+      "passed": true
+    },
+    {
+      "name": "sphere interior coefficient 1",
+      "passed": true
+    },
+    {
+      "name": "sphere exterior coefficient 1",
+      "passed": true
+    },
+    {
+      "name": "sphere demagnetizing field 1",
+      "passed": true
+    },
+    {
+      "name": "sphere normal B (1, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "sphere tangential H (1, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "sphere normal B (1, 1.2)",
+      "passed": true
+    },
+    {
+      "name": "sphere tangential H (1, 1.2)",
+      "passed": true
+    },
+    {
+      "name": "cavity interior 1",
+      "passed": true
+    },
+    {
+      "name": "cavity exterior 1",
+      "passed": true
+    },
+    {
+      "name": "cavity normal B (1, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "cavity normal B (1, 1.2)",
+      "passed": true
+    },
+    {
+      "name": "sphere interior coefficient 3",
+      "passed": true
+    },
+    {
+      "name": "sphere exterior coefficient 3",
+      "passed": true
+    },
+    {
+      "name": "sphere demagnetizing field 3",
+      "passed": true
+    },
+    {
+      "name": "sphere normal B (3, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "sphere tangential H (3, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "sphere normal B (3, 1.2)",
+      "passed": true
+    },
+    {
+      "name": "sphere tangential H (3, 1.2)",
+      "passed": true
+    },
+    {
+      "name": "cavity interior 3",
+      "passed": true
+    },
+    {
+      "name": "cavity exterior 3",
+      "passed": true
+    },
+    {
+      "name": "cavity normal B (3, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "cavity normal B (3, 1.2)",
+      "passed": true
+    },
+    {
+      "name": "sphere interior coefficient 100",
+      "passed": true
+    },
+    {
+      "name": "sphere exterior coefficient 100",
+      "passed": true
+    },
+    {
+      "name": "sphere demagnetizing field 100",
+      "passed": true
+    },
+    {
+      "name": "sphere normal B (100, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "sphere tangential H (100, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "sphere normal B (100, 1.2)",
+      "passed": true
+    },
+    {
+      "name": "sphere tangential H (100, 1.2)",
+      "passed": true
+    },
+    {
+      "name": "cavity interior 100",
+      "passed": true
+    },
+    {
+      "name": "cavity exterior 100",
+      "passed": true
+    },
+    {
+      "name": "cavity normal B (100, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "cavity normal B (100, 1.2)",
+      "passed": true
+    },
+    {
+      "name": "straight particle load ohms",
+      "passed": true
+    },
+    {
+      "name": "coax helix radial balance 0.1",
+      "passed": true
+    },
+    {
+      "name": "coax helix radial balance 0.3",
+      "passed": true
+    },
+    {
+      "name": "coax helix radial balance 0.8",
+      "passed": true
+    },
+    {
+      "name": "coax helix radial balance -0.4",
+      "passed": true
+    },
+    {
+      "name": "helix first derivative stationary",
+      "passed": true
+    },
+    {
+      "name": "helix Hessian rr",
+      "passed": true
+    },
+    {
+      "name": "helix Hessian pp",
+      "passed": true
+    },
+    {
+      "name": "helix mixed Hessian",
+      "passed": true
+    },
+    {
+      "name": "radial period helix pitch ratio",
+      "passed": true
+    },
+    {
+      "name": "nonlinear Hamiltonian radial period",
+      "passed": true
+    },
+    {
+      "name": "nonlinear Hamiltonian energy conserved",
+      "passed": true
+    },
+    {
+      "name": "effective potential figure samples 0.7",
+      "passed": true
+    },
+    {
+      "name": "effective potential figure samples 1",
+      "passed": true
+    },
+    {
+      "name": "effective potential figure samples 1.3",
+      "passed": true
+    },
+    {
+      "name": "nonuniform sphere gyromagnetic ratio 0",
+      "passed": true
+    },
+    {
+      "name": "nonuniform sphere gyromagnetic ratio 2",
+      "passed": true
+    },
+    {
+      "name": "nonuniform sphere gyromagnetic ratio 5",
+      "passed": true
+    },
+    {
+      "name": "signed gravitomagnetic angular correction 1",
+      "passed": true
+    },
+    {
+      "name": "signed gravitomagnetic angular correction -1",
+      "passed": true
+    },
+    {
+      "name": "Helmholtz second derivative zero",
+      "passed": true
+    },
+    {
+      "name": "Helmholtz normalized fourth derivative",
+      "passed": true
+    },
+    {
+      "name": "Helmholtz center integral",
+      "passed": true
+    },
+    {
+      "name": "split ring center cancellation 0.3",
+      "passed": true
+    },
+    {
+      "name": "split ring center cancellation 1.5707963267948966",
+      "passed": true
+    },
+    {
+      "name": "split ring center cancellation 4",
+      "passed": true
+    },
+    {
+      "name": "split ring center cancellation 5.5",
+      "passed": true
+    },
+    {
+      "name": "quarter arc field integral",
+      "passed": true
+    },
+    {
+      "name": "rotating shell sin cubed",
+      "passed": true
+    },
+    {
+      "name": "rotating shell moment",
+      "passed": true
+    },
+    {
+      "name": "rotating shell center field ring integral",
+      "passed": true
+    },
+    {
+      "name": "shell normal field 0.2",
+      "passed": true
+    },
+    {
+      "name": "shell current jump 0.2",
+      "passed": true
+    },
+    {
+      "name": "shell normal field 0.8",
+      "passed": true
+    },
+    {
+      "name": "shell current jump 0.8",
+      "passed": true
+    },
+    {
+      "name": "shell normal field 2.4",
+      "passed": true
+    },
+    {
+      "name": "shell current jump 2.4",
+      "passed": true
+    },
+    {
+      "name": "nonuniform bound currents superposition 0.1",
+      "passed": true
+    },
+    {
+      "name": "nonuniform bound currents superposition 0.4",
+      "passed": true
+    },
+    {
+      "name": "nonuniform bound currents superposition 0.9",
+      "passed": true
+    },
+    {
+      "name": "fixed current dipole force derivative 2",
+      "passed": true
+    },
+    {
+      "name": "fixed current dipole force derivative 3",
+      "passed": true
+    },
+    {
+      "name": "fixed current dipole force derivative 5",
+      "passed": true
+    },
+    {
+      "name": "gap total energy 3",
+      "passed": true
+    },
+    {
+      "name": "gap field circulation 3",
+      "passed": true
+    },
+    {
+      "name": "gap energy fraction 3",
+      "passed": true
+    },
+    {
+      "name": "gap total energy 1000",
+      "passed": true
+    },
+    {
+      "name": "gap field circulation 1000",
+      "passed": true
+    },
+    {
+      "name": "gap energy fraction 1000",
+      "passed": true
+    },
+    {
+      "name": "gap total energy 100",
+      "passed": true
+    },
+    {
+      "name": "gap field circulation 100",
+      "passed": true
+    },
+    {
+      "name": "gap energy fraction 100",
+      "passed": true
+    },
+    {
+      "name": "linking Gauss integral 1",
+      "passed": true
+    },
+    {
+      "name": "linking curves do not touch 1",
+      "passed": true
+    },
+    {
+      "name": "reversed blue orientation changes linking sign",
+      "passed": true
+    },
+    {
+      "name": "linking Gauss integral 2",
+      "passed": true
+    },
+    {
+      "name": "linking curves do not touch 2",
+      "passed": true
+    },
+    {
+      "name": "Mobius eighty editable facets",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 1",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 2",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 3",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 4",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 5",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 6",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 7",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 8",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 9",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 10",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 11",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 12",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 13",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 14",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 15",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 16",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 17",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 18",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 19",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 20",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 21",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 22",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 23",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 24",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 25",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 26",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 27",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 28",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 29",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 30",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 31",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 32",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 33",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 34",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 35",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 36",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 37",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 38",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 39",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 40",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 41",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 42",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 43",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 44",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 45",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 46",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 47",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 48",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 49",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 50",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 51",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 52",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 53",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 54",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 55",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 56",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 57",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 58",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 59",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 60",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 61",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 62",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 63",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 64",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 65",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 66",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 67",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 68",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 69",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 70",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 71",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 72",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 73",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 74",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 75",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 76",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 77",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 78",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 79",
+      "passed": true
+    },
+    {
+      "name": "Mobius facet geometry 80",
+      "passed": true
+    },
+    {
+      "name": "Mobius twisted seam edge one",
+      "passed": true
+    },
+    {
+      "name": "Mobius twisted seam edge two",
+      "passed": true
+    }
+  ]
+}

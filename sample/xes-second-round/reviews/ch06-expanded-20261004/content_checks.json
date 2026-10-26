@@ -1,0 +1,459 @@
+{
+  "status": "passed",
+  "volume": [
+    {
+      "module": "刚体描述与动力学",
+      "source_han": 1102,
+      "current_han": 1156
+    },
+    {
+      "module": "平面平行运动",
+      "source_han": 1195,
+      "current_han": 1235
+    },
+    {
+      "module": "空间惯量张量与主轴",
+      "source_han": 798,
+      "current_han": 836
+    }
+  ],
+  "source_objects": [
+    {
+      "physical_page": 105,
+      "description": "连续性、原子观念、刚体近似与相对论传播限制",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 4
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 105,
+      "description": "参考区域、密度积分与总质量",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 12
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 105,
+      "description": "物质映射、体积和质量元不变",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 18
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 105,
+      "description": "原图6.1：原点、两构形及对应质元",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 21
+        },
+        {
+          "file": "chapters/ch06-diagrams.tex",
+          "line": 4
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 105,
+      "description": "质量几何、零级和一级矩、质心比值",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 23
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 106,
+      "description": "二级矩、坐标依赖、动力学充分信息与高阶矩",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 35
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 106,
+      "description": "三条正交固连基矢及角速度",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 44
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 106,
+      "description": "基点速度与两项转动加速度",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 54
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 106,
+      "description": "原图6.2：参考位矢、当前位矢与基点分解",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 59
+        },
+        {
+          "file": "chapters/ch06-diagrams.tex",
+          "line": 12
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 106,
+      "description": "关于原点与质心的力矩",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 65
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 106,
+      "description": "六条动量、功率和角动量关系",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 77
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 106,
+      "description": "相对质心能量及角动量积分",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 87
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 107,
+      "description": "平面平行运动实例、定义、三自由度",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 94
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 107,
+      "description": "点改为轴、正向、被约束分量",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 96
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 107,
+      "description": "惯量定义与二级矩对应",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 102
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 107,
+      "description": "定轴、固连轴、动轴及惯量变化",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 104
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 107,
+      "description": "瞬心动能与质心分解",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 110
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 107,
+      "description": "动能交叉项为何消失及定点例外",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 128
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 107,
+      "description": "角动量z分量定义、脚注速度不替换",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 128
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 108,
+      "description": "瞬心角动量Iomega",
+      "locations": [
+        {
+          "file": "chapters/ch06-practice.tex",
+          "line": 24
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 108,
+      "description": "轨道与自旋角动量",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 128
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 108,
+      "description": "三个动力学方程、改正重复x分量",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 143
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 108,
+      "description": "空间惯量作为线性映射",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 187
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 108,
+      "description": "三个基角速度构建矩阵",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 187
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 109,
+      "description": "矩阵乘法与坐标变换",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 222
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 109,
+      "description": "张量与矩阵表示的区别",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 226
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 109,
+      "description": "并矢不交换、分配律及点乘",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 235
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 109,
+      "description": "三重矢积、二级矩及非对角符号纠错",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 196
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 109,
+      "description": "惯量张量对称性",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 237
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 110,
+      "description": "轴惯量、主轴存在及主惯量",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 242
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 110,
+      "description": "主轴系角动量各分量",
+      "locations": [
+        {
+          "file": "chapters/ch06-theory.tex",
+          "line": 244
+        }
+      ],
+      "review": "manual_comparison_and_script_location_check"
+    },
+    {
+      "physical_page": 44,
+      "description": "原配套练习1全部小问；其详解另列",
+      "locations": [
+        {
+          "file": "chapters/ch06-practice.tex",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "physical_page": 44,
+      "description": "原配套练习2全部小问；其详解另列",
+      "locations": [
+        {
+          "file": "chapters/ch06-practice.tex",
+          "line": 29
+        }
+      ]
+    },
+    {
+      "physical_page": 45,
+      "description": "原配套练习3全部小问；其详解另列",
+      "locations": [
+        {
+          "file": "chapters/ch06-practice.tex",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "physical_page": 46,
+      "description": "原配套练习4全部小问；其详解另列",
+      "locations": [
+        {
+          "file": "chapters/ch06-practice.tex",
+          "line": 45
+        }
+      ]
+    },
+    {
+      "physical_page": 46,
+      "description": "原配套练习5全部小问；其详解另列",
+      "locations": [
+        {
+          "file": "chapters/ch06-practice.tex",
+          "line": 52
+        }
+      ]
+    },
+    {
+      "physical_page": 47,
+      "description": "原配套练习6全部小问；其详解另列",
+      "locations": [
+        {
+          "file": "chapters/ch06-practice.tex",
+          "line": 64
+        }
+      ]
+    }
+  ],
+  "source_figures": [
+    {
+      "source": "student105",
+      "target": "r2ch06:fig:001"
+    },
+    {
+      "source": "student106",
+      "target": "r2ch06:fig:002"
+    },
+    {
+      "source": "practice45",
+      "target": "r2ch06:fig:005"
+    },
+    {
+      "source": "practice46",
+      "target": "r2ch06:fig:006"
+    },
+    {
+      "source": "practice47",
+      "target": "r2ch06:fig:008"
+    }
+  ],
+  "blank_practice_page": 48,
+  "counts": {
+    "examples": 6,
+    "practices": 10,
+    "solutions": 16
+  }
+}

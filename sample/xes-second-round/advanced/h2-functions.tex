@@ -1,0 +1,86 @@
+\section{选择自然变量，建立响应关系}
+\subsection{勒让德变换是在改变实验控制量}
+实验中往往更容易固定温度而不是熵。由$F=U-TS$，
+基本关系里的$T\dd S$被消去，得到
+$\dd F=-S\dd T-p\dd V+\mu\dd N$，所以$F$的自然变量是$(T,V,N)$。
+这意味着求$-F_T$时须固定$V,N$，而不是沿任意实验路径求导。
+同理
+\[
+\begin{aligned}
+ H&=U+pV,&\dd H&=T\dd S+V\dd p+\mu\dd N,\\
+ G&=U-TS+pV,&\dd G&=-S\dd T+V\dd p+\mu\dd N,\\
+ \Omega&=U-TS-\mu N,&\dd\Omega&=-S\dd T-p\dd V-N\dd\mu.
+\end{aligned}
+\]
+均匀体相有$G=\mu N$和$\Omega=-pV$。
+若另外使用$\Gamma=pV=kT\ln\Xi$，它等于$-\Omega$，
+微分必须是$\dd\Gamma=S\dd T+p\dd V+N\dd\mu$。
+保持定义和微分一致，比记忆名称更重要。
+
+\Kfig{t02}{
+\node[draw,minimum width=2cm] (u) at(0,1.5){$U(S,V,N)$};
+\node[draw,minimum width=2cm] (f) at(4,1.5){$F(T,V,N)$};
+\node[draw,minimum width=2cm] (h) at(0,0){$H(S,p,N)$};
+\node[draw,minimum width=2cm] (g) at(4,0){$G(T,p,N)$};
+\draw[->](u)--node[above]{$-TS$}(f);\draw[->](u)--node[left]{$+pV$}(h);
+\draw[->](f)--node[right]{$+pV$}(g);\draw[->](h)--node[below]{$-TS$}(g);
+}{热力学函数的变换：先辨认被替换的变量，再读取偏导。}
+图\ref{h2:fig:t02}还给出一个可靠的麦克斯韦关系推导法。
+例如在单相、二阶导数连续的区域，
+$S=-F_T$与$p=-F_V$导致
+$(\partial S/\partial V)_T=(\partial p/\partial T)_V$。
+分别从四种函数得到固定$N$时的关系
+\[
+\begin{aligned}
+ (\partial T/\partial V)_S&=-(\partial p/\partial S)_V,&
+ (\partial T/\partial p)_S&=(\partial V/\partial S)_p,\\
+ (\partial S/\partial V)_T&=(\partial p/\partial T)_V,&
+ (\partial S/\partial p)_T&=-(\partial V/\partial T)_p.
+\end{aligned}
+\]
+相界处函数可能不光滑，不能不加判断地交换跨越相界的偏导。
+
+\subsection{由可测量量重建内能与熵}
+在固定$N$时写$S=S(T,V)$，使用刚才的关系，有
+\[
+ \dd S=\frac{C_V}{T}\dd T+
+ \left(\frac{\partial p}{\partial T}\right)_V\dd V.
+\]
+代回$\dd U=T\dd S-p\dd V$可得
+\[
+ \dd U=C_V\dd T+
+ \left[T\left(\frac{\partial p}{\partial T}\right)_V-p\right]\dd V.
+\]
+这就证明能态方程
+$(\partial U/\partial V)_T=T(\partial p/\partial T)_V-p$。
+理想气体右侧为零；范德瓦耳斯气体则一般不为零，
+可见“内能只随温度变化”是模型的结论，不是第一定律本身。
+
+定义体膨胀系数$\alpha=V^{-1}(\partial V/\partial T)_p$，
+相对压强温度系数$\beta_p=p^{-1}(\partial p/\partial T)_V$，
+等温和绝热压缩系数
+$\kappa_T=-V^{-1}(\partial V/\partial p)_T$、
+$\kappa_S=-V^{-1}(\partial V/\partial p)_S$。
+本章用$\beta_p$避免与统计学中的逆温$\beta=1/(kT)$混淆。
+从$\dd V=V\alpha\dd T-V\kappa_T\dd p$可读出
+$\alpha=p\beta_p\kappa_T$。
+在稳定的单相区，$C_V>0,\kappa_T>0$；
+进一步有
+\[
+ C_p-C_V=\frac{TV\alpha^2}{\kappa_T},\qquad
+ \frac{C_p}{C_V}=\frac{\kappa_T}{\kappa_S}.
+\]
+练习中将证明这些式子，并解释为何沿定压线求熵变时必须同时计入体积变化。
+它们的用途是减少独立响应函数的数目，而不是把每个响应函数另列成孤立知识点。
+
+在给定$T_0,p_0$的大环境中，设体系与环境只交换热和体积功、$N$固定。
+环境熵变为$-(\Delta U+p_0\Delta V)/T_0$，
+所以总熵变为$-[\Delta U+p_0\Delta V-T_0\Delta S]/T_0$。
+在体系初末态均与环境同温同压时，方括号就是$\Delta G$，故自发变化要求$G$减少。
+若固定$T_0,V,N$，体积项消失，同理得到$F$减少。自由能极小判据依赖这些环境约束。
+对非平衡中间态若无法定义同一组状态变量，不能机械代入平衡态函数。
+同样，吉布斯--亥姆霍兹关系来自
+$G_T=-S$与$G=H-TS$：
+$\left[\partial(G/T)/\partial T\right]_p=-H/T^2$，
+其真正内容是把温度依赖与焓联系起来。
+

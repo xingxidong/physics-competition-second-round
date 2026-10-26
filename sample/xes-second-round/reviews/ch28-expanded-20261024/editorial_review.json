@@ -1,0 +1,63 @@
+{
+  "status": "reviewed",
+  "reviewed_on": "2026-10-24",
+  "source_tex_sha256": {
+    "ch28-atom.tex": "4bcf8a116d37a465f652e819ee5b5fcb0089723d47e8be3530ebc4a066ce9e43",
+    "ch28-diagrams.tex": "49fa6a0e51dd56c3667ebba0d1b3f057a33600a809d22709e69c64c63b28a7fd",
+    "ch28-examples.tex": "59816a46b18cc0c0f307e9778ae2b356bb4e42f447e325f55902ffc398eea6e0",
+    "ch28-practice.tex": "4e6541cb5c82ba847da0eb052d8ed017da4b11a24f798a7309560c923900b33b",
+    "ch28-radiation.tex": "fcc94260c1af0d0fe8d1829a660fd2bcc9ca5e743296c6bd6cdb30bdb7783e91",
+    "ch28-semiclassical.tex": "c790f97f44059ecb20aaf4b5595dd7331c66255044e9d33ebd7e7f5a07e137f2",
+    "ch28-solutions.tex": "f6d32f58a1dd1402940f80f36cc93f3f86d738f2f11b2545357a816ce9090537",
+    "ch28-waves.tex": "4a73911be0383f798596cb5050dc8e8da1ccfb81554160265bf9c87ed8911ed8",
+    "ch28.tex": "3eaa61b0f94bd62b4539ca7e6bae0c0822f2fe5d92ff0c82365c8415759c316b"
+  },
+  "scope": "针对本章知识讲解与34份解答作教学审读；并非外部教练或人工专家签字。",
+  "theory_review": [
+    {
+      "module": "辐射与光子",
+      "decision": "由两个偏振态的模态计数与玻色占据推导普朗克谱，由角度投影推导c/4通量，再作全频积分；说明谱变量雅可比、低频近似、灰体条件及截止能量和粒子数的区别。",
+      "status": "passed"
+    },
+    {
+      "module": "原子与束缚",
+      "decision": "先分离质心，再量子化相对运动；明确约化质量、负束缚能、跃迁与选择定则的限度。通过三种长度核对alpha与2pi因子，区分内能变化和反冲光子能量。",
+      "status": "passed"
+    },
+    {
+      "module": "波函数与边界",
+      "decision": "明确相位约定、归一化和概率流，使用Cauchy不等式说明不确定关系；由两端条件推导无限深势阱本征态。避免把平面波当作全空间可归一化态，说明界面通量和隧穿近似。",
+      "status": "passed"
+    },
+    {
+      "module": "选读深化",
+      "decision": "平滑转折点与硬墙采用不同作用量条件。费米气体保留有限N精确和；磁场中区分机械/正则动量和导引中心；光学类比区分固定能量与固定时端点。",
+      "status": "passed"
+    }
+  ],
+  "solution_review": {
+    "examples": 10,
+    "practices": 24,
+    "solutions": 34,
+    "criteria": [
+      "先确定系统、变量、零点与近似条件。",
+      "展示计算或推导，原题全部小问保留并回答。",
+      "每份解答具有解图，明确引用题图与解图。",
+      "使用单位、极限、概率归一化、通量/能量守恒或直接代入作合适的检验。"
+    ],
+    "source_questions": 7,
+    "source_subparts": "逐项映射至练28.14—28.20，详见source_audit.json。",
+    "important_resolutions": [
+      "反冲30度属于靶核，不改作弹丸散射角。",
+      "三晶片干涉出口强度保留中间漏失通道，另外给出条件归一化结果。",
+      "五费米子最低空间激发为5epsilon1，自旋翻转另行讨论。",
+      "短寿命重粒子结论限定于给定库仑模型。"
+    ]
+  },
+  "language_review": {
+    "forbidden_metaphors_found": [],
+    "policy": "学生正文使用直接的物理术语，不出现账/帐/帳比喻，也不插入来源审计或编辑对话。"
+  },
+  "verification_limits": "132项是独立表达式、数值、边界及枚举检查用例数，不等同132个独立定理，也不据此声称内容绝对无误。",
+  "unresolved_findings": []
+}

@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "tag": "volume-advanced",
+  "pages": 187,
+  "figure_count": 420,
+  "pdf_sha256": "c5603bd9b267ac91877bb623b225a0eda31942b1332ee385c4ded80fd453c373",
+  "chapters": [
+    {
+      "chapter": "H1",
+      "first_page": 4,
+      "body_pages": 39,
+      "identical_reviewed_body_pages": 39,
+      "changed_pages": []
+    },
+    {
+      "chapter": "H2",
+      "first_page": 43,
+      "body_pages": 29,
+      "identical_reviewed_body_pages": 29,
+      "changed_pages": []
+    },
+    {
+      "chapter": "H3",
+      "first_page": 72,
+      "body_pages": 30,
+      "identical_reviewed_body_pages": 30,
+      "changed_pages": []
+    },
+    {
+      "chapter": "H4",
+      "first_page": 102,
+      "body_pages": 33,
+      "identical_reviewed_body_pages": 33,
+      "changed_pages": []
+    },
+    {
+      "chapter": "H5",
+      "first_page": 135,
+      "body_pages": 27,
+      "identical_reviewed_body_pages": 27,
+      "changed_pages": []
+    },
+    {
+      "chapter": "H6",
+      "first_page": 162,
+      "body_pages": 26,
+      "identical_reviewed_body_pages": 26,
+      "changed_pages": []
+    }
+  ],
+  "errors": [],
+  "changed_body_pages": [],
+  "blank_pages": []
+}

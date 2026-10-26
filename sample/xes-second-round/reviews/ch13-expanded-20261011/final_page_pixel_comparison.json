@@ -1,0 +1,65 @@
+{
+  "status": "changed_pages_visually_checked",
+  "artifacts": {
+    "chapter-13-sample": {
+      "pages": 31,
+      "changed_pages": [
+        16,
+        18,
+        24,
+        28
+      ],
+      "unchanged_pages": 27,
+      "final_page_pixel_sha256": [
+        "907da6b6e5fc88cd322a93986c44b1c3e071f97969bbe880e75d30cefbb9429f",
+        "303084861552ce0004c990a57b7ac4834a3c07c1e553497172c22c03fa61cfc7",
+        "bf461495871b073190547795983af247587c0d94525c654c8e78527c923b9bfd",
+        "aa2c74492a98a90176b6ef0b188fc077f5923f3faa810c3f73e2a5a0e3b749dd",
+        "b67872b05f84cc0ac2c4d662ed9654902758599dcddc3ce5469b3de3331c99ef",
+        "a3765b981f446aca674eb2c93278da4582379d4ccb0ec326596f14a0a7757f60",
+        "26573e36f191094720c90bc983c80ee321a58fcaf2babaab0458356b6589fd68",
+        "382f1ca7ac8357b700f154ac4ceedbcc6d3c8815d29cc7100a40aa57c1cf0c78",
+        "baa7ee0327d9339f3093cbf5c5dc51cb19f90d2ba533d0d52886f84e8ea8eac7",
+        "b377d66cec60218be7599dcfbea3d16bdf3c4b979f64026de82036bd5b368486",
+        "3024eb5bd849d261420e0cca5485e8b5f5b2c01f22aa36f1c3850304ef5da0df",
+        "4d9e9a5039fdd3f0f1f852489c898f3817f4631d66fc159db5ab7e624347437e",
+        "9fefd558da15aa2b6dcddd1b63cc36d8461332baaa9ac4304c1d12296f7d79d9",
+        "63126908bb1da19dcc6b29476ae1b0d69b3a50c81d3e49d8b9b5fc44783930b2",
+        "016bdb67cf13eae1ff875d2246c8e82c956ffe5cc2395909b6c42de4ccfc1abf",
+        "6cbc3fbf5478324656946f54c1cd854aeddde79b5144847237e4fe1297269dc2",
+        "9419385f095da1c2b572f39b506f40398d74ebb0e7886b959575c3aef66c2276",
+        "53858f52931384526ce38d56ee45fca2c4402f10f670350f81e2a319f98acae2",
+        "5ca1e2b2030dc8a231823f4abe31c1618b3339e4a33efeb0366c9db19b734ff1",
+        "e674344e601ff4ee8dea89b8d0b5b1baff5dbd6aee5e9c3a3f744cfe5af508ac",
+        "c3b02075b8cebc389be7b2fc5280358649dec127b9b44e8f93c69f3fad8da19f",
+        "9c361dd93574caf04c17800e6209414ff15b4ce3218212258fd206a401b98d51",
+        "0e54f62bae0a8aee720fc3c2d76df0a4b86e55fd6421e4e8224d659a3c67269b",
+        "6500bf58a2849b11d07b037816fd04d5f9c0a0850414d835efbd38b361cdc2c5",
+        "052aea5ceba09e71209aea984c31a3afea3ce1cf3048a92e2e6b44d020abfb2c",
+        "ec943ec8875c64fb713fc3c73b30d743e2b305d9447b220b923fe9483e807394",
+        "0d86b954e53e698fed43314e0a618f18820d135cebd5ffbfec5842b8255064f1",
+        "f8531771db6d7da57e4e7a63316e75528eae1480a9d5faa19ceab3853c05d135",
+        "ed83295b99c12923febf8f2d2ec5cca0e875ae3d152e56e10df25e4c2d34d0d2",
+        "c6622d7136033402c9a4a79dfede1f73a4520ec3d5a2ff17e397d4ecb8b28c14",
+        "d184a687f49d48e2af8a25eb2e67e75706c2aa78c4bf78ae7ca373d74218bd23"
+      ],
+      "pdf_sha256": "ac7489b0bf83a5ea62be12734ffe888a3ca8ab9f70823028553a480625ad61af"
+    },
+    "chapter-13-training-sample": {
+      "pages": 4,
+      "changed_pages": [
+        3
+      ],
+      "unchanged_pages": 3,
+      "final_page_pixel_sha256": [
+        "e45f7aac39197ed5dfe383f21529b193ca527cba014ce981e44a4a8f2b9c735a",
+        "08a8bc5aa8ba5c93e34971bc4d484aa6c9f7984f144321ba336bf19142c3f627",
+        "3566c72046eacb8384836b5c97e6fd609482df96620a12ce4b142c02be155f13",
+        "dc4e5ef0a8de20a49fa47bb66d1071dc8a7590b6a017c8780da2ee93a2618d19"
+      ],
+      "pdf_sha256": "4907a1ef1b41db8f19b8f661aa3e3740a305befdeec3936b1b8ae8e7fe854f3f"
+    }
+  },
+  "reviewed_on": "2026-10-11",
+  "review_note": "最终变化的讲义物理页16、18、24、28及训练物理页3均重新放大查看；概率树标签分离，积分阴影可辨，无图文重叠。其余30页与此前已审阅页面像素一致。"
+}

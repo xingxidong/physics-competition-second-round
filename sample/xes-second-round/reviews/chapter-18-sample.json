@@ -1,0 +1,77 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "guide-cleanup-20261026",
+  "chapter": 18,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 8,
+    "practices": 14,
+    "solutions": 22,
+    "figures": 48,
+    "training_figures": 15
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch18-cube-stages.tex": "a566ffad1d24c5dd8b00cdebce58ba5bb6a4ba33383148366ffe186d28bc330d",
+    "chapters/ch18-diagrams.tex": "5859fb13dec56c142670696ebe761550f5647738c3bd96dea84e0f932bb090b6",
+    "chapters/ch18-examples.tex": "eecf6ac943a50fd610031c301a004205f22be83dd0b9f792bfe1e0e4c886a367",
+    "chapters/ch18-guide.tex": "fe880ca51ddca1cce88e1b19d29a2e97b2c990a1b97042db817da14e6db42f8e",
+    "chapters/ch18-inductance.tex": "e2e1fcd2f25fa4dbc3817a6f7e833cd0033a18b3542d3f23fcf1e93dd996d26b",
+    "chapters/ch18-induction.tex": "6101747a0a948ca1eb2f78297fdf303d488db34c4a9408afeccda8bef4f7b0e9",
+    "chapters/ch18-practice.tex": "c51c76427a200512af7156a122ae10917a4aec522b19ace33e7646ad3f8c0733",
+    "chapters/ch18-review-figures.tex": "9df147ef24c4af9b081c931ac8516880f1e921c5328fc89177ab9b5d5b1b2b1f",
+    "chapters/ch18-solutions.tex": "31760a60c0cc80819cad88077dffd2dc49d84452d3c120a65b544626ba3db4f4",
+    "chapters/ch18.tex": "f305c3b282c00592a0e8345408591df446e7a6a159c0aef6f45d83eac7d887e5",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第18章_电磁感应_含详解.pdf",
+      "sha256": "89057b1c31f2f1305424960cee9d7bc0edaf23e3bb6dc289f74f0b54bac3f9c7",
+      "pages": 33,
+      "figures": 48,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第18章_电磁感应_无解答.pdf",
+      "sha256": "adf53697ca47219980b377fe37d0d14c745de9b15be9dad6bb8f4dc752080c5a",
+      "pages": 8,
+      "figures": 15,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第18章_可编辑TeX与TikZ源码.zip",
+    "sha256": "d2bb5079ce9f2b1d98e9240d230211f07433b1fb116cf840b240eb06a57a6711",
+    "files": 15,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "题目、解答和配图源逐题一致，沿用前一版独立物理检查；本轮不记作重跑。",
+    "report": "reviews/guide-cleanup-20261026/source_audit.json"
+  },
+  "prior_review": "reviews/guide-cleanup-20261026/before/review-records/chapter-18-sample.json",
+  "evidence_sha256": {
+    "reviews/guide-cleanup-20261026/source_audit.json": "ad78d3843fe60de56e924e0ecdcf963bc7e877a04a01b575dd33811854283a83",
+    "reviews/guide-cleanup-20261026/18/pdf_checks.json": "9ce5a388f03c27184c11f35f49e4b63269c7048302dce44c104a8cd89303e504",
+    "reviews/guide-cleanup-20261026/18/layout_continuity.json": "eefa5ccc85880392b72101d7242871c1d7f3918c66748e67c1699eaf7128f409",
+    "reviews/guide-cleanup-20261026/visual_review.md": "50b06f037bf7c84f06656bc487d067473c1b8811604d8b3eae4f320ac84a1b90",
+    "reviews/guide-cleanup-20261026/packages/18-package.json": "f61866b3809cfa6aabb51823c2ed226dcd889b05495ba6d46c10953c8c1a41c1"
+  },
+  "visual_review": "reviews/guide-cleanup-20261026/visual_review.md",
+  "unresolved_findings": [],
+  "release_status": "published",
+  "review_scope": "删除导学、自检与训练安排，具体物理条件并入正文；题目、解答和TikZ图源保持完整，复核当前分页与独立源码编译。",
+  "editorial_review": "reviews/guide-cleanup-20261026/REVISION.md"
+}

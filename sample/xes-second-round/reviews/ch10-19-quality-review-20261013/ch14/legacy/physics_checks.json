@@ -1,0 +1,452 @@
+{
+  "status": "passed",
+  "count": 89,
+  "checks": [
+    {
+      "name": "ex01 rod field",
+      "method": "quadrature_or_numeric",
+      "relative_error": 0.0
+    },
+    {
+      "name": "ex01 rod potential",
+      "method": "quadrature_or_numeric",
+      "relative_error": 0.0
+    },
+    {
+      "name": "ex01 rod field",
+      "method": "quadrature_or_numeric",
+      "relative_error": 0.0
+    },
+    {
+      "name": "ex01 rod potential",
+      "method": "quadrature_or_numeric",
+      "relative_error": 0.0
+    },
+    {
+      "name": "ex01 potential gradient",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex02 charge from density",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex02 interior potential gradient",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex02 assembly energy",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex02 interior field energy",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex03 disk potential integral",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex03 disk field gradient",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex03 disk quadrupole coefficient",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex04 cavity gradient",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex05 shell pressure by virtual work",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex05 shell expansion work",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex06 external field is source-free",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex06 induced longitudinal force",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex06 induced transverse force",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex07 longitudinal force",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex07 azimuthal torque",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex08 polarization total charge",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex08 polarization angular energy",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex08 external dipole angular integral",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex09 ring force on half-line",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex09 finite half-line energy",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex10 flux radial field",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex10 flux polar field",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "ex10 spherical separatrix",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr01 assembly and removal",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr02 central cube face flux",
+      "method": "quadrature_or_numeric",
+      "relative_error": 0.0
+    },
+    {
+      "name": "pr03 screened continuous density",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr03 screened net charge",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr04 harmonic quadratic potential",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr05 arc projection",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr06 graded total charge",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr06 graded potential gradient",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr06 maximum field location",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr06 maximum field value",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr07 shell potential gradient",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr07 cavity potential boundary",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr07 exterior potential boundary",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr08 slab potential boundary",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr09 cylinder gradient",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr10 crossed plane field x",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr10 crossed plane field y",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr11 exact quadrupole axial potential",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr11 leading quadrupole",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr12 origin shift",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr13 ring small oscillation curvature",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr14 uniform sphere interior field energy",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr14 uniform sphere exterior field energy",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr15 pressure growth factor",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr16 radial polarization gradient",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr16 potential energy equals full field energy",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr18 parallel dipole force",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr19 opposite sectors common cutoff",
+      "method": "quadrature_or_numeric",
+      "relative_error": 1.128474576789396e-36
+    },
+    {
+      "name": "pr19 opposite sectors common cutoff",
+      "method": "quadrature_or_numeric",
+      "relative_error": 4.137740114894452e-36
+    },
+    {
+      "name": "pr20 paired infinite-line potential",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr21 trihedral projected area versus Stokes boundary",
+      "method": "quadrature_or_numeric",
+      "relative_error": 4.70197740328915e-37
+    },
+    {
+      "name": "pr21 trihedral projected area versus Stokes boundary",
+      "method": "quadrature_or_numeric",
+      "relative_error": 1.504632769052528e-36
+    },
+    {
+      "name": "pr21 trihedral projected area versus Stokes boundary",
+      "method": "quadrature_or_numeric",
+      "relative_error": 1.1622542124009352e-36
+    },
+    {
+      "name": "pr22 relative x equation",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr22 relative y equation",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr22 center of mass x",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr22 center of mass y",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr23 zero first derivative x",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr23 zero first derivative y",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr23 zero first derivative z",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr23 potential at first-quadrant zero",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr23 Hessian (0, 0)",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr23 Hessian (0, 1)",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr23 Hessian (1, 1)",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr23 Hessian (2, 2)",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr23 trace is zero",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr23 planar eigenvalues sum",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr23 planar eigenvalues product",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr23 field line exponent",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr24 hemisphere angular projection",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr24 solid hemisphere potential",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr09 SI cylinder volts",
+      "method": "quadrature_or_numeric",
+      "relative_error": 1.9054716160000003e-16
+    },
+    {
+      "name": "pr14 SI sphere joules",
+      "method": "quadrature_or_numeric",
+      "relative_error": 3.0114436018675403e-22
+    },
+    {
+      "name": "pr17 SI cavity field",
+      "method": "quadrature_or_numeric",
+      "relative_error": 6.876879543289768e-17
+    },
+    {
+      "name": "pr25 radiation angular primitive",
+      "method": "symbolic",
+      "residual": "0"
+    },
+    {
+      "name": "pr25 hyperbolic radiation quadrature",
+      "method": "quadrature_or_numeric",
+      "relative_error": 0.0
+    },
+    {
+      "name": "pr25 hyperbolic radiation quadrature",
+      "method": "quadrature_or_numeric",
+      "relative_error": 0.0
+    },
+    {
+      "name": "pr25 hyperbolic radiation quadrature",
+      "method": "quadrature_or_numeric",
+      "relative_error": 0.0
+    },
+    {
+      "name": "pr25 straight-line radiation integral",
+      "method": "quadrature_or_numeric",
+      "relative_error": 0.0
+    },
+    {
+      "name": "pr25 induced-sphere impulse integral",
+      "method": "quadrature_or_numeric",
+      "relative_error": 0.0
+    },
+    {
+      "name": "pr25 induced-sphere force",
+      "method": "symbolic",
+      "residual": "0"
+    }
+  ],
+  "limits": "Independent formulas and numerical integrals; layout and source completeness are checked separately."
+}

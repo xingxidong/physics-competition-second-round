@@ -1,0 +1,975 @@
+{
+  "status": "passed",
+  "modules": [
+    {
+      "module": "热平衡及第零定律",
+      "source_ocr_han": 1300,
+      "current_han": 1465,
+      "target": "chapters/ch09-equilibrium.tex",
+      "method": "原扫描页逐页阅读；汉字数以既有OCR辅助统计（非原件精确字数），不以字数单独判定还原。新增装置章节、例题及训练均不计入对应模块字数。"
+    },
+    {
+      "module": "第一定律、内能、功、热量、耗散",
+      "source_ocr_han": 2860,
+      "current_han": 3176,
+      "target": "chapters/ch09-first-law.tex",
+      "method": "原扫描页逐页阅读；汉字数以既有OCR辅助统计（非原件精确字数），不以字数单独判定还原。新增装置章节、例题及训练均不计入对应模块字数。"
+    },
+    {
+      "module": "理想气体定义、物态方程、混合与过程",
+      "source_ocr_han": 4438,
+      "current_han": 5072,
+      "target": "chapters/ch09-ideal-gas.tex",
+      "method": "原扫描页逐页阅读；汉字数以既有OCR辅助统计（非原件精确字数），不以字数单独判定还原。新增装置章节、例题及训练均不计入对应模块字数。"
+    },
+    {
+      "module": "开放系统、大气、流管能量与欧拉方程",
+      "source_ocr_han": 2301,
+      "current_han": 2689,
+      "target": "chapters/ch09-open-system.tex",
+      "method": "原扫描页逐页阅读；汉字数以既有OCR辅助统计（非原件精确字数），不以字数单独判定还原。新增装置章节、例题及训练均不计入对应模块字数。"
+    }
+  ],
+  "source_teaching_physical_pages": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "source_printed_pages": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "excluded_pages": [
+    {
+      "physical_page": 23,
+      "reason": "原章末printed22空白页，无教学内容"
+    }
+  ],
+  "original_examples": 0,
+  "original_practices": 0,
+  "source_objects": [
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 6,
+      "printed_page": 5,
+      "description": "平衡态、定常态、微观涨落与宏观统计",
+      "locations": [
+        {
+          "file": "chapters/ch09-equilibrium.tex",
+          "line": 4
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 6,
+      "printed_page": 5,
+      "description": "热、力学、化学平衡及非均匀平衡",
+      "locations": [
+        {
+          "file": "chapters/ch09-equilibrium.tex",
+          "line": 8
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 6,
+      "printed_page": 5,
+      "description": "输运、理想气体平动温度和热接触",
+      "locations": [
+        {
+          "file": "chapters/ch09-equilibrium.tex",
+          "line": 25
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 6,
+      "printed_page": 5,
+      "description": "历史热质说、第零定律及温度比较",
+      "locations": [
+        {
+          "file": "chapters/ch09-equilibrium.tex",
+          "line": 29
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 7,
+      "printed_page": 6,
+      "description": "温标与第二定律、统计解释",
+      "locations": [
+        {
+          "file": "chapters/ch09-equilibrium.tex",
+          "line": 19
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 7,
+      "printed_page": 6,
+      "description": "状态量与过程量、不同功正号约定",
+      "locations": [
+        {
+          "file": "chapters/ch09-first-law.tex",
+          "line": 8
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 7,
+      "printed_page": 6,
+      "description": "准静态与非准静态、物态方程与路径",
+      "locations": [
+        {
+          "file": "chapters/ch09-examples.tex",
+          "line": 3
+        },
+        {
+          "file": "chapters/ch09-first-law.tex",
+          "line": 17
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 7,
+      "printed_page": 6,
+      "description": "可逆性与耗散的附加要求",
+      "locations": [
+        {
+          "file": "chapters/ch09-first-law.tex",
+          "line": 27
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 8,
+      "printed_page": 7,
+      "description": "平动、转动、振动、键能及静能",
+      "locations": [
+        {
+          "file": "chapters/ch09-first-law.tex",
+          "line": 32
+        },
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 208
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 8,
+      "printed_page": 7,
+      "description": "能量零点、有效自由度与量子冻结",
+      "locations": [
+        {
+          "file": "chapters/ch09-first-law.tex",
+          "line": 31
+        },
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 51
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 8,
+      "printed_page": 7,
+      "description": "保守势能的两种记账、恒外压势及焓",
+      "locations": [
+        {
+          "file": "chapters/ch09-first-law.tex",
+          "line": 46
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 9,
+      "printed_page": 8,
+      "description": "广义力坐标功表、图1.1有向面积",
+      "locations": [
+        {
+          "file": "chapters/ch09-diagrams.tex",
+          "line": 9
+        },
+        {
+          "file": "chapters/ch09-first-law.tex",
+          "line": 66
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 9,
+      "printed_page": 8,
+      "description": "非准静态体积功需实际边界压力",
+      "locations": [
+        {
+          "file": "chapters/ch09-diagrams.tex",
+          "line": 79
+        },
+        {
+          "file": "chapters/ch09-first-law.tex",
+          "line": 55
+        },
+        {
+          "file": "chapters/ch09-applications.tex",
+          "line": 4
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 9,
+      "printed_page": 8,
+      "description": "热传递的统计图像、传导对流辐射",
+      "locations": [
+        {
+          "file": "chapters/ch09-first-law.tex",
+          "line": 70
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 9,
+      "printed_page": 8,
+      "description": "等温可逆传热的极限模型",
+      "locations": [
+        {
+          "file": "chapters/ch09-first-law.tex",
+          "line": 70
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 10,
+      "printed_page": 9,
+      "description": "图1.2搅拌与耗散、非弹性碰撞",
+      "locations": [
+        {
+          "file": "chapters/ch09-diagrams.tex",
+          "line": 24
+        },
+        {
+          "file": "chapters/ch09-first-law.tex",
+          "line": 73
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 10,
+      "printed_page": 9,
+      "description": "图1.3胞格、生物条纹及耗散结构",
+      "locations": [
+        {
+          "file": "chapters/ch09-diagrams.tex",
+          "line": 30
+        },
+        {
+          "file": "chapters/ch09-first-law.tex",
+          "line": 77
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 11,
+      "printed_page": 10,
+      "description": "理想气体体积与作用能近似、保留碰撞",
+      "locations": [
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 4
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 11,
+      "printed_page": 10,
+      "description": "速率分布、间距及图1.4碰撞柱",
+      "locations": [
+        {
+          "file": "chapters/ch09-diagrams.tex",
+          "line": 43
+        },
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 28
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 11,
+      "printed_page": 10,
+      "description": "相对速度sqrt2因子、自由程与碰撞时间",
+      "locations": [
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 26
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 12,
+      "printed_page": 11,
+      "description": "尺度条件、压强自由程与连续介质界限",
+      "locations": [
+        {
+          "file": "chapters/ch09-open-system.tex",
+          "line": 108
+        },
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 33
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 12,
+      "printed_page": 11,
+      "description": "能量均分、有效能量自由度、摩尔与R",
+      "locations": [
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 40
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 12,
+      "printed_page": 11,
+      "description": "图1.5立体角、方向概率与速度分布",
+      "locations": [
+        {
+          "file": "chapters/ch09-diagrams.tex",
+          "line": 51
+        },
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 67
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 13,
+      "printed_page": 12,
+      "description": "强度广延量、壁面冲量完整积分",
+      "locations": [
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 65
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 13,
+      "printed_page": 12,
+      "description": "内外压强概念与稀薄气体界限",
+      "locations": [
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 68
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 13,
+      "printed_page": 12,
+      "description": "物态关系各形式、摩尔质量和密度",
+      "locations": [
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 75
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 14,
+      "printed_page": 13,
+      "description": "小孔泻流、1/4因子、自由程孔径条件",
+      "locations": [
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 84
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 14,
+      "printed_page": 13,
+      "description": "混合组分、摩尔分数、道尔顿分压",
+      "locations": [
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 101
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 14,
+      "printed_page": 13,
+      "description": "平均摩尔质量及摩尔热容的权重",
+      "locations": [
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 110
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 15,
+      "printed_page": 14,
+      "description": "图1.6四过程、等容等压等温热功",
+      "locations": [
+        {
+          "file": "chapters/ch09-diagrams.tex",
+          "line": 60
+        },
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 129
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 15,
+      "printed_page": 14,
+      "description": "压强系数、膨胀系数、压缩系数和模量",
+      "locations": [
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 135
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 16,
+      "printed_page": 15,
+      "description": "可逆绝热三式、热容与gamma、响应导数",
+      "locations": [
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 150
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 16,
+      "printed_page": 15,
+      "description": "多方过程完整指数范围、热容表与路径导数",
+      "locations": [
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 160
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 17,
+      "printed_page": 16,
+      "description": "图1.7自由膨胀虚线参照及零功",
+      "locations": [
+        {
+          "file": "chapters/ch09-diagrams.tex",
+          "line": 66
+        },
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 178
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 17,
+      "printed_page": 16,
+      "description": "图1.8恒外载两态、活塞动能、平台极限",
+      "locations": [
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 183
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 18,
+      "printed_page": 17,
+      "description": "图1.9节流、流率和流动功导出焓守恒",
+      "locations": [
+        {
+          "file": "chapters/ch09-diagrams.tex",
+          "line": 83
+        },
+        {
+          "file": "chapters/ch09-ideal-gas.tex",
+          "line": 193
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 19,
+      "printed_page": 18,
+      "description": "气团与控制体、强度场、开放系统特点",
+      "locations": [
+        {
+          "file": "chapters/ch09-open-system.tex",
+          "line": 10
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 19,
+      "printed_page": 18,
+      "description": "图1.10大气、静力方程、温度递减率",
+      "locations": [
+        {
+          "file": "chapters/ch09-open-system.tex",
+          "line": 41
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 19,
+      "printed_page": 18,
+      "description": "干绝热递减与气团微扰稳定性",
+      "locations": [
+        {
+          "file": "chapters/ch09-open-system.tex",
+          "line": 53
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 20,
+      "printed_page": 19,
+      "description": "中性气柱交换的焓及重力势能证明",
+      "locations": [
+        {
+          "file": "chapters/ch09-open-system.tex",
+          "line": 65
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 20,
+      "printed_page": 19,
+      "description": "湿气凝结潜热、对流层与高层边界",
+      "locations": [
+        {
+          "file": "chapters/ch09-open-system.tex",
+          "line": 67
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 20,
+      "printed_page": 19,
+      "description": "图1.11流管及可压缩总能量",
+      "locations": [
+        {
+          "file": "chapters/ch09-diagrams.tex",
+          "line": 103
+        },
+        {
+          "file": "chapters/ch09-open-system.tex",
+          "line": 76
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 21,
+      "printed_page": 20,
+      "description": "停滞焓、停滞温度与停滞压强",
+      "locations": [
+        {
+          "file": "chapters/ch09-open-system.tex",
+          "line": 77
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 21,
+      "printed_page": 20,
+      "description": "图1.12截面积变化、四未知量三守恒关系",
+      "locations": [
+        {
+          "file": "chapters/ch09-diagrams.tex",
+          "line": 110
+        },
+        {
+          "file": "chapters/ch09-open-system.tex",
+          "line": 93
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 21,
+      "printed_page": 20,
+      "description": "欧拉方程、随体导数及定常质元加速度",
+      "locations": [
+        {
+          "file": "chapters/ch09-open-system.tex",
+          "line": 99
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 22,
+      "printed_page": 21,
+      "description": "控制体全表面压力、管壁轴向作用",
+      "locations": [
+        {
+          "file": "chapters/ch09-open-system.tex",
+          "line": 99
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    },
+    {
+      "source_id": "winter_second_stage",
+      "physical_page": 22,
+      "printed_page": 21,
+      "description": "面积-流速-压强-温度三微分及Ma边界",
+      "locations": [
+        {
+          "file": "chapters/ch09-open-system.tex",
+          "line": 106
+        }
+      ],
+      "review": "逐原扫描页目视核对；自动脚本仅核对文本落点"
+    }
+  ],
+  "source_figures": [
+    {
+      "original_figure": "1.1",
+      "physical_page": 9,
+      "target": "r2ch09:fig:002",
+      "mode": "TikZ矢量重绘，照片以机制或形态示意图重绘"
+    },
+    {
+      "original_figure": "1.2",
+      "physical_page": 10,
+      "target": "r2ch09:fig:003",
+      "mode": "TikZ矢量重绘，照片以机制或形态示意图重绘"
+    },
+    {
+      "original_figure": "1.3",
+      "physical_page": 10,
+      "target": "r2ch09:fig:004",
+      "mode": "TikZ矢量重绘，照片以机制或形态示意图重绘"
+    },
+    {
+      "original_figure": "1.4",
+      "physical_page": 11,
+      "target": "r2ch09:fig:005",
+      "mode": "TikZ矢量重绘，照片以机制或形态示意图重绘"
+    },
+    {
+      "original_figure": "1.5",
+      "physical_page": 13,
+      "target": "r2ch09:fig:006",
+      "mode": "TikZ矢量重绘，照片以机制或形态示意图重绘"
+    },
+    {
+      "original_figure": "1.6",
+      "physical_page": 15,
+      "target": "r2ch09:fig:007",
+      "mode": "TikZ矢量重绘，照片以机制或形态示意图重绘"
+    },
+    {
+      "original_figure": "1.7",
+      "physical_page": 17,
+      "target": "r2ch09:fig:008",
+      "mode": "TikZ矢量重绘，照片以机制或形态示意图重绘"
+    },
+    {
+      "original_figure": "1.8",
+      "physical_page": 17,
+      "target": "r2ch09:fig:009",
+      "mode": "TikZ矢量重绘，照片以机制或形态示意图重绘"
+    },
+    {
+      "original_figure": "1.9",
+      "physical_page": 18,
+      "target": "r2ch09:fig:010",
+      "mode": "TikZ矢量重绘，照片以机制或形态示意图重绘"
+    },
+    {
+      "original_figure": "1.10",
+      "physical_page": 19,
+      "target": "r2ch09:fig:011",
+      "mode": "TikZ矢量重绘，照片以机制或形态示意图重绘"
+    },
+    {
+      "original_figure": "1.11",
+      "physical_page": 20,
+      "target": "r2ch09:fig:012",
+      "mode": "TikZ矢量重绘，照片以机制或形态示意图重绘"
+    },
+    {
+      "original_figure": "1.12",
+      "physical_page": 21,
+      "target": "r2ch09:fig:013",
+      "mode": "TikZ矢量重绘，照片以机制或形态示意图重绘"
+    }
+  ],
+  "secondary_references": [
+    {
+      "book": "物理学大题典 5 热学 热力学统计物理 第二版",
+      "problem": "1.24",
+      "physical_pages": [
+        54,
+        55
+      ],
+      "printed_pages": [
+        14,
+        15
+      ],
+      "target": "r2ch09:ex:003",
+      "use": "恒力突然压缩；补最终耗散位置与无干摩擦条件，独立复算"
+    },
+    {
+      "book": "物理学大题典 5 热学 热力学统计物理 第二版",
+      "problem": "1.27",
+      "physical_pages": [
+        56,
+        57
+      ],
+      "printed_pages": [
+        16,
+        17
+      ],
+      "target": "r2ch09:ex:002",
+      "use": "绝热双室单侧加热；补整体/子系统互检与隔板绝热边界"
+    },
+    {
+      "book": "物理学大题典 5 热学 热力学统计物理 第二版",
+      "problem": "1.25、1.35",
+      "physical_pages": [
+        55,
+        56,
+        64,
+        65
+      ],
+      "printed_pages": [
+        15,
+        16,
+        24,
+        25
+      ],
+      "target": "r2ch09:ex:006 / r2ch09:pr:014",
+      "use": "气体冲入绝热刚性罐；扩展为非空罐与两极限"
+    },
+    {
+      "book": "物理学大题典 5 热学 热力学统计物理 第二版",
+      "problem": "1.34",
+      "physical_pages": [
+        63,
+        64
+      ],
+      "printed_pages": [
+        23,
+        24
+      ],
+      "target": "r2ch09:pr:008",
+      "use": "真空侧压缩弹簧；题意取已核对的printed24完整装置，独立推导"
+    },
+    {
+      "book": "物理学大题典 5 热学 热力学统计物理 第二版",
+      "problem": "1.38",
+      "physical_pages": [
+        67
+      ],
+      "printed_pages": [
+        27
+      ],
+      "target": "r2ch09:pr:015",
+      "use": "小活塞气体弹性；补压力及热时间尺度、等温对比"
+    },
+    {
+      "book": "物理学大题典 5 热学 热力学统计物理 第二版",
+      "problem": "1.42",
+      "physical_pages": [
+        69,
+        70
+      ],
+      "printed_pages": [
+        29,
+        30
+      ],
+      "target": "r2ch09:ex:008",
+      "use": "黑体平行板辐射屏主题，独立核算两层屏与总热流"
+    },
+    {
+      "book": "物理学大题典 5 热学 热力学统计物理 第二版",
+      "problem": "1.43",
+      "physical_pages": [
+        70
+      ],
+      "printed_pages": [
+        30
+      ],
+      "target": "r2ch09:pr:016",
+      "use": "同心黑球辐射屏；明确形状因子、黑壳瞬时稳态、与平面屏比较"
+    },
+    {
+      "book": "物理学大题典 5 热学 热力学统计物理 第二版",
+      "problem": "1.23",
+      "physical_pages": [
+        53,
+        54
+      ],
+      "printed_pages": [
+        13,
+        14
+      ],
+      "target": "r2ch09:pr:005",
+      "use": "混合绝热压缩主题；改用公共温度下整体热容和gamma，纠正逐组分不同gamma引起不同温升的处理"
+    }
+  ],
+  "counts": {
+    "examples": 8,
+    "practices": 16,
+    "solutions": 24
+  },
+  "corrections": [
+    "准静态并非自动可逆",
+    "平衡可不均匀；宏观整体动能不计入温度",
+    "自由膨胀虚线不等于实际平衡路径",
+    "节流有进出口流动功，理想气体特例净抵消",
+    "碰撞时间与全部弛豫时间不等同，常压尺度取真实参数",
+    "均分仅适用于激发的经典二次项，热容可变用积分",
+    "混合气体共同温度使用整体gamma",
+    "压缩系数与体积模量互为倒数",
+    "一般环境中气团全程温度不必线性",
+    "高马赫数不自动破坏局部平衡，面积结论按亚/超声分支",
+    "耗散与耗散结构、光学泵浦不能等同"
+  ],
+  "style": "按humanizer/humanizer-zh的中文技术讲义标准写作，保留定量推导；未做检测器测试，不声明AI检测百分比。",
+  "source_tex_sha256": {
+    "ch09-solutions.tex": "e73d132e2491433a7742d651c68f9b412d9aa75792a05cf3afa89ce8e83bf47b",
+    "ch09.tex": "bc6d605ffc803aca855bb5a19f1fb79a19e56a08885ac525929de4baf5050db8",
+    "ch09-examples.tex": "0bfa56fd1859dac9694e4169f3bf6cc3d6564a03bde54f54e81b6e61b9b266e5",
+    "ch09-practice.tex": "3e31443a6c52e066a632987168a67e93d827650111f0c13ad8d9e888dc93aad8",
+    "ch09-diagrams.tex": "81496b25e0e4451a6612d9fb297b129ac39d025ca2be8a4e83b8a7f7b29c8ccc",
+    "ch09-first-law.tex": "a481c2cba28e0df24a6db45fcd48b940f0f199edabb423d2ff8c498360de6aac",
+    "ch09-equilibrium.tex": "80ff0558e47551db04748e84e3b9c99e69d4b794f279ebf9897ed1770e0e87f0",
+    "ch09-open-system.tex": "729c6f61debcd43e6ac59c97abbe231438b53f373ba8e879e671648b22c19402",
+    "ch09-ideal-gas.tex": "7c2afe6338a99760502c3408a43dc3847b9e8237b7fd16eb2b68285efb00b300",
+    "ch09-applications.tex": "4f8c72757a7c4864fcabc2d6bc8efd664ec3045c1f4992e77883925c4ac5a163"
+  }
+}

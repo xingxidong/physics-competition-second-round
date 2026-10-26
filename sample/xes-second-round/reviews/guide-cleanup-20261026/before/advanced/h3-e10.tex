@@ -1,0 +1,57 @@
+\Mspace{12\baselineskip}
+\begin{examplebox}{端点随时间运动的弦}
+设$u_{tt}-c^2u_{xx}=0$，$0<x<L$，
+$u(0,t)=0,u(L,t)=b(t)$，初值$u(x,0)=f(x),u_t(x,0)=g(x)$。
+求模态形式的解，说明边界运动怎样进入内部方程。
+\Mfig{e10q}{
+\draw[thick](0,-.5)--(0,1);
+\draw[DeepBlue,thick]plot[smooth]coordinates{(0,0)(1,.65)(2,.4)(3,.5)(4,.9)};
+\draw[dashed](0,0)--(4,0);
+\draw[<->](4.3,0)--(4.3,.9)node[midway,right]{$b(t)$};
+\node[below]at(0,-.5){$0$};\node[below]at(4,-.3){$L$};
+}{左端固定，右端的位移是给定的时间函数。}
+\end{examplebox}
+\begin{solution}
+直接把$u$展成正弦级数会把图\ref{h3:fig:e10q}的右端错误地固定为零。
+应先取$h(x,t)=xb(t)/L$，令$v=u-h$，则
+\[
+ v(0,t)=v(L,t)=0,\qquad
+ v_{tt}-c^2v_{xx}=-\frac{x}{L}b''(t).
+\]
+初值相应变为$v_0=f-xb(0)/L,\ v_1=g-xb'(0)/L$。
+\Mfig{e10s}{
+\draw[->](0,0)--(4.4,0)node[right]{$x$};
+\draw[DeepBlue,thick](0,0)--(4,1)node[right]{$h=xb(t)/L$};
+\draw[dashed](0,0)--(4,0);
+\begin{scope}[xshift=6cm]
+\Mstring \node[above]at(2,1){$v=u-h$，两端为零};
+\end{scope}
+}{解图：减去瞬时直线边界延拓后，剩余位移服从齐次边界条件。}
+按图\ref{h3:fig:e10s}展$v=\sum_{n\ge1}q_n(t)\sin(k_nx)$，
+$k_n=n\pi/L,\omega_n=ck_n$。投影后的源项为
+\[
+ F_n(t)=-\frac{2b''(t)}{L^2}\int_0^Lx\sin(k_nx)\dd x
+       =\frac{2(-1)^n}{n\pi}b''(t).
+\]
+空间积分的中间步骤为
+\[
+ \int_0^Lx\sin(k_nx)\,\dd x
+ =\left[-\frac{x\cos(k_nx)}{k_n}
+ +\frac{\sin(k_nx)}{k_n^2}\right]_0^L
+ =-\frac{L^2(-1)^n}{n\pi}.
+\]
+再用$\int_0^L\sin(k_mx)\sin(k_nx)\,\dd x=L\delta_{mn}/2$，
+得到$q_n''+\omega_n^2q_n=F_n$。记
+$A_n=\frac2L\int_0^Lv_0\sin(k_nx)\dd x$，
+$B_n=\frac2L\int_0^Lv_1\sin(k_nx)\dd x$，则
+\[
+ u=\frac{x}{L}b(t)+\sum_{n=1}^\infty\sin(k_nx)
+ \left[A_n\cos\omega_nt+\frac{B_n}{\omega_n}\sin\omega_nt+
+ \int_0^t\frac{\sin[\omega_n(t-s)]}{\omega_n}F_n(s)\dd s\right].
+\]
+积分项在$t=0$的位移、速度均为零，二次求导产生$F_n$，因此满足方程及初值。
+经典解至少需要$f(0)=0,f(L)=b(0),g(0)=0,g(L)=b'(0)$等角点相容条件，
+更高正则性还需相应高阶条件；较弱数据可按能量意义理解。
+$b$为常数时$F_n=0$，但一般的边界运动必须保留$b''$项。
+\end{solution}
+

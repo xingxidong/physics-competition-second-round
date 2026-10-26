@@ -1,0 +1,136 @@
+\section{球坐标分离与物理边值问题}
+\subsection{角向的单值性与极点正则性怎样量子化指标}
+对球坐标中的拉普拉斯方程取$\Phi=R(r)Y(\theta,\varphi)$，
+代入并乘$r^2/(RY)$，径向和角向分别等于常数$\lambda$：
+\[
+ (r^2R')'-\lambda R=0,\qquad
+ \frac1{\sin\theta}\partial_\theta(\sin\theta\,\partial_\theta Y)
+ +\frac1{\sin^2\theta}\partial_\varphi^2Y+\lambda Y=0.
+\]
+再取$Y=\Theta(\theta)\e^{\ii m\varphi}$，
+绕轴一周单值要求$m\in\mathbb Z$。
+令$x=\cos\theta$，角方程成为
+\[
+ (1-x^2)\Theta''-2x\Theta'
+ +\left[\lambda-\frac{m^2}{1-x^2}\right]\Theta=0.
+\]
+在两个极点均光滑的解要求$\lambda=l(l+1)$，
+$l=0,1,\ldots,\ |m|\le l$。
+这不是先规定整数再套函数，而是球面上的边界正则性筛选了离散谱。
+
+\Mfig{t13}{
+\draw(0,0)circle(1.35);\draw[dashed](-1.35,0)arc(180:360:1.35 and .35);
+\draw(-1.35,0)arc(180:0:1.35 and .35);
+\draw[->](0,-1.6)--(0,1.9)node[above]{$z$};
+\draw[->,DeepBlue](0,0)--(1,.9)node[midway,below right]{$r$};
+\fill(1,.9)circle(2pt)node[right]{$P$};
+\draw(0,.65)arc(90:42:.65); \node at(.35,.88){$\theta$};
+\node[align=left]at(4.8,.8){$\varphi$绕轴周期为$2\pi$\\$\theta=0,\pi$需正则\\$r=0$或$r\to\infty$另选径向支};
+}{球面上的角向条件与径向边界分别筛选不同常数。}
+图\ref{h3:fig:t13}的轴对称情形$m=0$就是勒让德方程。
+在常点$x=0$作幂级数$\sum a_jx^j$，递推为
+\[
+ a_{j+2}=\frac{j(j+1)-\lambda}{(j+1)(j+2)}a_j.
+\]
+当$\lambda=l(l+1)$时，合适奇偶性的分支在$j=l$终止，成为$P_l$。
+另一个独立分支在极点出现奇性，不能用于全光滑球面。
+一般非整数指标也不能同时满足两端正则条件。
+这里在$x=0$使用的是常点泰勒级数；
+若从$x=\pm1$展开，则是正则奇点的弗罗贝尼乌斯分析，二者不应混称。
+
+对$m\ge0$，令$\Theta=(1-x^2)^{m/2}v$，
+代入得到
+\[
+ (1-x^2)v''-2(m+1)xv'+[l(l+1)-m(m+1)]v=0.
+\]
+而勒让德方程对$x$求$m$次导数后，
+$P_l^{(m)}$恰满足这一方程。
+采用康登--肖特利相位规范，定义
+\[
+ P_l^m(x)=(-1)^m(1-x^2)^{m/2}D^mP_l(x).
+\]
+标准$P_l$本身的$1/(2^ll!)$归一化仍需保留。
+这些是$[-1,1]$上的连带勒让德（Ferrers）函数；
+当$m$为奇数时带有根式因子，不是普通$x$多项式。
+\input{advanced/h3-e13.tex}
+
+归一球谐函数对$m\ge0$可写为
+\[
+ Y_l^m=\sqrt{\frac{2l+1}{4\pi}\frac{(l-m)!}{(l+m)!}}\,
+ P_l^m(\cos\theta)\e^{\ii m\varphi},
+ \qquad Y_l^{-m}=(-1)^m\overline{Y_l^m}.
+\]
+其内积使用球面面积元$\sin\theta\,\dd\theta\dd\varphi$。
+例如$Y_0^0=1/\sqrt{4\pi}$、
+$Y_1^0=\sqrt{3/(4\pi)}\cos\theta$、
+$Y_1^{\pm1}=\mp\sqrt{3/(8\pi)}\sin\theta\,\e^{\pm\ii\varphi}$。
+径向方程则给$R=A r^l+B r^{-l-1}$，
+因此拉普拉斯解可按这些球谐模态展开。
+球内包含原点且无源时删去奇异支，外部要求无穷远衰减时删去增长支。
+例如半径$R_0$球面上的$\Phi=\Phi_0\cos\theta$，
+球内解为$\Phi_0(r/R_0)\cos\theta$，
+外部零远场解为$\Phi_0(R_0/r)^2\cos\theta$。
+分别代入边界和方程即可核查；法向导数是否连续还取决于是否存在表面源。
+
+\subsection{同一种分离法怎样进入三个量子模型}
+定态薛定谔方程$[-\hbar^2\Delta/(2m)+V]\psi=E\psi$
+也是线性本征问题，归一性与物理边界共同选择谱。
+对中心势取$\psi=R_l(r)Y_l^m$并令$u_l=rR_l$，得到
+\[
+ -\frac{\hbar^2}{2m}u_l''
+ +\left[V(r)+\frac{\hbar^2l(l+1)}{2mr^2}\right]u_l=Eu_l,
+ \qquad \int_0^\infty|u_l|^2\dd r<\infty.
+\]
+这就是一维径向自伴问题，离心项来自角向本征值，而不是额外的经典力猜测。
+
+\Mfig{t14}{
+\begin{scope}
+\draw[->](0,0)--(2.8,0)node[right]{$r$};
+\draw[->](0,-1.7)--(0,.6)node[above]{$V$};
+\draw[DeepBlue,thick,domain=.45:2.5,samples=60]plot({\x},{-.7/\x});
+\node[below]at(1.3,-1.9){库仑势$-K/r$};
+\end{scope}
+\begin{scope}[shift={(4,0)}]
+\draw[->](0,0)--(2.8,0)node[right]{$r$};\draw[->](0,-.2)--(0,1.8)node[above]{$V$};
+\draw[DeepBlue,thick,domain=0:2.5]plot({\x},{.22*\x*\x});
+\node[below]at(1.3,-1.9){谐振势$\frac12m\omega^2r^2$};
+\end{scope}
+\begin{scope}[shift={(8,0)}]
+\draw[->](0,0)--(2.8,0)node[right]{$x$};\draw[->](0,-.2)--(0,1.8)node[above]{$V$};
+\draw[very thick](0,0)--(0,1.6);\draw[DeepBlue,thick](0,0)--(2.5,1.4);
+\node[below]at(1.3,-1.9){线性势$mgx$与硬壁};
+\end{scope}
+}{三种势具有不同的径向或半轴边界，但都由可归一性筛选本征解。}
+对图\ref{h3:fig:t14}左侧的束缚态，令
+$\chi=\sqrt{-2mE}/\hbar,\ \rho=2\chi r$，
+取$R=\rho^l\e^{-\rho/2}v(\rho)$，径向方程化为
+\[
+ \rho v''+(2l+2-\rho)v'
+ +\left(\frac{mK}{\hbar^2\chi}-l-1\right)v=0.
+\]
+这是参数$\alpha=2l+1$的拉盖尔方程。
+原点正则与无穷远可归一同时要求括号为非负整数$n_r$，
+故$n=n_r+l+1$且$E=-mK^2/(2\hbar^2n^2)$，
+径向多项式为$L_{n_r}^{2l+1}(\rho)$。
+非终止的正则支会带来增长项，不能只凭一个衰减前因子就认定可归一。
+
+谐振势取$a=\sqrt{\hbar/(m\omega)},z=r^2/a^2$、
+$R=(r/a)^l\e^{-z/2}v(z)$，则
+\[
+ zv''+(l+\tfrac32-z)v'
+ +\left(\frac{E}{2\hbar\omega}-\frac l2-\frac34\right)v=0.
+\]
+因此$v=L_{n_r}^{l+1/2}(z)$，
+$E=\hbar\omega(2n_r+l+3/2)$。
+在直角坐标分离则得到厄米多项式，
+同一能谱由不同基表示，正是多项式家族与物理对称性之间的联系。
+
+最后，半轴重力势$V=mgx,\ x>0$并有硬壁$\psi(0)=0$。
+取$\ell_g=[\hbar^2/(2m^2g)]^{1/3}$、
+$\xi=x/\ell_g-E/(mg\ell_g)$，方程化为$\psi_{\xi\xi}-\xi\psi=0$。
+两独立支称为$\operatorname{Ai},\operatorname{Bi}$，
+无穷远衰减选择Ai，硬壁要求
+$\operatorname{Ai}[-E/(mg\ell_g)]=0$。
+若$\operatorname{Ai}(-a_j)=0,\ a_j>0$，便有$E_j=mg\ell_ga_j$。
+三种模型都先处理端点和归一，再选择函数；不能只看方程外形相似就删掉一个独立解。
+

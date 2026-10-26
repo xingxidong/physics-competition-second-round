@@ -1,0 +1,94 @@
+\section{真实气体、临界点与稳定性}\label{r2ch12:real}
+\subsection{势能与物态方程的区别}
+分子间相互作用常用一个有短程排斥和较长程吸引的势能模型表示，例如
+\[
+ \Phi(r)=D\left[\left(\frac ar\right)^{12}
+             -2\left(\frac ar\right)^6\right].
+\]
+在 $r=a$ 处势能为 $-D$，远处分子相互作用趋于零。平衡点附近的二次近似是
+\[
+ \Phi(r)\simeq-D+\frac{36D}{a^2}(r-a)^2.
+\]
+它描绘一对分子的势阱，纵轴是能量，横轴是距离；宏观等温线的纵轴则是压强，横轴是体积。前者可以帮助理解排斥和吸引，不能直接作为气液共存的等温线。原子热振动与非谐膨胀的计算见上一章，本章用它说明真实气体需要修正的物理来源。
+\rTwoTwelvePotential
+
+一种简单的平均场状态方程是范德瓦尔斯方程。用摩尔体积写为
+\begin{equation}\label{r2ch12:eq:vdW}
+ p=\frac{RT}{v-b}-\frac a{v^2},\qquad v>b.
+\end{equation}
+参数 $b$ 修正可供平动使用的体积，$a$ 表示吸引对压强的降低。对总摩尔数 $\nu$ 和总体积 $V$，等价形式是
+\[
+ \left(p+\frac{a\nu^2}{V^2}\right)(V-\nu b)=\nu RT.
+\]
+两个参数只是有效描述；这个模型可定性给出气、液分支和临界点，不保证对真实水或低温量子液体提供高精度物性。
+
+\subsection{临界参数的代数求解}
+在临界等温线上，两个极值合并成水平拐点。因此
+\[
+ \left(\frac{\partial p}{\partial v}\right)_{T_c}
+ =-\frac{RT_c}{(v_c-b)^2}+\frac{2a}{v_c^3}=0,
+\]
+\[
+ \left(\frac{\partial^2p}{\partial v^2}\right)_{T_c}
+ =\frac{2RT_c}{(v_c-b)^3}-\frac{6a}{v_c^4}=0.
+\]
+分别整理为 $RT_c=2a(v_c-b)^2/v_c^3$ 与 $RT_c=3a(v_c-b)^3/v_c^4$，相除得 $2v_c=3(v_c-b)$。故
+\[
+ v_c=3b,\qquad T_c=\frac{8a}{27Rb},\qquad p_c=\frac{a}{27b^2},
+ \qquad \frac{p_cv_c}{RT_c}=\frac38.
+\]
+令 $x=v/v_c,\ \tau=T/T_c,\ \pi=p/p_c$，状态方程化为
+\begin{equation}\label{r2ch12:eq:reduced}
+ \pi=\frac{8\tau}{3x-1}-\frac3{x^2}.
+\end{equation}
+约化以后不同 $a,b$ 的模型共用同一曲线族；真实物质的对应态只近似成立。
+\rTwoTwelveIsotherms
+
+\subsection{局部稳定与等化学势是两次判断}
+均匀单相的等温压缩系数是
+\[
+ \kappa_T=-\frac1v\left(\frac{\partial v}{\partial p}\right)_T.
+\]
+正常机械稳定性要求 $\kappa_T>0$，即 $({\partial p}/{\partial v})_T<0$。低于临界温度时，范德瓦尔斯曲线的中段斜率为正，受到微小密度扰动便不稳定。两个斜率为零的点构成旋节边界。负斜率分支并不全是全局最稳定态；还可能有过热液体或过冷蒸气这样的亚稳态，它们可以局部稳定，却在发生足够大的成核扰动后转为更低自由能状态。
+
+在固定 $T$ 下，$\dd\mu=v\dd p$。沿数学等温线从液相端 $v_l$ 到气相端 $v_g$ 积分并分部积分，
+\[
+ \mu_g-\mu_l=\int_{v_l}^{v_g}v\frac{\dd p}{\dd v}\dd v
+ =[vp]_{v_l}^{v_g}-\int_{v_l}^{v_g}p(v,T)\dd v.
+\]
+两端若有同一压强 $p_*$，则共存所需的 $\mu_g=\mu_l$ 等价于
+\begin{equation}\label{r2ch12:eq:maxwell}
+ \int_{v_l}^{v_g}[p(v,T)-p_*]\dd v=0,
+ \qquad p(v_l,T)=p(v_g,T)=p_*.
+\end{equation}
+这就是麦克斯韦等面积法则。它提供了力学平衡以外的化学平衡条件，横线的高度不能任意选择。数学曲线中间的不稳定段只用于构造，并不是实际均匀液体可准静态走过的过程。
+\rTwoTwelveMaxwell
+
+把一摩尔物质的亥姆霍兹自由能记为 $f(T,v)$，有 $p=-(\partial f/\partial v)_T$，且 $\mu=f+pv$。共存两端的导数同为 $-p_*$，并且
+\[
+ f_g-f_l=-p_*(v_g-v_l).
+\]
+所以连接两端的直线同时与两个自由能分支相切。两相混合态的自由能沿这条公切线插值，比相应的均匀非稳定态更低。自由能的公切线与压强等温线的等面积构造表达同一平衡条件。
+\rTwoTwelveTangent
+
+\subsection{界面修正与成核尺度}
+若平面液体受到额外压强，近似不可压缩且无溶解组分时，$\Delta\mu_l\simeq v_l\Delta p_l$。理想蒸气在同温下有 $\Delta\mu_g=RT\ln(p_v/p_{v0})$，平衡要求二者相等，因此
+\[
+ \frac{p_v}{p_{v0}}\simeq
+ \exp\left(\frac{v_l\Delta p_l}{RT}\right).
+\]
+这是液体压强对平衡蒸气压的修正。通常大气压量级修正较小；高压时不能预先舍掉。对于半径 $r$ 的球形液滴，内外压差为 $2\sigma/r$，得到开尔文关系
+\begin{equation}\label{r2ch12:eq:kelvin}
+ \ln\frac{p_{v}(r)}{p_{\rm sat}(\infty)}
+ =\frac{2\sigma v_l}{rRT}.
+\end{equation}
+凸液滴的平衡蒸气压较高，凹液面的修正方向相反。蒸气对平液面过饱和，不表示所有微小液滴都能长大；临界半径以下的液滴可能仍会蒸发。
+
+设 $\mathcal S=p_v/p_{\rm sat}(\infty)>1$，把气相中的小液滴看成球体，体积自由能收益密度近似为 $\Delta g=RT\ln\mathcal S/v_l$。表面能代价与体积收益相加，
+\[
+ \Delta G(r)=4\pi r^2\sigma-\frac{4\pi r^3}{3}\Delta g,
+ \quad r_* =\frac{2\sigma}{\Delta g},\quad
+ \Delta G_* =\frac{16\pi\sigma^3}{3\Delta g^2}.
+\]
+临界半径对应自由能极大值，表示成核势垒。灰尘、容器壁或其他凝结核可以改变势垒，这解释了过饱和和真实凝结启动之间的区别。连续介质、常表面张力与球形近似在很小尺度上会失效，不能把上述模型当成所有成核情形的精确规律。
+\rTwoTwelveNucleation

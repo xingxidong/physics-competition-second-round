@@ -1,0 +1,60 @@
+% 所有图按对应运动学和几何参数绘制；编号由出现顺序决定。
+\newcommand{\chSixFigure}[3]{\par\medskip\noindent\begin{minipage}{\linewidth}\centering#1\par\bookcaption{#2}\label{#3}\end{minipage}\par\medskip}
+\newcommand{\chSixShape}{\draw[thick,fill=Blue!8,draw=DeepBlue] plot[smooth cycle] coordinates{(-1.4,-.5)(-.7,-1)(.6,-.7)(1.3,.2)(.5,1.0)(-.8,.8)};}
+\newcommand{\figRigidMap}{\chSixFigure{\begin{tikzpicture}[scale=.95]
+\begin{scope}[shift={(-3,0)}]\chSixShape\fill(.4,.3)circle(1.5pt);\draw(.4,.3)ellipse(.14 and .09);\node[above right]at(.4,.3){$\dd^3R_0$};\node at(0,-1.4){$\Omega_0$};\end{scope}
+\begin{scope}[shift={(3,0)},rotate=30]\chSixShape\fill(.4,.3)circle(1.5pt);\draw(.4,.3)ellipse(.14 and .09);\end{scope}
+\node[above right]at(3.196,.46){$\dd^3r$};\node at(3,-1.4){$\Omega(t)$};
+\coordinate(O)at(0,-2.1);\fill(O)circle(1.7pt);\node[below]at(O){$O$};
+\draw[vector](O)--(-2.6,.3)node[midway,left]{$\vect R_0$};\draw[vector](O)--(3.196,.46)node[midway,right]{$\vect r$};
+\draw[->,thick](-1,1.4)--(1.5,1.4)node[midway,above]{$\vect r=\vect f(\vect R_0,t)$};
+\end{tikzpicture}}{同一轮廓与质元经平移、转动后的对应；两构形全等，质元也随物体转动。}{r2ch06:fig:001}}
+\newcommand{\figBasePoint}{\chSixFigure{\begin{tikzpicture}[scale=.95]
+\coordinate(O)at(-3,-1.6);\coordinate(B)at(0,0);\coordinate(P)at(1,.65);
+\begin{scope}[shift={(-2,1.6)},scale=.65,rotate=-25]\chSixShape\end{scope}
+\draw[component](O)--(-1.4368,1.7317)node[pos=.68,left]{$\vect R_0$};\node at(-2,2.55){参考构形};
+\begin{scope}[shift={(.3,.1)}]\chSixShape\end{scope}
+\fill(O)circle(1.5pt)node[below]{$O$};\fill(B)circle(1.5pt)node[below]{$B$};\fill(P)circle(1.5pt)node[right]{$P$};
+\draw[vector](O)--(B)node[midway,below]{$\vect r_B$};\draw[vector](B)--(P)node[midway,above]{$\vect R$};\draw[component](O)--(P)node[pos=.35,above left]{$\vect r_P$};
+\draw[vector](B)--(.2,.55)node[above left]{$\vect v_B$};\draw[vector](P)--(.615,2.1)node[above]{$\vect v_P$};
+\node[align=left]at(3.6,.4){$\vect r_P=\vect r_B+\vect R$\\$\vect v_P-\vect v_B=\vect\omega\times\vect R$};
+\end{tikzpicture}}{基点法保留左上缩小示意的参考构形与当前构形；速度箭头使用同一逆时针角速度。}{r2ch06:fig:002}}
+\newcommand{\rTwoChSixEarthMoon}{\chSixFigure{\begin{tikzpicture}[scale=.9]
+\draw[guide](0,0)ellipse(3 and 1.15);\fill[DeepBlue](0,0)circle(.3)node[below=12pt]{$M_e,I_e$};\fill[TextGray](3,0)circle(.12)node[right]{$M_m$};\draw[<->](.4,0)--(2.8,0)node[midway,above]{$r$};\draw[vector](3,0)--(3,1)node[right]{$r\omega_m$};\draw[->,thick](-.5,0)arc(180:460:.5);\node at(-.9,.6){$\omega_e$};\node at(0,1.65){$\dot L_e=-\tau,\quad\dot L_m=\tau$};
+\end{tikzpicture}}{地月角动量交换；轨道以透视示意，$\omega_e>\omega_m$ 时取 $\tau>0$。}{r2ch06:fig:003}}
+\newcommand{\figInstantPole}{\chSixFigure{\begin{tikzpicture}[scale=1]
+\coordinate(Q)at(-1,-1);\coordinate(C)at(0,0);\coordinate(P)at(1,.5);\begin{scope}[shift={(.1,0)}]\chSixShape\end{scope}
+\foreach \p in {Q,C,P}{\fill(\p)circle(1.6pt)node[below right]{$\p$};}
+\draw[component](Q)--(C);\draw[component](Q)--(P);\draw[vector](C)--(-.6,.6)node[above]{$\vect v_C$};\draw[vector](P)--(.1,1.7)node[above]{$\vect v_P$};
+\draw[guide](-2,-.7)..controls(-1.6,-.85)and(-1.3,-.925)..(Q)..controls(-.6,-1.1)and(.3,-1.1)..(.7,-1.4)node[right]{空间极迹};\draw[vector,TextGray](Q)--(-1.8,-.8)node[left]{$\vect v_Q$};
+\node[align=left]at(3.3,0){$\vect v_{\rm body}(Q)=0$\\$\vect v_Q=\dd\vect r_Q/\dd t$\\两者不能混同};
+\end{tikzpicture}}{实验室中瞬心轨迹与刚体速度场；两根速度箭头均垂直于对应的瞬心连线。}{r2ch06:fig:004}}
+\newcommand{\figSteadyTop}{\chSixFigure{\begin{tikzpicture}[scale=.9]
+\coordinate(O)at(0,1.4);\coordinate(C)at(1.8,-1);
+\draw[thick](0,-2.2)--(0,2.6);\node[left]at(0,2.4){$A$};\node[left]at(0,-2){$B$};\fill(O)circle(2pt)node[left]{$O$};
+\draw[thick,DeepBlue](O)--(C)node[midway,right]{$r$};\draw[rotate around={-53.1301:(C)},fill=Blue!10,thick](C)ellipse(.7 and .3);
+\fill(C)circle(1.7pt);\node[left]at(1.35,-.75){$C$};\draw[->](0,.6)arc(-90:-53.1301:.8)node[midway,below right]{$\theta$};
+\draw[axis](C)--++(.96,-1.28)node[right]{$y$};\draw[axis](C)--++(1.28,.96)node[right]{$z$};\node at(1.8,-1){$\odot$};\node[right]at(2.8,-1.05){$x$（出纸面）};
+\draw[vector](C)--++(0,-1.1)node[below]{$m\vect g$};\draw[vector](0,1.7)--(0,2.7)node[above]{$\vect\Omega$};
+\end{tikzpicture}}{铰接刚体的原机构与右手主轴；$y$ 沿 $OC$，$z$ 在图面内且与 $y$ 垂直。}{r2ch06:fig:005}}
+\newcommand{\figRollingCoin}{\chSixFigure{\begin{tikzpicture}[scale=.9]
+\begin{scope}[shift={(-2.8,0)}]
+\coordinate(P)at(.52,-1.43);\coordinate(C)at(0,0);\draw[ground](-2,-1.43)--(2,-1.43);\draw[line width=2pt,DeepBlue](P)--(-.52,1.43);\fill(C)circle(1.7pt)node[below left]{$C$};\node[below]at(P){$P$};\draw[guide](0,0)--(0,1.6);\draw[->](0,1)arc(90:110:1);\node at(-.18,1.25){$\varphi$};\draw[vector](C)--(1.5,.546)node[right]{$\uvec n$};\draw[vector](P)--++(0,.9)node[right]{$N$};\draw[vector](P)--++(-1,0)node[below]{$f$};\draw[vector](C)--(0,-.9)node[left]{$mg$};\draw[axis](-1,1.9)--(1,1.9)node[right]{$\uvec e_r$};\node at(0,-2.1){(a) 左侧为圆心方向};
+\end{scope}
+\begin{scope}[shift={(3,0)}]\draw[guide](0,0)circle(1.55);\fill(0,0)circle(1.5pt)node[left]{$K$};\fill(1.55,0)circle(2pt)node[right]{$C$};\draw[<->](0,0)--(1.55,0)node[midway,below]{$R$};\draw[vector](1.55,0)--(1.55,1.1)node[right]{$v\uvec e_t$};\draw[vector](1.55,0)--(.75,0);\node at(0,-2.1){(b) 质心轨道俯视图};\end{scope}
+\end{tikzpicture}}{硬币顶部向圆心内倾；左图硬币半径 $r=CP$，右图 $R$ 是质心轨道半径。}{r2ch06:fig:006}}
+\newcommand{\figBilliardSlip}{\chSixFigure{\begin{tikzpicture}[scale=.9]
+\begin{scope}[shift={(-2.3,0)}]\draw[ground](-1.7,-1)--(1.8,-1);\draw[thick,DeepBlue](0,0)circle(1);\draw[vector](0,0)--(1.6,0)node[above]{$\vect v$};\draw[component](0,0)--(0,-1)node[midway,left]{$a$};\draw[vector](0,-1)--(-1.3,-1)node[below]{$\vect f$};\draw[vector](0,-1)--(1,-1)node[below]{$\vect u$};\end{scope}
+\begin{scope}[shift={(1,0)}]\coordinate(A)at(0,-.8);\draw[vector](A)--(2,-.5)node[right]{$\vect v$};\draw[vector](A)--(.5,.5)node[above left]{$-a\vect\omega\times\uvec k$};\draw[guide](2,-.5)--(2.5,.8)--(.5,.5);\draw[vector](A)--(2.5,.8)node[above]{$\vect u$};\end{scope}
+\end{tikzpicture}}{左：滑动接触的摩擦；右：俯视的接触速度合成，摩擦与 $\vect u$ 反向。}{r2ch06:fig:007}}
+\newcommand{\figEllipseRoll}{\chSixFigure{\begin{tikzpicture}[scale=.85]
+% A=2, B=1.6, C=1.2 for every panel
+\begin{scope}[shift={(-3,0)}]\draw[thick,DeepBlue](0,0)ellipse(1.6 and 2);\coordinate(F)at(0,1.2);\coordinate(P)at(1.38564,-1);\fill(F)circle(1.8pt)node[left]{$F$};\fill(0,0)circle(1.5pt)node[left]{$O$};\fill(P)circle(1.8pt)node[right]{$P$};\draw[vector](F)--(P)node[midway,right]{$R(\varphi)$};\draw[guide](F)--(0,2.4);\draw[->](0,1.75)arc(90:-57.8:.55);\node at(.7,1.5){$\varphi$};\node at(0,-2.55){(a) 焦点极坐标};\end{scope}
+\begin{scope}[shift={(2.3,0)}]\draw[thick,DeepBlue](0,0)ellipse(2 and 1.6);\fill(-1.2,0)circle(1.8pt)node[above]{$F$};\fill(0,0)circle(1.5pt)node[above]{$O$};\draw[ground](-2.3,-1.6)--(2.3,-1.6);\coordinate(Q)at(0,-1.6);\fill(Q)circle(1.5pt)node[below]{$Q$};\draw[component](Q)--(-1.2,0);\draw[vector](Q)--(0,-.7)node[right]{$N$};\draw[vector](Q)--(-.9,-1.6)node[below]{$f$};\draw[vector](-1.2,0)--(-1.68,-.36)node[left]{$\vect v_F$};\node at(0,-2.55){(b) 水平构形};\end{scope}
+\begin{scope}[shift={(0,-5.4)},scale=.7]
+\draw[ground](-5,-2)--(5,-2);
+\begin{scope}[shift={(2.8,0)}]\draw[thick](0,0)ellipse(1.6 and 2);\fill(0,1.2)circle(2pt)node[right]{$F$};\node at(0,2.5){倒立 $\theta=\pi$};\end{scope}
+\begin{scope}[shift={(-2.8,0)}]\draw[thick](0,0)ellipse(1.6 and 2);\fill(0,-1.2)circle(2pt)node[right]{$F$};\node at(0,2.5){正立 $\theta=0$};\end{scope}
+\draw[->,thick](1,0)--(-1,0)node[midway,above]{向左};
+\end{scope}
+\end{tikzpicture}}{同一椭圆 $A=2,B=1.6,C=1.2$ 的焦点、极角和滚动状态；不同状态分别展示，未按滚动路程排布。摩擦箭头定义向左为正。}{r2ch06:fig:008}}

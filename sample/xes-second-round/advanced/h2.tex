@@ -1,0 +1,29 @@
+\begingroup
+\pdfstringdefDisableCommands{\def\quad{ }}
+\advancedunit{H2}{热学}
+\renewcommand{\thesection}{H2.\arabic{section}}
+\input{advanced/h2-diagrams.tex}
+\tcbset{h2question/.style={enhanced,colback=white,colframe=RuleGray,
+ boxrule=.5pt,arc=0mm,fonttitle=\bfseries,coltitle=Ink}}
+\RenewDocumentEnvironment{examplebox}{m}{\refstepcounter{workedexample}
+ \begin{tcolorbox}[h2question,title={例~\theworkedexample\quad #1},
+ colbacktitle=PaleBlue,borderline west={1.4pt}{0pt}{DeepBlue}]}{\end{tcolorbox}}
+\RenewDocumentEnvironment{practicebox}{m}{\refstepcounter{practice}
+ \begin{tcolorbox}[h2question,title={练~\thepractice\quad #1},
+ colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]}{\end{tcolorbox}}
+\ifdefined\rTwoExercisesOnly
+\section{分层训练}
+\input{advanced/h2-practice.tex}
+\else
+\input{advanced/h2-foundations.tex}
+\input{advanced/h2-functions.tex}
+\input{advanced/h2-special.tex}
+\input{advanced/h2-phase.tex}
+\input{advanced/h2-ensembles.tex}
+\input{advanced/h2-classical.tex}
+\input{advanced/h2-quantum.tex}
+\section{分层训练与图文详解}
+\input{advanced/h2-practice.tex}
+\fi
+\endgroup
+

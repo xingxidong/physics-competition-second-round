@@ -1,0 +1,14 @@
+{
+  "ch01-solutions.tex": {
+    "sha256": "51bd176dde83719db0b2e2b698b73b391707c6348ff82ad4d0352b90d5c92d2a",
+    "characters": 26716
+  },
+  "ch01-sample-examples.tex": {
+    "sha256": "3ae76748333cb79b225caa9657214ee8227a96951257274e1f5d2b45b61cbec4",
+    "characters": 9786
+  },
+  "ch01-theory.tex": {
+    "sha256": "dc69fa4140165fcec4c857c96242b5c09f1b6aafe0839c97de4f1437efbaa534",
+    "characters": 37501
+  }
+}

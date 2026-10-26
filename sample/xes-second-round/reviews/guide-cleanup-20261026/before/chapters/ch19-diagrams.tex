@@ -1,0 +1,176 @@
+\RenewDocumentEnvironment{practicebox}{m}{%
+\refstepcounter{practice}%
+\begin{tcolorbox}[enhanced,colback=white,colframe=RuleGray,boxrule=.5pt,arc=0mm,title={练~\thepractice\quad #1},fonttitle=\bfseries,coltitle=Ink,colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]}{\end{tcolorbox}}
+\newenvironment{chnineteenfigure}{\begin{center}\begin{minipage}{\linewidth}\centering}{\end{minipage}\end{center}}
+\newcommand{\ChNineteenSolutionDraw}[3]{%
+\begingroup\let\ChNineteenSavedCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\ChNineteenSavedCaption{#3\label{#1}}}#2\endgroup}
+\newcommand{\ChNineteenCapSurfaces}{%
+\begin{chnineteenfigure}\begin{tikzpicture}
+% Two spans of the same circular boundary.
+\path[fill=PaleBlue](-.7,4)..controls(-2.5,3.4)and(-2.8,1.2)..(0,1.1)..controls(2.8,1.2)and(2.5,3.4)..(.7,4)--cycle;
+\draw[Blue](-.7,4)..controls(-2.5,3.4)and(-2.8,1.2)..(0,1.1)..controls(2.8,1.2)and(2.5,3.4)..(.7,4);
+\draw[fill=white](0,2.5)ellipse(1.7 and .3);
+\draw[fill=white](0,.5)ellipse(1.7 and .3);
+\draw[thick](0,2.5)--(0,5.3)(0,.5)--(0,-.6);
+\draw[fill=PaleGold](0,4)ellipse(.7 and .2);
+\draw[thick](0,3.6)--(0,4.4);
+\draw[component](0,4.5)--(0,5.1)node[right]{$I$};
+\draw[component](.7,4)arc(0:115:.7 and .2)node[above left]{$\vect B$};
+\node[right]at(.9,4){$S_1$};\node[right]at(2.1,2){$S_2$};
+\draw[component](.5,.9)--(.5,2.1)node[right]{$\vect E$};
+\node at(6,3){同一边界，传导电流通量不同};
+\node at(6,2){$S_1$穿过导线；$S_2$绕过极板};
+\node at(6,1){位移项补足间隙中的有效电流};
+\end{tikzpicture}\bookcaption{充电电容的两种跨接面；有效电流无散使同边界面的安培环量一致。}\end{chnineteenfigure}}
+\newcommand{\ChNineteenPlaneWave}{%
+\begin{chnineteenfigure}\begin{tikzpicture}
+\draw[vector](0,0)--(9,0)node[right]{$z$};
+\draw[DeepBlue,thick]plot[domain=0:8,samples=100](\x,{sin(90*\x)});
+\draw[Blue,thick]plot[domain=0:8,samples=100]({\x+.25*sin(90*\x)},{-.4*sin(90*\x)});
+\draw[vector](1,0)--(1,1)node[above]{$E_x$};
+\draw[vector](1,0)--(1.25,-.4)node[below right]{$B_y$};
+\node at(4,1.7){$\vect E\perp\vect B\perp\vect k,\quad \vect B=\uvec k\times\vect E/c$};
+\end{tikzpicture}\bookcaption{真空横波的空间投影，两条曲线分别按各自振幅归一，场方向与传播方向成右手关系。}\end{chnineteenfigure}}
+\newcommand{\ChNineteenSkin}{%
+\begin{chnineteenfigure}\begin{tikzpicture}
+\draw[vector](0,0)--(7,0)node[right]{$z/\delta$};
+\draw[vector](0,-1.3)--(0,2.6)node[above]{归一化场};
+\draw[DeepBlue,thick]plot[domain=0:6,samples=100](\x,{2*exp(-\x)*cos(57.2958*\x)});
+\draw[dashed,Blue]plot[domain=0:6,samples=60](\x,{2*exp(-\x)});
+\draw[dashed,Blue]plot[domain=0:6,samples=60](\x,{-2*exp(-\x)});
+\node[right]at(2,1.2){振幅包络$\e^{-z/\delta}$};
+\node at(3,-1.5){曲线同时包含相位前进与指数衰减};
+\end{tikzpicture}\bookcaption{良导体中场的一个瞬时截面，幅度与强度的衰减指数相差二倍。}\end{chnineteenfigure}}
+\newcommand{\ChNineteenEnergyBox}{%
+\begin{chnineteenfigure}\begin{tikzpicture}
+\draw[fill=PaleBlue](0,0)rectangle(4,2);
+\draw[vector](-2,1)--(0,1)node[midway,above]{流入$\vect S$};
+\draw[vector](4,1)--(6,1)node[midway,above]{流出$\vect S$};
+\node at(2,1.4){场能$u$};
+\node at(2,.6){对电荷做功$\vect j\cdot\vect E$};
+\node at(2,-.6){$\partial_tu+\nabla\cdot\vect S=-\vect j\cdot\vect E$};
+\end{tikzpicture}\bookcaption{局域能量收支，流入减去流出与对物质做功共同决定区域中的场能变化。}\end{chnineteenfigure}}
+\newcommand{\ChNineteenDipole}{%
+\begin{chnineteenfigure}\begin{tikzpicture}
+\draw[vector](0,-2)--(0,2.8)node[above]{$z$};
+\draw[thick](0,-1)--(0,1);
+\filldraw[fill=PaleBlue](0,1)circle(.15)node[left]{$+q(t)$};
+\filldraw[fill=PaleBlue](0,-1)circle(.15)node[left]{$-q(t)$};
+\draw[component](.35,-.4)--(.35,.4)node[right]{$I=\dot q$};
+\draw[vector](-1,-1)--(-1,1)node[midway,left]{$l$};
+\fill(3,1.7)circle(2pt)node[right]{$P$};
+\draw[vector](0,0)--(3,1.7)node[midway,below]{$r$};
+\draw(0,.7)arc(90:30:.7);\node at(.5,.85){$\theta$};
+\node at(6,0){$\vect p=q(t)l\uvec z$};
+\end{tikzpicture}\bookcaption{双球电荷变化须由连接电流补偿，两个迟滞势共同形成远处横向辐射。}\end{chnineteenfigure}}
+\newcommand{\ChNineteenRadiationPattern}{%
+\begin{chnineteenfigure}\begin{tikzpicture}[scale=1.3]
+\draw[vector](0,-1.2)--(0,1.4)node[above]{$\vect p$};
+\draw[DeepBlue,thick]plot[domain=0:360,samples=181]({sin(\x)^3},{sin(\x)^2*cos(\x)});
+\node at(3,.4){极图半径$\propto\sin^2\theta$};
+\node at(3,-.4){极轴为零，赤道最强};
+\end{tikzpicture}\bookcaption{偶极辐射的角功率极图，曲线表示方向分布，不表示电场线。}\end{chnineteenfigure}}
+\newcommand{\ChNineteenInterface}{%
+\begin{chnineteenfigure}\begin{tikzpicture}
+\draw[fill=PaleBlue](4,-1.8)rectangle(7,1.8);
+\draw[vector](0,1)--(3.8,1)node[midway,above]{$E_i,Z_1$};
+\draw[vector](3.8,-1)--(0,-1)node[midway,below]{$E_r,Z_1$};
+\draw[vector](4.2,.5)--(6.8,.5)node[midway,above]{$E_t,Z_2$};
+\node at(4,2.2){界面};\node at(5.5,-1){无自由面电流};
+\end{tikzpicture}\bookcaption{正入射边界的反射与透射，比较功率时须同时使用振幅和波阻抗。}\end{chnineteenfigure}}
+\newcommand{\ChNineteenCoaxFlow}{%
+\begin{chnineteenfigure}\begin{tikzpicture}
+\draw[thick](0,0)circle(.65)(0,0)circle(1.6);
+\node at(0,0){$\odot I$};\node at(1.5,.8){$\otimes I$};
+\draw[vector](.8,0)--(1.5,0)node[midway,below]{$E_r$};
+\draw[component](1.1,0)arc(0:65:1.1)node[above right]{$H_\varphi$};
+\node at(-1,.9){$\odot S_z$};
+\node[anchor=west]at(2.2,.4){$\vect S=\vect E\times\vect H$};
+\node[anchor=west]at(2.2,-.4){能量沿导体间的场区域输送};
+\end{tikzpicture}\bookcaption{直流同轴能流的横截面，内外电流反向，电场与磁场形成轴向能流。}\end{chnineteenfigure}}
+\newcommand{\ChNineteenDynamicCap}{%
+\begin{chnineteenfigure}\begin{tikzpicture}
+\draw[fill=PaleBlue](0,0)ellipse(1.7 and .3);
+\draw[fill=PaleBlue](0,2.2)ellipse(1.7 and .3);
+\draw[component](0,-1.5)--(0,-.3)node[left]{$I(t)$};
+\draw[component](0,2.5)--(0,3.5)node[left]{$I(t)$};
+\draw[vector](0,2.2)--(1.7,2.2)node[midway,above]{$a$};
+\draw[vector](2.4,0)--(2.4,2.2)node[midway,right]{$d$};
+\draw[component](-.5,.5)--(-.5,1.7)node[left]{$E_z(r)$};
+\draw[component](0,1)ellipse(1.1 and .25);
+\node at(1.2,1.4){$B_\varphi(r)$};
+\node at(4.8,1){$Q(t),\quad I(t)=\dot Q(t)$};
+\end{tikzpicture}\bookcaption{轴对称电容的板间场，保留径向变化才能计算有限传播的场能修正。}\end{chnineteenfigure}}
+\newcommand{\ChNineteenShell}{%
+\begin{chnineteenfigure}\begin{tikzpicture}
+\draw[thick](0,0)ellipse(.5 and 1);\draw[thick](5,0)ellipse(.5 and 1);
+\draw[thick](0,1)--(5,1)(0,-1)--(5,-1);
+\draw[vector](0,0)--(6,0)node[right]{$z$};
+\draw[vector](0,0)--(0,1)node[left]{$a$};
+\draw[component](5.5,0)arc(0:100:.5 and 1)node[above]{$\omega=\beta t$};
+\draw[vector](0,-1.6)--(5,-1.6)node[midway,below]{$l$};
+\node at(2.5,1.4){$\sigma_q$};
+\end{tikzpicture}\bookcaption{均匀带电长圆柱壳，静电场、旋转电流磁场与感生场共同参与能量收支。}\end{chnineteenfigure}}
+\newcommand{\ChNineteenReflection}{%
+\begin{chnineteenfigure}\begin{tikzpicture}
+\draw[fill=PaleBlue](4,-2)rectangle(7,2);
+\draw[vector](0,1)--(3.5,1)node[midway,above]{入射$+\uvec z$};
+\draw[vector](3.5,-1)--(0,-1)node[midway,below]{反射$-\uvec z$};
+\draw[vector](1,.2)--(1,1)node[left]{$E_i\uvec x$};
+\node at(2.5,.3){$\odot B_i\uvec y$};
+\draw[vector](4,0)--(3.2,0)node[above]{$\uvec n$};
+\node at(5.5,0){良导体};
+\end{tikzpicture}\bookcaption{金属占据$z>0$，界面外法向指向真空，图中横向场仅标出入射波。}\end{chnineteenfigure}}
+\newcommand{\ChNineteenCrossFields}{%
+\begin{chnineteenfigure}\begin{tikzpicture}
+\foreach\x in {1,2,3,4}\foreach\y in {-.5,-1.5,-2.5}\node at(\x,\y){$\times$};
+\foreach\x in {.5,1.5,2.5,3.5}\draw[component](\x,.6)--(\x,-3.2);
+\draw[vector](-.5,0)--(5,0)node[right]{$x$};
+\draw[vector](0,.7)--(0,-3.5)node[below]{$y$};
+\fill(0,0)circle(2pt)node[left]{$q,m$};
+\draw[vector](0,0)--(1.4,0)node[above]{$v_0$};
+\draw[thick,DeepBlue](0,0)..controls(1.5,0)and(2.7,-1.2)..(2,-2.7);
+\node[anchor=west]at(5.5,-1){$\vect B=B\uvec z$，向纸内};
+\node[anchor=west]at(5.5,-2){$\vect E=E\uvec y$，向下};
+\node at(2,-4){轨迹示意取$q<0$，参数决定是否转向};
+\end{tikzpicture}\bookcaption{明确的右手坐标与交叉场，电荷符号决定竖直偏转方向。}\end{chnineteenfigure}}
+\newcommand{\ChNineteenBinary}{%
+\begin{chnineteenfigure}\begin{tikzpicture}
+\draw[dashed](0,0)ellipse(1.3 and .55);
+\draw[dashed](0,0)ellipse(2.3 and .95);
+\fill(-1.3,0)circle(3pt)node[above]{$m_1$};\fill(2.3,0)circle(3pt)node[above]{$m_2$};
+\fill(0,0)circle(2pt)node[above]{$O$};
+\draw[vector](0,0)--(-1.3,0)node[midway,below]{$r_1$};
+\draw[vector](0,0)--(2.3,0)node[midway,below]{$r_2$};
+\draw[vector](-1.3,-1.5)--(2.3,-1.5)node[midway,below]{$R$};
+\draw[component](0,.55)--(-.6,.49)node[above]{$\Omega$};
+\end{tikzpicture}\bookcaption{质心系的双星圆轨道，两质量四极矩先相干相加，轨道频率与波频率分别定义。}\end{chnineteenfigure}}
+\newcommand{\ChNineteenCoupledDipoles}{%
+\begin{chnineteenfigure}\begin{tikzpicture}
+\foreach\x/\lab/\ang in {0/{1}/25,5/{2}/18}{
+\draw[dashed](\x-1.2,0)--(\x+1.6,0);
+\draw[thick]({\x-cos(\ang)},{-sin(\ang)})--({\x+cos(\ang)},{sin(\ang)});
+\fill[DeepBlue]({\x-cos(\ang)},{-sin(\ang)})circle(3pt)node[below]{$-q$};
+\fill[Blue]({\x+cos(\ang)},{sin(\ang)})circle(3pt)node[above]{$+q$};
+\fill(\x,0)circle(2pt)node[below]{$O_\lab$};
+\draw(\x+.6,0)arc(0:\ang:.6)node[right]{$\theta_\lab$};}
+\draw[vector](0,-1.1)--(5,-1.1)node[midway,below]{$R$};
+\node at(2.5,1.2){每杆两端相距$l$，两质点质量各为$m$};
+\end{tikzpicture}\bookcaption{两个小角转动电偶极子，同相与反相组合具有不同频率与辐射强度。}\end{chnineteenfigure}}
+\newcommand{\ChNineteenLaser}{%
+\begin{chnineteenfigure}\begin{tikzpicture}[scale=.85]
+\foreach\y/\lab in {0/{E_g},1.3/{E_1,n_1},3/{E_2,n_2}}\draw(0,\y)--(3,\y)node[right]{$\lab$};
+\draw[vector](.4,.1)--(.4,2.9)node[midway,left]{泵浦$D$};
+\draw[vector](1.4,2.9)--(1.4,1.4)node[midway,right]{$A,\ Bn_\nu$};
+\draw[vector](2.5,1.2)--(2.5,.1)node[midway,right]{$1/\tau_1$};
+\begin{scope}[xshift=6cm]
+\draw[very thick](0,0)--(0,3);\draw[thick,dashed](5,0)--(5,3);
+\draw[fill=PaleBlue](.3,.6)rectangle(4.7,2.4);
+\draw[component](1,1.8)--(4,1.8)node[midway,above]{$I_+$};
+\draw[component](4,1.1)--(1,1.1)node[midway,below]{$I_-$};
+\draw[vector](5,1.8)--(6.5,1.8)node[right]{$I_{\rm out}$};
+\node at(0,3.4){反射率$1$};\node at(5,3.4){反射率$R_m$};
+\draw[vector](0,-.5)--(5,-.5)node[midway,below]{$L_c$};
+\end{scope}
+\end{tikzpicture}\bookcaption{三能级泵浦与双向光束谐振腔，粒子数由泵浦、寿命与受激过程共同决定。}\end{chnineteenfigure}}

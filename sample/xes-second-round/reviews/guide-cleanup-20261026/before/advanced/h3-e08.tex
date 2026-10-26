@@ -1,0 +1,52 @@
+\Mspace{11\baselineskip}
+\begin{examplebox}{勒让德基底中的偶极矩阵}
+计算$i,j\ge0$时
+$M_{ij}=\int_{-1}^1xP_i(x)P_j(x)\dd x$，
+并给出归一化基底中的相应矩阵元。
+\Mfig{e08q}{
+\foreach \x/\n in {0/0,2/1,4/2,6/3}{
+\node[draw,circle](p\n)at(\x,0){$P_{\n}$};}
+\draw[<->,DeepBlue](p0)--(p1);\draw[<->,DeepBlue](p1)--(p2);\draw[<->,DeepBlue](p2)--(p3);
+\node[below]at(3,-.6){乘以$x$只连接相邻次数};
+}{次数链把递推关系转化为矩阵中的非零位置。}
+\end{examplebox}
+\begin{solution}
+由图\ref{h3:fig:e08q}对应的三项递推，
+\[
+ xP_j=\frac{j+1}{2j+1}P_{j+1}+\frac{j}{2j+1}P_{j-1}.
+\]
+$j=0$时第二项直接省去。乘$P_i$积分，利用
+$\int P_iP_k=2\delta_{ik}/(2k+1)$，得到
+\[
+ M_{ij}=\frac{2(j+1)\delta_{i,j+1}}{(2j+1)(2j+3)}
+       +\frac{2j\delta_{i,j-1}}{(2j+1)(2j-1)}.
+\]
+第二项在$j=0$按零处理。矩阵实对称，主对角线为零。
+\Mfig{e08s}{
+\node at(0,0){$\displaystyle M=
+\begin{pmatrix}0&2/3&0&0&\cdots\\
+2/3&0&4/15&0&\cdots\\
+0&4/15&0&6/35&\cdots\\
+0&0&6/35&0&\ddots\\
+\vdots&\vdots&\vdots&\ddots&\ddots
+\end{pmatrix}$};
+\node[right,align=left]at(3.3,0){行标$i$，列标$j$\\仅$|i-j|=1$非零};
+}{解图：相邻次数的耦合成为对称三对角矩阵。}
+图\ref{h3:fig:e08s}的零元也可用奇偶性部分检查：
+$i+j$为偶数时$xP_iP_j$为奇函数。但奇偶性并不能单独排除相隔三次的情形；
+这一步必须依靠递推及正交性。
+取$e_n=\sqrt{(2n+1)/2}\,P_n$后，
+\[
+ \langle e_{n+1},xe_n\rangle
+ =\frac{n+1}{\sqrt{(2n+1)(2n+3)}}.
+\]
+两个归一化系数乘上原矩阵元，具体为
+\[
+ \sqrt{\frac{2n+3}{2}}\sqrt{\frac{2n+1}{2}}\,
+ \frac{2(n+1)}{(2n+1)(2n+3)}
+ =\frac{n+1}{\sqrt{(2n+1)(2n+3)}}.
+\]
+归一化改变数值而不改变相邻选择规则。用$i=0,j=1$直接计算
+$\int_{-1}^1x^2\dd x=2/3$，可检查首个矩阵元。
+\end{solution}
+

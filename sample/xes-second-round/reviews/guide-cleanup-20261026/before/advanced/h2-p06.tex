@@ -1,0 +1,36 @@
+\Kspace{10\baselineskip}
+\begin{practicebox}{B｜两个热容之差从何而来}
+证明$C_p-C_V=TV\alpha^2/\kappa_T=\alpha\beta_p pVT$。
+解释为什么稳定单相体系有$C_p\ge C_V$，并检验理想气体的差值。
+\Kfig{p06q}{\draw(0,0)rectangle(1.4,1.5);\draw[very thick](0,1.1)--(1.4,1.1);
+\draw(3,0)rectangle(4.4,1.9);\draw[very thick](3,1.5)--(4.4,1.5);
+\draw[->,DeepBlue](1.8,.8)--(2.6,.8);
+\node[below]at(.7,-.2){定体积升温};\node[below]at(3.7,-.2){定压升温并膨胀};}{同样的温升，在定压过程中还伴随体积改变。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h2:fig:p06q}的两条路径应比较熵对温度的导数，
+而不是只比较外功。由$S(T,V)$有
+\[
+ \left(\frac{\partial S}{\partial T}\right)_p
+ =\left(\frac{\partial S}{\partial T}\right)_V+
+ \left(\frac{\partial S}{\partial V}\right)_T
+ \left(\frac{\partial V}{\partial T}\right)_p.
+\]
+乘$T$并代入麦克斯韦关系，得
+$C_p-C_V=T(\partial p/\partial T)_V\,V\alpha$。
+再利用$(\partial p/\partial T)_V=\alpha/\kappa_T=p\beta_p$，
+即得所求两种形式。
+\Kfig{p06s}{\draw[->](0,0)--(3.7,0)node[right]{$\alpha$};
+\draw[->](0,0)--(0,2)node[above]{$C_p-C_V$};
+\draw[DeepBlue,thick,domain=0:3]plot({\x},{.18*\x*\x});
+\node[right]at(1.8,1.65){固定$T,V,\kappa_T>0$};
+\node[below]at(2,-.35){符号由$\alpha^2$决定};}{解图：即使材料的热膨胀系数为负，稳定单相的热容差仍不为负。}
+图\ref{h2:fig:p06s}说明热容差取决于$\alpha^2$，
+所以负热膨胀不导致$C_p<C_V$。理想气体代入
+$\alpha=1/T,\kappa_T=1/p$，得$C_p-C_V=pV/T=Nk$。
+常说定压吸热更多，并不意味着一般物质的差值都只是$p\Delta V$；
+内能本身可能随体积变化，麦克斯韦推导同时计入了这一贡献。
+\end{solution}
+\fi
+

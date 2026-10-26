@@ -1,0 +1,91 @@
+\section{偶极展开、力矩与稳定性}
+\subsection{远场中的净电量与电荷中心}
+离一个局域电荷体系很远时，具体的电荷位置不再同等重要。若总电量 $Q_{\rm tot}\ne0$，远场的首项为等效点电荷场，电势按 $1/r$ 衰减。原子核含正电质子和中性中子，在离核尺寸很远的电子位置处，通常首先用核总电量求库仑势。忽略高阶项的依据是观察距离远大于电荷分布尺度，不是电荷分布在内部真的变成了一个点。
+
+总电量为零时，点电荷首项消失，但场不一定为零。正负电荷的中心不重合就会产生偶极远场。极性分子中，共价键两端对电子的吸引不同，负电荷中心发生偏移；分子的几何形状决定各键的偶极矩能否相互抵消。晶体发生形变也可能使原先抵消的正负分布错位，形成与形变耦合的极化。水分子的弯曲结构使两个键的偶极贡献不能抵消，这是一幅电荷分布示意，不需要把电负性数值当作本章计算参数。
+\rTwoFourteenFigure{farwater}{净电量的领头远场与中性分子的偶极结构；分子电荷区只表示偏移方向}
+
+对中性体系，设全部正电量为 $Q>0$，负电量总和为 $-Q$，正负电荷中心分别为
+\[
+ \vect r_+=\frac1Q\sum_{q_i>0}q_i\vect r_i,
+ \qquad \vect r_-=\frac1{-Q}\sum_{q_i<0}q_i\vect r_i.
+\]
+电偶极矩定义为
+\[
+ \vect p=Q(\vect r_+-\vect r_-)=\sum_iq_i\vect r_i,
+\]
+从负电荷中心指向正电荷中心。它的SI单位为 $\mathrm{C\,m}$。分子物理常用Debye，$1\,\mathrm D\simeq3.33564\times10^{-30}\,\mathrm{C\,m}\simeq0.20819\,e\,\text{\AA}$。沿用这类单位时必须先换算，不把它误认为一个基本电荷单位。
+
+原点平移 $\vect a$ 后，新坐标 $\vect r_i'=\vect r_i-\vect a$，于是 $\vect p'=\vect p-Q_{\rm tot}\vect a$。只有中性体系的偶极矩与原点无关。带净电量的体系同样可以展开，但各多极矩要同所选原点一起注明，不能只移动原点而仍保留原来的偶极项数值。
+
+\subsection{把库仑核展开到所需阶数}
+令场点离原点的距离为 $r$，源点满足 $r_i\ll r$。先把距离写成
+\[
+ \frac1{|\vect r-\vect r_i|}
+ =\frac1r\left(1-\frac{2\uvec r\cdot\vect r_i}{r}
+                  +\frac{r_i^2}{r^2}\right)^{-1/2}.
+\]
+采用 $(1+u)^{-1/2}=1-u/2+3u^2/8+O(u^3)$，按源坐标的阶数整理，
+\[
+ \frac1{|\vect r-\vect r_i|}
+ =\frac1r+\frac{\uvec r\cdot\vect r_i}{r^2}
+ +\frac{3(\uvec r\cdot\vect r_i)^2-r_i^2}{2r^3}
+ +O(r_i^3/r^4).
+\]
+不能因想保留二阶项就把整个 $u^2$ 原封不动留下，其中含有三阶和四阶的源坐标贡献。逐项乘电量求和，
+\[
+ \varphi(\vect r)=k_{\rm e}\left[
+ \frac{Q_{\rm tot}}r+\frac{\vect p\cdot\uvec r}{r^2}
+ +\frac1{2r^3}\sum_iq_i
+        \{3(\uvec r\cdot\vect r_i)^2-r_i^2\}+\cdots\right].
+\]
+中性而 $\vect p\ne0$ 的体系以偶极项为领头项；若偶极矩也为零，继续看四极项。每提升一阶，电势通常多衰减一个 $1/r$，电场又比势多一个 $1/r$。在某个特殊方向领头项的角因子为零时，仍可能需要保留高阶项，不能把该方向上的零扩大为所有方向的零。
+\rTwoFourteenFigure{expansion}{源点矢径、场点矢径及相对矢径；远场展开以源分布尺度与观察距离之比为小量}
+
+\subsection{点偶极子的场与场线}
+把一对 $\pm q$ 点电荷的间距矢量记为 $\vect l$，取 $l\to0$、$q\to\infty$ 而 $\vect p=q\vect l$ 不变，得到点偶极模型。在原点以外，令 $\vect p=p\uvec z$，
+\[
+ \varphi=\frac{k_{\rm e}p\cos\theta}{r^2},\qquad
+ E_r=\frac{2k_{\rm e}p\cos\theta}{r^3},\qquad
+ E_\theta=\frac{k_{\rm e}p\sin\theta}{r^3},\qquad E_\phi=0.
+\]
+第一项由 $-\partial_r\varphi$ 给出，第二项由 $-r^{-1}\partial_\theta\varphi$ 给出。沿正轴方向场与偶极矩同向；在赤道面场与偶极矩反向。把 $\vect p=p(\cos\theta\uvec r-\sin\theta\uvec\theta)$ 代入，可合并成
+\[
+ \vect E=\frac{k_{\rm e}}{r^3}
+       [3(\vect p\cdot\uvec r)\uvec r-\vect p].
+\]
+\rTwoFourteenFigure{dipole}{偶极场线由正端离开并进入负端；径向和极角方向的分量须按球坐标方向取号}
+
+场线的切线满足 $\dd r/(r\dd\theta)=E_r/E_\theta=2\cot\theta$，积分为 $r=C\sin^2\theta$。这给出图中的曲线形状，箭头方向仍要由 $\vect E$ 决定。画场线时不能任意把闭合回路称为静电场线，静电势沿非零电场方向严格下降。
+
+点偶极原点是奇点，上面的普通函数式仅适用于 $r>0$。若把它作球对称截断的广义函数延拓，全空间场还含接触项 $-\vect p\delta^3(\vect r)/(3\varepsilon_0)$。这项不影响任一 $r>0$ 处的场，却在包含原点的体积分中保留偶极信息。初学计算宜先用有限电荷对或有限极化体，再按规定取极限，不把奇点的场赋成一个普通有限数。
+
+\subsection{永久偶极子的外场能、力与力矩}
+设偶极尺度远小于外场变化尺度，且内部间距保持不变。两端的外场势能为 $q(\varphi_+-\varphi_-)$，对间距作一阶展开，
+\[
+ U_{\rm ext}=q\vect l\cdot\nabla\varphi=-\vect p\cdot\vect E.
+\]
+这里不含组成偶极子的两电荷之间的固定内部能。微小转角 $\delta\vect\theta$ 使 $\delta\vect p=\delta\vect\theta\times\vect p$，所以
+\[
+ -\delta U=(\vect p\times\vect E)\cdot\delta\vect\theta,
+ \qquad \vect\tau=\vect p\times\vect E.
+\]
+固定偶极方向作平移，则 $\vect F=\nabla(\vect p\cdot\vect E)$。在无旋静电场中、$\vect p$ 对求导坐标不变，有 $\vect F=(\vect p\cdot\nabla)\vect E$。外场均匀时合力为零，力矩一般不为零；外场不均匀时才可能出现平移力。自由转动的永久偶极在与场平行时能量最小，反平行时为最大，但这只判定取向稳定，尚未判定平移是否稳定。
+
+\subsection{诱导偶极子的二分之一}
+各向同性、线性可极化的小物体可用 $\vect p=\alpha\vect E_{\rm ext}$，$\alpha>0$。偶极矩随场建立而增加，它不是一个原先固定大小的永久偶极。令内部极化能为 $p^2/(2\alpha)$，加上与外场的耦合得
+\[
+ U(p)=\frac{p^2}{2\alpha}-\vect p\cdot\vect E_{\rm ext}.
+\]
+对 $\vect p$ 极小化得到 $\vect p=\alpha\vect E_{\rm ext}$，把平衡值代回完整能量，
+\[
+ U_{\rm eff}=-\frac12\alpha E_{\rm ext}^2,
+ \qquad \vect F=\frac12\alpha\nabla E_{\rm ext}^2,
+ \qquad \vect\tau=0.
+\]
+力指向场强平方增大的方向，外场反向后仍保持这一趋势。这解释带电物体吸引中性小物体的常见现象。若直接把 $\vect p=\alpha\vect E$ 代入 $-\vect p\cdot\vect E$ 后求导，会漏掉建立极化所需的内部能，结果多出二倍。各向异性物体的极化率一般是张量，$\vect p$ 未必与 $\vect E$ 平行，力矩也未必为零。
+
+\subsection{无电荷区域的静电稳定性}
+测试点电荷 $q$ 的平移势能为 $q\varphi$。在无源区域 $\nabla^2\varphi=0$，三个直角方向的势能曲率之和为零。若平衡点各方向都有正曲率，就会要求迹为正，矛盾。更一般地，调和函数不能在区域内部有严格局部极大或极小，因此固定静电源不能为可在三维自由移动的测试点电荷提供严格稳定的静态束缚，这就是Earnshaw结论的适用情形。
+
+一维约束下的稳定振动不违背该结论，另外两个方向可能不稳定；重力的线性势没有改变上述曲率之和。机械支持、时间变化场、磁力或响应介质引入额外条件后，须重新讨论模型。判断一道稳定性题，先明确究竟允许哪些坐标改变，再对这些自由度求二阶变化，不能由一个方向的恢复力代替全部判定。

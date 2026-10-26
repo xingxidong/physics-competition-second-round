@@ -1,0 +1,93 @@
+\section{函数空间、投影与斯特姆--刘维尔问题}
+\subsection{把函数当作矢量时，必须先选内积}
+在区间$(a,b)$取正权函数$w(x)>0$，
+定义$\langle f,g\rangle_w=\int_a^b\overline{f(x)}g(x)w(x)\dd x$，
+并要求函数平方可积。复数情况下第一个位置取共轭，
+所以$\langle f,g\rangle=\overline{\langle g,f\rangle}$；
+用实函数时共轭可以省略。
+两个只在零测集上不同的函数代表同一个$L^2_w$元素，
+这使$\|f\|_w=0$与“零元素”相容。
+柯西--施瓦茨不等式保证
+$|\langle f,g\rangle|\le\|f\|\|g\|$，练习将从投影余量非负证明。
+
+给定正交归一函数$e_0,\ldots,e_n$，
+最佳有限展开不是任意拟合系数，而是
+$f_n=\sum_{j=0}^n c_j e_j,\ c_j=\langle e_j,f\rangle$。
+因为余量与所有$e_j$正交，
+\[
+ \|f-f_n\|^2=\|f\|^2-\sum_{j=0}^n|c_j|^2.
+\]
+任取其他系数$d_j$，误差还要增加$\sum|d_j-c_j|^2$。
+所以投影既给出系数，也给出截断误差的准确尺度。
+
+\Mfig{t05}{
+\draw[->](0,0)--(3.5,0)node[right]{已选子空间};
+\draw[->,DeepBlue](0,0)--(2.4,1.8)node[above]{$f$};
+\draw[->](0,0)--(2.4,0)node[midway,below]{$f_n$};
+\draw[dashed](2.4,0)--(2.4,1.8)node[midway,right]{$f-f_n$};
+\draw(2.15,0)--(2.15,.25)--(2.4,.25);
+\node[align=left]at(5.7,1){正交余量使误差最小\\$\|f\|^2=\|f_n\|^2+\|f-f_n\|^2$};
+}{函数展开的投影几何，与普通欧氏直角三角形的结构相同。}
+图\ref{h3:fig:t05}中的有限正交组不自动完备。
+完备要求其有限线性组合在$L^2_w$中稠密；
+此时$n\to\infty$有$\|f-f_n\|\to0$，才得到帕塞瓦尔等式。
+$L^2$收敛不等于每点收敛，更不保证可任意逐项求导。
+对分段光滑的傅里叶展开，还可另用收敛定理讨论连续点和跳跃点。
+
+施密特过程则从线性无关的$v_j$构造这些方向：
+$u_n=v_n-\sum_{j<n}\langle e_j,v_n\rangle e_j$，
+$e_n=u_n/\|u_n\|$。分母非零正是线性无关的保证。
+例如在$[-1,1]$、$w=1$时对$1,x,x^2$正交化，
+先得到$1/\sqrt2,\sqrt{3/2}\,x$，
+再从$x^2$减去均值$1/3$，归一化得到
+$\sqrt{5/8}(3x^2-1)$。
+这说明正交多项式是单项式空间按某种内积重新选基，不是凭空出现的新函数。
+
+\subsection{边界条件决定算符是否自伴}
+采用统一的正号谱规范
+\[
+ \mathcal Ly=\frac1w[-(py')'+qy]=\lambda y,\qquad
+ p>0,\quad w>0.
+\]
+正规问题还要求有限闭区间及适当连续性；
+奇异端点或无穷端点须另给使算符有定义的条件。
+分部积分给出的核心是拉格朗日边界式
+\[
+ \langle f,\mathcal Lg\rangle_w-\langle\mathcal Lf,g\rangle_w
+ =\left[p(\overline{f'}g-\bar f g')\right]_a^b.
+\]
+它展示为何“系数实”本身不够：边界项也必须对定义域中的任意$f,g$消失。
+实分离条件$\alpha_a y(a)+\beta_a p(a)y'(a)=0$及右端同类条件可做到这一点，
+每端的两个系数不能同时为零。
+周期问题常用$y(a)=y(b),\ p(a)y'(a)=p(b)y'(b)$；
+若只给$y'(a)=y'(b)$，还需$p(a)=p(b)$才能直接消去边界式。
+
+若$\mathcal Ly=\lambda y$且$y\ne0$，
+则$\langle y,\mathcal Ly\rangle_w=\lambda\|y\|_w^2$。
+自伴性使同一内积等于$\lambda^*\|y\|_w^2$；
+正权保证范数不为零，故$\lambda=\lambda^*$。
+对不同本征值$\lambda_m\ne\lambda_n$，
+$(\lambda_n-\lambda_m)\langle y_m,y_n\rangle_w=0$，
+所以本征函数正交。同一本征值空间内部还可做施密特正交化。
+正规、分离、自伴问题的本征值离散、趋于正无穷且单重，
+第$n$个模态（从$n=0$计）有$n$个内部零点，归一后构成完备组。
+周期条件可以出现二重本征值，例如$\sin nx$与$\cos nx$，
+不能把分离条件的单重结论无条件延伸过去。
+
+\Mfig{t06}{
+\foreach \n/\y in{1/2,2/1,3/0}{
+\draw[TextGray](0,\y)--(4,\y);
+\draw[DeepBlue,thick,domain=0:4,samples=75]plot({\x},{\y+.32*sin(45*\n*\x)});
+\node[right]at(4.2,\y){$\sin(\n\pi x/L)$};}
+\node[below]at(0,-.5){$0$};\node[below]at(4,-.5){$L$};
+}{两端固定弦的前三个模态，内部零点数随阶数增加。}
+图\ref{h3:fig:t06}的具体问题为$-y''=\lambda y,\ y(0)=y(L)=0$。
+$\lambda\le0$时只有零解，$\lambda>0$时正弦解给
+$\lambda_n=(n\pi/L)^2$、$e_n=\sqrt{2/L}\sin(n\pi x/L)$，$n\ge1$。
+谱由方程与边界共同确定，而不是只解出任意频率的正弦就结束。
+正规自伴问题的完备性是谱定理的结论；
+以上边界式负责核查使用它的条件，不能由“彼此正交”单独推出完备。
+
+\input{advanced/h3-e06.tex}
+\input{advanced/h3-e07.tex}
+

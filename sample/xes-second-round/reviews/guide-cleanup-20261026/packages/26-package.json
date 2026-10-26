@@ -1,0 +1,72 @@
+{
+  "status": "passed",
+  "tag": "26",
+  "filename": "第26章_可编辑TeX与TikZ源码.zip",
+  "sha256": "9ff7482bbb9e9977767e2c12d6883fa46f10bd1f62131cfe82cc79ccc23d7d37",
+  "inputs": {
+    "assets/ch26/angular.dat": "066279f621e45b23375d0015ff16092f6de3d7ec3901688c473286138d0684d8",
+    "assets/ch26/generate_data.py": "007111f477c022d047a43d98f6fb8533ab76338ec43b094ce714d566e763c3fc",
+    "assets/ch26/line.dat": "93c72037975f0e57f912bd5c5cf947acd9f33e7114c5e1c3d6524bb540923c3e",
+    "assets/ch26/lorentz.dat": "5bbae8849475b08524978c27ab09f1a23e39a322fc50ada9e3a435d3a6ee3ca7",
+    "assets/ch26/pulse.dat": "561a01a229b8fd262ef34206b5b79d0751206d153743350f6bf20586db6f1e88",
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch26-diagrams.tex": "2a2f93873333b05f035506ba403ca4ebd51d6a0a798c6bc466955e911e5d5de8",
+    "chapters/ch26-examples.tex": "d06856c823acc8911dc1578e04e542131593adfcb072bceddce8d9844ebce1f4",
+    "chapters/ch26-oscillator.tex": "adc4d552a005e18be7df0277037933f971501ceb8dce30d435f2b773a5d08e7d",
+    "chapters/ch26-practice.tex": "74dc1f506fd7379cc93036820a0a2be87f266548620133268f47165fb159c5fe",
+    "chapters/ch26-radiation.tex": "e536f33d9c9efeadf1ecf100b5bab1290e4e19120ae53ee287f7bc5cb732b696",
+    "chapters/ch26-solutions.tex": "3f98efde4d8de2e4c3af067512e0cd439d2ede9992a2729d95c6193b766cc890",
+    "chapters/ch26-spectrum.tex": "95498dcc6f8702800430cf9b3e1ce32cedfa19702aaff030542faa6bdd42cce1",
+    "chapters/ch26-waves.tex": "82245e6933cda1e5af32475c9580dc940ab678faafaf49d2b072086b803bd03b",
+    "chapters/ch26.tex": "8e03518fc6cc518891c7ae04eabb37740afe45e2489c174d890df5de715721ec",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "source_manifest": {
+    "assets/ch26/angular.dat": "066279f621e45b23375d0015ff16092f6de3d7ec3901688c473286138d0684d8",
+    "assets/ch26/line.dat": "93c72037975f0e57f912bd5c5cf947acd9f33e7114c5e1c3d6524bb540923c3e",
+    "assets/ch26/lorentz.dat": "5bbae8849475b08524978c27ab09f1a23e39a322fc50ada9e3a435d3a6ee3ca7",
+    "assets/ch26/pulse.dat": "561a01a229b8fd262ef34206b5b79d0751206d153743350f6bf20586db6f1e88",
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch26-diagrams.tex": "2a2f93873333b05f035506ba403ca4ebd51d6a0a798c6bc466955e911e5d5de8",
+    "chapters/ch26-examples.tex": "d06856c823acc8911dc1578e04e542131593adfcb072bceddce8d9844ebce1f4",
+    "chapters/ch26-oscillator.tex": "adc4d552a005e18be7df0277037933f971501ceb8dce30d435f2b773a5d08e7d",
+    "chapters/ch26-practice.tex": "74dc1f506fd7379cc93036820a0a2be87f266548620133268f47165fb159c5fe",
+    "chapters/ch26-radiation.tex": "e536f33d9c9efeadf1ecf100b5bab1290e4e19120ae53ee287f7bc5cb732b696",
+    "chapters/ch26-solutions.tex": "3f98efde4d8de2e4c3af067512e0cd439d2ede9992a2729d95c6193b766cc890",
+    "chapters/ch26-spectrum.tex": "95498dcc6f8702800430cf9b3e1ce32cedfa19702aaff030542faa6bdd42cce1",
+    "chapters/ch26-waves.tex": "82245e6933cda1e5af32475c9580dc940ab678faafaf49d2b072086b803bd03b",
+    "chapters/ch26.tex": "8e03518fc6cc518891c7ae04eabb37740afe45e2489c174d890df5de715721ec",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "assets/ch26/generate_data.py": "007111f477c022d047a43d98f6fb8533ab76338ec43b094ce714d566e763c3fc",
+    "main.tex": "ca9e1cf951c50e875f9e179a8f9ea018c5c233b5935f6ea28b36a5cb180f3239",
+    "training.tex": "7aac4911729345ef3fee0d8a56174e6b3c3ec8dd486d2a874b09d57ae3b84fb7",
+    "README.md": "4d57caaa5bc7c6de4ef31c12d87867ac67383bbe67df284b5ff52d8849c97eaf"
+  },
+  "entry_points": [
+    "main.tex",
+    "training.tex"
+  ],
+  "compile_checks": {
+    "main.tex": {
+      "status": "passed",
+      "pages": 38,
+      "pdf_sha256": "f5650b71c5298e1aa1f693900e12595b473fcbcde8ee74858b06b520c43c6e4a",
+      "project_pdf_sha256": "3c39da50ccb67064a990fd02dad01e5ac85fc6388ec27f05aff18545c85fdaf5",
+      "same_text": true,
+      "identical_rendered_pages": 38,
+      "compiler_receipt": "26-9ff7482bbb9e-main-compiler.json",
+      "compiler_receipt_sha256": "0167f96b44c29bfe6d9647609cdf6de85692efba314a82630ece8cd28b83da84"
+    },
+    "training.tex": {
+      "status": "passed",
+      "pages": 7,
+      "pdf_sha256": "944d55015d48b6e2860a29df9fccad2d1436404d99deab851831dc187a3e4105",
+      "project_pdf_sha256": "9958927ee529c5909690462448dc01076bca3a33f3dbc40379914fe5a5b1006b",
+      "same_text": true,
+      "identical_rendered_pages": 7,
+      "compiler_receipt": "26-9ff7482bbb9e-training-compiler.json",
+      "compiler_receipt_sha256": "d51b5b319d75979f390d78dad67c21fe3485f2239ab69d6ab1bd000bed3e0f4c"
+    }
+  }
+}

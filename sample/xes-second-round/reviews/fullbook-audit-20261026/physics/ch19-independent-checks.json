@@ -1,0 +1,783 @@
+{
+  "chapter": "19",
+  "total": 194,
+  "passed": 194,
+  "checks": [
+    {
+      "name": "all twenty-two original questions",
+      "passed": true
+    },
+    {
+      "name": "ex:01 original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "ex:02 original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "ex:03 original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "ex:04 original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "ex:05 original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "ex:06 original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "ex:07 original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "ex:08 original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:capacitor original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:shell original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:reflection original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:cross original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:chirp original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:dipoles original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:laser original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:gauge original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:polarization original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:skin original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:pulse original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:damping original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:oblique original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "pr:lorentz original wording and subquestions",
+      "passed": true
+    },
+    {
+      "name": "lecture real unique q/s figure anchors",
+      "passed": true
+    },
+    {
+      "name": "lecture resolved references",
+      "passed": true
+    },
+    {
+      "name": "training real unique q/s figure anchors",
+      "passed": true
+    },
+    {
+      "name": "training resolved references",
+      "passed": true
+    },
+    {
+      "name": "capacitor displacement-current circle 0.2",
+      "passed": true
+    },
+    {
+      "name": "capacitor displacement-current circle 1",
+      "passed": true
+    },
+    {
+      "name": "capacitor displacement-current circle 2",
+      "passed": true
+    },
+    {
+      "name": "uniform electric temporal gauge scalar",
+      "passed": true
+    },
+    {
+      "name": "uniform electric temporal gauge vector",
+      "passed": true
+    },
+    {
+      "name": "pure gauge electric cancellation",
+      "passed": true
+    },
+    {
+      "name": "pure gauge Lorenz condition",
+      "passed": true
+    },
+    {
+      "name": "harmonic gauge x*y",
+      "passed": true
+    },
+    {
+      "name": "gradient curl x*y",
+      "passed": true
+    },
+    {
+      "name": "harmonic gauge x**2 + y**2 - 2*z**2",
+      "passed": true
+    },
+    {
+      "name": "gradient curl x**2 + y**2 - 2*z**2",
+      "passed": true
+    },
+    {
+      "name": "interface reflection 0.5",
+      "passed": true
+    },
+    {
+      "name": "interface transmission 0.5",
+      "passed": true
+    },
+    {
+      "name": "interface power conservation 0.5",
+      "passed": true
+    },
+    {
+      "name": "interface reflection 2",
+      "passed": true
+    },
+    {
+      "name": "interface transmission 2",
+      "passed": true
+    },
+    {
+      "name": "interface power conservation 2",
+      "passed": true
+    },
+    {
+      "name": "interface reflection 3",
+      "passed": true
+    },
+    {
+      "name": "interface transmission 3",
+      "passed": true
+    },
+    {
+      "name": "interface power conservation 3",
+      "passed": true
+    },
+    {
+      "name": "skin numerical depth",
+      "passed": true
+    },
+    {
+      "name": "skin numerical resistance",
+      "passed": true
+    },
+    {
+      "name": "skin three depths",
+      "passed": true
+    },
+    {
+      "name": "skin approximation scale",
+      "passed": true
+    },
+    {
+      "name": "skin positive absorption",
+      "passed": true
+    },
+    {
+      "name": "skin impedance conjugate power",
+      "passed": true
+    },
+    {
+      "name": "coax total Poynting power 0.4",
+      "passed": true
+    },
+    {
+      "name": "coax total Poynting power 1",
+      "passed": true
+    },
+    {
+      "name": "dipole solid angle integral",
+      "passed": true
+    },
+    {
+      "name": "two polar cones 0",
+      "passed": true
+    },
+    {
+      "name": "two polar cones 0.2",
+      "passed": true
+    },
+    {
+      "name": "two polar cones 0.8",
+      "passed": true
+    },
+    {
+      "name": "two polar cones 1.5707963267948966",
+      "passed": true
+    },
+    {
+      "name": "classical electron radius",
+      "passed": true
+    },
+    {
+      "name": "Thomson area",
+      "passed": true
+    },
+    {
+      "name": "Thomson power divided by intensity 1.0",
+      "passed": true
+    },
+    {
+      "name": "Thomson power divided by intensity 2.4",
+      "passed": true
+    },
+    {
+      "name": "Bessel E square integral 0.05",
+      "passed": true
+    },
+    {
+      "name": "Bessel B square integral 0.05",
+      "passed": true
+    },
+    {
+      "name": "Bessel charge integral 0.05",
+      "passed": true
+    },
+    {
+      "name": "capacitor fixed Q energy 0.05",
+      "passed": true
+    },
+    {
+      "name": "capacitor magnetic energy 0.05",
+      "passed": true
+    },
+    {
+      "name": "capacitance fourth-order approximation 0.05",
+      "passed": true
+    },
+    {
+      "name": "inductance leading second order 0.05",
+      "passed": true
+    },
+    {
+      "name": "Bessel E square integral 0.2",
+      "passed": true
+    },
+    {
+      "name": "Bessel B square integral 0.2",
+      "passed": true
+    },
+    {
+      "name": "Bessel charge integral 0.2",
+      "passed": true
+    },
+    {
+      "name": "capacitor fixed Q energy 0.2",
+      "passed": true
+    },
+    {
+      "name": "capacitor magnetic energy 0.2",
+      "passed": true
+    },
+    {
+      "name": "capacitance fourth-order approximation 0.2",
+      "passed": true
+    },
+    {
+      "name": "inductance leading second order 0.2",
+      "passed": true
+    },
+    {
+      "name": "Bessel E square integral 0.5",
+      "passed": true
+    },
+    {
+      "name": "Bessel B square integral 0.5",
+      "passed": true
+    },
+    {
+      "name": "Bessel charge integral 0.5",
+      "passed": true
+    },
+    {
+      "name": "capacitor fixed Q energy 0.5",
+      "passed": true
+    },
+    {
+      "name": "capacitor magnetic energy 0.5",
+      "passed": true
+    },
+    {
+      "name": "Bessel E square integral 0.8",
+      "passed": true
+    },
+    {
+      "name": "Bessel B square integral 0.8",
+      "passed": true
+    },
+    {
+      "name": "Bessel charge integral 0.8",
+      "passed": true
+    },
+    {
+      "name": "capacitor fixed Q energy 0.8",
+      "passed": true
+    },
+    {
+      "name": "capacitor magnetic energy 0.8",
+      "passed": true
+    },
+    {
+      "name": "shell local Poynting (0.2, 0.4)",
+      "passed": true
+    },
+    {
+      "name": "shell surface input magnetic energy 0.4",
+      "passed": true
+    },
+    {
+      "name": "shell local Poynting (0.6, 1.5)",
+      "passed": true
+    },
+    {
+      "name": "shell surface input magnetic energy 1.5",
+      "passed": true
+    },
+    {
+      "name": "shell local Poynting (0.9, 2)",
+      "passed": true
+    },
+    {
+      "name": "shell surface input magnetic energy 2",
+      "passed": true
+    },
+    {
+      "name": "mirror sheet mean-field pressure 0",
+      "passed": true
+    },
+    {
+      "name": "mirror sheet mean-field pressure 0.4",
+      "passed": true
+    },
+    {
+      "name": "mirror sheet mean-field pressure 1.2",
+      "passed": true
+    },
+    {
+      "name": "classical reversal criterion (-1, 0.2, 0.8)",
+      "passed": true
+    },
+    {
+      "name": "classical turning x (-1, 0.2)",
+      "passed": true
+    },
+    {
+      "name": "classical turning y (-1, 0.2)",
+      "passed": true
+    },
+    {
+      "name": "classical reversal criterion (-1, 0.3, 0.6)",
+      "passed": true
+    },
+    {
+      "name": "classical reversal criterion (-1, 0.4, 0.5)",
+      "passed": true
+    },
+    {
+      "name": "classical reversal criterion (1, 0.2, 0.8)",
+      "passed": true
+    },
+    {
+      "name": "classical turning x (1, 0.2)",
+      "passed": true
+    },
+    {
+      "name": "classical turning y (1, 0.2)",
+      "passed": true
+    },
+    {
+      "name": "classical reversal criterion (1, 0.3, 0.6)",
+      "passed": true
+    },
+    {
+      "name": "classical reversal criterion (1, 0.4, 0.5)",
+      "passed": true
+    },
+    {
+      "name": "relativistic invariant reversal (0.7, 0.2)",
+      "passed": true
+    },
+    {
+      "name": "relativistic invariant direct ODE (0.7, 0.2)",
+      "passed": true
+    },
+    {
+      "name": "relativistic observed reversal (0.7, 0.2)",
+      "passed": true
+    },
+    {
+      "name": "relativistic turning speed 0.2",
+      "passed": true
+    },
+    {
+      "name": "relativistic invariant reversal (0.7, 0.4)",
+      "passed": true
+    },
+    {
+      "name": "relativistic invariant direct ODE (0.7, 0.4)",
+      "passed": true
+    },
+    {
+      "name": "relativistic observed reversal (0.7, 0.4)",
+      "passed": true
+    },
+    {
+      "name": "relativistic turning speed 0.4",
+      "passed": true
+    },
+    {
+      "name": "relativistic invariant reversal (0.7, 0.8)",
+      "passed": true
+    },
+    {
+      "name": "relativistic invariant direct ODE (0.7, 0.8)",
+      "passed": true
+    },
+    {
+      "name": "relativistic observed reversal (0.7, 0.8)",
+      "passed": true
+    },
+    {
+      "name": "relativistic invariant reversal (0.7, 1.0)",
+      "passed": true
+    },
+    {
+      "name": "relativistic invariant direct ODE (0.7, 1.0)",
+      "passed": true
+    },
+    {
+      "name": "relativistic observed reversal (0.7, 1.0)",
+      "passed": true
+    },
+    {
+      "name": "relativistic invariant reversal (0.7, 1.2)",
+      "passed": true
+    },
+    {
+      "name": "relativistic invariant direct ODE (0.7, 1.2)",
+      "passed": true
+    },
+    {
+      "name": "relativistic observed reversal (0.7, 1.2)",
+      "passed": true
+    },
+    {
+      "name": "relativistic invariant reversal (0.9, 1.5)",
+      "passed": true
+    },
+    {
+      "name": "relativistic invariant direct ODE (0.9, 1.5)",
+      "passed": true
+    },
+    {
+      "name": "relativistic observed reversal (0.9, 1.5)",
+      "passed": true
+    },
+    {
+      "name": "binary coherent quadrupole 1",
+      "passed": true
+    },
+    {
+      "name": "binary power Kepler reduction 1",
+      "passed": true
+    },
+    {
+      "name": "chirp orbital frequency 1",
+      "passed": true
+    },
+    {
+      "name": "chirp GW frequency 1",
+      "passed": true
+    },
+    {
+      "name": "binary coherent quadrupole 2",
+      "passed": true
+    },
+    {
+      "name": "binary power Kepler reduction 2",
+      "passed": true
+    },
+    {
+      "name": "chirp orbital frequency 2",
+      "passed": true
+    },
+    {
+      "name": "chirp GW frequency 2",
+      "passed": true
+    },
+    {
+      "name": "dipole two normal eigenvalues",
+      "passed": true
+    },
+    {
+      "name": "sphere n_x squared moment",
+      "passed": true
+    },
+    {
+      "name": "sphere n_x fourth moment",
+      "passed": true
+    },
+    {
+      "name": "antisymmetric interference angular integral",
+      "passed": true
+    },
+    {
+      "name": "finite phase antisymmetric radiation 0.001",
+      "passed": true
+    },
+    {
+      "name": "finite phase antisymmetric radiation 0.01",
+      "passed": true
+    },
+    {
+      "name": "finite phase antisymmetric radiation 0.05",
+      "passed": true
+    },
+    {
+      "name": "symmetric modal amplitude damping coefficient",
+      "passed": true
+    },
+    {
+      "name": "antisymmetric modal amplitude damping coefficient",
+      "passed": true
+    },
+    {
+      "name": "laser upper balance 1",
+      "passed": true
+    },
+    {
+      "name": "laser lower balance 1",
+      "passed": true
+    },
+    {
+      "name": "laser inversion 1",
+      "passed": true
+    },
+    {
+      "name": "laser upper balance 2",
+      "passed": true
+    },
+    {
+      "name": "laser lower balance 2",
+      "passed": true
+    },
+    {
+      "name": "laser inversion 2",
+      "passed": true
+    },
+    {
+      "name": "laser cavity integral 0.25",
+      "passed": true
+    },
+    {
+      "name": "laser output saturation 0.25",
+      "passed": true
+    },
+    {
+      "name": "laser boundary reflection 0.25",
+      "passed": true
+    },
+    {
+      "name": "laser counterpropagating product (0.25, 0)",
+      "passed": true
+    },
+    {
+      "name": "laser counterpropagating product (0.25, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "laser counterpropagating product (0.25, 0.6931471805599453)",
+      "passed": true
+    },
+    {
+      "name": "laser cavity integral 0.7",
+      "passed": true
+    },
+    {
+      "name": "laser output saturation 0.7",
+      "passed": true
+    },
+    {
+      "name": "laser boundary reflection 0.7",
+      "passed": true
+    },
+    {
+      "name": "laser counterpropagating product (0.7, 0)",
+      "passed": true
+    },
+    {
+      "name": "laser counterpropagating product (0.7, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "laser counterpropagating product (0.7, 0.1783374719693662)",
+      "passed": true
+    },
+    {
+      "name": "laser cavity integral 0.05",
+      "passed": true
+    },
+    {
+      "name": "laser output saturation 0.05",
+      "passed": true
+    },
+    {
+      "name": "laser boundary reflection 0.05",
+      "passed": true
+    },
+    {
+      "name": "laser counterpropagating product (0.05, 0)",
+      "passed": true
+    },
+    {
+      "name": "laser counterpropagating product (0.05, 0.3)",
+      "passed": true
+    },
+    {
+      "name": "laser counterpropagating product (0.05, 1.4978661367769954)",
+      "passed": true
+    },
+    {
+      "name": "elliptic polarization averaged E squared 1",
+      "passed": true
+    },
+    {
+      "name": "wave perpendicular fields (1, 0)",
+      "passed": true
+    },
+    {
+      "name": "wave same electric magnetic energies (1, 0)",
+      "passed": true
+    },
+    {
+      "name": "wave perpendicular fields (1, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "wave same electric magnetic energies (1, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "wave perpendicular fields (1, 2)",
+      "passed": true
+    },
+    {
+      "name": "wave same electric magnetic energies (1, 2)",
+      "passed": true
+    },
+    {
+      "name": "elliptic polarization averaged E squared 2",
+      "passed": true
+    },
+    {
+      "name": "wave perpendicular fields (2, 0)",
+      "passed": true
+    },
+    {
+      "name": "wave same electric magnetic energies (2, 0)",
+      "passed": true
+    },
+    {
+      "name": "wave perpendicular fields (2, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "wave same electric magnetic energies (2, 0.7)",
+      "passed": true
+    },
+    {
+      "name": "wave perpendicular fields (2, 2)",
+      "passed": true
+    },
+    {
+      "name": "wave same electric magnetic energies (2, 2)",
+      "passed": true
+    },
+    {
+      "name": "skin magnetic amplitude total heat 3",
+      "passed": true
+    },
+    {
+      "name": "skin magnetic amplitude total heat 0.7",
+      "passed": true
+    },
+    {
+      "name": "oblique double projection 0",
+      "passed": true
+    },
+    {
+      "name": "oblique double projection 0.3",
+      "passed": true
+    },
+    {
+      "name": "oblique double projection 0.8",
+      "passed": true
+    },
+    {
+      "name": "oblique double projection 1.4",
+      "passed": true
+    },
+    {
+      "name": "Lorentz positive imaginary response 0.4",
+      "passed": true
+    },
+    {
+      "name": "Lorentz absorption mechanical dissipation 0.4",
+      "passed": true
+    },
+    {
+      "name": "Lorentz positive imaginary response 1",
+      "passed": true
+    },
+    {
+      "name": "Lorentz absorption mechanical dissipation 1",
+      "passed": true
+    },
+    {
+      "name": "Lorentz positive imaginary response 2",
+      "passed": true
+    },
+    {
+      "name": "Lorentz absorption mechanical dissipation 2",
+      "passed": true
+    }
+  ]
+}

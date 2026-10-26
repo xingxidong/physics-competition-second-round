@@ -1,0 +1,187 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "scope": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。最终图注锚点更新以已审页面为基准逐页比较，全部17个非图注变动页另行目视。",
+  "pdf_sha256": "f59beda30c5582933db1cf767c4f722571a54933f76d1e908a633a8105e1dc97",
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch05-diagrams.tex": "dbd8cab4e2ca9279ef6ad239e2683a81fd62466c9d9c141a2aefc551fb2d9407",
+    "chapters/ch05-examples.tex": "ad3d14a8780b80a899fb0d65084629357c9103e901088edb90d7a18ddbadbcba",
+    "chapters/ch05-practice.tex": "734660567d018a453cb51f5cbca0920352a2c6a90c5ea66a21b6383e85acc7f3",
+    "chapters/ch05-review-figures.tex": "6d898b6c471dfd5c580a648c28d7ef178092f278f00b62b564f0e07465158fcb",
+    "chapters/ch05-solutions.tex": "235583330d8aa1c15224ac8de7749b3eced2ca462e016b5e4e63c7b5b02eb83f",
+    "chapters/ch05-theory.tex": "e37719c86cd2681f51083774a30e00fbc1e4bd5b8438879310a6cb7f7e8076ac",
+    "chapters/ch05.tex": "adc71fc8182783e5a814d4536d0a38d9bf39be924e0402a75932b39aefe7732f",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "checks": {
+    "page_layout": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-figure-solution-20261024/05/pdf_checks.json",
+        "reviews/fullbook-figure-solution-20261024/ch05-independent-checks.json",
+        "reviews/fullbook-figure-solution-20261024/inventory.json",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-01.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-02.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-03.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-01.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-02.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-03.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/training-pages-01.jpg",
+        "reviews/fullbook-figure-solution-20261024/01-07-caption-continuity.json",
+        "reviews/fullbook-figure-solution-20261024/05/visual_editorial_review.json"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-figure-solution-20261024/05/pdf_checks.json": "42309a4c230940a7f2a7485685187f4eb3c9f18e1850aa896729080a8ae55d77",
+        "reviews/fullbook-figure-solution-20261024/ch05-independent-checks.json": "7813c5acd756a59c4529687894bdbf0f4e71c78b495a1aa9a819469b280f7b02",
+        "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-01.jpg": "a63625dd1f9bf67b4b4d45748f45751902e0988d3981ff03977654a7b262a1ff",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-02.jpg": "cce9cb2dc8665e67b800568b10fe604de35490a40568e0e6be81e71cdea00c96",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-03.jpg": "5fcaa6128547116f71a638f1c8ac4c6c480b67cef8e3c0a309f3210bf57aa897",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-01.jpg": "ca55a1910b8d0d75c24000fedae2b42315cac2f5e5717109cd95488c4aeaf731",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-02.jpg": "0d5b099381f57a51389b17f406d3454a726aa733c5853a411140d77e3a305ed1",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-03.jpg": "13a46968afa15f78d9b823ee6e38cf52aea7107a5709565e303e3993ebdbbbf4",
+        "reviews/fullbook-figure-solution-20261024/05/render/training-pages-01.jpg": "7d71b457eb39a8562193dc09b9c0bf3379b20e4ef9ea580a6fabc1fc068abe4f",
+        "reviews/fullbook-figure-solution-20261024/01-07-caption-continuity.json": "bfd715ff3961be7b0b72f307b466b86df22133d30cebac746ade67625dbd7cce",
+        "reviews/fullbook-figure-solution-20261024/05/visual_editorial_review.json": "6b4e22f625b78d3cf5a78b154b3ea8a3374091618b5181343d79dbdf0cf209a0"
+      }
+    },
+    "figures": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-figure-solution-20261024/05/pdf_checks.json",
+        "reviews/fullbook-figure-solution-20261024/ch05-independent-checks.json",
+        "reviews/fullbook-figure-solution-20261024/inventory.json",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-01.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-02.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-03.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-01.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-02.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-03.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/training-pages-01.jpg",
+        "reviews/fullbook-figure-solution-20261024/01-07-caption-continuity.json",
+        "reviews/fullbook-figure-solution-20261024/05/visual_editorial_review.json"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-figure-solution-20261024/05/pdf_checks.json": "42309a4c230940a7f2a7485685187f4eb3c9f18e1850aa896729080a8ae55d77",
+        "reviews/fullbook-figure-solution-20261024/ch05-independent-checks.json": "7813c5acd756a59c4529687894bdbf0f4e71c78b495a1aa9a819469b280f7b02",
+        "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-01.jpg": "a63625dd1f9bf67b4b4d45748f45751902e0988d3981ff03977654a7b262a1ff",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-02.jpg": "cce9cb2dc8665e67b800568b10fe604de35490a40568e0e6be81e71cdea00c96",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-03.jpg": "5fcaa6128547116f71a638f1c8ac4c6c480b67cef8e3c0a309f3210bf57aa897",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-01.jpg": "ca55a1910b8d0d75c24000fedae2b42315cac2f5e5717109cd95488c4aeaf731",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-02.jpg": "0d5b099381f57a51389b17f406d3454a726aa733c5853a411140d77e3a305ed1",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-03.jpg": "13a46968afa15f78d9b823ee6e38cf52aea7107a5709565e303e3993ebdbbbf4",
+        "reviews/fullbook-figure-solution-20261024/05/render/training-pages-01.jpg": "7d71b457eb39a8562193dc09b9c0bf3379b20e4ef9ea580a6fabc1fc068abe4f",
+        "reviews/fullbook-figure-solution-20261024/01-07-caption-continuity.json": "bfd715ff3961be7b0b72f307b466b86df22133d30cebac746ade67625dbd7cce",
+        "reviews/fullbook-figure-solution-20261024/05/visual_editorial_review.json": "6b4e22f625b78d3cf5a78b154b3ea8a3374091618b5181343d79dbdf0cf209a0"
+      }
+    },
+    "physics": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-figure-solution-20261024/05/pdf_checks.json",
+        "reviews/fullbook-figure-solution-20261024/ch05-independent-checks.json",
+        "reviews/fullbook-figure-solution-20261024/inventory.json",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-01.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-02.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-03.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-01.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-02.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-03.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/training-pages-01.jpg",
+        "reviews/fullbook-figure-solution-20261024/01-07-caption-continuity.json",
+        "reviews/fullbook-figure-solution-20261024/05/visual_editorial_review.json"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-figure-solution-20261024/05/pdf_checks.json": "42309a4c230940a7f2a7485685187f4eb3c9f18e1850aa896729080a8ae55d77",
+        "reviews/fullbook-figure-solution-20261024/ch05-independent-checks.json": "7813c5acd756a59c4529687894bdbf0f4e71c78b495a1aa9a819469b280f7b02",
+        "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-01.jpg": "a63625dd1f9bf67b4b4d45748f45751902e0988d3981ff03977654a7b262a1ff",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-02.jpg": "cce9cb2dc8665e67b800568b10fe604de35490a40568e0e6be81e71cdea00c96",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-03.jpg": "5fcaa6128547116f71a638f1c8ac4c6c480b67cef8e3c0a309f3210bf57aa897",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-01.jpg": "ca55a1910b8d0d75c24000fedae2b42315cac2f5e5717109cd95488c4aeaf731",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-02.jpg": "0d5b099381f57a51389b17f406d3454a726aa733c5853a411140d77e3a305ed1",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-03.jpg": "13a46968afa15f78d9b823ee6e38cf52aea7107a5709565e303e3993ebdbbbf4",
+        "reviews/fullbook-figure-solution-20261024/05/render/training-pages-01.jpg": "7d71b457eb39a8562193dc09b9c0bf3379b20e4ef9ea580a6fabc1fc068abe4f",
+        "reviews/fullbook-figure-solution-20261024/01-07-caption-continuity.json": "bfd715ff3961be7b0b72f307b466b86df22133d30cebac746ade67625dbd7cce",
+        "reviews/fullbook-figure-solution-20261024/05/visual_editorial_review.json": "6b4e22f625b78d3cf5a78b154b3ea8a3374091618b5181343d79dbdf0cf209a0"
+      }
+    },
+    "source_completeness": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-figure-solution-20261024/05/pdf_checks.json",
+        "reviews/fullbook-figure-solution-20261024/ch05-independent-checks.json",
+        "reviews/fullbook-figure-solution-20261024/inventory.json",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-01.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-02.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-03.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-01.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-02.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-03.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/training-pages-01.jpg",
+        "reviews/fullbook-figure-solution-20261024/01-07-caption-continuity.json",
+        "reviews/fullbook-figure-solution-20261024/05/visual_editorial_review.json"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-figure-solution-20261024/05/pdf_checks.json": "42309a4c230940a7f2a7485685187f4eb3c9f18e1850aa896729080a8ae55d77",
+        "reviews/fullbook-figure-solution-20261024/ch05-independent-checks.json": "7813c5acd756a59c4529687894bdbf0f4e71c78b495a1aa9a819469b280f7b02",
+        "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-01.jpg": "a63625dd1f9bf67b4b4d45748f45751902e0988d3981ff03977654a7b262a1ff",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-02.jpg": "cce9cb2dc8665e67b800568b10fe604de35490a40568e0e6be81e71cdea00c96",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-03.jpg": "5fcaa6128547116f71a638f1c8ac4c6c480b67cef8e3c0a309f3210bf57aa897",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-01.jpg": "ca55a1910b8d0d75c24000fedae2b42315cac2f5e5717109cd95488c4aeaf731",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-02.jpg": "0d5b099381f57a51389b17f406d3454a726aa733c5853a411140d77e3a305ed1",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-03.jpg": "13a46968afa15f78d9b823ee6e38cf52aea7107a5709565e303e3993ebdbbbf4",
+        "reviews/fullbook-figure-solution-20261024/05/render/training-pages-01.jpg": "7d71b457eb39a8562193dc09b9c0bf3379b20e4ef9ea580a6fabc1fc068abe4f",
+        "reviews/fullbook-figure-solution-20261024/01-07-caption-continuity.json": "bfd715ff3961be7b0b72f307b466b86df22133d30cebac746ade67625dbd7cce",
+        "reviews/fullbook-figure-solution-20261024/05/visual_editorial_review.json": "6b4e22f625b78d3cf5a78b154b3ea8a3374091618b5181343d79dbdf0cf209a0"
+      }
+    },
+    "pdf_structure": {
+      "status": "passed",
+      "evidence": [
+        "reviews/fullbook-figure-solution-20261024/05/pdf_checks.json",
+        "reviews/fullbook-figure-solution-20261024/ch05-independent-checks.json",
+        "reviews/fullbook-figure-solution-20261024/inventory.json",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-01.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-02.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-03.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-01.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-02.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-03.jpg",
+        "reviews/fullbook-figure-solution-20261024/05/render/training-pages-01.jpg",
+        "reviews/fullbook-figure-solution-20261024/01-07-caption-continuity.json",
+        "reviews/fullbook-figure-solution-20261024/05/visual_editorial_review.json"
+      ],
+      "evidence_sha256": {
+        "reviews/fullbook-figure-solution-20261024/05/pdf_checks.json": "42309a4c230940a7f2a7485685187f4eb3c9f18e1850aa896729080a8ae55d77",
+        "reviews/fullbook-figure-solution-20261024/ch05-independent-checks.json": "7813c5acd756a59c4529687894bdbf0f4e71c78b495a1aa9a819469b280f7b02",
+        "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+        "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-01.jpg": "a63625dd1f9bf67b4b4d45748f45751902e0988d3981ff03977654a7b262a1ff",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-02.jpg": "cce9cb2dc8665e67b800568b10fe604de35490a40568e0e6be81e71cdea00c96",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-figures-03.jpg": "5fcaa6128547116f71a638f1c8ac4c6c480b67cef8e3c0a309f3210bf57aa897",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-01.jpg": "ca55a1910b8d0d75c24000fedae2b42315cac2f5e5717109cd95488c4aeaf731",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-02.jpg": "0d5b099381f57a51389b17f406d3454a726aa733c5853a411140d77e3a305ed1",
+        "reviews/fullbook-figure-solution-20261024/05/render/lecture-pages-03.jpg": "13a46968afa15f78d9b823ee6e38cf52aea7107a5709565e303e3993ebdbbbf4",
+        "reviews/fullbook-figure-solution-20261024/05/render/training-pages-01.jpg": "7d71b457eb39a8562193dc09b9c0bf3379b20e4ef9ea580a6fabc1fc068abe4f",
+        "reviews/fullbook-figure-solution-20261024/01-07-caption-continuity.json": "bfd715ff3961be7b0b72f307b466b86df22133d30cebac746ade67625dbd7cce",
+        "reviews/fullbook-figure-solution-20261024/05/visual_editorial_review.json": "6b4e22f625b78d3cf5a78b154b3ea8a3374091618b5181343d79dbdf0cf209a0"
+      }
+    }
+  },
+  "unresolved_findings": []
+}

@@ -1,0 +1,224 @@
+% 可编辑TikZ：连接、边界与有向量在题图和解答内分别呈现。
+\newcommand{\FullSixteenBindNextFigure}[1]{\gdef\FullSixteenPendingLabel{#1}\xdef\FullSixteenExpectedNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullSixteenOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullSixteenOriginalCaption{#1\ifdefined\FullSixteenPendingLabel\ifnum\value{figure}=\FullSixteenExpectedNumber\relax\label{\FullSixteenPendingLabel}\fi\fi}}
+\newcommand{\FullSixteenFigure}[2]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\ifdefined\rTwoExercisesOnly\begin{tikzpicture}[font=\small,x=.82cm,y=.82cm]#1\end{tikzpicture}\else\begin{tikzpicture}[font=\small]#1\end{tikzpicture}\fi\bookcaption{#2}\end{minipage}\par\smallskip}
+\newcommand{\FullSixteenRes}[3]{\pgfmathanglebetweenpoints{\pgfpointanchor{#1}{center}}{\pgfpointanchor{#2}{center}}\let\FullSixteenResAngle\pgfmathresult\draw(#1)--(#2);\begin{scope}[shift={($(#1)!.5!(#2)$)},rotate=\FullSixteenResAngle]\draw[fill=white](-.4,-.17)rectangle(.4,.17);\node[above,fill=white,inner sep=1pt]at(0,.2){$#3$};\end{scope}}
+\newcommand{\FullSixteenSource}[2]{\draw(#1,0)--(#1,.2)(#1,1.2)--(#1,1.4);\draw(#1,.7)circle(.5);\node at(#1,.92){$+$};\node at(#1,.48){$-$};\node[left]at(#1-.65,.7){$#2$};}
+\newcommand{\FullSixteenWireQ}{\FullSixteenFigure{
+\filldraw[fill=PaleBlue](0,-.45)--(6,-.9)--(6,.9)--(0,.45)--cycle;\draw[axis](0,0)--(7,0)node[right]{$x$};\draw[<->](0,-1.4)--(6,-1.4)node[midway,below]{$L$};\draw[<->](0,0)--(0,.45)node[left]{$a_0$};\draw[<->](6,0)--(6,.9)node[right]{$2a_0$};\draw[vector](2,1.5)--(4,1.5)node[midway,above]{$I$};\draw[guide](3,-.675)--(3,.675)node[above]{$\dd x$};\node at(3,-2.3){$a(x)=a_0(1+x/L)$，材料电阻率$\rho_\Omega$固定};
+}{缓慢渐变圆导线按薄片串联；贯穿各截面的总电流相同}}
+\newcommand{\FullSixteenWireS}{\FullSixteenFigure{
+\begin{axis}[width=9cm,height=4.2cm,axis lines=left,xmin=0,xmax=1,ymin=0,ymax=1.1,xlabel={$x/L$},ylabel={$J/J(0)=E/E(0)$}]
+\addplot[Blue,thick,domain=0:1]{1/(1+x)^2};\end{axis}\node[align=left]at(10.8,2){$\dd R=\rho_\Omega\dd x/S(x)$\\$\dd P=I^2\dd R$};
+}{面积的增大降低局部电流密度与场；电阻积分取面积倒数而非面积平均}}
+\newcommand{\FullSixteenRadialQ}{\FullSixteenFigure{
+\fill[PaleBlue,even odd rule](0,0)circle(1.8)(0,0)circle(.7);\draw[thick](0,0)circle(.7)(0,0)circle(1.8);\draw[guide](0,0)--(130:.7)node[left]{$a$};\draw[guide](0,0)--(-35:1.8)node[right]{$b$};\node at(0,0){$U$};\node[right,align=left]at(3,.4){$\sigma(r)=\sigma_0r/a$\\介电常数$\varepsilon$固定\\内球比外球电势高$U$};
+}{球间为连续导电介质；半径$a,b$限定稳恒径向电流区域}}
+\newcommand{\FullSixteenSources}[4]{\FullSixteenFigure{
+\FullSixteenSource{0}{#1}\FullSixteenSource{4}{#2}\coordinate(A)at(0,1.4);\coordinate(B)at(0,3);\FullSixteenRes{A}{B}{#3}\coordinate(C)at(4,1.4);\coordinate(D)at(4,3);\FullSixteenRes{C}{D}{#4}\draw(0,3)--(8,3)(0,0)--(8,0);\coordinate(L)at(8,0);\coordinate(T)at(8,3);\FullSixteenRes{T}{L}{R_L}\node[right]at(8,3){$V$};\node[right]at(8,0){$0$};\foreach\x/\lab in{0/I_1,4/I_2}{\draw[vector](\x+.6,1.5)--(\x+.6,2.5)node[right]{$\lab$};}
+}{同极性电源与负载并联；源输出电流向上取正，负值表示该源吸收能量}}
+\newcommand{\FullSixteenExThreeQ}{\FullSixteenSources{6\,\mathrm V}{3\,\mathrm V}{2\,\Omega}{1\,\Omega}\par\noindent\centering 本题$R_L=3\,\Omega$。\par}
+\newcommand{\FullSixteenPrFifteenQ}{\FullSixteenSources{\mathcal E_1}{\mathcal E_2}{r_1}{r_2}}
+\newcommand{\FullSixteenSourcePowerS}{\FullSixteenFigure{
+\node[draw,align=center](s)at(0,0){源1输出\\$90/11$};\node[draw,align=center](h)at(5,1.5){三个电阻热\\$891/121$};\node[draw,align=center](b)at(5,-1.5){源2储能增加\\$9/11$};\draw[vector](s)--(h);\draw[vector](s)--(b);\node at(2.5,-3){功率单位W；第二源的端口吸收还包括其内阻热};
+}{较高电动势源的能量同时供给电阻耗散与较低电动势源的充电}}
+\newcommand{\FullSixteenPortS}[5]{\FullSixteenFigure{
+\FullSixteenSource{0}{#1}\draw(0,1.4)--(0,3)(0,0)--(6,0);\coordinate(A)at(0,3);\coordinate(B)at(6,3);\coordinate(C)at(6,0);\FullSixteenRes{A}{B}{#2}\FullSixteenRes{B}{C}{#3}\node[above]at(B){$#4$};\node[below]at(C){$#5$};\draw[vector](7,2.5)--(7,.6)node[midway,right]{$I_{#4\to #5}$};
+}{端口的源、内阻与负载分别画出；此等效图可以重排位置，有向端口电流按字母确定}}
+\newcommand{\FullSixteenExFourS}{\FullSixteenPortS{\mathcal E/6}{7R/6}{R}{Y}{X}}
+\newcommand{\FullSixteenPrEightS}{\FullSixteenPortS{15/352\,\mathrm V}{1225/44\,\Omega}{100\,\Omega}{Y}{X}}
+\newcommand{\FullSixteenPrFourteenS}{\FullSixteenPortS{\beta I}{R_*}{R_5}{A_2}{B_2}}
+\newcommand{\FullSixteenStarQ}{\FullSixteenFigure{
+\coordinate(O)at(0,0);\fill(O)circle(.04)node[right]{$0$};\foreach\a/\i in{90/1,210/2,330/3}{\coordinate(P)at(\a:2.1);\FullSixteenRes{O}{P}{R_\i}\fill(P)circle(.04)node[above]{$\i$};}\node[right,align=left]at(3,.3){中心节点无外接支路\\各$R_i>0$\\第三端开路时再作两端核对};
+}{原网络只有三条星支路；等效三角形要由这三个端口的响应推出}}
+\newcommand{\FullSixteenLoadQ}{\FullSixteenFigure{
+\FullSixteenSource{0}{\mathcal E}\draw(0,1.4)--(0,2.5)(0,0)--(6,0);\coordinate(A)at(0,2.5);\coordinate(B)at(6,2.5);\coordinate(C)at(6,0);\FullSixteenRes{A}{B}{r}\FullSixteenRes{B}{C}{R_L}\node at(3,-.8){唯一耗散内阻$r$固定，外接正电阻$R_L$可变};
+}{题设的源内阻与负载明确分开；最大功率和能量利用比例由同一电流确定}}
+\newcommand{\FullSixteenLoadS}{\FullSixteenFigure{
+\begin{axis}[width=10cm,height=4.5cm,axis lines=left,xmin=0,xmax=5,ymin=0,ymax=1.1,xlabel={$R_L/r$},ylabel={归一化功率与效率},legend style={draw=none,at={(.5,1.2)},anchor=south,legend columns=2}]
+\addplot[Blue,thick,domain=0:5]{4*x/(1+x)^2};\addlegendentry{$P_L/P_{\max}$}
+\addplot[Ink,dashed,domain=0:5]{x/(1+x)};\addlegendentry{$\eta$}\draw[guide](axis cs:1,0)--(axis cs:1,1);\end{axis}
+}{功率在等阻点达到峰值，效率却继续增加；本图按单一串联内阻模型计算}}
+\newcommand{\FullSixteenCubeQ}{\FullSixteenFigure{
+\foreach\x/\y/\lab in{0/0/000,2/0/100,0/2/010,2/2/110,.8/.8/001,2.8/.8/101,.8/2.8/011,2.8/2.8/111}{\fill(\x,\y)circle(.04)node[above left]{$\lab$};}\draw[thick](0,0)rectangle(2,2)(.8,.8)rectangle(2.8,2.8);\foreach\x/\y in{0/0,2/0,0/2,2/2}{\draw[thick](\x,\y)--(\x+.8,\y+.8);}\node[right,align=left]at(4.2,1.3){每一实际棱的电阻为$R$\\两激励端为$000,111$\\各中间节点的电势待求};
+}{体对角线激励的真实八节点网络；图中几何交叉处不另连接}}
+\newcommand{\FullSixteenCubeS}{\FullSixteenFigure{
+\foreach\x/\lab/\v in{0/000/U,3/{001,010,100}/{3U/5},6/{011,101,110}/{2U/5},9/111/0}{\fill(\x,0)circle(.05);\node[above,align=center]at(\x,.5){$\lab$\\$\v$};}\foreach\x/\rr/\n in{0/{R/3}/3,3/{R/6}/6,6/{R/3}/3}{\coordinate(A)at(\x,0);\coordinate(B)at(\x+3,0);\FullSixteenRes{A}{B}{\rr}\node at(\x+1.5,-.8){$\n$条棱并联};}
+}{坐标置换使同一汉明层等势；层间真实边数决定三段等效电阻}}
+\newcommand{\FullSixteenHallQ}[1]{\FullSixteenFigure{
+\filldraw[fill=PaleBlue](0,0)rectangle(5,2);\draw[vector](-1,1)--(.5,1)node[midway,above]{$J_x$};\foreach\x in{1,2,3,4}{\node at(\x,1){$\odot$};}\draw[axis](5.8,0)--(6.8,0)node[right]{$x$};\draw[axis](5.8,0)--(5.8,1.2)node[above]{$y$};\node at(2.5,2.7){$B\uvec z$向纸面外};\node[align=left]at(8.5,1){#1};\node at(2.5,-.8){上下边界条件由题设指定，$E_y$的符号尚未确定};
+}{霍尔几何仅规定坐标、磁场与纵向电流；不给一般体系预先指定横向电荷符号}}
+\newcommand{\FullSixteenCompensatedQ}{\FullSixteenHallQ{$n=p=n_0$\\$\mu_n=\mu_p=\mu$\\横向开路}}
+\newcommand{\FullSixteenPrFiveQ}{\FullSixteenHallQ{电子$n,-e,\mu_n$\\空穴$p,+e,\mu_p$\\总横向电流为零}}
+\newcommand{\FullSixteenPrSixQ}{\FullSixteenHallQ{二维电子气\\面密度$n$\\复场幅值$E_x,E_y$}}
+\newcommand{\FullSixteenCompensatedS}{\FullSixteenFigure{
+\begin{axis}[width=9cm,height=4.3cm,axis lines=left,xmin=0,xmax=3,ymin=0,ymax=10.5,xlabel={$\mu|B|$},ylabel={$\rho/\rho_0$},legend style={draw=none,at={(.03,.97)},anchor=north west}]
+\addplot[Blue,thick,domain=0:3]{1+x^2};\addlegendentry{$\rho_{xx}/\rho_0$}\addplot[Ink,dashed,domain=0:3]{0};\addlegendentry{$\rho_{yx}=0$}\end{axis}\node at(3.8,-1.2){$\rho_0=1/(2en_0\mu)$};
+}{补偿体系两类横向贡献相消，纵向电阻率仍按磁场平方增加}}
+\newcommand{\FullSixteenWeightedS}{\FullSixteenFigure{
+\foreach\x/\lab/\row in{0/x/{4x-2y=V_1},4/y/{-2x+5y-2z=V_2},8/z/{4z-2y=V_3}}{\node[draw,align=center]at(\x,0){节点$\lab$\\$\row$};}\draw[vector](1.7,-.5)--(3,-1.7);\draw[vector](6.3,-.5)--(5,-1.7);\node[draw,align=center]at(4,-2.3){$3y=V_2+(V_1+V_3)/2$\\$x=V_1/4+y/2$};
+}{沿题图竖直网络逐点列KCL，再消去两端节点；输出端开路使上节点无额外负载项}}
+\newcommand{\FullSixteenAluminumQ}{\FullSixteenFigure{
+\filldraw[fill=PaleBlue](0,-.6)rectangle(6,.6);\draw[vector](1,1.2)--(4,1.2)node[midway,above]{$I=0.5\,\mathrm{mA}$};\node at(3,0){$S=0.1\,\mathrm{mm^2}$，$T=300\,\mathrm K$};\node[align=left]at(3,-1.6){每原子贡献3电子，$M=27\,\mathrm{g/mol}$\\$\rho_m=2.7\,\mathrm{g/cm^3}$，$\rho_\Omega=2.8\times10^{-8}\,\Omega\mathrm m$};
+}{铝线的给定宏观与微观参数；漂移与无定向热运动须分别计算}}
+\newcommand{\FullSixteenAluminumS}{\FullSixteenFigure{
+\draw[vector](0,1.3)--(3,1.3)node[midway,above]{$\vect J,\vect E$};\draw[vector](3,0)--(0,0)node[midway,below]{$\vect u_e$};\foreach\x/\a in{4/20,5/135,6/255,7/75}{\fill(\x,.6)circle(.035);\draw[component](\x,.6)--++(\a:.65);}\node[align=center]at(5.5,-1){无定向运动\\经典速率仅作模型估计};\node at(1.5,2.2){$J=ne|u_e|$，$w_J=\rho_\Omega J^2$};
+}{常规电流与电子漂移反向；随机运动的平均速率远大于定向平均速度}}
+\newcommand{\FullSixteenAtmosphere}[1]{\FullSixteenFigure{
+\filldraw[fill=RuleGray](0,0)circle(1.2);\draw[guide](0,0)circle(2);\draw[guide](0,0)--(130:1.2)node[left]{$R$};\draw[guide](0,0)--(30:2)node[right]{$r$};\node at(0,0){地球};\node[right,align=left]at(3,.6){$\sigma(r)=\sigma_0+a(r-R)^2$\\#1};
+}{大气以球形壳层输运电荷；图中高度只作示意，不按地球与大气实际厚度比例}}
+\newcommand{\FullSixteenAtmosphereQ}{\FullSixteenAtmosphere{地表场指向地面\\先取准稳态，再允许缓慢漏电}}
+\newcommand{\FullSixteenAtmosphereS}{\FullSixteenAtmosphere{$E_r<0,\quad J_r<0$\\$Q_E<0,\quad\rho_q(r>R)>0$\\$|Q_E(t)|=|Q_E(0)|\e^{-t\sigma_0/\varepsilon_0}$}}
+\newcommand{\FullSixteenStoppingS}{\FullSixteenFigure{
+\begin{axis}[width=8cm,height=4cm,axis lines=left,xmin=0,xmax=5,ymin=0,ymax=1.1,xlabel={$t$},ylabel={$|I|$},xtick=\empty,ytick=\empty]
+\addplot[fill=PaleBlue,draw=none,domain=0:5] {exp(-x)}\closedcycle;\addplot[Blue,thick,domain=0:5]{exp(-x)};\node at(axis cs:2,.5){面积$|Q_{\rm pass}|$};\end{axis}\node[align=left]at(10.5,2){脉冲后RL衰减示例\\$L_c\Delta I=0$\\$R_cQ_{\rm pass}=(m/q)lr\omega_0$};
+}{示例电流波形的面积对应总通过电量；自感改变波形，初末电流相同使其积分贡献为零}}
+\newcommand{\FullSixteenMHDS}{\FullSixteenFigure{
+\draw[thick](0,0)rectangle(5,2);\draw[vector](-1,1)--(.5,1)node[midway,above]{$v$};\draw[vector](3,1.5)--(3,.3)node[right]{$J_y<0$};\node at(1.5,1){$\odot B$};\draw[vector](2.5,2.7)--(1,2.7)node[midway,above]{$\vect J\times\vect B$};\node[right,align=left]at(6,1.2){$pvwd=P_{\rm visc}+I\mathcal E$\\$I\mathcal E=I^2R_i+I^2R_L$\\$\mathcal E=Bdv$};
+}{横向电流产生向后的磁阻力；压强驱动的流体功分为黏性耗散和电能转换}}
+\newcommand{\FullSixteenHallSignS}{\FullSixteenFigure{
+\begin{axis}[width=10cm,height=4.5cm,axis lines=left,xmin=2,xmax=8,ymin=-.14,ymax=.06,xlabel={$p/n$},ylabel={$enR_H$}]
+\addplot[Blue,thick,domain=2:8]{(x-4)/(x+2)^2};\addplot[only marks]coordinates{(4,0)};\draw[guide](axis cs:2,0)--(axis cs:8,0);\node at(axis cs:5,-.1){$\mu_n=2\mu_p$示例};\end{axis}
+}{放大显示$p/n=2$至8的区间；在此迁移率比下，符号在$p=4n$处翻转}}
+\newcommand{\FullSixteenSheetS}{\FullSixteenFigure{
+\node[draw,align=center](a)at(0,0){固定$E_y=0$\\允许$J_{sy}\ne0$\\测量$\sigma_{s,xx}$};\node[draw,align=center](b)at(6,0){横向开路$J_{sy}=0$\\建立$E_y=\rho_{s,yx}J_{sx}$\\测量$\rho_{s,xx}$};\node at(3,1.6){同一张量$\vect J_s=\boldsymbol\sigma_s\vect E$};\draw[vector](3,1.2)--(a);\draw[vector](3,1.2)--(b);\node at(3,-1.8){$n:[\mathrm{m^{-2}}]$，$J_s:[\mathrm{A/m}]$，$\sigma_s:[\mathrm S]$};
+}{同一输运张量对应两种横向边界；必须先施加实验约束，再判断所测纵向响应}}
+\newcommand{\FullSixteenRelaxationS}{\FullSixteenFigure{
+\begin{axis}[width=10cm,height=4.6cm,axis lines=left,xmin=0,xmax=6,ymin=0,ymax=1.1,xlabel={$t/\tau_2$},ylabel={$Q(t)/Q$},legend style={draw=none,at={(.98,.97)},anchor=north east}]
+\addplot[Blue,thick,domain=0:6]{exp(-x/3)};\addlegendentry{$Q_T$}
+\addplot[Ink,dashed,domain=0:6]{exp(-x)};\addlegendentry{$Q_v$}
+\addplot[TextGray,thick,dotted,domain=0:6]{exp(-x/3)-exp(-x)};\addlegendentry{$Q_s=Q_T-Q_v$}\end{axis}\node at(4,-1.2){示例$\tau_1=3\tau_2$，$\tau_i=\varepsilon_i/\sigma_i$};
+}{体电荷和包围总电荷按各自时间常数衰减；两者之差是界面自由电荷}}
+\newcommand{\FullSixteenHypercubeQ}{\FullSixteenFigure{
+\foreach\x/\y/\lab in{0/0/000,2/0/100,0/2/010,2/2/110,.8/.8/001,2.8/.8/101,.8/2.8/011,2.8/2.8/111}{\fill(\x,\y)circle(.04)node[above left]{$\lab$};}\draw[thick](0,0)rectangle(2,2)(.8,.8)rectangle(2.8,2.8);\foreach\x/\y in{0/0,2/0,0/2,2/2}{\draw[thick](\x,\y)--(\x+.8,\y+.8);}\node[right,align=left]at(4.4,1.5){$N=3$的低维示例\\每边只翻转一位\\源点$0$，另端$b$含$k$个1\\一般图有$2^N$个顶点};
+}{二进制坐标决定邻接；图示只是三维实例，一般问题保留任意$N,k$}}
+\newcommand{\FullSixteenHypercubeS}{\FullSixteenFigure{
+\foreach\x/\lab in{0/0,2.5/1,5/j,7.5/{j+1},10/N}{\fill(\x,0)circle(.04)node[above]{$\lab$层};}\coordinate(A)at(0,0);\coordinate(B)at(2.5,0);\coordinate(C)at(5,0);\coordinate(D)at(7.5,0);\FullSixteenRes{A}{B}{R/N}\FullSixteenRes{C}{D}{R/n_j}\draw[guide](2.5,0)--(5,0)(7.5,0)--(10,0);\node at(3.75,.3){$\cdots$};\node at(8.75,.3){$\cdots$};\node at(5,-1){$n_j=\binom Nj(N-j)$；此分层适用于$k=N$};\node[draw,align=center]at(2.5,-2.7){一般$k$，$|S\cap D|$为偶数\\源投影为零};\node[draw,align=center]at(8,-2.7){一般$k$，$|S\cap D|$为奇数\\投影平方$4/2^N$};
+}{体对角线可按层并联合成；任意距离则按源在正交模式上的奇偶投影计算}}
+\newcommand{\FullSixteenCircularModesS}{\FullSixteenFigure{
+\foreach\shift/\sgn/\lab in{0/+/同相,7/-/反相}{\begin{scope}[xshift=\shift cm]\foreach\x/\j in{0/j,2/{j+1},4/{j+2}}{\fill(\x,1.2)circle(.04);\fill(\x,0)circle(.04);\draw(\x,0)--(\x,1.2);\node[above]at(\x,1.2){$O_{\j}$};\node[below]at(\x,0){$I_{\j}$};}\draw(0,0)--(4,0)(0,1.2)--(4,1.2);\node at(2,2.4){\lab：$V_I=\sgn V_O$};\ifnum\shift=0\node at(2,-1.3){径向支路势差为零};\else\node at(2,-1.3){径向支路势差为$2V_O$};\fi\end{scope}}
+}{周期双圈网的局部片段；同相与反相在径向支路上的差异产生两个特征值分支}}
+\newcommand{\FullSixteenPrechargedS}{\FullSixteenFigure{
+\begin{axis}[width=10cm,height=4.4cm,axis lines=middle,xmin=0,xmax=5,ymin=-.5,ymax=1.1,xlabel={$R_L/r_1$},ylabel={$I_2r_2/\mathcal E_2$}]
+\addplot[Blue,thick,domain=0:5]{(1-x)/(1+2*x)};\addplot[only marks]coordinates{(1,0)};\node at(axis cs:3,.7){$\mathcal E_1=2\mathcal E_2,\ r_1=r_2$示例};\end{axis}
+}{负载从重到轻时，较低电动势源由输出转为吸收；过零点由端电压等于其电动势确定}}
+\newcommand{\FullSixteenAreaQ}{\FullSixteenFigure{
+\path[fill=PaleBlue]plot[domain=0:5,samples=60](\x,{.5*sqrt(1+\x/5)})--plot[domain=5:0,samples=60](\x,{-.5*sqrt(1+\x/5)})--cycle;\draw[thick,domain=0:5,samples=60]plot(\x,{.5*sqrt(1+\x/5)});\draw[thick,domain=0:5,samples=60]plot(\x,{-.5*sqrt(1+\x/5)});\draw[thick](0,-.5)--(0,.5)(5,-.7071)--(5,.7071);\draw[axis](0,0)--(6,0)node[right]{$x$};\node at(2.5,1.5){两端电压$U$固定};\node[align=center]at(2.5,-1.7){$S(x)=S_0(1+x/L)$\\$\rho_\Omega(x)=\rho_0(1+x/L)$};\node[below]at(0,-.6){$0$};\node[below]at(5,-.8){$L$};
+}{面积与电阻率按同一线性因子增加；图中圆截面半径随面积平方根改变}}
+\newcommand{\FullSixteenAreaS}{\FullSixteenFigure{
+\begin{axis}[width=10cm,height=4.4cm,axis lines=left,xmin=0,xmax=1,ymin=0,ymax=1.1,xlabel={$x/L$},ylabel={归一化耗散},legend style={draw=none,at={(.5,1.2)},anchor=south,legend columns=2}]
+\addplot[Blue,thick,domain=0:1]{1};\addlegendentry{单位长度耗散}
+\addplot[Ink,dashed,domain=0:1]{1/(1+x)};\addlegendentry{单位体积耗散}\end{axis}
+}{两量各除以$x=0$处的自身值；等长段耗散相同，等体积段在细端耗散更大}}
+\newcommand{\FullSixteenVariation}[1]{\FullSixteenFigure{
+\coordinate(A)at(0,0);\coordinate(P)at(3,1.8);\coordinate(B)at(6,0);\coordinate(Q)at(3,-1.8);\FullSixteenRes{A}{P}{R_p}\FullSixteenRes{P}{B}{R_2}\FullSixteenRes{A}{Q}{R_3}\FullSixteenRes{Q}{B}{R_4}\foreach\p in{A,P,B,Q}{\fill(\p)circle(.04)node[above right]{$\p$};}\draw[vector](-1.5,0)--(-.2,0)node[midway,above]{$I$};\draw[vector](6.2,0)--(7.5,0)node[midway,above]{$I$};#1
+}{在一般无源网络中选取一条边及一个回路作示意；源汇电流固定，未画出的支路仍属于原网}}
+\newcommand{\FullSixteenVariationQ}{\FullSixteenVariation{\node at(3,2.8){只改变$R_p$，其余参数不变};}}
+\newcommand{\FullSixteenVariationS}{\FullSixteenVariation{\draw[component](3.9,0)arc(0:-310:.9 and .7);\node at(3,0){$\delta I$};\node at(3,-2.8){$\delta P=\sum_pR_p(\delta I_p)^2\ge0$};}}
+\newcommand{\FullSixteenCompleteQ}{\FullSixteenFigure{
+\foreach\i in{0,...,4}{\coordinate(P\i)at({90+72*\i}:2);\fill(P\i)circle(.04);}\foreach\i in{0,...,4}{\foreach\j in{0,...,4}{\ifnum\i<\j\draw(P\i)--(P\j);\fi}}\node[above]at(P0){$A$};\node[left]at(P1){$B$};\node[right,align=left]at(3,.3){图以$N=5$示意\\任意两点间各有一个$R$\\交叉处无额外连接};
+}{完全图的节点与全部成对支路；两个激励端之外的节点可互换}}
+\newcommand{\FullSixteenCompleteS}{\FullSixteenFigure{
+\coordinate(A)at(0,0);\coordinate(B)at(7,0);\coordinate(M)at(3.5,1.7);\FullSixteenRes{A}{B}{R}\FullSixteenRes{A}{M}{R}\FullSixteenRes{M}{B}{R}\node[above]at(M){$U/2$};\node[left]at(A){$A,U$};\node[right]at(B){$B,0$};\draw[guide](0,0)--(3.5,-1.7)--(7,0);\node at(3.5,-1.7){另有同型支路，共$N-2$条};
+}{等势中间节点之间不通电流；每条间接支路为$2R$，再与直接$R$支路并联}}
+\newcommand{\FullSixteenLadderS}{\FullSixteenFigure{
+\begin{axis}[width=10cm,height=4.5cm,axis lines=left,xmin=0,xmax=6,ymin=0,ymax=2.15,xlabel={递推次数$n$},ylabel={$X_n/R$},legend style={draw=none,at={(.98,.4)},anchor=east}]
+\addplot[Blue,thick,mark=*]coordinates{(1,2)(2,1.6666667)(3,1.625)(4,1.6190476)(5,1.6181818)(6,1.6180556)};\addlegendentry{末端开路}
+\addplot[Ink,dashed,mark=square*]coordinates{(0,0)(1,1)(2,1.5)(3,1.6)(4,1.6153846)(5,1.6176471)(6,1.6179775)};\addlegendentry{末端短路}
+\addplot[TextGray,dotted,domain=0:6]{(1+sqrt(5))/2};\end{axis}
+}{同一正递推从两种有限端接方式夹逼极限；负代数根不满足正电阻网络条件}}
+\newcommand{\FullSixteenDiffusionQ}{\FullSixteenFigure{
+\begin{axis}[width=9cm,height=4.2cm,axis lines=left,xmin=0,xmax=3,ymin=0,ymax=1.1,xlabel={$x/L$},ylabel={$n/n_0$}]
+\addplot[Blue,thick,domain=0:3]{exp(-x)};\node at(axis cs:1.5,.8){等温、非简并、纵向开路};\end{axis}
+}{给定电子浓度沿正$x$下降；开路规定总电流为零，并未单独规定电场为零}}
+\newcommand{\FullSixteenDiffusionS}{\FullSixteenFigure{
+\draw[vector](0,1)--(5,1)node[midway,above]{$J_{\rm drift}=en\mu E_x$};\draw[vector](5,0)--(0,0)node[midway,below]{$J_{\rm diff}=eD\partial_xn<0$};\draw[vector](6,0)--(8,0)node[midway,above]{$E_x>0$};\node at(4,-1.5){电子扩散粒子通量向右，常规扩散电流向左；两类电流相消};
+}{浓度梯度与内建电场产生相反的常规电流；零净电流允许非零电场}}
+\newcommand{\FullSixteenSurfaceS}{\FullSixteenFigure{
+\coordinate(P0)at(0,0);
+\coordinate(P1)at(1.2,0);
+\coordinate(P2)at(2.4,1);
+\coordinate(P3)at(2.4,-1);
+\coordinate(P4)at(3.6,1);
+\coordinate(P5)at(3.6,-1);
+\coordinate(P6)at(4.8,1);
+\coordinate(P7)at(4.8,-1);
+\coordinate(P8)at(6,1);
+\coordinate(P9)at(6,-1);
+\coordinate(P10)at(7.2,1);
+\coordinate(P11)at(7.2,-1);
+\coordinate(P12)at(8.4,1);
+\coordinate(P13)at(8.4,-1);
+\coordinate(P14)at(9.6,0);
+\coordinate(P15)at(10.8,0);
+\draw(P0)--(P1)node[pos=.5,above,fill=white,inner sep=1pt,font=\scriptsize]{$3$};
+\draw(P1)--(P2)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$3$};
+\draw(P1)--(P3)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$6$};
+\draw(P2)--(P4)node[pos=.5,above,fill=white,inner sep=1pt,font=\scriptsize]{$3$};
+\draw(P2)--(P5)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$6$};
+\draw(P4)--(P6)node[pos=.5,above,fill=white,inner sep=1pt,font=\scriptsize]{$6$};
+\draw(P3)--(P5)node[pos=.5,above,fill=white,inner sep=1pt,font=\scriptsize]{$6$};
+\draw(P5)--(P6)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$6$};
+\draw(P5)--(P7)node[pos=.5,above,fill=white,inner sep=1pt,font=\scriptsize]{$6$};
+\draw(P6)--(P8)node[pos=.5,above,fill=white,inner sep=1pt,font=\scriptsize]{$6$};
+\draw(P6)--(P9)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$6$};
+\draw(P7)--(P8)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$6$};
+\draw(P8)--(P10)node[pos=.5,above,fill=white,inner sep=1pt,font=\scriptsize]{$6$};
+\draw(P8)--(P11)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$6$};
+\draw(P10)--(P12)node[pos=.5,above,fill=white,inner sep=1pt,font=\scriptsize]{$3$};
+\draw(P9)--(P11)node[pos=.5,above,fill=white,inner sep=1pt,font=\scriptsize]{$6$};
+\draw(P11)--(P12)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$6$};
+\draw(P11)--(P13)node[pos=.5,above,fill=white,inner sep=1pt,font=\scriptsize]{$6$};
+\draw(P12)--(P14)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$3$};
+\draw(P13)--(P14)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$6$};
+\draw(P14)--(P15)node[pos=.5,above,fill=white,inner sep=1pt,font=\scriptsize]{$3$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P0){$000$\\$1$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P1){$001$\\$a$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P2){$002$\\$b$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P3){$011$\\$d$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P4){$003$\\$c$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P5){$012$\\$e$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P6){$013$\\$f$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P7){$022$\\$g$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P8){$023$\\$1-f$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P9){$113$\\$1-g$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P10){$033$\\$1-c$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P11){$123$\\$1-e$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P12){$133$\\$1-b$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P13){$223$\\$1-d$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P14){$233$\\$1-a$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P15){$333$\\$0$};
+\node at(5.4,-2.3){方框内依次为代表坐标与电势；线的非端点交叉处不连接};
+}{按坐标置换合并后的16类节点；边上数字$m$表示$m$条相同电阻$R$并联，电导为$m/R$}}
+\newcommand{\FullSixteenRhombicS}{\FullSixteenFigure{
+\coordinate(P0)at(0,0);
+\coordinate(P1)at(2,1.2);
+\coordinate(P2)at(4,1.2);
+\coordinate(P3)at(2,-1.2);
+\coordinate(P4)at(4,-1.2);
+\coordinate(P5)at(6,0);
+\coordinate(P6)at(3,-3.3);
+\draw(P0)--(P1)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$3$};
+\draw(P2)--(P1)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$6$};
+\draw(P3)--(P1)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$3$};
+\draw(P2)--(P4)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$3$};
+\draw(P3)--(P4)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$6$};
+\draw(P5)--(P4)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$3$};
+\draw(P6)--(P0)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$1$};
+\draw(P6)--(P2)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$3$};
+\draw(P6)--(P3)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$3$};
+\draw(P6)--(P5)node[pos=.32,above,fill=white,inner sep=1pt,font=\scriptsize]{$1$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P0){源端$1$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P1){$f$\\$19/30$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P2){$c$\\$8/15$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P3){$1-c$\\$7/15$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P4){$1-f$\\$11/30$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P5){汇端$0$};
+\node[draw,fill=white,inner sep=2pt,font=\footnotesize,align=center]at(P6){体心$1/2$};
+\node at(3,2.4){每条实际支路为$R$，图边数字$m$对应电导$m/R$};
+}{32条实际电阻按对称类合并；每条图边的数字给并联条数，中心与六个对称类的连接全部保留}}
+\newcommand{\FullSixteenChargingSigns}{\FullSixteenFigure{
+\FullSixteenSource{0}{3\,\mathrm V}\FullSixteenSource{6}{1\,\mathrm V}\coordinate(A)at(0,1.4);\coordinate(B)at(0,3);\coordinate(C)at(6,1.4);\coordinate(D)at(6,3);\FullSixteenRes{A}{B}{1\,\Omega}\FullSixteenRes{C}{D}{9\,\Omega}\draw(0,3)--(6,3)(0,0)--(6,0);\node[above]at(3,3){$2.8\,\mathrm V$};\node[below]at(3,0){$0\,\mathrm V$};\draw[component](.7,2.8)--(.7,1.4)node[midway,right]{$-0.2\,\mathrm A$};\draw[component](6.7,2.8)--(6.7,1.4)node[midway,right]{$+0.2\,\mathrm A$};
+}{两支路都以向下为关联电流正方向；左源输出端口功率0.56W，右源吸收相同端口功率}}
+\renewcommand{\ChSixteenChargingSigns}{\FullSixteenChargingSigns}

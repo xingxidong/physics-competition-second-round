@@ -1,0 +1,86 @@
+\section{从电磁模态到黑体光子}
+\subsection{两个物理偏振怎样进入态密度}
+在周期盒$V=L_xL_yL_z$内，$k_i=2\pi n_i/L_i$，
+$\omega=c|k|$。源外可选辐射规范，使$k\cdot A=0$，只剩两个横向偏振。
+与类光$k^\mu$平行的四势可为纯规范、$E=B=0$；它不是一个额外可计数的物理“横光子”。
+任意Lorentz变换后可能还需补规范变换恢复选定规范，不能把三条势基矢各自永不混合当作物理结论。
+
+每个独立实正则模对应一个谐振子。
+若用复Fourier系数，实场要求$q_{-k}=q_k^*$；应避免把这对再重复计数。
+在整个$k$空间计数两种偏振，球壳给
+\[
+ G(\omega)=2\,\frac{V}{(2\pi)^3}\frac{4\pi}{3}(\omega/c)^3,\qquad
+ g(\omega)=\frac1V\frac{\dd G}{\dd\omega}
+ =\frac{\omega^2}{\pi^2c^3}.
+\]
+波矢离散是边界条件的结果；模能量量子化是另一层物理假设，两者不能等同。
+\Qfig{t03}{
+\foreach \x in {0,1,2,3}{\foreach \y in {0,1,2,3}{\fill[TextGray](\x,\y)circle(1pt);}}
+\draw[DeepBlue](1.5,1.5)circle(1.2);
+\draw[DeepBlue,dashed](1.5,1.5)circle(1.4);
+\node[right,align=left]at(4,1.7){壳体积$4\pi k^2\dd k$\\每格体积$(2\pi)^3/V$\\每点两个偏振};
+}{盒中离散点在大体积下化为连续态密度，图作二维截面示意。}
+
+经典等分配给每模$k_BT$，使$\int_0^\infty g(\omega)k_BT\,\dd\omega$发散。
+量子模的能级$(n+\tfrac12)\hbar\omega$，扣除与温度无关的真空零点项后，
+$Z=(1-\e^{-\beta\hbar\omega})^{-1}$，
+$\bar\varepsilon=\hbar\omega/(\e^{\beta\hbar\omega}-1)$。
+由此得到
+\[
+ u_\omega=\frac{\hbar\omega^3}{\pi^2c^3(\e^{\hbar\omega/(k_BT)}-1)},\quad
+ u=a_{\rm rad}T^4,\quad
+ a_{\rm rad}=\frac{\pi^2k_B^4}{15\hbar^3c^3},\quad
+ p=\frac u3,\quad j_{\rm out}=\frac{cu}{4}.
+\]
+各向同性辐射每单位立体角携能密度$u/(4\pi)$。
+垂直于$x$面的动量通量是
+\[
+ p=\frac{u}{4\pi}\int_{4\pi}\cos^2\theta\,\dd\Omega
+ =\frac{u}{4\pi}\frac{4\pi}{3}=\frac u3 .
+\]
+只累计向外半球的能量通量则为
+\[
+ j_{\rm out}=\frac{cu}{4\pi}\int_0^{2\pi}\dd\varphi
+ \int_0^{\pi/2}\cos\theta\sin\theta\,\dd\theta=\frac{cu}{4}.
+\]
+二者的积分区域和角权重不同。
+$\sigma_{\rm SB}=ca_{\rm rad}/4$由此确定。
+小$x=\hbar\omega/(k_BT)$时，
+$\bar\varepsilon=k_BT(1-x/2+x^2/12-x^4/720+\cdots)$；
+这些系数由生成函数逐阶比较得到，高温极限首先恢复经典等分配。
+
+\subsection{热谱积分与偶数泽塔值}
+展开$(\e^x-1)^{-1}=\sum_{m\ge1}\e^{-mx}$，
+对$s>1$由非负项单调收敛可交换和与积分，得
+$\int_0^\infty x^{s-1}/(\e^x-1)\dd x=\Gamma(s)\zeta(s)$。
+原件的余切展开可以用更适合估计的半整数方形围道证明：
+在围道上$\pi\cot\pi w$一致有界，核$z/[w(w-z)]$为$O(|w|^{-2})$，
+围道长为$O(|w|)$，边界积分趋零。
+对整数极点与$w=z,0$求留数，得到
+\[
+ \pi\cot\pi z=\frac1z+
+ \sum_{m=1}^\infty\left(\frac1{z-m}+\frac1{z+m}\right).
+\]
+两极点必须成对求和，才能有$O(m^{-2})$的收敛。
+对$|z|<1$展开右侧，与
+$t/(\e^t-1)=\sum B_nt^n/n!$比较系数，便得
+$\zeta(2n)=(-1)^{n+1}(2\pi)^{2n}B_{2n}/[2(2n)!]$。
+于是$\zeta(4)=\pi^4/90$，$\Gamma(4)=6$，
+热谱积分为$\pi^4/15$，返回上面的$a_{\rm rad}$。
+\Qfig{t04}{
+\draw[->](-2.2,0)--(2.4,0)node[right]{$\Re w$};
+\draw[->](0,-1.6)--(0,1.8)node[above]{$\Im w$};
+\draw[DeepBlue](-1.5,-1.2)rectangle(1.5,1.2);
+\foreach \x in {-1,0,1}{\fill(\x,0)circle(1.6pt);}
+\fill[DeepBlue](.4,.5)circle(1.5pt)node[right]{$z$};
+\node[right]at(2,.9){边界避开整数极点};
+}{余切的极点成对累计；方形围道的边在半整数处，估计不依赖穿过实轴的危险小邻域。}
+
+一个模中“一个光子的偏振叠加”
+$\lambda|x,1\rangle+\mu|y,1\rangle$要求$|\lambda|^2+|\mu|^2=1$。
+把态矢乘$n$不会产生$n$光子态；归一化后仍是原来的态。
+一个方向偏振片的投影结果先是未归一化振幅，模方给通过概率；
+已知通过后的条件态还应重新归一化。
+光子满足$E=\hbar\omega,p=E/c$；光电效应的能量阈值和Compton散射的反冲，
+均需要能量与动量共同守恒，不能只用经典连续吸收图景解释。
+\input{advanced/h6-e05.tex}

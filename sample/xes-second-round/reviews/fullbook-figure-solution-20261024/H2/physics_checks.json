@@ -1,0 +1,480 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "ST_temperature",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ST_pressure",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ST_chemical_potential",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ST_extensivity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "response_ratio",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "vdW_critical_slope",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "vdW_critical_curvature",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "vdW_pc",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "vdW_internal_energy",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "surface_energy_and_work",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "surface_excess_heat",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "gravity_heat_from_variance_0.05",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "gravity_Maxwell_height_0.05",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "gravity_monotone_0.05",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "gravity_heat_from_variance_0.5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "gravity_Maxwell_height_0.5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "gravity_monotone_0.5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "gravity_heat_from_variance_2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "gravity_Maxwell_height_2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "gravity_monotone_2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "gravity_heat_from_variance_8",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "gravity_Maxwell_height_8",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "gravity_monotone_8",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "gravity_zero_field",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "gravity_strong_field",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ball_inconsistent_cycle",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ball_weak_field_coefficient",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "superconductor_entropy",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "superconductor_jump",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "superconductor_latent_endpoint",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Weiss_susceptibility_1.2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Weiss_susceptibility_2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Weiss_susceptibility_4",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Weiss_critical_exponent_0.001",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Weiss_critical_exponent_0.0001",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Landau_global_equal_minima",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Landau_nonzero_stationary",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Liouville_volume",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Hamiltonian_symplectic",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "fine_grained_Gaussian_entropy",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "shell_entropy_bound_[0.1, 0.2, 0.3, 0.4]",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "shell_entropy_bound_[0, 0.1, 0.1, 0.8]",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "DOS_d1_relFalse",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "DOS_d1_relTrue",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "DOS_d2_relFalse",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "DOS_d2_relTrue",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "DOS_d3_relFalse",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "DOS_d3_relTrue",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "classical_Gaussian_0.4",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ultrarel_partition_0.4",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "classical_Gaussian_2.0",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ultrarel_partition_2.0",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "oscillator_energy_0.2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "oscillator_heat_variance_0.2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "oscillator_energy_1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "oscillator_heat_variance_1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "oscillator_energy_5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "oscillator_heat_variance_5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "rotor_orientation_volume",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "dipole_integral_0.05",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "dipole_integral_1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "dipole_integral_4",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Bose_geometric_occupation_0.1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Fermi_two_state_occupation_0.1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Bose_geometric_occupation_0.7",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Fermi_two_state_occupation_0.7",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Sommerfeld_fixedN_mu_0.01",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Sommerfeld_fixedN_U_0.01",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Sommerfeld_fixedN_mu_0.02",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Sommerfeld_fixedN_U_0.02",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "BEC_critical_heat",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "BEC_heat_number_constraint_0.2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "BEC_polylog_integral_0.2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "BEC_heat_number_constraint_0.7",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "BEC_polylog_integral_0.7",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "weak_quantum_pressure_eta1_y0.003",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "weak_quantum_mu_eta1_y0.003",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "weak_vdW_coefficient_eta1_y0.003",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "weak_quantum_pressure_eta1_y0.008",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "weak_quantum_mu_eta1_y0.008",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "weak_vdW_coefficient_eta1_y0.008",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "weak_quantum_pressure_eta-1_y0.003",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "weak_quantum_mu_eta-1_y0.003",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "weak_vdW_coefficient_eta-1_y0.003",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "weak_quantum_pressure_eta-1_y0.008",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "weak_quantum_mu_eta-1_y0.008",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "weak_vdW_coefficient_eta-1_y0.008",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "count": 87,
+  "source_tex_sha256": {
+    "h2-classical.tex": "ca39d8db4685aaf9291786e08246c1b5aec1d564c58691868b6f6de5a0dec6a0",
+    "h2-diagrams.tex": "e993f1f68b66d4d8875b2ef1c9d32bd4a8aafc6caed5b7b1cbe10a2491558723",
+    "h2-e01.tex": "42f870f422938df9c2d16d7e1d31ddea3b145eba997f7832c8d37c86280941a3",
+    "h2-e02.tex": "146040a70a95c0fa6a03b902bc3c54cbf1111dab499b4c2faddcdc18b41c49f5",
+    "h2-e03.tex": "2db0b011dab855ff7ade422ccabe89baa0db3791a2cb06d64513954459b0a3c6",
+    "h2-e04.tex": "01543a265d7cc3704df9573a1ca4d79eb06c002c7e2fd170fd9fb234618e4423",
+    "h2-e05.tex": "6bf583e4e5ea703692ee3474b3415a31d5eaa91896ad810ed6ce5a1e4f632de2",
+    "h2-e06.tex": "3ec0d0b2af3a5a4da1d9122cb59559481b235fbde35d442078bf5997ad95cbe3",
+    "h2-e07.tex": "e0c96b282a1c8e1309b36f549d856e05ef22f70486b96e0c5605baa898e3045c",
+    "h2-e08.tex": "8e8facfab5482af1f42c60714c8b52ba2df29a236cbf5861885ccc96818b1e95",
+    "h2-e09.tex": "ac8438433b7c9f147a5661f1698c4e42df433fc9787b924ad6469df46a3ad2fc",
+    "h2-e10.tex": "ba1e1965b20640437edf2d79e6f10b627a31e9ef7f50bbc74dd2b7f04124840c",
+    "h2-e11.tex": "0e070399a79326fca75eb3a2a43bc7d7fef6d41d6444e098d6e6710fa3ca6871",
+    "h2-e12.tex": "554bb83eb2763ec7132f1874323ac1f4cd01a864b6b3d931937eace159b6c97c",
+    "h2-ensembles.tex": "3b46f3b344bd79c5c16996e31c858219f297ed99a3b52bd4d5e9853508211450",
+    "h2-foundations.tex": "4371e85d2d26d4c3885c1a80a78d3b2bdff25d8b9190370900893bd0ec4bfe6b",
+    "h2-functions.tex": "ee59b271e6072c1908181b69245bcbe9b6a03e8eb92e9c7529cd80a844bf3027",
+    "h2-p01.tex": "446cbc620b2e64f96cbf54b4eb1d837b3cb30b9a2b852d91f62d005015c63432",
+    "h2-p02.tex": "0036097ad3734366cdbf3d955d586be6362c078a1efe6ab14e2716dfaa234630",
+    "h2-p03.tex": "350c8aa2c620cbeb5d3bea2198012ed57db8a75b30b402629238e2e6acb2f0d9",
+    "h2-p04.tex": "531d0e79eedc0992d5b55c91642768906de25e0251be15fbbba65bf3848ccd0c",
+    "h2-p05.tex": "7812a09a8c7a50890b5abf2cdbec7697a54293bbcf0791e87033fb19a2795845",
+    "h2-p06.tex": "19bc60cf9a62a8f29140e199852e6c0e93f73777691ce447200b820a373c99af",
+    "h2-p07.tex": "e05b1e30c543ee41f1ac946223e1001da2b5a387eebd659cefe04f2de9959ef5",
+    "h2-p08.tex": "2ef0bfb2b5385f419385ababc18f58154650179818af707587122e29afb07e97",
+    "h2-p09.tex": "287fb0be4587c02e0f7aeb704803fe641d205098ef24bc83abe1bed205780e20",
+    "h2-p10.tex": "eff6e09a3c23c5f9d9fd2d9636a40cbd4d350e97678e20ae2b2078bcffecd1ac",
+    "h2-p11.tex": "a7789537f4a53a5a488eb7458e4bc7406ded4f8ea8a560006c6fd5026fd857f2",
+    "h2-p12.tex": "88a0fecaee4bf201747a4c2bebf8cce8f3504a271b070d5d6914aaaf83617600",
+    "h2-p13.tex": "69f9888976abe3d0694e993a030abea7bcc147332d6c6afa385a2492bf56f8ae",
+    "h2-p14.tex": "c093319d9d0ea4e425a07504e458b64631e1d9878e4222d455b386b2b2824741",
+    "h2-p15.tex": "dcc4a86640994a239d27e3c2d72ed33fd53c96cff64682a9c74282df9ac25402",
+    "h2-phase.tex": "240ab3cd1012f29070e819b62a9490f184e92ce58df9d7722bdffa71032f1c83",
+    "h2-practice.tex": "34916b838f2214927d605146024690ef9505ba08c433abd21df8c01ae845d79e",
+    "h2-quantum.tex": "13191799a58119bc7dd524a469029c552dd73e5c26c712bd950370496a0b3db2",
+    "h2-special.tex": "35b4e256768ee1dcf1e1064ad13c13c5cbc5157a6e3a553a467ffc6edddc3cdf",
+    "h2.tex": "5d6118fcfe79b3bee51f15c8e6dafdc0e9e614c59c13a56fec2db710fe45d718"
+  }
+}

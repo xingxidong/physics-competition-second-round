@@ -1,0 +1,143 @@
+% 全书复核：所有新增图均为可编辑 TikZ；图号在 caption 文字段落内绑定。
+\newcommand{\FullNineBindNextFigure}[1]{\gdef\FullNinePendingLabel{#1}%
+\xdef\FullNineExpectedNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullNineOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullNineOriginalCaption{#1%
+\ifdefined\FullNinePendingLabel\ifnum\value{figure}=\FullNineExpectedNumber\relax
+\label{\FullNinePendingLabel}\fi\fi}}
+\newcommand{\FullNineFig}[2]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[font=\small,>=Latex]#1\end{tikzpicture}\bookcaption{#2}\end{minipage}\par\smallskip}
+\newcommand{\FullNineLoadQ}{\FullNineFig{
+\draw[thick](0,0)--(5,0);\draw[thick](0,2)--(5,2);\draw[thick](0,0)--(0,2);\draw[fill=RuleGray](2.5,0)rectangle(2.65,2);
+\node[align=center]at(1.2,1){$p_0,V_0,T_0$\\绝热气体};\draw[vector](4.8,1.3)--(2.8,1.3)node[midway,above]{$F=50\,\mathrm N$};
+\draw[component](4.8,.6)--(2.8,.6)node[midway,below]{$p_0S$};\node at(2.5,-.6){受力面积 $S=4\,\mathrm{cm^2}$，恒外载突然增加};
+}{两项向内外载必须一起计入外界做功；中间活塞可加速。}}
+\newcommand{\FullNinePolyQ}{\FullNineFig{
+\draw[axis](0,0)--(4.8,0)node[right]{$V/V_0$};\draw[axis](0,0)--(0,2.7)node[above]{$p/p_0$};
+\draw[curve,domain=1:2,samples=60]plot({2*\x},{2/(\x)^1.2});\draw[guide](2,0)--(2,2)--(0,2);\draw[guide](4,0)--(4,{2/2^1.2});
+\node[below]at(2,0){$1$};\node[below]at(4,0){$2$};\node[left]at(0,2){$1$};\node[above]at(2.5,2.4){$T_0=300\,\mathrm K,\quad n=6/5$};
+}{题设只指定实线多方路径；温度和热量的符号由第一定律求出。}}
+\newcommand{\FullNineNozzleQ}{\FullNineFig{
+\draw[thick](-4,1.1)--(-2,1.1)..controls(-.5,1.1)and(1,.45)..(3,.45);\draw[thick](-4,-1.1)--(-2,-1.1)..controls(-.5,-1.1)and(1,-.45)..(3,-.45);
+\node[align=center]at(-2.5,0){气源近静止\\$T_s,p_s$};\draw[vector](-.8,0)--(1.8,0);\draw[thick](2.7,-.45)--(2.7,.45);
+\node[right,align=left]at(3.4,0){出口 $S_e$\\$\mathrm{Ma}_e=0.80$};\node at(0,-1.75){水平、绝热、光滑，无轴功和激波};
+}{出口马赫数使用当地静温定义；气源状态给出本流动的停滞状态。}}
+\newcommand{\FullNineRandomQ}{\FullNineFig{
+\draw[thick](-2,-.8)rectangle(2,.8);\foreach\x/\y/\dx/\dy in{-1.3/.3/.3/.3,-.6/-.3/-.3/.1,.4/.3/.2/-.3,1.3/-.2/-.3/-.3}{\draw[component](\x,\y)--++(\dx,\dy);}
+\draw[vector](2.4,0)--(4,0)node[midway,above]{$u=20\,\mathrm{m/s}$};\node at(0,1.4){$1\,\mathrm{mol}$ He，质心系温度 $300\,\mathrm K$};\node at(0,-1.5){小箭头为随机速度 $\vect c_i$，整团另有速度 $\vect u$};
+}{分子的实验室速度为两种运动之和；有序流动动能单独列出。}}
+\newcommand{\FullNineCvQ}{\FullNineFig{
+\draw[axis](0,0)--(4.8,0)node[right]{$T/(300\,\mathrm K)$};\draw[axis](0,0)--(0,3.1)node[above]{$C_{V,m}/R$};
+\draw[curve](2,2)--(4,2.5);\draw[guide](2,0)--(2,2)--(0,2);\draw[guide](4,0)--(4,2.5)--(0,2.5);
+\node[below]at(2,0){$1$};\node[below]at(4,0){$2$};\node[left]at(0,2){$2$};\node[left]at(0,2.5){$5/2$};\node at(2.7,-.8){热容随温度连续变化，不能取一个固定 $\gamma$};
+}{给定曲线决定内能积分；同一温区的等容和绝热过程需分别求热与功。}}
+\newcommand{\FullNineMixQ}{\FullNineFig{
+\draw[thick](-3,-.8)rectangle(3,.8);\draw[fill=RuleGray](3,-.8)rectangle(3.15,.8);\node[align=center]at(0,0){共同温度 $T_0$，共同体积 $V_0$\\He:$\mathrm N_2=1:2$};
+\draw[vector](4.4,0)--(3.3,0);\node at(0,1.4){混合物整体绝热，小幅压缩};\node at(0,-1.5){$V_f=0.99V_0$；各组分继续相互碰撞};
+}{两种气体已混在同一室内；活塞压缩的是共同体积。}}
+\newcommand{\FullNineWorkQ}{\FullNineFig{
+\draw[thick](-2,-1.1)rectangle(2,1.1);\node at(0,-.6){$2\,\mathrm{mol}$ 双原子气体};\draw[thick](-.8,0)--(-.8,1.8);\draw[thick](-.8,0)ellipse(.5 and .13);
+\draw[decorate,decoration={zigzag,segment length=4pt,amplitude=2pt}](.5,.4)--(1.4,.4);\draw[thick](.5,.4)--(.5,1.8);\draw[thick](1.4,.4)--(1.4,1.8);
+\draw[vector](-3.4,1.1)--(-2.2,1.1)node[midway,above]{$Mgh$};\node[above]at(1,1.9){外电源 $I^2r_et$};\node at(0,-1.7){刚性绝热边界包围气体、搅拌器和电热丝};
+}{输入轴功与电功的路径不同，两者都穿过所示整体边界。}}
+\newcommand{\FullNineSphereQ}{\FullNineFig{
+\draw[curve,fill=PaleGold](0,0)circle(1);\draw[<->](0,0)--(1,0)node[midway,above]{$r$};\draw[vector](.7,.7)--(1.4,1.4);\draw[vector](-.7,.7)--(-1.4,1.4);\draw[vector](0,-1)--(0,-1.8);
+\node[right,align=left]at(2,0){$\rho_s,c_s,\varepsilon$\\球内均温 $T(t)$\\外包围面 $T_e\simeq0$};
+}{球的储能按体积计算，辐射功率按表面积计算。}}
+\newcommand{\FullNineAtmosQ}{\FullNineFig{
+\draw[axis](0,0)--(4.3,0)node[right]{$T$};\draw[axis](0,0)--(0,3)node[above]{$z$};\draw[curve](3.5,0)--(2.2,2.4);\draw[guide](0,2.4)--(2.2,2.4)--(2.2,0);
+\node[below]at(3.5,0){$288\,\mathrm K$};\node[below]at(2.2,0){$276\,\mathrm K$};\node[left]at(0,2.4){$2\,\mathrm{km}$};\draw[thick](.45,-.08)--(.55,.08);\draw[thick](.6,-.08)--(.7,.08);
+\node[right,text width=3.7cm]at(4.9,1.4){环境：$\Gamma=6.0\,\mathrm{K/km}$\\气团：微扰中近似绝热\\同高比较时压强迅速相等};
+}{环境递减率由两个实际温度点确定，横轴低温区间省略；气团的温度响应须另外求出。}}
+\newcommand{\FullNineAreaQ}{\FullNineFig{
+\foreach\x/\ma in{-2.5/0.30,2.5/1.50}{\begin{scope}[xshift=\x cm]\draw[curve](-1.7,.7)--(1.7,.6);\draw[curve](-1.7,-.7)--(1.7,-.6);\draw[vector](-1,0)--(1,0);\node at(0,1.3){$\mathrm{Ma}=\ma$};\node at(0,-1.3){$\dd S/S=-0.01$};\end{scope}}
+}{两处均为小幅收缩，图中形变放大；两种初始马赫数须分别代入动力学关系。}}
+\newcommand{\FullNinePitotQ}{\FullNineFig{
+\draw[vector](-3,0)--(-1.3,0)node[midway,above]{$u,\ p,\rho$};\draw[thick](-.8,-.18)--(.5,-.18)--(.5,1.5);\draw[thick](-.8,.18)--(.15,.18)--(.15,1.5);
+\fill(-.8,0)circle(2pt);\node[below]at(-.8,-.4){停滞点 $u=0$};\node[right]at(.8,1.2){测得 $p_0$};\node at(0,-1.2){$\mathrm{Ma}=0.40$；按等熵方式停住};
+}{来流的静压与迎流口的停滞压不同；比较两种估计时须采用同一误差分母。}}
+\newcommand{\FullNineFillQ}{\FullNineFig{
+\node[draw,minimum width=2.4cm,minimum height=1.5cm,align=center](A)at(-2.6,0){大气源\\$p_s,T_s$};\node[draw,minimum width=3.4cm,minimum height=2cm,align=center](B)at(2.3,0){刚性绝热罐 $V_c$\\初始 $p_i=p_s/2,T_s$};
+\draw[vector](A)--node[above]{阀}(B);\node at(0,-1.7){补气至最终压强 $p_s$，气源温度保持不变};
+}{初始罐内已有物质和内能；输入焓只乘新增物质量。}}
+\newcommand{\FullNineLoadS}{\FullNineFig{
+\draw[axis](0,0)--(5,0)node[right]{$V/V_0$};\draw[axis](0,0)--(0,3)node[above]{$p/p_0$};\fill[Blue!10]({4*38/63},0)rectangle(4,2.25);\draw[curve]({4*38/63},2.25)--(4,2.25);
+\fill(4,1)circle(2pt)node[right]{初态};\fill({4*38/63},2.25)circle(2pt)node[left]{末态};\draw[guide](4,1)--(4,0);
+\node[below]at(4,0){$1$};\node[below]at({4*38/63},0){$38/63$};\node[left]at(0,2.25){$P/p_0=2.25$};\node at(2.5,-.9){阴影为外界输入功 $P(V_0-V_f)$};
+}{横线表示恒定外载，两个圆点才是初末气体平衡态；未把中间过程画成准静态路径。}}
+\newcommand{\FullNineNozzleS}{\FullNineFig{
+\draw[axis](0,0)--(4.4,0)node[right]{$u_e^2/(2h_s)$};\draw[axis](0,0)--(0,3.5)node[above]{$h_e/h_s$};\draw[curve](0,3)--(3,0);\fill(.340426,2.659574)circle(2pt);\draw[guide](.340426,0)--(.340426,2.659574)--(0,2.659574);
+\node[left]at(0,3){$1$};\node[below]at(3,0){$1$};\node[right]at(.7,2.5){$\mathrm{Ma}_e=0.80$};\node at(2.4,-.8){$h_e+u_e^2/2=h_s$，焓基准取 $h=c_pT$};
+}{两轴用同一气源焓归一化；出口点的焓份额为 $1/1.128$。}}
+\newcommand{\FullNinePathsS}{\FullNineFig{
+\draw[axis](0,0)--(4.8,0)node[right]{$V/V_0$};\draw[axis](0,0)--(0,4.7)node[above]{$p/p_0$};\fill[Blue!15](2,2)rectangle(4,4);
+\draw[vector](2,2)--(4,2);\draw[vector](4,2)--(4,4);\draw[component](2,2)--(2,4);\draw[component](2,4)--(4,4);
+\node[left]at(2,2){$A$};\node[right]at(4,4){$B$};\node at(3,3){$\Delta W$};\node[left]at(0,2){$1$};\node[left]at(0,4){$2$};\node[below]at(2,0){$1$};\node[below]at(4,0){$2$};
+}{两路径间阴影矩形给出功差；纵横刻度均按真实倍数绘制。}}
+\newcommand{\FullNineRandomS}{\FullNineFig{
+\node[draw,align=center,minimum width=3cm](A)at(-2.5,0){初态\\$U_i=3741.3\,\mathrm J$\\$K_i=0.800\,\mathrm J$};\node[draw,align=center,minimum width=3cm](B)at(2.5,0){停止后\\$U_f=3742.1\,\mathrm J$\\$K_f=0$};\draw[vector](A)--node[above]{$K\to U$}(B);
+\node at(0,-1.6){$\sum_i m_i\vect c_i=0$ 使速度平方展开的交叉项消失};
+}{总能量保持不变，停止前后的区别在整体动能与随机平动内能的分配。}}
+\newcommand{\FullNineCvS}{\FullNineFig{
+\draw[axis](0,0)--(4.7,0)node[right]{$V/V_i$};\draw[axis](0,0)--(0,3.5)node[above]{$T/(300\,\mathrm K)$};
+\draw[curve,domain=1:2,samples=70,variable=\q]plot({4*(\q)^(-1.5)*exp(-.5*(\q-1))},{1.5*\q});\draw[guide]({4*2^(-1.5)*exp(-.5)},0)--({4*2^(-1.5)*exp(-.5)},3)--(0,3);
+\node[below]at(4,0){$1$};\node[left]at(0,1.5){$1$};\node[left]at(0,3){$2$};\node[below]at(.858,0){$0.2144$};\node at(2.5,2.8){绝热压缩};
+}{曲线由变热容的积分关系生成，末体积不是某个固定绝热指数的幂律结果。}}
+\newcommand{\FullNineMixS}{\FullNineFig{
+\draw[axis](0,0)--(4.5,0)node[right]{$100(1-V/V_0)$};\draw[axis](0,0)--(0,2.5)node[above]{$100(T/T_0-1)$};
+% 三阶展开避免绘图定点运算的近数相减，纵轴百分数的截断误差小于 3e-7。
+\draw[curve,domain=0:1,samples=50]plot({3*\x},{4*((6/13)*\x+(6/13)*(19/13)/200*(\x)^2+(6/13)*(19/13)*(32/13)/600/100*(\x)^3)});
+\draw[guide](3,0)--(3,{4*100*(.99^(-6/13)-1)});\node[below]at(3,0){$1$};\node[left]at(0,{4*100*(.99^(-6/13)-1)}){$0.4649$};
+\node[right,text width=4cm]at(5,1.8){两组分共享同一温升\\$T_f=301.395\,\mathrm K$\\$p_{\rm He}:p_{\rm N_2}=1:2$};
+\node at(2.6,-.9){两轴直接标出局部相对变化的百分数};
+}{各组分具有共同温升；分压依摩尔分数分配，不使用两个互不相容的温度。}}
+\newcommand{\FullNineStepsS}{\FullNineFig{
+\draw[axis](0,0)--(5.6,0);\draw[axis](0,0)--(0,3.1)node[above]{$W/(p_0V_0)$};
+\foreach\x/\w/\txt in{1/0.535714/一级,2.8/0.663265/两级,4.6/0.817625/可逆极限}{\fill[Blue!15](\x-.4,0)rectangle(\x+.4,{3*\w});\node[above]at(\x,{3*\w}){$\w$};\node[below]at(\x,0){\txt};}
+\node[left]at(0,3){$1$};
+}{同一初态和末压下，阶段越细，终温越低，整体对外功越大。}}
+\newcommand{\FullNineWorkS}{\FullNineFig{
+\node[draw,minimum width=3.5cm,minimum height=1cm](C)at(0,0){$\Delta U=219.6\,\mathrm J$};\draw[vector](-4.6,.5)--(-1.85,.5)node[midway,above]{轴功 $19.6\,\mathrm J$};\draw[vector](4.6,-.3)--(1.85,-.3)node[midway,below]{电功 $200\,\mathrm J$};\node at(0,-1.6){整体边界：$Q=0,\quad W=-219.6\,\mathrm J$};
+}{箭头都指向包括内部部件的整体；温升由同一份总内能增加决定。}}
+\newcommand{\FullNineSpringS}{\FullNineFig{
+\draw[very thick](0,0)--(3,0);\draw[fill=RuleGray](0,1.2)rectangle(3,1.35);\draw[guide](0,2.2)--(3,2.2);\draw[vector](1,1.2)--(1,2)node[left]{$pS$};\draw[component](2,2.2)--(2,1.4)node[right]{$kh$};\draw[<->](3.6,0)--(3.6,1.2)node[midway,right]{$h$};
+\node at(1.5,-.6){$pS=kh,\quad \nu RT=kh^2$};\node at(1.5,-1.3){$\Delta U=(C_{V,m}/R)k\Delta(h^2),\quad\Delta E_s=\tfrac12k\Delta(h^2)$};
+}{先由同一高度的力学平衡连接温度与弹簧压缩，再将输入能量分配到两项储能。}}
+\newcommand{\FullNineSphereS}{\FullNineFig{
+\draw[axis](0,0)--(5,0)node[right]{$t/t_c$};\draw[axis](0,0)--(0,2.7)node[above]{$T/T_0$};\draw[curve,domain=0:4.5,samples=70]plot(\x,{2*(1+\x)^(-1/3)});\draw[guide,domain=0:4.5,samples=70]plot(\x,{2*(1+\x/2)^(-1/3)});
+\node[left]at(0,2){$1$};\draw[thin](4.5,{2*5.5^(-1/3)})--(4.8,1.05)node[right]{$r$};\draw[thin](4.5,{2*3.25^(-1/3)})--(4.8,1.65)node[right]{$2r$};\node at(2.5,-.8){$t_c=\rho_sc_sr/(9\varepsilon\sigma T_0^3)$，两曲线共用此时间单位};
+}{半径加倍使冷却时间尺度加倍；同一温度处的小球降温速率与半径成反比。}}
+\newcommand{\FullNineAtmosS}{\FullNineFig{
+\draw[axis](0,0)--(5.3,0);\node[below]at(5.2,-.15){$t/P_B$};\draw[axis](0,-1.3)--(0,1.5)node[above]{$\xi/\xi_0$};\draw[curve,domain=0:4.8,samples=100]plot(\x,{cos(90*\x)});
+\node[below]at(4,0){$1$};\node[left]at(0,1){$1$};\node at(2.7,-1.9){$N_B^2>0,\quad P_B\simeq555\,\mathrm s$};
+\node[right,text width=4.2cm]at(6.6,.4){上移气团更冷、更密\\$T_p-T_e$\\$=(\Gamma-\Gamma_d)\xi<0$\\回复加速度 $-N_B^2\xi$};
+}{曲线只表示忽略混合和阻力的局部小振动；周期对应一个完整余弦周期。}}
+\newcommand{\FullNineAreaS}{\FullNineFig{
+\node at(-4.2,1.7){$\mathrm{Ma}$};\node at(-1.3,1.7){$\dd u/u$};\node at(1.3,1.7){$\dd p/p$};\node at(4.1,1.7){$\dd T/T$};\draw[thin](-5,1.25)--(5.3,1.25);
+\foreach\areaPlotY/\areaMach/\areaDeltaU/\areaDeltaP/\areaDeltaT in{.7/0.30/+1.099/-0.1385/-0.03956,-.5/1.50/-0.800/+2.520/+0.720}{\begin{scope}[yshift=\areaPlotY cm]\node at(-4.2,0){$\areaMach$};\node at(-1.3,0){$\areaDeltaU\%$};\node at(1.3,0){$\areaDeltaP\%$};\node at(4.1,0){$\areaDeltaT\%$};\end{scope}}
+}{把同一收缩量分别映射到速度、压强和温度；每行的三项还须满足连续性。}}
+\newcommand{\FullNinePitotS}{\FullNineFig{
+\draw[axis](0,0)--(5.2,0)node[right]{$\mathrm{Ma}$};\draw[axis](0,0)--(0,3)node[above]{$(p_0-p)/p$};\draw[curve,domain=0:.8,samples=70]plot({6*\x},{5*((1+.2*(\x)^2)^3.5-1)});\draw[guide,domain=0:.8,samples=70]plot({6*\x},{5*.7*(\x)^2});\draw[guide](2.4,0)--(2.4,{5*((1+.2*.4^2)^3.5-1)});\node[below]at(2.4,0){$0.40$};
+\node[right]at(4.4,2.8){等熵};\node[right]at(4.8,2){不可压缩估计};\node at(2.8,-.8){正的四阶修正使准确停滞压强更高};
+}{纵轴画较小的压强增量以显示差别；题目所问相对误差仍以完整停滞压强为分母。}}
+\newcommand{\FullNineFillS}{\FullNineFig{
+\node[draw,minimum width=3cm,minimum height=1cm,align=center](C)at(0,0){罐内储能增加\\$U_f-U_i$};\draw[vector](-4.7,0)--(-1.7,0)node[midway,above]{$(\nu_f-\nu_i)C_{p,m}T_s$};\node[right,text width=3.7cm]at(2,0){$T_f=350\,\mathrm K$\\$\nu_f=\nu_i+\nu_{\rm in}$\\刚性壁面不做功};\node at(0,-1.6){初始储能保留；气源输入按新增粒子计入};
+}{入口能量包括推动功；罐内储能用内能，入口输运用焓。}}
+\newcommand{\FullNinePistonS}{\FullNineFig{
+\draw[fill=RuleGray](-1.3,0)rectangle(1.3,.15);\draw[guide](-1.3,.75)--(1.3,.75);\draw[<->](1.7,0)--(1.7,.75)node[midway,right]{$x>0$};\draw[component](0,.05)--(0,-1.1)node[right]{$S\delta p<0$};
+\node[right,text width=4.4cm]at(3,0){$\delta V=Sx$\\$\delta p=-\gamma p_*Sx/V_*$\\$k_{\rm gas}=\gamma p_*S^2/V_*$};\node at(0,1.5){图中只画相对平衡态新增的力};
+}{活塞上移使压强降低，新增合力向下；恒外压和重力已在平衡式中相消。}}
+\newcommand{\FullNineShellS}{\FullNineFig{
+\node[draw,circle,minimum size=1.1cm](A)at(-3,0){$T$};\node[draw,minimum width=2cm,minimum height=1cm](B)at(0,0){$T_s$};\node[draw,minimum width=1.5cm,minimum height=1cm](C)at(3,0){$T_e$};\draw[vector](A)--node[above]{$P_{\rm in}$}(B);\draw[vector](B)--node[above]{$P_{\rm out}$}(C);
+\node at(-2.3,-1.1){$4\pi r^2\sigma(T^4-T_s^4)$};\node at(2.3,-1.9){$4\pi R^2\sigma(T_s^4-T_e^4)$};\node at(0,1.4){壳稳态：两净功率相等，面积不同};
+}{用内球和外壳各自的辐射面积连接同一净功率，不能把两个间隙当作等面积平板。}}
+\newcommand{\FullNineMixtureFinalS}{\FullNineFig{
+\draw[thick](-3,-1)rectangle(3,1);\foreach\x/\y in{-2/.5,0/-.4,1.8/.5}{\fill[Blue](\x,\y)circle(3pt);}
+\foreach\x/\y in{-2/-.5,-1.2/.4,-.6/-.4,.6/.5,1.2/-.5,2.4/-.3}{\draw[orange!80!black,thick](\x,\y)circle(3pt);}
+\node at(0,1.7){共同 $T_f=5900/13\,\mathrm K$，每种气体都占 $10\,\mathrm L$};\node at(0,-1.7){实点：He，$p_{\rm He}=p_f/3$；空圈：$\mathrm N_2$，$p_{\rm N_2}=2p_f/3$};
+}{末态撤板后两组分混合；粒子符号只表示摩尔数比例，不代表分子几何大小。}}
+\newcommand{\FullNineShieldS}{\FullNineFig{
+\draw[axis](-.2,0)--(5.1,0)node[right]{板的位置};\draw[axis](0,-.2)--(0,3.6)node[above]{$(T^4-T_c^4)/(T_h^4-T_c^4)$};\draw[curve](0,3)--(4.5,0);
+\foreach\x/\y/\txt in{0/3/热板,1.5/2/屏1,3/1/屏2,4.5/0/冷板}{\fill(\x,\y)circle(2pt);\draw[guide](\x,0)--(\x,\y);\node[below]at(\x,-.15){\txt};}
+\node[left]at(0,3){$1$};\node[left]at(0,2){$2/3$};\node[left]at(0,1){$1/3$};\node at(2.5,-1){每个间隙的四次方温度差相等};
+}{均分的是 $T^4$ 的差，因而三间隙净辐射热流相同，温度本身不等差。}}

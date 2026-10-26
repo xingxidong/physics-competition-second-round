@@ -1,0 +1,34 @@
+\Espace{12\baselineskip}
+\begin{practicebox}{B｜变化电流与电偶极矩导数}
+局域电荷电流满足$\dot\rho+\nabla\cdot j=0$。
+对固定区域$V$中的$p=\int_Vr\rho\dd V$，
+先求带边界项的$\dot p$，再在全空间局域条件下证明$\dot p=\int j\dd V$。
+\Efig{p12q}{
+\draw[dashed](-1.7,-1)rectangle(1.7,1);
+\node at(-.9,0){$-\rho$};\node at(.9,0){$+\rho$};
+\draw[->,DeepBlue](-.6,.4)--(.7,.4)node[midway,above]{$j$};
+\node[right]at(2.2,0){外边界无电荷流出};
+}{电流使电荷重排，即使总电荷不变，偶极矩仍会变化。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h4:fig:p12q}区域固定，故可对每个分量求导：
+\[
+ \dot p_i=-\int_Vx_i\partial_kj_k\dd V
+ =\int_Vj_i\dd V-\oint_{\partial V}x_i(j\cdot n)\dd S.
+\]
+这里用了$\partial_k(x_i j_k)=j_i+x_i\partial_kj_k$。
+局域源取全空间且边界项消失，才得到$\dot p=\int j\dd V$。
+同样$\dot Q=-\oint j\cdot n$，说明偶极矩变化不要求总电荷变化。
+有限子区域有流入流出时，即使总体系电荷守恒，也不能略去该子区域的表面项。
+\Efig{p12s}{
+\node[draw,fill=PaleBlue](a)at(0,0){$\dot p$};
+\draw[->](a)--(2.6,0)node[right]{$\int j\dd V$，局域闭合体系};
+\node[below]at(2,-.8){谐振幅：$\int j_\omega\dd V=-\ii\omega p_\omega$};
+}{解图：全体电流的体积积分决定最低阶辐射矢势，谐振时带有相位因子。}
+图\ref{h4:fig:p12s}按$\e^{-\ii\omega t}$给
+$A_{\rm far}\simeq-\ii\mu_0\omega p_\omega\e^{ikr}/(4\pi r)$。
+因子$-\ii$来自时间导数，决定辐射场的相位关系。
+\end{solution}
+\fi
+

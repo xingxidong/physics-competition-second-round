@@ -1,0 +1,683 @@
+{
+  "chapter": "11",
+  "passed": 169,
+  "total": 169,
+  "checks": [
+    {
+      "name": "all twenty-six original questions retained",
+      "passed": true
+    },
+    {
+      "name": "{A：按原子数估计热容} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{A：热膨胀造成的长度读数偏差} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B：自由并联复合杆} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B：先关闭间隙，再产生压应力} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B：各向异性板上的圆孔} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{A：液滴碎裂所需表面功} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B：两气泡连通后的流向} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{A：细环的表面张力读数} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B：柱面与鞍面的附加压强} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B：接触角与黏附功} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B：两平行板间的毛细上升} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B：液桥的张力与负压} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B：水平毛细管的黏性吸液} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{B：液滴合并中的功与放热} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{C：四原子环的模式分解} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{C：爱因斯坦热容的温度比较} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{C：由格波能量估计振幅尺度} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{C：热激活空位与声波衰减} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{化学式单位与晶格热容} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{两端固定的串联双杆} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{连通管测量液体膨胀系数} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{定温拉伸液膜的功与热} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{外压降低后的球形肥皂泡} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{倾斜毛细管的高度与液柱长度} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{低温热容数据中的两种贡献} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "{交替弹簧链的声学支与光学支} original wording retained",
+      "passed": true
+    },
+    {
+      "name": "lecture all labels bind unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "lecture references resolve",
+      "passed": true
+    },
+    {
+      "name": "training all labels bind unique figure anchors",
+      "passed": true
+    },
+    {
+      "name": "training references resolve",
+      "passed": true
+    },
+    {
+      "name": "NaCl heat by atom count",
+      "passed": true
+    },
+    {
+      "name": "alumina heat by atom count",
+      "passed": true
+    },
+    {
+      "name": "series constrained independent force root",
+      "passed": true
+    },
+    {
+      "name": "series rod one actual extension",
+      "passed": true
+    },
+    {
+      "name": "series rod two actual extension",
+      "passed": true
+    },
+    {
+      "name": "series drawn displacement balance",
+      "passed": true
+    },
+    {
+      "name": "UTube volume coefficient",
+      "passed": true
+    },
+    {
+      "name": "UTube changed reference coefficient",
+      "passed": true
+    },
+    {
+      "name": "UTube actual height ratio in diagram",
+      "passed": true
+    },
+    {
+      "name": "film work from force integration",
+      "passed": true
+    },
+    {
+      "name": "film entropy heat plus work",
+      "passed": true
+    },
+    {
+      "name": "bubble final radius from independent root",
+      "passed": true
+    },
+    {
+      "name": "bubble equilibrium free-energy derivative",
+      "passed": true
+    },
+    {
+      "name": "bubble curvature at equilibrium",
+      "passed": true
+    },
+    {
+      "name": "bubble drawn state ratio=1",
+      "passed": true
+    },
+    {
+      "name": "bubble drawn state ratio=2",
+      "passed": true
+    },
+    {
+      "name": "bubble drawn state ratio=10",
+      "passed": true
+    },
+    {
+      "name": "bubble drawn state ratio=31.6386",
+      "passed": true
+    },
+    {
+      "name": "inclined capillary actual height",
+      "passed": true
+    },
+    {
+      "name": "inclined capillary length",
+      "passed": true
+    },
+    {
+      "name": "low-temperature fit slope",
+      "passed": true
+    },
+    {
+      "name": "low-temperature fit intercept",
+      "passed": true
+    },
+    {
+      "name": "Debye fitted temperature",
+      "passed": true
+    },
+    {
+      "name": "heat capacity crossover",
+      "passed": true
+    },
+    {
+      "name": "heat capacity at 3K",
+      "passed": true
+    },
+    {
+      "name": "fit points and intercept true common scale",
+      "passed": true
+    },
+    {
+      "name": "fit second point common scale",
+      "passed": true
+    },
+    {
+      "name": "parallel common strain",
+      "passed": true
+    },
+    {
+      "name": "parallel force balance",
+      "passed": true
+    },
+    {
+      "name": "parallel actual tension",
+      "passed": true
+    },
+    {
+      "name": "ruler actual length correction",
+      "passed": true
+    },
+    {
+      "name": "gap closure temperature",
+      "passed": true
+    },
+    {
+      "name": "gap final compressive stress",
+      "passed": true
+    },
+    {
+      "name": "hole area exact affine determinant",
+      "passed": true
+    },
+    {
+      "name": "hole uniform enlargement of x increment",
+      "passed": true
+    },
+    {
+      "name": "hole uniform enlargement of y increment",
+      "passed": true
+    },
+    {
+      "name": "split volume conservation",
+      "passed": true
+    },
+    {
+      "name": "split mechanical work",
+      "passed": true
+    },
+    {
+      "name": "two bubble initial pressure difference",
+      "passed": true
+    },
+    {
+      "name": "two bubble radius derivative gives positive feedback",
+      "passed": true
+    },
+    {
+      "name": "ring two contact-line forces",
+      "passed": true
+    },
+    {
+      "name": "cylinder signed Laplace pressure",
+      "passed": true
+    },
+    {
+      "name": "saddle signed Laplace pressure",
+      "passed": true
+    },
+    {
+      "name": "Young contact angle",
+      "passed": true
+    },
+    {
+      "name": "Young-Dupre work",
+      "passed": true
+    },
+    {
+      "name": "spreading coefficient",
+      "passed": true
+    },
+    {
+      "name": "plates pressure and force height",
+      "passed": true
+    },
+    {
+      "name": "liquid bridge projected tension",
+      "passed": true
+    },
+    {
+      "name": "liquid bridge pressure plus tension",
+      "passed": true
+    },
+    {
+      "name": "liquid bridge drawn tangent projection",
+      "passed": true
+    },
+    {
+      "name": "Washburn time from viscous-flow ODE",
+      "passed": true
+    },
+    {
+      "name": "Washburn diagram slope physical units",
+      "passed": true
+    },
+    {
+      "name": "merging drop total surface area",
+      "passed": true
+    },
+    {
+      "name": "merging total energy from work plus heat",
+      "passed": true
+    },
+    {
+      "name": "Einstein two temperatures ratio",
+      "passed": true
+    },
+    {
+      "name": "Einstein normalized heat at 100K",
+      "passed": true
+    },
+    {
+      "name": "Einstein normalized heat at 300K",
+      "passed": true
+    },
+    {
+      "name": "zone edge amplitude temperature",
+      "passed": true
+    },
+    {
+      "name": "monatomic wave kinetic potential time averages",
+      "passed": true
+    },
+    {
+      "name": "vacancy concentration length reciprocal ratio",
+      "passed": true
+    },
+    {
+      "name": "vacancy velocity at 300K",
+      "passed": true
+    },
+    {
+      "name": "vacancy velocity at 600K",
+      "passed": true
+    },
+    {
+      "name": "Lennard-Jones harmonic coefficient",
+      "passed": true
+    },
+    {
+      "name": "Lennard-Jones cubic derivative",
+      "passed": true
+    },
+    {
+      "name": "microscopic thermal expansion coefficient",
+      "passed": true
+    },
+    {
+      "name": "Fourier N=4 inverse displacement",
+      "passed": true
+    },
+    {
+      "name": "Fourier N=4 Parseval",
+      "passed": true
+    },
+    {
+      "name": "Fourier N=4 spring energy",
+      "passed": true
+    },
+    {
+      "name": "Fourier N=5 inverse displacement",
+      "passed": true
+    },
+    {
+      "name": "Fourier N=5 Parseval",
+      "passed": true
+    },
+    {
+      "name": "Fourier N=5 spring energy",
+      "passed": true
+    },
+    {
+      "name": "Fourier N=8 inverse displacement",
+      "passed": true
+    },
+    {
+      "name": "Fourier N=8 Parseval",
+      "passed": true
+    },
+    {
+      "name": "Fourier N=8 spring energy",
+      "passed": true
+    },
+    {
+      "name": "four atom ring mode coefficients",
+      "passed": true
+    },
+    {
+      "name": "four atom ring independent initial elastic energy",
+      "passed": true
+    },
+    {
+      "name": "alternating chain q=0.0000 matrix eigenvalues",
+      "passed": true
+    },
+    {
+      "name": "alternating chain q=0.5236 matrix eigenvalues",
+      "passed": true
+    },
+    {
+      "name": "alternating chain q=1.0472 matrix eigenvalues",
+      "passed": true
+    },
+    {
+      "name": "alternating chain q=1.5708 matrix eigenvalues",
+      "passed": true
+    },
+    {
+      "name": "alternating chain q=2.0944 matrix eigenvalues",
+      "passed": true
+    },
+    {
+      "name": "alternating chain q=2.6180 matrix eigenvalues",
+      "passed": true
+    },
+    {
+      "name": "alternating chain q=3.1416 matrix eigenvalues",
+      "passed": true
+    },
+    {
+      "name": "alternating chain long wavelength sound speed",
+      "passed": true
+    },
+    {
+      "name": "Debye table all fifty points located",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.0300000",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.0661224",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.1022449",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.1383673",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.1744898",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.2106122",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.2467347",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.2828571",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.3189796",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.3551020",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.3912245",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.4273469",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.4634694",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.4995918",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.5357143",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.5718367",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.6079592",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.6440816",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.6802041",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.7163265",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.7524490",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.7885714",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.8246939",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.8608163",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.8969388",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.9330612",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=0.9691837",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.0053061",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.0414286",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.0775510",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.1136735",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.1497959",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.1859184",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.2220408",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.2581633",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.2942857",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.3304082",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.3665306",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.4026531",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.4387755",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.4748980",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.5110204",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.5471429",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.5832653",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.6193878",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.6555102",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.6916327",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.7277551",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.7638776",
+      "passed": true
+    },
+    {
+      "name": "Debye numerical integral T/Theta=1.8000000",
+      "passed": true
+    },
+    {
+      "name": "relativistic Bose integral",
+      "passed": true
+    },
+    {
+      "name": "relativistic Fermi relative factor",
+      "passed": true
+    },
+    {
+      "name": "two flavor ideal quark gluon degrees of freedom",
+      "passed": true
+    }
+  ]
+}

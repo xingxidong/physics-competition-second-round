@@ -1,0 +1,85 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-24",
+  "reviewer": "本对话助手目视复核",
+  "source_tex_sha256": {
+    "ch27-collisions.tex": "765259b50525402e175356f299aaf1595075748a11ab48b6f6b75bac411b4a5a",
+    "ch27-continuum.tex": "85f153d40a074f2a5c21760fb1d7d5a7c29ffbb63cafa135fe8ee3de4a47476e",
+    "ch27-diagrams.tex": "96efb15702071187280acbc92e012a7c758e55717580bf145e9936d4f929c35a",
+    "ch27-dynamics.tex": "16e0eab23baf53a888c283b190369ffdfee16d3c559435a797029b364748d55b",
+    "ch27-examples.tex": "87db592ceabd54a045eaa5e594b8a28e00486d8107a2c322c3db3b22ea791f0c",
+    "ch27-kinematics.tex": "e180fb553637a1ee78558bbae8831f46dd9e0ce493eae7e9c8eaa08f264729a8",
+    "ch27-practice.tex": "bab189de5ade4c3b355c2cb85e7877d8e5a3e0ef6ddc683697c6f4bae9e76629",
+    "ch27-solutions.tex": "4a2a1dad3dec2b8d589330d5c02e3798f32517f0a544ad53f81faed5bf44ffe7",
+    "ch27.tex": "eadde9dae7e66ae5ec9a2fefdada2c28744eb76e7ba9d5ed0046ae1af823c38f"
+  },
+  "pdf_sha256": {
+    "chapter-27-sample": "98e671f34afd9532cd0197e0a2b9db0340ffcd0ad255a034c91b819f283f1633",
+    "chapter-27-training-sample": "306a1436169c48de4c7fb2b7320b9ca5381c1579a8c9cc2af3605fc2b8cbad26"
+  },
+  "scope": {
+    "lecture_pages": 40,
+    "training_pages": 11,
+    "lecture_figures": 77,
+    "training_figures": 26,
+    "page_atlases": 9,
+    "figure_atlases": 18
+  },
+  "method": "逐页页面图集检查分页与题框，逐图图集检查符号、方向和标签；重点图单独放大。最后修订后，以图集哈希核对未变化部分，并重新查看全部变化图集。",
+  "reviewed_image_sha256": {
+    "render/chapter-27-sample-atlas-01.jpg": "9aeb63d79442dccd8ee9dc9541354b50f7222ed13ec1c6cbf232e3de542ae049",
+    "render/chapter-27-sample-atlas-02.jpg": "953f736db41f653c40768d1f7ec102ce8663119ed0e8576912224965da2701cb",
+    "render/chapter-27-sample-atlas-03.jpg": "8c34d887479ad5a8679b4b20ffb277af10f72601a0d14bea88bc957ba156a8a1",
+    "render/chapter-27-sample-atlas-04.jpg": "c5a5fd202ae7b54d9e077d14bce3c182c9d887990eb0be0a33e9b88e2f912792",
+    "render/chapter-27-sample-atlas-05.jpg": "a03182576f06d878c402c4ff3026dfd810a25e6d4e324ff83abe28cf63a24a46",
+    "render/chapter-27-sample-atlas-06.jpg": "13fcd03de8f9d4b61f3c53dd2dc81b9204c488b07ffd7e1c053a5fe6c38992bd",
+    "render/chapter-27-sample-atlas-07.jpg": "96651395141d0178db4d556447c18dda4aba12eb9829c7a853dd53b252c11901",
+    "render/chapter-27-sample-atlas-08.jpg": "80e2d204bbdedb2f530cd88a81f2c3698bd81d32d95d7c54b4f2ffb1c55d9479",
+    "render/chapter-27-sample-atlas-09.jpg": "cdfc4d17fd3f3f05ec84f4f9cc9f98e3fb52a73dc5ccfc0de50c45d55ea28450",
+    "render/chapter-27-sample-atlas-10.jpg": "0e1171daf2f773cdbde341bdc9694ac758e8ebf396f8bde20f53b388d8c0e570",
+    "render/chapter-27-sample-atlas-11.jpg": "24f037f1d66ec84476a2c14c2f3b284a1b19435fa400b08f773c95c84b8469a1",
+    "render/chapter-27-sample-atlas-12.jpg": "8fccb553e22d293ac6c58ddbcdee8598ca98c4108355d88f34446bcfd36ef7ec",
+    "render/chapter-27-sample-atlas-13.jpg": "30ba099332116f943249a8bd56bc68bf55f5cc832f5c7a9a972cb03deacf59b5",
+    "render/chapter-27-sample-figure-036.png": "3d7837a7784f6923f4b94988719e27226e49547b9904b7da7683a12998830011",
+    "render/chapter-27-sample-figure-061.png": "a0427d867d6f30c4f8a2545b37568bec378677124dcda1cdd293a23103f28e11",
+    "render/chapter-27-sample-figure-068.png": "be58e27c72ab9078c68372463ff2816af700f83de5ea5586d0898cc0b99e557d",
+    "render/chapter-27-sample-figure-073.png": "3b7a8ae4b690e73372a662a2f4c5704dc464e2a75754fd9554077ba0f286accc",
+    "render/chapter-27-sample-figure-076.png": "06af77e3e0ce71e6f2c71ea74f19677654f7df85a8e4253704fe0f58f2778d94",
+    "render/chapter-27-sample-pages-01.jpg": "c6ad60eac4fab4a865fcd61e5592c392b24cd9227bd593109929d0bb9d27d533",
+    "render/chapter-27-sample-pages-02.jpg": "21f1f9b2c491602060046fd49e588d206cd166f7b22b0a5cee95ecffdbdec563",
+    "render/chapter-27-sample-pages-03.jpg": "aa44bf0cca37b304c3856f995ef65e4c5e354a97c336665551168a69f9ed90d4",
+    "render/chapter-27-sample-pages-04.jpg": "a7916dbcaa1dd6850db719615833aef5c037502c3876a62f4737e19b78e604f5",
+    "render/chapter-27-sample-pages-05.jpg": "919aeffe61b1b8336a1a4e167fa383761014e72146694f4a7c941c6ac7b28aff",
+    "render/chapter-27-sample-pages-06.jpg": "f8e561fa4380c05063cc923b64d2d6e93f871f4b54738bc95f8d336674a71b4d",
+    "render/chapter-27-sample-pages-07.jpg": "6a3f600624f89baae516e73d0eab74d8cebc874c7690e17bdb7b47af9d600565",
+    "render/chapter-27-training-sample-atlas-01.jpg": "e8d7bc15f23f6aa31944537429063fa572ae7d7ca00db891db5ba77b4f982790",
+    "render/chapter-27-training-sample-atlas-02.jpg": "50c41bc1c3c81f5d2310f7ad036284968e0273424e36059170c853f31136224e",
+    "render/chapter-27-training-sample-atlas-03.jpg": "5df61278bc1a6eabe54a36f19fb3fae3029cae7f8aaada7ef58b387b74bcc1e8",
+    "render/chapter-27-training-sample-atlas-04.jpg": "6c308dc079b9f507c9b51dc4d0270d99a8f655733a10fe949f33d759758b8001",
+    "render/chapter-27-training-sample-atlas-05.jpg": "6300ddeb730def0b746c2cd758d1b14369ddae1ce2b6b9a15309a74c9e6d3225",
+    "render/chapter-27-training-sample-pages-01.jpg": "6ace1f4ee5e12b4c27ca061cca41b7a45b46eeeda2f1dbccf28c4787af5a6933",
+    "render/chapter-27-training-sample-pages-02.jpg": "61f722a60a7ad3e42dd3560a21dedd6542c8366055f467f81bc38d117608b26d",
+    "render/chapter-27-sample-figure-070.png": "9c0c6411ac879211f4c90d9137abc66716fc38cca3576474718dcb8a10fce53e"
+  },
+  "last_revision_rechecked_images": [
+    "chapter-27-sample-atlas-12.jpg",
+    "chapter-27-sample-atlas-13.jpg",
+    "chapter-27-sample-figure-073.png",
+    "chapter-27-sample-figure-076.png",
+    "chapter-27-sample-pages-06.jpg",
+    "chapter-27-sample-pages-07.jpg"
+  ],
+  "corrections": [
+    "望远镜区分天空来向、镜筒快照方向及移动后筒底，移开光速标签。",
+    "加速器电场方向与电子受力一致，磁场标签移离轨道。",
+    "相对位移、波矢椭圆与三体动量图的标签移开交点和坐标轴。",
+    "光子火箭能量流箭头连接题框边界。",
+    "导线解图明确采用w=v的电荷静止系，删除实验室速度箭头，标注新系电流、电场和磁场。"
+  ],
+  "pagination": {
+    "blank_pages": [],
+    "internal_sparse_candidates": [],
+    "normal_whitespace": "封面、目录和末页保留正常留白；题框自然跨页，未通过强制空白页分隔。"
+  },
+  "unresolved_findings": []
+}

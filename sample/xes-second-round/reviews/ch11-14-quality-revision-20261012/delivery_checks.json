@@ -1,0 +1,74 @@
+{
+  "status": "passed",
+  "artifacts": {
+    "chapter-11-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第11章_液体与固体的性质_含详解.pdf",
+      "sha256": "41b3425735554432211ddba1ac3c6d9d6a50948a4dcd038a925cdd890f2f6d72",
+      "pages": 32,
+      "figures": 29,
+      "status": "sample_reviewed"
+    },
+    "chapter-11-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第11章_液体与固体的性质_无解答.pdf",
+      "sha256": "e552bdef38297ec2b8c533ccf2a6f70d2dbade5b641b233979eaf0d35034534a",
+      "pages": 5,
+      "figures": 5,
+      "status": "sample_reviewed"
+    },
+    "chapter-12-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第12章_相与相变_含详解.pdf",
+      "sha256": "04475ba6c6ef0caa903b20722b36aeaeb038fd3d8a3ea675f89d5f2bbf19ff5e",
+      "pages": 28,
+      "figures": 26,
+      "status": "sample_reviewed"
+    },
+    "chapter-12-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第12章_相与相变_无解答.pdf",
+      "sha256": "83940f6eb9b42b86e7bbf2540685510ccb7b3f97c09c91ab794c3225acfc6330",
+      "pages": 5,
+      "figures": 5,
+      "status": "sample_reviewed"
+    },
+    "chapter-13-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第13章_统计物理_含详解.pdf",
+      "sha256": "d24db37fb0c44dc0f9df9b320007f77d9dee6b78a72cc7b1a4e97f6af7775c2b",
+      "pages": 32,
+      "figures": 26,
+      "status": "sample_reviewed"
+    },
+    "chapter-13-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第13章_统计物理_无解答.pdf",
+      "sha256": "b6144389a0434c4ed4b17b806829810ee7e2bef94c7636977c98599db4cff1bb",
+      "pages": 4,
+      "figures": 3,
+      "status": "sample_reviewed"
+    },
+    "chapter-14-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第14章_静电场_含详解.pdf",
+      "sha256": "ab75ea493692a8edd17061a22ddee74cd238802a57257521fb1bf6fe29d9e34d",
+      "pages": 51,
+      "figures": 41,
+      "status": "sample_reviewed"
+    },
+    "chapter-14-training-sample": {
+      "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第14章_静电场_无解答.pdf",
+      "sha256": "ebb5dd2590547c5509989ae3b9d6d259091fffe930562920bd9fa3f291b0b7a8",
+      "pages": 6,
+      "figures": 8,
+      "status": "sample_reviewed"
+    }
+  },
+  "review_sha256": {
+    "11": "3c8a9b0684f7ad93b283fab75df3eb014290878217ff7ab2cf774987e77cf32a",
+    "12": "1ee98287e41d48df88d931c5a97ae2244ed6b94a50f0be6343f241b884f91089",
+    "13": "8820363f4748c33cc69c68d56aa012c1e6884c5e99704985d08bba5fee0c72ef",
+    "14": "eb16d85ac83c0b80a0e45bbfe38af4508447f03f40bc4ae4cc776cfd2faf8b57"
+  },
+  "original_issue_groups_closed": 5,
+  "existing_checks": 377,
+  "new_targeted_checks": 55,
+  "unaffected_09_10_preserved": true,
+  "other_chapter_states_preserved": true,
+  "style_preserved": true,
+  "formal_release_status": "not_ready"
+}

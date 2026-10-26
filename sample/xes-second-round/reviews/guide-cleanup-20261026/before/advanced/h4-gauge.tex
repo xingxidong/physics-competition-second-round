@@ -1,0 +1,98 @@
+\section{从作用量到电磁场方程}
+\subsection{复标量场怎样携带能量、动量和守恒流}
+本章使用SI单位，真空中$c^{-2}=\epsilon_0\mu_0$，复振幅约定为
+$\exp[\ii(\vect k\cdot\vect r-\omega t)]$。实测场取实部，复数乘积求平均时必须取共轭。
+先把$\psi,\bar\psi$作为变分中的独立变量，取
+\[
+ \mathcal L_m=\frac{\hbar^2}{m}
+ \left(\frac{|\dot\psi|^2}{c^2}-|\nabla\psi|^2\right)-mc^2|\psi|^2.
+\]
+对$\bar\psi$变分时，
+$\partial\mathcal L_m/\partial\bar\psi=-mc^2\psi$、
+$\partial\mathcal L_m/\partial\dot{\bar\psi}=\hbar^2\dot\psi/(mc^2)$、
+$\partial\mathcal L_m/\partial(\partial_i\bar\psi)=-\hbar^2\partial_i\psi/m$。
+把这些量代入
+$\partial\mathcal L_m/\partial\bar\psi-
+\partial_t[\partial\mathcal L_m/\partial\dot{\bar\psi}]-
+\partial_i[\partial\mathcal L_m/\partial(\partial_i\bar\psi)]=0$，
+再乘$-m/\hbar^2$，得到
+$(c^{-2}\partial_t^2-\Delta+m^2c^2/\hbar^2)\psi=0$，共轭场满足共轭方程。
+代入平面波便得$\hbar^2\omega^2=\hbar^2c^2k^2+m^2c^4$。
+因此单个模态的$E=\hbar\omega,\vect p=\hbar\vect k$满足相对论能动关系；
+场振幅控制该模态的经典能量规模，不能只由色散关系确定它。
+
+由时间平移取哈密顿密度，由空间平移取动量密度：
+\[
+ \mathcal H_m=\frac{\hbar^2}{mc^2}|\dot\psi|^2+
+ \frac{\hbar^2}{m}|\nabla\psi|^2+mc^2|\psi|^2,\quad
+ \vect g_m=-\frac{\hbar^2}{mc^2}
+ (\dot{\bar\psi}\nabla\psi+\dot\psi\nabla\bar\psi).
+\]
+负号与所用空间平移生成元相容，例题将检验其传播方向。
+全局相位对称另给守恒流，可选规范化为
+\[
+ n=\frac{\ii\hbar}{mc^2}(\bar\psi\dot\psi-\psi\dot{\bar\psi}),\qquad
+ \vect j_n=-\frac{\ii\hbar}{m}
+ (\bar\psi\nabla\psi-\psi\nabla\bar\psi).
+\]
+将场方程乘$\bar\psi$、共轭方程乘$\psi$再相减，
+质量项消失，留下$\partial_t n+\nabla\cdot\vect j_n=0$。
+这是场的荷守恒；一般复标量场的$n$不保证对任意解正定，不应直接当作概率密度。
+\input{advanced/h4-e01.tex}
+
+\subsection{局域相位需要协变导数，势的变化保持场不变}
+若相位改为位置相关，普通导数会多出$\psi\,\partial_\mu\chi$。
+为抵消它，令
+\[
+ \psi'=\e^{\ii q\chi/\hbar}\psi,\quad
+ \vect A'=\vect A+\nabla\chi,\quad \phi'=\phi-\dot\chi,\qquad
+ D_t=\partial_t+\frac{\ii q}{\hbar}\phi,\quad
+ \vect D=\nabla-\frac{\ii q}{\hbar}\vect A.
+\]
+直接代入即得$D_t'\psi'=\e^{\ii q\chi/\hbar}D_t\psi$，空间式同理。
+将$\mathcal L_m$中的导数换成协变导数，模方不变。
+特别是展开产生的$q^2(\phi^2/c^2-A^2)|\psi|^2/m$项属于完整理论；
+若在近似中删去，不能仍声称保持任意局域变换下的精确不变性。
+
+\Efig{t01}{
+\node[draw,fill=PaleBlue](a)at(0,0){$(\phi,\vect A,\psi)$};
+\node[draw](b)at(5.5,0){$(\phi',\vect A',\psi')$};
+\draw[->](a)--node[above]{$\chi(\vect r,t)$}(b);
+\node[below]at(2.75,-.7){同一$\vect E=-\nabla\phi-\dot{\vect A},\quad\vect B=\nabla\times\vect A$};
+}{局域相位和电磁势同时变化，协变导数与可测场仍相容。}
+图\ref{h4:fig:t01}中$\nabla\dot\chi-\partial_t\nabla\chi=0$，
+故$\vect E,\vect B$均不变。若取$x^0=ct$、
+$A_\mu=(\phi/c,-\vect A)$及度量$\operatorname{diag}(1,-1,-1,-1)$，
+则$F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$，
+$F_{0i}=E_i/c,\ F_{ij}=-\epsilon_{ijk}B_k$。
+这使
+\[
+ \mathcal L_e=-\frac1{4\mu_0}F_{\mu\nu}F^{\mu\nu}
+ =\frac{\epsilon_0E^2}{2}-\frac{B^2}{2\mu_0}.
+\]
+坐标、度量和势的分量必须配套，不能把不同规范下的矩阵直接拼接。
+
+对给定的经典源，可用$\mathcal L_e-\rho\phi+\vect j\cdot\vect A$变分。
+$\delta_\phi\vect E=-\nabla\delta\phi$，分部积分给
+$\nabla\cdot\vect E=\rho/\epsilon_0$。
+$\delta_A\vect E=-\partial_t\delta\vect A$、
+$\delta_A\vect B=\nabla\times\delta\vect A$。
+对时间项分部积分，把$-\epsilon_0E\cdot\partial_t\delta A$写成
+$\epsilon_0\dot E\cdot\delta A$加时间边界项；
+对磁项使用
+$\nabla\cdot(\delta A\times B)=B\cdot\nabla\times\delta A-
+\delta A\cdot\nabla\times B$。
+取边界变分为零，余下的系数为
+$\epsilon_0\dot E-(\nabla\times B)/\mu_0+j$。
+其对任意$\delta A$的体积分为零，故
+$\nabla\times\vect B-\epsilon_0\mu_0\dot{\vect E}=\mu_0\vect j$。
+另外两式$\nabla\cdot B=0,\nabla\times E=-\dot B$由势的定义恒成立。
+对耦合物质场，源应由$\rho=-\partial\mathcal L_m/\partial\phi$、
+$\vect j=\partial\mathcal L_m/\partial\vect A$计算，不能再把它们重复加进作用量。
+
+粒子拉格朗日量$L=T(\vect v)-q\phi+q\vect v\cdot\vect A$的正则动量为
+$\vect p_{\rm can}=\vect p_{\rm kin}+q\vect A$。
+欧拉--拉格朗日式整理为
+$\dot{\vect p}_{\rm kin}=q[-\nabla\phi-\dot{\vect A}+\vect v\times(\nabla\times\vect A)]$，
+即洛伦兹力。时间变化的矢势所给的$-\dot{\vect A}$不能省去。
+

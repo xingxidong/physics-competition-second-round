@@ -1,0 +1,75 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "chapter": 6,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 6,
+    "practices": 10,
+    "solutions": 16,
+    "figures": 34,
+    "training_figures": 10
+  },
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch06-diagrams.tex": "1aa49acf18d7bb0744187bd6bcbb6fbf55b5b4a6f98e8e6e923ec89d6abb7c16",
+    "chapters/ch06-examples.tex": "65d45f113ee7a0e5305889afa3e1ef86326f9f7d3251f723c2a4ac2afca240e7",
+    "chapters/ch06-extra-practice.tex": "1c47b6973cf20a7dd0aaf694a65cdaa0efda71c348bb0f4b37cfce41a84fa26c",
+    "chapters/ch06-extra-solutions.tex": "25ba440419651bfd5d6daeea9a763f262d54c81da9ce1a97e65ab188777ef3b5",
+    "chapters/ch06-practice.tex": "61b2c3327f60d450e04e14cf7d438bf3a65cec8f47363a7e6717ca8e053e3ea3",
+    "chapters/ch06-review-figures.tex": "7fa2b069786211cf7d652ecf41412567c48d79cc317f051d62ebd4f00b215f4a",
+    "chapters/ch06-solutions.tex": "c9e2484404389ebfe635bc52534b3c1b6de36aa639b98b6a0eb05e36c2682e3c",
+    "chapters/ch06-theory.tex": "20947635b0b9c0b9a6525826252b00a7c5102e55cb4f97470c5ed74994cf9723",
+    "chapters/ch06.tex": "ea80efcba5ef8a7d8708d12a4203ab53122684ff266c3329eb2f6ff6c8ed3061",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第06章_刚体_含详解.pdf",
+      "sha256": "04369e3e0f36fca99c9655125d8cff9580adfb4b24affd2b487f635818433bce",
+      "pages": 30,
+      "figures": 34,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第06章_刚体_无解答.pdf",
+      "sha256": "052f087f37c275ab296fa56755cca0927ce588d5281d1ab952f49466a954098d",
+      "pages": 6,
+      "figures": 10,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第06章_可编辑TeX与TikZ源码.zip",
+    "sha256": "d3bff07d9c5ca3fcf1d73a5f293fc091f77b61be2e5599a4e7ecc4bb749aa458",
+    "files": 14,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/ch06-independent-checks.json"
+  },
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/chapter-06-sample.json",
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/06/visual_editorial_review.json": "475bfbf258d523e1fbab230a5015ba55226d723453723d71ded906dcedc1306a",
+    "reviews/fullbook-figure-solution-20261024/06/pdf_checks.json": "ec9af5e6152c221e0c396360aad71f43003409a76d9d20adba6108675ee644ff",
+    "reviews/fullbook-figure-solution-20261024/ch06-independent-checks.json": "f514b6213918f0277eb8fba94d211568e4d2e2e897ccab7e16c1bdbecf892a03",
+    "reviews/fullbook-figure-solution-20261024/packages/06-package.json": "36eef16cf1d287ccec30a62e338ee42974d0a11779161a44433b4f8a78039a7f"
+  },
+  "visual_review": "reviews/fullbook-figure-solution-20261024/06/visual_editorial_review.json",
+  "unresolved_findings": [],
+  "release_status": "ready",
+  "review_scope": "补刚体题图、质心与球摆几何，展开主轴稳定性、板坐标变换及陀螺分支，刚体定律用连续推导说明。",
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/06/visual_editorial_review.json"
+}

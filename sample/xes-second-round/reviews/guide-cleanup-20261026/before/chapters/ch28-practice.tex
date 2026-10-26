@@ -1,0 +1,103 @@
+\section{分层训练}
+\begin{definitionbox}{训练顺序与约定}
+A层为1、3、4、6、8、9、16题；B层为2、5、7、10—13、21、22、24题；C层为14、15、17—20、23题。先用A层检查能量、概率与边界条件，再完成选读综合题。除题目另有说明，取 $e>0$，忽略自旋相互作用、相对论修正及核反冲，波函数采用 $\e^{\ii(kx-\omega t)}$ 的相位约定。可用 $hc=1240\,\mathrm{eV\,nm}$，$\hbar c=197.3\,\mathrm{MeV\,fm}$，$m_ec^2=0.5110\,\mathrm{MeV}$，$e^2/(4\pi\varepsilon_0)=1.440\,\mathrm{MeV\,fm}$。题14给定的 $\hbar c$ 数值单独采用。
+\end{definitionbox}
+\begin{practicebox}{A｜腔内能量、孔口能流和辐射压}
+体积 $V$ 的腔内是温度 $T$ 的各向同性黑体辐射。求总能量 $U$、小孔面积 $A$ 的出射功率和腔壁辐射压。温度升到 $2T$ 后三者如何变化？
+\QUfig{p01q}{\begin{tikzpicture}[font=\footnotesize]\draw[ground](0,0)rectangle(4,2);\foreach \x/\y in {.6/.5,1.5/1.4,2.5/.7,3.2/1.5}{\draw[vector](\x,\y)--+(.45,.2);}\draw[white,line width=3pt](4,.7)--(4,1.2);\draw[vector](3.5,.95)--(5,.95)node[right]{$A$ 小孔};\node[above]at(2,2){$V,T$};\end{tikzpicture}}{练28.1：孔口只采集向外运动的光，腔壁压强来自法向动量输运。}
+\end{practicebox}
+\begin{practicebox}{B｜两种谱峰为何不同}
+将黑体能流写成 $J_\nu$ 与 $J_\lambda$。推导两谱密度的变换关系和各自非零峰值方程，求 $\nu_{\max}$ 与 $\lambda_{\max}$ 的温度标度，并判断 $\nu_{\max}\lambda_{\max}=c$ 是否成立。可取两个峰值方程的正根分别为 $2.82144$ 和 $4.96511$。
+\QUfig{p02q}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](0,0)--(4.2,0)node[right]{$\nu$};\draw[axis](0,0)--(0,2)node[above]{$J_\nu$};\draw[DeepBlue,thick,domain=.04:4,samples=90]plot(\x,{1.6*\x^3/(exp(1.8*\x)-1)});\node[align=left,anchor=west]at(5,1){$J_\nu\dd\nu$ 与 $J_\lambda\dd\lambda$\\表示相同能流区间};\end{tikzpicture}}{练28.2：换变量会同时改变横坐标区间与纵坐标密度。}
+\end{practicebox}
+\begin{practicebox}{A｜用两组截止数据求常数}
+同一金属在频率 $\nu_1=6.00\times10^{14}\,\mathrm{Hz}$、$\nu_2=8.00\times10^{14}\,\mathrm{Hz}$ 照射下，截止电压分别为 $0.50\,\mathrm V$ 和 $1.33\,\mathrm V$。由这两组数据估计 $h/e$、功函数（用eV）和阈频。不要把四舍五入后的实验数据视作精确基本常数。
+\QUfig{p03q}{\QUphoto{$(\nu_1,U_1)$\\$(\nu_2,U_2)$\\同一种金属}}{练28.3：截止曲线的斜率与截距提供不同的物理信息。}
+\end{practicebox}
+\begin{practicebox}{A｜三个电子长度的比例}
+给定 $\alpha=e^2/(4\pi\varepsilon_0\hbar c)$，由定义写出 $a_0,\bar\lambda_C,r_e$，求任意相邻两者的比值，以及 $r_e/a_0$。说明普通康普顿波长 $\lambda_C$ 引入的 $2\pi$ 因子。
+\QUfig{p04q}{\begin{tikzpicture}[font=\footnotesize]\node[draw](a)at(0,0){$r_e$};\node[draw](b)at(3,0){$\bar\lambda_C$};\node[draw](c)at(6,0){$a_0$};\draw[component](a)--(b);\draw[component](b)--(c);\node at(3,-.8){三个量均为长度，但物理定义不同};\end{tikzpicture}}{练28.4：先用定义约去量纲，再判断无量纲比值。}
+\end{practicebox}
+\begin{practicebox}{B｜同位素的谱线位移}
+氢和氘的核质量分别近似为 $M$ 和 $2M$，$M/m_e=1836$。保留约化质量修正，忽略其他精细效应。求同一氢样跃迁中 $\nu_D/\nu_H$ 的精确模型表达式及一阶近似，并判断氘谱线在短波还是长波一侧。
+\QUfig{p05q}{\begin{tikzpicture}[font=\footnotesize]\node[draw,align=center]at(0,0){氢核 $M$\\电子 $m_e$};\node[draw,align=center]at(5,0){氘核 $2M$\\电子 $m_e$};\draw[component](1.2,0)--(3.6,0)node[midway,above]{同一跃迁};\end{tikzpicture}}{练28.5：核质量改变相对运动的惯性，核电荷保持相同。}
+\end{practicebox}
+\begin{practicebox}{A｜中子波长和布拉格条件}
+非相对论中子动能 $25.0\,\mathrm{meV}$，质量 $1.675\times10^{-27}\,\mathrm{kg}$，晶面间距 $d=0.200\,\mathrm{nm}$。求德布罗意波长和一级布拉格掠射角 $\theta_B$。取 $h=6.626\times10^{-34}\,\mathrm{J\,s}$、$e=1.602\times10^{-19}\,\mathrm C$，区分掠射角与两束方向的夹角。
+\QUfig{p06q}{\begin{tikzpicture}[font=\footnotesize]\draw[ground](-2,0)--(3,0)(-2,-.9)--(3,-.9);\draw[vector](-1.5,1)--(0,0);\draw[vector](0,0)--(1.5,1);\draw[<->](2.5,-.9)--(2.5,0)node[midway,right]{$d$};\node at(.8,.2){$\theta_B$};\end{tikzpicture}}{练28.6：$\theta_B$ 从晶面量起；布拉格反射偏转角为 $2\theta_B$。}
+\end{practicebox}
+\begin{practicebox}{B｜最小不确定度波包的扩散}
+自由粒子的初态为
+$\psi(x,0)=(2\pi s^2)^{-1/4}\exp[-x^2/(4s^2)+\ii p_0x/\hbar]$。
+求初始位置与动量均值、标准差，以及 $t$ 时刻波包中心和位置标准差。确定位置标准差变为初值 $\sqrt2$ 倍的时刻。
+\QUfig{p07q}{\QUpacket{初始宽度参数 $s$\\中心动量 $p_0$\\自由演化 $V=0$}}{练28.7：初态概率密度是方差为 $s^2$ 的高斯分布。}
+\end{practicebox}
+\begin{practicebox}{A｜势阱基态的中间区域概率}
+无限深势阱 $0<x<L$ 中粒子处于基态。求在 $L/4<x<3L/4$ 内探测到它的概率，并与全区间均匀分布比较。
+\QUfig{p08q}{\begin{tikzpicture}[font=\footnotesize]\draw[ground](0,2)--(0,0)--(4,0)--(4,2);\fill[PaleBlue](1,.02)rectangle(3,1.9);\draw[guide](1,0)--(1,2)(3,0)--(3,2);\node[below]at(1,0){$L/4$};\node[below]at(3,0){$3L/4$};\node at(2,1){探测区域};\end{tikzpicture}}{练28.8：阴影为积分区间，不代表粒子只能在此处出现。}
+\end{practicebox}
+\begin{practicebox}{A｜硬墙定态的不确定度}
+对无限深势阱第 $n$ 态，求 $\langle x\rangle,\langle x^2\rangle,\langle p\rangle,\langle p^2\rangle$，由此给出 $\Delta x\Delta p$。动量矩及动能按全线延拓或动能二次型理解，不把阱内一阶动量微分算符未经边界定义就当成独立自伴算符。
+\QUfig{p09q}{\QUwell{$\phi_n=\sqrt{2/L}\sin(n\pi x/L)$\\期望值在全阱积分\\$\Delta x$ 不是 $L$}}{练28.9：边界条件与归一化共同决定标准差。}
+\end{practicebox}
+\begin{practicebox}{B｜原子吸收时的反冲阈值}
+静止原子基态质量为 $M$，一个内部激发态比它多静能 $\Delta>0$。用完整四动量守恒求原子单独吸收光子并到达该激发态时所需光子能量；再求激发态原子初始静止时的发射能量，并写出 $\Delta\ll Mc^2$ 的首阶反冲修正。
+\QUfig{p10q}{\begin{tikzpicture}[font=\footnotesize]\draw[vector](-2,0)--(-.4,0)node[midway,above]{$E_\gamma$};\node[draw,circle]at(0,0){$M$};\draw[component](.7,0)--(2,0);\node[draw,align=center]at(3.5,0){激发原子\\$M+\Delta/c^2$};\end{tikzpicture}}{练28.10：吸收光子使原子同时获得内部激发和质心动量。}
+\end{practicebox}
+\begin{practicebox}{B｜势阶跃的透射率须按流量算}
+质量 $m$ 的粒子从左侧入射 $V=0$ 到 $V=V_0$ 的势阶跃，$E>V_0>0$。求反射和透射的振幅比与概率流比，并检查 $R+T=1$。
+\QUfig{p11q}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](-2,0)--(3.5,0)node[right]{$x$};\draw[ground](-2,0)--(0,0)--(0,1.2)--(3,1.2);\draw[vector](-1.8,.7)--(-.5,.7)node[midway,above]{入射};\node[right]at(2,1.5){$V_0<E$};\end{tikzpicture}}{练28.11：两侧波数不同，同样波幅携带的概率流也不同。}
+\end{practicebox}
+\begin{practicebox}{B｜平直势垒的衰减与精确透射}
+粒子以 $0<E<V_0$ 从左入射宽度 $d$ 的矩形势垒，垒外势为零。写出三段波函数及匹配条件，求精确透射率，并给出 $\kappa d\gg1$ 的极限。$\kappa=\sqrt{2m(V_0-E)}/\hbar$。
+\QUfig{p12q}{\QUbarrier{$0<E<V_0$\\入射端在左\\垒内保留两个指数项}}{练28.12：有限宽垒的内部一般含增长与衰减两项。}
+\end{practicebox}
+\begin{practicebox}{B｜驻波密度与净概率流}
+周长 $L$ 的自由环形轨道上，$k=2\pi n/L$、$n$ 为非零整数，态为 $\psi=A\e^{\ii kx}+B\e^{-\ii kx}$。求归一化条件、概率密度和净概率流，说明 $A=B$ 与 $B=0$ 的不同。沿环使用周期坐标 $0\le x<L$。
+\QUfig{p13q}{\begin{tikzpicture}[font=\footnotesize]\draw[DeepBlue,thick](0,0)circle(1.15);\draw[vector](1.15,0)--(1.15,.8)node[right]{$+k$};\draw[component](-1.15,0)--(-1.15,.8)node[left]{$-k$};\node at(0,0){周长 $L$};\end{tikzpicture}}{练28.13：两个波沿同一闭合空间坐标反向传播。}
+\end{practicebox}
+\begin{practicebox}{C｜短寿命重粒子的库仑束缚尺度}
+正反顶夸克各有质量 $m_tc^2=175\,\mathrm{GeV}$，单粒子寿命 $\tau=0.4\times10^{-24}\,\mathrm s$。采用模型 $V(r)=-g\hbar c/r$，$g=4\alpha_s/3$、$\alpha_s=0.12$、$\hbar c=199\,\mathrm{MeV\,fm}$。(a) 类比玻尔模型求基态两者间距。(b) 求基态轨道周期及第 $n$ 激发能级对应圆轨道的周期标度；为避免编号歧义，用主量子数 $n=1,2,\ldots$。与衰变时间比较，讨论在本模型下能否形成可长期辨认的库仑轨道能级。
+\QUfig{p14q}{\begin{tikzpicture}[font=\footnotesize]\draw[DeepBlue](0,0)circle(1.2);\fill(-1.2,0)circle(2pt)(1.2,0)circle(2pt);\node[left]at(-1.2,0){$t$};\node[right]at(1.2,0){$\bar t$};\draw[<->](-1.2,-.5)--(1.2,-.5)node[midway,below]{$r$};\node[align=left,anchor=west]at(3,0){每个粒子质量 $m_t$\\单粒子寿命 $\tau$};\end{tikzpicture}}{练28.14：势能中的 $r$ 是两体间距；两粒子均运动。}
+\end{practicebox}
+\begin{practicebox}{C｜有限粒子数的一维费米气体}
+(a) 写出一维非相对论理想气体对壁力 $F$ 与长度 $L$ 的经典绝热关系，指出指数。(b) 自旋 $1/2$ 的不相互作用费米子在 $0<x<L$ 的硬墙盒中，写出单粒子动量尺度的量子化条件。(c) 对确定占据的零温基态，精确计算任意整数 $N\ge1$ 个粒子的总能量和对壁力，分别考虑奇偶数，不作大 $N$ 近似。(d) 缓慢压缩到 $L/2$，每粒子保持原空间量子数与自旋占据，求此过程的指数及外界做功。讨论“零温熵为零”所需的非混合基态假设。
+\QUfig{p15q}{\QUgas{硬墙盒长 $L$\\每个空间态至多两个自旋态\\$N$ 为任意正整数}}{练28.15：以五粒子示意低能级填充规则，精确答案须保留有限求和。}
+\end{practicebox}
+\begin{practicebox}{A｜从自由波到无限深势阱}
+势能为 $V=0$（$0<x<L$），阱外为正无穷。粒子质量 $m$，采用非相对论量子模型。由定态方程、两个端点条件和归一化，求全部空间本征函数及能级，说明 $n=0$ 为何不允许。
+\QUfig{p16q}{\QUwell{阱外 $\psi=0$\\两个端点均为硬墙\\求波函数与能级}}{练28.16：自由区波动方程与边界条件共同确定驻波。}
+\end{practicebox}
+\begin{practicebox}{C｜轻靶核反冲角的卢瑟福截面}
+非相对论 $\alpha$ 粒子（质量 $M=4m$、电荷 $+2e$）以动能 $2.00\,\mathrm{MeV}$ 入射静止氢核（质量 $m$、电荷 $+e$）。仅考虑点电荷库仑弹性散射。实验室中氢核反冲角为 $\varphi_L=30^\circ$，求按氢核反冲立体角定义的 $\dd\sigma/\dd\Omega_{\rm recoil}$ 及其反冲动能。分别标明实验室 $\theta_L,\varphi_L$ 和质心系 $\theta_C,\varphi_C$ 的含义。
+\QUfig{p17q}{\QUscatter{$\theta_L$：出射 $\alpha$ 的偏角\\$\varphi_L$：氢核反冲偏角\\质心系角度另记 C 下标}}{练28.17：入射方向为 $+x$；所给 $30^\circ$ 属于轻靶核，不能当成重弹丸的散射角。}
+\end{practicebox}
+\begin{practicebox}{C｜中子重力干涉仪的相位与出口}
+非相对论中子质量 $m$、入射动能 $E_k$，理想三晶片干涉仪的两路为 A--B--C 与 A--D--C，构成边长 $l$、两臂夹角 $\theta$ 的菱形；$\theta$ 为偏转角，若用布拉格掠射角则为 $2\theta_B$。AB水平，装置绕AB方向倾转 $\varphi$，D、C比A、B高 $H=l\sin\theta\sin\varphi$。入射束强度为1。每次晶片作用的透射、反射振幅取 $t=1/\sqrt2,r=\ii/\sqrt2$，中间晶片另有两束离开本干涉回路。端口1沿DC方向，端口2沿BC方向。忽略晶片非理想性和重力对轨迹的偏移，$mgH\ll E_k$。求两路重力相位差和两个端口的强度，并给出按两端口总强度归一化的结果。
+\QUfig{p18q}{\QUneutron{AB、DC 平行\\AD、BC 平行\\D、C 的高度为 $H$}}{练28.18：保留菱形路径、三片晶体和两个出口；四个短斜线分别表示晶片上的作用位置。}
+\end{practicebox}
+\begin{practicebox}{C｜磁场中量子化的作用量}
+电子 $q=-e$ 在 $\vect B=B\uvec z$ 中作非相对论回旋运动，忽略自旋，先令 $p_z=0$。(a) 区分机械动量 $\vect\pi$ 和正则动量 $\vect P$，由周期作用量 $\oint\vect P\cdot\dd\vect r=(n+\tfrac12)h$ 求能级和回旋尺度。(b) 求关于导引中心的机械角动量，并讨论这是否意味着任意角动量都取任意整数倍 $\hbar$；说明三维纵向运动与导引中心简并的影响。
+\QUfig{p19q}{\QUlandau{$q=-e,\quad p_z=0$\\$n=0,1,\ldots$\\闭合积分使用正则动量}}{练28.19：右侧向上的电子动量对应逆时针回旋，机械角动量沿 $+z$。}
+\end{practicebox}
+\begin{practicebox}{C｜光学与力学的固定能量类比}
+已知光学驻相条件 $\delta\int n_{\rm opt}\dd l=0$，机械作用量 $S=\int(\vect p\cdot\vect v-E)\dd t$。(a) 设机械波相位 $\phi=\beta S$，由德布罗意关系求 $\beta$。(b) 在固定能量下，把折射率为 $n_{\rm opt}(\vect r)$ 的光线形式上等效为质量 $m$ 的非相对论粒子路径，规定真空对应动量 $p_*$，求等效势能，说明这不是给真实光子赋静质量。(c) 对电子的库仑势 $V=-e^2/(4\pi\varepsilon_0r)$，由圆形驻相路径推导向心力方程。(d) 再由一周相位的单值条件得到玻尔角动量条件。区分固定时端点与固定能量的变分条件。
+\QUfig{p20q}{\begin{tikzpicture}[font=\footnotesize]\draw[DeepBlue,thick](0,0)circle(1.15);\draw[component](0,0)--(1.15,0)node[midway,below]{$r$};\draw[vector](1.15,0)--(1.15,.8)node[right]{$p(r)$};\node[align=left,anchor=west]at(3,0){一周空间相位 $\oint p\dd l/\hbar$\\固定能量时 $p=p(r)$};\end{tikzpicture}}{练28.20：相位沿闭合圆路累积，但路径的驻相与相位单值是两个条件。}
+\end{practicebox}
+\begin{practicebox}{B｜五个费米子的精确填充}
+五个自旋 $1/2$、质量为 $m$ 的不相互作用费米子处于长度 $L$ 的一维硬墙盒基态。求总能量、对壁力，以及保持粒子数为五时最低空间激发的能量差。说明第五粒子的自旋简并与纯态选择。
+\QUfig{p21q}{\QUgas{$N=5$\\总粒子数保持不变\\求最低空间激发能}}{练28.21：空间激发与只翻转未配对自旋不是同一过程。}
+\end{practicebox}
+\begin{practicebox}{B｜穿过圆环中心的磁通}
+电荷为 $-e$ 的无自旋粒子限制在半径 $R$ 的细圆环上，环上磁场为零，环内中心穿磁通 $\Phi$。取环向矢势 $A_\phi=\Phi/(2\pi R)$，波函数单值。求能谱、磁通周期，并说明在半整数磁通量子处基态的简并。忽略自旋和辐射。
+\QUfig{p22q}{\begin{tikzpicture}[font=\footnotesize]\draw[DeepBlue,thick](0,0)circle(1.2);\fill[PaleBlue](0,0)circle(.35);\node at(0,.55){$\Phi$};\draw[component](0,0)--(1.2,0)node[midway,below]{$R$};\draw[vector](1.2,0)--(1.2,.8)node[right]{$+\phi$};\end{tikzpicture}}{练28.22：粒子所处环上没有磁场，正则动量与机械动量仍可不同。}
+\end{practicebox}
+\begin{practicebox}{C｜三角势垒的隧穿指数}
+在禁阻区 $0<x<W/F$，势垒相对粒子能量的高度为 $V(x)-E=W-Fx$，其中 $W,F>0$，$F$ 具有力的量纲。用半经典近似求透射概率的主要指数，比较同宽、同入口高度矩形势垒的指数，并说明何时不能用该近似处理入口和转折点。
+\QUfig{p23q}{\begin{tikzpicture}[font=\footnotesize]\draw[axis](-.5,0)--(4.7,0)node[right]{$x$};\draw[ground](0,0)--(0,2.2)--(4,0);\node[left]at(0,2.2){$W$};\node[below]at(4,0){$W/F$};\node at(2,1.5){$V-E=W-Fx$};\end{tikzpicture}}{练28.23：阴影未画出的三角区就是作用量积分所在的禁阻区。}
+\end{practicebox}
+\QUneedspace{210pt}
+\begin{practicebox}{B｜无限深势阱中的完整复现与镜像}
+任意归一化初态在无限深势阱中展开为 $\psi(x,0)=\sum_{n\ge1}c_n\phi_n(x)$。求使所有能级相位同时恢复的一个最短正通用时间 $T_{\rm rev}$；证明 $T_{\rm rev}/2$ 时概率密度是初始概率密度关于阱中点的镜像。这里“通用”指对所有展开系数都成立的波函数完全相同，而非某一特定态的较短周期。
+\QUfig{p24q}{\begin{tikzpicture}[font=\footnotesize]\draw[ground](0,1.05)--(0,0)--(5,0)--(5,1.05);\draw[DeepBlue,thick,domain=0:5,samples=80]plot(\x,{.75*exp(-4*(\x-1.2)^2)});\draw[guide](2.5,0)--(2.5,1.05);\node[below]at(2.5,0){$L/2$};\node[right]at(5,.5){任意初态示意};\end{tikzpicture}}{练28.24：能级随 $n^2$ 变化，复现要求核对全部整数 $n$ 的相位。}
+\end{practicebox}

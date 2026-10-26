@@ -1,0 +1,53 @@
+\Qspace{16\baselineskip}
+\begin{examplebox}{中微子阈能与$\tau$衰变电子的方向端点}
+静止中子与$\tau$中微子反应$\nu_\tau+n\to\tau^-+p$，随后
+$\tau^-\to e^-+\bar\nu_e+\nu_\tau$。取$c=1$，质量以MeV计：
+$m_\tau=1777,m_p=938.2,m_n=939.6,m_e=0.5110$，中微子质量忽略。
+(1)求反应阈能。(2)电子与入射中微子方向成$30^\circ$，求其能量上端点。
+若未限定入射能量，分别给出依赖$E_\nu$的结果、阈能入射的值及所有入射能量下的上确界。
+电子端点计算可忽略$m_e$，并说明精度。
+\Qfig{e04q}{
+\draw[->,DeepBlue](-2,0)--(0,0)node[midway,above]{$\nu_\tau$};\fill(0,0)circle(2pt)node[below]{$n$};
+\draw[->](0,0)--(1.7,.7)node[right]{$\tau$};\draw[->](0,0)--(1.6,-.7)node[right]{$p$};
+\draw[->,DeepBlue](1.7,.7)--(3.6,1.8)node[right]{$e^-$};
+\draw[dashed](1.7,.7)--(3.9,.7);\node at(2.8,1){$30^\circ$};
+}{反应先产生运动的$\tau$，再产生三体衰变；电子角度在实验室定义。}
+\end{examplebox}
+\begin{solution}
+图\ref{h6:fig:e04q}初态不变量$s=m_n^2+2m_nE_\nu$。
+阈值是末态在质心系相对静止，而非两者都在实验室静止，故
+\[
+ E_{\nu,\rm th}=\frac{(m_\tau+m_p)^2-m_n^2}{2m_n}.
+\]
+由给定质量求得约$3.453\times10^3\ {\rm MeV}$。
+以下令$A=s+m_\tau^2-m_p^2$、$\Lambda=A^2-4sm_\tau^2$，
+两体运动学给$E_\tau^*=A/(2\sqrt s)$、$p_\tau^*=\sqrt\Lambda/(2\sqrt s)$。
+
+在$\tau$静止系，把两中微子合成四动量$q$。
+$q^2\ge0$给电子端点$m_\tau/2$（忽略$m_e$）。
+再到总质心系，为使固定电子方向的能量最大，可令$\tau$沿电子方向运动；
+于是$E_{e,\max}^*=(E_\tau^*+p_\tau^*)/2=(A+\sqrt\Lambda)/(4\sqrt s)$。
+\Qfig{e04s}{
+\draw[->](-.5,0)--(5.5,0)node[right]{$E_\nu$};
+\draw[->](0,0)--(0,2.4)node[above]{$E_{e,\max}(30^\circ)$};
+\draw[DeepBlue,thick]plot[smooth]coordinates{(.6,.4)(1,.9)(1.8,1.3)(3,1.6)(4.8,1.85)};
+\draw[dashed](0,2.1)--(5,2.1)node[right]{$m_n/(1-\cos30^\circ)$};
+\draw[dashed](.6,0)--(.6,.4);\node[below]at(.6,0){阈能};
+}{解图：端点随入射能量改变，未给入射能量时不能只报一个有限能量的端点。}
+电子实验室四动量为$E_e(1,\sin\theta,0,\cos\theta)$，沿入射方向的boost给
+$E_e^*=(E_\nu+m_n-E_\nu\cos\theta)E_e/\sqrt s$，
+所以
+\[
+ \boxed{E_{e,\max}(E_\nu,\theta)=
+ \frac{A+\sqrt\Lambda}{4[m_n+E_\nu(1-\cos\theta)]}} .
+\]
+图\ref{h6:fig:e04s}起点在阈能，$\Lambda=0$，$\theta=30^\circ$代入上式即得约$1.720\ {\rm GeV}$。
+若$E_\nu$不受限，取$E_\nu\to\infty$得
+$E_{e,\sup}=m_n/(1-\cos30^\circ)\simeq7.013\ {\rm GeV}$。
+它是上确界，有限$E_\nu$不能达到：电子以外的系统四动量
+$P_{\rm in}-p_e$至少含质子，故其平方$\ge m_p^2$，推出
+$E_e\le(s-m_p^2)/(2[m_n+E_\nu(1-\cos\theta)])$，
+该上界又严格小于上述极限。本题电子为GeV量级，忽略$m_e$的相对修正为
+$m_e^2/E_e^2$量级，足够支持所报四位有效数字。
+\end{solution}
+

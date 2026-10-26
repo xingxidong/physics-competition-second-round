@@ -1,0 +1,2659 @@
+{
+  "status": "passed",
+  "questions": 170,
+  "question_figures_present": 170,
+  "solution_figures_present": 170,
+  "solution_figures_referenced": 170,
+  "items": [
+    {
+      "chapter": 20,
+      "kind": "examples",
+      "number": 1,
+      "question_figures": [
+        "r2ch20:fig:e1q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:e1s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:e1s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "examples",
+      "number": 2,
+      "question_figures": [
+        "r2ch20:fig:e2q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:e2s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:e2s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "examples",
+      "number": 3,
+      "question_figures": [
+        "r2ch20:fig:e3q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:e3s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:e3s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "examples",
+      "number": 4,
+      "question_figures": [
+        "r2ch20:fig:e4q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:e4s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:e4s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "examples",
+      "number": 5,
+      "question_figures": [
+        "r2ch20:fig:e5q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:e5s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:e5s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "examples",
+      "number": 6,
+      "question_figures": [
+        "r2ch20:fig:e6q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:e6s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:e6s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "examples",
+      "number": 7,
+      "question_figures": [
+        "r2ch20:fig:e7q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:e7s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:e7s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "examples",
+      "number": 8,
+      "question_figures": [
+        "r2ch20:fig:e8q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:e8s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:e8s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "examples",
+      "number": 9,
+      "question_figures": [
+        "r2ch20:fig:e9q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:e9s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:e9s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "examples",
+      "number": 10,
+      "question_figures": [
+        "r2ch20:fig:e10q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:e10s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:e10s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 1,
+      "question_figures": [
+        "r2ch20:fig:p1q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p1s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p1s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 2,
+      "question_figures": [
+        "r2ch20:fig:p2q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p2s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p2s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 3,
+      "question_figures": [
+        "r2ch20:fig:p3q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p3s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p3s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 4,
+      "question_figures": [
+        "r2ch20:fig:p4q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p4s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p4s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 5,
+      "question_figures": [
+        "r2ch20:fig:p5q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p5s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p5s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 6,
+      "question_figures": [
+        "r2ch20:fig:p6q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p6s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p6s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 7,
+      "question_figures": [
+        "r2ch20:fig:p7q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p7s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p7s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 8,
+      "question_figures": [
+        "r2ch20:fig:p8q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p8s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p8s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 9,
+      "question_figures": [
+        "r2ch20:fig:p9q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p9s",
+        "r2ch20:fig:p09flow"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p9s",
+        "r2ch20:fig:p09flow"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 10,
+      "question_figures": [
+        "r2ch20:fig:p10q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p10s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p10s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 11,
+      "question_figures": [
+        "r2ch20:fig:p11q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p11s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p11s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 12,
+      "question_figures": [
+        "r2ch20:fig:p12q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p12s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p12s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 13,
+      "question_figures": [
+        "r2ch20:fig:p13q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p13s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p13s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 14,
+      "question_figures": [
+        "r2ch20:fig:p14q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p14s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p14s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 15,
+      "question_figures": [
+        "r2ch20:fig:p15q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p15s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p15s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 16,
+      "question_figures": [
+        "r2ch20:fig:p16q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p16s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p16s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 17,
+      "question_figures": [
+        "r2ch20:fig:p17q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p17s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p17s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 18,
+      "question_figures": [
+        "r2ch20:fig:p18q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p18s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p18s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 19,
+      "question_figures": [
+        "r2ch20:fig:p19q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p19s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p19s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 20,
+      "question_figures": [
+        "r2ch20:fig:p20q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p20s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p20s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 21,
+      "question_figures": [
+        "r2ch20:fig:p21q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p21s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p21s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 22,
+      "question_figures": [
+        "r2ch20:fig:p22q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p22s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p22s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 23,
+      "question_figures": [
+        "r2ch20:fig:p23q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p23s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p23s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 20,
+      "kind": "practice",
+      "number": 24,
+      "question_figures": [
+        "r2ch20:fig:p24q"
+      ],
+      "solution_figures": [
+        "r2ch20:fig:p24s"
+      ],
+      "solution_references": [
+        "r2ch20:fig:p24s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "examples",
+      "number": 1,
+      "question_figures": [
+        "r2ch21:fig:e01q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:e01s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:e01s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "examples",
+      "number": 2,
+      "question_figures": [
+        "r2ch21:fig:e02q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:e02s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:e02s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "examples",
+      "number": 3,
+      "question_figures": [
+        "r2ch21:fig:e03q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:e03s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:e03s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "examples",
+      "number": 4,
+      "question_figures": [
+        "r2ch21:fig:e04q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:e04s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:e04s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "examples",
+      "number": 5,
+      "question_figures": [
+        "r2ch21:fig:e05q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:e05s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:e05s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "examples",
+      "number": 6,
+      "question_figures": [
+        "r2ch21:fig:e06q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:e06s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:e06s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "examples",
+      "number": 7,
+      "question_figures": [
+        "r2ch21:fig:e07q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:e07s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:e07s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "examples",
+      "number": 8,
+      "question_figures": [
+        "r2ch21:fig:e08q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:e08s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:e08s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "examples",
+      "number": 9,
+      "question_figures": [
+        "r2ch21:fig:e09q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:e09s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:e09s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "examples",
+      "number": 10,
+      "question_figures": [
+        "r2ch21:fig:e10q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:e10s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:e10s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 1,
+      "question_figures": [
+        "r2ch21:fig:p01q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p01s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p01s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 2,
+      "question_figures": [
+        "r2ch21:fig:p02q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p02s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p02s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 3,
+      "question_figures": [
+        "r2ch21:fig:p03q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p03s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p03s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 4,
+      "question_figures": [
+        "r2ch21:fig:p04q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p04s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p04s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 5,
+      "question_figures": [
+        "r2ch21:fig:p05q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p05s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p05s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 6,
+      "question_figures": [
+        "r2ch21:fig:p06q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p06s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p06s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 7,
+      "question_figures": [
+        "r2ch21:fig:p07q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p07s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p07s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 8,
+      "question_figures": [
+        "r2ch21:fig:p08q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p08s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p08s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 9,
+      "question_figures": [
+        "r2ch21:fig:p09q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p09s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p09s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 10,
+      "question_figures": [
+        "r2ch21:fig:p10q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p10s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p10s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 11,
+      "question_figures": [
+        "r2ch21:fig:p11q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p11s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p11s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 12,
+      "question_figures": [
+        "r2ch21:fig:p12q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p12s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p12s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 13,
+      "question_figures": [
+        "r2ch21:fig:p13q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p13s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p13s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 14,
+      "question_figures": [
+        "r2ch21:fig:p14q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p14s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p14s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 15,
+      "question_figures": [
+        "r2ch21:fig:p15q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p15s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p15s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 16,
+      "question_figures": [
+        "r2ch21:fig:p16q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p16s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p16s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 17,
+      "question_figures": [
+        "r2ch21:fig:p17q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p17s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p17s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 18,
+      "question_figures": [
+        "r2ch21:fig:p18q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p18s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p18s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 19,
+      "question_figures": [
+        "r2ch21:fig:p19q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p19s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p19s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 20,
+      "question_figures": [
+        "r2ch21:fig:p20q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p20s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p20s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 21,
+      "question_figures": [
+        "r2ch21:fig:p21q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p21s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p21s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 22,
+      "question_figures": [
+        "r2ch21:fig:p22q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p22s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p22s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 23,
+      "question_figures": [
+        "r2ch21:fig:p23q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p23s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p23s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 21,
+      "kind": "practice",
+      "number": 24,
+      "question_figures": [
+        "r2ch21:fig:p24q"
+      ],
+      "solution_figures": [
+        "r2ch21:fig:p24s"
+      ],
+      "solution_references": [
+        "r2ch21:fig:p24s",
+        "r2ch21:fig:p24s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "examples",
+      "number": 1,
+      "question_figures": [
+        "r2ch22:fig:e01q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:e01s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:e01s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "examples",
+      "number": 2,
+      "question_figures": [
+        "r2ch22:fig:e02q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:e02s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:e02s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "examples",
+      "number": 3,
+      "question_figures": [
+        "r2ch22:fig:e03q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:e03s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:e03s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "examples",
+      "number": 4,
+      "question_figures": [
+        "r2ch22:fig:e04q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:e04s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:e04s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "examples",
+      "number": 5,
+      "question_figures": [
+        "r2ch22:fig:e05q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:e05s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:e05s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "examples",
+      "number": 6,
+      "question_figures": [
+        "r2ch22:fig:e06q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:e06s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:e06s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "examples",
+      "number": 7,
+      "question_figures": [
+        "r2ch22:fig:e07q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:e07s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:e07s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "examples",
+      "number": 8,
+      "question_figures": [
+        "r2ch22:fig:e08q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:e08s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:e08s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "examples",
+      "number": 9,
+      "question_figures": [
+        "r2ch22:fig:e09q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:e09s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:e09s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "examples",
+      "number": 10,
+      "question_figures": [
+        "r2ch22:fig:e10q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:e10s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:e10s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 1,
+      "question_figures": [
+        "r2ch22:fig:p01q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p01s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p01s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 2,
+      "question_figures": [
+        "r2ch22:fig:p02q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p02s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p02s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 3,
+      "question_figures": [
+        "r2ch22:fig:p03q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p03s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p03s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 4,
+      "question_figures": [
+        "r2ch22:fig:p04q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p04s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p04s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 5,
+      "question_figures": [
+        "r2ch22:fig:p05q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p05s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p05s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 6,
+      "question_figures": [
+        "r2ch22:fig:p06q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p06s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p06s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 7,
+      "question_figures": [
+        "r2ch22:fig:p07q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p07s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p07s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 8,
+      "question_figures": [
+        "r2ch22:fig:p08q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p08s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p08s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 9,
+      "question_figures": [
+        "r2ch22:fig:p09q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p09s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p09s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 10,
+      "question_figures": [
+        "r2ch22:fig:p10q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p10s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p10s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 11,
+      "question_figures": [
+        "r2ch22:fig:p11q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p11s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p11s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 12,
+      "question_figures": [
+        "r2ch22:fig:p12q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p12s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p12s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 13,
+      "question_figures": [
+        "r2ch22:fig:p13q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p13s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p13s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 14,
+      "question_figures": [
+        "r2ch22:fig:p14q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p14s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p14s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 15,
+      "question_figures": [
+        "r2ch22:fig:p15q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p15s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p15s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 16,
+      "question_figures": [
+        "r2ch22:fig:p16q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p16s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p16s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 17,
+      "question_figures": [
+        "r2ch22:fig:p17q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p17s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p17s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 18,
+      "question_figures": [
+        "r2ch22:fig:p18q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p18s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p18s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 19,
+      "question_figures": [
+        "r2ch22:fig:p19q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p19s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p19s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 20,
+      "question_figures": [
+        "r2ch22:fig:p20q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p20s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p20s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 21,
+      "question_figures": [
+        "r2ch22:fig:p21q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p21s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p21s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 22,
+      "question_figures": [
+        "r2ch22:fig:p22q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p22s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p22s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 23,
+      "question_figures": [
+        "r2ch22:fig:p23q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p23s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p23s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 22,
+      "kind": "practice",
+      "number": 24,
+      "question_figures": [
+        "r2ch22:fig:p24q"
+      ],
+      "solution_figures": [
+        "r2ch22:fig:p24s"
+      ],
+      "solution_references": [
+        "r2ch22:fig:p24s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "examples",
+      "number": 1,
+      "question_figures": [
+        "e01q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:e01s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:e01q",
+        "r2ch23:fig:e01s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "examples",
+      "number": 2,
+      "question_figures": [
+        "e02q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:e02s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:e02q",
+        "r2ch23:fig:e02s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "examples",
+      "number": 3,
+      "question_figures": [
+        "e03q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:e03s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:e03s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "examples",
+      "number": 4,
+      "question_figures": [
+        "e04q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:e04s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:e04s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "examples",
+      "number": 5,
+      "question_figures": [
+        "e05q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:e05s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:e05s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "examples",
+      "number": 6,
+      "question_figures": [
+        "e06q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:e06s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:e06s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "examples",
+      "number": 7,
+      "question_figures": [
+        "e07q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:e07s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:e07s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "examples",
+      "number": 8,
+      "question_figures": [
+        "e08q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:e08s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:e08s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "practice",
+      "number": 1,
+      "question_figures": [
+        "p01q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:p01s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:p01s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "practice",
+      "number": 2,
+      "question_figures": [
+        "p02q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:p02s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:p02s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "practice",
+      "number": 3,
+      "question_figures": [
+        "p03q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:p03s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:p03s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "practice",
+      "number": 4,
+      "question_figures": [
+        "p04q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:p04s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:p04s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "practice",
+      "number": 5,
+      "question_figures": [
+        "p05q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:p05s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:p05s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "practice",
+      "number": 6,
+      "question_figures": [
+        "p06q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:p06s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:p06s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "practice",
+      "number": 7,
+      "question_figures": [
+        "p07q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:p07s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:p07s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "practice",
+      "number": 8,
+      "question_figures": [
+        "p08q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:p08s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:p08s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "practice",
+      "number": 9,
+      "question_figures": [
+        "p09q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:p09s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:p09s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "practice",
+      "number": 10,
+      "question_figures": [
+        "p10q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:p10s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:p10s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "practice",
+      "number": 11,
+      "question_figures": [
+        "p11q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:p11s",
+        "r2ch23:fig:p11cross"
+      ],
+      "solution_references": [
+        "r2ch23:fig:p11s",
+        "r2ch23:fig:p11cross"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "practice",
+      "number": 12,
+      "question_figures": [
+        "p12q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:p12s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:p12s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "practice",
+      "number": 13,
+      "question_figures": [
+        "p13q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:p13s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:p13s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "practice",
+      "number": 14,
+      "question_figures": [
+        "p14q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:p14s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:p14s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "practice",
+      "number": 15,
+      "question_figures": [
+        "p15q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:p15s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:p15s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "practice",
+      "number": 16,
+      "question_figures": [
+        "p16q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:p16s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:p16s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "practice",
+      "number": 17,
+      "question_figures": [
+        "p17q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:p17s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:p17s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 23,
+      "kind": "practice",
+      "number": 18,
+      "question_figures": [
+        "p18q"
+      ],
+      "solution_figures": [
+        "r2ch23:fig:p18s"
+      ],
+      "solution_references": [
+        "r2ch23:fig:p18s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "examples",
+      "number": 1,
+      "question_figures": [
+        "e01q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:e01s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:e01q",
+        "r2ch24:fig:e01s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "examples",
+      "number": 2,
+      "question_figures": [
+        "e02q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:e02s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:e02q",
+        "r2ch24:fig:e02s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "examples",
+      "number": 3,
+      "question_figures": [
+        "e03q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:e03s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:e03q",
+        "r2ch24:fig:e03s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "examples",
+      "number": 4,
+      "question_figures": [
+        "e04q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:e04s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:e04q",
+        "r2ch24:fig:e04s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "examples",
+      "number": 5,
+      "question_figures": [
+        "e05q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:e05s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:e05q",
+        "r2ch24:fig:e05s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "examples",
+      "number": 6,
+      "question_figures": [
+        "e06q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:e06s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:e06q",
+        "r2ch24:fig:e06s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "examples",
+      "number": 7,
+      "question_figures": [
+        "e07q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:e07s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:e07q",
+        "r2ch24:fig:e07s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "examples",
+      "number": 8,
+      "question_figures": [
+        "e08q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:e08s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:e08q",
+        "r2ch24:fig:e08s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "examples",
+      "number": 9,
+      "question_figures": [
+        "e09q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:e09s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:e09q",
+        "r2ch24:fig:e09s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "examples",
+      "number": 10,
+      "question_figures": [
+        "e10q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:e10s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:e10q",
+        "r2ch24:fig:e10s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "examples",
+      "number": 11,
+      "question_figures": [
+        "e11q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:e11s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:e11q",
+        "r2ch24:fig:e11s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "examples",
+      "number": 12,
+      "question_figures": [
+        "e12q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:e12s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:e12q",
+        "r2ch24:fig:e12s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 1,
+      "question_figures": [
+        "p01q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p01s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p01q",
+        "r2ch24:fig:p01s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 2,
+      "question_figures": [
+        "p02q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p02s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p02q",
+        "r2ch24:fig:p02s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 3,
+      "question_figures": [
+        "p03q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p03s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p03q",
+        "r2ch24:fig:p03s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 4,
+      "question_figures": [
+        "p04q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p04s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p04q",
+        "r2ch24:fig:p04s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 5,
+      "question_figures": [
+        "p05q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p05s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p05q",
+        "r2ch24:fig:p05s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 6,
+      "question_figures": [
+        "p06q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p06s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p06q",
+        "r2ch24:fig:p06s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 7,
+      "question_figures": [
+        "p07q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p07s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p07q",
+        "r2ch24:fig:p07s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 8,
+      "question_figures": [
+        "p08q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p08s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p08q",
+        "r2ch24:fig:p08s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 9,
+      "question_figures": [
+        "p09q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p09s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p09q",
+        "r2ch24:fig:p09s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 10,
+      "question_figures": [
+        "p10q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p10s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p10q",
+        "r2ch24:fig:p10s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 11,
+      "question_figures": [
+        "p11q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p11s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p11q",
+        "r2ch24:fig:p11s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 12,
+      "question_figures": [
+        "p12q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p12s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p12q",
+        "r2ch24:fig:p12s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 13,
+      "question_figures": [
+        "p13q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p13s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p13q",
+        "r2ch24:fig:p13s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 14,
+      "question_figures": [
+        "p14q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p14s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p14q",
+        "r2ch24:fig:p14s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 15,
+      "question_figures": [
+        "p15q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p15s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p15q",
+        "r2ch24:fig:p15s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 16,
+      "question_figures": [
+        "p16q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p16s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p16q",
+        "r2ch24:fig:p16s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 17,
+      "question_figures": [
+        "p17q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p17s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p17q",
+        "r2ch24:fig:p17s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 18,
+      "question_figures": [
+        "p18q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p18s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p18q",
+        "r2ch24:fig:p18s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 19,
+      "question_figures": [
+        "p19q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p19s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p19q",
+        "r2ch24:fig:p19s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 20,
+      "question_figures": [
+        "p20q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p20s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p20q",
+        "r2ch24:fig:p20s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 21,
+      "question_figures": [
+        "p21q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p21s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p21q",
+        "r2ch24:fig:p21s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 22,
+      "question_figures": [
+        "p22q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p22s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p22q",
+        "r2ch24:fig:p22s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 23,
+      "question_figures": [
+        "p23q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p23s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p23q",
+        "r2ch24:fig:p23s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 24,
+      "question_figures": [
+        "p24q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p24s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p24q",
+        "r2ch24:fig:p24s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 25,
+      "question_figures": [
+        "p25q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p25s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p25q",
+        "r2ch24:fig:p25s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 26,
+      "question_figures": [
+        "p26q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p26s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p26q",
+        "r2ch24:fig:p26s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 27,
+      "question_figures": [
+        "p27q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p27s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p27q",
+        "r2ch24:fig:p27s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 28,
+      "question_figures": [
+        "p28q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p28s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p28q",
+        "r2ch24:fig:p28s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 29,
+      "question_figures": [
+        "p29q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p29s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p29q",
+        "r2ch24:fig:p29s"
+      ],
+      "status": "passed"
+    },
+    {
+      "chapter": 24,
+      "kind": "practice",
+      "number": 30,
+      "question_figures": [
+        "p30q"
+      ],
+      "solution_figures": [
+        "r2ch24:fig:p30s"
+      ],
+      "solution_references": [
+        "r2ch24:fig:p30q",
+        "r2ch24:fig:p30s"
+      ],
+      "status": "passed"
+    }
+  ],
+  "source_tex_sha256": {
+    "ch20-diagrams.tex": "71f66cb78d3f6339b05b964d348feec31fd0766cfcb46c7c4a408b12880239b4",
+    "ch20-examples.tex": "b766c81fd356cca64dfd2295148bb52708a8f61d82f4d671f18004aba9f7ce1f",
+    "ch20-figure-cards.tex": "889911ace0b998ed353de6c7623e872331f8f2a575f8cff149cc241dc2afe71d",
+    "ch20-figures.tex": "4a7a0deba5b838017c4d8d07858d032b8a7bcf632fdbe2d5021401b89beea969",
+    "ch20-guide.tex": "0282f0359a123aab8ff99ec06a5791085add7631acc6bef49867b1f753194eec",
+    "ch20-networks.tex": "de802e9d3403aef8823d0abc0b0c87c37e339924d21dd4bf17a2dbcaa4334398",
+    "ch20-power.tex": "ad2547f00f7dddc8ccafa6ce8a4376d7e84120cec1df674f5f30963fe1f9ecdd",
+    "ch20-practice.tex": "e01d5eff33d375a17274f37dc6ad777fcc0dcbbb09c4d53333aea0a91fb09c6e",
+    "ch20-resonance.tex": "5762f75f807f6c5fef286f37662fb90fbf3867ef4555ee922917f97abe277cc5",
+    "ch20-signals.tex": "b65a271f0992586c5caae95353895b12b786636eb5f0e5ba40262faaf9327b17",
+    "ch20-solutions.tex": "1b6a46d271024ca79f927b1092ef1b9a0e801a980837048dcec404261c0a66c4",
+    "ch20-transients.tex": "6d3ee5960f75dbabd40b7274c81d23801f7700c3ec14fbd3c79d21cffa165238",
+    "ch20.tex": "1aef449919a160e5753294493b9e53607b0f33e2266c7c158a02ebf2023ebfae",
+    "ch21-diagrams.tex": "a25cd53c81a21c3d0e18673a9ffae6fa0d7f70134e6d2e3133027c281bd9a3e8",
+    "ch21-examples.tex": "9c5c1b661192be36b2cec297bc68a7a8d62747acc4a575a2d3441ce0df13b60e",
+    "ch21-interface.tex": "b0939172e580b6729caf88af0d7cff530d49132593c5c4db2d114500ab4c62d5",
+    "ch21-interpretation.tex": "b48a8aac8e72b47572d873e35b2426a60c77235cc30e0d1733244a4778381fa9",
+    "ch21-practice.tex": "c9abc30cf8eab994a8dc5fdbba895df949a6a80ba928b48f0b2a9506e5310ecf",
+    "ch21-rays.tex": "1ed79b4f8907e11ae55e5d742fd6809856f0dd7d3d4916668ceb8ad0925cec52",
+    "ch21-solutions.tex": "55dad32e316a08fa7b7a9a68fe6e0a3dd273b1e6b55d7012d134c3081ec3bb51",
+    "ch21-waves.tex": "d0de27d32b9022ce2d9da392117f530786c86f2d532a6bee746471a1f2e7b8cb",
+    "ch21.tex": "654b95d5dd2d0ea3d6030f48e6a236093ab78165868a6dd47af59972b13bf37c",
+    "ch22-diagrams.tex": "a9f39bfb0b2dc979a46a4f54e1525e5236f52fd6f8b7c8e72f18c3bd08ace9b5",
+    "ch22-examples.tex": "6e745bf1b4fb7c1adcf251e57da5f4f474f06e89516d29c32d7b95bcef3ffe1c",
+    "ch22-foundations.tex": "e0234a6187896f7fc5cb21f624cf312b42f13c6cf9ce91196fbeb931d8664766",
+    "ch22-matrix.tex": "34f573175177b795b805236722bea6985bb25f5408147ebd1281e53ed51c3976",
+    "ch22-practice.tex": "80bf069be9aa21b1668248a51c4a117a45634f06ecf3a03e481fcb074a4989e4",
+    "ch22-solutions.tex": "45c21e096b4fe6ea863eb5956a7a4794646982fc41ab00ea0f0afcd1a5ea503d",
+    "ch22-systems.tex": "d68762a213bf9286e1919cd17c95fc94ee4e15916f68ca30b342ade42326b9c4",
+    "ch22.tex": "dad18720f5ab1229e9b10ca1100d034ffec42417cb0724a9cf8214d42746f0a6",
+    "ch23-apertures.tex": "7d7b5f2a83de108e8ca83d9cd30e9b66790771d1b704c31b718420f947daeca7",
+    "ch23-color.tex": "bf15cddb4219743653195b9db67fa0ba1cff078cce8f505836e75fd0b87a6c56",
+    "ch23-diagrams.tex": "d4982cf9db199cea7f7c30c1df4fbb534ca0876fa7247dd700188964392f70d2",
+    "ch23-examples.tex": "2b6264970b75d767392320ebd55de4ae21ce0c6103b68151cd35a80e61b1edd0",
+    "ch23-instruments.tex": "0f542a7bc4032b5c3e5438d4b7cd7e84e3d89d28d2a2484791737202c83f0856",
+    "ch23-photometry.tex": "2aca6c04a8941255ed50a91e888d3b04cb330788000734689a75968333f83e19",
+    "ch23-practice.tex": "9fe92e58e55c85b9e0b8c88469dc72f9e21920ddaa468a636f3026ec12cf2474",
+    "ch23-solutions.tex": "8964a22fe2d72ab95a48fb6a574ce65b269ea83a0db4ee0ff777522a29159c0c",
+    "ch23.tex": "7e59d3143fc0e7eca01b9b5acbdcc1b2654382ff8dda59457aa921d78b935b60",
+    "ch24-amplitude.tex": "66e06404b253dfb1775fa9cd59bd827fd332f232a45d8e9cf28bc0a59137ef65",
+    "ch24-coherence.tex": "dbcc5f21ac38f173867a744d244e76bad99077dce4df3c956fd943b19a5240e9",
+    "ch24-diagrams.tex": "c622e0ac952d518e84fdaef5ed955635e423ec08b2ab772eb486d5320e90290b",
+    "ch24-examples.tex": "7bec35e08f7a0b67576d311e6e352b570cba36f54cc7d72030ca04cedc35a9ac",
+    "ch24-polarization.tex": "9537776d736eff78e705a38d0d8d8d388642d61a978dffd18a6011c7c69d1d7d",
+    "ch24-practice.tex": "0bef6f9e4ec59949062a12c1b41e24cd643736673cdbfc1a43c5870958237b71",
+    "ch24-solutions.tex": "9485f8a828da8b652f6e2a3f5568e47be14f25637538ead035db92b420560c7f",
+    "ch24-wavefront.tex": "cc1b69c5f142bf419792b82fc4bbfe4bf057a22c9ec1e936cbd1dc9a82669d4e",
+    "ch24-waves.tex": "537f5d15020cc78d8d4ec152cdb9e739d1d7cbadd4388759569f0abdc54953ec",
+    "ch24.tex": "df7f7160853d6e013cbb26698cea268694bc10592b88f08db6a05c84f77400d1"
+  }
+}

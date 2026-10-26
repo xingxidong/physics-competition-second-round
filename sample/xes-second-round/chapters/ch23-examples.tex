@@ -1,0 +1,161 @@
+\section{例题与方法}
+\begin{examplebox}{谱线功率怎样换为流明}
+\FullTwentyThreeBindNextFigure{full:c23:q:ex:01}
+
+各向同性点源含555 nm和650 nm两条窄谱线，辐射功率分别为2.00 mW和3.00 mW。取$V(555)=1$、$V(650)=0.107$和$K_m=683\,\mathrm{lm/W}$。求总光通量、按辐射功率计算的光视效能，以及距源2.00 m、入射角60度的小面元照度。
+\OIfig{e01q}{\OISpectrum{谱线功率/mW}{2/1.3/555 nm,6/1.95/650 nm}{谱线面积分别代表2.00 mW与3.00 mW；不是连续谱密度。}}{例23.1的两条窄谱线与等辐射单位。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:ex:01}
+题设图~\ref{full:c23:q:ex:01}中，两条窄谱线分别给出总功率，视觉加权时应逐线相乘后相加。
+
+图\ref{r2ch23:fig:e01q}中较高的红光功率峰不能直接用来判断视觉贡献。按图\ref{r2ch23:fig:e01s}分别加权，
+\[
+\Phi_v=683(0.00200+0.107\times0.00300)=1.585243\,\mathrm{lm}.
+\]
+总辐射功率为0.00500 W，故$\eta_{v,e}=317.049\,\mathrm{lm/W}$。各向同性条件给出$I_v=\Phi_v/(4\pi)$，面元照度为
+\[
+E_v=\frac{\Phi_v}{4\pi}\frac{\cos60^\circ}{2^2}
+=\frac{1.585243}{32\pi}\,\mathrm{lx}\simeq0.01577\,\mathrm{lx}.
+\]
+\OIfig{e01s}{\OISpectrum{光通量/lm}{2/2.05/1.366 lm,6/.329/0.219243 lm}{555 nm贡献1.366 lm，650 nm贡献0.219243 lm。}}{光谱加权后的解图。纵轴已变为光度量，不能再将两峰高度与辐射瓦数比较。}
+从原功率到光通量、再从通量到强度、最后从强度到照度，依次引入$V$、$4\pi$以及$r^{-2}\cos\theta$，每个因子都有不同的物理来源。
+\end{solution}
+
+\begin{examplebox}{混色点为什么不总在线段中点}
+\FullTwentyThreeBindNextFigure{full:c23:q:ex:02}
+
+两束独立光在各取相同辐射功率时，三刺激值分别为$A:(0.2,0.2,0.6)$和$B:(1.2,0.6,0.2)$，采用同一个定标常数。求各自色度与等功率叠加后的色度。
+\OIfig{e02q}{\OIMix{0}{0}{0}{$A:(x,y)=(.2,.2)$，$B:(x,y)=(.6,.3)$。}}{例23.2的两个色度点。相同功率不等于相同三刺激值之和。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:ex:02}
+题设图~\ref{full:c23:q:ex:02}中，端点色度只决定混色线，分点位置还取决于各自三刺激值之和。
+
+$T_A=1$，$T_B=2$，所以各自色度如图\ref{r2ch23:fig:e02q}。叠加时先加三刺激值，得$(X,Y,Z)=(1.4,.8,.8)$、$T=3$，从而
+\[
+(x_C,y_C)=\left(\frac7{15},\frac4{15}\right).
+\]
+\OIfig{e02s}{\OIMix{1}{.4666667}{.2666667}{$AC:CB=T_B:T_A=2:1$；$C$更靠近$B$。}}{混色解图。正确的分点权重来自$T_A,T_B$，不是“各一瓦”这一表面相等。}
+图\ref{r2ch23:fig:e02s}的$C$确在线段$AB$上，但不是$(.4,.25)$。先将各色度坐标平均再求总亮度，会丢掉原始强度尺度，通常不能恢复正确结果。
+\end{solution}
+
+\begin{examplebox}{离轴地面上的点源照度}
+\FullTwentyThreeBindNextFigure{full:c23:q:ex:03}
+
+各向同性点源发光强度$I_v=80.0$ cd，位于水平地面上方$H=3.00$ m。求地面上距垂足$\rho=4.00$ m处的照度，以及轴上垂足处的照度。
+\OIfig{e03q}{\OIPlane{0}{$H=3.00$ m，$\rho=4.00$ m；地面法线竖直向上。}}{例23.3的距离与入射角。应使用斜距$r$和接收面法线。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:ex:03}
+题设图~\ref{full:c23:q:ex:03}中，接收面的法线竖直，离轴距离同时改变斜距与投影因子。
+
+先从光度量定义计算。图\ref{r2ch23:fig:e03s} 的小地面面积 $\dd A$ 对点源张的立体角为 $\dd\Omega=\dd A\cos\theta/r^2$，接收光通量为 $\dd\Phi_v=I_v\dd\Omega$，所以照度 $E_v=\dd\Phi_v/\dd A=I_v\cos\theta/r^2$。其中 $r=\sqrt{H^2+\rho^2}=5.00\,$m、$\cos\theta=H/r=3/5$，得到
+\[
+E_v(\rho)=\frac{I_vH}{(H^2+\rho^2)^{3/2}},\qquad
+E_v(4.00)=1.92\,\mathrm{lx},\qquad E_v(0)=\frac{80}{9}\,\mathrm{lx}.
+\]
+\OIfig{e03s}{\OIPlane{1}{$E_v(P)=1.92$ lx；垂足处为8.8889 lx。}}{点源照度解图。距离增加与斜入射使离轴点照度同时降低。}
+若错误地把$H$当成所有接收点的光程，或只改$r$而漏掉余弦因子，都不能得到地面的正确照度分布。
+\end{solution}
+
+\begin{examplebox}{先找孔径光阑，再求入瞳}
+\FullTwentyThreeBindNextFigure{full:c23:q:ex:04}
+
+空气中薄凸透镜位于$x=0$，$f=10$ cm、直径4 cm；其后$x=6$ cm有直径2 cm的圆孔板。轴上物点位于$x=-30$ cm。求孔径光阑、入瞳与出瞳的位置和直径。
+\OIfig{e04q}{\OIStop{0}{物点在$-30$ cm；透镜与孔板的半径分别为2、1 cm。}}{例23.4的实体孔口。较小的实体孔径还要结合成像和物距判断。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:ex:04}
+题设图~\ref{full:c23:q:ex:04}中，实体孔板位于透镜后方，物方看到的等效孔口还须经过反向成像。
+
+从物方看孔板，光线反向经过透镜。以反向传播为正，$s=6$ cm、$f=10$ cm，得$v=-15$ cm，即虚像在原坐标$x=15$ cm，瞳倍率为$-v/s=2.5$，入瞳候选直径5 cm。
+
+物点看透镜边缘的近轴半角为$2/30=1/15$，看孔板虚像边缘则为$2.5/45=1/18$。后者较小，孔板是孔径光阑。图\ref{r2ch23:fig:e04s}的两条极限光线在镜片处高度为$\pm5/3$ cm，确实没有被半径2 cm的镜片先挡住。
+\OIfig{e04s}{\OIStop{1}{入瞳：$x=15$ cm、直径5 cm；出瞳：$x=6$ cm、直径2 cm。}}{入瞳与实际边缘光线的解图。虚线表明从物方看到的孔口延拓，实体遮挡仍发生在$S$。}
+孔板后没有其他元件，故孔板本身就是出瞳。对于无穷远轴上物，透镜与入瞳的候选直径变为4 cm和5 cm，反而是透镜边缘限制光束，说明光阑身份依赖指定物方状态。
+\end{solution}
+
+\begin{examplebox}{显微镜的两个放大阶段}
+\FullTwentyThreeBindNextFigure{full:c23:q:ex:05}
+
+薄透镜显微镜$f_O=0.800$ cm、$f_E=2.50$ cm、光学筒长$\Delta=16.0$ cm，眼的参考明视距离$D=25.0$ cm。放松观察，求两镜间距、物镜物距、中间像倍率和总视角倍率。
+\OIfig{e05q}{\OIMicro{0}{$f_O=.800$ cm，$f_E=2.50$ cm，$\Delta=16.0$ cm。}}{例23.5中间像$I$与两焦点之间的光学筒长。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:ex:05}
+题设图~\ref{full:c23:q:ex:05}中，光学筒长从两焦点量起，须由此确定中间像和机械镜距。
+
+图\ref{r2ch23:fig:e05s}中的$I$必须位于目镜前焦面，所以$d=f_O+\Delta+f_E=19.3$ cm，物镜像距$v_O=f_O+\Delta=16.8$ cm。由物镜成像关系，
+\[
+s_O=\frac{.8\times16.8}{16}=.840\,\mathrm{cm},\qquad
+m_O=-\frac{16.8}{.84}=-20.
+\]
+再比较观察角。设原物高为 $h$，图中的中间像高为 $h_I=m_Oh$。放松观察时中间像恰在目镜前焦面，出射为平行束，近轴观察角为 $\theta'\simeq h_I/f_E$；裸眼把同一原物放在参考明视距离 $D$ 处时，参考角为 $\theta_0\simeq h/D$。因此总视角倍率为
+\[
+ M_\infty=\frac{\theta'}{\theta_0}
+ =\frac{h_I/f_E}{h/D}=m_O\frac D{f_E}
+ =(-20)\frac{25.0}{2.50}=-200.
+\]
+目镜本身的视角倍率为10，物镜先形成的倒立中间像使总倍率为负，即倒像200倍。该角度比较采用近轴条件和题定的参考距离，不是将两个横向成像倍率直接相乘。
+\OIfig{e05s}{\OIMicro{1}{$m_O=-20$，目镜角倍率10，总视角倍率$-200$。}}{显微镜解图。物镜后的交点$I$不是光线的折射点；光线连续穿过$I$后才在目镜处再次折射。}
+若把16 cm误当机械镜距，所求物距、倍率与图中两焦点的定义都不一致。
+\end{solution}
+
+\begin{examplebox}{出瞳过大时，人眼实际使用多大物镜}
+\FullTwentyThreeBindNextFigure{full:c23:q:ex:06}
+
+开普勒式望远镜$f_O=60$ cm、$f_E=15$ cm、物镜直径6.00 cm，目镜口径足够大。求无焦镜距、角倍率、出瞳；眼瞳直径0.500 cm且与出瞳同心时，轴向光束有多少比例进入眼内？
+\OIfig{e06q}{\OITelescope{0}{60}{15}{$D_O=6.00$ cm；眼瞳直径0.500 cm。}{眼位调整至出瞳平面，忽略其他遮挡和损失。}}{例23.6的两镜与共焦条件。眼瞳也可能成为实际观测中的限制。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:ex:06}
+题设图~\ref{full:c23:q:ex:06}中，眼瞳位于出瞳平面，同心截取的通量应由两个圆截面的面积比较。
+
+$d=75$ cm，$M_\theta=-4$。物镜经目镜成像得到实出瞳，$q=f_Ed/(d-f_E)=18.75$ cm，$D_{\rm exit}=6/4=1.50$ cm。
+\OIfig{e06s}{\OITelescope{1}{60}{15}{$M_\theta=-4$，出瞳直径1.50 cm，位于目镜后18.75 cm。}{同心眼瞳只接纳轴向光束截面的$1/9$。}}{出瞳与光束直径的解图。图中的束径缩小来自无焦变换；眼的截取发生在随后的出瞳平面。}
+图\ref{r2ch23:fig:e06s}所示均匀束在出瞳处被眼截取的面积比为$(.500/1.50)^2=1/9$。实际使用的物镜直径为$4\times.500=2.00$ cm。名义角倍率仍为4，但集光和衍射分辨应按实际被眼接纳的有效孔径分析，不能继续宣称使用了全部6 cm物镜。
+\end{solution}
+
+\begin{examplebox}{同一光圈数，近摄为什么需要修正曝光}
+\FullTwentyThreeBindNextFigure{full:c23:q:ex:07}
+
+薄镜头$f=50.0$ mm、孔径$D=12.5$ mm，透过率$\tau=.800$。拍摄亮度为$L_v=100\,\mathrm{cd/m^2}$的均匀扩展物。比较远物与$s=100$ mm时的轴上像面照度，分别给出近轴近似和精确圆锥积分结果。
+\OIfig{e07q}{\OICamera{0}{$N=4$；比较远物与$s=2f$，物面亮度保持不变。}}{例23.7的有限共轭参数。像方锥角由$D/v$决定。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:ex:07}
+题设图~\ref{full:c23:q:ex:07}中，入口口径固定，近摄调焦改变像距，也改变同一像点收到的锥角。
+
+远物$v\to50$ mm，近摄$v=100$ mm、$|m|=1$。按图\ref{r2ch23:fig:e07s}的出射锥，近轴近似给出
+\[
+E_{\infty}\simeq\frac{.8\pi100}{4\times4^2}=1.25\pi\,\mathrm{lx},\qquad
+E_{1:1}\simeq\frac{1.25\pi}{(1+1)^2}=.3125\pi\,\mathrm{lx}.
+\]
+\OIfig{e07s}{\OICamera{1}{同一$D$下，$v$加倍使像方锥半角近似减半，照度约降为$1/4$。}}{近摄照度解图。物面与像面的几何距离只作示意，定量锥角使用题给$D,v$。}
+若采用精确圆锥公式，$\sin^2\alpha'=(D/2)^2/[v^2+(D/2)^2]$，得到
+\[
+E_{\infty}=\frac{80\pi}{65}\,\mathrm{lx}\simeq3.8666\,\mathrm{lx},\qquad
+E_{1:1}=\frac{80\pi}{257}\,\mathrm{lx}\simeq.97795\,\mathrm{lx}.
+\]
+精确比值为$65/257$，接近但不等于$1/4$。此处修正来自几何锥角，不是通过透镜后每条光线的亮度增加或减少。
+\end{solution}
+
+\begin{examplebox}{标尺测倍率与独立不确定度}
+\FullTwentyThreeBindNextFigure{full:c23:q:ex:08}
+
+校准标尺上一段长度$l=(.200\pm.001)$ mm，在像面读得$l'=(4.00\pm.02)$ mm。两项给出的均为独立标准不确定度。求倍率绝对值及其标准不确定度；若只把像面读数改得更精细，误差能否无限减小？
+\OIfig{e08q}{\OIMeasure{0}{物面标尺$l=.200$ mm；对应像长$l'=4.00$ mm。}}{例23.8的物像标尺。测量必须对应同一对物点及其像点。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyThreeBindNextFigure{full:c23:s:ex:08}
+题设图~\ref{full:c23:q:ex:08}中，两把标尺的读数对应同一段物像长度，题定的两项标准不确定度独立。
+
+图\ref{r2ch23:fig:e08s}中比较的是对应长度，$|M|=l'/l=20.0$。线性传播独立不确定度得
+\[
+\frac{\sigma_M}{|M|}=\sqrt{(.02/4.00)^2+(.001/.200)^2}=.0070711,
+\qquad \sigma_M\simeq.1414.
+\]
+\OIfig{e08s}{\OIMeasure{1}{$|M|=20.0$，$\sigma_M\simeq.14$；两读数相对不确定度均为0.5\%。}}{倍率测量解图。这里只用对应长度之比，图上绘制的线段比例不代替读数。}
+当像面读数误差趋于零，物面标尺仍给出$\sigma_M/|M|=.5\%$，即$\sigma_M=.10$的下限。若两长度存在共同校准误差，还需重新判断相关性；本题不能在不说明测量链路时假定它们自动抵消。
+\end{solution}

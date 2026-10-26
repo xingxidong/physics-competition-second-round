@@ -1,0 +1,9 @@
+{
+  "status": "compile-failed",
+  "path": "/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/chapter-13-sample/main.tex",
+  "errors": [
+    "内置编译器拒绝读取工程style.tex：Operation not permitted",
+    "内置编译器拒绝读取系统Menlo.ttc"
+  ],
+  "fallback": "使用现有工程XeLaTeX双遍编译，保留当前编辑器"
+}

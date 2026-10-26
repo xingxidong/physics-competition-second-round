@@ -1,0 +1,90 @@
+\ifdefined\rTwoExercisesOnly
+\section{核反应、衰变与计数训练}
+\else
+\subsection{本节分层训练}
+\fi
+质量数据及核素模型均按题给值使用。除题目另有说明，忽略电子结合能差、核素之间的相互作用、额外产物分支和探测器死时间；效率是对所选粒子的总记录概率。统计题区分期望计数、实际计数和参数估计。可用 $1\,\mathrm u\,c^2=931.5\,\mathrm{MeV}$、$m_ec^2=0.511\,\mathrm{MeV}$。
+\begin{practicebox}{A｜用中性原子质量求核结合能}
+给定 $m_H=1.007825\,\mathrm u$、$m_n=1.008665\,\mathrm u$、$M({}^4\mathrm{He})=4.002603\,\mathrm u$，其中氢和氦均为中性原子。求氦核的总结合能及平均每核子结合能。解释用 $2m_H+2m_n-M({}^4\mathrm{He})$ 的电子质量怎样抵消；若将 $m_H$ 换为裸质子质量却不作其他修改，会有怎样的系统误差？
+\QUfig{p25q}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw,align=center](a)at(0,0){$2\,{}^1\mathrm H+2n$\\共两个电子};
+\node[draw,align=center](b)at(6,0){$ {}^4\mathrm{He}$\\两个电子};
+\draw[component](a.east)--(b.west);
+\node at(3,-1){比较相同电子总数下的总静质量};
+\end{tikzpicture}}{练28.25：原子质量成组使用，不能只替换反应一侧的质量定义。}
+\end{practicebox}
+
+\begin{practicebox}{B｜两体衰变的反冲}
+一初静止的母核释放 $Q=5.000\,\mathrm{MeV}$，衰变为一个 $\alpha$ 粒子和子核。为分配动能，可将两产物质量分别近似为 $4\,\mathrm u$ 和 $232\,\mathrm u$，采用非相对论动力学。求两者动能、动量大小比和速度大小比。若只用测得的 $\alpha$ 动能估计 $Q$，会低估多少？说明近似为何成立。
+\QUfig{p26q}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw,circle]at(0,0){母核};\draw[component](.7,0)--(2,0);
+\fill(4,0)circle(2pt);\draw[vector](4,0)--(2.5,0)node[left]{$\alpha$};
+\draw[vector](4,0)--(5.5,0)node[right]{子核};
+\node[below]at(4,-.5){初始总动量为零};\node[above]at(4,.5){$Q=5.000\,\mathrm{MeV}$};
+\end{tikzpicture}}{练28.26：图中箭头表示相反的出射方向；动能分配须由动量守恒计算。}
+\end{practicebox}
+
+\begin{practicebox}{A｜正电子与电子俘获的不同门槛}
+对一假想母核 $X(A,Z)$，中性原子质量满足
+$[M_X-M_Y]c^2=0.800\,\mathrm{MeV}$，其中 $Y(A,Z-1)$ 为基态子核。另有 $W(A,Z+1)$，满足 $[M_X-M_W]c^2=0.800\,\mathrm{MeV}$。在上述质量精度内忽略电子结合能及中微子静质量，分别判断通向 $Y$ 的 $\beta^+$ 和电子俘获、通向 $W$ 的 $\beta^-$ 是否在能量上允许，求其 $Q$ 值。为什么允许的 $\beta^-$ 电子仍不是每个都获得 $Q$？
+\QUfig{p27q}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw](x)at(0,0){$X(A,Z)$};
+\node[draw,align=center](y)at(6,.8){$Y(A,Z-1)$\\$\beta^+$ 或俘获};
+\node[draw,align=center](w)at(6,-.8){$W(A,Z+1)$\\$\beta^-$};
+\draw[component](x.east)--(y.west);\draw[component](x.east)--(w.west);
+\end{tikzpicture}}{练28.27：不同电荷数的子核对应不同通道，正电子和俘获通向同一子核。}
+\end{practicebox}
+
+\begin{practicebox}{B｜产生、冷却和有限窗口计数}
+一核素以恒定率 $P=1.00\times10^5\,\mathrm{s^{-1}}$ 产生，半衰期120 s，初始不存在该核素。连续产生240 s后停止，冷却60 s，再计数120 s。每次衰变产生一个所选粒子，效率0.100。求停止产生时的核数与活度，以及计数窗口的期望净计数。源的产生率不受靶消耗影响，本底忽略。
+\QUfig{p28q}{\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](0,0)--(10.2,0)node[right]{$t/\mathrm s$};
+\fill[PaleBlue](0,.2)rectangle(5.6,.7);\fill[PaleGold](7,.2)rectangle(9.8,.7);
+\foreach \x/\v in {0/0,5.6/240,7/300,9.8/420}{\draw(\x,0)--(\x,-.12)node[below]{\v};}
+\node[above]at(2.8,.7){恒速产生};\node[above]at(6.3,.7){冷却};\node[above]at(8.4,.7){计数};
+\end{tikzpicture}}{练28.28：产生阶段有源项，后两段仅衰变；时间轴按同一比例绘制。}
+\end{practicebox}
+
+\begin{practicebox}{B｜死时间修正要先于本底相减}
+同一计数器采用不可延长死时间 $\tau_d=100\,\mu\mathrm s$ 模型，分别在稳恒源加本底、仅本底条件下测得平均输出率1200与200（单位 $\mathrm{s^{-1}}$）。两次输入均可看作稳恒泊松过程。源每次衰变发一个所选粒子，效率0.250。求真实净输入率和源活度；比较先减本底后对净输出率修正的结果。只求平均值，不采用泊松公式估计死时间输出的方差。
+\QUfig{p29q}{\begin{tikzpicture}[font=\footnotesize]
+\draw[axis](0,0)--(8.4,0)node[right]{$t$};
+\fill[PaleGold](1,.1)rectangle(4,.55);
+\draw[vector](1,1.4)--(1,.6);\node[above]at(1,1.4){接收};
+\draw[TextGray,->](2.6,1.2)--(2.6,.6);\node[above]at(3.2,1.2){此间事件丢失};
+\draw[vector](6,1.4)--(6,.15);\node[above]at(6,1.4){再次接收};
+\node[below]at(2.5,-.1){固定失效区间 $\tau_d$};
+\end{tikzpicture}}{练28.29：失效区间由已接收脉冲触发，区间内事件不延长它。}
+\end{practicebox}
+
+\begin{practicebox}{C｜相等衰变常数的有限极限}
+两级链 $1\to2\to$ 稳定核的两个衰变常数均为 $\lambda$，分支比为1。初始母核数为 $N_0$，子核为零。直接解微分方程求 $N_2(t)$，求峰值时刻和峰值核数；若只探测子核，每次子核衰变发出一个所选粒子，效率0.400，求 $[0,1/\lambda]$ 内期望计数，并说明为什么不能把不同常数公式的分子、分母各自直接代零。
+\QUfig{p30q}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw](a)at(0,0){1，$N_0$};\node[draw](b)at(4,0){2，初始零};\node[draw](c)at(8,0){稳定核};
+\draw[component](a)--(b)node[midway,above]{$\lambda$};\draw[component](b)--(c)node[midway,above]{$\lambda$};
+\node at(4,-1){计数窗口止于 $t=1/\lambda$};
+\end{tikzpicture}}{练28.30：相等常数不使积累过程消失，仍有母核不断生成子核。}
+\end{practicebox}
+
+\begin{practicebox}{A｜有限核数的计数并非严格泊松}
+封闭样品初始恰有100个相互独立的同种母核，经过一个半衰期。每次母核衰变产生一个所选粒子，探测器独立地以0.200概率记录它，子核稳定。求记录次数 $C$ 的严格分布、均值、方差及零计数概率；与同均值泊松近似比较，并说明近似需要什么条件。
+\QUfig{p31q}{\begin{tikzpicture}[font=\footnotesize]
+\node[draw](a)at(0,0){一个初始核};
+\node[draw](b)at(4,.7){衰变：$1/2$};
+\node[draw](c)at(8,.7){记录：$0.200$};
+\draw[component](a)--(b);\draw[component](b)--(c);
+\node at(4,-.8){各核至多记录一次，共100次独立尝试};
+\end{tikzpicture}}{练28.31：记录要求衰变与探测同时发生，两概率相乘。}
+\end{practicebox}
+
+\QUneedspace{240pt}
+\begin{practicebox}{C｜混合核素不能拟合成单一半衰期}
+两种不形成衰变链的核素具有常数 $\lambda$ 和 $2\lambda$，每次衰变均产生一个所选粒子，效率同为 $\varepsilon$。连续三个等宽窗口 $[0,\Delta]$、$[\Delta,2\Delta]$、$[2\Delta,3\Delta]$，其中 $\Delta=\ln2/\lambda$；精确的期望净计数依次为1600、600、250，本底已知并扣除。求两种核素在第一窗内各自贡献的期望计数及初始活度比。若强行用相邻两窗计数比估计单一半衰期，会得到什么？说明第三窗的检验作用和晚时极限。
+\QUfig{p32q}{\begin{tikzpicture}[font=\footnotesize]
+\foreach \x/\t/\n in {0/$0$/1600,3/$\Delta$/600,6/$2\Delta$/250}{
+ \draw[DeepBlue](\x,0)rectangle(\x+3,.65);
+ \node at(\x+1.5,.325){\n};\node[below]at(\x,0){\t};}
+\node[below]at(9,0){$3\Delta$};
+\node at(4.3,-1){两种成分在相邻窗分别乘 $1/2$ 与 $1/4$};
+\end{tikzpicture}}{练28.32：数值是期望净计数，先分解两种指数成分，再推初始活度。}
+\end{practicebox}

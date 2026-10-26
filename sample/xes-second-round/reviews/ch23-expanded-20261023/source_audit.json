@@ -1,0 +1,315 @@
+{
+  "status": "reviewed",
+  "review_date": "2026-10-23",
+  "primary": {
+    "path": "参考资料/学而思资料/二轮/兴趣二阶寒假班.pdf",
+    "sha256": "7576f82186b6c6ffeca89e9ae99c969349b5c4642535f4c6ed2c9d6b49a5cc14",
+    "theory_pages": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ],
+    "practice_pages": [
+      135,
+      136,
+      137
+    ],
+    "boundary_pages": [
+      99,
+      109,
+      134,
+      138,
+      139
+    ],
+    "scope": "9理论页与3习题页逐页查看；其余预览仅用于边界识别。"
+  },
+  "original_questions": 7,
+  "original_subparts_preserved": [
+    [
+      1,
+      135,
+      "练23.6",
+      "保留亮度证明及孔径/距离讨论，补同介质无损和远物近似，给有限共轭反例"
+    ],
+    [
+      2,
+      135,
+      "练23.16",
+      "保留Cassini曲线、反七次方力证明、点源恒照度证明；限定奇点之外、过光源截面及无遮挡点"
+    ],
+    [
+      3,
+      135,
+      "练23.7",
+      "保留混合紫与单色紫比较，分开光谱与色度解释"
+    ],
+    [
+      4,
+      136,
+      "练23.8",
+      "保留a远物倍率、b正负组长焦机制与作图、c76/-25/60mm数值"
+    ],
+    [
+      5,
+      136,
+      "练23.9",
+      "保留三镜焦距、孔径、10cm/2cm位置及场镜作用/出瞳；加完整照明视场比较"
+    ],
+    [
+      6,
+      137,
+      "练23.10",
+      "保留2/20/153/250mm及近点倍率、焦深讨论；补精确共轭、焦深判据缺失及调节定义"
+    ],
+    [
+      7,
+      137,
+      "练23.17",
+      "保留a物镜最小直径、b两焦距、c完整米尺视场所需目镜；补波长依赖、有限物距和无渐晕定义"
+    ]
+  ],
+  "theory_page_mapping": {
+    "100": [
+      "辐射度量/光度量、探测器差别、锥体与视杆、适应状态",
+      "ch23-color.tex"
+    ],
+    "101": [
+      "浦金野现象、标准观察者、三刺激、色匹配与光谱积分",
+      "ch23-color.tex"
+    ],
+    "102": [
+      "色度归一化、xy图、亮度与色度的区分",
+      "ch23-color.tex"
+    ],
+    "103": [
+      "可实现色域、紫色边界、白点、混色、Planck轨迹、RGB矩阵与色域差异",
+      "ch23-color.tex"
+    ],
+    "104": [
+      "SI坎德拉、V函数、精确683与约683.002的区别、谱加权",
+      "ch23-photometry.tex"
+    ],
+    "105": [
+      "光度/辐射量单位对应及全部原5nm表点",
+      "ch23-photometry.tex及assets/ch23/v-table.tex"
+    ],
+    "106": [
+      "光通量、光效、电输入区别、黑体约95lm/W、强度、照度、亮度、朗伯面、光扩展量",
+      "ch23-photometry.tex"
+    ],
+    "107": [
+      "光学不变量、亮度守恒条件、孔径/视场光阑、光瞳、人眼、放大镜、显微镜",
+      "ch23-apertures.tex/ch23-instruments.tex"
+    ],
+    "108": [
+      "开普勒/伽利略及三种反射望远镜、角倍率",
+      "ch23-instruments.tex"
+    ]
+  },
+  "original_figure_groups": 8,
+  "original_subpanels": 10,
+  "figure_mapping": [
+    [
+      "8.1",
+      100,
+      "t01",
+      1,
+      "改用明确标注的CIE锥体/暗视觉标准响应，避免把受体分子吸收谱与标准视见函数混为一谈"
+    ],
+    [
+      "8.2",
+      101,
+      "t02",
+      3,
+      "照片改为保留红花/绿叶/背景及三种适应状态的TikZ机制图，不作个人视觉精确模拟"
+    ],
+    [
+      "8.3",
+      101,
+      "t03",
+      1,
+      "按CIE原数据重绘三条共同尺度色匹配函数"
+    ],
+    [
+      "8.4",
+      102,
+      "t04",
+      1,
+      "保留坐标、光谱/紫边界、白点、黑体轨迹及波长/温度标签；底色仅示意"
+    ],
+    [
+      "8.5",
+      103,
+      "t05",
+      1,
+      "保留CIE1931 RGB三角形、等能白点、光谱边界与波长"
+    ],
+    [
+      "8.6",
+      104,
+      "t06",
+      1,
+      "按标准数据重绘V并增加暗视觉比较"
+    ],
+    [
+      "题2",
+      135,
+      "p16q/p16s",
+      1,
+      "重绘Cassini曲线族并补局部径向/法线"
+    ],
+    [
+      "题5",
+      136,
+      "p09q/p09s",
+      1,
+      "保留三镜位置孔径，增加实际光路与出瞳"
+    ]
+  ],
+  "original_tables": 2,
+  "V_table_original_wavelengths": [
+    380,
+    385,
+    390,
+    395,
+    400,
+    405,
+    410,
+    415,
+    420,
+    425,
+    430,
+    435,
+    440,
+    445,
+    450,
+    455,
+    460,
+    465,
+    470,
+    475,
+    480,
+    485,
+    490,
+    495,
+    500,
+    505,
+    510,
+    515,
+    520,
+    525,
+    530,
+    535,
+    540,
+    545,
+    550,
+    555,
+    560,
+    565,
+    570,
+    575,
+    580,
+    585,
+    590,
+    595,
+    600,
+    605,
+    610,
+    615,
+    620,
+    625,
+    630,
+    635,
+    640,
+    645,
+    650,
+    655,
+    660,
+    665,
+    670,
+    675,
+    680,
+    685,
+    690,
+    695,
+    700,
+    705,
+    710,
+    715,
+    720,
+    725,
+    730
+  ],
+  "V_table_current_entries": 81,
+  "theory_quantity": {
+    "original_ocr": {
+      "100": 903,
+      "101": 676,
+      "102": 398,
+      "103": 781,
+      "104": 761,
+      "105": 98,
+      "106": 758,
+      "107": 269,
+      "108": 42
+    },
+    "current": {
+      "ch23-color.tex": 2187,
+      "ch23-photometry.tex": 1696,
+      "ch23-apertures.tex": 1625,
+      "ch23-instruments.tex": 2033
+    },
+    "limitation": "仅作辅助下限。"
+  },
+  "source_tex_sha256": {
+    "ch23-color.tex": "bf15cddb4219743653195b9db67fa0ba1cff078cce8f505836e75fd0b87a6c56",
+    "ch23-solutions.tex": "0f6b22604f079ddc3911e7de87445d9ef12d153dfff3cdedd4f3604be990996b",
+    "ch23.tex": "7e59d3143fc0e7eca01b9b5acbdcc1b2654382ff8dda59457aa921d78b935b60",
+    "ch23-instruments.tex": "0f542a7bc4032b5c3e5438d4b7cd7e84e3d89d28d2a2484791737202c83f0856",
+    "ch23-examples.tex": "2b6264970b75d767392320ebd55de4ae21ce0c6103b68151cd35a80e61b1edd0",
+    "ch23-diagrams.tex": "8ae11a638fa971ecee194777e6c5b34ea117a6a63c807c83d01e6b3fc3fe93cf",
+    "ch23-apertures.tex": "7d7b5f2a83de108e8ca83d9cd30e9b66790771d1b704c31b718420f947daeca7",
+    "ch23-practice.tex": "9fe92e58e55c85b9e0b8c88469dc72f9e21920ddaa468a636f3026ec12cf2474",
+    "ch23-photometry.tex": "2aca6c04a8941255ed50a91e888d3b04cb330788000734689a75968333f83e19"
+  },
+  "assets_sha256": {
+    "assets/ch23/CIE_lms_cf_2deg.csv": "f48160edf11c1a121aaaf41d4c3b7513385bfc9c60d726b88e735519f6d37b1f",
+    "assets/ch23/CIE_lms_cf_2deg.csv_metadata.json": "c488310e9f076a9e00bff69d206eae8821bd17137e6a3ba260570eae4ff91fab",
+    "assets/ch23/CIE_sle_photopic.csv": "ee5d5d17922ae645d4af52cacf6a50bdb9385749f9d2181ca312eb2b08febac2",
+    "assets/ch23/CIE_sle_photopic.csv_metadata.json": "e6786484f9c1d45b75e05156947382bf37519d1195d52571eaee8fc8d3d21840",
+    "assets/ch23/CIE_sle_scotopic.csv": "6a75d3fdbcbf5e9e9a07478511933eefeda953f3e2cc14b74459e5a099ec3759",
+    "assets/ch23/CIE_sle_scotopic.csv_metadata.json": "7addeeca8c7e4fb9594fc87c92e37caa9e5ca4f71de7fe23cb1251abdddbfeee",
+    "assets/ch23/CIE_xyz_1931_2deg.csv": "fa663e3535a7e0763a745993a1f0a192eb0275ac46ad2d1befd7626841e713c1",
+    "assets/ch23/CIE_xyz_1931_2deg.csv_metadata.json": "03abcaecf4e63d77045ef57c4514b52c8bb1a46dd18e1f93a50044a0f4f481c8",
+    "assets/ch23/README.md": "72dbea993b026de996d42b1644351b5ac0f27bca698eb5e5a716fa3f522fd1c6",
+    "assets/ch23/cassini-paths.tex": "d3cde7cb1c8a4511c416667d6a92bdbf09e14fd5fbc4c44d42c8cff0bee1840b",
+    "assets/ch23/chromatic-fill.tex": "dd3c08e6469551a3dc46385acfb4b81d5b861bca9da8300a320d3f0d4ffbdf02",
+    "assets/ch23/cie-plot.dat": "23add4e0912bb9c3efaccafae89c1ccb211a5c630ebf89de02cc7146d3309ff7",
+    "assets/ch23/locus-path.dat": "f37376f5b9a603048e2c93edcec2e8d8c54e7925f419b410f0f0c740770e05bc",
+    "assets/ch23/planck-path.dat": "c5a61be6b9fb9540f677080308bd013d6a27ecc553c198e727fa4ece43aed7fb",
+    "assets/ch23/planck.dat": "53da7f0d08b37b696211081de2f8a95499d5b73a43b3a456dd3145fbbe0ab1fb",
+    "assets/ch23/v-table.tex": "cf8c577e943ce86cb1f2f2d951262d21e47c1a55b57faebab589867c0b32c9d2"
+  },
+  "corrections": [
+    "原孔径光阑与视场光阑作用写反，现正确区分通光角和视场。",
+    "亮度守恒补n²与透过率，照度的物距无关性限定于远物等条件。",
+    "三刺激值不直接等于三锥体信号，统一参考白点与线性混色权重，去掉未定义面积空间的色域百分比。",
+    "受体吸收与标准响应分开，去掉个体生理差异的过度概括；保留对应视觉机制。",
+    "显微镜近点倍率重算物镜共轭，焦深说明所缺参数并给有明确定义的调节区间。",
+    "望远镜原题缺波长，先给关系再在明确550nm假设下计算；有限物距与目镜无渐晕均保留。",
+    "Cassini恒照度限定过光源截面，不能外推到离开该截面的三维墙面。"
+  ],
+  "official_sources": {
+    "CIE": "https://cie.co.at/data-tables",
+    "SI": "https://www.bipm.org/en/si-base-units/candela",
+    "photometry": "https://www.nist.gov/pml/sensor-science/optical-radiation/realization-candela",
+    "Rayleigh": "https://sciencedemonstrations.fas.harvard.edu/presentations/telescope-resolution"
+  },
+  "limits": "仅将第23章列为审阅样章，不提升其他章与全书发布状态；允许纠正原件错误并明确机制/非比例图。"
+}

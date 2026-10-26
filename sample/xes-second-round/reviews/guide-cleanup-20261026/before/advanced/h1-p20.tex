@@ -1,0 +1,28 @@
+\Hspace{9\baselineskip}
+\begin{practicebox}{B｜圆柱的扭转与拉梅参数}
+均匀圆柱长度$L$、半径$a$，底面固定，顶面作为刚性截面转过小角$\Theta$，
+侧面自由。用线弹性求位移、剪切应力、力矩与储能，忽略端部效应。
+\Hfig{p20q}{\draw(0,0)ellipse(.7 and .2);\draw(0,2)ellipse(.7 and .2);
+\draw(-.7,0)--(-.7,2);\draw(.7,0)--(.7,2);
+\draw[->,DeepBlue](.8,2.1)arc(0:220:.8 and .3)node[left]{$\Theta$};
+\node at(2.5,1){半径$a$，长$L$};}{圆柱的扭转与拉梅参数的题设与符号。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h1:fig:p20q}中令扭率$\kappa=\Theta/L$，
+位移$u_x=-\kappa zy,\ u_y=\kappa zx,\ u_z=0$，
+对应$u_\theta=\kappa zr$。
+非零应变为$\varepsilon_{xz}=-\kappa y/2$、
+$\varepsilon_{yz}=\kappa x/2$，迹为零。
+因此$\sigma_{z\theta}=\mu\kappa r$，体积模量部分不参与纯扭转。
+\Hfig{p20s}{\draw(0,0)circle(1.1);\draw[->](0,0)--(1.1,0)node[midway,above]{$r$};
+\draw[->,DeepBlue](1.1,0)--(1.1,.7)node[right]{$\mu\kappa r$};
+\node at(3.5,.6){$\dd\mathcal M=r\,\sigma_{z\theta}\dd A$};}{圆柱的扭转与拉梅参数的解图。}
+由图\ref{h1:fig:p20s}的力臂积分，
+$\mathcal M=\mu\kappa\int r^2\dd A=\mu\kappa\pi a^4/2$，
+所以$\Theta=2\mathcal ML/(\pi\mu a^4)$。
+储能$U=\tfrac12\mathcal M\Theta=\pi\mu a^4\Theta^2/(4L)$。
+$\lambda$不出现，密度也不影响静态扭转；若研究扭转波，密度通过惯性给出$c=\sqrt{\mu/\rho}$。
+结果要求$a|\Theta|/L\ll1$、无显著端部翘曲；圆截面的无翘曲性质是本题简化成立的原因。
+\end{solution}
+\fi

@@ -1,0 +1,24 @@
+\begingroup
+\pdfstringdefDisableCommands{\def\quad{ }}
+\advancedunit{H6}{近代物理}
+\renewcommand{\thesection}{H6.\arabic{section}}
+\input{advanced/h6-diagrams.tex}
+\newenvironment{psmallmatrix}{\left(\begin{smallmatrix}}{\end{smallmatrix}\right)}
+\tcbset{h6question/.style={enhanced,colback=white,colframe=RuleGray,boxrule=.5pt,arc=0mm,fonttitle=\bfseries,coltitle=Ink}}
+\RenewDocumentEnvironment{examplebox}{m}{\refstepcounter{workedexample}\begin{tcolorbox}[h6question,title={例~\theworkedexample\quad #1},colbacktitle=PaleBlue,borderline west={1.4pt}{0pt}{DeepBlue}]}{\end{tcolorbox}}
+\RenewDocumentEnvironment{practicebox}{m}{\refstepcounter{practice}\begin{tcolorbox}[h6question,title={练~\thepractice\quad #1},colbacktitle=PaleGold,borderline west={1.4pt}{0pt}{TextGray}]}{\end{tcolorbox}}
+\ifdefined\rTwoExercisesOnly
+\section{分层训练}\input{advanced/h6-practice.tex}
+\else
+\input{advanced/h6-spacetime.tex}
+\input{advanced/h6-dynamics.tex}
+\input{advanced/h6-photons.tex}
+\input{advanced/h6-response.tex}
+\input{advanced/h6-schrodinger.tex}
+\input{advanced/h6-oned.tex}
+\input{advanced/h6-states.tex}
+\input{advanced/h6-operators.tex}
+\input{advanced/h6-spin.tex}
+\Qspace{16\baselineskip}\section{分层训练与图文详解}
+\input{advanced/h6-practice.tex}
+\fi\endgroup

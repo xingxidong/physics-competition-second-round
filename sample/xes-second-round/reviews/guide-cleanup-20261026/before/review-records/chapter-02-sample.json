@@ -1,0 +1,75 @@
+{
+  "status": "verified",
+  "completed_on": "2026-10-26",
+  "revision": "fullbook-figure-solution-20261024",
+  "chapter": 2,
+  "scope": "本章全部知识讲解、题目、解答、题图、解答内图、分页、讲义和训练PDF及实际解压编译。",
+  "knowledge_revised": true,
+  "counts": {
+    "examples": 6,
+    "practices": 21,
+    "solutions": 27,
+    "figures": 58,
+    "training_figures": 21
+  },
+  "inputs": {
+    "assets/ch02/newtons-cradle.png": "fa67806ac9c1016a995f6aafd09e9093c1a14ad1a1027e5cd7cb9a2273de69fb",
+    "assets/ch02/side-step-scenario.png": "f5f9d22d4bf72ed4157f4b199171175f2cc86dc5067ef36d0131dba15a14ff41",
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch02-diagrams.tex": "403da815f7d24302e1cb8a1b187306e8d15d7328b38c1b3fe0cf5bf0db8e6981",
+    "chapters/ch02-examples.tex": "978b52a638e1c68cf479a4b5be3b3c3720a32193540740afcb06f8377f8424b0",
+    "chapters/ch02-practice.tex": "ab74f872ebbb4f82206f76d6ae5162156f31812e9daaea84bbff9f585907861d",
+    "chapters/ch02-review-figures.tex": "53771b8b43dfb4c9090b8de1e1482c78ed25af004b1980de74667c3958b0cf2c",
+    "chapters/ch02-solutions.tex": "872c7d0cbe2ed8e86037f920830f5b5c288f026cdca2df545e08ef631eeaf8e4",
+    "chapters/ch02-theory.tex": "26be60a62839b1811fed6ed07837698da24b22d740bbe2e05974fe4689dfa849",
+    "chapters/ch02.tex": "6e6f5edbbc189860573a2b9c27e5ab37dd260976711c46f05ccc1ac64d57c55a",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "build_tool_sha256": {
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26",
+    "tools/quality.py": "7bac0841624c5e506910e9eec3d4c3d82bb5f365ec7883d43f7d4daee3170de7"
+  },
+  "artifacts": {
+    "lecture": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮讲义_第02章_动力学_含详解.pdf",
+      "sha256": "e48dffb14782e05dfe84afdba6f4c64227bc299c714d729dec3ba8b1f59e7dc4",
+      "pages": 63,
+      "figures": 58,
+      "status": "verified"
+    },
+    "training": {
+      "path": "output/pdf/二轮/全书修订版/高中物理竞赛二轮训练_第02章_动力学_无解答.pdf",
+      "sha256": "4ec6e67ea608671b7b6c951c0729c52397cca14cdff2185c3d9ea87e42870e80",
+      "pages": 10,
+      "figures": 21,
+      "status": "verified"
+    }
+  },
+  "editable_source": {
+    "path": "output/pdf/二轮/全书修订版/第02章_可编辑TeX与TikZ源码.zip",
+    "sha256": "bd4da5a875bc92964ac593338ff456c2ed5d6742f55d100c537e8110bc48c8d3",
+    "files": 15,
+    "entry_points": [
+      "main.tex",
+      "training.tex"
+    ],
+    "compile_status": "passed"
+  },
+  "physics_checks_this_revision": {
+    "scope": "当前独立检查详见本章所列证据；1、2章共用联合报告，计数不重复相加。",
+    "report": "reviews/fullbook-figure-solution-20261024/ch01-ch02-independent-checks.json"
+  },
+  "prior_review": "reviews/fullbook-figure-solution-20261024/previous/sample/xes-second-round/reviews/chapter-02-sample.json",
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/02/visual_editorial_review.json": "a1b8d88755df7409360a164e62965333ccb59689472e2298e14df19b7e1237f6",
+    "reviews/fullbook-figure-solution-20261024/02/pdf_checks.json": "b0f3a5fa9b44a15018f35f75b8e0ed7edc0a9b118d0e1aa7594349e875a95221",
+    "reviews/fullbook-figure-solution-20261024/ch01-ch02-independent-checks.json": "4988d34e0f3f37bc8db3c25885041407c951a5556a3bdadd06278b5c071e2008",
+    "reviews/fullbook-figure-solution-20261024/packages/02-package.json": "d3f7982f9e0b2fe8b4dd3e18977ea97fe07b6d79b3d07d8ab0c23bdf37131cf3"
+  },
+  "visual_review": "reviews/fullbook-figure-solution-20261024/02/visual_editorial_review.json",
+  "unresolved_findings": [],
+  "release_status": "ready",
+  "review_scope": "补齐题图和解答图，展开碰撞耗能平方差，修滑动下标及四次势负半轴图；质心系与碰撞分类改为连贯推导，去除账类措辞。",
+  "editorial_review": "reviews/fullbook-figure-solution-20261024/02/visual_editorial_review.json"
+}

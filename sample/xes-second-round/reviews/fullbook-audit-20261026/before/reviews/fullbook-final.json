@@ -1,0 +1,19 @@
+{
+  "status": "published",
+  "revision": "guide-cleanup-20261026",
+  "checks": {
+    "status": "passed",
+    "chapters": 34,
+    "questions": 960,
+    "solutions": 960,
+    "source_packages": 42,
+    "verified_entries": 76,
+    "blank_pages": 0,
+    "unresolved_findings": []
+  },
+  "release_manifest": "reviews/guide-cleanup-20261026/release_manifest.json",
+  "destination": "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/全书修订版",
+  "unresolved_findings": [],
+  "final_integrity": "reviews/guide-cleanup-20261026/final_integrity.json",
+  "final_integrity_sha256": "719521c176d7d9bda7dc6a9f604f358c10f5dc6932ce5cdb50cb56774234deb1"
+}

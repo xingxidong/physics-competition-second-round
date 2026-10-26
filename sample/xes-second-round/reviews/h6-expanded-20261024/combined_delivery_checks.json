@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "readme_scope": "Only new H6 progress paragraph and H6 table rows inserted; prior text exact.",
+  "artifact_paths": [
+    "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_H5_光学_含详解.pdf",
+    "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_H5_光学_无解答.pdf",
+    "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/H5_光学_可编辑TeX与TikZ源码.zip",
+    "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_H6_近代物理_含详解.pdf",
+    "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_H6_近代物理_无解答.pdf",
+    "/Users/dongxingxi/Documents/物理竞赛一轮资料/output/pdf/二轮/审阅样章/H6_近代物理_可编辑TeX与TikZ源码.zip"
+  ],
+  "checked_documents": [
+    "sample/xes-second-round/reviews/h6-expanded-20261024/README.md",
+    "output/pdf/二轮/审阅样章/H6交付清单.md",
+    "output/pdf/二轮/审阅样章/H5—H6交付清单.md",
+    "output/pdf/二轮/审阅样章/H5交付清单.md"
+  ],
+  "advanced_units_completed": [
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "H5",
+    "H6"
+  ],
+  "errors": []
+}

@@ -1,0 +1,664 @@
+\section{训练题提示与详细解答}
+\subsection*{练15.1}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:01}
+\FullFifteenPrOneS
+结合题设图~\ref{full:c15:q:pr:01}与解答图~\ref{full:c15:s:pr:01}，题图区分腔内、金属和壳外，解答图把内外电荷分别标出。金属内零通量确定内面总量，接地条件再确定外面总量，两步使用的约束不同。
+
+
+金属内取高斯面，内表面总电荷为$-q$，所以外表面为$Q+q$。球壳处的中心电荷与内表面电荷的势相消，剩下$V=k_{\rm e}(Q+q)/b$。接地后外表面电荷为零，球壳净电荷变成$-q$，从大地流入的有向电荷为$\Delta Q=-q-Q$；负值表示电子流入对应的负电荷增加。
+\end{solution}
+\subsection*{练15.2}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:02}
+\FullFifteenPrTwoS
+结合题设图~\ref{full:c15:q:pr:02}与解答图~\ref{full:c15:s:pr:02}，题图给整块板的净面密度，解答图拆成六个实际表面。先从无背景场的外侧零场进入第一间隙，再穿过中性中板，能得到第二间隙同向同强的场。
+
+
+总面电荷为零，又无背景场，最外两面的密度均为零。按从左到右的六面顺序，电荷密度为
+\[0,\quad\sigma,\quad-\sigma,\quad\sigma,\quad-\sigma,\quad0.\]
+两间隙内场都为$\sigma\uvec x/\varepsilon_0$，因而$V_A-V_C=3\sigma d/\varepsilon_0$。中板中性只要求两面之和为零，并不要求每面都不带电。
+\end{solution}
+\subsection*{练15.3}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:03}
+\FullFifteenPrThreeS
+结合题设图~\ref{full:c15:q:pr:03}与解答图~\ref{full:c15:s:pr:03}，两图使用同一组半径$a,c,b$。高斯面给连续的径向$D$，两种材料在$c$处的外法线相反，故界面的束缚面密度是两侧极化的差。
+
+
+$D_r=Q/(4\pi r^2)$，各层$E_r=D_r/\varepsilon_i$。沿半径积电压，
+\[
+ U=\frac Q{4\pi}\left[\frac{1/a-1/c}{\varepsilon_1}+
+ \frac{1/c-1/b}{\varepsilon_2}\right],\qquad
+ C=\frac{4\pi}{(1/a-1/c)/\varepsilon_1+(1/c-1/b)/\varepsilon_2}.
+\]
+内层在$c$处的外法线为$\uvec r$，外层在同一界面的外法线为$-\uvec r$。两份束缚面电荷相加为
+$\sigma_b=P_{1r}-P_{2r}=\varepsilon_0Q(1/\varepsilon_2-1/\varepsilon_1)/(4\pi c^2)$。
+这里合计的是两种材料相接的同一几何界面。
+\end{solution}
+\subsection*{练15.4}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:04}
+\FullFifteenPrFourS
+结合题设图~\ref{full:c15:q:pr:04}与解答图~\ref{full:c15:s:pr:04}，题图的金属厚度不承担电势降，解答图在两空隙画相同方向的场，在金属两面画相反压力。位置移动改变两个间隙各自宽度，却不改变总电势降长度。
+
+
+金属内场为零，两空隙的场因金属片中性而相等。电压只降落在$d_1+d_2=d-t$上，故$C=\varepsilon_0S/(d-t)$。两面电压力大小相同、方向相反，合力为零。忽略边缘的理想模型下，电容与金属片的平移位置无关；片接触极板、带净电荷或边缘明显时应重新列边界条件。
+\end{solution}
+\subsection*{练15.5}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:05}
+\FullFifteenPrFiveS
+结合题设图~\ref{full:c15:q:pr:05}与解答图~\ref{full:c15:s:pr:05}，上下区域名称与题设保持一致，解答图分别标两种材料的外法线。统一坐标下的$D$跃变给自由密度，两个外法线下的$P$贡献相加给束缚密度。
+
+
+切向场连续，法向电位移跃变为自由面密度，所以
+\[
+ \vect E_2=E_t\uvec x+\frac{\sigma_f+\varepsilon_1E_n}{\varepsilon_2}\uvec z.
+\]
+下侧材料的外法线向上，上侧材料的外法线向下，故
+$\sigma_b=(\varepsilon_1-\varepsilon_0)E_n
+-(\varepsilon_2-\varepsilon_0)(\sigma_f+\varepsilon_1E_n)/\varepsilon_2$。
+等价地，$\sigma_f+\sigma_b=\varepsilon_0(E_{2n}-E_{1n})$，可核对符号。
+\end{solution}
+\subsection*{练15.6}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:06}
+\FullFifteenNonlinearS
+结合题设图~\ref{full:c15:q:pr:06}与解答图~\ref{full:c15:s:pr:06}，题图是给定本构，解答图改用$D$为横坐标，曲线下面积对应$\int E\dd D$。平板体积$Sd$乘此面积才是完整可逆储能。
+
+
+$E=U/d$，故$Q=S[\varepsilon U/d+\beta(U/d)^3]$，
+$C_{\rm diff}=S[\varepsilon/d+3\beta U^2/d^3]$。充电时$\dd W=U\dd Q$，
+\[
+ W=Sd\int_0^E E'\dd D(E')
+ =Sd\left(\frac{\varepsilon E^2}{2}+\frac{3\beta E^4}{4}\right).
+\]
+而$QU/2=Sd(\varepsilon E^2/2+\beta E^4/2)$，少了$\beta SdE^4/4$。
+线性公式中的二分之一来自直线型充电曲线，非线性时须按实际路径积分。
+\end{solution}
+\subsection*{练15.7}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:07}
+\FullFifteenLangevinS
+结合题设图~\ref{full:c15:q:pr:07}与解答图~\ref{full:c15:s:pr:07}，题图的每根偶极大小相同，平均量来自取向投影；解答图在同一个$x=3$处比较精确曲线和原点切线。小场展开的截断项不能直接当作强场饱和值。
+
+
+先写$\sinh x=x(1+x^2/6+x^4/120+x^6/5040+\cdots)$、$\cosh x=1+x^2/2+x^4/24+x^6/720+\cdots$。将后者除以前者并逐次匹配$x^{-1},x,x^3,x^5$的系数，得到$\coth x=x^{-1}+x/3-x^3/45+2x^5/945+\cdots$。减去$x^{-1}$后，$L(x)=x/3-x^3/45+2x^5/945+\cdots$。因此
+$\langle p_z\rangle=p_0[x/3-x^3/45+\cdots]$。在$x=3$时，
+$L(3)=\coth3-1/3\simeq0.671636$；线性预测为$1$，已到达单分子偶极矩的上限，超过精确值约$48.9\%$。小场条件是$x\ll1$，不能以$x=3$的数据检验线性规律在其适用区间的精度。
+\end{solution}
+\subsection*{练15.8}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:08}
+\FullFifteenPrEightS
+结合题设图~\ref{full:c15:q:pr:08}与解答图~\ref{full:c15:s:pr:08}，题图的初始电荷集中在第一球，解答图按半径比分配末态电荷。导线建立等势，组合总电荷守恒，因而可用初末自能之差确定放热。
+
+
+等势条件$q_a/a=q_b/b$及电荷守恒$q_a+q_b=Q$给
+$q_a=aQ/(a+b),q_b=bQ/(a+b)$。初末能量分别为
+$W_i=k_{\rm e}Q^2/(2a)$和$W_f=k_{\rm e}Q^2/[2(a+b)]$，
+放热$H=k_{\rm e}Q^2b/[2a(a+b)]$。近距离时每球表面密度不均匀，另一球的势贡献也不可略去，应使用相互电容系数或完整边值解。
+\end{solution}
+\subsection*{练15.9}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:09}
+\FullFifteenPlaneForceS
+结合题设图~\ref{full:c15:q:pr:09}与解答图~\ref{full:c15:s:pr:09}，题图中的匀强外场向上，解答图中的反射像位于平面下方；两力在$h_0$平衡后，吸引随高度降低，线性净力便与位移同向。
+
+
+外场的势$-E_0z$在接地平面上为零，可以与点电荷及其反射像叠加。
+$F_z=qE_0-k_{\rm e}q^2/(4h^2)$，故
+$h_0=\sqrt{k_{\rm e}q/(4E_0)}$。令$h=h_0+\xi$，一阶展开得到
+$m\ddot\xi=k_{\rm e}q^2\xi/(2h_0^3)$，解含增长指数，平衡不稳定。
+升高后镜像吸引变弱，下降后吸引变强，两种偏离都会扩大。
+\end{solution}
+\subsection*{练15.10}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:10}
+\FullFifteenPrTenS
+结合题设图~\ref{full:c15:q:pr:10}与解答图~\ref{full:c15:s:pr:10}，题图规定恒定球势而允许球上电量变化，解答图的球心像固定为$aV/k_{\rm e}$。反演像随$d$变化，因此球的总电荷和源交换必须随位置更新。
+
+
+反演像$-qa/d$在$a^2/d$处，球心像为$aV/k_{\rm e}$，其势在球面恰为$V$。
+球总电荷等于两像之和，因而
+\[
+ Q_s(d)=\frac{aV}{k_{\rm e}}-\frac{qa}{d},\qquad
+ F_r=-\frac{k_{\rm e}q^2ad}{(d^2-a^2)^2}+\frac{qaV}{d^2}.
+\]
+电源输出的有向电荷为$\Delta Q_s=qa(1/d_1-1/d_2)$，
+源功$W_s=V\Delta Q_s$。这是恒定电势源的功；外力功还需由力的积分计算，不能把这两个功混为一谈。
+\end{solution}
+\subsection*{练15.11}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:11}
+\FullFifteenPrElevenS
+结合题设图~\ref{full:c15:q:pr:11}与解答图~\ref{full:c15:s:pr:11}，题图中的两个腔分别被同一块金属包围，解答图先由各腔高斯面确定内表面总量。外表面承担剩余电荷，再作为带给定净电荷的孤立球处理外源$q_3$。
+
+
+每个空腔中心的电荷与球形腔壁构成球对称内问题，来自该腔壁的场在中心为零；外界和另一空腔只能改变腔内势的常数，所以两电荷所受力都为零。内表面电荷分别为$-q_1,-q_2$，中性导体的外表面总电荷为$Q_o=q_1+q_2$。
+
+外部场相当于一个半径$R$、净电荷$Q_o$的孤立球与$q_3$。反演像为$-q_3R/d$，球心像须为$Q_o+q_3R/d$。于是
+\[
+ F_{3r}=k_{\rm e}\frac{q_3Q_o}{d^2}
+ +k_{\rm e}q_3^2R\left[\frac1{d^3}-\frac d{(d^2-R^2)^2}\right].
+\]
+远场为$k_{\rm e}q_3Q_o/d^2-2k_{\rm e}q_3^2R^3/d^5+\cdots$。
+若$Q_o=0$，第一项消失，仍有感应吸引；空腔内部电荷的具体位置没有出现在外场公式里。
+\end{solution}
+\subsection*{练15.12}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:12}
+\FullFifteenPrTwelveS
+结合题设图~\ref{full:c15:q:pr:12}与解答图~\ref{full:c15:s:pr:12}，题图固定内球电荷并移动接地外边界，解答图标出内壁向心压力。局部压力的径向虚功与场能对外半径的导数对应，不能把全矢量合力与半径广义力混淆。
+
+
+只有$a<r<b$的场能，$W(b)=k_{\rm e}Q^2(1/a-1/b)/2$，故电场对外壳做功
+$W_{\rm mech}=k_{\rm e}Q^2(1/b_2-1/b_1)/2>0$。
+外壳内壁所受压力朝球心，与统一半径位移对应的广义径向力为
+$F_b=-4\pi b^2\varepsilon_0E(b)^2/2=-k_{\rm e}Q^2/(2b^2)$。
+积分$\int_{b_1}^{b_2}F_b\dd b$恢复同一结果。接地处$V=0$，这段准静态源交换的功为零。
+\end{solution}
+\subsection*{练15.13}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:13}
+\FullFifteenAntiParallelS
+结合题设图~\ref{full:c15:q:pr:13}与解答图~\ref{full:c15:s:pr:13}，题图用连线指定最后合并的两个节点，解答图显示节点$A$保留的是$C_1U_1-C_2U_2$。末态能量用共同电压平方，因此末电压反号不改变放热的非负性。
+
+
+节点$A$初始净电荷$C_1U_1-C_2U_2$，最终为$(C_1+C_2)U_f$，因此
+\[
+ U_f=\frac{C_1U_1-C_2U_2}{C_1+C_2},\qquad
+ H=\frac12C_1U_1^2+\frac12C_2U_2^2-\frac12(C_1+C_2)U_f^2
+ =\frac{C_1C_2(U_1+U_2)^2}{2(C_1+C_2)}.
+\]
+$U_f<0$只表示第一只电容的极性翻转，储能仍为正。放热由连接两节点前的电压差$U_1+U_2$决定。
+\end{solution}
+\subsection*{练15.14}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:14}
+\FullFifteenSpringS
+结合题设图~\ref{full:c15:q:pr:14}与解答图~\ref{full:c15:s:pr:14}，题图中的弹簧拉力向外、电压力向内；解答图画出平衡所需电压随位移的变化。两根在峰值处合并，二阶机械势判定其中哪一支稳定。
+
+
+恒压机械势为$\Pi(x)=kx^2/2-\varepsilon_0SU^2/[2(d_0-x)]$。
+$\Pi'=0$给$kx=\varepsilon_0SU^2/[2(d_0-x)^2]$。
+在平衡点利用该式消去电压，得
+$\Pi''=k-2kx/(d_0-x)=k(d_0-3x)/(d_0-x)$。
+因此$0<x<d_0/3$稳定，$d_0/3<x<d_0$不稳定；失稳临界为
+\[
+ x_c=d_0/3,\qquad U_c=\sqrt{\frac{8kd_0^3}{27\varepsilon_0S}}.
+\]
+较小的稳定根随电压升高移动到临界处，之后理想静态模型已没有可维持的平衡间距。
+\end{solution}
+\subsection*{练15.15}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:15}
+\FullFifteenPrFifteenS
+结合题设图~\ref{full:c15:q:pr:15}与解答图~\ref{full:c15:s:pr:15}，题图的中节点孤立，解答图把两份中间面电荷相加。只有节点总和为$Q_0$，两个支路的电量不必相等，储能中因此保留预置电荷项。
+
+
+中节点电荷方程$C_1(V_M-U)+C_2V_M=Q_0$，故
+$V_M=(Q_0+C_1U)/(C_1+C_2)$。
+按从左到右的四个电容面，电荷为
+$C_1(U-V_M),C_1(V_M-U),C_2V_M,-C_2V_M$。
+储能
+\[
+ W=\tfrac12C_1(U-V_M)^2+\tfrac12C_2V_M^2
+ =\frac{C_1C_2U^2+Q_0^2}{2(C_1+C_2)}.
+\]
+$U=0$时外端等势，中节点仍带预置电荷，所以保留$Q_0^2/[2(C_1+C_2)]$的场能。
+\end{solution}
+\subsection*{练15.16}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:16}
+结合题设图~\ref{full:c15:q:pr:16}与解答图~\ref{full:c15:s:pr:16}，题图的介电常数连续随半径改变，解答图明确材料内外两面的法线。体束缚电荷来自极化散度，表面束缚电荷来自同一极化的边界值。
+
+
+设内球自由电荷为 $Q>0$，以从球心向外为径向正方向。图~\ref{r2ch15:fig:radial-dielectric-solution} 中半径 $a<r<b$ 的高斯球只包围内球自由电荷，故 $4\pi r^2D_r=Q$。题给 $\varepsilon(r)=\varepsilon_0b/r$，所以
+\[
+ D_r=\frac{Q}{4\pi r^2},\qquad E_r=\frac{D_r}{\varepsilon(r)}
+ =\frac{Q}{4\pi\varepsilon_0br}.
+\]
+内球电势较高，电压须沿图中外向路径积分：
+\[
+ U=\varphi(a)-\varphi(b)=\int_a^b E_r\dd r
+ =\frac{Q}{4\pi\varepsilon_0b}\ln\frac ba,
+ \qquad C=\frac QU=\frac{4\pi\varepsilon_0b}{\ln(b/a)}.
+\]
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tikzpicture}[scale=.8,font=\footnotesize]
+\fill[PaleBlue,even odd rule](0,0)circle(2.5)(0,0)circle(1);
+\draw[thick](0,0)circle(1)(0,0)circle(2.5);\fill(0,0)circle(1.5pt)node[left]{$O$};
+\node at(0,-.5){$+Q$};\draw[component](0,0)--(125:1)node[above]{$a$};
+\draw[component](0,0)--(45:2.5)node[above right]{$b$};
+\draw[vector](1,0)--(.35,0);\draw[thin](.7,0)--(1.1,-.4);\node[right]at(1.1,-.4){$\vect n_a$};
+\draw[vector](2.5,0)--(3.4,0)node[right]{$\vect n_b$};
+\draw[vector](0,-1.3)--(0,-2.15)node[midway,right]{$D_r,E_r,P_r$};
+\node[align=left]at(5,1.4){材料：$a<r<b$\\$\varepsilon(r)=\varepsilon_0b/r$\\$\vect n_a=-\uvec r$\\$\vect n_b=\uvec r$};
+\end{tikzpicture}
+\bookcaption{练15.16的高斯面与材料边界。内表面的材料外法线朝向球心，外表面朝外。\label{r2ch15:fig:radial-dielectric-solution}}
+\end{minipage}\end{center}
+由 $\vect P=\vect D-\varepsilon_0\vect E$，得到 $P_r=Q(1/r^2-1/(br))/(4\pi)$。球对称散度及两表面束缚电荷分别为
+\[
+ \rho_b=-\frac1{r^2}\frac{\dd(r^2P_r)}{\dd r}
+ =\frac{Q}{4\pi br^2},\qquad
+ \sigma_b(a)=-\frac{Q}{4\pi}\left(\frac1{a^2}-\frac1{ba}\right),\quad
+ \sigma_b(b)=0.
+\]
+其中内表面法线是 $-\uvec r$，故 $\sigma_b(a)=-P_r(a)$；外表面为 $+\uvec r$，但 $P_r(b)=0$。体电荷积分为 $\int_a^b\rho_b4\pi r^2\dd r=Q(b-a)/b$，内表面电荷为 $4\pi a^2\sigma_b(a)=-Q(1-a/b)$，两者相消，核对了整块介质的束缚净电荷为零。
+局部本构中的$\varepsilon(r)$虽连续变化，束缚体电荷并不为零。
+\end{solution}
+\subsection*{练15.17}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:17}
+\FullFifteenPrSeventeenS
+结合题设图~\ref{full:c15:q:pr:17}与解答图~\ref{full:c15:s:pr:17}，题图给永久极化向上，解答图比较短接的零电场条件和开路的零位移条件。永久项与线性响应合成总极化后，才满足电场与位移的定义。
+
+
+本构为$D_z=\varepsilon_0(1+\chi_e)E_z+P_0$，记
+$\varepsilon=\varepsilon_0(1+\chi_e)$。短接时$E_z=0$，于是$D_z=P_0$，
+下电极内面自由密度为$+P_0$，上电极为$-P_0$。
+开路且两电极净电荷均为零，在无外场的平板近似下$D_z=0$，所以
+$E_z=-P_0/\varepsilon$、$V(0)-V(d)=E_zd=-P_0d/\varepsilon$。
+总极化为$P_z=P_0+\varepsilon_0\chi_eE_z=P_0/(1+\chi_e)$，
+恰满足$\varepsilon_0E_z+P_z=0$。永久极化不能只用$\varepsilon E$取代。
+\end{solution}
+\subsection*{练15.18}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:18}
+\FullFifteenBipolarS
+结合题设图~\ref{full:c15:q:pr:18}与解答图~\ref{full:c15:s:pr:18}，题图先给线源和两种真实圆柱几何，解答图再选等势圆作为导体边界。辅助参数$\eta$的差确定电压，圆心距与两半径将这个参数差转换成真实几何量。
+
+
+令$r_\pm=\sqrt{(x\mp c)^2+y^2}$。势差的参考常数可选为
+$\varphi=\lambda\ln(r_-/r_+)/(2\pi\varepsilon_0)$，其负梯度给场。
+固定$\eta=\ln(r_-/r_+)$，整理距离比，得到
+\[
+ (x-c\coth\eta)^2+y^2=c^2\operatorname{csch}^2\eta.
+\]
+$\eta=0$是$x=0$直线，为圆族的极限。与这些圆正交的场线由
+$\psi=\arg(x-c+\ii y)-\arg(x+c+\ii y)$固定给出，
+$x^2+y^2-2cy\cot\psi-c^2=0$；所有圆都经过两个线电荷位置。
+三维等势面为沿线方向延伸的圆柱面。
+
+把两条导体边界选为上述圆族中的两圆。记圆心横坐标为$x_i=c\coth\eta_i$、半径为$a_i=|c/\sinh\eta_i|$，则$x_i^2-a_i^2=c^2$，圆心距为$d=|x_1-x_2|$。取$a_1=a,a_2=b$，展开距离平方得
+\[
+ a^2+b^2-d^2=2c^2(\coth\eta_1\coth\eta_2-1)
+ =\frac{2c^2\cosh(\eta_1-\eta_2)}{\sinh\eta_1\sinh\eta_2}.
+\]
+又有$ab=c^2/|\sinh\eta_1\sinh\eta_2|$。外离两圆位于焦点对两侧，$\eta_1\eta_2<0$；内含两圆取同侧圆族，$\eta_1\eta_2>0$。因此两圆对应的$\eta$差的绝对值为
+\[
+ \alpha=\begin{cases}
+ \operatorname{arcosh}\dfrac{d^2-a^2-b^2}{2ab},&d>a+b,\\[1mm]
+ \operatorname{arcosh}\dfrac{a^2+b^2-d^2}{2ab},&b>a+d.
+ \end{cases}
+\]
+两导体电压绝对值为$|\lambda|\alpha/(2\pi\varepsilon_0)$，
+单位长度电容$C_\ell=2\pi\varepsilon_0/\alpha$。
+
+固定$\lambda$时$W_\ell=\lambda^2/(2C_\ell)=\lambda^2\alpha/(4\pi\varepsilon_0)$。
+对两种几何的$\cosh\alpha$求导，分别得到$\sinh\alpha\,\alpha'=d/(ab)$及$\sinh\alpha\,\alpha'=-d/(ab)$。取增大圆心距为正，力为
+\[
+ F_{d,\ell}=-\frac{\partial W_\ell}{\partial d}
+ =\begin{cases}
+ -\dfrac{\lambda^2d}{4\pi\varepsilon_0ab\sinh\alpha},&\text{外离},\\[1mm]
+ +\dfrac{\lambda^2d}{4\pi\varepsilon_0ab\sinh\alpha},&\text{内含}.
+ \end{cases}
+\]
+外离时两柱互相靠近；内含时内柱向较近腔壁偏移，偏心增大。
+\FullFifteenBipolarForceS
+图中的向内吸引在外离情形使$d$减小，在内含情形却使$d$增大，正是上面两个能量导数符号相反的几何原因。
+内含的$d\to0$极限给$\alpha=\ln(b/a)$和同轴电容，
+力趋于零。外离的$d\gg a,b$给$\alpha\simeq\ln(d^2/(ab))$，
+力趋于$-\lambda^2/(2\pi\varepsilon_0d)$，与两线电荷直接相互作用一致。
+\end{solution}
+\subsection*{练15.19}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:19}
+\FullFifteenBubbleS
+结合题设图~\ref{full:c15:q:pr:19}与解答图~\ref{full:c15:s:pr:19}，题图的虚线球面对应$r=R+\xi$，解答图将三个压强项都写成同一瞬时半径的函数。膜质量守恒，因此线性恢复系数须除以平衡总质量而非随半径变化的假定质量。
+
+
+两个界面的拉普拉斯压强为$4\gamma_s/R$，外表面电压力为
+$Q^2/(32\pi^2\varepsilon_0R^4)$。内外气压相等时二者抵消，
+$Q^2=128\pi^2\varepsilon_0\gamma_sR^3$。
+膜总质量$M=4\pi R^2\mu$固定；令半径$r=R+\xi$，
+泡内压强为$p_g=p(R/r)^{3\nu}$，径向总力为
+\[
+ F(r)=4\pi r^2\left[p(R/r)^{3\nu}-p-\frac{4\gamma_s}{r}
+ +\frac{Q^2}{32\pi^2\varepsilon_0r^4}\right].
+\]
+平衡处括号为零，故对前面的$r^2$求导不贡献一阶项。
+$F'(R)=-12\pi\nu pR-48\pi\gamma_s$，于是
+\[
+ \omega^2=\frac{3\nu pR+12\gamma_s}{\mu R^2},\qquad
+ T=2\pi\sqrt{\frac{\mu R^2}{3\nu pR+12\gamma_s}}.
+\]
+等温取$\nu=1$，绝热取气体比热比$\nu=\gamma_g$。
+若没有指定振动中的热过程，周期并没有唯一数值。
+\end{solution}
+\subsection*{练15.20}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:20}
+\FullFifteenDipoleSphereS
+结合题设图~\ref{full:c15:q:pr:20}与解答图~\ref{full:c15:s:pr:20}，题图把偶极拆成局部径向和横向分量，解答图另标位置受力与自身转动方向。感应核先对独立的源点和场点求导，之后才可令二者重合。
+
+
+用$\vect R$表示偶极子位置，$\vect r$表示场点。中性球的点电荷感应核为
+\[
+ G_{\rm ind}(\vect r,\vect R)=
+ -\frac{a}{\sqrt{r^2R^2-2a^2\vect r\cdot\vect R+a^4}}
+ +\frac a{rR}.
+\]
+第一项来自反演像，第二项来自使球总电荷为零的球心像。
+把永久偶极子视为近邻两点电荷的极限，其感应能为
+$W=\tfrac12k_{\rm e}p_i p_j
+ \partial_{r_i}\partial_{R_j}G_{\rm ind}|_{\vect r=\vect R}$。
+此处两个偏导先分别对场点和源点做，再把二者设为相同。
+
+为展开混合求导，记$\mathcal S=r^2R^2-2a^2\vect r\cdot\vect R+a^4$、$L=d^2-a^2>0$。先对独立变量求导：$\mathcal S_{r_i}=2R^2r_i-2a^2R_i$，$\mathcal S_{r_iR_j}=4r_iR_j-2a^2\delta_{ij}$。再令$\vect r=\vect R=d\uvec n$，有$\mathcal S=L^2$、$\mathcal S_{r_i}=\mathcal S_{R_i}=2dL n_i$。链式法则给出
+\begin{align*}
+ \partial_{r_i}\partial_{R_j}G_{\rm ind}
+ &=\frac a2\left(\frac{\mathcal S_{r_iR_j}}{\mathcal S^{3/2}}
+ -\frac{3\mathcal S_{r_i}\mathcal S_{R_j}}{2\mathcal S^{5/2}}\right)
+ +\frac{ar_iR_j}{r^3R^3}\\
+ &=-\frac{a^3}{L^3}\delta_{ij}
+ +\left(-\frac{ad^2}{L^3}+\frac a{d^4}\right)n_in_j.
+\end{align*}
+取$\uvec n=\uvec z$，以$p_ip_j$收缩：$p_ip_j\delta_{ij}=p^2$，$p_ip_jn_in_j=p^2\cos^2\theta$。将径向和横向项分开，就得到
+\[
+ W=-\frac{k_{\rm e}p^2}{2}(A\cos^2\theta+B\sin^2\theta),\quad
+ A=a\left[\frac{d^2+a^2}{(d^2-a^2)^3}-\frac1{d^4}\right],\quad
+ B=\frac{a^3}{(d^2-a^2)^3}.
+\]
+例如横向混合导数为$-a^3/(d^2-a^2)^3$，纵向混合导数为$-A$；
+球心像的贡献$a/d^4$仅进入纵向项。
+为避免把位置转角与偶极子自身转角混淆，定义$\uvec t$沿偶极矩在垂直于$\uvec n$平面内的投影，即$\vect p=p(\cos\theta\uvec n+\sin\theta\uvec t)$，并令$\uvec u=\uvec n\times\uvec t$。位置受力与绕偶极子自身中心的力矩为
+\begin{align*}
+ F_r&=\frac{k_{\rm e}p^2}{2}(A'\cos^2\theta+B'\sin^2\theta),\\
+ F_t&=\frac{k_{\rm e}p^2}{d}(A-B)\sin\theta\cos\theta,\\
+ \vect\tau&=-k_{\rm e}p^2(A-B)\sin\theta\cos\theta\,\uvec u.
+\end{align*}
+保持实验室中的$\vect p$不变，把位置沿$+\uvec t$移动$\delta s$，径向单位矢量便朝$\vect p$转动，故$\delta\theta=-\delta s/d$；于是$F_t=(\partial W/\partial\theta)/d$。相反，固定位置让偶极子绕$+\uvec u$转动时$\theta$增大，力矩为$-\partial W/\partial\theta$。因此两者的角向符号相反。还可检验$dF_t\uvec u+\vect\tau=0$：绕球心的轨道力矩与自身力矩抵消，符合球体的旋转对称性。
+其中
+$A'=-4ad(d^2+2a^2)/(d^2-a^2)^4+4a/d^5$，
+$B'=-6a^3d/(d^2-a^2)^4$。
+这里取力的梯度时永久偶极矩在实验室坐标中保持不变，角向力来自局部径向方向的变化。
+$A>B>0$，因此径向取向的感应能最低，力矩使偶极子趋于径向对齐。
+
+移到无穷远时能量为零，外力功为$-W(d,\theta)>0$。
+远场展开$A\simeq4a^3/d^6,B\simeq a^3/d^6$，得
+$W\simeq-k_{\rm e}a^3p^2(1+3\cos^2\theta)/(2d^6)$；
+用中性小球极化率$4\pi\varepsilon_0a^3$及偶极子在球心的场代入$-\alpha E^2/2$，
+可独立恢复这个极限。若$p$是随场改变的感应偶极矩，题目的固定永久偶极矩模型便不再适用。
+\end{solution}
+\subsection*{练15.21}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:21}
+\FullFifteenGateS
+结合题设图~\ref{full:c15:q:pr:21}与解答图~\ref{full:c15:s:pr:21}，题图给栅极相对于下板的位置和电势，解答图将两个场区化为支路。栅极净电荷约束使第二种操作恢复同一末电势，电源过程功仍应按实际转移电荷分别计算。
+
+
+设$C_1=\varepsilon_0S/(l-x),C_2=\varepsilon_0S/x$。
+固定$V_B=0,V_A=\mathcal E,V_C=\mathcal E'$，则
+$Q_C=C_1(\mathcal E'-\mathcal E)+C_2\mathcal E'$，
+$Q_A=C_1(\mathcal E-\mathcal E')$、$Q_B=-C_2\mathcal E'$。
+主电源从零电荷开始输出$Q_A$，其功为
+$W_{\mathcal E}=\mathcal E Q_A$；若$\mathcal E'>\mathcal E$，这个电源吸收电能，功为负。
+
+另一过程先使$AB$带电至$\mathcal E$，再插入带给定$Q_C$的孤立板。
+末态中节点方程
+$C_1(V_C-\mathcal E)+C_2V_C=Q_C$有唯一解$V_C=\mathcal E'$，
+所以末态各板净电荷与第一过程相同。
+过程功的各部分却需分别核算：插入阶段主源功为
+$\mathcal E[Q_A-(\varepsilon_0S/l)\mathcal E]$，并存在搬运带电板的机械功。
+\end{solution}
+\subsection*{练15.22}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:22}
+\FullFifteenInsulatingShellS
+结合题设图~\ref{full:c15:q:pr:22}与解答图~\ref{full:c15:s:pr:22}，题图的绝缘材料内部带固定体电荷，解答图中空腔场为零、材料场逐渐增加、外场平方反比下降。三段场使用同一累计电量，场能积分还包含外侧真空。
+
+
+球层密度$\rho=3Q/[4\pi(b^3-a^3)]$，包围电荷为
+$Q(r)=Q(r^3-a^3)/(b^3-a^3)$（$a<r<b$）。
+所以空腔场为零，球层场为$k_{\rm e}Q(r)/r^2$，外场为$k_{\rm e}Q/r^2$。
+场能积分$W=\tfrac12\varepsilon_0\int E^2\dd V$给
+\[
+ W=\frac{k_{\rm e}Q^2}{2b}+
+ \frac{k_{\rm e}Q^2}{2(b^3-a^3)^2}\int_a^b\frac{(r^3-a^3)^2}{r^2}\dd r
+ =\frac{3k_{\rm e}Q^2(2b^5-5a^3b^2+3a^5)}{10(b^3-a^3)^2}.
+\]
+其中材料内积分逐项计算为
+\[
+ \int_a^b(r^4-2a^3r+a^6/r^2)\dd r
+ =\left[\frac{r^5}{5}-a^3r^2-\frac{a^6}{r}\right]_a^b
+ =\frac{b^5}{5}-a^3b^2-\frac{a^6}{b}+\frac{9a^5}{5}.
+\]
+代回并与外场项$k_{\rm e}Q^2/(2b)$通分，分子中的$a^6/b$项相消，便得上面的总能量。
+$a\to0$恢复均匀实心球$3k_{\rm e}Q^2/(5b)$；
+保持外半径$b$而$a\to b$，球层内场能趋零，总能量趋于薄球面$k_{\rm e}Q^2/(2b)$。
+\end{solution}
+\subsection*{练15.23}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:23}
+\FullFifteenHemisphereS
+结合题设图~\ref{full:c15:q:pr:23}与解答图~\ref{full:c15:s:pr:23}，题图给半球与接地平板的共同边界，解答图把环形面元的法向压力再投影到竖直方向。球面场的一个余弦因子会被压力平方，再乘投影的第三个余弦因子。
+
+
+将平面对称延拓为接地球的匀强场问题，
+$\varphi=-E_0(r-R^3/r^2)\cos\theta$。
+在球面$E_n=3E_0\cos\theta$。压力的竖直分量积分为
+\[
+ F_z=\int_0^{2\pi}\!\int_0^{\pi/2}
+ \frac{\varepsilon_0}{2}(3E_0\cos\theta)^2\cos\theta\,R^2\sin\theta
+ \dd\theta\dd\phi=\frac{9\pi\varepsilon_0E_0^2R^2}{4}.
+\]
+半球重量为$2\pi\rho_mR^3g/3$。刚脱离时支持力为零，
+$E_{0c}=\sqrt{8\rho_mgR/(27\varepsilon_0)}$。
+该式使用的是脱离前与平板连通的零势边界；脱离后的电荷约束会改变后续运动。
+\end{solution}
+\subsection*{练15.24}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:24}
+\FullFifteenReciprocityS
+结合题设图~\ref{full:c15:q:pr:24}与解答图~\ref{full:c15:s:pr:24}，题图中的真实点电荷偏心，解答图却选择没有点源的两种球对称辅助状态。互易关系只读取$r_0$处辅助势，避免将实际非均匀感应密度误当成均匀分布。
+
+
+同一介质中$\nabla\cdot(\varepsilon\nabla\varphi)=-\rho$。乘另一状态的$\varphi'$，应用乘积求导与散度定理，有
+\[
+ \int_D\rho\varphi'\dd V
+ =\int_D\varepsilon\nabla\varphi\cdot\nabla\varphi'\dd V
+ -\oint_{\partial D}\varphi'\varepsilon\partial_n\varphi\,\dd A.
+\]
+远处边界项按题设消失。内部材料界面两侧的势连续；把自由面电荷作为薄层源计入左侧后，法向电位移的跃变也已计入，不再留下额外界面项。交换两状态，右侧体积分因点积对称保持不变，便得互易定理。
+若有导体面电荷，相应贡献为$\sum_iQ_iV_i'$，也可从跨界薄层极限直接获得。
+
+辅助状态取内球势为1、外球势为0，无点电荷。球间势
+$f(r)=a(b-r)/[r(b-a)]$。
+原状态两球均为零势，互易定理给$Q_a+qf(r_0)=0$。
+再取内球0、外球1，辅助势为$1-f(r)$，所以
+\[
+ Q_a=-q\frac{a(b-r_0)}{r_0(b-a)},\qquad
+ Q_b=-q\frac{b(r_0-a)}{r_0(b-a)}.
+\]
+两者之和为$-q$；点电荷靠近哪一球面，该面感应总量就趋近$-q$。
+无需求两球表面不均匀的局部分布即可确定总量。
+\end{solution}
+\subsection*{练15.25}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:25}
+\FullFifteenElectronS
+结合题设图~\ref{full:c15:q:pr:25}与解答图~\ref{full:c15:s:pr:25}，题图的同心薄层用于累计电子电量，解答图把质子相对刚性云心的位移与两力平衡联系。外层球壳虽不产生内场，仍贡献势，求势时必须保留。
+
+
+令$s=r/a_0$。电子云包围电荷的积分为
+$Q_e(r)=-4e\int_0^s u^2\e^{-2u}\dd u
+ =-e[1-\e^{-2s}(1+2s+2s^2)]$。
+球对称场由$E_{er}=k_{\rm e}Q_e(r)/r^2$确定。求势时，半径小于$r$的电荷合计贡献$k_{\rm e}Q_e(r)/r$，每个半径$r'>r$的球壳在内部贡献$k_{\rm e}\dd Q_e(r')/r'$，故
+\[
+ \varphi_e(r)=k_{\rm e}\left[\frac{Q_e(r)}r+4\pi\int_r^\infty\rho_e(r')r'\dd r'\right],
+ \qquad\int_r^\infty r'\e^{-2r'/a_0}\dd r'
+ =\left(\frac{a_0r}{2}+\frac{a_0^2}{4}\right)\e^{-2r/a_0}.
+\]
+合并内外薄壳贡献，场及势为
+\[
+ E_{er}=-\frac{k_{\rm e}e}{r^2}[1-\e^{-2s}(1+2s+2s^2)],\qquad
+ \varphi_e=-\frac{k_{\rm e}e}{r}[1-\e^{-2s}(1+s)].
+\]
+对势取负径向导数可复核场。叠加质子后，
+$E_r=k_{\rm e}e\e^{-2s}(1+2s+2s^2)/r^2$、
+$\varphi=k_{\rm e}e\e^{-2s}(1+s)/r$。
+远场随指数衰减，表示总体中性且电子云并无严格有限的边界。
+
+小$r$时$Q_e(r)\simeq-4er^3/(3a_0^3)$，所以电子云场
+$\vect E_e\simeq-4k_{\rm e}e\vect r/(3a_0^3)$。
+质子相对云心位移$\vect\delta$，平衡要求
+$e\vect E_{\rm ext}-4k_{\rm e}e^2\vect\delta/(3a_0^3)=0$。
+偶极矩$e\vect\delta=\alpha\vect E_{\rm ext}$，
+$\alpha=3a_0^3/(4k_{\rm e})=3\pi\varepsilon_0a_0^3$。
+该模型固定电子云形状，用经典相对位移估算响应，未包含波函数随场的变化，因此不应作为精确的量子氢原子极化率。
+\end{solution}
+\subsection*{练15.26}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:26}
+\FullFifteenDensityS
+结合题设图~\ref{full:c15:q:pr:26}与解答图~\ref{full:c15:s:pr:26}，题图以相同观察体积比较两态，解答图将局部场修正后的响应比例乘数密度比。保持不变的是单分子位移极化率，宏观极化率需要重新反解。
+
+
+记密度比$\eta=\rho_2/\rho_1$。分子数密度具有同一比例，
+克劳修斯--莫索蒂式为$\chi/(\chi+3)=n\alpha/(3\varepsilon_0)$，
+故$\chi_2/(\chi_2+3)=\eta\chi_1/(\chi_1+3)$，解得
+\[
+ \chi_2=\frac{3\eta\chi_1}{3+\chi_1-\eta\chi_1}.
+\]
+分母正要求$\eta\chi_1<3+\chi_1$。
+当$\chi_1\ll1$且$\eta\chi_1\ll3$时，$\chi_2\simeq\eta\chi_1$，
+恢复稀薄估计。分母接近零时，分子关联、结构与本构修正不可忽略；
+形式上的发散说明这个近似已不能用于外推。
+\end{solution}
+\subsection*{练15.27}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:27}
+\FullFifteenCavityS
+结合题设图~\ref{full:c15:q:pr:27}与解答图~\ref{full:c15:s:pr:27}，题图含两个同心材料边界，解答图按三个区域选择径向项并标出材料外法线。四个匹配条件先求系数，再由材料内部的场计算两面束缚电荷。
+
+
+令$h=p/(4\pi\varepsilon_0)$、$t=(a/b)^3$，
+内外场轴对称且仅含$l=1$角项。设
+\[
+ \varphi_1=(h/r^2+Ar)\cos\theta,\quad
+ \varphi_2=(Br+C/r^2)\cos\theta,\quad
+ \varphi_3=D\cos\theta/r^2.
+\]
+在$a,b$处分别用势连续及法向$D_r$连续，得到
+\[
+ h+Aa^3=Ba^3+C,\quad -A+2h/a^3=\kappa(-B+2C/a^3),
+\]
+\[
+ Bb^3+C=D,\qquad \kappa(-B+2C/b^3)=2D/b^3.
+\]
+先消去外区系数$D$：由外边界两式得$D=Bb^3+C$及$(\kappa+2)Bb^3=2(\kappa-1)C$。在内边界用第一式消去$A$，得到$3h=(2\kappa+1)C-(\kappa-1)Ba^3$。再代入$B=2(\kappa-1)C/[(\kappa+2)b^3]$，便有
+\[
+ \left[(2\kappa+1)-\frac{2(\kappa-1)^2t}{\kappa+2}\right]C=3h.
+\]
+令$\Delta=(2\kappa+1)(\kappa+2)-2(\kappa-1)^2t$，依次反求$C,B,A,D$，解为
+\[
+ A=-\frac{2h(\kappa-1)(\kappa+2)(1-t)}{a^3\Delta},\quad
+ B=\frac{6h(\kappa-1)}{b^3\Delta},\quad
+ C=\frac{3h(\kappa+2)}{\Delta},\quad D=\frac{9\kappa h}{\Delta}.
+\]
+介质内没有自由体电荷，且$\kappa$为常数，所以$\rho_b=0$。
+取介质区域的外法线，内面为$-\uvec r$、外面为$+\uvec r$，
+于是
+\[
+ \sigma_b(a,\theta)=\varepsilon_0(\kappa-1)(B-2C/a^3)\cos\theta,\quad
+ \sigma_b(b,\theta)=\varepsilon_0(\kappa-1)(-B+2C/b^3)\cos\theta.
+\]
+每面的总量分别为零，角分布仍可产生场。
+$\kappa=1$时$A=B=0,C=D=h$，回复真空偶极势；
+$b\to\infty$时$B\to0,C\to3h/(2\kappa+1)$、
+$A\to-2h(\kappa-1)/[a^3(2\kappa+1)]$，
+恢复无限介质中的球腔。腔内附加均匀场为$-A\uvec z$。
+\end{solution}
+\subsection*{练15.28}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:28}
+\FullFifteenLiquidS
+结合题设图~\ref{full:c15:q:pr:28}与解答图~\ref{full:c15:s:pr:28}，题图的源位于液体内，解答图所用反射像在液面上方，仅用于下域。液面束缚量由面积分确定，源点处的集中束缚体电荷不属于这张液面。
+
+
+记$\kappa=\varepsilon_r$，真实电荷在$(0,0,-h)$。
+下半空间可用像电荷$q'=(\kappa-1)q/(\kappa+1)$位于$(0,0,h)$替代界面，
+势为$k_{\rm e}(q/r+q'/r')/\kappa$。
+上半空间势为$k_{\rm e}[2q/(\kappa+1)]/r$，其中$r$仍是到真实电荷的距离。
+两势在界面连续，且$\kappa\varepsilon_0E_{-n}=\varepsilon_0E_{+n}$。
+界面处下侧场法向分量为
+$E_{-z}=qh/[2\pi\varepsilon_0\kappa(\kappa+1)(s^2+h^2)^{3/2}]$，
+液体外法线向上，所以
+\[
+ \sigma_b(s)=\frac{q(\kappa-1)h}{2\pi\kappa(\kappa+1)(s^2+h^2)^{3/2}},
+ \qquad Q_{b,\rm surface}=\frac{q(\kappa-1)}{\kappa(\kappa+1)}.
+\]
+像电荷与真实电荷相距$2h$，力为
+$F_z=-k_{\rm e}q^2(\kappa-1)/[4\kappa(\kappa+1)h^2]$。
+当$\kappa>1$，电荷受到远离液面的力。
+
+电荷位置还存在连续介质模型给出的集中束缚体电荷
+$Q_{b,\rm local}=-(\kappa-1)q/\kappa$，
+因为$\nabla\cdot\vect P=(\kappa-1)\rho_f/\kappa$。
+它不属于液面面积分；两部分总量为$-(\kappa-1)q/(\kappa+1)$。
+理想点电荷附近的微观结构已被本构平均化，该集中项不表示另有一个可用于计算自身力的实体像电荷。
+\end{solution}
+\subsection*{练15.29}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:29}
+\FullFifteenSwitchS
+结合题设图~\ref{full:c15:q:pr:29}与解答图~\ref{full:c15:s:pr:29}，题图画清三只电容和四个开关的连接，解答图沿时间列出各支路有向电压与储能。断开$S_2$使$M$成为独立守恒节点，最后短接外端也不能移走它的净电荷。
+
+
+取$V_R=0,V_L=\mathcal E$。初始$T=M$，合并节点中性，
+$2C(V_M-\mathcal E)+CV_M=0$，故$V_M=2\mathcal E/3$。
+三个电容电压按上、左下、右下的次序为
+$\mathcal E/3,\mathcal E/3,2\mathcal E/3$，
+$W_0=C\mathcal E^2/3$。
+
+断开$S_2$时，$T$节点电荷为$-C\mathcal E/3$，
+$M$节点净电荷为$+C\mathcal E/3$，各自守恒。
+闭合$S_1$使$T=R$，上电容电压成为$\mathcal E$；
+中节点满足$C(V_M-\mathcal E)+CV_M=C\mathcal E/3$，
+所以两个下电容的电压没有改变。
+末能量$W_1=7C\mathcal E^2/9$，
+主电源从$L$端输出的额外电荷为$2C\mathcal E/3$，
+源功为$2C\mathcal E^2/3$。因此过程1放热
+$H_1=2C\mathcal E^2/3-(W_1-W_0)=2C\mathcal E^2/9$。
+
+过程2仅断开无电流的电源支路，场没有变化，$H_2=0$。
+过程3把$L,R,T$短接成同一节点，上电容放尽，
+但孤立$M$仍保留$C\mathcal E/3$，两个下电容并联在$M$与公共节点之间，
+故末电压为$\mathcal E/6$，末能量$W_3=C\mathcal E^2/36$。
+无电源参与，$H_3=W_1-W_3=3C\mathcal E^2/4$。
+短接外端不一定能放掉全部储能，关键在于内部孤立节点是否仍带净电荷。
+\end{solution}
+\subsection*{练15.30}
+\begin{solution}
+\FullFifteenBindNextFigure{full:c15:s:pr:30}
+\FullFifteenSlabS
+结合题设图~\ref{full:c15:q:pr:30}与解答图~\ref{full:c15:s:pr:30}，题图标出介质片和两真空间隙，解答图用同向位移贯穿三层。上下材料法线反向，使束缚面电荷反号，而电势降由各层场乘实际厚度相加。
+
+
+令$D$表示向下的电位移大小。无自由界面电荷，三层$D$相同，
+真空场$E_v=D/\varepsilon_0$，介质场$E_d=D/(\varepsilon_0\varepsilon_r)$。
+电压约束给
+\[
+ D=\frac{\varepsilon_0U}{d-t+t/\varepsilon_r},\quad
+ C=\frac{\varepsilon_0S}{d-t+t/\varepsilon_r},\quad
+ \vect P=-\frac{\varepsilon_r-1}{\varepsilon_r}D\,\uvec z,
+\]
+这里$\uvec z$取竖直向上。
+上、下极板内面自由密度为$+D,-D$。
+介质上面的外法线向上，所以束缚密度为
+$-(\varepsilon_r-1)D/\varepsilon_r$；下面为相反正值。
+上下真空间隙的宽度分别改变不影响这个结果，只有总真空厚度$d-t$进入电压积分。
+\end{solution}

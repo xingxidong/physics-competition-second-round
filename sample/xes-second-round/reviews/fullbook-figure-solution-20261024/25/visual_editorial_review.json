@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。",
+  "editorial_decision": "展开二元相位傅里叶积分；重画真实光栅、缺级、采样、有限照明、Bragg和环带图，核46个编译器实际缺级标记。",
+  "pdfs": {
+    "lecture": {
+      "pages": 45,
+      "figures": 91,
+      "sha256": "7025a78f8d67e46519a9f97053a5505b7194fce7030a5bc175dfefa9b6c0b4c5"
+    },
+    "training": {
+      "pages": 11,
+      "figures": 24,
+      "sha256": "2bbd07ebe0cba655aebafc7ffb99b93f21af5655da68328dc9ec6064882072c5"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/25/pdf_checks.json": "8d70199e90428a38bb61539903475868b9d7d883a6d5e509411d326791ceb0d7",
+    "reviews/fullbook-figure-solution-20261024/25/independent_checks.json": "f868ab7c228731f3ae31ecaf7783e7cdc44c4fb46152a2455541635677a21ebc",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/25/render/lecture-figures-01.jpg": "7a0883480357bac38d9e64814a68041ebb11732e03fd5fe5fc3d6e238cf64ed2",
+    "reviews/fullbook-figure-solution-20261024/25/render/lecture-figures-02.jpg": "ed5aac2605957c1539c52156dd362c5bb6f176ac240725106ece0576000b1104",
+    "reviews/fullbook-figure-solution-20261024/25/render/lecture-figures-03.jpg": "eff2841b0a50fbfe52967522bee5353afab07003e2ba215a62a5a6abdec0c6e7",
+    "reviews/fullbook-figure-solution-20261024/25/render/lecture-figures-04.jpg": "eba8e5f89bb36d02abdcdac839a4b22f7d0afc21bf07804f0d0924fc450a5e28",
+    "reviews/fullbook-figure-solution-20261024/25/render/lecture-figures-05.jpg": "c1ece60184ef8a0f29dee979d02e1c0ff6c5b74534db43f670695e9a84a1303f",
+    "reviews/fullbook-figure-solution-20261024/25/render/lecture-figures-06.jpg": "644dd2681d75064492ec9bd11bee12ca307854c779df4454ac2f29fca51da28e",
+    "reviews/fullbook-figure-solution-20261024/25/render/lecture-figures-07.jpg": "6a21cf5b9738a49be6fd3962358278ddc63405474c081ff1e7486745fb00ac5c",
+    "reviews/fullbook-figure-solution-20261024/25/render/lecture-figures-08.jpg": "8d808dde177b95bf039c7347be6713f9d1f6f55b92d93442bb402f0c32aae68d",
+    "reviews/fullbook-figure-solution-20261024/25/render/lecture-pages-01.jpg": "3dc23a288c3c89b88a2ec7a2803ba65a5af9d26db726166830fc8df3826b1906",
+    "reviews/fullbook-figure-solution-20261024/25/render/lecture-pages-02.jpg": "a734d36d5b84da610f5520105ae0d3549607f95dd97eabf9e392f060d52e19ed",
+    "reviews/fullbook-figure-solution-20261024/25/render/lecture-pages-03.jpg": "b957284a0a94c9620fbb3d83732f12c1902b911b2287c5b141b9d3f9e5f38ffd",
+    "reviews/fullbook-figure-solution-20261024/25/render/lecture-pages-04.jpg": "93f9db40b373043b09b5954d7bc9848b90d8499790c28990c5260589a3e5db1c",
+    "reviews/fullbook-figure-solution-20261024/25/render/lecture-pages-05.jpg": "4b66839e13d6c5eabf6441f5661f0a6daf8ca93de16608c4cd12ab7fc5df24a1",
+    "reviews/fullbook-figure-solution-20261024/25/render/lecture-pages-06.jpg": "1d9373ae41106dc01d66b553a771ba00ba9b542a4e03a24647fc89262e9b9388",
+    "reviews/fullbook-figure-solution-20261024/25/render/training-pages-01.jpg": "efbd004bc6618a7bc960abb695704f92be84edac7fb514c663a1043027cf0cbd",
+    "reviews/fullbook-figure-solution-20261024/25/render/training-pages-02.jpg": "53cccc1c07961b728654f4d5ebf81faa8482614c7086b5064116ecd4f894422f"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

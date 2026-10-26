@@ -1,0 +1,50 @@
+\section{衍射、半波带与离散波前}
+Fraunhofer衍射是孔径各点的复振幅积分。
+宽$a$、均匀照明的单缝给$U\propto a\,\operatorname{sinc}\alpha$，
+$\alpha=\pi a\sin\theta/\lambda$；$N$个中心间隔$d$的相同缝给几何级数
+\[
+ \frac I{I_{\rm one}(0)}
+ =\operatorname{sinc}^2\alpha
+ \left[\frac{\sin N\beta}{\sin\beta}\right]^2,\qquad
+ \beta=\pi d\sin\theta/\lambda .
+\]
+当$\beta=j\pi$时取连续极限$N^2$。这是结构因子的主极大，
+实际峰值仍被单缝包络乘上，不能在非零级一概写成$N^2I_{\rm one}(0)$。
+两侧最近零点满足$\beta=j\pi\pm\pi/N$，因此零到零角宽
+$2\lambda/(Nd\cos\theta_j)$，不是$j\lambda/(Nd)$。
+若该方向又是单缝零点，发生缺级，须先核查包络。
+\Ofig{t08}{
+\foreach \x in {0,.7,1.4,2.1,2.8}{\draw[DeepBlue,thick](\x,-.5)--(\x,.5);}
+\draw[<->](0,-.9)--(.7,-.9)node[midway,below]{$d$};
+\draw[->](2.8,.5)--(5.2,1.2)node[right]{$\theta$};
+\node[right]at(3.7,-.3){相邻缝相差$2\beta$};
+}{先求单元振幅，再叠加各缝相位；两种零点有不同来源。}
+
+Fresnel圆孔的轴上场可直接按半径积分。
+点源到孔距离$p$、孔到观察点$q$，近轴光程增量为
+$\rho^2(1/p+1/q)/2$。定义$z_{\rm eff}^{-1}=p^{-1}+q^{-1}$，
+第$m$半波带边界满足$\rho_m^2=m\lambda z_{\rm eff}$。
+因为$\rho\,\dd\rho$正比光程微元，若缓变振幅及倾斜因子可近似为常数，
+各半波带振幅大小近似相等、相邻相位反向。
+平行光照明半径$a$圆孔时，归一到无遮屏平面波，
+\[
+ U_{\rm ax}/U_{\rm free}=1-\exp[\ii\pi a^2/(\lambda z)] .
+\]
+相量端点沿圆周移动，故轴上强度可以振荡到$4I_{\rm free}$；
+这不违反通量守恒，因为比较的是一个点，旁边强度同时重新分布。
+真实大角度半波带的振幅会因距离、倾斜因子而缓慢减小，不能把有限孔径的几何级数无限机械外推。
+\Ofig{t09}{
+\foreach \r in {.55,.78,.95,1.1}{\draw[RuleGray](0,0)ellipse({\r*.32} and \r);}
+\draw[->](-2,0)--(4,0);\fill(3.5,0)circle(1.5pt)node[below]{$P$};
+\draw[DeepBlue](0,.95)--(3.5,0);
+\draw[->,DeepBlue](5,0)--(6,0);
+\draw[->,TextGray](6,0)--(5,0);
+\node[below]at(5.5,-.5){相邻半波带近似反向};
+}{面积权重与传播相位一同进入积分，半波带只是计算同一积分的一种分组。}
+波前调制包含振幅和相位两类。孔径平移只改远场相位，线性相位则使强度图样平移；
+但有限阶梯相位并不等于连续斜坡，必须分别保留“台阶内部的单元因子”和“台阶之间的阵列因子”。
+成像时，有限瞳孔的傅里叶变换给相干点扩散振幅；非相干物的像则用其模方与物强度卷积。
+不能把相干的场卷积与非相干的强度卷积交换使用。
+\input{advanced/h5-e09.tex}
+\input{advanced/h5-e10.tex}
+\input{advanced/h5-e11.tex}

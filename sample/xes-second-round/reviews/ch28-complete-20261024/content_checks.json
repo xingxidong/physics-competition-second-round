@@ -1,0 +1,563 @@
+{
+  "status": "passed",
+  "examples": 17,
+  "practices": 38,
+  "solutions": 55,
+  "levels": {
+    "A": 12,
+    "B": 15,
+    "C": 11
+  },
+  "figures": 122,
+  "theory_figures": 12,
+  "training_figures": 38,
+  "new_examples": 3,
+  "new_practices": 6,
+  "new_solutions": 9,
+  "new_figures": 20,
+  "coverage": [
+    {
+      "question": "e01",
+      "question_figure": "e01q",
+      "solution_figure": "e01s",
+      "answer_cjk": 96,
+      "status": "passed"
+    },
+    {
+      "question": "e02",
+      "question_figure": "e02q",
+      "solution_figure": "e02s",
+      "answer_cjk": 128,
+      "status": "passed"
+    },
+    {
+      "question": "e03",
+      "question_figure": "e03q",
+      "solution_figure": "e03s",
+      "answer_cjk": 130,
+      "status": "passed"
+    },
+    {
+      "question": "e04",
+      "question_figure": "e04q",
+      "solution_figure": "e04s",
+      "answer_cjk": 117,
+      "status": "passed"
+    },
+    {
+      "question": "e05",
+      "question_figure": "e05q",
+      "solution_figure": "e05s",
+      "answer_cjk": 133,
+      "status": "passed"
+    },
+    {
+      "question": "e06",
+      "question_figure": "e06q",
+      "solution_figure": "e06s",
+      "answer_cjk": 95,
+      "status": "passed"
+    },
+    {
+      "question": "e07",
+      "question_figure": "e07q",
+      "solution_figure": "e07s",
+      "answer_cjk": 121,
+      "status": "passed"
+    },
+    {
+      "question": "e08",
+      "question_figure": "e08q",
+      "solution_figure": "e08s",
+      "answer_cjk": 119,
+      "status": "passed"
+    },
+    {
+      "question": "e09",
+      "question_figure": "e09q",
+      "solution_figure": "e09s",
+      "answer_cjk": 164,
+      "status": "passed"
+    },
+    {
+      "question": "e10",
+      "question_figure": "e10q",
+      "solution_figure": "e10s",
+      "answer_cjk": 108,
+      "status": "passed"
+    },
+    {
+      "question": "e11",
+      "question_figure": "e11q",
+      "solution_figure": "e11s",
+      "answer_cjk": 155,
+      "status": "passed"
+    },
+    {
+      "question": "e12",
+      "question_figure": "e12q",
+      "solution_figure": "e12s",
+      "answer_cjk": 169,
+      "status": "passed"
+    },
+    {
+      "question": "e13",
+      "question_figure": "e13q",
+      "solution_figure": "e13s",
+      "answer_cjk": 143,
+      "status": "passed"
+    },
+    {
+      "question": "e14",
+      "question_figure": "e14q",
+      "solution_figure": "e14s",
+      "answer_cjk": 180,
+      "status": "passed"
+    },
+    {
+      "question": "e15",
+      "question_figure": "e15q",
+      "solution_figure": "e15s",
+      "answer_cjk": 109,
+      "status": "passed"
+    },
+    {
+      "question": "e16",
+      "question_figure": "e16q",
+      "solution_figure": "e16s",
+      "answer_cjk": 163,
+      "status": "passed"
+    },
+    {
+      "question": "e17",
+      "question_figure": "e17q",
+      "solution_figure": "e17s",
+      "answer_cjk": 195,
+      "status": "passed"
+    },
+    {
+      "question": "p01",
+      "question_figure": "p01q",
+      "solution_figure": "p01s",
+      "answer_cjk": 114,
+      "status": "passed"
+    },
+    {
+      "question": "p02",
+      "question_figure": "p02q",
+      "solution_figure": "p02s",
+      "answer_cjk": 101,
+      "status": "passed"
+    },
+    {
+      "question": "p03",
+      "question_figure": "p03q",
+      "solution_figure": "p03s",
+      "answer_cjk": 115,
+      "status": "passed"
+    },
+    {
+      "question": "p04",
+      "question_figure": "p04q",
+      "solution_figure": "p04s",
+      "answer_cjk": 67,
+      "status": "passed"
+    },
+    {
+      "question": "p05",
+      "question_figure": "p05q",
+      "solution_figure": "p05s",
+      "answer_cjk": 128,
+      "status": "passed"
+    },
+    {
+      "question": "p06",
+      "question_figure": "p06q",
+      "solution_figure": "p06s",
+      "answer_cjk": 118,
+      "status": "passed"
+    },
+    {
+      "question": "p07",
+      "question_figure": "p07q",
+      "solution_figure": "p07s",
+      "answer_cjk": 156,
+      "status": "passed"
+    },
+    {
+      "question": "p08",
+      "question_figure": "p08q",
+      "solution_figure": "p08s",
+      "answer_cjk": 74,
+      "status": "passed"
+    },
+    {
+      "question": "p09",
+      "question_figure": "p09q",
+      "solution_figure": "p09s",
+      "answer_cjk": 84,
+      "status": "passed"
+    },
+    {
+      "question": "p10",
+      "question_figure": "p10q",
+      "solution_figure": "p10s",
+      "answer_cjk": 130,
+      "status": "passed"
+    },
+    {
+      "question": "p11",
+      "question_figure": "p11q",
+      "solution_figure": "p11s",
+      "answer_cjk": 63,
+      "status": "passed"
+    },
+    {
+      "question": "p12",
+      "question_figure": "p12q",
+      "solution_figure": "p12s",
+      "answer_cjk": 107,
+      "status": "passed"
+    },
+    {
+      "question": "p13",
+      "question_figure": "p13q",
+      "solution_figure": "p13s",
+      "answer_cjk": 100,
+      "status": "passed"
+    },
+    {
+      "question": "p14",
+      "question_figure": "p14q",
+      "solution_figure": "p14s",
+      "answer_cjk": 241,
+      "status": "passed"
+    },
+    {
+      "question": "p15",
+      "question_figure": "p15q",
+      "solution_figure": "p15s",
+      "answer_cjk": 273,
+      "status": "passed"
+    },
+    {
+      "question": "p16",
+      "question_figure": "p16q",
+      "solution_figure": "p16s",
+      "answer_cjk": 131,
+      "status": "passed"
+    },
+    {
+      "question": "p17",
+      "question_figure": "p17q",
+      "solution_figure": "p17s",
+      "answer_cjk": 230,
+      "status": "passed"
+    },
+    {
+      "question": "p18",
+      "question_figure": "p18q",
+      "solution_figure": "p18s",
+      "answer_cjk": 286,
+      "status": "passed"
+    },
+    {
+      "question": "p19",
+      "question_figure": "p19q",
+      "solution_figure": "p19s",
+      "answer_cjk": 348,
+      "status": "passed"
+    },
+    {
+      "question": "p20",
+      "question_figure": "p20q",
+      "solution_figure": "p20s",
+      "answer_cjk": 327,
+      "status": "passed"
+    },
+    {
+      "question": "p21",
+      "question_figure": "p21q",
+      "solution_figure": "p21s",
+      "answer_cjk": 184,
+      "status": "passed"
+    },
+    {
+      "question": "p22",
+      "question_figure": "p22q",
+      "solution_figure": "p22s",
+      "answer_cjk": 152,
+      "status": "passed"
+    },
+    {
+      "question": "p23",
+      "question_figure": "p23q",
+      "solution_figure": "p23s",
+      "answer_cjk": 145,
+      "status": "passed"
+    },
+    {
+      "question": "p24",
+      "question_figure": "p24q",
+      "solution_figure": "p24s",
+      "answer_cjk": 148,
+      "status": "passed"
+    },
+    {
+      "question": "p25",
+      "question_figure": "p25q",
+      "solution_figure": "p25s",
+      "answer_cjk": 184,
+      "status": "passed"
+    },
+    {
+      "question": "p26",
+      "question_figure": "p26q",
+      "solution_figure": "p26s",
+      "answer_cjk": 124,
+      "status": "passed"
+    },
+    {
+      "question": "p27",
+      "question_figure": "p27q",
+      "solution_figure": "p27s",
+      "answer_cjk": 208,
+      "status": "passed"
+    },
+    {
+      "question": "p28",
+      "question_figure": "p28q",
+      "solution_figure": "p28s",
+      "answer_cjk": 160,
+      "status": "passed"
+    },
+    {
+      "question": "p29",
+      "question_figure": "p29q",
+      "solution_figure": "p29s",
+      "answer_cjk": 154,
+      "status": "passed"
+    },
+    {
+      "question": "p30",
+      "question_figure": "p30q",
+      "solution_figure": "p30s",
+      "answer_cjk": 155,
+      "status": "passed"
+    },
+    {
+      "question": "p31",
+      "question_figure": "p31q",
+      "solution_figure": "p31s",
+      "answer_cjk": 213,
+      "status": "passed"
+    },
+    {
+      "question": "p32",
+      "question_figure": "p32q",
+      "solution_figure": "p32s",
+      "answer_cjk": 264,
+      "status": "passed"
+    },
+    {
+      "question": "p33",
+      "question_figure": "p33q",
+      "solution_figure": "p33s",
+      "answer_cjk": 129,
+      "status": "passed"
+    },
+    {
+      "question": "p34",
+      "question_figure": "p34q",
+      "solution_figure": "p34s",
+      "answer_cjk": 151,
+      "status": "passed"
+    },
+    {
+      "question": "p35",
+      "question_figure": "p35q",
+      "solution_figure": "p35s",
+      "answer_cjk": 208,
+      "status": "passed"
+    },
+    {
+      "question": "p36",
+      "question_figure": "p36q",
+      "solution_figure": "p36s",
+      "answer_cjk": 191,
+      "status": "passed"
+    },
+    {
+      "question": "p37",
+      "question_figure": "p37q",
+      "solution_figure": "p37s",
+      "answer_cjk": 168,
+      "status": "passed"
+    },
+    {
+      "question": "p38",
+      "question_figure": "p38q",
+      "solution_figure": "p38s",
+      "answer_cjk": 124,
+      "status": "passed"
+    }
+  ],
+  "figure_ids": [
+    "t03",
+    "e15q",
+    "e15s",
+    "e16q",
+    "e16s",
+    "e17q",
+    "e17s",
+    "p33q",
+    "p34q",
+    "p35q",
+    "p36q",
+    "p37q",
+    "p38q",
+    "p33s",
+    "p34s",
+    "p35s",
+    "p36s",
+    "p37s",
+    "p38s",
+    "t11",
+    "t12",
+    "e01q",
+    "e01s",
+    "e02q",
+    "e02s",
+    "e03q",
+    "e03s",
+    "e04q",
+    "e04s",
+    "e05q",
+    "e05s",
+    "e06q",
+    "e06s",
+    "e07q",
+    "e07s",
+    "e08q",
+    "e08s",
+    "e09q",
+    "e09s",
+    "e10q",
+    "e10s",
+    "e11q",
+    "e11s",
+    "e12q",
+    "e12s",
+    "e13q",
+    "e13s",
+    "e14q",
+    "e14s",
+    "p25q",
+    "p26q",
+    "p27q",
+    "p28q",
+    "p29q",
+    "p30q",
+    "p31q",
+    "p32q",
+    "p25s",
+    "p26s",
+    "p27s",
+    "p28s",
+    "p29s",
+    "p30s",
+    "p31s",
+    "p32s",
+    "t08",
+    "t09",
+    "t10",
+    "p01q",
+    "p02q",
+    "p03q",
+    "p04q",
+    "p05q",
+    "p06q",
+    "p07q",
+    "p08q",
+    "p09q",
+    "p10q",
+    "p11q",
+    "p12q",
+    "p13q",
+    "p14q",
+    "p15q",
+    "p16q",
+    "p17q",
+    "p18q",
+    "p19q",
+    "p20q",
+    "p21q",
+    "p22q",
+    "p23q",
+    "p24q",
+    "t01",
+    "t02",
+    "t06",
+    "t07",
+    "p01s",
+    "p02s",
+    "p03s",
+    "p04s",
+    "p05s",
+    "p06s",
+    "p07s",
+    "p08s",
+    "p09s",
+    "p10s",
+    "p11s",
+    "p12s",
+    "p13s",
+    "p14s",
+    "p15s",
+    "p16s",
+    "p17s",
+    "p18s",
+    "p19s",
+    "p20s",
+    "p21s",
+    "p22s",
+    "p23s",
+    "p24s",
+    "t04",
+    "t05"
+  ],
+  "source_tex_sha256": {
+    "ch28-atom.tex": "4bcf8a116d37a465f652e819ee5b5fcb0089723d47e8be3530ebc4a066ce9e43",
+    "ch28-compton-examples.tex": "6a09c51b15a68da338522f8b8cfd6e1dba19c492b836cecea37892ea1ae1feac",
+    "ch28-compton-practice.tex": "63a033c0dbdf8d45fa7ffdc9d40bf40c121c9acbaf212a8ca2faed18afe1d9e9",
+    "ch28-compton-solutions.tex": "904047ad1a793b13fd7c255fd529bead371436e7fca2685894f3cac4b7d610cf",
+    "ch28-compton.tex": "191607abfd83e0c826cc5ef69a1024134f0db9649aba792fa1e7e16ab8cfc1ca",
+    "ch28-diagrams.tex": "49fa6a0e51dd56c3667ebba0d1b3f057a33600a809d22709e69c64c63b28a7fd",
+    "ch28-examples.tex": "59816a46b18cc0c0f307e9778ae2b356bb4e42f447e325f55902ffc398eea6e0",
+    "ch28-nuclear-examples.tex": "60c28093207c2b7dc6f062997cb0195b44502b0963339436c92eb3e2af8e0a00",
+    "ch28-nuclear-practice.tex": "c9cf92517343eea215ab26782247d74d78ef601c3963824f56584834162c0335",
+    "ch28-nuclear-solutions.tex": "1da9efeca13e775cf049b4a41d39f11fbe128129ec280643e82e35a80062419d",
+    "ch28-nuclear.tex": "a2569363791ea38aa4066e69bddd101eacd1d806ec9edda8d2c6e4086fd49051",
+    "ch28-practice.tex": "4e6541cb5c82ba847da0eb052d8ed017da4b11a24f798a7309560c923900b33b",
+    "ch28-radiation.tex": "fcc94260c1af0d0fe8d1829a660fd2bcc9ca5e743296c6bd6cdb30bdb7783e91",
+    "ch28-semiclassical.tex": "c790f97f44059ecb20aaf4b5595dd7331c66255044e9d33ebd7e7f5a07e137f2",
+    "ch28-solutions.tex": "f6d32f58a1dd1402940f80f36cc93f3f86d738f2f11b2545357a816ce9090537",
+    "ch28-waves.tex": "4a73911be0383f798596cb5050dc8e8da1ccfb81554160265bf9c87ed8911ed8",
+    "ch28.tex": "cc26b9aeca2fbb3cb068f17417202acd603fd1a676eb0690cd2c72874dccc079"
+  },
+  "unchanged_previous_chapter_28_modules": [
+    "ch28-waves.tex",
+    "ch28-nuclear-examples.tex",
+    "ch28-nuclear-practice.tex",
+    "ch28-semiclassical.tex",
+    "ch28-diagrams.tex",
+    "ch28-nuclear-solutions.tex",
+    "ch28-practice.tex",
+    "ch28-solutions.tex",
+    "ch28-nuclear.tex",
+    "ch28-radiation.tex",
+    "ch28-examples.tex",
+    "ch28-atom.tex"
+  ],
+  "unresolved_findings": []
+}

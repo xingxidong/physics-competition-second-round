@@ -1,0 +1,58 @@
+\section{矩形波导的模态与表面源}
+取真空理想导体波导$0<x<a,0<y<b$，沿$z$无限延伸；
+复场含公共因子$\e^{\ii\beta z-\ii\omega t}$。
+导体内部场为零，腔内切向电场为零、法向磁场为零。
+$\nabla\cdot E=0$还使平壁上的$\partial_nE_n=0$，
+这是结合场方程得到的附带条件，不能把它误作独立指定的全部数据。
+令$k=\omega/c,\ k_c^2=k^2-\beta^2$。
+TM模取$H_z=0$、$\psi=E_z$，TE模取$E_z=0$、$\psi=H_z$。
+横向场不能只按纵向场形状猜测。令$Jv=\hat z\times v$，
+则横向旋度方程分别为
+\[
+ i\beta E_t-\nabla_tE_z=-i\omega\mu_0JH_t,\qquad
+ i\beta H_t-\nabla_tH_z=i\omega\epsilon_0JE_t.
+\]
+把第一式乘$i\beta$，再用第二式代去$i\beta H_t$，
+并使用$J^2=-I$，得到
+$k_c^2E_t=i\beta\nabla_tE_z-i\omega\mu_0J\nabla_tH_z$。
+以相同方法消去$E_t$可得
+$k_c^2H_t=i\beta\nabla_tH_z+i\omega\epsilon_0J\nabla_tE_z$。
+所以对$k_c\ne0$，恢复公式为
+\[
+\begin{array}{c|c|c}
+ &E_t&H_t\\ \hline
+ \mathrm{TM}&\ii\beta\nabla_t\psi/k_c^2&
+ \ii\omega\epsilon_0\,\hat z\times\nabla_t\psi/k_c^2\\
+ \mathrm{TE}&-\ii\omega\mu_0\,\hat z\times\nabla_t\psi/k_c^2&
+ \ii\beta\nabla_t\psi/k_c^2
+\end{array}
+\]
+并有$(\Delta_t+k_c^2)\psi=0$。
+可先用散度核查纵横分量：例如TM有
+$\nabla_t\cdot E_t=-\ii\beta\psi$，
+恰抵消$\partial_zE_z$；旋度再核查其系数与相位。
+
+\Efig{t11}{
+\draw[fill=PaleBlue](0,0)rectangle(4,2.2);
+\draw[->](0,0)--(4.6,0)node[right]{$x$};\draw[->](0,0)--(0,2.8)node[above]{$y$};
+\node[below]at(4,0){$a$};\node[left]at(0,2.2){$b$};
+\draw[->,DeepBlue](0,0)--(-1,-.7)node[below left]{$z$};
+\node[align=center,text width=3.2cm]at(2,1.1){金属边界\\单连通截面};
+\node[right,align=left]at(5,1.2){TM：$\psi|_{\partial S}=0$\\TE：$\partial_n\psi|_{\partial S}=0$};
+}{纵向场服从不同边界条件，横向场由它们的梯度恢复。}
+由图\ref{h4:fig:t11}，
+TM为$\sin(n\pi x/a)\sin(m\pi y/b)$，$n,m\ge1$；
+TE为$\cos(n\pi x/a)\cos(m\pi y/b)$，$n,m\ge0$但不同时为零。
+两类均有$k_c^2=(n\pi/a)^2+(m\pi/b)^2$，
+$\omega_c=ck_c$。$\omega>\omega_c$时$\beta$实而可传播；
+低于截止时沿轴倏逝，不能作为无耗散无限波导中的传播功率模态。
+相速度$\omega/\beta>c$不表示信息超光速，
+群速度$c^2\beta/\omega<c$，二者乘积为$c^2$。
+$k_c=0$时不能除以上表的$k_c^2$，TE$_{00}$需要独立检验，见练习。
+
+表面源用从金属指向腔内的单位法向$n$计算：
+$\sigma_s=\epsilon_0n\cdot E,\ K_s=n\times H$。
+它与从腔内指向金属的区域外法向相反。
+这些源正是保证内部金属场为零所需的跳变，不能只列腔内场就略去它们。
+\input{advanced/h4-e14.tex}
+

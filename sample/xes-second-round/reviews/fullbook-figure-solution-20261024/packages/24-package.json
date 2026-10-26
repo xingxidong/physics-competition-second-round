@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "tag": "24",
+  "filename": "第24章_可编辑TeX与TikZ源码.zip",
+  "sha256": "7f1cebf2ef3b4d6f6fa7fad8aded96816795eb593258154b9c163ba3e7a67ed0",
+  "inputs": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch24-amplitude.tex": "0785529a2120874b7b9d527032e406a674263809ba8c488d5ad887e79e20f1ab",
+    "chapters/ch24-coherence.tex": "0f85591883f7a50179e32c11978c4b3558a92a7748a563aa3c64ae35dc4bc44d",
+    "chapters/ch24-diagrams.tex": "618739c9a4f5dc347f38d82772cb2646e9b57b5359f42949a11cf8fe6bbc8f69",
+    "chapters/ch24-examples.tex": "f2b3794b4ef890964d7f1f0ce213fe9948525b0f9796e848c8bda21f9ef294cb",
+    "chapters/ch24-polarization.tex": "9537776d736eff78e705a38d0d8d8d388642d61a978dffd18a6011c7c69d1d7d",
+    "chapters/ch24-practice.tex": "03c782de1a0bd1a794a5602d88e9bbaacb01cfa0fcf74198c79b8ee030787756",
+    "chapters/ch24-review-band-data.tex": "3a779a193876b988be9813738e664f0e5c32d20f2f3f2e0d4631096809174299",
+    "chapters/ch24-review-figures.tex": "42eafb3e0a731dcd2231b48581a30e02b5e688b3dbd719b537afc2db5036ddce",
+    "chapters/ch24-solutions.tex": "c63443aab4ffbd9f7881c4e1c5e7037545d18ea0a64791a5e374924ce5425bfc",
+    "chapters/ch24-wavefront.tex": "cc1b69c5f142bf419792b82fc4bbfe4bf057a22c9ec1e936cbd1dc9a82669d4e",
+    "chapters/ch24-waves.tex": "537f5d15020cc78d8d4ec152cdb9e739d1d7cbadd4388759569f0abdc54953ec",
+    "chapters/ch24.tex": "ab4c53d65325ef71e5256dfbbbae3041e0bedb61afa45c429cad1c6ecc89a7dc",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "tools/build.py": "ead3a920c99f62cc1901fbcb4fe230f3ae0dc1ec184063bf97194e8a83889f26"
+  },
+  "source_manifest": {
+    "book.json": "18702eba6d0aa5e2234074d44d1967366db287cc30222180d8b13c1f9319961f",
+    "chapters/ch24-amplitude.tex": "0785529a2120874b7b9d527032e406a674263809ba8c488d5ad887e79e20f1ab",
+    "chapters/ch24-coherence.tex": "0f85591883f7a50179e32c11978c4b3558a92a7748a563aa3c64ae35dc4bc44d",
+    "chapters/ch24-diagrams.tex": "618739c9a4f5dc347f38d82772cb2646e9b57b5359f42949a11cf8fe6bbc8f69",
+    "chapters/ch24-examples.tex": "f2b3794b4ef890964d7f1f0ce213fe9948525b0f9796e848c8bda21f9ef294cb",
+    "chapters/ch24-polarization.tex": "9537776d736eff78e705a38d0d8d8d388642d61a978dffd18a6011c7c69d1d7d",
+    "chapters/ch24-practice.tex": "03c782de1a0bd1a794a5602d88e9bbaacb01cfa0fcf74198c79b8ee030787756",
+    "chapters/ch24-review-band-data.tex": "3a779a193876b988be9813738e664f0e5c32d20f2f3f2e0d4631096809174299",
+    "chapters/ch24-review-figures.tex": "42eafb3e0a731dcd2231b48581a30e02b5e688b3dbd719b537afc2db5036ddce",
+    "chapters/ch24-solutions.tex": "c63443aab4ffbd9f7881c4e1c5e7037545d18ea0a64791a5e374924ce5425bfc",
+    "chapters/ch24-wavefront.tex": "cc1b69c5f142bf419792b82fc4bbfe4bf057a22c9ec1e936cbd1dc9a82669d4e",
+    "chapters/ch24-waves.tex": "537f5d15020cc78d8d4ec152cdb9e739d1d7cbadd4388759569f0abdc54953ec",
+    "chapters/ch24.tex": "ab4c53d65325ef71e5256dfbbbae3041e0bedb61afa45c429cad1c6ecc89a7dc",
+    "style.tex": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814",
+    "main.tex": "02d78ee6731249b874a032a0cd0457daf8b867c56e4e4dbc870b12e57e073edb",
+    "training.tex": "fdacadeae48dd84010a5df0597a6f8083c016e6db8d704d4d83e65a6d5b97cfc",
+    "README.md": "4d57caaa5bc7c6de4ef31c12d87867ac67383bbe67df284b5ff52d8849c97eaf"
+  },
+  "entry_points": [
+    "main.tex",
+    "training.tex"
+  ],
+  "compile_checks": {
+    "main.tex": {
+      "status": "passed",
+      "pages": 54,
+      "pdf_sha256": "6485a3386e675d7bf973c2131d449e82e56c309de21056fe92b34e195e2122b5",
+      "project_pdf_sha256": "dd12e93d6880fa493685f6638153caae6a1a29266b110133a40ac5dfb9dcdfe7",
+      "same_text": true,
+      "identical_rendered_pages": 54,
+      "compiler_receipt": "24-7f1cebf2ef3b-main-compiler.json",
+      "compiler_receipt_sha256": "3970821b07ed9c71a62f0b601847e21a60833559dbe7779d154fea616eb8f5a5"
+    },
+    "training.tex": {
+      "status": "passed",
+      "pages": 13,
+      "pdf_sha256": "c1a202eed3f2e83f2b1880ffbb87199200ae9f3f29d9ae72bd8edda93f160496",
+      "project_pdf_sha256": "acd0376b4a30f9b88153f13d0f8e6347c7d84f282d373f544f8c7bf258022f1d",
+      "same_text": true,
+      "identical_rendered_pages": 13,
+      "compiler_receipt": "24-7f1cebf2ef3b-training-compiler.json",
+      "compiler_receipt_sha256": "50a7a021c8d9b6cc6dc94199be543805922389579ce8088991ec909d68ccb2fc"
+    }
+  }
+}

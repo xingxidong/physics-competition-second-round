@@ -1,0 +1,12 @@
+{
+  "status": "fulfilled",
+  "value": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"path\":\"/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/build/chapter-13-sample/main.tex\",\"kind\":\"compile-failed\",\"message\":\"Could not compile the document\",\"diagnostics\":{\"untrustedData\":true,\"log\":\"note: \\\"version 2\\\" Tectonic command-line interface activated\\nnote: Running TeX ...\\n(document.tex\\nLaTeX2e <2021-11-15> patch level 1\\nL3 programming layer <2022-02-24> (ctexbook.cls (ctexbackend.cfg) (expl3.sty\\n(l3backend-xetex.def))\\nDocument Class: ctexbook 2021/12/12 v2.5.8 Chinese adapter for class book (CTEX\\n)\\n(xparse.sty) (l3keys2e.sty) (ctexhook.sty) (ctexpatch.sty) (fix-cm.sty\\n(ts1enc.def)) (ctexopts.cfg) (book.cls\\nDocument Class: book 2021/10/04 v1.4n Standard LaTeX document class\\n(bk12.clo)) (ctex-engine-xetex.def (xeCJK.sty (xtemplate.sty) (fontspec.sty\\n(fontspec-xetex.sty (fontenc.sty) (fontspec.cfg))) (xeCJK.cfg))) (zhnumber.sty\\n(zhnumber-utf8.cfg)) (ctex-scheme-chinese-book.def (ctex-name-utf8.cfg))\\n(ctex-cs4size.clo)warning: open of input /System/Library/Fonts/Menlo.ttc failed\\ncaused by: Operation not permitted (os error 1)\\n (ctex-fontset-fandol.def)) (ctex.cfg)warning: open of input /Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/style.tex failed\\ncaused by: Operation not permitted (os error 1)\\nwarning: open of input /Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-round/style.tex failed\\ncaused by: Operation not permitted (os error \\n! ! LaTeX Error: File `/Users/dongxingxi/Documents/物理竞赛一轮资料/sample/xes-second-r\\nound/style.tex' not found..\\n\\\\@missingfileerror ...or: File `#1.#2' not found.}\\n1)\\n                                                  \\nl.2 ...物理竞赛一轮资料/sample/xes-second-round/style.tex}\\n                                                  \\nerror: document.tex:2: ! LaTeX Error: File `/Users/dongxingxi/Documents/������������������������/sample/xes-second-round/style.tex' not found.\\nNo pages of output.\\nTranscript written on document.log.\\nerror: something bad happened inside XeTeX, but no output was logged\\nerror: the XeTeX engine had an unrecoverable error\\ncaused by: halted on potentially-recoverable error as specified\\n\"}}"
+      }
+    ],
+    "isError": true
+  }
+}

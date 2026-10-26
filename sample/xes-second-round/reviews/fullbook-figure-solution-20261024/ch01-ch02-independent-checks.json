@@ -1,0 +1,618 @@
+{
+  "status": "passed",
+  "count": 153,
+  "checks": [
+    {
+      "name": "01 question identities preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:ex:new01 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:ex:new02 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:ex:new03 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:ex:new04 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:ex:new05 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:ex:new06 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:ex:new07 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:ex:new08 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:ex:new09 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:ex:001 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:n01 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:n02 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:n03 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:n04 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:n05 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:n06 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:006 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:001 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:003 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:004 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:005 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:010 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:011 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:012 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:013 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:014 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:n07 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:n08 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:n09 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:n10 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:002 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:007 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:008 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch01:pr:009 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "01 lecture bound label count",
+      "passed": true
+    },
+    {
+      "name": "01 lecture figure anchors",
+      "passed": true
+    },
+    {
+      "name": "01 lecture unique figure targets",
+      "passed": true
+    },
+    {
+      "name": "01 lecture resolved labels",
+      "passed": true
+    },
+    {
+      "name": "01 training bound label count",
+      "passed": true
+    },
+    {
+      "name": "01 training figure anchors",
+      "passed": true
+    },
+    {
+      "name": "01 training unique figure targets",
+      "passed": true
+    },
+    {
+      "name": "01 training resolved labels",
+      "passed": true
+    },
+    {
+      "name": "02 question identities preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:001 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:002 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:003 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:004 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:005 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:006 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:007 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:008 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:009 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:010 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:011 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:012 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:013 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:014 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:015 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:016 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:017 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:018 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:019 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:020 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:pr:021 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:ex:001 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:ex:002 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:ex:003 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:ex:004 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:ex:005 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "r2ch02:ex:006 wording/subparts preserved",
+      "passed": true
+    },
+    {
+      "name": "02 lecture bound label count",
+      "passed": true
+    },
+    {
+      "name": "02 lecture figure anchors",
+      "passed": true
+    },
+    {
+      "name": "02 lecture unique figure targets",
+      "passed": true
+    },
+    {
+      "name": "02 lecture resolved labels",
+      "passed": true
+    },
+    {
+      "name": "02 training bound label count",
+      "passed": true
+    },
+    {
+      "name": "02 training figure anchors",
+      "passed": true
+    },
+    {
+      "name": "02 training unique figure targets",
+      "passed": true
+    },
+    {
+      "name": "02 training resolved labels",
+      "passed": true
+    },
+    {
+      "name": "closest-point diagram is perpendicular",
+      "passed": true
+    },
+    {
+      "name": "closest-point diagram agrees with projection",
+      "passed": true
+    },
+    {
+      "name": "cone branch -1",
+      "passed": true
+    },
+    {
+      "name": "cone branch 1",
+      "passed": true
+    },
+    {
+      "name": "tangent-rod angular velocity from actual tangent geometry",
+      "passed": true
+    },
+    {
+      "name": "tangent-rod angular acceleration from actual tangent geometry",
+      "passed": true
+    },
+    {
+      "name": "slope first impact alpha=0 h=0.1",
+      "passed": true
+    },
+    {
+      "name": "slope first impact alpha=0 h=1",
+      "passed": true
+    },
+    {
+      "name": "slope first impact alpha=0 h=3",
+      "passed": true
+    },
+    {
+      "name": "slope first impact alpha=0.2 h=0.1",
+      "passed": true
+    },
+    {
+      "name": "slope first impact alpha=0.2 h=1",
+      "passed": true
+    },
+    {
+      "name": "slope first impact alpha=0.2 h=3",
+      "passed": true
+    },
+    {
+      "name": "slope first impact alpha=0.8 h=0.1",
+      "passed": true
+    },
+    {
+      "name": "slope first impact alpha=0.8 h=1",
+      "passed": true
+    },
+    {
+      "name": "slope first impact alpha=0.8 h=3",
+      "passed": true
+    },
+    {
+      "name": "slope first impact alpha=1.2 h=0.1",
+      "passed": true
+    },
+    {
+      "name": "slope first impact alpha=1.2 h=1",
+      "passed": true
+    },
+    {
+      "name": "slope first impact alpha=1.2 h=3",
+      "passed": true
+    },
+    {
+      "name": "quartic potential time average by independent quadrature",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 0",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 1",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 2",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 3",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 4",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 5",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 6",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 7",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 8",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 9",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 10",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 11",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 12",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 13",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 14",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 15",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 16",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 17",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 18",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 19",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 20",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 21",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 22",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 23",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 24",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 25",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 26",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 27",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 28",
+      "passed": true
+    },
+    {
+      "name": "collision impulse/energy identity 29",
+      "passed": true
+    },
+    {
+      "name": "two same-direction magnetic modes 3.0",
+      "passed": true
+    },
+    {
+      "name": "two same-direction magnetic modes -3.0",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 0",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 1",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 2",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 3",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 4",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 5",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 6",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 7",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 8",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 9",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 10",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 11",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 12",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 13",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 14",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 15",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 16",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 17",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 18",
+      "passed": true
+    },
+    {
+      "name": "geometric collision chain is globally optimal sample 19",
+      "passed": true
+    },
+    {
+      "name": "pion maximum lab angle by independent optimization",
+      "passed": true
+    },
+    {
+      "name": "frequent collision exact event count k=100",
+      "passed": true
+    },
+    {
+      "name": "quartic plotted with parentheses on negative domain",
+      "passed": true
+    }
+  ]
+}

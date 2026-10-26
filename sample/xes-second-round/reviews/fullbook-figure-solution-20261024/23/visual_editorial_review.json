@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。",
+  "editorial_decision": "澄清功率与光通量、出瞳像距因子，展开Cassini二阶导数；按实际参数画光路，并校验CIE数据与积分。",
+  "pdfs": {
+    "lecture": {
+      "pages": 46,
+      "figures": 71,
+      "sha256": "e7c81ceec54fa698039565ebcd2a527f423b3bbd5e19f1933925ca436c94dfb9"
+    },
+    "training": {
+      "pages": 11,
+      "figures": 18,
+      "sha256": "e6b7d5d349877391734ef9de60139b3dc27beb84011611614647012020421e56"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/23/pdf_checks.json": "afb997a17fe9be4c02d66216e88ebc36bf1ae9066abf98db01ae51b7b5eb5c01",
+    "reviews/fullbook-figure-solution-20261024/23/independent_checks.json": "ef7c9740255a4a6f28160b215aa91f0e0d934000230f11216e4ae85ab59b1654",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/23/render/lecture-figures-01.jpg": "15cb4dc8d8d78369eaa65c56cd8685d5400e1ec2b52865ed0d39f9567c313c32",
+    "reviews/fullbook-figure-solution-20261024/23/render/lecture-figures-02.jpg": "f7200385a0fef980694c1515f84469f38df8233409a33d9358ad00370534091a",
+    "reviews/fullbook-figure-solution-20261024/23/render/lecture-figures-03.jpg": "18bb8e43fdfbcd2341e41ca03c1a8caf3ac8b5c8acaf263d9d004249436aa318",
+    "reviews/fullbook-figure-solution-20261024/23/render/lecture-figures-04.jpg": "bef4d522e9fd438582cced9904d635864ac60008f7ff8766de1fca63f353723c",
+    "reviews/fullbook-figure-solution-20261024/23/render/lecture-figures-05.jpg": "2654685f9d6edac86b825e3312e54849830bae3c13c8d99585b680e151ed0d7b",
+    "reviews/fullbook-figure-solution-20261024/23/render/lecture-figures-06.jpg": "78fcca5ccd3088facf1532099bbc6b39ca94812d94532f543d79edb7e7492555",
+    "reviews/fullbook-figure-solution-20261024/23/render/lecture-pages-01.jpg": "d68c5ff83f790a7c8dbef3eab8da815342a4683e92259c798a4e727862166e17",
+    "reviews/fullbook-figure-solution-20261024/23/render/lecture-pages-02.jpg": "81ca3142866a318a664e6efbfd502d44f1a34d45a23e0d354824cf0a5f248418",
+    "reviews/fullbook-figure-solution-20261024/23/render/lecture-pages-03.jpg": "014ad9f626bd0b674594ebf2b72b618a346d93abe93059861ce8a1f3924a0bda",
+    "reviews/fullbook-figure-solution-20261024/23/render/lecture-pages-04.jpg": "64a5090fe7b8ee9479bb0b68bedcb9e70f4ec94e774aaee3a36aab2d616a7f5c",
+    "reviews/fullbook-figure-solution-20261024/23/render/lecture-pages-05.jpg": "4ac29ff39f267f8a281c0119cf3bd1a8942aa8280fd27d45d8366bad338e7a29",
+    "reviews/fullbook-figure-solution-20261024/23/render/lecture-pages-06.jpg": "f87cd55bb31fed82da883dca33588ee76f41285c11a69358fb6bfc8bdcfe7fb9",
+    "reviews/fullbook-figure-solution-20261024/23/render/training-pages-01.jpg": "67b7cc1da670bb2ba5e44cf4de12e3a1fa3e1d82c6a539ad052cf69ee9799a30",
+    "reviews/fullbook-figure-solution-20261024/23/render/training-pages-02.jpg": "d5ca62bf90cad41377d97222bbb9be3a00b94f06b87560530f00c749f9605b30"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

@@ -1,0 +1,422 @@
+{
+  "status": "passed",
+  "count": 80,
+  "checks": [
+    {
+      "name": "multifrequency voltage RMS squared",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "multifrequency current RMS squared",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "multifrequency input power direct integral",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "multifrequency RL ODE",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "phasor active power",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "lossy capacitor series model",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "loaded lowpass node equation",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "loaded lowpass corner",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "L in series with RC branch current at LC frequency",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "parallel load current power",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "highpass capacitor/resistor equation",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "mutual inductance dot conventions",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "pure resistance optimum derivative",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "pure resistance maximum closed expression",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "conjugate and real-only numeric maxima",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "series lower half-power",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "series upper half-power",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "series exact bandwidth",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "series geometric center",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "capacitor peak derivative",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "capacitor peak height",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "inductor peak derivative",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "real-coil impedance peak",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "distinct numerical parallel peaks",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "transformer power conservation",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "series resonant storage and loss Q",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "square wave Fourier RMS versus exact half-period dynamics",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "square wave current Fourier/time t=0.13",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "square wave current Fourier/time t=0.42",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "square wave current Fourier/time t=0.58",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "RL switch zero current",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "RL switch initial derivative",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "joint matching real and reactive conditions",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "coupled matching direct 2x2 circuit power",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "coupled matching satisfies mutual-inductance bound",
+      "method": "physical realizability",
+      "passed": true
+    },
+    {
+      "name": "joint optimum perturbation M=0.8,C=1",
+      "method": "numerical circuit recomputation",
+      "passed": true
+    },
+    {
+      "name": "joint optimum perturbation M=1.2,C=1",
+      "method": "numerical circuit recomputation",
+      "passed": true
+    },
+    {
+      "name": "joint optimum perturbation M=1,C=0.8",
+      "method": "numerical circuit recomputation",
+      "passed": true
+    },
+    {
+      "name": "joint optimum perturbation M=1,C=1.2",
+      "method": "numerical circuit recomputation",
+      "passed": true
+    },
+    {
+      "name": "two unbuffered lowpass nodes",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "single LC loaded transfer",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "inferred RLC 60Hz current",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "inferred RLC resonance",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "RC transfer magnitude",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "RC transfer phase error",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "harmonic real power phase=0.0",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "harmonic real power phase=0.4",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "RLC switch initial charge",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "RLC switch initial current",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "cos-cubed harmonic 1",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "cos-cubed harmonic 3",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "parallel compensation boundary true PF",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "parallel compensation boundary true PF",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "series compensation boundary true PF",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "series compensation boundary true PF",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "series correction changes original load power",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "all and only feasible integer turns",
+      "method": "endpoint inequalities",
+      "passed": true
+    },
+    {
+      "name": "radio current ratio direct impedance",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "Twin T complete transfer",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "Twin T zero at normalized frequency one",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "positive-loss infinite LC iteration omega=0.4",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "outgoing LC root equation omega=0.4",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "positive-loss infinite LC iteration omega=1.3",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "outgoing LC root equation omega=1.3",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "positive-loss infinite LC iteration omega=2.7",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "outgoing LC root equation omega=2.7",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "tripler asymptotic ground-referenced output",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "tripler first capacitor peak level",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "tripler pump node minimum and maximum",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "coupled mode 1",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "coupled mode -1",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "mutual magnetic-energy conservation",
+      "method": "symbolic equations or differentiation",
+      "passed": true
+    },
+    {
+      "name": "rotating brush periodic state continuity",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "rotating brush Fourier voltage versus original two-state ODE",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "rotating brush average output",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "rotating brush RC endpoint continuity",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "rotating brush RC zero mean",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "rotating brush RC differential equation t=0.1",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "rotating brush RC differential equation t=0.7",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    },
+    {
+      "name": "rotating brush RC differential equation t=1.5",
+      "method": "independent numerical or time-domain check",
+      "passed": true
+    }
+  ],
+  "source_tex_sha256": {
+    "ch20-diagrams.tex": "71f66cb78d3f6339b05b964d348feec31fd0766cfcb46c7c4a408b12880239b4",
+    "ch20-solutions.tex": "908ed17241a663884789e900bc25c736304219bba68c3b5ead791044d9f7d09f",
+    "ch20-power.tex": "ad2547f00f7dddc8ccafa6ce8a4376d7e84120cec1df674f5f30963fe1f9ecdd",
+    "ch20-guide.tex": "0282f0359a123aab8ff99ec06a5791085add7631acc6bef49867b1f753194eec",
+    "ch20.tex": "1aef449919a160e5753294493b9e53607b0f33e2266c7c158a02ebf2023ebfae",
+    "ch20-practice.tex": "e01d5eff33d375a17274f37dc6ad777fcc0dcbbb09c4d53333aea0a91fb09c6e",
+    "ch20-examples.tex": "b766c81fd356cca64dfd2295148bb52708a8f61d82f4d671f18004aba9f7ce1f",
+    "ch20-figures.tex": "d8ade5ae4104d788409a318a7da00d7cd021ea7a267d27de39ed89d144177824",
+    "ch20-figure-cards.tex": "889911ace0b998ed353de6c7623e872331f8f2a575f8cff149cc241dc2afe71d",
+    "ch20-signals.tex": "b65a271f0992586c5caae95353895b12b786636eb5f0e5ba40262faaf9327b17",
+    "ch20-networks.tex": "de802e9d3403aef8823d0abc0b0c87c37e339924d21dd4bf17a2dbcaa4334398",
+    "ch20-transients.tex": "6d3ee5960f75dbabd40b7274c81d23801f7700c3ec14fbd3c79d21cffa165238",
+    "ch20-resonance.tex": "5762f75f807f6c5fef286f37662fb90fbf3867ef4555ee922917f97abe277cc5"
+  },
+  "limits": "独立复算覆盖本文给出的主要模型、例题与全部训练；不能代替原件与图文审查，也不是穷尽性零错误证明。"
+}

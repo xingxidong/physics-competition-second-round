@@ -1,0 +1,53 @@
+34                        热学 热力学 统计物理
+
+as"
+ip
+=
+
+), ae (i= pe)
+
+—T)+(5-
+FRG Ty —T,=dT. pps dp BF
+
+P28),
+
+将
+
+代人上式,整理得
+比较式(1)、(2) ,得
+dp___'L* -了一3
+aT ~ TWI-V)
+即为克拉珀龙方程. 将式(3)代人式(2)得潜热方程
+
+Gp oP +63 (57), - (37) eo
+
+(3)
+
+ro)
+
+对于气液两相转变V>V (2 ©), >on WT), Mea Ve Be (Srp), HABA ACB A
+fk, pV=RT. MY
+
+(5r),-
+
+tip
+I
+
+代入式(4)得
+a d-g=a-4                6)
+式(5)积分得
+T
+L=D+| -car=m+-epT+| -ee+epdar (9
+
+SR Lo 为积分常数,一jiamcrvcy一Jamac',又由式(3),克拉区龙方程可写成
+dp_
+
+dt TV? RT?                            Ke)
+将式(6)代入式(7),得
+e-   fe eat +  +直人     -ep Ty   +a (—8—¢ +e'dT
+Renrae ni
+inp =— + 2EFinr + [" Ty —g— tepaT +a     (8)
+SUP a 为积分常数.
+
+4.26 假设一物质的气相可视为理想气体,气相的比体积比液相的比体积大得多,因
+而可以忽略液相的比体积,试证明蒸气的“两相平衡脱胀系数"为

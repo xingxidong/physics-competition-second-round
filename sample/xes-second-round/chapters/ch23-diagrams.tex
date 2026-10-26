@@ -1,0 +1,289 @@
+% All figures in this chapter are editable TikZ/PGFPlots.
+\tikzset{oi axis/.style={->,>=Latex,TextGray,thin},oi ray/.style={->,>=Latex,DeepBlue,thick},oi line/.style={DeepBlue,thick},oi guide/.style={dashed,TextGray,thin},oi lens/.style={<->,>=Latex,DeepBlue,thick},oi dim/.style={<->,>=Latex,TextGray,thin},oi stop/.style={very thick,Ink}}
+\newcommand{\OIfig}[3]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering #2\par\bookcaption{#3\label{r2ch23:fig:#1}}\end{minipage}\par\smallskip}
+\newcommand{\OICones}{\begin{tikzpicture}\begin{axis}[width=11cm,height=5.8cm,xmin=380,xmax=730,ymin=0,ymax=1.08,xlabel={$\lambda/\mathrm{nm}$},ylabel={归一化响应},legend style={at={(1.02,1)},anchor=north west,font=\scriptsize},ticklabel style={font=\scriptsize}]
+\addplot[red,thick]table[x=lambda,y=L]{assets/ch23/cie-plot.dat};\addlegendentry{$L$锥体}
+\addplot[green!50!black,thick]table[x=lambda,y=M]{assets/ch23/cie-plot.dat};\addlegendentry{$M$锥体}
+\addplot[blue,thick]table[x=lambda,y=S]{assets/ch23/cie-plot.dat};\addlegendentry{$S$锥体}
+\addplot[black,dashed,thick]table[x=lambda,y=Vprime]{assets/ch23/cie-plot.dat};\addlegendentry{$V'(\lambda)$}
+\end{axis}\end{tikzpicture}}
+\newcommand{\OIPurkinje}{\begin{tikzpicture}[font=\scriptsize]
+\foreach \xx/\petal/\leaf/\title in{0/red!80!black/green!45!black/亮视觉,3.5/red!30!black/green!25!black/中间视觉,7/black!85/black!60/暗视觉}{\begin{scope}[shift={(\xx,0)}]
+\fill[black!92](-1.5,-1.35)rectangle(1.5,1.45);
+\draw[\leaf,line width=2pt](0,-1.1)--(0,.4);\fill[\leaf](-.03,-.7)..controls(-1,-1)and(-1,.1)..(0,-.3);\fill[\leaf](.03,-.7)..controls(1,-1)and(1,.1)..(0,-.3);
+\foreach \a in{0,72,...,288}{\fill[\petal,rotate around={\a:(0,.45)}](0,.45)ellipse(.33 and .66);}
+\fill[orange!40!black](0,.45)circle(.15);\node[below]at(0,-1.45){\title};\end{scope}}
+\node[below,align=center]at(3.5,-1.9){同一红花与绿叶的结构示意；暗视觉中长波红花的相对明亮程度降低\\屏幕填色只说明机制，不复现个人视觉或照度标定};
+\end{tikzpicture}}
+\newcommand{\OICMF}{\begin{tikzpicture}\begin{axis}[width=11cm,height=5.8cm,xmin=360,xmax=780,ymin=0,ymax=1.95,xlabel={$\lambda/\mathrm{nm}$},ylabel={色匹配函数},legend pos=north east,ticklabel style={font=\scriptsize}]
+\addplot[red,thick]table[x=lambda,y=xbar]{assets/ch23/cie-plot.dat};\addlegendentry{$\bar x$}
+\addplot[green!50!black,thick]table[x=lambda,y=ybar]{assets/ch23/cie-plot.dat};\addlegendentry{$\bar y$}
+\addplot[blue,thick]table[x=lambda,y=zbar]{assets/ch23/cie-plot.dat};\addlegendentry{$\bar z$}
+\end{axis}\end{tikzpicture}}
+\newcommand{\OIChromatic}[1]{\begin{tikzpicture}[x=8cm,y=8cm,font=\scriptsize]
+\input{assets/ch23/chromatic-fill.tex}
+\draw[oi axis](0,0)--(.85,0)node[right]{$x$};\draw[oi axis](0,0)--(0,.92)node[above]{$y$};
+\foreach \t in{.2,.4,.6,.8}{\draw(\t,0)--(\t,-.008)node[below]{\t};\draw(0,\t)--(-.008,\t)node[left]{\t};}
+\draw[thick]plot[smooth]file{assets/ch23/locus-path.dat};
+\draw[thick,purple](.175560231756,.00529383701145)--(.734689958783,.265310041217);
+\foreach \w/\x/\y/\pos in{480/.091294/.132702/left,500/.008168/.538423/left,520/.074302/.833804/above,540/.229620/.754329/above,560/.373102/.624451/right,580/.512486/.486591/right,600/.627037/.372491/right,620/.691504/.308342/right}{\fill(\x,\y)circle(.45pt)node[\pos]{\w};}
+\draw[TextGray,thin](.173337,.004797)--(.09,-.03)node[left]{400};
+\draw[TextGray,thin](.143960,.029703)--(.085,.065)node[left]{460};
+\fill(.333333,.333333)circle(.8pt)node[below right]{$E$};
+\ifnum#1=0
+\draw[black,thick]plot[smooth]file{assets/ch23/planck-path.dat};
+\draw[TextGray,thin](.5267,.4133)--(.63,.45)node[above]{2000 K};
+\draw[TextGray,thin](.4369,.4041)--(.40,.48)node[above]{3000 K};
+\draw[TextGray,thin](.3135,.3237)--(.23,.42)node[above]{6500 K};
+\draw[TextGray,thin](.2806,.2883)--(.19,.25)node[left]{10000 K};
+\node[right]at(.734690,.265310){700};
+\node[align=left]at(.62,.76){曲线：光谱色轨迹\\直线：紫色边界\\黑线：黑体轨迹};
+\else
+\draw[thick,DeepBlue](.73469,.26531)--(.27376,.71741)--(.16658,.00886)--cycle;
+\node[above right]at(.73469,.26531){$R$};\node[above]at(.27376,.71741){$G$};
+\draw[TextGray,thin](.16658,.00886)--(.30,.14)node[above right]{$B$};
+\draw[TextGray,thin](.73469,.26531)--(.8,.21)node[right]{700};
+\node[align=left]at(.57,.77){CIE 1931 RGB原色\\非负混合限于三角形内};
+\fi
+\node[anchor=north,align=center]at(.42,-.08){边界按CIE数据计算；底色仅作屏幕示意，不表示均匀色差};
+\end{tikzpicture}}
+\newcommand{\OILuminous}{\begin{tikzpicture}\begin{axis}[width=11cm,height=5cm,xmin=360,xmax=830,ymin=0,ymax=1.07,xlabel={$\lambda/\mathrm{nm}$},ylabel={相对视见效率},legend pos=north east,ticklabel style={font=\scriptsize}]
+\addplot[DeepBlue,thick]table[x=lambda,y=V]{assets/ch23/cie-plot.dat};\addlegendentry{$V$亮视觉}
+\addplot[TextGray,dashed,thick]table[x=lambda,y=Vprime]{assets/ch23/cie-plot.dat};\addlegendentry{$V'$暗视觉}
+\end{axis}\end{tikzpicture}}
+\newcommand{\OISpectrum}[3]{\begin{tikzpicture}[font=\scriptsize]
+\draw[oi axis](0,0)--(8,0)node[right]{$\lambda$};\draw[oi axis](0,0)--(0,2.6)node[above]{#1};
+\foreach \xx/\hh/\lab in{#2}{\draw[oi ray,line width=1.5pt](\xx,0)--(\xx,\hh)node[above]{\lab};}
+\node[anchor=north,align=left]at(4,-.7){#3};\end{tikzpicture}}
+\newcommand{\OIArea}[2]{\begin{tikzpicture}[font=\scriptsize]
+\fill(0,0)circle(1.6pt)node[below]{$S$};\draw[oi ray](0,0)--(5,1)node[midway,above]{$r$};
+\fill[PaleBlue](4.8,.1)--(5.2,.3)--(5.2,1.9)--(4.8,1.7)--cycle;\node[right]at(5.2,1.8){$\dd A$};
+\draw[oi guide](4,1)--(6.2,1)node[right]{法线};\node at(4.25,.82){$\theta$};
+\draw[oi guide](4.52,.28)--(4.28,1.48)node[above left]{$\dd A_\perp$};
+\ifnum#1=1\node[align=left]at(2.2,2.9){$\dd\Omega=\dd A\cos\theta/r^2$\\$E_v=I_v\cos\theta/r^2$};\fi
+\node[anchor=north,align=left]at(3,-1.6){#2};\end{tikzpicture}}
+\newcommand{\OIRadiance}[2]{\begin{tikzpicture}[font=\scriptsize]
+\fill[PaleBlue](-.4,-1)--(.4,-.7)--(.4,1.1)--(-.4,.8)--cycle;
+\fill[PaleBlue](6,-1.3)--(6.6,-1)--(6.6,.8)--(6,.5)--cycle;
+\node[above]at(0,1.1){物面$\dd A$};\node[right]at(6.6,.8){像面$\dd A'$};
+\draw[oi ray](0,.8)--(3,1.1)--(6.2,.5);\draw[oi ray](0,-.7)--(3,-1.1)--(6.2,-1);
+\draw[oi lens](3,-1.4)--(3,1.4)node[above]{$L$};
+\node at(1.5,-.3){$n,\Omega$};\node at(4.8,-.3){$n',\Omega'$};
+\ifnum#1=1\node[align=center]at(3,2.3){$G=n^2\dd A\cos\theta\dd\Omega$\\$L_v'/n'^2=\tau L_v/n^2$};\fi
+\node[anchor=north,align=left]at(3,-1.9){#2};\end{tikzpicture}}
+\newcommand{\OIStop}[2]{\begin{tikzpicture}[font=\scriptsize,x=.24cm,y=.8cm]
+\draw[oi axis](-32,0)--(20,0)node[right]{$x$};\fill(-30,0)circle(1pt)node[below]{$P$};
+\draw[oi lens](0,-2)--(0,2)node[above]{$L:f=10$};
+\draw[oi stop](6,-2.5)--(6,-1);\draw[oi stop](6,1)--(6,2.5)node[above]{$S:D=2$};
+\node[below]at(0,-2.1){$D_L=4$};\node[below]at(6,-2.6){$x_S=6$};
+\ifnum#1=1
+\draw[oi guide](15,-2.5)--(15,2.5)node[above]{入瞳（虚）};
+\draw[oi ray](-30,0)--(0,1.666667)--(6,1)--(15,0);\draw[oi ray](-30,0)--(0,-1.666667)--(6,-1)--(15,0);
+\draw[oi guide](0,1.666667)--(15,2.5);\draw[oi guide](0,-1.666667)--(15,-2.5);
+\node[right,align=left]at(15,1.1){$x_{\rm en}=15$\\$D_{\rm en}=5$};
+\else\draw[oi ray](-30,0)--(0,1.5);\fi
+\node[anchor=north,align=left]at(-6,-3.3){#2\\长度单位cm；出瞳为实体光阑$S$};\end{tikzpicture}}
+\newcommand{\OIField}[2]{\begin{tikzpicture}[font=\scriptsize,x=.65cm,y=.75cm]
+\draw[oi axis](-1,0)--(14.5,0);
+\foreach \xx/\rad/\lab in{0/2/L_1,10/.6/L_2,12/.6/L_3}{\draw[oi lens](\xx,-\rad)--(\xx,\rad)node[above]{$\lab$};}
+\draw[oi dim](0,-2.6)--node[below]{10 cm}(10,-2.6);\draw[oi dim](10,-2.6)--node[below]{2 cm}(12,-2.6);
+\ifnum#1=1
+\foreach \h in{-2,2}{\draw[oi ray](-1,\h)--(0,\h)--(10,0)--(12,{-.2*\h})--(13.8,{-.2*\h});}
+\draw[oi guide](12.4,-1.1)--(12.4,1.1)node[above right]{出瞳};
+\draw[oi ray](-1,-.03)--(0,0)--(10,.3)--(12,.06)--(13.8,-.21);
+\else\draw[oi ray](-1,1.3)--(0,1.3);\fi
+\node[anchor=north,align=left]at(6,-3.45){#2};\end{tikzpicture}}
+\newcommand{\OITelephoto}[2]{\begin{tikzpicture}[font=\scriptsize,x=.075cm,y=.9cm]
+\draw[oi axis](-15,0)--(115,0);\draw[oi lens](0,-1.4)--(0,1.4)node[above]{$L_1$};
+\draw[thick,DeepBlue,>-<,>=Latex](60,-1)--(60,1)node[above]{$L_2$};
+\draw[oi dim](0,-1.9)--node[below]{$d=60\,\mathrm{mm}$}(60,-1.9);
+\ifnum#1=1
+\foreach \h in{-1,1}{\draw[oi ray](-15,\h)--(0,\h)--(60,{4*\h/19})--({940/9},0);}
+\draw[thick]({940/9},-.65)--({940/9},.65)node[above]{像面};
+\draw[oi guide](60,{4/19})--(76,0)node[below]{$F_1'$};
+\draw[oi dim](60,-2.6)--node[below]{$\mathrm{BFL}=400/9\,\mathrm{mm}$}({940/9},-2.6);
+\else\draw[oi ray](-15,1)--(0,1);\fi
+\node[anchor=north,align=left]at(44,-3.2){#2};\end{tikzpicture}}
+\newcommand{\OITelescope}[5]{\begin{tikzpicture}[font=\scriptsize]
+\pgfmathsetmacro{\foo}{#2}\pgfmathsetmacro{\fee}{#3}\pgfmathsetmacro{\sep}{\foo+\fee}\pgfmathsetmacro{\sx}{8/\sep}
+\begin{scope}[x=\sx cm,y=.8cm]
+\draw[oi axis]({-.12*\sep},0)--({1.42*\sep},0);
+\draw[oi lens](0,-1.6)--(0,1.6)node[above]{$O$};
+\ifdim\fee pt>0pt\draw[oi lens](\sep,-1.1)--(\sep,1.1)node[above]{$E$};\else\draw[thick,DeepBlue,>-<,>=Latex](\sep,-1.1)--(\sep,1.1)node[above]{$E$};\fi
+\draw[oi guide](\foo,-.6)--(\foo,.6);\node[below]at(\foo,-.65){$F_O'=F_E$};
+\ifnum#1=1
+\foreach \h in{-1.2,1.2}{\draw[oi ray]({-.12*\sep},\h)--(0,\h)--(\sep,{-\fee*\h/\foo})--({1.40*\sep},{-\fee*\h/\foo});}
+\ifdim\fee pt<0pt\foreach \h in{-1.2,1.2}{\draw[oi guide](\sep,{-\fee*\h/\foo})--(\foo,0);}\fi
+\pgfmathsetmacro{\qp}{\fee*\sep/\foo}
+\ifdim\fee pt>0pt
+\draw[oi guide]({\sep+\qp},-.8)--({\sep+\qp},.8)node[above]{出瞳};
+\else
+\draw[oi guide]({\sep+\qp},-.8)--({\sep+\qp},.8)node[above left]{虚出瞳};
+\fi
+\fi
+\draw[oi dim](0,-2.2)--node[below]{$d=f_O+f_E$}(\sep,-2.2);
+\end{scope}
+\node[anchor=north,align=left]at(4,-2.5){#4\\#5};\end{tikzpicture}}
+\newcommand{\OILens}[5]{\begin{tikzpicture}[font=\scriptsize]
+\pgfmathsetmacro{\fv}{#1}\pgfmathsetmacro{\ss}{#2}\pgfmathsetmacro{\vv}{\fv*\ss/(\ss-\fv)}\pgfmathsetmacro{\hh}{#3}\pgfmathsetmacro{\hy}{-\vv*\hh/\ss}
+\pgfmathsetmacro{\xmin}{min(-\ss,\vv,-abs(\fv))-2}\pgfmathsetmacro{\xmax}{max(\vv,abs(\fv))+2}\pgfmathsetmacro{\xscale}{9/(\xmax-\xmin)}
+\begin{scope}[x=\xscale cm,y=.8cm]
+\draw[oi axis](\xmin,0)--(\xmax,0);\draw[oi lens](0,-1.8)--(0,1.8)node[above]{$L$};
+\draw[oi ray](-\ss,0)--(-\ss,\hh)node[above left]{$P$};
+\fill(\fv,0)circle(1pt)node[below]{$F'$};
+\ifnum#4=1
+\ifdim\vv pt>0pt
+\draw[oi ray](-\ss,\hh)--(0,\hh)--(\vv,\hy);\draw[oi ray](-\ss,\hh)--(0,0)--(\vv,\hy);
+\else
+\draw[oi ray](-\ss,\hh)--(0,\hh)--({.35*\xmax},{\hh*(1-.35*\xmax/\fv)});
+\draw[oi ray](-\ss,\hh)--(0,0)--({.35*\xmax},{-.35*\xmax*\hh/\ss});
+\draw[oi guide](0,\hh)--(\vv,\hy);\draw[oi guide](0,0)--(\vv,\hy);
+\fi
+\draw[TextGray,->,>=Latex](\vv,0)--(\vv,\hy)node[above right]{$P'$};
+\fi
+\end{scope}
+\node[anchor=north,align=left]at({(\xmin+\xmax)*\xscale/2},-2){#5};\end{tikzpicture}}
+\newcommand{\OIMicro}[2]{\begin{tikzpicture}[font=\scriptsize]
+\draw[oi axis](-1.5,0)--(9,0);\draw[oi lens](0,-1.2)--(0,1.2)node[above]{$O$};\draw[oi lens](6.8,-2.5)--(6.8,1.2)node[above]{$E$};
+\draw[oi ray](-1,0)--(-1,.3)node[above]{$P$};\draw[TextGray,->,>=Latex](5.5,0)--(5.5,-1.65)node[below]{$I$};
+\draw[oi guide](.846154,-1.8)--(.846154,1);\draw[oi guide](5.5,-1.9)--(5.5,1);\node[above]at(.846154,1){$F_O'$};\node[above]at(5.5,1){$F_E$};
+\ifnum#1=1
+\draw[oi ray](-1,.3)--(0,.3)--(5.5,-1.65)--(6.8,-2.110909)--(8.7,.300629);
+\draw[oi ray](-1,.3)--(0,0)--(5.5,-1.65)--(6.8,-2.04)--(8.7,.371538);
+\fi
+\draw[oi dim](.846154,1.8)--node[above]{$\Delta$}(5.5,1.8);
+\node[anchor=north,align=left]at(3.8,-2.95){#2\\图示放松观察的共轭结构；各段长度不按题中比例};\end{tikzpicture}}
+\newcommand{\OICamera}[2]{\begin{tikzpicture}[font=\scriptsize]
+\draw[oi axis](-4.5,0)--(5.3,0);\draw[oi lens](0,-1.7)--(0,1.7)node[above]{$L$};
+\draw[oi ray](-4,0)--(-4,1)node[above]{物面};\fill(-4,0)circle(1pt)node[below]{$P$};\draw[very thick](4,-1.5)--(4,1.5)node[above]{像面};
+\draw[oi guide](0,-1)--(0,1);\node[right]at(0,-1.3){$D$};
+\ifnum#1=1\draw[oi ray](-4,0)--(0,1)--(4,0);\draw[oi ray](-4,0)--(0,-1)--(4,0);\draw[TextGray](3.35,0)arc[start angle=180,end angle=166,radius=.65];\node at(3.0,.15){$\alpha'$};\fill(4,0)circle(1pt)node[below right]{$P'$};\fi
+\draw[oi dim](-4,-2)--node[below]{$s$}(0,-2);\draw[oi dim](0,-2)--node[below]{$v$}(4,-2);
+\node[anchor=north,align=left]at(.2,-2.75){#2\\几何关系示意；数值由有向成像式确定};\end{tikzpicture}}
+\newcommand{\OIMix}[4]{\begin{tikzpicture}[font=\scriptsize,x=8cm,y=6cm]
+\draw[oi axis](0,0)--(.8,0)node[right]{$x$};\draw[oi axis](0,0)--(0,.75)node[above]{$y$};
+\coordinate(A)at(.2,.2);\coordinate(B)at(.6,.3);\draw[thick,DeepBlue](A)--(B);
+\fill(A)circle(.8pt)node[below left]{$A$};\fill(B)circle(.8pt)node[above right]{$B$};
+\ifnum#1=1\fill(#2,#3)circle(1.2pt)node[above]{$C$};\draw[oi guide](#2,0)--(#2,#3)--(0,#3);\fi
+\node[anchor=north,align=left]at(.4,-.1){#4\\色度点连线只说明加法混色；权重须由三刺激值求出};\end{tikzpicture}}
+\newcommand{\OIFov}[2]{\begin{tikzpicture}[font=\scriptsize]
+\draw[oi axis](-4,0)--(6,0);\draw[oi lens](0,-1.8)--(0,1.8)node[above]{物镜};\draw[oi stop](4,1)--(4,2);\draw[oi stop](4,-1)--(4,-2)node[below]{$S_f$};
+\draw[oi ray](-4,1)--(0,0)--(4,-1);\draw[oi guide](-4,-1)--(0,0)--(4,1);
+\ifnum#1=1\draw[oi ray](-4,1)--(0,1.5)--(4,-1);\draw[oi ray](-4,1)--(0,-1.5)--(4,-1);\fi
+\node[above]at(-2,1.8){离轴物点};\node[anchor=north,align=left]at(1,-2.5){#2};\end{tikzpicture}}
+\newcommand{\OIMeasure}[2]{\begin{tikzpicture}[font=\scriptsize]
+\draw[oi axis](0,0)--(9,0);\draw[very thick](0,-.7)--(0,.7)node[above]{标尺};\draw[very thick](7,-1.5)--(7,1.5)node[above]{像面刻度};
+\foreach \y in{-.5,0,.5}{\draw(0,\y)--(.2,\y);}\foreach \y in{-1,-.5,0,.5,1}{\draw(6.8,\y)--(7,\y);}
+\draw[oi lens]({7/3},-1.7)--({7/3},1.7)node[above]{$L$};
+\ifnum#1=1\draw[oi ray](0,.5)--({7/3},.5)--(7,-1);\draw[oi ray](0,.5)--({7/3},0)--(7,-1);\fi
+\node[anchor=north,align=left]at(4.5,-2.2){#2\\结构示意，实际倍率从标尺与像的读数比得到};\end{tikzpicture}}
+\newcommand{\OIEye}[2]{\begin{tikzpicture}[font=\scriptsize]
+\draw[oi axis](-4,0)--(5,0);\draw[thick](2,0)ellipse(2 and 1.35);\draw[oi lens](.4,-.85)--(.4,.85)node[above]{等效眼透镜};
+\draw[thick](3.8,-.6)--(3.8,.6)node[above]{视网膜};
+\draw[oi ray](-3,.7)--(.4,.7);\draw[oi ray](-3,-.7)--(.4,-.7);
+\ifnum#1=1\draw[oi ray](.4,.7)--(3.8,0);\draw[oi ray](.4,-.7)--(3.8,0);\fi
+\draw[oi dim](.4,-1.8)--node[below]{$\ell$固定}(3.8,-1.8);
+\node[anchor=north,align=left]at(.8,-2.45){#2\\单薄透镜模型；不把个体参数视为固定生理常数};\end{tikzpicture}}
+\newcommand{\OIMagnify}[2]{\begin{tikzpicture}[font=\scriptsize,x=.27cm,y=1.1cm]
+\draw[oi axis](-25,0)--(8,0);\draw[oi lens](0,-.9)--(0,.9)node[above]{$L$};
+\draw[oi ray]({-115/28},0)--({-115/28},.25)node[above]{$P$};
+\draw[thick](2,0)ellipse(.4 and .32);\node[below]at(2,-.4){眼};
+\ifnum#1=1
+\draw[oi ray]({-115/28},.25)--(0,.25)--(3,.10);\draw[oi ray]({-115/28},.25)--(0,0)--(3,{-21/115});
+\draw[oi guide](0,.25)--(-23,1.4);\draw[oi guide](0,0)--(-23,1.4);\draw[->,TextGray](-23,0)--(-23,1.4)node[above]{$P'$};
+\fi
+\draw[oi dim](-23,-.9)--node[below]{$D=25\,\mathrm{cm}$}(2,-.9);
+\node[anchor=north,align=left]at(-8,-1.5){#2};\end{tikzpicture}}
+\newcommand{\OIDisk}[2]{\begin{tikzpicture}[font=\scriptsize]
+\draw[very thick](-1,0)--(1,0)node[right]{发光圆盘};\draw[oi guide](0,0)--(0,4.1)node[above]{轴};
+\fill(0,3.5)circle(1.2pt)node[right]{$P$};\draw[oi ray](-1,0)--(0,3.5);\draw[oi ray](1,0)--(0,3.5);
+\draw[oi dim](-1,-.5)--node[below]{$2a$}(1,-.5);\draw[oi dim](1.7,0)--node[right]{$z$}(1.7,3.5);
+\node at(.22,2.6){$\alpha$};
+\ifnum#1=1\node[align=left]at(4,2){$L_v=\mathrm{const}$\\$E_v=\pi L_v\sin^2\alpha$\\$\sin^2\alpha=a^2/(a^2+z^2)$};\fi
+\node[anchor=north,align=left]at(2,-1.05){#2};\end{tikzpicture}}
+\newcommand{\OICone}[2]{\begin{tikzpicture}[font=\scriptsize]
+\draw[oi axis](-1,0)--(8,0);\draw[oi stop](0,-2)--(0,2)node[above]{$A_{\rm in}$};\draw[oi stop](6,-.6)--(6,.6)node[above]{$A_{\rm out}$};
+\draw[oi ray](0,1.6)--(6,.4)--(7.4,1.7);\draw[oi ray](0,-1.6)--(6,-.4)--(7.4,-1.7);\draw[oi guide](0,2)--(6,.6);\draw[oi guide](0,-2)--(6,-.6);
+\node at(1.8,.3){$\alpha$};\node at(7.2,.4){$\beta$};
+\ifnum#1=1\node[align=center]at(3,2.8){$n^2A\sin^2\alpha=n'^2A'\sin^2\beta$};\fi
+\node[anchor=north,align=left]at(3.3,-2.5){#2\\外轮廓表示光束边界的变换，不规定内部器件形状};\end{tikzpicture}}
+\newcommand{\OICassini}[2]{\begin{tikzpicture}[font=\scriptsize,x=2.1cm,y=2.1cm]
+\draw[oi axis](-1.9,0)--(2,0)node[right]{$x$};\draw[oi axis](0,-1.3)--(0,1.4)node[above]{$y$};
+\ifnum#1=0\input{assets/ch23/cassini-paths.tex}\fill(-1,0)circle(.8pt)node[below]{$C_1$};\fill(1,0)circle(.8pt)node[below]{$C_2$};\else
+\draw[DeepBlue,thick,domain=-45:45,samples=120,variable=\t]plot({sqrt(cos(2*\t))*cos(\t)},{sqrt(cos(2*\t))*sin(\t)});
+\draw[DeepBlue,thick,domain=135:225,samples=120,variable=\t]plot({sqrt(cos(2*\t))*cos(\t)},{sqrt(cos(2*\t))*sin(\t)});
+\coordinate(Q)at(.726623534,.338830119);\draw[oi ray](0,0)--(Q)node[midway,below]{$r$};\fill(Q)circle(.8pt)node[above left]{$Q$};
+\draw[oi guide](.623095916,-.047540212)--(.830151152,.725200449)node[above]{法线};\node at(.32,.19){$\varphi$};
+\fi
+\fill(0,0)circle(.9pt)node[below left]{$O$};
+\node[anchor=north,align=left]at(0,-1.6){#2};\end{tikzpicture}}
+\newcommand{\OIPlane}[2]{\begin{tikzpicture}[font=\scriptsize]
+\draw[very thick](-.5,0)--(6,0)node[right]{接收平面};\fill(0,3)circle(1.3pt)node[above]{$S$};\fill(4,0)circle(1.3pt)node[below]{$P$};
+\draw[oi ray](0,3)--(4,0)node[midway,above right]{$r$};\draw[oi guide](0,3)--(0,0);\draw[oi guide](4,0)--(4,2)node[above]{法线};
+\draw[oi dim](-.55,0)--node[left]{$H$}(-.55,3);\draw[oi dim](0,-.6)--node[below]{$\rho$}(4,-.6);\node at(3.7,.6){$\theta$};
+\ifnum#1=1\node[align=left]at(5.2,3){$r^2=H^2+\rho^2$\\$\cos\theta=H/r$};\fi
+\node[anchor=north,align=left]at(2.8,-1.15){#2};\end{tikzpicture}}
+\newcommand{\OIPurple}[1]{\begin{tikzpicture}[font=\scriptsize]
+\foreach \yy/\title in{0/红光与蓝光的混合,-2.8/从白光分出的单色紫光}{\begin{scope}[shift={(0,\yy)}]\draw[oi axis](0,0)--(8,0)node[right]{$\lambda/\mathrm{nm}$};\node[left,align=right]at(0,.7){\title};\end{scope}}
+\draw[oi ray,line width=1.5pt](2,0)--(2,1.2)node[above]{450};\draw[oi ray,line width=1.5pt](6,0)--(6,1.2)node[above]{650};
+\draw[oi ray,line width=1.5pt](1,-2.8)--(1,-1.6)node[above]{400};
+\ifnum#1=1\node[align=left]at(4,-4){上图有两个频率成分，下图只有一个\\感知到相近的色名，不意味着光谱相同};\fi
+\end{tikzpicture}}
+\newcommand{\OIMicroNear}[2]{\begin{tikzpicture}[font=\scriptsize]
+\draw[oi axis](-3.7,0)--(9,0);\draw[oi lens](0,-.8)--(0,.8)node[above]{$O$};\draw[oi lens](6.8,-.7)--(6.8,.8)node[above]{$E$};
+\draw[oi ray](-1,0)--(-1,.03)node[above]{$P$};\draw[->,TextGray](5.5,0)--(5.5,-.165)node[below]{$I$};
+\draw[oi guide](5.3,-.6)--(5.3,.9)node[above left]{$F_E$};
+\ifnum#1=1
+\draw[oi ray](-1,.03)--(0,.03)--(5.5,-.165)--(6.8,-.211091)--(8.7,-.011073);
+\draw[oi ray](-1,.03)--(0,0)--(5.5,-.165)--(6.8,-.204)--(8.7,-.0026);
+\draw[oi guide](6.8,-.211091)--(-2.95,-1.2375);\draw[oi guide](6.8,-.204)--(-2.95,-1.2375);
+\draw[->,TextGray](-2.95,0)--(-2.95,-1.2375)node[below]{$P'$虚像};
+\fi
+\draw[oi dim](5.5,1.5)--node[above]{$s_E<f_E$}(6.8,1.5);
+\node[anchor=north,align=left]at(2.5,-2){#2\\近点观察的结构示意；纵横比例独立，不用图上长度计算};\end{tikzpicture}}
+\newcommand{\OIGalileoEye}[2]{\begin{tikzpicture}[font=\scriptsize,x=.3cm,y=1.4cm]
+\draw[oi axis](-2,0)--(31,0);\draw[oi lens](0,-2)--(0,2)node[above]{$O$};
+\draw[thick,DeepBlue,>-<,>=Latex](25,-.7)--(25,.7)node[above]{$E$};
+\draw[oi guide]({125/6},-.6)--({125/6},.6)node[above left]{虚出瞳};
+\draw[thick](27,-.2)--(27,.2)node[above right]{眼瞳};
+\ifnum#1=1
+\foreach \h in{-2,2}{\draw[oi ray](-2,\h)--(0,\h)--(25,{\h/6})--(30,{\h/6});}
+\draw[oi ray](-2,-.004)--(0,0)--(25,.05)--(30,.11);
+\fi
+\node[anchor=north,align=left]at(14,-1.9){#2};\end{tikzpicture}}
+\newcommand{\OIDesign}[2]{\begin{tikzpicture}[font=\scriptsize,x=.13cm,y=.75cm]
+\draw[oi axis](-8,0)--(73,0);\draw[oi lens](0,-3.355)--(0,3.355)node[above]{$O$};
+\draw[oi lens](62,-.425337)--(62,.425337)node[above]{$E$};
+\draw[oi guide](59.939434,-1)--(59.939434,1.5)node[above left]{$I$};
+\draw[oi guide](64.131403,-1.25)--(64.131403,.8);\node[below right]at(64.131403,-1.25){出瞳};
+\ifnum#1=1
+\foreach \h in{-3.355,3.355}{\pgfmathsetmacro{\he}{-\h/29.08882087+.31}\draw[oi ray](-5,{\h-5*(\h/10000+.005)})--(0,\h)--(62,\he)--(70,{\he-8*.1454441043});}
+\fi
+\draw[oi dim](0,-3.9)--node[below]{$d=62$ cm}(62,-3.9);
+\node[anchor=north,align=left]at(31,-4.7){#2\\图示有限物距调焦后的共轭，不将镜距直接写成两焦距之和};\end{tikzpicture}}
+\newcommand{\OIApertures}[2]{\begin{tikzpicture}[font=\scriptsize,x=.75cm,y=.8cm]
+\draw[oi axis](-2,0)--(12,0);\draw[oi lens](0,-2)--(0,2)node[above]{$L$};
+\draw[oi stop](6,1)--(6,2.3);\draw[oi stop](6,-1)--(6,-2.3)node[below]{$S$};
+\draw[oi stop](10,.5)--(10,2.3);\draw[oi stop](10,-.5)--(10,-2.3)node[below]{$S_f$};
+\ifnum#1=1
+\foreach \h in{-2,2}{\draw[oi ray](-2,{\h-.06})--(0,\h)--(6,{.4*\h+.18})--(10,.3);}
+\draw[oi ray](-2,-.06)--(0,0)--(10,.3);\fi
+\node[anchor=north,align=left]at(5,-3){#2};\end{tikzpicture}}
+
+\newcommand{\OIVignetting}{\begin{tikzpicture}[font=\scriptsize,scale=1.15]
+\foreach \xx/\cc/\lab in{0/.2/{\omega=1/30},4/.3/{\omega=.05}}{
+\begin{scope}[xshift=\xx cm]
+\fill[PaleBlue](\cc,0)circle(.8);
+\draw[oi guide](\cc,0)circle(.8);
+\draw[oi stop](0,0)circle(1);
+\draw[oi axis](-1.25,0)--(1.45,0)node[right]{$y_S$};
+\fill(0,0)circle(1pt)node[below left]{$O_S$};
+\fill(\cc,0)circle(1pt)node[above]{$C_b$};
+\draw[oi dim](\cc,-1.25)--node[below]{$c=6\omega$}(0,-1.25);
+\node[above]at(0,1.25){$\lab$};
+\node[align=center,anchor=north]at(.1,-1.8){孔板半径$1$ cm，束半径$.8$ cm};
+\end{scope}}
+\node[align=center]at(0,-2.55){$c+.8=1$：完整照明的边界};
+\node[align=center]at(4,-2.55){$c+.8=1.1$：部分光线被挡};
+\node[align=center]at(2,-3.3){图为同一孔板平面的光束截面；浅蓝圆越过粗圆的部分被遮挡\\焦面边框另由$|10\omega|\le.5$检验，不能代替这一步};
+\end{tikzpicture}}

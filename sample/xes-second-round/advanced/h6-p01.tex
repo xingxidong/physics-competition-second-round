@@ -1,0 +1,23 @@
+\Qspace{12\baselineskip}
+\begin{practicebox}{A｜Cauchy--Schwarz不等式}
+在复内积空间中证明$|\langle a|b\rangle|^2\le\|a\|^2\|b\|^2$，说明等号条件。
+\Qfig{p01q}{
+\draw[->](0,0)--(4,0)node[right]{$b$};\draw[->,DeepBlue](0,0)--(2.3,1.4)node[above]{$a$};
+\draw[dashed](2.3,1.4)--(2.3,0);\node[below]at(2.3,0){投影};
+}{投影图只示意二维实切片，证明须保留复共轭。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else\begin{solution}
+若$b=0$两侧均零；否则按图\ref{h6:fig:p01q}令
+$c=a-b\langle b|a\rangle/\|b\|^2$。
+内积第二变量线性，故$\langle b|c\rangle=0$。
+\Qfig{p01s}{
+\draw[->](0,0)--(3,0)node[right]{$b$};
+\draw[->,DeepBlue](0,0)--(2,1.2)node[above]{$a$};
+\draw[->](2,0)--(2,1.2)node[midway,right]{$c$};\draw(1.8,0)--(1.8,.2)--(2,.2);
+}{解图：减去平行投影后余量正交，其范数平方不能为负。}
+图\ref{h6:fig:p01s}的勾股关系是
+$0\le\|c\|^2=\|a\|^2-|\langle b|a\rangle|^2/\|b\|^2$，
+乘$\|b\|^2$得结论。等号当且仅当$c=0$，即$a,b$线性相关，
+其中包括任一个为零的情况。复投影系数的共轭位置由内积约定决定，不能只把实向量点积原样搬来。
+\end{solution}\fi
+

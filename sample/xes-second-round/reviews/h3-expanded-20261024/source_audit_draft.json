@@ -1,0 +1,350 @@
+{
+  "status": "draft",
+  "original": "参考资料/学而思资料/二轮/讲义 .pdf",
+  "physical_pages": [
+    87,
+    130
+  ],
+  "source_pages": 44,
+  "mapping": [
+    {
+      "number": "3.1.1",
+      "pages": [
+        88,
+        89
+      ],
+      "target": "advanced/h3-e01.tex",
+      "coverage": "行列式行列两版、全反对称、epsilon乘积及一二三重缩并"
+    },
+    {
+      "number": "3.1.2",
+      "pages": [
+        92
+      ],
+      "target": "advanced/h3-p01.tex",
+      "coverage": "三项循环雅可比恒等式"
+    },
+    {
+      "number": "3.1.3",
+      "pages": [
+        92
+      ],
+      "target": "advanced/h3-e02.tex",
+      "coverage": "对易子、叉乘导子、无穷小旋转"
+    },
+    {
+      "number": "3.1.4",
+      "pages": [
+        95,
+        96
+      ],
+      "target": "advanced/h3-e03.tex",
+      "coverage": "三维全对称张量维数并推广m维，含n=0"
+    },
+    {
+      "number": "3.1.5",
+      "pages": [
+        97,
+        98
+      ],
+      "target": "advanced/h3-p02.tex",
+      "coverage": "各阶外幂及外代数总维数"
+    },
+    {
+      "number": "3.1.6",
+      "pages": [
+        99
+      ],
+      "target": "advanced/h3-p03.tex",
+      "coverage": "霍奇对偶恢复点积"
+    },
+    {
+      "number": "3.1.7",
+      "pages": [
+        101
+      ],
+      "target": "advanced/h3-e04.tex",
+      "coverage": "七个微分量全部，另补迹、本征方向及原点分布"
+    },
+    {
+      "number": "3.1.8",
+      "pages": [
+        104
+      ],
+      "target": "advanced/h3-e05.tex",
+      "coverage": "两条格林公式，增加唯一性应用"
+    },
+    {
+      "number": "3.2.1",
+      "pages": [
+        106
+      ],
+      "target": "advanced/h3-p04.tex",
+      "coverage": "复带权内积CS及等号条件"
+    },
+    {
+      "number": "3.2.2",
+      "pages": [
+        111
+      ],
+      "target": "advanced/h3-e06.tex",
+      "coverage": "一般ODE积分因子及p、q、w，正权条件"
+    },
+    {
+      "number": "3.2.3",
+      "pages": [
+        111
+      ],
+      "target": "advanced/h3-e07.tex",
+      "coverage": "Bessel自伴形式、非多项式、圆盘正交条件"
+    },
+    {
+      "number": "3.2.4",
+      "pages": [
+        111
+      ],
+      "target": "advanced/h3-p05.tex",
+      "coverage": "Chebyshev本征值及0至4次正交归一多项式"
+    },
+    {
+      "number": "3.2.5",
+      "pages": [
+        119
+      ],
+      "target": "advanced/h3-p06.tex",
+      "coverage": "Legendre导数递推"
+    },
+    {
+      "number": "3.2.6",
+      "pages": [
+        119
+      ],
+      "target": "advanced/h3-p07.tex",
+      "coverage": "无权导数范数n(n+1)"
+    },
+    {
+      "number": "3.2.7",
+      "pages": [
+        120
+      ],
+      "target": "advanced/h3-e08.tex",
+      "coverage": "Legendre偶极矩，另给正交归一基形式"
+    },
+    {
+      "number": "3.2.8",
+      "pages": [
+        121,
+        122
+      ],
+      "target": "advanced/h3-p08.tex",
+      "coverage": "两页全部六类PDE和三类量子势，线性、齐次、主部"
+    },
+    {
+      "number": "3.2.9",
+      "pages": [
+        124
+      ],
+      "target": "advanced/h3-p09.tex",
+      "coverage": "全实轴Dirichlet积分，符号、零值及收敛"
+    },
+    {
+      "number": "3.2.10",
+      "pages": [
+        127
+      ],
+      "target": "advanced/h3-e09.tex",
+      "coverage": "Parseval及Plancherel，复共轭、L2延拓"
+    },
+    {
+      "number": "3.2.11",
+      "pages": [
+        127
+      ],
+      "target": "advanced/h3-p10.tex",
+      "coverage": "标准正态密度单位傅里叶变换，与特征函数区别"
+    },
+    {
+      "number": "3.2.12",
+      "pages": [
+        128
+      ],
+      "target": "advanced/h3-e10.tex",
+      "coverage": "一般随时间边界、初值、提升、Duhamel源项"
+    },
+    {
+      "number": "3.2.13",
+      "pages": [
+        128
+      ],
+      "target": "advanced/h3-e11.tex",
+      "coverage": "一般分布外力，初值、Duhamel及共振检查"
+    },
+    {
+      "number": "3.2.14",
+      "pages": [
+        128
+      ],
+      "target": "advanced/h3-e12.tex",
+      "coverage": "整条直线热核证明，初值、质量与扩散尺度"
+    },
+    {
+      "number": "3.2.15",
+      "pages": [
+        130
+      ],
+      "target": "advanced/h3-e13.tex",
+      "coverage": "负阶、宇称两式，统一CS相位及Rodrigues归一化"
+    }
+  ],
+  "knowledge_blocks": [
+    {
+      "pages": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "target": "advanced/h3-indices.tex",
+      "coverage": "求和、自由指标、delta/epsilon、标积、叉乘、三重积"
+    },
+    {
+      "pages": [
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "target": "advanced/h3-tensors.tex",
+      "coverage": "张量积与缩并、转置、对称投影、外幂、霍奇和Clifford区别"
+    },
+    {
+      "pages": [
+        100,
+        101,
+        102,
+        103,
+        104
+      ],
+      "target": "advanced/h3-fields.tex",
+      "coverage": "场的微分、外微分与Hodge三算符、区域条件、全部乘积和积分定理、Green"
+    },
+    {
+      "pages": [
+        105,
+        106,
+        107,
+        108,
+        109
+      ],
+      "target": "advanced/h3-spectral.tex",
+      "coverage": "复带权函数空间、CS、投影/施密特、完备性、SL边界型与谱限制"
+    },
+    {
+      "pages": [
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "target": "advanced/h3-polynomials.tex",
+      "coverage": "经典正交多项式、Pearson、Rodrigues、生成函数、三族、范数/递推/矩阵元"
+    },
+    {
+      "pages": [
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "target": "advanced/h3-pde.tex",
+      "coverage": "PDE主部、曲线坐标、五类边界、特征线、达朗贝尔及物理传播"
+    },
+    {
+      "pages": [
+        124,
+        127,
+        128
+      ],
+      "target": "advanced/h3-fourier.tex",
+      "coverage": "高维单位FT、delta近似恒等、L2延拓、反射、边界/外力/热核"
+    },
+    {
+      "pages": [
+        121,
+        128,
+        129,
+        130
+      ],
+      "target": "advanced/h3-sphere.tex",
+      "coverage": "球面分离、Legendre、连带函数、球谐与径向分支；补三类量子模型"
+    }
+  ],
+  "original_figures": [
+    {
+      "source": "113页图3.1勒让德前六阶",
+      "target": "t07",
+      "treatment": "按统一标准P_n绘制，保留端点与奇偶性"
+    },
+    {
+      "source": "115页图3.2厄米前六阶",
+      "target": "t08",
+      "treatment": "按带高斯权的范数缩放，明确是多项式而非含高斯因子的波函数"
+    },
+    {
+      "source": "117页图3.3拉盖尔多参数",
+      "target": "t09",
+      "treatment": "alpha=0,1,2,3四分面各绘n=0,1,2，避免多曲线遮挡"
+    },
+    {
+      "source": "96至98页外幂分级及对偶说明",
+      "target": "p02q/p02s/t03",
+      "treatment": "保留各阶维数与定向信息，用可编辑图重绘"
+    }
+  ],
+  "corrections_and_conditions": [
+    "统一SL为[-(py')'+qy]/w；原件另一种q号约定应随定义同步变换，不把记号差异列为算错。",
+    "自伴性必须指定定义域和消去边界型的条件；周期导数条件补p端点相等或采用通量周期。",
+    "单重性与逐阶零点数限定正则分离自伴问题；周期条件有sin/cos重数。",
+    "奇异SL与非齐次边界不是同一概念；端点p=0也不能在无增长控制时自动判定所有边界项为零。",
+    "一般ODE仅形式自伴化，补P不为零、w正性及正则端点条件。",
+    "Chebyshev本征值需端点选择；明确自然零通量及alpha权，不能仅凭有界选谱。",
+    "闭形式局部恰当需区域条件；全局给绕轴无旋而非保守的反例。",
+    "外代数与Clifford并置乘积区别；霍奇度量/定向与楔积阶乘规范明确。",
+    "径向导数标明r>0，补delta点源；向量梯度不是散度3。",
+    "delta按测试函数和近似恒等核定义，删除把原点取无穷大的普通函数表述。",
+    "一般L2变换以稠密延拓理解，不能直接声称每个积分逐点存在。",
+    "Parseval明确复共轭及单位归一化；标准正态密度的FT不等于未归一化特征函数。",
+    "波动边界保留常数零模的A+Bt，不能把omega=0代入含1/omega的式子。",
+    "原128页y(l,t)=b(x)修为b(t)，补初位移/速度，并保留边界加速度引起的强迫项。",
+    "分布外力原题无初值，明确给一般f,g以确定解；不伪称题设已含。",
+    "原130页连带函数的Rodrigues形式缺1/(2^l l!)，导数中v''笔误订正；统一含CS相位定义，使负阶恒等式与球谐规范一致。",
+    "在x=0的普通幂级数与端点Frobenius分析区别；奇数m连带函数不是普通多项式。",
+    "原121页线性重力势用g作系数，本章令g为重力加速度并写mgx，保持量纲一致。",
+    "原对称维数(n+1)(n+2)/2正确；仅补推导和一般维数，未列为原件错误。"
+  ],
+  "primary_references": [
+    "https://www.damtp.cam.ac.uk/user/tong/vc/vc.pdf",
+    "https://dlmf.nist.gov/18.5",
+    "https://dlmf.nist.gov/18.8",
+    "https://dlmf.nist.gov/18.12",
+    "https://dlmf.nist.gov/14.9",
+    "https://dlmf.nist.gov/14.30",
+    "https://dlmf.nist.gov/9.2"
+  ]
+}

@@ -1,0 +1,232 @@
+\section{例题与方法}
+\begin{examplebox}{先比较相位误差，再选近似}
+\FullTwentyFiveBindNextFigure{full:c25:q:ex:01}
+\label{r2ch25:ex:01}
+平面波照明一孔，最大半尺寸 $A=.500\,$mm，$\lambda=500\,$nm，在 $z=1.00\,$m 处观察近轴图样。估计轴上孔边缘的二次相位和忽略四次项的相位误差，判断能否采用自由远场近似。若把孔紧贴焦距 $.200\,$m 的理想薄透镜，应在哪里观察傅里叶图样？
+\DFfig{e01q}{\DFprop[0]}{例25.1：比较孔中心与孔边缘到轴上观察点的传播相位。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:ex:01}
+题设图~\ref{full:c25:q:ex:01}中，观察点在轴上，孔边缘相对中心的路程差决定近似误差。
+
+图~\ref{r2ch25:fig:e01q} 中取轴上 $P$，最远面元的 $\rho_\perp=A$。从几何路程开始展开：
+\[
+ R=\sqrt{z^2+\rho_\perp^2}
+ =z+\frac{\rho_\perp^2}{2z}-\frac{\rho_\perp^4}{8z^3}+\cdots.
+\]
+共同项 $kz$ 不影响孔内相对相位；保留二次项就是菲涅耳近似，连二次项也删去才得到轴上自由远场近似。将边缘的 $\rho_\perp=A$ 代入各项，得
+\[
+ \phi_2=\frac{kA^2}{2z}=\frac\pi2,\qquad
+ |\phi_4|=\frac{kA^4}{8z^3}=9.82\times10^{-8}\ \mathrm{rad}.
+\]
+二次项不能忽略，四次项却极小，所以可用菲涅耳近似，不能直接删去孔面二次相位作自由远场计算。这个判断来自相位，不是仅凭 $A/z=5.0\times10^{-4}$。
+\DFfig{e01s}{\DFlens{$A=.500\,$mm}{$f=.200\,$m}}{例25.1的解图：在后焦面观察，透镜抵消孔面二次相位。}
+图~\ref{r2ch25:fig:e01s} 中透镜提供相位 $-k\rho_\perp^2/(2f)$，传播到后焦面产生 $+k\rho_\perp^2/(2f)$，二者相消，剩下与观察横坐标有关的线性相位，形成孔径的傅里叶变换。因此应在距透镜 $.200\,$m 的后焦面观察。还需孔径不被透镜截断、近轴且像差可以忽略；此处无需把自由传播距离增加到远场尺度。
+\end{solution}
+
+\begin{examplebox}{单缝的两种宽度}
+\FullTwentyFiveBindNextFigure{full:c25:q:ex:02}
+\label{r2ch25:ex:02}
+单缝宽 $.200\,$mm，$\lambda=500\,$nm，透镜焦距 $.500\,$m。求焦面中央亮纹第一零点间全宽、半高全宽和第一旁峰的相对强度。说明三者怎样从同一强度函数得到。
+\DFfig{e02q}{\DFlens{$a=.200\,$mm}{$f=.500\,$m}}{例25.2：焦面横坐标 $x$ 对应 $u=\pi ax/(\lambda f)$。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:ex:02}
+题设图~\ref{full:c25:q:ex:02}中，同一焦面坐标对应同一个无量纲参数，零点、半高点和旁峰分别满足不同条件。
+
+沿图~\ref{r2ch25:fig:e02q} 取缝中心为 $\xi=0$，焦面坐标为 $x$。近轴相位差为 $-q\xi$，其中 $q=kx/f$。均匀照明时各缝元等权，因此
+\[
+ \frac{U(x)}{U(0)}=\frac1a\int_{-a/2}^{a/2}\e^{-\ii q\xi}\dd\xi
+ =\frac{2\sin(qa/2)}{qa}=\frac{\sin u}{u},\qquad
+ u=\frac{\pi ax}{\lambda f}.
+\]
+强度函数为 $I/I(0)=(\sin u/u)^2$，$u=0$ 处用连续极限取1。第一非零零点为 $u=\pm\pi$，故 $x_1=\pm\lambda f/a=\pm1.250\,$mm，全宽为 $2.500\,$mm。半高点须解振幅模为 $1/\sqrt2$，而非振幅为 $1/2$：
+\[
+ (\sin u/u)^2=\tfrac12\ \Rightarrow\ u_{1/2}=1.391557,
+ \quad W_{1/2}=\frac{2u_{1/2}}\pi\frac{\lambda f}a=1.10737\ \mathrm{mm}.
+\]
+\DFfig{e02s}{\DFslitplot{rect}}{例25.2的解图：第一暗纹、半高点和旁峰分别由零点、函数值及导数条件确定。}
+求图~\ref{r2ch25:fig:e02s} 的第一旁峰，对强度求导：
+\[
+ \frac{\dd}{\dd u}\left(\frac{\sin u}{u}\right)^2
+ =\frac{2\sin u\,(u\cos u-\sin u)}{u^3}.
+\]
+$\sin u=0$ 给暗纹；旁峰须满足 $u\cos u-\sin u=0$，即 $\tan u=u$。在第一旁瓣区间 $\pi<u<2\pi$ 取根 $u=4.493409$，代回同一强度函数，得 $I/I(0)=.0471904$。半高宽比零点全宽小；零点、半高点、驻点对应三个不同的数学条件。
+\end{solution}
+
+\begin{examplebox}{半缝相位板使中央变暗}
+\FullTwentyFiveBindNextFigure{full:c25:q:ex:03}
+\label{r2ch25:ex:03}
+宽 $a=.100\,$mm 的单缝，上半缝覆盖折射率 $n=1.50$ 的透明薄板，空气中 $\lambda=500\,$nm，焦距 $.200\,$m。忽略反射和振幅改变。选最薄板使上下半缝相位差为 $\pi$，求板厚、衍射强度函数及靠近中心的两个最亮位置。强度以未插板时中央强度为单位。
+\DFfig{e03q}{\DFhalfphase}{例25.3：上半缝附加相位 $\pi$，下半缝保持原相位。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:ex:03}
+题设图~\ref{full:c25:q:ex:03}中，上半缝的板只改相位，积分时要保留上下半区的相对负号。
+
+图~\ref{r2ch25:fig:e03q} 中额外相位为 $k(n-1)h$。要使两半相差 $\pi$，最薄正厚度满足 $(n-1)h=\lambda/2$，故 $h=.500\,\mu$m。焦面横坐标为 $x$ 时，令 $q=kx/f$、$u=qa/2$。上半缝多出的因子 $\e^{\ii\pi}=-1$ 必须在振幅积分中计入，因此
+\[
+ \mathcal A=\int_{-a/2}^0\e^{-\ii q\xi}\dd\xi
+ -\int_0^{a/2}\e^{-\ii q\xi}\dd\xi
+ =\frac{2\ii(1-\cos u)}q.
+\]
+除以未插板中央振幅 $a$ 后，
+\[
+ \frac I{I_{\rm rect}(0)}=\frac{4\sin^4(u/2)}{u^2},\qquad I(0)=0.
+\]
+\DFfig{e03s}{\DFslitplot{phase}}{例25.3的解图：原中央峰分成两侧对称峰；总功率未被理想相位板吸收。}
+对非零点取对数求导，$2\cot(u/2)-2/u=0$，即 $\tan(u/2)=u$。第一正根 $u=2.331122$，所以 $x=\pm.742019\,$mm，峰值为 $.525062I_{\rm rect}(0)$。图~\ref{r2ch25:fig:e03s} 的左右对称来自上下两半相差恰为 $\pi$；中心为暗不代表能量消失。
+\end{solution}
+
+\begin{examplebox}{可传播级次、缺级和主峰宽度}
+\FullTwentyFiveBindNextFigure{full:c25:q:ex:04}
+\label{r2ch25:ex:04}
+透射光栅每毫米600条缝，受光宽 $10.0\,$mm，缝宽 $a=d/3$，法向入射波长 $500\,$nm。列出 $|\theta|<90^\circ$ 内不缺失的阵列主极大级次，求二级主峰第一零点间的全角宽及其高度与单缝中央高度之比。
+\DFfig{e04q}{\DFgrating{$d$}{$N=6000$\\$a=d/3$}}{例25.4：实际照明宽度决定 $N$，缝宽比决定包络与缺级。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:ex:04}
+题设图~\ref{full:c25:q:ex:04}中，照明宽度决定相干求和的缝数，单缝宽度另外决定包络零点。
+
+图~\ref{r2ch25:fig:e04q} 中 $d=1/600\,$mm，受光缝数 $N=10.0\times600=6000$。令 $\beta=\pi d\sin\theta/\lambda$、$\alpha=\pi a\sin\theta/\lambda$，各缝振幅先按等比数列求和，强度为
+\[
+ I(\theta)=I_1(0)\left(\frac{\sin\alpha}{\alpha}\right)^2
+ \left(\frac{\sin N\beta}{\sin\beta}\right)^2.
+\]
+阵列主级满足 $\beta=m\pi$，此处阵列因子取极限 $N^2$。传播条件为 $|m|<d/\lambda=10/3$，候选级次 $m=-3,\ldots,3$；其中 $m=\pm3$ 使 $\alpha_m=\pi ma/d=\pm\pi$，被单缝零点消去。因此非零主级为 $0,\pm1,\pm2$，共5个。
+\DFfig{e04s}{\DFpeak{$1.25\times10^{-4}\,$rad}{$m=2$\\$\sin\theta_2=.600$}}{例25.4的二级局部解图：全宽包含峰两侧各一个零点半宽。}
+二级 $\cos\theta_2=.800$。在主级附近写 $\beta=2\pi+\epsilon$；最近的阵列零点满足 $N\epsilon=\pm\pi$。再用 $\dd\beta/\dd\theta=\pi d\cos\theta_2/\lambda$ 换成角度，图~\ref{r2ch25:fig:e04s} 的两零点间全宽及主级高度为
+\[
+ \Delta\theta=\frac{2\lambda}{Nd\cos\theta_2}=1.25\times10^{-4}\ \mathrm{rad},
+ \quad \frac{I(\theta_2)}{I_1(0)}=6000^2\left[\frac{\sin(2\pi/3)}{2\pi/3}\right]^2
+ \simeq6.16\times10^6.
+\]
+高度必须保留包络；此处缝数大且远离缺级点，局部主峰近似成立。
+\end{solution}
+
+\begin{examplebox}{提高级次之前先检查缺级}
+\FullTwentyFiveBindNextFigure{full:c25:q:ex:05}
+\label{r2ch25:ex:05}
+光栅周期 $d=2.00\,\mu$m，缝宽 $d/3$。按理想瑞利判据分开 $532.0\,$nm 与 $532.2\,$nm 两条等强窄谱线，求一级和二级分别需要的最少受光缝数。三级是否可用来继续减少缝数？取平均波长计算。
+\DFfig{e05q}{\DFgrating{$2.00\,\mu$m}{两条近邻谱线\\$a/d=1/3$}}{例25.5：光谱分辨须同时考虑主峰间距、主峰宽度和级次是否存在。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:ex:05}
+题设图~\ref{full:c25:q:ex:05}中，两条谱线要在同一个存在且不缺级的方向比较峰距与单侧零点半宽。
+
+对图~\ref{r2ch25:fig:e05q} 的同一非零级，微分 $d\sin\theta_m=m\lambda$ 得两谱线峰间距 $\Delta\theta_{\rm line}\simeq|m|\Delta\lambda/(d\cos\theta_m)$。单条谱线从峰到最近零点的半宽为 $\delta\theta_{\rm null}\simeq\bar\lambda/(Nd\cos\theta_m)$。瑞利临界要求前者不小于后者，因而
+\[
+ |m|N\ge\frac{\bar\lambda}{\Delta\lambda}
+ =\frac{532.1}{.200}=2660.5.
+\]
+$N$ 须取整数上整，故一级至少2661缝，二级至少1331缝。按 $Nd$ 估算受光宽，分别约为 $5.322\,$mm 和 $2.662\,$mm。
+\DFfig{e05s}{\DFresolve}{例25.5的解图：两条谱线峰距等于一条谱线的单侧零点半宽，不能误用两侧全宽。}
+在图~\ref{r2ch25:fig:e05s} 的近邻谱线比较中，色散中的 $m/(d\cos\theta)$ 与宽度中的同一几何因子相消。三级虽满足传播角条件，却有 $ma/d=1$，是缺级，不能把 $R=3N$ 用作可见三级的分辨本领。结论还假设光源角宽、像差与探测器展宽可略。
+\end{solution}
+
+\begin{examplebox}{圆孔分辨与探测器采样}
+\FullTwentyFiveBindNextFigure{full:c25:q:ex:06}
+\label{r2ch25:ex:06}
+理想镜头有效圆孔直径 $6.00\,$mm，焦距 $120\,$mm，波长 $550\,$nm。求艾里斑第一暗环半径；两个远处等强非相干点源位于 $20.0\,$m 处，按瑞利判据的最小横向间距约为多少？像素间距 $5.00\,\mu$m 是否满足理想非相干成像的奈奎斯特采样条件？
+\DFfig{e06q}{\DFpupil{$D=6.00\,$mm}{$r_1$}}{例25.6：图中标记的是像面半径；两源分辨使用角间距。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:ex:06}
+题设图~\ref{full:c25:q:ex:06}中，孔径限制角频带，焦距把该角尺度映射成探测器上的长度。
+
+图~\ref{r2ch25:fig:e06q} 的圆孔振幅为 $2J_1(v)/v$，其中 $v=\pi D\sin\theta/\lambda\simeq\pi Dr/(\lambda f)$。$J_1$ 的第一正零点为 $v_1=3.831706$，所以系数 $v_1/\pi=1.219670$。由此第一暗环半径及瑞利角为
+\[
+ r_1=1.219670\frac{\lambda f}D=13.4164\,\mu\mathrm m,\qquad
+ \Delta\theta_R=1.11803\times10^{-4}\ \mathrm{rad}.
+\]
+所以物面横向间距约 $20.0\Delta\theta_R=2.23606\,$mm；此处取远处近轴角映射，有限物距对像距的修正不计。
+\DFfig{e06s}{\DFrayleigh}{例25.6的解图：两源强度相加，临界中心间距等于单源第一暗环半径。}
+图~\ref{r2ch25:fig:e06s} 采用非相干叠加强度，瑞利判据把两源中心间距取为单源第一暗环半径。采样则是另一个条件：圆瞳非相干强度的截止频率为 $\nu_c=D/(\lambda f)$，每个最短空间周期至少取两个点，故 $1/p\ge2\nu_c$，即 $p\le\lambda f/(2D)=5.50\,\mu$m。因此 $5.00\,\mu$m 满足采样条件。这个判断保证可采样到光学频带，不意味着像素可消除衍射或直接提高圆孔分辨本领。
+\end{solution}
+
+\begin{examplebox}{有限点源照明的圆孔近场}
+\FullTwentyFiveBindNextFigure{full:c25:q:ex:07}
+\label{r2ch25:ex:07}
+点源到圆孔、圆孔到轴上观察点的距离均为 $.500\,$m，孔半径 $.750\,$mm，波长 $500\,$nm。用常权重菲涅耳模型求轴上强度相对于无遮挡自由场的比，并说明由第一带逐步开大至该孔径时强度是否单调。
+\DFfig{e07q}{\DFzones{$.500\,$m}{$.500\,$m}}{例25.7：有限点源的两段球面曲率共同决定波带。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:ex:07}
+题设图~\ref{full:c25:q:ex:07}中，源到孔与孔到观察点的两段二次相位须同时保留。
+
+由图~\ref{r2ch25:fig:e07q}，源到孔的距离记为 $a_s$、孔到观察点的距离为 $b$。半径 $\rho$ 处相对轴线的两段光程差为 $\rho^2/(2a_s)+\rho^2/(2b)=\rho^2/(2z_e)$，其中 $z_e^{-1}=a_s^{-1}+b^{-1}$，故 $z_e=.250\,$m。边缘光程差所含半波数为
+\[
+ n=\frac{\rho^2}{\lambda z_e}=4.50,\qquad s=n/2=2.25.
+\]
+轴上每个圆环同相，环面积微元为 $2\pi\rho\dd\rho$。令 $\phi=\pi\rho^2/(\lambda z_e)$，则 $2\pi\rho\dd\rho=\lambda z_e\dd\phi$，积分化为等权相量弧 $\int_0^{\pi n}\e^{\ii\phi}\dd\phi$。用无遮挡自由场作归一化，得到
+\[
+ \frac{U}{U_{\rm free}}=\frac{\int_0^{\pi n}\e^{\ii\phi}\dd\phi}
+ {\lim_{\epsilon\to0^+}\int_0^\infty\e^{(\ii-\epsilon)\phi}\dd\phi}
+ =1-\e^{\ii\pi n}=1-\ii,
+ \qquad \frac I{I_{\rm free}}=2.
+\]
+不能把4.5带简单当成4带加“半个同向整带振幅”：半带内的相位仍连续转过 $\pi/2$，不是同向振幅的一半。
+\DFfig{e07s}{\DFcirclephasor{$n=4.50:\ U/U_{\rm free}=1-\ii$\\$|1-\ii|^2=2$}}{例25.7的解图：边缘相位为 $4.5\pi$，终点由连续相位确定。}
+图~\ref{r2ch25:fig:e07s} 的相量圆说明轴上强度随孔边缘相位周期变化：开奇数整带时为4，偶数整带时为0，中间连续变化。因此总透光面积增加而单点强度可减小；这一结果限定在所用近轴常权重模型内。
+\end{solution}
+
+\begin{examplebox}{波带片的多焦点与色散}
+\FullTwentyFiveBindNextFigure{full:c25:q:ex:08}
+\label{r2ch25:ex:08}
+一振幅波带片在 $500\,$nm 平面波照明下，第一半波带外半径为 $.500\,$mm，共制成100个半波带。求一级焦距、最外带宽和改用 $600\,$nm 时的一级焦距。列出正三级焦点，并比较振幅型与理想二值 $\pi$ 相位型的单独正一级效率。
+\DFfig{e08q}{\DFplate[100]}{例25.8：半波带计数同时包含开带与闭带，共100带；径向边界按平方根规律逐圈绘制。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:ex:08}
+题设图~\ref{full:c25:q:ex:08}中，带号同时计入开带和闭带，外缘半径由第100个边界确定。
+
+由图~\ref{r2ch25:fig:e08q} 各边界 $\rho_j^2=j\lambda_0f_0$，有 $f_0=\rho_1^2/\lambda_0=.500\,$m，$\rho_{100}=5.00\,$mm。最外带宽用相邻边界之差：
+\[
+ \Delta\rho_{100}=.500\big(\sqrt{100}-\sqrt{99}\big)\ \mathrm{mm}
+ =25.0628\,\mu\mathrm m.
+\]
+改用 $600\,$nm，一级焦距 $f_1=.500\times500/600=.416667\,$m；在设计波长下正三级焦点为 $f_0/3=.166667\,$m，另有负三级虚焦点 $-f_0/3$。
+\DFfig{e08s}{\DFplanezones{$f_1(\lambda)=\lambda_0 f_0/\lambda$}}{例25.8的解图：固定边界需要固定相邻带半波程，波长增大时焦距缩短。}
+图~\ref{r2ch25:fig:e08s} 中同一组环带可以形成多个衍射级，因为透射率对二次径向相位是周期函数。用一个周期 $0\le w<1$ 表示相邻开、闭半周期，振幅型的一级系数为 $c_1=\int_0^{1/2}\e^{-2\pi\ii w}\dd w=1/(\ii\pi)$；相位型后半周期取 $-1$，其贡献再加一个 $1/(\ii\pi)$，所以一级振幅加倍。效率取模平方，振幅型 $\eta_{+1}=1/\pi^2=10.132\%$，二值 $\pi$ 相位型 $\eta_{+1}=4/\pi^2=40.528\%$。它们是正一级所占入射功率，不是整个器件的透射率。
+\end{solution}
+
+\begin{examplebox}{布拉格角与探测器转角}
+\FullTwentyFiveBindNextFigure{full:c25:q:ex:09}
+\label{r2ch25:ex:09}
+晶面间距 $.200\,$nm，入射X射线波长 $.154\,$nm。只考虑布拉格几何条件，求可能的正整数级次、各掠射角及探测器相对入射方向的散射角。
+\DFfig{e09q}{\DFbragg{$.200\,$nm}}{例25.9：$\theta_B$ 从晶面量起，散射角为 $2\theta_B$。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:ex:09}
+题设图~\ref{full:c25:q:ex:09}中，题中的角从晶面量起，探测器方向则相对原入射方向计量。
+
+图~\ref{r2ch25:fig:e09q} 的上下两路分别在入射、出射段各多走 $d\sin\theta_B$。因此 $m\le2d/\lambda=2.5974$，只有 $m=1,2$：
+\[
+ \theta_{B1}=\arcsin(.385)=22.6437^\circ,\qquad
+ \theta_{B2}=\arcsin(.770)=50.3539^\circ.
+\]
+探测器应取 $45.2875^\circ$ 和 $100.7078^\circ$。第三次代入会要求正弦大于1，故无传播方向。
+\DFfig{e09s}{\DFBraggAngle{22.6437}{$d=.200\,\mathrm{nm}$}}{例25.9的一级实际几何。二级以相同晶面间距取$\theta_B=50.3539^\circ$，两级的探测器转角分别是对应掠射角的两倍。}
+图~\ref{r2ch25:fig:e09s} 只给出相长方向。某一实际晶体的结构因子若为零，满足几何条件的级次仍可能没有强度，因而不能仅由这一步断言每级都可测到。
+\end{solution}
+
+\begin{examplebox}{三角振幅加权：旁瓣下降的代价}
+\FullTwentyFiveBindNextFigure{full:c25:q:ex:10}
+\label{r2ch25:ex:10}
+均匀平面波通过宽 $a$ 的一维振幅滤片，透射率 $t(\xi)=1-2|\xi|/a$，$|\xi|\le a/2$；外部不透光。求远场振幅、以自身中央峰归一化的强度、第一暗纹，并与同宽全透单缝比较中央峰强度和总透射功率。
+\DFfig{e10q}{\DFtriangle}{例25.10：题给的是振幅透射率，功率应积分 $|t|^2$。}
+\end{examplebox}
+\begin{solution}
+\FullTwentyFiveBindNextFigure{full:c25:s:ex:10}
+题设图~\ref{full:c25:q:ex:10}中，题设给振幅透射率，远场振幅要先对带权孔径积分。
+
+图~\ref{r2ch25:fig:e10q} 的函数为偶函数，先将积分化为余弦积分：
+\[
+ \mathcal A(q)=2\int_0^{a/2}(1-2\xi/a)\cos(q\xi)\dd\xi
+ =\frac a2\operatorname{sinc}^2(qa/4).
+\]
+积分中可分别使用 $\int\cos(q\xi)\dd\xi=\sin(q\xi)/q$ 和 $\int\xi\cos(q\xi)\dd\xi=\xi\sin(q\xi)/q+\cos(q\xi)/q^2$；代入上下限得到 $\mathcal A=4[1-\cos(qa/2)]/(aq^2)$，再用半角公式化成上式。故 $I/I(0)=\operatorname{sinc}^4(qa/4)$，第一暗纹为 $a\sin\theta=\pm2\lambda$，中央峰的第一零点间宽度为全透同宽单缝的两倍。中央振幅为 $a/2$，所以同入射场下中央强度为矩形缝的 $1/4$。
+\DFfig{e10s}{\DFslitplot{triangle}}{例25.10的解图：横轴沿用 $u=qa/2$，第一暗纹移动到 $u=\pm2\pi$；曲线以自身中央强度归一化。}
+由图~\ref{r2ch25:fig:e10s}，旁瓣降低伴随中央峰展宽。功率比则由
+$\int_{-a/2}^{a/2}|t|^2\dd\xi=a/3$ 得 $1/3$，不是 $1/4$。峰值与总功率不同，不能用峰值比代替积分；这种振幅加权也不能无代价地同时提高分辨和抑制旁瓣。
+\end{solution}

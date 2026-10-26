@@ -1,0 +1,2749 @@
+{
+  "status": "passed",
+  "count": 203,
+  "inputs": {
+    "chapters/ch25-apertures.tex": "5beab9b25ae1d34e6494ea6e98f630c4e1ed85a8276dc0d68d74f55c67eb64f6",
+    "chapters/ch25-diagrams.tex": "312434e99c27409dcc33bda2c828d69ff45ea8b718080480f6f1d1c517a7d7f3",
+    "chapters/ch25-examples.tex": "127304287281407dc08a1c4d8fe5b0ef3feb8d78bc3d66dfc62845cf3944d33b",
+    "chapters/ch25-grating.tex": "d93397d4900d26daae26df59e6e91cead938fe9757c80b98d4c21265724d1006",
+    "chapters/ch25-integral.tex": "c38921e8c318062af0470c592c6ee111c5511d572f24290109a976cc85145e52",
+    "chapters/ch25-practice.tex": "edc250e260144faaac61019ed15c925d168624104b27d99901b46b6314396f8c",
+    "chapters/ch25-solutions.tex": "28bf59e64d68a70c261dd640e4bf6c8bc1335d217d0b0d82dfa2135a0ae43f6a",
+    "chapters/ch25-zones.tex": "27f9f5cc0b360105e3d27139eb87cd84b573966f8d9f5bceb62d6e269e613461",
+    "chapters/ch25.tex": "6e47d56d8f5ddd768afa76591d559cf86b9e4fcbf6c01c0f70a4fe4b0065b5c8"
+  },
+  "source_tex_sha256": {
+    "ch25-apertures.tex": "5beab9b25ae1d34e6494ea6e98f630c4e1ed85a8276dc0d68d74f55c67eb64f6",
+    "ch25-diagrams.tex": "312434e99c27409dcc33bda2c828d69ff45ea8b718080480f6f1d1c517a7d7f3",
+    "ch25-examples.tex": "127304287281407dc08a1c4d8fe5b0ef3feb8d78bc3d66dfc62845cf3944d33b",
+    "ch25-grating.tex": "d93397d4900d26daae26df59e6e91cead938fe9757c80b98d4c21265724d1006",
+    "ch25-integral.tex": "c38921e8c318062af0470c592c6ee111c5511d572f24290109a976cc85145e52",
+    "ch25-practice.tex": "edc250e260144faaac61019ed15c925d168624104b27d99901b46b6314396f8c",
+    "ch25-solutions.tex": "28bf59e64d68a70c261dd640e4bf6c8bc1335d217d0b0d82dfa2135a0ae43f6a",
+    "ch25-zones.tex": "27f9f5cc0b360105e3d27139eb87cd84b573966f8d9f5bceb62d6e269e613461",
+    "ch25.tex": "6e47d56d8f5ddd768afa76591d559cf86b9e4fcbf6c01c0f70a4fe4b0065b5c8"
+  },
+  "assets_sha256": {
+    "assets/ch25/airy.dat": "740095c77aa58f8635ede3ce93799af618a2dc9f503e439ac86537ae50798eab",
+    "assets/ch25/edge.dat": "25c77365574b17fc475ab2f91f73b70aa53f48e5b60eaf76aae107ff74ddfec1",
+    "assets/ch25/generate_data.py": "04e2e584b690e97c2b92345e1d041d0f78e37f6506f21b2b0d2ef6d9e88f1161",
+    "assets/ch25/phase-grating.dat": "860337132d9bdfe1b4610890a72d608755bf1a2591f1be68af093e0372a37f29",
+    "assets/ch25/rayleigh.dat": "3a340537d97cce829b37deeb6d38c2e361416c8f481b29063b8980e2459551b0",
+    "assets/ch25/slit.dat": "7f483dbeeb5a41ae9d830b57bfec39cc072d6e8d42b89cb44d1f73c0e87753c6"
+  },
+  "checks": [
+    {
+      "name": "theory slit quadrature q=0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory slit quadrature q=0.7",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.9797080213012895,
+          0.0
+        ],
+        "expected": [
+          0.9797080213012896,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory slit quadrature q=6.283185307179586",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          3.8981718325193755e-17,
+          0.0
+        ],
+        "expected": [
+          3.8981718325193755e-17,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory slit quadrature q=8.9868189158",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -0.21723362821122166,
+          0.0
+        ],
+        "expected": [
+          -0.21723362821122166,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory circular radial integral q=0.4",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          3.079178286063881,
+          0.0
+        ],
+        "expected": [
+          3.079178286063881,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory circular radial integral q=3",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.7101234221592588,
+          0.0
+        ],
+        "expected": [
+          0.7101234221592588,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory circular radial integral q=7",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -0.004203292528627269,
+          0.0
+        ],
+        "expected": [
+          -0.004203292528627269,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory Airy first zero coefficient",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.2196698912665045,
+          0.0
+        ],
+        "expected": [
+          1.2196698912665,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory circular origin limit",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory array direct finite sum N=2,beta=0.13",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          3.9327799562690267,
+          0.0
+        ],
+        "expected": [
+          3.9327799562690267,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory array direct finite sum N=2,beta=0.42",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          3.334925651682616,
+          0.0
+        ],
+        "expected": [
+          3.334925651682617,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory array direct finite sum N=2,beta=1.0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.1677063269057155,
+          0.0
+        ],
+        "expected": [
+          1.1677063269057155,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory array direct finite sum N=2,beta=3.181592653589793",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          3.9936034126052395,
+          0.0
+        ],
+        "expected": [
+          3.9936034126052395,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory array peak removable limit N=2",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          4.0,
+          0.0
+        ],
+        "expected": [
+          4.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory array direct finite sum N=8,beta=0.13",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          44.2571001080429,
+          0.0
+        ],
+        "expected": [
+          44.25710010804291,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory array direct finite sum N=8,beta=0.42",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.2823629603496491,
+          0.0
+        ],
+        "expected": [
+          0.28236296034964853,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory array direct finite sum N=8,beta=1.0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.382384530898337,
+          0.0
+        ],
+        "expected": [
+          1.3823845308983365,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory array direct finite sum N=8,beta=3.181592653589793",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          61.87807025908529,
+          0.0
+        ],
+        "expected": [
+          61.878070259085305,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory array peak removable limit N=8",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          64.0,
+          0.0
+        ],
+        "expected": [
+          64.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory array direct finite sum N=30,beta=0.13",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          28.147693066775958,
+          0.0
+        ],
+        "expected": [
+          28.147693066775975,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory array direct finite sum N=30,beta=0.42",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.006799295791786292,
+          0.0
+        ],
+        "expected": [
+          0.006799295791785924,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory array direct finite sum N=30,beta=1.0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.3786797597737404,
+          0.0
+        ],
+        "expected": [
+          1.3786797597737404,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory array direct finite sum N=30,beta=3.181592653589793",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          543.2251944104335,
+          0.0
+        ],
+        "expected": [
+          543.2251944104316,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "theory array peak removable limit N=30",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          900.0,
+          0.0
+        ],
+        "expected": [
+          900.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e01 retained edge phase",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.5707963267948968,
+          0.0
+        ],
+        "expected": [
+          1.5707963267948966,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e01 fourth phase",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          9.817477042468107e-08,
+          0.0
+        ],
+        "expected": [
+          9.8174770425e-08,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e01 exact-path phase vs Fresnel",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.5707962279589942,
+          0.0
+        ],
+        "expected": [
+          1.5707963267948966,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e01 Fresnel but not Fraunhofer",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "e02 first-null full width mm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          2.4999999999999996,
+          0.0
+        ],
+        "expected": [
+          2.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e02 half maximum root",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.39155737825151,
+          0.0
+        ],
+        "expected": [
+          1.39155737825151,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e02 FWHM mm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.1073661767236307,
+          0.0
+        ],
+        "expected": [
+          1.10736617672,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e02 side maximum root",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          4.493409457909064,
+          0.0
+        ],
+        "expected": [
+          4.493409457909,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e02 side maximum intensity",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.04719044922581128,
+          0.0
+        ],
+        "expected": [
+          0.0471904492258,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e03 opposite half integrals u=0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e03 opposite half integrals u=0.4",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.03894604167382841,
+          0.0
+        ],
+        "expected": [
+          0.0389460416738284,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e03 opposite half integrals u=2.3311223704",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.5250616140221142,
+          0.0
+        ],
+        "expected": [
+          0.525061614022114,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e03 opposite half integrals u=3.141592653589793",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.40528473456935116,
+          0.0
+        ],
+        "expected": [
+          0.4052847345693511,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e03 opposite half integrals u=5.0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.020525594581412846,
+          0.0
+        ],
+        "expected": [
+          0.02052559458141284,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e03 phase plate thickness um",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.5,
+          0.0
+        ],
+        "expected": [
+          0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e03 maximum position mm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.7420192964071033,
+          0.0
+        ],
+        "expected": [
+          0.742019296407,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e03 maximum intensity",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.5250616140221144,
+          0.0
+        ],
+        "expected": [
+          0.525061614022,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e03 no absorption",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e04 nonmissing orders",
+      "status": "passed",
+      "detail": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "e04 N",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          6000.0,
+          0.0
+        ],
+        "expected": [
+          6000.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e04 second-order full width",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.000125,
+          0.0
+        ],
+        "expected": [
+          0.000125,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e04 peak envelope multiplier",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          6155261.906272022,
+          0.0
+        ],
+        "expected": [
+          6155261.906272,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e05 first order minimum integer N",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "e05 second order minimum integer N",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "e05 third-order envelope zero",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          3.8981718325193755e-17,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e06 Airy image radius um",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          13.41636880393155,
+          0.0
+        ],
+        "expected": [
+          13.416368804,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e06 two source separation mm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          2.2360614673219246,
+          0.0
+        ],
+        "expected": [
+          2.2360614673,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e06 maximum pixel um",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          5.5,
+          0.0
+        ],
+        "expected": [
+          5.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e06 pixel sampling",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "e07 number of half zones",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          4.5,
+          0.0
+        ],
+        "expected": [
+          4.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e07 continuous radial integral",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.9999999999999994,
+          -1.0
+        ],
+        "expected": [
+          1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "name": "e07 intensity",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.999999999999999,
+          0.0
+        ],
+        "expected": [
+          2.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e08 first focal length",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.5,
+          0.0
+        ],
+        "expected": [
+          0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e08 outer radius mm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          5.0,
+          0.0
+        ],
+        "expected": [
+          5.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e08 outer zone width um",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          25.062814466900285,
+          0.0
+        ],
+        "expected": [
+          25.0628144669,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e08 chromatic focal length",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.4166666666666667,
+          0.0
+        ],
+        "expected": [
+          0.416666666667,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e08 positive third focus",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.16666666666666666,
+          0.0
+        ],
+        "expected": [
+          0.16666666666666666,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e09 Bragg angle m=1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          22.6437402628851,
+          0.0
+        ],
+        "expected": [
+          22.6437402629,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e09 Bragg angle m=2",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          50.35388885302628,
+          0.0
+        ],
+        "expected": [
+          50.353888853,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e09 positive allowed order count",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "e10 triangular amplitude quadrature q=0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.5,
+          0.0
+        ],
+        "expected": [
+          0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e10 triangular amplitude quadrature q=0.7",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.49491662981731493,
+          0.0
+        ],
+        "expected": [
+          0.494916629817315,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e10 triangular amplitude quadrature q=4",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.3540367091367856,
+          0.0
+        ],
+        "expected": [
+          0.3540367091367856,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e10 triangular amplitude quadrature q=25.132741228718345",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          7.5961912949506745e-34,
+          0.0
+        ],
+        "expected": [
+          7.597871817923733e-34,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e10 transmitted power",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.3333333333333333,
+          0.0
+        ],
+        "expected": [
+          0.3333333333333333,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "e10 first zero",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          7.5961938415196425e-34,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p01 Fresnel number",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          2.5000000000000005e-05,
+          0.0
+        ],
+        "expected": [
+          2.5e-05,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p01 exact screen location",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.10012523486435178,
+          0.0
+        ],
+        "expected": [
+          0.100125234864,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p01 relative approximation error",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0012507822280910519,
+          0.0
+        ],
+        "expected": [
+          0.001250782228,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p02 x width mm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.8,
+          0.0
+        ],
+        "expected": [
+          0.8,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p02 y width mm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          2.4,
+          0.0
+        ],
+        "expected": [
+          2.4,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p03 seven orders all nonmissing",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "p03 second-order envelope",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.40528473456935116,
+          0.0
+        ],
+        "expected": [
+          0.4052847345693511,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p04 height ratio",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          4.0,
+          0.0
+        ],
+        "expected": [
+          4.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p04 width ratio",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.5,
+          0.0
+        ],
+        "expected": [
+          0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p04 scaled narrow peak integral ratio",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          2.0,
+          0.0
+        ],
+        "expected": [
+          2.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p05 Airy radius um",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          7.927854293232279,
+          0.0
+        ],
+        "expected": [
+          7.927854293,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p05 Airy diameter um",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          15.855708586464559,
+          0.0
+        ],
+        "expected": [
+          15.855708586,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p06 continuous phase q=-3 K=0.4",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.5833322414426286,
+          0.0
+        ],
+        "expected": [
+          0.5833322414426286,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p06 continuous phase q=0.1 K=0.4",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.9962542164906615,
+          0.0
+        ],
+        "expected": [
+          0.9962542164906615,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p06 continuous phase q=4.5 K=0.4",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.4328596920162807,
+          0.0
+        ],
+        "expected": [
+          0.4328596920162808,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p06 continuous phase q=-3 K=2.1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.2186994970162419,
+          0.0
+        ],
+        "expected": [
+          0.21869949701624197,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p06 continuous phase q=0.1 K=2.1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.8414709848078965,
+          0.0
+        ],
+        "expected": [
+          0.8414709848078965,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p06 continuous phase q=4.5 K=2.1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.7766992383060219,
+          0.0
+        ],
+        "expected": [
+          0.7766992383060219,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p07 open half-zone count 3",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          4.0,
+          0.0
+        ],
+        "expected": [
+          4.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p07 open half-zone count 4",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          2.399615652258972e-31,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p08 central envelope allowed orders",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "p08 boundary missing",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          3.8981718325193755e-17,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p09 oblique allowed orders",
+      "status": "passed",
+      "detail": [
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "p09 zero order follows incidence",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.3490658503988659,
+          0.0
+        ],
+        "expected": [
+          0.3490658503988659,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p10 nonmissing count",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "p10 first missing positive order",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "p11 order overlap",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.2e-06,
+          0.0
+        ],
+        "expected": [
+          1.2e-06,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p11 third envelope",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0900632743487447,
+          0.0
+        ],
+        "expected": [
+          0.09006327434874468,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p11 second envelope",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.40528473456935116,
+          0.0
+        ],
+        "expected": [
+          0.4052847345693511,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p11 widened half duty second disappears",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.5195743635847466e-33,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p11 widened third remains",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.04503163717437235,
+          0.0
+        ],
+        "expected": [
+          0.04503163717437234,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p12 wavelength separation nm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.034722222222222224,
+          0.0
+        ],
+        "expected": [
+          0.034722222222,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p12 angular half width",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          5.208333333333332e-05,
+          0.0
+        ],
+        "expected": [
+          5.208333333e-05,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p13 finite opaque strip quadrature q=0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          9.0,
+          0.0
+        ],
+        "expected": [
+          9.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p13 finite opaque strip quadrature q=0.7",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -1.981945814700203,
+          0.0
+        ],
+        "expected": [
+          -1.9819458147002047,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p13 finite opaque strip quadrature q=6",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -0.376383877384243,
+          0.0
+        ],
+        "expected": [
+          -0.376383877384243,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p13 central intensity ratio",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          81.0,
+          0.0
+        ],
+        "expected": [
+          81.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p14 Babinet disk s=0.1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.8090169943749475,
+          0.5877852522924731
+        ],
+        "expected": [
+          0.8090169943749475,
+          0.5877852522924731
+        ]
+      }
+    },
+    {
+      "name": "p14 axis intensity s=0.1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p14 Babinet disk s=0.5",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -1.0,
+          1.2246467991473532e-16
+        ],
+        "expected": [
+          -1.0,
+          1.2246467991473532e-16
+        ]
+      }
+    },
+    {
+      "name": "p14 axis intensity s=0.5",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p14 Babinet disk s=0.9",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.8090169943749473,
+          -0.5877852522924732
+        ],
+        "expected": [
+          0.8090169943749473,
+          -0.5877852522924734
+        ]
+      }
+    },
+    {
+      "name": "p14 axis intensity s=0.9",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p14 Babinet disk s=2.25",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          5.51091059616309e-16,
+          1.0
+        ],
+        "expected": [
+          5.51091059616309e-16,
+          1.0
+        ]
+      }
+    },
+    {
+      "name": "p14 axis intensity s=2.25",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p15 finite conjugate b",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.26666666666666666,
+          0.0
+        ],
+        "expected": [
+          0.266666666667,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p15 focal source outgoing curvature",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p15 source inside focal length diverges",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "p16 cutoff per m",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          200000.0,
+          0.0
+        ],
+        "expected": [
+          200000.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p16 maximum pixel um",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          2.5,
+          0.0
+        ],
+        "expected": [
+          2.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p16 minimum focal length mm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          128.0,
+          0.0
+        ],
+        "expected": [
+          128.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p17 exact wavelength endpoint 498.75311720698255",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.7853981633974316,
+          0.0
+        ],
+        "expected": [
+          0.7853981633974483,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p17 exact wavelength endpoint 501.25313283208015",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -0.7853981633974316,
+          0.0
+        ],
+        "expected": [
+          -0.7853981633974483,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p17 first order relative tolerance",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0025,
+          0.0
+        ],
+        "expected": [
+          0.0025,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p18 translation phase q=0.7",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.970122554310368,
+          -0.1367115087343239
+        ],
+        "expected": [
+          0.9701225543103681,
+          -0.13671150873432392
+        ]
+      }
+    },
+    {
+      "name": "p18 translation phase q=3.4",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.45358323691361746,
+          -0.3667952441041818
+        ],
+        "expected": [
+          0.45358323691361746,
+          -0.3667952441041819
+        ]
+      }
+    },
+    {
+      "name": "p19 plane spacing nm",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.18219752190274238,
+          0.0
+        ],
+        "expected": [
+          0.1821975219027,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p19 second-order detector angle",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          115.39457254379239,
+          0.0
+        ],
+        "expected": [
+          115.3945725438,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p19 third impossible",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "p20 relative angular speed",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          2.90607398222861e-18,
+          0.0
+        ],
+        "expected": [
+          2.9060739822e-18,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p20 relative orbit velocity m/s",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          61733.4321370059,
+          0.0
+        ],
+        "expected": [
+          61733.432137,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p20 Rayleigh model years",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1108.5823281836567,
+          0.0
+        ],
+        "expected": [
+          1108.58232818,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p20 small orbital displacement approximation",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "p21 cell integrals M=2 delta=0 u=0.3",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.9410707889917256,
+          -0.2911073084838695
+        ],
+        "expected": [
+          0.9410707889917256,
+          -0.29110730848386945
+        ]
+      }
+    },
+    {
+      "name": "p21 cell integrals M=2 delta=0 u=1.7",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -0.07515914765495035,
+          -0.578470056641018
+        ],
+        "expected": [
+          -0.07515914765495035,
+          -0.5784700566410179
+        ]
+      }
+    },
+    {
+      "name": "p21 cell integrals M=2 delta=0 u=3.3415926535897933",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.058268374197301964,
+          -0.011811584202567671
+        ],
+        "expected": [
+          0.05826837419730196,
+          -0.011811584202567699
+        ]
+      }
+    },
+    {
+      "name": "p21 symmetry M=2 delta=0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.947791533290108,
+          0.0
+        ],
+        "expected": [
+          0.947791533290108,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p21 cell integrals M=2 delta=1.5707963267948966 u=0.3",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.7092018014621122,
+          0.37409792643216966
+        ],
+        "expected": [
+          0.7092018014621121,
+          0.37409792643216966
+        ]
+      }
+    },
+    {
+      "name": "p21 cell integrals M=2 delta=1.5707963267948966 u=1.7",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.538123090804825,
+          -0.698838354933772
+        ],
+        "expected": [
+          0.538123090804825,
+          -0.698838354933772
+        ]
+      }
+    },
+    {
+      "name": "p21 cell integrals M=2 delta=1.5707963267948966 u=3.3415926535897933",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -0.3141910340842152,
+          -0.20828075846440466
+        ],
+        "expected": [
+          -0.3141910340842152,
+          -0.20828075846440466
+        ]
+      }
+    },
+    {
+      "name": "p21 asymmetry M=2",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "p21 cell integrals M=2 delta=3.141592653589793 u=0.3",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.04399656654607298,
+          0.14222893890255628
+        ],
+        "expected": [
+          0.04399656654607301,
+          0.1422289389025562
+        ]
+      }
+    },
+    {
+      "name": "p21 cell integrals M=2 delta=3.141592653589793 u=1.7",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.658491389097579,
+          -0.08555611647399661
+        ],
+        "expected": [
+          0.658491389097579,
+          -0.08555611647399664
+        ]
+      }
+    },
+    {
+      "name": "p21 cell integrals M=2 delta=3.141592653589793 u=3.3415926535897933",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -0.11772185982237826,
+          -0.5807401667459219
+        ],
+        "expected": [
+          -0.11772185982237827,
+          -0.5807401667459219
+        ]
+      }
+    },
+    {
+      "name": "p21 symmetry M=2 delta=3.141592653589793",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.03894604167382843,
+          0.0
+        ],
+        "expected": [
+          0.0389460416738284,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p21 cell integrals M=8 delta=0 u=0.3",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.28144299189631283,
+          -0.7239140481421856
+        ],
+        "expected": [
+          0.28144299189631294,
+          -0.7239140481421857
+        ]
+      }
+    },
+    {
+      "name": "p21 cell integrals M=8 delta=0 u=1.7",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.06317366285709528,
+          -0.03590411820197438
+        ],
+        "expected": [
+          0.0631736628570952,
+          -0.03590411820197435
+        ]
+      }
+    },
+    {
+      "name": "p21 cell integrals M=8 delta=0 u=3.3415926535897933",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.03739136194411994,
+          -0.038499587958291545
+        ],
+        "expected": [
+          0.037391361944119926,
+          -0.03849958795829148
+        ]
+      }
+    },
+    {
+      "name": "p21 symmetry M=8 delta=0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.39029194839741266,
+          0.0
+        ],
+        "expected": [
+          0.39029194839741266,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p21 cell integrals M=8 delta=1.5707963267948966 u=0.3",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.07877928380682493,
+          0.178997714011765
+        ],
+        "expected": [
+          0.078779283806825,
+          0.17899771401176498
+        ]
+      }
+    },
+    {
+      "name": "p21 cell integrals M=8 delta=1.5707963267948966 u=1.7",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.22439966679830947,
+          -0.8153059150034602
+        ],
+        "expected": [
+          0.2243996667983093,
+          -0.8153059150034601
+        ]
+      }
+    },
+    {
+      "name": "p21 cell integrals M=8 delta=1.5707963267948966 u=3.3415926535897933",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -0.0010071717653604706,
+          -0.06897078845891162
+        ],
+        "expected": [
+          -0.0010071717653603526,
+          -0.06897078845891161
+        ]
+      }
+    },
+    {
+      "name": "p21 asymmetry M=8",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "name": "p21 cell integrals M=8 delta=3.141592653589793 u=0.3",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.10940890752143237,
+          0.042535947951228184
+        ],
+        "expected": [
+          0.10940890752143245,
+          0.04253594795122814
+        ]
+      }
+    },
+    {
+      "name": "p21 cell integrals M=8 delta=3.141592653589793 u=1.7",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.04087083228892811,
+          0.07191264704469601
+        ],
+        "expected": [
+          0.04087083228892807,
+          0.07191264704469603
+        ]
+      }
+    },
+    {
+      "name": "p21 cell integrals M=8 delta=3.141592653589793 u=3.3415926535897933",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -0.38371170362228507,
+          -0.37266640899843034
+        ],
+        "expected": [
+          -0.383711703622285,
+          -0.3726664089984303
+        ]
+      }
+    },
+    {
+      "name": "p21 symmetry M=8 delta=3.141592653589793",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.016037626369672032,
+          0.0
+        ],
+        "expected": [
+          0.016037626369672025,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p22 A continuous radial amplitude",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.9999999999999998,
+          -0.9999999999999999
+        ],
+        "expected": [
+          1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "name": "p22 A intensity",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.9999999999999996,
+          0.0
+        ],
+        "expected": [
+          2.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p22 B continuous radial amplitude",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.9999999999999997,
+          -1.0000000000000002
+        ],
+        "expected": [
+          1.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "name": "p22 B intensity",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.9999999999999996,
+          0.0
+        ],
+        "expected": [
+          2.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p22 C continuous radial amplitude",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.5,
+          0.0
+        ],
+        "expected": [
+          0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p22 C intensity",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.25,
+          0.0
+        ],
+        "expected": [
+          0.25,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p22 D continuous radial amplitude",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0,
+          6.123233995736765e-17
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p22 D intensity",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p22 E continuous radial amplitude",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.9999999999999998,
+          -1.0000000000000002
+        ],
+        "expected": [
+          2.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "name": "p22 E intensity",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          5.000000000000001,
+          0.0
+        ],
+        "expected": [
+          5.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p22 F continuous radial amplitude",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.25,
+          9.184850993605148e-17
+        ],
+        "expected": [
+          0.25,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p22 F intensity",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0625,
+          0.0
+        ],
+        "expected": [
+          0.0625,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p23 Fourier coefficient delta=0 m=0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p23 Fourier coefficient delta=0 m=1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -3.8981718325193755e-17,
+          -4.622231866529366e-33
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p23 Fourier coefficient delta=0 m=-1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -3.8981718325193755e-17,
+          4.622231866529366e-33
+        ],
+        "expected": [
+          -0.0,
+          -0.0
+        ]
+      }
+    },
+    {
+      "name": "p23 Fourier coefficient delta=0 m=2",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -3.8981718325193755e-17,
+          -9.547767302886602e-33
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p23 Fourier coefficient delta=0 m=3",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -3.8981718325193755e-17,
+          -1.4348178085684907e-32
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p23 all-order power delta=0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p23 Fourier coefficient delta=0.7 m=0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.8824210936422442,
+          0.3221088436188455
+        ],
+        "expected": [
+          0.8824210936422443,
+          0.3221088436188455
+        ]
+      }
+    },
+    {
+      "name": "p23 Fourier coefficient delta=0.7 m=1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -0.20506085870221433,
+          -0.07485305660070368
+        ],
+        "expected": [
+          -0.2050608587022143,
+          -0.07485305660070363
+        ]
+      }
+    },
+    {
+      "name": "p23 Fourier coefficient delta=0.7 m=-1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.20506085870221427,
+          0.07485305660070361
+        ],
+        "expected": [
+          0.2050608587022143,
+          0.07485305660070363
+        ]
+      }
+    },
+    {
+      "name": "p23 Fourier coefficient delta=0.7 m=2",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -3.4398290516571384e-17,
+          -1.2556356212003728e-17
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p23 Fourier coefficient delta=0.7 m=3",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -0.0683536195674048,
+          -0.024951018866901254
+        ],
+        "expected": [
+          -0.06835361956740477,
+          -0.024951018866901212
+        ]
+      }
+    },
+    {
+      "name": "p23 all-order power delta=0.7",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p23 Fourier coefficient delta=3.141592653589793 m=0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          3.851859888774472e-33,
+          6.123233995736766e-17
+        ],
+        "expected": [
+          0.0,
+          6.123233995736766e-17
+        ]
+      }
+    },
+    {
+      "name": "p23 Fourier coefficient delta=3.141592653589793 m=1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          3.8981718325193755e-17,
+          -0.6366197723675814
+        ],
+        "expected": [
+          -3.8981718325193755e-17,
+          -0.6366197723675814
+        ]
+      }
+    },
+    {
+      "name": "p23 Fourier coefficient delta=3.141592653589793 m=-1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.1694515497558127e-16,
+          0.6366197723675814
+        ],
+        "expected": [
+          3.8981718325193755e-17,
+          0.6366197723675814
+        ]
+      }
+    },
+    {
+      "name": "p23 Fourier coefficient delta=3.141592653589793 m=2",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          -1.0785505507994203e-40,
+          2.3869418737807476e-33
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p23 Fourier coefficient delta=3.141592653589793 m=3",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          6.496953054198959e-17,
+          -0.2122065907891938
+        ],
+        "expected": [
+          -1.299390610839792e-17,
+          -0.2122065907891938
+        ]
+      }
+    },
+    {
+      "name": "p23 all-order power delta=3.141592653589793",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p23 phase optimum efficiency",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.4052847345693511,
+          0.0
+        ],
+        "expected": [
+          0.405284734569,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p23 amplitude efficiency",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.10132118364233778,
+          0.0
+        ],
+        "expected": [
+          0.101321183642,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p24 Fresnel intensity v=-1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.04107612422773319,
+          0.0
+        ],
+        "expected": [
+          0.0410761242277,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p24 Fresnel intensity v=0",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.25,
+          0.0
+        ],
+        "expected": [
+          0.25,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p24 Fresnel intensity v=1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.2592286719949108,
+          0.0
+        ],
+        "expected": [
+          1.259228671995,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p24 Fresnel intensity v=2",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.8439974005646048,
+          0.0
+        ],
+        "expected": [
+          0.843997400565,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p24 bright limit",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "p24 shadow limit",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "diagram double-slit center-spacing/width",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          5.0,
+          0.0
+        ],
+        "expected": [
+          5.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "diagram lens incoming transverse slope maps to focal coordinate",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.300002,
+          0.0
+        ],
+        "expected": [
+          1.3,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "diagram barycentric orbit radii obey inverse mass ratio",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.44,
+          0.0
+        ],
+        "expected": [
+          1.44,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "diagram transverse galaxy velocity dot sightline",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.0,
+          0.0
+        ],
+        "expected": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "diagram radial mask boundary s=0.5",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.49999946092096004,
+          0.0
+        ],
+        "expected": [
+          0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "diagram radial mask boundary s=0.75",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          0.7500003398553601,
+          0.0
+        ],
+        "expected": [
+          0.75,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "diagram radial mask boundary s=1",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "diagram radial mask boundary s=1.25",
+      "status": "passed",
+      "detail": {
+        "actual": [
+          1.24999913072896,
+          0.0
+        ],
+        "expected": [
+          1.25,
+          0.0
+        ]
+      }
+    }
+  ]
+}

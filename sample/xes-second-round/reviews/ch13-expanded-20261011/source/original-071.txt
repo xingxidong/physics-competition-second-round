@@ -1,0 +1,47 @@
+5.1 数学基础                                               第五章”统计物理基础
+
+而应该有一种概率与信息量之间的普适对应, 以上三个信息都可以理解为:
+Mx) = f(P(a)), 1(A) = (P(A), H(elA) = f(P@IA))
+但三个概率本来就有:
+P(x) = PLD)PGel4)
+这暗示着 (zy) = fo) + f(y) FEMA 性质足够好 (可以求二阶导数) 情况下:
+5 of'(ey) = Sy)
+
+4 f"ay) +2yf' (ay) =0
+
+am, Sth) =o
+
+= f=Clnutc
+
+重新代入 f 性质, OC’ = 0.剩下的 C AUER, AEM A —1, Io T TEAS Ba. EE
+还给出了事件的信息量 (A) 与条件信息量 1(A|B) 两个概念的定义.根据定义,可见 4 取整个样本空间
+的信息量就是零.
+现在我们理解到信息量表示稀有程度,具体事件发生概率越小则信息量越大.那精又表示什么含义
+呢.它表示多样性.我们设想如果某一种元事件 zi 的可能性被发现还可以细分为 ril, ziz,…… tim 种子
+可能性. 那么根据此式所引入的入就会因此而增加,增量为:
+
+—P(a,;) In P(aij) — (—P(a,) In Pa)
+
+= a  P(e,;)n P(x) — S> — P(x) n Pas)
+
+oat
+
+= Play) © YO —P(aij|xi) In P(wijlei)
+气
+= P(x,)S(xi)
+
+一方面,等于细化这一元事件所增加的信息量的概率平均. 另一方面, 也等于事件炳与概率的乘积. 此处
+ENT BHT He:
+S(A) = SO =P(xi|A) In P(a|A)
+
+AEA
+
+TRONS PARE. TORCHES TAD A RAIA PE
+
+X=UA + ANA, =004 5)
+
+那么有:
+S(A) =   EPA )UU(A) + $(A))] = SULA‘ N+ Pa, )S(Ai)
+
+FYB AAAI ME PSE EAT, RHE A, LETC AE HY RL a OO HA,
+70                           高二物理竞赛

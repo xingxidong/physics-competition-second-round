@@ -1,0 +1,137 @@
+{
+  "chapters": {
+    "11": {
+      "manifest_sha256": "aae28b89fd6f078413adf2aa99dae6d1e808aec89e5cb68543a22971f3652e7b",
+      "artifacts": {
+        "chapter-11-sample": {
+          "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第11章_液体与固体的性质_含详解.pdf",
+          "sha256": "e28dd68ff28491047bb2d747a8b70ddb384ede2e0e93a222d30174a4477e92ad",
+          "pages": 32,
+          "status": "sample_reviewed"
+        },
+        "chapter-11-training-sample": {
+          "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第11章_液体与固体的性质_无解答.pdf",
+          "sha256": "ddba08337161cd635fa747df9e8bc764b0c9ec3f79bcfb684c506ef0827f4a02",
+          "pages": 5,
+          "status": "sample_reviewed"
+        }
+      }
+    },
+    "12": {
+      "manifest_sha256": "5e15017bc549651befee2c0bfe5492513035b2143ec144afc8ceb895c90acc76",
+      "artifacts": {
+        "chapter-12-sample": {
+          "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第12章_相与相变_含详解.pdf",
+          "sha256": "4bb6d5946661320eb89100fd609de8ab128407b3b2578a66ed1736ca3d3e0782",
+          "pages": 28,
+          "status": "sample_reviewed"
+        },
+        "chapter-12-training-sample": {
+          "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第12章_相与相变_无解答.pdf",
+          "sha256": "c6f9805d3edf256d5b531cd5a9444caa024e154102bc7c698d2385acf8e832c5",
+          "pages": 5,
+          "status": "sample_reviewed"
+        }
+      }
+    },
+    "13": {
+      "manifest_sha256": "cf1ae920d020da67674a8b4f014f60c249577677b0ece05117eaf77687203135",
+      "artifacts": {
+        "chapter-13-sample": {
+          "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第13章_统计物理_含详解.pdf",
+          "sha256": "ac7489b0bf83a5ea62be12734ffe888a3ca8ab9f70823028553a480625ad61af",
+          "pages": 31,
+          "status": "sample_reviewed"
+        },
+        "chapter-13-training-sample": {
+          "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第13章_统计物理_无解答.pdf",
+          "sha256": "4907a1ef1b41db8f19b8f661aa3e3740a305befdeec3936b1b8ae8e7fe854f3f",
+          "pages": 4,
+          "status": "sample_reviewed"
+        }
+      }
+    },
+    "14": {
+      "manifest_sha256": "a305c99854663deaffd7c40274c9b945cd48da541df483f495986e5eea6d2692",
+      "artifacts": {
+        "chapter-14-sample": {
+          "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第14章_静电场_含详解.pdf",
+          "sha256": "d8e8518f4959d8a751b72f872659dd3b2395002811befb0facf08a656b59373d",
+          "pages": 48,
+          "figures": 41,
+          "status": "sample_reviewed"
+        },
+        "chapter-14-training-sample": {
+          "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第14章_静电场_无解答.pdf",
+          "sha256": "48d7ebb4563d2c4efa104fa370d2f5742118a5a12fc1a6467d90b73d6e716dc3",
+          "pages": 6,
+          "figures": 8,
+          "status": "sample_reviewed"
+        }
+      }
+    }
+  },
+  "unaffected_09_10": {
+    "9": {
+      "manifest_sha256": "bee5e089d4a688df4f00b3bd2517ca4cc1812d889b6779ab81e4dd8d82cedb11",
+      "artifacts": {
+        "chapter-09-sample": {
+          "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第09章_热力学第一定律_含详解.pdf",
+          "sha256": "f1d7dd4eb93bbdb7ed72c522e68c619f3fd0ac0510c9cf2cb7be88fa2c0ffd3d",
+          "pages": 38,
+          "status": "sample_reviewed"
+        },
+        "chapter-09-training-sample": {
+          "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第09章_热力学第一定律_无解答.pdf",
+          "sha256": "72899ad71eb2ff36df578294a594e3c70751eaaa115552918a3e546ca399d4e4",
+          "pages": 6,
+          "status": "sample_reviewed"
+        }
+      },
+      "inputs": {
+        "chapters/ch09-applications.tex": "4f8c72757a7c4864fcabc2d6bc8efd664ec3045c1f4992e77883925c4ac5a163",
+        "chapters/ch09-diagrams.tex": "81496b25e0e4451a6612d9fb297b129ac39d025ca2be8a4e83b8a7f7b29c8ccc",
+        "chapters/ch09-equilibrium.tex": "80ff0558e47551db04748e84e3b9c99e69d4b794f279ebf9897ed1770e0e87f0",
+        "chapters/ch09-examples.tex": "0bfa56fd1859dac9694e4169f3bf6cc3d6564a03bde54f54e81b6e61b9b266e5",
+        "chapters/ch09-first-law.tex": "a481c2cba28e0df24a6db45fcd48b940f0f199edabb423d2ff8c498360de6aac",
+        "chapters/ch09-ideal-gas.tex": "7c2afe6338a99760502c3408a43dc3847b9e8237b7fd16eb2b68285efb00b300",
+        "chapters/ch09-open-system.tex": "729c6f61debcd43e6ac59c97abbe231438b53f373ba8e879e671648b22c19402",
+        "chapters/ch09-practice.tex": "3e31443a6c52e066a632987168a67e93d827650111f0c13ad8d9e888dc93aad8",
+        "chapters/ch09-solutions.tex": "e73d132e2491433a7742d651c68f9b412d9aa75792a05cf3afa89ce8e83bf47b",
+        "chapters/ch09.tex": "bc6d605ffc803aca855bb5a19f1fb79a19e56a08885ac525929de4baf5050db8"
+      }
+    },
+    "10": {
+      "manifest_sha256": "f559260334aa10bd7ba9c7028bb071c16f521c4557a4717113a6fcd7f8bec399",
+      "artifacts": {
+        "chapter-10-sample": {
+          "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第10章_热力学第二定律_含详解.pdf",
+          "sha256": "ca7489f37c54b56866211b2cd49c841f330b4969d9a7724a36a1e3f49f5054a5",
+          "pages": 49,
+          "status": "sample_reviewed"
+        },
+        "chapter-10-training-sample": {
+          "path": "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第10章_热力学第二定律_无解答.pdf",
+          "sha256": "34be1f05d3a7d83c13caddc8f49e706527cb523eb954b37e2690d23a922de09e",
+          "pages": 6,
+          "status": "sample_reviewed"
+        }
+      },
+      "inputs": {
+        "chapters/ch10-cycles.tex": "aeaa505ad0db6dbcdc7d418b8ef98c3f23e2d9a6e5a08d1fbf5a0920ba6157f3",
+        "chapters/ch10-diagrams.tex": "01595de3bc2eaa727158c9736a5955d16dc676f21771fbf6ab8421ae7b072ebd",
+        "chapters/ch10-entropy-calculation.tex": "3ae40b2239f94eeb3766921c00cf7ffb46d169bc2f4c435cfa5e88ca0740975a",
+        "chapters/ch10-entropy.tex": "30c554db5150622f08b079cc83ed890a60f42314f00d796c6949e28c26ced798",
+        "chapters/ch10-examples.tex": "0e6d62329b3fb89eef707fe1e66e38b767b39974b9f0748c9651ba3e01363bc2",
+        "chapters/ch10-potentials.tex": "46ea97b533763c65ad478b2d664dc197b0e7dd2ed2d9ff608cc8468b75d594f1",
+        "chapters/ch10-practice.tex": "6f8e79daf3a46073dde469214ae5f76e56c1a71cf2578265733cdcdee8513c96",
+        "chapters/ch10-second-law.tex": "daeaa077f678448ca6347fbb50d4115e36584ac6e2000d65e1c345b726876a99",
+        "chapters/ch10-solutions.tex": "0bb66fb434e2bc578c905aa4e8d5e36dc36e57647d02e1bb7708fb86bf990b53",
+        "chapters/ch10-transport.tex": "bc8a19d2c42abce99b97cdf857e359f876daf18c05a9559e3e9aed82183c401a",
+        "chapters/ch10.tex": "4bce7b267003c951cdd0853662fd10e41535a3eb20da5d7dc9ad7193f1ed1c90"
+      }
+    }
+  },
+  "chapter_status_sha256": "eddd156f659e915e7eb56ddd12b6e3c3448cfa0e41cf9cfc1472b792faef04bc",
+  "style_sha256": "4b402b0aac0e9a5897146852243d667394b72f2523ed3a70303ceb3725a1b814"
+}

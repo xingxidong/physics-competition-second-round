@@ -1,0 +1,34 @@
+\ifdefined\rTwoExercisesOnly\clearpage\else\Espace{12\baselineskip}\fi
+\begin{practicebox}{B｜为何没有TE$_{00}$传播模}
+在单连通矩形理想金属波导中证明不存在频率$\omega\ne0$的TE$_{00}$模。
+同时解释为什么$k_c=0$不能直接代入含$1/k_c^2$的场恢复公式。
+\Efig{p11q}{
+\draw[thick](0,0)rectangle(3.8,2);
+\node at(1.9,1){$H_z=$截面常数？};
+\draw[->,DeepBlue](3.8,.6)--(3.8,1.4);
+\node[right]at(4.4,1){周界$E_t=0$};
+}{零阶余弦给常数纵向场，但还必须满足完整麦克斯韦方程。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+图\ref{h4:fig:p11q}若有TE$_{00}$，$H_z$在截面上为常数。
+对法拉第方程的$z$分量作截面积分：
+$\oint_{\partial S}E_t\cdot\dd l
+=\ii\omega\mu_0\int_SH_z\dd S=\ii\omega\mu_0abH_z$。
+金属壁切向电场为零，$\omega\ne0$便给$H_z=0$。
+TE还规定$E_z=0$，所以可能剩下的只能是横电磁型。
+\Efig{p11s}{
+\node[draw](a)at(0,0){截面周界$\Phi=$同一常数};
+\draw[->](a)--(3.5,0)node[right]{$\Delta_t\Phi=0\Rightarrow E_t=0$};
+\node[below]at(2,-.8){单个连通金属边界没有TEM电压差};
+}{解图：去掉纵向场后，单连通空心波导也不支持非零TEM场。}
+对图\ref{h4:fig:p11s}中的剩余场，
+$\nabla_t\times E_t=0,\nabla_t\cdot E_t=0$，
+可令$E_t=-\nabla_t\Phi$，金属边界整圈为同一常数。
+唯一性给$\Phi$常数，故$E_t=0$，其余场随之为零。
+同轴双导体有两个独立边界电势，可支持TEM，此处的单连通条件不可删。
+当$\omega=0$可存在静态轴向磁场，但不属于传播TE$_{00}$。
+含$1/k_c^2$的公式推导已假定$k_c\ne0$，不能用发散代替上述证明。
+\end{solution}
+\fi
+

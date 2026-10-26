@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-26",
+  "scope": "本章全部讲义与无解答训练，不是抽查。",
+  "method": "本轮通读知识讲解、全部题目与解答，逐图逐页目视；原题干及分问完整保留；独立符号、数值与几何检查已重跑。最终图注锚点更新以已审页面为基准逐页比较，全部17个非图注变动页另行目视。",
+  "editorial_decision": "补齐运动学题图与解答图，统一最近距离垂足、右手坐标和椭圆加速度；补首次相交证明，操作清单并入连续讲解。",
+  "pdfs": {
+    "lecture": {
+      "pages": 76,
+      "figures": 82,
+      "sha256": "4f309745dbef88b4a320cf904ab01f3b84bb6a1faef997b8fe2b689982f7d8fa"
+    },
+    "training": {
+      "pages": 11,
+      "figures": 24,
+      "sha256": "e8c6b4cf2a4057dd829d5ba42b27de59ad406f2c19bbcef29791b991e3021f2f"
+    }
+  },
+  "evidence_sha256": {
+    "reviews/fullbook-figure-solution-20261024/01/pdf_checks.json": "6192262c76baf78c5ac0dacd7f8cff794bf6c985fece13dbe143a4e559791a50",
+    "reviews/fullbook-figure-solution-20261024/ch01-ch02-independent-checks.json": "4988d34e0f3f37bc8db3c25885041407c951a5556a3bdadd06278b5c071e2008",
+    "reviews/fullbook-figure-solution-20261024/inventory.json": "0029fdeb53acabd8b6cfd66fcb839de12768a2bbbe27f03311792ec188886228",
+    "reviews/fullbook-figure-solution-20261024/WORKING.md": "7be2e0748feb458e8e812f40aa66313988e77364176e63e92d5af03c2d8391ab",
+    "reviews/fullbook-figure-solution-20261024/01/render/lecture-figures-01.jpg": "8ea46ea7f7b3b32747aa2973f1e536cd067186f7b8f2e6baa8b6421e2940697b",
+    "reviews/fullbook-figure-solution-20261024/01/render/lecture-figures-02.jpg": "88e52eb1275b775dc74301996e135dc36717c5460ffa4dcfd8e9a392db6a8f0b",
+    "reviews/fullbook-figure-solution-20261024/01/render/lecture-figures-03.jpg": "30c455ebf4e38c760263d6907fe5ebd5d06c1c1bfb5b789d03f153fa485097f6",
+    "reviews/fullbook-figure-solution-20261024/01/render/lecture-figures-04.jpg": "745898fae706b0f106574464c6200a085b9a8c9f35a0219300200707fac4b3d4",
+    "reviews/fullbook-figure-solution-20261024/01/render/lecture-figures-05.jpg": "01530789af187646cc12541daf104cc984c28943b885524d8b988c6f1d373e96",
+    "reviews/fullbook-figure-solution-20261024/01/render/lecture-figures-06.jpg": "71d69891bada5c0ea34a214d985af7991eebe07f2eb0c164d504898712a73846",
+    "reviews/fullbook-figure-solution-20261024/01/render/lecture-figures-07.jpg": "df678d61e7effbd375f16abb9939a290c78ab4bc6959aa4787f5dc8e3fdffcee",
+    "reviews/fullbook-figure-solution-20261024/01/render/lecture-pages-01.jpg": "bf08abdcf58bf85948f6a02dcc21c5959a1cde548efc6930e680af5e9027daa4",
+    "reviews/fullbook-figure-solution-20261024/01/render/lecture-pages-02.jpg": "3a74b2523d214f7676a853f6e82d27484a1545c7558af847b7c736680504f20a",
+    "reviews/fullbook-figure-solution-20261024/01/render/lecture-pages-03.jpg": "ad63b24d6d7ffa939f70a6ba5e208878aed9e0d7b4bf076efb7afffd220d8c4f",
+    "reviews/fullbook-figure-solution-20261024/01/render/lecture-pages-04.jpg": "98dd532096e5a64321297f8d400dddd1074c04f49d26aef5455b42cfea2f0c19",
+    "reviews/fullbook-figure-solution-20261024/01/render/lecture-pages-05.jpg": "40c450869bcc4edf593d818495c2ee362087a7462b7f6b4449d0efe634d8cd5f",
+    "reviews/fullbook-figure-solution-20261024/01/render/lecture-pages-06.jpg": "ade762d055c9ec22f2895cdab8926bd8209bda6405c90ac1c1e70b282d50330d",
+    "reviews/fullbook-figure-solution-20261024/01/render/lecture-pages-07.jpg": "49c24aafdb398066d0914c546986076251a05cd7a003213d2ae7ac2039a331f5",
+    "reviews/fullbook-figure-solution-20261024/01/render/lecture-pages-08.jpg": "87a6496d3a24c41ebf2e1b806a029a49c32dd36a786d09a280a7fddb3a567061",
+    "reviews/fullbook-figure-solution-20261024/01/render/lecture-pages-09.jpg": "10670633df90abd6a9d981301eac2dd3ea750ddc6fd9c6b8ae454f944931a480",
+    "reviews/fullbook-figure-solution-20261024/01/render/lecture-pages-10.jpg": "c4b9e4b0e5abbefb2606521bd2cad709dea11cc8968d10f75ec85f1c4174a6a0",
+    "reviews/fullbook-figure-solution-20261024/01/render/training-pages-01.jpg": "cadf04aec58d5eddf543be485a1296c46f53dce50fcccb4484a133abe1f3f77d",
+    "reviews/fullbook-figure-solution-20261024/01/render/training-pages-02.jpg": "9f11b9dafa5cd79d481507354a80a6b6e0b5f2c2207242ee68dab022559403d4",
+    "reviews/fullbook-figure-solution-20261024/01-07-caption-continuity.json": "bfd715ff3961be7b0b72f307b466b86df22133d30cebac746ade67625dbd7cce"
+  },
+  "checked": [
+    "图、题设、变量、方向、边界和结论一致",
+    "每题题图及解答内图均有实质关联",
+    "解答补足代数、积分、选根和适用边界",
+    "知识讲解按物理原因和推导连贯展开",
+    "图注、标签、公式及题框无可见挤压或重叠",
+    "无空白页，标题与后续推导衔接"
+  ],
+  "unresolved_findings": []
+}

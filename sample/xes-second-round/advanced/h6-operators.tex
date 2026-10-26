@@ -1,0 +1,48 @@
+\section{算符、连续谱与定义域}
+\subsection{有限矩阵的伴随与共同本征基}
+线性算符满足$A(\lambda\psi+\mu\phi)=\lambda A\psi+\mu A\phi$。
+其伴随由$\langle A\psi|\phi\rangle=\langle\psi|A^\dagger\phi\rangle$确定；
+正交归一基中$A^\dagger=(A^*)^{\rm T}$。自伴矩阵满足$A=A^\dagger$，本征值为实数：
+若$A|a\rangle=a|a\rangle$，则
+$a\langle a|a\rangle=\langle a|A|a\rangle=a^*\langle a|a\rangle$。
+同理$(a-b)\langle b|a\rangle=0$，不同本征值的本征矢正交。
+\Qfig{t12}{
+\draw[fill=PaleBlue](-1,-.5)rectangle(3,1.8);
+\draw[->](0,0)--(1.5,.7)node[right]{$B|a\rangle$};
+\draw[->](0,0)--(.7,1)node[above]{$|a\rangle$};
+\node at(4.8,.3){$A=aI$子空间};
+}{对易的$B$把$A$的每个本征子空间映回自身，在子空间内继续对角化。}
+有限维自伴$A,B$若$[A,B]=0$，则$A(B|a\rangle)=aB|a\rangle$。
+按图\ref{h6:fig:t12}在每个简并子空间内对角化$B$，即可得到共同正交本征基。
+若一组可观测量的共同本征值仍不能唯一标记态，就需补充能区分简并的可观测量。
+无限维情形还要处理定义域及谱投影的强对易性，不能仅凭形式微分算符的对易子为零直接套结论。
+
+\subsection{位置与动量本征态为何不能当普通归一化向量}
+在$L^2(\mathbb R)$中，$\langle x|\psi\rangle=\psi(x)$，
+$\langle x|x'\rangle=\delta(x-x')$、$\int|x\rangle\langle x|\,\dd x=I$为广义谱表示。
+取
+\[
+ \langle x|p\rangle=\frac{e^{ipx/\hbar}}{\sqrt{2\pi\hbar}},
+ \quad \widetilde\psi(p)=\int_{\mathbb R}
+ \frac{e^{-ipx/\hbar}}{\sqrt{2\pi\hbar}}\psi(x)\,\dd x ,
+ \quad \|\psi\|^2=\int|\widetilde\psi|^2\,\dd p .
+\]
+于是$(X\psi)(x)=x\psi(x)$、$(P\psi)(x)=-i\hbar\psi'(x)$。
+位置与动量本征态均不属于$L^2$；$\delta$是分布，不能把$\delta(0)$当有限归一化常数。
+形式$|x\rangle\langle x|$是谱密度，真正有限区间的投影是
+$E_{[a,b]}=\int_a^b|x\rangle\langle x|\,\dd x$，作用为$\mathbf1_{[a,b]}\psi$。
+\Qfig{t13}{
+\draw[->](-.5,0)--(5.8,0)node[right]{$x$};
+\fill[PaleBlue](1,0)rectangle(3.5,1.4);
+\draw[DeepBlue]plot[domain=0:5,samples=60](\x,{exp(-(\x-2.5)^2/2)});
+\draw[DeepBlue,very thick]plot[domain=1:3.5,samples=40](\x,{exp(-(\x-2.5)^2/2)});
+\node[below]at(1,0){$a$};\node[below]at(3.5,0){$b$};\node at(4.7,1.3){$E_{[a,b]}$};
+}{区间测量保留该区间内的波函数；单个精确位置在连续分布下概率为零。}
+自伴性既包括微分表达式，也包括定义域。
+分部积分的边界项消失只先证明对称性；还须检验$D(A)=D(A^\dagger)$。
+例如有限区间动量取两端都为零的边界时对称而不自伴，训练12具体说明这一差别。
+在$\mathbb R$的适当自伴域上，平移
+$(U(a)\psi)(x)=\psi(x-a)=e^{-iaP/\hbar}\psi(x)$为幺正算符。
+若定义$T_\epsilon\psi(x)=\psi(x+\epsilon)$，则$T_\epsilon=U(-\epsilon)$，
+$T_\epsilon^\dagger=T_{-\epsilon}$。平移保持范数，但通常不是自伴可观测量。
+

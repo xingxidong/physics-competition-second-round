@@ -1,0 +1,44 @@
+\Mspace{11\baselineskip}
+\begin{practicebox}{C｜切比雪夫谱与归一化}
+考虑
+$(1-x^2)y''-xy'+\lambda y=0$，$-1<x<1$。
+取端点自然条件$\sqrt{1-x^2}\,y'\to0$，
+求本征值及次数$0$至$4$的标准正交多项式。
+\Mfig{p05q}{
+\draw[->](0,0)--(5,0)node[right]{$\theta$};
+\draw[DeepBlue,thick](.2,0)--(4.5,0);
+\node[below]at(.2,0){$0\ (x=1)$};\node[below]at(4.5,0){$\pi\ (x=-1)$};
+\node[above]at(2.4,.5){$x=\cos\theta$};
+}{变量代换把奇端点区间变成余弦模态区间。}
+\end{practicebox}
+\ifdefined\rTwoExercisesOnly\else
+\begin{solution}
+令$U(\theta)=y(\cos\theta)$。图\ref{h3:fig:p05q}中
+$y'=-U'/\sin\theta$，再求导得
+$y''=U''/\sin^2\theta-U'\cos\theta/\sin^3\theta$。
+于是$(1-x^2)y''-xy'=U''$，方程成为$U''+\lambda U=0$，
+自然边界变为$U'(0)=U'(\pi)=0$。
+$\lambda<0$的双曲函数解在两端导数同时为零只能是零解；
+$\lambda=0$给常数；$\lambda>0$给$U=A\cos(\sqrt\lambda\theta)$且
+$\sin(\sqrt\lambda\pi)=0$。所以$\lambda_n=n^2$，
+$T_n(x)=\cos(n\arccos x)$。
+权函数为$w=(1-x^2)^{-1/2}$，因为$w\dd x=-\dd\theta$。
+\Mfig{p05s}{
+\draw[->](0,0)--(4.6,0)node[right]{$\theta$};
+\draw[DeepBlue,thick,domain=0:4,samples=80]plot({\x},{.7*cos(90*\x)});
+\node[below]at(0,-.8){$0$};\node[below]at(4,-.8){$\pi$};
+\node[above]at(2,1){$T_2(\cos\theta)=\cos2\theta$};
+}{解图：整数余弦在端点有零斜率，确定离散本征值。}
+由图\ref{h3:fig:p05s}对应的余弦正交性，
+$\|T_0\|_w^2=\pi$，$\|T_n\|_w^2=\pi/2\ (n\ge1)$。
+所求为
+\[
+ e_0=\frac1{\sqrt\pi},\quad
+ (e_1,e_2,e_3,e_4)=\sqrt{\frac2\pi}
+ (x,\ 2x^2-1,\ 4x^3-3x,\ 8x^4-8x^2+1).
+\]
+只要求$y$在端点有界不能确定这个谱，因为$\sin(\nu\theta)$也有界。
+真正排除它的是题中的端点条件；奇端点问题必须把这一选择写清楚。
+\end{solution}
+\fi
+

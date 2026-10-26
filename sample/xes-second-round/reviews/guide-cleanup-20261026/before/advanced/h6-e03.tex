@@ -1,0 +1,72 @@
+\Qspace{19\baselineskip}
+\begin{examplebox}{椭圆电流筒变成圆筒后的表面源}
+$S_0$中沿$z$无限长的薄筒截面$x_0=a\cos\theta,y_0=b\sin\theta$，$a>b$。
+表面有静止的$-\sigma_0$电荷和沿逆时针方向以恒定速率$u$运动的$+\sigma_0$电荷，
+两密度均以$S_0$筒面面积计，故总电荷为零，切向面电流大小$K_0=\sigma_0u$。
+(1)求使筒在另一惯性系中截面为圆的相对速率。(2)求该系总面电荷与面电流。
+(3)不直接套场变换，求筒内外场。取该系中筒沿$+x$移动。
+\Qfig{e03q}{
+\draw[DeepBlue,thick](0,0)ellipse(2 and 1.1);
+\draw[dashed](-2.4,0)--(2.4,0);\draw[dashed](0,-1.4)--(0,1.4);
+\draw[->](2,0)arc(0:50:2 and 1.1);
+\node at(-1,.6){$K_0$};\node[below]at(2,0){$a$};\node[right]at(0,1.1){$b$};
+\draw[->](3,0)--(4,0)node[midway,above]{$v$};\draw(5,0)circle(1.1);
+}{椭圆两轴沿boost方向和垂直方向；圆筒仍在平移。}
+\end{examplebox}
+\begin{solution}
+图\ref{h6:fig:e03q}中横向长度不变，纵向缩短，要求$a/\gamma=b$，
+因此$\gamma=a/b$、$v=c\sqrt{1-b^2/a^2}$。
+圆截面的半径为$b$，相对移动中心仍用同一参数$\theta$。
+原筒切向单位矢量为
+\[
+ t_0=\frac{(-a\sin\theta,b\cos\theta)}{\ell_0},\qquad
+ \ell_0=\sqrt{a^2\sin^2\theta+b^2\cos^2\theta}.
+\]
+
+总四电流在$S_0$为零电荷、空间源$K_0t_0$乘面$\delta$分布。
+换到筒沿$+v e_x$运动的系时，
+$\rho=\gamma vj_{0x}/c^2$、$j_x=\gamma j_{0x}$、$j_y=j_{0y}$。
+为求面分布的因子，用
+$f=x_0^2/a^2+y_0^2/b^2-1$表示筒面，
+静止系面源为$K_0t_0\,\delta(f)|\nabla_0 f|$。
+移动系取$x_0=\gamma(x-vt),y_0=y$，且$a=\gamma b$，
+故$f=[(x-vt)^2+y^2]/b^2-1$，圆面上$|\nabla f|=2/b$。
+原椭圆上$|\nabla_0f|=2\ell_0/(ab)$，
+所以$\delta(f)|\nabla_0f|=(\ell_0/a)\delta_{\text{圆面}}$。
+变换四电流后再乘这个因子，才得到以新面面积定义的系数：
+\[
+ \boxed{\sigma=-\frac{\gamma vK_0}{c^2}\sin\theta,\qquad
+ K=K_0\left(-\gamma\sin\theta\,e_x+\frac{\cos\theta}{\gamma}e_y\right)} .
+\]
+因子也可由同一$\theta$条带的面积比
+$dS_0/dS=\ell_0/b$及同时性修正推得。
+注意总$K$并不处处沿圆周：减去面电荷的平移流$\sigma v e_x$后，
+$K_{\rm rel}=(K_0/\gamma)e_\theta$才是相对筒面的环流。
+其法向分量恰满足$K\cdot n=\sigma v\cos\theta$，与移动面电荷的连续性相符。
+
+\Qfig{e03s}{
+\draw[thick](0,0)circle(1.3);
+\draw[->](0,-.8)--(0,.8)node[above]{$E_{\rm in}$};
+\node at(.6,0){$\odot B_{\rm in}$};
+\draw[->](1.02,.8)--(1.8,1.4)node[right]{$n$};
+\draw[->,DeepBlue](1.02,.8)--(.4,1.5)node[above]{$K_{\rm rel}$};
+\draw[->](2.5,-.7)--(3.7,-.7)node[right]{$v$};
+\node at(-2,0){外场为零};
+}{解图：移动边界的Ampère条件含位移电流；$K_{\rm rel}$与总$K$不同。}
+在$S_0$，无限长环向面电流给$B_0=\mu_0K_0 e_z$（筒内）、外场零。
+求移动系的均匀内场，可用图\ref{h6:fig:e03s}边界条件验证唯一的无外加场解。
+Gauss定律给$\sigma=\varepsilon_0n\cdot(E_{\rm out}-E_{\rm in})$，
+于是$E_{\rm in}=\gamma vB_0e_y$。
+因边界移动，$E=E_{\rm in}\Theta(\text{内})$的时间导数有面$\delta$项，
+Ampère定律相应成为
+\[
+ n\times(B_{\rm out}-B_{\rm in})
+ =\mu_0K+\frac{v_n}{c^2}E_{\rm in},\qquad v_n=v\cos\theta .
+\]
+把$K$、$E_{\rm in}$代入，$x$分量和$y$分量一致给
+$B_{\rm in}=\gamma B_0e_z$。外部$E=B=0$，移动Faraday条件也成立：
+$n\times E_{\rm in}=v_nB_{\rm in}$。
+若漏掉位移电流，两分量会给出彼此矛盾的磁场。
+此例说明几何收缩、面源及移动边界必须同时处理。
+\end{solution}
+

@@ -1,0 +1,81 @@
+\Mspace{12\baselineskip}
+\begin{examplebox}{径向函数的梯度、海森矩阵与原点奇性}
+在三维直角坐标中$r=(x_ix_i)^{1/2}$、$\vect r=x_i\vect e_i$。
+对$r>0$依次求以下导数：
+\[
+ \nabla x_i,\quad\nabla r^2,\quad\nabla r,\quad\nabla\vect r,\quad
+ \nabla(1/r),\quad\nabla(\vect r/r^3),\quad\nabla\nabla r^\nu.
+\]
+从结果求$\Delta r^\nu$，并说明$\Delta(1/r)$在全空间的含义。
+梯度张量采用$(\nabla F)_{ij}=\partial_iF_j$。
+\Mfig{e04q}{
+\draw(0,0)circle(1.2);\draw[->](0,0)--(1,.65)node[midway,above left]{$r$};
+\fill(1,.65)circle(2pt)node[above right]{$P$};
+\draw[dashed](1,0)--(1,.65);\draw[->](-.2,0)--(2,0)node[right]{$x_1$};
+\draw[->](0,-.2)--(0,1.7)node[above]{$x_2$};
+\node[align=left]at(4.5,.8){$\hat r_i=x_i/r$\\标量梯度是矢量\\矢量梯度保留两个指标};
+}{先区分$r$与$\vect r$，图中以一个截面表示三维球面。}
+\end{examplebox}
+\begin{solution}
+图\ref{h3:fig:e04q}中$r>0$，对$r^2=x_jx_j$求导得到
+$2r\partial_i r=2x_i$。
+因此前五项分别是
+\[
+ \nabla x_i=\vect e_i,\quad \nabla r^2=2\vect r,\quad
+ \nabla r=\frac{\vect r}{r},\quad
+ (\nabla\vect r)_{ij}=\delta_{ij},\quad
+ \nabla\frac1r=-\frac{\vect r}{r^3}.
+\]
+$\nabla\vect r$不是3；只有再取迹$\nabla\cdot\vect r$才得到3。
+矢量$\vect r/r^3$的梯度逐分量应用乘法法则：
+\[
+ \partial_i\left(\frac{x_j}{r^3}\right)
+ =\frac{\delta_{ij}}{r^3}-\frac{3x_ix_j}{r^5}.
+\]
+取迹得$3/r^3-3(x_ix_i)/r^5=0$。
+一般幂先有$\partial_jr^\nu=\nu r^{\nu-1}(x_j/r)=\nu r^{\nu-2}x_j$，
+再求导得
+$\partial_i(\nu r^{\nu-2}x_j)=
+\nu(\nu-2)r^{\nu-3}(x_i/r)x_j+\nu r^{\nu-2}\delta_{ij}$。
+因此海森矩阵和它的迹为
+\[
+ H_{ij}=\partial_i\partial_jr^\nu
+ =\nu r^{\nu-2}\delta_{ij}
+ +\nu(\nu-2)r^{\nu-4}x_ix_j,
+ \qquad
+ \Delta r^\nu=\nu(\nu+1)r^{\nu-2}.
+\]
+\Mfig{e04s1}{
+\draw(0,0)circle(1);
+\foreach \a in{0,45,...,315}{\draw[->,DeepBlue](\a:.65)--(\a:1.35);}
+\draw[->](0,0)--(.7,.7)node[midway,left]{$\epsilon$};
+\node[align=left]at(4.5,.7){$F=\vect r/r^3$\\球面通量$4\pi$\\球外散度为零};
+}{解图一：每个包住原点的球面都携带相同的总通量。}
+图\ref{h3:fig:e04s1}中$F\cdot n=1/\epsilon^2$，
+乘球面积$4\pi\epsilon^2$得到通量$4\pi$，与球半径无关。
+所以不能把球外散度零外推为全空间散度零。
+对光滑紧支集测试函数$\varphi$，在挖去小球的区域上分部积分，
+内边界法向指向球心，令$\epsilon\to0$后边界贡献给$4\pi\varphi(0)$。
+因此分布意义下
+\[
+ \nabla\cdot\frac{\vect r}{r^3}=4\pi\delta^{(3)}(\vect r),
+ \qquad \Delta\frac1r=-4\pi\delta^{(3)}(\vect r).
+\]
+第二式与$\nabla(1/r)=-F$一致。
+若只研究不含原点的区域，则恢复普通的$\Delta(1/r)=0$。
+
+\Mfig{e04s2}{
+\draw[->](0,0)--(2,0)node[right]{$\hat r$};
+\draw[->,DeepBlue](1,0)--(1,1.4)node[above]{$t\perp\hat r$};
+\fill(0,0)circle(2pt);
+\node[align=left]at(5.2,.8){径向本征值：$\nu(\nu-1)r^{\nu-2}$\\两个横向本征值：$\nu r^{\nu-2}$};
+}{解图二：海森矩阵沿径向与横向的响应不同。}
+图\ref{h3:fig:e04s2}把海森矩阵写成
+$H=\nu r^{\nu-2}[I+(\nu-2)\hat r\hat r^{\mathsf T}]$，
+即可读出三个本征值及其和。
+$\nu=2$给$H=2I,\Delta r^2=6$；
+$\nu=1$给径向曲率0、两个横向曲率$1/r$；
+$\nu=-1$的迹在$r>0$为零，正好与奇点分析兼容。
+其他负幂若需延拓到原点，也必须另检查局部可积性与分布定义。
+\end{solution}
+

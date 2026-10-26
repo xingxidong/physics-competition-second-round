@@ -1,0 +1,83 @@
+Rae REBT                                                                                         3.1 FA LTR TH
+
+某种原子形成晶体时, 电子从最低的能带开始填充,内层电子填满了较低的那些能带,它们不参与导
+电,对应于原子实电子和在晶体共价键键合的价电子.最外层电子较少的原子,形成晶体时最后填充的那
+个能带没有填满,或者虽然填满但与下一个能带在能量区间上重合而能够导电. 称为导体(conductor). 对应
+的元素也就显示出明显的金属性.而若原子外层电子数目多,则很有可能电子恰好填满一个能带后隔着
+一个能阶与空的上方能带相望,则所有态都稳定不变, 材料所有电子都是束缚电子,最后填充的那个满带称
+为价带(valence band), 代表原子间成共价键的价电子所在的能带.而上方的那个空带称为导带(conduction
+gap).意为一旦这个带中存在电子则会大大改善其导电性能. 此时元素体现出非金属性, 一般形成的都是绝
+缘体(insulator).而在金属性元素与非金属元素分界处则存在很多的类金属Imetalloid), 它们形成的晶体
+虽然与绝缘体一样,在最低能量时恰好把价带排满, 而隔着一个带隙与空的导带相望.但带阶很小 (小于
+4eV), 导致常温的热激发和挫杂, 抑或是光照激发都将在导带中激发大量载流子而具有可观的导电性能.这
+
+些材料称为半导体(semiconductor).
+conduction
+band
+|        OV erlap [EO — |                                                     F‘ermi leveloo       band
+gap
+
+conductor                    semiconductor                     dielectric
+
+electron energ)
+
+图 3.3: 能带与导电性
+
+W metals
+
+© nonmentals
+Bi metalloids
+
+wo nN
+图国
+
+Zolvo    P=  iD Sinn
+br        u
+©  cn  [  一|之二|工
+国图图国国国
+
+oo   Cn   w                 =
+ommn   w   NO   =o
+
+63 | 6                   66
+=        Gd                Dy
+94 | 95 | 96 | 97 | 98
+Pu | Am | Cm | Bk } Cf
+
+3.4: 金属, 类金属与非金属元素
+
+国
+c=
+
+65
+Tb
+
+ojr a
+国国
+mt hn o
+国国
+Z=sino
+ESE
+Zsixn
+国医
+
+o
+
+@
+
+一
+二
+
+ia
+
+那么能带论如何给出电导率的计算公式? 仍然是:
+
+72627
+
+m
+5E-T+RAFBARMAET— A, MERE m 不再是电子的裸质量(bare mass),而是由于与周期
+
+4思考:所是否具有人金属性? 参考https://en.wikipedia.org/wiki/Metallic_hydrogen.
+
+高二物理竞赛                                                                     57
+

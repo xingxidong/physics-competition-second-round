@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "chapter20_question_solution_retention": [
+    {
+      "file": "ch20-examples.tex",
+      "environment": "examplebox",
+      "blocks": 10,
+      "original_prose_and_math_retained": true
+    },
+    {
+      "file": "ch20-practice.tex",
+      "environment": "practicebox",
+      "blocks": 24,
+      "original_prose_and_math_retained": true
+    },
+    {
+      "file": "ch20-examples.tex",
+      "environment": "solution",
+      "blocks": 10,
+      "original_prose_and_math_retained": true
+    },
+    {
+      "file": "ch20-solutions.tex",
+      "environment": "solution",
+      "blocks": 24,
+      "original_prose_and_math_retained": true
+    }
+  ],
+  "chapter21_unchanged_files": [
+    "ch21-interpretation.tex",
+    "ch21-practice.tex",
+    "ch21-diagrams.tex",
+    "ch21.tex",
+    "ch21-interface.tex",
+    "ch21-waves.tex",
+    "ch21-solutions.tex"
+  ],
+  "chapter21_previous_display_equations_retained": true,
+  "historical_source_mappings": [
+    {
+      "chapter": 20,
+      "source_audit": "reviews/ch20-expanded-20261013/source_audit.json",
+      "audit_sha256": "adea98b7f11ef03b5b6df22f71f297592cf0bd7488f7d0ef480bd202ad43fe1c",
+      "primary_pdf_unchanged": true
+    },
+    {
+      "chapter": 21,
+      "source_audit": "reviews/ch21-expanded-20261021/source_audit.json",
+      "audit_sha256": "62d3b46c7890634e2f57296c3a884c2eeb848ad24dbb9491771f043eadb0656d",
+      "primary_pdf_unchanged": true
+    }
+  ],
+  "scope": "本轮保留已完成的源页映射，核对源PDF指纹和本次编辑的保留范围；不把历史逐页审阅表述为本轮重新翻阅全部原件。"
+}

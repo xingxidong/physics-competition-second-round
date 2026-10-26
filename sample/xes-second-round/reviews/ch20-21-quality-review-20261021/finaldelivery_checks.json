@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "completed_on": "2026-10-21",
+  "physics_checks": 179,
+  "pdf_count": 4,
+  "total_pdf_pages": 101,
+  "source_packages": 2,
+  "outputs_sha256": {
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第20章_交流电_含详解.pdf": "f46e76ccde13ee5df85456486a0129650a8fabcff1b36899c63f5126af2ee5c5",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第20章_交流电_无解答.pdf": "e1ebcd6fc4d325e62d08f4299f8be724910919c2e3d36e2be48b45f532ca8325",
+    "output/pdf/二轮/审阅样章/第20章_可编辑TeX与TikZ源码.zip": "5124f89523ff2f3534e01b97e631df17c16e5e5ab5e87941acc06fe2e666c566",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮讲义_第21章_光波与光线_含详解.pdf": "b09f63535df5cd81377f752feedb95a00b05b312e48495eb383b2019cb0aab11",
+    "output/pdf/二轮/审阅样章/高中物理竞赛二轮训练_第21章_光波与光线_无解答.pdf": "f2c069940a9f3ee78cfc4136322bf3d0fd38fe454ac0a11244403f1660c0f5ce",
+    "output/pdf/二轮/审阅样章/第21章_可编辑TeX与TikZ源码.zip": "b9cc3bc03887c60ef0425096afee94d579f21296bba9c1382c159083950176e5"
+  },
+  "review_manifests_sha256": {
+    "sample/xes-second-round/reviews/chapter-20-sample.json": "3498ac121b70922e8d47e72a9a58ea5238b3fa24b35603a3834ea625d789ca8c",
+    "sample/xes-second-round/reviews/chapter-21-sample.json": "0d8b82bc8cd020bf0449b3f49bcc3f45a6828ce495fa3915123d6043cc040472"
+  },
+  "evidence_sha256": {
+    "reviews/ch20-21-quality-review-20261021/initial_audit.json": "2223281d72302923de2a921e81ff1c86c6938d0f0140a821ec772651e0244f05",
+    "reviews/ch20-21-quality-review-20261021/content_checks.json": "b6c83d6ceae128deee7760df21f36858df5837e0a557ecfa75d2d2bc3339aa3b",
+    "reviews/ch20-21-quality-review-20261021/source_retention.json": "ffe18781d41860aa184c07fa54d0c70eb83abd908c08e7f81f171bd27111bdb7",
+    "reviews/ch20-21-quality-review-20261021/chapter20_physics_checks.json": "410c87a0a5420195163b289040c1502f10437e8f3a6ceeca5fa993c82985121f",
+    "reviews/ch20-21-quality-review-20261021/chapter21_physics_checks.json": "f56fe60ec2c5f002e6758cd59b1ab97e74b7f806fd639d307168cf7a4055ccdc",
+    "reviews/ch20-21-quality-review-20261021/additional_physics_checks.json": "580930fe515deb7fccf73406b3da72c0257d91edcb96f5fde2403d394d1590b6",
+    "reviews/ch20-21-quality-review-20261021/pdf_checks.json": "c16df8cb26b831fa890ff514d01b2420702c44f1da23fa3a6fb997e00e071fa1",
+    "reviews/ch20-21-quality-review-20261021/visual_review.json": "361b69f765ad7bf31d7993c5f8db57f315d545dde53d4b757747f168c185727a",
+    "reviews/ch20-21-quality-review-20261021/visual_evidence_sha256.json": "2583ac7dd804624ee840ea772f54e5c5cf0d064688e3a546eef3a932dc86557d",
+    "reviews/ch20-21-quality-review-20261021/package_checks.json": "3cc87f2e175892f4297179198541c4c1e7994435ffdc49d3f6dfc0bb8540a34c",
+    "reviews/ch20-21-quality-review-20261021/previous_chapters_check.json": "96a83d8aeaadda95e91f2d402bc21ac62690b6f882dae529d3cb6f5e30886ea6",
+    "reviews/ch20-21-quality-review-20261021/README.md": "701c679f1ac2cfda027234e89e184f2917208132dc951fe14490c33712ce75b1",
+    "reviews/ch20-21-quality-review-20261021/check_content.py": "fa2fbfa7f59ac7b4dd173f8e27d1243b0052274067dcec25d02a091ab4cba3ae",
+    "reviews/ch20-21-quality-review-20261021/check_retention.py": "dfff63545eb3e1488d5bd4cd15c928880ba6d2a2b599975cb30b807a260024a6",
+    "reviews/ch20-21-quality-review-20261021/check_physics.py": "d82f7cb975073e5aebbb87ed8459d9c0c38a3a2660094e181ee2393c10dd3e28",
+    "reviews/ch20-21-quality-review-20261021/check_pdf.py": "6258a36f410f1afc17721ea69ad6be6557bfdb8d1e3f9acf97cefefe5ea0da67",
+    "reviews/ch20-21-quality-review-20261021/package_sources.py": "e1d8988d625f10d3eff3401eaf743e26cc54c34f785011e29e55c68f21bf87f0",
+    "reviews/ch20-21-quality-review-20261021/build.py": "01f591a49fe8e824e3eccf1f69f52ef1532b2a1e7fa126510dc72be90b926906",
+    "reviews/ch20-21-quality-review-20261021/record_delivery.py": "ad47f0672940304d9fadddf8addaea635b10ded723d5abb4d769155a225174aa",
+    "reviews/ch20-expanded-20261013/source_audit.json": "adea98b7f11ef03b5b6df22f71f297592cf0bd7488f7d0ef480bd202ad43fe1c",
+    "reviews/ch21-expanded-20261021/source_audit.json": "62d3b46c7890634e2f57296c3a884c2eeb848ad24dbb9491771f043eadb0656d",
+    "reviews/ch21-expanded-20261021/visual_review.json": "8416b67f2ae63e6b28039fd33ad0be1853563a64bae5303016fcedb14576f273"
+  },
+  "chapter_status_sha256": "e47acb0c4e486bb38457a23d1ff6263033c43eb6fc8bed042e72eddc99a29be2",
+  "release_status": "not_ready",
+  "limits": "仅第20—21章修订样章；历史逐源页记录沿用并校验原PDF指纹。"
+}

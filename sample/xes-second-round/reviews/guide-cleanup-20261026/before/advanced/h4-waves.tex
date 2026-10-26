@@ -1,0 +1,79 @@
+\section{电磁波、界面与离子晶格}
+\subsection{波动方程、能流与动量的适用范围}
+宏观方程为$\nabla\cdot D=\rho_f,\nabla\times H=j_f+\dot D$，
+$\nabla\cdot B=0,\nabla\times E=-\dot B$。
+在均匀、各向同性、无色散介质且无自由源时，
+$D=\epsilon E,B=\mu H$给
+$\Delta E-\epsilon\mu\,\ddot E=0$，$B$同理；
+波速$v=1/\sqrt{\epsilon\mu}$。时间项必须带介质参数，除非明确采用$v=1$的单位。
+
+以$H$点乘法拉第式、以$E$点乘安培式再相减，
+由$\nabla\cdot(E\times H)=H\cdot\nabla\times E-E\cdot\nabla\times H$得
+\[
+ \partial_tu+\nabla\cdot S=-j_f\cdot E,\quad
+ u=\tfrac12E\cdot D+\tfrac12B\cdot H,\quad S=E\times H.
+\]
+该简单能量式要求$\epsilon,\mu$实且不随时间变化。
+色散时应把材料振子的能量计入；在弱吸收的窄带近似，
+平均储能会含$\partial_\omega(\omega\epsilon)$及$\partial_\omega(\omega\mu)$，
+不能把复介电常数直接代入瞬时$u$。
+
+\Efig{t09}{
+\draw[->,thick](0,0)--(3.3,0)node[right]{$k,S$};
+\draw[->,DeepBlue](0,0)--(0,1.6)node[above]{$E$};
+\draw[->,TextGray](0,0)--(-.8,-.7)node[below left]{$H$};
+\node[right,align=left]at(4.2,.7){$B_0=k\times E_0/\omega$\\$\langle S\rangle=\frac12\operatorname{Re}(E_0\times H_0^*)$};
+}{传播方向由两个横向场的右手关系确定，平均值含复共轭和$1/2$。}
+图\ref{h4:fig:t09}对实正参数的平面波给
+$k\cdot E_0=k\cdot B_0=0$、
+$H_0=\hat k\times E_0/Z$，$Z=\sqrt{\mu/\epsilon}$，
+$\langle S\rangle=|E_0|^2\hat k/(2Z)$。
+在真空中动量密度严格为$g=\epsilon_0E\times B$，
+应力$\sigma=\epsilon_0(EE-\frac12E^2I)+(BB-\frac12B^2I)/\mu_0$，
+满足$\partial_tg-\nabla\cdot\sigma=-(\rho E+j\times B)$。
+若把动量通量记成$T$，则$T=-\sigma$，不能混用符号。
+在介质中，$g_A=S/c^2$与$g_M=D\times B$分别对应不同的场与材料动量分配；
+完整守恒还含材料受力和应力。不能将真空公式中的$E,B$直接换成$D,H$，
+再断言任意介质中的自由源受力已全部包含。
+
+\subsection{从切向连续条件推导反射、透射}
+在无自由面源的平面界面，切向$E,H$连续。
+相位在界面上必须对所有位置、时间一致，所以频率和切向波矢连续，
+$n_1\sin\theta_1=n_2\sin\theta_2$。
+为避免TM偏振基矢换向带来的符号歧义，以下$r,t$均定义为
+\emph{同一固定切向方向上的电场分量}之比。
+对TE、TM分别定义波导纳
+\[
+ Y_{\rm TE}=\frac{\cos\theta}{Z},\qquad
+ Y_{\rm TM}=\frac1{Z\cos\theta}.
+\]
+边界式为$1+r=t,\ Y_1(1-r)=Y_2t$，因此
+\[
+ r=\frac{Y_1-Y_2}{Y_1+Y_2},\quad
+ t=\frac{2Y_1}{Y_1+Y_2},\quad
+ R=|r|^2,\quad T=\frac{\operatorname{Re}Y_2}{\operatorname{Re}Y_1}|t|^2.
+\]
+对无损传播波有$R+T=1$。若要TM完整电场矢量的幅度比，
+透射系数另乘$\cos\theta_1/\cos\theta_2$。
+这说明不同书上的幅度系数必须先对齐基矢和所比较的分量。
+
+\Efig{t10}{
+\Eplane
+\draw[dashed](0,-1.2)--(0,1.8)node[above]{$n$};
+\draw[->,DeepBlue](-1.6,1.6)--(0,0)node[midway,left]{入射};
+\draw[->,DeepBlue](0,0)--(1.6,1.6)node[right]{反射};
+\draw[->](0,0)--(.8,-1.4)node[right]{透射};
+\node[left]at(-1.7,.3){介质1};\node[right]at(2,-.5){介质2};
+}{三个波在界面上的相位与切向分量共同匹配。}
+图\ref{h4:fig:t10}在导电介质中还需选取向内衰减的支。
+按$\e^{-\ii\omega t}$约定，欧姆电流$\sigma E$等效为
+$\epsilon_{\rm eff}=\epsilon+\ii\sigma/\omega$，
+$k^2=\omega^2\mu\epsilon+\ii\omega\mu\sigma$。
+良导体$\sigma\gg\omega\epsilon$时
+$k\simeq(1+\ii)\sqrt{\omega\mu\sigma/2}$，趋肤深度
+$\delta=\sqrt{2/(\omega\mu\sigma)}$；
+较弱导电时$k\simeq\omega\sqrt{\mu\epsilon}
++\ii(\sigma/2)\sqrt{\mu/\epsilon}$。
+两式的近似条件相反，不能同时使用。
+\input{advanced/h4-e13.tex}
+

@@ -1,0 +1,103 @@
+% 所有题图与解答过程图均为可编辑TikZ。
+\newcommand{\FullNineteenBindNextFigure}[1]{\gdef\FullNineteenPendingLabel{#1}\xdef\FullNineteenExpectedNumber{\number\numexpr\value{figure}+1\relax}}
+\let\FullNineteenOriginalCaption\bookcaption
+\renewcommand{\bookcaption}[1]{\FullNineteenOriginalCaption{#1\ifdefined\FullNineteenPendingLabel\ifnum\value{figure}=\FullNineteenExpectedNumber\relax\label{\FullNineteenPendingLabel}\fi\fi}}
+\newcommand{\FullNineteenFigure}[2]{\par\nobreak\smallskip\nobreak\noindent\begin{minipage}{\linewidth}\centering\ifdefined\rTwoExercisesOnly\begin{tikzpicture}[font=\small,x=.82cm,y=.82cm]#1\end{tikzpicture}\else\begin{tikzpicture}[font=\small]#1\end{tikzpicture}\fi\bookcaption{#2}\end{minipage}\par\smallskip}
+\newcommand{\FullNineteenCapQ}{\FullNineteenFigure{
+\draw[fill=PaleBlue](0,0)ellipse(1.6 and .3);\draw[fill=PaleBlue](0,2)ellipse(1.6 and .3);\draw[component](0,-1)--(0,-.3)node[left]{$I(t)$};\draw[component](0,2.3)--(0,3.1)node[left]{$I(t)$};\draw[guide](0,2)--(1.6,2)node[midway,above]{$a$};\draw[guide](0,1)ellipse(1 and .25);\node[right]at(1,1){$r$};\node[align=left]at(5,.9){圆板之间为真空\\当前准静态阶$E_z$均匀\\忽略边缘场};
+}{充电圆板与板间测试圆周，电流及场的正轴方向向上}}
+\newcommand{\FullNineteenUniformQ}{\FullNineteenFigure{
+\draw[axis](0,0)--(6,0)node[right]{$x$};\foreach\y in{.7,1.5,2.3}\draw[vector](0,\y)--(5.5,\y);\fill(0,0)circle(.04)node[below]{$q,m;\ v(0)=0$};\node at(2.7,2.9){$\vect E=E_0\uvec x,\quad\vect B=0$};\node at(2.7,-1){初始表示：$\varphi=-E_0x,\quad\vect A=0$};
+}{同一均匀电场下比较势的表示，机械初始条件保持相同}}
+\newcommand{\FullNineteenPureQ}{\FullNineteenFigure{
+\draw[axis](0,0)--(7,0)node[right]{$z$};\draw[DeepBlue,thick,domain=0:6.3,samples=161]plot(\x,{.8*cos(deg(\x))});\node at(3.1,1.5){$\chi=\chi_0\e^{\ii(kz-\omega t)},\quad\omega=ck$};\node[align=center]at(3.1,-1.8){给定$\vect A=\nabla\chi$，$\varphi=-\partial_t\chi$\\曲线仅示意规范函数的实部，真实场待求};
+}{满足波动方程的规范函数不直接等于可测电磁波}}
+\newcommand{\FullNineteenPureS}{\FullNineteenFigure{
+\draw[axis](-.5,0)--(7,0)node[right]{$z$};\draw[vector](1,1)--(5,1)node[midway,above]{$-\nabla\varphi=+\omega k\chi\uvec z$};\draw[vector](5,-1)--(1,-1)node[midway,below]{$-\partial_t\vect A=-\omega k\chi\uvec z$};\node at(3,2.2){共同复相位因子为$\chi$};\node at(3,-2.2){$\vect E=0$，$\vect B=\nabla\times\nabla\chi=0$，无能流};
+}{两个电场贡献在同一相位下逐点抵消，纵向势不产生横向波}}
+\newcommand{\FullNineteenSkinQ}[1]{\FullNineteenFigure{
+\fill[PaleBlue](0,-1.5)rectangle(5,1.8);\draw[thick](0,-1.5)--(0,2);\draw[axis](-1.4,0)--(6,0)node[right]{$z$};\draw[vector](-.8,.2)--(-.8,1.4)node[left]{$E_x$};\node at(-.8,-.8){$\odot H_y$};\node[align=left]at(2.8,1){#1};\node at(2.5,-1){导体占$z>0$，选择内部衰减支路};
+}{导体半空间的给定场方向，电场、磁场均横向}}
+\newcommand{\FullNineteenSkinNumericQ}{\FullNineteenSkinQ{$\sigma=5.8\times10^7\,\mathrm{S/m}$\\$\mu=\mu_0,\quad f=1.00\,\mathrm{MHz}$}}
+\newcommand{\FullNineteenSkinPowerQ}{\FullNineteenSkinQ{表面磁场峰值$H_s$\\$\sigma\gg\omega\varepsilon$，$\mu$为实常数}}
+\newcommand{\FullNineteenCoaxQ}{\FullNineteenFigure{
+\fill[PaleBlue,even odd rule](0,0)circle(1.8)(0,0)circle(.65);\draw[thick](0,0)circle(.65)(0,0)circle(1.8);\node at(0,0){$\odot I$};\node at(-1.5,1.2){$\otimes I$};\draw[guide](0,0)--(135:.65)node[left]{$a$};\draw[guide](0,0)--(-40:1.8)node[right]{$b$};\node[align=left]at(5.3,.4){内导体沿$+z$载流\\外导体返回同量电流\\内导体电势减外导体电势为$U$};
+}{直流同轴输电的给定电流、电压与场区，能流方向在解答中求出}}
+\newcommand{\FullNineteenDipoleQ}{\FullNineteenFigure{
+\draw[axis](0,-2)--(0,2.6)node[above]{$z$};\draw[vector](0,0)--(0,1.5)node[left]{$p(t)$};\draw[vector](0,0)--(3,1.3)node[right]{$\vect n$};\draw(0,.7)arc(90:23.43:.7);\node at(.6,.8){$\theta$};\node[align=left]at(5.8,.3){$p(t)=p_0\cos\omega t$\\远区场点$r\gg c/\omega$\\两极锥半角为$\theta_0$};
+}{偶极轴与观测方向，角功率和极锥份额均须以立体角积分}}
+\newcommand{\FullNineteenConeS}{\FullNineteenFigure{
+\draw[axis](0,-2.1)--(0,2.5)node[above]{$\vect p$};\fill[PaleBlue](0,0)--(-.9,1.8)arc(116.565:63.435:2.012)--cycle;\fill[PaleBlue](0,0)--(.9,-1.8)arc(-63.435:-116.565:2.012)--cycle;\draw[guide](0,0)--(-.9,1.8)(0,0)--(.9,1.8)(0,0)--(-.9,-1.8)(0,0)--(.9,-1.8);\draw[DeepBlue,thick,domain=0:360,samples=181]plot({1.5*sin(\x)^3},{1.5*sin(\x)^2*cos(\x)});\draw(0,.7)arc(90:63.435:.7);\node at(.36,1){$\theta_0$};\node[align=left]at(5.3,.5){阴影为两个极锥的方向范围\\极图半径表示$\sin^2\theta$\\方向积分还须乘$2\pi\sin\theta\dd\theta$};
+}{极锥覆盖的方向与角功率极图放在同一坐标中比较}}
+\newcommand{\FullNineteenThomsonQ}{\FullNineteenFigure{
+\draw[axis](-2,0)--(3.5,0)node[right]{$z$};\draw[vector](-2,1)--(-.3,1)node[midway,above]{入射波};\fill(0,0)circle(.05)node[below]{$-e,m_e$};\draw[vector](0,0)--(0,1.5)node[left]{$E_c$};\node[align=left]at(5.5,.4){自由电子，低速受迫振动\\给定$e,m_e$\\以入射平均强度归一化散射功率};
+}{入射波的传播方向与电场偏振垂直，电子的加速度沿电场轴}}
+\newcommand{\FullNineteenThomsonS}{\FullNineteenFigure{
+\fill(0,0)circle(.05)node[below]{$-e$};\draw[axis](0,-1.8)--(0,2.1)node[above]{振动偏振轴};\draw[guide](-2,0)--(2,0);\draw[DeepBlue,thick,domain=0:360,samples=181]plot({1.5*sin(\x)^3},{1.5*sin(\x)^2*cos(\x)});\draw[vector](-3,0)--(-1.9,0)node[above]{入射};\draw[vector](0,0)--(2.1,.9)node[right]{散射方向};\node[align=left]at(5.7,.3){先对方向积分求$\overline P$\\再除以$I_{\rm inc}=\varepsilon_0cE_c^2/2$\\截面单位为面积};
+}{散射角分布以电子振动方向为极轴，曲线表示角功率}}
+\newcommand{\FullNineteenGaugeQ}{\FullNineteenFigure{
+\draw[axis](-1.8,0)--(2.1,0)node[right]{$x$};\draw[axis](0,-1.5)--(0,1.8)node[above]{$y$};\node[align=left]at(5.3,.5){$\chi_1=xy$\\$\chi_2=x^2+y^2-2z^2$\\新增矢势$\nabla\chi$\\同时检验局部规范和远处边界};
+}{同一静磁场的两种候选规范变换；图示取$z=0$截面}}
+\newcommand{\FullNineteenGaugeS}{\FullNineteenFigure{
+\foreach\x/\y in{-1/-1,-1/0,-1/1,0/-1,0/1,1/-1,1/0,1/1}{\draw[component](\x,\y)--(\x+.35*\y,\y+.35*\x);}\node at(0,2){$\nabla\chi_1=(y,x,0)$};\begin{scope}[xshift=5.5cm]\foreach\x/\y in{-1/-1,-1/0,-1/1,0/-1,0/1,1/-1,1/0,1/1}{\draw[component](\x,\y)--(1.35*\x,1.35*\y);}\node at(0,2){$\nabla\chi_2=(2x,2y,-4z)$};\end{scope}\node at(2.7,-2.1){$z=0$截面；新增梯度无旋且无散，但不在无穷远衰减};
+}{两种新增矢势的方向场，第二幅的纸外分量在所画截面恰为零}}
+\newcommand{\FullNineteenPolarQ}{\FullNineteenFigure{
+\draw[axis](0,0)--(3,0)node[right]{$x$};\draw[axis](0,0)--(0,2.5)node[above]{$y$};\node at(1.3,1.4){$\odot\,\vect k$};\node[align=left]at(6,.5){$E_x=A\cos\psi$\\$E_y=B_1\sin\psi$\\$\psi=\omega t-kz$，$A,B_1>0$};
+}{两个横向电场分量相差四分之一周期，波沿$+z$传播}}
+\newcommand{\FullNineteenPolarS}{\FullNineteenFigure{
+\draw[axis](-2.5,0)--(2.8,0)node[right]{$E_x$};\draw[axis](0,-1.7)--(0,2.2)node[above]{$E_y$};\draw[DeepBlue,thick](0,0)ellipse(2 and 1.2);\draw[component](0,1.2)arc(90:145:2 and 1.2);\draw[vector](0,0)--(1.414,.849)node[right]{$\vect E$};\draw[vector](0,0)--(-.849,1.414)node[left]{$c\vect B$};\node[below]at(2,0){$A$};\node[left]at(0,1.2){$B_1$};\node[align=left]at(6,.4){电场端点沿$\psi$增加方向运动\\$\vect E\perp\vect B$\\$A=B_1$时椭圆退为圆};
+}{端点轨迹与同相位的磁场方向，$c\vect B$按电场单位绘制}}
+\newcommand{\FullNineteenPulseQ}{\FullNineteenFigure{
+\fill[PaleBlue](-3,-.6)rectangle(-.5,.6);\draw[vector](-2,1)--(0,1)node[midway,above]{能量$U$};\draw[very thick](1,-1.5)--(1,1.5);\node[right]at(1,1){平板};\node at(-1.5,-1.3){作用时间$\Delta t$};\node[align=left]at(5,0){正入射\\分别讨论完全吸收与完全反射\\再改变截获能量的比例};
+}{脉冲全部截获时的入射几何，平均力由总冲量和作用时间决定}}
+\newcommand{\FullNineteenPulseS}{\FullNineteenFigure{
+\foreach\y/\txt in{1/{吸收},-1/{反射}}{\draw[very thick](3,\y-.7)--(3,\y+.7);\draw[vector](0,\y+.3)--(2.5,\y+.3)node[midway,above]{$+U/c$};\node[right]at(3.2,\y){\txt};}\draw[vector](2.5,-1.3)--(0,-1.3)node[midway,below]{$-U/c$};\node[align=left]at(7,0){物质冲量$=-\Delta p_{\rm field}$\\吸收：$U/c$\\反射：$2U/c$\\截获一半时各项乘$1/2$};
+}{比较入射与出射的有符号场动量，反射使法向动量改变两倍}}
+\newcommand{\FullNineteenDampingQ}{\FullNineteenFigure{
+\draw[axis](-2.5,0)--(3,0)node[right]{$x$};\draw[thick,decorate,decoration={coil,segment length=5pt,amplitude=4pt}](-2,0)--(.5,0);\filldraw[fill=PaleBlue](.7,0)circle(.2)node[above]{$q,m$};\draw[vector](.7,-.6)--(-.7,-.6)node[midway,below]{$-m\omega_0^2x$};\node[align=left]at(6,.3){初始振幅$a_0$\\$\omega_0a_0\ll c$\\每周期辐射损失远小于机械能};
+}{束缚电荷的弱辐射近似，恢复力由给定固有频率确定}}
+\newcommand{\FullNineteenDampingS}{\FullNineteenFigure{
+\begin{axis}[width=10cm,height=4.6cm,axis lines=left,xmin=0,xmax=3,ymin=0,ymax=1.1,xlabel={$\Gamma t$},ylabel={归一化包络},legend style={draw=none,at={(.5,1.16)},anchor=south,legend columns=2}]
+\addplot[DeepBlue,thick,domain=0:3,samples=121]{exp(-x)};\addlegendentry{$a/a_0$}\addplot[Ink,dashed,domain=0:3,samples=121]{exp(-2*x)};\addlegendentry{$W/W_0$}\end{axis}
+}{机械能正比振幅平方，因此能量的衰减率是振幅的两倍}}
+\newcommand{\FullNineteenObliqueQ}{\FullNineteenFigure{
+\draw[very thick](0,-2)--(0,2);\draw[vector](-3,1.8)--(0,0);\node at(-2.1,2.05){入射强度$I$};\draw[vector](0,0)--(-3,-1.8);\node at(-2.1,-2.05){镜面反射};\draw[guide](-2,0)--(1,0);\draw(-.8,0)arc(180:149.036:.8);\node at(-1,.3){$\theta$};\node[right]at(.2,1){实际板面积$A$};
+}{入射角从平板法线量起，强度按垂直光束的面积定义}}
+\newcommand{\FullNineteenObliqueS}{\FullNineteenFigure{
+\draw[very thick](0,-1.7)--(0,1.7);\draw[vector](-3,1.8)--(0,0);\node at(-2,1.6){$\vect p_i$};\draw[vector](0,0)--(-3,-1.8);\node at(-2.5,-1.95){$\vect p_r$};\draw[vector](-2.7,-.2)--(-.7,-.2)node[midway,below]{$p_{i,n}$};\draw[vector](-.7,-.9)--(-2.7,-.9)node[midway,above]{$p_{r,n}$};\node[align=left]at(4.6,.5){截获功率：$IA\cos\theta$\\每份能量改变法向动量：$2\cos\theta/c$\\相乘后$p=2I\cos^2\theta/c$};
+}{截获功率与法向动量各给一个投影因子，切向动量保持不变}}
+\newcommand{\FullNineteenLorentzQ}{\FullNineteenFigure{
+\draw[axis](-2,0)--(3.5,0)node[right]{$x$};\draw[thick,decorate,decoration={coil,segment length=5pt,amplitude=4pt}](-1.8,0)--(.3,0);\filldraw[fill=PaleBlue](.5,0)circle(.2)node[above]{$q,m$};\draw[vector](.5,1)--(2.5,1)node[midway,above]{$E_a\e^{-\ii\omega t}$};\node[align=left]at(6.4,.2){$\ddot x+\gamma\dot x+\omega_0^2x=qE/m$\\$\gamma>0$，单位体积$n$个振子\\忽略局域场修正};
+}{受迫束缚电荷的恢复与阻尼模型，材料响应由同一相位约定求出}}
+\newcommand{\FullNineteenCapS}{\FullNineteenFigure{
+\fill[PaleBlue,even odd rule](0,0)circle(1.5)(0,0)circle(1.1);\draw[thick](0,0)circle(1.8);\draw[guide](0,0)circle(1.1)(0,0)circle(1.5);\draw[guide](0,0)--(20:1.1)node[below]{$r$};\node at(-1.7,1.3){$a$};\node at(0,0){$\odot E_z(r)$};\draw[component](1.3,0)arc(0:55:1.3)node[right]{$B_\varphi(r)$};\node[align=left]at(5.8,.6){环带体积$2\pi r d\dd r$\\电能积分$\propto\int rJ_0(kr)^2\dd r$\\磁能积分$\propto\int rJ_1(kr)^2\dd r$\\固定总电荷后比较能量系数};
+}{同一环带测度分别乘电场与磁场平方，场的径向分布决定有效参数}}
+\newcommand{\FullNineteenShellS}{\FullNineteenFigure{
+\filldraw[fill=PaleBlue](0,0)circle(1.5);\node at(0,0){$\odot B_z$};\draw[component](1.5,0)arc(0:70:1.5)node[above]{$K_\varphi$};\draw[vector](1,0)arc(0:-60:1)node[below right]{$E_\varphi$};\draw[vector](1.4,0)--(.65,0)node[midway,above]{$S_r<0$};\draw[vector](2,.6)--(2.9,.87)node[right]{$E_r$};\node[align=left]at(6.2,.3){示例$\sigma_q>0,\ \beta>0$\\壳外该近似阶$B=0,\ S=0$\\壳上$K_\varphi E_\varphi<0$\\外部装置经表面电流对场供能};
+}{壳内径向能流指向轴线，表面输入功率恰好补充增长的磁能}}
+\newcommand{\FullNineteenReflectionS}{\FullNineteenFigure{
+\fill[PaleBlue](4,-2)rectangle(7,2);\draw[thick](4,-2)--(4,2);\draw[axis](-.5,0)--(7.5,0)node[right]{$z$};\draw[vector](1,0)--(1,1.4)node[left]{$E_i$};\draw[vector](2.2,0)--(2.2,-1.4)node[left]{$E_r$};\node at(2.3,1.6){$\odot H_i,\ H_r$};\draw[vector](4,.1)--(4,1.5)node[right]{$K_x$};\draw[vector](4,-1)--(5.8,-1)node[right]{$p$};\node at(2,-2.6){表面$E_i+E_r=0$，$H_i+H_r=2H_i$};\node at(5.5,2.5){图示$\cos\omega t=1$};
+}{完美导体表面电场相消、磁场相加，压力沿入射传播方向}}
+\newcommand{\FullNineteenCrossS}{\FullNineteenFigure{
+\draw[axis](-.4,0)--(6.8,0)node[right]{$x$};\draw[axis](0,.5)--(0,-4.6)node[below]{$y$};\draw[DeepBlue,thick,domain=0:6.283185,samples=241]plot({\x+2*sin(deg(\x))},{2*(cos(deg(\x))-1)});\fill(3.826446,-3)circle(.04)node[above]{$P_*$};\draw[vector](3.826446,-3)--(3.826446,-4.1)node[right]{$v_{y*}>0$};\node at(3,-5.3){经典示例$q<0,\ v_0=3u$};
+\begin{axis}[at={(7.8cm,-4.5cm)},anchor=south west,width=6.4cm,height=5.2cm,axis lines=left,xmin=0,xmax=1,ymin=0,ymax=1.05,xlabel={$v_0/c$},ylabel={$u/c$},legend style={draw=none,at={(.5,1.15)},anchor=south,font=\footnotesize}]
+\addplot[DeepBlue,thick,domain=0:1,samples=161]{x/(1+sqrt(1-x*x))};\addlegendentry{相对论临界}
+\addplot[Ink,dashed,domain=0:1,samples=2]{x/2};\addlegendentry{经典临界}\end{axis}
+}{左侧直接轨迹展示$v_x$穿零，右侧每条临界曲线下方满足严格反号条件}}
+\newcommand{\FullNineteenChirpS}{\FullNineteenFigure{
+\draw[guide](0,0)circle(1);\draw[guide](0,0)circle(2);\fill(-1,0)circle(.07)node[above]{$m_1$};\fill(2,0)circle(.05)node[above]{$m_2$};\fill(0,0)circle(.035)node[below]{$O$};\draw[<->](-1,-2.5)--(2,-2.5)node[midway,below]{$R$};\node at(.4,2.6){示意$m_1:m_2=2:1$};\node[align=left]at(6.1,.7){$m_1r_1=m_2r_2$\\$m_1r_1^2+m_2r_2^2=\mu R^2$\\先加四极矩幅度再求功率\\$\dot E_{\rm orb}=-P_G$使$R$减小、频率升高};
+}{质心约束给出相干四极幅度，辐射损失再决定轨道演化}}
+\newcommand{\FullNineteenDipolesS}{\FullNineteenFigure{
+\foreach\y/\txt/\sign in{1/{同相}/1,-1/{反相}/-1}{\draw[guide](0,\y)--(5,\y);\fill(0,\y)circle(.035);\fill(5,\y)circle(.035);\draw[vector](0,\y)--(0,\y+.8);\ifnum\sign=1\draw[vector](5,\y)--(5,\y+.8);\else\draw[vector](5,\y)--(5,\y-.8);\fi\node[left]at(-.3,\y){\txt};}\draw[<->](0,-2.4)--(5,-2.4)node[midway,below]{$R$};\node[align=left]at(8.3,.6){同相：总横向偶极振幅$2pA_+$\\反相：领先横向偶极相消\\反相的下一项保留传播相位差\\$\Delta\phi=kRn_x$};\draw[vector](2.5,1)--(3.8,2.3)node[right]{$\vect n$};
+}{比较两模态的横向偶极变化，有限间距的相位差使反相高阶辐射仍不为零}}
+\newcommand{\FullNineteenLaserS}{\FullNineteenFigure{
+\foreach\y/\lab in{0/E_g,1.3/E_1,3/E_2}{\draw(0,\y)--(3,\y)node[right]{$\lab$};}\draw[vector](.25,.1)--(.25,2.9)node[midway,left]{$D$};\draw[vector](1.1,2.9)--(1.1,1.4)node[midway,left]{$A$};\draw[vector](2.2,1.4)--(2.2,2.9)node[midway,right]{$Bn_\nu$};\draw[vector](2.7,1.2)--(2.7,.1)node[midway,right]{$1/\tau_1$};\node at(1.4,-.8){受激发射也沿$E_2\to E_1$};
+\begin{axis}[at={(5cm,0cm)},anchor=south west,width=7cm,height=4.6cm,axis lines=left,xmin=0,xmax=3,ymin=0,ymax=2.5,xlabel={$G_0L_c$},ylabel={$I_{\rm out}/I_s$},xtick={0,.693147,2,3},xticklabels={$0$,$u_L$,$2$,$3$}]
+\addplot[Ink,dashed,domain=0:.693147,samples=2]{0};\addplot[DeepBlue,thick,domain=.693147:3,samples=2]{x-.693147};\draw[guide](axis cs:.693147,0)--(axis cs:.693147,1);\end{axis}\node at(8.3,-1){示例$R_m=1/4$，$u_L=\ln2$，$G_0>0$};
+}{泵浦与衰变决定可用反转，双束共同饱和后输出只按超过阈值的长度增长}}
+\renewcommand{\ChNineteenInterface}{\FullNineteenFigure{
+\fill[PaleBlue](4,-2)rectangle(7.5,2);\draw[thick](4,-2)--(4,2);\draw[axis](-.5,0)--(8,0)node[right]{$z$};\draw[vector](0,1.3)--(3,1.3)node[midway,above]{$\vect k_i$};\draw[vector](3,-1.3)--(0,-1.3)node[midway,below]{$\vect k_r$};\draw[vector](4.4,1.3)--(7,1.3)node[midway,above]{$\vect k_t$};\draw[vector](1,0)--(1,.9)node[left]{$E_i\uvec x$};\node at(2.5,.35){$\odot H_i\uvec y$};\node at(2,-.6){$Z_1$};\node at(6,-.7){$Z_2$};\node at(5.7,-1.5){无自由面电流};
+}{箭头$\vect k$只表示传播方向，入射电场和磁场分别沿两个横向方向}}
+\newcommand{\FullNineteenInterfaceS}{\FullNineteenFigure{
+\fill[PaleBlue](4,-2)rectangle(7.5,2);\draw[thick](4,-2)--(4,2);\draw[axis](-.5,0)--(8,0)node[right]{$z$};\draw[vector](1,0)--(1,1.5)node[left]{$E_i$};\draw[vector](2.4,0)--(2.4,-.5)node[left]{$E_r=-E_i/3$};\draw[vector](5.5,0)--(5.5,1)node[right]{$E_t=2E_i/3$};\node at(2,2.2){$\odot H_i,\ H_r$};\node at(6,2.2){$\odot H_t$};\node at(2,-1.4){$Z_1=Z_0$};\node at(6,-1.4){$Z_2=Z_0/2$};
+}{取入射电场正峰值时的横向场，反射电场反相而反射磁场与入射磁场同向}}
